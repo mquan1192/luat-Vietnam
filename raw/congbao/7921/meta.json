@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7921",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2013-tt-byt-7921.htm",
+  "fetched_at": "2026-12-14T13:21:05.883899472Z",
+  "page_sha256": "bf5ed12c30f5c86b226754c5c195fed22adae67aea0aca9c516ba1a0833f9f86",
+  "attrs": {
+    "Công báo": "571 + 572",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "24/2013/TT-BYT",
+    "Trích yếu": "ban hành “Quy định mức giới hạn tối đa dư lượng thuốc thú y trong thực phẩm”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-7918.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2013-09-18",
+  "files": [
+    {
+      "name": "2013_571 + 572-24_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgoqOAJOTigrxl0zMU6nDsxDCCWHZRYka3AAZRpozZ2qpRIa1RzWKPGWassaKBxkT&file_name=2013_571+%2b+572-24_2013_TT-BYT.pdf",
+      "path": "raw/congbao/7921/2013_571---572-24_2013_TT-BYT.pdf",
+      "sha256": "90d3fade9cb536692ee73159434b2210913d20b5d30b33e20c545186cd8fd9f2",
+      "bytes": 532840,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

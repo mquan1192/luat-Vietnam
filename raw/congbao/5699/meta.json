@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5699",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2013-tt-btnmt-5699.htm",
+  "fetched_at": "2026-12-14T11:43:09.926294044Z",
+  "page_sha256": "ecbb6355b54d53c96d947d063043627fb3030f19da2ca03b40d49d4695a4c7d2",
+  "attrs": {
+    "Công báo": "331 + 332",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/05/2013",
+    "Ngày hiệu lực": "15/07/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "10/2013/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về cập nhật cơ sở dữ liệu nền địa lý tỷ lệ 1:2000,1:5000 và 1:10000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/331-332-5691.htm",
+  "cong_bao_title": "Công báo số 331 + 332 ngày 2013-06-15",
+  "files": [
+    {
+      "name": "2013_331 + 332-10_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ3hmVL0qLpZdhXtymkAvbJf5cQ6ZLOUXoB8khI2QvqXXisylu35p54Pe8Nv4UUBOLiEFr1t8eiNbwbvjY0VfOA~~&file_name=2013_331+%2b+332-10_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/5699/2013_331---332-10_2013_TT-BTNMT.pdf",
+      "sha256": "d3b614e9686b306d2cdebe9adbf0e9734a8f55eb02c20c69ceedd52be427870a",
+      "bytes": 365535,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24751",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2017-tt-btnmt-24751.htm",
+  "fetched_at": "2026-12-14T08:34:58.971173436Z",
+  "page_sha256": "5f5ac872d381e53b73ad563882391763bca6e20b8372e67179a3f0d7c353abb2",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2017",
+    "Ngày hiệu lực": "23/10/2017",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "25/2017/TT-BTNMT",
+    "Trích yếu": "quy định quy chế hoạt động của Hội đồng thẩm định đề án đóng cửa mỏ khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-24748.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2017-09-30",
+  "files": [
+    {
+      "name": "2017_721 + 722_25-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnOLTC8kMXGZiG6s2QGfKcBh9HvkX1ZSTEWX8BOu07npNjhRBSMwFrdCTVseFpHCWF3hph1B9API7zkNikhFPJQ~~&file_name=2017_721+%2b+722_25-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_721 + 722_25-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnOLTC8kMXGZiG6s2QGfKcAx4gaj8E-e1xZZ7BSis1w3abH-_KBqtuERRa49EgzKggEvaSI9kdX-IOIPGcq6vag~~&file_name=2017_721+%2b+722_25-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24751/2017_721---722_25-2017-TT-BTNMT.doc",
+      "sha256": "c91f3753f7dcd0aff50c83f11f6c3ad6beccbd4003843012fcb1e00df3227837",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

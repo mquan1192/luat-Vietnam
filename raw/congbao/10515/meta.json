@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "10515",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2011-tt-btttt-10515.htm",
+  "fetched_at": "2026-12-14T08:57:36.006794047Z",
+  "page_sha256": "d159d64278c0a3fa519e9b83c4bb05062fb1a19a6ed27865a42f32cd8f4d2157",
+  "attrs": {
+    "Công báo": "339 + 340 , 341 + 342 , 343 + 344",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/04/2011",
+    "Ngày hiệu lực": "14/10/2011",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "10/2011/TT-BTTTT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-10514.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2011-05-28",
+  "files": [
+    {
+      "name": "2011_339 + 340-10_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBJMA35x0KpL51Pe41EgGBddL-aL-7A5LJhZx98nq8X9QszoxwwjYvXld_zdLM5KYlGy78xGHriZL-xnSuIIocg~~&file_name=2011_339+%2b+340-10_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/10515/2011_339---340-10_2011_TT-BTTTT.pdf",
+      "sha256": "37712ffb8827a11e6a9c7377effd9c0e017c4b41ce8c2f04542d86d9dd88123e",
+      "bytes": 3522415,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_341 + 342-10_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBJMA35x0KpL51Pe41EgGBTWClFyLs3OxSjyMuuhe9LrKC1zzGrxo-NPH8o50CvRUKdXGhBCowq1GEXoMwlz8pQ~~&file_name=2011_341+%2b+342-10_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/10515/2011_341---342-10_2011_TT-BTTTT.pdf",
+      "sha256": "b32337b561d08766a14a77db4d428057d0f63894c4ae2ab7543242f29d8d561e",
+      "bytes": 3352376,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_343 + 344-10_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBJMA35x0KpL51Pe41EgGBUAApDgP97vAQhzaxzlNOgARljDWn2ag7c8v7zRn_Gc9Hjenk42LACuEg5O2JZHJ7A~~&file_name=2011_343+%2b+344-10_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/10515/2011_343---344-10_2011_TT-BTTTT.pdf",
+      "sha256": "afe795ae0288585e9d277290ecae8f94752492c6ccb29a9809b40abf587183f0",
+      "bytes": 7297123,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

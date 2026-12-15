@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46338",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2025-tt-nhnn-46338.htm",
+  "fetched_at": "2026-12-14T04:49:50.551305860Z",
+  "page_sha256": "7dee8c1d1aa54ac95a4992e62c48bf7860fb89fc6df6b92d0da293b9868ef464",
+  "attrs": {
+    "Công báo": "1459 + 1460",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2025",
+    "Ngày hiệu lực": "15/11/2025",
+    "Người ký": "Nguyễn Văn Cường - ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "32/2025/TT-NHNN",
+    "Trích yếu": "hướng dẫn trình tự, thủ tục xây dựng, ban hành văn bản quy phạm pháp luật của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1459-1460-46336.htm",
+  "cong_bao_title": "Công báo số 1459 + 1460 ngày 2025-10-19",
+  "files": [
+    {
+      "name": "2025_1459 + 1460_32-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUuytLs9Yb0FB08eIiKC_XPx17JyjsIEFWGnrCvZrirIwbb5qyxRU0sIJteg1OxxNOZfmtzPJibRP8hJhuHVubQ~~&file_name=2025_1459+%2b+1460_32-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1459 + 1460_32-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUuytLs9Yb0FB08eIiKC_XIVLDWsta_Vb3vvLccM2ecJXaAmo6XP88SJrW9s4WkLBoY48MhIu2vIPGXFFweTaFQ~~&file_name=2025_1459+%2b+1460_32-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46338/2025_1459---1460_32-2025-TT-NHNN.doc",
+      "sha256": "d483762a13216d7d789fdafff09611dfe36d941ae67771184cad2de4f6577a24",
+      "bytes": 354816,
+      "content_type": "application/msword"
+    }
+  ]
+}

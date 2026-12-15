@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28284",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2018-tt-bkhcn-28284.htm",
+  "fetched_at": "2026-12-14T07:43:42.804819323Z",
+  "page_sha256": "d97e9004e66723ffa01b0a983c41681301337337a5368801199d9a37264fb85b",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "25/01/2019",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "17/2018/TT-BKHCN",
+    "Trích yếu": "quy định tiêu chuẩn, điều kiện, nội dung, hình thức thi và xét thăng hạng chức danh nghề nghiệp viên chức chuyên ngành khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-28283.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2019-02-06",
+  "files": [
+    {
+      "name": "2019_151 + 152_17-2018-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw5pw2Ec7-wwYX1JoxecSAiUE68KJwodMY3z1gfIFGmFoEVzBYGdgs8-rXHgHRw6OZXRCerTx6DY4zrGWSw8JsA~~&file_name=2019_151+%2b+152_17-2018-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2019_151 + 152_17-2018-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw5pw2Ec7-wwYX1JoxecSAqPwwWIFdouo6Yc80ZKsbv2EUY648f-hm1Z1ox-hjN41EWo25OM1LXjJEx4nIF8-MA~~&file_name=2019_151+%2b+152_17-2018-TT-BKHCN.doc",
+      "path": "raw/congbao/28284/2019_151---152_17-2018-TT-BKHCN.doc",
+      "sha256": "121690814ee38a99357e016f3b86dbcdcea2a32a66799a9f067761307c2b4108",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

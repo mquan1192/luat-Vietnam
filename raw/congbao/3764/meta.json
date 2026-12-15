@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3764",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2010-tt-btp-3764.htm",
+  "fetched_at": "2026-12-14T14:39:52.177405021Z",
+  "page_sha256": "e571a763ecbd10176ebc8bdf253f64dd41828ca48b866d16ac4beeeab80e209a",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/10/2010",
+    "Ngày hiệu lực": "01/12/2010",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "17/2010/TT-BTP",
+    "Trích yếu": "quy định phân cấp quản lý công chức, công chức lãnh đạo cơ quan quản lý thi hành án dân sự và cơ quan thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-3754.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2010-10-24",
+  "files": [
+    {
+      "name": "2010_603 + 604-17_2010_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsVRrIIxpYK4m0h7AUBYbc_LiSEzGP8OVGC4a3oLnkNWVvG_53xzC05R02-Sg9XG2&file_name=2010_603+%2b+604-17_2010_TT-BTP.pdf",
+      "path": "raw/congbao/3764/2010_603---604-17_2010_TT-BTP.pdf",
+      "sha256": "585dd4921feb7a040692d8a1acf06876ad2c017f3dc9b298dcab019a14f5245c",
+      "bytes": 323680,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

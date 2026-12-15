@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28025",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2018-tt-btnmt-28025.htm",
+  "fetched_at": "2026-12-14T07:47:35.954616001Z",
+  "page_sha256": "305803ea238935fce1b9d3a5bbcf0fcbcb3ab8b3f521549f3e4e38945b476691",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "08/01/2019",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "23/2018/TT-BTNMT",
+    "Trích yếu": "quy định về tổ chức xác định, thẩm định và phê duyệt kết quả xác định chi phí đánh giá tiềm năng khoáng sản, chi phí thăm dò khoáng sản phải hoàn trả do nhà nước đã đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-28023.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2019-01-16",
+  "files": [
+    {
+      "name": "2019_55 + 56_23-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRefNJBIuFYRyJEGE24F0zF2Wg3bQLwjxFVBzhHmoJ59y5wgoOsMJI3YseU1vabpUGPcCAprLLM0NvlVz1MrbyLg~~&file_name=2019_55+%2b+56_23-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_55 + 56_23-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRefNJBIuFYRyJEGE24F0zF0r5ZGw4M0WqopvMA1l0Q_-XwNiudiYfTAlmdKcrAgURjJiEjz4YeXbzrxULdc1FVQ~~&file_name=2019_55+%2b+56_23-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28025/2019_55---56_23-2018-TT-BTNMT.doc",
+      "sha256": "2139d3a550d10ac82b7d7b340cd8129aafa23f22822b586f861ab85002d3bc47",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

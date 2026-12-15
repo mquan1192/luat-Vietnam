@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10084",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2014-tt-bxd-10084.htm",
+  "fetched_at": "2026-12-14T09:42:36.946682400Z",
+  "page_sha256": "c5a69d9fa5fee3c2af1d4253d05fb7625807e252b8a946c25cb11d65dcc93bd6",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/04/2014",
+    "Ngày hiệu lực": "15/06/2014",
+    "Người ký": "CAO LẠI QUANG",
+    "Số, ký hiệu": "04/2014/TT-BXD",
+    "Trích yếu": "hướng dẫn một số nội dung về giám định tư pháp trong hoạt động đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-10083.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2014-05-21",
+  "files": [
+    {
+      "name": "2014_515 + 516-04_2014_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxX88FdGQ2oJ0nJAAdKCCmgV0Fur-UyDiqTjwGdJIJDfUVPnB7xttt09ErKy5zFEu&file_name=2014_515+%2b+516-04_2014_TT-BXD.pdf",
+      "path": "raw/congbao/10084/2014_515---516-04_2014_TT-BXD.pdf",
+      "sha256": "53aa8996dc5ae444353f9f20192c6fbb3e998f84ea28ce5393643fe76307bf39",
+      "bytes": 402089,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

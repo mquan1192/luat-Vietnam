@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14438",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-146-2014-tt-btc-14438.htm",
+  "fetched_at": "2026-12-14T12:46:58.597940711Z",
+  "page_sha256": "fe66a674efc945a6cee751028328b7ad399b14d0e96c983c4207772d39f43efd",
+  "attrs": {
+    "Công báo": "953 + 954",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2014",
+    "Ngày hiệu lực": "21/11/2014",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "146/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính đối với công ty chứng khoán, công ty quản lý quỹ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/953-954-14423.htm",
+  "cong_bao_title": "Công báo số 953 + 954 ngày 2014-10-27",
+  "files": [
+    {
+      "name": "2014_953 + 954-146_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS4b9E96khGgRxKejcDtQTWOZcD6feOXuBmBAsKqmL-3bfYgtSbdVfDVyemYOqBDodcRSq0pLYRwLW5a0mR4c5A~~&file_name=2014_953+%2b+954-146_2014_TT-BTC.pdf",
+      "path": "raw/congbao/14438/2014_953---954-146_2014_TT-BTC.pdf",
+      "sha256": "c726f7896407555fe556ea85a167f56e99aefa8e24a4575c31407496f304046a",
+      "bytes": 391106,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

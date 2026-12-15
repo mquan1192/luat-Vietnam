@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3751",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2010-tt-btp-3751.htm",
+  "fetched_at": "2026-12-14T12:29:20.249239769Z",
+  "page_sha256": "dcd3337bd9e714c78f3236db0403e494db85101dc8d0781efdcc28d7f5adff4f",
+  "attrs": {
+    "Công báo": "601+ 602",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2010",
+    "Ngày hiệu lực": "01/12/2010",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "16/2010/TT-BTP",
+    "Trích yếu": "hướng dẫn việc ghi vào sổ hộ tịch việc ly hôn đã tiến hành ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-3747.htm",
+  "cong_bao_title": "Công báo số 601+ 602 ngày 2010-10-22",
+  "files": [
+    {
+      "name": "2010_601+ 602-16_2010_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmnpE8nOt8dU7VrjR_c3jXflWMzMc-kg5yjnC6rM1W3yCS4C71TMSRtiQoU1XpOJ5&file_name=2010_601%2b+602-16_2010_TT-BTP.pdf",
+      "path": "raw/congbao/3751/2010_601--602-16_2010_TT-BTP.pdf",
+      "sha256": "c757fbb9af94c1b70a878408e74fa93f0fcd00732a6c40155896026cefcda936",
+      "bytes": 292105,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

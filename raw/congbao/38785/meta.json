@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38785",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2022-tt-nhnn-38785.htm",
+  "fetched_at": "2026-12-14T05:57:51.917602713Z",
+  "page_sha256": "7dc5f54b355bd4fcdcc6926a1dcff1e2bd12c887c017ecfc716eb4f1abac33ca",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2022",
+    "Ngày hiệu lực": "03/01/2023",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "27/2022/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư quy định về phân cấp giải quyết thủ tục hành chính trong lĩnh vực thành lập và hoạt động ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-38784.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2023-02-13",
+  "files": [
+    {
+      "name": "2023_361 + 362_27-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa40zQdLHWkTmFTKJ4soA8n1NZAkym3NkOpV92lRl0p5kqrWddX4vTTWFBwYk34rp0WF2-1iywhW4UhbuZ7N17w~~&file_name=2023_361+%2b+362_27-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_361 + 362_27-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa40zQdLHWkTmFTKJ4soA8pOVThBZxde-2u-kCteBcfso8JZyMK9Lesm0JRqUNuzv6bXrGgxJCeLiPDdSTNFwPA~~&file_name=2023_361+%2b+362_27-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38785/2023_361---362_27-2022-TT-NHNN.doc",
+      "sha256": "37257d8a4593632f0c6f1982ca3be06d62fada9f4849ccfb813d17803faf9642",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

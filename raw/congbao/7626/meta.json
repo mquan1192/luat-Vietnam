@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7626",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-224-2010-tt-btc-7626.htm",
+  "fetched_at": "2026-12-14T13:42:54.115982516Z",
+  "page_sha256": "190294b4203c0890a32c3da03bfe2882012b06417357ce2b00e9ff1923b09900",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "14/02/2011",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "224/2010/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý và sử dụng kinh phí thực hiện các hoạt động kiểm soát thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-7621.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2011-02-12",
+  "files": [
+    {
+      "name": "2011_95 + 96-224_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfH7_yilomkjzYHVUnHCp1mLeC0dAZQMCOjDuEtc6_xvk5bMFrqc4fwAJGewskIW2&file_name=2011_95+%2b+96-224_2010_TT-BTC.pdf",
+      "path": "raw/congbao/7626/2011_95---96-224_2010_TT-BTC.pdf",
+      "sha256": "8a209f0ada104708dbab878d674a2270829fb4b3b9eedc74cebad317d7ab5461",
+      "bytes": 309432,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6441",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1342-qd-ttg-6441.htm",
+  "fetched_at": "2026-12-14T13:00:01.523480554Z",
+  "page_sha256": "1e187833deae2d7f441da5f3c972520358a00036eccf116a11afb01aba83ea46",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/08/2011",
+    "Ngày hiệu lực": "05/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1342/QĐ-TTg",
+    "Trích yếu": "về việc thành lập Quỹ đổi mới công nghệ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-11967.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2011-08-18",
+  "files": [
+    {
+      "name": "2011_457 + 458-1342_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Sp75FTwRqLs6I79t70_QFG9O0hEseGSQx-ZQb-GS9VmcfMO9Ru7m7fB50XcplvU&file_name=2011_457+%2b+458-1342_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6441/2011_457---458-1342_QĐ-TTg.pdf",
+      "sha256": "84dd0d091fc6099d2af9c4c0ec07353937a85ec7cbb2d043c7e588b7ae7875c2",
+      "bytes": 476408,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

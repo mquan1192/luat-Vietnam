@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26511",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2018-tt-bgtvt-26511.htm",
+  "fetched_at": "2026-12-14T08:03:52.969984236Z",
+  "page_sha256": "528c35080a96fc31462af9cd1c7bd91b53f1d0fa0aee0f487473359b28245bc6",
+  "attrs": {
+    "Công báo": "661 + 662",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "29/2018/TT-BGTVT",
+    "Trích yếu": "quy định về việc kiểm tra chất lượng, an toàn kỹ thuật và bảo vệ môi trường phương tiện giao thông đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/661-662-26508.htm",
+  "cong_bao_title": "Công báo số 661 + 662 ngày 2018-06-01",
+  "files": [
+    {
+      "name": "2018_661 + 662_29-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBLVl8aIQ5BJ37cWvVQ3kNUmRfEorwt80_Dmlfmjxl1vaPVykxbLqUW6kW0_C-W5hDDpzKGrWjYUzVSzwg5_Y6g~~&file_name=2018_661+%2b+662_29-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_661 + 662_29-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMma_Cn4oTscmCbtWuIKtDGKwFg3f3eAy9OVxVfzwGXkfLx8LMglfafyeD-6_BV_Hth5M7UK33BPfmYHk-T6r4Q~~&file_name=2018_661+%2b+662_29-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26511/2018_661---662_29-2018-TT-BGTVT.doc",
+      "sha256": "0aae3b668334ffb0b28d09b516668a6b819ef83e903475a724c2b444509f3264",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

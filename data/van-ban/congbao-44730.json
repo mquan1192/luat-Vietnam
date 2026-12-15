@@ -996,5 +996,38 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "37/2015/QĐ-TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "id": "congbao-29107"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "70/2018/NĐ-CP",
+      "id": "congbao-26504"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "193/2025/QH15",
+      "id": "congbao-44288"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "193/2026/NĐ-CP",
+      "id": "congbao-469703"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -806,5 +806,16 @@
         "- Các tài liệu khác liên quan."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "114/2018/NĐ-CP",
+      "id": "congbao-27223"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

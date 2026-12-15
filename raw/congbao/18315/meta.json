@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18315",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2015-tt-nhnn-18315.htm",
+  "fetched_at": "2026-12-14T09:29:26.694590229Z",
+  "page_sha256": "4a06544933f1c0791755a238be9faa96bc5e455d997093bd75e4ec561be53255",
+  "attrs": {
+    "Công báo": "1219+1220",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "24/2015/TT-NHNN",
+    "Trích yếu": "quy định cho vay bằng ngoại tệ của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay là người cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12191220-18306.htm",
+  "cong_bao_title": "Công báo số 1219+1220 ngày 2015-12-23",
+  "files": [
+    {
+      "name": "24_2015_TT-NHNN(12893).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsIH16A_dBwGOjBQvsilgL3gFwOkfSqn4mVNHS1kTfmc9FL75a4u2Foj6Jy4OFi6t&file_name=24_2015_TT-NHNN(12893).pdf",
+      "path": "raw/congbao/18315/24_2015_TT-NHNN-12893-.pdf",
+      "sha256": "70c4ce92cb5a198d440f5dab88e6e25272a2b1f2ebf6b0a057ccdbf3a2b587a2",
+      "bytes": 386212,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

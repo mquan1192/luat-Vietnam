@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18817",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2015-tt-nhnn-18817.htm",
+  "fetched_at": "2026-12-14T11:40:00.679417508Z",
+  "page_sha256": "73fd952f340ebd93de30a97f1881e0084159d490f7f0b67aa02676d98ddcb0c9",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "40/2015/TT-NHNN",
+    "Trích yếu": "quy định việc mở và sử dụng tài khoản vốn phát hành chứng khoán bằng đồng Việt Nam để thực hiện hoạt động phát hành chứng khoán tại Việt Nam của người không cư trú là tổ chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-18811.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2016-01-27",
+  "files": [
+    {
+      "name": "40_2015_TT-NHNN(13408).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXv5zpGEZiBpMJQfAzzJTpInPwEO30g6U3pjq7Ssj5UTgBo7VsRUpgQpvE564a4nr&file_name=40_2015_TT-NHNN(13408).pdf",
+      "path": "raw/congbao/18817/40_2015_TT-NHNN-13408-.pdf",
+      "sha256": "22ebea7f5ebde4bd658ccdb8b22ca4bdbf057bec5e6c141073fe3d185ae48d54",
+      "bytes": 341725,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

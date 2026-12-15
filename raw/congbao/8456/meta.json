@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8456",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-bgtvt-8456.htm",
+  "fetched_at": "2026-12-14T14:32:17.737143844Z",
+  "page_sha256": "56b981eea0c236df3e9172b245bd46376f00f2d6edbf72f00c30f9e23240a8ba",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2011",
+    "Ngày hiệu lực": "21/04/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "06/2011/TT-BGTVT",
+    "Trích yếu": "quy định về bồi dưỡng kiến thức pháp luật về giao thông đường bộ cho người điều khiển xe máy chuyên dùng tham gia giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-8454.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2011-03-24",
+  "files": [
+    {
+      "name": "2011_155 + 156-06_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6SMi8H1pryOH8NHg6S2BKkvmQJx4OZGoFQ5AXVysTk7Yk7mTp7ksY1rbJY9kSjPipcZhI5aeWAGt_004g0cyEw~~&file_name=2011_155+%2b+156-06_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/8456/2011_155---156-06_2011_TT-BGTVT.pdf",
+      "sha256": "5fb67e297dcc60f8124b760d2fa58ef3a163d8f096699f58d9aca1f0e3bf8651",
+      "bytes": 342453,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

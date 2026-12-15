@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2015-tt-btnmt-18210.htm",
+  "fetched_at": "2026-12-14T11:49:21.096984178Z",
+  "page_sha256": "42792832a765adf4bc9e9bda192bbe508498519f3b6bed4a9f66c46f14e7524c",
+  "attrs": {
+    "Công báo": "1187+1188",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2015",
+    "Ngày hiệu lực": "30/12/2015",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "48/2015/TT-BTNMT",
+    "Trích yếu": "quy định về quản lý, cung cấp và khai thác, sử dụng thông tin, dữ liệu đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11871188-18199.htm",
+  "cong_bao_title": "Công báo số 1187+1188 ngày 2015-12-13",
+  "files": [
+    {
+      "name": "48_2015_TT-BTNMT(12797).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL91-S_2at-IqBdTnVpHCOCftOfbkfyJ02r86djdGH9nIPDP1P4Ov5pex2I0u9jgq&file_name=48_2015_TT-BTNMT(12797).pdf",
+      "path": "raw/congbao/18210/48_2015_TT-BTNMT-12797-.pdf",
+      "sha256": "99454c55f52bed17a6b8a53788c1bd8bfefc7424fad5211e90398a53648cac30",
+      "bytes": 370113,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

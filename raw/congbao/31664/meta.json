@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31664",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-btttt-31664.htm",
+  "fetched_at": "2026-12-14T07:03:48.402361095Z",
+  "page_sha256": "d16b65a72ef1e85c5d2b8844664ace3b28ed5bf78f52e2f560d692be9df6b932",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/07/2020",
+    "Ngày hiệu lực": "19/08/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "13/2020/TT-BTTTT",
+    "Trích yếu": "quy định việc xác định hoạt động sản xuất sản phẩm phần mềm đáp ứng quy trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-31655.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2020-07-23",
+  "files": [
+    {
+      "name": "2020_709 + 710_13-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLPqjXIrytzzAfhQPAmRer8R3Ts1ylvPPSBTgmYz_D3gMtmYxbnOgNmxP-_4e_JGkA9sweE7Nd1MYZ4Tk2bKTRQ~~&file_name=2020_709+%2b+710_13-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_709 + 710_13-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLPqjXIrytzzAfhQPAmRer5_MnL4HSQBki3AzU3_Y_qTEaerHLLxQOxQjNfgKPKWFcpe1Tc5ocTNcsp7yZxQ3Tw~~&file_name=2020_709+%2b+710_13-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31664/2020_709---710_13-2020-TT-BTTTT.doc",
+      "sha256": "581cb6969eb158a5a611262a6561f02cb29931eadaea75a7be272d785fcf385c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

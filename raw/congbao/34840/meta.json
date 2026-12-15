@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34840",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-94-2021-tt-btc-34840.htm",
+  "fetched_at": "2026-12-14T06:30:00.269144060Z",
+  "page_sha256": "f913d6c352701332dd444b9ce0e2a07e83a182d41cc31e19cd55c3b5c7a495c1",
+  "attrs": {
+    "Công báo": "1001 + 1002",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/11/2021",
+    "Ngày hiệu lực": "17/12/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "94/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí đăng kiểm an toàn kỹ thuật tàu cá, kiểm định trang thiết bị nghề cá; phí thẩm định xác nhận nguồn gốc nguyên liệu thủy sản; phí thẩm định kinh doanh có điều kiện thuộc lĩnh vực thủy sản; lệ phí cấp giấy phép khai thác, hoạt động thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1001-1002-34838.htm",
+  "cong_bao_title": "Công báo số 1001 + 1002 ngày 2021-11-29",
+  "files": [
+    {
+      "name": "2021_1001 + 1002_94-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpRgFvk6K1bRofJ-Lf0Ib2lCIY1YQEcProlmK5-n9HHogxzKQsPOY2sYsJIz34jh8bRm5W9s4VfyHbZ6-WEb6tg~~&file_name=2021_1001+%2b+1002_94-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_1001 + 1002_94-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpRgFvk6K1bRofJ-Lf0Ib2vUEfPIqh4HtXKfMOb_TwsNkHEgVGh55ApBtqvsaCHxQaeF8E80Vq2mvTSdwUV5nLw~~&file_name=2021_1001+%2b+1002_94-2021-TT-BTC.doc",
+      "path": "raw/congbao/34840/2021_1001---1002_94-2021-TT-BTC.doc",
+      "sha256": "a4546f97d505f210e31155c79ea1943c506fcd50f74a8cab42562ec36df4ecd8",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

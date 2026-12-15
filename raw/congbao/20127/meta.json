@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20127",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2016-tt-btnmt-20127.htm",
+  "fetched_at": "2026-12-14T11:19:16.591141261Z",
+  "page_sha256": "10a3005b879cd4fcca9ee07e3781623fb88ad968f3c86e522dbab12675161e1f",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2016",
+    "Ngày hiệu lực": "03/08/2016",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "11/2016/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật công tác điều tra và thành lập bản đồ hiện trạng trượt lở đất, đá các vùng miền núi Việt Nam tỷ lệ 1/50.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-20126.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2016-07-17",
+  "files": [
+    {
+      "name": "11_2016_TT-BTNMT(14622).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvuh0amwSy0tSvXywQom4Int3M34bNmpYILietThgOYUBwpCPHFs_ImCZA5t49OiZ&file_name=11_2016_TT-BTNMT(14622).pdf",
+      "path": "raw/congbao/20127/11_2016_TT-BTNMT-14622-.pdf",
+      "sha256": "b2a9675e46fbef6d161d793e67d5c84ec455ec825e041fe307ef9e65f8e070a4",
+      "bytes": 10914604,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

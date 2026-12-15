@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14202",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2011-tt-btnmt-14202.htm",
+  "fetched_at": "2026-12-14T13:48:19.478239529Z",
+  "page_sha256": "0a309b57adbf5c0c0b9f6890d2216d07d908c3f6758577b23a2db616b2779438",
+  "attrs": {
+    "Công báo": "133 + 134",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2011",
+    "Ngày hiệu lực": "10/02/2012",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "45/2011/TT-BTNMT",
+    "Trích yếu": "hướng dẫn xác định diện tích đất sử dụng không đúng mục đích, diện tích đất lấn, chiếm, diện tích đất chưa sử dụng theo đúng quy định để tính thuế sử dụng đất phi nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/133-134-14191.htm",
+  "cong_bao_title": "Công báo số 133 + 134 ngày 2012-01-28",
+  "files": [
+    {
+      "name": "2012_133 + 134-45_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBwJcHQLP97FFBlTTxO_7IJBb0Nn4xAj20seB0RIE8z3HlhhV0-ZjcMzcv1YRT2S0eKYTc9-uitik3SbAUcx9ow~~&file_name=2012_133+%2b+134-45_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/14202/2012_133---134-45_2011_TT-BTNMT.pdf",
+      "sha256": "d9532ca3e18453a633b129aa1c024944f61e6c327ae9070e3a0c54bf29ad5842",
+      "bytes": 233697,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

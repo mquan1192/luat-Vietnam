@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27692",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-vpcp-27692.htm",
+  "fetched_at": "2026-12-14T07:46:07.512188408Z",
+  "page_sha256": "3735f5b10a7ce5b3d1f9a7f23b9996ca881584807e07197f3fd48b83e3f65a4d",
+  "attrs": {
+    "Công báo": "1077 + 1078",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/11/2018",
+    "Ngày hiệu lực": "06/01/2019",
+    "Người ký": "MAI TIẾN DŨNG",
+    "Số, ký hiệu": "01/2018/TT-VPCP",
+    "Trích yếu": "hướng dẫn thi hành một số quy định của Nghị định số 61/2018/NĐ-CP ngày 23 tháng 4 năm 2018 của Chính phủ về thực hiện cơ chế một cửa, một cửa liên thông trong giải quyết thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1077-1078-27687.htm",
+  "cong_bao_title": "Công báo số 1077 + 1078 ngày 2018-12-04",
+  "files": [
+    {
+      "name": "2018_1077 + 1078_01-2018-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgaVG2YZfOftiugNWdQ-TVGoAeSG6m0yhAQYi6c-oOoTuTsacPKO-2wD3eGZgcI3wfJTExjLKZj-o5Q85lcHUXQ~~&file_name=2018_1077+%2b+1078_01-2018-TT-VPCP.pdf"
+    },
+    {
+      "name": "2018_1077 + 1078_01-2018-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgaVG2YZfOftiugNWdQ-TVCHKnbkcevh7zdZw2_uHSyuTl2PZ7EpRLDFgV3d6LWiA7fpG1IEUQ1jQ2nYsja6bcQ~~&file_name=2018_1077+%2b+1078_01-2018-TT-VPCP.doc",
+      "path": "raw/congbao/27692/2018_1077---1078_01-2018-TT-VPCP.doc",
+      "sha256": "b281585096ee67aade9bb9ca2f4d705b45f5135d3edebfbebad017de9ae419e7",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16134",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-96-2012-tt-btc-16134.htm",
+  "fetched_at": "2026-12-14T13:49:08.490454048Z",
+  "page_sha256": "3cf467883a347c2ed31ed2b054870c1f54f1a4d3274e59a47c45a7663f345a30",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2012",
+    "Ngày hiệu lực": "01/08/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "96/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế tài chính hỗ trợ giá điện đối với dự án điện gió nối lưới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-16127.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2012-06-24",
+  "files": [
+    {
+      "name": "2012_401 + 402-96_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpqXl2m5qiri7q4xiwcYduEy3cKOQXjW3m9hpbZ95p1hnwnBwRZElJ3juukx_0ehK9J233sNVV9qK_mPsEX7eQQ~~&file_name=2012_401+%2b+402-96_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16134/2012_401---402-96_2012_TT-BTC.pdf",
+      "sha256": "128aa4f3d750829cebef4afbbe41af52c6be7808823cbbf38afc596ef078e962",
+      "bytes": 234828,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24901",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2017-tt-btnmt-24901.htm",
+  "fetched_at": "2026-12-14T08:32:32.021576916Z",
+  "page_sha256": "ce4bc20a1358e49dfd12e33ed845da2b5e0aff802c4f2af3eb350083a961cece",
+  "attrs": {
+    "Công báo": "793 + 794",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2017",
+    "Ngày hiệu lực": "20/11/2017",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "34/2017/TT-BTNMT",
+    "Trích yếu": "quy định về thu hồi, xử lý sản phẩm thải bỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/793-794-24900.htm",
+  "cong_bao_title": "Công báo số 793 + 794 ngày 2017-10-23",
+  "files": [
+    {
+      "name": "2017_793 + 794_34-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUX5HncY1OJauTdKvjkwwL3RcwQcllo-JkxjA9HWNY1ekpuALjzNoojiiP3vR6spaNQqjU81f4QeiRJlmtxiXqg~~&file_name=2017_793+%2b+794_34-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_793 + 794_34-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUX5HncY1OJauTdKvjkwwL3NUwuO5ulL_zBjvggx0yPH4Y_Wt3RzMssidgnKw-HRN_isWdoa1NqBuQFPzFkIv0A~~&file_name=2017_793+%2b+794_34-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24901/2017_793---794_34-2017-TT-BTNMT.doc",
+      "sha256": "643595d91be9c916a7658fa11a9a3602332df2b04c4e29969429f23be4f4c20a",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

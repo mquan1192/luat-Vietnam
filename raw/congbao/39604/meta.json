@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39604",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2023-tt-bgddt-39604.htm",
+  "fetched_at": "2026-12-14T05:52:44.688116107Z",
+  "page_sha256": "1ad5d13984b5fd28641a14ef885a6f25f6fc2ba5a706204a1dee1df1402ec48b",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2023",
+    "Ngày hiệu lực": "31/07/2023",
+    "Người ký": "Nguyễn Kim Sơn",
+    "Số, ký hiệu": "12/2023/TT-BGDĐT",
+    "Trích yếu": "bãi bỏ một số thông tư do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành trong lĩnh vực giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-39603.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2023-06-28",
+  "files": [
+    {
+      "name": "2023_783 + 784_12-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBMBr1b9DM3UV7Hs26o_8xES35lVR3BXYEO0MjGOVj4jJZMWtRB8zGokX4W1JOSPINhTOoAILh0OXol1oALRy1w~~&file_name=2023_783+%2b+784_12-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_783 + 784_12-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBMBr1b9DM3UV7Hs26o_8xDWMykWj_5v8fkHptqEenJutpxbpDQUBniQ9AehxNlZNO-rty-mRBnfoJqqK5NmRaQ~~&file_name=2023_783+%2b+784_12-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/39604/2023_783---784_12-2023-TT-BGDĐT.doc",
+      "sha256": "37d79b0d145e917e000aea6a37ac6dd2383edc0a3224102b06b0c6fa6cb751d2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

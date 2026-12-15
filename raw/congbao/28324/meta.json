@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28324",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2018-tt-bnnptnt-28324.htm",
+  "fetched_at": "2026-12-14T07:47:02.085668236Z",
+  "page_sha256": "1d108b0ca98b780abb9846889ca7f6be661c0ed032d678dd081984024df00e68",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "21/2018/TT-BNNPTNT",
+    "Trích yếu": "quy định ghi, nộp báo cáo, nhật ký khai thác thủy sản; công bố cảng cá chỉ định xác nhận nguồn gốc thủy sản từ khai thác; danh sách tàu cá khai thác thủy sản bất hợp pháp; xác nhận nguyên liệu, chứng nhận nguồn gốc thủy sản khai thác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-28323.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2019-02-08",
+  "files": [
+    {
+      "name": "2019_161 + 162_21-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRChqDJOR3ubuVrCcH4zIClLmm3OWPM22qSL34-4aVd3dpqlp3_KSlrxY2rj4PProDTtyBtQ5FqcPH8TQRFs4Avg~~&file_name=2019_161+%2b+162_21-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_161 + 162_21-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRChqDJOR3ubuVrCcH4zIClN0ZWKuDQwfTlHzaoUFzMv7dickgWijKQy7X2bq_khNFfunHwkm3MjNQj3GGZ4u4lg~~&file_name=2019_161+%2b+162_21-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28324/2019_161---162_21-2018-TT-BNNPTNT.doc",
+      "sha256": "02de823487ea313bc8c69e715bef833c427d6718dc878d61d0c4ea623b1b5641",
+      "bytes": 1409024,
+      "content_type": "application/msword"
+    }
+  ]
+}

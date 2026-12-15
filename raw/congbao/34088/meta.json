@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34088",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-61-2021-tt-btc-34088.htm",
+  "fetched_at": "2026-12-14T06:36:40.972620913Z",
+  "page_sha256": "3531ff7e4d3fee4e149a432e1c4857316a50755b87241cb758cbd37f5512a8d2",
+  "attrs": {
+    "Công báo": "699 + 700",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2021",
+    "Ngày hiệu lực": "04/06/2021",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "61/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2022, kế hoạch tài chính -ngân sách nhà nước 03 năm 2022 - 2024"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/699-700-34084.htm",
+  "cong_bao_title": "Công báo số 699 + 700 ngày 2021-08-09",
+  "files": [
+    {
+      "name": "2021_699 + 700_61-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPVYN6Ur7-ixMuvXZzqZOoz_aJVeMMqTkrZWMWajYvnzRwAVV4kvXkU8Ce-LdTCftdoK8M8wX0-TYo45BuRz9Dw~~&file_name=2021_699+%2b+700_61-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_699 + 700_61-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPVYN6Ur7-ixMuvXZzqZOo6BprcnyXaXYgVuegKC_Mqg62d6aH2WN0cPxTCgMYaD7JtNT4VHiDv3gTE7A9coQsg~~&file_name=2021_699+%2b+700_61-2021-TT-BTC.doc",
+      "path": "raw/congbao/34088/2021_699---700_61-2021-TT-BTC.doc",
+      "sha256": "3d8407989b1a969cce7a655ed85ddf93a782f3e8c6fadc9ae8a24c259a7eb80e",
+      "bytes": 1523712,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9321",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2013-tt-btnmt-9321.htm",
+  "fetched_at": "2026-12-14T13:15:49.362377350Z",
+  "page_sha256": "26e9e5b40fe4dacaab040481d0afb67c9c8d6affdef153b1d7945ecffc1a8c39",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "35/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ phần đất liền tỉnh Quảng Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-9320.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2013-11-21",
+  "files": [
+    {
+      "name": "2013_803 + 804-35_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9IbGV5RYQe_V0WO2sJYxbg6WWwC4TnRbbWn8nFOAU2pWR85VXWsPENOjGd_iFTuKdOv9TIOzhkGlzVnmNIIthA~~&file_name=2013_803+%2b+804-35_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/9321/2013_803---804-35_2013_TT-BTNMT.pdf",
+      "sha256": "451cf1b6bca5928343a623e1f0dda9bd2f62871b2a964326f21037b603c27c79",
+      "bytes": 4376755,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

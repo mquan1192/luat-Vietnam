@@ -6,6 +6,7 @@ co_quan: "BỘ GIAO THÔNG VẬN TẢI"
 ngay_ban_hanh: 2016-06-17
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-bgtvt-19962.htm
 fetched_at: 2026-12-13T14:29:46.212934513+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
 ---
 
 # Văn bản hợp nhất số 03/VBHN-BGTVT: hợp nhất Nghị định Quỹ bảo trì đường bộ.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T14:29:46.212934513+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | TRƯƠNG QUANG NGHĨA |
 | Trích yếu | hợp nhất Nghị định Quỹ bảo trì đường bộ. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

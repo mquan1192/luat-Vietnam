@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22133",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2016-tt-btp-22133.htm",
+  "fetched_at": "2026-12-14T09:15:36.802054959Z",
+  "page_sha256": "2b907c975088b232a657a8594ede0ad778a6f90b0e26aff50f68de054a08ddcc",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "13/2016/TT-BTP",
+    "Trích yếu": "quy định quy trình cung cấp, tiếp nhận, cập nhật thông tin và khai thác, sử dụng Cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-22132.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2017-02-02",
+  "files": [
+    {
+      "name": "13_2016_TT-BTP(16680).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREeRZUKpmpPNxbNrK5MZiu3qskCDwG1EJB3EC1Cduc8BTs4cFO9rDbnG84yXeeVdw&file_name=13_2016_TT-BTP(16680).pdf",
+      "path": "raw/congbao/22133/13_2016_TT-BTP-16680-.pdf",
+      "sha256": "d3432df0e56b53eb5245250df1758e778256425919ed29ee3c855529d994a630",
+      "bytes": 706133,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

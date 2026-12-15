@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-27
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-121-vbhn-vpqh-46059.htm
 fetched_at: 2026-12-13T05:44:58.759975503+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 121/VBHN-VPQH: hợp nhất Luật Hôn nhân và gia đình.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:44:58.759975503+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Đức - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Hôn nhân và gia đình. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

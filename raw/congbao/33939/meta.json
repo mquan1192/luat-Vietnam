@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33939",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-bkhcn-33939.htm",
+  "fetched_at": "2026-12-14T06:39:33.278087822Z",
+  "page_sha256": "55fea572580c6b41747b5aa6b817040a891bc08fef95a0e4f9d90ea460af5b78",
+  "attrs": {
+    "Công báo": "655 + 656 , 657 + 658",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/06/2021",
+    "Ngày hiệu lực": "26/05/2014",
+    "Người ký": "",
+    "Số, ký hiệu": "03/2021/TT-BKHCN",
+    "Trích yếu": "quy định quản lý Chương trình phát triển tài sản trí tuệ đến năm 2030"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-33934.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2021-07-04",
+  "files": [
+    {
+      "name": "2021_655 + 656_03-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMQ_c0vncjmEkjMBrzNQ0h3k67n-daG1pb60ca6eg1hPMR3Ow67B3fFvvu2RhonbQ5jN2q3Zt19vFcEw5f6_X2g~~&file_name=2021_655+%2b+656_03-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_655 + 656_03-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMQ_c0vncjmEkjMBrzNQ0h6HvnvZ4AyA6znQP1oXXUcXni-rUv6UzP8FlXQBmY2-5fJvVjeSnwdBAOFassixTsA~~&file_name=2021_655+%2b+656_03-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/33939/2021_655---656_03-2021-TT-BKHCN.doc",
+      "sha256": "bc21891b94d05eb4525dc11e0f13ed90d7b95d1b863efa7a754ed45b277e101b",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_657 + 658_03-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMQ_c0vncjmEkjMBrzNQ0h-Jfn5NBX4aj8S815LOHsTqKzbcWnJ_GyE_VwgkM88Q6xZ6UHEAP5uMyC5MyaUscyQ~~&file_name=2021_657+%2b+658_03-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_657 + 658_03-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMQ_c0vncjmEkjMBrzNQ0h1jqmSyoRb8L4bU_GtnCngYCTzrIkwMzhMyqLrLjflgdXtOh6s0BlPfcB6nJS6Lc9Q~~&file_name=2021_657+%2b+658_03-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/33939/2021_657---658_03-2021-TT-BKHCN.doc",
+      "sha256": "92006d035bac9dc51caab790819e5c21d0c3b4e9aa8a731874062dba5f225737",
+      "bytes": 1769472,
+      "content_type": "application/msword"
+    }
+  ]
+}

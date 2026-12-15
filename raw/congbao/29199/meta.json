@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29199",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2019-tt-bgtvt-29199.htm",
+  "fetched_at": "2026-12-14T07:30:43.384218198Z",
+  "page_sha256": "edd4c27b317bc7014e96de557382c5fcb08aca110f6367cfcb4df02c754dd254",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/06/2019",
+    "Ngày hiệu lực": "15/08/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "23/2019/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận thành phố Hải Phòng và khu vực quản lý của Cảng vụ Hàng hải Hải Phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-29195.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2019-07-10",
+  "files": [
+    {
+      "name": "2019_547 + 548_23-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW1zB-csqTECf03eNH6W3rhgY9RSiBHE25AAw1YYU5wJURcRk6DXsNb-0uWfl0nJGebCYfpfaaKnXaHFN45BrpA~~&file_name=2019_547+%2b+548_23-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_547 + 548_23-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW1zB-csqTECf03eNH6W3rlyC0qGx3b54oCmSpGq-SRJP_Tp2I1E_Namx9pLG4ffBnLnklvVLR7RhIE7iQD0jzA~~&file_name=2019_547+%2b+548_23-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29199/2019_547---548_23-2019-TT-BGTVT.doc",
+      "sha256": "f7e5ed0caf9ed7693582c1c2e5cfefed6ff07621cbf185cedd35790582d52604",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

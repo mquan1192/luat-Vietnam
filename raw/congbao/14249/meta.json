@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14249",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-bct-14249.htm",
+  "fetched_at": "2026-12-14T13:54:50.012619619Z",
+  "page_sha256": "476cc42cbdeb2e28e376cb3a97ff3576b0db8286b2b1e713dcfbde8ec6ce9fac",
+  "attrs": {
+    "Công báo": "137 + 138",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/01/2012",
+    "Ngày hiệu lực": "18/01/2012",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "02/2012/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu thuốc lá nguyên liệu nhập khẩu theo hạn ngạch thuế quan năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-14244.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2012-01-29",
+  "files": [
+    {
+      "name": "2012_137 + 138-02_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDQ_7L8lVVeFk1MuPWKiiAr6jXFfQeyfeWu6a7JGMfV0yVhNIUZyXLACrHijW1IvI&file_name=2012_137+%2b+138-02_2012_TT-BCT.pdf",
+      "path": "raw/congbao/14249/2012_137---138-02_2012_TT-BCT.pdf",
+      "sha256": "54e7e869d2883e23ca66573e43e2eed3cfdf62cf4a338d72df15b6d0cff38d46",
+      "bytes": 203692,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

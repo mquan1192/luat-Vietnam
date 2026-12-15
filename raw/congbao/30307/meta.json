@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30307",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-82-2019-tt-btc-30307.htm",
+  "fetched_at": "2026-12-14T07:21:08.214342185Z",
+  "page_sha256": "319201b7554036c9149b309c088111dfdcd8556c533379e5fac119567fa6c33e",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "30/12/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "82/2019/TT-BTC",
+    "Trích yếu": "sửa đổi một số điều của Thông tư số 89/2014/TT-BTC ngày 07 tháng 7 năm 2014 hướng dẫn hỗ trợ lãi suất vay vốn và cấp bù chênh lệch lãi suất do thực hiện chính sách hỗ trợ nhằm giảm tổn thất trong nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-30303.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2020-01-02",
+  "files": [
+    {
+      "name": "2020_03 + 04_82-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1Fu47cUePOP8_bLTh4LeIl771G0onVWor7nj--hJU1Q8W7CGvxpPya7bTarTS1bvGYfiLFZNfed2Fzu0JOgMww~~&file_name=2020_03+%2b+04_82-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_03 + 04_82-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1Fu47cUePOP8_bLTh4LeIpEDdwLLNeSJsKw8EwtobsTbRrwV-1RqG34Q-8EjrZ9dJ9satRp0t4oSXooiHCWRSg~~&file_name=2020_03+%2b+04_82-2019-TT-BTC.doc",
+      "path": "raw/congbao/30307/2020_03---04_82-2019-TT-BTC.doc",
+      "sha256": "bb10291ebeb7578b8c7347f196f525ef3028b72dd98ffca63fd1119541b7731c",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

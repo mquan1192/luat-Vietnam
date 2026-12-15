@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27298",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2018-tt-btp-27298.htm",
+  "fetched_at": "2026-12-14T07:55:44.589241108Z",
+  "page_sha256": "46b2966d1d626b1abbae2d35b53ad42f0bd5991acc443dde69ca4c5b0087e45b",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2018",
+    "Ngày hiệu lực": "12/10/2018",
+    "Người ký": "NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "12/2018/TT-BTP",
+    "Trích yếu": "hướng dẫn một số hoạt động nghiệp vụ trợ giúp pháp lý và quản lý chất lượng vụ việc trợ giúp pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-27293.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2018-09-26",
+  "files": [
+    {
+      "name": "2018_935 + 936_12-2018-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Ahqqk9Bs4kvtHUPf6UIQF6_VjnBdDEgtPV3okt2-YSgm_KjLCAWYLoexr9pRHySOA-Ol1YjYETPmsMGl1S8Nw~~&file_name=2018_935+%2b+936_12-2018-TT-BTP.pdf"
+    },
+    {
+      "name": "2018_935 + 936_12-2018-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Ahqqk9Bs4kvtHUPf6UIQOUqA0LQcGq7RMEGjXbERRpJGFzi3Ae4Tv6VFZM9UJH0LfOak5qlkMwmRHxiQSjIhA~~&file_name=2018_935+%2b+936_12-2018-TT-BTP.doc",
+      "path": "raw/congbao/27298/2018_935---936_12-2018-TT-BTP.doc",
+      "sha256": "0cc7b773b00feaa62f69db5e59c8139c54f7797c0137e866ab73760d1fe5c104",
+      "bytes": 890880,
+      "content_type": "application/msword"
+    }
+  ]
+}

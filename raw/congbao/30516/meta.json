@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30516",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2019-tt-bxd-30516.htm",
+  "fetched_at": "2026-12-14T07:15:36.572134983Z",
+  "page_sha256": "9c8de176cea5df3e64c6469df8c8fe905e21bd8ac32909d65a7cdc562550838a",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "18/2019/TT-BXD",
+    "Trích yếu": "hướng dẫn quy đổi vốn đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-30512.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2020-01-27",
+  "files": [
+    {
+      "name": "2020_105 + 106_18-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCoKDZ6-EVpVoWCJLCIGBgbKylvGhIMBTLrK1dD_WrylnhT6f_yXfdLcGypfBE4Ogp2FIl-6FLteCjLIPRD0rKw~~&file_name=2020_105+%2b+106_18-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_105 + 106_18-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCoKDZ6-EVpVoWCJLCIGBgWn1r-h0rToDNCcG8Z3GxHlXGc1KWmKxXQ8t-hoznhuDZuVXOth3G6Ep1-DSGiQjIQ~~&file_name=2020_105+%2b+106_18-2019-TT-BXD.doc",
+      "path": "raw/congbao/30516/2020_105---106_18-2019-TT-BXD.doc",
+      "sha256": "9584fdb6d51511e1156ac16d0f10ef9324cbacc0d0ffee43b13cf1692a4dbdfc",
+      "bytes": 2048000,
+      "content_type": "application/msword"
+    }
+  ]
+}

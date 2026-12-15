@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9341",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2014-tt-btc-9341.htm",
+  "fetched_at": "2026-12-14T13:01:29.862460504Z",
+  "page_sha256": "e822a9f188db99e70b02afffa73b0acc659c4ac84ed753bbc204771a4f50d2cb",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2014",
+    "Ngày hiệu lực": "23/05/2014",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "42/2014/TT-BTC",
+    "Trích yếu": "ban hành Điều lệ mẫu áp dụng cho các Quỹ đầu tư phát triển địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-9338.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2014-05-01",
+  "files": [
+    {
+      "name": "2014_471 + 472-42_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw_deh_3CWBZiDECVh83wfv0nB9taV9eaMq1v75nkO_XFqK9IIoJNt98OYyQgM8lj&file_name=2014_471+%2b+472-42_2014_TT-BTC.pdf",
+      "path": "raw/congbao/9341/2014_471---472-42_2014_TT-BTC.pdf",
+      "sha256": "4a771b19826c3e9b5ca6631d6181981fb4ebe66bde0eeb9351180b1df9f31e9e",
+      "bytes": 435852,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

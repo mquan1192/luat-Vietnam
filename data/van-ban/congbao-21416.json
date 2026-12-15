@@ -2454,5 +2454,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "179/2013/NĐ-CP",
+      "id": "congbao-9922"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "55/2021/NĐ-CP",
+      "id": "congbao-33786"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2022/NĐ-CP",
+      "id": "congbao-37540"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

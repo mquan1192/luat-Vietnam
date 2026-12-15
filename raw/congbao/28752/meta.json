@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "28752",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2019-tt-btc-28752.htm",
+  "fetched_at": "2026-12-14T07:35:55.460841036Z",
+  "page_sha256": "e7cf7384592e3614ed7bd0fe22edd061e9729a40a8b0bc3846cea22bfe8eb03d",
+  "attrs": {
+    "Công báo": "369 + 370 , 371 + 372",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/01/2019",
+    "Ngày hiệu lực": "01/04/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "05/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng cho tổ chức tài chính vi mô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-28750.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2019-04-01",
+  "files": [
+    {
+      "name": "2019_369 + 370_05-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFLcgZ6ZgNz-L5EY1e8swVxeO2X_8u3qnTyDdweFhsb8t0mJQc4fYNBqQC55JEDSSKL3Tt2nJhR-Wd6lzEkTd7g~~&file_name=2019_369+%2b+370_05-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_369 + 370_05-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFLcgZ6ZgNz-L5EY1e8swV9aPlCeSCZrgCX9kWiOeIAuix4Q6xNk2WFd0ZV-GAxqV4R9UvFKiLu9aeahWQCeUWA~~&file_name=2019_369+%2b+370_05-2019-TT-BTC.doc",
+      "path": "raw/congbao/28752/2019_369---370_05-2019-TT-BTC.doc",
+      "sha256": "bdbb29043cde889df0ca4bca7ab1667428f0d61c46af24ea69ff670ecafcc4db",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_371 + 372_05-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFLcgZ6ZgNz-L5EY1e8swV5yj839bZdxq55r8Il51bEM1Mla8_KA4tC42EpdWj8h8mFg1WSb4BU7VesD5rPax0w~~&file_name=2019_371+%2b+372_05-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_371 + 372_05-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFLcgZ6ZgNz-L5EY1e8swVxGQh00spudCkZI--tsqPkLTTBgfThR88WULpzy3ZhA7jOgVJx-nfBAOCBCFRU9uIA~~&file_name=2019_371+%2b+372_05-2019-TT-BTC.doc",
+      "path": "raw/congbao/28752/2019_371---372_05-2019-TT-BTC.doc",
+      "sha256": "9d2a6a23e4d1846c866d4862e22c4e714cb848a4321b568dc2b7537fdce03d0f",
+      "bytes": 1359872,
+      "content_type": "application/msword"
+    }
+  ]
+}

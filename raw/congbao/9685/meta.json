@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9685",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2014-tt-bgddt-9685.htm",
+  "fetched_at": "2026-12-14T12:58:38.870057594Z",
+  "page_sha256": "ddd30062a4eeadfe52c9684ba5dea511b0077b6191c6f9fdea027014f5e4f2e5",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/04/2014",
+    "Ngày hiệu lực": "02/06/2014",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "11/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tuyển sinh trung học cơ sở và tuyển sinh trung học phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-9681.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2014-05-13",
+  "files": [
+    {
+      "name": "2014_495 + 496-11_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB29XaQxloZecPA5NV-pDwujGaMJlEnaDfqy0VcIJn-uuq84JyH2HyUyRMcQ5_eDMbL-m5jSA1HCzWcBVKST4gA~~&file_name=2014_495+%2b+496-11_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/9685/2014_495---496-11_2014_TT-BGDĐT.pdf",
+      "sha256": "4031d0ea1840f89744c9218f22947274d0a01ec7faef27e7c77ca89ae4a51a44",
+      "bytes": 410226,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

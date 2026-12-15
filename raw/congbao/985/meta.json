@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "985",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-96-2010-tt-btc-985.htm",
+  "fetched_at": "2026-12-14T14:44:40.167120596Z",
+  "page_sha256": "f2c512455598cf96504c6530cceeb43bcea2d37d03afae1bdff71e428b242ea7",
+  "attrs": {
+    "Công báo": "430 + 431",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2010",
+    "Ngày hiệu lực": "19/08/2010",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "96/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn phục hồi, xử lý tài liệu kế toán bị mất hoặc bị hủy hoại do các nguyên nhân khách quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/430-431-964.htm",
+  "cong_bao_title": "Công báo số 430 + 431 ngày 2010-07-25",
+  "files": [
+    {
+      "name": "2010_430 + 431-96_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRafOxhAZRj4TH_KMtpxvLkMRcPwl7cNy6kA_Wp1XCIErk3ogBpSMLay2ZALVcQ1bq&file_name=2010_430+%2b+431-96_2010_TT-BTC.pdf",
+      "path": "raw/congbao/985/2010_430---431-96_2010_TT-BTC.pdf",
+      "sha256": "3d4bcbcca1fbf1319eb61cd47de973871531f69bacd876511406fec9142d28c2",
+      "bytes": 286873,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

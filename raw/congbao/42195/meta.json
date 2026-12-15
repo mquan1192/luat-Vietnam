@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42195",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2024-tt-btttt-42195.htm",
+  "fetched_at": "2026-12-14T05:30:33.305973440Z",
+  "page_sha256": "3a262561bd452564714cdca0a26d2c54465424990d5a55a69c7b4028ff54ce15",
+  "attrs": {
+    "Công báo": "793 + 794 , 795 + 796",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/06/2024",
+    "Ngày hiệu lực": "01/08/2024",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "05/2024/TT-BTTTT",
+    "Trích yếu": "hướng dẫn xây dựng, thẩm định, ban hành định mức kinh tế - kỹ thuật dịch vụ sự nghiệp công sử dụng ngân sách nhà nước trong lĩnh vực báo chí thuộc phạm vi quản lý nhà nước của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/793-794-42193.htm",
+  "cong_bao_title": "Công báo số 793 + 794 ngày 2024-07-16",
+  "files": [
+    {
+      "name": "2024_793 + 794_05-2024-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR65i5mcYcUfZ9pkr_RxbFuH6J363cLbsOAKfrt8jnY1MGkEH5wDssgP_LtF9HqL3x73OdOM8wlCMrpB94LKw2KA~~&file_name=2024_793+%2b+794_05-2024-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2024_793 + 794_05-2024-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR65i5mcYcUfZ9pkr_RxbFuA2nqpM82eV0RJp5sGvJRqszrC6Hn0hUXZj-jTbWr6bSaYsJ1i7gbQ2dg_sUFkOq_A~~&file_name=2024_793+%2b+794_05-2024-TT-BTTTT.doc",
+      "path": "raw/congbao/42195/2024_793---794_05-2024-TT-BTTTT.doc",
+      "sha256": "2f30e5bd5a9b7e2e2b8407b915619169ee3490a44ebcc124471e517faa8bbbd1",
+      "bytes": 1490944,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_795 + 796_05-2024-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR65i5mcYcUfZ9pkr_RxbFuOXp7U_W9b59oAro846R2mUxP3gl1LyUjJbNKUpPtvlV5HBq7fIKSGKKxxLhS6hKTQ~~&file_name=2024_795+%2b+796_05-2024-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2024_795 + 796_05-2024-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR65i5mcYcUfZ9pkr_RxbFuKEIPSnKuU8RBbo9KbAEk4GM6IDzHaHynDZAC10yLWszRL524I-X2nSajAxaghkEZw~~&file_name=2024_795+%2b+796_05-2024-TT-BTTTT.doc",
+      "path": "raw/congbao/42195/2024_795---796_05-2024-TT-BTTTT.doc",
+      "sha256": "20ed4b8ee2318f71fba8a8958a119c344dbf866d07762787342220b1c0d94ef3",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12768",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2014-tt-bct-12768.htm",
+  "fetched_at": "2026-12-14T12:50:22.103394957Z",
+  "page_sha256": "c9d27edacf963e032918b4283f4fa73c61c43f8a2bc80999b6c1e13e274b0b1d",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2014",
+    "Ngày hiệu lực": "21/10/2014",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "26/2014/TT-BCT",
+    "Trích yếu": "quy định về việc tổ chức bình chọn sản phẩm công nghiệp nông thôn tiêu biểu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-12766.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2014-09-12",
+  "files": [
+    {
+      "name": "2014_849 + 850-26_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyH08dz4j6F6kQTXoVAQRTwmry3cieJPmrQ-KxeHZ9_kXIWQ_G-zTCtvKKDCv6iuJ&file_name=2014_849+%2b+850-26_2014_TT-BCT.pdf",
+      "path": "raw/congbao/12768/2014_849---850-26_2014_TT-BCT.pdf",
+      "sha256": "6d149bcde46a191da6e973dbc8a16d3759bf4afcde6c2d1b21811bbf3738b3b1",
+      "bytes": 2681855,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

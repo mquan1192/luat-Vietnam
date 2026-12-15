@@ -584,5 +584,23 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "59/2010/QH12",
+      "id": "congbao-4935"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/2024/NĐ-CP",
+      "id": "congbao-41942"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

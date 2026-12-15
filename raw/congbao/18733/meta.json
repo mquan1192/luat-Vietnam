@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2015-tt-byt-18733.htm",
+  "fetched_at": "2026-12-14T11:47:51.837496968Z",
+  "page_sha256": "08d76c545c4459fab7e257f872b63bab2e6675fa51c4ad61256382364b29b812",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2015",
+    "Ngày hiệu lực": "05/01/2016",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "42/2015/TT-BYT",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Trung tâm pháp y tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-18729.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2016-01-23",
+  "files": [
+    {
+      "name": "42_2015_TT-BYT(13340).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8vaBtzCaU6VB2JOSM_8a_rpoyTvEOBatbEyhSwjRamsMMblTxxZ3ZBJkhLHJxWrE&file_name=42_2015_TT-BYT(13340).pdf",
+      "path": "raw/congbao/18733/42_2015_TT-BYT-13340-.pdf",
+      "sha256": "fa83ae01f4914db769210eb876a8fa293a3cf00c396ab103bcf6d56354ee101a",
+      "bytes": 311426,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13984",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2011-tt-bgtvt-13984.htm",
+  "fetched_at": "2026-12-14T09:26:07.592509316Z",
+  "page_sha256": "80701fd93dedb712cb68d52c08666f2055bbe12dd036d75c025577b4318be9da",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2011",
+    "Ngày hiệu lực": "05/02/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "63/2011/TT-BGTVT",
+    "Trích yếu": "ban hành Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-13981.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2012-01-11",
+  "files": [
+    {
+      "name": "2012_83 + 84-63_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlUo6dK6HCfzi4HIGh9nJLm3D5deaa9935-JnKzNHlOaWSQ_viYeamoQmRbdOzNBDmkDxplY2r2zYyyARDsPYSA~~&file_name=2012_83+%2b+84-63_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/13984/2012_83---84-63_2011_TT-BGTVT.pdf",
+      "sha256": "1da287aa5bc484044b7d5572b045fe9b3b445479bf7ae4bc846966e49c2c1410",
+      "bytes": 139918,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

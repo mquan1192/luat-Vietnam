@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34568",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-129-2021-tt-bqp-34568.htm",
+  "fetched_at": "2026-12-14T06:31:46.120281624Z",
+  "page_sha256": "860f3e984c9a78d1462351e3ef0d6cdb98676197f3f55fbced23a7885a0d1296",
+  "attrs": {
+    "Công báo": "857 + 858 , 859 + 860",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2021",
+    "Ngày hiệu lực": "20/11/2021",
+    "Người ký": "Thượng tướng Nguyễn Tân Cương",
+    "Số, ký hiệu": "129/2021/TT-BQP",
+    "Trích yếu": "ban hành Quy trình quản lý chất lượng trong điều tra, khảo sát và phá bom mìn vật nổ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-34565.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2021-10-21",
+  "files": [
+    {
+      "name": "2021_857 + 858_129-2021-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMwEX3BVSJA_V9nqpklCDzH808nAWuRYDwDNyt6P7t4f3NVd-owLSf38blwqZMlhPcH2zun4F0uvsDCVUykIH4w~~&file_name=2021_857+%2b+858_129-2021-TT-BQP.pdf"
+    },
+    {
+      "name": "2021_857 + 858_129-2021-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMwEX3BVSJA_V9nqpklCDzGx5aAo9OPg2F9bJWsmA-w42zLqg7ZXEnBKU2cgK227iMyAgl3lscYimsYkQoFnhtQ~~&file_name=2021_857+%2b+858_129-2021-TT-BQP.doc",
+      "path": "raw/congbao/34568/2021_857---858_129-2021-TT-BQP.doc",
+      "sha256": "145e2ba2af01033a437014beaf2f3a8a240193f467576d21082528436703f273",
+      "bytes": 7274496,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_859 + 860_129-2021-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMwEX3BVSJA_V9nqpklCDzF4iVl5IMk9ePlHH6txHPNdyL6rDpUsnFiSjCe8gu-NEz9RB_b3f7Dtdqi1FHodMoQ~~&file_name=2021_859+%2b+860_129-2021-TT-BQP.pdf"
+    },
+    {
+      "name": "2021_859 + 860_129-2021-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMwEX3BVSJA_V9nqpklCDzISXpYnMmy8-Rc5pAaB-z34NO7M2U_jm5CfloFcVI491Q2AtSSiDO7k-bIvVshzlAg~~&file_name=2021_859+%2b+860_129-2021-TT-BQP.doc",
+      "path": "raw/congbao/34568/2021_859---860_129-2021-TT-BQP.doc",
+      "sha256": "f5f1d66425e596284dd5433d77931dfd001d818e4782634c931667e9340897c6",
+      "bytes": 6111232,
+      "content_type": "application/msword"
+    }
+  ]
+}

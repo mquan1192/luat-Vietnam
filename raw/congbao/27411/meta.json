@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27411",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-bgddt-27411.htm",
+  "fetched_at": "2026-12-14T07:56:04.553198510Z",
+  "page_sha256": "5c064b1d7fabbcc0127af5c1b49a8b71c83c13f5900c455484c4ab327092df55",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2018",
+    "Ngày hiệu lực": "10/10/2018",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "20/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-27410.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2018-10-16",
+  "files": [
+    {
+      "name": "2018_979 + 980_20-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhB_w27QcYgmB758Fji91G44JMws38_JKBrvgS1xQfOs83kw2QfYvNDSpBkMcn5X4JbhtOWtdCZw08BsbJ0xLvA~~&file_name=2018_979+%2b+980_20-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_979 + 980_20-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhB_w27QcYgmB758Fji91G55ArO5Hty2_d3HVSBhDfYTLUiJgTYPHyn9GfNz49XmSQZBHreGCL6_SqcmKjFXfmQ~~&file_name=2018_979+%2b+980_20-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27411/2018_979---980_20-2018-TT-BGDĐT.doc",
+      "sha256": "00db3bb99fd42470f71fa17913f3838462e04a789f49c907d7d34c0c3676d4c6",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

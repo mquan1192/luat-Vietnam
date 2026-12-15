@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15286",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2014-tt-btttt-15286.htm",
+  "fetched_at": "2026-12-14T12:37:55.847354031Z",
+  "page_sha256": "5daedf190d28de18a8da49264e59ffd5f016ee475985b78bcde59918720e5ea4",
+  "attrs": {
+    "Công báo": "1081+1082",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2014",
+    "Ngày hiệu lực": "20/01/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "20/2014/TT-BTTTT",
+    "Trích yếu": "quy định về các sản phẩm phần mềm nguồn mở được ưu tiên mua sắm, sử dụng trong cơ quan, tổ chức nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10811082-15279.htm",
+  "cong_bao_title": "Công báo số 1081+1082 ngày 2014-12-23",
+  "files": [
+    {
+      "name": "2014_1081+1082-20_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJID86mdPykLkhX5Ry-gRS7C1uVn_OjBmwqB2p7n_alfArwdmte2KQxmh5ANmvCbRPLRu9xC5oDkCyWTzxUEi4A~~&file_name=2014_1081%2b1082-20_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/15286/2014_1081-1082-20_2014_TT-BTTTT.pdf",
+      "sha256": "1eb221100add9ee2c5acac669bfdb11816eefdd00ac09780b7a7b96de3df458d",
+      "bytes": 354281,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

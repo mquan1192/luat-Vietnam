@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1219",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2010-tt-bgddt-1219.htm",
+  "fetched_at": "2026-12-14T12:36:07.696933709Z",
+  "page_sha256": "998362d31561ff689a225194c5b8ddea66c4c103690f67c5435d0791f482f82e",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/07/2010",
+    "Ngày hiệu lực": "01/09/2010",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "20/2010/TT-BGDĐT",
+    "Trích yếu": "quy định nội dung, trình tự, thủ tục chuyển đổi loại hình trường đại học dân lập sang loại hình trường đại học tư thục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-1210.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2010-08-05",
+  "files": [
+    {
+      "name": "2010_443 + 444-20_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS3HVGgIlCl1bUWJpCF90HuwERVYLUgtPaeF_6e3BsU6deOzKanbTaGaiC25to4on&file_name=2010_443+%2b+444-20_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/1219/2010_443---444-20_2010_TT-BGDĐT.pdf",
+      "sha256": "dea878c5b81fe185e450c53b3990232cc8740d56387290d71f32994200c82105",
+      "bytes": 316642,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

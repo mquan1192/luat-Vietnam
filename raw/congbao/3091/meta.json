@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3091",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2013-tt-bnnptnt-3091.htm",
+  "fetched_at": "2026-12-14T13:33:00.173174878Z",
+  "page_sha256": "2831c04fd2a8b7b2b61b362b6575b64a9483a1d1ca3a9dd8c86d9b10a3752cfb",
+  "attrs": {
+    "Công báo": "143 + 144",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/01/2013",
+    "Ngày hiệu lực": "16/03/2013",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "09/2013/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục sửa đổi, bổ sung sản phẩm xử lý, cải tạo môi trường nuôi trồng thủy sản được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-144-3090.htm",
+  "cong_bao_title": "Công báo số 143 + 144 ngày 2013-03-11",
+  "files": [
+    {
+      "name": "2013_143 + 144-09_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgWQBZX_-U8O62yJqisl5K6tMpJr43rFmVjOppP3b250kp4Db8QM03fVCKwH74buTTQMKLEGJ7vsBHU9SqIlCag~~&file_name=2013_143+%2b+144-09_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/3091/2013_143---144-09_2013_TT-BNNPTNT.pdf",
+      "sha256": "e413d334dee34758b64c5daa1f07658e027c114960cb119c0576e5238a4ec44a",
+      "bytes": 1798928,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

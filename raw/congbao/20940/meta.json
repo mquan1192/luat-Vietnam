@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20940",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2016-tt-nhnn-20940.htm",
+  "fetched_at": "2026-12-14T09:37:53.786708612Z",
+  "page_sha256": "0ebd6b4347ed44b22d2ed5f6871e00c6a2f13310a132c728731d4b6b3a586c8e",
+  "attrs": {
+    "Công báo": "1011+1012",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2016",
+    "Ngày hiệu lực": "24/10/2016",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "26/2016/TT-NHNN",
+    "Trích yếu": "quy định về giám sát, kiểm tra, thanh tra đối với Nhà máy In tiền Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10111012-20928.htm",
+  "cong_bao_title": "Công báo số 1011+1012 ngày 2016-09-28",
+  "files": [
+    {
+      "name": "26_2016_TT-NHNN(15445).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2T7FzxbOPb1eQ1DdoTc987gt30nasi9175VWyR-eoZWAYW--jHQYqMFoXs4YGKoK&file_name=26_2016_TT-NHNN(15445).pdf",
+      "path": "raw/congbao/20940/26_2016_TT-NHNN-15445-.pdf",
+      "sha256": "4f7d1b57cdad18a07f89054d12ac7ca016036d9e1969ea2cd704a73458e9e6c2",
+      "bytes": 341835,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -224,5 +224,40 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "03/2014/TT-BKHĐT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "118/2015/NĐ-CP",
+      "id": "congbao-18123"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "193/2013/NĐ-CP",
+      "id": "congbao-10385"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "67/2014/QH13",
+      "id": "congbao-6861"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "68/2014/QH13",
+      "id": "congbao-15631"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "78/2015/NĐ-CP",
+      "id": "congbao-17267"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

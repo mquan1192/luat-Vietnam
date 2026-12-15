@@ -454,5 +454,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2005/NĐ-CP",
+      "id": "vanban-14388"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "97/2019/NĐ-CP",
+      "id": "congbao-30296"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "250/2025/NĐ-CP",
+      "id": "congbao-46291"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36447",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2021-tt-bnnptnt-36447.htm",
+  "fetched_at": "2026-12-14T06:23:58.063410051Z",
+  "page_sha256": "b909fab0719f13789f2f6abde43e4d72ccabbcdb8855b9170c66058ea4374f0e",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2021",
+    "Ngày hiệu lực": "01/05/2022",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "21/2021/TT-BNNPTNT",
+    "Trích yếu": "quy định phân loại doanh nghiệp chế biến và xuất khẩu gỗ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-36446.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2022-01-15",
+  "files": [
+    {
+      "name": "2022_63 + 64_21-2021-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjeAe898R-kCbS2pR93kW5aU34OXvUVIh81TR14qmW5a-E3_jBoDg_CKl334kCiGKDzmEdSKNhpbRi_8ZNoi6CA~~&file_name=2022_63+%2b+64_21-2021-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_63 + 64_21-2021-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjeAe898R-kCbS2pR93kW5dUhQVECLK9G7AKgBEHzfazpRPPif6Xoa9VzhgGcNux0rtn1MF9HtVi6_7JXWkXQqg~~&file_name=2022_63+%2b+64_21-2021-TT-BNNPTNT.doc",
+      "path": "raw/congbao/36447/2022_63---64_21-2021-TT-BNNPTNT.doc",
+      "sha256": "47678c292f94804ade4be19c78efb4d343adce47254c1f387fc78658d595128b",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

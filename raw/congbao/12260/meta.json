@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12260",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2011-tt-bct-12260.htm",
+  "fetched_at": "2026-12-14T14:04:06.981774696Z",
+  "page_sha256": "83ea14c14dd337e3bde99f1206081393ff4c56c8fb93568a29f1574287e6aacc",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/09/2011",
+    "Ngày hiệu lực": "20/10/2011",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "32/2011/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 24/2010/TT-BCT ngày 28 tháng 5 năm 2010 quy định việc áp dụng chế độ cấp giấy phép nhập khẩu tự động đối với một số mặt hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-12252.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2011-09-07",
+  "files": [
+    {
+      "name": "2011_495 + 496-32_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqGjXyL_WMZc_IADOqFyFT1am_iJEnzPZDqOCLi2-u-w-jMfkSEgFnA-W6KS4Ndc5&file_name=2011_495+%2b+496-32_2011_TT-BCT.pdf",
+      "path": "raw/congbao/12260/2011_495---496-32_2011_TT-BCT.pdf",
+      "sha256": "6223373450867fbb900b03a6f0671b38ec1b595dc50e9280c88f7139a0f0a089",
+      "bytes": 257224,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

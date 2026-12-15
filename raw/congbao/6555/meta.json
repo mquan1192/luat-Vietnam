@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6555",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2014-tt-bgddt-6555.htm",
+  "fetched_at": "2026-12-14T11:33:09.637011805Z",
+  "page_sha256": "12719656a9c18d103036abcd1ee1d56a386e5b170d38e21beba48d77b27e6ed8",
+  "attrs": {
+    "Công báo": "271 + 272",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "25/03/2015",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "47/2014/TT-BGDĐT",
+    "Trích yếu": "quy định chế độ làm việc đối với giảng viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-6547.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2015-02-24",
+  "files": [
+    {
+      "name": "2015_271 + 272-47_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrdXNF5TgjjEwm_ntOcMj7bRhRW4C94bb8N3UiYr8uRNRha1UdAXcvbdkTsvCHX-oXMuOz0Qqs6XUIskOlaaa3A~~&file_name=2015_271+%2b+272-47_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/6555/2015_271---272-47_2014_TT-BGDĐT.pdf",
+      "sha256": "9f5902c0e4cba36cf4367ed5ef364418022cb1d23ea6ce3996bdf4acfa32fad1",
+      "bytes": 313195,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

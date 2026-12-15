@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38213",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2022-tt-bqp-38213.htm",
+  "fetched_at": "2026-12-14T06:03:57.462675751Z",
+  "page_sha256": "35eed199b382446dc0fab571e53665b86c9a37bc7db1b1000f93923e283ffddb",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/11/2022",
+    "Ngày hiệu lực": "22/12/2022",
+    "Người ký": "Thượng tướng Võ Minh Lương",
+    "Số, ký hiệu": "79/2022/TT-BQP",
+    "Trích yếu": "quy định về ban hành, quản lý và sử dụng biểu mẫu trong xử lý vi phạm hành chính thuộc phạm vi quản lý của Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-38212.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2022-11-27",
+  "files": [
+    {
+      "name": "2022_869 + 870_79-2022-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr332gHyIIEikAdR2jCZxiJxUPA-dmIrQkVilwWbUaE2yNLqr-BAJf6gi_gPx3DtGngLSnwi1dBWRbL5hh3Yc_A~~&file_name=2022_869+%2b+870_79-2022-TT-BQP.pdf"
+    },
+    {
+      "name": "2022_869 + 870_79-2022-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr332gHyIIEikAdR2jCZxiD2TEqE2CfYEGgA6aP7q_TN0p2Z3jCQD_c_7T5uYd_Kaisxf9Jf_eDHqN_1vwzlLfw~~&file_name=2022_869+%2b+870_79-2022-TT-BQP.doc",
+      "path": "raw/congbao/38213/2022_869---870_79-2022-TT-BQP.doc",
+      "sha256": "9c08cf5f9ce2db37940c95ce1bb32457741d9e728ea4d79d60f7266dd8e02f50",
+      "bytes": 29720576,
+      "content_type": "application/msword"
+    }
+  ]
+}

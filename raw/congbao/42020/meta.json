@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42020",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2024-tt-btc-42020.htm",
+  "fetched_at": "2026-12-14T05:32:01.729784687Z",
+  "page_sha256": "e240977ace553548ea2659b3f3427452296f6e5a48c7ba2a263ca626769e9435",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "31/2024/TT-BTC",
+    "Trích yếu": "ban hành Chuẩn mực thẩm định giá Việt Nam về Thu thập và phân tích thông tin về tài sản thẩm định giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-42015.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2024-06-16",
+  "files": [
+    {
+      "name": "2024_723 + 724_31-2024-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo_5v3mrouH7TfEdpOn-izhQdDl_WxDRNjukyo5shZNW_Jj9U1A7YF1CQdJQtsqSYmIfOTBpGbaDhzb-TES6UZw~~&file_name=2024_723+%2b+724_31-2024-TT-BTC.pdf"
+    },
+    {
+      "name": "2024_723 + 724_31-2024-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo_5v3mrouH7TfEdpOn-izlf9CMHkLQVaojNCIPv7OHSsipG-8Vw1DdiPaLZrEDQIMQx09lp37iA3wXl30Le4QA~~&file_name=2024_723+%2b+724_31-2024-TT-BTC.doc",
+      "path": "raw/congbao/42020/2024_723---724_31-2024-TT-BTC.doc",
+      "sha256": "fa55c9ba0b969e197532945c89548d95d195d8092b9cf6e18de9ec84cd8b2754",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

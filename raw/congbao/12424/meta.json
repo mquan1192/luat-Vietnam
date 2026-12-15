@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12424",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2011-tt-bxd-12424.htm",
+  "fetched_at": "2026-12-14T14:04:09.049312768Z",
+  "page_sha256": "b7fa81af807594e25a587726179e3549a61cba229ff32c95c6d14721dfedbd2a",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2011",
+    "Ngày hiệu lực": "16/10/2011",
+    "Người ký": "NGUYỄN TRẦN NAM",
+    "Số, ký hiệu": "12/2011/TT-BXD",
+    "Trích yếu": "hướng dẫn thực hiện một số nội dung của Nghị định số 74/2005/NĐ-CP ngày 07 tháng 6 năm 2005 của Chính phủ về phòng, chống rửa tiền đối với hoạt động kinh doanh bất động sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-12419.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2011-09-23",
+  "files": [
+    {
+      "name": "2011_509 + 510-12_2011_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiKUkYccQa8eS2rNYccVnk8otNScW8rOth3JFLWNQzF-ypXTd9CozhSQ4lo9Bhat0&file_name=2011_509+%2b+510-12_2011_TT-BXD.pdf",
+      "path": "raw/congbao/12424/2011_509---510-12_2011_TT-BXD.pdf",
+      "sha256": "824a8a11c551a54651a707098f26eb8060effbdbd290b3e2d36ef38ed962997b",
+      "bytes": 532398,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

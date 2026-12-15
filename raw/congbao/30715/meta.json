@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30715",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2019-tt-bldtbxh-30715.htm",
+  "fetched_at": "2026-12-14T07:14:47.102785865Z",
+  "page_sha256": "8c1d997f567e65a58cc074280558a7a033237e8930e121cfa9f3efbed190ba25",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "12/02/2020",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "30/2019/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn lập danh sách đối tượng tham gia bảo hiểm y tế do Bộ Lao động - Thương binh và Xã hội quản lý"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-30707.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2020-02-21",
+  "files": [
+    {
+      "name": "2020_231 + 232_30-2019-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMZkRGBoJeqHns9p02rUnwj4H0lwADX6hirgFNczpzB1syptBtJtOEuQPVBdxPQLooF0wsvyy8HDRANLMiUlT-Q~~&file_name=2020_231+%2b+232_30-2019-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2020_231 + 232_30-2019-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMZkRGBoJeqHns9p02rUnwrIYlYYq1m3GdAGW5ojOwsWpIgvVthfg2QX8Pq2wcl2hAYBeeCGHhTIpC_LpoHbwDw~~&file_name=2020_231+%2b+232_30-2019-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/30715/2020_231---232_30-2019-TT-BLĐTBXH.doc",
+      "sha256": "f76fb22e2d7de3ea56a80e58b810c1583a18348c5a1aadd00f4c7dd50700c19c",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38104",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2022-tt-bnnptnt-38104.htm",
+  "fetched_at": "2026-12-14T06:05:08.023056826Z",
+  "page_sha256": "de45a1635aa23706d20fdb387ac62b4f907d2310b5083d1cc16fcb0588ec8e43",
+  "attrs": {
+    "Công báo": "809 + 810",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2022",
+    "Ngày hiệu lực": "25/04/2023",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "16/2022/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/809-810-38102.htm",
+  "cong_bao_title": "Công báo số 809 + 810 ngày 2022-11-06",
+  "files": [
+    {
+      "name": "2022_809 + 810_16-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzdBgIe6Uc0LZTFhwlQqElcLVM_n8lI9F1TcAJwY3Kc-DCwdBaGCf9DYsOYLNMCVK0vEX5VxJy9iAPLWFK6W-Kw~~&file_name=2022_809+%2b+810_16-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_809 + 810_16-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzdBgIe6Uc0LZTFhwlQqElTNqROAp_FNiEBrhXHg97Vw92gLjjEnGGP_gKszjX02o53FxfsCumfrDox35IMN8bw~~&file_name=2022_809+%2b+810_16-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/38104/2022_809---810_16-2022-TT-BNNPTNT.doc",
+      "sha256": "4cd610eed7ab3b1ff0c504591abbf3d4623e60d65fd7036f67845bf9fb1d0f58",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

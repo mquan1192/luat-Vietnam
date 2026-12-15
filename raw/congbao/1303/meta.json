@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1303",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2012-tt-btc-1303.htm",
+  "fetched_at": "2026-12-14T12:29:57.689451598Z",
+  "page_sha256": "d7d5f13726cde8e4c900bf89119f50dd004b052ca92b92240a881eba09cb0de9",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/02/2012",
+    "Ngày hiệu lực": "10/04/2012",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "28/2012/TT-BTC",
+    "Trích yếu": "quy định về quản lý vốn đầu tư thuộc nguồn vốn ngân sách xã, phường, thị trấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-15427.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2012-04-06",
+  "files": [
+    {
+      "name": "2012_299 + 300-28_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoXmi-_x3ogJrE8nQKf0b5XBddJsPU1xJnDxguGF3kNoM3IWX9pzgcoBsH-7isN7f&file_name=2012_299+%2b+300-28_2012_TT-BTC.pdf",
+      "path": "raw/congbao/1303/2012_299---300-28_2012_TT-BTC.pdf",
+      "sha256": "440e4bf73d5c4582caba2d3f26d197715f88cbfbc933503d9cdabf028c37d7df",
+      "bytes": 669983,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

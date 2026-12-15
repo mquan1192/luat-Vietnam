@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13144",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2011-tt-bnnptnt-13144.htm",
+  "fetched_at": "2026-12-14T14:02:55.148358972Z",
+  "page_sha256": "efee54da9104764728abbb9cdae6e8c4a8c2b851cfc4f71afedfb033e2736627",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2011",
+    "Ngày hiệu lực": "14/11/2011",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "63/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn công tác thi đua và khen thưởng trong ngành Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-13134.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2011-11-08",
+  "files": [
+    {
+      "name": "2011_575 + 576-63_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoK9tcrkOZkNDInKEJQiQTnRm1bCZOz73zseNybqOYWcyX5wiICgkDTL6bdM0YVKfhM4ARnJSxYtQ4AJZEr3wCA~~&file_name=2011_575+%2b+576-63_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/13144/2011_575---576-63_2011_TT-BNNPTNT.pdf",
+      "sha256": "bb6569b13a0fae84ade7dd57ed0761d784ed691dfd4e076ca2ec8e7b6f87f5ae",
+      "bytes": 519248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

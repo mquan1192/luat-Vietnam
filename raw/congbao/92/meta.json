@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "92",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2012-tt-nhnn-92.htm",
+  "fetched_at": "2026-12-14T13:30:26.708022428Z",
+  "page_sha256": "0ed8a405c497e9508e2645c66a61d6d081f751d3b182e8ffb1c50bbbb83c178d",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2012",
+    "Ngày hiệu lực": "24/12/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "33/2012/TT-NHNN",
+    "Trích yếu": "quy định lãi suất cho vay ngắn hạn tối đa bằng đồng Việt Nam của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay để đáp ứng nhu cầu vốn phục vụ một số lĩnh vực, ngành kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-33_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJk9avx5pvjrNCoj3B06Z45NNJ0B6N0_ihYtFlwALL1eOpY_BwiCMZ8Ifqg4l0bHo&file_name=2013_01%2b02-33_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/92/2013_01-02-33_2012_TT-NHNN.pdf",
+      "sha256": "6f2f9196636876a67acb68f16c67c848b4d56acf6930dc8bebdb89883002a5a4",
+      "bytes": 228196,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

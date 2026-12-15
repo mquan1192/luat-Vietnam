@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19379",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2016-tt-btc-19379.htm",
+  "fetched_at": "2026-12-14T11:33:38.426412674Z",
+  "page_sha256": "11e8c3164383cd8863399a471e0e749664fcdfb627753a26a3d726341638916a",
+  "attrs": {
+    "Công báo": "279 + 280",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/03/2016",
+    "Ngày hiệu lực": "21/03/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "53/2016/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 200/2014/TT-BTC ngày 22/12/2014 của Bộ Tài chính hướng dẫn chế độ kế toán doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-19373.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2016-04-09",
+  "files": [
+    {
+      "name": "53_2016_TT-BTC(13914).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9-LdueVs7HhRMt1wEVi1to4UimzSN4-xJXBomCbe32BbCsN4_MnpLzxexvgVtZrB&file_name=53_2016_TT-BTC(13914).pdf",
+      "path": "raw/congbao/19379/53_2016_TT-BTC-13914-.pdf",
+      "sha256": "aecec851119b489a54a43becc4ff9c850181e94e17d40eab47a7b7d89d441bbb",
+      "bytes": 354640,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

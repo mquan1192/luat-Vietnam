@@ -7,6 +7,8 @@ ngay_ban_hanh: 2022-12-29
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-25-vbhn-vpqh-39020.htm
 fetched_at: 2026-12-13T05:55:15.236605787+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 25/VBHN-VPQH: hợp nhất Luật Ngân hàng Nhà nước Việt Nam.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:55:15.236605787+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Ngân hàng Nhà nước Việt Nam. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40908",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2023-tt-nhnn-40908.htm",
+  "fetched_at": "2026-12-14T05:40:32.295065965Z",
+  "page_sha256": "b8a25a6efae7d770bdd9ed571e412a8e7b5b9ce835dbb3656e65884970b636cd",
+  "attrs": {
+    "Công báo": "67 + 68",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "12/02/2024",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "23/2023/TT-NHNN",
+    "Trích yếu": "quy định tiêu chuẩn kỹ thuật kho tiền và xe chở tiền của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-40907.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2024-01-14",
+  "files": [
+    {
+      "name": "2024_67 + 68_23-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKRtAW9CucPf9nWfpw-aSiMvo-_IFcyO56IMVjVIfUq8HHQgZIFg7U0xFVXAsPgkofI9FCVIN73q9tuDA8SGtgg~~&file_name=2024_67+%2b+68_23-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_67 + 68_23-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKRtAW9CucPf9nWfpw-aSiIMTvQKjub-SdwOKSGlbfdCYi70SvFen3YwH8Jbxlsh6f78eaPBRXDk82DIMvzctTA~~&file_name=2024_67+%2b+68_23-2023-TT-NHNN.doc",
+      "path": "raw/congbao/40908/2024_67---68_23-2023-TT-NHNN.doc",
+      "sha256": "e76d2859f84b95df72fa42287152b1c4019d067da144d5814ca1ee962ffe77ee",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

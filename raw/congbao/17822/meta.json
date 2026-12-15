@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17822",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-155-2015-tt-btc-17822.htm",
+  "fetched_at": "2026-12-14T11:54:34.040500740Z",
+  "page_sha256": "a478d9c00429f8618d3fdf86687cafe333bf6f9e31a26852b644d83d3c2a0335",
+  "attrs": {
+    "Công báo": "1069+1070",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "155/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn công bố thông tin trên thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10691070-17821.htm",
+  "cong_bao_title": "Công báo số 1069+1070 ngày 2015-10-28",
+  "files": [
+    {
+      "name": "2015_1069+1070-155_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMFQa941Az73Tk_y_htyZ0AEbRXwszDPpRkEgWfOXpqNtEXwtsfIHmuXstpM5U-k8d5rmfI6Zy0NYv0bweevESw~~&file_name=2015_1069%2b1070-155_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17822/2015_1069-1070-155_2015_TT-BTC.pdf",
+      "sha256": "005f97d06f157a941d7d0b98067baa22bd04d1331345e73e4b9385aa6bd119b8",
+      "bytes": 902935,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

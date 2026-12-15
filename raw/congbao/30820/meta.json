@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "30820",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-bldtbxh-30820.htm",
+  "fetched_at": "2026-12-14T07:18:29.261948521Z",
+  "page_sha256": "35575ce9f10dfb8003575fffd08ae92b4aed138971a217ecf5cfb341bfcf1d36",
+  "attrs": {
+    "Công báo": "267 + 268 , 269 + 270",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2019",
+    "Ngày hiệu lực": "06/02/2020",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "22/2019/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Quy định khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao đẳng các ngành, nghề thuộc lĩnh vực kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/267-268-30819.htm",
+  "cong_bao_title": "Công báo số 267 + 268 ngày 2020-03-08",
+  "files": [
+    {
+      "name": "2020_267 + 268_22-2019-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWe7GJP5-FghHAKZ8Akx4L-FrK_WrH3eyp7EbBVwd683JnkGGGhU2u6kocBrOyutUzdLZZGQGL31tNGPwhL--eg~~&file_name=2020_267+%2b+268_22-2019-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2020_267 + 268_22-2019-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWe7GJP5-FghHAKZ8Akx4L9hm2cBCEeQdHNASNeZhWjw8cVwCRZ6yF9Nbk5TgiOv-sXooHEGshvi9MDul5e-CRw~~&file_name=2020_267+%2b+268_22-2019-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/30820/2020_267---268_22-2019-TT-BLĐTBXH.doc",
+      "sha256": "e2a85ba2ed0c7e3d15bbeaf2a374783627d8c02e45c8fe0c487277df335b33dd",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_269 + 270_22-2019-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWe7GJP5-FghHAKZ8Akx4L0TmqiBjsgogxXQ2fM9UxMz58iOn0OM-I7yR2MDLNnuNKOQhrWIx54BYgSiH49bymg~~&file_name=2020_269+%2b+270_22-2019-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2020_269 + 270_22-2019-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWe7GJP5-FghHAKZ8Akx4L-NhcL67F2jKXicQfNNfX4joB6pL3gwA5aD0cgjgjzG7FfcLcqtI0vWgO3Tl0bY2qw~~&file_name=2020_269+%2b+270_22-2019-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/30820/2020_269---270_22-2019-TT-BLĐTBXH.doc",
+      "sha256": "1b9f7d1ad2361ed72df94a237411cdc04b82dd5c2455d7fff808b97252efda81",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

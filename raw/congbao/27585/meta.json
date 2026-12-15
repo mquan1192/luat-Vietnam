@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27585",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-88-2018-tt-btc-27585.htm",
+  "fetched_at": "2026-12-14T07:52:50.204587095Z",
+  "page_sha256": "1c070d290b578b4dbd75a68442c375a59c07e62e17a82a418ebf51e9fc6b50f5",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2018",
+    "Ngày hiệu lực": "12/11/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "88/2018/TT-BTC",
+    "Trích yếu": "quy định một số nội dung về quản lý tài chính đối với dự án đầu tư theo hình thức đối tác công tư và chi phí lựa chọn nhà đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-27583.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2018-11-12",
+  "files": [
+    {
+      "name": "2018_1033 + 1034_88-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjz5eAnwFEfSCkYnxtMUazONnr2TxE6HFkCjQtwQsGx9cFn5TY8OzXoTZMZ89-V-C_X2-iY7wnh3NlaIx_UF2Wg~~&file_name=2018_1033+%2b+1034_88-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1033 + 1034_88-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjz5eAnwFEfSCkYnxtMUazOHTxrz7EJakocM1BJrywiw793TywXMcAeUUBRgHzK5En3j03UxApRBzvja0yO7Rjw~~&file_name=2018_1033+%2b+1034_88-2018-TT-BTC.doc",
+      "path": "raw/congbao/27585/2018_1033---1034_88-2018-TT-BTC.doc",
+      "sha256": "9ee4197a61b104e280376176302674fe3927988ea65e6885967196a7dc17a055",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

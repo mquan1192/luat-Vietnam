@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34146",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2021-tt-nhnn-34146.htm",
+  "fetched_at": "2026-12-14T06:36:11.387358206Z",
+  "page_sha256": "505f333408666f84f9496c95b33b9850c1677e6112adf7c674d50cb4947aa400",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "11/2021/TT-NHNN",
+    "Trích yếu": "quy định về phân loại tài sản có, mức trích, phương pháp trích lập dự phòng rủi ro và việc sử dụng dự phòng để xử lý rủi ro trong hoạt động của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-34144.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2021-08-17",
+  "files": [
+    {
+      "name": "2021_715 + 716_11-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtlVLBWU_5Ps-CX4UuiFAI64Ep10BNnt83m99RyPYnoAR-2nD4uGEzMKxKfQtpQObSozmDWYcD9c0Aj0WXQ_mHQ~~&file_name=2021_715+%2b+716_11-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_715 + 716_11-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtlVLBWU_5Ps-CX4UuiFAI3XqYgHV7a2v0uVhPpU6NlIoNYJJ0qCU8oaCgjcGEkBhrXXZ_pKir7LmZPZafrm_5Q~~&file_name=2021_715+%2b+716_11-2021-TT-NHNN.doc",
+      "path": "raw/congbao/34146/2021_715---716_11-2021-TT-NHNN.doc",
+      "sha256": "d97e56d7e8340ff948d497b8e7b86a4e355eb83bddc8b61e13503021c1c0f6c8",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

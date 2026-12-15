@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31822",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2020-tt-btc-31822.htm",
+  "fetched_at": "2026-12-14T07:02:55.088033460Z",
+  "page_sha256": "8407018118da120fe2c6cc37246b428bfe99351f2c73130e6a18c519ba28e8b7",
+  "attrs": {
+    "Công báo": "825 + 826",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2020",
+    "Ngày hiệu lực": "10/08/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "72/2020/TT-BTC",
+    "Trích yếu": "bãi bỏ Thông tư số 84/2017/TT-BTC ngày 15/8/2017 của Bộ Tài chính hướng dẫn chi tiết một số điều của Nghị định số 68/2016/NĐ-CP ngày 01/7/2016 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/825-826-31821.htm",
+  "cong_bao_title": "Công báo số 825 + 826 ngày 2020-08-14",
+  "files": [
+    {
+      "name": "2020_825 + 826_72-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqAaDHpxex1maILDv6h5vufdFb9pj_bzJh3lJg-nngXmxtjcbmaPbGdoZJEqTrCLPUZIeuliXf5yO8FmP_l7xFg~~&file_name=2020_825+%2b+826_72-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_825 + 826_72-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqAaDHpxex1maILDv6h5vuQl89mDBKK7_C0QLjtr4IlZKHJrlunj4R5GroWthpoeRondpHqvNP9uLP8q-2TDMmQ~~&file_name=2020_825+%2b+826_72-2020-TT-BTC.doc",
+      "path": "raw/congbao/31822/2020_825---826_72-2020-TT-BTC.doc",
+      "sha256": "9054e1e7e58054a5894f864c0c151abcda6bbc2a29abf4993bce514174bf44fd",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

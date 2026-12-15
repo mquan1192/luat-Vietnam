@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26303",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2018-tt-bgddt-26303.htm",
+  "fetched_at": "2026-12-14T08:06:35.854865654Z",
+  "page_sha256": "b4979476c9fdebf0272107f960382c3e18329a2f221e878acd493ed636dff811",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/04/2018",
+    "Ngày hiệu lực": "22/05/2018",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "11/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành Tiêu chí để xác định hàng hóa chuyên dùng phục vụ trực tiếp cho giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-26298.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2018-04-30",
+  "files": [
+    {
+      "name": "2018_535 + 536_11-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSyu7BwWU72bIZRzmcpAwwG0XOVlFL_cG4Qv-A8h0eMqWc6hq2vYUpqv9yjUwZzARy9nhptk4IX0STBgs_r1__g~~&file_name=2018_535+%2b+536_11-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_535 + 536_11-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSyu7BwWU72bIZRzmcpAwwG2fwH4NltQ3GH4Y3ng2rva_ThbZ76q4eGhz-jVzpiRdLNrY2FFwbe1-VY5tYn8Eew~~&file_name=2018_535+%2b+536_11-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/26303/2018_535---536_11-2018-TT-BGDĐT.doc",
+      "sha256": "d180044d74c7d190b87af2287001abd3d472e0c0e3191242e3ca789cb36f9275",
+      "bytes": 3653632,
+      "content_type": "application/msword"
+    }
+  ]
+}

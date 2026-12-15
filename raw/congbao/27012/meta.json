@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27012",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2018-tt-bct-27012.htm",
+  "fetched_at": "2026-12-14T07:59:31.081834439Z",
+  "page_sha256": "bff4fb4a6bb1c857affd80ed7ede8ddf0166ebc01df5b8be0f3e9216cee3d25f",
+  "attrs": {
+    "Công báo": "833 + 834",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/07/2018",
+    "Ngày hiệu lực": "03/09/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "19/2018/TT-BCT",
+    "Trích yếu": "quy định về việc xây dựng và ban hành văn bản quy phạm pháp luật của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/833-834-27011.htm",
+  "cong_bao_title": "Công báo số 833 + 834 ngày 2018-08-05",
+  "files": [
+    {
+      "name": "2018_833 + 834_19-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFted-6ZrlPJZ-ec74jGXsN_zWrhQIhDF-FR-f8KU5-mWo8-at3NFajysyLXS3fRaX5e-DIvvMWgie7Nihe956g~~&file_name=2018_833+%2b+834_19-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_833 + 834_19-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFted-6ZrlPJZ-ec74jGXsAjVv0ausYzpnO0IEBelqDYTaXPArDiSSlSEjLwsf-4zso0pyWzQ-UESOmv8iRs0VA~~&file_name=2018_833+%2b+834_19-2018-TT-BCT.doc",
+      "path": "raw/congbao/27012/2018_833---834_19-2018-TT-BCT.doc",
+      "sha256": "02a5075c86faae412d312f8d91a26ee35b537f06e5272e69610bca06cbf91d93",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

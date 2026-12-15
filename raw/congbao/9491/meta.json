@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "9491",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2013-tt-btnmt-9491.htm",
+  "fetched_at": "2026-12-14T13:15:30.742659249Z",
+  "page_sha256": "b365a8e08f93993311754d6f4f8eb016447f8087094fd7c2af44d787806619d6",
+  "attrs": {
+    "Công báo": "809 + 810 , 811 + 812",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "38/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Lạng Sơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/809-810-9490.htm",
+  "cong_bao_title": "Công báo số 809 + 810 ngày 2013-11-22",
+  "files": [
+    {
+      "name": "2013_809 + 810-38_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwloxQyd9pAgHCIuzBGRqGFSrBh32WYuoqJ_dZ4_Rp6yHx3hFNQK25RKTU8sZtYmOkRBmO0n_JngjFfkInoAQFg~~&file_name=2013_809+%2b+810-38_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/9491/2013_809---810-38_2013_TT-BTNMT.pdf",
+      "sha256": "07026b43050e083fc2bddabb5682aeedd3ce9a038720f2f2dca3f124c3d2f4ab",
+      "bytes": 3860100,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_811 + 812-38_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwloxQyd9pAgHCIuzBGRqGC-U6Yc6pWa2bR23FNtt_Je8PSaHp2K3lHFnMnUErlxRqvj3GVQT6V0Xx7rsmDDi6w~~&file_name=2013_811+%2b+812-38_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/9491/2013_811---812-38_2013_TT-BTNMT.pdf",
+      "sha256": "eb64db83023c008a53528578fbf55612d70ea401f9cd865c2e035e45e27ac253",
+      "bytes": 3435136,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -383,5 +383,13 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "101/2025/QH15",
+      "id": "congbao-468663"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

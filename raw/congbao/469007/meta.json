@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469007",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2026-tt-bnnmt-469007.htm",
+  "fetched_at": "2026-12-14T04:35:31.221641482Z",
+  "page_sha256": "6c4c7f38dcd63005ae9a3577ae0a293e6f2a6bdeebe1bc7ce7357ca781f4013d",
+  "attrs": {
+    "Công báo": "143",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/02/2026",
+    "Ngày hiệu lực": "24/02/2026",
+    "Người ký": "Hoàng Trung",
+    "Số, ký hiệu": "12/2026/TT-BNNMT",
+    "Trích yếu": "Ban hành Danh mục loài cây trồng chính"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-47042.htm",
+  "cong_bao_title": "Công báo số 143 ngày 2026-03-11",
+  "files": [
+    {
+      "name": "2026_143_12/2026/TT-BNNMT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDdqyAcupc69GRHaVM8AVnRJWiKDqoLqK67pbcm2yvb9rYXqA1FiZAmblvT0Ptw1dknRdAFRRudH5XSG_30fbOw~~&file_name=2026_143_12%2f2026%2fTT-BNNMT.docx",
+      "path": "raw/congbao/469007/2026_143_12-2026-TT-BNNMT.docx",
+      "sha256": "c73d8e2a1a35384b1db505181f37661c735a564f7fe686233a178e95ffee7f58",
+      "bytes": 58369,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_143_12/2026/TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDdqyAcupc69GRHaVM8AVnc-kul-c2tBSerjXZdR9ibG_VBQ9_MyxwUHEKAnFCFyoSyShBdo-g4Z9mCS3aO4dZQ~~&file_name=2026_143_12%2f2026%2fTT-BNNMT.pdf"
+    }
+  ]
+}

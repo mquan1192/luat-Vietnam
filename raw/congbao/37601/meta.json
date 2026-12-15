@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37601",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2022-tt-btttt-37601.htm",
+  "fetched_at": "2026-12-14T06:14:01.305515269Z",
+  "page_sha256": "6e1ba183b775f4941ac264d042b5b8db9b37507a626d601f10b9b1d910cd2cc6",
+  "attrs": {
+    "Công báo": "641 + 642",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "07/2022/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 46/2017/TT-BTTTT ngày 29 tháng 12 năm 2017 của Bộ trưởng Bộ Thông tin và Truyền thông quy định tiêu chuẩn chức danh nghề nghiệp viên chức âm thanh viên, phát thanh viên, kỹ thuật dựng phim, quay phim thuộc chuyên ngành Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/641-642-37600.htm",
+  "cong_bao_title": "Công báo số 641 + 642 ngày 2022-08-02",
+  "files": [
+    {
+      "name": "2022_641 + 642_07-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoITMCJPbo_h_H-ht0ff1BQY4KlvCSr88GfyIPN5qtkUTyafYfMIEt91LHSa3bKj8UrCuSy3DMTi-6ZEhQGYuQg~~&file_name=2022_641+%2b+642_07-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_641 + 642_07-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoITMCJPbo_h_H-ht0ff1BXyrsosf6cT8CUm2a-ajzentznFgvaUIwCEPZY9grpX70xN11y9EZtfpAHNOeeH57w~~&file_name=2022_641+%2b+642_07-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/37601/2022_641---642_07-2022-TT-BTTTT.doc",
+      "sha256": "46ad02990952416020d0880a25ee586491681ec493bbdbc776bec9520eee498e",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "29538",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2018-tt-bldtbxh-29538.htm",
+  "fetched_at": "2026-12-14T07:38:05.259463450Z",
+  "page_sha256": "5f2ad85c20a1ec64d5b565d493125b81b61a3a14e5adadf4bf894dbd8ba52251",
+  "attrs": {
+    "Công báo": "707 + 708 , 709 + 710",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "10/02/2019",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "48/2018/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Quy định khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao đẳng các ngành, nghề thuộc lĩnh vực kỹ thuật điện, điện tử và viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-29537.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2019-09-03",
+  "files": [
+    {
+      "name": "2019_707 + 708_48-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtcAXZQ3z3njLYRn1EtP-eD5nQcYeAbTjFvD-rRUE5ON5Tra5z84fkgHPN8YEOT7mjBnGTezv8Ln4OrQuL2cEmw~~&file_name=2019_707+%2b+708_48-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_707 + 708_48-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtcAXZQ3z3njLYRn1EtP-eEqFiwXr5VSJvs71QRKfnwzFSIPcEshoQ9yEMx741LYlPpe04OsQXMN7Ezg1lZ6Vvw~~&file_name=2019_707+%2b+708_48-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/29538/2019_707---708_48-2018-TT-BLĐTBXH.doc",
+      "sha256": "25cd5ec5a58dcf00b3ff404c5c6941c76c1a5d520ef638543c14b2a8ec66753e",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_709 + 710_48-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtcAXZQ3z3njLYRn1EtP-eDtlowg18w8L9YlnPQ_2UJdWxKX7sWbS1On9JQ2D2C4PoUGmUPwbMGRRNe3rh95ezw~~&file_name=2019_709+%2b+710_48-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_709 + 710_48-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtcAXZQ3z3njLYRn1EtP-eLtxp73aQE-O2A7pcGPCj0gAA5Q0d81Htx0MYQtmTnsh143x9DtRbOhomFtPMuSfRQ~~&file_name=2019_709+%2b+710_48-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/29538/2019_709---710_48-2018-TT-BLĐTBXH.doc",
+      "sha256": "d566dca836238a7ad307c3674ba35ba2db879a0a64ec3112438b5b511c2d2a46",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

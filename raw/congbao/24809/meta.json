@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2017-tt-byt-24809.htm",
+  "fetched_at": "2026-12-14T08:37:37.887713845Z",
+  "page_sha256": "ec086bdb1566e62f0929f509afb8d4dd92fbb9eeaf2ef1e798908e1cfe7a2400",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/08/2017",
+    "Ngày hiệu lực": "02/10/2017",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "34/2017/TT-BYT",
+    "Trích yếu": "hướng dẫn tư vấn, sàng lọc, chẩn đoán, điều trị trước sinh và sơ sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-24808.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2017-10-04",
+  "files": [
+    {
+      "name": "2017_751 + 752_34-2017-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRontSVYDJw5XfVGYxPs0yvFklT1yridw_-7-Ovp5X3S7Q-hOa07hUvgS8G0ioOOqDQdcyFBZsQKjALYwuixFZhg~~&file_name=2017_751+%2b+752_34-2017-TT-BYT.pdf"
+    },
+    {
+      "name": "2017_751 + 752_34-2017-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRontSVYDJw5XfVGYxPs0yvE9pbUx3RmcT8EK0yPH-8SFFSHMMuZyawNnlD0QiR3cjDiRwLDJfHU2qRWLYraJhCg~~&file_name=2017_751+%2b+752_34-2017-TT-BYT.doc",
+      "path": "raw/congbao/24809/2017_751---752_34-2017-TT-BYT.doc",
+      "sha256": "fdb067910846ca74db40a8fad214b063c00e15fa00235e810ffe4c80dd8881af",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

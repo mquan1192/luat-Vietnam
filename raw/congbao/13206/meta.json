@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13206",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2011-tt-byt-13206.htm",
+  "fetched_at": "2026-12-14T14:01:14.258576102Z",
+  "page_sha256": "af97a51e0908004558b2e9fdf7e546e29af8e7464c0cf41c80e4ca05304961ed",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2011",
+    "Ngày hiệu lực": "09/12/2011",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "37/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của bệnh viện Y học cổ truyền tuyến tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-13200.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2011-11-12",
+  "files": [
+    {
+      "name": "2011_583 + 584-37_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMJ790eYnMmyTDN9ACg8ky8PucU-42lDfXWdNLwFCi7tMM-0GK-vn7nnppTBVLh7gHQweLcj7b3kdoDM1pTnkEw~~&file_name=2011_583+%2b+584-37_2011_TT-BYT.pdf",
+      "path": "raw/congbao/13206/2011_583---584-37_2011_TT-BYT.pdf",
+      "sha256": "a8289791d8c4e773f639d6fdb0b5381beaa3a0d406e67c6542997bd5fe4df026",
+      "bytes": 285817,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

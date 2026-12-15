@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31709",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2020-tt-byt-31709.htm",
+  "fetched_at": "2026-12-14T07:05:01.590980810Z",
+  "page_sha256": "6698561d466b3b485740c4a34f1779745b888768cae9bae8a39d23d54f0dfdd8",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TRƯƠNG QUỐC CƯỜNG",
+    "Số, ký hiệu": "12/2020/TT-BYT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 02/2018/TT-BYT ngày 22 tháng 01 năm 2018 của Bộ trưởng Bộ Y tế quy định về thực hành tốt cơ sở bán lẻ thuốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-31703.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2020-07-30",
+  "files": [
+    {
+      "name": "2020_729 + 730_12-2020-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp8YZWebKAs5teXyHrgzzrLl9iwLeWlbJOqyeUWLFYKiLr0exY9xf_M6e_KZ9m0q9S2Uw3IAuE5Jg2Dli4mG-qA~~&file_name=2020_729+%2b+730_12-2020-TT-BYT.pdf"
+    },
+    {
+      "name": "2020_729 + 730_12-2020-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp8YZWebKAs5teXyHrgzzrB8bep3GOKP6T89NOanFWUmZOs2YbByot7z2Cd5Q_Ip3WJH7wrl0ZHZI57BTOv8QQg~~&file_name=2020_729+%2b+730_12-2020-TT-BYT.doc",
+      "path": "raw/congbao/31709/2020_729---730_12-2020-TT-BYT.doc",
+      "sha256": "2efe6fa6b9962399097b4fe752e7473ce6116ce3224bd8a0adbd4832546c7a9d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "924",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2012-tt-bkhcn-924.htm",
+  "fetched_at": "2026-12-14T13:34:38.949345576Z",
+  "page_sha256": "aae2ae921e99b844d080f81e5b9b6f68dd894f2446d8f6a8f90ca130c3cb212c",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "11/02/2013",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "30/2012/TT-BKHCN",
+    "Trích yếu": "quy định yêu cầu về an toàn hạt nhân đối với thiết kế nhà máy điện hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-920.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2013-01-22",
+  "files": [
+    {
+      "name": "2013_39 + 40-30_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROVHvvZOKsXG4KYszxTO-xfkSu0rKY63pdIp2CGgeZkdMCnjcqcCrs3bfovFUPSix&file_name=2013_39+%2b+40-30_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/924/2013_39---40-30_2012_TT-BKHCN.pdf",
+      "sha256": "17e7dc67c0c2f351f2f98a9fd16d67bc71c618510391edf6f4b8df4d6cd6dbc8",
+      "bytes": 411313,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12449",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2011-tt-bct-12449.htm",
+  "fetched_at": "2026-12-14T14:04:00.336709690Z",
+  "page_sha256": "591ce702a1462b1079c41b89a07114462fee56f7dafde01f98520a07eb832c7c",
+  "attrs": {
+    "Công báo": "513 + 514",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/09/2011",
+    "Ngày hiệu lực": "24/10/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "34/2011/TT-BCT",
+    "Trích yếu": "quy định về việc lập và thực hiện kế hoạch cung ứng điện khi hệ thống điện quốc gia thiếu nguồn điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/513-514-12444.htm",
+  "cong_bao_title": "Công báo số 513 + 514 ngày 2011-09-30",
+  "files": [
+    {
+      "name": "2011_513 + 514-34_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYhCIhccnc5p91pmgGse96tVa8DoOnu0AeGVOyDNxbM-nkW7INzi48eo7oAqIYvOt&file_name=2011_513+%2b+514-34_2011_TT-BCT.pdf",
+      "path": "raw/congbao/12449/2011_513---514-34_2011_TT-BCT.pdf",
+      "sha256": "7b71211d87fa4e965f905346e70b01817a83770cd8a5549899a7df928b46bad4",
+      "bytes": 522764,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

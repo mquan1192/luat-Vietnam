@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26156",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-btc-26156.htm",
+  "fetched_at": "2026-12-14T08:18:30.623118142Z",
+  "page_sha256": "1e79d57d6a464f46f5d6dd144eaf4d4c0ec2f6f367a1b535459dbe0bb0b963db",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2018",
+    "Ngày hiệu lực": "29/03/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "20/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều về chế độ tài chính đối với quỹ tín dụng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-26152.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2018-03-25",
+  "files": [
+    {
+      "name": "2018_477 + 478_20-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh47iV_2TbEQRreMtARPpo7XXuIAwlsaoz2RBeGlnx4LgKy4OLEQWsQr7MWzHdC_RXIp35WErxILxjHWFwUQrKg~~&file_name=2018_477+%2b+478_20-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_477 + 478_20-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh47iV_2TbEQRreMtARPpo4tLXgr39FnMWaMlBuUfvxbzfJ_DVZ3YnsPXZriHTfKwDNhThV2DNCo5vA6uCGcy6Q~~&file_name=2018_477+%2b+478_20-2018-TT-BTC.doc",
+      "path": "raw/congbao/26156/2018_477---478_20-2018-TT-BTC.doc",
+      "sha256": "2c11840a58401389711928ef0958a4737b9f7bbb56d11a7397dc1f972604af8b",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

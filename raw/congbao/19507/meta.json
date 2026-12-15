@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19507",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-61-2016-tt-btc-19507.htm",
+  "fetched_at": "2026-12-14T09:50:06.866203027Z",
+  "page_sha256": "030e39d9c350c35277cbb75a2e2c6da64f1157c01440e434190e5b79fe7e8ecf",
+  "attrs": {
+    "Công báo": "301 + 302",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/04/2016",
+    "Ngày hiệu lực": "26/05/2016",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "61/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thu, nộp và quản lý khoản lợi nhuận, cổ tức được chia cho phần vốn nhà nước đầu tư tại doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-19502.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2016-04-27",
+  "files": [
+    {
+      "name": "61_2016_TT-BTC(14020).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX3lAMVFH36KtTGYuYjpknRPc3h4EpKRTN6e3W2Cyv2VVlVygVgHZZe3ekSdarSv7&file_name=61_2016_TT-BTC(14020).pdf",
+      "path": "raw/congbao/19507/61_2016_TT-BTC-14020-.pdf",
+      "sha256": "64fb5d6ae796be3c270355b0fd11cd15f9a2a3579d360d3d99e405746501c0ca",
+      "bytes": 754184,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

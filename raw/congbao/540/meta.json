@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "540",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2012-tt-bnv-540.htm",
+  "fetched_at": "2026-12-14T13:37:28.082689421Z",
+  "page_sha256": "6af50ff2e94e0d07f5d401a38e6ef8b0026a52b8221039a3c23c7f13ae81c1bb",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2012",
+    "Ngày hiệu lực": "28/01/2013",
+    "Người ký": "VĂN TẤT THU",
+    "Số, ký hiệu": "10/2012/TT-BNV",
+    "Trích yếu": "quy định định mức kinh tế - kỹ thuật xử lý tài liệu hết giá trị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-531.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2013-01-12",
+  "files": [
+    {
+      "name": "2013_15 + 16-10_2012_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR73WscrsywWX1ws4twHNb6PwUil7FvNPERptMk-D1_X6AiOkBm3KyZk5ziqphoiFH&file_name=2013_15+%2b+16-10_2012_TT-BNV.pdf",
+      "path": "raw/congbao/540/2013_15---16-10_2012_TT-BNV.pdf",
+      "sha256": "b57ca8f97573808731eba0e9f6d7ca80c7bf1ae0fa6d56b83ae3f1ad854e5492",
+      "bytes": 396341,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

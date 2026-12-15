@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14763",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2014-tt-ttcp-14763.htm",
+  "fetched_at": "2026-12-14T11:37:01.044035854Z",
+  "page_sha256": "19c31c8c1e4e1bfdc3c0c8f581d5851cb789c43eeee841aad836d4509fde6fb7",
+  "attrs": {
+    "Công báo": "1003+1004",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2014",
+    "Ngày hiệu lực": "15/12/2014",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "06/2014/TT-TTCP",
+    "Trích yếu": "quy định quy trình tiếp công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10031004-14760.htm",
+  "cong_bao_title": "Công báo số 1003+1004 ngày 2014-11-26",
+  "files": [
+    {
+      "name": "2014_1003+1004-06_2014_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAvOWFt15ZervaMna_Zt_36vLeiFEqvJa1VjSiTnr9_8JW8nlA5xKM0luLLnI0EIogVxnIvWAlzMdfaELhPB4aw~~&file_name=2014_1003%2b1004-06_2014_TT-TTCP.pdf",
+      "path": "raw/congbao/14763/2014_1003-1004-06_2014_TT-TTCP.pdf",
+      "sha256": "d0e3cdaa4d267de5aa900ae5c74e04fba48c4a05c89f04d52062ed06e3be7e54",
+      "bytes": 807769,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

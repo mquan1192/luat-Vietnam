@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "12968",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2011-tt-bct-12968.htm",
+  "fetched_at": "2026-12-14T14:01:55.227118404Z",
+  "page_sha256": "0785173b863a5a277bb7d8d4790bd105c9aa19ff19532650e40151c364be56df",
+  "attrs": {
+    "Công báo": "565 + 566 , 567 + 568 , 569 + 570",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/10/2011",
+    "Ngày hiệu lực": "01/12/2011",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "38/2011/TT-BCT",
+    "Trích yếu": "quy định Chế độ báo cáo Thống kê cơ sở áp dụng đối với các Tập đoàn, Tổng công ty, Công ty thuộc Bộ Công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-12967.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2011-11-04",
+  "files": [
+    {
+      "name": "2011_565 + 566-38_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYNNZNvvA_dyD3dOdGdXGio1Tfq6o9HZslpmzYP_-712jYkLob6Mm42nkhGE-GwNzTcarJZrpn8_iMGPoShHlyQ~~&file_name=2011_565+%2b+566-38_2011_TT-BCT.pdf",
+      "path": "raw/congbao/12968/2011_565---566-38_2011_TT-BCT.pdf",
+      "sha256": "e3267eaa66e0a9814c79a286fe1898bf1a869fef9f5aed3900dd8c9c39cfa7cf",
+      "bytes": 1971551,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_567 + 568-38_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYNNZNvvA_dyD3dOdGdXGilHAtiu97I1pxgjNAcQhMdNw3Gs_20Ofw6bFNxYjkSKmqmZ_hYTX4uJ76_ZVCy308Q~~&file_name=2011_567+%2b+568-38_2011_TT-BCT.pdf",
+      "path": "raw/congbao/12968/2011_567---568-38_2011_TT-BCT.pdf",
+      "sha256": "f13956e64b1b4d72c285fdcdb0177a46799c173a2bbc8f6cf04e70d1c67c867d",
+      "bytes": 2420439,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_569 + 570-38_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYNNZNvvA_dyD3dOdGdXGivcoVKNyxfnKmwNJwo10u6aA7KrFFASsVRnx8lwQ0rWORRZAAHpF9TYZtsUNEMOaKw~~&file_name=2011_569+%2b+570-38_2011_TT-BCT.pdf",
+      "path": "raw/congbao/12968/2011_569---570-38_2011_TT-BCT.pdf",
+      "sha256": "831c50fd09e3ac7db455141eb3c6697251c101a06214bcbf1d262b162c5b93df",
+      "bytes": 2355715,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

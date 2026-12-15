@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "19683",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-181-2015-tt-btc-19683.htm",
+  "fetched_at": "2026-12-14T08:38:04.840257605Z",
+  "page_sha256": "ddf4feae75704cdea45fd46a2acd3a1fb8716ff33a7e7ebb347e474cc2230dd7",
+  "attrs": {
+    "Công báo": "355 + 356 , 357 + 358 , 359 + 360 , 361 + 362",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "181/2015/TT-BTC",
+    "Trích yếu": "chế độ kế toán áp dụng đối với Quỹ Hoán đổi danh mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/355-356-19681.htm",
+  "cong_bao_title": "Công báo số 355 + 356 ngày 2016-05-27",
+  "files": [
+    {
+      "name": "181_2015_TT-BTC(14180).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt8Orf2vxeraOhtf9OYuALDj64nP-b-LyGN6NrLzNoDZxOkn9lWu_nmJUUuWDG81r&file_name=181_2015_TT-BTC(14180).pdf",
+      "path": "raw/congbao/19683/181_2015_TT-BTC-14180-.pdf",
+      "sha256": "0d0b4d7d7aa9af3203429e36f091b7307866322d824b46c723a7b3c3b5969292",
+      "bytes": 1304568,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "181_2015_TT-BTC(14183).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt8Orf2vxeraOhtf9OYuALKr4aWIlrryUF8vkGeLu2lZC8PLZzRxZD79GgEmimsAW&file_name=181_2015_TT-BTC(14183).pdf",
+      "path": "raw/congbao/19683/181_2015_TT-BTC-14183-.pdf",
+      "sha256": "fc5941ba2a97dd0a09f9e72722b41bc54b30296bc785d2796ccfcfa6daaf13ce",
+      "bytes": 1378038,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "181_2015_TT-BTC(14185).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt8Orf2vxeraOhtf9OYuALOUYiO_zP7dOeZGjgkIu-3LhcQlXEoScjnotSF1zmTPM&file_name=181_2015_TT-BTC(14185).pdf",
+      "path": "raw/congbao/19683/181_2015_TT-BTC-14185-.pdf",
+      "sha256": "4fbf3bb0179bc975d984b15b233df86dc770753b608d62e59869e2520ce720ad",
+      "bytes": 1249197,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "181_2015_TT-BTC(14187).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt8Orf2vxeraOhtf9OYuALGofVPR3AJduxFLkRsHKtC75gOkNauvnjIsAqj9_UXtU&file_name=181_2015_TT-BTC(14187).pdf",
+      "path": "raw/congbao/19683/181_2015_TT-BTC-14187-.pdf",
+      "sha256": "5791c102da63e4fdc792bb3617ef56e7875e5886e5b7146a91dabebbabe3ddbc",
+      "bytes": 1369637,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

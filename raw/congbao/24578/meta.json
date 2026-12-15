@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24578",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-208-2017-tt-bqp-24578.htm",
+  "fetched_at": "2026-12-14T08:36:16.584999179Z",
+  "page_sha256": "955a3d0490c704ea6b6b255da349f4e94e36615879a6ce2ef2e7016369982bfc",
+  "attrs": {
+    "Công báo": "675 + 676",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/08/2017",
+    "Ngày hiệu lực": "10/10/2017",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "208/2017/TT-BQP",
+    "Trích yếu": "hướng dẫn chuyển xếp lương đối với sĩ quan, công nhân quốc phòng, viên chức quốc phòng, hạ sĩ quan, binh sĩ được tuyển chọn quân nhân chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-24576.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2017-09-10",
+  "files": [
+    {
+      "name": "2017_675 + 676_208-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPi62eexNj_GLOSa10xueoToc2V-4idHmPPW0vtu0LNHtf5dxG0q2lvjopjgd5Rhg9EtgGH-RbJmJJ6A1QJfq5Q~~&file_name=2017_675+%2b+676_208-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_675 + 676_208-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPi62eexNj_GLOSa10xueoYPonpWVe7iDVzQvcaMjOG_zQDDNVzPTedwt4YdjPGIhqC_cUhrd5lRisTR8Zsi53A~~&file_name=2017_675+%2b+676_208-2017-TT-BQP.doc",
+      "path": "raw/congbao/24578/2017_675---676_208-2017-TT-BQP.doc",
+      "sha256": "d6a0bb8bdd57ea7374362b8c6d0761248e83cc0f8262c2a8f1b25988a3e48eb0",
+      "bytes": 17727488,
+      "content_type": "application/msword"
+    }
+  ]
+}

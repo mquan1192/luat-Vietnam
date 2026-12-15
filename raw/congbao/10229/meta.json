@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10229",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2013-tt-ttcp-10229.htm",
+  "fetched_at": "2026-12-14T09:17:50.779576686Z",
+  "page_sha256": "7b25d17670ab88adfa6d8057afcf31d0af05daaca9f36bb1e646ec0ca2f843c9",
+  "attrs": {
+    "Công báo": "887 + 888",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2013",
+    "Ngày hiệu lực": "16/12/2013",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "08/2013/TT-TTCP",
+    "Trích yếu": "hướng dẫn thi hành các quy định về minh bạch tài sản, thu nhập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/887-888-10220.htm",
+  "cong_bao_title": "Công báo số 887 + 888 ngày 2013-12-09",
+  "files": [
+    {
+      "name": "2013_887 + 888-08_2013_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJymuJU6FMsCmbDJBq7nvV3c0Zq8GAZs6EyxYgdQSJA2Oaf42Uhjfd705dLyAPHucm86TfxfuvlZ1uI6ie6M8bQ~~&file_name=2013_887+%2b+888-08_2013_TT-TTCP.pdf",
+      "path": "raw/congbao/10229/2013_887---888-08_2013_TT-TTCP.pdf",
+      "sha256": "202c18ceac019b3f0d69f3cdf271f3124cfd6776b0d6a57d509fd1c162ddb80a",
+      "bytes": 728635,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "24014",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2017-tt-bgtvt-24014.htm",
+  "fetched_at": "2026-12-14T08:56:31.876558563Z",
+  "page_sha256": "5c716f346d9e543b7d0f9e530143fad5f03b22d3a0d111001b2feb254688d6a8",
+  "attrs": {
+    "Công báo": "461 + 462 , 463 + 464",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2017",
+    "Ngày hiệu lực": "01/08/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "19/2017/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý và bảo đảm hoạt động bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-24013.htm",
+  "cong_bao_title": "Công báo số 461 + 462 ngày 2017-06-24",
+  "files": [
+    {
+      "name": "2017_461 + 462_19-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQk6Ou3M5sPX6HwvOlAgmxfMCUWNKDS6wtknjQeln6TiQeY1Nd8Fl48pRgRquwmPs6Upl32irDqChH78epMdJLw~~&file_name=2017_461+%2b+462_19-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_461 + 462_19-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQk6Ou3M5sPX6HwvOlAgmxcoxkw1QMUw-ntU2LOEKYZj_ZV08sX00jR6ZNhuiyHCytLbKPBfnTld9ZHiPGsTo8A~~&file_name=2017_461+%2b+462_19-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24014/2017_461---462_19-2017-TT-BGTVT.doc",
+      "sha256": "7793af1d3619da09e8eec4ab28298a03c5221a8a25866dcf3c7b44a39995470f",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_463 + 464_19-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQk6Ou3M5sPX6HwvOlAgmxY5-pfMinIJyl20CYVVBV4J96XbObdoKBHfMWE4OXLezkvKy86n575vWr5G2diiy3g~~&file_name=2017_463+%2b+464_19-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_463 + 464_19-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQk6Ou3M5sPX6HwvOlAgmxQxxRBzyi4Oz8na6ZwC8Jh2v7FaC-v6fGrTIV5d31xLRPAyUKtGJClB8JUBWbS9nrw~~&file_name=2017_463+%2b+464_19-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24014/2017_463---464_19-2017-TT-BGTVT.doc",
+      "sha256": "8df963268606857b26e19a5a6c53b00a608a3d12b076bd06a1911d2a9b448004",
+      "bytes": 2441216,
+      "content_type": "application/msword"
+    }
+  ]
+}

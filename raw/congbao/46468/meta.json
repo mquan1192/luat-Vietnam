@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46468",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-100-2025-tt-btc-46468.htm",
+  "fetched_at": "2026-12-14T04:48:00.307810389Z",
+  "page_sha256": "7d4a0203ecef91be3ab6cf933e575ee827f71e7673861f9ef682ba78cad5af8c",
+  "attrs": {
+    "Công báo": "1537 + 1538",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2025",
+    "Ngày hiệu lực": "28/10/2025",
+    "Người ký": "Đỗ Thành Trung",
+    "Số, ký hiệu": "100/2025/TT-BTC",
+    "Trích yếu": "hướng dẫn việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí dành cho công tác đào tạo, bồi dưỡng công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1537-1538-46464.htm",
+  "cong_bao_title": "Công báo số 1537 + 1538 ngày 2025-11-06",
+  "files": [
+    {
+      "name": "2025_1537 + 1538_100-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSt2WEcMnc8GpK0n6GQVhSwKJhAxTVa7ypGn-w_jD5LFZomVFBxFmeaj_ACqxHrEEr0a2eAhJ_1g2WBA6mUQt2A~~&file_name=2025_1537+%2b+1538_100-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_1537 + 1538_100-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSt2WEcMnc8GpK0n6GQVhS18zhy0_JaZdcs2aY8d4TTZM77IM8IHYMEK9zGPYl1_VC2kenSAWtOqbmwuNrNRy2g~~&file_name=2025_1537+%2b+1538_100-2025-TT-BTC.doc",
+      "path": "raw/congbao/46468/2025_1537---1538_100-2025-TT-BTC.doc",
+      "sha256": "04791b9545ced4d8ef17d08a4553fd460229815c297fcd393aaedb3e9ff73aa7",
+      "bytes": 223232,
+      "content_type": "application/msword"
+    }
+  ]
+}

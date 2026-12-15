@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41405",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2024-tt-btp-41405.htm",
+  "fetched_at": "2026-12-14T05:36:35.532957161Z",
+  "page_sha256": "cc96c3a35b8ea32a4c452621a61e497399c3b7a54cfb986ee46eca344706923a",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2024",
+    "Ngày hiệu lực": "01/02/2024",
+    "Người ký": "NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "01/2024/TT-BTP",
+    "Trích yếu": "bãi bỏ một số Thông tư của Bộ trưởng Bộ Tư pháp về đăng ký biện pháp bảo đảm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-41403.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2024-03-11",
+  "files": [
+    {
+      "name": "2024_399 + 400_01-2024-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqUyCF6ZoBX6A4A-KF0YJJTWSo7_O_roevsLBCNEMZdCfa65TkdUYGnrV-u65CK0sEY28YqSvu6o8aaJyj0m7lw~~&file_name=2024_399+%2b+400_01-2024-TT-BTP.pdf"
+    },
+    {
+      "name": "2024_399 + 400_01-2024-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqUyCF6ZoBX6A4A-KF0YJJdFYXcBhMi4HEb4A8iRguByuh9jMoDEGujzhVSmV13uCwK-021KrTclRueY04uPc6A~~&file_name=2024_399+%2b+400_01-2024-TT-BTP.doc",
+      "path": "raw/congbao/41405/2024_399---400_01-2024-TT-BTP.doc",
+      "sha256": "39d1037e7d0baebeb27c7d50656c7bd62dd74125fb0c8266ac343f86e99cd0c0",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

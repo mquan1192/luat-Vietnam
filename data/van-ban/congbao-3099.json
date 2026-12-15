@@ -2519,5 +2519,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/1997/QH10"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "17/2017/QH14",
+      "id": "congbao-25347"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "43/2024/QH15",
+      "id": "congbao-42578"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2024/QH15",
+      "id": "congbao-41339"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

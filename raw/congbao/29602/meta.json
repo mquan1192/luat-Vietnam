@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29602",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2019-tt-btc-29602.htm",
+  "fetched_at": "2026-12-14T07:27:41.841237487Z",
+  "page_sha256": "3b728802947073beb036f5b843517864d2e5601a9d1eda85ad265fadb206c4bf",
+  "attrs": {
+    "Công báo": "743 + 744",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/08/2019",
+    "Ngày hiệu lực": "01/10/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "50/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn bán đấu giá lô cổ phần kèm nợ phải thu của doanh nghiệp nhà nước có chức năng mua, bán, xử lý nợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/743-744-29601.htm",
+  "cong_bao_title": "Công báo số 743 + 744 ngày 2019-09-08",
+  "files": [
+    {
+      "name": "2019_743 + 744_50-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3-ToZn7Fdp8y2qnLgb08Hblh8RtUW--SsK4W0pXB5bdpzWtQykWuiImR242t-Uw6Vb9MLkAzE-TZwddcG9deMQ~~&file_name=2019_743+%2b+744_50-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_743 + 744_50-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3-ToZn7Fdp8y2qnLgb08HUmBDbp3MAyJVHYKg93o1Hs8XIV_57dAJvo3JNUEs1VEJDftIcxueifIze2DyjPxDg~~&file_name=2019_743+%2b+744_50-2019-TT-BTC.doc",
+      "path": "raw/congbao/29602/2019_743---744_50-2019-TT-BTC.doc",
+      "sha256": "e0a8dcd4d43fa9635d78369f5271f50d0e718bf097258734a15b903ee8e6b0e9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

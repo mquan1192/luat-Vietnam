@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469864",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2026-tt-btc-469864.htm",
+  "fetched_at": "2026-12-14T04:25:01.555239927Z",
+  "page_sha256": "ecbdd5ef6cfba925d3ac3c2020448c7c04628c8549343355ed7477d25ba9c079",
+  "attrs": {
+    "Công báo": "377",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "72/2026/TT-BTC",
+    "Trích yếu": "Quy định mức thu, miễn, giảm, chế độ thu, nộp phí thi hành án dân sự"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-47297.htm",
+  "cong_bao_title": "Công báo số 377 ngày 2026-07-09",
+  "files": [
+    {
+      "name": "2026_377_72/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKdKfLEJRbuhK990e9jEHtxvxOQIh1IjARPJErVI9jN1Vcn0C2H3YbTll57MWZmc71dOqVNmAH8ZI9wVfxFz99A~~&file_name=2026_377_72%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/469864/2026_377_72-2026-TT-BTC.docx",
+      "sha256": "2fa7e6c66b883b6724f8a66ea28899fde129504a2c9f04f2c0c6f16c99582cc3",
+      "bytes": 64734,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_377_72/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKdKfLEJRbuhK990e9jEHt-YL02PM6SprO1xvKdc56RBuCiF-C6SR15tZf0a0LTS6sazbxknauhQNSjER85-e7g~~&file_name=2026_377_72%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

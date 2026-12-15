@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19584",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-bkhcn-19584.htm",
+  "fetched_at": "2026-12-14T11:32:53.652920399Z",
+  "page_sha256": "9a1ee283c13e1bd6790b3840165c59ffe3ce4c67325c8c631063387031f11838",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2016",
+    "Ngày hiệu lực": "15/05/2016",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "03/2016/TT-BKHCN",
+    "Trích yếu": "quy định về hồ sơ, nội dung và quy trình, thủ tục thẩm định cơ sở khoa học của chương trình phát triển kinh tế - xã hội, thẩm định công nghệ của dự án đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-19581.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2016-05-15",
+  "files": [
+    {
+      "name": "03_2016_TT-BKHCN(14098).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6QOFkQUyTBlD9qm6mRArPzsO-eY0pzEGG1OjaeRrr1f4J4ppfdd1-G6qptLYyZdo&file_name=03_2016_TT-BKHCN(14098).pdf",
+      "path": "raw/congbao/19584/03_2016_TT-BKHCN-14098-.pdf",
+      "sha256": "7a5b33172cc326645de8876ac3c14a781940ce5fa65df61a41023f59431563bb",
+      "bytes": 533005,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

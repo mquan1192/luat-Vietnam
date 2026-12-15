@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30765",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2020-tt-btc-30765.htm",
+  "fetched_at": "2026-12-14T07:11:15.269013554Z",
+  "page_sha256": "3a4ab339c5785fce2b4126e98c6d291c7d1c11a1fb54377b9a680b02ec19c473",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/01/2020",
+    "Ngày hiệu lực": "05/03/2020",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "05/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 44/2017/TT-BTC ngày 12/5/2017 của Bộ trưởng Bộ Tài chính quy định về khung giá tính thuế tài nguyên đối với nhóm, loại tài nguyên có tính chất lý, hóa giống nhau."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-30762.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2020-02-28",
+  "files": [
+    {
+      "name": "2020_247 + 248_05-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1NMoEDQ5ptsd82zcGwDQJaMvRGpBcxKeCIerMtWByOq6naFzMv7RkDn5H_-pz9AiYqkPkx_djgX-DXkxH6z7Ug~~&file_name=2020_247+%2b+248_05-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_247 + 248_05-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1NMoEDQ5ptsd82zcGwDQJaJFGmBefYg69vVdXZ5anSgj9vtyzWmDmVM-hpuEndKWlmBAuUR4M9nTlwNLtelRwA~~&file_name=2020_247+%2b+248_05-2020-TT-BTC.doc",
+      "path": "raw/congbao/30765/2020_247---248_05-2020-TT-BTC.doc",
+      "sha256": "1ea57fdc248fb56b059a0a25de8d109219ac415211ecb288603419a6c7c69ad8",
+      "bytes": 2162688,
+      "content_type": "application/msword"
+    }
+  ]
+}

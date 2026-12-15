@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2983",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-81-2010-qd-ttg-2983.htm",
+  "fetched_at": "2026-12-14T08:56:09.514179169Z",
+  "page_sha256": "74a3f7000d47cc5978737f6d48b7eaa3968990491e77b8ddbfbe9ad7db9239e5",
+  "attrs": {
+    "Công báo": "737 + 738",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "81/2010/QĐ-TTg",
+    "Trích yếu": "quy định về thu nhận, lưu trữ, xử lý, khai thác và sử dụng dữ liệu viễn thám quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-6172.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2010-12-28",
+  "files": [
+    {
+      "name": "2010_737 + 738-81_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0omLkuBbWPp6p-hsdKCgty86XUeCWrQpzSgQUxTjvKX2JN7dg06pqpiZOSsGmas6&file_name=2010_737+%2b+738-81_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2983/2010_737---738-81_2010_QĐ-TTg.pdf",
+      "sha256": "e4866a338e3a2fff0039e31af433c0bcebf365c389b7b9841fb1684b30a02be8",
+      "bytes": 296566,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

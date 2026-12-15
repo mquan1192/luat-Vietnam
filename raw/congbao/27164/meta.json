@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27164",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2018-tt-btc-27164.htm",
+  "fetched_at": "2026-12-14T07:59:44.169621048Z",
+  "page_sha256": "419421c857bee81bf95175fc0d7d59577620f4c3c5e41592261115e8a665447a",
+  "attrs": {
+    "Công báo": "893 + 894",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2018",
+    "Ngày hiệu lực": "20/08/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "57/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 29/2018/NĐ-CP ngày 05 tháng 3 năm 2018 của Chính phủ quy định trình tự, thủ tục xác lập quyền sở hữu toàn dân về tài sản và xử lý đối với tài sản được xác lập quyền sở hữu toàn dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/893-894-27163.htm",
+  "cong_bao_title": "Công báo số 893 + 894 ngày 2018-09-01",
+  "files": [
+    {
+      "name": "2018_893 + 894_57-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0bRyNFJ21hLVJMTW7nSKtENuzgBTjYzbnMZH83lybaoa_CcOMouJL55RnlHQ_eJSdKs7k_X4xzBnyoGxfXQykw~~&file_name=2018_893+%2b+894_57-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_893 + 894_57-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0bRyNFJ21hLVJMTW7nSKtAteQ7dOCgNOi04ks_p_tu2gprlVPHDIcj3p9bA43lvkBGzIdN8zzxoeK2xs3_VhRQ~~&file_name=2018_893+%2b+894_57-2018-TT-BTC.doc",
+      "path": "raw/congbao/27164/2018_893---894_57-2018-TT-BTC.doc",
+      "sha256": "e4c793b6c8b22f7d197214671c886c5d474f538bab2b88348595d34b48608303",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

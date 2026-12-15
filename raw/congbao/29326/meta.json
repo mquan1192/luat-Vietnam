@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29326",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2019-tt-btc-29326.htm",
+  "fetched_at": "2026-12-14T07:29:17.392351799Z",
+  "page_sha256": "91fdce6c1ca58b785fc5d3c46197b43cf47424e1f76dbfbe21119abb83efb1b2",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/07/2019",
+    "Ngày hiệu lực": "26/08/2019",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "43/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn quy định tại Khoản 4 Điều 24 Nghị định số 82/2018/NĐ-CP ngày 22 tháng 5 năm 2018 của Chính phủ quy định về quản lý Khu công nghiệp và Khu kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-29322.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2019-07-30",
+  "files": [
+    {
+      "name": "2019_605 + 606_43-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMHkJqDtsZp2YPWPmzd64wPc_tFOptTkXbmXckVhO_xBvDaG5FZATJegNbyAmX7eCixAaIWiD8F5cO31URvMGfg~~&file_name=2019_605+%2b+606_43-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_605 + 606_43-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMHkJqDtsZp2YPWPmzd64wJbzzC6WglOsAfoZaGaPDUXZlxHvJwVWzveJ4nuiFwogQCAbY7rOcfSD73AqYQ-qQQ~~&file_name=2019_605+%2b+606_43-2019-TT-BTC.doc",
+      "path": "raw/congbao/29326/2019_605---606_43-2019-TT-BTC.doc",
+      "sha256": "8555f26b97189538f9f59a86b21968c84c926a8711afe4fa1ef768cb006c7335",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

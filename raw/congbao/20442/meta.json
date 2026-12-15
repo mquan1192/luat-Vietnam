@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20442",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2016-ttlt-bng-btp-20442.htm",
+  "fetched_at": "2026-12-14T11:48:00.918522830Z",
+  "page_sha256": "8dd995261b3e0e5160c09505f89cae0719f0abf570c4c97487e2fdc25d155b6f",
+  "attrs": {
+    "Công báo": "813 + 814",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "VŨ HỒNG NAM - NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "02/2016/TTLT-BNG-BTP",
+    "Trích yếu": "hướng dẫn việc đăng ký và quản lý hộ tịch tại Cơ quan đại diện ngoại giao, Cơ quan đại diện lãnh sự của Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-20441.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2016-08-03",
+  "files": [
+    {
+      "name": "02_2016_TTLT-BNG-BTP(14995).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4l4sq8ubGeR1juf1rKJksBzx_8cfykW3lVtjBTypgjH60TwRHzc-YFEKXvkRXZlT&file_name=02_2016_TTLT-BNG-BTP(14995).pdf",
+      "path": "raw/congbao/20442/02_2016_TTLT-BNG-BTP-14995-.pdf",
+      "sha256": "641a37ae77ce205d25deb30c70043b092930092d7e3bfe98bcb9f79fd313d1e3",
+      "bytes": 13751309,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

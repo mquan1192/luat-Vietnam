@@ -261,5 +261,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2016/NĐ-CP",
+      "id": "congbao-18961"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "115/2021/NĐ-CP",
+      "id": "congbao-35007"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2020/NĐ-CP",
+      "id": "congbao-31547"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

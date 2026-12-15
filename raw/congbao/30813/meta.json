@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "30813",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2019-tt-bldtbxh-30813.htm",
+  "fetched_at": "2026-12-14T07:18:33.232056007Z",
+  "page_sha256": "a9095fedcae085e8a63e711cc86977f8c80a2cca9ed366a16fa0208d8c140ccb",
+  "attrs": {
+    "Công báo": "263 + 264 , 265 + 266",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2019",
+    "Ngày hiệu lực": "06/02/2020",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "21/2019/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Quy định khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao đẳng các ngành, nghề thuộc lĩnh vực máy tính, công nghệ thông tin và công nghệ kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-30811.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2020-03-07",
+  "files": [
+    {
+      "name": "2020_263 + 264_21-2019-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBTI0G8VorRSg80jV79QwQ-l1E2Jr4enrtqdhNqtny8DsNuO9DTqAs6qqkhZ3BJVZepCOayfnIHA4s21-HZigLw~~&file_name=2020_263+%2b+264_21-2019-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2020_263 + 264_21-2019-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBTI0G8VorRSg80jV79QwQx3hNZS7T7_bkcjfeRZJTt9P6UpZ6WFcfrmQpEDvinXjPwn4IIiESHnxRU4DBW5LVA~~&file_name=2020_263+%2b+264_21-2019-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/30813/2020_263---264_21-2019-TT-BLĐTBXH.doc",
+      "sha256": "8514f2efaa3d3ec107db01575fbaa679da5741a02f395dda0ae79e002a64a06b",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_265 + 266_21-2019-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBTI0G8VorRSg80jV79QwQ666u6OK4iQSK8sgEP_L60qMuF2YwmXtk0mPBd-inzAbcoaH68_6qOl9lARdxtwFqg~~&file_name=2020_265+%2b+266_21-2019-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2020_265 + 266_21-2019-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBTI0G8VorRSg80jV79QwQ5oY4dqPVbPn6vNoEJaJLmOP0rmx7D2puSZe3WQL_p-sMOI6I3a66AD5oLp5Oq7s3A~~&file_name=2020_265+%2b+266_21-2019-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/30813/2020_265---266_21-2019-TT-BLĐTBXH.doc",
+      "sha256": "449370b264b2afdafc59b433bbccc2d33544f494ab15a05eb6ab97f86c9e0721",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

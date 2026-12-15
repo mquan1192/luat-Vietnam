@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24331",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-69-2017-tt-btc-24331.htm",
+  "fetched_at": "2026-12-14T08:43:22.947943771Z",
+  "page_sha256": "29a5adbb012bbaea7660f7e9141f5087fca2b951b22bd9759c24465581c0e509",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2017",
+    "Ngày hiệu lực": "22/08/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "69/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn lập kế hoạch tài chính 05 năm và kế hoạch tài chính - ngân sách nhà nước 03 năm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-24329.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2017-08-02",
+  "files": [
+    {
+      "name": "2017_555 + 556_69-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReQbNZlxHupg8wW6xJl7EDOWsyObtzwCzCBTtwzHugq8bIxBNRcKmUpP0HhBxrXJPN0XbrSZDN8t-s9Dc5IIBnA~~&file_name=2017_555+%2b+556_69-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_555 + 556_69-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReQbNZlxHupg8wW6xJl7EDNzC34vQK-Cfwi3BZLFk54Vaywr-pnE3BAbm37vmOROIUwf--TKiAAScSbOjgbjiGw~~&file_name=2017_555+%2b+556_69-2017-TT-BTC.doc",
+      "path": "raw/congbao/24331/2017_555---556_69-2017-TT-BTC.doc",
+      "sha256": "e59c7444f03f92f54cbd867b92314a820835b01086910b98f014454d4cd2b5f5",
+      "bytes": 7028736,
+      "content_type": "application/msword"
+    }
+  ]
+}

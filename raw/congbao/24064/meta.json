@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24064",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2017-tt-bnnptnt-24064.htm",
+  "fetched_at": "2026-12-14T08:54:21.611119585Z",
+  "page_sha256": "5f2de29ad29c368a6edbe588d1dd539413f1e58212349f4f303cdd1a48f35b85",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2017",
+    "Ngày hiệu lực": "20/12/2017",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "13/2017/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia lĩnh vực thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-24060.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2017-07-05",
+  "files": [
+    {
+      "name": "2017_479 + 480_13-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqrRpaN1uigDpPVVclSuYopF_drt2BBI0cgnomsVCpif9UOgN76AX29cq5EHXdlYVjVzmYlaaM_UcFJKXM3-OvA~~&file_name=2017_479+%2b+480_13-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_479 + 480_13-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqrRpaN1uigDpPVVclSuYoqUo9WY_m6pqvwyE94AIuvZHTiQpgrPUB-ZsvnTG9uFOndE53vVYPQjG4pa7gsLgjA~~&file_name=2017_479+%2b+480_13-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/24064/2017_479---480_13-2017-TT-BNNPTNT.doc",
+      "sha256": "2b9b049735e263744dd41c9aa95b6800303c2d08216de9c762d39c105b6fa372",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

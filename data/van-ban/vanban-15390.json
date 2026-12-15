@@ -138,5 +138,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "49/2000/NĐ-CP"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "132/2005/NĐ-CP",
+      "id": "vanban-14936"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "99/2012/NĐ-CP",
+      "id": "congbao-910"
+    }
+  ]
 }

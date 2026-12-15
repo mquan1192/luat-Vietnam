@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27890",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2018-tt-bkhdt-27890.htm",
+  "fetched_at": "2026-12-14T07:43:48.650417408Z",
+  "page_sha256": "556fe9dd3acd1bd06cbfa6039145467a899181d4cde6d88d24fb40c50246bc47",
+  "attrs": {
+    "Công báo": "1161 + 1162 , 1163 + 1164",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "05/2018/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết lập báo cáo đánh giá hồ sơ dự thầu đối với gói thầu được tổ chức lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1161-1162-27889.htm",
+  "cong_bao_title": "Công báo số 1161 + 1162 ngày 2018-12-29",
+  "files": [
+    {
+      "name": "2018_1161 + 1162_05-2018-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRadPBD1OtgZ6e5X7PcH0aoRHosRT5n3SxMtrBBLYTOQY4T-7DYhrGU-Z-B0HEvhbLrgmZi7JhuHTyYdTgUt9NSw~~&file_name=2018_1161+%2b+1162_05-2018-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2018_1161 + 1162_05-2018-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRadPBD1OtgZ6e5X7PcH0aoa4SZ7i5-e9R-wV2kup0742mcsIGMqtSIN_vbd3izpiQBbCHRlJQheHOhU6UwxwlXA~~&file_name=2018_1161+%2b+1162_05-2018-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/27890/2018_1161---1162_05-2018-TT-BKHĐT.doc",
+      "sha256": "33a728253a3f063c85015253ec7b97b678975ff67a16ae565a9a3351eb9c3161",
+      "bytes": 1359872,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_1163 + 1164_05-2018-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRadPBD1OtgZ6e5X7PcH0aoeD9S0fr1ZlA51GTHyDRWnzmxZ9QoCWTtZMWxdCnAwXZVs16HsFUln3RFEsB3o8ZLg~~&file_name=2018_1163+%2b+1164_05-2018-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2018_1163 + 1164_05-2018-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRadPBD1OtgZ6e5X7PcH0aocpXGH-MBk_UeMPIaADpnMsonmJu4d_iE3QE2lGRrlTBB3nXeZTvWBCnnrxc1Ubo5g~~&file_name=2018_1163+%2b+1164_05-2018-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/27890/2018_1163---1164_05-2018-TT-BKHĐT.doc",
+      "sha256": "d39ac20fdee66dfcbc4a8e14d3a0d8e2fb7c833aa84b39ad7739eaf468474a45",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

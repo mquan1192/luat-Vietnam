@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45200",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2025-tt-bnnmt-45200.htm",
+  "fetched_at": "2026-12-14T04:59:24.012486248Z",
+  "page_sha256": "9687ba764229b570f60dbd864cf44aaec8aa646507f576a099b5aaa1001bb224",
+  "attrs": {
+    "Công báo": "839 + 840 , 841 + 842",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "09/2025/TT-BNNMT",
+    "Trích yếu": "quy định phân quyền, phân cấp và phân định thẩm quyền trong lĩnh vực quản lý nhà nước về chăn nuôi và thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/839-840-45199.htm",
+  "cong_bao_title": "Công báo số 839 + 840 ngày 2025-06-25",
+  "files": [
+    {
+      "name": "2025_839 + 840_09-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX7hsR2Iw35g1xXerMhmmt6RxYx-AMAkz3fEq-rq7iVhARhn6kZ_s8n9q6LXrv7cBLovZOcmE0LvCYXVxaFGn4Q~~&file_name=2025_839+%2b+840_09-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_839 + 840_09-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX7hsR2Iw35g1xXerMhmmtwRGKlV79zVhZAZ5GdJ1jijldtRoGwMHoctiGTl7hEE23d-aHsc6LorPcy96pJ0Dmw~~&file_name=2025_839+%2b+840_09-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45200/2025_839---840_09-2025-TT-BNNMT.doc",
+      "sha256": "38e3a4344301f5ba163ee61888f9b223e46ec05af1efb39a6c5626255569cb02",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_841 + 842_09-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX7hsR2Iw35g1xXerMhmmt0RXisdnQAG9T5RXirIpu8DglrVAXvFCYGq496NP0UxfQRSaF5PNbD-YnScLTjzFEA~~&file_name=2025_841+%2b+842_09-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_841 + 842_09-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX7hsR2Iw35g1xXerMhmmt05S04MBXMSYm2jQLG-ffSy369lUEhkmnonT_JroF-MUVSlm7d8_nzbkQ8ayzrWOBQ~~&file_name=2025_841+%2b+842_09-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45200/2025_841---842_09-2025-TT-BNNMT.doc",
+      "sha256": "24a110307d8d71a8c2b0654a8870374e15d5e83d4c30a83edbc2a396feaba017",
+      "bytes": 1376256,
+      "content_type": "application/msword"
+    }
+  ]
+}

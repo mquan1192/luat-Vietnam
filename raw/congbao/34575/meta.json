@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34575",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2021-tt-bgddt-34575.htm",
+  "fetched_at": "2026-12-14T06:31:35.597267699Z",
+  "page_sha256": "e8876efe7580aafc9c147d5fb6a662b916a3a45e10ac577deab0e619eecb2437",
+  "attrs": {
+    "Công báo": "861 + 862",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/10/2021",
+    "Ngày hiệu lực": "22/11/2021",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "27/2021/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế thi đánh giá năng lực tiếng Việt theo Khung năng lực tiếng Việt dùng cho người nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/861-862-34572.htm",
+  "cong_bao_title": "Công báo số 861 + 862 ngày 2021-10-23",
+  "files": [
+    {
+      "name": "2021_861 + 862_27-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1XLf6u5zynwMVcOK12taB-sNMRfFf2fIOCXBIVuo6TU3zhWUZvvAYsFoI_2Og9Kb5132ygczriTqVEU-NJpiMg~~&file_name=2021_861+%2b+862_27-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_861 + 862_27-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1XLf6u5zynwMVcOK12taB0R5uQcdOQ3usCbDOz2ml0zImfbO_JWISuG02e-rLh5bSV1Hbn2iwZJRVphBx2b_dA~~&file_name=2021_861+%2b+862_27-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/34575/2021_861---862_27-2021-TT-BGDĐT.doc",
+      "sha256": "5818517f17f534768610af1420dbccc12d2adc08c565907d11563b6be423164d",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

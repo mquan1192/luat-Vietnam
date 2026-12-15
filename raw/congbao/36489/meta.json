@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36489",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2021-tt-bkhdt-36489.htm",
+  "fetched_at": "2026-12-14T06:22:45.558416530Z",
+  "page_sha256": "bfab160bed0e278544d96a6120e88a2bd68c66ec0053e27e1207d227dab6fe62",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/03/2022",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "12/2021/TT-BKHĐT",
+    "Trích yếu": "quy định Hệ thống chỉ tiêu thống kê logistics."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-36487.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2022-01-18",
+  "files": [
+    {
+      "name": "2022_91 + 92_12-2021-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIjUHVuwRhKGGGFMnoyVEz_PPwT6cvehU7s6Jo7Iw_3dLMccGQJ7qmncq3xynG6XUTjapLYEp4Q0CaAol-3O6rQ~~&file_name=2022_91+%2b+92_12-2021-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2022_91 + 92_12-2021-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIjUHVuwRhKGGGFMnoyVEz8t7Qmt_FEBetyjxwm3Kd5alu-cgkCeRlw4DyqpPTQsv_vk_q5QUw6TDkFYY4E6WUQ~~&file_name=2022_91+%2b+92_12-2021-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/36489/2022_91---92_12-2021-TT-BKHĐT.doc",
+      "sha256": "b3c44d287ff5cdfd625bdb09c7a2829106e5a743a65b457e2dfb28ec269e0293",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

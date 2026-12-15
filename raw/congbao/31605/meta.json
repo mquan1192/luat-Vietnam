@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31605",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2020-tt-bgddt-31605.htm",
+  "fetched_at": "2026-12-14T07:04:16.692388568Z",
+  "page_sha256": "0b754d5d5bcb067306b0a8b373520acc4c22c0ff25aa7b0596e311899e258e85",
+  "attrs": {
+    "Công báo": "673 + 674",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2020",
+    "Ngày hiệu lực": "13/08/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "18/2020/TT-BGDĐT",
+    "Trích yếu": "quy định mẫu Giấy chứng nhận hoàn thành chương trình giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-31604.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2020-07-12",
+  "files": [
+    {
+      "name": "2020_673 + 674_18-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4f_-xTDg95Ji8u6TEnWH4tm-VSx0hAJ3yuZs9OIIfWhAXOkqvE2zom3eP4RCHcJKBWBETkxT-fKVdUWqI5W3UQ~~&file_name=2020_673+%2b+674_18-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_673 + 674_18-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4f_-xTDg95Ji8u6TEnWH4n_P-cekRi5kDgbs79qwEcbeWpjnkD59X4YRGsqTDLUPTFP5Zfc4S2BlVc_Tc_7fgQ~~&file_name=2020_673+%2b+674_18-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31605/2020_673---674_18-2020-TT-BGDĐT.doc",
+      "sha256": "9b3488f91507948178bba9196f4011cbf26c6d43f21d814a46a2f953446297de",
+      "bytes": 521216,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34791",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2021-tt-bct-34791.htm",
+  "fetched_at": "2026-12-14T06:30:36.181914972Z",
+  "page_sha256": "c062c3cc2d532053dfef3ce5dbb38765df92781b9a155606e337923d0502c871",
+  "attrs": {
+    "Công báo": "977 + 978",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2021",
+    "Ngày hiệu lực": "01/07/2022",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "15/2021/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn đối với áptômát phòng nổ sử dụng trong mỏ hầm lò."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/977-978-34789.htm",
+  "cong_bao_title": "Công báo số 977 + 978 ngày 2021-11-20",
+  "files": [
+    {
+      "name": "2021_977 + 978_15-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjOzrrOkcLBU4aH1jbtT77fXtlQaWurc-FPbmc4yNbgOdXuVRr_emZSWdm8XVTTtLz1rWqjlcTEene8Bx0HCxlA~~&file_name=2021_977+%2b+978_15-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_977 + 978_15-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjOzrrOkcLBU4aH1jbtT77fkujaH_lQ0iP_wt7JcJSpFqn_5f7bWQo7bKwtnMxt3-umYpCT1UIGp0p7Ud3t5T0g~~&file_name=2021_977+%2b+978_15-2021-TT-BCT.doc",
+      "path": "raw/congbao/34791/2021_977---978_15-2021-TT-BCT.doc",
+      "sha256": "416a7b3d267131d9a8853b2d87f89de9db6ff9ee7fa3bbbe00a795ec66285864",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    }
+  ]
+}

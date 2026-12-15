@@ -1264,5 +1264,17 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "82/2026/NĐ-CP",
+      "id": "congbao-469164"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

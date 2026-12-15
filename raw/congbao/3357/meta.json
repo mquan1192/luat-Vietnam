@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "3357",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2012-tt-btnmt-3357.htm",
+  "fetched_at": "2026-12-14T09:32:25.593268203Z",
+  "page_sha256": "2f0c444ff17486b8bdcc7fdd74609fdc603cd91fd61a49109af682014f0485f8",
+  "attrs": {
+    "Công báo": "757 + 758 , 759 + 760",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2012",
+    "Ngày hiệu lực": "14/01/2013",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "15/2012/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật điều tra thoái hóa đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-17420.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2012-12-21",
+  "files": [
+    {
+      "name": "2012_757 + 758-15_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRroCQxJRVD1QevnOsTl-PFE6shCYj0IryDfZ_oxylj0IPDav9mweJvxgTBUowqKOZpiPKAQy_JQ-yDyWIa-XyCA~~&file_name=2012_757+%2b+758-15_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/3357/2012_757---758-15_2012_TT-BTNMT.pdf",
+      "sha256": "9f2d7945742f9cee14a0d322d46a01944eb0c5d3ae3d7697d9047d99212b7906",
+      "bytes": 750028,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_759 + 760-15_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRroCQxJRVD1QevnOsTl-PFHNsZUBsjOotprgX_44ZgEkCdlhFIPa_EVelN91p0rDvSc7wMc00BPyKaiVWkF59KQ~~&file_name=2012_759+%2b+760-15_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/3357/2012_759---760-15_2012_TT-BTNMT.pdf",
+      "sha256": "229bbe8c597391727826e085b80704770f182eab4b36e8ffbf8e4dcd3e3451a3",
+      "bytes": 1503551,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32172",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2020-tt-bldtbxh-32172.htm",
+  "fetched_at": "2026-12-14T07:02:03.129448447Z",
+  "page_sha256": "e85127c26c76c96f7d6eabc0e995a0a7e6b7ff64039280b3e1d3894e318d675b",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2020",
+    "Ngày hiệu lực": "01/10/2020",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "05/2020/TT-BLĐTBXH",
+    "Trích yếu": "quy định quy chế tổ chức và hoạt động của Trung tâm Giáo dục nghề nghiệp công lập cấp huyện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-32170.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2020-10-11",
+  "files": [
+    {
+      "name": "2020_943 + 944_05-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3UJtUQBRlnCnIqaR4O9ITBXCPvcBEvZA9-vlvM18twY0iG-f9XG-lENysiKPS5CgSL3GiyWbJa2PAqbVQ1xe1A~~&file_name=2020_943+%2b+944_05-2020-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2020_943 + 944_05-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3UJtUQBRlnCnIqaR4O9ITEqOUX55pkkxivo0SewBiocLq_Qe_CMZOGASiBoqCebyxPOwgZbVMi8q8tycRqffeg~~&file_name=2020_943+%2b+944_05-2020-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/32172/2020_943---944_05-2020-TT-BLĐTBXH.doc",
+      "sha256": "35837cb8300ede2914005322e53885f531df9e0ca0d53315963ceeea1f8fdc55",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

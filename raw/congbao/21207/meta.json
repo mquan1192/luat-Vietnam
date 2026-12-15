@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21207",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2016-tt-ttcp-21207.htm",
+  "fetched_at": "2026-12-14T09:35:56.979621453Z",
+  "page_sha256": "7db3fefa1cbb84c4e4b4549bab277b734a6c8d81330f8552eaa6472dd1c16662",
+  "attrs": {
+    "Công báo": "1159+1160",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2016",
+    "Ngày hiệu lực": "20/11/2016",
+    "Người ký": "PHAN VĂN SÁU",
+    "Số, ký hiệu": "01/2016/TT-TTCP",
+    "Trích yếu": "quy định công tác thi đua, khen thưởng trong ngành Thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11591160-21206.htm",
+  "cong_bao_title": "Công báo số 1159+1160 ngày 2016-11-06",
+  "files": [
+    {
+      "name": "01_2016_TT-TTCP(15736).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN7LxzcmvZMuqLYUFtOmraIevriG-Yb8WrUJEG0YFDFDhMhgYL7DKCDV6lXcX_1zq&file_name=01_2016_TT-TTCP(15736).pdf",
+      "path": "raw/congbao/21207/01_2016_TT-TTCP-15736-.pdf",
+      "sha256": "4bd45e5fc8be10949587f38ba3524fb1d40a7b4833ffe52bc6e1b5f88b55fdea",
+      "bytes": 662285,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

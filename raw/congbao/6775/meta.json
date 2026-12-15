@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6775",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-245-2010-tt-bqp-6775.htm",
+  "fetched_at": "2026-12-14T13:57:45.080170608Z",
+  "page_sha256": "bed74a6dda29287d198e09b45d9905a0e5789c01be70d35a025f6a57888f7dfc",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2010",
+    "Ngày hiệu lực": "20/12/2010",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN VĂN ĐƯỢC",
+    "Số, ký hiệu": "245/2010/TT-BQP",
+    "Trích yếu": "Về việc ban hành định mức chi phí đào tạo một số nghề theo 03 cấp trình độ cho bộ đội xuất ngũ học nghề theo Quyết định số 121."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-6769.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2011-01-10",
+  "files": [
+    {
+      "name": "2011_31 + 32-245_2010_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJuDjPEBhcFAeuKgXQfcObRJ3ZHdamztK3pzTG1FBYe-Ieh_fQaRxqAIlwprgKUee&file_name=2011_31+%2b+32-245_2010_TT-BQP.pdf",
+      "path": "raw/congbao/6775/2011_31---32-245_2010_TT-BQP.pdf",
+      "sha256": "b309e1ec7f389554176a3611c0ac6caf396b77b9f27790abf0de611ba47bffce",
+      "bytes": 281541,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

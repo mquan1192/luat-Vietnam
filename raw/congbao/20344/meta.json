@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20344",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2016-tt-bnnptnt-20344.htm",
+  "fetched_at": "2026-12-14T09:46:01.106820344Z",
+  "page_sha256": "1ef75ef516f901ecbed79ba270a508c8f04be650ac1f0c1fbc883dff96f47c13",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "25/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định về kiểm dịch động vật, sản phẩm động vật trên cạn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-20338.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2016-07-29",
+  "files": [
+    {
+      "name": "25_2016_TT-BNNPTNT(14918).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-m-CPw3Kz98vYchzBpV_kjkFJb-1INgQHrRuu9MGtQkLQUY1o41TrvPYc1lLQWAg&file_name=25_2016_TT-BNNPTNT(14918).pdf",
+      "path": "raw/congbao/20344/25_2016_TT-BNNPTNT-14918-.pdf",
+      "sha256": "f56870b7c98223e03a6df729a877b610f39472358e255bdc572d61e303f446c1",
+      "bytes": 13804893,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

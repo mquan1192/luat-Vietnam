@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46163",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2025-tt-bca-46163.htm",
+  "fetched_at": "2026-12-14T04:52:05.231645197Z",
+  "page_sha256": "e75d8b200f3da0384ef7e28a0181d2ef8e47b9ff865dff8a3ddb3cd13361e318",
+  "attrs": {
+    "Công báo": "1351 + 1352",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2025",
+    "Ngày hiệu lực": "10/10/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "76/2025/TT-BCA",
+    "Trích yếu": "quy định quy trình tuần tra, kiểm soát và xử lý vi phạm hành chính của Cảnh sát đường thủy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1351-1352-46162.htm",
+  "cong_bao_title": "Công báo số 1351 + 1352 ngày 2025-09-20",
+  "files": [
+    {
+      "name": "2025_1351 + 1352_76-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoyRuH7WJjyrLvLM9AtyK3tDygteiDlKf5Ter6fZd8fYrdB95pG7hOpSxzoK5KwWG89MGG0l4Fb-b1nPIMD8PLA~~&file_name=2025_1351+%2b+1352_76-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1351 + 1352_76-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoyRuH7WJjyrLvLM9AtyK3kr53vA968D20gYD-ozKn598qFR2zBIwDQHSyjT-CQQCm1sbQG5F3beQO15Jyv_FIw~~&file_name=2025_1351+%2b+1352_76-2025-TT-BCA.doc",
+      "path": "raw/congbao/46163/2025_1351---1352_76-2025-TT-BCA.doc",
+      "sha256": "31f0cd1c6d43321dcc0eaef7778912a1c9c23fd9463afac74952e1ef0f743343",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

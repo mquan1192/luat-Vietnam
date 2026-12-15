@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-203-2017-tt-bqp-24560.htm",
+  "fetched_at": "2026-12-14T08:36:51.880090972Z",
+  "page_sha256": "9fb254ae7933910f7c7416025bf208374985d10c77b0aae0fd26f4da9c268246",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "203/2017/TT-BQP",
+    "Trích yếu": "ban hành Quy trình kiểm định kỹ thuật an toàn Hệ thống áp lực xe bệ phóng 9Π-117M sử dụng trong Bộ Quốc phòng (QTKĐ 08:2017/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-24557.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2017-09-08",
+  "files": [
+    {
+      "name": "2017_671 + 672_203-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhYe4WSS75qtpVrTeeatVO5z8ooz2jLdAVrNoafog64H__E76WymdT4-CmkskvgkvMBst0XVusEHMqyhT8BxMQg~~&file_name=2017_671+%2b+672_203-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_671 + 672_203-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhYe4WSS75qtpVrTeeatVO7l4rGBh_krPyKSNeu-lJT4X_dWPBcCpgv6lWaxFVP76k9QvGbtj2DNORAM2CoQR3Q~~&file_name=2017_671+%2b+672_203-2017-TT-BQP.doc",
+      "path": "raw/congbao/24560/2017_671---672_203-2017-TT-BQP.doc",
+      "sha256": "1d62d035875e8693a559dfc2515a2f6ffce46cf0093bba3c94462bd8a9506360",
+      "bytes": 30687232,
+      "content_type": "application/msword"
+    }
+  ]
+}

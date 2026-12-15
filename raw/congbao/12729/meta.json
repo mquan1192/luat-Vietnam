@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12729",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2015-tt-bct-12729.htm",
+  "fetched_at": "2026-12-14T12:05:20.251531079Z",
+  "page_sha256": "0c432d3b17ae3bb9a121eba79c5d9273e598c08e8d7f0d419d5ed8ab5230a974",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/06/2015",
+    "Ngày hiệu lực": "20/07/2015",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "11/2015/TT-BCT",
+    "Trích yếu": "quy định về quá cảnh hàng hóa của nước Cộng hòa nhân dân Trung Hoa qua lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-12723.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2015-06-17",
+  "files": [
+    {
+      "name": "2015_599 + 600-11_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRinKPU5rgA62-hw731EOKPdiEf3BOZzEs79RgCNWuFvRozEUuLKM17q2TDMo_zXSS&file_name=2015_599+%2b+600-11_2015_TT-BCT.pdf",
+      "path": "raw/congbao/12729/2015_599---600-11_2015_TT-BCT.pdf",
+      "sha256": "267b934af56ea561fc9af548e2ba78395cf59d1a005a3f928dfbc4758ff21d1a",
+      "bytes": 370043,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

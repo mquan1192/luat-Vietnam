@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2023-tt-bca-40111.htm",
+  "fetched_at": "2026-12-14T05:49:31.973710608Z",
+  "page_sha256": "0ca7894b86d01cabc46c8a51b9e55c9f2aa83b22c08c496535650eb0d947e6de",
+  "attrs": {
+    "Công báo": "1025 + 1026",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2023",
+    "Ngày hiệu lực": "15/09/2023",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "32/2023/TT-BCA",
+    "Trích yếu": "quy định nhiệm vụ, quyền hạn, hình thức, nội dung và quy trình tuần tra, kiểm soát, xử lý vi phạm hành chính về giao thông đường bộ của Cảnh sát giao thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1025-1026-40110.htm",
+  "cong_bao_title": "Công báo số 1025 + 1026 ngày 2023-09-25",
+  "files": [
+    {
+      "name": "2023_1025 + 1026_32-2023-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDsdmzQP0A1iDpP3pTZ1hhGzIqHilsCayw_e3feXLciQbBBNRftx61VinMnVWtUSEHPYgNZBSk6lrslWQ8m1ztQ~~&file_name=2023_1025+%2b+1026_32-2023-TT-BCA.pdf"
+    },
+    {
+      "name": "2023_1025 + 1026_32-2023-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDsdmzQP0A1iDpP3pTZ1hhIdRQjc8D00B4TYetIqKE6ffPbVGGPLfw85VYir0m22oWBembVCRPALOlPucGpTCyA~~&file_name=2023_1025+%2b+1026_32-2023-TT-BCA.doc",
+      "path": "raw/congbao/40111/2023_1025---1026_32-2023-TT-BCA.doc",
+      "sha256": "a609ba4b672a585af515cdd88f9319c44717ff2d68a636b040632ffadb59a330",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

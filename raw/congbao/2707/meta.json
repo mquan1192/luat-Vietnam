@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2707",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2012-tt-byt-2707.htm",
+  "fetched_at": "2026-12-14T12:40:03.996465003Z",
+  "page_sha256": "97832b6c570066fe7ad965abdeadfa51057256a678965e1173f75d20567294fb",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/02/2012",
+    "Ngày hiệu lực": "20/03/2012",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "03/2012/TT-BYT",
+    "Trích yếu": "hướng dẫn về thử thuốc trên lâm sàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-14360.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2012-02-08",
+  "files": [
+    {
+      "name": "2012_153 + 154-03_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FcalPwBN14F7klkVpN_lrAcViDnKtTvg0opd8W20uAZYeYMuNI0VrZs1AeDwbMc&file_name=2012_153+%2b+154-03_2012_TT-BYT.pdf",
+      "path": "raw/congbao/2707/2012_153---154-03_2012_TT-BYT.pdf",
+      "sha256": "f0890dde4591e5833ad280d3a2fb1160e917f30547d14ebae00b7553087d3539",
+      "bytes": 640097,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

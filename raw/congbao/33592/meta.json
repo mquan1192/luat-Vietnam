@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33592",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-bct-33592.htm",
+  "fetched_at": "2026-12-14T06:42:04.610543022Z",
+  "page_sha256": "db8def3d80b64b660cf98d1dff5bd6441fd997f075847fe2b4ae5823f0a38e4c",
+  "attrs": {
+    "Công báo": "543 + 544",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "20/05/2021",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "01/2021/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 30/2016/TT-BCT ngày 13 tháng 12 năm 2016 của Bộ trưởng Bộ Công Thương quy định về giám định tư pháp trong lĩnh vực công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-544-33589.htm",
+  "cong_bao_title": "Công báo số 543 + 544 ngày 2021-04-15",
+  "files": [
+    {
+      "name": "2021_543 + 544_01-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoCIA0NruiemxCSD7CeAOqnTOQI6fjx9IceR4504UnTj-lT7kex1DE-NhfZTyU6WFgkc1mhI2wvkviE3ZjoOF7A~~&file_name=2021_543+%2b+544_01-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_543 + 544_01-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoCIA0NruiemxCSD7CeAOqit4jbRVTlJQthXqZpj-ajP_CfQDuGP5O8tySuaujhMGn5VzGTABh3Pc2t5IUgzvbQ~~&file_name=2021_543+%2b+544_01-2021-TT-BCT.doc",
+      "path": "raw/congbao/33592/2021_543---544_01-2021-TT-BCT.doc",
+      "sha256": "2ca28eff95aca5af67c0185bdad922b0140cd60f3b57b1e9ef5e6397bf5e91d3",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

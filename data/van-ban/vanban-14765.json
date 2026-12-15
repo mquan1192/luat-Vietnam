@@ -3963,5 +3963,90 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "07/2016/NĐ-CP",
+      "id": "congbao-18960"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "09/2018/NĐ-CP",
+      "id": "congbao-25619"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "187/2013/NĐ-CP",
+      "id": "congbao-2929"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "20/2006/NĐ-CP",
+      "id": "vanban-15159"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "302/2026/NĐ-CP",
+      "id": "congbao-470222"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "342/2026/NĐ-CP",
+      "id": "congbao-470390"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "id": "vanban-15195"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "59/NĐ-CP",
+      "id": "vanban-15310"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "72/NĐ-CP",
+      "id": "vanban-15362"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "81/2018/NĐ-CP",
+      "id": "congbao-26570"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "id": "congbao-3679"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "128/2024/NĐ-CP",
+      "id": "congbao-42886"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "141/NQ-CP",
+      "id": "congbao-469678"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "173/2024/NĐ-CP",
+      "id": "congbao-43637"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "239/2026/NĐ-CP",
+      "id": "congbao-469871"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "51/2018/NĐ-CP",
+      "id": "congbao-26276"
+    }
+  ]
 }

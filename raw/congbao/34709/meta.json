@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34709",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2021-tt-btp-34709.htm",
+  "fetched_at": "2026-12-14T06:31:29.129263709Z",
+  "page_sha256": "c927ebf2bea1721ecb5f9add0ea2256decd36b59c3160d269d13cbac43116de6",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/10/2021",
+    "Ngày hiệu lực": "14/10/2021",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "06/2021/TT-BTP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật về công tác cán bộ trong lĩnh vực thi hành án dân sự do Bộ trưởng Bộ Tư pháp ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-34706.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2021-11-06",
+  "files": [
+    {
+      "name": "2021_929 + 930_06-2021-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRan__Z3yQBB1fw0013lpS0yADeDHMp-7Tx0FCFioyhqIe3SLS2gDK2fPP5QWLYaM8Y7xbvA_BmfRgsEicBpPBgg~~&file_name=2021_929+%2b+930_06-2021-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_929 + 930_06-2021-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRan__Z3yQBB1fw0013lpS01F-kW4y9Keuu5OlWjy_lxMJP5df-FoaIyboFiP5sNRe2Y2vpv88oQ9h_DK5k2aoAQ~~&file_name=2021_929+%2b+930_06-2021-TT-BTP.doc",
+      "path": "raw/congbao/34709/2021_929---930_06-2021-TT-BTP.doc",
+      "sha256": "c83365fb96d8f82c79fd37834c8756de7f3e170f185304c9e36564abfd844437",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

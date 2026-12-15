@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-12-05
 ngay_hieu_luc: 2025-12-05
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1927-nq-ubtvqh15-46817.htm
 fetched_at: 2026-12-13T22:38:45.221396491+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết số 1927/NQ-UBTVQH15: về việc chuyển sinh hoạt Đoàn đại biểu Quốc hội đối với ông Quản Minh Cường.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T22:38:45.221396491+00:00
 | Ngày hiệu lực | 05/12/2025 |
 | Người ký | Trần Thanh Mẫn |
 | Trích yếu | về việc chuyển sinh hoạt Đoàn đại biểu Quốc hội đối với ông Quản Minh Cường. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

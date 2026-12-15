@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33244",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2021-tt-btc-33244.htm",
+  "fetched_at": "2026-12-14T06:43:12.247728556Z",
+  "page_sha256": "2e2dbbfc724b25a8dd535d70d31c3f78b389a6c252b04d3be3cbf6a36b0f7b68",
+  "attrs": {
+    "Công báo": "319 + 320",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2021",
+    "Ngày hiệu lực": "08/02/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "12/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, khai, nộp phí sử dụng kết cấu hạ tầng đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/319-320-33242.htm",
+  "cong_bao_title": "Công báo số 319 + 320 ngày 2021-02-23",
+  "files": [
+    {
+      "name": "2021_319 + 320_12-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj5o2AWeZ93oNdZW0IsPKCrKuXk1G-tRDEEOJzptdVkpoD4qhHwu8cp0MxX9L6RG2d7zu3cWHd4w89_77vNSZuw~~&file_name=2021_319+%2b+320_12-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_319 + 320_12-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj5o2AWeZ93oNdZW0IsPKCnV6MIl-JnfzYovHWbZuSN6z3ARL-3-9Vmq0c5-ZvkHuxU3uQO7R2Dl5bPblNbBj8Q~~&file_name=2021_319+%2b+320_12-2021-TT-BTC.doc",
+      "path": "raw/congbao/33244/2021_319---320_12-2021-TT-BTC.doc",
+      "sha256": "9ec53f6bed1d2f418f151e6439bfc91badc073be68b6c5c3987c754889bd5807",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

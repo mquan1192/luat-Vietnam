@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33751",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-bxd-33751.htm",
+  "fetched_at": "2026-12-14T06:40:39.880454922Z",
+  "page_sha256": "72c250d4765b3c89424266d09048cca84df1e27e0e482e690228c344df0adec8",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2021",
+    "Ngày hiệu lực": "05/07/2021",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "01/2021/TT-BXD",
+    "Trích yếu": "ban hành QCVN 01:2021/BXD quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-33749.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2021-05-31",
+  "files": [
+    {
+      "name": "2021_599 + 600_01-2021-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfx2NZclleP2IYNrabBA9w5b46EH7hNFuAtCG37F0Tsi-CaK6Z3WVfFR8lbZpzwpLoftO0n-8ED8EPnnr6M6vUA~~&file_name=2021_599+%2b+600_01-2021-TT-BXD.pdf"
+    },
+    {
+      "name": "2021_599 + 600_01-2021-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfx2NZclleP2IYNrabBA9w5CyBZa-8R46zos_h91PpMvxvoIf_DM7TavceSAG75oM-NNQkUW4aUsBRT4n1mUU7A~~&file_name=2021_599+%2b+600_01-2021-TT-BXD.doc",
+      "path": "raw/congbao/33751/2021_599---600_01-2021-TT-BXD.doc",
+      "sha256": "9a912e447b7d300f84be1cc96df9d65d16e88ef98f11e8fe76c043b687fa3b9a",
+      "bytes": 1294336,
+      "content_type": "application/msword"
+    }
+  ]
+}

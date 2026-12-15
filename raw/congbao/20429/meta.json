@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20429",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2016-tt-byt-20429.htm",
+  "fetched_at": "2026-12-14T11:28:56.976122125Z",
+  "page_sha256": "02bedef620c1bedf90159ceb173626082c1a2de53c4b52395c78af05aa695263",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "12/2016/TT-BYT",
+    "Trích yếu": "ban hành Danh mục hóa chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong gia dụng và y tế theo mã số HS trong Biểu thuế xuất khẩu, thuế nhập khẩu thuộc diện quản lý chuyên ngành của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-20425.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2016-08-02",
+  "files": [
+    {
+      "name": "12_2016_TT-BYT(14987).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2mgnEEinLiRhNIPQqKHIVF4PunyUARUaK1QD9AXWRWbz2nZhEh0Su_5JcFjERuWP&file_name=12_2016_TT-BYT(14987).pdf",
+      "path": "raw/congbao/20429/12_2016_TT-BYT-14987-.pdf",
+      "sha256": "dcbe9c5cec14221563a9eca0640b2abdb8e9bd91e3a77b71bcf933c39aa7c0f7",
+      "bytes": 2858141,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

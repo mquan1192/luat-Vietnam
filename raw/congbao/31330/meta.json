@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31330",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2020-tt-nhnn-31330.htm",
+  "fetched_at": "2026-12-14T07:07:38.117818421Z",
+  "page_sha256": "894e6298b2bd41e5c662704562201b8f8cbba3fb912129650d23403060f18851",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/05/2020",
+    "Ngày hiệu lực": "07/05/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "05/2020/TT-NHNN",
+    "Trích yếu": "quy định về tái cấp vốn đối với Ngân hàng Chính sách xã hội theo Quyết định số 15/2020/QĐ-TTg ngày 24 tháng 4 năm 2020 của Thủ tướng Chính phủ quy định về việc thực hiện các chính sách hỗ trợ người dân gặp khó khăn do đại dịch COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-31329.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2020-05-19",
+  "files": [
+    {
+      "name": "2020_589 + 590_05-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRdwGQ_EiZa_9jyqRiK-e2bT5bbOoPVcAt8E3oDRqWwTdf5gAJR7QNxaF3MyPcATFLUtXsUEUzQy-2d_G22CaAA~~&file_name=2020_589+%2b+590_05-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_589 + 590_05-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRdwGQ_EiZa_9jyqRiK-e2eDJmt2psKivlEokKrQXVa6plx_ifhPoLtl-9aNnGRgtknCrIJAQEwIsTEXokWjbOQ~~&file_name=2020_589+%2b+590_05-2020-TT-NHNN.doc",
+      "path": "raw/congbao/31330/2020_589---590_05-2020-TT-NHNN.doc",
+      "sha256": "4482dbb997256ac89f937525429f4346391cea57eba55106a26ac2d72ccdb5fa",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "1019",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2013-tt-bct-1019.htm",
+  "fetched_at": "2026-12-14T13:18:38.839183963Z",
+  "page_sha256": "e0811533af73b2970809abc830df187e06a4b65d678377b691dce5cae5e030f7",
+  "attrs": {
+    "Công báo": "681 + 682 , 683 + 684",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/09/2013",
+    "Ngày hiệu lực": "15/10/2013",
+    "Người ký": "NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "21/2013/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 67/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tác hại của thuốc lá về kinh doanh thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/681-682-8676.htm",
+  "cong_bao_title": "Công báo số 681 + 682 ngày 2013-10-24",
+  "files": [
+    {
+      "name": "2013_681 + 682-21_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI104wVRq6vFG4MkE-axYad9IBguB8B6CyEAvKF9OdBK9DOCtoNee4XDLBTvd_kt9&file_name=2013_681+%2b+682-21_2013_TT-BCT.pdf",
+      "path": "raw/congbao/1019/2013_681---682-21_2013_TT-BCT.pdf",
+      "sha256": "4008022b2b0806eeac4517c7847485b73f862209928c428033d00a07d26928af",
+      "bytes": 771989,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_683 + 684-21_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREtqpBQf4GqqK-gPKcEu5xbyf2FAsZ4OW-iM2HROw978chJ1M_NQfcD_vs0Oo9Sni&file_name=2013_683+%2b+684-21_2013_TT-BCT.pdf",
+      "path": "raw/congbao/1019/2013_683---684-21_2013_TT-BCT.pdf",
+      "sha256": "3e830606b84ed976173d01b5d7e050271433288443edf888bc6249872b158767",
+      "bytes": 1050433,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

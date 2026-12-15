@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4060",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-bnv-4060.htm",
+  "fetched_at": "2026-12-14T13:30:24.445133399Z",
+  "page_sha256": "908655bbe431bddd610bfb06c0e2090750f7062582d913c92c289dfc7fccd885",
+  "attrs": {
+    "Công báo": "197 + 198",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/03/2013",
+    "Ngày hiệu lực": "15/05/2013",
+    "Người ký": "PHẠM DŨNG",
+    "Số, ký hiệu": "01/2013/TT-BNV",
+    "Trích yếu": "ban hành và hướng dẫn sử dụng biểu mẫu về thủ tục hành chính trong lĩnh vực tín ngưỡng, tôn giáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/197-198-4058.htm",
+  "cong_bao_title": "Công báo số 197 + 198 ngày 2013-04-18",
+  "files": [
+    {
+      "name": "2013_197 + 198-01_2013_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGh5lHyAJKx0TfVDSiDI-RnZsrn7Sbkcr_IlHxa3dy7bvwvW_ZfqunKtRtHzEA9q8&file_name=2013_197+%2b+198-01_2013_TT-BNV.pdf",
+      "path": "raw/congbao/4060/2013_197---198-01_2013_TT-BNV.pdf",
+      "sha256": "203e44000b386f284ac91b3d276f7dcff6e2e2eb4b0a3698a5694d92f9657baf",
+      "bytes": 628980,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

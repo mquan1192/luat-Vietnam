@@ -1828,5 +1828,58 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/2011/NĐ-CP",
+      "id": "congbao-7130"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "69/2011/NĐ-CP",
+      "id": "congbao-9562"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "91/2012/NĐ-CP",
+      "id": "congbao-9561"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "93/2011/NĐ-CP",
+      "id": "congbao-1179"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "96/2011/NĐ-CP",
+      "id": "congbao-9563"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2012/NĐ-CP",
+      "id": "congbao-9560"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "45/2019/NĐ-CP",
+      "id": "congbao-29007"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "46/2019/NĐ-CP",
+      "id": "congbao-29021"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "28/2017/NĐ-CP",
+      "id": "congbao-22516"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

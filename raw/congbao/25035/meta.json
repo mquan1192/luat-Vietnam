@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25035",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2017-tt-bgtvt-25035.htm",
+  "fetched_at": "2026-12-14T08:29:08.591442409Z",
+  "page_sha256": "79a18c8f586a8c569cb2eea4d4671a546848e1d4a4e311dbde86bdea1999b163",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN VĂN THỂ",
+    "Số, ký hiệu": "42/2017/TT-BGTVT",
+    "Trích yếu": "quy định điều kiện của người điều khiển phương tiện, nhân viên phục vụ, trang thiết bị, chất lượng dịch vụ trên phương tiện vận tải khách du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-25032.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2017-11-24",
+  "files": [
+    {
+      "name": "2017_843 + 844_42-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlmLKFFFmje6PLAiXcki6_1RZbE32oP6qGei6e_Uvg_n6QUwgHoPmR-zoB4G5RNuAyiH0ygtXdGs1sSRL2xqohQ~~&file_name=2017_843+%2b+844_42-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_843 + 844_42-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlmLKFFFmje6PLAiXcki6_0AtPzmR0e7VnBvaAR0uqxrWkvJU4WzsibiPyA07QWChyCSLhO0J7g0v1xnX93Hl8w~~&file_name=2017_843+%2b+844_42-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25035/2017_843---844_42-2017-TT-BGTVT.doc",
+      "sha256": "3d76e282a30bdc404f033e1e09817578572b600ad7040a219f5b19aa8259841b",
+      "bytes": 559104,
+      "content_type": "application/msword"
+    }
+  ]
+}

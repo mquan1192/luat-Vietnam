@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "29472",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2019-tt-btnmt-29472.htm",
+  "fetched_at": "2026-12-14T07:32:51.047262219Z",
+  "page_sha256": "1fb9a6e7d1d6354e4b85bb4e4475eb49865210a3875bf854fbfeb58e4d2ead5e",
+  "attrs": {
+    "Công báo": "665 + 666 , 667 + 668",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/04/2019",
+    "Ngày hiệu lực": "13/06/2019",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "03/2019/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Vĩnh Phúc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-29471.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2019-08-30",
+  "files": [
+    {
+      "name": "2019_665 + 666_03-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR06XgDounoMwXodG2xuv_cpxwHWtBa45n_T9JSOCpGvDwiL5kJv1BWmhsFkDx3YSpmY_hhXObd5IfD9WwLY3ehQ~~&file_name=2019_665+%2b+666_03-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_665 + 666_03-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR06XgDounoMwXodG2xuv_ctouRcebRJJyqJZ9-VsdVEWgRdhotahwQkiArNyfIz380_kPe8A7g21bfD54dFUAHw~~&file_name=2019_665+%2b+666_03-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29472/2019_665---666_03-2019-TT-BTNMT.doc",
+      "sha256": "a13eca649c6c7562fd77e0574b3c8d4f31b6c35351653b7a31056bda43b1fac4",
+      "bytes": 5111808,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_667 + 668_03-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYJyyGQZKkK2nQSBAocCid_4ypcAqDRnnDPX_ISAryV0aWhGDLgHN190HDWIHELXbzgvQLrrapxwFAk5nv9cj1g~~&file_name=2019_667+%2b+668_03-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_667 + 668_03-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYJyyGQZKkK2nQSBAocCid07ocUSRy7xP6d9d6IKrnZ6e7xqCSOvb5Sw_9YEJJUKXIEZdY56wdvfUHQb2IDuAcg~~&file_name=2019_667+%2b+668_03-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29472/2019_667---668_03-2019-TT-BTNMT.doc",
+      "sha256": "e749a501d4b4e04fdc3160edb36be940e0fbafbcb0c095dcdd8aa4f0e2e797ff",
+      "bytes": 3244032,
+      "content_type": "application/msword"
+    }
+  ]
+}

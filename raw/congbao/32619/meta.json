@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32619",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2020-tt-bct-32619.htm",
+  "fetched_at": "2026-12-14T06:56:13.810049404Z",
+  "page_sha256": "c6e00cdd401690b2996aaa661cad9d59d291a09cce5a04cfdb89b45c293b84d0",
+  "attrs": {
+    "Công báo": "1169 + 1170",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "31/12/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "28/2020/TT-BCT",
+    "Trích yếu": "quy định, hướng dẫn thực hiện một số nội dung của Nghị định số 68/2017/NĐ-CP ngày 25 tháng 5 năm 2017 của Chính phủ về quản lý, phát triển cụm công nghiệp và Nghị định số 66/2020/NĐ-CP ngày 11 tháng 6 năm 2020 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 68/2017/NĐ-CP."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1169-1170-32616.htm",
+  "cong_bao_title": "Công báo số 1169 + 1170 ngày 2020-12-19",
+  "files": [
+    {
+      "name": "2020_1169 + 1170_28-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBa4LMEZ-t5S8vRhVNMp3A0b1nkqy5A-HcpeNxy3FXFFf80SOGmDlUOUjr7OmdBIzARLnHjDNwm6qo572Pc65KA~~&file_name=2020_1169+%2b+1170_28-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_1169 + 1170_28-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBa4LMEZ-t5S8vRhVNMp3AzqYwOgF4_EXBVTEpPrA_Jbt_PmTDyIA3SYY3ljAKHM-vmlFxTxWquw3yDRIMW_-Yw~~&file_name=2020_1169+%2b+1170_28-2020-TT-BCT.doc",
+      "path": "raw/congbao/32619/2020_1169---1170_28-2020-TT-BCT.doc",
+      "sha256": "00d4798b213d4f538c8d84545c10e86d849fd7ba4ef63018326633b5c369860f",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

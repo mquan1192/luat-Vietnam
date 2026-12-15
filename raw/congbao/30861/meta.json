@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30861",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2020-tt-bnnptnt-30861.htm",
+  "fetched_at": "2026-12-14T07:10:17.361065419Z",
+  "page_sha256": "df4afe36b7f55315872544080f0ef7c739604668c98995d95efaf7312de6d8dc",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/02/2020",
+    "Ngày hiệu lực": "14/04/2020",
+    "Người ký": "TRẦN THANH NAM",
+    "Số, ký hiệu": "02/2020/TT-BNNPTNT",
+    "Trích yếu": "quy định tiêu chí kinh tế trang trại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-30860.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2020-03-18",
+  "files": [
+    {
+      "name": "2020_285 + 286_02-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHzj2hCQWY0xiYKi4a4nkqWyuRJdAuUjleXqR8t1LTLnuwCvTsiQ1F9oP_viQYxCGMclYb_jXTz5jLFWAWu0HDA~~&file_name=2020_285+%2b+286_02-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_285 + 286_02-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHzj2hCQWY0xiYKi4a4nkqYrNhIGKdicNE01IE-O5vYXnDcLaRSfzJLJNnkJvS5rPj9bnPRdRSTeXs9eQrCwWbw~~&file_name=2020_285+%2b+286_02-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30861/2020_285---286_02-2020-TT-BNNPTNT.doc",
+      "sha256": "4cf2a4d588805cb963339c2dc14e4c52de184044914f9add0e16f0dffe0cfefe",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

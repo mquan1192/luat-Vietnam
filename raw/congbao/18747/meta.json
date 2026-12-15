@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18747",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2015-tt-btnmt-18747.htm",
+  "fetched_at": "2026-12-14T11:41:56.182035508Z",
+  "page_sha256": "acc2395d99259cdca4c1fb70becdbfbc3cae11421ad18ff2c0ce09ddfb7bf5a7",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "72/2015/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật đo vẽ bản đồ địa hình đáy biển tỷ lệ 1:100 000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-18744.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2016-01-23",
+  "files": [
+    {
+      "name": "72_2015_TT-BTNMT(13349).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkR34FhssMAlhXjBzvqG3qJpAYzU4iK8JV8c7YBtGGMm-FI5rfna-Ga-cV2D1sJvf&file_name=72_2015_TT-BTNMT(13349).pdf",
+      "path": "raw/congbao/18747/72_2015_TT-BTNMT-13349-.pdf",
+      "sha256": "74004aa52258bfce4145a5f821492c1f4cf65ce021e25255066a64719e619a6e",
+      "bytes": 1260489,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

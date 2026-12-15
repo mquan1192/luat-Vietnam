@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8212",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2013-tt-bkhcn-8212.htm",
+  "fetched_at": "2026-12-14T12:55:08.165241083Z",
+  "page_sha256": "0b24e8b92a60a7e5c7492832607407eb27d20c22ec11fe7ba90182692a7250e0",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2013",
+    "Ngày hiệu lực": "15/11/2013",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "24/2013/TT-BKHCN",
+    "Trích yếu": "quy định về hoạt động kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-9169.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2013-11-13",
+  "files": [
+    {
+      "name": "2013_781 + 782-24_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsSS4uovXlGr1F_iPQ4oyJbZdJoeSMFDtG5L_r8Pw4uERd52iJKk3Sveop2uIE8bin3BmwxI3dX9-fdQYTuTZbg~~&file_name=2013_781+%2b+782-24_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/8212/2013_781---782-24_2013_TT-BKHCN.pdf",
+      "sha256": "060d0793670d6828f39ab5af2f512f595346f8485151053750848d3e3dd204c0",
+      "bytes": 968404,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

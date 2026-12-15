@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32852",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2020-tt-nhnn-32852.htm",
+  "fetched_at": "2026-12-14T06:51:10.723801733Z",
+  "page_sha256": "996f0f127799a495b2050bcf0fe83c981f8d72a122fc80a724d0e24f37335203",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "18/2020/TT-NHNN",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Thống đốc Ngân hàng Nhà nước Việt Nam ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-32846.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2021-01-10",
+  "files": [
+    {
+      "name": "2021_33 + 34_18-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR050sdRWy4gWlWUcx7m6R0ke88c6j8KrHlTAWUrEJY0Fd1TCXEgvBjV2WgE74Uz6Iav8w7j0i780MWHQpCGnmww~~&file_name=2021_33+%2b+34_18-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_33 + 34_18-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR050sdRWy4gWlWUcx7m6R0l_nhR4IcLU44VrcErrOByr_J1zmRy4JGDHg5sA9zFh0mGtNXE5diU4kGOkrMlOh6w~~&file_name=2021_33+%2b+34_18-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32852/2021_33---34_18-2020-TT-NHNN.doc",
+      "sha256": "78b5357466b29c3c1e30a83175bac2034096711a9e73676d65e2d3c7182aa48b",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

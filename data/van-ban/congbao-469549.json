@@ -388,5 +388,17 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "59/2020/NĐ-CP",
+      "id": "congbao-31424"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31388",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2020-tt-btc-31388.htm",
+  "fetched_at": "2026-12-14T07:07:33.713949824Z",
+  "page_sha256": "d58082e7fa00f0f4d541737305eb40a7732747ac1d873a2226d57370105f487e",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/05/2020",
+    "Ngày hiệu lực": "07/05/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "37/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu, nộp phí, lệ phí trong lĩnh vực chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-31387.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2020-05-28",
+  "files": [
+    {
+      "name": "2020_599 + 600_37-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Lf1UsCBBUAb0xoYc2Y0MxIR9Tj165MPIlvSKvVSGVWtBMvRa8lLtX4zfLfLo1oteJIQf25mNmgSV5rtdQKslg~~&file_name=2020_599+%2b+600_37-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_599 + 600_37-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Lf1UsCBBUAb0xoYc2Y0M7Ynx3P7BgXze3k9nk2dZdEOXiQP2vCeox3-qzAI3XMHe1sX3GKvVffZrw7bKfnOPQ~~&file_name=2020_599+%2b+600_37-2020-TT-BTC.doc",
+      "path": "raw/congbao/31388/2020_599---600_37-2020-TT-BTC.doc",
+      "sha256": "51185ff5be3d1b1788b86f89486c7593652d1cca2ebf594ab8f80a39f67fa7e2",
+      "bytes": 425984,
+      "content_type": "application/msword"
+    }
+  ]
+}

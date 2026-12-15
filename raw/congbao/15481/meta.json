@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "15481",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-66-2015-tt-btc-15481.htm",
+  "fetched_at": "2026-12-14T12:09:08.557386131Z",
+  "page_sha256": "0f83ccd235f6fd01e003054b65e8f80a0b59b474cf882b1b28707763d644d947",
+  "attrs": {
+    "Công báo": "883 + 884 , 885 + 886",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "66/2015/TT-BTC",
+    "Trích yếu": "ban hành các chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-15480.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2015-08-03",
+  "files": [
+    {
+      "name": "2015_883 + 884-66_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs9GMTJycTfKJn6RCw9FuP61YauVVkg_mZwDoiKrNy68tZQvQ2SWG0U5P6YLGGIep-hSbu_bGnNvpJfyo1cyalw~~&file_name=2015_883+%2b+884-66_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15481/2015_883---884-66_2015_TT-BTC.pdf",
+      "sha256": "d0d90c1f20c5cd858190935cca0b6f836d8192d07f2576db6532a2df186fbdaa",
+      "bytes": 1516981,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_885 + 886-66_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs9GMTJycTfKJn6RCw9FuP8EQUV-Ya81232EpMurMNQHuHWW6ZO2yiEIaIQx_P6K-YqbhCO8dRM9VCeSyeIAQBQ~~&file_name=2015_885+%2b+886-66_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15481/2015_885---886-66_2015_TT-BTC.pdf",
+      "sha256": "cacaf924133701df7c71784412d0360d8542d53ef2611f21131a60906690f677",
+      "bytes": 577571,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

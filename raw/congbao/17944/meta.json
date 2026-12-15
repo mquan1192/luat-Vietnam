@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17944",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2015-tt-bkhdt-17944.htm",
+  "fetched_at": "2026-12-14T11:52:27.779966043Z",
+  "page_sha256": "a2ee2744847767815a87feb6aa1dae23b0bc6c944e76b62062da32f2b7f4e495",
+  "attrs": {
+    "Công báo": "1125+1126",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/10/2015",
+    "Ngày hiệu lực": "08/12/2015",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "09/2015/TT-BKHĐT",
+    "Trích yếu": "ban hành mẫu văn bản thực hiện thủ tục đầu tư ra nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11251126-17942.htm",
+  "cong_bao_title": "Công báo số 1125+1126 ngày 2015-11-17",
+  "files": [
+    {
+      "name": "09_2015_TT-BKHĐT(12591).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU2NJgLZy6xfsYXHsgkGrgHyVbUnT5Ftmrtz1xex5yXW5FETCF7yhhmQq0oPSbRGh&file_name=09_2015_TT-BKH%c4%90T(12591).pdf",
+      "path": "raw/congbao/17944/09_2015_TT-BKHĐT-12591-.pdf",
+      "sha256": "7fab544a6a41690df207f20823961f3b72c80f6194b3cf9157291768626579e4",
+      "bytes": 509499,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

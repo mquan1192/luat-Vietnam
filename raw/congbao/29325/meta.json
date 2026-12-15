@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29325",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2019-tt-btc-29325.htm",
+  "fetched_at": "2026-12-14T07:29:20.773881434Z",
+  "page_sha256": "21964275394bd5be818807c90c4421c9e532b9fa81e79c9093169545c9177fd7",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/07/2019",
+    "Ngày hiệu lực": "26/08/2019",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "42/2019/TT-BTC",
+    "Trích yếu": "bãi bỏ Thông tư số 128/2014/TT-BTC ngày 05 tháng 9 năm 2014 của Bộ Tài chính hướng dẫn về việc giảm thuế thu nhập cá nhân đối với cá nhân làm việc tại khu kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-29322.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2019-07-30",
+  "files": [
+    {
+      "name": "2019_605 + 606_42-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4eW23hSJYaphfNQBMXEJkLeRrAqIFFK8s1ILqrrglEMyeGjsr4H1kIJ8ljTFTjxFWOqh3lUAuAOj2EF6pFerqw~~&file_name=2019_605+%2b+606_42-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_605 + 606_42-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4eW23hSJYaphfNQBMXEJkCAhTDyFh6eBMn3sOQEKK7VQ0dL_QRxYAuuedt0TRAuuYgyjD9PVtkO4NvwrLu1YFQ~~&file_name=2019_605+%2b+606_42-2019-TT-BTC.doc",
+      "path": "raw/congbao/29325/2019_605---606_42-2019-TT-BTC.doc",
+      "sha256": "5c9eee969bf0728a18c78811a7c7fa08f43572dd7c8332c1d44dd73aa28bc9ab",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

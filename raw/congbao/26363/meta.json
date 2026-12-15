@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26363",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2018-tt-bgtvt-26363.htm",
+  "fetched_at": "2026-12-14T08:04:56.208409214Z",
+  "page_sha256": "1710e70e36a8424c2b46e21bfacaf9f7d4a2a64abeae5fd50f9646b00a731c10",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "22/2018/TT-BGTVT",
+    "Trích yếu": "quy định về vận tải hàng hóa trên đường sắt quốc gia và đường sắt chuyên dùng có nối ray với đường sắt quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-26361.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2018-05-17",
+  "files": [
+    {
+      "name": "2018_583 + 584_22-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0G1TX24DPvYhnlLvkLIUtuqi1-TAlwwO1sofH1NC2G6bYXzyZBk_PgVPt3laCiyOVVXGD1dlI2olCvDLdK-qWg~~&file_name=2018_583+%2b+584_22-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_583 + 584_22-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0G1TX24DPvYhnlLvkLIUtg0fKt0zQcWKLu0w8Sy3_MP3LrJ1lCIYp5h8iO_81DzgbECcTQ8GyJyp7MmwC-dd3A~~&file_name=2018_583+%2b+584_22-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26363/2018_583---584_22-2018-TT-BGTVT.doc",
+      "sha256": "442205ed9243046a25ba62f695ce5de6373ed352fc8dbd082454ed3511c90ce1",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

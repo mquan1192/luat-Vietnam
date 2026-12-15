@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468943",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2026-tt-bxd-468943.htm",
+  "fetched_at": "2026-12-14T04:36:22.737010155Z",
+  "page_sha256": "b895c19846df105de35b288da6fa4f68402316fbc81652158d2e7dd3743e4270",
+  "attrs": {
+    "Công báo": "120",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/01/2026",
+    "Ngày hiệu lực": "01/02/2026",
+    "Người ký": "Nguyễn Danh Huy",
+    "Số, ký hiệu": "04/2026/TT-BXD",
+    "Trích yếu": "Ban hành Định mức kinh tế - kỹ thuật bảo dưỡng kết cấu hạ tầng đường sắt quốc gia"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/120-47019.htm",
+  "cong_bao_title": "Công báo số 120 ngày 2026-02-24",
+  "files": [
+    {
+      "name": "2026_120_04/2026/TT-BXD.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwN2mJUaNknkFbLW0VUPEeRm5izvpNmMSatiiCpQyUT75peLJ-9CQM9jGyVJGb5hgw&file_name=2026_120_04%2f2026%2fTT-BXD.docx",
+      "path": "raw/congbao/468943/2026_120_04-2026-TT-BXD.docx",
+      "sha256": "3e20550876e17f16110566f628ac09785f571f59f0e6342747cb89f43203a7c0",
+      "bytes": 1131770,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_120_04/2026/TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFxH7D3n0EYB-KBOnuhbaXSvtM-YLfAGK_D4sKTOK3mE6ciu0u9maB3hbM4opYSy6K7oTjM0hoa4PCcLdc-ANRA~~&file_name=2026_120_04%2f2026%2fTT-BXD.pdf"
+    }
+  ]
+}

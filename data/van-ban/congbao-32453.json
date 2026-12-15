@@ -1099,5 +1099,34 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2017/NĐ-CP",
+      "id": "congbao-22386"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2020/NĐ-CP",
+      "id": "congbao-31546"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "20/2025/NĐ-CP",
+      "id": "congbao-44154"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "255/2026/NĐ-CP",
+      "id": "congbao-469992"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

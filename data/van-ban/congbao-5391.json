@@ -3521,5 +3521,78 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "66/2006/QH11",
+      "id": "vanban-30056"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "13/2003/QH11",
+      "id": "vanban-32479"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "49/2013/QH13",
+      "id": "congbao-6432"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "102/2024/NĐ-CP",
+      "id": "congbao-42485"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "43/2014/NĐ-CP",
+      "id": "congbao-7959"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "01/2017/NĐ-CP",
+      "id": "congbao-22024"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "10/2023/NĐ-CP",
+      "id": "congbao-39177"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "12/2024/NĐ-CP",
+      "id": "congbao-41279"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "148/2020/NĐ-CP",
+      "id": "congbao-32748"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "150/NQ-CP",
+      "id": "congbao-38208"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "43/2024/QH15",
+      "id": "congbao-42578"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "671/NQ-UBTVQH15",
+      "id": "congbao-38506"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/2024/QH15",
+      "id": "congbao-41329"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27536",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2018-tt-btp-27536.htm",
+  "fetched_at": "2026-12-14T07:50:58.543913596Z",
+  "page_sha256": "9f0cda8768e532b883ce4d9377b4a99b50183527ffba60fb6bcd0d8720b80d66",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/10/2018",
+    "Ngày hiệu lực": "12/12/2018",
+    "Người ký": "TRẦN TIẾN DŨNG",
+    "Số, ký hiệu": "14/2018/TT-BTP",
+    "Trích yếu": "ban hành Quy tắc đạo đức nghề nghiệp đấu giá viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-27532.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2018-11-03",
+  "files": [
+    {
+      "name": "2018_1021 + 1022_14-2018-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7DYzIe2jnjt1iYEm31VH4KM6KjqX8cx5EkfDqCt-hCk77gnkpFpS1Ps1no7bsYfiPspEZFmwtaoG8WCWg2ixcw~~&file_name=2018_1021+%2b+1022_14-2018-TT-BTP.pdf"
+    },
+    {
+      "name": "2018_1021 + 1022_14-2018-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7DYzIe2jnjt1iYEm31VH4OMNX2VyB8XSx8waLWxUp7c7BZbYb5JYahWR6tYmWu8et2oFWQmVYDPmBOgwFWQZqQ~~&file_name=2018_1021+%2b+1022_14-2018-TT-BTP.doc",
+      "path": "raw/congbao/27536/2018_1021---1022_14-2018-TT-BTP.doc",
+      "sha256": "f55f9e17a30d820b1fca9919ac61d1cda85277eb9111cd7bed79a2645f3def75",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

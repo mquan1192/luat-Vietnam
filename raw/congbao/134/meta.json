@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "134",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-215-2012-tt-btc-134.htm",
+  "fetched_at": "2026-12-14T13:12:59.251663447Z",
+  "page_sha256": "bd067ecb0e1faf085222efdd5c213a8cb1c1be31259b64b544b877aaf45b20da",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2012",
+    "Ngày hiệu lực": "25/01/2013",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "215/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số nội dung về quản lý, xử lý tang vật, phương tiện tịch thu sung quỹ nhà nước do vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-94.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2013-01-03",
+  "files": [
+    {
+      "name": "2013_03 + 04-215_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH5UWwyO4qgd02dJ-wVV3Sf3JlDSdYHxB-0aKyKaopJAZvwfUMXy2uVeXvKYXdilt&file_name=2013_03+%2b+04-215_2012_TT-BTC.pdf",
+      "path": "raw/congbao/134/2013_03---04-215_2012_TT-BTC.pdf",
+      "sha256": "e0a869ec106285d12d029b697bd9253f533401be40def6c9241ae98e356507d8",
+      "bytes": 428548,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

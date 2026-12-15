@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38271",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2022-tt-nhnn-38271.htm",
+  "fetched_at": "2026-12-14T06:02:59.458324419Z",
+  "page_sha256": "a3780b77fdbd0d37bf23a51ef2911d340d1343cec7d0613c7ce9e11079291a3b",
+  "attrs": {
+    "Công báo": "895 + 896",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2022",
+    "Ngày hiệu lực": "17/01/2023",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "15/2022/TT-NHNN",
+    "Trích yếu": "quy định về tái cấp vốn trên cơ sở trái phiếu đặc biệt của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/895-896-38268.htm",
+  "cong_bao_title": "Công báo số 895 + 896 ngày 2022-12-11",
+  "files": [
+    {
+      "name": "2022_895 + 896_15-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp_WCru_3KQUBMEOhJ_4vj8vM6rE3aWUklwlkwKBicS248dovYcnHIJ0Segtu_2K5dSkzQiVCarBju_iAh2DpMQ~~&file_name=2022_895+%2b+896_15-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_895 + 896_15-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp_WCru_3KQUBMEOhJ_4vj5uvbM5R66PShDxcKjxxPQbAjMXjUm70jKkKiK7a_YtnMflfsQBo_LSJ7Fyyg1Yd-w~~&file_name=2022_895+%2b+896_15-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38271/2022_895---896_15-2022-TT-NHNN.doc",
+      "sha256": "76240fbcd5d477be7384ba3b9c6549e3d6e690c15930c4bbac39d84b439f2111",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16386",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2012-tt-bgtvt-16386.htm",
+  "fetched_at": "2026-12-14T13:47:16.238112331Z",
+  "page_sha256": "d1ef451bf84c86650abbd73990a3cf2dd9dcbb47d7f680031627ed148b625e48",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/07/2012",
+    "Ngày hiệu lực": "01/09/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "25/2012/TT-BGTVT",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp, quản lý và sử dụng hội phí tham gia Tổ chức Hàng hải Quốc tế (IMO)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-16383.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2012-07-25",
+  "files": [
+    {
+      "name": "2012_459 + 460-25_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd7hoKsfEBUb7HXTT1xVa2i9aroQHgnNYQe8gtsl11xgEny5MyNGYibSFfXr4nZvbWrsnMZCRrl89CDgdgS7PLA~~&file_name=2012_459+%2b+460-25_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/16386/2012_459---460-25_2012_TT-BGTVT.pdf",
+      "sha256": "f1bb1cb74e1a74fd7ed5c499d1d80646fda9c24ae2f053dce3745fdc80213a7a",
+      "bytes": 242154,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

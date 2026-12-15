@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5838",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2014-tt-bct-5838.htm",
+  "fetched_at": "2026-12-14T12:36:23.407807163Z",
+  "page_sha256": "5fcd1df332fb6e9608f4e4ca55021aa0e09ad01e76c14d9a632f91f6081403c6",
+  "attrs": {
+    "Công báo": "1077+1078",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/12/2014",
+    "Ngày hiệu lực": "03/12/2014",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "46/2014/TT-BCT",
+    "Trích yếu": "quy định về hoạt động xây dựng và áp dụng tiêu chuẩn quốc gia và quy chuẩn kỹ thuật quốc gia của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10771078-15137.htm",
+  "cong_bao_title": "Công báo số 1077+1078 ngày 2014-12-22",
+  "files": [
+    {
+      "name": "2014_1077+1078-46_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2__4OIdOyd4jMVSrUkpMuw2GTw4eNtZ9Ph9uWLMKI-lSsJcXMmH8YGJLOKknuLrpEC9QyDP7byas4Ia3c_ljuw~~&file_name=2014_1077%2b1078-46_2014_TT-BCT.pdf",
+      "path": "raw/congbao/5838/2014_1077-1078-46_2014_TT-BCT.pdf",
+      "sha256": "abc875018d7296f857f06b5a51114b04bc855861a3abc474f428499c77f86f4b",
+      "bytes": 561295,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

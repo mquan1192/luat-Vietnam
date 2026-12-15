@@ -2072,5 +2072,38 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "08/2022/QH15",
+      "id": "congbao-37510"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "123/2011/NĐ-CP",
+      "id": "congbao-5256"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2014/NĐ-CP",
+      "id": "congbao-5327"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "80/2019/NĐ-CP",
+      "id": "congbao-29894"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

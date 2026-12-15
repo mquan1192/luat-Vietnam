@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "18138",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-71-2015-tt-bgtvt-18138.htm",
+  "fetched_at": "2026-12-14T11:50:01.797586531Z",
+  "page_sha256": "e425f0210b2d335f0ad10c2520839eec13e0accaca7f7ac71b58e4eebad3961a",
+  "attrs": {
+    "Công báo": "1167+1168 , 1169+1170",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2015",
+    "Ngày hiệu lực": "28/05/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "71/2015/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về kiểm tra sản phẩm công nghiệp dùng cho tàu biển và Quy chuẩn kỹ thuật quốc gia về đánh giá năng lực cơ sở chế tạo và cung cấp dịch vụ tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11671168-18137.htm",
+  "cong_bao_title": "Công báo số 1167+1168 ngày 2015-12-05",
+  "files": [
+    {
+      "name": "71_2015_TT-BGTVT(12736).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx798BXOYdWe-wjmgMrRdHXy2d0feynkCCjKKjbmE8lp55HSSFJ8WRcFLvqb69Q-K&file_name=71_2015_TT-BGTVT(12736).pdf",
+      "path": "raw/congbao/18138/71_2015_TT-BGTVT-12736-.pdf",
+      "sha256": "25b99f7ae87d0b23d8cb073ddb8ff8a7bf2feebee5e7bea00589e9fe8e19b4c6",
+      "bytes": 1585016,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "71_2015_TT-BGTVT(12739).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx798BXOYdWe-wjmgMrRdHXMy8ybvvkN-fWFYeOgdzAdhY0evxMzPqEikIHJmRmVw&file_name=71_2015_TT-BGTVT(12739).pdf",
+      "path": "raw/congbao/18138/71_2015_TT-BGTVT-12739-.pdf",
+      "sha256": "7c7aedc81d0f3c699f11caeffa6d006c80b86e97bca09646213d080129ab94f4",
+      "bytes": 1063297,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

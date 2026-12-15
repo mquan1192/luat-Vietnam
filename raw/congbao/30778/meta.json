@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30778",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2020-tt-btttt-30778.htm",
+  "fetched_at": "2026-12-14T07:10:40.908345543Z",
+  "page_sha256": "f8666f86fcd32feee5edb48ed965c23fdcc461dd5e3c86458585d3b71239c818",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2020",
+    "Ngày hiệu lực": "01/04/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "02/2020/TT-BTTTT",
+    "Trích yếu": "quy định danh mục, đối tượng thụ hưởng, phạm vi, chất lượng, giá cước tối đa dịch vụ viễn thông công ích và mức hỗ trợ cung cấp dịch vụ viễn thông công ích đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-30777.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2020-02-29",
+  "files": [
+    {
+      "name": "2020_251 + 252_02-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxh0dJZBjvkRTokJDlPFVCVBaLJQ4fqA3kwMGSByhh0Vz-WX42IikouOWJuA08DUYxpMIC5R_Dvp6LypIIC9x1A~~&file_name=2020_251+%2b+252_02-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_251 + 252_02-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxh0dJZBjvkRTokJDlPFVCY6sWWIHaXHfd6UC8fCH5-FiFM8T8LCZpQVt_wGSs7pB5z97lgkkbnTqfYY8x9otZA~~&file_name=2020_251+%2b+252_02-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/30778/2020_251---252_02-2020-TT-BTTTT.doc",
+      "sha256": "7f0815b3b42f58c90ffc6234d9e73be2c2f3fad5f45b2caccc076e6825423d6a",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

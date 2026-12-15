@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4464",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2011-tt-bkhcn-4464.htm",
+  "fetched_at": "2026-12-14T11:47:02.875346360Z",
+  "page_sha256": "0b8369cd744fc75f07a6eff3920bc120ab9677970a401ae9dc56e5979531c5d8",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2011",
+    "Ngày hiệu lực": "30/01/2012",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "35/2011/TT-BKHCN",
+    "Trích yếu": "hướng dẫn Chế độ báo cáo thống kê cơ sở về chuyển giao công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-14037.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2012-01-21",
+  "files": [
+    {
+      "name": "2012_107 + 108-35_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg1U8t2FX5Z1FFNc0iPJz4P315FJIckWt9MziEMZMitfrqk8pyLvZB_czSEnmeo6PleBfg0bth2VwAPkdciDZMw~~&file_name=2012_107+%2b+108-35_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/4464/2012_107---108-35_2011_TT-BKHCN.pdf",
+      "sha256": "b97831e0927037cce308b5e6e0a4eaaa248523dedb1ff536c09b865351c35575",
+      "bytes": 356287,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

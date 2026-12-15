@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11565",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2011-tt-byt-11565.htm",
+  "fetched_at": "2026-12-14T09:02:21.698158249Z",
+  "page_sha256": "60f0c654fdc81f94aff7ece343cfd138998ee65a05429c12f9e0a1038d9eec60",
+  "attrs": {
+    "Công báo": "413 + 414",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2011",
+    "Ngày hiệu lực": "25/07/2011",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "22/2011/TT-BYT",
+    "Trích yếu": "quy định tổ chức và hoạt động của khoa Dược bệnh viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/413-414-11559.htm",
+  "cong_bao_title": "Công báo số 413 + 414 ngày 2011-07-22",
+  "files": [
+    {
+      "name": "2011_413 + 414-22_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5D8ZC1abk-zMf4gfJ4nL9ScuJr-72Qhar7cXFBWusIxZPu6wDr8lQ_EwVBrIvUJr&file_name=2011_413+%2b+414-22_2011_TT-BYT.pdf",
+      "path": "raw/congbao/11565/2011_413---414-22_2011_TT-BYT.pdf",
+      "sha256": "709136e49ce00c40c9ca879d3980b891d9734333dd147eb659474c951b6127ab",
+      "bytes": 571706,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

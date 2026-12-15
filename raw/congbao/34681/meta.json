@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34681",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2021-tt-ttcp-34681.htm",
+  "fetched_at": "2026-12-14T06:31:58.383725431Z",
+  "page_sha256": "99c1935a0455c10d912a84ea83ea948582c45ebade1a4b9750e9100c8a28c41d",
+  "attrs": {
+    "Công báo": "921 + 922 , 923 + 924",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2021",
+    "Ngày hiệu lực": "15/11/2021",
+    "Người ký": "Đoàn Hồng Phong",
+    "Số, ký hiệu": "06/2021/TT-TTCP",
+    "Trích yếu": "quy định về tổ chức, hoạt động của Đoàn thanh tra và trình tự, thủ tục tiến hành một cuộc thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-34683.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2021-10-29",
+  "files": [
+    {
+      "name": "2021_921 + 922_06-2021-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREtolj8h8yXVI-2JDf-1E8J_f0C0HeWLpubaHismZSWDCYiK-HKAXBwqc3q_ZbBYCaPl8ifXrP7A6L4T5pQkLfQ~~&file_name=2021_921+%2b+922_06-2021-TT-TTCP.doc",
+      "path": "raw/congbao/34681/2021_921---922_06-2021-TT-TTCP.doc",
+      "sha256": "02a221af81fb7227efdf8671a98e2dc8c7c5063945a53b3b2ed3e779371222de",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_921 + 922_06-2021-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREtolj8h8yXVI-2JDf-1E8Ji8D9BKGr_vrWVEvHCBanNo2wRpaR_dMpqbfcbvx0LxfkQg_Xa6hAenelB03sKNwg~~&file_name=2021_921+%2b+922_06-2021-TT-TTCP.pdf"
+    },
+    {
+      "name": "2021_923 + 924_06-2021-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREtolj8h8yXVI-2JDf-1E8FD2uwbQk_nKJ6xbgo8X0d-tEHB2dEXUdLCVZtZHF4kfBZ60qSkrxRpAUHuASvxOtQ~~&file_name=2021_923+%2b+924_06-2021-TT-TTCP.pdf"
+    },
+    {
+      "name": "2021_923 + 924_06-2021-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREtolj8h8yXVI-2JDf-1E8B5Q8nZeLzuEsa-VUJ0jOstHlYAgVa1azVF9XwGDiX8F87qZSE2ac0NGRV6nm8KZrA~~&file_name=2021_923+%2b+924_06-2021-TT-TTCP.doc",
+      "path": "raw/congbao/34681/2021_923---924_06-2021-TT-TTCP.doc",
+      "sha256": "ce560c3ca344ef62c7bbe46b9e854d4b7a71b007d76673a5f7d2d5892fad9c73",
+      "bytes": 1474560,
+      "content_type": "application/msword"
+    }
+  ]
+}

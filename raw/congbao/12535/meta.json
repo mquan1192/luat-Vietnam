@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12535",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2014-tt-nhnn-12535.htm",
+  "fetched_at": "2026-12-14T09:19:33.589096177Z",
+  "page_sha256": "fe8a2097eab48af20396eafb957618d434d2c0b7cdd0686c085741ff41347d1b",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/08/2014",
+    "Ngày hiệu lực": "26/09/2014",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "20/2014/TT-NHNN",
+    "Trích yếu": "quy định về khoản thu, tạm ứng của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam đối với các khoản nợ xấu được mua bằng trái phiếu đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-12531.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2014-08-29",
+  "files": [
+    {
+      "name": "2014_791 + 792-20_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdTgSwU22J1SDTFL4p_KxG7eeTQSCMApyexWu4oa69QWQeVcfReh1WRN4enHQMeOTxZLtn0KCGkBUtLTHT6KdzQ~~&file_name=2014_791+%2b+792-20_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/12535/2014_791---792-20_2014_TT-NHNN.pdf",
+      "sha256": "ae840bcd33b48b77cf9ac689e2f46284ac9eca62b9ac47dc90b0ea08a4dbd8da",
+      "bytes": 304696,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

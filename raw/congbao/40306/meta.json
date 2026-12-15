@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40306",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2023-tt-bct-40306.htm",
+  "fetched_at": "2026-12-14T05:45:57.527084611Z",
+  "page_sha256": "0d7cb309949ed1cfbbc1e7422d1fa735f993dbc4779ae1cf299cbdeafd865fb5",
+  "attrs": {
+    "Công báo": "1109 + 1110",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2023",
+    "Ngày hiệu lực": "20/12/2023",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "18/2023/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung và bãi bỏ một số điều của các Thông tư quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1109-1110-40304.htm",
+  "cong_bao_title": "Công báo số 1109 + 1110 ngày 2023-11-09",
+  "files": [
+    {
+      "name": "2023_1109 + 1110_18-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcR0n_nrighK394yNX7kQ1LuIElYmKb_XreNEbilJcUL6rpqfhbmQTKDHeADD8j9eX6Vy_tL1QjhVfkiwIq7EdA~~&file_name=2023_1109+%2b+1110_18-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_1109 + 1110_18-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcR0n_nrighK394yNX7kQ1BsW9kZNv657TZAqMcOsbv6DpkewnieVovmFiBwXNpruExaVjhWU2PM5sL0q4CJL4Q~~&file_name=2023_1109+%2b+1110_18-2023-TT-BCT.doc",
+      "path": "raw/congbao/40306/2023_1109---1110_18-2023-TT-BCT.doc",
+      "sha256": "5bbb53c4ea19c0fd4cbcccd55ac59262027949e345b99cf7bb85b0ad21dcb114",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

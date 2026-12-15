@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "737",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-188-2012-tt-btc-737.htm",
+  "fetched_at": "2026-12-14T13:40:58.029486635Z",
+  "page_sha256": "10dfbe5c9b73c57f129075fa82629c3cbd7bc80eeb6598678558e97f1d30d7e8",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2012",
+    "Ngày hiệu lực": "28/12/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "188/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn hỗ trợ lãi suất vay vốn và cấp bù chênh lệch lãi suất do thực hiện chính sách hỗ trợ nhằm giảm tổn thất sau thu hoạch đối với nông sản, thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-17190.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2012-11-27",
+  "files": [
+    {
+      "name": "2012_667 + 668-188_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR802JvvT9vYU0x2fTTxUfFnOvuH4zoONdgjzQ900XFDbEfehTY920fFcPGe39vyVyE5T0BfPRycpa53V83PE9qA~~&file_name=2012_667+%2b+668-188_2012_TT-BTC.pdf",
+      "path": "raw/congbao/737/2012_667---668-188_2012_TT-BTC.pdf",
+      "sha256": "117b64f991497c74dfe4f8950f0561ebf4c8b2e7b965bc8e76bc58973610b609",
+      "bytes": 380880,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

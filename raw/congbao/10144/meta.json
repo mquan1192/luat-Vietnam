@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10144",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2014-tt-btc-10144.htm",
+  "fetched_at": "2026-12-14T12:59:31.685492432Z",
+  "page_sha256": "123afb48629cfd76726489ebe21e01d7c33d680a64ad584e7dee71918207d6c8",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "57/2014/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 141/2011/TT-BTC quy định về chế độ thanh toán tiền nghỉ phép hàng năm đối với cán bộ, công chức, viên chức, lao động hợp đồng làm việc trong các cơ quan nhà nước và đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-10139.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2014-05-26",
+  "files": [
+    {
+      "name": "2014_529 + 530-57_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReMZnTIAx0gK1FVpD7CYrnP1Oyhsu5Y2n9BDo99egUtTwVSjlf3S0DZ330fu7MJy2&file_name=2014_529+%2b+530-57_2014_TT-BTC.pdf",
+      "path": "raw/congbao/10144/2014_529---530-57_2014_TT-BTC.pdf",
+      "sha256": "aed4e8e2c0c90ec525f38618e50fc1a1f2770308b310c6a86bc6028ef8b3c1ec",
+      "bytes": 306552,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

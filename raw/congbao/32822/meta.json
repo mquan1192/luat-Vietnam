@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32822",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2020-tt-bct-32822.htm",
+  "fetched_at": "2026-12-14T06:53:11.351030873Z",
+  "page_sha256": "b76ce612f1203c18d666160e6e3a86967e78ba15cf4e2cc60e3959669c47d261",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2020",
+    "Ngày hiệu lực": "06/02/2021",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "52/2020/TT-BCT",
+    "Trích yếu": "quy định về số lượng và nguyên tắc điều hành hạn ngạch thuế quan nhập khẩu đối với mặt hàng muối, trứng gia cầm năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-32821.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2021-01-06",
+  "files": [
+    {
+      "name": "2021_21 + 22_52-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR08qLyPC-HVuEcS8uuDSdzHxRsEr9WpSSoqYG8Uou8WXzJIV2CFlfkQwWpGW6BnTRMm0qU7IWR7xnEMGIYaVYkA~~&file_name=2021_21+%2b+22_52-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_21 + 22_52-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR08qLyPC-HVuEcS8uuDSdzCdCgEupuEaJN1Vejqazqpe3BkM7iAmnCSCnofM6Wkr3oL0qDSOd2vYbe9ptipCGJA~~&file_name=2021_21+%2b+22_52-2020-TT-BCT.doc",
+      "path": "raw/congbao/32822/2021_21---22_52-2020-TT-BCT.doc",
+      "sha256": "01b7068b3b2055035ce1e8f23929de8348e1bf316b0a58741ce7ae2632e9d70b",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

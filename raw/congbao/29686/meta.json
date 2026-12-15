@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29686",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2019-tt-bgddt-29686.htm",
+  "fetched_at": "2026-12-14T07:26:45.621558070Z",
+  "page_sha256": "9692a7234321ec9176afe1ec838d919da8b47399e508e141bca269335e01bf9b",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2019",
+    "Ngày hiệu lực": "12/10/2019",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "11/2019/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng thường xuyên cán bộ quản lý cơ sở giáo dục mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-29685.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2019-09-26",
+  "files": [
+    {
+      "name": "2019_775 + 776_11-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdSePb0GYeE3RA5UFgxB0pfTBscDML61qKSERQE9acn0CiPEB6LP9rOYlbcyIXG-kukUc3hlYD2M0tvqsGKn6hw~~&file_name=2019_775+%2b+776_11-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_775 + 776_11-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdSePb0GYeE3RA5UFgxB0pR63FZr1nfYZ3a4WUA1b4imRar9HZxGwaqdOtgIp7h5R84fRw__VJ52TBiJ2C8NdQA~~&file_name=2019_775+%2b+776_11-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/29686/2019_775---776_11-2019-TT-BGDĐT.doc",
+      "sha256": "7da1350d930a294767df8b5b382d09e3f93b2cdd660f250574adc17b7afa5b3d",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24207",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2017-tt-byt-24207.htm",
+  "fetched_at": "2026-12-14T08:44:32.937211237Z",
+  "page_sha256": "bc41443a4d4187c86ff885e4e8b75012f3a69e4e7e071e33dc07f91bdc6f61bb",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "28/2017/TT-BYT",
+    "Trích yếu": "quy định về quản lý thuốc kháng HIV được mua sắm tập trung cấp quốc gia sử dụng nguồn quỹ khám bệnh, chữa bệnh bảo hiểm y tế và hỗ trợ chi phí cùng chi trả đối với thuốc kháng HIV cho người nhiễm HIV có thẻ bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-24202.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2017-07-23",
+  "files": [
+    {
+      "name": "2017_509 + 510_28-2017-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbFUgRYybh149DOFqIeuqnaNMDID5PvrViW3BsyFew3C9G5l0T20iLW-KgzWsm-pPdsXiHbBD7VvLJgildLKYAQ~~&file_name=2017_509+%2b+510_28-2017-TT-BYT.pdf"
+    },
+    {
+      "name": "2017_509 + 510_28-2017-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbFUgRYybh149DOFqIeuqnUQDBVJHNpxwjcXIAipFv-szy62lRNp_dNf1ZuMNLIEp8735HxuDPU3rdTlsDYvPTQ~~&file_name=2017_509+%2b+510_28-2017-TT-BYT.doc",
+      "path": "raw/congbao/24207/2017_509---510_28-2017-TT-BYT.doc",
+      "sha256": "3326f933fafb76c459edba8563d5cd6f74201528ec6ce96f75d1a21ccf9ab14f",
+      "bytes": 14385152,
+      "content_type": "application/msword"
+    }
+  ]
+}

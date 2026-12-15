@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12524",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2014-tt-bgtvt-12524.htm",
+  "fetched_at": "2026-12-14T12:52:35.148371638Z",
+  "page_sha256": "74a78acd0cc4e0a36151122b078f027fd5914479823a05ba3c77d9f69a2e7727",
+  "attrs": {
+    "Công báo": "789 + 790",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/08/2014",
+    "Ngày hiệu lực": "30/09/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "33/2014/TT-BGTVT",
+    "Trích yếu": "quy định về giám định tư pháp trong lĩnh vực giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/789-790-12523.htm",
+  "cong_bao_title": "Công báo số 789 + 790 ngày 2014-08-28",
+  "files": [
+    {
+      "name": "2014_789 + 790-33_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO6MnBZ-6APx5Wgz2EKw29EgMslEgM9dW4pb-IUWz4zP8sydYeZfodCaqj0SDx4l4BzT8UgPU3L1l2QWDq2XCUQ~~&file_name=2014_789+%2b+790-33_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/12524/2014_789---790-33_2014_TT-BGTVT.pdf",
+      "sha256": "5eec8a4856829d1e79608472d228f8f286700ff5062b05661272e514c5d46a67",
+      "bytes": 346208,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

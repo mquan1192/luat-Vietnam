@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8069",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2013-tt-nhnn-8069.htm",
+  "fetched_at": "2026-12-14T11:52:33.005894144Z",
+  "page_sha256": "a40b3bc3b2ccdb2e054c3baaab7662082d44862a132d670c32ac97606f399d1f",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "20/2013/TT-NHNN",
+    "Trích yếu": "quy định về cho vay tái cấp vốn trên cơ sở trái phiếu đặc biệt của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-8063.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2013-09-24",
+  "files": [
+    {
+      "name": "2013_583 + 584-20_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO8Mu2598Phw5R98wW8WuMHNV0ut6l46dbpUSQLlpfgCONlLHuSQ06ocoj7nudB7V&file_name=2013_583+%2b+584-20_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/8069/2013_583---584-20_2013_TT-NHNN.pdf",
+      "sha256": "279d535ce5ff1384dd08b21a23733bce8348f9e20d0cb4eec3612e1846dc8bac",
+      "bytes": 412294,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

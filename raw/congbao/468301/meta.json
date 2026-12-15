@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468301",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-130-2025-tt-btc-468301.htm",
+  "fetched_at": "2026-12-14T04:42:11.581169085Z",
+  "page_sha256": "b74dd1c70ccc35ef190921da41afff1bf4970ee84da822b08bdbdc1f2b362cc0",
+  "attrs": {
+    "Công báo": "08",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "130/2025/TT-BTC",
+    "Trích yếu": "Quy định Hệ thống Mục lục ngân sách nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/08-46900.htm",
+  "cong_bao_title": "Công báo số 08 ngày 2026-01-10",
+  "files": [
+    {
+      "name": "2026_08_130/2025/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwmFZf4Oo1zO-Z65S0pHcTGQcKeRVTx8iYorNQdMM9R1NwXAm6rXO8Nh_1MYjjVyIX&file_name=2026_08_130%2f2025%2fTT-BTC.docx",
+      "path": "raw/congbao/468301/2026_08_130-2025-TT-BTC.docx",
+      "sha256": "3cfc45d1a5d23c3b7afdd9c135558fca5329bc156ab6d4ad01ffb2efa32f0bdc",
+      "bytes": 342756,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_08_130/2025/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwW2KaUI0lRQK0IWA-6BmUz-Kq3rGRC8zIyGRMEXUH_VvEzNJEOPPe4k3Qt_XpAWfiUyEYlSz1taVh1xbQKwwSrg~~&file_name=2026_08_130%2f2025%2fTT-BTC.pdf"
+    }
+  ]
+}

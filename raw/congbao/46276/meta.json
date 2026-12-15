@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46276",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2025-tt-btc-46276.htm",
+  "fetched_at": "2026-12-14T04:50:34.573717474Z",
+  "page_sha256": "a7db3002c9f095a953aefcd66d0776adc0979a31b7734d15b6061def5c87a562",
+  "attrs": {
+    "Công báo": "1417 + 1418",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/09/2025",
+    "Ngày hiệu lực": "18/09/2025",
+    "Người ký": "Nguyễn Văn Cường - CAO ANH TUẤN",
+    "Số, ký hiệu": "90/2025/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thăm quan Bảo tàng Lịch sử Quân sự Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1417-1418-46270.htm",
+  "cong_bao_title": "Công báo số 1417 + 1418 ngày 2025-10-01",
+  "files": [
+    {
+      "name": "2025_1417 + 1418_90-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYu-bwOWY86sghtFYEsA-myIxFEWJYwLwyo45CxRooAZ4vwyGHV02K_vsKVg41UEPWsvZAgrLrUHp4qyYq0nqcQ~~&file_name=2025_1417+%2b+1418_90-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_1417 + 1418_90-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYu-bwOWY86sghtFYEsA-m7yfSv8zhw6ejHLEVwpcEDsEenf1RiKgTY6r_kuJ-JkB657-TlyYtrUvqxvlPWLl0g~~&file_name=2025_1417+%2b+1418_90-2025-TT-BTC.doc",
+      "path": "raw/congbao/46276/2025_1417---1418_90-2025-TT-BTC.doc",
+      "sha256": "f5a11172e42b8831dc7a6aee70f3fc6ea15b2bcc99c449174e39087c3406007f",
+      "bytes": 488960,
+      "content_type": "application/msword"
+    }
+  ]
+}

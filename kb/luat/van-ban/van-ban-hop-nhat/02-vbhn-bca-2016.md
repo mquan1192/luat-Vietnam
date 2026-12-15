@@ -6,6 +6,7 @@ co_quan: "BỘ CÔNG AN"
 ngay_ban_hanh: 2016-06-24
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-bca-19961.htm
 fetched_at: 2026-12-13T14:30:54.454698645+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
 ---
 
 # Văn bản hợp nhất số 02/VBHN-BCA: hợp nhất Nghị định quy định hình thức xử phạt trục xuất, biện pháp tạm giữ người, áp giải người vi phạm theo thủ tục hành chính và quản lý người nước ngoài vi phạm pháp luật Việt Nam trong thời gian làm thủ tục trục xuất.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T14:30:54.454698645+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | THƯỢNG TƯỚNG TÔ LÂM |
 | Trích yếu | hợp nhất Nghị định quy định hình thức xử phạt trục xuất, biện pháp tạm giữ người, áp giải người vi phạm theo thủ tục hành chính và quản lý người nước ngoài vi phạm pháp luật Việt Nam trong thời gian làm thủ tục trục xuất. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

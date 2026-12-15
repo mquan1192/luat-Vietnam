@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30192",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-182-2019-tt-bqp-30192.htm",
+  "fetched_at": "2026-12-14T07:19:42.144392079Z",
+  "page_sha256": "04f9394cb789e4257044843ec255d0a701c7d6c395bec0a4082b7080218ad3df",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2019",
+    "Ngày hiệu lực": "22/01/2020",
+    "Người ký": "THƯỢNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "182/2019/TT-BQP",
+    "Trích yếu": "quy định việc phạm nhân gặp thân nhân; nhận; gửi thư; nhận quà và liên lạc với thân nhân bằng điện thoại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-30188.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2019-12-21",
+  "files": [
+    {
+      "name": "2019_979 + 980_182-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROWhYwE3nAxJdLue3_vf3rF6ZZ2rli6_imxmA8FCtM7hxJHFiCeluFGkhXTrkQvm1kLovTgZMpYuv0eft7VMb_w~~&file_name=2019_979+%2b+980_182-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_979 + 980_182-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROWhYwE3nAxJdLue3_vf3rO7DCn0zrfu_XwMc1iUctQYtQvloP_6prYcbfeNa3LWhtwB0ewMb5AkpbNJnNHsdSg~~&file_name=2019_979+%2b+980_182-2019-TT-BQP.doc",
+      "path": "raw/congbao/30192/2019_979---980_182-2019-TT-BQP.doc",
+      "sha256": "4c3be7c41c98fa92aa6c323713cbb4f53f3fde247e935cc2567df1b02668fef0",
+      "bytes": 16793600,
+      "content_type": "application/msword"
+    }
+  ]
+}

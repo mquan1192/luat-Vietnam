@@ -559,5 +559,31 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [dLê Tiến Châu |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "121/2025/NĐ-CP",
+      "id": "congbao-45071"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "18/2026/NĐ-CP",
+      "id": "congbao-468765"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "11/2017/QH14",
+      "id": "congbao-24282"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "144/2017/NĐ-CP",
+      "id": "congbao-25300"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

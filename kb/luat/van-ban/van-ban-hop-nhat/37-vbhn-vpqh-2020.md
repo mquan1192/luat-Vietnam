@@ -7,6 +7,8 @@ ngay_ban_hanh: 2020-12-07
 ngay_hieu_luc: 2018-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-37-vbhn-vpqh-33468.htm
 fetched_at: 2026-12-13T05:57:26.602772491+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 37/VBHN-VPQH: hợp nhất Luật Phí và lệ phí.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:57:26.602772491+00:00
 | Ngày hiệu lực | 01/01/2018 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Phí và lệ phí. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

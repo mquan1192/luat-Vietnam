@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27958",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-113-2018-tt-btc-27958.htm",
+  "fetched_at": "2026-12-14T07:47:45.144969774Z",
+  "page_sha256": "c53bbe88e19b7a1ba2bf477c14751b8eebb7dcea605a1dd0ab2743b341925ac4",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "113/2018/TT-BTC",
+    "Trích yếu": "quy định về giá trong hoạt động quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-27955.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2019-01-04",
+  "files": [
+    {
+      "name": "2019_15 + 16_113-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJeoZh-NrZaifk4xN2jwwC6yktQi-qWS17U9J9aztDGU3CYwPkbtVQyi6hToYTFy1z6OOXsxYU5ofnZrA-igxvg~~&file_name=2019_15+%2b+16_113-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_15 + 16_113-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJeoZh-NrZaifk4xN2jwwC0MUOzhNcbR0q1F30w4LG0SjEC3mdAnm5ZZwLJV7S7nlr2iCQv83AHsuar2rGI6IdQ~~&file_name=2019_15+%2b+16_113-2018-TT-BTC.doc",
+      "path": "raw/congbao/27958/2019_15---16_113-2018-TT-BTC.doc",
+      "sha256": "271def702a6b1cc15531d45abd5a29b82f41dedc8e33563ef7f66dcdc944832d",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32706",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-92-2020-tt-btc-32706.htm",
+  "fetched_at": "2026-12-14T06:56:27.061856576Z",
+  "page_sha256": "81e9354cb01f7987d120f0870a829d6cca8b6b73b095b32493012b92995d2ba7",
+  "attrs": {
+    "Công báo": "1187 + 1188",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "92/2020/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí hòa giải, đối thoại tại Tòa án."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1187-1188-32704.htm",
+  "cong_bao_title": "Công báo số 1187 + 1188 ngày 2020-12-25",
+  "files": [
+    {
+      "name": "2020_1187 + 1188_92-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4m0z9cIKIVlMRhQDCVM7gEC5U7LePn6EaQTi1VEVKBeacgegExsUYvXjmp67of78h9gFx56nVA4xSZR-D-y6vw~~&file_name=2020_1187+%2b+1188_92-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1187 + 1188_92-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4m0z9cIKIVlMRhQDCVM7gPk8ZR5tQKTF-LwLNiXpJRj_MXVa1n0oGv_TV5D3MDdEir6KtFJEUOob4qYHf_fWag~~&file_name=2020_1187+%2b+1188_92-2020-TT-BTC.doc",
+      "path": "raw/congbao/32706/2020_1187---1188_92-2020-TT-BTC.doc",
+      "sha256": "b409ffed3a59b40e8c1b7150a2cdc326dd7acfe3c5e85773bca118fdbeaf16fd",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

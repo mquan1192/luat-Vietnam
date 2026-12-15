@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31344",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2020-tt-bct-31344.htm",
+  "fetched_at": "2026-12-14T07:07:24.749176419Z",
+  "page_sha256": "8e4913c18ee8543adcb46f44ff25c44bc37df22c12e002dcc51ca3d79ccef24e",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/05/2020",
+    "Ngày hiệu lực": "30/06/2020",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "09/2020/TT-BCT",
+    "Trích yếu": "quy định về lộ trình áp dụng cửa khẩu nhập khẩu, xuất khẩu đối với hàng hóa kinh doanh tạm nhập tái xuất, kinh doanh chuyển khẩu, gửi kho ngoại quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-31342.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2020-05-22",
+  "files": [
+    {
+      "name": "2020_591 + 592_09-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJOKEuGms3G20nvaT043FbRAoTfE-0DY3lvFy3FAPTKWy0CcSUu1VQ9ZJB48gBg4l6W7AotJeJtZRNdmjTtqBmQ~~&file_name=2020_591+%2b+592_09-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_591 + 592_09-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJOKEuGms3G20nvaT043Fbfg_I9qQCKGXi5hkO-kBNM90TSeWmiIKtrSw2FMUoHk9dLgmOx_50CBcs4GDW0DEWA~~&file_name=2020_591+%2b+592_09-2020-TT-BCT.doc",
+      "path": "raw/congbao/31344/2020_591---592_09-2020-TT-BCT.doc",
+      "sha256": "75b7ca5e8fcc66e21d93df07f06a0d95144099a6dea871155ad37a2057605b9e",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

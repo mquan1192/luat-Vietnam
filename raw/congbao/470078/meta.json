@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470078",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-116-2026-tt-bca-470078.htm",
+  "fetched_at": "2026-12-14T04:23:25.392734064Z",
+  "page_sha256": "05b95705ee0bc28f1ee09408e765789f1e6a9a8fc8e03fb48504ab219aa964ff",
+  "attrs": {
+    "Công báo": "435",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "116/2026/TT-BCA",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp thi hành Luật Cư trú"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/435-47364.htm",
+  "cong_bao_title": "Công báo số 435 ngày 2026-07-25",
+  "files": [
+    {
+      "name": "2026_435_116/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BHF_k0qUrqPKnSHaKITBO9IXXFX6Vx94bQyIMg7_gCUoTzOIJr3qw7lkObhGM2_EHg~~&file_name=2026_435_116%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/470078/2026_435_116-2026-TT-BCA.docx",
+      "sha256": "d36d84df9d64c3e63a7c9d30fe6fb83c98ca06a024eb3ceeda80ed5a6de48a30",
+      "bytes": 233845,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_435_116/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BC9QcgUuR3mUKUdkfloPKupHo2B0OjA5NBxVsc5zBCyzQehriZLWAHp2ad45laz3Nw~~&file_name=2026_435_116%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

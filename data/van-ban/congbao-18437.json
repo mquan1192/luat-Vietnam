@@ -1116,5 +1116,41 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "120/2017/NĐ-CP",
+      "id": "congbao-25006"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "113/2021/NĐ-CP",
+      "id": "congbao-35006"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "144/2016/QH13",
+      "id": "congbao-19934"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2017/QH14",
+      "id": "congbao-24114"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "128/2025/QH15",
+      "id": "congbao-468688"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2017/QH14",
+      "id": "congbao-24114"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

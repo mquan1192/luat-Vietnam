@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25958",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2018-tt-bgtvt-25958.htm",
+  "fetched_at": "2026-12-14T08:19:21.969920815Z",
+  "page_sha256": "fbe2e1248e79b6195415b6e7819bbd493e48cb69ba4b00c9c804f8f5eea9db3b",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/02/2018",
+    "Ngày hiệu lực": "01/04/2018",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "06/2018/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật vận hành, khai thác và bảo dưỡng hệ thống báo động an ninh tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-25956.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2018-03-03",
+  "files": [
+    {
+      "name": "2018_419 + 420_06-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSqC_NFUz1JlZCLF6IGCYoNTjSqmcIP2FeuxhLYxDaVmPBSi6AA33f09fvFq85FvCOIM4SOmvqCY4mZ6TRJDwVA~~&file_name=2018_419+%2b+420_06-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_419 + 420_06-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSqC_NFUz1JlZCLF6IGCYoECkYhQMwwj3alXtXAY015pSVo-fM5WsDCgL6zWTDYyRbPMFB45yFBqg4NOV8I-EPQ~~&file_name=2018_419+%2b+420_06-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/25958/2018_419---420_06-2018-TT-BGTVT.doc",
+      "sha256": "246166cdfccf65ab73e2698f1a6b39489d90f7efbe59de49d14226c400647389",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

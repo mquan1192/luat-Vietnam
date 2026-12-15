@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-03-2014-ttlt-ttcp-bnv-13114.htm",
+  "fetched_at": "2026-12-14T14:56:16.081075536Z",
+  "page_sha256": "920864a864e12d2b8e554f2990bb01b2e86365f0d207cec347a9768a629c67e7",
+  "attrs": {
+    "Công báo": "883 + 884",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "08/09/2014",
+    "Ngày hiệu lực": "01/11/2014",
+    "Người ký": "TRẦN ANH TUẤN - LÊ TIẾN HÀO",
+    "Số, ký hiệu": "03/2014/TTLT-TTCP-BNV",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thanh tra tỉnh, thành phố trực thuộc Trung ương, Thanh tra huyện, quận, thị xã, thành phố thuộc tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-13112.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2014-09-29",
+  "files": [
+    {
+      "name": "2014_883 + 884-03_2014_TTLT-TTCP-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP808g83QYde2tm265sQdY8ZwqdiBphLkRhWu_h-WuwuRUhfGBPeD3f9-uJxP8ZQHkk9v9ZrYz60ahYQukeQAeA~~&file_name=2014_883+%2b+884-03_2014_TTLT-TTCP-BNV.pdf",
+      "path": "raw/congbao/13114/2014_883---884-03_2014_TTLT-TTCP-BNV.pdf",
+      "sha256": "31872ddfaf8669c367979090d136c3e3f7f1bc3914e0bf1f3befb1c33d75b794",
+      "bytes": 363566,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6512",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2013-tt-btnmt-6512.htm",
+  "fetched_at": "2026-12-14T13:25:03.978934297Z",
+  "page_sha256": "778df167daa2c39fa6fb270dd380a49a8d10d373ccb528d473187be0cc3cdf61",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/06/2013",
+    "Ngày hiệu lực": "05/08/2013",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "13/2013/TT-BTNMT",
+    "Trích yếu": "quy định quy trình kỹ thuật và định mức kinh tế - kỹ thuật trong phát hiện sinh vật biến đổi gen bằng phương pháp phân tích định tính, định lượng axít deoxyribonucleic."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-6505.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2013-07-15",
+  "files": [
+    {
+      "name": "2013_415 + 416-13_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRucOdjBkDrTGeB6vs5xOnLjlM7uyBBDstciSCFnz0zciIOgy6Eq0ZsTFaGOtNUVnGU6s6kcSSoMtOl7lxRTDiyA~~&file_name=2013_415+%2b+416-13_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/6512/2013_415---416-13_2013_TT-BTNMT.pdf",
+      "sha256": "a5c62d09c63f2f2f797660bc3c1111be5aa56650005053dd2b62bafe11b716f8",
+      "bytes": 682720,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

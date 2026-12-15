@@ -1035,5 +1035,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "133/2026/NĐ-CP",
+      "id": "congbao-469331"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "81/2013/NĐ-CP",
+      "id": "congbao-949"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "134/2013/NĐ-CP",
+      "id": "congbao-8829"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

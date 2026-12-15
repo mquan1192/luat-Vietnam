@@ -7,6 +7,8 @@ ngay_ban_hanh: 2023-01-30
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-40245.htm
 fetched_at: 2026-12-13T05:55:00.616290134+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 02/VBHN-VPQH: hợp nhất Luật Quy hoạch.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:55:00.616290134+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Quy hoạch. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

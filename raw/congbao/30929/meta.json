@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30929",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-btc-30929.htm",
+  "fetched_at": "2026-12-14T07:10:02.287496788Z",
+  "page_sha256": "b0b04b023bda64176f7c17dd344d8be16cd9db97f60ce73739330036afc306b4",
+  "attrs": {
+    "Công báo": "315 + 316",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/03/2020",
+    "Ngày hiệu lực": "20/04/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "13/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 13/2015/TT-BTC ngày 30 tháng 01 năm 2015 quy định về kiểm tra, giám sát, tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có yêu cầu bảo vệ quyền sở hữu trí tuệ; kiểm soát hàng giả và hàng hóa xâm phạm quyền sở hữu trí tuệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/315-316-30928.htm",
+  "cong_bao_title": "Công báo số 315 + 316 ngày 2020-03-28",
+  "files": [
+    {
+      "name": "2020_315 + 316_13-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz5-2Nfwt2auNsfJ73NxlNIQwixw0Jh8qjr39sUOEHYIl5mSRliZ7o2xhNnfVdoEbW83go0de5j0JzXZpdkzByw~~&file_name=2020_315+%2b+316_13-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_315 + 316_13-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz5-2Nfwt2auNsfJ73NxlNGIobd0t-hf6CELUKwUMbWJCGfNJMuy1nA54cZuNa2xtdWIvqrikZ8fyOM-3P4QfMQ~~&file_name=2020_315+%2b+316_13-2020-TT-BTC.doc",
+      "path": "raw/congbao/30929/2020_315---316_13-2020-TT-BTC.doc",
+      "sha256": "cf117bddda1b7af9024748732db83cc1f3cbb6aed2dfd9aca2dbb92856ea6399",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

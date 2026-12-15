@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19142",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2015-tt-bgtvt-19142.htm",
+  "fetched_at": "2026-12-14T11:38:22.987009146Z",
+  "page_sha256": "f2737fdc32a59ffc0d56ffd56f5e442d658df51cdd9f1ddb11323e0f5910c421",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "15/03/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "93/2015/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật tiêu hao nhiên liệu cho phương tiện thủy tham gia hoạt động tìm kiếm, cứu nạn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-19133.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2016-03-01",
+  "files": [
+    {
+      "name": "93_2015_TT-BGTVT(13683).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyXje9qd39SK1q8PdQ2qpAGQx_NDquNrpmUAoIrnEXmDlCTK89_du4LmKg2blEpDI&file_name=93_2015_TT-BGTVT(13683).pdf",
+      "path": "raw/congbao/19142/93_2015_TT-BGTVT-13683-.pdf",
+      "sha256": "eaa5f3e810f78b8a87397cf4e3f40428d13f3952b6ec8198ac052cd2b26769d2",
+      "bytes": 692245,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

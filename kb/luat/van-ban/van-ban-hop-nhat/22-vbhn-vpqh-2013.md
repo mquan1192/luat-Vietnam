@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-12-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-22-vbhn-vpqh-1248.htm
 fetched_at: 2026-12-13T06:06:27.556212408+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
 ---
 
 # Văn bản hợp nhất số 22/VBHN-VPQH: hợp nhất Pháp lệnh Thẩm phán và Hội thẩm Tòa án nhân dân.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:27.556212408+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Pháp lệnh Thẩm phán và Hội thẩm Tòa án nhân dân. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

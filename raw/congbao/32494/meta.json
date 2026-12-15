@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32494",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2020-tt-bgddt-32494.htm",
+  "fetched_at": "2026-12-14T06:56:52.734012168Z",
+  "page_sha256": "9ee18a33c7d5a0c4cadd2c7190859b1e7f8f83a0dc341dd61e3c895d36cc4671",
+  "attrs": {
+    "Công báo": "1109 + 1110",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2020",
+    "Ngày hiệu lực": "28/12/2020",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "45/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế xét tặng Giải thưởng khoa học và công nghệ dành cho giảng viên trẻ và sinh viên trong cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1109-1110-32493.htm",
+  "cong_bao_title": "Công báo số 1109 + 1110 ngày 2020-11-28",
+  "files": [
+    {
+      "name": "2020_1109 + 1110_45-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcL4kTe0vCigjYy6vLM-uYbXOu7czyRhYyHikNdhBdhCXPYARpZlQKU7dHx67BJSmLHrzNb34nvwnsLTPF-e21g~~&file_name=2020_1109+%2b+1110_45-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_1109 + 1110_45-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcL4kTe0vCigjYy6vLM-uYRasnV3jbj8wMpuvl5aCqoQ87KgYdqN_CLZD1iRI-oaLzdWIcssN5o3g1ieFzFx8_g~~&file_name=2020_1109+%2b+1110_45-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32494/2020_1109---1110_45-2020-TT-BGDĐT.doc",
+      "sha256": "15494d0929b09dd45bb8c8794eac7820a03f43e3f3f7b033fb98392fc956bc00",
+      "bytes": 1196032,
+      "content_type": "application/msword"
+    }
+  ]
+}

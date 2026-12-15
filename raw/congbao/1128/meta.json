@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1128",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-2433-2010-tt-bng-1128.htm",
+  "fetched_at": "2026-12-14T14:45:05.290677221Z",
+  "page_sha256": "531eb764ae6cfb1ed9e793270eb313020a22cdb33587c573cdc55b5c8502980b",
+  "attrs": {
+    "Công báo": "434 + 435",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2010",
+    "Ngày hiệu lực": "13/08/2010",
+    "Người ký": "ĐÀO VIỆT TRUNG",
+    "Số, ký hiệu": "2433/2010/TT-BNG",
+    "Trích yếu": "hướng dẫn một số quy định về tiêu chuẩn nghiệp vụ thanh tra viên, thẻ thanh tra viên và trang phục Thanh tra Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/434-435-1116.htm",
+  "cong_bao_title": "Công báo số 434 + 435 ngày 2010-07-29",
+  "files": [
+    {
+      "name": "2010_434 + 435-2433_2010_TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyV_tUo0vP0aGjfv91WechGJ_txLFXxRiWZXcNE8mT60n_QCEL_EEmIzkxzetXYxx&file_name=2010_434+%2b+435-2433_2010_TT-BNG.pdf",
+      "path": "raw/congbao/1128/2010_434---435-2433_2010_TT-BNG.pdf",
+      "sha256": "b6a5617a117dfde4bed82375fbc558a648e7a722ab20f2d5cbf866d28f034cbe",
+      "bytes": 279377,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

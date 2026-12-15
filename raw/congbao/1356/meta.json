@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1356",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-230-2012-ttlt-btc-bgtvt-1356.htm",
+  "fetched_at": "2026-12-14T08:55:03.112696310Z",
+  "page_sha256": "256e0104bb434c4d7ae2d98d60beee55bd3b966ac71f0d8c556b2dc1a4adb081",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN HỒNG TRƯỜNG - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "230/2012/TTLT-BTC-BGTVT",
+    "Trích yếu": "hướng dẫn chế độ quản lý, sử dụng, thanh toán, quyết toán Quỹ bảo trì đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-1352.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2013-01-27",
+  "files": [
+    {
+      "name": "2013_55 + 56-230_2012_TTLT-BTC-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkSB3oXdbLzZ7uuhgvLm6V23037YQBEOHSu2hLaNZdFohMiWJu2HSIH63y2KNk0hRNcURCB_CxMUUHmqa2gqPHg~~&file_name=2013_55+%2b+56-230_2012_TTLT-BTC-BGTVT.pdf",
+      "path": "raw/congbao/1356/2013_55---56-230_2012_TTLT-BTC-BGTVT.pdf",
+      "sha256": "b95af3d43ec8c6fe4dec59b6c658821d400f4cc165ce9953fdf340a8354a3797",
+      "bytes": 351993,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

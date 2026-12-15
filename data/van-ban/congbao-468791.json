@@ -1370,5 +1370,22 @@
         "+ Giải trình thuyết minh đối với đề nghị hủy bỏ, sửa đổi APA"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "108/2025/QH15",
+      "id": "congbao-468670"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

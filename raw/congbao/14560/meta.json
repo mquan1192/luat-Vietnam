@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2014-tt-bca-14560.htm",
+  "fetched_at": "2026-12-14T12:45:25.635642235Z",
+  "page_sha256": "967990eda9ac5faf30106aad06aba7982c62627aed8f1987356982dd52bc14f8",
+  "attrs": {
+    "Công báo": "981 + 982",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2014",
+    "Ngày hiệu lực": "15/12/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "50/2014/TT-BCA",
+    "Trích yếu": "quy định về cấp, đổi, cấp lại giấy phép, giấy xác nhận về vũ khí, vật liệu nổ và công cụ hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/981-982-14554.htm",
+  "cong_bao_title": "Công báo số 981 + 982 ngày 2014-11-12",
+  "files": [
+    {
+      "name": "2014_981 + 982-50_2014_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw-Jn1AxSFa6Z9xNdWurfST_Ypr74ujPgfpv-iG9zdYzr3T7HE4HoJ76_S2zfNSIh-8--GZ1Xzfz_5ed0czktiA~~&file_name=2014_981+%2b+982-50_2014_TT-BCA.pdf",
+      "path": "raw/congbao/14560/2014_981---982-50_2014_TT-BCA.pdf",
+      "sha256": "e0945b4790823b8f1f8da48601342d6296567ca77a2f8a35d21ebf5f0b189901",
+      "bytes": 401116,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

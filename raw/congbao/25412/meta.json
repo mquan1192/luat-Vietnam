@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "25412",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2017-tt-bca-25412.htm",
+  "fetched_at": "2026-12-14T08:28:19.724513109Z",
+  "page_sha256": "6c59a55145174a3fb497a92a12f89c1f1fcc8f68389d73b8dbb40d03aac4b740",
+  "attrs": {
+    "Công báo": "31 + 32 , 33 + 34",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "31/12/2017",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "54/2017/TT-BCA",
+    "Trích yếu": "sửa đổi, bổ sung Điều 1 Thông tư số 60/2014/TT-BCA ngày 18 tháng 11 năm 2014 Quy định biểu mẫu sử dụng trong hoạt động thanh tra, giải quyết khiếu nại, tố cáo và tiếp công dân của Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-25411.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2018-01-11",
+  "files": [
+    {
+      "name": "2018_31 + 32_54-2017-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKedSe-yQq_Bb3KCAzqafgYGD4Orvv_ImG1Hw7rwiZnH_M32Rr3H7-2_kO7g6124y4_XIszmqgzLT8d3pBY_NfA~~&file_name=2018_31+%2b+32_54-2017-TT-BCA.pdf"
+    },
+    {
+      "name": "2018_31 + 32_54-2017-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKedSe-yQq_Bb3KCAzqafgdCEmvOiKfS5Exack7AOmNXscSbbu51EaSzKvbtofOQXWv2saVC7bqAnXW3VrW7MIQ~~&file_name=2018_31+%2b+32_54-2017-TT-BCA.doc",
+      "path": "raw/congbao/25412/2018_31---32_54-2017-TT-BCA.doc",
+      "sha256": "535270425e73fda1f3e623622b1b65021c7d61b6e23fcdb2b6118fdc58d477b0",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_33 + 34_54-2017-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKedSe-yQq_Bb3KCAzqafgW7JPUJjEcKXjp2UwJIubT52bnC3WtGXVhtgQ6-52qbKcBw3yPD9NxdDuM0ONxvqmQ~~&file_name=2018_33+%2b+34_54-2017-TT-BCA.pdf"
+    },
+    {
+      "name": "2018_33 + 34_54-2017-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKedSe-yQq_Bb3KCAzqafgURdrJtMVcF5Y_IaPeWHZ3WSLVz5o0PajHRPxTxTSI-FuZFmjhZU_GTQ8QMF71yzDQ~~&file_name=2018_33+%2b+34_54-2017-TT-BCA.doc",
+      "path": "raw/congbao/25412/2018_33---34_54-2017-TT-BCA.doc",
+      "sha256": "6bfd3a1b872f381be37c4b351110f6b77f65bee295d0393f1a194018f3517854",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12884",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2011-tt-byt-12884.htm",
+  "fetched_at": "2026-12-14T14:08:44.023592650Z",
+  "page_sha256": "1d5a2f8a0bf10deada54ad47ec7ffbf3d6e952c303332227f3c4244f6d427934",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2011",
+    "Ngày hiệu lực": "01/12/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "18/2011/TT-BYT",
+    "Trích yếu": "ban hành các Quy chuẩn kỹ thuât quốc gia đối với thực phẩm bổ sung vi chất dinh dưỡng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-12875.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2011-10-25",
+  "files": [
+    {
+      "name": "2011_535 + 536-18_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB7MLr8mLDF6oZw2FewjTgTMM-FvPw3oqjGUS92wSHALTA7fxeB0P5wP_FbMh-hi8&file_name=2011_535+%2b+536-18_2011_TT-BYT.pdf",
+      "path": "raw/congbao/12884/2011_535---536-18_2011_TT-BYT.pdf",
+      "sha256": "c9bddb5b0de0d5a7c7a855f15cb9228df701c4f3a0827dab6218aaf414ab44ec",
+      "bytes": 261693,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

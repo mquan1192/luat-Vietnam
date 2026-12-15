@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13122",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2014-tt-btp-13122.htm",
+  "fetched_at": "2026-12-14T12:49:24.483212439Z",
+  "page_sha256": "d110c88cbbed0c9f11b6ab26712c01974aa4233e9ac261ed8829ff6049caf42f",
+  "attrs": {
+    "Công báo": "883 + 884",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/09/2014",
+    "Ngày hiệu lực": "10/11/2014",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "18/2014/TT-BTP",
+    "Trích yếu": "hướng dẫn việc bán đấu giá tài sản quy định tại Nghị định số 53/2013/NĐ-CP ngày 18/5/2013 của Chính phủ về thành lập, tổ chức và hoạt động của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-13112.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2014-09-29",
+  "files": [
+    {
+      "name": "2014_883 + 884-18_2014_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO8PKfAiJjVJCjVUw64kNKTcWwzKg9ThxxDVDZeE9OjbTwnfIqNGFmEnChVvzf7Q8&file_name=2014_883+%2b+884-18_2014_TT-BTP.pdf",
+      "path": "raw/congbao/13122/2014_883---884-18_2014_TT-BTP.pdf",
+      "sha256": "1194e7646156744b14bbabb18175d33451ee1cb0ccac31b4109bfaf71835711b",
+      "bytes": 328949,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

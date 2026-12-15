@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "90",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2012-tt-btttt-90.htm",
+  "fetched_at": "2026-12-14T13:37:15.885371223Z",
+  "page_sha256": "308d601ee569542dca4c9dd4e52c8fb386c19acff8bbb4c2e4cfd482aa9df3b2",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2012",
+    "Ngày hiệu lực": "03/02/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "22/2012/TT-BTTTT",
+    "Trích yếu": "quy định về phạm vi dịch vụ bưu chính dành riêng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-22_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHNovoKdgDaFg7ZWrLQvoWfeqcqCGlV6eKSBhYyv6LEzqKpW5fa7o57tvnHWYKcmd&file_name=2013_01%2b02-22_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/90/2013_01-02-22_2012_TT-BTTTT.pdf",
+      "sha256": "034656df513e8fa313e1b0a2b2ab9c5e65e523dbdecc601fec17e4967f9cace9",
+      "bytes": 209873,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

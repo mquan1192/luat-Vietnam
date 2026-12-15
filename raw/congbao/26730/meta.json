@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26730",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2018-tt-bgtvt-26730.htm",
+  "fetched_at": "2026-12-14T08:03:22.343121511Z",
+  "page_sha256": "74b1323e32588d41fc99a1eb12db42585eac8d7dd555c91863b4861cea8a7eee",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "31/2018/TT-BGTVT",
+    "Trích yếu": "quy định về thực hiện đánh giá, chứng nhận an toàn hệ thống đối với đường sắt đô thị"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-26724.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2018-06-20",
+  "files": [
+    {
+      "name": "2018_717 + 718_31-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU4fskQ9uh2emBf8N_z-L8hhA6wUVQQ6R_cIDa6vzyT0YMSqajBdRsE2zQzJxMBMsaBijZLnX2bBQKU_tzp8F_w~~&file_name=2018_717+%2b+718_31-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_717 + 718_31-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU4fskQ9uh2emBf8N_z-L8shOfrpx1oCZlFv5s1vxxpYZ9Zo2SiF7Vt13TDHDKpeWOqTMRsBwMvOjQtKuYg8VGQ~~&file_name=2018_717+%2b+718_31-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26730/2018_717---718_31-2018-TT-BGTVT.doc",
+      "sha256": "2788b33378ecb589a9f15f28828679bb6c3fd5466ac0045251b1aa751dfbf99d",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29739",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2019-tt-byt-29739.htm",
+  "fetched_at": "2026-12-14T07:26:59.039594823Z",
+  "page_sha256": "6791b979290ad1e074bafee6db1522e8085140a9480d5928567d2fd36518e26c",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/08/2019",
+    "Ngày hiệu lực": "15/10/2019",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "21/2019/TT-BYT",
+    "Trích yếu": "hướng dẫn thí điểm về hoạt động y học gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-29738.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2019-10-06",
+  "files": [
+    {
+      "name": "2019_807 + 808_21-2019-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgXKvQwTMzqzi2x0Am46Mkho8IHJqkJtDHSwi1GQ9hlz4KuNcRwJPBEdTYxLFWbuoTXdJulQz8fbwu8xWgOD5yw~~&file_name=2019_807+%2b+808_21-2019-TT-BYT.pdf"
+    },
+    {
+      "name": "2019_807 + 808_21-2019-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgXKvQwTMzqzi2x0Am46Mkl0wiY-BxRDoCtXO4SXCUlGTHoq04YUS0Y2dXOXinHssGTh_KCyuFtnCMlq7BYr6CQ~~&file_name=2019_807+%2b+808_21-2019-TT-BYT.doc",
+      "path": "raw/congbao/29739/2019_807---808_21-2019-TT-BYT.doc",
+      "sha256": "d6b0e65f44ffd2cc9b6608230decb78a2e17c43f61e4636896d9188388356507",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

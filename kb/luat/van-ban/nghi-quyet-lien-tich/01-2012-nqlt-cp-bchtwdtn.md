@@ -7,6 +7,8 @@ ngay_ban_hanh: 2012-12-14
 ngay_hieu_luc: 2013-03-01
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-01-2012-nqlt-cp-bchtwdtn-17541.htm
 fetched_at: 2026-12-14T00:16:02.208705606+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết liên tịch số 01/2012/NQLT/CP- BCHTWĐTN: ban hành Quy chế phối hợp công tác của Chính phủ và Ban Chấp hành Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-14T00:16:02.208705606+00:00
 | Ngày hiệu lực | 01/03/2013 |
 | Người ký | NGUYỄN THIỆN NHÂN - NGUYỄN ĐẮC VINH |
 | Trích yếu | ban hành Quy chế phối hợp công tác của Chính phủ và Ban Chấp hành Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

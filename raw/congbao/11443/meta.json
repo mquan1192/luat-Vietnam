@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11443",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1547-qd-btc-11443.htm",
+  "fetched_at": "2026-12-14T14:31:44.391724728Z",
+  "page_sha256": "195d9c1db6fd91819ebf5637f4e6ae6349d6c293f9325c34fce5615628edc92a",
+  "attrs": {
+    "Công báo": "401+ 402",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/06/2011",
+    "Ngày hiệu lực": "28/06/2011",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "1547/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 42/2011/TT-BTC ngày 25/3/2011 của Bộ Tài chính quy định chế độ quản lý tài chính Quỹ hỗ trợ các hoạt động ngoại giao phục vụ kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-11426.htm",
+  "cong_bao_title": "Công báo số 401+ 402 ngày 2011-07-12",
+  "files": [
+    {
+      "name": "2011_401+ 402-1547_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm38hOsPl6nmamCJakDzed6fBXRETuQJlomCcYqCzeibl9D8ahIefn5VqJk9zaLn6&file_name=2011_401%2b+402-1547_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/11443/2011_401--402-1547_QĐ-BTC.pdf",
+      "sha256": "9d2a6afa68c5a993fd2ba7104adbc69e96aec4a60fef12ae05eb2c314f71e59e",
+      "bytes": 496653,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

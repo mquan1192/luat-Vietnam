@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24023",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2017-tt-btc-24023.htm",
+  "fetched_at": "2026-12-14T09:02:48.109313332Z",
+  "page_sha256": "ab9a29dd1d2f528a36b548fa39cee40466b842d8eaa5cb83ec4a3cbeffa58c3e",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/04/2017",
+    "Ngày hiệu lực": "01/05/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "41/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 20/2017/NĐ-CP ngày 24 tháng 02 năm 2017 của Chính phủ quy định về quản lý thuế đối với doanh nghiệp có giao dịch liên kết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-24020.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2017-06-27",
+  "files": [
+    {
+      "name": "2017_467 + 468_41-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjrr7j2kzCytGfFU6yhh5VhXV1_28RUENraTiBEcLW795gjg2kE2kb6v--p-KxcwruVo8EBg4oyawWk79n42IxQ~~&file_name=2017_467+%2b+468_41-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_467 + 468_41-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjrr7j2kzCytGfFU6yhh5Vqq0Nov_WVXx9m0HQZGSDYlfxZmZBmYESkjg7C5jAT03KWJG0ezQnRMWR0ZoSawKNQ~~&file_name=2017_467+%2b+468_41-2017-TT-BTC.doc",
+      "path": "raw/congbao/24023/2017_467---468_41-2017-TT-BTC.doc",
+      "sha256": "7d5fc734c5478fa1c9fa50135a8c896e1fe16dbceb2288be28552602b089900a",
+      "bytes": 822784,
+      "content_type": "application/msword"
+    }
+  ]
+}

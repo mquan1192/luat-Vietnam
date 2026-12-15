@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13455",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-160-2011-tt-btc-13455.htm",
+  "fetched_at": "2026-12-14T11:50:33.300011026Z",
+  "page_sha256": "200ca7084549a74152e7100da9ee3c5ccc73ec4d31f3129a53e42da0fe1227e7",
+  "attrs": {
+    "Công báo": "613 + 614",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "160/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 56/2007/TT-BTC ngày 08/6/2007 của Bộ Tài chính hướng dẫn chế độ quản lý, cấp phát trang phục; trích lập và sử dụng nguồn kinh phí được trích 2% trên số tiền thực nộp vào Ngân sách nhà nước do Kiểm toán nhà nước phát hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/613-614-13447.htm",
+  "cong_bao_title": "Công báo số 613 + 614 ngày 2011-12-07",
+  "files": [
+    {
+      "name": "2011_613 + 614-160_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZXpFRDhp99OPejZ7DAdZA1bFcUu10LjBUbKhTGRHh55qdWBOZXF7Q3SCw3xQElm2i0wgw39F2BLgh2T9x7JPXQ~~&file_name=2011_613+%2b+614-160_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13455/2011_613---614-160_2011_TT-BTC.pdf",
+      "sha256": "00ea3def2da765b8f9a29a20cdcca0543cdc988c60c5940986798d1bfb47d9ef",
+      "bytes": 365274,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

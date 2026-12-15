@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24964",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2017-tt-btttt-24964.htm",
+  "fetched_at": "2026-12-14T08:31:08.791375508Z",
+  "page_sha256": "e13bb77e7e5507ae92b9db2b74ea7c45a45064931c48357d30fb5b1194e06685",
+  "attrs": {
+    "Công báo": "815 + 816",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/10/2017",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "25/2017/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị trạm lặp thông tin di động E-UTRA FDD - Phần truy nhập vô tuyến”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/815-816-24963.htm",
+  "cong_bao_title": "Công báo số 815 + 816 ngày 2017-11-08",
+  "files": [
+    {
+      "name": "2017_815 + 816_25-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0KNX_XonCoGbbmxRpRckk0MJEQIY4rWbOxh55OJkXW9smj40efs_8XyWCCdK3UW6VfiyeQd3FfyMissn9IE3gg~~&file_name=2017_815+%2b+816_25-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_815 + 816_25-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0KNX_XonCoGbbmxRpRckkzhYmuK2K7ATIZQh3VhM8pYq4dvUPExypnQuC0MOjmzeqLvxbMEsZiWoIzW08ulsfQ~~&file_name=2017_815+%2b+816_25-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24964/2017_815---816_25-2017-TT-BTTTT.doc",
+      "sha256": "7480b9d54bc36d8449fd57f668696ff0ac0a7b9fd6fd6218fe20b4ef3c76d03b",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    }
+  ]
+}

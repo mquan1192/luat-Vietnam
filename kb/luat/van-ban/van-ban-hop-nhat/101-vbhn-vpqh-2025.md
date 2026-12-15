@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-26
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-101-vbhn-vpqh-46009.htm
 fetched_at: 2026-12-13T05:45:51.689405610+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 101/VBHN-VPQH: hợp nhất Bộ luật Hàng hải Việt Nam.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:45:51.689405610+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Đức - Lê Quang Tùng |
 | Trích yếu | hợp nhất Bộ luật Hàng hải Việt Nam. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

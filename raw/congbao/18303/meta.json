@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18303",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2015-tt-byt-18303.htm",
+  "fetched_at": "2026-12-14T11:46:37.942761916Z",
+  "page_sha256": "be9d2b74e83eb54ae8295584dffb20c99548573e23997ffbec85aae1a3a06e13",
+  "attrs": {
+    "Công báo": "1217+1218",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2015",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "44/2015/TT-BYT",
+    "Trích yếu": "ban hành “Danh mục vi chất dinh dưỡng sử dụng trong thực phẩm”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12171218-18297.htm",
+  "cong_bao_title": "Công báo số 1217+1218 ngày 2015-12-23",
+  "files": [
+    {
+      "name": "44_2015_TT-BYT(12879).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqNmdX6NB6r0FIbtO8qaID1ywApxgtbqSqANPG1Ra9fdF_WST9cydmWAFkDojGl8U&file_name=44_2015_TT-BYT(12879).pdf",
+      "path": "raw/congbao/18303/44_2015_TT-BYT-12879-.pdf",
+      "sha256": "efed89ee4da75cdd396bfb48a91b3f6abfe784125af6e0f2f195aa54df85420a",
+      "bytes": 313508,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46586",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2025-tt-bgddt-46586.htm",
+  "fetched_at": "2026-12-14T04:48:29.009861835Z",
+  "page_sha256": "ad1170cd7a641a6a6390e49d4a9885c8aff0778c79a04e073c5e68d81bb05083",
+  "attrs": {
+    "Công báo": "1601 + 1602",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2025",
+    "Ngày hiệu lực": "09/12/2025",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "23/2025/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế thi chọn học sinh giỏi cấp quốc gia ban hành kèm theo Thông tư số 17/2023/TT-BGDĐT ngày 10 tháng 10 năm 2023 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1601-1602-46583.htm",
+  "cong_bao_title": "Công báo số 1601 + 1602 ngày 2025-11-22",
+  "files": [
+    {
+      "name": "2025_1601 + 1602_23-2025-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcXx5boPKo4zD2MI0GpaxXSga9F9M963RFvSGSD47pFB6hyo6KN2yP0a6W6Ajm_a5rhXAA_BFG8OK8ymJHPO4gg~~&file_name=2025_1601+%2b+1602_23-2025-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2025_1601 + 1602_23-2025-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcXx5boPKo4zD2MI0GpaxXWpyQhY77qrTs1MgKIZsBdaNXe7rzHqP0_hEIbhie68BK_JBRE6D6hZ33KbZVJdXzQ~~&file_name=2025_1601+%2b+1602_23-2025-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/46586/2025_1601---1602_23-2025-TT-BGDĐT.doc",
+      "sha256": "f4a4d4a6225408930a5fa2663bd91104681d1c2b7bed34b0a2ded2c045559991",
+      "bytes": 5699072,
+      "content_type": "application/msword"
+    }
+  ]
+}

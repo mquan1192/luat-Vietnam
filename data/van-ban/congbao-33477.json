@@ -880,5 +880,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "11/2012/NĐ-CP",
+      "id": "congbao-5556"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163/2006/NĐ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

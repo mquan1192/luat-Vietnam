@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29354",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2019-tt-btc-29354.htm",
+  "fetched_at": "2026-12-14T07:29:01.658783299Z",
+  "page_sha256": "597e036857e88ece1f38620df6f383412aada40ece41d56e474b74836726a208",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/07/2019",
+    "Ngày hiệu lực": "05/09/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "45/2019/TT-BTC",
+    "Trích yếu": "quy định quản lý tài chính thực hiện Đề án “Hỗ trợ hệ sinh thái khởi nghiệp đổi mới sáng tạo quốc gia đến năm 2025”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-29350.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2019-08-03",
+  "files": [
+    {
+      "name": "2019_611 + 612_45-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTVAo7hUuuZ8tg_Q9sbTG9n2XR99Q-pU-0ewFTGP173IJrUiKNINZppmQCe9NirKqa_xebRb7VOfxOnKTHhxu5w~~&file_name=2019_611+%2b+612_45-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_611 + 612_45-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTVAo7hUuuZ8tg_Q9sbTG9uh4WkXr-j27u__MoW_YO1EA9OE8oBVTsVr5smLUc_847G62Y1qqE5kvfT0Wwl5eyg~~&file_name=2019_611+%2b+612_45-2019-TT-BTC.doc",
+      "path": "raw/congbao/29354/2019_611---612_45-2019-TT-BTC.doc",
+      "sha256": "a32f2f0f2c84ae8c423e34c1ea4c70c9863b7be3a7e68ae5f5dbd542c72c0303",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

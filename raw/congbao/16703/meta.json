@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16703",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-142-2012-tt-btc-16703.htm",
+  "fetched_at": "2026-12-14T09:41:46.549796048Z",
+  "page_sha256": "7ac45cd76a2b336c2d7d4c810284841a0cc6e807f084c19287f896370b507753",
+  "attrs": {
+    "Công báo": "593 + 594",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2012",
+    "Ngày hiệu lực": "06/10/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "142/2012/TT-BTC",
+    "Trích yếu": "ban hành Điều lệ tổ chức và hoạt động của Công ty trách nhiệm hữu hạn một thành viên Xổ số điện toán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/593-594-16701.htm",
+  "cong_bao_title": "Công báo số 593 + 594 ngày 2012-09-16",
+  "files": [
+    {
+      "name": "2012_593 + 594-142_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVBafQ8moZscqI7_jZJ_7uvXLnEtvezYq1-vLHR9KS13n0Imjs3CkilKTxQ1Z3b5uCYTtoMCKe8XfaFG5YiARVA~~&file_name=2012_593+%2b+594-142_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16703/2012_593---594-142_2012_TT-BTC.pdf",
+      "sha256": "eba71a99511587bba830a9aebf1e4eec714d5e51c32432d30e20e740ae39f9a3",
+      "bytes": 315974,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

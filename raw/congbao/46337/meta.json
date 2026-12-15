@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46337",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-88-2025-tt-bca-46337.htm",
+  "fetched_at": "2026-12-14T04:50:37.244699990Z",
+  "page_sha256": "47cd19ac6b455ee8d0486b6edc59dc82df194d86daabe25703e03285f6fc49f9",
+  "attrs": {
+    "Công báo": "1459 + 1460",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/09/2025",
+    "Ngày hiệu lực": "01/10/2025",
+    "Người ký": "Phạm Quốc Hưng - Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "88/2025/TT-BCA",
+    "Trích yếu": "hướng dẫn thực hiện bảo hiểm xã hội bắt buộc đối với sĩ quan, hạ sĩ quan, chiến sĩ Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1459-1460-46336.htm",
+  "cong_bao_title": "Công báo số 1459 + 1460 ngày 2025-10-19",
+  "files": [
+    {
+      "name": "2025_1459 + 1460_88-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGKUIUAl60sLaoRnM0B3rgA_Nlh_-D2f-K1JiEYTmTYqepjj1XFxWB1gG29YYJxnlLPTOv3lK1xwOzJMCcXKfOA~~&file_name=2025_1459+%2b+1460_88-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1459 + 1460_88-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGKUIUAl60sLaoRnM0B3rgHCA0i5oZrKG8EDhFc9of9331lXoIM7ix8HUsdAFMAceh3cXyLaCQe4eFJp5Ivp4Dg~~&file_name=2025_1459+%2b+1460_88-2025-TT-BCA.doc",
+      "path": "raw/congbao/46337/2025_1459---1460_88-2025-TT-BCA.doc",
+      "sha256": "5a4c1560e48387b97a6a76f4b3f9ed1ac04063036afa4a07b99e0b63746a902e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

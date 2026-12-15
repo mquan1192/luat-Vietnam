@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2019-tt-btc-28809.htm",
+  "fetched_at": "2026-12-14T07:34:36.255131571Z",
+  "page_sha256": "3cc238c141f4ccce78a41772053b1e1fc4f3f912adb86cd4da06eeedbdd5c54a",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/03/2019",
+    "Ngày hiệu lực": "01/05/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "12/2019/TT-BTC",
+    "Trích yếu": "quy định chi phí sử dụng ngân quỹ nhà nước của ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-28806.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2019-04-14",
+  "files": [
+    {
+      "name": "2019_383 + 384_12-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrecAxvJltlxf04KS9BfqVzItBaweFSAyc6PQ8ok62QIWeKHQIsi-N2yrsZ9c8oH3KWalcnNBPsxfBvGHTWkZrA~~&file_name=2019_383+%2b+384_12-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_383 + 384_12-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrecAxvJltlxf04KS9BfqVzUQrrUxoYKBqj-viTxj9Hy-U6YmMaLKGNpEZ1q3MUTNH1UGyZavYuE3CG2o-tqW_Q~~&file_name=2019_383+%2b+384_12-2019-TT-BTC.doc",
+      "path": "raw/congbao/28809/2019_383---384_12-2019-TT-BTC.doc",
+      "sha256": "9c811df2ade04053b012d3ad1fc326593e11c7bb2cd3bdba1320fecba3094ec4",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

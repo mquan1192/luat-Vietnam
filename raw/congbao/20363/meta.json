@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20363",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-35-vbhn-nhnn-20363.htm",
+  "fetched_at": "2026-12-14T09:45:22.762358175Z",
+  "page_sha256": "9e8373e167c59ab71e7777118e0d7fb5a93bfa66c2295b90f01b88983836f402",
+  "attrs": {
+    "Công báo": "793 + 794",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "08/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "35/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Thông tư quy định về ủy thác và nhận ủy thác của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/793-794-20355.htm",
+  "cong_bao_title": "Công báo số 793 + 794 ngày 2016-07-31",
+  "files": [
+    {
+      "name": "35_VBHN-NHNN(14908).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR16ADbvGSuyETNi5V5uAO0K8LMmSEN7vTgksEHk5laTevn39Ah1pjmdeEKDbZVayQ&file_name=35_VBHN-NHNN(14908).pdf",
+      "path": "raw/congbao/20363/35_VBHN-NHNN-14908-.pdf",
+      "sha256": "bd0b479fdefe04538ace96e9392c0ef0286791aa07197b91f170f65e2b6c7b13",
+      "bytes": 723651,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

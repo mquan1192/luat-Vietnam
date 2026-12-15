@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42236",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2024-tt-nhnn-42236.htm",
+  "fetched_at": "2026-12-14T05:29:04.896571727Z",
+  "page_sha256": "36d553d69b14dba92d2c176e95604b9b7774754a567badad4edade866b626ef7",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "28/2024/TT-NHNN",
+    "Trích yếu": "quy định về hồ sơ, trình tự, thủ tục chấp thuận những thay đổi, danh sách dự kiến bầu, bổ nhiệm nhân sự của tổ chức tín dụng là hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-42235.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2024-07-18",
+  "files": [
+    {
+      "name": "2024_803 + 804_28-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsNpt3BqSzJUFZtTrUHMi8kr-tE2VZ-plFgalY_odh6GrSUY2o_tGk7I43oBxURW-PuWFZ6lbOoMTxmu0FiUXJw~~&file_name=2024_803+%2b+804_28-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_803 + 804_28-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsNpt3BqSzJUFZtTrUHMi8qn8EYI0ZkQrv2HQD_WHHHp8GfQ_cpPNslH62MTGBAusY-YlRRp4dHw-ZWK3dE3mzQ~~&file_name=2024_803+%2b+804_28-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42236/2024_803---804_28-2024-TT-NHNN.doc",
+      "sha256": "2759c892b3b37d2f1193113742aad7ace02b469139e656012ce57da72d6dc89b",
+      "bytes": 409600,
+      "content_type": "application/msword"
+    }
+  ]
+}

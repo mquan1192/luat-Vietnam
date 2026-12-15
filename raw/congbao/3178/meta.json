@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3178",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-135-2010-tt-btc-3178.htm",
+  "fetched_at": "2026-12-14T14:41:30.633176892Z",
+  "page_sha256": "267006610158b2c58a0d6def550abfee2587dfe5085929f109826aa224459a4e",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/09/2010",
+    "Ngày hiệu lực": "28/10/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "135/2010/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 146/2009/TT-BTC ngày 20/7/2009 hướng dẫn chế độ thu, nộp và quản lý sử dụng lệ phí giải quyết các việc liên quan đến quốc tịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-3169.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2010-10-04",
+  "files": [
+    {
+      "name": "2010_577 + 578-135_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmsYbPEk1GYc2qSTjqrMHrPa-axSSsRZOggbpp3f1KmRXznqNPpzdnEvkUeHPZGrb&file_name=2010_577+%2b+578-135_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3178/2010_577---578-135_2010_TT-BTC.pdf",
+      "sha256": "df4a3547927d59056bc470b9d2d903789315d1ca39452c49d9e2c3029645b228",
+      "bytes": 275419,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

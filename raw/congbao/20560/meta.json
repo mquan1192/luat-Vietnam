@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-95-2016-tt-btc-20560.htm",
+  "fetched_at": "2026-12-14T09:48:22.817674927Z",
+  "page_sha256": "82d6f7524f7582ff353c082089bd3e744beb6594029a67afdf5cf0f7a2180698",
+  "attrs": {
+    "Công báo": "853 + 854 , 855 + 856",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2016",
+    "Ngày hiệu lực": "12/08/2016",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "95/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn về đăng ký thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-20556.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2016-08-12",
+  "files": [
+    {
+      "name": "95_2016_TT-BTC(15084).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP3BcU_RDmWuk1K4LpBdB0gEPaYdvnkFGEbJ__7I66hFARGnAdjKFmwiaFyfi9BV_&file_name=95_2016_TT-BTC(15084).pdf",
+      "path": "raw/congbao/20560/95_2016_TT-BTC-15084-.pdf",
+      "sha256": "5ca511bc88f1413304a6db38d464a75bd627a6b47ec11fa3f9bcdbb935682aa4",
+      "bytes": 2195718,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "95_2016_TT-BTC(15094).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP3BcU_RDmWuk1K4LpBdB0pUs0fcwGPTYBYcznNhOjCUGt9ZpZ-F_sDi8itkMQHoc&file_name=95_2016_TT-BTC(15094).pdf",
+      "path": "raw/congbao/20560/95_2016_TT-BTC-15094-.pdf",
+      "sha256": "f3b60e107a0cd55ea190892d3dc9f19b93cbc09502cb8a1394d1e93d2e4d9199",
+      "bytes": 587144,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

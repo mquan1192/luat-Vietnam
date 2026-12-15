@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2458",
+  "url": "https://congbao.chinhphu.vn/van-ban/so-52-2010-tt-bca-2458.htm",
+  "fetched_at": "2026-12-14T12:49:18.503262409Z",
+  "page_sha256": "92ed0983de2e6cd9483e764f1cd457aca153fdadfb19c2c2a72269ae5fe6f55d",
+  "attrs": {
+    "Công báo": "721+ 722",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "",
+    "Ngày ban hành": "30/11/2010",
+    "Ngày hiệu lực": "",
+    "Người ký": "",
+    "Số, ký hiệu": "52/2010/TT-BCA",
+    "Trích yếu": ""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-5992.htm",
+  "cong_bao_title": "Công báo số 721+ 722 ngày 2010-12-18",
+  "files": [
+    {
+      "name": "2010_721+ 722-52_2010_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCk24hLO-NAhGhHt1mFYAvkLRk21X-G9Fs9BMPWSHi7gLs9LLglM0U8Y4YR5rP3IK&file_name=2010_721%2b+722-52_2010_TT-BCA.pdf",
+      "path": "raw/congbao/2458/2010_721--722-52_2010_TT-BCA.pdf",
+      "sha256": "75599493138f7d9b50fbc854734bea0dae2f84eea2c2cd3e665ef1e4af30c58e",
+      "bytes": 364274,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

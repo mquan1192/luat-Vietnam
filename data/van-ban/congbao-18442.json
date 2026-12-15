@@ -8246,5 +8246,112 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/1999/QH10"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2009/QH12",
+      "id": "vanban-91032"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "01/2010/NQ-HĐTP",
+      "id": "congbao-3942"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "01/2013/NQ-HĐTP",
+      "id": "congbao-9506"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "01/2018/NQ-HĐTP",
+      "id": "congbao-26449"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "01/2021/NQ-HĐTP",
+      "id": "congbao-36361"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "02/2018/NQ-HĐTP",
+      "id": "congbao-26716"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "02/2019/NQ-HĐTP",
+      "id": "congbao-28509"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "03/2019/NQ-HĐTP",
+      "id": "congbao-29051"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "03/2020/NQ-HĐTP",
+      "id": "congbao-33305"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "05/2018/NQ-HĐTP",
+      "id": "congbao-27616"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "05/2019/NQ-HĐTP",
+      "id": "congbao-29459"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "01/2022/NQ-HĐTP",
+      "id": "congbao-37115"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "04/L/CTN",
+      "id": "vanban-1783"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "12/2017/QH14",
+      "id": "vanban-190507"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "144/2016/QH13",
+      "id": "congbao-19934"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "37/2009/QH12",
+      "id": "vanban-91032"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2017/QH14",
+      "id": "congbao-24114"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "86/2025/QH15",
+      "id": "congbao-45528"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2017/QH14",
+      "id": "congbao-24114"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

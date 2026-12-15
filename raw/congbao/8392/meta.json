@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8392",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2158-qd-bnn-pc-8392.htm",
+  "fetched_at": "2026-12-14T13:21:21.273698628Z",
+  "page_sha256": "222be90696cca56f2f0f7acdec3a1803184b381a2500fdec21cb93f8e1a0bc7d",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/09/2013",
+    "Ngày hiệu lực": "23/09/2013",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "2158/QĐ-BNN-PC",
+    "Trích yếu": "về việc ngưng hiệu lực thi hành đối với Thông tư số 38/2013/TT-BNNPTNT."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-8381.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2013-10-04",
+  "files": [
+    {
+      "name": "2013_635 + 636-2158_QĐ-BNN-PC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlH5xc7tLdnMZ_IVf-olvgwxvqs-rvxSwVsx1QGhtkf_70ogODygAs31YUs3MKFIz&file_name=2013_635+%2b+636-2158_Q%c4%90-BNN-PC.pdf",
+      "path": "raw/congbao/8392/2013_635---636-2158_QĐ-BNN-PC.pdf",
+      "sha256": "824a14c15e14cf07e39188c6bd6b929151e3593f40db9cb70a3b6e0c48d2c294",
+      "bytes": 311225,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

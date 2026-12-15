@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2070",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-58-2010-qd-ttg-2070.htm",
+  "fetched_at": "2026-12-14T13:49:03.357469550Z",
+  "page_sha256": "8df0b157103cad1efc76d736b6ba663024c37181fac0aa1ffb9871609a1cd0c2",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/09/2010",
+    "Ngày hiệu lực": "10/11/2010",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "58/2010/QĐ-TTg",
+    "Trích yếu": "về việc ban hành \"Điều lệ trường đại học\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-3267.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2010-10-08",
+  "files": [
+    {
+      "name": "2010_583 + 584-58_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBGjnSLNiHzzS58Qr-id7Ghu6e5y3i6Om1GU-YMvdQ-atJMcsl_opzSpq_0HEvoQa&file_name=2010_583+%2b+584-58_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2070/2010_583---584-58_2010_QĐ-TTg.pdf",
+      "sha256": "5f032d6218c8e220ded5148fb0e8b328ff16d84457e313f78c918ff76e2007b4",
+      "bytes": 450588,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

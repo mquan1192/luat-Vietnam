@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20479",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-28-vbhn-nhnn-20479.htm",
+  "fetched_at": "2026-12-14T11:19:20.834450926Z",
+  "page_sha256": "1ac0397d2897eca2e9607d6fc6c8645bfa801e7b5ec1e3de989ab8e54cf41460",
+  "attrs": {
+    "Công báo": "823 + 824",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "28/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Thông tư quy định về việc mua, bán và xử lý nợ xấu của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-20477.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2016-08-04",
+  "files": [
+    {
+      "name": "28_VBHN-NHNN(15008).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVOpVbFnUHe-rpZYfq8Z71sZjYwwp-bj4iQNb8bGyXl_EyxK0P4OCtupjrCH2oifs&file_name=28_VBHN-NHNN(15008).pdf",
+      "path": "raw/congbao/20479/28_VBHN-NHNN-15008-.pdf",
+      "sha256": "f38963284112cd36666eff8a5db1d46c9b7480b6610bd766c9de426f0dbf04e2",
+      "bytes": 1125753,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

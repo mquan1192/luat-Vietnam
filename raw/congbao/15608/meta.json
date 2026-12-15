@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15608",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2014-tt-nhnn-15608.htm",
+  "fetched_at": "2026-12-14T12:37:03.569466608Z",
+  "page_sha256": "9753eac23deeb90173a4fb4bd1fa9153c597aa3208ea559249b97f597de6527c",
+  "attrs": {
+    "Công báo": "1171+1172",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "40/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn việc ký quỹ và quản lý tiền ký quỹ của doanh nghiệp cho thuê lại lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11711172-15602.htm",
+  "cong_bao_title": "Công báo số 1171+1172 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1171+1172-40_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVSvEc9atYQFGUjO5I7LCbKCn4qrPkTAFZjejqZVc-pZQRTvwSkDWbBpQyfXsaApUh3kp5vLpDXQwD6_B27DrbA~~&file_name=2014_1171%2b1172-40_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/15608/2014_1171-1172-40_2014_TT-NHNN.pdf",
+      "sha256": "78a59d1b61bd3b54134c8771119b72e548bfc441a0f3980ad59bf27e30df2509",
+      "bytes": 303471,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

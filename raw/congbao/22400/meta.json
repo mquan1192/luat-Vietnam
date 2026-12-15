@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "22400",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2017-tt-bgtvt-22400.htm",
+  "fetched_at": "2026-12-14T09:10:58.395673635Z",
+  "page_sha256": "4908eea2e8b6dac78ddfeebcc277dfe6637f5f0d6918bf748d4993d101098c9b",
+  "attrs": {
+    "Công báo": "183 + 184 , 185 + 186",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/01/2017",
+    "Ngày hiệu lực": "15/03/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "03/2017/TT-BGTVT",
+    "Trích yếu": "quy định nội dung, chương trình đào tạo thuyền viên, người lái phương tiện thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-22399.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2017-03-14",
+  "files": [
+    {
+      "name": "03_2017_TT-BGTVT(16922).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvTtqzul0b1dXY_-_oGQohuv55cUGlR8VKTfSwatF59R8pezMmXMkqfXM964sed5J&file_name=03_2017_TT-BGTVT(16922).pdf",
+      "path": "raw/congbao/22400/03_2017_TT-BGTVT-16922-.pdf",
+      "sha256": "6a35e94296a5b21558240810a7b267027e8e99b5ef08ef1519a037afc33ff073",
+      "bytes": 1327083,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "03_2017_TT-BGTVT(16924).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvTtqzul0b1dXY_-_oGQohhqGHgNk8QNsncwSI52RksEqrhpauj_poTRGcwXYJpe0&file_name=03_2017_TT-BGTVT(16924).pdf",
+      "path": "raw/congbao/22400/03_2017_TT-BGTVT-16924-.pdf",
+      "sha256": "105d8a084838238b3eba82a4add2a203909e5793ba6f4ea2d58b9fede8c200bd",
+      "bytes": 540762,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

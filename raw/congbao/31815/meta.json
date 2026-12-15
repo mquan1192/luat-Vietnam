@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31815",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2020-tt-bgtvt-31815.htm",
+  "fetched_at": "2026-12-14T07:03:06.088552723Z",
+  "page_sha256": "5dac4c5b4ced9171fd52bf4817622eda1a6aad2b9409f99b3f0461e4bb067419",
+  "attrs": {
+    "Công báo": "823 + 824",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2020",
+    "Ngày hiệu lực": "15/09/2020",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "15/2020/TT-BGTVT",
+    "Trích yếu": "quy định về hoạt động của trạm thu phí dịch vụ sử dụng đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-31813.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2020-08-12",
+  "files": [
+    {
+      "name": "2020_823 + 824_15-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR16I6i3IFWjMhZ5UrDzLB0GlYIjFEPPXNSbrRUa6EWq8Duy8umSVC2-5nXRWTmJd31F7ucsY1IZSFCrRI9kyheQ~~&file_name=2020_823+%2b+824_15-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_823 + 824_15-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR16I6i3IFWjMhZ5UrDzLB0FiAG7jabQAmV1Gf1WfYW780sqyJcmZnfuB7Fb3CRRDdlkao2vR2TwvdkhS0uuMCpQ~~&file_name=2020_823+%2b+824_15-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/31815/2020_823---824_15-2020-TT-BGTVT.doc",
+      "sha256": "28992b44450f3be3f00dfe67e518a6de21957c2778bdbca4da6158ce9f44841c",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "5632",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2014-tt-bgtvt-5632.htm",
+  "fetched_at": "2026-12-14T09:35:08.075066474Z",
+  "page_sha256": "7fb051e97679d6b837ff0e501a07157a45485e7748688806a3e12696b13e9aa0",
+  "attrs": {
+    "Công báo": "199 + 200 , 201 + 202 , 203 + 204 , 205 + 206",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2014",
+    "Ngày hiệu lực": "05/02/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "76/2014/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật trong lĩnh vực cung ứng dịch vụ công ích bảo đảm an toàn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/199-200-5630.htm",
+  "cong_bao_title": "Công báo số 199 + 200 ngày 2015-02-10",
+  "files": [
+    {
+      "name": "2015_199 + 200-76_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx1NbxsQ7hz05zxo0y3MERJ-ZzH-6wQzBTHdjlJ9xwex0O0UYH8A8kcpqgX_DqzxsoLJk-myqwDRp6DuzGoHDlQ~~&file_name=2015_199+%2b+200-76_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/5632/2015_199---200-76_2014_TT-BGTVT.pdf",
+      "sha256": "99ee96de4a285a9cfa5e3c66642e7b46422d379de159fddd074c6b82cbe07220",
+      "bytes": 1236383,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_201 + 202-76_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtQDgPIxjGdbMki5S4201gnYs72lW_inWoGJN_kaCIFjN9LUY8Ek0DfmBAM9jOYDqzcV_WllkyXmCxON9IsQRcw~~&file_name=2015_201+%2b+202-76_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/5632/2015_201---202-76_2014_TT-BGTVT.pdf",
+      "sha256": "e946df2ada3e7008fb2d53d70cd6ab1827424a39708ae34123569857e86e33fa",
+      "bytes": 6964945,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_203 + 204-76_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtQDgPIxjGdbMki5S4201gu4EjYYfM6kABCTnj0R4CE7Z7kQrp12khOngYMG79uuKx4WPQl3tEMGhkkASnj6i_Q~~&file_name=2015_203+%2b+204-76_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/5632/2015_203---204-76_2014_TT-BGTVT.pdf",
+      "sha256": "84c37ec4e74881c1b16b229b876a8edf9ce913d43dbd7c2939d34773dc695a9b",
+      "bytes": 6369236,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_205 + 206-76_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR8yUcsvHZUwKPsldhUKXrtImRaYDA9fk8SVCHt9TEIgobu6C0CwdOzJDhzT1gPC70pw8f8OUvwSIOW-eJ1nnfQ~~&file_name=2015_205+%2b+206-76_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/5632/2015_205---206-76_2014_TT-BGTVT.pdf",
+      "sha256": "e5b6c29de957ec9034901e73e54b4f1bacdf917aa1290d5bff177a5bdc6a35ad",
+      "bytes": 1216794,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

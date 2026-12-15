@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24731",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2017-tt-bgddt-24731.htm",
+  "fetched_at": "2026-12-14T08:35:01.217795277Z",
+  "page_sha256": "fa46a9d269ce9515f76efddf84bcc266b8c09b9feaaa53f9d8eec98fc21f1866",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2017",
+    "Ngày hiệu lực": "23/10/2017",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "21/2017/TT-BGDĐT",
+    "Trích yếu": "quy định ứng dụng công nghệ thông tin trong hoạt động bồi dưỡng, tập huấn qua mạng Internet cho giáo viên, nhân viên và cán bộ quản lý giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-24728.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2017-09-26",
+  "files": [
+    {
+      "name": "2017_707 + 708_21-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRji721wIzXgK5CA1gjKhhAGDKW_BlnsJ-a0QuD1VAoU8Xo7UQ76yBAUXpnJgGLPL0LcA0GD8pKmYUXx1YF9k1ZQ~~&file_name=2017_707+%2b+708_21-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_707 + 708_21-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRji721wIzXgK5CA1gjKhhAIfxJCW2Gk9fa4wl7AhDEKm3SB9tMWesQBFhOkl-xfAR5u2-oBjuF64Z7sAuN-lykQ~~&file_name=2017_707+%2b+708_21-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/24731/2017_707---708_21-2017-TT-BGDĐT.doc",
+      "sha256": "5578fd1f373ced6eb384a1dd46d943bade42d132ff81bf1d82b02ff49320a0d4",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

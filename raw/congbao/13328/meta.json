@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13328",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2014-tt-nhnn-13328.htm",
+  "fetched_at": "2026-12-14T11:35:35.361643115Z",
+  "page_sha256": "cf9893b116858b4c9a8f85e61b698d85b3683a08da2975da517e23ef172cf1ba",
+  "attrs": {
+    "Công báo": "891 + 892",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2014",
+    "Ngày hiệu lực": "01/11/2014",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "25/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn thủ tục đăng ký, đăng ký thay đổi khoản vay nước ngoài của doanh nghiệp không được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-13325.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2014-10-03",
+  "files": [
+    {
+      "name": "2014_891 + 892-25_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgf3w97unSHv_Af-F-MZHnF8dTZi1_BLQRq92XD4j6C67YVhnb53sh9YTFG-y2zhERiiZNVy2F6Ovgn2kUqarkA~~&file_name=2014_891+%2b+892-25_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/13328/2014_891---892-25_2014_TT-NHNN.pdf",
+      "sha256": "4e5b70ef8ec81693d5c587b08c13854400ab220a66b623fa09c5a77d96a8499a",
+      "bytes": 515301,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

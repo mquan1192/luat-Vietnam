@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14203",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2011-tt-bvhttdl-14203.htm",
+  "fetched_at": "2026-12-14T13:55:35.627215321Z",
+  "page_sha256": "bd1e7f5be9ac75d76849da53b97d8075b4dd5f4e9571df5ca596de0357ad56e3",
+  "attrs": {
+    "Công báo": "133 + 134",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "14/02/2012",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "23/2011/TT-BVHTTDL",
+    "Trích yếu": "quy định thu thập, xử lý thông tin về gia đình và phòng, chống bạo lực gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/133-134-14191.htm",
+  "cong_bao_title": "Công báo số 133 + 134 ngày 2012-01-28",
+  "files": [
+    {
+      "name": "2012_133 + 134-23_2011_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJrPF1cfYDpaBrj6aBQzc0R6PPTc2FX2ob4xHQmc-YjlG4qePq2jof9onsVdoh3bP4zpJTDKMd3SFpXkeNFk5Lg~~&file_name=2012_133+%2b+134-23_2011_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/14203/2012_133---134-23_2011_TT-BVHTTDL.pdf",
+      "sha256": "c8a0934f407c405213355cbe5e6f82eee39fd92585c01deb9579277a3c932aa5",
+      "bytes": 711835,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

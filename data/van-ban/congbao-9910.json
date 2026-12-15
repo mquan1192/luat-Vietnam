@@ -419,5 +419,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "18/2020/NĐ-CP",
+      "id": "congbao-30708"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "84/2017/NĐ-CP",
+      "id": "congbao-24301"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

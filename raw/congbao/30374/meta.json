@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30374",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2019-tt-nhnn-30374.htm",
+  "fetched_at": "2026-12-14T07:13:32.076659819Z",
+  "page_sha256": "242411283bd22fadc9f26cf6b59bfe447d99bfc2ae66ab9c112d1ab2bb2e0c78",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "20/02/2020",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "36/2019/TT-NHNN",
+    "Trích yếu": "quy định quản lý và sử dụng Quỹ thực hiện chính sách tiền tệ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-30372.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2020-01-11",
+  "files": [
+    {
+      "name": "2020_31 + 32_36-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ5o_OiNwPBaxdOOr3UmUCjRZzptJvdwhJl7_l0adi51noG-SbCiQzjjrAWDJxTRXYMe8y_IMQFHos-YoQ-bATw~~&file_name=2020_31+%2b+32_36-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_31 + 32_36-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ5o_OiNwPBaxdOOr3UmUCns2D3KE-Iw7aCuIH8h8vkUT2IglqKxk25AxIJtUBYzVwy0q60SSXrjSKVOZqFr-dw~~&file_name=2020_31+%2b+32_36-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30374/2020_31---32_36-2019-TT-NHNN.doc",
+      "sha256": "413f56770a20fe438fd7b796ace9fba5f98b7b7b3b24ec99a91ff05e14621f9c",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

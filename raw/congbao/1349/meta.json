@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1349",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-bnnptnt-1349.htm",
+  "fetched_at": "2026-12-14T13:34:30.884009042Z",
+  "page_sha256": "d7eb489aeac2145f18b2b671cdabc607552ed38e1cf6c30f6c5b2de851093a1c",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2013",
+    "Ngày hiệu lực": "20/02/2013",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "02/2013/TT-BNNPTNT",
+    "Trích yếu": "quy định phân tích nguy cơ và quản lý an toàn thực phẩm theo chuỗi sản xuất kinh doanh nông lâm thủy sản và muối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-1331.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_53 + 54-02_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYbvIhCBGobZexcHv6t5VqZiYuyfq27FwBLUG8leSmTa_HFs324pU_NdQuD07gdIJ&file_name=2013_53+%2b+54-02_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1349/2013_53---54-02_2013_TT-BNNPTNT.pdf",
+      "sha256": "f41bac6972209f9fc96a25126019338b6b625f10aa2c304038dd338ead381333",
+      "bytes": 322878,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

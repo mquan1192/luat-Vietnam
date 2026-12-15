@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40537",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2023-tt-btc-40537.htm",
+  "fetched_at": "2026-12-14T05:45:15.025587391Z",
+  "page_sha256": "4ea4daba358346c3e923afceb01589cb9fbbba4f8b9ba50d67de29e78f3e200e",
+  "attrs": {
+    "Công báo": "1271 + 1272",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2023",
+    "Ngày hiệu lực": "25/12/2023",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "68/2023/TT-BTC",
+    "Trích yếu": "bãi bỏ 04 Thông tư do Bộ trưởng Bộ Tài chính ban hành liên quan đến việc quản lý tài chính trong lĩnh vực ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1271-1272-40534.htm",
+  "cong_bao_title": "Công báo số 1271 + 1272 ngày 2023-11-30",
+  "files": [
+    {
+      "name": "2023_1271 + 1272_68-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV5rZK8wBL1cnmczL8DnsRUBLT8ukeyp1Pf9uZ62FiPNV-KRXCh7a3KWvWZAPS_Uyv9j_U9oYAthTLGvYaP-XVw~~&file_name=2023_1271+%2b+1272_68-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1271 + 1272_68-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV5rZK8wBL1cnmczL8DnsRZcXZn-4xOFyFEgKDJAEaoJEPB8CtMu_6GGjBPjEc8cHzNzCWJ8NCRC7wCzaClXo6g~~&file_name=2023_1271+%2b+1272_68-2023-TT-BTC.doc",
+      "path": "raw/congbao/40537/2023_1271---1272_68-2023-TT-BTC.doc",
+      "sha256": "a7333f5ed00805c9dc3f6ef81741ffd0057701efe491ccbe3d584909eed37c11",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469919",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-96-2026-tt-bca-469919.htm",
+  "fetched_at": "2026-12-14T04:25:34.256905101Z",
+  "page_sha256": "e6e0a848e76cbd41221e612cee6fa6c3eed869be4a5e7a0f6c23e1f13b7d3632",
+  "attrs": {
+    "Công báo": "392",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "96/2026/TT-BCA",
+    "Trích yếu": "ban hành Nội quy cơ sở giam giữ phạm nhân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/392-47312.htm",
+  "cong_bao_title": "Công báo số 392 ngày 2026-07-13",
+  "files": [
+    {
+      "name": "2026_392_96/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3YjjDbcjmd9u0ZD5CI1RRnSBeH4hk0JxX0OY_Cx3TN9fGcWVOB0JCtRe77UoHtPQDdA~~&file_name=2026_392_96%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469919/2026_392_96-2026-TT-BCA.docx",
+      "sha256": "862de799f690ce6069f13f738f90fe85be9c897669d22096cd612896df310396",
+      "bytes": 69817,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_392_96/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3YrzpispW4bGvCG3QfdjbSrgU6ZM_JNZZ4r-FtRb8uzTgYT8M4ytU6zl37p3giL22Ng~~&file_name=2026_392_96%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

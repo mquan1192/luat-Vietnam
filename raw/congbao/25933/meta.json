@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25933",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-btc-25933.htm",
+  "fetched_at": "2026-12-14T08:20:40.934725512Z",
+  "page_sha256": "05d70b285450c77634116a00fb40a3f65e6f31af43f83f5fd6251d42e4a6dc34",
+  "attrs": {
+    "Công báo": "413 + 414",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/01/2018",
+    "Ngày hiệu lực": "05/03/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "04/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý và sử dụng tiền dịch vụ môi trường rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/413-414-25932.htm",
+  "cong_bao_title": "Công báo số 413 + 414 ngày 2018-02-28",
+  "files": [
+    {
+      "name": "2018_413 + 414_04-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRGsOt9BaWQO6-BzlFnbbYbcylkuG02xhOqo9gxvUp7xFh_HK5jL47ys7A2J0xXw_TtycMgJGJMRc4d_UNs4BlA~~&file_name=2018_413+%2b+414_04-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_413 + 414_04-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRGsOt9BaWQO6-BzlFnbbYZpW9UsruN_Oq0y1D-p_IAkXcbU8arAwNApcjLUNPAQJyBXloFVrDN6j5h4X4tUTsA~~&file_name=2018_413+%2b+414_04-2018-TT-BTC.doc",
+      "path": "raw/congbao/25933/2018_413---414_04-2018-TT-BTC.doc",
+      "sha256": "dc86ae9829996ab86a5d7d5130b38ea2ba31a0a7a391e8167eaa367d687e31f3",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15614",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2012-tt-nhnn-15614.htm",
+  "fetched_at": "2026-12-14T08:21:41.679835669Z",
+  "page_sha256": "36ce5a21a9fe8b55e0ba1ae91d1f2115a02569a1efa428d87b7cc46a6e0f22ba",
+  "attrs": {
+    "Công báo": "341 + 342",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/04/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "09/2012/TT-NHNN",
+    "Trích yếu": "quy định việc sử dụng các phương tiện thanh toán để giải ngân vốn cho vay của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/341-342-15610.htm",
+  "cong_bao_title": "Công báo số 341 + 342 ngày 2012-04-22",
+  "files": [
+    {
+      "name": "2012_341 + 342-09_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJFZCkHlFtNfbxzaABxftoEb3eHxXh_4lsaEkH5YrWexNibsLja461pMuWx0bMWpWIhGQMIONs1NsWidCkD6rLw~~&file_name=2012_341+%2b+342-09_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/15614/2012_341---342-09_2012_TT-NHNN.pdf",
+      "sha256": "1c48349d3b6b1a128fed8335f48019d3b427df3e7e84ea50a7c9f45e0c801d06",
+      "bytes": 218277,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

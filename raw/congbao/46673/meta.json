@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46673",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2025-tt-bnnmt-46673.htm",
+  "fetched_at": "2026-12-14T04:47:23.182041553Z",
+  "page_sha256": "d102c78474023f42fac8fb0a0dc1bee6ef4bcecec2276b9eae68f47278faaf36",
+  "attrs": {
+    "Công báo": "1649 + 1650",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "Trần Đức Thắng",
+    "Số, ký hiệu": "63/2025/TT-BNNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật giám sát ngập lụt bằng công nghệ viễn thám."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1649-1650-46672.htm",
+  "cong_bao_title": "Công báo số 1649 + 1650 ngày 2025-12-07",
+  "files": [
+    {
+      "name": "2025_1649 + 1650_63-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjQQSvwfXEjojDggTH-7KzEusOLXlWxzItBp6OzE65Pl1YHlU3ZwQyjqXIJx5jOXK2KgHJzoRgZHh7c1mYaywow~~&file_name=2025_1649+%2b+1650_63-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1649 + 1650_63-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjQQSvwfXEjojDggTH-7KzKu_3KXfQAm4wd2dtLNLg5wxMYjfoG4owsCpZg_vDyI5QDPE8DYnrlMRq1oaWrLZYg~~&file_name=2025_1649+%2b+1650_63-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/46673/2025_1649---1650_63-2025-TT-BNNMT.doc",
+      "sha256": "c1f101c207623cc48ecac19709cb90cee7563eda46308d8369c2ffa367401bce",
+      "bytes": 2784768,
+      "content_type": "application/msword"
+    }
+  ]
+}

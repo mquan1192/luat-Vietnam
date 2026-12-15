@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22370",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2016-tt-btnmt-22370.htm",
+  "fetched_at": "2026-12-14T09:19:44.809354513Z",
+  "page_sha256": "8d247f44bb592c4efe049a1ed637f0c060eba2f0317b8970f733b480000e1cd2",
+  "attrs": {
+    "Công báo": "175 + 176",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "10/02/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "43/2016/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về thu thập, thành lập tài liệu nguyên thủy trong điều tra cơ bản địa chất về khoáng sản và thăm dò khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/175-176-22365.htm",
+  "cong_bao_title": "Công báo số 175 + 176 ngày 2017-03-06",
+  "files": [
+    {
+      "name": "43_2016_TT-BTNMT(16893).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs1uCEzgNE8W1f6zk3RrL98929xNP1ghVXgglOuuDjMJDUkL1XfC_l8LcU-_Wgx1R&file_name=43_2016_TT-BTNMT(16893).pdf",
+      "path": "raw/congbao/22370/43_2016_TT-BTNMT-16893-.pdf",
+      "sha256": "cecd0b4a9a0c7051ad81dc2a8af9521f26728041b3e1a9aec9c4f4014a0ec0d8",
+      "bytes": 776247,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

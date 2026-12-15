@@ -1141,5 +1141,16 @@
         "- Các mục đánh dấu (2): Không áp dụng cho các tổ chức, cá nhân đăng ký sử dụng dịch vụ thu tín hiệu truyền hình nước ngoài trực tiếp từ vệ tinh qua doanh nghiệp làm đầu mối thiết lập hệ thống thiết bị thu tín hiệu truyền hình nước ngoài trực tiếp từ vệ tinh."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "126/2025/QH15",
+      "id": "congbao-468687"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43323",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2024-tt-bca-43323.htm",
+  "fetched_at": "2026-12-14T05:17:18.789636024Z",
+  "page_sha256": "65963e182b00aa6601246b89fe2da322001108a4814340a249e25725921832a8",
+  "attrs": {
+    "Công báo": "1337 + 1338",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2024",
+    "Ngày hiệu lực": "15/01/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "90/2024/TT-BCA",
+    "Trích yếu": "quy định kiểm tra nhà nước và đánh giá sự phù hợp chất lượng sản phẩm, hàng hóa có khả năng gây mất an toàn trong sản xuất, nhập khẩu thuộc trách nhiệm quản lý của Bộ Công an."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1337-1338-43321.htm",
+  "cong_bao_title": "Công báo số 1337 + 1338 ngày 2024-12-14",
+  "files": [
+    {
+      "name": "2024_1337 + 1338_90-2024-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGWLOvVm9ObSR2F1_7_o7m5Ng-Q9FRD19oCP10MWJDt7q5zqXdXsVrdmUYb1GzrIqe-XgBtvFRZEs5FH2-QWwJg~~&file_name=2024_1337+%2b+1338_90-2024-TT-BCA.pdf"
+    },
+    {
+      "name": "2024_1337 + 1338_90-2024-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGWLOvVm9ObSR2F1_7_o7mzWBDyGVbXI1IqPkNhZtChwnugvd-WgxgF7GJSAZ5nLIYtL43oxo0H7O91DUnNblUQ~~&file_name=2024_1337+%2b+1338_90-2024-TT-BCA.doc",
+      "path": "raw/congbao/43323/2024_1337---1338_90-2024-TT-BCA.doc",
+      "sha256": "1a409a72e6e4529b26471521a5b35c0c58d14f71449c8258345fb1573ec60076",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

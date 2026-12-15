@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4766",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-12-2014-qd-ttg-4766.htm",
+  "fetched_at": "2026-12-14T09:40:31.613288857Z",
+  "page_sha256": "a5505404c2cb8480c541a3dd5a6699563fe937f5511e1825fe989755e5380909",
+  "attrs": {
+    "Công báo": "207 + 208",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/01/2014",
+    "Ngày hiệu lực": "01/04/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "12/2014/QĐ-TTg",
+    "Trích yếu": "về việc quy định chế độ bồi dưỡng đối với công chức thanh tra chuyên ngành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-208-4760.htm",
+  "cong_bao_title": "Công báo số 207 + 208 ngày 2014-02-17",
+  "files": [
+    {
+      "name": "2014_207 + 208-12_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwCdxJe7YeGClQQhH6L9fnvA9eyBrX4TBIrloS1eWOdAyqN-P72cuyUpW_gBGnGsi&file_name=2014_207+%2b+208-12_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4766/2014_207---208-12_2014_QĐ-TTg.pdf",
+      "sha256": "00e6078328d1d272a3b67186f7e356808548777f6c0213e20b41c10e81cdb02d",
+      "bytes": 290885,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

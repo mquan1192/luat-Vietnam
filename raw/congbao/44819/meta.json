@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44819",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2025-tt-btc-44819.htm",
+  "fetched_at": "2026-12-14T05:03:52.361808504Z",
+  "page_sha256": "c6209e0b47e699edc994a1755700b81149c7b4be5ca31aa55535e23f8a603550",
+  "attrs": {
+    "Công báo": "691 + 692",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/04/2025",
+    "Ngày hiệu lực": "10/06/2025",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "17/2025/TT-BTC",
+    "Trích yếu": "bãi bỏ toàn bộ một số Thông tư do Bộ trưởng Bộ Tài chính ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/691-692-44815.htm",
+  "cong_bao_title": "Công báo số 691 + 692 ngày 2025-05-14",
+  "files": [
+    {
+      "name": "2025_691 + 692_17-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-_hViv1Vz7TsEoelIw2GBxxmekhaqyX5O6GGiXyQwnIp3Jz_zTiYScA0qLvQYiWYonmovrHVA475W8yhobfkTg~~&file_name=2025_691+%2b+692_17-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_691 + 692_17-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-_hViv1Vz7TsEoelIw2GB_OaAflY42L4kSO1eRqHuj_JHya3ZjNKD5eV10PaQN2Bqck2w5XBwKWDKmiFlQsHJQ~~&file_name=2025_691+%2b+692_17-2025-TT-BTC.doc",
+      "path": "raw/congbao/44819/2025_691---692_17-2025-TT-BTC.doc",
+      "sha256": "0dce8964d8c997f3afb78039d1778c856e71b365cd625a08881446e6d00fa4ba",
+      "bytes": 81920,
+      "content_type": "application/msword"
+    }
+  ]
+}

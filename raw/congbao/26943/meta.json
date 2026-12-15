@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26943",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2018-tt-btc-26943.htm",
+  "fetched_at": "2026-12-14T08:02:35.189502464Z",
+  "page_sha256": "8ada3a5cb0c28ef3f145cd5b96d1da3c05cda5daab4e435ec6c54a86aee4676c",
+  "attrs": {
+    "Công báo": "795 + 796",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/05/2018",
+    "Ngày hiệu lực": "06/07/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "49/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đối với Cục Đăng kiểm Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/795-796-26941.htm",
+  "cong_bao_title": "Công báo số 795 + 796 ngày 2018-07-23",
+  "files": [
+    {
+      "name": "2018_795 + 796_49-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRlLuMlDw_eRFLmUao_VlKXJLADFSbn2x9G_e6dzjNpUAfIAgSMDm1fAFEcjxOLv5jjliDj-67td3mEbMtW7zUA~~&file_name=2018_795+%2b+796_49-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_795 + 796_49-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRlLuMlDw_eRFLmUao_VlKXSVHEUUa4qva05HrLAP2VPdDoyzVwzbo_U4gBDLSRUFSZOh_RdsRPY92oeaxHTExg~~&file_name=2018_795+%2b+796_49-2018-TT-BTC.doc",
+      "path": "raw/congbao/26943/2018_795---796_49-2018-TT-BTC.doc",
+      "sha256": "915cef6bc8df6b255931bbc46d34c3a103a3e99dece381dcd3a253719b1a97d3",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

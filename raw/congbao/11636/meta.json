@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11636",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2011-tt-bca-11636.htm",
+  "fetched_at": "2026-12-14T14:07:03.682460562Z",
+  "page_sha256": "27d115fa1304d02d0ddf9d3aeb1783c22dee57b42467757caac1bb9dfb010c75",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2011",
+    "Ngày hiệu lực": "14/08/2011",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "41/2011/TT-BCA",
+    "Trích yếu": "hướng dẫn cấp giấy thông hành biên giới cho công dân Việt Nam sang Lào và giấy phép đến các tỉnh, thành phố của Việt Nam cho công dân Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-11632.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2011-07-27",
+  "files": [
+    {
+      "name": "2011_423 + 424-41_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh-7bl_PQ_2rH7awiNtrLVwxosLmftJY7S_-dUeU2wiWc6P2PvIo9S9vBFRJfE2yp&file_name=2011_423+%2b+424-41_2011_TT-BCA.pdf",
+      "path": "raw/congbao/11636/2011_423---424-41_2011_TT-BCA.pdf",
+      "sha256": "d93cf9a9dc2741f9313e2c5caab4433c67d39ccdb4a0007bea4d88f46427dd3d",
+      "bytes": 337613,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1827,5 +1827,26 @@
         "2. Công nghệ thuộc Danh mục bí mật nhà nước."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2026/NĐ-CP",
+      "id": "congbao-468763"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "07/2017/QH14",
+      "id": "congbao-24239"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "76/2018/NĐ-CP",
+      "id": "congbao-26567"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

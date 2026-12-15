@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31308",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2020-tt-btc-31308.htm",
+  "fetched_at": "2026-12-14T07:09:05.598127391Z",
+  "page_sha256": "47f66f76af0e776c5c0dd2da634ae7b4e38ee897edacaadc7fb67437a68e94cc",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/03/2020",
+    "Ngày hiệu lực": "15/05/2020",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "17/2020/TT-BTC",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tài chính ban hành và."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-31305.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2020-05-09",
+  "files": [
+    {
+      "name": "2020_581 + 582_17-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQQSbDdZx2Vz-XIY6bNMGOVpNs9B8hWzUHoOWv4s4lNp-SZzRrNRFtlEpEQW5I07pIcltQWiBgrFtHLmvckyZ6A~~&file_name=2020_581+%2b+582_17-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_581 + 582_17-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQQSbDdZx2Vz-XIY6bNMGOc7mRiUcw3rGGH7WNyNEotSbHali1zGd6pEUo_ldtgba7VKZtOflB_pUP_R2-5YXtg~~&file_name=2020_581+%2b+582_17-2020-TT-BTC.doc",
+      "path": "raw/congbao/31308/2020_581---582_17-2020-TT-BTC.doc",
+      "sha256": "80d3adf8f444ce8b882a1e221e2d56ec4586081ed8598d9a39d5d1ec1d91ffed",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

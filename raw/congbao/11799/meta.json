@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11799",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2011-tt-btnmt-11799.htm",
+  "fetched_at": "2026-12-14T08:58:04.046132847Z",
+  "page_sha256": "e7a2754dcdac57ce0c9c0b64bc29a8314befe37d23b70b4f571b377393fc91dc",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2011",
+    "Ngày hiệu lực": "05/09/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "27/2011/TT-BTNMT",
+    "Trích yếu": "quy định về kiểm nghiệm và hiệu chỉnh một số thiết bị đo đạc bản đồ biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-11794.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2011-08-09",
+  "files": [
+    {
+      "name": "2011_445 + 446-27_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ4oOrvtLaNBmE459E80B-Op-FOtdgrEnH_g0qYlbTIj6jMWys4kv72arJ7NZ0DfTed3LKjPZ9TWo66PKy2dM1Q~~&file_name=2011_445+%2b+446-27_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/11799/2011_445---446-27_2011_TT-BTNMT.pdf",
+      "sha256": "69402aa4b3129c711d05a3f68e635f70a44ec32413ddc2b8ff0450ca4bee220a",
+      "bytes": 901923,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

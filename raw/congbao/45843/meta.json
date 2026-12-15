@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45843",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-81-2025-tt-btc-45843.htm",
+  "fetched_at": "2026-12-14T04:52:46.328153409Z",
+  "page_sha256": "50bd71985e610ff3a4f86f1e976050eb9fb4b029399b1b09f7bddb96acf11e06",
+  "attrs": {
+    "Công báo": "1091 + 1092",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/08/2025",
+    "Ngày hiệu lực": "01/10/2025",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "81/2025/TT-BTC",
+    "Trích yếu": "quy định về quản lý và sử dụng tài khoản thanh toán của Kho bạc Nhà nước mở tại Ngân hàng Nhà nước Việt Nam và các ngân hàng thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1091-1092-45842.htm",
+  "cong_bao_title": "Công báo số 1091 + 1092 ngày 2025-08-29",
+  "files": [
+    {
+      "name": "2025_1091 + 1092_81-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1rn2Xqgyf5H5WldtBt6_Ek3GFvBvxmKfuXB_fwU2Pu9s89zhqa3jVmAChRYdACkAvo0moPlIuw4sKrzxx3g_QQ~~&file_name=2025_1091+%2b+1092_81-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_1091 + 1092_81-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1rn2Xqgyf5H5WldtBt6_Esg9RUgmG0cREg47Zpnxo5NYs18DojlbQr5f6Xba53AB14z-7cC7lmgcHcijyU_iGg~~&file_name=2025_1091+%2b+1092_81-2025-TT-BTC.doc",
+      "path": "raw/congbao/45843/2025_1091---1092_81-2025-TT-BTC.doc",
+      "sha256": "ac8494123ab5d5d86ae1e7c4b5674b88c297594f0d19bdb01335827352cdf7d2",
+      "bytes": 609792,
+      "content_type": "application/msword"
+    }
+  ]
+}

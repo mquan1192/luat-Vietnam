@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7359",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-btttt-7359.htm",
+  "fetched_at": "2026-12-14T13:49:26.714968956Z",
+  "page_sha256": "e2602380e87c22b1521103b149f224fa9c1732b3f74bcddc2318ce3b5bbd4193",
+  "attrs": {
+    "Công báo": "77 + 78",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/01/2011",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "03/2011/TT-BTTTT",
+    "Trích yếu": "quy định hoạt động xây dựng quy chuẩn kỹ thuật quốc gia và tiêu chuẩn quốc gia thuộc Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-78-7357.htm",
+  "cong_bao_title": "Công báo số 77 + 78 ngày 2011-01-30",
+  "files": [
+    {
+      "name": "2011_77 + 78-03_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKm2fY7UELk7FZjrMQKTZZUkiFRM4R3y6WB1qG4yCnkzDmXWFygifgn4fC49MsiBA&file_name=2011_77+%2b+78-03_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/7359/2011_77---78-03_2011_TT-BTTTT.pdf",
+      "sha256": "4bab86a6b826b60b2d26067ff17bff42e34f5c02079ef8f55a4e7f1a8c88eb1f",
+      "bytes": 1710044,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

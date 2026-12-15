@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2019-tt-bldtbxh-30809.htm",
+  "fetched_at": "2026-12-14T07:18:35.837513630Z",
+  "page_sha256": "cb3382c3208ada5d107c059b42e2594d409440a23e5128093e4bda5a70b17be2",
+  "attrs": {
+    "Công báo": "261 + 262",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2019",
+    "Ngày hiệu lực": "06/02/2020",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "20/2019/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Quy định khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao đẳng các ngành, nghề thuộc lĩnh vực kinh doanh, quản lý và pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/261-262-30808.htm",
+  "cong_bao_title": "Công báo số 261 + 262 ngày 2020-03-06",
+  "files": [
+    {
+      "name": "2020_261 + 262_20-2019-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9o1xflqEtNtFtinyqH_Azkj2vW1qWEPIfqHhhVRsWA-KbDdQ8LUePVkQwamuWUgqKUKkIiJDy_pQOr0XSh_SFQ~~&file_name=2020_261+%2b+262_20-2019-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2020_261 + 262_20-2019-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9o1xflqEtNtFtinyqH_Azro7XvcVDeP4Xb2IDtw30_SkvN3ovd63xAjp8HBmsbzD5As6wK41ots2dTQh4SktJQ~~&file_name=2020_261+%2b+262_20-2019-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/30809/2020_261---262_20-2019-TT-BLĐTBXH.doc",
+      "sha256": "1f424df7fbabf67c9c641b38ca627fc5ac4d59cf42e0a50720b337d6fc302d1e",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

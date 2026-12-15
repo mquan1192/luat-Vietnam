@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "16527",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2012-tt-bnnptnt-16527.htm",
+  "fetched_at": "2026-12-14T13:46:12.353642866Z",
+  "page_sha256": "a2928d2427d12f51a3508051e1f5214b07b09adacffb9209db2c675b7d820e5c",
+  "attrs": {
+    "Công báo": "499 + 500 , 501 + 502 , 503 + 504",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2012",
+    "Ngày hiệu lực": "13/09/2012",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "36/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục sửa đổi, bổ sung sản phẩm thức ăn thủy sản được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-16525.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2012-08-19",
+  "files": [
+    {
+      "name": "2012_499 + 500-36_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-nDg_pdd0791H8vdlh-0eKeTr-tnVD11fqCtjS0ADHJeBsXOsqaIFx5kKygN74QbGE1Es_NlHiXolSSifQBlqg~~&file_name=2012_499+%2b+500-36_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16527/2012_499---500-36_2012_TT-BNNPTNT.pdf",
+      "sha256": "7d0540362eea28947adc15ccc5089a511a73b402a8287653a543454b081513cf",
+      "bytes": 1761215,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_501 + 502-36_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-nDg_pdd0791H8vdlh-0eFL2dnVh0Y46_6p6ZyJ-O8NTWGeOdT6AGqvE1AO30sScsXFIk_z6UshossFuLkUlhg~~&file_name=2012_501+%2b+502-36_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16527/2012_501---502-36_2012_TT-BNNPTNT.pdf",
+      "sha256": "45fd84d516bdc959fb0cd2e12449a1acc78d3163a0dfbccae427b332a8dd97eb",
+      "bytes": 1668331,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_503 + 504-36_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-nDg_pdd0791H8vdlh-0eKoogehsO_lHjG4ZqnivwIw8mcECV4bak736ouq594UsgdYFEUHzEbjvTuQNWABDQA~~&file_name=2012_503+%2b+504-36_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16527/2012_503---504-36_2012_TT-BNNPTNT.pdf",
+      "sha256": "b8ba4394c3b4672d9dc74a2204d48073763e0c28f558ffe2ab34d53518c5c11f",
+      "bytes": 1418711,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

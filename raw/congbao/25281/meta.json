@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25281",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2017-tt-bct-25281.htm",
+  "fetched_at": "2026-12-14T08:27:15.615387980Z",
+  "page_sha256": "322f0f5ee048b638f16f4d96981260f93bd307ad415593159a353915db930d52",
+  "attrs": {
+    "Công báo": "1037 + 1038",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "25/2017/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu thuốc lá nguyên liệu theo hạn ngạch thuế quan năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1037-1038-25279.htm",
+  "cong_bao_title": "Công báo số 1037 + 1038 ngày 2017-12-20",
+  "files": [
+    {
+      "name": "2017_1037 + 1038_25-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFSc5XOxjC00Qpb5w7b87pQ_pvF2BRkS2qbhKrbVO5LRBS4ku2tU7QI-vxofAkAYMGrOuMZbpqE58jqGNtlOYhw~~&file_name=2017_1037+%2b+1038_25-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_1037 + 1038_25-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFSc5XOxjC00Qpb5w7b87pYPJnHGTeR4rzh9cxQCY5m6BZFoCfT22_CdUacXnvcG9wckgk6ilt_8_KL_XU2hFLg~~&file_name=2017_1037+%2b+1038_25-2017-TT-BCT.doc",
+      "path": "raw/congbao/25281/2017_1037---1038_25-2017-TT-BCT.doc",
+      "sha256": "c8bdd9e26919437fc2fca21e69d2535ce36517bdcefa65832c7e04bd0bed1240",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

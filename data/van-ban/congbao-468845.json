@@ -1019,5 +1019,16 @@
         "| Nơi nhận: - Như Điều …; - …………….; - Lưu: VT.,…2,…3. | TM. HỘI ĐỒNG THẨM ĐỊNH CHỦ TỊCH HỘI ĐỒNG (Ghi rõ chức danh, tên người ký,) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "429/2026/NĐ-CP",
+      "id": "congbao-472058"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

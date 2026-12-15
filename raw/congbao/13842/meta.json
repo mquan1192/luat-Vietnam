@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13842",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2011-tt-btnmt-13842.htm",
+  "fetched_at": "2026-12-14T13:58:04.624220631Z",
+  "page_sha256": "4caef86b4f0b427dd35a6082fa1fd32eb2c1486da72c497c200ebd33126c90c3",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "43/2011/TT-BTNMT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-13830.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2011-12-31",
+  "files": [
+    {
+      "name": "2011_665 + 666-43_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1oRYYeV59NTnvwlxv0Xhg78pEy89BONbG-HYS_HnP2PkL38LZbn2XQVLKUTbELvm3lcSHZm2K3ofBdcqLPNVBg~~&file_name=2011_665+%2b+666-43_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/13842/2011_665---666-43_2011_TT-BTNMT.pdf",
+      "sha256": "ad3f4980fdaacd51c3aa621965d0cbfcd2df12a68d2ff300a73ea02a04be66a3",
+      "bytes": 336324,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

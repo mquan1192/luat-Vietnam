@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1263",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2010-tt-bkh-1263.htm",
+  "fetched_at": "2026-12-14T14:43:54.360848665Z",
+  "page_sha256": "62f7e410a6b22874b61446bcaacfed0c9067f4c542dc9aee6ce6acb6f9173136",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2010",
+    "Ngày hiệu lực": "15/09/2010",
+    "Người ký": "VÕ HỒNG PHÚC",
+    "Số, ký hiệu": "17/2010/TT-BKH",
+    "Trích yếu": "quy định chi tiết thí điểm đấu thầu qua mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-1257.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2010-08-07",
+  "files": [
+    {
+      "name": "2010_447 + 448-17_2010_TT-BKH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ4shIqZGEY-XsrIj7jK_KggZNB6olkABFWd3gDhnGVyhHmhR_P6h7upQmNWHpuhT&file_name=2010_447+%2b+448-17_2010_TT-BKH.pdf",
+      "path": "raw/congbao/1263/2010_447---448-17_2010_TT-BKH.pdf",
+      "sha256": "dcc7943e8653184fcb6a3876c81b5bf405a9ebad1d0e4e8e8571ac812a48f1ba",
+      "bytes": 383140,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

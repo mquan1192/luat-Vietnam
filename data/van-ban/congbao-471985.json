@@ -1440,5 +1440,16 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "36/2020/NĐ-CP",
+      "id": "congbao-31030"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

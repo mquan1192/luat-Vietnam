@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9708",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2015-tt-btttt-9708.htm",
+  "fetched_at": "2026-12-14T12:25:15.194936331Z",
+  "page_sha256": "b843d1f43cebebfc584d6b1994775bd2f1be31d10e09fae3490b810383eb05a0",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/03/2015",
+    "Ngày hiệu lực": "15/09/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "06/2015/TT-BTTTT",
+    "Trích yếu": "quy định Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-9706.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2015-04-10",
+  "files": [
+    {
+      "name": "2015_471 + 472-06_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQQG7oJVMcxUvZ8FBq-KfUaHeL6PteRrTYcMeU16o3J1kBEmegqRRMhJnyidWGOyj2rNlC54z3muIsBBny175Aw~~&file_name=2015_471+%2b+472-06_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/9708/2015_471---472-06_2015_TT-BTTTT.pdf",
+      "sha256": "f17c9249ceb1f49eb6f4d85f96a06a2ea853cfc32fbc6c126c6d7cd6e2bfc923",
+      "bytes": 329900,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

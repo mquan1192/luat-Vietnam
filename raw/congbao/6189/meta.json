@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6189",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2014-tt-bct-6189.htm",
+  "fetched_at": "2026-12-14T09:26:17.336470569Z",
+  "page_sha256": "3fd1dca4cdf46eefc133b92e3e9034470e6c1dc32519c36be4c666bd3a185a1e",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2014",
+    "Ngày hiệu lực": "06/02/2015",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "59/2014/TT-BCT",
+    "Trích yếu": "quy định điều kiện bảo đảm an toàn thực phẩm đối với cơ sở sản xuất, kinh doanh dầu thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-6180.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2015-02-15",
+  "files": [
+    {
+      "name": "2015_241 + 242-59_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnCg8_9sFRRMMvP_KCJEEGtBqt232PFbf7yiCaCRH5plBzueQEIMDWxUq4D5RLmwe&file_name=2015_241+%2b+242-59_2014_TT-BCT.pdf",
+      "path": "raw/congbao/6189/2015_241---242-59_2014_TT-BCT.pdf",
+      "sha256": "4549333df6bc879b6ef49956c133d322647951145581db496db487f214d7333b",
+      "bytes": 339007,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

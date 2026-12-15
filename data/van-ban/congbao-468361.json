@@ -418,5 +418,16 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [daky] Nguyễn Chí Dũng |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "154/2013/NĐ-CP",
+      "id": "congbao-9568"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

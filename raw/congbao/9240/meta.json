@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9240",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-57-2011-qd-ttg-9240.htm",
+  "fetched_at": "2026-12-14T13:17:25.801355474Z",
+  "page_sha256": "6590a33832d1515db10b6eb80cac1127ae7b49876980d377d3dc142e0a8845a9",
+  "attrs": {
+    "Công báo": "543 + 544",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/10/2011",
+    "Ngày hiệu lực": "18/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "57/2011/QĐ-TTg",
+    "Trích yếu": "về việc kiện toàn Ủy ban An toàn giao thông Quốc gia và Ban An toàn giao thông tỉnh, thanh phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-544-12906.htm",
+  "cong_bao_title": "Công báo số 543 + 544 ngày 2011-10-30",
+  "files": [
+    {
+      "name": "2011_543 + 544-57_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRGP_wdG0dBggVmMvRu-2unsKqxgHgEATqDF66a9_keQoj3lgrETlx2TMnRFiFImX&file_name=2011_543+%2b+544-57_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9240/2011_543---544-57_2011_QĐ-TTg.pdf",
+      "sha256": "c97cdf4ae9b667096e80bd213b90ce94afba9dd42487c406f8532051be6ae5cc",
+      "bytes": 248391,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

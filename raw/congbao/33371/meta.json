@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33371",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-btp-33371.htm",
+  "fetched_at": "2026-12-14T06:43:22.266835428Z",
+  "page_sha256": "0b4374fd748d1c5367be6dc48bf79f7e43462b0910c342c2f2f88c87729e8c17",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/02/2021",
+    "Ngày hiệu lực": "03/02/2021",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "01/2021/TT-BTP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-33368.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2021-03-10",
+  "files": [
+    {
+      "name": "2021_437 + 438_01-2021-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqlVfevdIKZ4s2fz0qYLH4oKdptrTRTxNPzgb8fSp9VCZ1JBxet6ficlWcS-org0HyqHYRM4u_Q0YG0ar9xrOYQ~~&file_name=2021_437+%2b+438_01-2021-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_437 + 438_01-2021-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqlVfevdIKZ4s2fz0qYLH4krnRKdPRIhgBg0jAyPPE3Gqqzg58JNbRPftNQC8coLg78-LPnxC1XLrryyC02TPhA~~&file_name=2021_437+%2b+438_01-2021-TT-BTP.doc",
+      "path": "raw/congbao/33371/2021_437---438_01-2021-TT-BTP.doc",
+      "sha256": "aac19d8a1e24dbedad8278413f5e1fef5a0ce12e156eaec302f16d54f94cf16a",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

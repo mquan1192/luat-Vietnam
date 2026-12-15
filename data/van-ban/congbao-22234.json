@@ -28,5 +28,10 @@
   "kb_path": "kb/luat/van-ban/nghi-quyet/334-2017-ubtvqh14.md",
   "so_dieu": 0,
   "cau_truc": [],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie)."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

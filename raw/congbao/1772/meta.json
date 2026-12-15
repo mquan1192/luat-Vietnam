@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1772",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2010-tt-bkhcn-1772.htm",
+  "fetched_at": "2026-12-14T14:44:20.129721456Z",
+  "page_sha256": "7e2c7ab61bee0aec491b22157cf1e884c59f72f321697695568a7bb93ed2c0e3",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/07/2010",
+    "Ngày hiệu lực": "23/08/2010",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "07/2010/TT-BKHCN",
+    "Trích yếu": "quy định hoạt động của Hội đồng chuyên ngành phòng thí nghiệm trọng điểm và Hội đồng các phòng thí nghiệm trọng điểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-1752.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2010-08-14",
+  "files": [
+    {
+      "name": "2010_489 + 490-07_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkSu8EFL40XIAXEmR7aJZbckM7jZq98dyiXmBwYI6kIakMDvW4i5FCXtIDO0nUFU3&file_name=2010_489+%2b+490-07_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/1772/2010_489---490-07_2010_TT-BKHCN.pdf",
+      "sha256": "02f1cb3343d217dd87d67dd906ce61d4093327b54dd1509df6afe5b0e32b6b49",
+      "bytes": 299188,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

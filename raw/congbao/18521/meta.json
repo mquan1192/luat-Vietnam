@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18521",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2015-tt-bgddt-18521.htm",
+  "fetched_at": "2026-12-14T11:43:42.151300660Z",
+  "page_sha256": "90918021b60d679f736583ece16bd83fa6f71bdc3662c19cb2f6aebbf0f29d21",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "32/2015/TT-BGDĐT",
+    "Trích yếu": "quy định về việc xác định chỉ tiêu tuyển sinh đối với các cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-18516.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2016-01-05",
+  "files": [
+    {
+      "name": "32_2015_TT-BGDĐT(13142).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcy6R9KmWwLc7PbnMBQ1GjoEjqTmE0ucJKZcWa_QC3E1RYDTtzx_cbC8qVxo5dzXW&file_name=32_2015_TT-BGD%c4%90T(13142).pdf",
+      "path": "raw/congbao/18521/32_2015_TT-BGDĐT-13142-.pdf",
+      "sha256": "bb9e0f0f1995f5184714f096f57e2616fbcbf7bfd737d41b4e907e1b3a99aa52",
+      "bytes": 460251,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

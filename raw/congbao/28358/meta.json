@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28358",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2019-tt-bkhdt-28358.htm",
+  "fetched_at": "2026-12-14T07:36:02.609019461Z",
+  "page_sha256": "79dda02579077ef6e867f78a112a3d918d9891ba9d810f758a8060c6117637c1",
+  "attrs": {
+    "Công báo": "181 + 182",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/01/2019",
+    "Ngày hiệu lực": "11/03/2019",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "04/2019/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết đối với hoạt động đào tạo, bồi dưỡng và thi sát hạch cấp chứng chỉ hành nghề hoạt động đấu thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-28356.htm",
+  "cong_bao_title": "Công báo số 181 + 182 ngày 2019-02-13",
+  "files": [
+    {
+      "name": "2019_181 + 182_04-2019-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKk3Kbu6ItbJhHywJuKBsduw8BNUYN4znLSv8wmPa27w5MVV6ltIHq_yRHViTgiwYUuT_oRpyyhL8a1LIrvqelQ~~&file_name=2019_181+%2b+182_04-2019-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2019_181 + 182_04-2019-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKk3Kbu6ItbJhHywJuKBsdhx2BAr_2U59bCsvD9ZWuIdvq4K7ui2fmxRrF7fYvOlsZkEqBc4V_GepRYgmG7kqMQ~~&file_name=2019_181+%2b+182_04-2019-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/28358/2019_181---182_04-2019-TT-BKHĐT.doc",
+      "sha256": "14905f125764b8fc0bb978794476aa70beb9d0c88a5545bb4d1b81a0f09faa90",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

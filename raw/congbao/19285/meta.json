@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19285",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-bgddt-19285.htm",
+  "fetched_at": "2026-12-14T11:34:13.907381688Z",
+  "page_sha256": "a3f3645ec4ce010099a0bb45f3d9de04a1f26a2c07b0a60d88b4fd2437aa80a8",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/03/2016",
+    "Ngày hiệu lực": "29/04/2016",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "04/2016/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về tiêu chuẩn đánh giá chất lượng chương trình đào tạo các trình độ của giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-19284.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2016-03-29",
+  "files": [
+    {
+      "name": "04_2016_TT-BGDĐT(13833).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8V2mNyDkUPNw5bcGMywyr0zaJjVHav9jyejlh-xF7dyC_TsAeKXu01W8-uG1L1Of&file_name=04_2016_TT-BGD%c4%90T(13833).pdf",
+      "path": "raw/congbao/19285/04_2016_TT-BGDĐT-13833-.pdf",
+      "sha256": "73b65ed4dad8db5e5bb82be736cb6b701ff1b5f3ad221f9daa22550ecce3e49a",
+      "bytes": 342303,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

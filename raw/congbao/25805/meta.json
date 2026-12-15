@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25805",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-130-2017-tt-btc-25805.htm",
+  "fetched_at": "2026-12-14T08:26:39.616062606Z",
+  "page_sha256": "7055fb01dcdb312c9d24038bbf03ba061f406477570461c6e0347f304100c0cd",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2017",
+    "Ngày hiệu lực": "20/01/2018",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "130/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 215/2016/TT-BTC ngày 10 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí cung cấp thông tin doanh nghiệp, lệ phí đăng ký doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-25804.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2018-02-07",
+  "files": [
+    {
+      "name": "2018_349 + 350_130-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS5MjJDmEsaAkSS7MkWvwXd5eJKXwanAeQSBNK3rTehKejKfd6SYeeG9ITYV3B99Wyx4ELwdo0sp23jqpu_SRaA~~&file_name=2018_349+%2b+350_130-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_349 + 350_130-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS5MjJDmEsaAkSS7MkWvwXSgQuXdjqadV1QsxeOsiXb7P0FKmpXpHpUBMZVCnvvjgHj47Cb1mOhXwwav_crY6dQ~~&file_name=2018_349+%2b+350_130-2017-TT-BTC.doc",
+      "path": "raw/congbao/25805/2018_349---350_130-2017-TT-BTC.doc",
+      "sha256": "428582ce7ebf55dea209c769c466fd7c5434a3f28a9cf989298e2b781cf86f5f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

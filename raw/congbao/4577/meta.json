@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4577",
+  "url": "https://congbao.chinhphu.vn/van-ban/so-48-2010-tt-byt-4577.htm",
+  "fetched_at": "2026-12-14T13:29:20.625265455Z",
+  "page_sha256": "cb785178d67bdac5df3bc270ec9cabc33b2da3db3723daa81707aa7f2eb75e92",
+  "attrs": {
+    "Công báo": "65 + 66",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "",
+    "Người ký": "",
+    "Số, ký hiệu": "48/2010/TT-BYT",
+    "Trích yếu": ""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/65-66-7212.htm",
+  "cong_bao_title": "Công báo số 65 + 66 ngày 2011-01-22",
+  "files": [
+    {
+      "name": "2011_65 + 66-48_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDMOtqdntbqT0-ODdWiw7GcVThle2waeJdJ9-wj1qV64cKKGTWx9RtmvV0ZWiXn4M&file_name=2011_65+%2b+66-48_2010_TT-BYT.pdf",
+      "path": "raw/congbao/4577/2011_65---66-48_2010_TT-BYT.pdf",
+      "sha256": "b4038db2d8b87dfcc163c51ae8d8939729d5c08403bd58d3058945873b04b454",
+      "bytes": 1726848,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

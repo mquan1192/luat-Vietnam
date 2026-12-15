@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31465",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2020-tt-btc-31465.htm",
+  "fetched_at": "2026-12-14T07:07:29.354534826Z",
+  "page_sha256": "347c5d0ce66a53b88064a495da85e4fa969522544ef4dbbabd0e3d101dfcf191",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2020",
+    "Ngày hiệu lực": "26/06/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "38/2020/TT-BTC",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tài chính ban hành trong lĩnh vực Kho bạc Nhà nước và ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-31460.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2020-06-14",
+  "files": [
+    {
+      "name": "2020_639 + 640_38-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZk99c1E2ptQ47eWsQOs8pwrCEB70M3M40_WjTIQtB4g4uSFXCi9NCtGfuY469Ua2mWmkZxkaRbey2_7ZMvva8w~~&file_name=2020_639+%2b+640_38-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_639 + 640_38-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZk99c1E2ptQ47eWsQOs8p5thsUH00ZWmOeZ6ybszPNzJmCnEOJPeHbS2MBObANq-g-vhdJGPosxBXqT6xAbqHg~~&file_name=2020_639+%2b+640_38-2020-TT-BTC.doc",
+      "path": "raw/congbao/31465/2020_639---640_38-2020-TT-BTC.doc",
+      "sha256": "da2f03cb6a87bccdad11cd5c752eed4f02dfe48fa531a267be0836f471baf38d",
+      "bytes": 425984,
+      "content_type": "application/msword"
+    }
+  ]
+}

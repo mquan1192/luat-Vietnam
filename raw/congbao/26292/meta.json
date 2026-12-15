@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26292",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2018-tt-btc-26292.htm",
+  "fetched_at": "2026-12-14T08:08:24.666774684Z",
+  "page_sha256": "1c21bd0b238b5c5a86e2ebc0081288637cf358f799231e57727f7b30a6909913",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2018",
+    "Ngày hiệu lực": "01/05/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "24/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý kinh phí đào tạo cho lưu học sinh Lào và Campuchia (diện Hiệp định) học tập tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-26290.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2018-04-29",
+  "files": [
+    {
+      "name": "2018_531 + 532_24-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4_4axAAzE5UvDH3q3KxA8j-rffOOwG4bXVEGX2mgrTkxIsEOJmFmfoYT1Xct7hvqHvDwXNqkTHrC08QkDxAIrQ~~&file_name=2018_531+%2b+532_24-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_531 + 532_24-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4_4axAAzE5UvDH3q3KxA8sxL5UgPBXU86OroSKMi0GtZKN7vGCqujOX_H8jGydy20SlcJou5t6qAxCkZU6eC6g~~&file_name=2018_531+%2b+532_24-2018-TT-BTC.doc",
+      "path": "raw/congbao/26292/2018_531---532_24-2018-TT-BTC.doc",
+      "sha256": "7b317799f09bc033a22ef59187100d6c3918322c213f034c00a78432f0e710f5",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

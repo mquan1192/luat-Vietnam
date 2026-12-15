@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21993",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2016-tt-bgtvt-21993.htm",
+  "fetched_at": "2026-12-14T09:21:01.928452055Z",
+  "page_sha256": "a92b86a91edfbc82839e9cbd9e2cd9752b94b13a72741be4c5e63d50782c6652",
+  "attrs": {
+    "Công báo": "77 + 78",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "44/2016/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Thanh Hóa và khu vực quản lý của Cảng vụ Hàng hải Thanh Hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-78-21988.htm",
+  "cong_bao_title": "Công báo số 77 + 78 ngày 2017-01-22",
+  "files": [
+    {
+      "name": "44_2016_TT-BGTVT(16522).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6xbTBYXgDI7mWs4NvPc9vloUZ_H3pp5f8r5gRjLla3CPkcP9B0lLPnPpeGIpmtsf&file_name=44_2016_TT-BGTVT(16522).pdf",
+      "path": "raw/congbao/21993/44_2016_TT-BGTVT-16522-.pdf",
+      "sha256": "96ee4926ed94bb30876d8eb7a0e524fd8df502a2aeecb30f3606d6526a9b9fd2",
+      "bytes": 299669,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

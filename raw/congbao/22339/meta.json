@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22339",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-bxd-22339.htm",
+  "fetched_at": "2026-12-14T08:58:00.371857434Z",
+  "page_sha256": "80cdb751d390d9ff82e174910554e885327cea702e9dbcd4ccb1f00b506f4b1e",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/02/2017",
+    "Ngày hiệu lực": "01/04/2017",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "01/2017/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định và quản lý chi phí khảo sát xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-22335.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2017-03-01",
+  "files": [
+    {
+      "name": "01_2017_TT-BXD(16868).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9eoB16EJ2AL4u0h0XxIxErMPtWA_yUvLbfLfTOwmU4WkEr32_X2_3SLVM56_iOur&file_name=01_2017_TT-BXD(16868).pdf",
+      "path": "raw/congbao/22339/01_2017_TT-BXD-16868-.pdf",
+      "sha256": "783b3d19a7faf81added06fa70186c7ab445332cc41cdccb7466070186bddc82",
+      "bytes": 339864,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -878,5 +878,30 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2005/TTLT-BCVT-VHTT-CA-KHĐT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2006/TTLT-BVHTTBBCVT-BCA"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2008/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2018/NĐ-CP",
+      "id": "congbao-26054"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33360",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2021-tt-btc-33360.htm",
+  "fetched_at": "2026-12-14T06:42:56.893388205Z",
+  "page_sha256": "6e268e6286c803137cce51ec61a0e17ca86779640bdb46f45a14477eb79d8612",
+  "attrs": {
+    "Công báo": "433 + 434",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/02/2021",
+    "Ngày hiệu lực": "05/04/2021",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "16/2021/TT-BTC",
+    "Trích yếu": "bãi bỏ Thông tư số 67/2006/ TT-BTC ngày 18 tháng 7 năm 2006 của Bộ trưởng Bộ Tài chính hướng dẫn thực hiện chế độ quản lý tài chính của Quỹ Dịch vụ viễn thông công ích Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/433-434-33359.htm",
+  "cong_bao_title": "Công báo số 433 + 434 ngày 2021-03-08",
+  "files": [
+    {
+      "name": "2021_433 + 434_16-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRegGOZFMXSDA5l9__Zu0q-AIS_3go2tJxJwQf2xaX18FDc9KyNXib7QrdMkooKRRFbjo16vuXuzIN6-bGGby1QA~~&file_name=2021_433+%2b+434_16-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_433 + 434_16-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRegGOZFMXSDA5l9__Zu0q-DjOX46Z-9rp7KFjfqNmBtrN7Fm-j4kRN_vpSs7OqsPySqePXImeGxzZ3JEoVjI7yg~~&file_name=2021_433+%2b+434_16-2021-TT-BTC.doc",
+      "path": "raw/congbao/33360/2021_433---434_16-2021-TT-BTC.doc",
+      "sha256": "4825ed287f61bc682057458556b561de0cef2351fa313c3099ad34122ca0540d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

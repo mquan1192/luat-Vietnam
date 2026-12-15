@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34954",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2021-tt-bgtvt-34954.htm",
+  "fetched_at": "2026-12-14T06:26:34.028732925Z",
+  "page_sha256": "ed0191ecdf0979a661bd3dae54e498d03ba62155e095f9463b2ad0c1bec58c02",
+  "attrs": {
+    "Công báo": "1051 + 1052",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/12/2021",
+    "Ngày hiệu lực": "20/01/2022",
+    "Người ký": "Nguyễn Duy Lâm",
+    "Số, ký hiệu": "31/2021/TT-BGTVT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Giao thông vận tải ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-34950.htm",
+  "cong_bao_title": "Công báo số 1051 + 1052 ngày 2021-12-22",
+  "files": [
+    {
+      "name": "2021_1051 + 1052_31-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRytEIoXb6cO58uYtYbbMf4B21hw9noFUveDziFyI7Qw2Zbt-JTvvfXoKmn4HCE4jewtj9nVD7ksj1sWe7h3GJNQ~~&file_name=2021_1051+%2b+1052_31-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_1051 + 1052_31-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRytEIoXb6cO58uYtYbbMf4CnOTEtmJ_nCbolias1UqdA-5EWd_rni6cOYYXbufTty0hzcJJGoGz1XprLnTIv0Xg~~&file_name=2021_1051+%2b+1052_31-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34954/2021_1051---1052_31-2021-TT-BGTVT.doc",
+      "sha256": "e137ee4fb35bb78e41f20fcf0d8cc0a97f57d4e12ac90da082b229e9a501dd20",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

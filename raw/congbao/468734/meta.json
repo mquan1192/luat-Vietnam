@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468734",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2025-tt-bnnmt-468734.htm",
+  "fetched_at": "2026-12-14T04:39:02.539799630Z",
+  "page_sha256": "e45303515b7148fbd76a66e7b06436714dba413ac9684b659273df01741b9b2e",
+  "attrs": {
+    "Công báo": "54",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Hoàng Trung",
+    "Số, ký hiệu": "93/2025/TT-BNNMT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa, ngô"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/54-46952.htm",
+  "cong_bao_title": "Công báo số 54 ngày 2026-01-24",
+  "files": [
+    {
+      "name": "2026_54_93/2025/TT-BNNMT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwp37vnxequB_ohbVC09SDmZmPK_F-6zUkHJMN8XzFUQjz8ArjNwRCC-LdshBel4JA&file_name=2026_54_93%2f2025%2fTT-BNNMT.docx",
+      "path": "raw/congbao/468734/2026_54_93-2025-TT-BNNMT.docx",
+      "sha256": "44ff7191ea4b760cffeed2bc8f3c92b2a2541632a69883425e10d50ed92fbffd",
+      "bytes": 290562,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_54_93/2025/TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwfppiSgkrFS2d4M7vmdtOFA0A65_w6JR92P-yscK5_rlO1vwTYvTBhvd1LdIweoqv&file_name=2026_54_93%2f2025%2fTT-BNNMT.pdf"
+    }
+  ]
+}

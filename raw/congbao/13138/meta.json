@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13138",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2011-tt-bgtvt-13138.htm",
+  "fetched_at": "2026-12-14T14:01:25.741819826Z",
+  "page_sha256": "16978e1fcf2c8d80ecf49e5f55dee15634c21d37df56dba0b24e0646a8bef17b",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2011",
+    "Ngày hiệu lực": "08/12/2011",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "51/2011/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Quảng Nam và khu vực quản lý của Cảng vụ hàng hải Quảng Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-13134.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2011-11-08",
+  "files": [
+    {
+      "name": "2011_575 + 576-51_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLVRdFo5xK61Qp5Lu6B_XPZfzUdxA-JsJ-9C7sT1Vi6vzTg2iAz61lEJXY57YyGgJd5OJkeAQRlvbOhY866cbBQ~~&file_name=2011_575+%2b+576-51_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/13138/2011_575---576-51_2011_TT-BGTVT.pdf",
+      "sha256": "2278d15f974da595bfd878b7aeb6168b34a58aa4435b127293b5e88428430643",
+      "bytes": 249789,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

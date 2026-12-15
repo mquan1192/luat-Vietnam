@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26341",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2018-tt-btp-26341.htm",
+  "fetched_at": "2026-12-14T08:08:35.526830806Z",
+  "page_sha256": "72ebc7e29397197a812a04876bc6dbc42773e56241ac06e144d70409c9aebd4e",
+  "attrs": {
+    "Công báo": "553 + 554",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "03/2018/TT-BTP",
+    "Trích yếu": "quy định Bộ tiêu chí đánh giá hiệu quả công tác phổ biến, giáo dục pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/553-554-26338.htm",
+  "cong_bao_title": "Công báo số 553 + 554 ngày 2018-05-10",
+  "files": [
+    {
+      "name": "2018_553 + 554_03-2018-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaJCkZmIgXx4XwDZf4WAK93jDBPjEK-2lpYA1HwIk0gL8y1kovxMYKfmjNNJanxM8kQkGTejPUozeeSZc496dcw~~&file_name=2018_553+%2b+554_03-2018-TT-BTP.pdf"
+    },
+    {
+      "name": "2018_553 + 554_03-2018-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaJCkZmIgXx4XwDZf4WAK9x3CLHyBICAiQa8SBQ4b2eX6tMB4unGWHVRYHVmlPGNG8WF0ZwngDVsE53KVHlGHUg~~&file_name=2018_553+%2b+554_03-2018-TT-BTP.doc",
+      "path": "raw/congbao/26341/2018_553---554_03-2018-TT-BTP.doc",
+      "sha256": "b66165eb7540d99b57908c22fe4bcd4939d8a66e7ac49b602063ac5d1a689133",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

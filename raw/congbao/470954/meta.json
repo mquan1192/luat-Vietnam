@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470954",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2026-tt-bnv-470954.htm",
+  "fetched_at": "2026-12-14T04:13:28.303988501Z",
+  "page_sha256": "4ec664a900c72836d71e7530e2fecbc62f136881660c8b1bd1a5dcd9b07842a2",
+  "attrs": {
+    "Công báo": "584",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "30/09/2026",
+    "Người ký": "Trương Hải Long",
+    "Số, ký hiệu": "24/2026/TT-BNV",
+    "Trích yếu": "Ban hành Nội quy và Quy chế thi tuyển, xét tuyển công chức, viên chức"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/584-47610.htm",
+  "cong_bao_title": "Công báo số 584 ngày 2026-11-20",
+  "files": [
+    {
+      "name": "2026_584_24/2026/TT-BNV.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZEmjKUp_jkGkWEJ4-Emi1oiSL28jIeHKXrf4GV0udLgu-BYd7NlqUPwJsu2kQvH7tw5kHwpIEJUhUAuuniJNqQ~~&file_name=2026_584_24%2f2026%2fTT-BNV.docx",
+      "path": "raw/congbao/470954/2026_584_24-2026-TT-BNV.docx",
+      "sha256": "90b3d92279ae92878547aa168497dfab4f084ea159642bd62d4fb5399f69f650",
+      "bytes": 108527,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_584_24/2026/TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZEmjKUp_jkGkWEJ4-Emi1vniTvs09NHjNW5vHchkb6K9qaGE-6rXn7cuM99-spWiSBbnW7JvhC9fMmvKLPXEaQ~~&file_name=2026_584_24%2f2026%2fTT-BNV.pdf"
+    }
+  ]
+}

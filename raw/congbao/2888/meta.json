@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2888",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2011-tt-bct-2888.htm",
+  "fetched_at": "2026-12-14T13:32:31.649604877Z",
+  "page_sha256": "258c18e44747f2c9369297f044a29d4e09eae580ef127963a79faae3a3faecb0",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "45/2011/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 18/2010/TT-BCT ngày 10 tháng 5 năm 2010 của Bộ Công Thương quy định vận hành thị trường phát điện cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-14010.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2012-01-17",
+  "files": [
+    {
+      "name": "2012_101 + 102-45_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhqBL-n2PBKZYZP9jJDfaQK-kl_0oUQ5Rk8YU4e7JB28r3VW7lp0E3PYrY0m6njt4&file_name=2012_101+%2b+102-45_2011_TT-BCT.pdf",
+      "path": "raw/congbao/2888/2012_101---102-45_2011_TT-BCT.pdf",
+      "sha256": "83cdbe4022fbf96bf0cfcb29f2a0e1f06bc46d234d3b2259b6581c52d4d0d064",
+      "bytes": 347285,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

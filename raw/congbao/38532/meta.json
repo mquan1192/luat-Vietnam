@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38532",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2022-tt-nhnn-38532.htm",
+  "fetched_at": "2026-12-14T05:59:01.864975429Z",
+  "page_sha256": "bf33a0c81ab7a4ffba22575c2c1ebab738b2839881ad6d5ed3c50273487f82fd",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "23/2022/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các văn bản quy phạm pháp luật để phân cấp giải quyết thủ tục hành chính trong lĩnh vực quản lý ngoại hối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-38529.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2023-01-23",
+  "files": [
+    {
+      "name": "2023_53 + 54_23-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKKLk33UOVsrSe_rhzvU_vUXd8ixbbynJdLtx2D2wvQF4J7eohswz5rszmZSBIPVRYIgYJ7xx3vIfuLVvxhpIbw~~&file_name=2023_53+%2b+54_23-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_53 + 54_23-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKKLk33UOVsrSe_rhzvU_vQiQU-BIlRknjNo3LbUrVWrIoECVkSljrds67HWG3IaQH0TV3BExktq32pH4ERNGjw~~&file_name=2023_53+%2b+54_23-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38532/2023_53---54_23-2022-TT-NHNN.doc",
+      "sha256": "5e20da4d6f731af40e1e2706231a877d8e9457b9d6fe09f0b635ce95a75668a9",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

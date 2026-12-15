@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32983",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2020-tt-bct-32983.htm",
+  "fetched_at": "2026-12-14T06:45:14.757473050Z",
+  "page_sha256": "f8b2c2673266889ed277d8d06831e70f3e7913da91595a1ba989a3b1a590bb8d",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/04/2021",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "55/2020/TT-BCT",
+    "Trích yếu": "quy định chế độ báo cáo của lực lượng Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-32982.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2021-01-25",
+  "files": [
+    {
+      "name": "2021_115 + 116_55-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg9WzBcofR9npryS4awFVK7Lv0vXn_WgINOT6Hj3mrtiezdAp_0tY_jkzLIgplTdS4uKpmADtNJLd9JWhou2K_w~~&file_name=2021_115+%2b+116_55-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_115 + 116_55-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg9WzBcofR9npryS4awFVK-kTVbrGyG4FOhkhuAJqH_Vg5ru5lFRVmXKpf5AiDvhYZ5DdKX_piq47Kv1zbpRouw~~&file_name=2021_115+%2b+116_55-2020-TT-BCT.doc",
+      "path": "raw/congbao/32983/2021_115---116_55-2020-TT-BCT.doc",
+      "sha256": "bd977a30b25c5637be8306928a147dbc39091ea939a2465a5c726342f3eaaa4d",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

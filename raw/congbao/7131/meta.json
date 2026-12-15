@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7131",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-214-2010-tt-btc-7131.htm",
+  "fetched_at": "2026-12-14T13:59:57.012249546Z",
+  "page_sha256": "9cdac560862093ba6b471550588aaffe73babb5284b5d5a5618fa16fba2c529f",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2010",
+    "Ngày hiệu lực": "11/02/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "214/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn chính sách thuế nhập khẩu ưu đãi đối với vật tư, thiết bi nhập khẩu để sản xuất sản phẩm cơ khí trọng điểm và để đầu tư sản xuất sản phẩm cơ khí trọng điểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-7128.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2011-01-20",
+  "files": [
+    {
+      "name": "2011_63 + 64-214_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPmxbOlAx0l5PgmlEOMXXW2KkQ9F1Fl7sZsqQyVjVQJOvoEgFAWNJUKoxxNi950bB&file_name=2011_63+%2b+64-214_2010_TT-BTC.pdf",
+      "path": "raw/congbao/7131/2011_63---64-214_2010_TT-BTC.pdf",
+      "sha256": "c89acaa8021edccd9ffc5c9233003403c435a64d1ea0629707071490b44799e6",
+      "bytes": 286912,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

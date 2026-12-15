@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "8284",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-bct-8284.htm",
+  "fetched_at": "2026-12-14T14:33:09.897508247Z",
+  "page_sha256": "2ff3fab99ac3f69eecc13750d91da74c5162dd8473a4bbd7bf378282f52af36a",
+  "attrs": {
+    "Công báo": "121 + 122 , 123 + 124 , 125 + 126",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/02/2011",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "03/2011/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn Kỹ thuật quốc gia về an toàn trong khai thác than hầm lò."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-8282.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2011-03-12",
+  "files": [
+    {
+      "name": "2011_121 + 122-03_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlKXV3pVCfmHTRi6AZsj53MJB6mA_DVGsUA03N3WWVtY6jB5Szb70-888sVFsKTYR&file_name=2011_121+%2b+122-03_2011_TT-BCT.pdf",
+      "path": "raw/congbao/8284/2011_121---122-03_2011_TT-BCT.pdf",
+      "sha256": "562d0e4cacde7673fc6be64daac6d0edfaad0311ba9e44d57579b16a4b9d0a0c",
+      "bytes": 2057931,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_123 + 124-03_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcSUPnCTeXapwVNcuWs2B4Y2BAkrzD9CyeiVVD2B_Fad1L7zmfuKfxlDKKnAmbB4H&file_name=2011_123+%2b+124-03_2011_TT-BCT.pdf",
+      "path": "raw/congbao/8284/2011_123---124-03_2011_TT-BCT.pdf",
+      "sha256": "7a4b4e5194890dd29f411d946768cd33acd40a36e08cb798492f87599b01f571",
+      "bytes": 3690095,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_125 + 126-03_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8gSpF4SYT9iEoFg66_OUot2dVl7OVk9gNw4wxd7Sp9QjwlVTI32mVG2VgqzZILL3&file_name=2011_125+%2b+126-03_2011_TT-BCT.pdf",
+      "path": "raw/congbao/8284/2011_125---126-03_2011_TT-BCT.pdf",
+      "sha256": "1a221b2a88b60d4a6cc03f07687f9037b03410f46f20859aeb93cc0048b4ef4d",
+      "bytes": 1475193,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

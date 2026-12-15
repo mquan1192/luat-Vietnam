@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2019-tt-btc-29111.htm",
+  "fetched_at": "2026-12-14T07:33:19.310340449Z",
+  "page_sha256": "2aabb8fa295a9cb01bdcfb10e8fbe6056285981451338a774b83f23431783546",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/04/2019",
+    "Ngày hiệu lực": "01/06/2019",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "20/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 301/2016/TT-BTC ngày 15 tháng 11 năm 2016 hướng dẫn về lệ phí trước bạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-29109.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2019-06-26",
+  "files": [
+    {
+      "name": "2019_509 + 510_20-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgjwURvx-T5STjrdLnj58dptUOl3wJvEypibWwR3eY30iw7eX6vqU4QTBVo2oWIXFeAd42hFLUX6cgOWqEHUNTQ~~&file_name=2019_509+%2b+510_20-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_509 + 510_20-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgjwURvx-T5STjrdLnj58dspt1hVLxhDA-4VJ3ACjwZlSYVjbwwTg-JedL8dsAufUl2czkF3RssDnjjPL66mW0A~~&file_name=2019_509+%2b+510_20-2019-TT-BTC.doc",
+      "path": "raw/congbao/29111/2019_509---510_20-2019-TT-BTC.doc",
+      "sha256": "674337d0f8408d142ea92d563b30281d237076eedff42918439f8285c343bd2c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

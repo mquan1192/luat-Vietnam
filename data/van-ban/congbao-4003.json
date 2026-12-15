@@ -1253,5 +1253,17 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Y tế, dược, thực phẩm"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "176/2013/NĐ-CP",
+      "id": "congbao-6310"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

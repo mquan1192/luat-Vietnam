@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12479",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2012-tt-btc-12479.htm",
+  "fetched_at": "2026-12-14T12:52:46.270361673Z",
+  "page_sha256": "083485d7e1ffe40e4ab9b2a949f3c0a9833ac2d72b99d9bf08fc63ced1a24588",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/04/2012",
+    "Ngày hiệu lực": "27/05/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "60/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện nghĩa vụ thuế áp dụng đối với tổ chức, cá nhân nước ngoài kinh doanh tại Việt Nam hoặc có thu nhập tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-16045.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2012-06-12",
+  "files": [
+    {
+      "name": "2012_389 + 390-60_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv2d9dNh9_ExB66bWVgyr0boScR-z_I74snRErQVWLAw_g3aeSbvpyieIpgWCjysNE1YGnf3bOYoQcCJFDEnNHQ~~&file_name=2012_389+%2b+390-60_2012_TT-BTC.pdf",
+      "path": "raw/congbao/12479/2012_389---390-60_2012_TT-BTC.pdf",
+      "sha256": "c22670c663537f04c81c45f92e065bcf645b708618e075536bc2304f9fc4ad40",
+      "bytes": 405172,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

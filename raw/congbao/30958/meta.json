@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30958",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-nhnn-30958.htm",
+  "fetched_at": "2026-12-14T07:09:43.171044335Z",
+  "page_sha256": "524fcc6737e4a96e1387e12850f55ae2acfcf73af1a74376d4002052ea25c9fc",
+  "attrs": {
+    "Công báo": "325 + 326",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/03/2020",
+    "Ngày hiệu lực": "13/03/2020",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "01/2020/TT-NHNN",
+    "Trích yếu": "quy định về việc tổ chức tín dụng, chi nhánh ngân hàng nước ngoài cơ cấu lại thời hạn trả nợ, miễn, giảm lãi, phí, giữ nguyên nhóm nợ nhằm hỗ trợ khách hàng chịu ảnh hưởng do dịch Covid - 19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/325-326-30956.htm",
+  "cong_bao_title": "Công báo số 325 + 326 ngày 2020-03-31",
+  "files": [
+    {
+      "name": "2020_325 + 326_01-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3YUt8AexA7K-UTS8kU7cuXDBoa820j0OaDQ1Npp1vcoDyl1BnIsRXt7968VEzEP3VP4qbhIU8V3qRIv2XifBoQ~~&file_name=2020_325+%2b+326_01-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_325 + 326_01-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3YUt8AexA7K-UTS8kU7cueEH2vD5EC_2dHrgf_0N3RsAJCXW47F41feGzzRZtIaIEwEMWfU7uU_mSMtZaGW_5w~~&file_name=2020_325+%2b+326_01-2020-TT-NHNN.doc",
+      "path": "raw/congbao/30958/2020_325---326_01-2020-TT-NHNN.doc",
+      "sha256": "5100e518cbb4b98f8820b23be9ca55a4db9aa048b13728064a4433600c4fc023",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

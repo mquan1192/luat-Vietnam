@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-112-2025-tt-bqp-46798.htm",
+  "fetched_at": "2026-12-14T04:48:39.966552525Z",
+  "page_sha256": "062c301c06b1672763645c66e25fa1682d9e19763372501dfe292d47122fa00c",
+  "attrs": {
+    "Công báo": "1715 + 1716",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2025",
+    "Ngày hiệu lực": "05/12/2025",
+    "Người ký": "Đại tướng Nguyễn Tân Cương",
+    "Số, ký hiệu": "112/2025/TT-BQP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều các Thông tư của Bộ trưởng Bộ Quốc phòng về biên phòng, biên giới quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1715-1716-46796.htm",
+  "cong_bao_title": "Công báo số 1715 + 1716 ngày 2025-12-24",
+  "files": [
+    {
+      "name": "2025_1715 + 1716_112-2025-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCXv8E8WfCQUUt5uPVR1FWBO1-9kxjfaoZt_H6G_z0BFwvm503IggApeW8E9jknUsybes_ePOAMbWBSSKteR-TQ~~&file_name=2025_1715+%2b+1716_112-2025-TT-BQP.pdf"
+    },
+    {
+      "name": "2025_1715 + 1716_112-2025-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCXv8E8WfCQUUt5uPVR1FWJC8_SeqHprkr5fafz9FTyNVYIRXf5hjziF4ae5H5MJqreL_Gs_LxqC6YTlnqQnhng~~&file_name=2025_1715+%2b+1716_112-2025-TT-BQP.doc",
+      "path": "raw/congbao/46798/2025_1715---1716_112-2025-TT-BQP.doc",
+      "sha256": "034d52e65953045ee7ff63e25a1cd8d99f9f1eb36c26ee9e55aac4f362f2f5f4",
+      "bytes": 87383040,
+      "content_type": "application/msword"
+    }
+  ]
+}

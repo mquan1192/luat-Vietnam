@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2014-07-10
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-12068.htm
 fetched_at: 2026-12-13T06:05:56.501730767+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
 ---
 
 # Văn bản hợp nhất số 05/VBHN-VPQH: hợp nhất Luật quốc tịch Việt Nam.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:05:56.501730767+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật quốc tịch Việt Nam. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

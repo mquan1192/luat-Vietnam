@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20881",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-07-2016-ttlt-bvhttdl-bnv-20881.htm",
+  "fetched_at": "2026-12-14T14:49:46.891659404Z",
+  "page_sha256": "6c35e31334668714eafca373b1c34902f44fd1c1fbb1f39b6cf3996e4e118c09",
+  "attrs": {
+    "Công báo": "991 + 992",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "LÊ KHÁNH HẢI - NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "07/2016/TTLT-BVHTTDL-BNV",
+    "Trích yếu": "quy định mã số và tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành mỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/991-992-20879.htm",
+  "cong_bao_title": "Công báo số 991 + 992 ngày 2016-09-25",
+  "files": [
+    {
+      "name": "07_2016_TTLT-BVHTTDL-BNV(15387).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNwhLXD6AJTtVfjMVW7Ys3oYl5GbcvNhj0t2h6BpXhikF64rBnm6ouBYJ-XJnILJ2O0Tt2IsSI6DP7i-TKR0Xgg~~&file_name=07_2016_TTLT-BVHTTDL-BNV(15387).pdf",
+      "path": "raw/congbao/20881/07_2016_TTLT-BVHTTDL-BNV-15387-.pdf",
+      "sha256": "02be318a12287018ba1dc319723e3e3cae9bd26abcd6fb439f5c46ab49a05e95",
+      "bytes": 334464,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

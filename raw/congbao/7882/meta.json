@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7882",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-ttcp-7882.htm",
+  "fetched_at": "2026-12-14T14:34:36.415401794Z",
+  "page_sha256": "fb81dca66e07865cacbb5d847246ded753fe8175cc9a769e759eeb8e3758ea0f",
+  "attrs": {
+    "Công báo": "67 + 68",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/01/2011",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "TRẦN VĂN TRUYỀN",
+    "Số, ký hiệu": "05/2011/TT-TTCP",
+    "Trích yếu": "quy định về phòng, chống tham nhũng trong ngành Thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-7872.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2011-01-24",
+  "files": [
+    {
+      "name": "2011_67 + 68-05_2011_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRANcvNFbLfWIg2NdBcR3wqySgdko3D4dTQi5pSN7rXA-SOsfJQxayxTYWJv60EIps&file_name=2011_67+%2b+68-05_2011_TT-TTCP.pdf",
+      "path": "raw/congbao/7882/2011_67---68-05_2011_TT-TTCP.pdf",
+      "sha256": "96421737aa5384496cde188f7ba0909deb053b453e39f742ffa129fe5cb53328",
+      "bytes": 332853,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

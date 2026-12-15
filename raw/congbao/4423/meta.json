@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4423",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2010-tt-bkh-4423.htm",
+  "fetched_at": "2026-12-14T11:46:44.180583413Z",
+  "page_sha256": "5638b827a45ec6b14fd66afa2b7237306e660fdab38b3db42c6a84e48afd6cfa",
+  "attrs": {
+    "Công báo": "626 + 627",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2010",
+    "Ngày hiệu lực": "15/12/2010",
+    "Người ký": "VÕ HỒNG PHÚC",
+    "Số, ký hiệu": "21/2010/TT-BKH",
+    "Trích yếu": "quy định chi tiết về thẩm định hồ sơ mời thầu, hồ sơ yêu cầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/626-627-4414.htm",
+  "cong_bao_title": "Công báo số 626 + 627 ngày 2010-11-11",
+  "files": [
+    {
+      "name": "2010_626 + 627-21_2010_TT-BKH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6vF0qjVnO8rfDJGWRO3PSkvfdeVTfgxC-FAwCDGkejJDLCgTeR_Cb-xoyXlagpA&file_name=2010_626+%2b+627-21_2010_TT-BKH.pdf",
+      "path": "raw/congbao/4423/2010_626---627-21_2010_TT-BKH.pdf",
+      "sha256": "cbda004f4d25d64328040a0c13be5476e6f4a4a509448fe2ea6aec69f1d8d751",
+      "bytes": 359881,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

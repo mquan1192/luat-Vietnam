@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31796",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2020-tt-bca-31796.htm",
+  "fetched_at": "2026-12-14T07:03:31.773739732Z",
+  "page_sha256": "b80dbeea4b60bef2a0ba2f1e077bd16c4f890c0108d7f6b9fd9ac94625ed2076",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/07/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "79/2020/TT-BCA",
+    "Trích yếu": "hướng dẫn thực hiện tạm hoãn xuất cảnh, chưa cho nhập cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-31795.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2020-08-08",
+  "files": [
+    {
+      "name": "2020_817 + 818_79-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDoShuBUOs1sMoKUpSmehX4LFKiM3N1A3zDLDgWcUuJxf4gicToSSyViRhxynGLosqlx3zo6PV7szrsaSArSp5A~~&file_name=2020_817+%2b+818_79-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_817 + 818_79-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDoShuBUOs1sMoKUpSmehX85KGCCbaW7q5EWkXRXOWGkDgikjHBBTJ_MZZuU2kvTyCS1PGSyYWFVPAtzVOMysng~~&file_name=2020_817+%2b+818_79-2020-TT-BCA.doc",
+      "path": "raw/congbao/31796/2020_817---818_79-2020-TT-BCA.doc",
+      "sha256": "0e019c4903e95a43336be7a1afd89d87f15f132ad3933b34a2d0e262eac98341",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

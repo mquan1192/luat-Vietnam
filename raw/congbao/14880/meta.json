@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14880",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2014-tt-bct-14880.htm",
+  "fetched_at": "2026-12-14T12:00:54.889846926Z",
+  "page_sha256": "69aa47e305fec744b0be6c02e1865bcdb7a1bb9d689f690f6d676d0bd10d4953",
+  "attrs": {
+    "Công báo": "1025+1026",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/11/2014",
+    "Ngày hiệu lực": "05/01/2015",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "43/2014/TT-BCT",
+    "Trích yếu": "quy định nội dung, trình tự, thủ tục lập, thẩm định và phê duyệt Quy hoạch địa điểm xây dựng Trung tâm điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10251026-14878.htm",
+  "cong_bao_title": "Công báo số 1025+1026 ngày 2014-12-01",
+  "files": [
+    {
+      "name": "2014_1025+1026-43_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy3xmQBLxQTWqHCLcBCcNPbiL7VaHTfUgyGCyPZz_T9AEf8TfsDQ_iles-w2pv2pOCfWLv_23bEXt3LCJwFe7qQ~~&file_name=2014_1025%2b1026-43_2014_TT-BCT.pdf",
+      "path": "raw/congbao/14880/2014_1025-1026-43_2014_TT-BCT.pdf",
+      "sha256": "c4592bff5ee0f3921a60f2f894df3df72b02ce85e3eec9706e2b73a891bbc38a",
+      "bytes": 540024,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

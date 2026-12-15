@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40253",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2023-tt-btttt-40253.htm",
+  "fetched_at": "2026-12-14T05:51:00.317785431Z",
+  "page_sha256": "03dbeda2cfb26c556b6becb92ff793d57bb8e3dfce074a16d13457b04cd98020",
+  "attrs": {
+    "Công báo": "835 + 836",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2023",
+    "Ngày hiệu lực": "15/08/2023",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "06/2023/TT-BTTTT",
+    "Trích yếu": "hướng dẫn nguyên tắc biên tập, phân loại và cảnh báo nội dung phát thanh, truyền hình thể thao, giải trí theo yêu cầu trên dịch vụ phát thanh, truyền hình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/835-836-40248.htm",
+  "cong_bao_title": "Công báo số 835 + 836 ngày 2023-07-19",
+  "files": [
+    {
+      "name": "2023_835 + 836_06-2023-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz5r7FNNf9BMmRct0gaLq6Y89K7rF4iTWBny1RqApGaW0L-CxCw7spAEqAAo6ObtpRcc2VLHLLdRvNhUzve6EkQ~~&file_name=2023_835+%2b+836_06-2023-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2023_835 + 836_06-2023-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz5r7FNNf9BMmRct0gaLq6XCPsIYfSO-yE-E_gzadkqVzawIJRsivnLKvMh9IUV8McuV3O7NbR_T4yb9GvTrKgQ~~&file_name=2023_835+%2b+836_06-2023-TT-BTTTT.doc",
+      "path": "raw/congbao/40253/2023_835---836_06-2023-TT-BTTTT.doc",
+      "sha256": "ccd10cb6e1ab891e796fd32224ae8cd02d425a4d6282d472dd552d7e7a4be8ac",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

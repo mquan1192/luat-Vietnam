@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31024",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2020-tt-bkhdt-31024.htm",
+  "fetched_at": "2026-12-14T07:09:21.189553309Z",
+  "page_sha256": "eaa19e6dfd478d39e51d933d6e544948dc1cf0524f20902b772ee5a6140082e1",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/03/2020",
+    "Ngày hiệu lực": "10/05/2020",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "02/2020/TT-BKHĐT",
+    "Trích yếu": "quy định phân loại khu vực thể chế áp dụng trong thống kê Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-31022.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2020-04-04",
+  "files": [
+    {
+      "name": "2020_343 + 344_02-2020-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwbancG6P_7QsIt4I8-BfkKcEsR8FI-YiUCagpBFwiPqld2PR0bp6binEZA62XCzxwL_C5RTRdwZaWctuWHWqtg~~&file_name=2020_343+%2b+344_02-2020-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2020_343 + 344_02-2020-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwbancG6P_7QsIt4I8-BfkAsl6PoupBgfiXF1oJIDMt3IJ7Ti6LFQWsIsU6c2xLy8tU0V1_7NfF1Y55NNYtglKg~~&file_name=2020_343+%2b+344_02-2020-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/31024/2020_343---344_02-2020-TT-BKHĐT.doc",
+      "sha256": "db5e2f67eddccd20067a880a5e042e745a4c9d535cd28c2ac53ce7584ba3dffb",
+      "bytes": 1622016,
+      "content_type": "application/msword"
+    }
+  ]
+}

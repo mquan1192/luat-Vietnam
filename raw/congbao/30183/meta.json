@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30183",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2019-tt-btp-30183.htm",
+  "fetched_at": "2026-12-14T07:20:43.004406671Z",
+  "page_sha256": "e503a79fc43c75b8e6058c0839ff467420fc5c441fc003aac1ef62ee240462a7",
+  "attrs": {
+    "Công báo": "977 + 978",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/11/2019",
+    "Ngày hiệu lực": "10/01/2020",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "07/2019/TT-BTP",
+    "Trích yếu": "hướng dẫn một số nội dung về đăng ký thế chấp quyền sử dụng đất, tài sản gắn liền với đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/977-978-30182.htm",
+  "cong_bao_title": "Công báo số 977 + 978 ngày 2019-12-20",
+  "files": [
+    {
+      "name": "2019_977 + 978_07-2019-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1AyHHEVFQ7pGq2bA2jKTNBEgfbnvBQKkxgnnm9sU2l8DjlFhh0b6Rry2GPf37zLYbw-tpcNRuFV5ByMr061KEA~~&file_name=2019_977+%2b+978_07-2019-TT-BTP.pdf"
+    },
+    {
+      "name": "2019_977 + 978_07-2019-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1AyHHEVFQ7pGq2bA2jKTNMFvgBkjGS5JODt5GqrjoG7dUJDhmUzaeCfwxE5Yw3DSub2GkbVt1-dxFcgo_TaRpw~~&file_name=2019_977+%2b+978_07-2019-TT-BTP.doc",
+      "path": "raw/congbao/30183/2019_977---978_07-2019-TT-BTP.doc",
+      "sha256": "6f2b8fc4ec89c50d5fb79fb6624454a4b93dbeed9113b91dac35a47c3b2880b1",
+      "bytes": 3375104,
+      "content_type": "application/msword"
+    }
+  ]
+}

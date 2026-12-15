@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12093",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2014-tt-bgtvt-12093.htm",
+  "fetched_at": "2026-12-14T12:54:40.840040917Z",
+  "page_sha256": "ae70ff59cdb10fbf3a17e46a8af35d599216e349d30872b1d55f290f901d4219",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "26/2014/TT-BGTVT",
+    "Trích yếu": "hướng dẫn đấu thầu, đặt hàng sản xuất và cung ứng sản phẩm, dịch vụ công ích quản lý, bảo trì đường thủy nội địa quốc gia thuộc dự toán chi của ngân sách trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-12091.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2014-08-02",
+  "files": [
+    {
+      "name": "2014_731 + 732-26_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXICBa2SPooZNE47uFYnGDjZP0mjGMlaTIl08M_cLU1yHv5IHDJ-SqgVMzBkRRW3BlxEKOyrWN0NmgR63kMRZ5g~~&file_name=2014_731+%2b+732-26_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/12093/2014_731---732-26_2014_TT-BGTVT.pdf",
+      "sha256": "d2fd3cb17e457620a64b45fd595dba634022db51c6c59823592f1dea1a93fa15",
+      "bytes": 361402,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

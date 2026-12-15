@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "21275",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-161-2016-tt-bqp-21275.htm",
+  "fetched_at": "2026-12-14T09:34:14.265549315Z",
+  "page_sha256": "a839f5c83c46abc929a7f0f40567acf3b6727252988c1790af59124d8c6df44a",
+  "attrs": {
+    "Công báo": "1177+1178 , 1179+1180",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/10/2016",
+    "Ngày hiệu lực": "09/12/2016",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "161/2016/TT-BQP",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về mật mã dân sự sử dụng trong lĩnh vực ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11771178-21274.htm",
+  "cong_bao_title": "Công báo số 1177+1178 ngày 2016-11-16",
+  "files": [
+    {
+      "name": "161_2016_TT-BQP(15798).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj6uyglHZAqvjZaHvL9n-yi-CHlwQ8E98VXruw899wl9sTRrjzunHayuV3aWAIvvS&file_name=161_2016_TT-BQP(15798).pdf",
+      "path": "raw/congbao/21275/161_2016_TT-BQP-15798-.pdf",
+      "sha256": "b6c31b43fd3c052b638f63cb8ef825c37925c9cb927985448acabe5c850a55eb",
+      "bytes": 10649132,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "161_2016_TT-BQP(15802).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj6uyglHZAqvjZaHvL9n-yu-3t-Ysxwfdsj_luz8tlzKe4cYgSIjBJrO42LtCigka&file_name=161_2016_TT-BQP(15802).pdf",
+      "path": "raw/congbao/21275/161_2016_TT-BQP-15802-.pdf",
+      "sha256": "1ded107f5b1b70667ed03369d740ed3f6b6609b53ab0d58f508327a3e97dc21a",
+      "bytes": 30514920,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

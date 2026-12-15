@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2327",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2010-tt-bxd-2327.htm",
+  "fetched_at": "2026-12-14T14:42:43.576130006Z",
+  "page_sha256": "0a5414c1b5db2a498f926b5c1a8e58adf565e7298456891a3bbf0e86b4744f20",
+  "attrs": {
+    "Công báo": "526 + 527",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/08/2010",
+    "Ngày hiệu lực": "01/10/2010",
+    "Người ký": "NGUYỄN HỒNG QUÂN",
+    "Số, ký hiệu": "11/2010/TT-BXD",
+    "Trích yếu": "hướng dẫn về quản lý cơ sở dữ liệu công trình ngầm đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/526-527-2307.htm",
+  "cong_bao_title": "Công báo số 526 + 527 ngày 2010-09-03",
+  "files": [
+    {
+      "name": "2010_526 + 527-11_2010_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRABRvubwFEJIxnRFaD5BUdDVxGSYNG4QN9YUvXC1C-DdzrOV8ksM1CNV2SGD_gig-&file_name=2010_526+%2b+527-11_2010_TT-BXD.pdf",
+      "path": "raw/congbao/2327/2010_526---527-11_2010_TT-BXD.pdf",
+      "sha256": "a39e38c04122813d1c8c0b112f827ca4a4d9a99150682ba89102bad51e051e95",
+      "bytes": 285262,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "138",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-94-2011-tt-btc-138.htm",
+  "fetched_at": "2026-12-14T12:56:24.506561307Z",
+  "page_sha256": "0d91e3b50661e485c74f9d0476d089bc6e8690dd569ff4cccd9b6b44315f9f00",
+  "attrs": {
+    "Công báo": "429 + 430",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "94/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 120/2005/TT-BTC ngày 30 tháng 12 năm 2005 của Bộ Tài chính hướng dẫn thực hiện Nghị định số 142/2005/ NĐ-CP ngày 14 tháng 11 năm 2005 của Chính phủ về thu tiền thuê đất, thuê mặt nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/429-430-11667.htm",
+  "cong_bao_title": "Công báo số 429 + 430 ngày 2011-07-31",
+  "files": [
+    {
+      "name": "2011_429 + 430-94_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs8AhQ_VN4SZmKTfcLYBg6mpw4NK-YsncSsJZ85wZrllp_JNH4HX2pEvMjynCM5Xz&file_name=2011_429+%2b+430-94_2011_TT-BTC.pdf",
+      "path": "raw/congbao/138/2011_429---430-94_2011_TT-BTC.pdf",
+      "sha256": "c7c5f24de3b40fcb5d8c6d95941980cfcfc41ab709645794032589e7f96d6398",
+      "bytes": 390183,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

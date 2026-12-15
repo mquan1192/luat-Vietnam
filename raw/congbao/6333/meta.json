@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6333",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2013-tt-nhnn-6333.htm",
+  "fetched_at": "2026-12-14T13:02:49.024499327Z",
+  "page_sha256": "f268344bcf729d0e5fa8bbc2059380316eef9858865b94caeac70ff39483d210",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2013",
+    "Ngày hiệu lực": "28/06/2013",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "14/2013/TT-NHNN",
+    "Trích yếu": "quy định lãi suất tối đa đối với tiền gửi bằng đô la Mỹ của tổ chức, cá nhân tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-6320.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2013-07-12",
+  "files": [
+    {
+      "name": "2013_405 + 406-14_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5dYm_JkDN15bf7NTPnFpxhU2-fstuOoNOoWh_2nZPMCs5wvoK15z-UfGY77Rf6_w&file_name=2013_405+%2b+406-14_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/6333/2013_405---406-14_2013_TT-NHNN.pdf",
+      "sha256": "0beadef1a2c7757f855f8ed300f7e7fa31aff328f2190474dad4cb66ff6ec705",
+      "bytes": 332268,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39910",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2023-tt-bca-39910.htm",
+  "fetched_at": "2026-12-14T05:54:16.147016835Z",
+  "page_sha256": "4deb335791cdb15ed0ce3dcf6140b943f59b79046f121947f84082e7364339b2",
+  "attrs": {
+    "Công báo": "897 + 898",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/05/2023",
+    "Ngày hiệu lực": "08/07/2023",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "18/2023/TT-BCA",
+    "Trích yếu": "quy định mẫu, quản lý và sử dụng thẻ An ninh trên không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/897-898-39909.htm",
+  "cong_bao_title": "Công báo số 897 + 898 ngày 2023-08-06",
+  "files": [
+    {
+      "name": "2023_897 + 898_18-2023-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRup74ASn-cK2lEpHa-s3nC-y2IqiOfbmONjKo7vqbwZvBD_aWTZD7kwWCqOkWzaqU3Q7cm-IfHK-AIynPMC5YrQ~~&file_name=2023_897+%2b+898_18-2023-TT-BCA.pdf"
+    },
+    {
+      "name": "2023_897 + 898_18-2023-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRup74ASn-cK2lEpHa-s3nC8SIKBDKLtv-DmTXZqAIl-4rZTmuQRLXqUhgnGcgxeG5prTG-HOoouBete4AZ-dFhw~~&file_name=2023_897+%2b+898_18-2023-TT-BCA.doc",
+      "path": "raw/congbao/39910/2023_897---898_18-2023-TT-BCA.doc",
+      "sha256": "1b2535acc19776edf20c55369828863a4e15e8d93d0321e1b29f2f2b70d02148",
+      "bytes": 5029888,
+      "content_type": "application/msword"
+    }
+  ]
+}

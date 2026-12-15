@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36558",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2021-tt-nhnn-36558.htm",
+  "fetched_at": "2026-12-14T06:22:20.130167320Z",
+  "page_sha256": "dcfb002884a5889caed8ebcc788fe0ad18b9ec4b35c5053bfadcf01dfd38a538",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "26/2021/TT-NHNN",
+    "Trích yếu": "hướng dẫn giao dịch ngoại tệ giữa Ngân hàng Nhà nước Việt Nam và tổ chức tín dụng được phép hoạt động ngoại hối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-36556.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2022-01-23",
+  "files": [
+    {
+      "name": "2022_129 + 130_26-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoT_AQarRtxGNIPSqcfJ0D3xxV_kwZN84y-n4HZp1yRLoOpubn7IwOceJ4Cn9cYf-r7XzfAr7OQEGSP85VI1dZw~~&file_name=2022_129+%2b+130_26-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_129 + 130_26-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoT_AQarRtxGNIPSqcfJ0D37gatrVwpKqCGFKcAqFPb6gpXvG7a1bsiPktaSHIMvzhd5ttr8ZG9J7VWLSBhsCUA~~&file_name=2022_129+%2b+130_26-2021-TT-NHNN.doc",
+      "path": "raw/congbao/36558/2022_129---130_26-2021-TT-NHNN.doc",
+      "sha256": "156555c4f3961e6d38e66ec2e0f7aece90445191ef250b6122d1b6c502fa376c",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

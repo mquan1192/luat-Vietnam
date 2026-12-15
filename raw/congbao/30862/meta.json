@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30862",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-bnnptnt-30862.htm",
+  "fetched_at": "2026-12-14T07:10:15.159402372Z",
+  "page_sha256": "98320afe60cbd63fb75d898da07ecc796c0107127e613b3f882ad56035cbf729",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/03/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "03/2020/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia về sản phẩm xử lý môi trường nuôi trồng thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-30860.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2020-03-18",
+  "files": [
+    {
+      "name": "2020_285 + 286_03-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4uIYV9EJiMOFMJDTM4E8sBeIoSI7F5FbH-h4k5caFWdfcrNES33LIYyvMvzWH7E_hkm7K3Rr1RR05-6ugTWt8g~~&file_name=2020_285+%2b+286_03-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_285 + 286_03-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4uIYV9EJiMOFMJDTM4E8sLcK1nf2KSc0e2Sd0GSJANOBEzhFa9_5d4TFf7YYXnB2BiPOUXPA3jLWjr28y86Hxg~~&file_name=2020_285+%2b+286_03-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30862/2020_285---286_03-2020-TT-BNNPTNT.doc",
+      "sha256": "85f37823724ef2ee4e4a4217287bed50fd7a1c2ca0561e5e95a5e7827d970b2b",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

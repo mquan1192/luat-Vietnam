@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20348",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2016-tt-nhnn-20348.htm",
+  "fetched_at": "2026-12-14T09:47:29.446161878Z",
+  "page_sha256": "de8023d00c72c013f7377bf471663439edbf58338de9362bcb5beffca8b9da04",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "13/08/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "11/2016/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-20472.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2016-08-04",
+  "files": [
+    {
+      "name": "11_2016_TT-NHNN(15015).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDy-X44c-nXStRzZOBU2ByCYMIRBDUZ34xuwUJSSga8UtvEaZib9uH2D4CZWFDQXX&file_name=11_2016_TT-NHNN(15015).pdf",
+      "path": "raw/congbao/20348/11_2016_TT-NHNN-15015-.pdf",
+      "sha256": "76db04cd2de8b52c38f70a116083520f8c7f7d5d87be1323f4fc73c465955e1d",
+      "bytes": 433177,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

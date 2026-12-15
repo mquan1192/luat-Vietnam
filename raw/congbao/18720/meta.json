@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18720",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2015-tt-nhnn-18720.htm",
+  "fetched_at": "2026-12-14T08:35:43.181214395Z",
+  "page_sha256": "cae9bb29902b9b443a23b9a071b950d178070e533e5bfac99faf49caea67f25d",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2015",
+    "Ngày hiệu lực": "08/02/2016",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "29/2015/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số văn bản quy phạm pháp luật của Ngân hàng Nhà nước Việt Nam quy định về thành phần hồ sơ có bản sao chứng thực giấy tờ, văn bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-18707.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2016-01-22",
+  "files": [
+    {
+      "name": "29_2015_TT-NHNN(13330).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfZNC3M5CpRAIySWLSJvHDI9Cr8NTSwwsMG1FigMuIzqOVtQ1rTdMJJ9WLvP5z_1h&file_name=29_2015_TT-NHNN(13330).pdf",
+      "path": "raw/congbao/18720/29_2015_TT-NHNN-13330-.pdf",
+      "sha256": "70da82b3bdcb3553b016594cc62a9953d5194d90cbd6880e162f912c8e666635",
+      "bytes": 394138,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

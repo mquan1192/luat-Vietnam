@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45899",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-83-2025-tt-btc-45899.htm",
+  "fetched_at": "2026-12-14T04:52:24.596240059Z",
+  "page_sha256": "f6434705e7a58b1915d105e6b7b92f361bee74e10b57e1c14692635b7c73d6d7",
+  "attrs": {
+    "Công báo": "1121 + 1122",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "01/10/2025",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "83/2025/TT-BTC",
+    "Trích yếu": "bãi bỏ Thông tư số 138/2012/TT-BTC ngày 20 tháng 8 năm 2012 của Bộ Tài chính hướng dẫn phân bổ giá trị lợi thế kinh doanh đối với công ty cổ phần được chuyển đổi từ công ty nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1121-1122-45898.htm",
+  "cong_bao_title": "Công báo số 1121 + 1122 ngày 2025-09-02",
+  "files": [
+    {
+      "name": "2025_1121 + 1122_83-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIaueyVQknP_nLXQ74w79RAX9flbOPxJR3lDXFC7vDnZDoqBNvGIe1REz-Hy1q-_FREyINZ0sBZMWwjNetwyGwQ~~&file_name=2025_1121+%2b+1122_83-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_1121 + 1122_83-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIaueyVQknP_nLXQ74w79RGAQq1LcLecIjv38z6Rc6XG0VPBsLF9hyPWtu72HIjv4QyYmOB-ncMQ-qvGEbNsClg~~&file_name=2025_1121+%2b+1122_83-2025-TT-BTC.doc",
+      "path": "raw/congbao/45899/2025_1121---1122_83-2025-TT-BTC.doc",
+      "sha256": "087a30ccf77c0dda9c7dd9faaf912d2b7f7fbf0cb684828c23e48318352f26ac",
+      "bytes": 477696,
+      "content_type": "application/msword"
+    }
+  ]
+}

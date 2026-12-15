@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5077",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2014-tt-btc-5077.htm",
+  "fetched_at": "2026-12-14T12:35:20.969072013Z",
+  "page_sha256": "745745ba89861588e8785e4c66f35035ceb718935bda25bd458f88d6b1661418",
+  "attrs": {
+    "Công báo": "281 + 282",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/01/2014",
+    "Ngày hiệu lực": "15/03/2014",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "15/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn xử lý hàng hóa tồn đọng trong khu vực giám sát hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/281-282-6216.htm",
+  "cong_bao_title": "Công báo số 281 + 282 ngày 2014-03-09",
+  "files": [
+    {
+      "name": "2014_281 + 282-15_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7XdTHCzE4tkWQBrUR-JVEXRuorn1ej9itnRUKp2pgU8LsWIIRRfUt0OqwZ8hq4Yw&file_name=2014_281+%2b+282-15_2014_TT-BTC.pdf",
+      "path": "raw/congbao/5077/2014_281---282-15_2014_TT-BTC.pdf",
+      "sha256": "8901e1445303d92e9598130038051e60b7c7e2910b57bcdc2a4d03b526d97dee",
+      "bytes": 579437,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

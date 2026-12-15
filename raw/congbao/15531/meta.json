@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15531",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2015-tt-btc-15531.htm",
+  "fetched_at": "2026-12-14T12:09:04.823640696Z",
+  "page_sha256": "cfb6f8472fcbde5ed74559beaf1ca572f155d0333c232fefe332a4b8ee7d9d58",
+  "attrs": {
+    "Công báo": "889 + 890",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "68/2015/TT-BTC",
+    "Trích yếu": "ban hành các chuẩn mực Việt Nam về dịch vụ liên quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/889-890-15530.htm",
+  "cong_bao_title": "Công báo số 889 + 890 ngày 2015-08-04",
+  "files": [
+    {
+      "name": "2015_889 + 890-68_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDNrfqhmiUCQ9_bUGmyK9fCBD17WFHJcKX0pYpKwatLUoKMJVwes9Van1-lAsOeJLnBic4YR1RQfB08wIX0UH1g~~&file_name=2015_889+%2b+890-68_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15531/2015_889---890-68_2015_TT-BTC.pdf",
+      "sha256": "f8b28df2d3c22a4984db8dae7c17c1261c83bf911a7761ae14ffe8f56413a639",
+      "bytes": 753158,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

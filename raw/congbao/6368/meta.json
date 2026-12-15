@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6368",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-199-2010-tt-btc-6368.htm",
+  "fetched_at": "2026-12-14T13:47:38.510219548Z",
+  "page_sha256": "13f6fb1d9a484b176d624b5b52683b2e2aacbce89b0d7788c52beb7dfa3f26d6",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2010",
+    "Ngày hiệu lực": "27/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "199/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp, quản lý sử dụng phí, lệ phí quản lý chất lượng, an toàn vệ sinh và thú y thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-6362.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2011-01-01",
+  "files": [
+    {
+      "name": "2011_01 + 02-199_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6yuDbTyWPCuB56WfmNALnYE2Cz2BjPV_MWfpgGV4S3pITh4nhfr5vsKbpXFjs62H&file_name=2011_01+%2b+02-199_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6368/2011_01---02-199_2010_TT-BTC.pdf",
+      "sha256": "b4a4a829b67fae859bbaabafd87d62ae213c2b70a9cd14dae3fa0136e2b45398",
+      "bytes": 438405,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

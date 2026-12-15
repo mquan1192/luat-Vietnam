@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19574",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2016-tt-bgddt-19574.htm",
+  "fetched_at": "2026-12-14T11:30:56.818786030Z",
+  "page_sha256": "e6e2e241485beeaff01f2456bb9617d104628deae58c5357f8c69fcfc2d6a52d",
+  "attrs": {
+    "Công báo": "331 + 332",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/04/2016",
+    "Ngày hiệu lực": "27/05/2016",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "11/2016/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về quản lý đề tài khoa học và công nghệ cấp bộ của Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/331-332-19572.htm",
+  "cong_bao_title": "Công báo số 331 + 332 ngày 2016-05-14",
+  "files": [
+    {
+      "name": "11_2016_TT-BGDĐT(14089).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc8mm25cL_SpmLTmC7f3nVit1aqGowVWrZLAY1g0s43TqRRFkjH2x2753RS0gekKo&file_name=11_2016_TT-BGD%c4%90T(14089).pdf",
+      "path": "raw/congbao/19574/11_2016_TT-BGDĐT-14089-.pdf",
+      "sha256": "97b43e8d9ae1147f21459be226ccd39ebf79aef050d310501a19499e0a502847",
+      "bytes": 725503,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

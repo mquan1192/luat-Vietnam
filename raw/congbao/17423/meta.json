@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17423",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-211-2012-tt-btc-17423.htm",
+  "fetched_at": "2026-12-14T13:38:15.015333735Z",
+  "page_sha256": "fc806b272cd002d1dc9a9bf3ea1de10ea0e68a0301dbfffb2fe70774d235ba96",
+  "attrs": {
+    "Công báo": "757 + 758",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2012",
+    "Ngày hiệu lực": "20/01/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "211/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 90/2011/NĐ-CP ngày 14/10/2011 của Chính phủ về phát hành trái phiếu doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-17420.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2012-12-21",
+  "files": [
+    {
+      "name": "2012_757 + 758-211_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtbs5krRi7xZv4usTj2U-6oQQVhrjQGXvUbZOqgAuW6ddKwYJRYfeYSd_F7TtAmWp_gh4bt3heFmXu_n0-VesYw~~&file_name=2012_757+%2b+758-211_2012_TT-BTC.pdf",
+      "path": "raw/congbao/17423/2012_757---758-211_2012_TT-BTC.pdf",
+      "sha256": "ce643630b08075419e5ab614a497b3b0a64caa8129947c6a3aa2e4663fcd6e69",
+      "bytes": 330764,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

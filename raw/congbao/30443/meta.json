@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30443",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2019-tt-btttt-30443.htm",
+  "fetched_at": "2026-12-14T07:13:05.494247885Z",
+  "page_sha256": "1801a2605a3be0175a8dd707e9e4ae5790cdeee237ddd923a8b68f43393d7d5a",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "20/2019/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về lắp đặt mạng cáp ngoại vi viễn thông”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-30441.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2020-01-21",
+  "files": [
+    {
+      "name": "2020_59 + 60_20-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2_CQ0_KP4wNu1twGbsHr3S0vdmV-kANWLr_u9L9Fui0DUKsIO8hXx07EC-9G7FBAtQKg7THYKoQA6Xzan9QTnw~~&file_name=2020_59+%2b+60_20-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_59 + 60_20-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2_CQ0_KP4wNu1twGbsHr3QDzQ-3mpO9AxvoGEduDu8m8Itpc3BMAZ3U0LGlPfoWdMnrjib3hHRRkBD9_cunPzw~~&file_name=2020_59+%2b+60_20-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/30443/2020_59---60_20-2019-TT-BTTTT.doc",
+      "sha256": "d7149643a2ce394c9b5703298977f7509afff18f0a5a9a29a2d9314adf47c5b6",
+      "bytes": 2179072,
+      "content_type": "application/msword"
+    }
+  ]
+}

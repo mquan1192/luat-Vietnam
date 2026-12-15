@@ -2194,5 +2194,17 @@
         "|  | Thủ trưởng cơ quan, tổ chức (Ký tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "62/2020/NĐ-CP",
+      "id": "congbao-31448"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

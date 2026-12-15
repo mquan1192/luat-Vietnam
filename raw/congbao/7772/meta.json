@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7772",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2010-tt-bct-7772.htm",
+  "fetched_at": "2026-12-14T14:35:03.681962300Z",
+  "page_sha256": "4f1b583d62e87bd485ca28442338a58a5a961d73ae071bcebfb5d9cf2d0d9be5",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "45/2010/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu hàng hóa thuộc danh mục quản lý nhập khẩu theo hạn ngạch thuế quan năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-7770.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2011-02-24",
+  "files": [
+    {
+      "name": "2011_103 + 104-45_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqagP1baC2NXFTyH6njj0E-luOUNwBxMssudBorD9BHm-gUD4xlLGgQ2ttVwL3j7y&file_name=2011_103+%2b+104-45_2010_TT-BCT.pdf",
+      "path": "raw/congbao/7772/2011_103---104-45_2010_TT-BCT.pdf",
+      "sha256": "1de67b845ca4961ad3c5fe643140a2c6e516f445e6fbee6d12e8f8f488123059",
+      "bytes": 277321,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18830",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2016-tt-bqp-18830.htm",
+  "fetched_at": "2026-12-14T11:38:01.837758586Z",
+  "page_sha256": "87697b5e3d279a2a1f371efa6bec3c02af2df68aaa977048a1230f799634ccdd",
+  "attrs": {
+    "Công báo": "125 + 126",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/01/2016",
+    "Ngày hiệu lực": "22/02/2016",
+    "Người ký": "ĐẠI TƯỚNG ĐỖ BÁ TỴ",
+    "Số, ký hiệu": "02/2016/TT-BQP",
+    "Trích yếu": "quy định chương trình tập huấn, huấn luyện và tổ chức diễn tập, hội thi, hội thao dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/125-126-18828.htm",
+  "cong_bao_title": "Công báo số 125 + 126 ngày 2016-01-28",
+  "files": [
+    {
+      "name": "02_2016_TT-BQP(13434).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp8AapmA3jlAd1LWm0_ri-I2gyBdtcyUjDPqx0I7l4c-o5A8for_XjHcvBqc1mbTB&file_name=02_2016_TT-BQP(13434).pdf",
+      "path": "raw/congbao/18830/02_2016_TT-BQP-13434-.pdf",
+      "sha256": "ceb2796ebc8919a4d0053cc1084ca806a18b1e4f40a8cf7e8b00ea42f6406097",
+      "bytes": 33111342,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

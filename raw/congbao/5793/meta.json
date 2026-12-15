@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5793",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-205-2010-tt-btc-5793.htm",
+  "fetched_at": "2026-12-14T12:24:49.647123245Z",
+  "page_sha256": "1777d5656326bfb1312aeb4503fe7970d4ee16ae6da034564373cace46c5c8c9",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2010",
+    "Ngày hiệu lực": "29/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "205/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn Nghị định số 40/2007/NĐ-CP ngày 16 tháng 3 năm 2007 của Chính phủ quy định về việc xác định trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-6577.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2011-01-06",
+  "files": [
+    {
+      "name": "2011_21 + 22-205_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5XwOY2dRq45aY3i-gwoTzdyJidO-PB96N5auCIgVtc3otfSmi8IyQ2dPURjiPoUe&file_name=2011_21+%2b+22-205_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5793/2011_21---22-205_2010_TT-BTC.pdf",
+      "sha256": "679288f84bb2ad7c8ca8e6e4405828ec056962853a636421fbc847f52bdaf8ab",
+      "bytes": 574923,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15311",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-04-2012-ttlt-byt-btc-15311.htm",
+  "fetched_at": "2026-12-14T13:48:15.630891985Z",
+  "page_sha256": "d2af14e49313fe4667da3362cf416e24913d45648f5b0509cdf0450feed25b6c",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "29/02/2012",
+    "Ngày hiệu lực": "15/04/2012",
+    "Người ký": "TRẦN VĂN HIẾU - NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "04/2012/TTLT-BYT-BTC",
+    "Trích yếu": "ban hành mức tối đa khung giá một số dịch vụ khám bệnh, chữa bệnh trong các cơ sở khám bệnh, chữa bệnh của Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-15302.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2012-04-03",
+  "files": [
+    {
+      "name": "2012_293 + 294-04_2012_TTLT-BYT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8yorjpZ01Lbe8S45ySIhxwtRHtR7hyMvDoJxwGmCfyqGK2SQColeWVYWuZNBqnciN5IRFKcL5PFXTEsyL29SHg~~&file_name=2012_293+%2b+294-04_2012_TTLT-BYT-BTC.pdf",
+      "path": "raw/congbao/15311/2012_293---294-04_2012_TTLT-BYT-BTC.pdf",
+      "sha256": "4b3510a5f9c5b4aedb538b8435dc62f616fdc86bfbe808d08cb74d0fb8a5f98e",
+      "bytes": 871594,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

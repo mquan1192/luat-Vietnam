@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "26598",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2018-tt-bgtvt-26598.htm",
+  "fetched_at": "2026-12-14T08:02:11.713698474Z",
+  "page_sha256": "426e7db8f54b513aa25980511f2c6bc9d58243290e6141efe05759d170d94cb1",
+  "attrs": {
+    "Công báo": "691 + 692 , 693 + 694",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/05/2018",
+    "Ngày hiệu lực": "15/07/2018",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "34/2018/TT-BGTVT",
+    "Trích yếu": "quy định mẫu biên bản, mẫu quyết định sử dụng để xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/691-692-26597.htm",
+  "cong_bao_title": "Công báo số 691 + 692 ngày 2018-06-11",
+  "files": [
+    {
+      "name": "2018_691 + 692_34-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWrd_GBGQNONIEWuEYq5Lkz5qvbgcWIswQahyI3RZsbyCkloYlfbrloua5EyVDdTcDxpamnk5Rrkj2pqSGMmiuQ~~&file_name=2018_691+%2b+692_34-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_691 + 692_34-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWrd_GBGQNONIEWuEYq5Lk2reAow66XraZYKCeuoC57SSehwC4ogU8HsOSi3Phibm4apzrvP87Gth-6L2gSr0FA~~&file_name=2018_691+%2b+692_34-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26598/2018_691---692_34-2018-TT-BGTVT.doc",
+      "sha256": "dfa43937bed523eb9bd8a88cdfa4a737f2dc035be5328ff6bc306eeb11abb148",
+      "bytes": 1392640,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_693 + 694_34-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWrd_GBGQNONIEWuEYq5LkyMLgWgMe6b9osKKjxgfrrjg_-dZgzu0quCEy33QKeEQoTzGpiEfEHzcOMV1M5BtNw~~&file_name=2018_693+%2b+694_34-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_693 + 694_34-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWrd_GBGQNONIEWuEYq5Lk5I46ziqosZF06KE9QXfOLXrt__L84F7aU6krEPNyBynHec0IhElUj5HnT4BrV-fwg~~&file_name=2018_693+%2b+694_34-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26598/2018_693---694_34-2018-TT-BGTVT.doc",
+      "sha256": "074e4da9d85027488b62f1b4163c4e4a78b1ae8ff2a6b2bd256d1f99822e70e6",
+      "bytes": 1359872,
+      "content_type": "application/msword"
+    }
+  ]
+}

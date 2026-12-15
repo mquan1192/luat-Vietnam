@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22165",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2017-tt-bqp-22165.htm",
+  "fetched_at": "2026-12-14T09:12:08.098891785Z",
+  "page_sha256": "ea5e7a65c25adaf985bc973aba1ee66404e49ed351505bc2d6521983094c6b9f",
+  "attrs": {
+    "Công báo": "117 + 118",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2017",
+    "Ngày hiệu lực": "20/02/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "02/2017/TT-BQP",
+    "Trích yếu": "quy định về hoạt động huấn luyện an toàn, vệ sinh lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/117-118-22162.htm",
+  "cong_bao_title": "Công báo số 117 + 118 ngày 2017-02-04",
+  "files": [
+    {
+      "name": "02_2017_TT-BQP(16705).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-7eIUMwBGJZg8p1Ty5pNpXKTDMZvqggHvdHu0Mwl9e9d4Hdv2qVXzTqtyoXjgz_V&file_name=02_2017_TT-BQP(16705).pdf",
+      "path": "raw/congbao/22165/02_2017_TT-BQP-16705-.pdf",
+      "sha256": "2ccbe5c1f59ba87723490dfa61b5a6acc08b0486186ff3d4de95c095b5aab6df",
+      "bytes": 23073548,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

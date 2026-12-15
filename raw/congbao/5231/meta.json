@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5231",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-175-2010-tt-btc-5231.htm",
+  "fetched_at": "2026-12-14T13:48:35.367524734Z",
+  "page_sha256": "d76c2b8b801af2e7aecd17d1a1a28a8fee05fd5c19962511b40c51ebf65e10af",
+  "attrs": {
+    "Công báo": "694 + 695",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2010",
+    "Ngày hiệu lực": "20/12/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "175/2010/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 84/2008/TT-BTC ngày 30/9/2008 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật Thuế TNCN và hướng dẫn thi hành Nghị định số 100/2008/NĐ-CP ngày 08/9/2008 của Chính phủ quy định chi tiết một số điều của Luật Thuế TNCN."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/694-695-5225.htm",
+  "cong_bao_title": "Công báo số 694 + 695 ngày 2010-11-26",
+  "files": [
+    {
+      "name": "2010_694 + 695-175_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUiFq7r69xM2-lu70eP8PPtrZ6hwhea2RUWFh-LXOjOv6N-u13t-_FWa9Dyud-IJe37PR6VH_UP6MD_lDvZ3GIQ~~&file_name=2010_694+%2b+695-175_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5231/2010_694---695-175_2010_TT-BTC.pdf",
+      "sha256": "d78025df1251141f14ed2a9ffc29508a6b2e1e3dee3d88ce54303419c15d2205",
+      "bytes": 288150,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

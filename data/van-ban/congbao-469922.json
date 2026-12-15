@@ -1602,5 +1602,16 @@
         "- Bản mềm gửi về địa chỉ xttm@vietrade.gov.vn"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "250/2025/QH15"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

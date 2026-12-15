@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-25
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-74-vbhn-vpqh-469204.htm
 fetched_at: 2026-12-13T05:40:02.204252657+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 ---
 
 # Văn bản hợp nhất số 74/VBHN-VPQH: hợp nhất Luật Đấu thầu
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:40:02.204252657+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Đấu thầu |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

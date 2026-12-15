@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5250",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2010-tt-bgddt-5250.htm",
+  "fetched_at": "2026-12-14T14:38:52.355599825Z",
+  "page_sha256": "88987cf37523a76896319bc288d2a34428d70fd6b00de8978c32d0be84c33076",
+  "attrs": {
+    "Công báo": "698 + 699 , 700 + 701",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2010",
+    "Ngày hiệu lực": "16/12/2010",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "28/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình khung giáo dục đại học khối ngành Văn hóa - Nghệ thuật - Thông tin, trình độ đại học và cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/698-699-5249.htm",
+  "cong_bao_title": "Công báo số 698 + 699 ngày 2010-11-28",
+  "files": [
+    {
+      "name": "2010_698 + 699-28_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw3PGRTaEXd1_FVxbV8eahhqVStvVKOh6Y98glUZ8r6FJTSX7ZA9S1fy6OrH10YZ9Zf2QWa7irTGpewsF-e4aiA~~&file_name=2010_698+%2b+699-28_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5250/2010_698---699-28_2010_TT-BGDĐT.pdf",
+      "sha256": "11febdee1b36b641562ed85397d89a9fce4fe09dc7829a9f747f21e6022a1a01",
+      "bytes": 1949512,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_700 + 701-28_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR70OcYSzxF6pdLO8Ni_zpWKchD3CoJt5r0WGENdjHXq4JPcES2QYzFUupdLj28uYY9MFLJPELhF6rPpJxZBCeOg~~&file_name=2010_700+%2b+701-28_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5250/2010_700---701-28_2010_TT-BGDĐT.pdf",
+      "sha256": "053e55fe3f15d7e29a3d86ae87b2c5ae1d127a2a139e67ae8c7553e5bb409c2b",
+      "bytes": 2039028,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

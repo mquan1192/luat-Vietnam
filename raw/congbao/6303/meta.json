@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6303",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2014-tt-bca-a81-6303.htm",
+  "fetched_at": "2026-12-14T13:04:11.725941929Z",
+  "page_sha256": "892d15baa6154d5c8a1740ab6419253996a4bc8a1a6f15ff120bf7c6b771409b",
+  "attrs": {
+    "Công báo": "303 + 304",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/02/2014",
+    "Ngày hiệu lực": "07/04/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "08/2014/TT-BCA-A81",
+    "Trích yếu": "quy định danh mục bí mật nhà nước độ Mật của Ban Chỉ đạo Trung ương về phòng, chống tham nhũng và Ban Nội chính Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/303-304-6301.htm",
+  "cong_bao_title": "Công báo số 303 + 304 ngày 2014-03-12",
+  "files": [
+    {
+      "name": "2014_303 + 304-08_2014_TT-BCA-A81.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT701LGEmD1rSdTESnfTdShvvJ71_UG32ytG6gY2Cx2MBH4m9vrgdXoh7c7mVpxWl3B0lhYxvm5z0ZDa4zP3Vuw~~&file_name=2014_303+%2b+304-08_2014_TT-BCA-A81.pdf",
+      "path": "raw/congbao/6303/2014_303---304-08_2014_TT-BCA-A81.pdf",
+      "sha256": "f35cd2348c3d1d080cbcfdf857fd8b6d7adebf5aad9be6871a1ea4fd9cb65391",
+      "bytes": 279220,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

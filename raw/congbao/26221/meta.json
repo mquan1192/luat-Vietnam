@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26221",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2018-tt-bgtvt-26221.htm",
+  "fetched_at": "2026-12-14T08:07:54.572461431Z",
+  "page_sha256": "d348d12d67acd3470b07642d0dc488559c28aa7ae4f8c4adc849a5921801bb48",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/03/2018",
+    "Ngày hiệu lực": "15/05/2018",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "12/2018/TT-BGTVT",
+    "Trích yếu": "quy định về công tác phòng, chống thiên tai trong lĩnh vực đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-26220.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2018-04-05",
+  "files": [
+    {
+      "name": "2018_495 + 496_12-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjA6PLp8NxF-xSGZEqfkFio6kzw1TsmeP3QxJizVkI6d2xvGNidajRX6mO2sgqmfnaSHR8rHMSuJdse7imxIBQ~~&file_name=2018_495+%2b+496_12-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_495 + 496_12-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjA6PLp8NxF-xSGZEqfkFmfGupqB7_nNnmnBdMnaSyPdxAGl5cJ-JOL-O8eCYac1yDjJftcJnaSYlxfpLrmmag~~&file_name=2018_495+%2b+496_12-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26221/2018_495---496_12-2018-TT-BGTVT.doc",
+      "sha256": "44cb159d1dc5d18a1bbd78b3e091c7a9266ed75bde756965bf9e2041b1bb09af",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

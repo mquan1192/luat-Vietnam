@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14506",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2012-tt-btc-14506.htm",
+  "fetched_at": "2026-12-14T11:36:07.270765743Z",
+  "page_sha256": "ee449bea4e06dca6c264afea7b25e2c7d711d73013e8ddac3bcbe3e37713b190",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/02/2012",
+    "Ngày hiệu lực": "22/03/2012",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "12/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn tiêu chí xác định đơn vị sự nghiệp công lập đủ điều kiện được Nhà nước xác định giá trị tài sản để giao cho đơn vị quản lý theo cơ chế giao vốn cho doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-14495.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2012-02-19",
+  "files": [
+    {
+      "name": "2012_163 + 164-12_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9zG_hevnvEm2RhYW3dj8p71fAlhugTI5Jtsv89vLlcz2xwj5BRLeA7VhOLEl7TiZ&file_name=2012_163+%2b+164-12_2012_TT-BTC.pdf",
+      "path": "raw/congbao/14506/2012_163---164-12_2012_TT-BTC.pdf",
+      "sha256": "c63074a753c36d1c2f90cc73e84de065c2ec4cda713c561031f7a4252a28bf91",
+      "bytes": 232000,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

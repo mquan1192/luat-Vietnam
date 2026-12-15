@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31321",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2020-tt-btc-31321.htm",
+  "fetched_at": "2026-12-14T07:08:00.633786390Z",
+  "page_sha256": "4c17aa5607532c865dd1abd657a212cf8a664edfa0db34256527263fdc18e30b",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/05/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "31/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 263/2016/TT-BTC ngày 14 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí sở hữu công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-31320.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2020-05-15",
+  "files": [
+    {
+      "name": "2020_585 + 586_31-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHpJAIPaIsvByjgemN7S5HSEW8Kecoka9kFSfXZwqGp4DKPVYTk17hJw7W2U0x0sKmLYoXbw31jYqHDeab28Dtw~~&file_name=2020_585+%2b+586_31-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_585 + 586_31-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHpJAIPaIsvByjgemN7S5HRvBMvVzpybJpSSvOkSBoN6qMpFiJb-O0DugTh7SPehbLVH67FvIQi1v58Hh5F5djQ~~&file_name=2020_585+%2b+586_31-2020-TT-BTC.doc",
+      "path": "raw/congbao/31321/2020_585---586_31-2020-TT-BTC.doc",
+      "sha256": "c36234fad116820925d89a3a871f217c99f95a3c6ef54596fb3d360b57939904",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

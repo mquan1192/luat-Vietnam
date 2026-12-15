@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37206",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2022-tt-bca-37206.htm",
+  "fetched_at": "2026-12-14T06:17:50.852946254Z",
+  "page_sha256": "76ef62cf5e3c577a3589807335cb965c6bf91f6ad229b4723cce74061736746b",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2022",
+    "Ngày hiệu lực": "30/06/2022",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "23/2022/TT-BCA",
+    "Trích yếu": "quy định thẩm quyền, trình tự, thủ tục giải quyết khiếu nại trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-37205.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2022-06-01",
+  "files": [
+    {
+      "name": "2022_389 + 390_23-2022-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSuvEc6YFkoeyF-Z7X5gbjTtoEG9QJPHRDLnAXWq44tTRUWSF-du70FIJZck1JP8zZ7pprrwBIulitLF4PpVLCA~~&file_name=2022_389+%2b+390_23-2022-TT-BCA.pdf"
+    },
+    {
+      "name": "2022_389 + 390_23-2022-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSuvEc6YFkoeyF-Z7X5gbjd615ji7s8D5nrBmdPHrWUBGFOebV2coBrrE2zuqRX0t3xAc7IMa_6U0LXyDeDE-cg~~&file_name=2022_389+%2b+390_23-2022-TT-BCA.doc",
+      "path": "raw/congbao/37206/2022_389---390_23-2022-TT-BCA.doc",
+      "sha256": "1ae7c4aa28a5ff4fd88b5a7800933c5d706bcf2fd1dca62fc4f78dd8e14a2004",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

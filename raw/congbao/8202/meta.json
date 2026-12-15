@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8202",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2015-tt-btttt-8202.htm",
+  "fetched_at": "2026-12-14T12:27:52.343506357Z",
+  "page_sha256": "3b558d0da92b9184fd6a61877ff99447157f4c09cc96d2d3a99a9b148610281d",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/02/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "02/2015/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về tương thích điện từ đối với các thiết bị đầu cuối và phụ trợ trong hệ thống thông tin di động GSM và DCS”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-8194.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2015-03-25",
+  "files": [
+    {
+      "name": "2015_373 + 374-02_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzk-j1L_EH6FUF5Tqy2xO9h_sJESTcfMAQVa0YZzVHUgzQvuJIPNXUYDdrdNxwojrAy57dP5hxmFPkRloMObCnw~~&file_name=2015_373+%2b+374-02_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/8202/2015_373---374-02_2015_TT-BTTTT.pdf",
+      "sha256": "d7d6e8975934fa53ccec5c665bad7e9d319c296650626edfb0b157b4258171fc",
+      "bytes": 722883,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

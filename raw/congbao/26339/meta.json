@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26339",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2018-tt-bgddt-26339.htm",
+  "fetched_at": "2026-12-14T08:05:51.642142127Z",
+  "page_sha256": "2f3a2b557aa23fbc4ed13d8075d24db013031367701129217a319326e0ad4684",
+  "attrs": {
+    "Công báo": "553 + 554",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/04/2018",
+    "Ngày hiệu lực": "01/06/2018",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "12/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế xét thăng hạng chức danh nghề nghiệp viên chức giảng dạy trong các cơ sở giáo dục đại học công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/553-554-26338.htm",
+  "cong_bao_title": "Công báo số 553 + 554 ngày 2018-05-10",
+  "files": [
+    {
+      "name": "2018_553 + 554_12-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1POUbENlgWzF1Q5_fs0C9LlMQqMqlfGu__S2YTRzk5L9m-q0eazZRo5dGXeKkYef9AMhwT4vGMBItHTtbRYWlw~~&file_name=2018_553+%2b+554_12-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_553 + 554_12-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1POUbENlgWzF1Q5_fs0C9FYDz6A5zi80HM5BEKYMol7TONhPrB5uFh_-MkkYPItBDE2kh8b9oRvObPfN76x8wQ~~&file_name=2018_553+%2b+554_12-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/26339/2018_553---554_12-2018-TT-BGDĐT.doc",
+      "sha256": "ac10716480b73d6b9753aab55e102e392de2c94034dddcddb49a9ba5e6e1ae45",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1429",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-50-2010-qd-ttg-1429.htm",
+  "fetched_at": "2026-12-14T11:44:21.444341158Z",
+  "page_sha256": "44e8d7d6f358af87b07cbec019099f002b42b37191b6da2ed2e35da9d9043b01",
+  "attrs": {
+    "Công báo": "451+ 452",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/07/2010",
+    "Ngày hiệu lực": "10/09/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "50/2010/QĐ-TTg",
+    "Trích yếu": "về việc ban hành cơ chế xử lý nợ bị rủi ro tại Ngân hàng Chính sách xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-1427.htm",
+  "cong_bao_title": "Công báo số 451+ 452 ngày 2010-08-09",
+  "files": [
+    {
+      "name": "2010_451+ 452-50_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Ma2W7uYVPFYpM0FKMK-DNfvun3kUKUvrQlAaKP9lPffPMwssC8aLCrw4jCVCGYK&file_name=2010_451%2b+452-50_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1429/2010_451--452-50_2010_QĐ-TTg.pdf",
+      "sha256": "f2d1b0c92c08c78d4284e08e87c0e7ce19843f3a01fc5521473136a8c9050c55",
+      "bytes": 301606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

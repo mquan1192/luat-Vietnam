@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2012-tt-bgddt-14798.htm",
+  "fetched_at": "2026-12-14T09:04:56.106088523Z",
+  "page_sha256": "0908cbc1f267c27e86a43dbf3f2ae243ccdce707637fe9535f4e04e5ba88828a",
+  "attrs": {
+    "Công báo": "245 + 246",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/02/2012",
+    "Ngày hiệu lực": "02/04/2012",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "05/2012/TT-BGDĐT",
+    "Trích yếu": "về việc sửa đổi, bổ sung một số điều của Quy chế đào tạo trình độ tiến sĩ ban hành kèm theo Thông tư số 10/2009/TT-BGDĐT ngày 07 tháng 5 năm 2009 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/245-246-14792.htm",
+  "cong_bao_title": "Công báo số 245 + 246 ngày 2012-03-07",
+  "files": [
+    {
+      "name": "2012_245 + 246-05_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2ZIg7HRJQ061_9xFHbVqqZX4Kam9OzYvwmy6d3mgJgxRYj4bQ86Qf81vvKB4t8zieu2EygnP1PAnf1_9Vs7oAQ~~&file_name=2012_245+%2b+246-05_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/14798/2012_245---246-05_2012_TT-BGDĐT.pdf",
+      "sha256": "022149d15fe00325976c27b4197da9c9ec28f9a0643ed8c056ba30bf6d93b3e9",
+      "bytes": 382606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

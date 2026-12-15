@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20512",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2016-tt-bkhcn-20512.htm",
+  "fetched_at": "2026-12-14T11:19:58.147067875Z",
+  "page_sha256": "305c2c1646d8f3f676f96ba13048c892e8c9d12eb02c6febca953c88f2bb925b",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "09/2016/TT-BKHCN",
+    "Trích yếu": "quy định trình tự, thủ tục cấp giấy phép vận chuyển hàng nguy hiểm là các chất ôxy hóa, các hợp chất ô xít hữu cơ (thuộc loại 5) và các chất ăn mòn (thuộc loại 8) bằng phương tiện giao thông cơ giới đường bộ, đường sắt và đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-20511.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2016-08-06",
+  "files": [
+    {
+      "name": "09_2016_TT-BKHCN(15055).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCyAvQAph7eCSJkzjOhriSgDicR9lhWEMe2OPyybd-usNFlcQPTVAxkKEQug-ifo3&file_name=09_2016_TT-BKHCN(15055).pdf",
+      "path": "raw/congbao/20512/09_2016_TT-BKHCN-15055-.pdf",
+      "sha256": "76d0b3fdb766b313e46ed372b677e22882573253640f12a658f77934589ab384",
+      "bytes": 500291,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

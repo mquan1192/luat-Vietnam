@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27356",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2018-tt-bgtvt-27356.htm",
+  "fetched_at": "2026-12-14T07:59:09.945843540Z",
+  "page_sha256": "e4e5c9283eab23e6dfd9d769f8a6b4b6ec2abb8dc31f594267ced1d6bc77d5f0",
+  "attrs": {
+    "Công báo": "953 + 954",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2018",
+    "Ngày hiệu lực": "15/10/2018",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "42/2018/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số Điều của các Thông tư trong lĩnh vực đăng kiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/953-954-27355.htm",
+  "cong_bao_title": "Công báo số 953 + 954 ngày 2018-10-05",
+  "files": [
+    {
+      "name": "2018_953 + 954_42-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRego_lwEKZ3COakTpQKG8-9ZAYfD75chx9Xm-bqjPG-aVwHYDPEgn-AvzD_hgJZ7yhGJ_djzpjSAnE22o2w2RCA~~&file_name=2018_953+%2b+954_42-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_953 + 954_42-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRego_lwEKZ3COakTpQKG8-2C2GHtdZc-q5FGyyeIs4xf8wwZBXxuG1nyy-VBLSigEkeBR4WImpvDUFZBkhD4w9g~~&file_name=2018_953+%2b+954_42-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/27356/2018_953---954_42-2018-TT-BGTVT.doc",
+      "sha256": "42190c430e009b33af14ed954bb0c23752167f61503db75d65b30a9f55d7297a",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

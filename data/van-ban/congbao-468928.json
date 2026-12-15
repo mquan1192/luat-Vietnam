@@ -71,5 +71,26 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Thành Long |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "13/2026/NQ-CP"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "46/2026/NĐ-CP",
+      "id": "congbao-468886"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "55/2010/QH12",
+      "id": "congbao-562"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

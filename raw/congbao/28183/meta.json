@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28183",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2018-tt-bct-28183.htm",
+  "fetched_at": "2026-12-14T07:41:02.897701414Z",
+  "page_sha256": "61fdd0b5e9114b0f40c6d0fd00b03f67373881f163ad9e5147489c95ce2b7535",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "19/02/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "56/2018/TT-BCT",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Hiệp định Thương mại biên giới giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-28182.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2019-01-28",
+  "files": [
+    {
+      "name": "2019_103 + 104_56-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-QYK3hn89bsxR5iPiLnzL-sL_FFurUOw7GLZD2jMRRyBFPYQCMwC1H7pSRQnUupLQ1mxDcf_FsE-SqWXVG58cQ~~&file_name=2019_103+%2b+104_56-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_103 + 104_56-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-QYK3hn89bsxR5iPiLnzL2bPuflVwdUiuToNiyVjuSKVvvTNDI4b45g4YwTzzoEggXYskudJSrYv2_KBnqqWdg~~&file_name=2019_103+%2b+104_56-2018-TT-BCT.doc",
+      "path": "raw/congbao/28183/2019_103---104_56-2018-TT-BCT.doc",
+      "sha256": "eab442b8a165a9a088022e404bc1668e15e652752be6a16a0b2ac799b1461221",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4046",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-180-2010-tt-btc-4046.htm",
+  "fetched_at": "2026-12-14T11:59:32.004772021Z",
+  "page_sha256": "15d41bf95fd2ab2b0e9b9c4c5b0215f74c4d1c159269fdfd5c00aba0f6e55769",
+  "attrs": {
+    "Công báo": "711+ 712",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "180/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn giao dịch điện tử trong lĩnh vực thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-5349.htm",
+  "cong_bao_title": "Công báo số 711+ 712 ngày 2010-12-03",
+  "files": [
+    {
+      "name": "2010_711+ 712-180_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8S0Z92Z-lcB7sjuQEJs7X-LiqRo2W4fv-wAs-8Its5l2XRmlqcBfWaxN9ZEoqWKfxUhl-kobK5TTlVIlluMUpg~~&file_name=2010_711%2b+712-180_2010_TT-BTC.pdf",
+      "path": "raw/congbao/4046/2010_711--712-180_2010_TT-BTC.pdf",
+      "sha256": "fdb6dfe3774af86156b7e8e596ccb2c0f0c1d901cbd5778678987fd945f0b05c",
+      "bytes": 405868,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

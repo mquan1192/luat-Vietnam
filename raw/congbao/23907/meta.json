@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23907",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2017-tt-btc-23907.htm",
+  "fetched_at": "2026-12-14T09:00:07.910127933Z",
+  "page_sha256": "35aaeb0eb94dbc0b14e75489fd6b4f25d83f62bc346fe163bf96e5df259beaff",
+  "attrs": {
+    "Công báo": "421 + 422",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2017",
+    "Ngày hiệu lực": "15/07/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "51/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 117/2012/TT-BTC ngày 19 tháng 7 năm 2012 hướng dẫn hành nghề dịch vụ làm thủ tục về thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/421-422-23906.htm",
+  "cong_bao_title": "Công báo số 421 + 422 ngày 2017-06-07",
+  "files": [
+    {
+      "name": "2017_421 + 422_51-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH1dTIrWMgAcMa0g15VpmY2TWvr_24oP6sdYCOvlv5Iur9nmMRL7_kRTonWHE000sV4j9BwFXPHWh3UFN3RxHAA~~&file_name=2017_421+%2b+422_51-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_421 + 422_51-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH1dTIrWMgAcMa0g15VpmY8Kx-mbZKYN37KaMkak-LeHTuQ7l6IednUHDXwLPLmD8sDTnPZ795AYnueQLOFWn6w~~&file_name=2017_421+%2b+422_51-2017-TT-BTC.doc",
+      "path": "raw/congbao/23907/2017_421---422_51-2017-TT-BTC.doc",
+      "sha256": "255ab156b4180356c581b35c125244d1332fea355861c74ffa60604d297d18d8",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

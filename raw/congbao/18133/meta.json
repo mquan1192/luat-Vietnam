@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18133",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2015-tt-bqp-18133.htm",
+  "fetched_at": "2026-12-14T11:51:08.645321633Z",
+  "page_sha256": "1f2406bd2aca8e9aee0ebba0513fbd7e82ef0d4e46c0578b31604ba7299412fe",
+  "attrs": {
+    "Công báo": "1165+1166",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/11/2015",
+    "Ngày hiệu lực": "21/12/2015",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "121/2015/TT-BQP",
+    "Trích yếu": "quy định chế độ báo cáo công tác của Ngành Thi hành án dân sự trong Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11651166-18127.htm",
+  "cong_bao_title": "Công báo số 1165+1166 ngày 2015-12-04",
+  "files": [
+    {
+      "name": "121_2015_TT-BQP(12734).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV5EHAdpnsh2GIXZ8B0juuxC8Lnnw1o118bFzIxrbQPvLpkTHNeuF6yePWOs7_7Ux&file_name=121_2015_TT-BQP(12734).pdf",
+      "path": "raw/congbao/18133/121_2015_TT-BQP-12734-.pdf",
+      "sha256": "84b4a35949916cfc61b8d6bcf615bd3d2010606358186240ef87bba65878e82a",
+      "bytes": 2140821,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

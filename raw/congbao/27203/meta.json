@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27203",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2018-tt-nhnn-27203.htm",
+  "fetched_at": "2026-12-14T07:55:57.956299856Z",
+  "page_sha256": "75dc4160f7e2eb7966c1612d39978491bed1a375013cf887d2a940f9310a4661",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2018",
+    "Ngày hiệu lực": "12/10/2018",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "19/2018/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với hoạt động thương mại biên giới Việt Nam -Trung Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-27198.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2018-09-06",
+  "files": [
+    {
+      "name": "2018_901 + 902_19-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_vM083fENFm-1cPHtQdUMPYMrXg9jz_LWxjavymD9GG9Kf93gWDH50OQHClRHF8tFVDj2XW-ONhdhZr6yIfSfg~~&file_name=2018_901+%2b+902_19-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_901 + 902_19-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_vM083fENFm-1cPHtQdUMJ-FqvzeWfS2_JKoIZOb-mf77YIybsI-eGiBH-_eyCrxFOFNai2Fea1yeghvHG13Tg~~&file_name=2018_901+%2b+902_19-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27203/2018_901---902_19-2018-TT-NHNN.doc",
+      "sha256": "8a588872701ab49bd3c41bbad337464f604dca9294aa4f5734c209f64af351de",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

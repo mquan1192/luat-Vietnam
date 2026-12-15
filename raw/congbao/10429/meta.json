@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10429",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-bkhcn-10429.htm",
+  "fetched_at": "2026-12-14T09:17:39.557622903Z",
+  "page_sha256": "4ee08a678e4de8c870fb23947beb242482e5c0cb40a2aa7f54a412bd46ca4624",
+  "attrs": {
+    "Công báo": "335 + 336",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/05/2011",
+    "Ngày hiệu lực": "23/06/2011",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "05/2011/TT-BKHCN",
+    "Trích yếu": "ban hành mẫu văn bản sử dụng trong hoạt động thanh tra, xử lý vi phạm hành chính và giải quyết khiếu nại, tố cáo trong lĩnh vực khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-336-10423.htm",
+  "cong_bao_title": "Công báo số 335 + 336 ngày 2011-05-23",
+  "files": [
+    {
+      "name": "2011_335 + 336-05_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCEQKsNaf0ICdyESvjbErqPIoPYHrfPD1iBwdS_3uwz12khhTXk7nP2vsWA6NRqxNhIy9SgMxfPstXYBHG7FAQw~~&file_name=2011_335+%2b+336-05_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/10429/2011_335---336-05_2011_TT-BKHCN.pdf",
+      "sha256": "b7f6297cd766533c295f0b1558f21a088f6ff5c7a629e612d929447f29c63ba5",
+      "bytes": 567583,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

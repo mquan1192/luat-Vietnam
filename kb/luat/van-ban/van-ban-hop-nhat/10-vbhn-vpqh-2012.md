@@ -7,6 +7,7 @@ ngay_ban_hanh: 2012-12-12
 ngay_hieu_luc: 2013-02-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-vpqh-17553.htm
 fetched_at: 2026-12-13T06:07:05.407329247+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 10/VBHN-VPQH: hợp nhất Luật Phòng, chống tham nhũng.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T06:07:05.407329247+00:00
 | Ngày hiệu lực | 01/02/2013 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Phòng, chống tham nhũng. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

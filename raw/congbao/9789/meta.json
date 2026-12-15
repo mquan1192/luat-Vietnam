@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9789",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2015-tt-bkhcn-9789.htm",
+  "fetched_at": "2026-12-14T11:30:17.815335720Z",
+  "page_sha256": "eef3b3fc9ad1962f9fdfcdfb9d7210dd129b8538f30bc88c3e858f32fffea6cb",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2015",
+    "Ngày hiệu lực": "01/05/2015",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "05/2015/TT-BKHCN",
+    "Trích yếu": "quy định tổ chức quản lý các Chương trình khoa học và công nghệ cấp quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-9788.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2015-04-11",
+  "files": [
+    {
+      "name": "2015_473 + 474-05_2015_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosDbQ49xblWf6-7LMgfspxPwy3RQJJ4lKI0NqHwSm5ZJ0g7p4FTCS1u1c0eZFFSbyfP1IEBkjk_OFHchMUJm9Q~~&file_name=2015_473+%2b+474-05_2015_TT-BKHCN.pdf",
+      "path": "raw/congbao/9789/2015_473---474-05_2015_TT-BKHCN.pdf",
+      "sha256": "ed68388c9498b4e5656c368c5b65e80614353dfdfa16fb913d8406733dbe8e83",
+      "bytes": 349841,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

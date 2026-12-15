@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27988",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2018-tt-btc-27988.htm",
+  "fetched_at": "2026-12-14T07:47:41.294622662Z",
+  "page_sha256": "a254710eb919e704728afdcc24ec4061d9cfe3073e24c191d17a0e5b461ee474",
+  "attrs": {
+    "Công báo": "31 + 32 , 33 + 34",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "108/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-27987.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2019-01-09",
+  "files": [
+    {
+      "name": "2019_31 + 32_108-2018-TT-BTC..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwHZ76c12a7QkeYNK_VxOHh_dhPoSxgycQyKU4dRYdCndN6tUZexLcKj8LMj6MmSR44KQ1gA7fgSp_ngLLOdm8g~~&file_name=2019_31+%2b+32_108-2018-TT-BTC..pdf"
+    },
+    {
+      "name": "2019_31 + 32_108-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwHZ76c12a7QkeYNK_VxOHuflZokHcDrQFI8mvc7KD94ELrFQCWDjzPE47kVG2sS1XjAweqyopDgLBke9ObFjFg~~&file_name=2019_31+%2b+32_108-2018-TT-BTC.doc",
+      "path": "raw/congbao/27988/2019_31---32_108-2018-TT-BTC.doc",
+      "sha256": "160a5f6ea0a70362e50d11967f20cc94b64b6890b7eec0a4a64acaed3a5dad65",
+      "bytes": 1671168,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_33 + 34_108-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwHZ76c12a7QkeYNK_VxOHq0tieLLyp40wIMKAdXck8D8zYhE_8ZssjR7odG8Wr_iMZ61s00-rVwoKgYvy5rPJg~~&file_name=2019_33+%2b+34_108-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_33 + 34_108-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwHZ76c12a7QkeYNK_VxOHpNTJJJ1tVwjc0K6MlcgqX18gP9zqjob0tYPzkuoeGR7QSrxylNl5FytF7GEHzHGew~~&file_name=2019_33+%2b+34_108-2018-TT-BTC.doc",
+      "path": "raw/congbao/27988/2019_33---34_108-2018-TT-BTC.doc",
+      "sha256": "afba7ea2583ccfa3aac346c236eb10871f0aefa82a6586dc1456a8fa0a268775",
+      "bytes": 1769472,
+      "content_type": "application/msword"
+    }
+  ]
+}

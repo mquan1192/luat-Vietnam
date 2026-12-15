@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30134",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2019-tt-bnnptnt-30134.htm",
+  "fetched_at": "2026-12-14T07:20:01.266572239Z",
+  "page_sha256": "87635bda7a421d4fa18260dcf2a825cb8de1152b65f1e1d48b1cac972ea8e6c0",
+  "attrs": {
+    "Công báo": "957 + 958",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2019",
+    "Ngày hiệu lực": "15/01/2020",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "23/2019/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn một số điều của Luật Chăn nuôi về hoạt động chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/957-958-30132.htm",
+  "cong_bao_title": "Công báo số 957 + 958 ngày 2019-12-16",
+  "files": [
+    {
+      "name": "2019_957 + 958_23-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7xZdV59fMVTsGCkfXx-Ml1HwtMSdK8AGli9iKR6tf_y9eKX_utwxDG3blG7xAZpxZczKGqRyH8_RXg7mlbyV4Q~~&file_name=2019_957+%2b+958_23-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_957 + 958_23-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7xZdV59fMVTsGCkfXx-Ml1R7gnih80LSDjjGZJ7k9ep--5VFG5jQyPos9AwbRRBWFAP9YjSVb_TBnSSVJOx6-w~~&file_name=2019_957+%2b+958_23-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30134/2019_957---958_23-2019-TT-BNNPTNT.doc",
+      "sha256": "0498d1cc1ac17cfd89b5724a055356dae679a24ff94ffc28c1cf09596d427764",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

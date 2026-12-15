@@ -355,5 +355,27 @@
         "| Nơi nhận: - (Cơ quan cấp giấy chứng nhận); - Lưu: VT,... (đơn vị soạn thảo). | NGƯỜI ĐỨNG ĐẦU TỔ CHỨC (Họ tên, chữ ký, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "105/2016/NĐ-CP",
+      "id": "congbao-20690"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "133/2025/NĐ-CP",
+      "id": "congbao-45182"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "154/2018/NĐ-CP",
+      "id": "congbao-27627"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

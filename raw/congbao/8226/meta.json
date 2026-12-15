@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8226",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2011-tt-bgtvt-8226.htm",
+  "fetched_at": "2026-12-14T08:56:46.885190471Z",
+  "page_sha256": "6868643afa4c6cb555cec49b0f6e345bafb88bfd2941e02726f832d7f2a0e93a",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "22/2011/TT-BGTVT",
+    "Trích yếu": "quy định về thủ tục hành chính thuộc lĩnh vực bảo đảm hoạt động bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-9775.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2011-05-08",
+  "files": [
+    {
+      "name": "2011_247 + 248-22_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReV2NlIwxLlIqD6A5nbdYT5oH0AOafzCsXMTXOsAzzKcqPeyREYSbZnDuVAgsaxgKQti0UZgAn7oi_q-7Ltx17g~~&file_name=2011_247+%2b+248-22_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/8226/2011_247---248-22_2011_TT-BGTVT.pdf",
+      "sha256": "02989df01a11f04fd8442cb1f0320db7f3d3150923927a9e973de790c0371ccc",
+      "bytes": 481985,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

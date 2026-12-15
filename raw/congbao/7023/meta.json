@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7023",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-27-2013-ttlt-bgddt-btc-7023.htm",
+  "fetched_at": "2026-12-14T14:56:13.532203673Z",
+  "page_sha256": "1af04c0c4c364d42b0b545cbba2429b225dc404a5862a9de6e63bfaf90d1d97e",
+  "attrs": {
+    "Công báo": "451 + 452",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "16/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "NGUYỄN THỊ MINH - NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "27/2013/TTLT-BGDĐT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 12/2013/QĐ-TTg ngày 24 tháng 01 năm 2013 của Thủ tướng Chính phủ quy định chính sách hỗ trợ học sinh trung học phổ thông ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-7020.htm",
+  "cong_bao_title": "Công báo số 451 + 452 ngày 2013-08-02",
+  "files": [
+    {
+      "name": "2013_451 + 452-27_2013_TTLT-BGDĐT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqrNfHbWaiCwrQSiDrs3CIMuuRpdf5_y9kRvPt2zFWAa93XtrGlrrrGZ3dKUnwcuUe8WEKBAwUlaRgiNNYvsq2A~~&file_name=2013_451+%2b+452-27_2013_TTLT-BGD%c4%90T-BTC.pdf",
+      "path": "raw/congbao/7023/2013_451---452-27_2013_TTLT-BGDĐT-BTC.pdf",
+      "sha256": "4a7b42df467c88c2da879ba703f9814063848322604543e5a35c03285fa93608",
+      "bytes": 361072,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

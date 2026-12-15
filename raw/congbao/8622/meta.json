@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8622",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-btp-8622.htm",
+  "fetched_at": "2026-12-14T11:53:53.890398943Z",
+  "page_sha256": "c1d84f6ae4784d9448f26c391163fbbdc645fc142a327fd84347e4e6b60a4cac",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2011",
+    "Ngày hiệu lực": "20/04/2011",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "06/2011/TT-BTP",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong Ngành Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-8612.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2011-03-25",
+  "files": [
+    {
+      "name": "2011_157 + 158-06_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFJVl-hxbziojKiZvl8w3g8-0eOl9r4h4NAvlOq5ObgIT7y5fHPe8N1Hg4UkEH-zu&file_name=2011_157+%2b+158-06_2011_TT-BTP.pdf",
+      "path": "raw/congbao/8622/2011_157---158-06_2011_TT-BTP.pdf",
+      "sha256": "c89611a12e4d73198141340cdf1568b039c471dd944f015966eba32a12905092",
+      "bytes": 502509,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

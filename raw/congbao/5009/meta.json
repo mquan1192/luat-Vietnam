@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5009",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-172-2010-tt-btc-5009.htm",
+  "fetched_at": "2026-12-14T09:29:40.093341328Z",
+  "page_sha256": "f619b4930ba7c62f6feb308d68ce173b03f171cec432e78034d950844ecaf348",
+  "attrs": {
+    "Công báo": "686 + 687",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "172/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí trong lĩnh vực hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/686-687-4995.htm",
+  "cong_bao_title": "Công báo số 686 + 687 ngày 2010-11-21",
+  "files": [
+    {
+      "name": "2010_686 + 687-172_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg5NWoNtRU7dfIZXVG82Znayax5rPJYOTxq9f02acHOLZCJ3XJK-J_K5oSLjVD0BCzCl59gTiA7ciZfrGAPGsdg~~&file_name=2010_686+%2b+687-172_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5009/2010_686---687-172_2010_TT-BTC.pdf",
+      "sha256": "5c3f1d0cfa262029570091b8645ad27046db7c776bf88bf8e6de40213d758d3e",
+      "bytes": 292193,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

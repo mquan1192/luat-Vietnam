@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469657",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2026-tt-bca-469657.htm",
+  "fetched_at": "2026-12-14T04:29:24.649521201Z",
+  "page_sha256": "15deda72daa55781e82b5464edcc19ba97116608980f6e7c781aeb9ac0a6f86c",
+  "attrs": {
+    "Công báo": "324",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "58/2026/TT-BCA",
+    "Trích yếu": "Quy định nội quy cơ sở giam giữ và danh mục đồ vật cấm đưa vào khu giam giữ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/324-47244.htm",
+  "cong_bao_title": "Công báo số 324 ngày 2026-06-11",
+  "files": [
+    {
+      "name": "2026_324_58/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_010Oi7ABiE675Rd7dxIt39xgAwZHZr7nz2-4Sp4LWIymgO_h9mPeEmaGHR7f_JhOjvS3iZlANSkjjDIdOviQw~~&file_name=2026_324_58%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469657/2026_324_58-2026-TT-BCA.docx",
+      "sha256": "0cafad4d206ed86456a0f2607aa9cae1ffc47f0206e0d92fbad3c3d588c85a88",
+      "bytes": 60893,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_324_58/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_010Oi7ABiE675Rd7dxItzmjnnBlzx6tPLdE2mEETfLulnkYeT_ya7d9DTxEJfuU1zOlfvclTmTo03fPaDbh3g~~&file_name=2026_324_58%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17956",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2015-tt-nhnn-17956.htm",
+  "fetched_at": "2026-12-14T11:52:30.803352597Z",
+  "page_sha256": "b18534168133fb1dac6f23d9cb95c295e22024102e0ec15dfac23012e65feb24",
+  "attrs": {
+    "Công báo": "1127+1128",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/10/2015",
+    "Ngày hiệu lực": "10/12/2015",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "18/2015/TT-NHNN",
+    "Trích yếu": "quy định về tái cấp vốn trên cơ sở trái phiếu đặc biệt của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11271128-17954.htm",
+  "cong_bao_title": "Công báo số 1127+1128 ngày 2015-11-18",
+  "files": [
+    {
+      "name": "18_2015_TT-NHNN(12601).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyiZHxn_yVciioYjotE2dYtGLZxqwIJW0OdDShmSc8NxyHRU74w_M3Io_p5hJF3pF&file_name=18_2015_TT-NHNN(12601).pdf",
+      "path": "raw/congbao/17956/18_2015_TT-NHNN-12601-.pdf",
+      "sha256": "3d2cbc37e868ea19b3090264ef684c9583483dcb0580832cd65ef7770f7577eb",
+      "bytes": 396228,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

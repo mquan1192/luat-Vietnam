@@ -954,5 +954,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "128/2004/NĐ-CP",
+      "id": "vanban-12985"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "129/2004/NĐ-CP",
+      "id": "vanban-12972"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "88/2015/QH13",
+      "id": "congbao-18393"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

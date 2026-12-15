@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11345",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-807-qd-bnn-vp-11345.htm",
+  "fetched_at": "2026-12-14T14:09:00.596249914Z",
+  "page_sha256": "e47c2a2bc24df7c46e63f7f2a4c647f85426099816c515d09efe934f178df242",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/06/2011",
+    "Ngày hiệu lực": "21/06/2011",
+    "Người ký": "NGUYỄN MINH NHẠN",
+    "Số, ký hiệu": "807/QĐ-BNN-VP",
+    "Trích yếu": "về việc đính chính Thông tư số 35/2011/TT-BNNPTNT ngày 20 tháng 5 năm 2011 về hướng dẫn thực hiện khai thác, tận thu gỗ và lâm sản ngoài gỗ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-11322.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2011-07-10",
+  "files": [
+    {
+      "name": "2011_399 + 400-807_QĐ-BNN-VP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLoEtYXsbLAIFismf8q9qmwLAEOIXdma-DjCjnlRIaGC6elS-QIw_ZyhOa_nGBtMN&file_name=2011_399+%2b+400-807_Q%c4%90-BNN-VP.pdf",
+      "path": "raw/congbao/11345/2011_399---400-807_QĐ-BNN-VP.pdf",
+      "sha256": "b6c7a8f463c55c72fd71bc9a4d7589cf728210eb33a9b8fee25606a6c5a3889e",
+      "bytes": 480668,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

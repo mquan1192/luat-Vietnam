@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37480",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2022-tt-nhnn-37480.htm",
+  "fetched_at": "2026-12-14T06:14:56.290231125Z",
+  "page_sha256": "ca60a69a8779817b2ce0959b2389bc977823a55f4181c5b9ff227b00ab1ec6d8",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "06/2022/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 50/2018/TT-NHNN ngày 31 tháng 12 năm 2018 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về hồ sơ, trình tự, thủ tục chấp thuận một số nội dung thay đổi của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-37479.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2022-07-12",
+  "files": [
+    {
+      "name": "2022_565 + 566_06-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuug4TlOWTOyb3wnrBrdYKzjXKCfwBGDDXp848zbWfVC0QiJPfJkGjyWoLmpkW-ZyxLLrhmiSG4eYQ9C026mExA~~&file_name=2022_565+%2b+566_06-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_565 + 566_06-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuug4TlOWTOyb3wnrBrdYK__ou2JWFngVrCteU-Rq3IwIOyFvnIi07uEj7RhS8ZmC7zA1ZYG2UgxcpQEdwJd4vA~~&file_name=2022_565+%2b+566_06-2022-TT-NHNN.doc",
+      "path": "raw/congbao/37480/2022_565---566_06-2022-TT-NHNN.doc",
+      "sha256": "a70c9e4d022f3d0044d9212b4b2f34c715452ac4ef44fe187dd10309381d8619",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

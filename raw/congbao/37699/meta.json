@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "37699",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2022-tt-bgtvt-37699.htm",
+  "fetched_at": "2026-12-14T06:08:22.638038175Z",
+  "page_sha256": "cc2b2adeca5eb84d908ca63a1ab100ed168967234282f35f30286cd525a4212e",
+  "attrs": {
+    "Công báo": "697 + 698 , 699 + 700",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "20/2022/TT-BGTVT",
+    "Trích yếu": "quy định về các biểu mẫu giấy chứng nhận, sổ an toàn kỹ thuật và bảo vệ môi trường cấp cho tàu biển, ụ nổi, kho chứa nổi, giàn di động, phương tiện thủy nội địa và sản phẩm công nghiệp sử dụng cho phương tiện thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-37698.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2022-08-24",
+  "files": [
+    {
+      "name": "2022_697 + 698_20-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfHGTyZv1Ia1_C1AptUE0qjQyNXWruNkc1A9A9cKo91ReTYRnCfDo2jbC7Gl0UZupJWNd5p__BzbhAlj9sxuikQ~~&file_name=2022_697+%2b+698_20-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_697 + 698_20-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfHGTyZv1Ia1_C1AptUE0qgZ3xaXIAxxoNvrdaDN5Kf3fNGn1B7LZOc7oKnhMRddku3I7eTnfIqeeuH8blPPwWA~~&file_name=2022_697+%2b+698_20-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/37699/2022_697---698_20-2022-TT-BGTVT.doc",
+      "sha256": "c63e4e72501ceb2ef437eec52f9bacdc1c7c9ddf94af8670d68ae35d70b3507b",
+      "bytes": 2818048,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_699 + 700_20-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfHGTyZv1Ia1_C1AptUE0qtd2P9K_JodUgHJA7bF_u54aJMjWTRynYW_ipJvpAsBbYKJ6Wg22i0OYaBoO9zK-xQ~~&file_name=2022_699+%2b+700_20-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_699 + 700_20-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfHGTyZv1Ia1_C1AptUE0qr4obVmIg9RMa2BkMWzvUS7ebKnNS2m16-P2yyqK-HyBnKlB5sutW-JbQvuHT_haEg~~&file_name=2022_699+%2b+700_20-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/37699/2022_699---700_20-2022-TT-BGTVT.doc",
+      "sha256": "ee94cbcb69d59163e993bf39c70584b104376e1f4df566bbacf78e3def8b761d",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

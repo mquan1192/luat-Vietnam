@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30095",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2019-tt-nhnn-30095.htm",
+  "fetched_at": "2026-12-14T07:19:58.641699098Z",
+  "page_sha256": "37c34840f0b63b800ac865cac4ee12534add2cb2924df9e423eb29bfda0a5bf0",
+  "attrs": {
+    "Công báo": "945 + 946",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2019",
+    "Ngày hiệu lực": "17/01/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "25/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 40/2011/TT-NHNN ngày 15 tháng 12 năm 2011 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về việc cấp Giấy phép và tổ chức, hoạt động của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện của tổ chức tín dụng nước ngoài, tổ chức nước ngoài khác có hoạt động ngân hàng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/945-946-30092.htm",
+  "cong_bao_title": "Công báo số 945 + 946 ngày 2019-12-12",
+  "files": [
+    {
+      "name": "2019_945 + 946_25-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJBpc9l0WctuRLG-2k8htNrkftsov0s4EODyTrCO5-4TwIkAOxK6QVGyz-E8D_EVaQUaEaJy7sG-dGO78SAyvpw~~&file_name=2019_945+%2b+946_25-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_945 + 946_25-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJBpc9l0WctuRLG-2k8htNmSPdGr6-XgVPP6XyTmtxoea5fuD7O3o0Uj6inZ8DRCCZg2I_IZ_dlzQ5KwZDxHF_w~~&file_name=2019_945+%2b+946_25-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30095/2019_945---946_25-2019-TT-NHNN.doc",
+      "sha256": "55507042b1dc84c7db045a229fb496f8c254bf1f75a8182da3a79e5840727a64",
+      "bytes": 706560,
+      "content_type": "application/msword"
+    }
+  ]
+}

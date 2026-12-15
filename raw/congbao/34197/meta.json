@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34197",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2021-tt-btttt-34197.htm",
+  "fetched_at": "2026-12-14T06:35:26.201146711Z",
+  "page_sha256": "8976b5459a52fe30cb96957db08db49159972e563f5ae2df914a38bd121c9a69",
+  "attrs": {
+    "Công báo": "731 + 732 , 733 + 734",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2021",
+    "Ngày hiệu lực": "01/03/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "05/2021/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị trạm gốc thông tin di động 5G -Phần truy nhập vô tuyến\""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-34196.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2021-08-28",
+  "files": [
+    {
+      "name": "2021_731 + 732_05-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi74GvSZFvV1UMO2_8TmsKSc7MmGjNDsY7dltFcA0XoueewP8EE60x7-9R5J7nTGX0PmU-pWDWoJpUZaz0kZwng~~&file_name=2021_731+%2b+732_05-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_731 + 732_05-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi74GvSZFvV1UMO2_8TmsKY8uHFdvQ0P0JT_MLyYfgk_dP1MOOHdpDqVmlX90WzC8BVj5XnUEeu3TOYzvY7g77w~~&file_name=2021_731+%2b+732_05-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/34197/2021_731---732_05-2021-TT-BTTTT.doc",
+      "sha256": "204baf9df8c3f8f8248a19ac1c4e7077ef8195ca07fcfd8710845553c2e4c955",
+      "bytes": 2048000,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_733 + 734_05-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi74GvSZFvV1UMO2_8TmsKdS8zougeza4w2JySgN528fxEMCpY_hWa7jOjJxo4KSO7adPPC1HzWzf8LoG6e_1hQ~~&file_name=2021_733+%2b+734_05-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_733 + 734_05-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi74GvSZFvV1UMO2_8TmsKUWMTa2O4bl_aDfPDxjBAljXBUCqnrOlVoCOYi2cOLtvtF7vOn1mJin_nzoCmom6ig~~&file_name=2021_733+%2b+734_05-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/34197/2021_733---734_05-2021-TT-BTTTT.doc",
+      "sha256": "ffb64a114ac310b5b4ebaa1511e3aaa4f06dc0a95897e1527afd67c17bbe9951",
+      "bytes": 2195456,
+      "content_type": "application/msword"
+    }
+  ]
+}

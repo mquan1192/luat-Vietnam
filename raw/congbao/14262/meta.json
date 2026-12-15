@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14262",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-120-2012-tt-btc-14262.htm",
+  "fetched_at": "2026-12-14T12:47:51.836505692Z",
+  "page_sha256": "862bbc074cb862840ad5d6388801e81b67c688f22b455e0350b4fc243363dbe6",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/07/2012",
+    "Ngày hiệu lực": "01/09/2012",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "120/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn suất chi đào tạo cho lưu học sinh Lào và Campuchia (diện Hiệp định) học tập tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-16470.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2012-08-07",
+  "files": [
+    {
+      "name": "2012_485 + 486-120_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTVKkBLgJaGRWBikau-0TEnpsXfTs9RtnTZty_XKr1J3bHkH7rwLr26iwTDZI79jj81h0zdtPAB7fWlWfkJvnHg~~&file_name=2012_485+%2b+486-120_2012_TT-BTC.pdf",
+      "path": "raw/congbao/14262/2012_485---486-120_2012_TT-BTC.pdf",
+      "sha256": "d501cfeb85c2623df7b6b81a5db0612f9efe808028b9e0ab824d2f1b3608f265",
+      "bytes": 249419,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6911",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2012-tt-bgddt-6911.htm",
+  "fetched_at": "2026-12-14T13:48:37.558779856Z",
+  "page_sha256": "265e34ca786d4d41799a38187ed33f554db910fac73efb37e30a989e0b6995c2",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2012",
+    "Ngày hiệu lực": "02/08/2012",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "21/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trường mầm non dân lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-16169.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2012-06-29",
+  "files": [
+    {
+      "name": "2012_407 + 408-21_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb3vMQBmjBAfvygLcTK3HAdj4O33SA8OO5uwdqDeQssnJtGpRXPaPwbibS3FmA1Pdo5kDF7mkIGe3Kj-qNKJn2Q~~&file_name=2012_407+%2b+408-21_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/6911/2012_407---408-21_2012_TT-BGDĐT.pdf",
+      "sha256": "45024866826a6c5fea52045c7d771dc089be644154cd92780bc3097db7e3539f",
+      "bytes": 363390,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "18349",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2015-tt-bldtbxh-18349.htm",
+  "fetched_at": "2026-12-14T09:17:17.294405535Z",
+  "page_sha256": "936140093c125be489f19a43543f77f57301497267d951be3a41ec84e521b995",
+  "attrs": {
+    "Công báo": "1227+1228 , 1229+1230",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "DOÃN MẬU DIỆP",
+    "Số, ký hiệu": "46/2015/TT-BLĐTBXH",
+    "Trích yếu": "ban hành các quy trình kiểm định kỹ thuật an toàn đối với xe tời điện chạy trên ray; pa lăng xích kéo tay có tải trọng từ 1.000kg trở lên; trục tải giếng đứng; trục tải giếng nghiêng; sàn biểu diễn di động và nồi gia nhiệt dầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12271228-18345.htm",
+  "cong_bao_title": "Công báo số 1227+1228 ngày 2015-12-26",
+  "files": [
+    {
+      "name": "46_2015_TT-BLĐTBXH(12921).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaupEN0sfTLjnxuG91GopkqH5kXLw7qsciAxhl9cJJBNvrKYOo_Bm6ydw_v1aSdqM&file_name=46_2015_TT-BL%c4%90TBXH(12921).pdf",
+      "path": "raw/congbao/18349/46_2015_TT-BLĐTBXH-12921-.pdf",
+      "sha256": "37902bc7f7017d7d5d83d3d1ff9f997d6a8c4d7826b446bb24ae5782306dc2dd",
+      "bytes": 1083263,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "46_2015_TT-BLĐTBXH(12929).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaupEN0sfTLjnxuG91GopkqYZsjm3gGyh2sRyDlpKrnynTnfASlvC21qmAU6F0hmI&file_name=46_2015_TT-BL%c4%90TBXH(12929).pdf",
+      "path": "raw/congbao/18349/46_2015_TT-BLĐTBXH-12929-.pdf",
+      "sha256": "b2a05840aedb477962e9e8007eb869699777b9e80c1816dfea2e67ce1f1bcc07",
+      "bytes": 828205,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

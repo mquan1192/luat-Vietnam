@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7654",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2014-tt-btttt-7654.htm",
+  "fetched_at": "2026-12-14T12:32:07.139721543Z",
+  "page_sha256": "96090cf6bb7041818f2d823f14cccdbe3c91f88674dff7450082fb5f186e742e",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "TRẦN ĐỨC LAI",
+    "Số, ký hiệu": "29/2014/TT-BTTTT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật bảo trì thiết bị tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-7648.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2015-03-14",
+  "files": [
+    {
+      "name": "2015_353 + 354-29_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX9enWtUA8KDfb71XRnj5i3mDSnHyQyo5QIJZfGhCn2w1H3QOQqNGUH-7VjHQumDrnni-7viVvbGOpwaTHcq5dQ~~&file_name=2015_353+%2b+354-29_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/7654/2015_353---354-29_2014_TT-BTTTT.pdf",
+      "sha256": "270821cc8e0539575305d41ade65c79550b4b26c154d4fa29cd6d65b027f1777",
+      "bytes": 535538,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

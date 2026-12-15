@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3571",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-150-2010-tt-btc-3571.htm",
+  "fetched_at": "2026-12-14T14:40:43.977471434Z",
+  "page_sha256": "1261e6a5904fca27dcf680250412b204de9b8479376c93b1d87da13afae7f3ca",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/09/2010",
+    "Ngày hiệu lực": "11/11/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "150/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn về thuế giá trị gia tăng và thuế thu nhập doanh nghiệp đối với các cơ quan báo chí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-3567.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2010-10-17",
+  "files": [
+    {
+      "name": "2010_595 + 596-150_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuWWMiBo4UoOgU4xQ-SVkUDecBSyQ5tkWkiksO3qXTVaI9OPf_4HIyXxE5S72ZJ0K&file_name=2010_595+%2b+596-150_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3571/2010_595---596-150_2010_TT-BTC.pdf",
+      "sha256": "133a3bfcadcccf08737a507b72e1408cdcece93364a481bf1c69a2bbb4a6380b",
+      "bytes": 276755,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

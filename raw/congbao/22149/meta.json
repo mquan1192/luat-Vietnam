@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22149",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2016-tt-bct-22149.htm",
+  "fetched_at": "2026-12-14T09:14:59.839155152Z",
+  "page_sha256": "6c35cf95ee41cf169eeaa56606b70b0b80b8a46b5bb3d626ca23f0236393cfac",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "42/2016/TT-BCT",
+    "Trích yếu": "quy định Chế độ báo cáo thống kê áp dụng đối với các đơn vị hành chính sự nghiệp thuộc Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-22147.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2017-02-03",
+  "files": [
+    {
+      "name": "42_2016_TT-BCT(16689).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5NliA5Aj2GnyGG9T4f0Gqq6XRl45tb31oKrrzPI8tPuKfAq10VAaY9_5YVF6B5xH&file_name=42_2016_TT-BCT(16689).pdf",
+      "path": "raw/congbao/22149/42_2016_TT-BCT-16689-.pdf",
+      "sha256": "79a18d9400d433cf2c990ceef057b55df47531b4c3b99486202dcd86f21a37c6",
+      "bytes": 26206879,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

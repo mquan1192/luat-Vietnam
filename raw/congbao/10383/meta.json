@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10383",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2011-tt-bct-10383.htm",
+  "fetched_at": "2026-12-14T12:58:43.048820177Z",
+  "page_sha256": "a035cab0cb30d74c43c2cd1e920f936c4bb8653a1ded4c918f31b7245e6a6803",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/07/2011",
+    "Ngày hiệu lực": "03/09/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "27/2011/TT-BCT",
+    "Trích yếu": "Quy định trình tự, thủ tục điều tra và xử phạt vi phạm trong lĩnh vực điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-11727.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2011-08-05",
+  "files": [
+    {
+      "name": "2011_437 + 438-27_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE2CuwyDb0kebEG82ZMRq1LnfuhPFntKpfVxvsIRhFD-5LcOwr9gUd8I2CbuqIn4X&file_name=2011_437+%2b+438-27_2011_TT-BCT.pdf",
+      "path": "raw/congbao/10383/2011_437---438-27_2011_TT-BCT.pdf",
+      "sha256": "d75acb5c574956e2248b7c2c2794e18436cf24752c36a7a164e8f63f0eadf39f",
+      "bytes": 332966,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

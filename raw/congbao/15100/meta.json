@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2014-tt-bct-15100.htm",
+  "fetched_at": "2026-12-14T12:39:44.534766532Z",
+  "page_sha256": "3aad1c473e32d798097181b276a80cf9bbe01a4193165a3ef68e5eeab608b14e",
+  "attrs": {
+    "Công báo": "1069+1070",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2014",
+    "Ngày hiệu lực": "23/01/2015",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "44/2014/TT-BCT",
+    "Trích yếu": "quy định quy trình thao tác trong hệ thống điện quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10691070-15098.htm",
+  "cong_bao_title": "Công báo số 1069+1070 ngày 2014-12-20",
+  "files": [
+    {
+      "name": "2014_1069+1070-44_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoilElB0yvzFKvNaPIx-dcQCu0VG_7vxF10NYOJ8dOsIaauEA5bhmpUCo6ojvR7zQ7ZxXcVQUkj-h_x8fUptpsw~~&file_name=2014_1069%2b1070-44_2014_TT-BCT.pdf",
+      "path": "raw/congbao/15100/2014_1069-1070-44_2014_TT-BCT.pdf",
+      "sha256": "abf2a578d63c9b2878ccac3750203eb11c1d34ec5651c16eb45c847b5e30c584",
+      "bytes": 560569,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

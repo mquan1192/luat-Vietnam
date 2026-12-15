@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30404",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2019-tt-bgddt-30404.htm",
+  "fetched_at": "2026-12-14T07:17:26.706139533Z",
+  "page_sha256": "f8bc78dbe60018d37a94660caa394b982b6b3920002565467c5694680c4e74eb",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2019",
+    "Ngày hiệu lực": "10/02/2020",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "23/2019/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế quản lý việc ra nước ngoài của cán bộ, công chức và viên chức ban hành kèm theo Thông tư số 17/2014/TT-BGDĐT ngày 26 tháng 5 năm 2014 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-30402.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2020-01-15",
+  "files": [
+    {
+      "name": "2020_39 + 40_23-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh8KtL7tDA4_csGPVegbnuojDJP4hbiPFOVErL8AKSypTyNqODQxQSZKOflsyqugRlIE13h2Ib4SN9BaZbsOc-Q~~&file_name=2020_39+%2b+40_23-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_39 + 40_23-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh8KtL7tDA4_csGPVegbnul6aq-0D90vJ5-Xm2Gm06b2fug4A0JHpgJmH9PlZHMOaxQmx44ls_1VJLl1im00kEA~~&file_name=2020_39+%2b+40_23-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/30404/2020_39---40_23-2019-TT-BGDĐT.doc",
+      "sha256": "12b257fdd9d3ea95f0e83313a187cfffa9ee28abb0c4daa1d2c385b2b18216ab",
+      "bytes": 6406144,
+      "content_type": "application/msword"
+    }
+  ]
+}

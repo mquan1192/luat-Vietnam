@@ -774,5 +774,16 @@
         "|  | TỔ CHỨC, CÁ NHÂN ĐỀ NGHỊ CẤP GIẤY PHÉP (Ký tên, đóng dấu, ký và ghi rõ họ tên) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "08/2017/QH14",
+      "id": "congbao-24250"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

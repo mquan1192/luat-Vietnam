@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44567",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2025-tt-bct-44567.htm",
+  "fetched_at": "2026-12-14T05:07:41.275000748Z",
+  "page_sha256": "e002220f0bd67eed9e76641bcc630b88f66e1a79a41de6e53ffd512a21754a80",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2025",
+    "Ngày hiệu lực": "01/02/2025",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "09/2025/TT-BCT",
+    "Trích yếu": "quy định hồ sơ, trình tự, thủ tục, phương pháp xác định, phê duyệt khung giá phát điện; quy định hồ sơ, trình tự, thủ tục xây dựng, phê duyệt khung giá nhập khẩu điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-44566.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2025-03-25",
+  "files": [
+    {
+      "name": "2025_599 + 600_09-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsnlxQvTUGboMXZyexvEzAxwmZMtMybJc12ZIw0j6DESf9C7_Vf6X5pEj0T8_EAXv1z_6yXBhQnfkLRSmbztQqA~~&file_name=2025_599+%2b+600_09-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_599 + 600_09-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsnlxQvTUGboMXZyexvEzA0tQH_HHmu2sfNzlJWqktNRmF1NnmedvLdHchHKMG_h6SGwZd5H7nPhgH2wACtPycQ~~&file_name=2025_599+%2b+600_09-2025-TT-BCT.doc",
+      "path": "raw/congbao/44567/2025_599---600_09-2025-TT-BCT.doc",
+      "sha256": "78f3a31171ba47ccb06949cfda1c905b95fc6763d274c5da60061baea7e9e36a",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

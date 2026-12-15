@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10902",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2011-tt-byt-10902.htm",
+  "fetched_at": "2026-12-14T14:09:20.231470574Z",
+  "page_sha256": "cfbec802a671474a0ddbd936afc52148e0317d9d77a231204f9cf63ff11ad37e",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/05/2011",
+    "Ngày hiệu lực": "17/05/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "17/2011/TT-BYT",
+    "Trích yếu": "ban hành quy định mức giới hạn nhiễm phóng xạ trong thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-10890.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2011-06-12",
+  "files": [
+    {
+      "name": "2011_363 + 364-17_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj_VgFu7-wkvlDCCO_8wfeJNCoo0k52TDubp6n__GHb1-dHupwx3GWefQ_uYrZwmG&file_name=2011_363+%2b+364-17_2011_TT-BYT.pdf",
+      "path": "raw/congbao/10902/2011_363---364-17_2011_TT-BYT.pdf",
+      "sha256": "c397858c3294cc81e0cc63f067ff1ac8a43a1486af0ac7da692c5a7d73693fd1",
+      "bytes": 278779,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

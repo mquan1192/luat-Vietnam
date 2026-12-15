@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20570",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2016-tt-bca-20570.htm",
+  "fetched_at": "2026-12-14T09:42:25.652829513Z",
+  "page_sha256": "aef4e676f9c16ee1c203511be0d4c6ccda85d1d5d77aa47112822f04def99e54",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2016",
+    "Ngày hiệu lực": "20/08/2016",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "28/2016/TT-BCA",
+    "Trích yếu": "hướng dẫn thực hiện Quy chế về việc cấp và quản lý thẻ đi lại của doanh nhân APEC."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-20563.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2016-08-14",
+  "files": [
+    {
+      "name": "28_2016_TT-BCA(15111).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRClhILRX35WfoGN_t83vg2EcUcPdkKYfXREbSETYeJ7OJ-a8zv4nnX4UryaDTdPzP&file_name=28_2016_TT-BCA(15111).pdf",
+      "path": "raw/congbao/20570/28_2016_TT-BCA-15111-.pdf",
+      "sha256": "649f476830e51e88b4e9eb9d2ccb1e8c1ba84d99413ea3c578c27f8369dea238",
+      "bytes": 5528606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32687",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2020-tt-nhnn-32687.htm",
+  "fetched_at": "2026-12-14T06:53:37.968743224Z",
+  "page_sha256": "1747931cfd8c0ab8dfeb488a708fffafc56af6d28c774f218b62acd5e1e730c3",
+  "attrs": {
+    "Công báo": "1179 + 1180",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2020",
+    "Ngày hiệu lực": "01/02/2021",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "17/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 33/2013/TT-NHNN ngày 26 tháng 12 năm 2013 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn thủ tục chấp thuận hoạt động xuất khẩu, nhập khẩu ngoại tệ tiền mặt của các ngân hàng được phép."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1179-1180-32680.htm",
+  "cong_bao_title": "Công báo số 1179 + 1180 ngày 2020-12-23",
+  "files": [
+    {
+      "name": "2020_1179 + 1180_17-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLAPcu04FeCV3lMn2bRGC8SHF3O4Gx1ce9XTsq4yEw5e64EZGVbA5PCB1MBT5d0F7bc2Fi2yMcZccSDy4Tvbtrg~~&file_name=2020_1179+%2b+1180_17-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_1179 + 1180_17-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLAPcu04FeCV3lMn2bRGC8Qfb89VCFla7xjyst7gVaPUu9lsjZ6cQ3gY5Kfx9eWb-t1ZgYKxKJSIKIUXj-OoO6w~~&file_name=2020_1179+%2b+1180_17-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32687/2020_1179---1180_17-2020-TT-NHNN.doc",
+      "sha256": "45b3b4ff556a7c4dc9e8731ab22e210a85f77fbebd024b9295ea49213a2717bc",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

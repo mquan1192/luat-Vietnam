@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20709",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-120-2016-tt-btc-20709.htm",
+  "fetched_at": "2026-12-14T09:41:44.365659651Z",
+  "page_sha256": "e7e81cc2771f9b85bb328582add1fc55dee7e112935f61691c66102e235ee33a",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/07/2016",
+    "Ngày hiệu lực": "14/07/2016",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "120/2016/TT-BTC",
+    "Trích yếu": "về Điều lệ tổ chức và hoạt động của Công ty trách nhiệm hữu hạn một thành viên Xổ số điện toán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-20707.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2016-09-06",
+  "files": [
+    {
+      "name": "120_2016_TT-BTC(15229).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlvd_F-qoKPoM0VW0CDeNS0GAZ0vooeZ0-cA0Xz-sYUhUPgIWSYHSKKBBsE5OFojN&file_name=120_2016_TT-BTC(15229).pdf",
+      "path": "raw/congbao/20709/120_2016_TT-BTC-15229-.pdf",
+      "sha256": "1bffc35b9ba197b6677a539195418bbe791851a70711996d2df25d89dd5e99fe",
+      "bytes": 516005,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

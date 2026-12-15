@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38530",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2022-tt-bgtvt-38530.htm",
+  "fetched_at": "2026-12-14T05:59:06.259662993Z",
+  "page_sha256": "386631bf26f4861486ef239d20ec27cc58dcd5643c56ae37dbacff1aa1f70ceb",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "42/2022/TT-BGTVT",
+    "Trích yếu": "hướng dẫn về vị trí việc làm công chức nghiệp vụ chuyên ngành giao thông vận tải trong cơ quan, tổ chức thuộc ngành, lĩnh vực giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-38529.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2023-01-23",
+  "files": [
+    {
+      "name": "2023_53 + 54_42-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQnSiTA1ITT65Yvmp_No1EaOGcpAuH_51V5hrKWTQ_h7N2E5DS_3rWDv5kTf2JgZwcq9uSus5rGqi2Eb7_yEBew~~&file_name=2023_53+%2b+54_42-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_53 + 54_42-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQnSiTA1ITT65Yvmp_No1ESaTE9RVHFcX5cz3Tca-63JI_KEoo6qsYXmieGyC1ZCTP6z1jfcNtlbM_05ryIIPcg~~&file_name=2023_53+%2b+54_42-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38530/2023_53---54_42-2022-TT-BGTVT.doc",
+      "sha256": "ae5b5908e3cbba2f5660b53af322f7040b5ac04e5ae9110a04c832a0a8aa5518",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

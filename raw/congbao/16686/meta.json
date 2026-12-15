@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16686",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-136-2012-ttlt-btc-btp-16686.htm",
+  "fetched_at": "2026-12-14T09:31:32.830381385Z",
+  "page_sha256": "afb551a90fc407b925175a850e2ab01a0480ba9229ce1fc07ab203ba60f986d8",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "16/08/2012",
+    "Ngày hiệu lực": "02/10/2012",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "136/2012/TTLT-BTC-BTP",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí bảo đảm hoạt động của cơ quan thi hành án dân sự và Tổ quản lý, thanh lý tài sản của doanh nghiệp, hợp tác xã lâm vào tình trạng phá sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-16682.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2012-09-12",
+  "files": [
+    {
+      "name": "2012_591 + 592-136_2012_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7chTjLiMx-fmEztuOA-E2TCoMejMJK7A9d4dUEJRX-oGTobn_9xvoMeQeNS4GJ7ZNDnIHtzG37zTBy7AM8WXDg~~&file_name=2012_591+%2b+592-136_2012_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/16686/2012_591---592-136_2012_TTLT-BTC-BTP.pdf",
+      "sha256": "581a7038096fd1d7c78ab195d9429f3f61e1776a81d3e0d92be01a73100e1c0f",
+      "bytes": 246079,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

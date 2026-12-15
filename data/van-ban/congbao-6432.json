@@ -66,5 +66,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "126/2013/NĐ-CP",
+      "id": "congbao-8809"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2013/QH13",
+      "id": "congbao-5391"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

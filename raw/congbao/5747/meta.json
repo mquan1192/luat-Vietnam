@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5747",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2013-tt-bgddt-5747.htm",
+  "fetched_at": "2026-12-14T13:25:34.305381789Z",
+  "page_sha256": "d3b131bb3a016e502f6694333fadfe12560105fef66a897a6ef65eb6ebfc00c0",
+  "attrs": {
+    "Công báo": "341 + 342",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2013",
+    "Ngày hiệu lực": "19/07/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "20/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định bồi dưỡng chuyên môn, nghiệp vụ cho giảng viên các cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/341-342-5745.htm",
+  "cong_bao_title": "Công báo số 341 + 342 ngày 2013-06-22",
+  "files": [
+    {
+      "name": "2013_341 + 342-20_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRGDdl_eHhAS2Ts5noHyWFnVEAzpuhCdFzYOV4YHUYzKRtS57A1xzGihv1CNfUuawCsUM1lzq_GvPb1KH8dTIbg~~&file_name=2013_341+%2b+342-20_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5747/2013_341---342-20_2013_TT-BGDĐT.pdf",
+      "sha256": "3d59a51c6f135d100d8a1c63e1b5044ba960859a210dcee3d027dd0e349369a0",
+      "bytes": 354832,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

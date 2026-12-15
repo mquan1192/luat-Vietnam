@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15991",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2012-tt-bgddt-15991.htm",
+  "fetched_at": "2026-12-14T13:50:21.027063829Z",
+  "page_sha256": "1eff2e2803e59d1bd8e2390663af126f83876def76db5556eb17c7e6d7eb4afa",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2012",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "17/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định về dạy thêm, học thêm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-15989.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2012-06-01",
+  "files": [
+    {
+      "name": "2012_381 + 382-17_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREfLStNwfqq2xuWWv-9M1yVYmm_TV-fTncs_neDz1zDkz8ayOU-NLn30N4H7e408fPbeTkHj_fRiN-qsGKDvAAw~~&file_name=2012_381+%2b+382-17_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15991/2012_381---382-17_2012_TT-BGDĐT.pdf",
+      "sha256": "626274c1dd01597b4f5d51dc03a8b1c271c3ad4ff860482697fa1a11e7e0122f",
+      "bytes": 280369,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

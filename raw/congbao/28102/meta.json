@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28102",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2018-tt-bnnptnt-28102.htm",
+  "fetched_at": "2026-12-14T07:47:29.316669676Z",
+  "page_sha256": "090415f484951ba3d992dc7387510dca51ff099fe30c9b128dc51dc4950e1e02",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "24/2018/TT-BNNPTNT",
+    "Trích yếu": "quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-28101.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2019-01-22",
+  "files": [
+    {
+      "name": "2019_75 + 76_24-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDaaGJKsplcQ2zaAonogV_KpRvrKVJPMsHKJxrQG4_c5qKpPtJoIdGoiPKsYlTluprNYoZj3Vpmtq_YCKV1wNsw~~&file_name=2019_75+%2b+76_24-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_75 + 76_24-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDaaGJKsplcQ2zaAonogV_MZ5GfQFaT0GPriOkwiIFNJIdvF70bw2aQUDCBh5Xxxmf2USstOSa0RHjrLfoVuEFQ~~&file_name=2019_75+%2b+76_24-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28102/2019_75---76_24-2018-TT-BNNPTNT.doc",
+      "sha256": "4f22267b55c1727b49e5ee8b354e61adf973bdb0d6a62a423173f132384db10f",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28452",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2018-tt-btnmt-28452.htm",
+  "fetched_at": "2026-12-14T07:40:34.148346149Z",
+  "page_sha256": "6707c67079834c2f0520d0126db099eadb8f8e433edb7a94af0e56dfe2e0dc0f",
+  "attrs": {
+    "Công báo": "229 + 230",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "12/03/2019",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "33/2018/TT-BTNMT",
+    "Trích yếu": "quy định quy trình khắc phục hậu quả sự cố tràn dầu trên biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/229-230-28450.htm",
+  "cong_bao_title": "Công báo số 229 + 230 ngày 2019-02-27",
+  "files": [
+    {
+      "name": "2019_229 + 230_33-2018-TT-BTNMT..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPmZ7DRVijsQiX68BRUsLO7l5oPkLIj7uaP6CRgs7Wpy7E3zAjEONw5Q_zU4B6vqpGJzBqwIFp1CMcqDn8rGF8w~~&file_name=2019_229+%2b+230_33-2018-TT-BTNMT..pdf"
+    },
+    {
+      "name": "2019_229 + 230_33-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPmZ7DRVijsQiX68BRUsLO6GoDlDZ_A_OTU1GJVDSpxFIxajDrV9Hn00jftca8hZtA7-am4VjD-XZGh2cOnksTg~~&file_name=2019_229+%2b+230_33-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28452/2019_229---230_33-2018-TT-BTNMT.doc",
+      "sha256": "e6b7cadefe9c21136293dbdf677f7bd7b284b1cb3cd44789b69383b0405d6a60",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

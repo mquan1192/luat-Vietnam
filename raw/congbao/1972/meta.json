@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1972",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-157-2013-tt-btc-1972.htm",
+  "fetched_at": "2026-12-14T13:13:25.728069061Z",
+  "page_sha256": "e037237c70edb87384a7152e8cce3a133bebcb36d0844093ba6be3bd3b55736e",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2013",
+    "Ngày hiệu lực": "26/12/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "157/2013/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế xuất khẩu mặt hàng cao su thuộc nhóm 40.01, 40.02, 40.05 quy định tại Biểu thuế xuất khẩu ban hành kèm theo Thông tư số 193/2012/TT-BTC ngày 15/11/2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-10234.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2013-12-07",
+  "files": [
+    {
+      "name": "2013_881 + 882-157_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGYfLUfUMZpDB5rW6cDMBYIuoo9WUbhARGsKkpDI6RhGdPawfwGezGz042M49aXUS0z9u-hzHUIa1gKt9NHeMWw~~&file_name=2013_881+%2b+882-157_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1972/2013_881---882-157_2013_TT-BTC.pdf",
+      "sha256": "956261b1218a79907d2b34a1de1ce6d32f4248fbf19513aec7465ad060d813f1",
+      "bytes": 350224,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

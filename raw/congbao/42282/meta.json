@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42282",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2024-tt-bqp-42282.htm",
+  "fetched_at": "2026-12-14T05:27:53.040940685Z",
+  "page_sha256": "96b24732970105b352a8168e5858ef9aa2cd59f033de7e535ca272d35858901e",
+  "attrs": {
+    "Công báo": "847 + 848",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2024",
+    "Ngày hiệu lực": "07/07/2024",
+    "Người ký": "Thượng tướng Võ Minh Lương",
+    "Số, ký hiệu": "36/2024/TT-BQP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền ban hành của Bộ trưởng Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-42280.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2024-07-23",
+  "files": [
+    {
+      "name": "2024_847 + 848_36-2024-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe5DdH7AgR8yDu51p0SY_vvq0ztsgbVyo3WINrd3bLpwJNmd2gsSPlUZ3Xf0g25vmw1xEecVn34jjVQNwJSwPsg~~&file_name=2024_847+%2b+848_36-2024-TT-BQP.pdf"
+    },
+    {
+      "name": "2024_847 + 848_36-2024-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe5DdH7AgR8yDu51p0SY_vkSAdWN9KdOyKGXjv6-Z3exITDX1aURJ2xcgDpEhb5VVCMdADzp3pPiCpT0GQg0tIw~~&file_name=2024_847+%2b+848_36-2024-TT-BQP.doc",
+      "path": "raw/congbao/42282/2024_847---848_36-2024-TT-BQP.doc",
+      "sha256": "af24f6c0490b0aef973e1d18d61fa2712d11a59103478005a4c8b3c4a2cd22a8",
+      "bytes": 3784704,
+      "content_type": "application/msword"
+    }
+  ]
+}

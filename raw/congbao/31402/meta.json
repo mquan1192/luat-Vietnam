@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31402",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2020-tt-bqp-31402.htm",
+  "fetched_at": "2026-12-14T07:07:26.897220428Z",
+  "page_sha256": "be077f6f514fdb0139ac525fc01bf2bca24afcb1e8ab2cb5db20eb8423915c12",
+  "attrs": {
+    "Công báo": "601 + 602",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/05/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "57/2020/TT-BQP",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng về Dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-31399.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2020-05-31",
+  "files": [
+    {
+      "name": "2020_601 + 602_57-2020-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7vNbLMHDdRTua15wXzL6IQAAxqXEkjcxEU-ohLs2gGrkiVzdU_phWmW5msvb4_HaKEawX-rHlZy6tqqV0A7BYQ~~&file_name=2020_601+%2b+602_57-2020-TT-BQP.pdf"
+    },
+    {
+      "name": "2020_601 + 602_57-2020-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7vNbLMHDdRTua15wXzL6IbxjaI4iMgDmVqhww0ozc5FzILlOv05dJcgqayh1fCP3UME6SeyZZy4YqURE3J-c5A~~&file_name=2020_601+%2b+602_57-2020-TT-BQP.doc",
+      "path": "raw/congbao/31402/2020_601---602_57-2020-TT-BQP.doc",
+      "sha256": "1c718b06369ade27ce070c7c8a24b72571b4e52e3b02e3681d786f1edfb6ec05",
+      "bytes": 3653632,
+      "content_type": "application/msword"
+    }
+  ]
+}

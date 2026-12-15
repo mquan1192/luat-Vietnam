@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20523",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-102-2016-tt-bqp-20523.htm",
+  "fetched_at": "2026-12-14T09:46:45.060897320Z",
+  "page_sha256": "9b6bde73705105805856fbaca618e715e7c5af5a2ab627cb923bb241a1cdf221",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "102/2016/TT-BQP",
+    "Trích yếu": "quy định đăng ký, quản lý, sử dụng xe cơ giới trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-20521.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2016-08-06",
+  "files": [
+    {
+      "name": "102_2016_TT-BQP(15069).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_A-YgJHj9zPh9h8hmT8bG09d_x2YZik9_b4Fgju6gDJg7WJ-QwVWfJcAqcLwpows&file_name=102_2016_TT-BQP(15069).pdf",
+      "path": "raw/congbao/20523/102_2016_TT-BQP-15069-.pdf",
+      "sha256": "0734dccb2f2fb103578f88b8227b9a204cf686e28adb6ed1709b35447cf1bbbe",
+      "bytes": 13019368,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25595",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-bqp-25595.htm",
+  "fetched_at": "2026-12-14T08:20:59.791180285Z",
+  "page_sha256": "264acfc10d8fa13cbd3f8905bcbdaf239ae3d5855b3854f0a424e17289d70655",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2018",
+    "Ngày hiệu lực": "25/03/2018",
+    "Người ký": "THƯỢNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "01/2018/TT-BQP",
+    "Trích yếu": "ban hành Quy chế hoạt động của Ngành Thi hành án Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-25592.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_205 + 206_01-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRatp_qN9pVDJeBvCkv1vjQo2IDml15aoS6zImKTzTHVC3savqQqq8Qu4wjuXPnH7w1H7HDIl7l9nCY6OKGJ0fZg~~&file_name=2018_205+%2b+206_01-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_205 + 206_01-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRatp_qN9pVDJeBvCkv1vjQtY4kBwCZ5Vk0x5oK03MfWNyrKK_RYEUKlcYnJXj0Yq-9orf6eJNTaW_RKV7PzfV3Q~~&file_name=2018_205+%2b+206_01-2018-TT-BQP.doc",
+      "path": "raw/congbao/25595/2018_205---206_01-2018-TT-BQP.doc",
+      "sha256": "088943c29a0316cbc355de36eda3dae426ac4ea95e599da38960f6596831bbbf",
+      "bytes": 5767168,
+      "content_type": "application/msword"
+    }
+  ]
+}

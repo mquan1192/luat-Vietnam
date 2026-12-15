@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20706",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2016-tt-byt-20706.htm",
+  "fetched_at": "2026-12-14T09:43:40.823647623Z",
+  "page_sha256": "ec84e05fa3fd17e28181c6a3308bd9f6c742b7ea14b9bfacf9c1f0e1ad2a644c",
+  "attrs": {
+    "Công báo": "905 + 906",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "30/2016/TT-BYT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về bức xạ tia X - Giới hạn liều tiếp xúc bức xạ tia X tại nơi làm việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/905-906-20699.htm",
+  "cong_bao_title": "Công báo số 905 + 906 ngày 2016-09-04",
+  "files": [
+    {
+      "name": "30_2016_TT-BYT(15240).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwM13tfCm5FAhK2d5lEQ8DeEfq4xgy7kHbvVNXaw2rgDGHc050_m95QISER1LUn_s&file_name=30_2016_TT-BYT(15240).pdf",
+      "path": "raw/congbao/20706/30_2016_TT-BYT-15240-.pdf",
+      "sha256": "0e200617437b0a990021428b3ff8e2d6518ac496dd2d42b13dc2a0edb8d8daf7",
+      "bytes": 460669,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

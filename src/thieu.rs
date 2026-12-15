@@ -87,7 +87,17 @@ pub fn quet(data_root: &Path, manifest: &Manifest) -> Result<Vec<Thieu>> {
             .with_context(|| format!("đọc {}", p.display()))?;
         docs.push(vb);
     }
-    let have: HashSet<String> = docs.iter().map(|d| norm(&d.so_ky_hieu)).collect();
+    let mut have: HashSet<String> = docs.iter().map(|d| norm(&d.so_ky_hieu)).collect();
+    // Thông tư, Quyết định trong gói goi/ (nếu máy có) cũng tính là đã có.
+    if let Some(root) = data_root.parent() {
+        let g = root.join(crate::build::GOI_DIR).join("data/catalog.json");
+        if let Ok(b) = std::fs::read(&g) {
+            let v: serde_json::Value = serde_json::from_slice(&b)?;
+            if let Some(a) = v["van_ban"].as_array() {
+                have.extend(a.iter().filter_map(|d| d["so_ky_hieu"].as_str().map(norm)));
+            }
+        }
+    }
 
     struct Acc {
         loai: BTreeMap<String, usize>,

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12028",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2011-tt-btttt-12028.htm",
+  "fetched_at": "2026-12-14T14:04:51.398985571Z",
+  "page_sha256": "db86e22b4316e8be40177a310c903addd41dfc2d259b8b0625da29ab9b9abedd",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/08/2011",
+    "Ngày hiệu lực": "01/10/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "23/2011/TT-BTTTT",
+    "Trích yếu": "quy định về việc quản lý, vận hành, sử dụng và bảo đảm an toàn thông tin trên Mạng truyền số liệu chuyên dùng của các cơ quan Đảng, Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-12015.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2011-08-26",
+  "files": [
+    {
+      "name": "2011_465 + 466-23_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj6sdJMbE9UNbg-eM9vr_izoWz_58ypnX-wkxaD3NxAdwEj5dAJW-2hr1VSeEgHe4JuwEQ5LQM_w0_ImjR78TGQ~~&file_name=2011_465+%2b+466-23_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/12028/2011_465---466-23_2011_TT-BTTTT.pdf",
+      "sha256": "ccb880158ae1c888bf93684b473c8cfa560e437427a6eb07bf842fd5c4102208",
+      "bytes": 319072,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

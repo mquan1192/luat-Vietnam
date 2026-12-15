@@ -1021,5 +1021,16 @@
         "(Ký, ghi rõ họ tên, chức vụ và đóng dấu)"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "28/2026/QH16"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

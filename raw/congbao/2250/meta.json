@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "2250",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2013-tt-btc-2250.htm",
+  "fetched_at": "2026-12-14T09:28:28.206666097Z",
+  "page_sha256": "79b38664c5f1ec0cd1ba59bb5a642a230853db4e8cbc91e3a64cd1eb44b02a8d",
+  "attrs": {
+    "Công báo": "113 + 114 , 115 + 116 , 117 + 118 , 119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "08/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện kế toán nhà nước áp dụng cho Hệ thống thông tin quản lý Ngân sách và Kho bạc (TABMIS)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/113-114-2234.htm",
+  "cong_bao_title": "Công báo số 113 + 114 ngày 2013-02-19",
+  "files": [
+    {
+      "name": "2013_113 + 114-08_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX46F24cJvOq88bVaCkEUbTIhFgVAaUHmt7jxQi51dwQmU0uj_NsGrNNbT4pjMugO&file_name=2013_113+%2b+114-08_2013_TT-BTC.pdf",
+      "path": "raw/congbao/2250/2013_113---114-08_2013_TT-BTC.pdf",
+      "sha256": "b43b23af7c65efbe43f7e80511d5d9984ce239f1eb533b286e6d7d822b447c3b",
+      "bytes": 1440972,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_115 + 116-08_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxfywfjz5vc0d-KE9_WaaUoXkA3bb9p5adCXpKatwQHeX16SsdNQdcA0qioNmLNYq&file_name=2013_115+%2b+116-08_2013_TT-BTC.pdf",
+      "path": "raw/congbao/2250/2013_115---116-08_2013_TT-BTC.pdf",
+      "sha256": "8ce55d7b6b01a2cc8142b817d3d7c06d2d1a8c6ebb6048ccc4157565389b6bf1",
+      "bytes": 2303086,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_117 + 118-08_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhDwmOBHa7zlza9NVGN9TU8zJe3EBQ-t6g-9Eh0RmAuNuEKXeS3Y5FbkAeIjnqizB&file_name=2013_117+%2b+118-08_2013_TT-BTC.pdf",
+      "path": "raw/congbao/2250/2013_117---118-08_2013_TT-BTC.pdf",
+      "sha256": "3ac1e3047594153faa64adabce3895eeabd442ad311c22cb403eea12d0194be2",
+      "bytes": 2638024,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_119 + 120-08_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW-51EyKi_0nRnQ97TohMgoM_HZYHccmaVp02fULDw0tDKN5twvIWil3T8IMAabBw&file_name=2013_119+%2b+120-08_2013_TT-BTC.pdf",
+      "path": "raw/congbao/2250/2013_119---120-08_2013_TT-BTC.pdf",
+      "sha256": "adf07bf1baca4890dedfeff8c52cce8ec07f66eedfa49fc2341bc68e3fe970fc",
+      "bytes": 3436121,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

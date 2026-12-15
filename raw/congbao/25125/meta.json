@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25125",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-116-2017-tt-btc-25125.htm",
+  "fetched_at": "2026-12-14T08:30:07.951623005Z",
+  "page_sha256": "e2b641090a1c29025b4a70ad6204b6327882df85305f5dae7715d780160eec6b",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2017",
+    "Ngày hiệu lực": "08/12/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "116/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn công tác giám sát tuân thủ của Ủy ban chứng khoán Nhà nước đối với hoạt động trong lĩnh vực chứng khoán của Sở giao dịch chứng khoán, Trung tâm lưu ký chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-25123.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2017-12-07",
+  "files": [
+    {
+      "name": "2017_881 + 882_116-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR4XF_ictLuzTxk9LKo28muEv5FxbF3HvLqtFn4M7cbCR5s-NEh5FIpuACptD2JcoMjnymX4lhR7QN-c0SBV5VQ~~&file_name=2017_881+%2b+882_116-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_881 + 882_116-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR4XF_ictLuzTxk9LKo28mjRDLhGI3aYzRyow4iyL--NKRyhP7NmGUDjMk785RCPg509RBp3JsMRQeiyHDvmr_w~~&file_name=2017_881+%2b+882_116-2017-TT-BTC.doc",
+      "path": "raw/congbao/25125/2017_881---882_116-2017-TT-BTC.doc",
+      "sha256": "e02f9e721a4172e7ba15bfa34cc5c5d55a5e9d8aee053e698b8d4f402620d3f9",
+      "bytes": 1638400,
+      "content_type": "application/msword"
+    }
+  ]
+}

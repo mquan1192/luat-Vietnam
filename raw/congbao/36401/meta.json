@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "36401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2021-tt-bxd-36401.htm",
+  "fetched_at": "2026-12-14T06:25:10.132178493Z",
+  "page_sha256": "a4482f15364994fcfc37f53e5dc15ad6211e43fa3a26ccfc418c7be0c0fe20ca",
+  "attrs": {
+    "Công báo": "33 + 34 , 35 + 36",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2021",
+    "Ngày hiệu lực": "20/12/2021",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "16/2021/TT-BXD",
+    "Trích yếu": "ban hành QCVN 18:2021/BXD Quy chuẩn kỹ thuật quốc gia về An toàn trong thi công xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-36398.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2022-01-07",
+  "files": [
+    {
+      "name": "2022_33 + 34_16-2021-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoQDvGlvxJduRsP_NX5oov3WM1Mtk1ufoqpQICatPAAnleX_uIg55JsRSus0-oDePjC61i7CRNW_idsPiHnilLg~~&file_name=2022_33+%2b+34_16-2021-TT-BXD.pdf"
+    },
+    {
+      "name": "2022_33 + 34_16-2021-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoQDvGlvxJduRsP_NX5oov3KNAzBXZ3k5YfhcmE3BP_i9ztMUHPqPy_WQsDwkGSlRhvFni_tv6BBAPgUpAvoVaw~~&file_name=2022_33+%2b+34_16-2021-TT-BXD.doc",
+      "path": "raw/congbao/36401/2022_33---34_16-2021-TT-BXD.doc",
+      "sha256": "474d504a29f46f79a192d9d4e62fc5b388b268bfc3377ffb873d590e5f3de016",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_35 + 36_16-2021-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoQDvGlvxJduRsP_NX5oov-93PlPrKi4jTKfNBmDz4e7PnBlHNMPoLDPH3odVrkN768NV7putiK4b6OGiTmYRfg~~&file_name=2022_35+%2b+36_16-2021-TT-BXD.pdf"
+    },
+    {
+      "name": "2022_35 + 36_16-2021-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoQDvGlvxJduRsP_NX5oov5tGn91YCvQdsRnKfqMKnK-2lpzBX9MbquvaZWeBiAhDggGLj5WEL0J8OXQXZZ8pBQ~~&file_name=2022_35+%2b+36_16-2021-TT-BXD.doc",
+      "path": "raw/congbao/36401/2022_35---36_16-2021-TT-BXD.doc",
+      "sha256": "883cf90f653aa6fc291a176c5e2f6eacbfeb2ef79003e70e3f758c06739c7cc9",
+      "bytes": 1179648,
+      "content_type": "application/msword"
+    }
+  ]
+}

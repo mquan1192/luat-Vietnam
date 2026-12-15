@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32720",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2020-tt-bgtvt-32720.htm",
+  "fetched_at": "2026-12-14T06:53:47.879407274Z",
+  "page_sha256": "82449a6d3d1fb1e3196d47a148be9b9ef76c12903d5c37a66f2685a327426c68",
+  "attrs": {
+    "Công báo": "1199 + 1200",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2020",
+    "Ngày hiệu lực": "01/02/2021",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "31/2020/TT-BGTVT",
+    "Trích yếu": "quy định khung giá dịch vụ sử dụng phà thuộc tuyến quốc lộ được đầu tư bằng nguồn vốn ngân sách nhà nước, do Trung ương quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1199-1200-32719.htm",
+  "cong_bao_title": "Công báo số 1199 + 1200 ngày 2020-12-27",
+  "files": [
+    {
+      "name": "2020_1199 + 1200_31-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM_ny-Ur_zNClWHNiC_nkCabzmoI4DvvM_2jofi3ctU70TzVjWC2RndMn9GvibJPQg0W67iRlfXKawMbWXy7nAw~~&file_name=2020_1199+%2b+1200_31-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_1199 + 1200_31-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM_ny-Ur_zNClWHNiC_nkCY5_NVxHNqFlVhWzd2OuLab0fu75Zj_NJwoTue9cu7DkWVv6j-bLAAcIllFa5iLecQ~~&file_name=2020_1199+%2b+1200_31-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/32720/2020_1199---1200_31-2020-TT-BGTVT.doc",
+      "sha256": "2a1f37189c4e2a9e189de63a2615d70ed391eec642fa232df57f951db60dd1fe",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

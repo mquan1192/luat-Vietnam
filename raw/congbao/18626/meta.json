@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18626",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2015-tt-nhnn-18626.htm",
+  "fetched_at": "2026-12-14T09:45:20.520232446Z",
+  "page_sha256": "babcc97487324630cbc88bead81c90ca40bb88513d11666e5100de9fd83fa46d",
+  "attrs": {
+    "Công báo": "73 + 74",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2015",
+    "Ngày hiệu lực": "08/02/2016",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "30/2015/TT-NHNN",
+    "Trích yếu": "quy định việc cấp Giấy phép, tổ chức và hoạt động của tổ chức tín dụng phi ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/73-74-18618.htm",
+  "cong_bao_title": "Công báo số 73 + 74 ngày 2016-01-16",
+  "files": [
+    {
+      "name": "30_2015_TT-NHNN(13250).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwG8pQezz6xgqp62fZXfNwEnU8U-Ds8x4ojMaswrwzN1OjaTVfWHeY-ZiZTerpYdo&file_name=30_2015_TT-NHNN(13250).pdf",
+      "path": "raw/congbao/18626/30_2015_TT-NHNN-13250-.pdf",
+      "sha256": "a499092c115657028d3665510efb174e9a7fc653598e521996d1c7924f65f735",
+      "bytes": 1118165,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

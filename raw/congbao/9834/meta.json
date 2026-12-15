@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9834",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2014-tt-btc-9834.htm",
+  "fetched_at": "2026-12-14T13:00:03.749693129Z",
+  "page_sha256": "be9913f3f564bafd909765b1baaa4c179e7b4569442cf24e14940021d38828a8",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2014",
+    "Ngày hiệu lực": "03/11/2014",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "53/2014/TT-BTC",
+    "Trích yếu": "về Quy chuẩn kỹ thuật quốc gia đối với thóc dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-9831.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2014-05-20",
+  "files": [
+    {
+      "name": "2014_509 + 510-53_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXg5GCaNSQp8k4bE_iJydgdYOdLdhrefAWmm2qgVzpJUqZMJeBTHXWSlx6RGrJyxp&file_name=2014_509+%2b+510-53_2014_TT-BTC.pdf",
+      "path": "raw/congbao/9834/2014_509---510-53_2014_TT-BTC.pdf",
+      "sha256": "0388389aea1c364e52fbb78fc3c9c416ef15ab3564df6813b980678dbd3efb18",
+      "bytes": 827753,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

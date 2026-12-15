@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38279",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2022-tt-btc-38279.htm",
+  "fetched_at": "2026-12-14T06:02:57.252689147Z",
+  "page_sha256": "5711e575294e0703aefa7410b1f4dab045134238c0d2a95847a0b857f9288b0b",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2022",
+    "Ngày hiệu lực": "01/12/2022",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "72/2022/TT-BTC",
+    "Trích yếu": "ngưng hiệu lực của Thông tư số 31/2022/TT-BTC ngày 08 tháng 6 năm 2022 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-38278.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2022-12-12",
+  "files": [
+    {
+      "name": "2022_901 + 902_72-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSfJgWlJHvzSu8PGy9NKUcEqVmZj_T5k0EaX5JUaZVOh4Y1icb8nzm8ALdmweifRL_jkvd3y5c9Ludlt9liyx7g~~&file_name=2022_901+%2b+902_72-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_901 + 902_72-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSfJgWlJHvzSu8PGy9NKUcMnXBW9mHG2cvcKT2eeGOFBZM4kGWXwoCOogdWekVMgi3U-53dEYlrpJIk4kbyD5hQ~~&file_name=2022_901+%2b+902_72-2022-TT-BTC.doc",
+      "path": "raw/congbao/38279/2022_901---902_72-2022-TT-BTC.doc",
+      "sha256": "7fc768d085701762836d18af3e8dd86eb9983bedac99cb2261ddc46aab7ba43b",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

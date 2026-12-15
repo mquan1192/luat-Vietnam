@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33204",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2020-tt-bldtbxh-33204.htm",
+  "fetched_at": "2026-12-14T06:50:38.224366825Z",
+  "page_sha256": "0b39ac59c7b9aac6bbc122a504ab0216e28a882a2acbc6114f524b24d17a89e7",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "ĐÀO NGỌC DUNG",
+    "Số, ký hiệu": "23/2020/TT-BLĐTBXH",
+    "Trích yếu": "quy định mức điều chỉnh tiền lương và thu nhập tháng đã đóng bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-33202.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2021-02-20",
+  "files": [
+    {
+      "name": "2021_309 + 310_23-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdlJhI1xsrsIp215spfPjRU2who1fu05D_DVIPTo8nFdmxnYvZ7Wy3VDihANRFeIjJcVCnp42c3g13Lc-ZBHkrQ~~&file_name=2021_309+%2b+310_23-2020-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2021_309 + 310_23-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdlJhI1xsrsIp215spfPjRdO_HWywHdh5_2rlY97f6K07UbFa3nyq_CpjWHhYm2oAPlpbYJnqXUYN1Wrb1jKQ_w~~&file_name=2021_309+%2b+310_23-2020-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/33204/2021_309---310_23-2020-TT-BLĐTBXH.doc",
+      "sha256": "fbc84595c26816d0bfd2a035bbe365ad4e3015126ceea10066b19008d176b299",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

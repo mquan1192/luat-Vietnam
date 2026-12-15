@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27488",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2018-tt-bnv-27488.htm",
+  "fetched_at": "2026-12-14T07:51:48.354294488Z",
+  "page_sha256": "c48ef331ddfb11bb7a78e1afadaa66c01e93f50b1a2bf50e835a9ca864a06953",
+  "attrs": {
+    "Công báo": "1009 + 1010",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/10/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "12/2018/TT-BNV",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nội vụ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1009-1010-27484.htm",
+  "cong_bao_title": "Công báo số 1009 + 1010 ngày 2018-10-29",
+  "files": [
+    {
+      "name": "2018_1009 + 1010_12-2018-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZMeKRLp6uFcmTnzLj4So_5zhg3DT1vO_EcXMKU3v0mvNd8WCm8b9WcNZm5Kprl7-ihZ-xfIZPH7RzY_UppRbkw~~&file_name=2018_1009+%2b+1010_12-2018-TT-BNV.pdf"
+    },
+    {
+      "name": "2018_1009 + 1010_12-2018-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZMeKRLp6uFcmTnzLj4So_-uqhAi4wfQ-3BVUQosgYW_10Dl5H_n4irIRqPT9OKGizSxK8d6WoOtttBwC7kDWNA~~&file_name=2018_1009+%2b+1010_12-2018-TT-BNV.doc",
+      "path": "raw/congbao/27488/2018_1009---1010_12-2018-TT-BNV.doc",
+      "sha256": "552bcd432c40c629fa6f35834b28c568f310843cc7946238da913a8c15c99bce",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

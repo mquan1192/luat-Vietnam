@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38070",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2022-tt-bgtvt-38070.htm",
+  "fetched_at": "2026-12-14T06:05:32.219341624Z",
+  "page_sha256": "5375695684d280a8745fdd1e63186c0033553b2a6c35963599be2ab7e4392ae8",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/10/2022",
+    "Ngày hiệu lực": "15/12/2022",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "24/2022/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung các Thông tư của Bộ trưởng Bộ Giao thông vận tải quy định về quản lý tuyến vận tải thủy từ bờ ra đảo trong vùng biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-38065.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2022-10-30",
+  "files": [
+    {
+      "name": "2022_799 + 800_24-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRea2FqmadWWa5pPtu2DJ0p-DbzSSFZmmMbw2m2dxy91x6M4_IzCyfej80NTTtXSBHkUFXqaZKTtbz0oBoOwHV-Q~~&file_name=2022_799+%2b+800_24-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_799 + 800_24-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRea2FqmadWWa5pPtu2DJ0p5E_4CTD6UM83PuoTK7LqMt4KWirKnu-i6QcAMtKSxRD1BfNnTJh_KMgqnKxRHio-g~~&file_name=2022_799+%2b+800_24-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38070/2022_799---800_24-2022-TT-BGTVT.doc",
+      "sha256": "334f93c0f1ab7bf7dbd6c762876293e4bc10fda5716d4262f152a5e32f214051",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

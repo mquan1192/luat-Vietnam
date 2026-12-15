@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5239",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-177-2010-tt-btc-5239.htm",
+  "fetched_at": "2026-12-14T13:23:29.589133600Z",
+  "page_sha256": "699bcdc014cae20478c63309c2ae50b010495337907e3e773e43dc8d2f0f30ba",
+  "attrs": {
+    "Công báo": "694 + 695",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2010",
+    "Ngày hiệu lực": "20/12/2010",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "177/2010/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý tài chính Quỹ Bảo hộ công dân và pháp nhân Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/694-695-5225.htm",
+  "cong_bao_title": "Công báo số 694 + 695 ngày 2010-11-26",
+  "files": [
+    {
+      "name": "2010_694 + 695-177_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR688ii5elbasAD0hBCCy96tLIpPzjAKox8aIPcK5d1oMsovT0hOPgSwSzhtAnJVJFh6gpSyxR_fhzQkWqfSET0w~~&file_name=2010_694+%2b+695-177_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5239/2010_694---695-177_2010_TT-BTC.pdf",
+      "sha256": "011ceb9bfc740458254c2985c17dc14b17a357c2defa421285c5390cf87cf43c",
+      "bytes": 297612,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

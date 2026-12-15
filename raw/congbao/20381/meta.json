@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20381",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-37-vbhn-nhnn-20381.htm",
+  "fetched_at": "2026-12-14T09:47:31.547625245Z",
+  "page_sha256": "6e6d8d37934241102d6eddc355ba6f90a013d362e0ae15f9795b1958c3f765db",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "08/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "37/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Quyết định ban hành Quy chế Đại lý đổi ngoại tệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-20375.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2016-08-01",
+  "files": [
+    {
+      "name": "37_VBHN-NHNN(14952).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRk7K_tb_aEAYx-Kn3Z7sfre6z2IAsYrwF15Qmic22DRx7wnuWJIMTHdWEiNS9Nxx&file_name=37_VBHN-NHNN(14952).pdf",
+      "path": "raw/congbao/20381/37_VBHN-NHNN-14952-.pdf",
+      "sha256": "ca7392e27a29bd3bc7323424de676fe81623dbda08a870c7b22b12c08c5e6e16",
+      "bytes": 816575,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

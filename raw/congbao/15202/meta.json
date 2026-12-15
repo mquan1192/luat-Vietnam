@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15202",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-bgddt-15202.htm",
+  "fetched_at": "2026-12-14T12:02:31.304982935Z",
+  "page_sha256": "58737a8146edc7e34f2b04fbeb1790a95257ee5cdc48e964af7ead190b08b859",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2015",
+    "Ngày hiệu lực": "14/08/2015",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "13/2015/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động trường mầm non tư thục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-15200.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2015-07-20",
+  "files": [
+    {
+      "name": "2015_853 + 854-13_2015_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDX--TEeF8wBqlf0uFFAY2jnf2m2H2X2D6C54_QBQxV7KyGiRUmNS0yM28QwaetlAS-77o_ONjbMzBS9wplNgDw~~&file_name=2015_853+%2b+854-13_2015_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15202/2015_853---854-13_2015_TT-BGDĐT.pdf",
+      "sha256": "c45f94e69b3d853985e6e6a35df64ae6f995539da8f6e83c63a03f0fc1a7bffd",
+      "bytes": 392704,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

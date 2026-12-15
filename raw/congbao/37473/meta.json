@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37473",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2022-tt-bnv-37473.htm",
+  "fetched_at": "2026-12-14T06:15:02.203600117Z",
+  "page_sha256": "07f99cc7e5a294e645e3332361e27656e2ab0bc7c261abbcd4600063529cf402",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "06/2022/TT-BNV",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 02/2021/TT-BNV ngày 11 tháng 6 năm 2021 của Bộ trưởng Bộ Nội vụ quy định mã số, tiêu chuẩn chuyên môn, nghiệp vụ và xếp lương đối với các ngạch công chức chuyên ngành hành chính và công chức chuyên ngành văn thư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-37471.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2022-07-11",
+  "files": [
+    {
+      "name": "2022_563 + 564_06-2022-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs-IYwqh45MQhTkSfGuRqUDUKZ9yksiEgR2_jjf1Bn31Lfl6YRDm0SqL7m0TLQHpnCS5_ia_yelaIKnJHeM4GYQ~~&file_name=2022_563+%2b+564_06-2022-TT-BNV.pdf"
+    },
+    {
+      "name": "2022_563 + 564_06-2022-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs-IYwqh45MQhTkSfGuRqUCImXcz5Ch4OpsGeZoE_N9wD5xNBmF3alobs1gO99URAZItZts62hdGh16EjX5SyCg~~&file_name=2022_563+%2b+564_06-2022-TT-BNV.doc",
+      "path": "raw/congbao/37473/2022_563---564_06-2022-TT-BNV.doc",
+      "sha256": "ac7c4417f91b54354c738e5a37d406c07031d2e7a408bf170a43437916caba4d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

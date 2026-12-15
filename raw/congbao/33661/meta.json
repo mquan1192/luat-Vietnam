@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33661",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2021-tt-bgtvt-33661.htm",
+  "fetched_at": "2026-12-14T06:41:39.742234033Z",
+  "page_sha256": "26ba1180983c9f0c596a969f8983bd9a4831f3f4cdf62f1203db9368a54f8b29",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2021",
+    "Ngày hiệu lực": "01/06/2021",
+    "Người ký": "NGUYỄN NHẬT",
+    "Số, ký hiệu": "07/2021/TT-BGTVT",
+    "Trích yếu": "quy định về giám định tư pháp trong lĩnh vực giao thông vận tải"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-33657.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2021-04-30",
+  "files": [
+    {
+      "name": "2021_567 + 568_07-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzzZCve4lWhnGgfsr0GgzzUApGhDkmUhWqdxyCOGcC_jYNVgG7ijscGbvHvWMYiEKigTnJdhSWJ6t4nMgXLlN0w~~&file_name=2021_567+%2b+568_07-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_567 + 568_07-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzzZCve4lWhnGgfsr0GgzzR7zlLfqfOtwWrslxCFagcKYv_TyZvpJOS57mwepHwU7NrtFujRsRYWThEZgFQk4PQ~~&file_name=2021_567+%2b+568_07-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/33661/2021_567---568_07-2021-TT-BGTVT.doc",
+      "sha256": "43e40a60efe2c9a804252e152b272e616d4e1a96c2931dd319395a8cb920a1d5",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

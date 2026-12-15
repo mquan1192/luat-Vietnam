@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-12-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-26-vbhn-vpqh-1307.htm
 fetched_at: 2026-12-13T06:06:21.526585589+00:00
+linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
 ---
 
 # Văn bản hợp nhất số 26/VBHN-VPQH: hợp nhất Luật điện ảnh.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:21.526585589+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật điện ảnh. |
+| Lĩnh vực (tự phân loại) | Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

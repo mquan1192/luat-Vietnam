@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1558",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-10-2012-ttlt-bkhdt-btc-1558.htm",
+  "fetched_at": "2026-12-14T13:27:59.166951087Z",
+  "page_sha256": "cdbfd4f2c956b129d60cc34869454edfd15ebb940fe5a205ad2c27fddae30110",
+  "attrs": {
+    "Công báo": "67 + 68",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "15/02/2013",
+    "Người ký": "NGUYỄN THỊ MINH - NGUYỄN THẾ PHƯƠNG",
+    "Số, ký hiệu": "10/2012/TTLT-BKHĐT-BTC",
+    "Trích yếu": "Hướng dẫn xây dựng kế hoạch tài chính thực hiện Quy hoạch phát triển nhân lực Việt Nam giai đoạn 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-1547.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2013-01-30",
+  "files": [
+    {
+      "name": "2013_67 + 68-10_2012_TTLT-BKHĐT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoBB43B3w9AAVM5l1JZRldYjVEGq-zU2jK7eJjZSRwzSVOhqE34FVHwiL64AKn9xa4OT3UZpNyn5dttyAC6_x3Q~~&file_name=2013_67+%2b+68-10_2012_TTLT-BKH%c4%90T-BTC.pdf",
+      "path": "raw/congbao/1558/2013_67---68-10_2012_TTLT-BKHĐT-BTC.pdf",
+      "sha256": "9a2cd7a76ad978429275a211aea5c75f1a711aac93e5def19f9aa5b283a96722",
+      "bytes": 243910,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

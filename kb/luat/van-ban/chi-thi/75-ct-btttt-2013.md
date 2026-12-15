@@ -6,6 +6,7 @@ co_quan: "BỘ THÔNG TIN VÀ TRUYỀN THÔNG"
 ngay_ban_hanh: 2013-10-31
 nguon: https://congbao.chinhphu.vn/van-ban/chi-thi-so-75-ct-btttt-9489.htm
 fetched_at: 2026-12-14T00:25:37.330548075+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
 ---
 
 # Chỉ thị số 75/CT-BTTTT: về tăng cường quản lý và phát triển dịch vụ viễn thông quốc tế.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-14T00:25:37.330548075+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN BẮC SON |
 | Trích yếu | về tăng cường quản lý và phát triển dịch vụ viễn thông quốc tế. |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

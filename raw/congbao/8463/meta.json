@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8463",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2011-tt-byt-8463.htm",
+  "fetched_at": "2026-12-14T14:32:36.522518865Z",
+  "page_sha256": "4ed3c58a96ab05b9e03bd40aac95c92c71178efbeec8aee0eb403e3784e3eb73",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2011",
+    "Ngày hiệu lực": "26/03/2011",
+    "Người ký": "NGUYỄN QUỐC TRIỆU",
+    "Số, ký hiệu": "10/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn về biên chế của Trung tâm Dân số - Kế hoạch hóa gia đình huyện, quận, thị xã, thành phố thuộc tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-8454.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2011-03-24",
+  "files": [
+    {
+      "name": "2011_155 + 156-10_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJdvoZ4qEHHgy70VoIrkpnMsaurKEQOt3HSgWN8kjYw6IlfXj-LrD9yi1Yz0Rxq-L&file_name=2011_155+%2b+156-10_2011_TT-BYT.pdf",
+      "path": "raw/congbao/8463/2011_155---156-10_2011_TT-BYT.pdf",
+      "sha256": "ede5bc9ffbc4a9dee13a00b0f3f3597e3e77e7549a6fdfb0c8780b462168a841",
+      "bytes": 273290,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

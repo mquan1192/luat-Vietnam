@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2301",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2012-tt-bvhttdl-2301.htm",
+  "fetched_at": "2026-12-14T12:54:07.282384792Z",
+  "page_sha256": "eaa450ec8e6b742b34b5df8750f18fa49f83647dbd5426e882e7d25cd3e9e9f3",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "15/2012/TT-BVHTTDL",
+    "Trích yếu": "hướng dẫn hoạt động giám định quyền tác giả, quyền liên quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-2281.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2013-02-21",
+  "files": [
+    {
+      "name": "2013_123 + 124-15_2012_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv-92Dfco0VV_TbRHqBU0cdqylGpPhf43fW-8BFXd9LzfxytEfT4QFXbdcHkELhC-pJ-GWLsih1mT_XSkyS8PiQ~~&file_name=2013_123+%2b+124-15_2012_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/2301/2013_123---124-15_2012_TT-BVHTTDL.pdf",
+      "sha256": "35784d61016057faa711fbef1cd551018f588793969f1d00dcd82636db1a9938",
+      "bytes": 363316,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

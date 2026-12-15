@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28318",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2018-tt-bgddt-28318.htm",
+  "fetched_at": "2026-12-14T07:40:55.118363949Z",
+  "page_sha256": "ded63b51cc3a304932c6c54f427c8b32c614ee487bd9d3b6651966e5db2b6db9",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "10/02/2019",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "33/2018/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn công tác xã hội trong trường học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-28317.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2019-02-08",
+  "files": [
+    {
+      "name": "2019_159 + 160_33-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdXSvkRnC5pLNgA9a_Y7ptRGCFmoHsrHNuSSQWzS05RV7xA62rZ1pzA9UJfrl_HA9yHP9DEcUaxZqmCEw81byPA~~&file_name=2019_159+%2b+160_33-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_159 + 160_33-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdXSvkRnC5pLNgA9a_Y7ptcyWBp8P1jpBZloNEScW6EYg2_wxYIprUU1ygFHZzgmdtBpQ8hEr0s82ab94A_7OGA~~&file_name=2019_159+%2b+160_33-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/28318/2019_159---160_33-2018-TT-BGDĐT.doc",
+      "sha256": "48b63dc78e8e8d3699c89c3dc193ebf7071ff8b22fa17f801defbb18e2d0b18f",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

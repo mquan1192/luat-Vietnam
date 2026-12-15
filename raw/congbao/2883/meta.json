@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2883",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2013-tt-nhnn-2883.htm",
+  "fetched_at": "2026-12-14T13:08:09.952148321Z",
+  "page_sha256": "0881a4c174a8eee62af1f3aa1e2db79747ab49b9951bc8758311dcc6a0ac404d",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2013",
+    "Ngày hiệu lực": "14/02/2014",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "37/2013/TT-NHNN",
+    "Trích yếu": "hướng dẫn một số nội dung về quản lý ngoại hối đối với việc cho vay ra nước ngoài và thu hồi nợ bảo lãnh cho người không cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-2874.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2014-01-22",
+  "files": [
+    {
+      "name": "2014_121 + 122-37_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7ZRDf_M46y0-aNUBR-4fTPYSayCYvpUswJKZm-9onijJkzjaJB2QddJsEodFmA5VJPKBHqnbCSiHqSL-wweU8g~~&file_name=2014_121+%2b+122-37_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/2883/2014_121---122-37_2013_TT-NHNN.pdf",
+      "sha256": "9e17e1a5c8337f1f3873a0e99ac86cb946ee95d5e8188768452f86b95844b03a",
+      "bytes": 791023,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6551",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-36-2014-ttlt-bgddt-bnv-6551.htm",
+  "fetched_at": "2026-12-14T08:42:13.051763291Z",
+  "page_sha256": "425da834a32eb67058e71f3f89073719b941fd37072296eb70ad2c424fdf644f",
+  "attrs": {
+    "Công báo": "1149+1150",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "28/11/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "TRẦN ANH TUẤN - BÙI VĂN GA",
+    "Số, ký hiệu": "36/2014/TTLT-BGDĐT-BNV",
+    "Trích yếu": "quy định mã số và tiêu chuẩn chức danh nghề nghiệp viên chức giảng dạy trong các cơ sở giáo dục đại học công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11491150-15416.htm",
+  "cong_bao_title": "Công báo số 1149+1150 ngày 2014-12-26",
+  "files": [
+    {
+      "name": "2014_1149+1150-36_2014_TTLT-BGDĐT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3UKD-TFCYB15CIy_gPhTw0wbYxgi3c60KlbsT2XgW7k-yTnNDc4s9meWRv7MGvQjxGGthNNo60JFe7nPjYuZKw~~&file_name=2014_1149%2b1150-36_2014_TTLT-BGD%c4%90T-BNV.pdf",
+      "path": "raw/congbao/6551/2014_1149-1150-36_2014_TTLT-BGDĐT-BNV.pdf",
+      "sha256": "de4309e8202cca81d76ee0dd5d5dbb3bfd5a67a2047e49a3fd1016d47acbe36f",
+      "bytes": 324401,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

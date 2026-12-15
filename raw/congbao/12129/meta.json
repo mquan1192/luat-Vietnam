@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12129",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2014-tt-btc-12129.htm",
+  "fetched_at": "2026-12-14T08:53:20.943494531Z",
+  "page_sha256": "768d6657f1ae66e87a9dae26148f2ecff5bae4ff59996ef010aeaee919570392",
+  "attrs": {
+    "Công báo": "737 + 738",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/07/2014",
+    "Ngày hiệu lực": "29/08/2014",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "93/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn miễn lệ phí quốc tịch, lệ phí hộ tịch, đăng ký cư trú cho người được phép cư trú theo quy định của Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào về việc giải quyết vấn đề người di cư tự do, kết hôn không giá thú trong vùng biên giới hai nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-12128.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2014-08-06",
+  "files": [
+    {
+      "name": "2014_737 + 738-93_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0WB67MMaEDtXeyXgsNEs6edwKgR_s5x5kXLbjMGkYtmUQhY8HMYcotG2GjfEt_oR&file_name=2014_737+%2b+738-93_2014_TT-BTC.pdf",
+      "path": "raw/congbao/12129/2014_737---738-93_2014_TT-BTC.pdf",
+      "sha256": "b6f680b3df59052f4e4413160a61682fa94ae3799bbc0d00083cdcde30772208",
+      "bytes": 294778,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

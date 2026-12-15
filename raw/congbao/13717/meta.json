@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13717",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-153-2011-tt-btc-13717.htm",
+  "fetched_at": "2026-12-14T09:40:25.578745455Z",
+  "page_sha256": "3afdceb2ab43844e0fe4ee91e5eea10d6d7801b777f6b4cc59e582fa8711cd7a",
+  "attrs": {
+    "Công báo": "645 + 646",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "153/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn về thuế sử dụng đất phi nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/645-646-13705.htm",
+  "cong_bao_title": "Công báo số 645 + 646 ngày 2011-12-23",
+  "files": [
+    {
+      "name": "2011_645 + 646-153_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR7aTBBfnNrKPxhlMDOjGFxfWBntR2oOIy94VqXcArF0JVC9AfMWbgkqX_VQxgr-3ONmbFC87qUgSphCJcyOSFA~~&file_name=2011_645+%2b+646-153_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13717/2011_645---646-153_2011_TT-BTC.pdf",
+      "sha256": "6d55c547abf56381a00e85a7a602b99351d281805807401634aa0b471d07e2f2",
+      "bytes": 972437,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

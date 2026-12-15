@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5083",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-171-2010-ttlt-btc-bnnptnt-5083.htm",
+  "fetched_at": "2026-12-14T14:38:56.409110430Z",
+  "page_sha256": "2440e7c6468e40a339359ca0d8e90bd45aa2e82f806709c84ea57fa05c37c7f7",
+  "attrs": {
+    "Công báo": "690 + 691",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2010",
+    "Ngày hiệu lực": "16/12/2010",
+    "Người ký": "BÙI BÁ BỔNG - TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "171/2010/TTLT-BTC-BNNPTNT",
+    "Trích yếu": "hướng dẫn về phương pháp điều tra, khảo sát, xác định chi phí sản xuất, tính giá thành sản xuất lúa các vụ sản xuất trong năm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/690-691-5080.htm",
+  "cong_bao_title": "Công báo số 690 + 691 ngày 2010-11-24",
+  "files": [
+    {
+      "name": "2010_690 + 691-171_2010_TTLT-BTC-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRljsOpjXhAO6uViCUzvHRmGfnGybmVc5twim9-QwF1WqZ2dlK6Smwz68Ab-O3G80mHvGDnaC7w-E8JjClQfQhOQ~~&file_name=2010_690+%2b+691-171_2010_TTLT-BTC-BNNPTNT.pdf",
+      "path": "raw/congbao/5083/2010_690---691-171_2010_TTLT-BTC-BNNPTNT.pdf",
+      "sha256": "9c0a980f86346ced3837922daa2c9b1963482fea46f8c3d5453ad2777604d011",
+      "bytes": 347209,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

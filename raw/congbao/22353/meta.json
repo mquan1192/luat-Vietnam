@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22353",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2017-tt-bqp-22353.htm",
+  "fetched_at": "2026-12-14T09:09:07.238060642Z",
+  "page_sha256": "75c07d5f3aa2f790d91865bf99aac5ce7d30dca998efac937d4530d0a9809cb0",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/02/2017",
+    "Ngày hiệu lực": "02/04/2017",
+    "Người ký": "THƯỢNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "37/2017/TT-BQP",
+    "Trích yếu": "hướng dẫn quản lý thu, chi bảo hiểm xã hội bắt buộc trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-22352.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2017-03-04",
+  "files": [
+    {
+      "name": "37_2017_TT-BQP(16876).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAr7qKuOJILRl5ZRNPSiTn2qNcZKiwJPgaJkgMVX8Ne33aykztTpECFwXZuSFseqo&file_name=37_2017_TT-BQP(16876).pdf",
+      "path": "raw/congbao/22353/37_2017_TT-BQP-16876-.pdf",
+      "sha256": "b816d3d494260234feede078bb9a34a23101ecbfcb5a2f0125d2f2e554fecaf9",
+      "bytes": 32859144,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

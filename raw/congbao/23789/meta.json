@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23789",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2017-tt-bxd-23789.htm",
+  "fetched_at": "2026-12-14T09:03:28.035607954Z",
+  "page_sha256": "4cdc10badab68a89f2829e3c6ad77ff1029802aeb5e459855bcf09c24924a520",
+  "attrs": {
+    "Công báo": "375 + 376",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/04/2017",
+    "Ngày hiệu lực": "15/06/2017",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "06/2017/TT-BXD",
+    "Trích yếu": "hướng dẫn hoạt động thí nghiệm chuyên ngành xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-23787.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2017-05-26",
+  "files": [
+    {
+      "name": "2017_375 + 376_06-2017-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6jrx0QSle5IRc31c6lArFzfNOfE90g7XsA4-isFFXAPdfFyw7n5PXX8B5pAmrXICno-wfLM0gYnw6X3-n5rifQ~~&file_name=2017_375+%2b+376_06-2017-TT-BXD.doc",
+      "path": "raw/congbao/23789/2017_375---376_06-2017-TT-BXD.doc",
+      "sha256": "fad808f10e62331171f64b771a1bd7a37f70a24b000d810f8c8dfd243b5ea258",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_375 + 376_06-2017-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6jrx0QSle5IRc31c6lArF_yJEl1t4seERXeXjP1j9zccFxTR0tST4z8C4mLSkXsOnlqang7gq0iuHAH6uEcL7Q~~&file_name=2017_375+%2b+376_06-2017-TT-BXD.pdf"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "8432",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2013-tt-btnmt-8432.htm",
+  "fetched_at": "2026-12-14T13:19:00.356789186Z",
+  "page_sha256": "7e4764c14ee0f83353d5cc99dc21aefa860af0407842583c2704e06f49d2661a",
+  "attrs": {
+    "Công báo": "631 + 632 , 633 + 634",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2013",
+    "Ngày hiệu lực": "28/10/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "25/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Cao Bằng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/631-632-8431.htm",
+  "cong_bao_title": "Công báo số 631 + 632 ngày 2013-10-02",
+  "files": [
+    {
+      "name": "2013_631 + 632-25_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFZRvJ-0imNjRxB4XbYIEp2jxHEy4cdAht-GnI_JvTyj7UDwoTPD0MsNZriBCwqJxTzwICsyJNm2DG5g8Skwz6g~~&file_name=2013_631+%2b+632-25_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/8432/2013_631---632-25_2013_TT-BTNMT.pdf",
+      "sha256": "0e59393fce4893b0edd6792b2a5ee34572008c6d993dc7d1c22cd57feae5cddc",
+      "bytes": 3608468,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_633 + 634-25_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVgIT1AtyElpkXi9ggBl0R_u-INJ9AJijyTGKj8qJXkzvODx4oMhufGp97SfQinc0GVc_1OWbPuF0hKDHAgRN5Q~~&file_name=2013_633+%2b+634-25_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/8432/2013_633---634-25_2013_TT-BTNMT.pdf",
+      "sha256": "83417475432692cd35a6bf89e59405793fc0fb60e55d3c56d269bb0dd06ea027",
+      "bytes": 3691474,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

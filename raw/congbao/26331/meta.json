@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26331",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2018-tt-nhnn-26331.htm",
+  "fetched_at": "2026-12-14T08:07:23.863882421Z",
+  "page_sha256": "03bfd510c1941b874806b0806c1d132f521df4370643fa16634f02a298e573c4",
+  "attrs": {
+    "Công báo": "549 + 550",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2018",
+    "Ngày hiệu lực": "15/05/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "08/2018/TT-NHNN",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng ngành Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/549-550-26330.htm",
+  "cong_bao_title": "Công báo số 549 + 550 ngày 2018-05-07",
+  "files": [
+    {
+      "name": "2018_549 + 550_08-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHScZrqI1ds-DYjpaFSUP3v_lVJU4XbHLifcMMeGTqyq-0x5yGhUZlHvOBpooZ_ontVzQ_m_ziUMkue3DnsAFdg~~&file_name=2018_549+%2b+550_08-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_549 + 550_08-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHScZrqI1ds-DYjpaFSUP3jFvJXl3K_Lyj17j_b2MbC0t3oz7loqkcR2mCx-UBgplCDcwedxWy3RIYepmis_okA~~&file_name=2018_549+%2b+550_08-2018-TT-NHNN.doc",
+      "path": "raw/congbao/26331/2018_549---550_08-2018-TT-NHNN.doc",
+      "sha256": "df4727b10ecd9782073701b33c947ddb10889e3c1d7f8c1ef4194ecc231e13d0",
+      "bytes": 1720320,
+      "content_type": "application/msword"
+    }
+  ]
+}

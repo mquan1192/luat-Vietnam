@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15340",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2015-tt-bgtvt-15340.htm",
+  "fetched_at": "2026-12-14T08:58:01.972587763Z",
+  "page_sha256": "6ad788829a85efd4911d1ecc2176b64b0128c5e3b9ad785f094c5824f4d3cf66",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2015",
+    "Ngày hiệu lực": "15/08/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "23/2015/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế kỹ thuật khảo sát, đo sâu, lập bình đồ dưới nước bằng phương pháp RTK."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-15337.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2015-07-28",
+  "files": [
+    {
+      "name": "2015_869 + 870-23_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR13aZNAfYvt5yrzS9CdHR-csFo_13IVX-_fABA37zx49O-owVvMg0RDjZZjjoKgieQvaMqBmn-4WeMmhH2_lP6A~~&file_name=2015_869+%2b+870-23_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/15340/2015_869---870-23_2015_TT-BGTVT.pdf",
+      "sha256": "17c5e3f7dcb628dc4b78bf68317bdf2cedaa3614b99c98d3ceeccbeafc0143b4",
+      "bytes": 548336,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

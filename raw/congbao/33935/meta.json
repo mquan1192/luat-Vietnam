@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33935",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2021-tt-bca-33935.htm",
+  "fetched_at": "2026-12-14T06:40:59.726048441Z",
+  "page_sha256": "900b5718e4eee37b096f6d931aa38b66b6b0cedfe878cc88fc03d2d38c52f762",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "55/2021/TT-BCA",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Cư trú"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-33934.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2021-07-04",
+  "files": [
+    {
+      "name": "2021_655 + 656_55-2021-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzi3fwx8DgjaXZuicVVssRqbGQnorfFiLBl_zZWd4diCFnr6V0p0lvMUeNeksNlGBEZ78jBqnybIiOsulw8LbDg~~&file_name=2021_655+%2b+656_55-2021-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_655 + 656_55-2021-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzi3fwx8DgjaXZuicVVssRoQmULzpF1xIoaZ_9VmOc9jJUK03E3Ec8pjl9J0aXepujgQpP8pl4sDLwAkxAevDPw~~&file_name=2021_655+%2b+656_55-2021-TT-BCA.doc",
+      "path": "raw/congbao/33935/2021_655---656_55-2021-TT-BCA.doc",
+      "sha256": "118c254f8eb7d7e5575caeb88880551e68567ff85f16832bb9a71115dff43ecd",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

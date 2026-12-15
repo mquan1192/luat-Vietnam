@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36546",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2021-tt-nhnn-36546.htm",
+  "fetched_at": "2026-12-14T06:22:31.091720944Z",
+  "page_sha256": "d9564ad6359652d87cf2c85a7551572194a7a79bb1a65b221cff6b3466aaa570",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/04/2022",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "27/2021/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Hệ thống tài khoản kế toán các tổ chức tín dụng ban hành kèm theo Quyết định số 479/2004/QĐ-NHNN ngày 29/4/2004 và Chế độ báo cáo tài chính đối với các tổ chức tín dụng ban hành kèm theo Quyết định số 16/2007/QĐ-NHNN ngày 18/4/2007 của Thống đốc Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-36543.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2022-01-22",
+  "files": [
+    {
+      "name": "2022_123 + 124_27-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzv1k3RW9Cbn1rAXPGEs-j2a-Hv6uLgXLKjsoQLJ6KdO5lE_SGw9VOtkr_DTW8WeGLRdsRBhNM-LlRE6_Q51Kkg~~&file_name=2022_123+%2b+124_27-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_123 + 124_27-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzv1k3RW9Cbn1rAXPGEs-jxPPbi7RhLx8MQQfe6E_tBwoOjNIfU91FjKJE_o92PMCd7j08SYMMIjmsipSoYImRQ~~&file_name=2022_123+%2b+124_27-2021-TT-NHNN.doc",
+      "path": "raw/congbao/36546/2022_123---124_27-2021-TT-NHNN.doc",
+      "sha256": "4b83afed6fdc2c4d86a903f549447e9b2f25bcdb29be19b3fcf80d6d7bd2fa5a",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

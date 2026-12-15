@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25988",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2018-tt-nhnn-25988.htm",
+  "fetched_at": "2026-12-14T08:18:20.665515937Z",
+  "page_sha256": "284dc5b9bcc4ae246260f6e21a16e38670af9c75a297c61b9779a59f92c93452",
+  "attrs": {
+    "Công báo": "427 + 428",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/02/2018",
+    "Ngày hiệu lực": "23/02/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "03/2018/TT-NHNN",
+    "Trích yếu": "quy định về cấp Giấy phép, tổ chức và hoạt động của tổ chức tài chính vi mô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/427-428-25987.htm",
+  "cong_bao_title": "Công báo số 427 + 428 ngày 2018-03-09",
+  "files": [
+    {
+      "name": "2018_427 + 428_03-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8auesQANzqRE9vVuEXGSGO7xDa6tZK3Hjnjh2NGh9f96vxD9Mpx0G8VcY16IU0gagneLWDbPDSVTp4k9_dafSQ~~&file_name=2018_427+%2b+428_03-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_427 + 428_03-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8auesQANzqRE9vVuEXGSGDLEXGecgPfdotvNE15uD07KlKJhLXUebJKOIEd8tZbmp6S64B6tB_sDJxcWb7M5Ag~~&file_name=2018_427+%2b+428_03-2018-TT-NHNN.doc",
+      "path": "raw/congbao/25988/2018_427---428_03-2018-TT-NHNN.doc",
+      "sha256": "be3b09829d07238e622629dbab2e49fe3e5415a68706574f20db43d6869871fe",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

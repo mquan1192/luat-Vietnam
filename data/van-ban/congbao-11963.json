@@ -102,5 +102,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "56/2010/QH12",
+      "id": "congbao-53"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "64/2010/QH12",
+      "id": "congbao-6435"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

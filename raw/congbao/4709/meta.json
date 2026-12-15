@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4709",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2010-tt-bct-4709.htm",
+  "fetched_at": "2026-12-14T12:35:36.128460394Z",
+  "page_sha256": "5818ae0c092af8ef063e5889d4305f278872bc392f7e14c0e4ee37c16010e73f",
+  "attrs": {
+    "Công báo": "23 + 24",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2010",
+    "Ngày hiệu lực": "28/01/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "41/2010/TT-BCT",
+    "Trích yếu": "quy định phương pháp xác định giá phát điện; trình tự, thủ tục xây dựng, ban hành khung giá phát điện và phê duyệt hợp đồng mua bán điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/23-24-6593.htm",
+  "cong_bao_title": "Công báo số 23 + 24 ngày 2011-01-07",
+  "files": [
+    {
+      "name": "2011_23 + 24-41_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4heA-HMUeWry_iiW-t9Cjz2sCwPGdLzoM5d2FkAVGPyxroE8YiPf7Cg-23j_Lmlu&file_name=2011_23+%2b+24-41_2010_TT-BCT.pdf",
+      "path": "raw/congbao/4709/2011_23---24-41_2010_TT-BCT.pdf",
+      "sha256": "81b5cc61d423a043b251a510d7e8a8fc6019bb0ee4d54404b243691f8a21655c",
+      "bytes": 626153,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27685",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2018-tt-bct-27685.htm",
+  "fetched_at": "2026-12-14T07:49:55.649263447Z",
+  "page_sha256": "0ee5ab374451ede71b5de234a77a04d93a205a5b01d1a4db6dc4a162327f1b91",
+  "attrs": {
+    "Công báo": "1075 + 1076",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2018",
+    "Ngày hiệu lực": "14/12/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "40/2018/TT-BCT",
+    "Trích yếu": "quy định về xây dựng và nội dung các tài liệu quản lý an toàn trong hoạt động dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1075-1076-27684.htm",
+  "cong_bao_title": "Công báo số 1075 + 1076 ngày 2018-12-03",
+  "files": [
+    {
+      "name": "2018_1075 + 1076_40-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN-gVQUpqxwfgTuGgz2KxcQcFV9k0cQg90DvhtYf_peYa_l1mnElvquKSVb3kJAiGCURgvmYLXGPZIPqlb7vIew~~&file_name=2018_1075+%2b+1076_40-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_1075 + 1076_40-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN-gVQUpqxwfgTuGgz2KxcUVoNhUV4J6OptzdhIUqsYewplL7xgV6jlgLiZ730kXBp75iX9Vxwb2ZIoy4HOhgfA~~&file_name=2018_1075+%2b+1076_40-2018-TT-BCT.doc",
+      "path": "raw/congbao/27685/2018_1075---1076_40-2018-TT-BCT.doc",
+      "sha256": "e68491a830b6ce600e11015fa40f911b6f49edd3525487683480451e5aee3146",
+      "bytes": 1720320,
+      "content_type": "application/msword"
+    }
+  ]
+}

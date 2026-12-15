@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "22181",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2016-tt-bct-22181.htm",
+  "fetched_at": "2026-12-14T09:14:48.910097316Z",
+  "page_sha256": "5f039fe41814012121fb09e033af75ddc223b1d4e50489c4c87488eb1217705b",
+  "attrs": {
+    "Công báo": "121 + 122 , 123 + 124",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "40/2016/TT-BCT",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-22179.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2017-02-06",
+  "files": [
+    {
+      "name": "40_2016_TT-BCT(16718).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2gUWcJ0wfSF7EV9toaaNxBA_DsM_RgfQCl0giD1OVUSdJGlx2NgFpXB6bmPGp1t2&file_name=40_2016_TT-BCT(16718).pdf",
+      "path": "raw/congbao/22181/40_2016_TT-BCT-16718-.pdf",
+      "sha256": "d304f9271a2998c923a6b036a7babebef4046cf6ed02c5a4421589a00378fec1",
+      "bytes": 31588416,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "40_2016_TT-BCT(16720).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2gUWcJ0wfSF7EV9toaaNxElgi6TNQ4uZuKpP4adCra3FlxhFBx570IVWG-aVETNi&file_name=40_2016_TT-BCT(16720).pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6513",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2012-tt-btttt-6513.htm",
+  "fetched_at": "2026-12-14T08:57:08.694642854Z",
+  "page_sha256": "89650df66770f5a67835341d306098df5421c6c16fd6640ac8ca95bc397bd740",
+  "attrs": {
+    "Công báo": "771 + 772",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2012",
+    "Ngày hiệu lực": "18/01/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "20/2012/TT-BTTTT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/771-772-17525.htm",
+  "cong_bao_title": "Công báo số 771 + 772 ngày 2012-12-28",
+  "files": [
+    {
+      "name": "2012_771 + 772-20_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRabox0YeGHSu3L-xlneDG6WACc92hm93GSDxOWCnqKwv9v3WHcTIZLOvZwVcwaY5IvP1U2jObANZbcHBqThnC5w~~&file_name=2012_771+%2b+772-20_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/6513/2012_771---772-20_2012_TT-BTTTT.pdf",
+      "sha256": "699bf050bb018199cff3e2645c9a76d780c1baf0bf45a05deeaf2368d4d345cc",
+      "bytes": 1911361,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

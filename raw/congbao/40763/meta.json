@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40763",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2023-tt-bnnptnt-40763.htm",
+  "fetched_at": "2026-12-14T05:42:37.096666023Z",
+  "page_sha256": "d785ef35f5dc89c6411327f51df35be237a3eb6b01c447a3897e3fba4b1af98e",
+  "attrs": {
+    "Công báo": "1365 + 1366",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2023",
+    "Ngày hiệu lực": "01/02/2024",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "21/2023/TT-BNNPTNT",
+    "Trích yếu": "quy định một số định mức kinh tế - kỹ thuật về Lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1365-1366-40761.htm",
+  "cong_bao_title": "Công báo số 1365 + 1366 ngày 2023-12-31",
+  "files": [
+    {
+      "name": "2023_1365 + 1366_21-2023-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU7DfEMMRx3UNwIPuu4riw43C2m90ntPTRIhWOCKReIbI0Pvn_pZ5QXL6DwXEjaNo7GZo64l3nw57IJBKO3zKFA~~&file_name=2023_1365+%2b+1366_21-2023-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2023_1365 + 1366_21-2023-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU7DfEMMRx3UNwIPuu4riw5UHnrrwAwVSn26bTVUzyCDHQBc7TU8BFdGIsfcO6KdDMCEjjFtBTBkm7GVpw2DYEg~~&file_name=2023_1365+%2b+1366_21-2023-TT-BNNPTNT.doc",
+      "path": "raw/congbao/40763/2023_1365---1366_21-2023-TT-BNNPTNT.doc",
+      "sha256": "921cee0539f56d4b3e3c503de8043fcc3e8edc7843610ab0209e621f0eae8f81",
+      "bytes": 23347200,
+      "content_type": "application/msword"
+    }
+  ]
+}

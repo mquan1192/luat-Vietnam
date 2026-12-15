@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28831",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2019-tt-bqp-28831.htm",
+  "fetched_at": "2026-12-14T07:33:38.271160167Z",
+  "page_sha256": "97010f5d5b91a53051f631e67f4d25194f80fe9d337b17ae693adcbe278a84ed",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2019",
+    "Ngày hiệu lực": "15/05/2019",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "26/2019/TT-BQP",
+    "Trích yếu": "quy định chế độ công khai tài sản công tại các đơn vị thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-28830.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2019-04-21",
+  "files": [
+    {
+      "name": "2019_391 + 392_26-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKHTjIYAv3zvtPKpZGu7prt2VwCQhAim4VYzoM1Pq-3j6On33Mn9PYdHGifXm28gETSpraUX_1hhX3mDnblUXag~~&file_name=2019_391+%2b+392_26-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_391 + 392_26-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKHTjIYAv3zvtPKpZGu7prisH83i3DBEnMe0vRbiwJZegExfAFL9eOaLU2rudP4dNkXdUO52HWwrytG7zZY-F7w~~&file_name=2019_391+%2b+392_26-2019-TT-BQP.doc",
+      "path": "raw/congbao/28831/2019_391---392_26-2019-TT-BQP.doc",
+      "sha256": "ae58dfc2bedaa09c01f2b4a5ed7d0836972f475264ff44dca67187c0e4716536",
+      "bytes": 20374016,
+      "content_type": "application/msword"
+    }
+  ]
+}

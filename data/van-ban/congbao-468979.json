@@ -439,5 +439,15 @@
         "| Nơi nhận: - Như trên; - Bộ, ngành, UBND tỉnh/thành phố liên quan; - Lưu:… | THỦ TRƯỞNG CƠ QUAN (Ký tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2005/NĐ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

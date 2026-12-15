@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12336",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2011-tt-nhnn-12336.htm",
+  "fetched_at": "2026-12-14T09:14:46.727535697Z",
+  "page_sha256": "8e77de0b28ebd35473e72d6d85dd28fb1028b5f0e1e151faa6435627a8683bf9",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2011",
+    "Ngày hiệu lực": "14/10/2011",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "23/2011/TT-NHNN",
+    "Trích yếu": "về việc thực thi phương án đơn giản hóa thủ tục hành chính lĩnh vực hoạt động thanh toán và các lĩnh vực khác theo Nghị quyết của Chính phủ về đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-12328.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2011-09-17",
+  "files": [
+    {
+      "name": "2011_503 + 504-23_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR02AIf4z_Vrd9F-ctzg2GCTNZBFj8rvGCKh4dDKjWlHbeZoRNQ4mzAHIInQSC7epxNuHVLx3AM8ju3TtPI5HGOA~~&file_name=2011_503+%2b+504-23_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/12336/2011_503---504-23_2011_TT-NHNN.pdf",
+      "sha256": "ee1f43d1d5388a63645e103b8d91ab9206d32aff4c6d9abc19cf7fbadde2f7ee",
+      "bytes": 465835,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

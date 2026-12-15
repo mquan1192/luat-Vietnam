@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28127",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2018-tt-bnnptnt-28127.htm",
+  "fetched_at": "2026-12-14T07:47:15.680071477Z",
+  "page_sha256": "628dbde62b96f36fac723fc6f9ac9c513eaeb73a12e80c6b58c17deed6394aca",
+  "attrs": {
+    "Công báo": "87 + 88",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "19/2018/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn về bảo vệ và phát triển nguồn lợi thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-28126.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2019-01-25",
+  "files": [
+    {
+      "name": "2019_87 + 88_19-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_kHbRDb33WlmKWYyJfxcoHP5sctuDG34na7LSw1lPQ3jvwKZhOFr42pZXkNBQfbk4Q6OUq1CjcGExaA4JDIa5g~~&file_name=2019_87+%2b+88_19-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_87 + 88_19-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_kHbRDb33WlmKWYyJfxcoHRH6_7mVN-a12Ce2_ZKfbYTKhWY9L20r8K8be5nLQ1lu_kQGrfYEOxZSknS6Pf1xA~~&file_name=2019_87+%2b+88_19-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28127/2019_87---88_19-2018-TT-BNNPTNT.doc",
+      "sha256": "335f3738442a78a62b9ea2f5389c22c80544401b24ff9b0c6cde9b2fdd8e0c42",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

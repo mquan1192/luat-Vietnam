@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19991",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2016-tt-btnmt-19991.htm",
+  "fetched_at": "2026-12-14T09:22:25.537852605Z",
+  "page_sha256": "d2fa2dd54b2704cc077e5df5f847a595abc22c24bbb5f40f9669f561472d73d5",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "06/2016/TT-BTNMT",
+    "Trích yếu": "quy định về loại bản tin và thời hạn dự báo, cảnh báo khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-19990.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2016-07-10",
+  "files": [
+    {
+      "name": "06_2016_TT-BTNMT(14471).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyzyu2RHItozvwzdc6JVhYmdZI5uiiOYlYDpYL1SIQnIjA3dj4m8SaLYWDR86QCTK&file_name=06_2016_TT-BTNMT(14471).pdf",
+      "path": "raw/congbao/19991/06_2016_TT-BTNMT-14471-.pdf",
+      "sha256": "8b926835d1d74de4fe90f074dc901962748310ac647917e8a28bcf0f905e32d0",
+      "bytes": 316446,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

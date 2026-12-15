@@ -1447,5 +1447,34 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "74/2014/QH13",
+      "id": "congbao-6256"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2015/NĐ-CP",
+      "id": "congbao-12080"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "66/2026/NĐ-CP",
+      "id": "congbao-469072"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "95/2026/NĐ-CP",
+      "id": "congbao-469378"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

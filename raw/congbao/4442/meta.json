@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4442",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2010-tt-btnmt-4442.htm",
+  "fetched_at": "2026-12-14T14:39:16.660751784Z",
+  "page_sha256": "49cc5c792575247e95fd8f6da1da34a5cf4a9f44177da501ae09a6b0fe3a67ba",
+  "attrs": {
+    "Công báo": "628 + 629",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "23/2010/TT-BTNMT",
+    "Trích yếu": "quy định về điều tra khảo sát, đánh giá hệ sinh thái san hô, hệ sinh thái cỏ biển và đất ngập nước vùng ven biển và hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/628-629-4438.htm",
+  "cong_bao_title": "Công báo số 628 + 629 ngày 2010-11-12",
+  "files": [
+    {
+      "name": "2010_628 + 629-23_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUPAzYj7mdctl2yyU1x8YZ6jPALpuCx5T4c-NzM7oGmuj4n8lM6GPxVi3hLjhFPfkFYbph90ctfFhr5TquPqR5g~~&file_name=2010_628+%2b+629-23_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/4442/2010_628---629-23_2010_TT-BTNMT.pdf",
+      "sha256": "50dd06a686cb405cb391b26fb5aad1fd6304c993bf5bf9de51a68ab62a2edf94",
+      "bytes": 511553,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

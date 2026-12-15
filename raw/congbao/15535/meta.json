@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15535",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2914-qd-btc-15535.htm",
+  "fetched_at": "2026-12-14T12:01:33.408855896Z",
+  "page_sha256": "edeeefbd6a36497ce670e0e491cd7fb2f9abe810f66b6bbb087cf0b005fd0d72",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/11/2012",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "2914/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 156/2011/TT-BTC ngày 14/11/2011 của Bộ Tài chính về việc ban hành Danh mục hàng hóa xuất khẩu, nhập khấu Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-17296.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2012-12-05",
+  "files": [
+    {
+      "name": "2012_725 + 726-2914_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-CDD3y7sCAxD3QfdcT08YC1_c1Kpt0LiowdaUrFldP-4GwO_ULWXrmBV3ttFEHSL&file_name=2012_725+%2b+726-2914_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/15535/2012_725---726-2914_QĐ-BTC.pdf",
+      "sha256": "0de6d3b5b9bc6a1d07d218b656d259953222be72bef3dd795ba5446bf9ebd26b",
+      "bytes": 944011,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2062",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2013-tt-btttt-2062.htm",
+  "fetched_at": "2026-12-14T13:33:29.130684150Z",
+  "page_sha256": "acb821f66a283f715023157d5d90b1af6be3aa7eee3f89ed5edeac2a38458f91",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "03/2013/TT-BTTTT",
+    "Trích yếu": "quy định áp dụng tiêu chuẩn, quy chuẩn kỹ thuật đối với trung tâm dữ liệu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-2051.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2013-02-12",
+  "files": [
+    {
+      "name": "2013_103 + 104-03_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ESYvsyor6yqaRPl5AVESJew9rmPxdK8zvR7dK86S2D07TOuRRedKnwb1Lqq5oRQ&file_name=2013_103+%2b+104-03_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/2062/2013_103---104-03_2013_TT-BTTTT.pdf",
+      "sha256": "a054d64f65e7c6f3585364eb2e3e3ab454637bf939b912c1d66a763d59319c1a",
+      "bytes": 261796,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

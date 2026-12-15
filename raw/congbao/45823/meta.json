@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45823",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2025-tt-bxd-45823.htm",
+  "fetched_at": "2026-12-14T04:58:51.429651539Z",
+  "page_sha256": "698cab7ab28fd15ec40edf4e709e275ccb8e70afa231dc6c29b6c058a6cee0b3",
+  "attrs": {
+    "Công báo": "1085 + 1086",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Danh Huy",
+    "Số, ký hiệu": "11/2025/TT-BXD",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về hệ thống thiết bị phòng vệ đường ngang cảnh báo tự động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1085-1086-45822.htm",
+  "cong_bao_title": "Công báo số 1085 + 1086 ngày 2025-08-26",
+  "files": [
+    {
+      "name": "2025_1085 + 1086_11-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR99arJLMRmmZqmqzSko_9IGMXOgnG1PWB3OIDHfXMYRVZm5rVHio939NIVuhZp9d_B5b7VAuSxlRKEwKh-p6pag~~&file_name=2025_1085+%2b+1086_11-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_1085 + 1086_11-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR99arJLMRmmZqmqzSko_9IESIW7tdnscVIX-z4cGa-2tsa74jd4e-e_6w43d85xSgP6RPmo6kn14OHWUTawNnrQ~~&file_name=2025_1085+%2b+1086_11-2025-TT-BXD.doc",
+      "path": "raw/congbao/45823/2025_1085---1086_11-2025-TT-BXD.doc",
+      "sha256": "51e83c59ed6944775f498a73d2429f92e441487027be0ca795d685d1027c4e69",
+      "bytes": 758784,
+      "content_type": "application/msword"
+    }
+  ]
+}

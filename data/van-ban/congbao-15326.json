@@ -2633,5 +2633,68 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/2008/QH12",
+      "id": "vanban-70677"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/2004/QH11",
+      "id": "vanban-13660"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "64/2025/QH15",
+      "id": "congbao-44584"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "34/2016/NĐ-CP",
+      "id": "congbao-19699"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "78/2025/NĐ-CP",
+      "id": "congbao-44704"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "154/2020/NĐ-CP",
+      "id": "congbao-32969"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "187/2025/NĐ-CP",
+      "id": "congbao-45623"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "59/2024/NĐ-CP",
+      "id": "congbao-41974"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "63/2020/QH14",
+      "id": "congbao-31671"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "87/2025/QH15",
+      "id": "congbao-45526"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/2025/QH15",
+      "id": "congbao-44584"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

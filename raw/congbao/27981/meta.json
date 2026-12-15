@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27981",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2018-tt-bgddt-27981.htm",
+  "fetched_at": "2026-12-14T07:41:59.743668438Z",
+  "page_sha256": "d0b115f0325c4274c0ef92231a3d5d9fc30a5751ce6222b45a289393a0e320f7",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2018",
+    "Ngày hiệu lực": "08/02/2019",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "30/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế quản lý người nước ngoài học tập tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-27977.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2019-01-08",
+  "files": [
+    {
+      "name": "2019_29 + 30_30-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwgbUrvVS-2HEZkB9-ZPQ-Ft_d63NnFj-B0BDkHaEyBa_jvWxi91ULczYQc8RTO3mk2zl2yoLUxIlyfzMRrkGeQ~~&file_name=2019_29+%2b+30_30-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_29 + 30_30-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwgbUrvVS-2HEZkB9-ZPQ-NudNXbpCJVOHmwYw-HfjINwWC1kZ5IK946jrgPzhvRdzVBSL3XD1Edz9UNS07pdIg~~&file_name=2019_29+%2b+30_30-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27981/2019_29---30_30-2018-TT-BGDĐT.doc",
+      "sha256": "12e774ed244bd22d02a8908a8b61491ab557604c813da470571c9a9f0948ee9c",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37474",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2022-tt-nhnn-37474.htm",
+  "fetched_at": "2026-12-14T06:15:00.001635409Z",
+  "page_sha256": "2467b007fa049940ee7ac75ef5e62cd4d5f2b4add089659c3f9e8d2d3cc5fad7",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "05/2022/TT-NHNN",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Thống đốc Ngân hàng Nhà nước Việt Nam ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-37471.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2022-07-11",
+  "files": [
+    {
+      "name": "2022_563 + 564_05-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7jVQFhB66aSTTwfRC_QfjifW7mmoPUm1ebwQNc29nYryKuTwDf27zo-6XzVS_YUkGpXlWcY1hb6tuwgPj1gWPQ~~&file_name=2022_563+%2b+564_05-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_563 + 564_05-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7jVQFhB66aSTTwfRC_QfjgSJNwPcsYJ4sQFAuNGQ3qKz-PitQkoPaXjZH-T-6n9jM7oqXrVntk24U7FT7kjfcQ~~&file_name=2022_563+%2b+564_05-2022-TT-NHNN.doc",
+      "path": "raw/congbao/37474/2022_563---564_05-2022-TT-NHNN.doc",
+      "sha256": "2fb0e2720129490fd2d2c32e9f0ef6d67fc1cd4fa52c8a66903704041015f0c2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

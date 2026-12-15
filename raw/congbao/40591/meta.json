@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40591",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2023-tt-nhnn-40591.htm",
+  "fetched_at": "2026-12-14T05:43:45.355034342Z",
+  "page_sha256": "9de03cfcc91e86cfc0014edc3c681d53c7b555375f524492d3bce9cfbd89389a",
+  "attrs": {
+    "Công báo": "1291 + 1292",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2023",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "15/2023/TT-NHNN",
+    "Trích yếu": "quy định về hoạt động thông tin tín dụng của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1291-1292-40588.htm",
+  "cong_bao_title": "Công báo số 1291 + 1292 ngày 2023-12-08",
+  "files": [
+    {
+      "name": "2023_1291 + 1292_15-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTO76plwkls_bI-5RJJIqgoDkHjcxwXbizcGvdE__bJKtpSHF4NlaElhPSqNCeO8ZR96OfRpp0rYafHSZCaXDVg~~&file_name=2023_1291+%2b+1292_15-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_1291 + 1292_15-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTO76plwkls_bI-5RJJIqgi2VCdbl5Yuh4JkR3Kz7QkT87C5QbQQPmH_Zxb9h3hnB2_ioal9AcmvB97u4LMS9jA~~&file_name=2023_1291+%2b+1292_15-2023-TT-NHNN.doc",
+      "path": "raw/congbao/40591/2023_1291---1292_15-2023-TT-NHNN.doc",
+      "sha256": "196ac4b8dee9a1ebc069693bce7a56713b01186621c381ea61466fcf0a611ef5",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15142",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2012-tt-btc-15142.htm",
+  "fetched_at": "2026-12-14T13:53:15.463409181Z",
+  "page_sha256": "d1cf677d674e4c20254d71c8da5fb90a1c4a687d2523365ea6fd79e9adc0a2fe",
+  "attrs": {
+    "Công báo": "269 + 270",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/02/2012",
+    "Ngày hiệu lực": "15/04/2012",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "32/2012/TT-BTC",
+    "Trích yếu": "quy định chế độ, quản lý và sử dụng kinh phí đối với người bị áp dụng biện pháp cách ly y tế, cưỡng chế cách ly y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/269-270-15141.htm",
+  "cong_bao_title": "Công báo số 269 + 270 ngày 2012-03-20",
+  "files": [
+    {
+      "name": "2012_269 + 270-32_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKbNuoSxjYcynJq1R5v8Yzb-JtOSFtOJUxekgvQ5ZBFvG9_wctJiUNP1XxW_Y482wkJu6zESsUd5i1bAm4GCcNw~~&file_name=2012_269+%2b+270-32_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15142/2012_269---270-32_2012_TT-BTC.pdf",
+      "sha256": "de5caa4893023c971089959ea921672b2565bed9801c23e39a4f567086c1519f",
+      "bytes": 343370,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

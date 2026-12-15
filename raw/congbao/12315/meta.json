@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12315",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2011-tt-bca-12315.htm",
+  "fetched_at": "2026-12-14T14:05:10.842876873Z",
+  "page_sha256": "b0547157949cb0f109e7193e72d2ceb83bbbdea6334bce983f72a1bd4088c14b",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/08/2011",
+    "Ngày hiệu lực": "26/09/2011",
+    "Người ký": "TRUNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "58/2011/TT-BCA",
+    "Trích yếu": "quy định về đồ vật cấm đưa vào trại giam và việc thu giữ, xử lý đồ vật cấm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-12308.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2011-09-15",
+  "files": [
+    {
+      "name": "2011_501+ 502-58_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTUfJ8ycbayXor-IyxONM7qE52whBuUqq21KfGTOCq9ITW14u7qBmrpTW-vsiXnJf&file_name=2011_501%2b+502-58_2011_TT-BCA.pdf",
+      "path": "raw/congbao/12315/2011_501--502-58_2011_TT-BCA.pdf",
+      "sha256": "b1880177c028b7860fc0d9ff4551bdb8bdc347aab74852969c2c13293de98ddd",
+      "bytes": 230869,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

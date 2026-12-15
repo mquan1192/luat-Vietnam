@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25112",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2017-tt-bgtvt-25112.htm",
+  "fetched_at": "2026-12-14T08:27:41.684727633Z",
+  "page_sha256": "b6b54e1e35020db9276974d80104b937f3e332cd1e296dd112903685ba10dbab",
+  "attrs": {
+    "Công báo": "877 + 878",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "NGUYỄN VĂN THỂ",
+    "Số, ký hiệu": "45/2017/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 01/2016/TT-BGTVT ngày 01 tháng 02 năm 2016 quy định chi tiết Chương trình an ninh hàng không và kiểm soát chất lượng an ninh hàng không Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-25109.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2017-12-06",
+  "files": [
+    {
+      "name": "2017_877 + 878_45-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4qYotdytOQSd8eKijsbkP76bztEZdIx-YXgahDfzGOwbkjYe7LGCpzQ4EUeamN1DyRkWmKFzYJXwHp38ULsnIg~~&file_name=2017_877+%2b+878_45-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_877 + 878_45-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4qYotdytOQSd8eKijsbkPwqeui_g6_M9RIvBrqxs8bmgx1jW9LJHQSiJ2CbKh0fg4bYUmZpAmOJrqbaJlEvN6g~~&file_name=2017_877+%2b+878_45-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25112/2017_877---878_45-2017-TT-BGTVT.doc",
+      "sha256": "548447ab404b2a61f8835186cac53cacca5d293d030cae8946d72563eb13b953",
+      "bytes": 61423616,
+      "content_type": "application/msword"
+    }
+  ]
+}

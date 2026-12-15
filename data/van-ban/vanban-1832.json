@@ -974,5 +974,30 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "10/1998/QH",
+      "id": "vanban-5607"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "10/1998/QH10",
+      "id": "vanban-80237"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2001/QH10",
+      "id": "vanban-9578"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "66/2001/NĐ-CP",
+      "id": "vanban-9761"
+    }
+  ]
 }

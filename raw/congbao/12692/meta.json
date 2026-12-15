@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12692",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-132-2011-tt-btc-12692.htm",
+  "fetched_at": "2026-12-14T12:49:57.398068270Z",
+  "page_sha256": "2f7560333838ff5a0c7ad8d4c663b0bc39220f466d579807feefd633a6f6d240",
+  "attrs": {
+    "Công báo": "525 + 526",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "132/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn phương pháp xác định giá trị vườn cây cao su khi cổ phần hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/525-526-12684.htm",
+  "cong_bao_title": "Công báo số 525 + 526 ngày 2011-10-12",
+  "files": [
+    {
+      "name": "2011_525 + 526-132_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP3zBIKMFb0FWVw0Q3Qp1e1z4tpxTUSxzOWVCRtQKq88hPxL7P16N4q3CYydNBcvterDw802H1h6WCYVmNs_k4A~~&file_name=2011_525+%2b+526-132_2011_TT-BTC.pdf",
+      "path": "raw/congbao/12692/2011_525---526-132_2011_TT-BTC.pdf",
+      "sha256": "4d5f3f23ff9857dfd7b7ec8784d672ed65f4b7448f6081858b4d38a94acd8a24",
+      "bytes": 239290,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

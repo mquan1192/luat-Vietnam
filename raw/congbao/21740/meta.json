@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21740",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2016-tt-bvhttdl-21740.htm",
+  "fetched_at": "2026-12-14T09:25:07.644956749Z",
+  "page_sha256": "d064187008464d328de107897e5aedcd8f4de94bd9c634bd21a4597758fd0c64",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/12/2016",
+    "Ngày hiệu lực": "22/01/2017",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "13/2016/TT-BVHTTDL",
+    "Trích yếu": "quy định quy chế mẫu hoạt động của Thư viện công cộng cấp tỉnh, huyện, xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-21731.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2017-01-07",
+  "files": [
+    {
+      "name": "13_2016_TT-BVHTTDL(16225).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbDDjkzjQF_9RSU-woGGmV88c9X2wUJiPr5n6GFWYi5opRahM31hr4_q_Fu51reRc&file_name=13_2016_TT-BVHTTDL(16225).pdf",
+      "path": "raw/congbao/21740/13_2016_TT-BVHTTDL-16225-.pdf",
+      "sha256": "45bd90a81d28de85c94fd3076a5e25ad351527cde90d093c037ea2a34eefc3c0",
+      "bytes": 354430,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

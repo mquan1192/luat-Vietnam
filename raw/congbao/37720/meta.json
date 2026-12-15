@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37720",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2022-tt-btttt-37720.htm",
+  "fetched_at": "2026-12-14T06:07:56.267583216Z",
+  "page_sha256": "cc4a0bb56b50dc999353684fe205a90ee293c92298be5860d50c4a102b93d591",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/08/2022",
+    "Ngày hiệu lực": "01/10/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "12/2022/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn một số điều của Nghị định số 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-37717.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2022-08-28",
+  "files": [
+    {
+      "name": "2022_705 + 706_12-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqKXyc-zA7B6n65T2o0QLd_5fN7Lwj5jUKA5OxIbEArjKp9BT0rn0asd8_I0uBhKzixND-1zPlADQpSc0TwrhSQ~~&file_name=2022_705+%2b+706_12-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_705 + 706_12-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqKXyc-zA7B6n65T2o0QLd7mzksPsbJU7Mp61C-80ten24_WhLgOhQvdaRf21LxWM_dPhCU-S3JTMRwiFszerdA~~&file_name=2022_705+%2b+706_12-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/37720/2022_705---706_12-2022-TT-BTTTT.doc",
+      "sha256": "d9a6247a58625fece90a10f9e90145dc2705e2a1fe5fecc2d67fe4127e762add",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

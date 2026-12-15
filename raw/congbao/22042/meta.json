@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22042",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2016-tt-bldtbxh-22042.htm",
+  "fetched_at": "2026-12-14T09:18:43.910057077Z",
+  "page_sha256": "bdf09dd08b619e2ce37380e2044aca50320dd4f3425577ea30cb3f537301d1f1",
+  "attrs": {
+    "Công báo": "89 + 90",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2016",
+    "Ngày hiệu lực": "11/02/2017",
+    "Người ký": "DOÃN MẬU DIỆP",
+    "Số, ký hiệu": "42/2016/TT-BLĐTBXH",
+    "Trích yếu": "quy định mức điều chỉnh tiền lương và thu nhập tháng đã đóng bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/89-90-22036.htm",
+  "cong_bao_title": "Công báo số 89 + 90 ngày 2017-01-25",
+  "files": [
+    {
+      "name": "42_2016_TT-BLĐTBXH(16568).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrNHpymlVeNhfi9PfZkDA0lQvn0y8WvbAp-J87JezZacJm7lHSFIg61kPvjivwRd2&file_name=42_2016_TT-BL%c4%90TBXH(16568).pdf",
+      "path": "raw/congbao/22042/42_2016_TT-BLĐTBXH-16568-.pdf",
+      "sha256": "ffec7181f761dea906a3cf800bbca3c0743b85ecbb7dd25f9efaaecba345ccc5",
+      "bytes": 651384,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28256",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-136-2018-tt-btc-28256.htm",
+  "fetched_at": "2026-12-14T07:39:16.231436345Z",
+  "page_sha256": "edfaad1e62b2e5afc7221e2017145fe1e24ec3a7ffc207604cd4be6fb0e32f75",
+  "attrs": {
+    "Công báo": "143 + 144",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "01/04/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "136/2018/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 13/2017/TT-BTC ngày 15 tháng 02 năm 2017 của Bộ Tài chính quy định quản lý thu, chi bằng tiền mặt qua hệ thống Kho bạc Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-144-28255.htm",
+  "cong_bao_title": "Công báo số 143 + 144 ngày 2019-02-05",
+  "files": [
+    {
+      "name": "2019_143 + 144_136-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGer7D-QM60wIBtBoGQbjE4vmqc1fkYViMV5cOm61PWLWXmFyp6WcFJ8rNNAxUbDLkjQ1ohgIyqjh84afe09faQ~~&file_name=2019_143+%2b+144_136-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_143 + 144_136-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGer7D-QM60wIBtBoGQbjEwbMxJ8Yb_2QhFBk_vsR_U-06lJ_zr8YlXqjIpXEINbTsQnbObQ5bG7gPLE6MbQhxA~~&file_name=2019_143+%2b+144_136-2018-TT-BTC.doc",
+      "path": "raw/congbao/28256/2019_143---144_136-2018-TT-BTC.doc",
+      "sha256": "2643e549d23cf5db173c2277126dee4ccf30eeb1f91a13163221e13707735673",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

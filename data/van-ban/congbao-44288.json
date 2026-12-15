@@ -42,5 +42,21 @@
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "193/2026/NĐ-CP",
+      "id": "congbao-469703"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "88/2025/NĐ-CP",
+      "id": "congbao-44730"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

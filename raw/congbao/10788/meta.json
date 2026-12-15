@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10788",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2011-tt-nhnn-10788.htm",
+  "fetched_at": "2026-12-14T11:43:38.602823965Z",
+  "page_sha256": "6cf4c5c5502a19e6c1eb903af29e6908e1ef297e4be524ee7339dd8b84e518a9",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/05/2011",
+    "Ngày hiệu lực": "30/06/2011",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "12/2011/TT-NHNN",
+    "Trích yếu": "quy định về việc quản lý, sử dụng chữ ký số, chứng thư số và dịch vụ chứng thực chữ ký số của Ngân hàng Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-10781.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2011-06-03",
+  "files": [
+    {
+      "name": "2011_349 + 350-12_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREFl83MCO7_Y8yyppOnQyfwIupThOhfphm1xcBJnRppL5QAmT8V8SIXQFLcpUin1wIW1rwZqjWVtz2_7BR88Xrw~~&file_name=2011_349+%2b+350-12_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/10788/2011_349---350-12_2011_TT-NHNN.pdf",
+      "sha256": "af0d96fac921477d27ed5e97eafcf069af7beb4435e95b118baca42d26cbd09c",
+      "bytes": 373525,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

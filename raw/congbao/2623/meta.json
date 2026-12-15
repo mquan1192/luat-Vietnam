@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2623",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2010-tt-bgt-2623.htm",
+  "fetched_at": "2026-12-14T14:42:37.584442628Z",
+  "page_sha256": "87ba5eb066e664feb82963a1bccfe06642c1f2b2d3d61955acdd1b84383d6feb",
+  "attrs": {
+    "Công báo": "534 + 535",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/08/2010",
+    "Ngày hiệu lực": "15/10/2010",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "22/2010/TT-BGT",
+    "Trích yếu": "công bố Vùng nước cảng biển thuộc địa phận tỉnh Quảng Bình và khu vực quản lý của Cảng vụ hàng hải Quảng Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/534-535-2601.htm",
+  "cong_bao_title": "Công báo số 534 + 535 ngày 2010-09-06",
+  "files": [
+    {
+      "name": "2010_534 + 535-22_2010_TT-BGT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDuMQQrJCP8bl1ZPW4ZL_T79h_46jPBbBMxP0v5jGowz9ng8rKkgy-1BilbevA0V&file_name=2010_534+%2b+535-22_2010_TT-BGT.pdf",
+      "path": "raw/congbao/2623/2010_534---535-22_2010_TT-BGT.pdf",
+      "sha256": "01f052e8308ba8411a13c6a9268030bec1dd85ca27d47058b8525355c86794dc",
+      "bytes": 321871,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

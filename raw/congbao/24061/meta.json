@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24061",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2017-tt-bgddt-24061.htm",
+  "fetched_at": "2026-12-14T08:55:58.985584946Z",
+  "page_sha256": "6e4813c8d2996d29bea07dfb688e2c8e0699cf59a7aef6de53dbd88d253781be",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2017",
+    "Ngày hiệu lực": "22/07/2017",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "14/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định tiêu chuẩn, quy trình xây dựng, chỉnh sửa chương trình giáo dục phổ thông; tổ chức và hoạt động của Hội đồng quốc gia thẩm định chương trình giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-24060.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2017-07-05",
+  "files": [
+    {
+      "name": "2017_479 + 480_14-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbRa-QICMo0cay2fDe_7k0Wx64w6-BFK7BNlxYvlCc-MZd-y0dSl9IC_nOuBOPIN8Tqj2UDne0edjPUWsr1gRFw~~&file_name=2017_479+%2b+480_14-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_479 + 480_14-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbRa-QICMo0cay2fDe_7k0VEBJjooHA5aJcsAe33JxdT4z_a9U-hYvhzutDw4i-vkWw0gbWt6osb1lz0IOrv6VQ~~&file_name=2017_479+%2b+480_14-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/24061/2017_479---480_14-2017-TT-BGDĐT.doc",
+      "sha256": "6b6dda817af8897609a9ea98662310f82209cf03a492aeb1282d5af58e819545",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

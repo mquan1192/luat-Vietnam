@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-02-05
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-468953.htm
 fetched_at: 2026-12-13T05:42:22.225228020+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
 ---
 
 # Văn bản hợp nhất số 09/VBHN-VPQH: hợp nhất Luật Căn cước
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:42:22.225228020+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Căn cước |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

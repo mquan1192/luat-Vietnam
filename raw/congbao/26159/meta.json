@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26159",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-145-2017-tt-btc-26159.htm",
+  "fetched_at": "2026-12-14T08:21:14.116127522Z",
+  "page_sha256": "c4574db3a3d821184f4a26c2ff28ba662268f7d147725da54ed9da30cb85c3cb",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "14/02/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "145/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế tài chính của đơn vị sự nghiệp công lập theo Nghị định số 141/2016/NĐ-CP ngày 10 tháng 10 năm 2016 của Chính phủ quy định cơ chế tự chủ của đơn vị sự nghiệp công lập trong lĩnh vực sự nghiệp kinh tế và sự nghiệp khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-26158.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2018-03-26",
+  "files": [
+    {
+      "name": "2018_479 + 480_145-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbP3NrRSpeCa-isf8sQyhD1PAB9T6asS2eE3U3PWheX-739rVB2o3EMje84LPlkP4kpzRMXR7dcFrOPsokMqh-A~~&file_name=2018_479+%2b+480_145-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_479 + 480_145-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbP3NrRSpeCa-isf8sQyhDxtBiM-MqekD2MDsyd4urDRDmMQjQTMQfnyYNeIqhM8QKKCybPz-EVJoYzyUxr8IDg~~&file_name=2018_479+%2b+480_145-2017-TT-BTC.doc",
+      "path": "raw/congbao/26159/2018_479---480_145-2017-TT-BTC.doc",
+      "sha256": "b7a6ff1777f4eb34a4043a38edd947cff5aaaf7a8013593c8e4eeffb55b8cbfd",
+      "bytes": 2015232,
+      "content_type": "application/msword"
+    }
+  ]
+}

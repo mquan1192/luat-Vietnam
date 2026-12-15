@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40519",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2023-tt-btttt-40519.htm",
+  "fetched_at": "2026-12-14T05:47:31.255663616Z",
+  "page_sha256": "f555e4420d081d455fe19d5eb383a05f704ae99a80c98c2d51a4c46bdaecff7d",
+  "attrs": {
+    "Công báo": "1259 + 1260",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "11/2023/TT-BTTTT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong ngành Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1259-1260-40516.htm",
+  "cong_bao_title": "Công báo số 1259 + 1260 ngày 2023-11-29",
+  "files": [
+    {
+      "name": "2023_1259 + 1260_11-2023-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxfKQrgjPOHAyFbeJSmBFZpt5mf4ZRU6apwzHOXmdLv6Yqr45N78f42PgiyGpfQXUv_DpUeovzYoZ4KVxBLWotg~~&file_name=2023_1259+%2b+1260_11-2023-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2023_1259 + 1260_11-2023-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxfKQrgjPOHAyFbeJSmBFZmKwOUDbJ5u-Le_H4qor764ef2UaSsSPebjgBUiHvTT7UmQiXXJ-thRSSEzcJ0LGsA~~&file_name=2023_1259+%2b+1260_11-2023-TT-BTTTT.doc",
+      "path": "raw/congbao/40519/2023_1259---1260_11-2023-TT-BTTTT.doc",
+      "sha256": "06ef23d44bb0692a5c630eb1c19004c390a1fbe3e67aae5107bd18f69bea61e8",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13053",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-107-2014-tt-btc-13053.htm",
+  "fetched_at": "2026-12-14T12:52:28.950398745Z",
+  "page_sha256": "7482a9166a4ffe34da33ff5b4f5968ed85e501aff38cb796a15a11145079035b",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/08/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "107/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng cho Người điều hành Dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-13051.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2014-09-23",
+  "files": [
+    {
+      "name": "2014_871 + 872-107_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJQnF-m6MFknUGOPbQVobxXneviZp6MLE4b6oEKDc_TVqw_vND-0-f6ocqFBRVbrW3A3xhNJaCuQW2v31rLLVxA~~&file_name=2014_871+%2b+872-107_2014_TT-BTC.pdf",
+      "path": "raw/congbao/13053/2014_871---872-107_2014_TT-BTC.pdf",
+      "sha256": "2e63dbacd2b316c04f8f69246d7653e9aa0a6fd92f0ae62d8a188f4052a54d35",
+      "bytes": 567443,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

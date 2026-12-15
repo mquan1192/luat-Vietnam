@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34723",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2021-tt-bnnptnt-34723.htm",
+  "fetched_at": "2026-12-14T06:31:11.754471177Z",
+  "page_sha256": "7a5cdb3b4393580d768957af2d09f3c55c3103bbf288afb144af50b3861f570e",
+  "attrs": {
+    "Công báo": "933 + 934",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "12/2021/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn việc thu gom, xử lý chất thải chăn nuôi, phụ phẩm nông nghiệp tái sử dụng cho mục đích khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/933-934-34720.htm",
+  "cong_bao_title": "Công báo số 933 + 934 ngày 2021-11-09",
+  "files": [
+    {
+      "name": "2021_933 + 934_12-2021-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8MECZUgMGDom6lPE0QUWX1NEG2VSGns6wUN-6AQGdqd-CSrGJIMip83WUHiG-LgfHz2R6Ry0SPFqfV9XahhdCA~~&file_name=2021_933+%2b+934_12-2021-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2021_933 + 934_12-2021-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8MECZUgMGDom6lPE0QUWX-C7mhYAY8XIeavBbAKhuj3-SGDNK7VSKxIDBzE-EuIqdcOUoOOEfwEBbmXMYvZWHQ~~&file_name=2021_933+%2b+934_12-2021-TT-BNNPTNT.doc",
+      "path": "raw/congbao/34723/2021_933---934_12-2021-TT-BNNPTNT.doc",
+      "sha256": "00e48f479bf53cb52ab410f14eaa33e2031ca949f096c4016fdb350e9cbca6b2",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25863",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-134-2017-tt-btc-25863.htm",
+  "fetched_at": "2026-12-14T08:24:57.371874975Z",
+  "page_sha256": "ead2e6fa4721949e1f2592462e1226d953c83808e09355a87eb098593b086eab",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "134/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn giao dịch điện tử trên thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-25861.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2018-02-16",
+  "files": [
+    {
+      "name": "2018_377 + 378_134-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRszB2rphU9Zxcah8xHn8UZnTaXMrtxlogEWj4_Z0yY0CY_1nv80DqOXepUsASPDW9I1UTaLdO9qaGoyJHhO_-ZA~~&file_name=2018_377+%2b+378_134-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_377 + 378_134-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRszB2rphU9Zxcah8xHn8UZoJDZb3FZ9usVrE_yD1Szv_zY-mjQhQ1DiVXtKOFueoXu98hQifKtjB7nBp6W60ZAQ~~&file_name=2018_377+%2b+378_134-2017-TT-BTC.doc",
+      "path": "raw/congbao/25863/2018_377---378_134-2017-TT-BTC.doc",
+      "sha256": "d3902ac30f97169779ab9c0d1431a02542ccb92ce1a3f8e74f79df7c6e49e9c1",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

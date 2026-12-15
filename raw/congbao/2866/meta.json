@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2866",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-bxd-2866.htm",
+  "fetched_at": "2026-12-14T09:04:31.666680600Z",
+  "page_sha256": "8369c51e994542fd8bdd97cc7837f05d7b57f2057705e7de6daacc5a0235837e",
+  "attrs": {
+    "Công báo": "139 + 140",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2013",
+    "Ngày hiệu lực": "01/04/2013",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "01/2013/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định, quản lý chi phí quy hoạch xây dựng và quy hoạch đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-2859.htm",
+  "cong_bao_title": "Công báo số 139 + 140 ngày 2013-03-09",
+  "files": [
+    {
+      "name": "2013_139 + 140-01_2013_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRF-pUM0h-joK3We7X_VPQW2CwvwrLa2Zwhv8-pmQW35ey3uw3tZUbDwsaDHWfco_&file_name=2013_139+%2b+140-01_2013_TT-BXD.pdf",
+      "path": "raw/congbao/2866/2013_139---140-01_2013_TT-BXD.pdf",
+      "sha256": "30881e6f66add319892b6010bf7181d2744657d6a0e1f237d057ddd034f8842c",
+      "bytes": 501468,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

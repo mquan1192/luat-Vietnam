@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12009",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2011-tt-bgddt-12009.htm",
+  "fetched_at": "2026-12-14T14:05:15.359912976Z",
+  "page_sha256": "67a50385f045fdfa3a245df9846ffdcb5699c6e22c345df9856123cd0586521f",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/08/2011",
+    "Ngày hiệu lực": "22/09/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "32/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng thường xuyên giáo viên tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-12005.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2011-08-24",
+  "files": [
+    {
+      "name": "2011_463 + 464-32_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRVwkzRfgqfc0YoSa1oEBXqiVp9BY--nE9UKfnxV5mnztfw9GhEbkl-MOYxlK17uM3rLvmtIh1UWVhUU7Rfxm0g~~&file_name=2011_463+%2b+464-32_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12009/2011_463---464-32_2011_TT-BGDĐT.pdf",
+      "sha256": "0767db3144e88a9cb395d53a8a2629041daac14fd0f431caa031ceeb1d8ffbb1",
+      "bytes": 390812,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

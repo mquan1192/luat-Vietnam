@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30085",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2019-tt-bct-30085.htm",
+  "fetched_at": "2026-12-14T07:21:58.005580703Z",
+  "page_sha256": "d8a66ce1291dc7b5ec638446382cdd1f120504f0b29d0de262e573fb1f3e0101",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "25/2019/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 22/2016/TT-BCT ngày 03 tháng 10 năm 2016 của Bộ trưởng Bộ Công Thương thực hiện Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại hàng hóa ASEAN."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-30084.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2019-12-11",
+  "files": [
+    {
+      "name": "2019_941 + 942_25-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZFi3EsptQEe34JSa1YEVLoJHgE70GpPgVhrnpEs-VhCHpZp1snIJSVfopaBdQh2JBcgfPPz3rxt9d0T8gm95iA~~&file_name=2019_941+%2b+942_25-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_941 + 942_25-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZFi3EsptQEe34JSa1YEVLgoLxjdly00pXu2M6oky7u5PgQ7SbKCFMDkubz7U67uNT5DPAUyM4EPiLrgirX8_PQ~~&file_name=2019_941+%2b+942_25-2019-TT-BCT.doc",
+      "path": "raw/congbao/30085/2019_941---942_25-2019-TT-BCT.doc",
+      "sha256": "69d21ec46343805e564a2c27c6cb0b42ce55c96b6cf9ad6334193ce7a44578e8",
+      "bytes": 1110016,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -79,9 +79,25 @@ pub struct Config {
 impl App {
     pub fn load(cfg: Config) -> Result<Self> {
         let cat_path = cfg.data_root.join("data/catalog.json");
-        let cat: Catalog = serde_json::from_slice(
+        let mut cat: Catalog = serde_json::from_slice(
             &std::fs::read(&cat_path).with_context(|| format!("đọc {}", cat_path.display()))?,
         )?;
+        // Gói Thông tư, Quyết định (goi/, tải từ GitHub Releases): có thì gộp vào danh mục.
+        let goi_cat = cfg
+            .data_root
+            .join(crate::build::GOI_DIR)
+            .join("data/catalog.json");
+        if let Ok(b) = std::fs::read(&goi_cat) {
+            let g: Catalog =
+                serde_json::from_slice(&b).with_context(|| format!("đọc {}", goi_cat.display()))?;
+            eprintln!("Gói dữ liệu: {} văn bản.", g.van_ban.len());
+            cat.van_ban.extend(g.van_ban);
+            cat.van_ban.sort_by(|a, b| {
+                b.ngay_ban_hanh
+                    .cmp(&a.ngay_ban_hanh)
+                    .then(a.so_ky_hieu.cmp(&b.so_ky_hieu))
+            });
+        }
         let manifest: Manifest = std::fs::read(cfg.data_root.join("data/manifest.json"))
             .ok()
             .and_then(|b| serde_json::from_slice(&b).ok())

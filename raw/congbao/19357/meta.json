@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19357",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2016-tt-bxd-19357.htm",
+  "fetched_at": "2026-12-14T11:34:51.477605409Z",
+  "page_sha256": "68aee77d2e83929c5dd5a4c8520f821e5cb7eb8ec9ae32ef9743cbb9ce3a7204",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2016",
+    "Ngày hiệu lực": "01/05/2016",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "05/2016/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định đơn giá nhân công trong quản lý chi phí đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-19356.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2016-04-07",
+  "files": [
+    {
+      "name": "05_2016_TT-BXD(13904).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKQGMxtlQBQo3xaTfSwm-Y6dU1vMAXC3bPq-buKeCUZeTRTFGWcBeGSVsoLAQxWmq&file_name=05_2016_TT-BXD(13904).pdf",
+      "path": "raw/congbao/19357/05_2016_TT-BXD-13904-.pdf",
+      "sha256": "c6c5d3bff388db639d52eae8f589cf4141bc0c2666219540aab4662d9c285d8c",
+      "bytes": 362791,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

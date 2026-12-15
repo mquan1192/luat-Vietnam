@@ -237,5 +237,10 @@
         "+ Người nộp thuế nộp trực tiếp tới cơ quan thuế hoặc nộp qua dịch vụ bưu chính."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

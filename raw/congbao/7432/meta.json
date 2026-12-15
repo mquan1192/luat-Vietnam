@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7432",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2013-tt-bgtvt-7432.htm",
+  "fetched_at": "2026-12-14T13:19:17.648084896Z",
+  "page_sha256": "cabfbbadbfce2200d24676bfef7a9f14e4b88af5d2b38e6a754dfcd782afd827",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "17/2013/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý và bảo trì công trình đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-7429.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2013-08-21",
+  "files": [
+    {
+      "name": "2013_489 + 490-17_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR--bB8fIA3YmNHC__iYVewsf06gi54MzjjKxVCB23FLwm2dDH4qgdP-mX087lQnU6oRgOLRxqz9trIaQq1Hnbsw~~&file_name=2013_489+%2b+490-17_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/7432/2013_489---490-17_2013_TT-BGTVT.pdf",
+      "sha256": "c081d128ea784c6e15167bc368c9ecbd2b260e18d4ccfcd0acf82c62e571caec",
+      "bytes": 540042,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

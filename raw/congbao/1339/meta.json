@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1339",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-218-2012-ttlt-btc-bkhcn-1339.htm",
+  "fetched_at": "2026-12-14T12:45:57.717531478Z",
+  "page_sha256": "91e334a213b172654e901bc9a3969f5cafd791ec9a7962f867589aa8530ea5b0",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "20/12/2012",
+    "Ngày hiệu lực": "05/02/2013",
+    "Người ký": "CHU NGỌC ANH - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "218/2012/TTLT-BTC-BKHCN",
+    "Trích yếu": "quy định quản lý tài chính thực hiện Chương trình phát triển sản phẩm quốc gia đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-1331.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_53 + 54-218_2012_TTLT-BTC-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTX59UVblgpaHl7ikIeMY5hA9KYNvLasgCMtUdXUoV1JuBggO27ae_jAUpecrPdlBfJA6MU6Ma534Xxf1wUPksw~~&file_name=2013_53+%2b+54-218_2012_TTLT-BTC-BKHCN.pdf",
+      "path": "raw/congbao/1339/2013_53---54-218_2012_TTLT-BTC-BKHCN.pdf",
+      "sha256": "be03bbb8b22c652323755231dd8136102fd031e325d6df79a89eab8581f08ab9",
+      "bytes": 303919,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

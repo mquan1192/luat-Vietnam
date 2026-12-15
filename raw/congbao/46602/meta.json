@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46602",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-100-2025-tt-bca-46602.htm",
+  "fetched_at": "2026-12-14T04:47:47.502479206Z",
+  "page_sha256": "741f951e158858151d1abb178905ce5e727ede5138abfe2ac41139ded3b53902",
+  "attrs": {
+    "Công báo": "1617 + 1618",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2025",
+    "Ngày hiệu lực": "30/10/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "100/2025/TT-BCA",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 03/2023/TT-BCA ngày 19 tháng 01 năm 2023 của Bộ trưởng Bộ Công an quy định về kế toán trưởng và phụ trách kế toán trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1617-1618-46600.htm",
+  "cong_bao_title": "Công báo số 1617 + 1618 ngày 2025-11-26",
+  "files": [
+    {
+      "name": "2025_1617 + 1618_100-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW7xcuc_dE9eubKUH5vfKBBHfG0mzIp7HSWui4YTKYMLjU6VuxMhdMZT5pfhpq5r_xXlcQunO4rm3krHs_l1hGA~~&file_name=2025_1617+%2b+1618_100-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1617 + 1618_100-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW7xcuc_dE9eubKUH5vfKBAm655yqOPdDV1AVhrORza8SKMlleyEKzd56-DKKAwWuH_R3td9pTCSHdPcHddSAWQ~~&file_name=2025_1617+%2b+1618_100-2025-TT-BCA.doc",
+      "path": "raw/congbao/46602/2025_1617---1618_100-2025-TT-BCA.doc",
+      "sha256": "471ac58f231b6df9794ecee96ce8110f7c0c64cecae28fa9883de3ac90d26d61",
+      "bytes": 453632,
+      "content_type": "application/msword"
+    }
+  ]
+}

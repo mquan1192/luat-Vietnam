@@ -86,5 +86,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "133/2004/NĐ-CP",
+      "id": "vanban-13005"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "171/2004/NĐ-CP",
+      "id": "vanban-13449"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "172/2004/NĐ-CP",
+      "id": "vanban-13450"
+    }
+  ]
 }

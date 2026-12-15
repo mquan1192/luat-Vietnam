@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24504",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2017-tt-btttt-24504.htm",
+  "fetched_at": "2026-12-14T08:53:47.203089311Z",
+  "page_sha256": "f1a6acc60753926686bac1d25ebd87d6459f59bf3d30d9c2a8dacff85584efd3",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "21/09/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "08/2017/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 17/2016/TT-BTTTT ngày 28 tháng 6 năm 2016 của Bộ trưởng Bộ Thông tin và Truyền thông quy định chi tiết về quy trình, thủ tục đăng ký cung cấp dịch vụ nội dung thông tin trên mạng viễn thông di động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-24500.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2017-09-02",
+  "files": [
+    {
+      "name": "2017_649 + 650_08-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuTVt6paisfcDMkWA_wLCKD7HJoRgwEWEvxuyr101qX718fhyExs6PwlVcS_OH-baAdtqTnypbDTIsf4h-E0nbQ~~&file_name=2017_649+%2b+650_08-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_649 + 650_08-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuTVt6paisfcDMkWA_wLCKCb_nw7_Tq0zUMlMtTvXj1b2cWXdv8nFXzEfXwBTq7nHGKheUCp46ay-gTiX6BBrrw~~&file_name=2017_649+%2b+650_08-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24504/2017_649---650_08-2017-TT-BTTTT.doc",
+      "sha256": "d68f5aee22e9b929b0465be2bbfd5cb216388f3b66d3574a605e847be5d7ce2c",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

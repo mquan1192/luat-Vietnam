@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7363",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2010-tt-btnmt-7363.htm",
+  "fetched_at": "2026-12-14T09:32:31.507905588Z",
+  "page_sha256": "ed48df4667d260e7a883ad27143ee24280dabde7cd5fb772c3453dfe2152f227",
+  "attrs": {
+    "Công báo": "79 + 80",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2010",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "28/2010/TT-BTNMT",
+    "Trích yếu": "quy định về định mức kinh tế - kỹ thuật điều tra, đánh giá chất lượng đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-7360.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2011-01-31",
+  "files": [
+    {
+      "name": "2011_79 + 80-28_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhHk5o1SaoWaJfZDWLmJTgyp7Llo9wChjkxVx4Uy6uLdPzXsNohr8s4RHDEvEzFGW&file_name=2011_79+%2b+80-28_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/7363/2011_79---80-28_2010_TT-BTNMT.pdf",
+      "sha256": "8c34472ad1dd07972bbd33b1af8771e89f9d9e753de4d75382dba6aef90d4a95",
+      "bytes": 825622,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "808",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2010-tt-bkh-808.htm",
+  "fetched_at": "2026-12-14T13:35:51.501574584Z",
+  "page_sha256": "a9dac59cda7670d27c0d6e94f1165595bb70cd5de706dc000498420620bb743f",
+  "attrs": {
+    "Công báo": "739 + 740",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2010",
+    "Ngày hiệu lực": "26/01/2011",
+    "Người ký": "VÕ HỒNG PHÚC",
+    "Số, ký hiệu": "23/2010/TT-BKH",
+    "Trích yếu": "quy định điều kiện năng lực của tổ chức và cá nhân thực hiện tư vấn đánh giá dự án đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/739-740-6238.htm",
+  "cong_bao_title": "Công báo số 739 + 740 ngày 2010-12-29",
+  "files": [
+    {
+      "name": "2010_739 + 740-23_2010_TT-BKH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQwMucuUrk16s46MbTSt_lcIV0oAO3FiNYK6rqPTGRe-g1e4NESqPOrMJWc8yuMS-&file_name=2010_739+%2b+740-23_2010_TT-BKH.pdf",
+      "path": "raw/congbao/808/2010_739---740-23_2010_TT-BKH.pdf",
+      "sha256": "7be0c00f3abc4ccfc33664ff9517f60048228b3c26659f3a7129d975d91009c5",
+      "bytes": 366711,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

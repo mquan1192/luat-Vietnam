@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36660",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-128-2021-tt-bca-36660.htm",
+  "fetched_at": "2026-12-14T06:21:29.242853650Z",
+  "page_sha256": "55084f3099c7c8aa423d5dd51e85376f1c49509050e21347a895fb77b2522b21",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "128/2021/TT-BCA",
+    "Trích yếu": "quy định quy trình thanh tra chuyên ngành của lực lượng Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-36657.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2022-01-28",
+  "files": [
+    {
+      "name": "2022_163 + 164_128-2021-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxXccvWflov6J9AfKU0GTmc5Gw17vhcD9GiqvQi_H8hj6C1AnzqmnluyGQwrZDr8CsdFpjMi3cj7Wsx31qiCm8Q~~&file_name=2022_163+%2b+164_128-2021-TT-BCA.pdf"
+    },
+    {
+      "name": "2022_163 + 164_128-2021-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxXccvWflov6J9AfKU0GTmWJvV4Pr_VSV9HFJQU64lck1s12rTiKmUfBsS66aEKucKbBGw3APBcXfKBq2TovykA~~&file_name=2022_163+%2b+164_128-2021-TT-BCA.doc",
+      "path": "raw/congbao/36660/2022_163---164_128-2021-TT-BCA.doc",
+      "sha256": "672156a8d5804ea4d0b6cf2e73cf78e51d85874015565e2cc8bedf39d22d3eec",
+      "bytes": 663040,
+      "content_type": "application/msword"
+    }
+  ]
+}

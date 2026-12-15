@@ -417,5 +417,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "105/2016/QH13",
+      "id": "congbao-19626"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "155/2018/NĐ-CP",
+      "id": "congbao-27636"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2017/NĐ-CP",
+      "id": "congbao-23714"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

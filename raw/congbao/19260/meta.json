@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19260",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-12-2016-qd-ttg-19260.htm",
+  "fetched_at": "2026-12-14T11:29:55.607406115Z",
+  "page_sha256": "b4b2ca11607eda9571064d8d315bc95363ebf6ee7a874d9e167b7c9e2ea9ade4",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/03/2016",
+    "Ngày hiệu lực": "28/04/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "12/2016/QĐ-TTg",
+    "Trích yếu": "về việc tiếp tục thực hiện Quyết định số 30/2012/QĐ-TTg ngày 18 tháng 7 năm 2012 và Quyết định số 1049/QĐ-TTg ngày 26 tháng 6 năm 2014 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-19256.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2016-03-25",
+  "files": [
+    {
+      "name": "12_2016_QĐ-TTg(13805).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7bkE07hikBFtgnrRtdCcdbr7Mf_lj_dnOaegvObUhJpertQ9NRmbYct_FHHNozvR&file_name=12_2016_Q%c4%90-TTg(13805).pdf",
+      "path": "raw/congbao/19260/12_2016_QĐ-TTg-13805-.pdf",
+      "sha256": "100e7b9196f4030bd4020b7b676086cf9eeab04398cee052770bfddae8c9f553",
+      "bytes": 286973,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

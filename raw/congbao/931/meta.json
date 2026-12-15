@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "931",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2012-tt-bvhttdl-931.htm",
+  "fetched_at": "2026-12-14T13:35:47.241926283Z",
+  "page_sha256": "ae1dd5eacd76451045bad42caa3fceeb6f0b8abb08ae849150e2a80990854a0e",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "10/02/2013",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "17/2012/TT-BVHTTDL",
+    "Trích yếu": "quy định về triển lãm, thi, liên hoan và sử dụng tác phẩm nhiếp ảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-920.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2013-01-22",
+  "files": [
+    {
+      "name": "2013_39 + 40-17_2012_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ8nuZXEohl-a7ny7DY0Gqhau0toLa-EU38uGYZ6YE7E6C1MV_xcoN0RDnrcS0cZe&file_name=2013_39+%2b+40-17_2012_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/931/2013_39---40-17_2012_TT-BVHTTDL.pdf",
+      "sha256": "f7ae351d9b9e4445b6db904d086115d22640b055e493f4b3c622eb4eac5e0afa",
+      "bytes": 350540,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

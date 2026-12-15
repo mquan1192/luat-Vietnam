@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11755",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2011-tt-btnmt-11755.htm",
+  "fetched_at": "2026-12-14T14:06:21.874897980Z",
+  "page_sha256": "901acde1f772aae08dcf72059a3f303c63a2051b80953b7be5b5e48927020526",
+  "attrs": {
+    "Công báo": "441+ 442",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2011",
+    "Ngày hiệu lực": "20/08/2011",
+    "Người ký": "PHẠM KHÔI NGUYÊN",
+    "Số, ký hiệu": "25/2011/TT-BTNMT",
+    "Trích yếu": "Ban hành Quy chế quản lý đề tài, dự án khoa học và công nghệ của Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-11753.htm",
+  "cong_bao_title": "Công báo số 441+ 442 ngày 2011-08-07",
+  "files": [
+    {
+      "name": "2011_441+ 442-25_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBnhBjgnyqs3oT8Tzygx0iLevboD_brmBj0UZ_BOh07zEJ92zvr9A2abeFcKekRb3Csgr6i9B4Du4JAaq1b4TsQ~~&file_name=2011_441%2b+442-25_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/11755/2011_441--442-25_2011_TT-BTNMT.pdf",
+      "sha256": "1551aa2c874c436b0492ec4896950c16dc84165131f2d825c01abf683af6a991",
+      "bytes": 1061102,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

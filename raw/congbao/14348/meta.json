@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14348",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-73-2011-tt-bgtvt-14348.htm",
+  "fetched_at": "2026-12-14T13:55:20.632126367Z",
+  "page_sha256": "3a10ffe270350680c9ff5ff372fb972b7b87cddb97517d3f6443f2c9655b7ba7",
+  "attrs": {
+    "Công báo": "149 + 150",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "30/06/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "73/2011/TT-BGTVT",
+    "Trích yếu": "ban hành \"Quy chuẩn kỹ thuật Quốc gia về báo hiệu Đường thủy nội địa Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/149-150-14345.htm",
+  "cong_bao_title": "Công báo số 149 + 150 ngày 2012-02-03",
+  "files": [
+    {
+      "name": "2012_149 + 150-73_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyOr8-INY3PacwKQsDl6ohnp7Sn-mRDEUOtjSjMBPViLCSvu2DlV8nbbPPaXNetEtvfAb069NcIqMVvuwNTHNnw~~&file_name=2012_149+%2b+150-73_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/14348/2012_149---150-73_2011_TT-BGTVT.pdf",
+      "sha256": "f1f3730056581d284815264c2dfdd9cb2ec90135a07d9719566b4772bdcad0c8",
+      "bytes": 951594,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

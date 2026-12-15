@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13582",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-64-2014-qd-ttg-13582.htm",
+  "fetched_at": "2026-12-14T12:04:57.661205318Z",
+  "page_sha256": "d5cbd3b22e649c77da9795742288b952dc33edf6dfdcac1cf217eb4e6800babc",
+  "attrs": {
+    "Công báo": "1015+1016",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "64/2014/QĐ-TTg",
+    "Trích yếu": "chính sách đặc thù về di dân, tái định cư các dự án thủy lợi, thủy điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10151016-14817.htm",
+  "cong_bao_title": "Công báo số 1015+1016 ngày 2014-11-29",
+  "files": [
+    {
+      "name": "2014_1015+1016-64_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlgjk_CxWjYldgAhhUcUcVHc1UVSo5I5VZQUop9_CBHACqr3lfNCfiv5iPM56MMJPn-KXQu5wfgf6tJvZmfaVOg~~&file_name=2014_1015%2b1016-64_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/13582/2014_1015-1016-64_2014_QĐ-TTg.pdf",
+      "sha256": "0a04bae3165103a8c4b0fef4647897edfbf65ab1860afa5b00ded1c79b34ebf3",
+      "bytes": 424599,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

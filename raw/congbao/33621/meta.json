@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33621",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2021-tt-bgddt-33621.htm",
+  "fetched_at": "2026-12-14T06:42:11.228451871Z",
+  "page_sha256": "bc81d62d908726dd1e857c54b5ff6850d8946fab695bf285c6e574871d26ba2e",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2021",
+    "Ngày hiệu lực": "16/05/2021",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "09/2021/TT-BGDĐT",
+    "Trích yếu": "quy định về quản lý và tổ chức dạy học trực tuyến trong cơ sở giáo dục phổ thông và cơ sở giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-33617.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2021-04-20",
+  "files": [
+    {
+      "name": "2021_551 + 552_09-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfKRoj5Fd0CEOrIdLg6ffLPh2sUGQAHVcQYXymvu3h6f47OHP4JEmS5YkxHHt8pXIIOCSkRF6LP9fJXP3EE_1Ag~~&file_name=2021_551+%2b+552_09-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_551 + 552_09-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfKRoj5Fd0CEOrIdLg6ffLE5b1s8zCXjDmZPoRYmFXv9bekn9eIhAVnBYa20Entbkf_0y7DEH7riKpcqHrhecDw~~&file_name=2021_551+%2b+552_09-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33621/2021_551---552_09-2021-TT-BGDĐT.doc",
+      "sha256": "c5924e806716f3986bb0b93009e0abb00acf51a9316ce447343df186f78e674e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

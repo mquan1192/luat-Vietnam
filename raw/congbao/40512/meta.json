@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40512",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2023-tt-bgddt-40512.htm",
+  "fetched_at": "2026-12-14T05:45:59.742189757Z",
+  "page_sha256": "21c56b62c2ef8ac366cff636bd913ec1f46deefac0f1997f13b4633f44b59938",
+  "attrs": {
+    "Công báo": "1255 + 1256",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2023",
+    "Ngày hiệu lực": "16/12/2023",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "19/2023/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn về vị trí việc làm, cơ cấu viên chức theo chức danh nghề nghiệp và định mức số lượng người làm việc trong các cơ sở giáo dục mầm non công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1255-1256-40511.htm",
+  "cong_bao_title": "Công báo số 1255 + 1256 ngày 2023-11-29",
+  "files": [
+    {
+      "name": "2023_1255 + 1256_19-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6ktVEtaBUoDxpxLDDMh6gZWipKojRDYUorQI8bfsIN4VxONb059CF957fowA4mGFS49VJEbXZ1xUcLSJaAKfHA~~&file_name=2023_1255+%2b+1256_19-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1255 + 1256_19-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6ktVEtaBUoDxpxLDDMh6gY4amyIQuZZVB2zNJgpOP5Q-7XMXgKv6jr2jctY5YAmPyjQEQufVEYxfJMl2jvD5Uw~~&file_name=2023_1255+%2b+1256_19-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/40512/2023_1255---1256_19-2023-TT-BGDĐT.doc",
+      "sha256": "16325c5e5ec7188b2590ead9713508859741cfc29c3fccfc6735c6f2ba45fdda",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

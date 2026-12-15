@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18945",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2015-tt-bnnptnt-18945.htm",
+  "fetched_at": "2026-12-14T11:40:32.959155330Z",
+  "page_sha256": "bec953458c0a30657e0bd184e808dd559dd060f56dbde235dedc979902187db9",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "49/2015/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn quản lý nhiệm vụ và dự án khuyến nông Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-18942.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2016-02-06",
+  "files": [
+    {
+      "name": "49_2015_TT-BNNPTNT(13529).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6zdzoKbtvNfc4IAqqJQ2wg8hMe-ZCsn7Bmqc3njeOxO90iSf1538kUTjuEMzlnrj&file_name=49_2015_TT-BNNPTNT(13529).pdf",
+      "path": "raw/congbao/18945/49_2015_TT-BNNPTNT-13529-.pdf",
+      "sha256": "43dbc947aa0285fb4a32169a74862bf8d3b016513fe77ea301e2b6a5f01f240d",
+      "bytes": 597359,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

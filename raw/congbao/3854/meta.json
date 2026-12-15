@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3854",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-bct-3854.htm",
+  "fetched_at": "2026-12-14T13:06:56.433857460Z",
+  "page_sha256": "4ec6474328473620be3a53e86806f0d171069d7ecbdf9deef45394541768a11b",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/01/2014",
+    "Ngày hiệu lực": "15/01/2014",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "01/2014/TT-BCT",
+    "Trích yếu": "quy định về việc nhập khẩu gỗ nguyên liệu từ Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-3847.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2014-01-30",
+  "files": [
+    {
+      "name": "2014_159 + 160-01_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNPY8fEsSI1dSvUssolcu2JZbjsWnzCN48KynLkyU466wbP-tRH0T5aJ_uX06FZDG&file_name=2014_159+%2b+160-01_2014_TT-BCT.pdf",
+      "path": "raw/congbao/3854/2014_159---160-01_2014_TT-BCT.pdf",
+      "sha256": "cd3692b7d8aac03f41f80190edb3794645a67152b6c829832c1a6cae31b5a5f1",
+      "bytes": 279018,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

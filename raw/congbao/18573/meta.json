@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "18573",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2015-tt-btp-18573.htm",
+  "fetched_at": "2026-12-14T11:47:53.925105349Z",
+  "page_sha256": "c4f6a408f2e94065443bd1cb1de558d6f72726cc64256c3ccfe1a2141bc7cefe",
+  "attrs": {
+    "Công báo": "47 + 48 , 49 + 50",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2015",
+    "Ngày hiệu lực": "02/01/2016",
+    "Người ký": "NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "15/2015/TT-BTP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật hộ tịch và Nghị định số 123/2015/NĐ-CP ngày 15 tháng 11 năm 2015 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật hộ tịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-18571.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2016-01-12",
+  "files": [
+    {
+      "name": "15_2015_TT-BTP(13203).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvPyIsq4Ae1WaRlERPX1ni4dlq_GFBgZGLJHYe-dmLiY0hrPyRtX2HubLNo_0uB8B&file_name=15_2015_TT-BTP(13203).pdf",
+      "path": "raw/congbao/18573/15_2015_TT-BTP-13203-.pdf",
+      "sha256": "e31204f3761bb6d4cb2d2a917839dca8c1a8bcf9d2e64ba1bb5c8dcafe61d137",
+      "bytes": 13108124,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "15_2015_TT-BTP(13205).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvPyIsq4Ae1WaRlERPX1ni0skjcZm6XSisjBFZzugHtbU1I_kp1Slbnb_xUHUrqyU&file_name=15_2015_TT-BTP(13205).pdf",
+      "path": "raw/congbao/18573/15_2015_TT-BTP-13205-.pdf",
+      "sha256": "93d32eba9e6163b6542ce2e8a8e16eb12449268c73900cf83ccc4dd38807aa7c",
+      "bytes": 687438,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32482",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2020-tt-bkhdt-32482.htm",
+  "fetched_at": "2026-12-14T06:59:02.654638768Z",
+  "page_sha256": "b3d89a1f42fa200e76aade514b09850bbad681d879690b3711cdcc1043e10f96",
+  "attrs": {
+    "Công báo": "1107 + 1108",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2020",
+    "Ngày hiệu lực": "15/11/2020",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "07/2020/TT-BKHĐT",
+    "Trích yếu": "quy định về công tác bảo vệ bí mật nhà nước thuộc lĩnh vực kế hoạch, đầu tư và thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1107-1108-32480.htm",
+  "cong_bao_title": "Công báo số 1107 + 1108 ngày 2020-11-26",
+  "files": [
+    {
+      "name": "2020_1107 + 1108_07-2020-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu0unh2ORZtm0gluDqVsibbp0ljUq3pskPW7BrTnxSadYHSamBimr8mEh56NveaJ1xeQrF7WDZ9e-BQAhNG5rng~~&file_name=2020_1107+%2b+1108_07-2020-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2020_1107 + 1108_07-2020-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu0unh2ORZtm0gluDqVsibe2gX9Ka3HWo8qw_fzRtjhiKSFuKht8UF0EKl3BPP9e2NezXW7VFaXvEgJCf0KyExQ~~&file_name=2020_1107+%2b+1108_07-2020-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/32482/2020_1107---1108_07-2020-TT-BKHĐT.doc",
+      "sha256": "bfedab67900ff5a8422ac709f6705aec9b3f6068e7eac83d9cfa243cfc02772b",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

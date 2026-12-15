@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8253",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-bgddt-8253.htm",
+  "fetched_at": "2026-12-14T14:33:22.671051097Z",
+  "page_sha256": "987a9773613d3fb3e6c6142ab8015e55e1c74dbe61cddf32b801508ec7d99a37",
+  "attrs": {
+    "Công báo": "117 + 118",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/02/2011",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "06/2011/TT-BGDĐT",
+    "Trích yếu": "quy định về quản lý và sử dụng nguồn hỗ trợ nước ngoài của Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/117-118-8246.htm",
+  "cong_bao_title": "Công báo số 117 + 118 ngày 2011-03-08",
+  "files": [
+    {
+      "name": "2011_117 + 118-06_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReOCHesZUCzawaYEXjByIQtdaAbrBNfNCwld2QbLAo4al56NK5CVfETviog9St0g33UaZ5rGPFh1Z8II982ZheA~~&file_name=2011_117+%2b+118-06_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/8253/2011_117---118-06_2011_TT-BGDĐT.pdf",
+      "sha256": "0303b5786d20d289d626f17b6aed5de6deb65e9b926a8b98448d229a50d5862e",
+      "bytes": 363915,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

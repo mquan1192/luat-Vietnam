@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27884",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2018-tt-byt-27884.htm",
+  "fetched_at": "2026-12-14T07:48:54.866461153Z",
+  "page_sha256": "4885d1e32eb3f41dbf93d7cdb091ead532237633b59362c2994a9e153c68306f",
+  "attrs": {
+    "Công báo": "1159 + 1160",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "34/2018/TT-BYT",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 104/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về hoạt động tiêm chủng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1159-1160-27883.htm",
+  "cong_bao_title": "Công báo số 1159 + 1160 ngày 2018-12-28",
+  "files": [
+    {
+      "name": "2018_1159 + 1160_34-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVFfY1cRrTenXzAlpbk0wQOnGyD5ogrH0Ql9xiOy2VdyYgXLAaI0BDCCBqA2bxtM4UQEd_uNaNLGXFi6Px4rmPA~~&file_name=2018_1159+%2b+1160_34-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_1159 + 1160_34-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVFfY1cRrTenXzAlpbk0wQOKv3Fp-CFYVmzYoLh3Hh1eGK4TAttqUaKD9U83Cnypwil7Kka_z86nzZsINSmIPaQ~~&file_name=2018_1159+%2b+1160_34-2018-TT-BYT.doc",
+      "path": "raw/congbao/27884/2018_1159---1160_34-2018-TT-BYT.doc",
+      "sha256": "43f3740c9a252269fa3bcfe2ec45d06e606e74e51a8524affc72b17e214f6bd5",
+      "bytes": 1114112,
+      "content_type": "application/msword"
+    }
+  ]
+}

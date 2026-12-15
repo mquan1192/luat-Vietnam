@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45432",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2025-tt-bqp-45432.htm",
+  "fetched_at": "2026-12-14T04:55:20.268314778Z",
+  "page_sha256": "39c9a96f944761c0077fb1c161cc4a9cffdc1fa30b29303dd50761733573ef89",
+  "attrs": {
+    "Công báo": "921 + 922",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đại tướng Nguyễn Tân Cương",
+    "Số, ký hiệu": "68/2025/TT-BQP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 148/2018/TT-BQP ngày 04 tháng 10 năm 2018 của Bộ trưởng Bộ Quốc phòng quy định tuyển chọn và gọi công dân nhập ngũ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-45431.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2025-07-18",
+  "files": [
+    {
+      "name": "2025_921 + 922_68-2025-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYGmF8hDHkYZbfC0lot3iUxykJpZjlVtUbU-zD4Q8mxMnd5ViYc9jXb5F-8yZd1pVXGxv_8LZpS6WAvSDxpV1Xw~~&file_name=2025_921+%2b+922_68-2025-TT-BQP.pdf"
+    },
+    {
+      "name": "2025_921 + 922_68-2025-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYGmF8hDHkYZbfC0lot3iUx2caxxb5JpiNazd7tRA4uwviSYcIxxyXk8S4S_QHB0IARrpUEvpqJlXsKvhcsRxvg~~&file_name=2025_921+%2b+922_68-2025-TT-BQP.doc",
+      "path": "raw/congbao/45432/2025_921---922_68-2025-TT-BQP.doc",
+      "sha256": "45845f84c458b9aaf2686a31768246a7d8ae7cfa50f68a89a837103685de629e",
+      "bytes": 14127616,
+      "content_type": "application/msword"
+    }
+  ]
+}

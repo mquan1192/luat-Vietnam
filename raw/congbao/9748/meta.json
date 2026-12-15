@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9748",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2011-tt-bnnptnt-9748.htm",
+  "fetched_at": "2026-12-14T14:30:05.146620415Z",
+  "page_sha256": "e6a393b51348b90d1a9a1a72bc1c5471f2df19016798b9851ce2df726c88480b",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/04/2011",
+    "Ngày hiệu lực": "04/06/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "30/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành \"Danh mục bổ sung giống cây trồng được phép sản xuất, kinh doanh ở Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-9747.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2011-05-04",
+  "files": [
+    {
+      "name": "2011_241 + 242-30_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNi3ZYrN54x-R80U2G-X2CGyCW3VZz4fbnFDZ5SqAXGDmgEr2nfXKxiFEujGXy_A7i2iCDh93E0XbPDJSRNZFNw~~&file_name=2011_241+%2b+242-30_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/9748/2011_241---242-30_2011_TT-BNNPTNT.pdf",
+      "sha256": "4e4bf859e271c0c67fe7b89858cc228dc3ab8a1d244d4d6bf25f3d2e3d727719",
+      "bytes": 261567,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "19323",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-btp-19323.htm",
+  "fetched_at": "2026-12-14T11:35:06.683584447Z",
+  "page_sha256": "c2a31c0f8b0cafc11cfb53b0554a42ebe3e5385f276a0b0a811c5d78f92f286e",
+  "attrs": {
+    "Công báo": "265 + 266 , 267 + 268 , 269 + 270",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/03/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "04/2016/TT-BTP",
+    "Trích yếu": "quy định một số nội dung về hoạt động thống kê của Ngành Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/265-266-19322.htm",
+  "cong_bao_title": "Công báo số 265 + 266 ngày 2016-03-31",
+  "files": [
+    {
+      "name": "04_2016_TT-BTP(13868).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQTikxjTTmMf1dKglA3eHKjpPwvZ7Hj_pbcmuFyV8x44fn2L5wM0Z1xP5yQ8Z7o-4&file_name=04_2016_TT-BTP(13868).pdf",
+      "path": "raw/congbao/19323/04_2016_TT-BTP-13868-.pdf",
+      "sha256": "2566a66e682045257561ee213135699ceadb7d866b5f22fa4a512d514fa236f8",
+      "bytes": 1317215,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "04_2016_TT-BTP(13871).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQTikxjTTmMf1dKglA3eHKhf0TtaJtBL9FxdKqDCbY2j_anKwUTZZ2fecRnLZ71LL&file_name=04_2016_TT-BTP(13871).pdf",
+      "path": "raw/congbao/19323/04_2016_TT-BTP-13871-.pdf",
+      "sha256": "1ff19245eab1d63d5d3a5dd8523dc99995e8959e7a28e478a8d812692579f7e7",
+      "bytes": 1212279,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "04_2016_TT-BTP(13873).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQTikxjTTmMf1dKglA3eHKshoYIhcCRN7yUbVBnQ70IvH80UAGwO_w1tb6V4-BNXQ&file_name=04_2016_TT-BTP(13873).pdf",
+      "path": "raw/congbao/19323/04_2016_TT-BTP-13873-.pdf",
+      "sha256": "bdec4ed0e3b7e6b72215b200e945410725c413efabccc3c4fd156970219ed00c",
+      "bytes": 1097009,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

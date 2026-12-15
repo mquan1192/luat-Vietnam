@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "6484",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2013-tt-bgtvt-6484.htm",
+  "fetched_at": "2026-12-14T13:26:25.275698258Z",
+  "page_sha256": "74c44456cf021346c3532c02efbd4c43aa38ac3345938b359c66883d6874457d",
+  "attrs": {
+    "Công báo": "417 + 418 , 419 + 420 , 421 + 422",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "11/2013/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về phân cấp và đóng tàu thủy cao tốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-6483.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2013-07-16",
+  "files": [
+    {
+      "name": "2013_417 + 418-11_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8g3Qu_6AaYlbq769ZWXUR8TiHhVHKOfbfx-turludP_V566vd6oGwN7mZc0tZj7VhS8cQGPJHJvtX7H80YA9iw~~&file_name=2013_417+%2b+418-11_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/6484/2013_417---418-11_2013_TT-BGTVT.pdf",
+      "sha256": "9847e20532b2eb2e86c648bfc0701d4d835f5b1482a8d80aed48360a88633f08",
+      "bytes": 1400275,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_419 + 420-11_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYytzR3OIhXvsRfvkMsimMPe582ixaiyTG-_6HeMxyzzoz7tfVJ_iqiieHumA9fQUiEJmIpHQZNxIBNYcEI-vKQ~~&file_name=2013_419+%2b+420-11_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/6484/2013_419---420-11_2013_TT-BGTVT.pdf",
+      "sha256": "db791caec3deea512ea4dad1c0554413d0f2c1d456239fe4c970128ce930af01",
+      "bytes": 1070082,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_421 + 422-11_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLvHq_08wXWwuXHyjvB_3mgKeaaOkcyiuevQu1Yzkra3eyyRgpo6CumFtg3tiGEJKSrddrZ2AAdg0ZPre3nUhJw~~&file_name=2013_421+%2b+422-11_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/6484/2013_421---422-11_2013_TT-BGTVT.pdf",
+      "sha256": "f2a2f4cb963186cfbd03d768a15887d85012b3e573419ccf725896090bf43509",
+      "bytes": 1121278,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

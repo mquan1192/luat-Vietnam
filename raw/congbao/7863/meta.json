@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7863",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-byt-7863.htm",
+  "fetched_at": "2026-12-14T12:03:00.920114192Z",
+  "page_sha256": "e75aa60877ad637280ffabfbbd8284ec57b5b382f617f65662b88a41a57232ca",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "09/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn điều kiện và phạm vi chuyên môn của cơ sở y tế điều trị bằng thuốc kháng HIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-7836.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2011-02-28",
+  "files": [
+    {
+      "name": "2011_109 + 110-09_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4908elGn5ITqgfifQR6W_dwtTfeBUoNRcX3SQBAJbj2DtpA3a6o2DKrcxs-KU07L&file_name=2011_109+%2b+110-09_2011_TT-BYT.pdf",
+      "path": "raw/congbao/7863/2011_109---110-09_2011_TT-BYT.pdf",
+      "sha256": "6ffc5f1fee8a55bb706eb75724013c165e6c096c5db1ab519a9eb1cdd2f4518e",
+      "bytes": 291265,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

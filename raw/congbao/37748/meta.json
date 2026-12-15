@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37748",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2022-tt-btttt-37748.htm",
+  "fetched_at": "2026-12-14T06:07:31.194499627Z",
+  "page_sha256": "609c3c6074fd48c4928bbbf57ccd2480d46a905345d8f0420cd4c0737820ce92",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2022",
+    "Ngày hiệu lực": "10/10/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "13/2022/TT-BTTTT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương đối với viên chức biên tập viên, phóng viên, biên dịch viên và đạo diễn truyền hình thuộc chuyên ngành thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-37746.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2022-09-10",
+  "files": [
+    {
+      "name": "2022_713 + 714_13-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReC3WOdQ0R3tuQiDDYM3b7amPRvIqqLE_lK2siAZbTec_H26Y5NC-QccR3KtfwJq9d2wzbPWWEWm-ieL3abvD8Q~~&file_name=2022_713+%2b+714_13-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_713 + 714_13-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReC3WOdQ0R3tuQiDDYM3b7XcFz3HEtdQ-o8q1R8_9uguSuZIp73SdbPF3PKJqbG1IGNrEZIrSC0PqeUJ1WVJ8nA~~&file_name=2022_713+%2b+714_13-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/37748/2022_713---714_13-2022-TT-BTTTT.doc",
+      "sha256": "7d29f9805812a9f9b25b09d32e0d24803eac2d2138e3fa578fff2e0162486287",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

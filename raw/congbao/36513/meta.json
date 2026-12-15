@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36513",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2021-tt-bgddt-36513.htm",
+  "fetched_at": "2026-12-14T06:26:38.996908963Z",
+  "page_sha256": "44d9806747767bc7963dd32623e19316aa9cbb9e42a63717ff9d12d66cd79af9",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2021",
+    "Ngày hiệu lực": "21/01/2022",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "35/2021/TT-BGDĐT",
+    "Trích yếu": "quy định việc biên soạn, lựa chọn, thẩm định, duyệt và sử dụng tài liệu giảng dạy, giáo trình giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-36512.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2022-01-19",
+  "files": [
+    {
+      "name": "2022_109 + 110_35-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGRmkJvTm9ZCMCOn6BDsmcMilaPyhNJCBHl3o1QtFO5XciF6TqBtaPKcVQCYXvnYcvqMd1AqBTzkcub7UTjfgmg~~&file_name=2022_109+%2b+110_35-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_109 + 110_35-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGRmkJvTm9ZCMCOn6BDsmcG9SOnoh0aB6YaQFcwlvnGmFG10GEmai-KooREjCePPRxvsnMfbi_53KX3juR_-mlw~~&file_name=2022_109+%2b+110_35-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/36513/2022_109---110_35-2021-TT-BGDĐT.doc",
+      "sha256": "fa0c09268ac4d335e6d000f3d5ceca60075ea85bc467ddb435103a57112aed68",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

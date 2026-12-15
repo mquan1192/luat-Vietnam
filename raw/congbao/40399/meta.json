@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40399",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2023-tt-ttcp-40399.htm",
+  "fetched_at": "2026-12-14T05:45:42.642914100Z",
+  "page_sha256": "32322863eb934d79ecc3303d588485f380468f968cb40eba5f6fa34ca770eec2",
+  "attrs": {
+    "Công báo": "1177 + 1178 , 1179 + 1180",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2023",
+    "Ngày hiệu lực": "18/12/2023",
+    "Người ký": "Lê Sỹ Bảy",
+    "Số, ký hiệu": "01/2023/TT-TTCP",
+    "Trích yếu": "hướng dẫn về vị trí việc làm công chức nghiệp vụ chuyên ngành Thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1177-1178-40398.htm",
+  "cong_bao_title": "Công báo số 1177 + 1178 ngày 2023-11-22",
+  "files": [
+    {
+      "name": "2023_1177 + 1178_01-2023-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRseqLbxQ3iIcluTv5v1tabZ7s76jn6mXy3cLBFSgAv7Qy0N3Y1KAR0veNVr4A6YnMK6mb_Ho_tbV0BOg3qYYy9A~~&file_name=2023_1177+%2b+1178_01-2023-TT-TTCP.pdf"
+    },
+    {
+      "name": "2023_1177 + 1178_01-2023-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRseqLbxQ3iIcluTv5v1tabXOGpvI3OrXntwClYMjqZnV7iQudMN6NmMpe1TE3VGF5pyIUWgoRht4UWeFHUbU5Ww~~&file_name=2023_1177+%2b+1178_01-2023-TT-TTCP.doc",
+      "path": "raw/congbao/40399/2023_1177---1178_01-2023-TT-TTCP.doc",
+      "sha256": "aacb57ab4487560261071d42cac10152c2ee9a9224e470592e28aa8b926aa3d9",
+      "bytes": 1343488,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_1179 + 1180_01-2023-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRseqLbxQ3iIcluTv5v1tabXUedvR5OttWduLlCfANxNrNcE6fpmiL17C816Cyy0j0k1VzK5gDgOf-nmm_MujBoA~~&file_name=2023_1179+%2b+1180_01-2023-TT-TTCP.pdf"
+    },
+    {
+      "name": "2023_1179 + 1180_01-2023-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRseqLbxQ3iIcluTv5v1tabUrhuh0DnUW41w7sk7M1MTvVEmjKSvjZem9_hi2Ox5YjYfgW9LlfYG-4uwgcmNYFrw~~&file_name=2023_1179+%2b+1180_01-2023-TT-TTCP.doc",
+      "path": "raw/congbao/40399/2023_1179---1180_01-2023-TT-TTCP.doc",
+      "sha256": "2a8bdaa3c1e12c630f481eb5ebfe41c5ceb259d64ed7f81b84b593e6bb3c0ab0",
+      "bytes": 1376256,
+      "content_type": "application/msword"
+    }
+  ]
+}

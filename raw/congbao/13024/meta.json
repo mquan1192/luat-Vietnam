@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13024",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-118-2014-tt-btc-13024.htm",
+  "fetched_at": "2026-12-14T12:51:05.178597674Z",
+  "page_sha256": "a662ec58d5db799d626d3b12c2d58e7b9123d4abc65c01ab9e5b51cbdcb56cd9",
+  "attrs": {
+    "Công báo": "867 + 868",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/08/2014",
+    "Ngày hiệu lực": "09/10/2014",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "118/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn việc chuyển giao quyền đại diện chủ sở hữu nhà nước tại Tổng công ty Đầu tư và Kinh doanh vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/867-868-13022.htm",
+  "cong_bao_title": "Công báo số 867 + 868 ngày 2014-09-22",
+  "files": [
+    {
+      "name": "2014_867 + 868-118_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2pyefIdAwJoYCpkflNLi-KPclWpII82l5Se55I_hb8yVZOMOiSBxCQHDhNLWQf3xKXwC14e_no8FRFt1uXm3Zg~~&file_name=2014_867+%2b+868-118_2014_TT-BTC.pdf",
+      "path": "raw/congbao/13024/2014_867---868-118_2014_TT-BTC.pdf",
+      "sha256": "bd155294c52a64b77020f6af7acf271b9014baecaa5c534a8120cc0fcc1e99ba",
+      "bytes": 463360,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

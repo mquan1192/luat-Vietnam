@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-07-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-7076.htm
 fetched_at: 2026-12-13T06:06:53.406370815+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
 ---
 
 # Văn bản hợp nhất số 08/VBHN-VPQH: hơp nhất Nghi quyết về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:53.406370815+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hơp nhất Nghi quyết về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20632",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2016-tt-btnmt-20632.htm",
+  "fetched_at": "2026-12-14T09:41:53.326396618Z",
+  "page_sha256": "6cd2c9f6a96681af852c40d1b7310c3e6f021aaf1ce0e7c70964a663a99c49ad",
+  "attrs": {
+    "Công báo": "883 + 884 , 885 + 886",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2016",
+    "Ngày hiệu lực": "01/09/2016",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "16/2016/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Long An."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-20631.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2016-08-25",
+  "files": [
+    {
+      "name": "16_2016_TT-BTNMT(15153).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoOYGaGozNk2tSmEZmfxsbVeWOetKAgAOpu4KFRKaX-I6-jOLXZWPIogwQpYA8Ogj&file_name=16_2016_TT-BTNMT(15153).pdf",
+      "path": "raw/congbao/20632/16_2016_TT-BTNMT-15153-.pdf",
+      "sha256": "a94342ff5ba7222b11fa27f741029d39455034daa569ce2e50bf45ee5712a343",
+      "bytes": 2083945,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "16_2016_TT-BTNMT(15162).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoOYGaGozNk2tSmEZmfxsbejhMPV6DePpa6wiipxrT4lSp-IW_txIcXEQ-CfBvoN2&file_name=16_2016_TT-BTNMT(15162).pdf",
+      "path": "raw/congbao/20632/16_2016_TT-BTNMT-15162-.pdf",
+      "sha256": "66622f796348c642971213e13ccea211a251cd668d987414dbf1ac762f0ae889",
+      "bytes": 4315460,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

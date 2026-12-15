@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27381",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2018-tt-bct-27381.htm",
+  "fetched_at": "2026-12-14T07:53:52.131373830Z",
+  "page_sha256": "7f02b9df4378938406682e39aff9890c82d27aeb1407c85b6ec23b52a69d868f",
+  "attrs": {
+    "Công báo": "965 + 966",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/09/2018",
+    "Ngày hiệu lực": "05/11/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "27/2018/TT-BCT",
+    "Trích yếu": "bãi bỏ quy định cấp giấy phép nhập khẩu tự động xe gắn máy phân khối lớn từ 175 cm3 trở lên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/965-966-27379.htm",
+  "cong_bao_title": "Công báo số 965 + 966 ngày 2018-10-09",
+  "files": [
+    {
+      "name": "2018_965 + 966_27-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwR3__Mfby-8io2oOyja3A9aCBknRmL1iQrB5ztJPCA0avcv4Jhvbwx4WAEVkuHCHrXf8pJwNSqVTxiw-M2UbGg~~&file_name=2018_965+%2b+966_27-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_965 + 966_27-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwR3__Mfby-8io2oOyja3A4fFaXUm90P8-fe1x4sKv2Dwa7TVzlin3xyGmDNQnSq6vZ4Art3Fu9gxOGYX8t27_A~~&file_name=2018_965+%2b+966_27-2018-TT-BCT.doc",
+      "path": "raw/congbao/27381/2018_965---966_27-2018-TT-BCT.doc",
+      "sha256": "e76bc22478a89c020ae0600f4467e40e75abe47a42a3844aa44c7d0670791e38",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

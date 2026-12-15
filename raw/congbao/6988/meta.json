@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6988",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2010-tt-bct-6988.htm",
+  "fetched_at": "2026-12-14T14:35:19.847067927Z",
+  "page_sha256": "dfcddfbbb13246755b36b4a748e91af761e814d75002b98e24bdabcf8392fbc6",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "14/02/2011",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "44/2010/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 109/2010/NĐ-CP ngày 04 tháng 11 năm 2010 của Chính phủ về kinh doanh xuất khẩu gạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-6987.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2011-01-16",
+  "files": [
+    {
+      "name": "2011_57 + 58-44_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9-97WETnoFKPIz0s6IdXD5bvSdP3cIj1DbC8gBwcdo8fVIB46cK_0DdCXvgAhKsy&file_name=2011_57+%2b+58-44_2010_TT-BCT.pdf",
+      "path": "raw/congbao/6988/2011_57---58-44_2010_TT-BCT.pdf",
+      "sha256": "80a0abce6724b73f57152a689c45393e72a61345f607fa78fe2b2632e3d22517",
+      "bytes": 307335,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

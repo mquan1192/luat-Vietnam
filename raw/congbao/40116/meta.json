@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40116",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2023-tt-vpcp-40116.htm",
+  "fetched_at": "2026-12-14T05:48:07.204502446Z",
+  "page_sha256": "d07b708d51ca476aa89e2eb0265e5d76fc6f1a54266d45b5528ac72e259330fd",
+  "attrs": {
+    "Công báo": "1027 + 1028",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/09/2023",
+    "Ngày hiệu lực": "25/10/2023",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "02/2023/TT-VPCP",
+    "Trích yếu": "ban hành hướng dẫn về vị trí việc làm công chức nghiệp vụ chuyên ngành lĩnh vực văn phòng trong các cơ quan, tổ chức hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1027-1028-40114.htm",
+  "cong_bao_title": "Công báo số 1027 + 1028 ngày 2023-09-27",
+  "files": [
+    {
+      "name": "2023_1027 + 1028_02-2023-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5p5GqT-ZCX1uiH0yfC44qV4_QJD_NBEjuqgWfw4Pl65BYmEWjWTrM7vM4p46HRZgMw5hZTO8fKRWiw7R6j0qzQ~~&file_name=2023_1027+%2b+1028_02-2023-TT-VPCP.pdf"
+    },
+    {
+      "name": "2023_1027 + 1028_02-2023-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5p5GqT-ZCX1uiH0yfC44qaV00PCN7mqOvxMGPWUE16whyK41iXe5_3cmYGPhie_uWfO7Owy3ZdemZHBNcwBccw~~&file_name=2023_1027+%2b+1028_02-2023-TT-VPCP.doc",
+      "path": "raw/congbao/40116/2023_1027---1028_02-2023-TT-VPCP.doc",
+      "sha256": "b349a189ceaa4411f85cd31bb34a2bea9e98b37da41e08d8717f00b378fc251d",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

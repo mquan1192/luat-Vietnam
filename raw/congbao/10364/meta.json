@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10364",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2012-tt-btnmt-10364.htm",
+  "fetched_at": "2026-12-14T12:08:00.831128756Z",
+  "page_sha256": "2b60f8c8379cb0986e7d7b16ceb28f78315b3726ccc617822aeacf9e301a4c55",
+  "attrs": {
+    "Công báo": "295 + 296",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2012",
+    "Ngày hiệu lực": "02/05/2012",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "01/2012/TT-BTNMT",
+    "Trích yếu": "quy định về lập, thẩm định, phê duyệt và kiểm tra, xác nhận việc thực hiện đề án bảo vệ môi trường chi tiết; lập và đăng ký đề án bảo vệ môi trường đơn giản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-15382.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2012-04-04",
+  "files": [
+    {
+      "name": "2012_295 + 296-01_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGcwuchzwA4N_Re3YAdgMcAPgn81wQv6sZT9P_nsEVXhnLet15XeT3maGtBbjv_ouE5to2unV_cVLDO7yVZFmzQ~~&file_name=2012_295+%2b+296-01_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/10364/2012_295---296-01_2012_TT-BTNMT.pdf",
+      "sha256": "b924134695d90f9f315d8288261c8a83431ea47a82967d62bfd994bf97a971d6",
+      "bytes": 729110,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31965",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2020-tt-btttt-31965.htm",
+  "fetched_at": "2026-12-14T07:01:58.829383178Z",
+  "page_sha256": "20301a3af23ee2a6913ab7a3a888d09385ef1d3722113f23361689109f947424",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2020",
+    "Ngày hiệu lực": "06/10/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "18/2020/TT-BTTTT",
+    "Trích yếu": "quy hoạch băng tần 2300 - 2400 MHz và băng tần 2500 - 2690 MHz cho hệ thống thông tin di động IMT của Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-31963.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2020-09-07",
+  "files": [
+    {
+      "name": "2020_853 + 854_18-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1yrhcIN5c17XmdKVNaCZs4IAkoQiTQ1xxmPLbaNrcdoAFkWde9mh1cITSR3ohAOTe4hFv8cBNmzGgZH_oJYv4w~~&file_name=2020_853+%2b+854_18-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_853 + 854_18-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1yrhcIN5c17XmdKVNaCZs4bnJ9sDcGAayXfOa33z_9Rk5rQELwtn0OR7r0D_5EkNs02FMuqxS3qnxGl67p-rqA~~&file_name=2020_853+%2b+854_18-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31965/2020_853---854_18-2020-TT-BTTTT.doc",
+      "sha256": "14db08c5f9f00351f3662ff5e3f33356e093f010c17e347159e9035d7b744881",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

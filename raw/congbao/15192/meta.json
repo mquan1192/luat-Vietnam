@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15192",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-bgtvt-15192.htm",
+  "fetched_at": "2026-12-14T09:13:18.479343141Z",
+  "page_sha256": "5f5556a175f6552bb4a29ee2f197ae5d1330259bbf5ba799e99a7376e18bd514",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/02/2012",
+    "Ngày hiệu lực": "14/04/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "04/2012/TT-BGTVT",
+    "Trích yếu": "quy định thủ tục cấp phép cho tàu biển nước ngoài vận tải nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-15188.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2012-03-31",
+  "files": [
+    {
+      "name": "2012_275 + 276-04_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmXO2Z03AM3Gc6Ox5ms0scUT5fBgepciINGZK2Ts2gDg04jJ2jX138HCoJyT3ac3YaOMNtA8SEF_D8Wpx1vmP4w~~&file_name=2012_275+%2b+276-04_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/15192/2012_275---276-04_2012_TT-BGTVT.pdf",
+      "sha256": "a620bed2a2ebe5b1abfa9fb987c4ff7a000b06fb8489d288bb1750c36bf4e36f",
+      "bytes": 275281,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

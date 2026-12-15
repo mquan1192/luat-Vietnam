@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12219",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-98-2014-tt-bqp-12219.htm",
+  "fetched_at": "2026-12-14T12:54:11.595109979Z",
+  "page_sha256": "055c0f8fd58a25a369b589c5239851a23cbbefbcd86ce1d702a8c5afd923883f",
+  "attrs": {
+    "Công báo": "745 + 746",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2014",
+    "Ngày hiệu lực": "07/09/2014",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "98/2014/TT-BQP",
+    "Trích yếu": "ban hành Quy chế Xuất bản trong Quân đội nhân dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/745-746-12208.htm",
+  "cong_bao_title": "Công báo số 745 + 746 ngày 2014-08-10",
+  "files": [
+    {
+      "name": "2014_745 + 746-98_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZM0YOGy54yvkyk5CyGj-SxhLKfwx8GgoR9ww7dUe5B9K8oU9WUswOaRTrL_vuPbN&file_name=2014_745+%2b+746-98_2014_TT-BQP.pdf",
+      "path": "raw/congbao/12219/2014_745---746-98_2014_TT-BQP.pdf",
+      "sha256": "4c072a34d3655838a06dddad9343aa86f13a8db9133d4f0cd4385ce3b984c093",
+      "bytes": 385395,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "10174",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2013-tt-btnmt-10174.htm",
+  "fetched_at": "2026-12-14T13:14:36.302554872Z",
+  "page_sha256": "c3d55e16f130e19af3c997da4241791ce53537557f551ea2fa614cec9f942169",
+  "attrs": {
+    "Công báo": "877 + 878 , 879 + 880",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2013",
+    "Ngày hiệu lực": "25/12/2013",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "40/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật công tác kiểm định, hiệu chuẩn phương tiện đo khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-10173.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2013-12-07",
+  "files": [
+    {
+      "name": "2013_877 + 878-40_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtnGgyXTYMNdbjd4isKYTYY0Ncr58cV_tblerK7LKttb1DxPi1o3QS15wSKYcmQtYbbRYVm3nKWI5k3gKsMc2uQ~~&file_name=2013_877+%2b+878-40_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/10174/2013_877---878-40_2013_TT-BTNMT.pdf",
+      "sha256": "4fc9a3f775cb37238e7e529efada9640bad431dfcc15fbc4b8af8d8b06ff0fd6",
+      "bytes": 1739288,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_879 + 880-40_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtnGgyXTYMNdbjd4isKYTYWHWJQJ2mf2Ig5lIRZMk8tsWafBgqIHGAy-J5Q4elRjOK2jg2VJcxUbwVyDJZiqaHw~~&file_name=2013_879+%2b+880-40_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/10174/2013_879---880-40_2013_TT-BTNMT.pdf",
+      "sha256": "f48e8ce7de2e14824db1a09aa4645ff9c2af73ef6b86b9df9adc8af1d538a94d",
+      "bytes": 671158,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

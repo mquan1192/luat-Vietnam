@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2238",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-143-2010-tt-btc-2238.htm",
+  "fetched_at": "2026-12-14T13:34:10.326225059Z",
+  "page_sha256": "5d066a96a67d25a75a10cee278e34fcb7ae4a48106b9207074c4071289333a1a",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/09/2010",
+    "Ngày hiệu lực": "06/11/2010",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "143/2010/TT-BTC",
+    "Trích yếu": "quy định sửa đổi, bổ sung Mục lục ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-3362.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2010-10-10",
+  "files": [
+    {
+      "name": "2010_585 + 586-143_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXTRP5qMY5tG7-AKCkcRo1s92PqgND8eLHOWP_NmYUEaA2-4dz0u0FqRDIju3X7nm&file_name=2010_585+%2b+586-143_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2238/2010_585---586-143_2010_TT-BTC.pdf",
+      "sha256": "54e6148087211789ee6e2ac8faca96275fce40109a702c7842a9e80beef689f2",
+      "bytes": 274936,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

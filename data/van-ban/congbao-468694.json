@@ -595,5 +595,13 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "142/2026/NĐ-CP",
+      "id": "congbao-469480"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

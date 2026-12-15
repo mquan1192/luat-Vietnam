@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2025-tt-ttcp-45809.htm",
+  "fetched_at": "2026-12-14T04:54:06.962798913Z",
+  "page_sha256": "dbf339b298fddb46cd56cef5a305373c0937968a60a9b947c5840f2293572f14",
+  "attrs": {
+    "Công báo": "1079 + 1080",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2025",
+    "Ngày hiệu lực": "30/07/2025",
+    "Người ký": "Lê Tiến Đạt",
+    "Số, ký hiệu": "03/2025/TT-TTCP",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn của Thanh tra tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1079-1080-45808.htm",
+  "cong_bao_title": "Công báo số 1079 + 1080 ngày 2025-08-21",
+  "files": [
+    {
+      "name": "2025_1079 + 1080_03-2025-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2foL1-gwnR9SgPeiZggMIo6OplrhdPe22S6xZo6Dp7lhiSF_MuQ0cyJ6vfZLWdVLT0g1POwftNYm3QFyThXrAg~~&file_name=2025_1079+%2b+1080_03-2025-TT-TTCP.pdf"
+    },
+    {
+      "name": "2025_1079 + 1080_03-2025-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2foL1-gwnR9SgPeiZggMImFHn-zprGgLgLMQSw7JfX0zz1PD386JwNofL2wWzCHgeEGPlzqjjGPgIN7LYXkAbQ~~&file_name=2025_1079+%2b+1080_03-2025-TT-TTCP.doc",
+      "path": "raw/congbao/45809/2025_1079---1080_03-2025-TT-TTCP.doc",
+      "sha256": "a6f942ec2ebb9627206fc465ce315e1334b9418bfa30e6fbc8b72f3e05c33450",
+      "bytes": 454656,
+      "content_type": "application/msword"
+    }
+  ]
+}

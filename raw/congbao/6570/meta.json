@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6570",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2010-tt-btttt-6570.htm",
+  "fetched_at": "2026-12-14T11:45:49.047262805Z",
+  "page_sha256": "4b3e59f3ae389490bffbcde25fc429b02d1c41689acbad68c650035400710bd6",
+  "attrs": {
+    "Công báo": "17+18",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2010",
+    "Ngày hiệu lực": "01/02/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "28/2010/TT-BTTTT",
+    "Trích yếu": "quy định nội dung giám sát thi công dự án ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1718-6568.htm",
+  "cong_bao_title": "Công báo số 17+18 ngày 2011-01-05",
+  "files": [
+    {
+      "name": "2011_17+18-28_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqFdoWc6olBwOnk5WS9hWHbCKUEummvInu4se1eiZ5uv9F1DqCtq7joU0hKekJAOh&file_name=2011_17%2b18-28_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/6570/2011_17-18-28_2010_TT-BTTTT.pdf",
+      "sha256": "cd868d033c7d6856b3f9c3216739920fa24e07f13d04c2c1905cd2af9a8b0e49",
+      "bytes": 1738476,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

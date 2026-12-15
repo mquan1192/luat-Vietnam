@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24821",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2017-tt-btc-24821.htm",
+  "fetched_at": "2026-12-14T08:33:58.059332494Z",
+  "page_sha256": "59957d63e0bd6f3c2dbecb5247e54eb399dea8bafb2f10902a51dd9494e47bf9",
+  "attrs": {
+    "Công báo": "757 + 758",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/09/2017",
+    "Ngày hiệu lực": "05/11/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "93/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Khoản 3, Khoản 4 Điều 12 Thông tư số 219/2013/TT-BTC ngày 31/12/2013 (đã được sửa đổi, bổ sung tại Thông tư số 119/2014/TT-BTC ngày 25/8/2014) và bãi bỏ Khoản 7 Điều 11 Thông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-24818.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2017-10-06",
+  "files": [
+    {
+      "name": "2017_757 + 758_93-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmUWAGhMzw57o4FyX3HZ2gvRB_MDXal2ywOzr9VF2csxdamkTPIlem7_3iuaWIse_F1CmZ2mPv91JswnRkG3UCw~~&file_name=2017_757+%2b+758_93-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_757 + 758_93-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmUWAGhMzw57o4FyX3HZ2grKWz2XGpsdU4AWRL_jd8gQNTNtdYWitjgkjb1t7W6WLmAxLlaPUqMiX7oH0w-FtPQ~~&file_name=2017_757+%2b+758_93-2017-TT-BTC.doc",
+      "path": "raw/congbao/24821/2017_757---758_93-2017-TT-BTC.doc",
+      "sha256": "a4eb00b5224f89ad7e458863c9e3dc242bbc2be71b26d818aaed51e7b3693628",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

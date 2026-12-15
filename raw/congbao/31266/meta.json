@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31266",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2020-tt-btc-31266.htm",
+  "fetched_at": "2026-12-14T07:08:26.856840855Z",
+  "page_sha256": "b7956b0c243758c0d6a097437c920e0788a06d118e3dfa5e432108c53f2941ab",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/04/2020",
+    "Ngày hiệu lực": "01/06/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "25/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 291/2016/TT-BTC ngày 15 tháng 11 năm 2016 quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định điều kiện hoạt động bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-31262.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2020-04-28",
+  "files": [
+    {
+      "name": "2020_565 + 566_25-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROJFfHCWoSlMkFViu3cLGtL-9ZUAwvTPEbAyRc31-coAYhgrPhkfLb6EbmWZhpQm0ZP30xmgcWtv4ETmt-ivp-w~~&file_name=2020_565+%2b+566_25-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_565 + 566_25-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROJFfHCWoSlMkFViu3cLGtHch_Kb-YB9huQ_bj_UWBsf_-hA2CeU70x0ehGit0McXaLugoFYR0y1PwsUj96XBkA~~&file_name=2020_565+%2b+566_25-2020-TT-BTC.doc",
+      "path": "raw/congbao/31266/2020_565---566_25-2020-TT-BTC.doc",
+      "sha256": "50c2f924661ca17e889a323459e26e39b1e3f0e9d2d4df7176643c3fa679a20e",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

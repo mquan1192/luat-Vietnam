@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470071",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2026-tt-bxd-470071.htm",
+  "fetched_at": "2026-12-14T04:20:32.882768140Z",
+  "page_sha256": "d32f883371740cb2ebf827603825fa2276b02f2fd490ee4ab7cb114fcf4b18ba",
+  "attrs": {
+    "Công báo": "436",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "58/2026/TT-BXD",
+    "Trích yếu": "Quy định về đăng kiểm tàu biển Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/436-47365.htm",
+  "cong_bao_title": "Công báo số 436 ngày 2026-07-25",
+  "files": [
+    {
+      "name": "2026_436_58/2026/TT-BXD.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BKiO5FY7hSA-NjyCXJrfE07PZbdJCW8xWyHVQUMwfFsQGxOLRoQD5eWV2uYtpc_pvA~~&file_name=2026_436_58%2f2026%2fTT-BXD.docx",
+      "path": "raw/congbao/470071/2026_436_58-2026-TT-BXD.docx",
+      "sha256": "ad095a4790447b40115169c07eda83bef78a5b3c78908cab99c2c320c870b3f0",
+      "bytes": 687665,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_436_58/2026/TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BA_MYhnrc8Huwjy0299Mh90l3Cj9zYhLPz5yGs5RyhdgF3uL0DvzS6un3Pv6-Fq1lw~~&file_name=2026_436_58%2f2026%2fTT-BXD.pdf"
+    }
+  ]
+}

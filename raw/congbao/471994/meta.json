@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "471994",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-73-2026-tt-bct-471994.htm",
+  "fetched_at": "2026-12-14T04:09:10.656615102Z",
+  "page_sha256": "48e4264250f3b5c56f85ad240aa5276a9b0b1048feeaa238eddeca9f013aa514",
+  "attrs": {
+    "Công báo": "595",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/11/2026",
+    "Ngày hiệu lực": "15/05/2027",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "73/2026/TT-BCT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-47623.htm",
+  "cong_bao_title": "Công báo số 595 ngày 2026-12-07",
+  "files": [
+    {
+      "name": "2026_595_73/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw7tUlP_H81MJqcWMawNx9OBI2gQBnViIAr7PLF5vauN_MWozyAp5RT0y_MkFUSZZmEC3IBqdusmconOvLxxV8MA~~&file_name=2026_595_73%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/471994/2026_595_73-2026-TT-BCT.docx",
+      "sha256": "77d3a992aebdbf64f368664079f47eab77cb7986a65b7167be6ed7a5309090e2",
+      "bytes": 136415,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_595_73/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw7tUlP_H81MJqcWMawNx9OB92bDKnKIyCzfrjEbq6yn2SBg6KjDc9Mdis6mT44tH1AuF41CH_mH34kjBsYVZmBQ~~&file_name=2026_595_73%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

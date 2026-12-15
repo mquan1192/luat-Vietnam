@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3033",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-70-2014-qd-ttg-3033.htm",
+  "fetched_at": "2026-12-14T09:04:51.740094500Z",
+  "page_sha256": "2a5d7747540b9ba9b8e1741c977610d25459dbfa9d7f7de29c1913ee1cd2f333",
+  "attrs": {
+    "Công báo": "1075+1076",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/12/2014",
+    "Ngày hiệu lực": "30/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "70/2014/QĐ-TTg",
+    "Trích yếu": "ban hành Điều lệ trường đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10751076-15130.htm",
+  "cong_bao_title": "Công báo số 1075+1076 ngày 2014-12-21",
+  "files": [
+    {
+      "name": "2014_1075+1076-70_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX5SaYPKUlu0RVKAp2ovwEgPjL9FJlPtZ516wVqP-T_IzUHOh-6gjym3CuohkZrnfV0bXupn5j3Y9JfSnC89Hkg~~&file_name=2014_1075%2b1076-70_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3033/2014_1075-1076-70_2014_QĐ-TTg.pdf",
+      "sha256": "06910cf2a9d4ca38626f07a11fd6c43c2cd69d76df4e4320aee5cc6fff3f7776",
+      "bytes": 635034,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

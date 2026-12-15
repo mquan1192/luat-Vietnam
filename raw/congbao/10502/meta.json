@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10502",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2011-tt-btc-10502.htm",
+  "fetched_at": "2026-12-14T11:27:48.691028962Z",
+  "page_sha256": "5c2363c127e4ac4a625e65d0b587ab1438d3c3b441596ca6d9835cbbbc8f40b9",
+  "attrs": {
+    "Công báo": "337 + 338",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "59/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện cơ chế quản lý tài chính và biên chế đối với Tổng cục Thuế và Tổng cục Hải quan giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/337-338-10495.htm",
+  "cong_bao_title": "Công báo số 337 + 338 ngày 2011-05-25",
+  "files": [
+    {
+      "name": "2011_337 + 338-59_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR306V77Nh3ygA9EFQ9F3TVOYjsCAlQ4NYzFf3XiW6wM3Xdo1NR39uXBLRodkmLshv&file_name=2011_337+%2b+338-59_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10502/2011_337---338-59_2011_TT-BTC.pdf",
+      "sha256": "426e402873f7c6180d76f36c607cb1ae70eb330360ab132babf6a9bf0c7a7196",
+      "bytes": 303053,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

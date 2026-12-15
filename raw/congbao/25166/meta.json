@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25166",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2017-tt-bnnptnt-25166.htm",
+  "fetched_at": "2026-12-14T08:29:01.733068533Z",
+  "page_sha256": "cfaa31537c968da98d98cd1a9367d4850c0759b4429a4312066dce5056f4f5c8",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "02/01/2018",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "25/2017/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn quản lý chương trình, dự án, nhiệm vụ khuyến nông Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-25164.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2017-12-09",
+  "files": [
+    {
+      "name": "2017_907 + 908_25-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9BSj468f3JALRZIglgNQWdQxKzQLADwU-W6pu8Db3CmkaNHiIyOxAEx3dJZnx4jVRlHsGg1i_PHenSEAW255bw~~&file_name=2017_907+%2b+908_25-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_907 + 908_25-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9BSj468f3JALRZIglgNQWcka3WP0fCmErSFsalL_SjPIxCA9kTQuqnlZ7dFr7xLVkZdPizAiSQPUwi8RRDu_Zw~~&file_name=2017_907+%2b+908_25-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/25166/2017_907---908_25-2017-TT-BNNPTNT.doc",
+      "sha256": "4f4cdca9b284631c69ed995530c749e9ed202282eee0fbe5d44e39d72024f6b0",
+      "bytes": 1572864,
+      "content_type": "application/msword"
+    }
+  ]
+}

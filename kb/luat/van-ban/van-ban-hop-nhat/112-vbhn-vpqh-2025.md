@@ -7,6 +7,7 @@ ngay_ban_hanh: 2025-08-27
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-112-vbhn-vpqh-46045.htm
 fetched_at: 2026-12-13T05:45:14.760558569+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 112/VBHN-VPQH: hợp nhất Luật Tố cáo.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:45:14.760558569+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Đức - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Tố cáo. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

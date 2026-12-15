@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20559",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2016-tt-bnnptnt-20559.htm",
+  "fetched_at": "2026-12-14T09:41:00.559472837Z",
+  "page_sha256": "f20f2d267119d1d286577ccfb2a4f5a5a0e3463bfc13e9313439633ddfea5634",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/07/2016",
+    "Ngày hiệu lực": "10/09/2016",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "28/2016/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung giống cây trồng được phép sản xuất, kinh doanh ở Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-20556.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2016-08-12",
+  "files": [
+    {
+      "name": "28_2016_TT-BNNPTNT(15083).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH4cjL3CtwLCUmyI0ThnolrrQUSthf6s1HmTnLstq5MOXmU_uaS66Zv-ixmOiBMVH&file_name=28_2016_TT-BNNPTNT(15083).pdf",
+      "path": "raw/congbao/20559/28_2016_TT-BNNPTNT-15083-.pdf",
+      "sha256": "54bb64c0d9c3d76bf317ab3b0455021df38e468027cb1def24ca4380a78601a5",
+      "bytes": 334021,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

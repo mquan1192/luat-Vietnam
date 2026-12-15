@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "272",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-911-qd-ttg-272.htm",
+  "fetched_at": "2026-12-14T12:55:37.443164481Z",
+  "page_sha256": "2fcb9351fcfb1b24c6ed42fc946038bc90bf0c69f91dbd99b5b376f98b59af7c",
+  "attrs": {
+    "Công báo": "374 + 375",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/06/2010",
+    "Ngày hiệu lực": "17/06/2010",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "911/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án Đào tạo giảng viên có trình độ tiến sĩ cho các trường đại học, cao đẳng giai đoạn 2010 -2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/374-375-250.htm",
+  "cong_bao_title": "Công báo số 374 + 375 ngày 2010-07-01",
+  "files": [
+    {
+      "name": "2010_374 + 375-911_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaKPf4_kxBfK0SKP01Nwotf1H2z_C56ndw_CSexx4lmuq65NkENGSHE3UxbgB3NWT&file_name=2010_374+%2b+375-911_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/272/2010_374---375-911_QĐ-TTg.pdf",
+      "sha256": "854891db14c9cac47f2a0083d12a83f7af5edc29f0d223f8a33a2a05d0505be0",
+      "bytes": 290776,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

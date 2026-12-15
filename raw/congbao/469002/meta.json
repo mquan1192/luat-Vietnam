@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469002",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2026-tt-ktnn-469002.htm",
+  "fetched_at": "2026-12-14T04:35:56.079740340Z",
+  "page_sha256": "cd5baf79b12d164565cf2caa0d27b5f0e73f0bcfb47b41d6166a3e0ee8ebad0a",
+  "attrs": {
+    "Công báo": "144",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/02/2026",
+    "Ngày hiệu lực": "30/03/2026",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "04/2026/TT-KTNN",
+    "Trích yếu": "Ban hành Hệ thống chuẩn mực kiểm toán nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/144-47043.htm",
+  "cong_bao_title": "Công báo số 144 ngày 2026-03-11",
+  "files": [
+    {
+      "name": "2026_144_04/2026/TT-KTNN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDdqyAcupc69GRHaVM8AVnebHzP2DiEjKgjryQkZPd0vjNxgGFpc5ck6AsFXqp-DMVT6XgPY3C4ClpxQz213E_Q~~&file_name=2026_144_04%2f2026%2fTT-KTNN.docx",
+      "path": "raw/congbao/469002/2026_144_04-2026-TT-KTNN.docx",
+      "sha256": "7c81bbc3ffcc39f2cc98aa9fa2ac7cef5a1e795a2930d507492f850486393148",
+      "bytes": 1134209,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_144_04/2026/TT-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDdqyAcupc69GRHaVM8AVnZfdGsqHIs_u-_aW7P4Zf6aWw2SrQ22ZLgm7mUA3RSqMUUuDwvWiilyplYV4b0dElA~~&file_name=2026_144_04%2f2026%2fTT-KTNN.pdf"
+    }
+  ]
+}

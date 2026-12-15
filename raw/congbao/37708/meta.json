@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37708",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2022-tt-bnnptnt-37708.htm",
+  "fetched_at": "2026-12-14T06:08:02.166489915Z",
+  "page_sha256": "4413aa75b76059341b7795d076e82643c9e5a4bacc186a2320c08f3a593475fd",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/08/2022",
+    "Ngày hiệu lực": "06/10/2022",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "07/2022/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư, Thông tư liên tịch quy định về mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương viên chức chuyên ngành nông nghiệp và phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-37706.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2022-08-26",
+  "files": [
+    {
+      "name": "2022_701 + 702_07-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA7ArYAmIz9_MXJZqOfks7vLwXEKgSRwnXpajAKIwT6TdnCbTdJQdvSRATwb4WwMgJcvh_1wRRFu5YDzYDHxPFQ~~&file_name=2022_701+%2b+702_07-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_701 + 702_07-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA7ArYAmIz9_MXJZqOfks7gp5I-JusGav-wu-hGeqOfo_72iyTD0zsXLsTwJJZjaQn5XHJWdidQPLsBnf97GNgg~~&file_name=2022_701+%2b+702_07-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/37708/2022_701---702_07-2022-TT-BNNPTNT.doc",
+      "sha256": "31dbfbf1f51cd489d0f9ae05ce83f846d6a710b61e15e7811d313135a2bbc36f",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

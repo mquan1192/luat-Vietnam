@@ -4478,5 +4478,16 @@
         "- L: chiều dài (chiều rộng hoặc đường kính) lớn nhất."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "17/2003/QH11",
+      "id": "vanban-80047"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

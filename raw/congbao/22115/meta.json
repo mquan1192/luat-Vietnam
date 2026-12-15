@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22115",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-297-2016-tt-btc-22115.htm",
+  "fetched_at": "2026-12-14T09:28:14.135980095Z",
+  "page_sha256": "59ff4ea3873a652a11f1de357a3ef1bbd70c02d2ea13873d5099015059ed82a3",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "297/2016/TT-BTC",
+    "Trích yếu": "về cấp, quản lý và sử dụng Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-22112.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2017-02-01",
+  "files": [
+    {
+      "name": "297_2016_TT-BTC(16661).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR651tQegMloDUlnY4c-YFBSppZVO_ij8g3a2rpK-Sxb3sfORviPUW6LdwySiFrmvC&file_name=297_2016_TT-BTC(16661).pdf",
+      "path": "raw/congbao/22115/297_2016_TT-BTC-16661-.pdf",
+      "sha256": "9f5072b699c9ca811041185b64db260e47a0fd5fe296e170e32daca5cfb2e31e",
+      "bytes": 705974,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

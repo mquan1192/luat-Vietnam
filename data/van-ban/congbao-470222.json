@@ -1051,5 +1051,16 @@
         "2. Khả năng khôi phục dữ liệu giao dịch đến thời điểm trước khi xảy ra sự cố không quá 15 phút."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "36/2005/QH11",
+      "id": "vanban-14765"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

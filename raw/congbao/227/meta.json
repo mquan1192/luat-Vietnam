@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "227",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1746-qd-ttg-227.htm",
+  "fetched_at": "2026-12-14T13:12:35.322722171Z",
+  "page_sha256": "559f7dec724dba17d988220033f85517cdf779c73187a913b7cf531976bf40bc",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/11/2012",
+    "Ngày hiệu lực": "16/11/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1746/QĐ-TTg",
+    "Trích yếu": "chuyển quyền đại diện chủ sở hữu nhà nước tại Tổng công ty Bưu chính Việt Nam từ Tập đoàn Bưu chính Viễn thông Việt Nam về Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-17271.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2012-12-01",
+  "files": [
+    {
+      "name": "2012_721 + 722-1746_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5vWP21KDS0xZ-G3sAsOfQiHp6-42N59adm9weiP_JuTwgijUT6Xv8vEFFY-IK7Pv&file_name=2012_721+%2b+722-1746_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/227/2012_721---722-1746_QĐ-TTg.pdf",
+      "sha256": "4cf682e90b5db48f1837c4ee891fdb314faebfc26f7df7110c8db86adf01dbdd",
+      "bytes": 270892,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17805",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-51-2015-qd-ttg-17805.htm",
+  "fetched_at": "2026-12-14T08:34:54.586719253Z",
+  "page_sha256": "2fed28294dd31ebe8ef27392dc1aab2101701a0c0f7c482dc3077222f97fa1a7",
+  "attrs": {
+    "Công báo": "1065+1066",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/10/2015",
+    "Ngày hiệu lực": "01/12/2015",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "51/2015/QĐ-TTg",
+    "Trích yếu": "về quy định tổ chức tìm kiếm, cứu nạn giao thông đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10651066-17802.htm",
+  "cong_bao_title": "Công báo số 1065+1066 ngày 2015-10-27",
+  "files": [
+    {
+      "name": "2015_1065+1066-51_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxMFO6eAifWmutpkOBiurdKseaU0CgMwlqujevbCXnX6-wR7uuezLHjByHSqDjBMpSdwHZ2-aHNxKTmvKTGx6Og~~&file_name=2015_1065%2b1066-51_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/17805/2015_1065-1066-51_2015_QĐ-TTg.pdf",
+      "sha256": "39f751515974bc97026c7221171062f055e6ba918f2604e02f639b432a3c8df8",
+      "bytes": 392031,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

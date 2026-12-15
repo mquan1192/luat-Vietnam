@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "923",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2012-tt-bkhcn-923.htm",
+  "fetched_at": "2026-12-14T09:16:48.101307350Z",
+  "page_sha256": "b266d3c80b395ffa23fc2bf0e6d07ab23f3c49195a0749cc5b09aeddf13051c2",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2012",
+    "Ngày hiệu lực": "27/01/2013",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "28/2012/TT-BKHCN",
+    "Trích yếu": "quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-920.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2013-01-22",
+  "files": [
+    {
+      "name": "2013_39 + 40-28_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDKrRNjtMkwCmu5o5vpmlkT5Jq1WUvYkZAnI5rekpyLAVZBYlHYdEPuT2RMnh6n6P&file_name=2013_39+%2b+40-28_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/923/2013_39---40-28_2012_TT-BKHCN.pdf",
+      "sha256": "503390e0ee4f41b0ae9ff5726bce6d4c1fffd166b968ef97504e0e63c826f556",
+      "bytes": 1208461,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

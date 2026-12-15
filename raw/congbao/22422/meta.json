@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22422",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2016-tt-bgtvt-22422.htm",
+  "fetched_at": "2026-12-14T09:13:13.318797752Z",
+  "page_sha256": "62e96b4d2904eb26b387300832ac11939dfb34ab2cef70ef2e4a639a2f62f87d",
+  "attrs": {
+    "Công báo": "189 + 190",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "50/2016/TT-BGTVT",
+    "Trích yếu": "quy định thủ tục cấp Giấy phép vận tải biển nội địa cho tàu biển nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/189-190-22416.htm",
+  "cong_bao_title": "Công báo số 189 + 190 ngày 2017-03-16",
+  "files": [
+    {
+      "name": "50_2016_TT-BGTVT(16942).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSFq8sP38h-NCM6fYdmZ4-M-zC6TpTy9dH4rULtRzar15Qsg5UjRj8943N9WG8Ihm&file_name=50_2016_TT-BGTVT(16942).pdf",
+      "path": "raw/congbao/22422/50_2016_TT-BGTVT-16942-.pdf",
+      "sha256": "72a2b43a3a02ea2be752e658b1f1d393b2fecace42046f5ff4224c8520177f92",
+      "bytes": 343305,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

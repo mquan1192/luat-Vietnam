@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "526",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-87-2010-tt-btc-526.htm",
+  "fetched_at": "2026-12-14T13:15:56.119253842Z",
+  "page_sha256": "626e369dd689e0d3ec3cfbb391e8373ef0e98aa84c5b4fecefd361c8a7d97e19",
+  "attrs": {
+    "Công báo": "394 + 395",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2010",
+    "Ngày hiệu lực": "01/08/2010",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "87/2010/TT-BTC",
+    "Trích yếu": "quy định việc quản lý và xử lý tài sản của các dự án sử dụng vốn nhà nước khi dự án kết thúc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/394-395-510.htm",
+  "cong_bao_title": "Công báo số 394 + 395 ngày 2010-07-14",
+  "files": [
+    {
+      "name": "2010_394 + 395-87_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD9BzgdJDeGXANX104dhlYJ8VIBh0BKnZXY93GBG7h5WDJ8LsRb2iLtlS5xFRq60_&file_name=2010_394+%2b+395-87_2010_TT-BTC.pdf",
+      "path": "raw/congbao/526/2010_394---395-87_2010_TT-BTC.pdf",
+      "sha256": "a3dd9f1237dd7ce0eaf7455a1fa798658b90183779636a9bff60004cb9ca7b14",
+      "bytes": 414157,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

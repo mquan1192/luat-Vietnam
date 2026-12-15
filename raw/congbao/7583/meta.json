@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7583",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-110-2013-tt-btc-7583.htm",
+  "fetched_at": "2026-12-14T08:44:24.177251041Z",
+  "page_sha256": "9b0cc19c191ef4c9753f436461fcc38d47872309f47887bdfe678cc2b418f8d5",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "110/2013/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước bảo đảm thực hiện nhiệm vụ chuyên môn thuộc công tác bảo vệ bí mật nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-7580.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2013-09-03",
+  "files": [
+    {
+      "name": "2013_519 + 520-110_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRppgZ5WxV0pZaiaX8FhzECQMRZA3VG0pOb_qzzATRUVuBEHYn4u_CD0SyBGv79Pbm&file_name=2013_519+%2b+520-110_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7583/2013_519---520-110_2013_TT-BTC.pdf",
+      "sha256": "f577750cc0f0f33aeebb9519c9335d2138431809a28f85baa4c9f023062007f4",
+      "bytes": 371865,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

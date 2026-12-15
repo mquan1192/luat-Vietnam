@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20353",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-32-vbhn-nhnn-20353.htm",
+  "fetched_at": "2026-12-14T09:47:33.783820432Z",
+  "page_sha256": "56a04edb792d54a4d50b18a5ec28247728e157008479cba1ec820086bef7dbf0",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "08/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "32/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Thông tư hướng dẫn hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-20350.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2016-07-30",
+  "files": [
+    {
+      "name": "32_VBHN-NHNN(14913).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhXMslDD6AmkRhDHCbK0PgPydQHQrTJoxXFOvBopb8vNZzSSKwttSWlpmNjXeoTso&file_name=32_VBHN-NHNN(14913).pdf",
+      "path": "raw/congbao/20353/32_VBHN-NHNN-14913-.pdf",
+      "sha256": "88db5322c42437e7349e41ece88b95f83b01fc56206149bb0e45c62f376418dc",
+      "bytes": 994590,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

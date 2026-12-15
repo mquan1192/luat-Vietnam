@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10314",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2014-tt-bgddt-10314.htm",
+  "fetched_at": "2026-12-14T12:59:00.437023202Z",
+  "page_sha256": "076b8ce727b658c55fe63bcaf9ccde98b267ca4595ad342bdab9dff019469baa",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "16/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế hoạt động của trường thực hành sư phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-10311.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2014-06-03",
+  "files": [
+    {
+      "name": "2014_559 + 560-16_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGH1MCuICSeAnnxzFiJ5oUrp3iPbFgbEa0oe7UQ1x7nIskcC0UsVvnAgnmk2injM5J4cTelkM72-V_-jU1HJztA~~&file_name=2014_559+%2b+560-16_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/10314/2014_559---560-16_2014_TT-BGDĐT.pdf",
+      "sha256": "37d013f0d406313e405633b9068b05fd5c8043efabcc448695e4b541aaa6bff2",
+      "bytes": 357888,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

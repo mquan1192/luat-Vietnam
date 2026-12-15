@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "813",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2012-tt-bct-813.htm",
+  "fetched_at": "2026-12-14T13:34:48.677652849Z",
+  "page_sha256": "f00b7bf03de5e8c0a8c19339548f8320fecde136f0a9b41e97f1bb83931df9e4",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "20/02/2013",
+    "Người ký": "NGUYỄN NAM HẢI",
+    "Số, ký hiệu": "45/2012/TT-BCT",
+    "Trích yếu": "quy định về hoạt động kiểm tra chất lượng, an toàn thực phẩm trong quá trình sản xuất thực phẩm thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-788.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2013-01-19",
+  "files": [
+    {
+      "name": "2013_29 + 30-45_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFWY7YKNExbeuAoCpH11FYvKcfvG4aFtIpLGxDZPeo8Yyr8ybnjQ088nC3x7GmCGW&file_name=2013_29+%2b+30-45_2012_TT-BCT.pdf",
+      "path": "raw/congbao/813/2013_29---30-45_2012_TT-BCT.pdf",
+      "sha256": "3ffb37bf513651c92c2bd83b0990036d48a8cb2271a20906e75b9cde48566c66",
+      "bytes": 374930,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

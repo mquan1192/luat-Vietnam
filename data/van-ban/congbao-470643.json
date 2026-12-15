@@ -1570,5 +1570,16 @@
         "| Nơi nhận: - Các cơ quan có tên tại Điều 3; - Hội đồng thẩm định/đơn vị được giao nhiệm vụ thẩm định; - Các cơ quan liên quan khác; - Lưu: ……… | ĐẠI DIỆN CƠ QUAN (Ký, ghi rõ họ tên, chức vụ và đóng dấu) Tên người đại diện |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "64/2020/QH14",
+      "id": "congbao-31685"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4783",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-70-2011-tt-bgtvt-4783.htm",
+  "fetched_at": "2026-12-14T09:01:03.840711754Z",
+  "page_sha256": "8271ca2d430acb14e8bffcda6cda81b66bf72debd45e42bff03fb2f7c69e8a9b",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "30/06/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "70/2011/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia \"Quy phạm về ngăn ngừa ô nhiễm do phương tiện thủy nội địa\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-15013.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2012-03-12",
+  "files": [
+    {
+      "name": "2012_251 + 252-70_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJykjaBbgrWKXM_W5ZYMxn8T8qgIHUewdqhjsYvaxrihOBsfdM_7yRp_Iurd7B2phkkvia3CmjOyajIUi3JrQ2Q~~&file_name=2012_251+%2b+252-70_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/4783/2012_251---252-70_2011_TT-BGTVT.pdf",
+      "sha256": "e6fa0632f228570a155df6b7431efca3172a47be8713c5ec11d74cf7f6f6703a",
+      "bytes": 534465,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

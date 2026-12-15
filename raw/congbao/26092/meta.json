@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26092",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2018-tt-btc-26092.htm",
+  "fetched_at": "2026-12-14T08:19:52.179757741Z",
+  "page_sha256": "2a8ee46a27b63c2f91a0acf796335b7a1198809c89605841addd3e40963d1325",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/01/2018",
+    "Ngày hiệu lực": "19/03/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "12/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn một số nội dung về giám sát tài chính, đánh giá hiệu quả đầu tư vốn nhà nước tại tổ chức tín dụng do Nhà nước nắm giữ 100% vốn điều lệ và tổ chức tín dụng do Nhà nước nắm giữ trên 50% vốn điều lệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-26091.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2018-03-20",
+  "files": [
+    {
+      "name": "2018_457 + 458_12-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-fwI4eqPsMlc3uT4GfIxK4qsrucWZoDN1rZ6GmsASUgHLjfcF4r3eyGIf7JvRgbS2PHCoePP88qMU33_iiqcPQ~~&file_name=2018_457+%2b+458_12-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_457 + 458_12-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-fwI4eqPsMlc3uT4GfIxK_wDgmz9PLaZ_P3haXPvi8nOxRm15GNHEySOV54NnB7Cd-3rhl-mQG7vKsNYPzGthQ~~&file_name=2018_457+%2b+458_12-2018-TT-BTC.doc",
+      "path": "raw/congbao/26092/2018_457---458_12-2018-TT-BTC.doc",
+      "sha256": "e564cbf65d90d95e10b7bfdaf6bea57b8f915f5d1ff3bb535e093d8fb394aa0d",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10895",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2011-tt-bnnptnt-10895.htm",
+  "fetched_at": "2026-12-14T09:49:21.680417591Z",
+  "page_sha256": "a5058008fb6fae16e9695f480f2907eecf0128c26bca29a6d67e25cb4b61d140",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2011",
+    "Ngày hiệu lực": "04/07/2011",
+    "Người ký": "HỨA ĐỨC NHỊ",
+    "Số, ký hiệu": "35/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn thực hiện khai thác, tận thu gỗ và lâm sản ngoài gỗ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-10890.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2011-06-12",
+  "files": [
+    {
+      "name": "2011_363 + 364-35_20li_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2HqOMG0mLtHMULsWA6-3dGlxsSRpzh8iLWmoghD9qQZnI6z7A8lP5N7tuyNGGKE7xKKaTbqfzOQU1BjDjGdtpQ~~&file_name=2011_363+%2b+364-35_20li_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10895/2011_363---364-35_20li_TT-BNNPTNT.pdf",
+      "sha256": "0b375d4da1feaa3ff3e4d601c7b3e6d7fec501eea1a045fb9f14705e1a5c5a12",
+      "bytes": 463856,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

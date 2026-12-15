@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2018-tt-btc-26100.htm",
+  "fetched_at": "2026-12-14T08:19:08.156032310Z",
+  "page_sha256": "7fb35b6dce852566649c09291a74a8ce77651f2b1052cada49001063bcc3e164",
+  "attrs": {
+    "Công báo": "461 + 462",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/02/2018",
+    "Ngày hiệu lực": "26/03/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "16/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều về chế độ tài chính đối với tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-26097.htm",
+  "cong_bao_title": "Công báo số 461 + 462 ngày 2018-03-21",
+  "files": [
+    {
+      "name": "2018_461 + 462_16-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVnZi8BTOptPOGffq76O5sp25SP8NXF7R3vxZs260xMcXu5yE1utIqeQ7S54YdOpakNzjoH8qJF48k9nMlU248w~~&file_name=2018_461+%2b+462_16-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_461 + 462_16-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVnZi8BTOptPOGffq76O5sogmf-h1atkDun9zHkizRuQQ5rR7z8C3jG9902Q7gcRTBYpeg7mDABmGOoizcBsVVg~~&file_name=2018_461+%2b+462_16-2018-TT-BTC.doc",
+      "path": "raw/congbao/26100/2018_461---462_16-2018-TT-BTC.doc",
+      "sha256": "8c57412ed72544e7d3e6a760cbdd04840371989ba6eb06381d16aec61bfe1b31",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

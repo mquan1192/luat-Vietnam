@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30037",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2019-tt-bca-30037.htm",
+  "fetched_at": "2026-12-14T07:23:09.238483559Z",
+  "page_sha256": "c5c05ebd5eca67275760cc4d996bcc6abf82f83f9160d604287df69b3c5211ab",
+  "attrs": {
+    "Công báo": "931 + 932",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2019",
+    "Ngày hiệu lực": "18/12/2019",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "52/2019/TT-BCA",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia đối với “Hệ thống phòng cháy và chữa cháy cho kho chứa, cảng xuất, nhập và trạm phân phối khí đốt”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/931-932-30034.htm",
+  "cong_bao_title": "Công báo số 931 + 932 ngày 2019-12-07",
+  "files": [
+    {
+      "name": "2019_931 + 932_52-2019-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzuJq9SJzRXqnfPoXAwx75C_yJ10NcAyd5rz1lkh2Odj-YIzgrGwy87kOwBePMJJqbsx8vYd2MIhh8fgfGD59Fg~~&file_name=2019_931+%2b+932_52-2019-TT-BCA.pdf"
+    },
+    {
+      "name": "2019_931 + 932_52-2019-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzuJq9SJzRXqnfPoXAwx75L-pJ6ZAfNANF6BUIJ4D-zrxh6LJ3dDAL6V04CBBywXOzGWI6LyREWbhy6VVs1l4hg~~&file_name=2019_931+%2b+932_52-2019-TT-BCA.doc",
+      "path": "raw/congbao/30037/2019_931---932_52-2019-TT-BCA.doc",
+      "sha256": "2b9b1e0d59b1125b5a4b52a010a99be4b57ef3d423a77a22a35418618c29afb2",
+      "bytes": 1343488,
+      "content_type": "application/msword"
+    }
+  ]
+}

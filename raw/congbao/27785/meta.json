@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27785",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2018-tt-ubdt-27785.htm",
+  "fetched_at": "2026-12-14T07:49:15.640391457Z",
+  "page_sha256": "abd5537d6def16fb3a3cb9213ce1897a9d31fc25d6595ab66294d7d4a5a3abd4",
+  "attrs": {
+    "Công báo": "1131 + 1132",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "ĐỖ VĂN CHIẾN",
+    "Số, ký hiệu": "02/2018/TT-UBDT",
+    "Trích yếu": "quy định chế độ báo cáo thống kê công tác dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1131-1132-27784.htm",
+  "cong_bao_title": "Công báo số 1131 + 1132 ngày 2018-12-21",
+  "files": [
+    {
+      "name": "2018_1131 + 1132_02-2018-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlUqX4j2gP_KDrNrsKmJpTwW8dVIQOQ2f-UUjp-_08Sd65AfS9wapLs2v_NN7IubpZLcEKr4EeQwxEeRLkGFXOA~~&file_name=2018_1131+%2b+1132_02-2018-TT-UBDT.pdf"
+    },
+    {
+      "name": "2018_1131 + 1132_02-2018-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlUqX4j2gP_KDrNrsKmJpT19Esp4PCHR_CmsHWJvUw6y1PkSMxZm-KEO8PkMwXz-lropOD8Et7xQs7VQYNaokLg~~&file_name=2018_1131+%2b+1132_02-2018-TT-UBDT.doc",
+      "path": "raw/congbao/27785/2018_1131---1132_02-2018-TT-UBDT.doc",
+      "sha256": "c4aa4bfbc5d1c2a4b5acda940bebd86ede5d4e2a86bd1f7d1c90b31a3b7c4fae",
+      "bytes": 24860672,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14020",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2011-tt-nhnn-14020.htm",
+  "fetched_at": "2026-12-14T13:56:13.323499094Z",
+  "page_sha256": "30ad1cc393f59edaabd154d0f936bb40df31f105a2cf064fc06a029004e71d10",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2011",
+    "Ngày hiệu lực": "12/02/2012",
+    "Người ký": "TRẦN MINH TUẤN",
+    "Số, ký hiệu": "44/2011/TT-NHNN",
+    "Trích yếu": "quy định về hệ thống kiểm soát nội bộ và kiểm toán nội bộ của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-14010.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2012-01-17",
+  "files": [
+    {
+      "name": "2012_101 + 102-44_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcUbTVaPNw1HUG0bLG9IgwKGBDQPjK-ezFALaccaH9eDSLwcGWU81MQ2AbXcfC_HT0kftcmxXvUW4pZS3w6agHg~~&file_name=2012_101+%2b+102-44_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/14020/2012_101---102-44_2011_TT-NHNN.pdf",
+      "sha256": "f47ac22099c8733c20b70e47ee90c04586ebe67bc616d78cf2c147fec609aca6",
+      "bytes": 368175,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

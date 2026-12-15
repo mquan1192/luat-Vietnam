@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1313",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-192-2010-ttlt-btc-btp-vpcp-1313.htm",
+  "fetched_at": "2026-12-14T13:08:05.398365158Z",
+  "page_sha256": "f5cbe811ee1f20dc823c77bbe9be3b8f904bc17438b896a23a1f93852635f790",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ - BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "02/12/2010",
+    "Ngày hiệu lực": "16/01/2011",
+    "Người ký": "ĐINH TRUNG TỤNG - KIỀU ĐÌNH THỤ - TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "192/2010/TTLT-BTC-BTP-VPCP",
+    "Trích yếu": "hướng dẫn lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước bảo đảm cho công tác xây dựng văn bản quy phạm pháp luật và hoàn thiện hệ thống pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-6142.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2010-12-27",
+  "files": [
+    {
+      "name": "2010_735 + 736-192_2010_TTLT-BTC-BTP-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR55srFHidwUE0rrslJNO9f8pZiZNS26bzG2hiowVbYeTBPhx4J-S1fcfwRroSlMtRyj7-9zThEwLKYFt-Wfh33Q~~&file_name=2010_735+%2b+736-192_2010_TTLT-BTC-BTP-VPCP.pdf",
+      "path": "raw/congbao/1313/2010_735---736-192_2010_TTLT-BTC-BTP-VPCP.pdf",
+      "sha256": "d7090d8c554abdbf05695c1aef526a9b4a0fe91b4ee7b7b3c1198c74cd61b0f7",
+      "bytes": 345072,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

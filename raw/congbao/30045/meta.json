@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30045",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2019-tt-nhnn-30045.htm",
+  "fetched_at": "2026-12-14T07:20:34.193269123Z",
+  "page_sha256": "f994ca9cd428ea34827ca5af0e51e8c3adeac1cda66d2686a4894cbc7a117b41",
+  "attrs": {
+    "Công báo": "933 + 934",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2019",
+    "Ngày hiệu lực": "18/01/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "24/2019/TT-NHNN",
+    "Trích yếu": "quy định về tái cấp vốn dưới hình thức cho vay lại theo hồ sơ tín dụng đối với tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/933-934-30039.htm",
+  "cong_bao_title": "Công báo số 933 + 934 ngày 2019-12-08",
+  "files": [
+    {
+      "name": "2019_933 + 934_24-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGHmyu4k3R8ZozkVgPqg0pwDbPhXuh-cJ0PCc2DohurwQy84O5DUYb2kUhcDI0F9GxuRiTOeYLNnpd7cKiM-yVA~~&file_name=2019_933+%2b+934_24-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_933 + 934_24-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGHmyu4k3R8ZozkVgPqg0p27TSTy4oMxmOBZsWVzAR8E9tPyUqs0B5a4zqx1qI_gp1lzclsTM4aNLK-tGMiDy4g~~&file_name=2019_933+%2b+934_24-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30045/2019_933---934_24-2019-TT-NHNN.doc",
+      "sha256": "5ac084c6680694837cdc082c35a72960cd4c6c6bfeee950b021fc20c22f8f65c",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

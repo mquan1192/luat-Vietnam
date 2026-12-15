@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45008",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2025-tt-btc-45008.htm",
+  "fetched_at": "2026-12-14T05:00:43.631942505Z",
+  "page_sha256": "93ea2bab9010a31de67f239f2b3859528006b1b23e136b517bb47b95dd49e649",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "33/2025/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí khai thác, sử dụng nguồn nước do cơ quan trung ương thực hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-45002.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2025-06-17",
+  "files": [
+    {
+      "name": "2025_755 + 756_33-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlVi0Mq_gmVpXJd-MW9oUJLhXGhNbH_tnTytA74yNRSQw-8TUl6MLclOIyqjns42uwYiJDwPp10rDDsjVwe9xQQ~~&file_name=2025_755+%2b+756_33-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_755 + 756_33-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlVi0Mq_gmVpXJd-MW9oUJMzQk1j8KOkfKM_cLC6BP_zQFuiypANArC-q8shwu_6vO0QdO96YgB51vkBEh5-eUA~~&file_name=2025_755+%2b+756_33-2025-TT-BTC.doc",
+      "path": "raw/congbao/45008/2025_755---756_33-2025-TT-BTC.doc",
+      "sha256": "dcb303212aa47bbc9833b9ff53a9bf40153d0ac5dd4d5c722144002de2766d17",
+      "bytes": 9388032,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24712",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2017-tt-nhnn-24712.htm",
+  "fetched_at": "2026-12-14T08:35:30.032894804Z",
+  "page_sha256": "3d29ca0d133f3938d8013505794baf70324f187f88cb3315b82dcac77f02f00e",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2017",
+    "Ngày hiệu lực": "16/10/2017",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "12/2017/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 01/2014/TT-NHNN ngày 06/01/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về giao nhận, bảo quản, vận chuyển tiền mặt, tài sản quý, giấy tờ có giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-24709.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2017-09-24",
+  "files": [
+    {
+      "name": "2017_701 + 702_12-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBVddPzwiNXMvpeokAlIUZ0kTV409lUJEtIlfW28F2T80nJKljEdI0zw0JP2BYFQEFTDppFyO3T3EE0v4KdF-mA~~&file_name=2017_701+%2b+702_12-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2017_701 + 702_12-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBVddPzwiNXMvpeokAlIUZ2FMDkc802LKe8V8Y0pi9vsoKbf6YKCHkfdLL866Lt6Z1AHolVQDFU11VewcsEB9IA~~&file_name=2017_701+%2b+702_12-2017-TT-NHNN.doc",
+      "path": "raw/congbao/24712/2017_701---702_12-2017-TT-NHNN.doc",
+      "sha256": "dbcc58e40e769258be0720b03ba1a3613bb9a97b585259e39d3ac40c3162eddb",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

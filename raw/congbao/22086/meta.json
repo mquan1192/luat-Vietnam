@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22086",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2016-tt-nhnn-22086.htm",
+  "fetched_at": "2026-12-14T09:15:52.514067608Z",
+  "page_sha256": "c89d8c9bca975f789799f91c547ea30427f5fdc54081baa0ee26bc13c0bc447f",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/05/2017",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "42/2016/TT-NHNN",
+    "Trích yếu": "quy định xếp hạng quỹ tín dụng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-22077.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2017-01-27",
+  "files": [
+    {
+      "name": "42_2016_TT-NHNN(16633).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZCsM8sIumj4auI3cMtXgiinGoxQsEiq5zWCd0THoOLCdi3wJ3iqoVpdyk55PTjki&file_name=42_2016_TT-NHNN(16633).pdf",
+      "path": "raw/congbao/22086/42_2016_TT-NHNN-16633-.pdf",
+      "sha256": "af658a90807dcdd09c8d06dc60aa7e5d5d6e6654c5cd0cadbb5666e1bfceb4b8",
+      "bytes": 398698,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

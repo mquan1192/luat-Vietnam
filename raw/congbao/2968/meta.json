@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2968",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-132-2010-tt-btc-2968.htm",
+  "fetched_at": "2026-12-14T13:53:46.048804665Z",
+  "page_sha256": "aaaf9ac40e4880ec9f2716c5f0cf6070cd60717b65120b09f0beedf41ec5953c",
+  "attrs": {
+    "Công báo": "562 + 563",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/09/2010",
+    "Ngày hiệu lực": "07/09/2010",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "132/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn sửa đổi, bổ sung Quyết định số 46/2006/QĐ-BTC ngày 06/9/2006 của Bộ trưởng Bộ Tài chính ban hành Quy chế phát hành trái phiếu Chính phủ theo lô lớn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/562-563-2954.htm",
+  "cong_bao_title": "Công báo số 562 + 563 ngày 2010-09-23",
+  "files": [
+    {
+      "name": "2010_562 + 563-132_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdfHExReHGDMYZ9zzoLXL50NQFL4a0-9eJEBzrppDDd_q7x05khAbaqZ6WGHGpYuV&file_name=2010_562+%2b+563-132_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2968/2010_562---563-132_2010_TT-BTC.pdf",
+      "sha256": "d7bf9f788a068ae289b1163214abd2c94fd51ef8c4aa4ea8f3e48e7c0526077c",
+      "bytes": 265278,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

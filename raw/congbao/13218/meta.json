@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13218",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2011-tt-nhnn-13218.htm",
+  "fetched_at": "2026-12-14T14:00:56.936092404Z",
+  "page_sha256": "1ce70edec129c77e00565e3d3a62865ac9f4540dfe783807d8efee2ea69b23bf",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2011",
+    "Ngày hiệu lực": "11/12/2011",
+    "Người ký": "TRẦN MINH TUẤN",
+    "Số, ký hiệu": "34/2011/TT-NHNN",
+    "Trích yếu": "hướng dẫn về trình tự, thủ tục thu hồi Giấy phép và thanh lý tài sản của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài; trình tự, thủ tục thu hồi Giấy phép văn phòng đại diện của tổ chức tín dụng nước ngoài, tổ chức nước ngoài khác có hoạt động ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-13207.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2011-11-14",
+  "files": [
+    {
+      "name": "2011_585 + 586-34_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0_vKvjVIDDQt-cu4HaZBFkD-k3Ze8gcGo3I4vM_HzwkZpr8mTKRTri1pXUbAyaGQySu-96pz6nMKEnttrtyatg~~&file_name=2011_585+%2b+586-34_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/13218/2011_585---586-34_2011_TT-NHNN.pdf",
+      "sha256": "550c928745a672af2f4e1928ae0af2573427e8b63bb2a15ef23905688badd5b5",
+      "bytes": 371325,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

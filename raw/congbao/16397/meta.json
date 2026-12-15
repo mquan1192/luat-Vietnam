@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16397",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2012-tt-btttt-16397.htm",
+  "fetched_at": "2026-12-14T13:46:59.524835633Z",
+  "page_sha256": "7ff0ae3b460985e171800a051a4c0eb0bd0de54d3c452c0f7d28df5759e8bc1a",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/07/2012",
+    "Ngày hiệu lực": "31/08/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "10/2012/TT-BTTTT",
+    "Trích yếu": "ban hành danh mục dịch vụ viễn thông quy định tại Khoản 1 Điều 3 Nghị định số 25/2011/NĐ-CP ngày 06 tháng 4 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-16396.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2012-07-29",
+  "files": [
+    {
+      "name": "2012_465 + 466-10_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn2MSBmB7oaYvd-r_FUfhinjK9Y2HtYpVWkJpncCxR85tMlA2z0oHraPpUcXpjbFQ8eMEL5M3IIBrQzuWKi157A~~&file_name=2012_465+%2b+466-10_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/16397/2012_465---466-10_2012_TT-BTTTT.pdf",
+      "sha256": "3e34f93fa5e4131d8e37b7b29d42550d18c64176a00da0fa8cfddbe7cbbc8f83",
+      "bytes": 101460,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27885",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2018-tt-nhnn-27885.htm",
+  "fetched_at": "2026-12-14T07:43:28.878433493Z",
+  "page_sha256": "d5f5246d97ea7c009ff3868aa16d61d976d80b372cd09f703ad9244992540ae2",
+  "attrs": {
+    "Công báo": "1159 + 1160",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2018",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "30/2018/TT-NHNN",
+    "Trích yếu": "hướng dẫn xác định vốn nhà nước của các doanh nghiệp cổ phần hóa là tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1159-1160-27883.htm",
+  "cong_bao_title": "Công báo số 1159 + 1160 ngày 2018-12-28",
+  "files": [
+    {
+      "name": "2018_1159 + 1160_30-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6YEq7lPH-uQ6I5ADBofCvzC_a3slHLQtGkttNUC0ldaCj5Yt5gzyIs2_sasdD540-wNjFJOmDVQjc3aIIDIiTg~~&file_name=2018_1159+%2b+1160_30-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_1159 + 1160_30-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6YEq7lPH-uQ6I5ADBofCv1dGMuKsCA1u-nkx6dPpvI9Y866S_eDv3GmjMrP3tDjKlUSRniKlChB0KRgHXq3w2Q~~&file_name=2018_1159+%2b+1160_30-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27885/2018_1159---1160_30-2018-TT-NHNN.doc",
+      "sha256": "aa5d8c4465325e3e6204d5d308446b11308d388a412c09401873e5c46ee6e05d",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "8645",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-bgtvt-8645.htm",
+  "fetched_at": "2026-12-14T11:29:42.839299689Z",
+  "page_sha256": "06798e32031c85a4d7564a9a8e73fd0f5f7488e12d91520d2dfbf61239366798",
+  "attrs": {
+    "Công báo": "673 + 674 , 675 + 676 , 677 + 678 , 679 + 680",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2013",
+    "Ngày hiệu lực": "15/11/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "28/2013/TT-BGTVT",
+    "Trích yếu": "Ban hành Định mức kinh tế - kỹ thuật vận hành khai thác và bảo dưỡng đài thông tin duyên hải để cung ứng dịch vụ thông tin duyên hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-8643.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2013-10-23",
+  "files": [
+    {
+      "name": "2013_673 + 674-28_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa1PUsNRSTyOMHGEDVX_NUK9qY4V3xy2MDwrp5baDP5cBC1sJAa1HdDNnedZQKsn_hhJkWZ3pFWYsIpfx-GiKWQ~~&file_name=2013_673+%2b+674-28_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/8645/2013_673---674-28_2013_TT-BGTVT.pdf",
+      "sha256": "d4b1a9c0094884b80e4985fb98ef1b8fe5d7b8e7d9aeb798e7cfac42eb625079",
+      "bytes": 1498056,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_675 + 676-28_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa1PUsNRSTyOMHGEDVX_NUMK51LgVMXVmkLOsTdLkaDzHOTLYWSaWCph0DQK0v39lMmn6sh6cq1isy1AWZiGRJg~~&file_name=2013_675+%2b+676-28_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/8645/2013_675---676-28_2013_TT-BGTVT.pdf",
+      "sha256": "361a789403029bcb15ffaaa16ffa7f8d951269432202aedf3db2eccfcfb59765",
+      "bytes": 1142898,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_677 + 678-28_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa1PUsNRSTyOMHGEDVX_NUDLWCJs5auyVbSxZM-KUCqkurK2FWt-tBXOXlrJFap9t89nO01ihyX8O-2IdSyrVVQ~~&file_name=2013_677+%2b+678-28_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/8645/2013_677---678-28_2013_TT-BGTVT.pdf",
+      "sha256": "50342ff9eec659fbc6d42934d50ecf31bc9d5f217a5cd93abe930985d867497a",
+      "bytes": 908507,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_679 + 680-28_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa1PUsNRSTyOMHGEDVX_NUGd0qvD02s3fqzeuLKfYQBZeYcGeOKvWTedokxIguoGeoUR7trc_s-qPXcXhpZqtEg~~&file_name=2013_679+%2b+680-28_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/8645/2013_679---680-28_2013_TT-BGTVT.pdf",
+      "sha256": "13bfe437a9c71d5660636b991b978b0367b8c7529fb842cf5089555ccb23e9a1",
+      "bytes": 851557,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30592",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-bct-30592.htm",
+  "fetched_at": "2026-12-14T07:11:23.005578976Z",
+  "page_sha256": "eeb3320808f64eb60dcacb402ce6077038cd201d77e5f52e8734243d86e8d303",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/01/2020",
+    "Ngày hiệu lực": "29/02/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "01/2020/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu thuốc lá nguyên liệu theo hạn ngạch thuế quan năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-30591.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2020-02-03",
+  "files": [
+    {
+      "name": "2020_173 + 174_01-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxg2KS49pwIpsvgB56zvxB8_edXTlk5gNpFBesw99jTvXPYgd9iFZ4bVrc6qJrf5N1Rsau3JjyvuNt5bivfpo5A~~&file_name=2020_173+%2b+174_01-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_173 + 174_01-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxg2KS49pwIpsvgB56zvxB3xm7E2Af2NKdQ5hBY0RQqB1bc-jlEDRhmgklzBtmvRPMYzaHU85AF4pf6z-N000HA~~&file_name=2020_173+%2b+174_01-2020-TT-BCT.doc",
+      "path": "raw/congbao/30592/2020_173---174_01-2020-TT-BCT.doc",
+      "sha256": "60bb234b26a408ac78e2dde985aa83c62af6a1a2baa6163da6b42059e9e267da",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

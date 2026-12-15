@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33642",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2021-tt-bgddt-33642.htm",
+  "fetched_at": "2026-12-14T06:41:52.997771053Z",
+  "page_sha256": "addb870a97a148878912469dabfd0930f95e13c0d5d5d202a5ae74dbcbffe094",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/04/2021",
+    "Ngày hiệu lực": "22/05/2021",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "12/2021/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình và thực hiện bồi dưỡng nghiệp vụ sư phạm cho người có bằng cử nhân chuyên ngành phù hợp có nguyện vọng trở thành giáo viên trung học cơ sở, trung học phổ thông"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-33641.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2021-04-24",
+  "files": [
+    {
+      "name": "2021_561 + 562_12-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0rig1w0L4IpI1_GsjRAwid-phfkw0tYqZnxy7zyrl0hPMfs5YSxaeNk-_tS300qANwQ3iU0GATreTeX4Qo0a4g~~&file_name=2021_561+%2b+562_12-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_561 + 562_12-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0rig1w0L4IpI1_GsjRAwiUccjZOnKntcZRvdYWPnSsLG4Xdvk0XdG9kuPCzP-Ui96W0TU9tiogkUX9BMjqY9qA~~&file_name=2021_561+%2b+562_12-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33642/2021_561---562_12-2021-TT-BGDĐT.doc",
+      "sha256": "45edb6b9d69446cf5746897471558e286985155daaa5f297e64997f7ad79aca3",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

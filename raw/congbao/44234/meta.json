@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44234",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2025-tt-bkhdt-44234.htm",
+  "fetched_at": "2026-12-14T05:07:00.912832675Z",
+  "page_sha256": "119aa9d4bc2aaeb4b0e2c0d9cdf6bc92cac5a2ba54a97be6c1e5250c2c64437c",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2025",
+    "Ngày hiệu lực": "12/02/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "06/2025/TT-BKHĐT",
+    "Trích yếu": "quy định mẫu văn bản liên quan đến thủ tục đầu tư đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-44232.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2025-03-01",
+  "files": [
+    {
+      "name": "2025_365 + 366_06-2025-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-lT8P967SBuYJNVCxcwLKoscipRsAmdJiz4NTUw_GdmZcYrI8UJoQ7CPFLLF7-_YBANktsyZJ7Ouw8upQSC1iA~~&file_name=2025_365+%2b+366_06-2025-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2025_365 + 366_06-2025-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-lT8P967SBuYJNVCxcwLKnT8M_Jqu3CPkrkOGPWOHfOMixd9kX0uuxaquG5x-mNQaZJhf96MlujiJVvIxqgcnQ~~&file_name=2025_365+%2b+366_06-2025-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/44234/2025_365---366_06-2025-TT-BKHĐT.doc",
+      "sha256": "a2cce629dfa032c5dc9f7d3d36ec8e92843a930003bc7791c2e77cc43d179eb6",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28369",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-bnv-28369.htm",
+  "fetched_at": "2026-12-14T07:36:04.178307996Z",
+  "page_sha256": "1f0deda3c11174a33c36fb4571789892c95f652328e8f867de68a5b18d671cae",
+  "attrs": {
+    "Công báo": "189 + 190",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2019",
+    "Ngày hiệu lực": "10/03/2019",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "02/2019/TT-BNV",
+    "Trích yếu": "quy định tiêu chuẩn dữ liệu thông tin đầu vào và yêu cầu bảo quản tài liệu lưu trữ điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/189-190-28366.htm",
+  "cong_bao_title": "Công báo số 189 + 190 ngày 2019-02-14",
+  "files": [
+    {
+      "name": "2019_189 + 190_02-2019-TT-BNV..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ggEANqi-zxkTMX4YjfGgxuzY9Kt9lTOtM1bysq5iJCZgX1N67-bQeowh3AoDn_l459ZAUSNSR9xw9mc0wr05A~~&file_name=2019_189+%2b+190_02-2019-TT-BNV..pdf"
+    },
+    {
+      "name": "2019_189 + 190_02-2019-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ggEANqi-zxkTMX4YjfGg7NghMW0KuigJJbKscTODaSlHtZ98VmkKO4Qzl2sWr2JbJiEzckxzmvt5Lzp8gl_dg~~&file_name=2019_189+%2b+190_02-2019-TT-BNV.doc",
+      "path": "raw/congbao/28369/2019_189---190_02-2019-TT-BNV.doc",
+      "sha256": "68784e89bb2fc72874de60342d1f5b4210894ee0f538f7e6e53a9a429d758291",
+      "bytes": 16875520,
+      "content_type": "application/msword"
+    }
+  ]
+}

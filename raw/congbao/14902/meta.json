@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14902",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2014-tt-nhnn-14902.htm",
+  "fetched_at": "2026-12-14T12:40:26.839920533Z",
+  "page_sha256": "3d399ae079e1d070e52a039778df0dbf4fa9d4cb442a56874877aa66707fe63d",
+  "attrs": {
+    "Công báo": "1033+1034",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "35/2014/TT-NHNN",
+    "Trích yếu": "quy định phí rút tiền mặt qua tài khoản thanh toán tại Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10331034-14896.htm",
+  "cong_bao_title": "Công báo số 1033+1034 ngày 2014-12-06",
+  "files": [
+    {
+      "name": "2014_1033+1034-35_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyKI4MnC2pUYw44vQn-n8QkTc2xEOY9uIZrf3BTRDR9DYp35139FGxTaP14IdA96vpZEv8OYonOBb5c9Usi71yw~~&file_name=2014_1033%2b1034-35_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/14902/2014_1033-1034-35_2014_TT-NHNN.pdf",
+      "sha256": "dd188b61f213c15dea1f6340aea4b327be3c02f65f182f4e0487fd4479e0022a",
+      "bytes": 341137,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

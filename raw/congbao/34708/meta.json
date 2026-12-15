@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34708",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2021-tt-bgddt-34708.htm",
+  "fetched_at": "2026-12-14T06:31:20.559361765Z",
+  "page_sha256": "d4cbb9eeaff2bc1ae1352f14b3bf570010a5a868b4a5b922753c48a296819836",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2021",
+    "Ngày hiệu lực": "20/10/2021",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "29/2021/TT-BGDĐT",
+    "Trích yếu": "quy định ngưng hiệu lực quy định về chuẩn trình độ đào tạo của nhà giáo tại một số Thông tư do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-34706.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2021-11-06",
+  "files": [
+    {
+      "name": "2021_929 + 930_29-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSmDk5I1xNiquJBAXgrspkHQ-aih6Knz1NI466wDvERbJptTO2uwK7HURr3wAoFrFieTG1HXheGZQAmoYvScXuA~~&file_name=2021_929+%2b+930_29-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_929 + 930_29-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSmDk5I1xNiquJBAXgrspkJwimXE2mDxbQeDhsDrWyg4fw2bi2hp1yrukgqhIkg1QDxTWiz7qaxQK7oqund4NzQ~~&file_name=2021_929+%2b+930_29-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/34708/2021_929---930_29-2021-TT-BGDĐT.doc",
+      "sha256": "b986b4da7ec7b58a90c9da51e008abb2f70cc2015ea407322821a5d283605869",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

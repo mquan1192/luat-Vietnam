@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18980",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2015-tt-btnmt-18980.htm",
+  "fetched_at": "2026-12-14T11:43:13.717332959Z",
+  "page_sha256": "fcf08f2b8cfb4c38e81957cb6701393b7e909696559374024dd5d4dcd7dd606d",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2015",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "67/2015/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-18968.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2016-02-09",
+  "files": [
+    {
+      "name": "67_2015_TT-BTNMT(13547).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7l4NdH7ubKLX_z8sgz9K-FewV0fQNecRJX7jU8zYm3U9Eu5s5WdY9er9OTc6yQa6&file_name=67_2015_TT-BTNMT(13547).pdf",
+      "path": "raw/congbao/18980/67_2015_TT-BTNMT-13547-.pdf",
+      "sha256": "dd9c8926d08191c5a3c32220ec994c1275e9ec69fc60051d156c87eb2116ea76",
+      "bytes": 469810,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

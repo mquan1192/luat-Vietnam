@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "24807",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2017-tt-btnmt-24807.htm",
+  "fetched_at": "2026-12-14T08:35:03.374090624Z",
+  "page_sha256": "5bbb68797154c7f919272ab569f60195fc001e5670020ac36177995fd6ddec8b",
+  "attrs": {
+    "Công báo": "749 + 750 , 751 + 752",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2017",
+    "Ngày hiệu lực": "02/10/2017",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "24/2017/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật quan trắc môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/749-750-24806.htm",
+  "cong_bao_title": "Công báo số 749 + 750 ngày 2017-10-04",
+  "files": [
+    {
+      "name": "2017_749 + 750_24-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZhrv8j13J-eqLJS-yZNU8YitLacyOlNh_Wih-5fbmCKB-xJs2FhQd7HdomxZIGT-CQgjBNfI7fMcqTr_e5B8w~~&file_name=2017_749+%2b+750_24-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_749 + 750_24-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZhrv8j13J-eqLJS-yZNU-glO82dPp0CSVDe44I2V7TkIxlWtigEBiaYKt7a6662DU1XiTRTebLExBOfxS98EA~~&file_name=2017_749+%2b+750_24-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24807/2017_749---750_24-2017-TT-BTNMT.doc",
+      "sha256": "d53df02f413b132e82b51ff4834d0d75902af85eccc442a8331f5c38cbf59945",
+      "bytes": 1966080,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_751 + 752_24-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZhrv8j13J-eqLJS-yZNU-rIzq6ZWssxXr9D7N1TVMYKwzSK2-0wPLdFcOfuKw5b9rvKO0adhCDHi82fTIpy1g~~&file_name=2017_751+%2b+752_24-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_751 + 752_24-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZhrv8j13J-eqLJS-yZNUyq2Qp4ycpffdiel1yZhQFnu7e9GEXZnFQU6ygq1lnvQbtjOCx5s2sKVld-iKZ3WKw~~&file_name=2017_751+%2b+752_24-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24807/2017_751---752_24-2017-TT-BTNMT.doc",
+      "sha256": "77b951997d312b4c2120711888f89bfec027eb379081fba7507cd93053d8a9df",
+      "bytes": 14843904,
+      "content_type": "application/msword"
+    }
+  ]
+}

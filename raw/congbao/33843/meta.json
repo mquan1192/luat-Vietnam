@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33843",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2021-tt-btc-33843.htm",
+  "fetched_at": "2026-12-14T06:39:54.396754500Z",
+  "page_sha256": "91fa03ff89b1325c792444820065395c8d6cfc91860e395c3654e37065253c11",
+  "attrs": {
+    "Công báo": "647 + 648",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/06/2021",
+    "Ngày hiệu lực": "20/07/2021",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "42/2021/TT-BTC",
+    "Trích yếu": "ban hành Điều lệ tổ chức và hoạt động của Công ty trách nhiệm hữu hạn một thành viên Mua bán nợ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/647-648-33841.htm",
+  "cong_bao_title": "Công báo số 647 + 648 ngày 2021-06-26",
+  "files": [
+    {
+      "name": "2021_647 + 648_42-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_1XBG4JXsEId14yBXBXz-HhXXFTYyfGPdebcIn8mVuGr1sVK4nXpp9pZFsI12WQjYXGLxCSykoLhcyV6f43srg~~&file_name=2021_647+%2b+648_42-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_647 + 648_42-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_1XBG4JXsEId14yBXBXz-PTEF0wQwHpalK_p7Bvmpht_2txGEFLXffibLcg-_2bcWpl7rSRyTHVC3gaCUaZ1qA~~&file_name=2021_647+%2b+648_42-2021-TT-BTC.doc",
+      "path": "raw/congbao/33843/2021_647---648_42-2021-TT-BTC.doc",
+      "sha256": "5a22c28ac44fa7304791a8199957d7f01467f61b9b19d3196a305439cc5b8a5f",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

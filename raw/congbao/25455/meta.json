@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25455",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2017-tt-btnmt-25455.htm",
+  "fetched_at": "2026-12-14T08:26:09.472705820Z",
+  "page_sha256": "e69a29df143bea9357588cd998a07ab630d16087d92c9ac290ec55c7c35afadc",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "55/2017/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật xây dựng cơ sở dữ liệu địa giới hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-25453.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2018-01-16",
+  "files": [
+    {
+      "name": "2018_47 + 48_55-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6xT2EP2MnAZjO8SCExbOKl4H1B5VBshCy-RheHuq7Vm0mPqHgW2-XfnvNCmJ3x0RDVDSNZdTgbRH8VGs_c59Zg~~&file_name=2018_47+%2b+48_55-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_47 + 48_55-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6xT2EP2MnAZjO8SCExbOKgYXDANsnWwyXE-QDJh6NBr5WCr_MAwMUHeD11i-3Vl8iACzHX0jqbz0UXHwZOoq-Q~~&file_name=2018_47+%2b+48_55-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25455/2018_47---48_55-2017-TT-BTNMT.doc",
+      "sha256": "1501dfc81c27ac8d465ed5b1a19f192aec217c6a9ac9ca7e58e5574815d5530d",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

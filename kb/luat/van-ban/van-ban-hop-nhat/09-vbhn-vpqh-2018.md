@@ -7,6 +7,8 @@ ngay_ban_hanh: 2018-06-29
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-27013.htm
 fetched_at: 2026-12-13T06:03:10.570152155+00:00
+linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 09/VBHN-VPQH: hợp nhất Luật Thể dục, thể thao.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:03:10.570152155+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Thể dục, thể thao. |
+| Lĩnh vực (tự phân loại) | Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

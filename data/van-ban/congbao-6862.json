@@ -2863,5 +2863,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "175/2024/NĐ-CP",
+      "id": "congbao-43738"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "113/2020/NĐ-CP",
+      "id": "congbao-32108"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "62/2020/QH14",
+      "id": "congbao-31667"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "135/2025/QH15",
+      "id": "congbao-468695"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

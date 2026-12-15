@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27615",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-97-2018-tt-btc-27615.htm",
+  "fetched_at": "2026-12-14T07:50:03.027856757Z",
+  "page_sha256": "fc3019d9da19a467b9d8a07f9a8a7e810f8bb8efbd6092fd5cbfe8dc5b615bb0",
+  "attrs": {
+    "Công báo": "1049 + 1050",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2018",
+    "Ngày hiệu lực": "15/12/2018",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "97/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn lập, quản lý, sử dụng kinh phí về đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1049-1050-27611.htm",
+  "cong_bao_title": "Công báo số 1049 + 1050 ngày 2018-11-20",
+  "files": [
+    {
+      "name": "2018_1049 + 1050_97-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcyvSGa9DbpKY82m1f0xkFGdoVgURL3m_7Nk9K1WjlWGrpLnr5741PmsgKtfc2NyXaHx-J3NVARH-d0qPJloKhA~~&file_name=2018_1049+%2b+1050_97-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1049 + 1050_97-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcyvSGa9DbpKY82m1f0xkFB74seCp8eEA4RP4bq9NoR4JuCwcNJApaaYIpjFMrD6BvuJhOFVzZtql9oDWPhBsew~~&file_name=2018_1049+%2b+1050_97-2018-TT-BTC.doc",
+      "path": "raw/congbao/27615/2018_1049---1050_97-2018-TT-BTC.doc",
+      "sha256": "ecea7ebb457c3982c80bb279f95ae69aa237d5cf766d9c47401d9716c1dd3822",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

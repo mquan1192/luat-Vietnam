@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5116",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-nhnn-5116.htm",
+  "fetched_at": "2026-12-14T12:31:37.355719065Z",
+  "page_sha256": "3518326d9f5ced53edf8cb16a778a039eb3894aff8b047999f1c01ba148e4000",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/01/2015",
+    "Ngày hiệu lực": "02/03/2015",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "01/2015/TT-NHNN",
+    "Trích yếu": "quy định hoạt động kinh doanh, cung ứng sản phẩm phái sinh lãi suất của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-5098.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2015-01-24",
+  "files": [
+    {
+      "name": "2015_151 + 152-01_2015_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcRCP5yS3GsTegUe15Bpyps5R3KjOpH-3jIAjt6pikzzBYvYFsYErUzrbHqqZD5IB&file_name=2015_151+%2b+152-01_2015_TT-NHNN.pdf",
+      "path": "raw/congbao/5116/2015_151---152-01_2015_TT-NHNN.pdf",
+      "sha256": "6bb5580c15dcf4fdae3edb7de9ce37822370f86580d1b93455d1fe2025ea31f5",
+      "bytes": 506571,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

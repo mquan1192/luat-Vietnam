@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3806",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2011-tt-nhnn-3806.htm",
+  "fetched_at": "2026-12-14T13:08:01.138710252Z",
+  "page_sha256": "ab5ca83d57be1ca7c015262a704c4aefbc2c8054e026ab7466e01bc6ab1cbe9e",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "TRẦN MINH TUẤN",
+    "Số, ký hiệu": "41/2011/TT-NHNN",
+    "Trích yếu": "hướng dẫn nhận biết và cập nhật thông tin khách hàng trên cơ sở rủi ro phục vụ công tác phòng, chống rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-13802.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2011-12-30",
+  "files": [
+    {
+      "name": "2011_657 + 658-41_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3jVk_RjHrQOkj1Yn9D8FZemFlvz9gXmx1BH3LRkuW7PvK-a1IX6GLdcZ6m0-o37yN54wbIRKHLL9SMphXTxZjw~~&file_name=2011_657+%2b+658-41_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/3806/2011_657---658-41_2011_TT-NHNN.pdf",
+      "sha256": "bdf080d395557244dfd2c73e031aa114e66d62d464d85686cd151e7dc057ff70",
+      "bytes": 249373,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

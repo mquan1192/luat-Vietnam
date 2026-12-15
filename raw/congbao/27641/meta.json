@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27641",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-84-2018-tt-btc-27641.htm",
+  "fetched_at": "2026-12-14T07:54:36.830531751Z",
+  "page_sha256": "b7d1feda75a96345f53c0bbdcc6a3ad45191bf8c0740637a5cdeeaf1e8b5fea5",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/09/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "84/2018/TT-BTC",
+    "Trích yếu": "quy định mẫu biểu báo cáo và công bố thông tin về nợ công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-27640.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2018-11-28",
+  "files": [
+    {
+      "name": "2018_1063 + 1064_84-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhLg2qMw7pa7Cy_hQyNPvsb8S7XfAMe9YLX03FkU7nGaGyFkhO09GF7VU9lI10RcKuXNGgMwYJa2JQrh0EvHa8Q~~&file_name=2018_1063+%2b+1064_84-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1063 + 1064_84-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhLg2qMw7pa7Cy_hQyNPvsXrm3jgFDJOaMJYZcqedXfNc99jRB_TB6MFihOMY5XStvBBPdYwVtUG3ywElFJYeCw~~&file_name=2018_1063+%2b+1064_84-2018-TT-BTC.doc",
+      "path": "raw/congbao/27641/2018_1063---1064_84-2018-TT-BTC.doc",
+      "sha256": "9a0091d84fd6b04100ab02260ff2e0150f4fe37248782c54df96e552a9fab3dd",
+      "bytes": 3883008,
+      "content_type": "application/msword"
+    }
+  ]
+}

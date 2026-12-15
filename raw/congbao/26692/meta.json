@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26692",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-bnnptnt-26692.htm",
+  "fetched_at": "2026-12-14T08:04:44.521859935Z",
+  "page_sha256": "d8274a325fc67e5ebc7cbe9a7989dcc358ae2abc70be8f8f7040e027a45abfe4",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "04/2018/TT-BNNPTNT",
+    "Trích yếu": "quy định tiêu chí, trình tự, thủ tục công nhận tiến bộ kỹ thuật trong nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-26691.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2018-06-14",
+  "files": [
+    {
+      "name": "2018_701 + 702_04-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-ryEOdHFUL4BWnVHdJAIE2oqR6IM3U966YNlbm3b2-srw1XF6arDGTim3YN11bbT_6GZMEjowy8-mJ4K6DKnpw~~&file_name=2018_701+%2b+702_04-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2018_701 + 702_04-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-ryEOdHFUL4BWnVHdJAIE86ghUc9Undy6zsPpv5mM1_V6831gKGazopudoENy9LOWEeqauzca9ac6LAux0WfCQ~~&file_name=2018_701+%2b+702_04-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/26692/2018_701---702_04-2018-TT-BNNPTNT.doc",
+      "sha256": "439a34890c38012a22b3f1f40e7d81533d1d7f7f4624eaaed410660557f9b9a7",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

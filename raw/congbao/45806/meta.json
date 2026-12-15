@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45806",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2025-tt-bnnmt-45806.htm",
+  "fetched_at": "2026-12-14T04:53:24.460126222Z",
+  "page_sha256": "99e153b9c9056369d01229e108062b40296ec853c5cd96b24c11ab8571afe39e",
+  "attrs": {
+    "Công báo": "1077 + 1078",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/08/2025",
+    "Ngày hiệu lực": "09/02/2026",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "44/2025/TT-BNNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1077-1078-45804.htm",
+  "cong_bao_title": "Công báo số 1077 + 1078 ngày 2025-08-21",
+  "files": [
+    {
+      "name": "2025_1077 + 1078_44-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKQOJH-yBV7dGS9f8G9Mf7HqOk9yvTR0whn6xuqTrs5_0pepDyB7Lmks1WgK3viPDw6zTYQUURgKfhLPvMflfBA~~&file_name=2025_1077+%2b+1078_44-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1077 + 1078_44-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKQOJH-yBV7dGS9f8G9Mf7OvJoTzSUDfueDBgnW0F4yd8Kw9Y14GbRq5qx3Nll1DzVlXmozBwBjEuBdO9q8HB0A~~&file_name=2025_1077+%2b+1078_44-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45806/2025_1077---1078_44-2025-TT-BNNMT.doc",
+      "sha256": "4903fc3a9776cce6e7e8dcb67fdfdf73746cc41a7e601cf4c058b547c87da005",
+      "bytes": 1093632,
+      "content_type": "application/msword"
+    }
+  ]
+}

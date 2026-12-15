@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470903",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-70-2026-tt-bct-470903.htm",
+  "fetched_at": "2026-12-14T04:11:29.693067246Z",
+  "page_sha256": "4c5daffc64f11f753ece17e7633d0044398f1173772988ed17444540277c453c",
+  "attrs": {
+    "Công báo": "577",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2026",
+    "Ngày hiệu lực": "16/12/2026",
+    "Người ký": "Nguyễn Việt Sơn",
+    "Số, ký hiệu": "70/2026/TT-BCT",
+    "Trích yếu": "Quy định định mức kinh tế - kỹ thuật thực hiện kiểm toán năng lượng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-47600.htm",
+  "cong_bao_title": "Công báo số 577 ngày 2026-11-12",
+  "files": [
+    {
+      "name": "2026_577_70/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izww-fqmAlFbONSx715O1DxkyarnIVO_Ouz15MUtLofgMY-huW52kB3qY8fJgBFx480AIaew4Z1Zxg_veGw_vtuyg~~&file_name=2026_577_70%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/470903/2026_577_70-2026-TT-BCT.docx",
+      "sha256": "a963417ea25cfb8ad8653222d96a89a0c6b65769bc7671df1770bb6f5e3b859c",
+      "bytes": 135295,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_577_70/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izww-fqmAlFbONSx715O1Dxk06Jtn_5M9Qsr1kT9bueU_dLu39xFndW28oI3yc47IuAVWS9G1VeakQtC2shSfToUQ~~&file_name=2026_577_70%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

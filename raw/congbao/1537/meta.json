@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1537",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2013-qd-ttg-1537.htm",
+  "fetched_at": "2026-12-14T08:24:12.314855090Z",
+  "page_sha256": "1405f26307ed641ad695a791157a18a7862393d264111f1a672062f74d833ac5",
+  "attrs": {
+    "Công báo": "65 + 66",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/01/2013",
+    "Ngày hiệu lực": "10/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2013/QĐ-TTg",
+    "Trích yếu": "quy định việc công dân Việt Nam ra nước ngoài học tập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/65-66-1526.htm",
+  "cong_bao_title": "Công báo số 65 + 66 ngày 2013-01-30",
+  "files": [
+    {
+      "name": "2013_65 + 66-05_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ4lLTARozwBAEbRsbFZTDcJsw2xWk3_pFqkgqjSig9SNHAe5hHYDS2eUZ1G7B94D&file_name=2013_65+%2b+66-05_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1537/2013_65---66-05_2013_QĐ-TTg.pdf",
+      "sha256": "8aeb4cd06a0d8327f9f60f91d7c601d6eb61d71764812bea48e1120fab62837e",
+      "bytes": 304540,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

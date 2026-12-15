@@ -484,5 +484,17 @@
         "(1) Cục Hàng hải và Đường thủy Việt Nam và Ủy ban nhân dân cấp tỉnh."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "38/2017/NĐ-CP",
+      "id": "congbao-22662"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

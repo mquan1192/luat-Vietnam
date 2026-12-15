@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29136",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2019-tt-bgtvt-29136.htm",
+  "fetched_at": "2026-12-14T07:31:01.110595729Z",
+  "page_sha256": "15ab92316d3b2e0f976d6659560a899e78c635c8a97b72fa3352e2b8bda75eec",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/06/2019",
+    "Ngày hiệu lực": "01/08/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "20/2019/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Khánh Hòa, vùng nước cảng biển Ninh Thuận tại khu vực vịnh Phan Rang và khu vực quản lý của Cảng vụ Hàng hải Nha Trang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-29134.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2019-06-30",
+  "files": [
+    {
+      "name": "2019_515 + 516_20-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6GgtF2SOyMSivamL-WjEx0poBwhZrnzy7yUP2snkhWoLJ7Odqz7Vfv798PdaErko0LcKCxIcaZXorDNJLUs1w~~&file_name=2019_515+%2b+516_20-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_515 + 516_20-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6GgtF2SOyMSivamL-WjE5RhaMkR0Xd2-zpbAPUfzChQaRo--gEnbEWt80zBVvRMxEcGszbVhsC94cFGV9guXw~~&file_name=2019_515+%2b+516_20-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29136/2019_515---516_20-2019-TT-BGTVT.doc",
+      "sha256": "f205a7c06dc946921ba90ed6db545f296d604946f7d139f5e421387553539b39",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

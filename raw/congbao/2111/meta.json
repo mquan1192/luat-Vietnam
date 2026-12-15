@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2013-tt-nhnn-2111.htm",
+  "fetched_at": "2026-12-14T13:33:10.670252438Z",
+  "page_sha256": "74e025286930a1a1dffe0b5a1f36bb87caf1cec4b39c76e62adf79d77f5b43d1",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "03/2013/TT-NHNN",
+    "Trích yếu": "quy định về hoạt động thông tin tín dụng Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-2101.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2013-02-16",
+  "files": [
+    {
+      "name": "2013_107 + 108-03_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyD0m1zMwHkRRJ3c2QdOSmysr-v5dIxRjZo0MjtYKwUAE0BXwVd62nN8BmHjP2TBr&file_name=2013_107+%2b+108-03_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/2111/2013_107---108-03_2013_TT-NHNN.pdf",
+      "sha256": "35956fad7fd1254bc0b3573f1d7ea223a1ecf0f20c7bbedc0b1717b887c8d544",
+      "bytes": 1059376,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

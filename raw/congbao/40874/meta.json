@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40874",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2023-tt-nhnn-40874.htm",
+  "fetched_at": "2026-12-14T05:40:57.455849020Z",
+  "page_sha256": "1b03bc92b53ad15cd5eb1b6784b9a6ff0e248ea9f25b9c7e6b2f81e163e199e3",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2023",
+    "Ngày hiệu lực": "11/02/2024",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "19/2023/TT-NHNN",
+    "Trích yếu": "quy định về giám sát tiêu hủy tiền của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-40873.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2024-01-09",
+  "files": [
+    {
+      "name": "2024_47 + 48_19-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHBU61fR5rqfZp4rXRgksjYQG3irZBq28HNRBupjYFuNpkkDfgZhzgd-J96xp9ztwyvjj-AdBDVKlyIqnJ3QaOA~~&file_name=2024_47+%2b+48_19-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_47 + 48_19-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHBU61fR5rqfZp4rXRgksjVYw4RIdgT4IKgp_t6owZ90oSimQf6-f7nflK0a6oW8fcg6515TSYLR-fvB-Tz3jqw~~&file_name=2024_47+%2b+48_19-2023-TT-NHNN.doc",
+      "path": "raw/congbao/40874/2024_47---48_19-2023-TT-NHNN.doc",
+      "sha256": "00b761d29a5dc1c103fd37acc25312c8c3b3a24fe014ec64037fb231c531149a",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "28880",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2019-tt-bkhdt-28880.htm",
+  "fetched_at": "2026-12-14T07:33:23.744802279Z",
+  "page_sha256": "a37cd74ae1a0c900707ed6581b681a303e58fa5be46d48fc8dc5c9319636598b",
+  "attrs": {
+    "Công báo": "405 + 406 , 407 + 408",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2019",
+    "Ngày hiệu lực": "28/05/2019",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "07/2019/TT-BKHĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 03/2014/TT-BKHĐT ngày 26 tháng 5 năm 2014 của Bộ Kế hoạch và Đầu tư hướng dẫn về đăng ký hợp tác xã và chế độ báo cáo tình hình hoạt động của hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-28878.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2019-04-29",
+  "files": [
+    {
+      "name": "2019_405 + 406_07-2019-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtacHK4kekYibXinIX1uMbz6baIdY2dbSDfw0lAhMQxvJvtf1PW5I0LrIuhE6nACwUM0gFX0B2YCiKb0_P9cs2A~~&file_name=2019_405+%2b+406_07-2019-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2019_405 + 406_07-2019-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtacHK4kekYibXinIX1uMb2ImsaYNeVZOU3U5oAuDXKL_Ptj2ghjvvgMyNxn1EaptQnc42Icu0fi7W_ckUsyafg~~&file_name=2019_405+%2b+406_07-2019-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/28880/2019_405---406_07-2019-TT-BKHĐT.doc",
+      "sha256": "d24491ea7d643ff62269b968c0e49b24ee1b4ef7b20f04646cf746a95aaee476",
+      "bytes": 1179648,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_407 + 408_07-2019-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtacHK4kekYibXinIX1uMb2zfVV6gu28tbKeB2T4gL8MYs_a2_wnFI8Gf02Y1s1eYFc9f3x12PiOZqO0UT_P2bg~~&file_name=2019_407+%2b+408_07-2019-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2019_407 + 408_07-2019-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtacHK4kekYibXinIX1uMb0FurhGyXKpJFuWt0FYpG44DEsVXw2eaVRR_--FDrgrDjQuOMmCKYszvqUd_gFeHzg~~&file_name=2019_407+%2b+408_07-2019-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/28880/2019_407---408_07-2019-TT-BKHĐT.doc",
+      "sha256": "8d368bb3356fa05029ea3a6a30ae5e05b19bc8e0c85880cf2199af3e52a44a56",
+      "bytes": 1446400,
+      "content_type": "application/msword"
+    }
+  ]
+}

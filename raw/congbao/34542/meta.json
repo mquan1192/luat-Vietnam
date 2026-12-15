@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34542",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-ttcp-34542.htm",
+  "fetched_at": "2026-12-14T06:32:26.500807374Z",
+  "page_sha256": "237acbe562bc6a06caf9182e4db00b6928864c9e739031582f6322a7cbb702af",
+  "attrs": {
+    "Công báo": "847 + 848",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2021",
+    "Ngày hiệu lực": "20/11/2021",
+    "Người ký": "Đoàn Hồng Phong",
+    "Số, ký hiệu": "03/2021/TT-TTCP",
+    "Trích yếu": "quy định chi tiết danh mục và thời hạn định kỳ chuyển đổi vị trí công tác tại Thanh tra Chính phủ và vị trí công tác trong lĩnh vực thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo, phòng, chống tham nhũng tại chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-34538.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2021-10-10",
+  "files": [
+    {
+      "name": "2021_847 + 848_03-2021-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvNhKs5lnZ5GB9-Xe66KD9q9UvZR1W1lLJsMl9LBYvGESmQ6guAd0QNYUEOG6y4dw3ZpHYxpjH47rf3e1mPyFuQ~~&file_name=2021_847+%2b+848_03-2021-TT-TTCP.pdf"
+    },
+    {
+      "name": "2021_847 + 848_03-2021-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvNhKs5lnZ5GB9-Xe66KD9maNCcl8UXvppz4DmH9WfbL9-221jOJ3qU4FSMGAYbGyfhiQEN2CxFK6TkiToSTGDA~~&file_name=2021_847+%2b+848_03-2021-TT-TTCP.doc",
+      "path": "raw/congbao/34542/2021_847---848_03-2021-TT-TTCP.doc",
+      "sha256": "d166b6d284189e11c5173a5abf06df0e8287ed5d086432ae3080b35cfcb57617",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

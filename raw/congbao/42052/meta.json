@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42052",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2024-tt-btc-42052.htm",
+  "fetched_at": "2026-12-14T05:31:41.675138633Z",
+  "page_sha256": "f75edd83697b08355d989ceb5c0a8759fbdb6b8b30c94e9206e0924a506ec215",
+  "attrs": {
+    "Công báo": "737 + 738",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "36/2024/TT-BTC",
+    "Trích yếu": "ban hành Chuẩn mực thẩm định giá Việt Nam về Thẩm định giá doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-42049.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2024-06-22",
+  "files": [
+    {
+      "name": "2024_737 + 738_36-2024-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_gNoS3npfCDxPrD17kFnkhtcne1qyKKJKDVJGr_5MYtr0TUk0YeIbKP2ofLJ8tDRRD0eTYPD7y7hMQA_J4hFcQ~~&file_name=2024_737+%2b+738_36-2024-TT-BTC.pdf"
+    },
+    {
+      "name": "2024_737 + 738_36-2024-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_gNoS3npfCDxPrD17kFnkg-L2gf9ljVaS8xGXw7YEjxEIt9aEqG0nzIIVpP--oLcElxgCD7KO4JnzhX51j8Urg~~&file_name=2024_737+%2b+738_36-2024-TT-BTC.doc",
+      "path": "raw/congbao/42052/2024_737---738_36-2024-TT-BTC.doc",
+      "sha256": "357ecbde974470e7f5da1cae51d84826c2ef35a70ab331699c08c1a2ebc82934",
+      "bytes": 3457024,
+      "content_type": "application/msword"
+    }
+  ]
+}

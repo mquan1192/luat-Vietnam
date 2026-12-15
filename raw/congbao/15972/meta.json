@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "15972",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2015-tt-bgtvt-15972.htm",
+  "fetched_at": "2026-12-14T11:59:40.084875131Z",
+  "page_sha256": "ef3fbf37a375910f303a62bb52fbb4a10cfde8e0978178413263da3eeeda1060",
+  "attrs": {
+    "Công báo": "943 + 944 , 945 + 946",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/07/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "33/2015/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về khí thải mức 4 đối với xe ô tô sản xuất, lắp ráp và nhập khẩu mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-15967.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2015-08-24",
+  "files": [
+    {
+      "name": "2015_943 + 944-33_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCEVu7Hgcc_JkVAv91-m5Ovt1G-Lo7YN1X1I3pH96vBIpnl_i6aFVpJzZNPqer6RdZWd5Kb7nx2ZPt71tANbi0w~~&file_name=2015_943+%2b+944-33_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/15972/2015_943---944-33_2015_TT-BGTVT.pdf",
+      "sha256": "f21b14bb815fe8baa3d3f04889d47fd1038781031130ee97451eb2ed7bf5b5bb",
+      "bytes": 1228232,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_945 + 946-33_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCEVu7Hgcc_JkVAv91-m5OtyJhWlob5SyremDhwf5qXtHUaU3ESAw8nNYKOPrI3gPPB7jpp7H0XmpJlyOgHnqfg~~&file_name=2015_945+%2b+946-33_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/15972/2015_945---946-33_2015_TT-BGTVT.pdf",
+      "sha256": "e4323c60da40131764e0d05a32a2746ce21422ba5e516a683dc458651dccb8ac",
+      "bytes": 2620211,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

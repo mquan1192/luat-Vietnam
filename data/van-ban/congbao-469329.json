@@ -315,5 +315,17 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [daky] Hồ Đức Phớc |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "117/2017/NĐ-CP",
+      "id": "congbao-24936"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

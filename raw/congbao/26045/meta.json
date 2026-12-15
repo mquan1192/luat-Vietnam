@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26045",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-137-2017-tt-btc-26045.htm",
+  "fetched_at": "2026-12-14T08:24:02.578778179Z",
+  "page_sha256": "ec1f006058f641cb6c1f6e5c66c675b927c1c1be68067e80876e8ae1f2d3e34b",
+  "attrs": {
+    "Công báo": "435 + 436",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2017",
+    "Ngày hiệu lực": "10/02/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "137/2017/TT-BTC",
+    "Trích yếu": "quy định xét duyệt, thẩm định, thông báo, và tổng hợp quyết toán năm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/435-436-26042.htm",
+  "cong_bao_title": "Công báo số 435 + 436 ngày 2018-03-14",
+  "files": [
+    {
+      "name": "2018_435 + 436_137-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4na1--phbgWnLCMkqqiCzMKcDpT4vgFZKxooN1z7ZjpfLevyiUrPAxuWLCan8LmwtluWPgCKn7agbmyOYhoeWA~~&file_name=2018_435+%2b+436_137-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_435 + 436_137-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4na1--phbgWnLCMkqqiCzE88RX5SaA9tl8YzOCdR7D5uJNmikPDTU94jM9XzG4Zdu6omJujZ8Kk6i32pMO9PaA~~&file_name=2018_435+%2b+436_137-2017-TT-BTC.doc",
+      "path": "raw/congbao/26045/2018_435---436_137-2017-TT-BTC.doc",
+      "sha256": "0f2f5fcb369e40330e76906397d5b342cca35e0d2194ef9d6bd1901c4fdd0db0",
+      "bytes": 1654784,
+      "content_type": "application/msword"
+    }
+  ]
+}

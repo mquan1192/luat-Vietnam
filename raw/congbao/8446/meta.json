@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8446",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-132-2013-tt-btc-8446.htm",
+  "fetched_at": "2026-12-14T09:31:58.095909582Z",
+  "page_sha256": "369d5b0a6fb94953ac5157d4d537993a476098b184ce089da62a3d8c68a887b0",
+  "attrs": {
+    "Công báo": "645 + 646",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/09/2013",
+    "Ngày hiệu lực": "05/11/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "132/2013/TT-BTC",
+    "Trích yếu": "quy định chế độ thu, nộp và quản lý sử dụng phí thẩm định, phê duyệt đánh giá an ninh cảng biển, kế hoạch an ninh cảng biển và cấp lý lịch liên tục của tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/645-646-8442.htm",
+  "cong_bao_title": "Công báo số 645 + 646 ngày 2013-10-10",
+  "files": [
+    {
+      "name": "2013_645 + 646-132_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtt6nU-sy3b1UysMnT2JID0BUgTOFRWhMfCxmnUfZoUk6WSAFvUwQ7qhLbW6I_Kc8&file_name=2013_645+%2b+646-132_2013_TT-BTC.pdf",
+      "path": "raw/congbao/8446/2013_645---646-132_2013_TT-BTC.pdf",
+      "sha256": "cb52f22a330338cb1de9b963e42e6f243816dd3fbea28cd3d259851ef58a0af9",
+      "bytes": 368394,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

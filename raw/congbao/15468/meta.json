@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "15468",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2015-tt-btc-15468.htm",
+  "fetched_at": "2026-12-14T12:09:14.114850284Z",
+  "page_sha256": "d1688ede529a7c2e49036a894b4215a7be37400928d45ad5329385da4effc1be",
+  "attrs": {
+    "Công báo": "879 + 880 , 881 + 882",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "65/2015/TT-BTC",
+    "Trích yếu": "ban hành các chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/879-880-15467.htm",
+  "cong_bao_title": "Công báo số 879 + 880 ngày 2015-08-02",
+  "files": [
+    {
+      "name": "2015_879 + 880-65_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgA9OsRZ-rIGumHAcxycdzq5dX0zNufDdFyZKGTTYJrN-grJyiDzcUfgYcMHxJ-sBwVAwdGhY6MZO_GVoP9_bXw~~&file_name=2015_879+%2b+880-65_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15468/2015_879---880-65_2015_TT-BTC.pdf",
+      "sha256": "9856f3cffe1dd0b86252b9be628f709db33e0a4c76542f305ea09e8cf3a4d300",
+      "bytes": 1553577,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_881 + 882-65_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgA9OsRZ-rIGumHAcxycdzn3cfTuCvTGEkDkd9DnP2QppODSxq4bvs0aOABCDpTHI2GP_KFdHkGcWpg_z0oXuxw~~&file_name=2015_881+%2b+882-65_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15468/2015_881---882-65_2015_TT-BTC.pdf",
+      "sha256": "a5005e1ee3fa480a019bc55664d4a136837c21077fe5c181fcd79ceb5e9a762f",
+      "bytes": 573170,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

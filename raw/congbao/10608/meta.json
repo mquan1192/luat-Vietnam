@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10608",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-173-2013-tt-btc-10608.htm",
+  "fetched_at": "2026-12-14T07:59:46.371751406Z",
+  "page_sha256": "8de6e9388c95616ae943a9f4237b2694842992f741d2c3185fc0f9952f00042e",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2013",
+    "Ngày hiệu lực": "05/01/2014",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "173/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số nội dung về quản lý, xử lý tang vật, phương tiện vi phạm hành chính bị tạm giữ, tịch thu theo thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-10603.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2013-12-14",
+  "files": [
+    {
+      "name": "2013_901 + 902-173_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfmlm5JGhNt0Sgwlm3KGMb6ypfA0zNYWdYnoXm4JKWeGGf3FWAbAMki-85VindaO-OEdxiJGO6eS-KgvrXL0LKA~~&file_name=2013_901+%2b+902-173_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10608/2013_901---902-173_2013_TT-BTC.pdf",
+      "sha256": "e7dae7343480961996f230436b14ffaabd328c3abbbd91d8bbf07dd497b0adff",
+      "bytes": 446172,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

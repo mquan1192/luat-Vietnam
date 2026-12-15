@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33351",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2021-tt-bca-33351.htm",
+  "fetched_at": "2026-12-14T06:42:59.125831185Z",
+  "page_sha256": "dd15bbaf67fe2d8ab720416e42ca96c31f52bc7960a86bfbdf2579d42675e79c",
+  "attrs": {
+    "Công báo": "431 + 432",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/02/2021",
+    "Ngày hiệu lực": "10/04/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "21/2021/TT-BCA",
+    "Trích yếu": "bãi bỏ các văn bản quy phạm pháp luật do Bộ trưởng Bộ Công an ban hành về danh mục bí mật nhà nước độ Mật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-33349.htm",
+  "cong_bao_title": "Công báo số 431 + 432 ngày 2021-03-07",
+  "files": [
+    {
+      "name": "2021_431 + 432_21-2021-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkPKE08O5WdoJbRf8x2RCXRJE7F36KgNZbsJmzpXefcAlG_do5li3-y7NDfqBjA2ILpQcwpa7eZhuGELk1X3Slg~~&file_name=2021_431+%2b+432_21-2021-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_431 + 432_21-2021-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkPKE08O5WdoJbRf8x2RCXV2N_pQ2iLRxqhamRHftSmvMfodBPPGWoOFAKduphMqpAGjQyVz6VLUcoidiZanQeg~~&file_name=2021_431+%2b+432_21-2021-TT-BCA.doc",
+      "path": "raw/congbao/33351/2021_431---432_21-2021-TT-BCA.doc",
+      "sha256": "38dc3a1dfeed151f8bf039f684c070178ec6819e4800f4df7832247b0c4d9efd",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36449",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2021-tt-btp-36449.htm",
+  "fetched_at": "2026-12-14T06:24:22.987435145Z",
+  "page_sha256": "03baab9dec203b618a4cdd5b588659c5a1a6c48bbb8eb73b7df50358d6130b39",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2021",
+    "Ngày hiệu lực": "11/02/2022",
+    "Người ký": "NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "11/2021/TT-BTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 21/2011/TT-BTP ngày 21 tháng 11 năm 2011 của Bộ trưởng Bộ Tư pháp về việc quản lý Văn phòng con nuôi nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-36446.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2022-01-15",
+  "files": [
+    {
+      "name": "2022_63 + 64_11-2021-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ1gQNIAMCPbXB1EZOcU3MFf_5fHSSpJRY0hfF44B2G1A5ncAKpKxCY7l9hf9EO4D_LO6S1YUXASQljZmACK-nA~~&file_name=2022_63+%2b+64_11-2021-TT-BTP.pdf"
+    },
+    {
+      "name": "2022_63 + 64_11-2021-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ1gQNIAMCPbXB1EZOcU3MJb0hY_M9w2pwN7perWA7bvNydlW2f0nNmsmE3SUcIN35_a3VE1jFEsx4qqWs5NHSg~~&file_name=2022_63+%2b+64_11-2021-TT-BTP.doc",
+      "path": "raw/congbao/36449/2022_63---64_11-2021-TT-BTP.doc",
+      "sha256": "ece300ab4ee35d51f07327f0af2b68d448ce94c6e803daf528ede5cc5914b84e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

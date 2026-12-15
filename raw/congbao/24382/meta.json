@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24382",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2017-tt-btnmt-24382.htm",
+  "fetched_at": "2026-12-14T08:44:19.736928324Z",
+  "page_sha256": "4b13ae5a7cfac4cf1971bd47df4b32b3af0e11482da447ad145a7b529c239c3a",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2017",
+    "Ngày hiệu lực": "01/09/2017",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "11/2017/TT-BTNMT",
+    "Trích yếu": "quy định công tác bảo vệ bí mật nhà nước trong ngành tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-24377.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2017-08-08",
+  "files": [
+    {
+      "name": "2017_575 + 576_11-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2t0lFawPG7W1VUb0FcZH_G3VW7fRPizEG9VayZHW9JxhPCHiYo67f7jtxkwnMoMnVhAi18zPtDcYwut6elRZtg~~&file_name=2017_575+%2b+576_11-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_575 + 576_11-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2t0lFawPG7W1VUb0FcZH_PqffQ-H-QzLSzuqiPRHuTp7I2TSBbY0DbRnTqD2R7i__SSr8GqQPTMTWKJeisN0KQ~~&file_name=2017_575+%2b+576_11-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24382/2017_575---576_11-2017-TT-BTNMT.doc",
+      "sha256": "de2401921c87f6078bb53c9b09b4bc92cbaa7fc30825726e12eead3b858478ec",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

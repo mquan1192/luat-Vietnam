@@ -122,5 +122,23 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "149/2004/NĐ-CP",
+      "id": "vanban-13151"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "160/2005/NĐ-CP",
+      "id": "vanban-15084"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "181/2004/NĐ-CP",
+      "id": "vanban-13535"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

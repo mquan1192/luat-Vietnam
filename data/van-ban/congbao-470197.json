@@ -540,5 +540,17 @@
         "[21] Thông tin chủ tài khoản phải trùng khớp với thông tin của cá nhân nhận trợ cấp mai táng."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "63/2024/NĐ-CP",
+      "id": "congbao-42050"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36445",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2021-tt-btttt-36445.htm",
+  "fetched_at": "2026-12-14T06:24:27.395874850Z",
+  "page_sha256": "e8552605a02f66f64faa818dc2460068ab6c5c61fc4ee3e90fcdc16de5fd6658",
+  "attrs": {
+    "Công báo": "61 + 62",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "24/2021/TT-BTTTT",
+    "Trích yếu": "quy định tiêu chí phân loại, điều kiện thành lập, sáp nhập, hợp nhất, giải thể các đơn vị sự nghiệp công lập thuộc lĩnh vực Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-62-36441.htm",
+  "cong_bao_title": "Công báo số 61 + 62 ngày 2022-01-15",
+  "files": [
+    {
+      "name": "2022_61 + 62_24-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0OSfFtZCHpC0O5B1XTVt7pJF9KM25-fRsQjeOJoVUEaTGcD_y1ceVh0x9-xRVwtrnMYXQ0wb9--vfDpXlIXjDg~~&file_name=2022_61+%2b+62_24-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_61 + 62_24-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0OSfFtZCHpC0O5B1XTVt7iUffkybxw0SZ1h9Qcomfx64jhyaWimLVJ6FCqFycnS4hoWmxBaO7eJ-abUHW7txHw~~&file_name=2022_61+%2b+62_24-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/36445/2022_61---62_24-2021-TT-BTTTT.doc",
+      "sha256": "83e6a834a0649f6174aa00323650bcbbe355bfacc7d821629ac4ff13d35f88d0",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

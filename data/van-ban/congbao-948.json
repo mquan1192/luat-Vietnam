@@ -1243,5 +1243,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "18/2009/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "97/2007/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2016/NĐ-CP",
+      "id": "congbao-19719"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "128/2020/NĐ-CP",
+      "id": "congbao-32316"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27912",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-119-2018-tt-btc-27912.htm",
+  "fetched_at": "2026-12-14T07:44:00.808041488Z",
+  "page_sha256": "6c25661b0c9491c5c5d0e73a1e921ec96adb2f9b523f18cd2d9ac326f24e5b68",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2018",
+    "Ngày hiệu lực": "20/01/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "119/2018/TT-BTC",
+    "Trích yếu": "quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-27910.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2019-01-02",
+  "files": [
+    {
+      "name": "2019_05 + 06_119-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSkjESseCSQzSr0wlXnl-I_1pwsvsWNw9JPiguNZ51WXZPFlFtmu4UvPEi6XG2r6_xFtjozVtnDyA__ejkWw6yg~~&file_name=2019_05+%2b+06_119-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_05 + 06_119-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSkjESseCSQzSr0wlXnl-I2e8qqcpnBE7M3udEbOOj_irLGXbBktSs8MkA9YNUhFSKozaamqBvL2SpYMq91a3qg~~&file_name=2019_05+%2b+06_119-2018-TT-BTC.doc",
+      "path": "raw/congbao/27912/2019_05---06_119-2018-TT-BTC.doc",
+      "sha256": "3726ac5a0e35069e4729e3dbb24a12ff37846407506bb475032c84e51c952c0d",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

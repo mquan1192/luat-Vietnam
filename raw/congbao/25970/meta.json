@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25970",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2018-tt-bgtvt-25970.htm",
+  "fetched_at": "2026-12-14T08:19:19.746058756Z",
+  "page_sha256": "c693857810095746d5f4c69e8858fbc31e430a156173d1e441c7bf6321903278",
+  "attrs": {
+    "Công báo": "421 + 422",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/02/2018",
+    "Ngày hiệu lực": "01/04/2018",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "07/2018/TT-BGTVT",
+    "Trích yếu": "quy định về kiểm tra tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/421-422-25968.htm",
+  "cong_bao_title": "Công báo số 421 + 422 ngày 2018-03-04",
+  "files": [
+    {
+      "name": "2018_421 + 422_07-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-54KzP3bJnakjqKaKkMumYmLD8hsa_SgStQci79y4fWbBVzAxci4XjcZASa125KIE9pN4bvgYdHRB4X55oRsbg~~&file_name=2018_421+%2b+422_07-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_421 + 422_07-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-54KzP3bJnakjqKaKkMumQdyj1ow_phWvN8zAjET8z3P6g0vtidlv9jWfYlNUP53Z9EQUMZcj3crHvttglUzfQ~~&file_name=2018_421+%2b+422_07-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/25970/2018_421---422_07-2018-TT-BGTVT.doc",
+      "sha256": "2fb34b70374955c913a55c6bd063d9e93508418d00ef51e2c5147644a18cbc7d",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

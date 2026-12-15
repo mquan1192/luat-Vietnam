@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5617",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-170-2014-tt-btc-5617.htm",
+  "fetched_at": "2026-12-14T12:41:34.999961025Z",
+  "page_sha256": "661df902cce9357fce5b058c15fdd419ac49bd7c6de0e8c3696bab73d11d0afd",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "170/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng cho Quỹ tích lũy trả nợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-5613.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2015-02-08",
+  "files": [
+    {
+      "name": "2015_195 + 196-170_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPGYWK26mJ9jjiNjIDxVoO4FSJ7ceX5Rp3RFaHNOjFUFDeKLJIl_b3v9G1O9uTyI75WCipyAwvUmIn4XgYHLueA~~&file_name=2015_195+%2b+196-170_2014_TT-BTC.pdf",
+      "path": "raw/congbao/5617/2015_195---196-170_2014_TT-BTC.pdf",
+      "sha256": "be29b7f5fed6623423e50f452cbc1f00634fd1da5ae013f355022e2cbdf6c130",
+      "bytes": 838733,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

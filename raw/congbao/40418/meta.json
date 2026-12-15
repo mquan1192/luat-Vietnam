@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40418",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2023-tt-bct-40418.htm",
+  "fetched_at": "2026-12-14T05:45:12.689844626Z",
+  "page_sha256": "b900a02227f2c554498139c9b60f440758743fd1420b6cb7f2ab02f1964f26ff",
+  "attrs": {
+    "Công báo": "1189 + 1190",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "21/2023/TT-BCT",
+    "Trích yếu": "quy định về việc tạm ngừng kinh doanh tạm nhập, tái xuất gỗ tròn, gỗ xẻ từ rừng tự nhiên từ Lào và Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1189-1190-40417.htm",
+  "cong_bao_title": "Công báo số 1189 + 1190 ngày 2023-11-24",
+  "files": [
+    {
+      "name": "2023_1189 + 1190_21-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiwF6iUmk1OAtdj_I4zoBd9K0Jo1S8TdaEVgrf8usESXMfsMLNnFTw9GVMDZ4Dr1IVTh15GaaZ0yWL9vII5tz7Q~~&file_name=2023_1189+%2b+1190_21-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_1189 + 1190_21-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiwF6iUmk1OAtdj_I4zoBd8f7aLT6DPJjfFCz_HSpur3KIUNvck4JHHmGMzIMWHNrISIpYwjB97kPpbR4d0-ZGw~~&file_name=2023_1189+%2b+1190_21-2023-TT-BCT.doc",
+      "path": "raw/congbao/40418/2023_1189---1190_21-2023-TT-BCT.doc",
+      "sha256": "447a3b5de53508413cab781b6c49059e67a183ed03c9f3b320497b48147f143c",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

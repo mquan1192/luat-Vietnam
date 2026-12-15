@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21016",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-4930-qd-byt-21016.htm",
+  "fetched_at": "2026-12-14T09:44:12.304792597Z",
+  "page_sha256": "8537eb0d54f17bcdc673a50c7c3482126c0b1a8fb61368a6393f8a5e4e09dd11",
+  "attrs": {
+    "Công báo": "1073+1074",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/09/2016",
+    "Ngày hiệu lực": "15/09/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "4930/QĐ-BYT",
+    "Trích yếu": "về việc đính chính Thông tư số 17/2016/TT-BYT ngày 30 tháng 6 năm 2016 của Bộ trưởng Bộ Y tế quy định việc thu hồi và xử lý thực phẩm không bảo đảm an toàn thuộc thẩm quyền quản lý của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10731074-21010.htm",
+  "cong_bao_title": "Công báo số 1073+1074 ngày 2016-10-05",
+  "files": [
+    {
+      "name": "4930_QĐ-BYT(15537).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXXp0z56PmQgWcSYFVuHQxJHPxVPqAhZ5zwJ4sgm6qIK6v2VGgu5IgsebayWM5aGI&file_name=4930_Q%c4%90-BYT(15537).pdf",
+      "path": "raw/congbao/21016/4930_QĐ-BYT-15537-.pdf",
+      "sha256": "1ffd9d07a7f4d68c8c7323e279f894293a81723662dd5d0e9f6f3d2ef2ef01be",
+      "bytes": 1199955,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24324",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2017-tt-bct-24324.htm",
+  "fetched_at": "2026-12-14T08:43:06.470732236Z",
+  "page_sha256": "18d6b7d50d7a7675ca6e45e853abf36d666452459b8d400c306c4864b284e0d4",
+  "attrs": {
+    "Công báo": "553 + 554",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/07/2017",
+    "Ngày hiệu lực": "31/08/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "09/2017/TT-BCT",
+    "Trích yếu": "quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/553-554-24323.htm",
+  "cong_bao_title": "Công báo số 553 + 554 ngày 2017-08-01",
+  "files": [
+    {
+      "name": "2017_553 + 554_09-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfBa438W_gfKJFE_noedrot3F9p721upzMNGGLEk8YKtVA3WWrkwoVGnzEx4CVL8q390RzG44TfxOdWYRzG1Snw~~&file_name=2017_553+%2b+554_09-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_553 + 554_09-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfBa438W_gfKJFE_noedrophUNNC_NEnFrTEVQZNoJuWgUfDFgWWNpSaarSOHutEvtwJgHPL1N9akmBSzFmQTbg~~&file_name=2017_553+%2b+554_09-2017-TT-BCT.doc",
+      "path": "raw/congbao/24324/2017_553---554_09-2017-TT-BCT.doc",
+      "sha256": "6cf350de8e2e37cdc0d7e2a19cd1eab8ecd2fc7f706defc08502937d87f11cc8",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

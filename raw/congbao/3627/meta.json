@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3627",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-202-2012-tt-btc-3627.htm",
+  "fetched_at": "2026-12-14T13:39:20.297381048Z",
+  "page_sha256": "6522ff1038ce9f001810c721fe811f8f6a216da156bf17f77cf7b760c2f16fe0",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/11/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "202/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn về đăng ký, quản lý và công khai danh sách kiểm toán viên hành nghề kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-3622.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2013-03-29",
+  "files": [
+    {
+      "name": "2013_177 + 178-202_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNPJpmQQMBLhYnVGexTjYGEz360slRCB2voMiyFyzVLyskfgujNTTdwDMpbCoGU513HDS_qEgPw8mNYcIAi9bag~~&file_name=2013_177+%2b+178-202_2012_TT-BTC.pdf",
+      "path": "raw/congbao/3627/2013_177---178-202_2012_TT-BTC.pdf",
+      "sha256": "756bd3ccd4b522de6b3b7e1e30f1fe8586666cbcf42d1e650e1445f4c7f71697",
+      "bytes": 468073,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12366",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-byt-12366.htm",
+  "fetched_at": "2026-12-14T14:03:58.769243211Z",
+  "page_sha256": "d42de6641cc6baed0603b33b8b677230c65b1f724093825dbeccb79d996a1136",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "02/2011/TT-BYT",
+    "Trích yếu": "ban hành các Quy chuẩn kỹ thuật quốc gia đối với giới hạn ô nhiễm hóa học trong thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-12875.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2011-10-25",
+  "files": [
+    {
+      "name": "2011_535 + 536-02_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRBMb00lpcO1uSg-wI6j72j-EwNuIRQCTud5YRsgxv7YvGqISjzHSY1k_iU6I57TS&file_name=2011_535+%2b+536-02_2011_TT-BYT.pdf",
+      "path": "raw/congbao/12366/2011_535---536-02_2011_TT-BYT.pdf",
+      "sha256": "10488283c783d30b841c56e5104c669069262d9a443c7347d33b87003d7adf38",
+      "bytes": 467018,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

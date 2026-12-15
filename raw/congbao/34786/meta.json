@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34786",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-bng-34786.htm",
+  "fetched_at": "2026-12-14T06:30:44.285871503Z",
+  "page_sha256": "558fcc33462448074947e317806f73b8a5540a24ec8ea4dbc780ee91d3cbb0f3",
+  "attrs": {
+    "Công báo": "975 + 976",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2021",
+    "Ngày hiệu lực": "12/12/2021",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "03/2021/TT-BNG",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn về công tác đối ngoại của cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp huyện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/975-976-34784.htm",
+  "cong_bao_title": "Công báo số 975 + 976 ngày 2021-11-18",
+  "files": [
+    {
+      "name": "2021_975 + 976_03-2021-TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-NPuy6yN3Eum6ZqXAqnP35BDhYQ8XBC52t4jbowCI_8bhM0Y8ZZrR9kpzc-y_R6xs2Xodp9cCalS4Ugrbe-Urw~~&file_name=2021_975+%2b+976_03-2021-TT-BNG.pdf"
+    },
+    {
+      "name": "2021_975 + 976_03-2021-TT-BNG.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-NPuy6yN3Eum6ZqXAqnP36HlPSDfe0pyW2EevFPAQmI1ErDXsUxOX0cwGYtar3J_wiB7CV3Y_bqka4cF7UrmpQ~~&file_name=2021_975+%2b+976_03-2021-TT-BNG.doc",
+      "path": "raw/congbao/34786/2021_975---976_03-2021-TT-BNG.doc",
+      "sha256": "51ea0547b76f1b6a2e16389789d46bc2ff6a1fab97d63a967369cbe007d2f538",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

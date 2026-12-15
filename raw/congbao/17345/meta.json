@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "17345",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-70-2015-tt-btc-17345.htm",
+  "fetched_at": "2026-12-14T12:08:58.962655469Z",
+  "page_sha256": "38d61fcccc6e7c8c37775fd11de309d1c96337a9f9db03993c0990923c9d0ef9",
+  "attrs": {
+    "Công báo": "1019+1020 , 1021+1022",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "70/2015/TT-BTC",
+    "Trích yếu": "ban hành Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10191020-17340.htm",
+  "cong_bao_title": "Công báo số 1019+1020 ngày 2015-09-30",
+  "files": [
+    {
+      "name": "2015_1019+1020-70_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTIroCqzJHNszyeTJ2grBg3WPxb5_T_HMwBj8_ZfcAnKdGijQ5jbrSEDCdjXHvTEv6kZRsCL7P4zy4UsXPFazAA~~&file_name=2015_1019%2b1020-70_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17345/2015_1019-1020-70_2015_TT-BTC.pdf",
+      "sha256": "78ae0db9c27773e5e897a2d8cc77383dbb86909bb232e3674d6f9145750179b4",
+      "bytes": 1364192,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_1021+1022-70_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5H9U3HJJ2qkwbugE4k0hBwd_zvEBgtHA63FKSXJjowqeIe7Xse5O_m0JOov5ezBnzIEX3gEhty29hzduORTSfA~~&file_name=2015_1021%2b1022-70_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17345/2015_1021-1022-70_2015_TT-BTC.pdf",
+      "sha256": "63127a5c3da04ffd06f73d06a7c3fe241d4af14b25695d99a8068a899e5005f8",
+      "bytes": 756935,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

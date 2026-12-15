@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32281",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-84-2020-tt-btc-32281.htm",
+  "fetched_at": "2026-12-14T06:58:48.260391354Z",
+  "page_sha256": "f2ef071b757c646849ddd28224b42687c64658fa0fcf8202da5d47daee481a6b",
+  "attrs": {
+    "Công báo": "1007 + 1008",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2020",
+    "Ngày hiệu lực": "15/11/2020",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "84/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung quy định về chế độ báo cáo định kỳ thuộc thẩm quyền quyết định của Bộ trưởng Bộ Tài chính trong lĩnh vực tài chính ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1007-1008-32279.htm",
+  "cong_bao_title": "Công báo số 1007 + 1008 ngày 2020-10-30",
+  "files": [
+    {
+      "name": "2020_1007 + 1008_84-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAqWOzbdjYQQ4M87x8A5ndd6kgl0JnIWYB7WC7_8DNx3a6JN6E3sek0dWz56X-TNTZChc-F2JX8HSikleHMtAFw~~&file_name=2020_1007+%2b+1008_84-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1007 + 1008_84-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAqWOzbdjYQQ4M87x8A5ndQrvAFswwUvOMf_AUos2NgaBAYT0wces_y4A33ELTYqU3uG2J43vKXejRHFZSN54lw~~&file_name=2020_1007+%2b+1008_84-2020-TT-BTC.doc",
+      "path": "raw/congbao/32281/2020_1007---1008_84-2020-TT-BTC.doc",
+      "sha256": "a1d823472635564140a791f7a637ce74427b344d4be90dcde217804977c7aea8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

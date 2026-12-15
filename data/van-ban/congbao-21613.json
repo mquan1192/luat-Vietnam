@@ -1070,5 +1070,33 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/2004/UBTVQHII"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "162/2017/NĐ-CP",
+      "id": "congbao-25483"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "95/2023/NĐ-CP",
+      "id": "congbao-40889"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2026/QH16",
+      "id": "congbao-469534"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

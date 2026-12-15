@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3296",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2013-tt-btc-3296.htm",
+  "fetched_at": "2026-12-14T13:32:25.142620526Z",
+  "page_sha256": "8c98789cbad4242690a0b211217fd20f3ad0d3afe61feb08db30f33fbda57a5d",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/02/2013",
+    "Ngày hiệu lực": "05/04/2013",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "18/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn trình tự, thủ tục thanh lý rừng trồng và quản lý, sử dụng số tiền thu được từ thanh lý rừng trồng không thành rừng, rừng trồng không có khả năng thành rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-3295.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2013-03-14",
+  "files": [
+    {
+      "name": "2013_159 + 160-18_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRISqIwzfsSbb3VWD-W6i25vC9k8ELPOjF8Jy4Vc0Hfjrvkcb7YH9uwp8V89oF3XrO&file_name=2013_159+%2b+160-18_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3296/2013_159---160-18_2013_TT-BTC.pdf",
+      "sha256": "5a78def2a588679b573cf715d56f8b4f2fe8e2593526567019865dd4b4e7c7db",
+      "bytes": 266202,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

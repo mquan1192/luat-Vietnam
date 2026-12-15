@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28355",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2018-tt-nhnn-28355.htm",
+  "fetched_at": "2026-12-14T07:37:27.903604858Z",
+  "page_sha256": "e530236cffcca7025aff0c661a5922dc999a95a3f394f63a30840433f7ec0d60",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2018",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "53/2018/TT-NHNN",
+    "Trích yếu": "quy định về mạng lưới hoạt động của tổ chức tín dụng phi ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-28350.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2019-02-13",
+  "files": [
+    {
+      "name": "2019_179 + 180_53-2018-TT-NHNN..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3KiZCATNQbVfm4V3U7_Jhj2_3s3v37HiWrdk9sfHrNkebHykIymIvA-VEUhLG7PSNWzFRhqkiJyfwgbQlfxQ2Q~~&file_name=2019_179+%2b+180_53-2018-TT-NHNN..pdf"
+    },
+    {
+      "name": "2019_179 + 180_53-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3KiZCATNQbVfm4V3U7_JhpKcyXG8LwWFjoqzZs2lyErE7ARh8MQYfNwUWSDEQaIz1sZWKppmFtle4932bDPNxw~~&file_name=2019_179+%2b+180_53-2018-TT-NHNN.doc",
+      "path": "raw/congbao/28355/2019_179---180_53-2018-TT-NHNN.doc",
+      "sha256": "b15dfe000ac055d5a7c7ff47936983eefa973922a81e52a67cf32bb1d64d8741",
+      "bytes": 2048000,
+      "content_type": "application/msword"
+    }
+  ]
+}

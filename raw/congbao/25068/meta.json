@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25068",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-106-2017-tt-btc-25068.htm",
+  "fetched_at": "2026-12-14T08:31:49.676943935Z",
+  "page_sha256": "c51ccc4b193ffc98457db9ac4831711d63042581961854a5d38f65068f1df5f5",
+  "attrs": {
+    "Công báo": "859 + 860",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2017",
+    "Ngày hiệu lực": "21/11/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "106/2017/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định tiêu chuẩn hành nghề đấu giá tài sản, phí thẩm định điều kiện đăng ký hoạt động của doanh nghiệp đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/859-860-25067.htm",
+  "cong_bao_title": "Công báo số 859 + 860 ngày 2017-12-01",
+  "files": [
+    {
+      "name": "2017_859 + 860_106-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW_zZsgDvGFYfIKJxqDwZXgcHvuJQ_MltbzYiRCGOqfI9jKoMbMX-XZhdbl9fg5ZKsgZbEtRowipxpEJrt4ZVoA~~&file_name=2017_859+%2b+860_106-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_859 + 860_106-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW_zZsgDvGFYfIKJxqDwZXoismgiqPYYEj3Zc0uY0C-zePbYiJuBeYD3Q2qZRHfiMBrEKygccTqtjlF9SsW-WkQ~~&file_name=2017_859+%2b+860_106-2017-TT-BTC.doc",
+      "path": "raw/congbao/25068/2017_859---860_106-2017-TT-BTC.doc",
+      "sha256": "2fff374f367dfc6952b7aaca2d3c089cfa568eb6c7dd599624096512fbfa59f0",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

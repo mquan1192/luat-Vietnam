@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "605",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-97-2010-tt-btc-605.htm",
+  "fetched_at": "2026-12-14T09:02:37.119379727Z",
+  "page_sha256": "598b4eff58497b6127ea5c700e264630d4fa2dd8de2268f39ba604681783c14f",
+  "attrs": {
+    "Công báo": "430 + 431",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/07/2010",
+    "Ngày hiệu lực": "20/08/2010",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "97/2010/TT-BTC",
+    "Trích yếu": "quy định chế độ công tác phí, chế độ chi tổ chức các cuộc hội nghị đối với các cơ quan nhà nước và đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/430-431-964.htm",
+  "cong_bao_title": "Công báo số 430 + 431 ngày 2010-07-25",
+  "files": [
+    {
+      "name": "2010_430 + 431-97_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiKBhKEpL2I4-vvnenWzCilZrqoAh0ZtuqTOzTNLv4Wu9KoijdZK5idtdYcoFTiRF&file_name=2010_430+%2b+431-97_2010_TT-BTC.pdf",
+      "path": "raw/congbao/605/2010_430---431-97_2010_TT-BTC.pdf",
+      "sha256": "076c1124b037fe281bc21e43e2dbede471ae8bf247415a692c01b264f54c2224",
+      "bytes": 332825,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

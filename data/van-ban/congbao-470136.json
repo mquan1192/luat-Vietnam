@@ -272,5 +272,21 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "129/2021/NĐ-CP",
+      "id": "congbao-36432"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "46/2019/NĐ-CP",
+      "id": "congbao-29021"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

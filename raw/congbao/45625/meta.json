@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45625",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2025-tt-bkhcn-45625.htm",
+  "fetched_at": "2026-12-14T04:54:53.594236734Z",
+  "page_sha256": "4d4f0b19670c0758d85cf13d674f7c0dc0e69cff7d17899c3579c5545b778fa7",
+  "attrs": {
+    "Công báo": "995 + 996",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "12/2025/TT-BKHCN",
+    "Trích yếu": "quy định về thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/995-996-45624.htm",
+  "cong_bao_title": "Công báo số 995 + 996 ngày 2025-07-27",
+  "files": [
+    {
+      "name": "2025_995 + 996_12-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpBrx8e82NAICZF2jVZwa6rBiWe-hLc8r9BLbVDtSVD96a5MICS8eqdES0SRtan1Q_l2-Ctx1bxN7St2vg3IhnA~~&file_name=2025_995+%2b+996_12-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_995 + 996_12-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpBrx8e82NAICZF2jVZwa6v4AmZGo0On52J91GLkqxqaikjYnrJgrm66aVnyEqP-VE3k5nYgutN3RjtNjVi3ecg~~&file_name=2025_995+%2b+996_12-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/45625/2025_995---996_12-2025-TT-BKHCN.doc",
+      "sha256": "8f79b03d14ff91bf541904790b5e14771959fab31124efb666d900597e7587b4",
+      "bytes": 637952,
+      "content_type": "application/msword"
+    }
+  ]
+}

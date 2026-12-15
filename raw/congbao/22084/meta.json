@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22084",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-331-2016-tt-btc-22084.htm",
+  "fetched_at": "2026-12-14T09:20:42.883758226Z",
+  "page_sha256": "9c2fc80ff4b128e4276e566b74d48f9cdd950f21bf86867da28b07eef42187b4",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "10/02/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "331/2016/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 256/2016/TT-BTC ngày 11 tháng 11 năm 2016 quy định mức thu, chế độ thu, nộp và quản lý lệ phí cấp căn cước công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-22077.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2017-01-27",
+  "files": [
+    {
+      "name": "331_2016_TT-BTC(16630).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4vvDPbr-JHXWxz5fEbDE62cDV5e9W_KRXv23ery3cKbCgXaDHjLLPAH_Ejp2CeFg&file_name=331_2016_TT-BTC(16630).pdf",
+      "path": "raw/congbao/22084/331_2016_TT-BTC-16630-.pdf",
+      "sha256": "e5e7e7be301b14f3317f336de056d8c7c290664a15bb2997994d1dc01c1eed83",
+      "bytes": 323790,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

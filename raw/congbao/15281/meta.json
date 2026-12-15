@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15281",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2014-tt-bct-15281.htm",
+  "fetched_at": "2026-12-14T11:20:41.090099947Z",
+  "page_sha256": "d1651a8239314b86ebc7c7ccdf584393ba66eb9face031cae558c1e26e9eb644",
+  "attrs": {
+    "Công báo": "1081+1082",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2014",
+    "Ngày hiệu lực": "20/01/2015",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "47/2014/TT-BCT",
+    "Trích yếu": "quy định về quản lý website thương mại điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10811082-15279.htm",
+  "cong_bao_title": "Công báo số 1081+1082 ngày 2014-12-23",
+  "files": [
+    {
+      "name": "2014_1081+1082-47_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLNDCg7EbneV4woaUjapkqrI88TYuxXUyUgigP8b9SjoTtoMKvvoMSVyh9rzyrXL11SspeajH_ROyYXoHleiYnw~~&file_name=2014_1081%2b1082-47_2014_TT-BCT.pdf",
+      "path": "raw/congbao/15281/2014_1081-1082-47_2014_TT-BCT.pdf",
+      "sha256": "8a4cc3418b578ed4ed0f56ca87db5407b69b5e25a436b3e9ce5a9fded9245ef5",
+      "bytes": 466384,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

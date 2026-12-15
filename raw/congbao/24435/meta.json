@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24435",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2017-tt-nhnn-24435.htm",
+  "fetched_at": "2026-12-14T08:40:31.815462719Z",
+  "page_sha256": "b4edf0a145e2cb26b5e4418602d5a704f36599c6dd9413da0c6ad38cc5ac01d6",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2017",
+    "Ngày hiệu lực": "01/12/2017",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "08/2017/TT-NHNN",
+    "Trích yếu": "quy định về trình tự, thủ tục giám sát ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-24434.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2017-08-20",
+  "files": [
+    {
+      "name": "2017_603 + 604_08-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxDkffZOPGXRrvDtAqehMB9kdn0zdpcdDwuw2glinnysdWMaI7gPkiWJVp9ZmP6WVzxiCsY2GBjYl6lPdKGxxCg~~&file_name=2017_603+%2b+604_08-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2017_603 + 604_08-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxDkffZOPGXRrvDtAqehMB4Jz1YJCQCIiNHrPma9YfcIbdpgzfriI8kaU7htNPhNFWnX7GFMNaMdptXZPS5eX2w~~&file_name=2017_603+%2b+604_08-2017-TT-NHNN.doc",
+      "path": "raw/congbao/24435/2017_603---604_08-2017-TT-NHNN.doc",
+      "sha256": "c75beaceb2ceacf7d0000605b7225b2561949f6929378bece1b313ea068e485d",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

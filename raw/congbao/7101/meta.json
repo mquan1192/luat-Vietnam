@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7101",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-175-2013-tt-btc-7101.htm",
+  "fetched_at": "2026-12-14T12:24:59.130786814Z",
+  "page_sha256": "395d2f7a4e5b821ea105cfecf7ddaece2bdfcef32a38d8528f33d736d8b82fb8",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/11/2013",
+    "Ngày hiệu lực": "15/01/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "175/2013/TT-BTC",
+    "Trích yếu": "quy định về áp dụng quản lý rủi ro trong hoạt động nghiệp vụ hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-10679.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2013-12-18",
+  "files": [
+    {
+      "name": "2013_909 + 910-175_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVrID4Z0mwd1wA-qgcM59ddhc3E9vmeKuEgOBvFPfbnOuxcENkMVv0at7F1wgNQlt8P2MKDdbqq71oy8uoITx6w~~&file_name=2013_909+%2b+910-175_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7101/2013_909---910-175_2013_TT-BTC.pdf",
+      "sha256": "bbf8d3bae169599c79f3eb15d78dfd8a6eeb37666d1324a1a2270de7fece2e7d",
+      "bytes": 587226,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

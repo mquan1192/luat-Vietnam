@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40334",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2023-tt-btp-40334.htm",
+  "fetched_at": "2026-12-14T05:47:32.688267349Z",
+  "page_sha256": "bb6c2f362e5addccfd9fc08ed467f7b83287a4634f705d71e96b0cad611a8c90",
+  "attrs": {
+    "Công báo": "1125 + 1126 , 1127 + 1128",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2023",
+    "Ngày hiệu lực": "30/11/2023",
+    "Người ký": "TRẦN TIẾN DŨNG",
+    "Số, ký hiệu": "07/2023/TT-BTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 10/2020/TT-BTP ngày 28 tháng 12 năm 2020 của Bộ trưởng Bộ Tư pháp ban hành, hướng dẫn việc ghi chép, sử dụng, quản lý và lưu trữ Sổ, mẫu giấy tờ, hồ sơ nuôi con nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1125-1126-40332.htm",
+  "cong_bao_title": "Công báo số 1125 + 1126 ngày 2023-11-16",
+  "files": [
+    {
+      "name": "2023_1125 + 1126_07-2023-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRodx-bcVsyW7N3QhOtflm1rwSFG4874npovUHeEW8E-GqgzUZ-td0FevOYM54gqahCrCOcEAlLgkyI8xkjH_tBw~~&file_name=2023_1125+%2b+1126_07-2023-TT-BTP.pdf"
+    },
+    {
+      "name": "2023_1125 + 1126_07-2023-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRodx-bcVsyW7N3QhOtflm1k3tdFsxX-Ss7MiRx42ggwO6WvbwcTSPha11BDUbk_1oVSLg_GePP-ypl2GYYTopQQ~~&file_name=2023_1125+%2b+1126_07-2023-TT-BTP.doc",
+      "path": "raw/congbao/40334/2023_1125---1126_07-2023-TT-BTP.doc",
+      "sha256": "0f9de6fc917d2f7361d4e8896b9f7c64fd3e57cd51ae96be722064cac6bc3615",
+      "bytes": 1622016,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_1127 + 1128_07-2023-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRodx-bcVsyW7N3QhOtflm1ov2nHfqK654JC2Z0BGFQsP5pXE1OqZVwWXwR1C8pEhUzZIv3TMgyqAtuMdTubWQeA~~&file_name=2023_1127+%2b+1128_07-2023-TT-BTP.pdf"
+    },
+    {
+      "name": "2023_1127 + 1128_07-2023-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRodx-bcVsyW7N3QhOtflm1lTAi7AiXFH4QSMhShyidPMU1lEFdVPjk5CQVtcr9aWyo1Kq3tY6-z9efocQWiYi9g~~&file_name=2023_1127+%2b+1128_07-2023-TT-BTP.doc",
+      "path": "raw/congbao/40334/2023_1127---1128_07-2023-TT-BTP.doc",
+      "sha256": "feb6d184b250d137c5408e03c23a34b58b70e0fda0b7de1299276a7355e064cd",
+      "bytes": 1736704,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24000",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2017-tt-btc-24000.htm",
+  "fetched_at": "2026-12-14T08:59:56.703395685Z",
+  "page_sha256": "997a227c83f8d4de1d91554567e7baf2eadca446bd3e337a735f594f6735fbd2",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2017",
+    "Ngày hiệu lực": "06/07/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "55/2017/TT-BTC",
+    "Trích yếu": "quy định chi tiết về quản lý, sử dụng ngân sách nhà nước đối với một số hoạt động thuộc lĩnh vực an ninh và trật tự, an toàn xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-23998.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2017-06-20",
+  "files": [
+    {
+      "name": "2017_455 + 456_55-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-u_sQLX15zQbFH8do6s27HQK8Bisw-zqO-h8Om8ysg4_PuE7zGlS3bU_Auw2jmMDWcaWXfDzeNTq7ZH9jR_ysw~~&file_name=2017_455+%2b+456_55-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_455 + 456_55-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-u_sQLX15zQbFH8do6s27Lc3yAhJ5r3GGuPJpSUoEd9h1uLG83emWLwaiAri_mzroFjSx8ulCNukY6IY2VKgeQ~~&file_name=2017_455+%2b+456_55-2017-TT-BTC.doc",
+      "path": "raw/congbao/24000/2017_455---456_55-2017-TT-BTC.doc",
+      "sha256": "c4c1f097f6816cbb247d620466b8f0db7cb82e1203bdeb748814f98a6f3a0076",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

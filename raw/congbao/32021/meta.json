@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32021",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2020-tt-bca-32021.htm",
+  "fetched_at": "2026-12-14T07:03:11.590290928Z",
+  "page_sha256": "90dc8c44b19ee7c2107aeed5cf308ada986759363454447a77c143b5d295d868",
+  "attrs": {
+    "Công báo": "877 + 878",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2020",
+    "Ngày hiệu lực": "15/09/2020",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "80/2020/TT-BCA",
+    "Trích yếu": "quy định về cung cấp thông tin đảm bảo hoạt động của Cổng Thông tin điện tử Bộ Công an."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-32018.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2020-09-16",
+  "files": [
+    {
+      "name": "2020_877 + 878_80-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_0NKQwilpu_V0jDgtPWaRc0hIsq41O64HJFKjElMhyHgQecgee0uxabO9QU3yCt69r8fw6UlcL8kU43sZS0RsQ~~&file_name=2020_877+%2b+878_80-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_877 + 878_80-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_0NKQwilpu_V0jDgtPWaRQVvOdDZi24hW2xO-md1tFjCfAzYh9EF05AmYEMk6FnhUDxbBtQ6z4DEACfrFJEaBQ~~&file_name=2020_877+%2b+878_80-2020-TT-BCA.doc",
+      "path": "raw/congbao/32021/2020_877---878_80-2020-TT-BCA.doc",
+      "sha256": "88cfbd44a31772929fc998549d2e5f8cbb03e79551fabe4b4a92d77481772a26",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

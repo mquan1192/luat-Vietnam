@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2012-tt-bct-801.htm",
+  "fetched_at": "2026-12-14T11:40:56.765207872Z",
+  "page_sha256": "65761b85b62be5bea193289a3e08bb72f1b03b856d5353c0fbd77fbe3806265c",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "42/2012/TT-BCT",
+    "Trích yếu": "quy định Danh mục hàng hóa được sản xuất từ nước có chung biên giới nhập khẩu vào nước Cộng hòa Xã hội chủ nghĩa Việt Nam dưới hình thức mua, bán, trao đổi hàng hóa cư dân biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-788.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2013-01-19",
+  "files": [
+    {
+      "name": "2013_29 + 30-42_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2DFYSQcQPfOgVuguxZwUWD_sz9kOVfTeLMQN4xWuYww-0i-8asPfRwVkSbGZmMCF&file_name=2013_29+%2b+30-42_2012_TT-BCT.pdf",
+      "path": "raw/congbao/801/2013_29---30-42_2012_TT-BCT.pdf",
+      "sha256": "0824c93a6ad328bb700df6488234a08b7f2706c68de71e4c9328e70c33cb79e8",
+      "bytes": 274443,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

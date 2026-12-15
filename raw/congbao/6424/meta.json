@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6424",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2010-tt-btnmt-6424.htm",
+  "fetched_at": "2026-12-14T14:37:07.820172517Z",
+  "page_sha256": "e4cdb71b74e018f872779b3541dacf612674edbdfaac56b0d9b50569202da9a7",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "37/2010/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật cho 10 công tác điều tra địa chất khoáng sản biển và hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-6423.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2011-01-04",
+  "files": [
+    {
+      "name": "2011_09 + 10-37_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLrXDguyRyx8ti1CvajBNqqHADytd-4YTAV14H7iJiGSaHxX0YnlJBt5C_5uS_1e9&file_name=2011_09+%2b+10-37_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/6424/2011_09---10-37_2010_TT-BTNMT.pdf",
+      "sha256": "029ae9bf0b79c8baa0de86999ea4a80fb54e3884862c5cfe97a8630223697cbd",
+      "bytes": 673731,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

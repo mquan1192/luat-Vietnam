@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24140",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2017-tt-bkhcn-24140.htm",
+  "fetched_at": "2026-12-14T08:54:52.112563441Z",
+  "page_sha256": "fddab0bea2512384272297ef141482b2925565198175bb7221d72655681ce8cf",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2017",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "07/2017/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 27/2012/TT-BKHCN ngày 12 tháng 12 năm 2012 của Bộ trưởng Bộ Khoa học và Công nghệ quy định việc kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-24137.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2017-07-14",
+  "files": [
+    {
+      "name": "2017_489 + 490_07-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbqy2PAO5HN7YS-dsJrs0gE1Dm161E3OCtUS7KnBbwEeVc-Zy7DcCPbZmLBkXddXupasn7zZ5EsrwTNa2yLwOyA~~&file_name=2017_489+%2b+490_07-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_489 + 490_07-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbqy2PAO5HN7YS-dsJrs0gCb0TcVG0Kql6fSDD_F58GL9buVuBceGSghmwKYAWudAv4f-4ByHC92EuDb_f3lVCQ~~&file_name=2017_489+%2b+490_07-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/24140/2017_489---490_07-2017-TT-BKHCN.doc",
+      "sha256": "00bdd531e5f3e667ccb8f581c482f0fcecc9430ee746413013006fb048e9a7cf",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

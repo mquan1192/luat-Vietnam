@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40244",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2023-tt-bgddt-40244.htm",
+  "fetched_at": "2026-12-14T05:47:00.607853634Z",
+  "page_sha256": "f4111edbfc48c4a7d1f396cc72ff203719852fe3b85d75d05185e60aa034e1b9",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/10/2023",
+    "Ngày hiệu lực": "25/11/2023",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "17/2023/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế thi chọn học sinh giỏi cấp quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-40243.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2023-10-27",
+  "files": [
+    {
+      "name": "2023_1073 + 1074_17-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx3iFfUbKqfi1N1R34E-F-vcxUBlfpRLxOGe_ewKNWEPJxw5gKQeRpx_fwvGf7kGyGkUtdChava9CMnpqXyASSQ~~&file_name=2023_1073+%2b+1074_17-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1073 + 1074_17-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx3iFfUbKqfi1N1R34E-F-vbtkXm9_mhG93nMfphforl9_nVF6j1Evt0eTcDhIpeWu2__mDnDAfeZqDPbUxuwXQ~~&file_name=2023_1073+%2b+1074_17-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/40244/2023_1073---1074_17-2023-TT-BGDĐT.doc",
+      "sha256": "764e2b35ba9606303e1c78f3e0c6dd2f238c889fd0e0cead0dfbeb7b12dbf8f8",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -112,5 +112,32 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "184/2025/NĐ-CP",
+      "id": "congbao-45448"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "37/2018/QH14",
+      "id": "congbao-27804"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "49/2019/NĐ-CP",
+      "id": "congbao-29080"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "57/2023/NĐ-CP",
+      "id": "congbao-39995"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

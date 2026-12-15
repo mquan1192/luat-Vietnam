@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25636",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2017-tt-bgtvt-25636.htm",
+  "fetched_at": "2026-12-14T08:22:25.293674594Z",
+  "page_sha256": "79d545efd3c02ca316f1f54d1c05f1042f6e18d034c0cea2d42ae5f6126a5eb3",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "NGUYỄN NHẬT",
+    "Số, ký hiệu": "50/2017/TT-BGTVT",
+    "Trích yếu": "quy định về việc xác định và xử lý vị trí nguy hiểm trên đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-25635.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_225 + 226_50-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2M5nHmegEsYO7ZBJE4RHO2gO9fD8Z92heJenjcZffOI2gQbvTkEWUnEv5z28ouWXtpaSEa8hdiEzZu3jVbZ6bQ~~&file_name=2018_225+%2b+226_50-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_225 + 226_50-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2M5nHmegEsYO7ZBJE4RHO5ZQnlNw-DgZrcSj8OZDv4WKElfMbDkWB-jJr4t7OCIbsZBsE3Q670y4kIryfqhBBQ~~&file_name=2018_225+%2b+226_50-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25636/2018_225---226_50-2017-TT-BGTVT.doc",
+      "sha256": "65bdca3f7a11e02925fe73cb66a9a3016332ae92b0bda50c0a706ec2175d12bf",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

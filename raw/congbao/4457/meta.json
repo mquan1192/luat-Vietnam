@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4457",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-167-2010-tt-btc-4457.htm",
+  "fetched_at": "2026-12-14T14:39:09.204152526Z",
+  "page_sha256": "054206c8782b744d753ad82d53e157ace3d5b47e337350eb783131a95bb28f0b",
+  "attrs": {
+    "Công báo": "632 + 633",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2010",
+    "Ngày hiệu lực": "11/12/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "167/2010/TT-BTC",
+    "Trích yếu": "Sửa đổi mức thuế suất thuế xuất khẩu một số mặt hàng khoáng sản thuộc nhóm 2614 trong Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/632-633-4453.htm",
+  "cong_bao_title": "Công báo số 632 + 633 ngày 2010-11-14",
+  "files": [
+    {
+      "name": "2010_632 + 633-167_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIlV_TLnZG-qOfZm-qi2UV4cvIYJ9b62jm7qEkXiroIIpDcUXhwiilcEuagaHUw_egBp2AbzcTImlnB9q7m-6_g~~&file_name=2010_632+%2b+633-167_2010_TT-BTC.pdf",
+      "path": "raw/congbao/4457/2010_632---633-167_2010_TT-BTC.pdf",
+      "sha256": "f9b3cc15c10d999c3ff2a0ebf83ce23d533a56467ba6c3acb3fbe67c58d63a48",
+      "bytes": 321970,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

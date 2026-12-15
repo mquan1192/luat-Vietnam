@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18943",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2015-tt-bxd-18943.htm",
+  "fetched_at": "2026-12-14T11:41:13.368332633Z",
+  "page_sha256": "e32e20aa4188117833032f8d3bbfa3214ed6cf849a003d904c6092dd1f9a65ea",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2015",
+    "Ngày hiệu lực": "16/02/2016",
+    "Người ký": "PHẠM HỒNG HÀ",
+    "Số, ký hiệu": "09/2015/TT-BXD",
+    "Trích yếu": "hướng dẫn quản lý sử dụng nhà ở công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-18942.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2016-02-06",
+  "files": [
+    {
+      "name": "09_2015_TT-BXD(13530).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRf63fbtDXxBr25cP7R9qAu8h55fNsHhioTD5DCIvHYrkAJ70Ds3nJt4Dt02Cwn9W&file_name=09_2015_TT-BXD(13530).pdf",
+      "path": "raw/congbao/18943/09_2015_TT-BXD-13530-.pdf",
+      "sha256": "9b5273a6e6b5da6186208efed8d61125a1eacafbd63285596690c7387f79bd1f",
+      "bytes": 543660,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

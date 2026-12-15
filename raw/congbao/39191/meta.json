@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39191",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2023-tt-bgddt-39191.htm",
+  "fetched_at": "2026-12-14T05:55:44.354251116Z",
+  "page_sha256": "3110f3c431b0cb7ee26c348ad4e61682d228fe5fab050ebeb99437ff36288f71",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/04/2023",
+    "Ngày hiệu lực": "25/05/2023",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "07/2023/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế đào tạo trình độ cao đẳng ngành Giáo dục Mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-39188.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2023-04-19",
+  "files": [
+    {
+      "name": "2023_671 + 672_07-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS4vH6Sca061tcKSIOmSgH-0JWxrE8Rdh4Whq2FZDe3vsxDCkVSP3Ylh18i3O3V-ueAjyEoNt1lrPtEm8NEtYmQ~~&file_name=2023_671+%2b+672_07-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_671 + 672_07-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS4vH6Sca061tcKSIOmSgH7SI277jS_mxIFG2dDSp5Ll3tcth22Gx9y2NDWIOcCUfoxgzb6JtGx2gi_tckLhy7A~~&file_name=2023_671+%2b+672_07-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/39191/2023_671---672_07-2023-TT-BGDĐT.doc",
+      "sha256": "a09639b5e35578ee029d0f045df4a1f6f680955bcd2620d2127384fc58f0f292",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

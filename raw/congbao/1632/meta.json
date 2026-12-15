@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1632",
+  "url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-461-byt-attp-1632.htm",
+  "fetched_at": "2026-12-14T13:43:54.972270023Z",
+  "page_sha256": "4164f32dbd09a57e2db41fd68fc7f2b9c47d1bd9ea84eab81294da6ab2d9b274",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Công văn",
+    "Ngày ban hành": "21/01/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "461/BYT-ATTP",
+    "Trích yếu": "về việc thông báo đính chính khoản 4 Điều 4, Thông tư số 15/2012/TT-BYT ngày 12/9/2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1591.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2013-02-01",
+  "files": [
+    {
+      "name": "2013_71 + 72-461_BYT-ATTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3mvY8MTw-nrpMASGwpYBCRkTa096zWTsgOdzfPxLoHcqQbSCnC9PRiI8R9xorgYC&file_name=2013_71+%2b+72-461_BYT-ATTP.pdf",
+      "path": "raw/congbao/1632/2013_71---72-461_BYT-ATTP.pdf",
+      "sha256": "f8641aeedab2f99875864bbc8af8100ead09af2a90583b459dcc7ed65bc7073b",
+      "bytes": 247129,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4300",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2013-tt-bgtvt-4300.htm",
+  "fetched_at": "2026-12-14T13:30:10.702353475Z",
+  "page_sha256": "a69bab3a4591e4337d3d99650522cd596e9064ab0d62b4a92926466ea3fc2b23",
+  "attrs": {
+    "Công báo": "207 + 208",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/03/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "03/2013/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 08/2012/TT-BGTVT ngay 23 tháng 3 năm 2012 hướng dẫn thực hiện một số điều của Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Hoàng gia Campuchia về vận tải thủy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-208-4291.htm",
+  "cong_bao_title": "Công báo số 207 + 208 ngày 2013-04-22",
+  "files": [
+    {
+      "name": "2013_207 + 208-03_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxG_XpIS_t9tfLtFwzmV9I0JBMUtvfV04Z0D0Tu5JGWDTMwsM9pNs0UTb_5Uw2XDKenLzX0AoD29CbuZ1PMLdHg~~&file_name=2013_207+%2b+208-03_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/4300/2013_207---208-03_2013_TT-BGTVT.pdf",
+      "sha256": "db8f503595d35c51258b1e50e72b98a5ce1764df758cf72bb65cc9ff7130846d",
+      "bytes": 217086,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

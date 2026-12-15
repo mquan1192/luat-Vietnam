@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18360",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2015-tt-nhnn-18360.htm",
+  "fetched_at": "2026-12-14T11:45:29.991726133Z",
+  "page_sha256": "46b2872bda15da9e85d76e3e870e8da4e3823abc5fddf16b599df29b43a4fc54",
+  "attrs": {
+    "Công báo": "1231+1232",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/12/2015",
+    "Ngày hiệu lực": "10/12/2015",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "25/2015/TT-NHNN",
+    "Trích yếu": "hướng dẫn cho vay vốn ưu đãi thực hiện chính sách nhà ở xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12311232-18356.htm",
+  "cong_bao_title": "Công báo số 1231+1232 ngày 2015-12-26",
+  "files": [
+    {
+      "name": "25_2015_TT-NHNN(12940).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_l2A04fSG9SQiUCvQLx_Kq2aX1sv11sriQSg0IatcPHq8UFxbZeA08nCte6Ny80F&file_name=25_2015_TT-NHNN(12940).pdf",
+      "path": "raw/congbao/18360/25_2015_TT-NHNN-12940-.pdf",
+      "sha256": "a63ecd2faa70c951b60f5a34a39f9e83dc6cfc55a0d8aa69f61076b88c1fce64",
+      "bytes": 440520,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

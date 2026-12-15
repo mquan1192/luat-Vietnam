@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8845",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-bct-8845.htm",
+  "fetched_at": "2026-12-14T11:19:47.061903290Z",
+  "page_sha256": "b00297343c3acec040811025874cfcf4a94f641e7d4bee08edf4088361d8985c",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "23/2013/TT-BCT",
+    "Trích yếu": "quy định nội dung, trình tự lập, thẩm định và phê duyệt thiết kế xây dựng công trình nhà máy điện hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-8844.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2013-11-02",
+  "files": [
+    {
+      "name": "2013_717 + 718-23_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbZuWNeuVZwc8nC4HnuXsrDefmgmOmIoMMNVf_mHxgZGEmMzrDsY_BCdMbNBnqH2E&file_name=2013_717+%2b+718-23_2013_TT-BCT.pdf",
+      "path": "raw/congbao/8845/2013_717---718-23_2013_TT-BCT.pdf",
+      "sha256": "9e98f783adaa18cf1e81541446c7372b67488a6e0e10324c796728d13be49a2f",
+      "bytes": 439637,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

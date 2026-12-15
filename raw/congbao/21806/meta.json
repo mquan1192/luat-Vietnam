@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21806",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-321-2016-tt-btc-21806.htm",
+  "fetched_at": "2026-12-14T09:24:51.943751889Z",
+  "page_sha256": "82ee344071019888aabd70aac347a6398ae298f0b73e4ac758acb8ef8aae7ab6",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2016",
+    "Ngày hiệu lực": "15/06/2017",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "321/2016/TT-BTC",
+    "Trích yếu": "về Quy chuẩn kỹ thuật quốc gia đối với phao tròn cứu sinh dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-21799.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2017-01-11",
+  "files": [
+    {
+      "name": "321_2016_TT-BTC(16288).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg_Gczl5jkVtUTCN91TFcy7ITFek6Z_H-50OCucYEVz4tCnVR0HwEpIArhWDpCXi9&file_name=321_2016_TT-BTC(16288).pdf",
+      "path": "raw/congbao/21806/321_2016_TT-BTC-16288-.pdf",
+      "sha256": "a9f209f3eb5bca0e0475d2b47d72dba82fe1ed75e59b2c6e419fefc9b14adc09",
+      "bytes": 454846,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25096",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2017-tt-nhnn-25096.htm",
+  "fetched_at": "2026-12-14T08:27:39.500322873Z",
+  "page_sha256": "ef3b0d0436b0f443d7b4ca876c11916a12929b35e18a30d48c6508797299376f",
+  "attrs": {
+    "Công báo": "873 + 874",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2017",
+    "Ngày hiệu lực": "05/01/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "17/2017/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 40/2011/TT-NHNN ngày 15 tháng 12 năm 2011 quy định về việc cấp giấy phép và tổ chức, hoạt động của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện của tổ chức tín dụng nước ngoài, tổ chức nước ngoài khác có hoạt động ngân hàng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/873-874-25095.htm",
+  "cong_bao_title": "Công báo số 873 + 874 ngày 2017-12-04",
+  "files": [
+    {
+      "name": "2017_873 + 874_17-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr7RK4E5T4KOUOHkx7OA3v36bsgKx--lgc5sBPwmWI6caZO8hYuexgQFtRV0btfC8thBjhMywZtwUVyk7LlVoXw~~&file_name=2017_873+%2b+874_17-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2017_873 + 874_17-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr7RK4E5T4KOUOHkx7OA3vwlyVXfb9HrG_3Md9cJlQRupNDS2-n7B2HWJf9tkj8NrVgFRK-D64Im0waDKlrZn3Q~~&file_name=2017_873+%2b+874_17-2017-TT-NHNN.doc",
+      "path": "raw/congbao/25096/2017_873---874_17-2017-TT-NHNN.doc",
+      "sha256": "7b42bde28c49984a99f0ead6f75f36b5ec7dc6360fb937d4197fc742c8324816",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

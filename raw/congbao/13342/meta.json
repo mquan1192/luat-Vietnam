@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13342",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2011-tt-bkhcn-13342.htm",
+  "fetched_at": "2026-12-14T14:02:51.195774413Z",
+  "page_sha256": "d35eb9ac8ac2df00295505d452c73254e7608a358b0d44235e6e11855ffd797f",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "25/2011/TT-BKHCN",
+    "Trích yếu": "quy định về nội dung chi thực hiện các nhiệm vụ thuộc Đề án thực thi Hiệp định hàng rào kỹ thuật trong thương mại giai đoạn 2011-2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-13338.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2011-11-26",
+  "files": [
+    {
+      "name": "2011_599 + 600-25_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJdxOtRoXFTP9mwuK84tVGLsAquH8bmzjgeYbhyx_um25SnjfntqkSBER7i2gvq0wioucVabju5uVSsHryoJR3w~~&file_name=2011_599+%2b+600-25_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/13342/2011_599---600-25_2011_TT-BKHCN.pdf",
+      "sha256": "d7ae124313c98a11e1f2ffcaef6127387f61610a9235d6618111323ecfc9c881",
+      "bytes": 248566,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

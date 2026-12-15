@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8280",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-nhnn-8280.htm",
+  "fetched_at": "2026-12-14T11:42:15.532796123Z",
+  "page_sha256": "031ff506b62bde99946b838b9fe2f699a6e29d9b5ea2a40b38d629c16871d991",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/02/2011",
+    "Ngày hiệu lực": "07/04/2011",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "01/2011/TT-NHNN",
+    "Trích yếu": "quy định việc đảm bảo an toàn, bảo mật hệ thống công nghệ thông tin trong hoạt động ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-8269.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2011-03-10",
+  "files": [
+    {
+      "name": "2011_119 + 120-01_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhR3RaVrV62NbIn33xRg-qKqPe-JSRp0lq8pIu6_aPqYIcCLHSLu1xE_IyFTzGSb7&file_name=2011_119+%2b+120-01_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/8280/2011_119---120-01_2011_TT-NHNN.pdf",
+      "sha256": "2b1ec2bc30ec5bbec93a4c7e901a363a78d628083138b4bacfa91608a4aacecd",
+      "bytes": 342154,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

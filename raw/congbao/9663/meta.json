@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9663",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2011-tt-bnnptnt-9663.htm",
+  "fetched_at": "2026-12-14T14:30:13.248487589Z",
+  "page_sha256": "b3959426386b86f9d1e8fd839facfd06e86bcad3913193b066759bf9d49bee91",
+  "attrs": {
+    "Công báo": "235 + 236",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/04/2011",
+    "Ngày hiệu lực": "30/05/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "29/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung phân bón được phép sản xuất, kinh doanh và sử dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/235-236-9661.htm",
+  "cong_bao_title": "Công báo số 235 + 236 ngày 2011-05-01",
+  "files": [
+    {
+      "name": "2011_235 + 236-29_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR80gmrm-NOjBCP_dbg8PO-E5z10HWmb5ts_nUGaLMHLKIPGne__Uji4TaR_mRh9mZbYmox_dRJ-51NM9bxc75KA~~&file_name=2011_235+%2b+236-29_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/9663/2011_235---236-29_2011_TT-BNNPTNT.pdf",
+      "sha256": "8dd7a77bf4cdb866f38a6ffb4cb73ebf9c05bba9eba1ab295e20c097eb1b0b8b",
+      "bytes": 2029909,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

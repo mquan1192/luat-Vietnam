@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5627",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2015-tt-btc-5627.htm",
+  "fetched_at": "2026-12-14T12:31:07.673310604Z",
+  "page_sha256": "afdd11c37d4e305021ffddee37292808e5c9fa2ed2b6598ff27f09682c13abed",
+  "attrs": {
+    "Công báo": "197 + 198",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/01/2015",
+    "Ngày hiệu lực": "15/03/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "05/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn hoạt động đăng ký, lưu ký, bù trừ và thanh toán giao dịch chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/197-198-5620.htm",
+  "cong_bao_title": "Công báo số 197 + 198 ngày 2015-02-09",
+  "files": [
+    {
+      "name": "2015_197 + 198-05_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReHVzQGSZdLmGWPcggrbOijf1JmWrBFu7CIjL3vAbwdDBo2NrfBquV0ZubgIbLuaN&file_name=2015_197+%2b+198-05_2015_TT-BTC.pdf",
+      "path": "raw/congbao/5627/2015_197---198-05_2015_TT-BTC.pdf",
+      "sha256": "018bea71273155e1836ff614a5a4610138e2bace070edcb996596dba49589938",
+      "bytes": 561387,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

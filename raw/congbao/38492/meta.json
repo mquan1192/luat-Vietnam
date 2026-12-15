@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38492",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2022-tt-bnnptnt-38492.htm",
+  "fetched_at": "2026-12-14T05:59:57.230152711Z",
+  "page_sha256": "0dc98d83903097fbda34735a448fc427116ad74626b55d6155654e77400bd918",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "26/2022/TT-BNNPTNT",
+    "Trích yếu": "quy định về quản lý, truy xuất nguồn gốc lâm sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-38490.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2023-01-18",
+  "files": [
+    {
+      "name": "2023_35 + 36_26-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTj6nKwedezjrT_9LRraBKvHmgXUQVgegA2atXQDMn3w6QopYfi9_LjZ_czoCECAQ8UPK3fpBwC11q6Ep-iykKA~~&file_name=2023_35+%2b+36_26-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2023_35 + 36_26-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTj6nKwedezjrT_9LRraBKrMBW_wOSTUIsL2PF1-FCWXGfKFw8JlxdhnGPz2sm8znrsm_VhS8RodfUiSS1SGeNg~~&file_name=2023_35+%2b+36_26-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/38492/2023_35---36_26-2022-TT-BNNPTNT.doc",
+      "sha256": "cfa31d6615ac11f8f1111657b6e7f37592906c05f96c246d4339cc408bf1dee1",
+      "bytes": 1343488,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30087",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-78-2019-tt-btc-30087.htm",
+  "fetched_at": "2026-12-14T07:22:11.163564492Z",
+  "page_sha256": "23ec022cb2efd5b7d47aa460b28dc385c684db3f17f85a2b7e64e17744fb3ae9",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "78/2019/TT-BTC",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia đối với gạo dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-30084.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2019-12-11",
+  "files": [
+    {
+      "name": "2019_941 + 942_78-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSIvy_ALchs9FsFE0AfbnNzhDL__fMpYrzTQreIhiKkAh9Z3UjJfApVAxY6Xe8cd8WHSYAx9tS7qCE99SOp8-Ww~~&file_name=2019_941+%2b+942_78-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_941 + 942_78-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSIvy_ALchs9FsFE0AfbnN-gsZE8JMfRZe5zaSBwg_1ZNh4yDQlN6p0_7tJXQIdXKYzZ8cHE2dsUvA5XD0VSBLw~~&file_name=2019_941+%2b+942_78-2019-TT-BTC.doc",
+      "path": "raw/congbao/30087/2019_941---942_78-2019-TT-BTC.doc",
+      "sha256": "f666b7bf62ecfd669a1205e65bd1cafed42c2b835aadfe8eed177503a1cf7871",
+      "bytes": 1147392,
+      "content_type": "application/msword"
+    }
+  ]
+}

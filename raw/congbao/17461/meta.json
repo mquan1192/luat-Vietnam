@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17461",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-16-2015-ttlt-bkhcn-btc-17461.htm",
+  "fetched_at": "2026-12-14T09:14:30.651979837Z",
+  "page_sha256": "05a438274da7370449edba48bcdef018cad658ca0ef520e421eddc41e248057a",
+  "attrs": {
+    "Công báo": "1025+1026",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "01/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "NGUYỄN HỮU CHÍ - TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "16/2015/TTLT-BKHCN-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, xử lý tài sản được hình thành thông qua việc triển khai thực hiện nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10251026-17456.htm",
+  "cong_bao_title": "Công báo số 1025+1026 ngày 2015-10-03",
+  "files": [
+    {
+      "name": "2015_1025+1026-16_2015_TTLT-BKHCN-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxKc5GWc979Pj_IS7Utpb0-_2fPYVn6XsX1rkOiYOvyTT3xxHLi-r5K0xf0MRUdjjo6dC7jKiDQeNwlG_TrhTUQ~~&file_name=2015_1025%2b1026-16_2015_TTLT-BKHCN-BTC.pdf",
+      "path": "raw/congbao/17461/2015_1025-1026-16_2015_TTLT-BKHCN-BTC.pdf",
+      "sha256": "012f170ed3e55ef8a26729104b82e6d6cbf54dc0dab97b057474bfafedb60767",
+      "bytes": 522067,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "9705",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2015-tt-btttt-9705.htm",
+  "fetched_at": "2026-12-14T08:57:21.905574038Z",
+  "page_sha256": "a0e638cbda40a841d6a2bf6b287a9462f672fa814a7bcc65a75cb29f8d7a4f21",
+  "attrs": {
+    "Công báo": "469 + 470 , 471 + 472",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/03/2015",
+    "Ngày hiệu lực": "08/05/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "05/2015/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thủ tục cấp giấy phép sử dụng tần số vô tuyến điện; cho thuê, cho mượn thiết bị vô tuyến điện; sử dụng chung tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-9703.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2015-04-10",
+  "files": [
+    {
+      "name": "2015_469 + 470-05_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR88GdTnAyjAR8PcmbxTd-8orF9TAKbZhz3nal9jbSrs5gWlHCPZl4ckypoaKd0JXZkE77WmwQlhdgpVe43fTszw~~&file_name=2015_469+%2b+470-05_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/9705/2015_469---470-05_2015_TT-BTTTT.pdf",
+      "sha256": "ffa2cc93eaeda59d34819d3c74440361f6e0e9968431eb9490e467f9ddf3fa75",
+      "bytes": 1198212,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_471 + 472-05_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwUb9-BF4kep2Wen2WnSEvmc6BVtfCc-BYCPGmIv1yTkuiloH-1lPtWc3epBQHWLiqiLb5LscE9bFgFkg-a0leA~~&file_name=2015_471+%2b+472-05_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/9705/2015_471---472-05_2015_TT-BTTTT.pdf",
+      "sha256": "3df3f234a70c2792cffcc7a85112efbf5b1d639b5a10d5446d677c8fe1f72916",
+      "bytes": 1017056,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31897",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2020-tt-bgtvt-31897.htm",
+  "fetched_at": "2026-12-14T07:02:36.395865667Z",
+  "page_sha256": "6bff3416b82a5a483ba92afd7802e89ea8450f9ebcb9af20337859a299a7161e",
+  "attrs": {
+    "Công báo": "835 + 836",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/08/2020",
+    "Ngày hiệu lực": "01/10/2020",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "16/2020/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Thái Bình, tỉnh Nam Định và khu vực quản lý của Cảng vụ hàng hải Thái Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/835-836-31894.htm",
+  "cong_bao_title": "Công báo số 835 + 836 ngày 2020-08-22",
+  "files": [
+    {
+      "name": "2020_835 + 836_16-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbnQRjlT3NQoFam67xMXs3OA3en_OoHrlVRC9Shqj8XCBEm8slF7tocat1_BneuAWOfMDrvikEFDlr3P8BRBdrw~~&file_name=2020_835+%2b+836_16-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_835 + 836_16-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbnQRjlT3NQoFam67xMXs3MiU9CEu-dzACbl9wp2i4orvKLgrGR8_xT5aMT8SXgfSxxdQ-IUvcb4CYyFNObMZGg~~&file_name=2020_835+%2b+836_16-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/31897/2020_835---836_16-2020-TT-BGTVT.doc",
+      "sha256": "e30280618311b9bc63065a5755992f468ff68b2c8fa231d5a9d8da6699f98c38",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

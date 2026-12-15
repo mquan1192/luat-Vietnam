@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2161",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-194-2012-tt-btc-2161.htm",
+  "fetched_at": "2026-12-14T09:01:34.620220987Z",
+  "page_sha256": "b4d8225b8360af6fd051ca452dc5065036965ba38cc0954ec8f18739344e4b33",
+  "attrs": {
+    "Công báo": "769 + 770",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "194/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn mức chi tạo lập thông tin điện tử nhằm duy trì hoạt động thường xuyên của các cơ quan, đơn vị sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/769-770-17509.htm",
+  "cong_bao_title": "Công báo số 769 + 770 ngày 2012-12-27",
+  "files": [
+    {
+      "name": "2012_769 + 770-194_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSh4D1lsEvK5jAlJoHmW2djYOo1V1eLZQr65ixVNkCZaICGSyKJ8KvVb20ZYgc8gqTN-CQaW-yeIYS00tFRI7Ug~~&file_name=2012_769+%2b+770-194_2012_TT-BTC.pdf",
+      "path": "raw/congbao/2161/2012_769---770-194_2012_TT-BTC.pdf",
+      "sha256": "dac81075c34af46393dd3fcea7085923777882d5b3d275f02f2a5bede7c44dde",
+      "bytes": 229540,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8911",
+  "url": "https://congbao.chinhphu.vn/van-ban/phap-lenh-so-14-2011-ubtvqh12-8911.htm",
+  "fetched_at": "2026-12-14T15:03:14.960517697Z",
+  "page_sha256": "65f88143e4c59462a5bd56a75c15c512f529aeadf911b8b6757b811d3dfaef53",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Pháp lệnh",
+    "Ngày ban hành": "19/02/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "14/2011/UBTVQH12",
+    "Trích yếu": "Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Thẩm phán và Hội thẩm Tòa án nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-8907.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2011-04-05",
+  "files": [
+    {
+      "name": "2011_171 + 172-14_2011_UBTVQH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReNrSjH-FErMY4uv-VlcP1HL0ozgaNQYx0uDKQB4a2hrdP7CTuAjYk7wMXHZ2IhP-CMTI3xuOn8ElxnFwJx8I1g~~&file_name=2011_171+%2b+172-14_2011_UBTVQH12.pdf",
+      "path": "raw/congbao/8911/2011_171---172-14_2011_UBTVQH12.pdf",
+      "sha256": "87ce90cf9fdfe028b717685308bac5bce6f43d4fa517e14684c02cfec658f76e",
+      "bytes": 269083,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

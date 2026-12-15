@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2060",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2013-tt-btc-2060.htm",
+  "fetched_at": "2026-12-14T09:30:02.179594451Z",
+  "page_sha256": "e93eb4563f893392752bec7cb79bc224bf441b45b104d75cd2fd0f87cdc12cde",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "11/2013/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 04/2012/TT-BTC ngày 05/01/2012 và Thông tư số 107/2012/TT-BTC ngày 28/6/2012 của Bộ Tài chinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-2051.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2013-02-12",
+  "files": [
+    {
+      "name": "2013_103 + 104-11_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFIgcgc0XbLyNvfq_8-T33-tgWc81Oo2CFlArVgniCL9KkuNgtyDUGy6FBt5aX7wO&file_name=2013_103+%2b+104-11_2013_TT-BTC.pdf",
+      "path": "raw/congbao/2060/2013_103---104-11_2013_TT-BTC.pdf",
+      "sha256": "2ad7b2de27c61ff0a765714be1c8062b706fd70e3c8fa6e5a4b02dd1b6d9aa93",
+      "bytes": 231667,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

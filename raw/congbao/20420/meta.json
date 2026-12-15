@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20420",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-40-vbhn-nhnn-20420.htm",
+  "fetched_at": "2026-12-14T09:44:47.151641749Z",
+  "page_sha256": "25f5d4110f644e8f98917cc278e74682239e3b131b20077bad80a2a5d7d4ad0d",
+  "attrs": {
+    "Công báo": "805 + 806",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "40/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Thông tư quy định về trang bị, quản lý, vận hành và đảm bảo an toàn hoạt động của máy giao dịch tự động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/805-806-20418.htm",
+  "cong_bao_title": "Công báo số 805 + 806 ngày 2016-08-02",
+  "files": [
+    {
+      "name": "40_VBHN-NHNN(14992).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6VqXPvlDhkmzjKBQy1FTDCn9RFgXB9Raz7gpCQ8SiNv6KHV6j69q0Vm3_aJPAzkh&file_name=40_VBHN-NHNN(14992).pdf",
+      "path": "raw/congbao/20420/40_VBHN-NHNN-14992-.pdf",
+      "sha256": "db79c66fb6abb8e8138cdaaf4b3c0237d699a7b3281ff0f32d96e4edf2c50698",
+      "bytes": 454848,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

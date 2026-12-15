@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33171",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2020-tt-btttt-33171.htm",
+  "fetched_at": "2026-12-14T06:44:33.704793575Z",
+  "page_sha256": "3817cc91d5f7b3aa8398ba7e187652889521314084a5c9926e5d2fbc5c6fa37f",
+  "attrs": {
+    "Công báo": "279 + 280",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "47/2020/TT-BTTTT",
+    "Trích yếu": "ban hành Định mức khảo sát để lập thiết kế - dự toán công trình bưu chính, viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-33170.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2021-02-04",
+  "files": [
+    {
+      "name": "2021_279 + 280_47-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAf14Cp7lmdbnE3jgXI2WZMT6H8Ra_8Mokw5WVBdM1OWx6o3yL8Z5cv6mIEFq_QBEMN5grxF9hb36cxhWGCI3xw~~&file_name=2021_279+%2b+280_47-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_279 + 280_47-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAf14Cp7lmdbnE3jgXI2WZCKhTy2PqnucU3l2HrkcHZ2m_yRr2u9y7zXPOk25wCrZTI3wyRbN6urK3mSrgsd1JQ~~&file_name=2021_279+%2b+280_47-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/33171/2021_279---280_47-2020-TT-BTTTT.doc",
+      "sha256": "4854654420f5306333dc47c12e1409893897898b3f1c4f0a9168f8e6ebe18542",
+      "bytes": 1184256,
+      "content_type": "application/msword"
+    }
+  ]
+}

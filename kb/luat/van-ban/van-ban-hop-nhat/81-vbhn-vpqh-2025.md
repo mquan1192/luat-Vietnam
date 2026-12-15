@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-20
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-81-vbhn-vpqh-45901.htm
 fetched_at: 2026-12-13T05:46:32.544646861+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 81/VBHN-VPQH: hợp nhất Luật Công nghệ cao.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:46:32.544646861+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Công nghệ cao. |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

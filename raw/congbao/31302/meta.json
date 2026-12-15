@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31302",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2020-tt-bnnptnt-31302.htm",
+  "fetched_at": "2026-12-14T07:08:06.933487350Z",
+  "page_sha256": "7226826389b85ecf4c806baa8c2907f58d0bd86d9a4b69ac2dc2b7faa90442f5",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2020",
+    "Ngày hiệu lực": "09/06/2020",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "06/2020/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung Điều 2 của Thông tư số 10/2019/TT-BNNPTNT ngày 20/9/2019 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn về việc ban hành Danh mục thuốc bảo vệ thực vật được phép sử dụng, cấm sử dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-31301.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2020-05-07",
+  "files": [
+    {
+      "name": "2020_577 + 578_06-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdJboCWP3K_eqUkG2-gCvB1mRxhP9ajHoRlul6URy4CQgXTCyamkubuK8jEfNngepdhtDydq897oOwIDratvTZQ~~&file_name=2020_577+%2b+578_06-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_577 + 578_06-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdJboCWP3K_eqUkG2-gCvB-ffFNbAJLYnBMiAOgS8R992s6qjpTS3-cpzd2CvP0ToM2GGZEdJ90xoOZJ3xTbXag~~&file_name=2020_577+%2b+578_06-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/31302/2020_577---578_06-2020-TT-BNNPTNT.doc",
+      "sha256": "4cc04f0b09795a1d319630f279939c347ae1341a7d0ed514dbf0400faccce13d",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

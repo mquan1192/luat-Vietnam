@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3012",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2010-tt-bnnptnt-3012.htm",
+  "fetched_at": "2026-12-14T09:45:54.560542224Z",
+  "page_sha256": "54215546e5ae7d2660e3df61b94e255b621ae560bcc768e7be668a6bc86533f8",
+  "attrs": {
+    "Công báo": "566 + 567",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/09/2010",
+    "Ngày hiệu lực": "10/09/2010",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "53/2010/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 86/2005/QĐ-BNN ngày 26/12/2005 và Thông tư số 06/2010/TT-BNNPTNT ngày 02/02/2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/566-567-3001.htm",
+  "cong_bao_title": "Công báo số 566 + 567 ngày 2010-09-27",
+  "files": [
+    {
+      "name": "2010_566 + 567-53_2010_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvMOSt8BRd6SPOnb6ZqESiPyUW8zCa-CmJrB9jaYblYJ07SnhcKS9ZUf4gkDe6YCWlOTHVYhDh6hVEYTfvn0Wkg~~&file_name=2010_566+%2b+567-53_2010_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/3012/2010_566---567-53_2010_TT-BNNPTNT.pdf",
+      "sha256": "b9363351bf87b6398f3dfafe5858717832dfaf455c6bdb30f984a8168b8f1d0c",
+      "bytes": 543635,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

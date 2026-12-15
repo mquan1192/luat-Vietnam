@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33183",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2020-tt-bldtbxh-33183.htm",
+  "fetched_at": "2026-12-14T06:56:43.323393764Z",
+  "page_sha256": "58c2ebd3300bfeb030ad888e515bd26ba0f87c05f4a28f17b414cd0a7de2634c",
+  "attrs": {
+    "Công báo": "301 + 302 , 303 + 304",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2020",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "ĐÀO NGỌC DUNG",
+    "Số, ký hiệu": "11/2020/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Danh mục nghề, công việc nặng nhọc, độc hại, nguy hiểm và nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-33182.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2021-02-16",
+  "files": [
+    {
+      "name": "2021_301 + 302_11-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3V6g9zoWzV_xWsiAMUSeMjj9D3QsKP6daKGEYkJiTCINKc6rbqi7xQ9mrovZRYKqjmPHMnfADny3_PK3Zss0_w~~&file_name=2021_301+%2b+302_11-2020-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2021_301 + 302_11-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3V6g9zoWzV_xWsiAMUSeMv83eXN-u2hqhVDOeOdUX6aIolXsAsLFj1HXeJ3ixGaPUoHfLbleGiHqQywWk7odxw~~&file_name=2021_301+%2b+302_11-2020-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/33183/2021_301---302_11-2020-TT-BLĐTBXH.doc",
+      "sha256": "90a260664c9d0533f1abd5513829f79d6682e126925ce1e1a2ce2d44fd89d0e5",
+      "bytes": 2129920,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_303 + 304_11-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3V6g9zoWzV_xWsiAMUSeMmgtkOUqYOclPUzP4CwPiOkGLN4ZUvrRkezpY6CMlyZIzH44-bh8Hl4-VnE05sPiyg~~&file_name=2021_303+%2b+304_11-2020-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2021_303 + 304_11-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3V6g9zoWzV_xWsiAMUSeMj_gg-pbPrcEot775g623MJz3ooVA3_wyhWxB81tujFYhqn3TtET1ri8pKGWZ8i-sg~~&file_name=2021_303+%2b+304_11-2020-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/33183/2021_303---304_11-2020-TT-BLĐTBXH.doc",
+      "sha256": "ad77826d5e7d4756e4e5c0d9b054b632adef384ddf71b9bd508604ece498d83d",
+      "bytes": 1540096,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4043",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2013-tt-bgddt-4043.htm",
+  "fetched_at": "2026-12-14T13:30:19.925153057Z",
+  "page_sha256": "874d2f3b3277c6f499f2770e19aeda622e4da52c3f2df19d955c11f0242fe9ae",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/03/2013",
+    "Ngày hiệu lực": "11/05/2013",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "10/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng nghiệp vụ sư phạm cho giáo viên trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-4038.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2013-04-17",
+  "files": [
+    {
+      "name": "2013_195 + 196-10_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrlGmt5GMJQpPIFCnZ29SwkfCJnIIKJwIn6eGWcCcr68YKnJQBHTK67jPfvygowxt_-jF74R9_YvNCzU9i0E-YA~~&file_name=2013_195+%2b+196-10_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/4043/2013_195---196-10_2013_TT-BGDĐT.pdf",
+      "sha256": "ba0e1a3bc6966a25e7d7e1c8b53a6b1b0fc05e82f419419340e4406216df2aa7",
+      "bytes": 311689,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

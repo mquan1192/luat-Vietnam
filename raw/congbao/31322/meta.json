@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "31322",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2020-tt-btttt-31322.htm",
+  "fetched_at": "2026-12-14T07:08:02.861017719Z",
+  "page_sha256": "6f3dfd9aba174d3b8e40b9fdfb45b72b7cc186822301a6475794bf89f03e9f9f",
+  "attrs": {
+    "Công báo": "585 + 586 , 587 + 588",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2020",
+    "Ngày hiệu lực": "08/06/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "09/2020/TT-BTTTT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật về sản xuất chương trình phát thanh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-31320.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2020-05-15",
+  "files": [
+    {
+      "name": "2020_585 + 586_09-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvqo1iOHX22e1VKBsIsxcYC2imJwbc6GxvCRC7YIXYQMj4GOqExxqDrwZhdLsabWNW203HaaXqSJ69QseZOLgQ~~&file_name=2020_585+%2b+586_09-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_585 + 586_09-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvqo1iOHX22e1VKBsIsxcTA_OfZgVB8X15te8Ji-HTrNM5kR5XVq7DxNDgBkqid4A7ECReYLEK44YOA9SNaYAg~~&file_name=2020_585+%2b+586_09-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31322/2020_585---586_09-2020-TT-BTTTT.doc",
+      "sha256": "de5175cac88c42375e23acccf53ff7850e34692670139005725282cbc5e6d1d2",
+      "bytes": 3112960,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_587 + 588_09-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvqo1iOHX22e1VKBsIsxcYvW1aCPDtvkaUZAHcslD7fWaQDtzyW-Pio_FbSeO2IRNWFIZaepmzoaRA6yZCr7jw~~&file_name=2020_587+%2b+588_09-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_587 + 588_09-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvqo1iOHX22e1VKBsIsxcZGV2AWPTS9Jm7HpVwqiwGAu65yP5jaqeCuKzRVbPrLHdsIM1QCFruQLxjIBVSRshw~~&file_name=2020_587+%2b+588_09-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31322/2020_587---588_09-2020-TT-BTTTT.doc",
+      "sha256": "e1ef30995d9ed819f06e7aa3d0de538afe228cf580837bbb3e2362e17967efa6",
+      "bytes": 2115072,
+      "content_type": "application/msword"
+    }
+  ]
+}

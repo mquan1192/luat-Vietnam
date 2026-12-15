@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10698",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2013-tt-nhnn-10698.htm",
+  "fetched_at": "2026-12-14T13:12:24.288257676Z",
+  "page_sha256": "cec65fd212c42800ebb144737b6da4bb768e270de969cf445f32dcc1943275ec",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2013",
+    "Ngày hiệu lực": "20/01/2014",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "25/2013/TT-NHNN",
+    "Trích yếu": "quy định về việc thu, đổi tiền không đủ tiêu chuẩn lưu thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-10687.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2013-12-20",
+  "files": [
+    {
+      "name": "2013_913 + 914-25_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX7PoACNloENjACpI48tW0PHcW_xJohcsY6O7EMZcUuvDNeVFPnl6o4ntAhB5fEAy6-vwmiz8r02YePelYo_k8g~~&file_name=2013_913+%2b+914-25_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/10698/2013_913---914-25_2013_TT-NHNN.pdf",
+      "sha256": "95e1467aa0e7b2fc38ec8439751dd56a61c98b90e128476638d527058ecaa1cf",
+      "bytes": 386978,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

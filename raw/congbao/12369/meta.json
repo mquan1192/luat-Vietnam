@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12369",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2011-tt-bnnptnt-12369.htm",
+  "fetched_at": "2026-12-14T14:03:38.511942251Z",
+  "page_sha256": "a651449758dd03b4769e29e4bd21aaffc74bd7bdd8fe94d92bfef954a7f9ec63",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/09/2011",
+    "Ngày hiệu lực": "29/10/2011",
+    "Người ký": "NGUYỄN THỊ XUÂN THU",
+    "Số, ký hiệu": "62/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục sửa đổi, bổ sung thức ăn thủy sản được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-12365.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2011-09-21",
+  "files": [
+    {
+      "name": "2011_507 + 508-62_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4ogDkLXquDi1rYeEwQZMJu32LTcl8Se9rMJjQ5kDdS8-vFAHOJwZjWpJA2BZi5fHtViMe28sQBGJhKgvFWXJqg~~&file_name=2011_507+%2b+508-62_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/12369/2011_507---508-62_2011_TT-BNNPTNT.pdf",
+      "sha256": "efa44170ee3ec54aab799013e372f71dbc40aff1e00a721eb78276188da6ac9f",
+      "bytes": 430878,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

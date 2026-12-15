@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27016",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-btp-27016.htm",
+  "fetched_at": "2026-12-14T08:00:54.629396839Z",
+  "page_sha256": "d5390c3d3c68251c129fb449683aec0dcff8c66068d0b6e41bddcd8b7ec190ff",
+  "attrs": {
+    "Công báo": "835 + 836",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/06/2018",
+    "Ngày hiệu lực": "21/08/2018",
+    "Người ký": "NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "09/2018/TT-BTP",
+    "Trích yếu": "quy định Tiêu chí xác định vụ việc trợ giúp pháp lý phức tạp, điển hình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/835-836-27015.htm",
+  "cong_bao_title": "Công báo số 835 + 836 ngày 2018-08-05",
+  "files": [
+    {
+      "name": "2018_835 + 836_09-2018-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLcsBTz32CfUWNWIeDaqAYQrDjwBXMZGczp1Wv2TgoCjWvnKAdDNnfsVxyebr-xXJ5shOacaWv2XWSGBIDB95w~~&file_name=2018_835+%2b+836_09-2018-TT-BTP.pdf"
+    },
+    {
+      "name": "2018_835 + 836_09-2018-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLcsBTz32CfUWNWIeDaqAer7Lr6nq0g3jka6U3qVZq4qoX4h6D21ZYmiHXFcbvrE9h9ShlI8zmDZ_NE14iEvAQ~~&file_name=2018_835+%2b+836_09-2018-TT-BTP.doc",
+      "path": "raw/congbao/27016/2018_835---836_09-2018-TT-BTP.doc",
+      "sha256": "99cdce6d0bd7c26ba307924eafc789edb6022886ec7d8f00d0d580af545b9102",
+      "bytes": 560128,
+      "content_type": "application/msword"
+    }
+  ]
+}

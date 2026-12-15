@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24415",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-73-2017-tt-btc-24415.htm",
+  "fetched_at": "2026-12-14T08:42:45.484562240Z",
+  "page_sha256": "4b99bf54220ed9c8dc1be57e3d4d73eb4ba3d6962b4ef0cbe292fc27481dea15",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/07/2017",
+    "Ngày hiệu lực": "01/09/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "73/2017/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng nguồn ngân sách nhà nước bảo đảm, hỗ trợ chi phí khám sức khỏe và chi phí điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-24411.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2017-08-16",
+  "files": [
+    {
+      "name": "2017_589 + 590_73-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlfxB4TzW0-WZmwloKe4oBwsxdTAuTm8B-Lo5r1NpJJfi9IwzqJAhHnkfQ4J2GMipbOlYJ1OVSOjedbmMWnTQyA~~&file_name=2017_589+%2b+590_73-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_589 + 590_73-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlfxB4TzW0-WZmwloKe4oB57CQWEm0v1nJZvGcXPMboIQDpdLNsYe9qSRbbO5TdwmsTDkEY1HyXsUxqLIYLAcrA~~&file_name=2017_589+%2b+590_73-2017-TT-BTC.doc",
+      "path": "raw/congbao/24415/2017_589---590_73-2017-TT-BTC.doc",
+      "sha256": "3d4ba35739aa56830b3938e2077b12a2fb7f59072742d2ab863352223ca2eb4e",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

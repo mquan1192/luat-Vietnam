@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "128",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-137-2010-tt-btc-128.htm",
+  "fetched_at": "2026-12-14T09:00:34.070541941Z",
+  "page_sha256": "799dc9e5cac66812b6fa2c8059809ead402351ac0f2f3315c4618486a78f5a1d",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2010",
+    "Ngày hiệu lực": "01/11/2010",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "137/2010/TT-BTC",
+    "Trích yếu": "quy định việc xác định giá khởi điểm của tài sản nhà nước bán đấu giá và chế độ tài chính của Hội đồng bán đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-3362.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2010-10-10",
+  "files": [
+    {
+      "name": "2010_585 + 586-137_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmhv_nWNV4wD4bdJt1OjSI_dsNtDGTXvFSAn_-KtIMcYZO_rDYcd-OGdXJ1Z4JBMp&file_name=2010_585+%2b+586-137_2010_TT-BTC.pdf",
+      "path": "raw/congbao/128/2010_585---586-137_2010_TT-BTC.pdf",
+      "sha256": "85c5ce6c960d5007d8ba91034910e7cad7e24825a8d3677a5dcce9bd4abae2b1",
+      "bytes": 324307,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

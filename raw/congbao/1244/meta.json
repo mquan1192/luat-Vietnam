@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "1244",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2013-tt-btp-1244.htm",
+  "fetched_at": "2026-12-14T11:35:12.350394398Z",
+  "page_sha256": "cb26dbf762e4ed375f27147cc650b8fb1dd5804dc11aa5e0dcd1b239b05075a2",
+  "attrs": {
+    "Công báo": "995 + 996 , 997 + 998 , 999 + 1000 , 1001+1002",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/12/2013",
+    "Ngày hiệu lực": "16/01/2014",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "20/2013/TT-BTP",
+    "Trích yếu": "hướng dẫn một số nội dung về hoạt động thống kê của Ngành Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/995-996-10950.htm",
+  "cong_bao_title": "Công báo số 995 + 996 ngày 2013-12-28",
+  "files": [
+    {
+      "name": "2013_1001+1002-20_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSVhgtWS5NoF_HppXgQQPVcQ2TkMC0-XXtXLjCi3b6wGG8QC15MNpscFNhE9UYAfFJywNFFG4KDrpGir0I8gQzw~~&file_name=2013_1001%2b1002-20_2013_TT-BTP.pdf",
+      "path": "raw/congbao/1244/2013_1001-1002-20_2013_TT-BTP.pdf",
+      "sha256": "f966404737d145390f32f809d7354078e9119455131fe5213f835f8e71159110",
+      "bytes": 767029,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_995 + 996-20_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSVhgtWS5NoF_HppXgQQPVS7fFuMBHANNw-2pKW7BMP5GdsM2JoWQm34xokoLtmBv&file_name=2013_995+%2b+996-20_2013_TT-BTP.pdf",
+      "path": "raw/congbao/1244/2013_995---996-20_2013_TT-BTP.pdf",
+      "sha256": "fbe3a20ba41d759119ea06d0ffda0ebaf52fd671ec2336b1eb63af33df98d38d",
+      "bytes": 742621,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_997 + 998-20_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSVhgtWS5NoF_HppXgQQPVSdv43nhHDCTgXZdLgY1r5PV6_Aayry-EhaPgG1I4eKD&file_name=2013_997+%2b+998-20_2013_TT-BTP.pdf",
+      "path": "raw/congbao/1244/2013_997---998-20_2013_TT-BTP.pdf",
+      "sha256": "8c1ade19c3d51c9d6f7efbc3decfda53ea83ba85393b6a4c90fadcf54eaa57bc",
+      "bytes": 987861,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_999 + 1000-20_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSVhgtWS5NoF_HppXgQQPVYTgX-j9ezlsJj4gCgj9eyw-e0QuOGPnnBnSdyJCQuwSb4Dxq2NRsy_uGuXifkxGpg~~&file_name=2013_999+%2b+1000-20_2013_TT-BTP.pdf",
+      "path": "raw/congbao/1244/2013_999---1000-20_2013_TT-BTP.pdf",
+      "sha256": "1bbf2af5d9657c923970b89944a048eaa972e7ba1bf6fd64fb185240763c6c98",
+      "bytes": 1241713,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

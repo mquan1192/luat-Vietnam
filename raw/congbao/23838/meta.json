@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23838",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2017-tt-btttt-23838.htm",
+  "fetched_at": "2026-12-14T09:03:36.112012948Z",
+  "page_sha256": "a1d1af44cad470614accf3355ac04ae76174f5901038e1194babbc55c42bd77b",
+  "attrs": {
+    "Công báo": "387 + 388",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2017",
+    "Ngày hiệu lực": "09/06/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "04/2017/TT-BTTTT",
+    "Trích yếu": "quy định triển khai hệ thống thông tin di động IMT trên các băng tần 824-835 MHz, 869-915 MHz, 925-960 MHz, 1710-1785 MHz, 1805-1880 MHz, 1920-1980 MHz, 2110-2170 MHz."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-23837.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2017-05-30",
+  "files": [
+    {
+      "name": "2017_387 + 388_04-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRAqlCpDL2YuSgiThUtFWFJhoNMDGNKL3Yxpxr2-SEq7r1yv54yFjKpAEYJ_5uzbi1G30GaIv3pUhHj5lIvHuCQ~~&file_name=2017_387+%2b+388_04-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_387 + 388_04-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRAqlCpDL2YuSgiThUtFWFOn6OAbVhXkF6U8PMV0qlyjR1WEYpAvcRftZ1Mqe8TVVC3pS_5kpS6O9uxtJ3xWbfw~~&file_name=2017_387+%2b+388_04-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/23838/2017_387---388_04-2017-TT-BTTTT.doc",
+      "sha256": "c3bc5013d2b7c08f790223371f4ff824b0194e68709dfe4e7d742b083b93b32c",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

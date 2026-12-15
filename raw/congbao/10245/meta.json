@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10245",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-167-2013-tt-btc-10245.htm",
+  "fetched_at": "2026-12-14T12:02:50.114109354Z",
+  "page_sha256": "1d590aaa168056caec1c60eb2a90f707a12699efd88dedbbf3ba0b9a40dd427b",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2013",
+    "Ngày hiệu lực": "29/12/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "167/2013/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 34/2012/TT-BTC ngày 01 tháng 3 năm 2012 hướng dẫn về phát hành trái phiếu được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-10234.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2013-12-07",
+  "files": [
+    {
+      "name": "2013_881 + 882-167_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwPP4YMDHKDKrZWogJXYGaT_4TYWelUROFai5Q5RDmARXioMU1nWSIbQlrpgn3t2asFXWdOR6LXkLPO0pZqTnPQ~~&file_name=2013_881+%2b+882-167_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10245/2013_881---882-167_2013_TT-BTC.pdf",
+      "sha256": "4740f8f5ec067079fbcfcd91d4254b9a30499cd2695831d4f95f3d9a62c62373",
+      "bytes": 354714,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

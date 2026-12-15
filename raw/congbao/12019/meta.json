@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12019",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2011-tt-bnnptnt-12019.htm",
+  "fetched_at": "2026-12-14T08:58:32.747106060Z",
+  "page_sha256": "e17e45b173977b2f245d435d5689758ef83316fccdf9b69548010fdbff659e7f",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2011",
+    "Ngày hiệu lực": "30/09/2011",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "56/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn thực hiện nhiệm vụ Quản lý nhà nước về thú y thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-12015.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2011-08-26",
+  "files": [
+    {
+      "name": "2011_465 + 466-56_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS8ANJy43msc-_7pu3V78yQ1jdKdf8q-bhOzOH_BNKCsDIcbDW2PtBgO0ZV4zTYUlcgjMfz4iNN2QPyisQkcrmg~~&file_name=2011_465+%2b+466-56_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/12019/2011_465---466-56_2011_TT-BNNPTNT.pdf",
+      "sha256": "5da67de811ee84fe6483b714343fc16f44257ef57021e9e71aa77cb8ddca4fd7",
+      "bytes": 330621,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

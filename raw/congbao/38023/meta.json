@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38023",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2022-tt-nhnn-38023.htm",
+  "fetched_at": "2026-12-14T06:06:17.542225110Z",
+  "page_sha256": "84bf487c9e6719aed9ebc777492de68ff49d0d1e7a09a1a17b9e81216c5ed333",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2022",
+    "Ngày hiệu lực": "15/11/2022",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "12/2022/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với việc vay, trả nợ nước ngoài của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-38020.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2022-10-17",
+  "files": [
+    {
+      "name": "2022_777 + 778_12-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWNo8TtJKUIUkvM1-g7eCTX2-MVttSM_bGjbvvN8OAd09RZG3OP-WVo4f0GA9re0ECJRWuJ_vlg4Nnol9J8YL8g~~&file_name=2022_777+%2b+778_12-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_777 + 778_12-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWNo8TtJKUIUkvM1-g7eCTR1NNztFGWrGuYzlKCfWmWuJWtfBoH451igZBdNtdxZIm2IxHuwzfxl3dG9JnvJs2A~~&file_name=2022_777+%2b+778_12-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38023/2022_777---778_12-2022-TT-NHNN.doc",
+      "sha256": "7b712c1765b72c7bddb6597bddf9514e201518338a0e480e52e5e4beb7470d67",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    }
+  ]
+}

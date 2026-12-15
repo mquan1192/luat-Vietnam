@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30435",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2019-tt-btttt-30435.htm",
+  "fetched_at": "2026-12-14T07:13:12.279571449Z",
+  "page_sha256": "cc05509ffa9253badc9d71ba559642edc84845c354777c001cb462b847486139",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "01/04/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "21/2019/TT-BTTTT",
+    "Trích yếu": "quy định về thuyết minh doanh thu dịch vụ viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-30433.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2020-01-20",
+  "files": [
+    {
+      "name": "2020_55 + 56_21-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyQigoeDoCTjXDapPkAqsqI18P5NkBYY1zDx7pMbrqBrESQvBNfiUfe8S8I5VYV_DmG5kBDMoR_nz5AshdB7TBA~~&file_name=2020_55+%2b+56_21-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_55 + 56_21-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyQigoeDoCTjXDapPkAqsqEJxjBuMZ29SKGWMmWJ2q1erELHsqM1kgpzX34B0kFSgxH-MLtv9oZ41dz6220MyKw~~&file_name=2020_55+%2b+56_21-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/30435/2020_55---56_21-2019-TT-BTTTT.doc",
+      "sha256": "303e64afba6e270478e1b6b29702a585fe30ab573c663167d22c1d37de15df00",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

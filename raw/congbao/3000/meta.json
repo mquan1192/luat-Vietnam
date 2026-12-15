@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3000",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-130-2010-tt-btc-3000.htm",
+  "fetched_at": "2026-12-14T11:33:54.522045278Z",
+  "page_sha256": "d959d51bf4d11b0a19e6bcbf788d1ea7c969406b5fe32893dfc00be72fad649f",
+  "attrs": {
+    "Công báo": "564 + 565",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2010",
+    "Ngày hiệu lực": "16/10/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "130/2010/TT-BTC",
+    "Trích yếu": "về việc quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ Trạm thu phí Định Quán và Trạm thu phí Bảo Lộc, Quốc lộ 20."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/564-565-2989.htm",
+  "cong_bao_title": "Công báo số 564 + 565 ngày 2010-09-25",
+  "files": [
+    {
+      "name": "2010_564 + 565-130_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9R62ObK-fnJEu7qiJQGTmtIvMxQx0db2fUwswdn1vy-H-9Gp7eX9-_kTIOyXOD1p&file_name=2010_564+%2b+565-130_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3000/2010_564---565-130_2010_TT-BTC.pdf",
+      "sha256": "40fb471fdef17c7d2a2182f9c53c8b804377c36ac164d89d53a64a67bbfc6b65",
+      "bytes": 1551950,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

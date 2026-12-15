@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6061",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-82-2013-tt-btc-6061.htm",
+  "fetched_at": "2026-12-14T13:25:16.764960592Z",
+  "page_sha256": "a845016ccea2d53c7ef6b10f8a8eff89dcb2d0e28375074450d472c0f63a2ac4",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2013",
+    "Ngày hiệu lực": "08/08/2013",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "82/2013/TT-BTC",
+    "Trích yếu": "quy định về định mức chi phí nhập, xuất và bảo quản thuốc nổ Trinitrotoluen (TNT) dự trữ quốc gia do Bộ Công Thương quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-6049.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2013-07-05",
+  "files": [
+    {
+      "name": "2013_391 + 392-82_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-QsadH3yVFeQeg5QuVh4y5tGPMRU4v4IO6uHkGy3Kx-FzryuG0-FJqmkKYbz223S&file_name=2013_391+%2b+392-82_2013_TT-BTC.pdf",
+      "path": "raw/congbao/6061/2013_391---392-82_2013_TT-BTC.pdf",
+      "sha256": "d24eca4d8d90bafc00d226737c66d2da85c42b7709fcaa454c334232b1b044c2",
+      "bytes": 348917,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

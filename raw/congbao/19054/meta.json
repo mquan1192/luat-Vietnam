@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "19054",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2016-tt-btp-19054.htm",
+  "fetched_at": "2026-12-14T09:10:51.165163911Z",
+  "page_sha256": "e975219c5e1fed70c5722b4ab728f507e54d19d674e06db725c52802f0fa9a4b",
+  "attrs": {
+    "Công báo": "187 + 188 , 189 + 190 , 191 + 192 , 193 + 194",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2016",
+    "Ngày hiệu lực": "16/03/2016",
+    "Người ký": "PHAN CHÍ HIẾU",
+    "Số, ký hiệu": "01/2016/TT-BTP",
+    "Trích yếu": "hướng dẫn thực hiện một số thủ tục về quản lý hành chính và biểu mẫu nghiệp vụ trong thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/187-188-19052.htm",
+  "cong_bao_title": "Công báo số 187 + 188 ngày 2016-02-19",
+  "files": [
+    {
+      "name": "01_2016_TT-BTP(13618).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Vmok9KRbDr5EQ99Bv5BEviW_GcsdSi6uTaUcQuVKeFmKlLYLc8l7-nhzF4lf4V4&file_name=01_2016_TT-BTP(13618).pdf",
+      "path": "raw/congbao/19054/01_2016_TT-BTP-13618-.pdf",
+      "sha256": "f43b4855deaa5973b3122eb0050f1dd83ccf0e5014ce26201668e11c0704c2ba",
+      "bytes": 1164065,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "01_2016_TT-BTP(13620).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Vmok9KRbDr5EQ99Bv5BEkqPT3RUbBsbWZ4uEKBixbWdwBdnsHgFfGuPOW_D3B5p&file_name=01_2016_TT-BTP(13620).pdf",
+      "path": "raw/congbao/19054/01_2016_TT-BTP-13620-.pdf",
+      "sha256": "45eb66048fa79e326649d347698bd386c68bcf1e096b59dce021b19a3ca0c8a6",
+      "bytes": 1092977,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "01_2016_TT-BTP(13625).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Vmok9KRbDr5EQ99Bv5BEvMpaiK46JRpU6buU0_ehaLdrfLNpsfiPHSVvYZBnF8h&file_name=01_2016_TT-BTP(13625).pdf",
+      "path": "raw/congbao/19054/01_2016_TT-BTP-13625-.pdf",
+      "sha256": "28981dc92e3719a94331885bbdc8d11fe77b63ffdfc5bd2400088ac41352a07b",
+      "bytes": 1088031,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "01_2016_TT-BTP(13630).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Vmok9KRbDr5EQ99Bv5BEg3rsW43AS7j4OvOr7sM0DQMslWXp1WXEmGWh6MrJcIR&file_name=01_2016_TT-BTP(13630).pdf",
+      "path": "raw/congbao/19054/01_2016_TT-BTP-13630-.pdf",
+      "sha256": "8985c46c38ad74d27fc2c2ef3bb1c28d8bc514117814857a3c9fd606df8a09e2",
+      "bytes": 512161,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8207",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-25-2014-qd-ttg-8207.htm",
+  "fetched_at": "2026-12-14T12:42:59.385911731Z",
+  "page_sha256": "5f2cefc4ba0e36f24cebe03ca44d9c08ff58c2e606a86695b1bfb7f1b63ae32d",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/03/2014",
+    "Ngày hiệu lực": "15/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "25/2014/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Môi trường trực thuộc Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-8206.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2014-04-06",
+  "files": [
+    {
+      "name": "2014_417 + 418-25_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLlg4OWmN6xXoA_-CkmOV_SJuphuwFnuipjKAeG8UpJPhAJ_nGTdsCTzlIXS3Z0zc&file_name=2014_417+%2b+418-25_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8207/2014_417---418-25_2014_QĐ-TTg.pdf",
+      "sha256": "9c59bfa94f720c64885725541cb82627f3d6228a2021df23a9c505100414dd8c",
+      "bytes": 346327,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29174",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2019-tt-btc-29174.htm",
+  "fetched_at": "2026-12-14T07:31:36.051007229Z",
+  "page_sha256": "6d85e523ee092e05ed480dcf7bdd9ad5674223a5fbc367e400b7d445cd8da610",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/06/2019",
+    "Ngày hiệu lực": "25/07/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "31/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn việc xác định nguồn kinh phí và việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện chính sách tinh giản biên chế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-29165.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2019-07-06",
+  "files": [
+    {
+      "name": "2019_523 + 524_31-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRvLSwV2211QiOnRzvhJKUjW2-eLkrBonB-2_P_avHtp3Kn3eMY9CR2HD0nKhfurEhzaLdPruXh4hblB1H7Yb2w~~&file_name=2019_523+%2b+524_31-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_523 + 524_31-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRvLSwV2211QiOnRzvhJKUoVsmmsEFXUJpDv_hKizVs8tKpBEWXEfAaWgeF2M2asaLvfQS4M5SPLHmPZrtw5NXQ~~&file_name=2019_523+%2b+524_31-2019-TT-BTC.doc",
+      "path": "raw/congbao/29174/2019_523---524_31-2019-TT-BTC.doc",
+      "sha256": "0613d3b3944b58eb04d8714d499e6996c1068804eead9b0fa0c26e90370f14dd",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

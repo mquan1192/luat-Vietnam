@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "875",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2012-tt-bgddt-875.htm",
+  "fetched_at": "2026-12-14T13:35:49.494057115Z",
+  "page_sha256": "7eb083762df0270a448de77be308f9ded2fdd2bfcb58d8eae912e0847a8bba23",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "10/02/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "57/2012/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế đào tạo đại học và cao đẳng hệ chính quy theo hệ thống tín chỉ ban hành kèm theo Quyết định số 43/2007/QĐ-BGDĐT ngày 15 tháng 8 năm 2007 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-873.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2013-01-21",
+  "files": [
+    {
+      "name": "2013_35 + 36-57_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQwhq4gOdzVannAEY6cksSnBnLbgmCPbxH_la2FI8x9a_uM_eFyAfOIxmtYeVayVQ&file_name=2013_35+%2b+36-57_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/875/2013_35---36-57_2012_TT-BGDĐT.pdf",
+      "sha256": "ae657f02a84c157408851b4a7521a08aca09a3453c4ba7d6436f31c2bb7f5b0a",
+      "bytes": 241622,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36371",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2021-tt-bkhdt-36371.htm",
+  "fetched_at": "2026-12-14T06:25:06.833543211Z",
+  "page_sha256": "e816002ab7a2776fea1ebb48edcf3df1e2d07dff0b2d1cc64dc28456eb65ef93",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2021",
+    "Ngày hiệu lực": "10/02/2022",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "10/2021/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn lồng ghép nội dung phòng, chống thiên tai vào quy hoạch, kế hoạch phát triển ngành, kinh tế - xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-36370.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2022-01-05",
+  "files": [
+    {
+      "name": "2022_17 + 18_10-2021-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9tnIP-qhUcXchen4znnS4DCSpE7gBShCI5rcaKJjU2ojaD9wRP5H2UeLSrwf9938QXZX_UKS6VK8Jj3KMuC4PA~~&file_name=2022_17+%2b+18_10-2021-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2022_17 + 18_10-2021-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9tnIP-qhUcXchen4znnS4GzxCawasd5lp0ydYJYyR2K6ZLk2DzssqxiicXaWjyfFE23240-3W1EMy34uHIkqUQ~~&file_name=2022_17+%2b+18_10-2021-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/36371/2022_17---18_10-2021-TT-BKHĐT.doc",
+      "sha256": "bc63bff068ead6c62270cabb3954bbd17c21ced6a9c5ad50b9f27da26284a5ed",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

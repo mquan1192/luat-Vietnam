@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2020-tt-bkhdt-32500.htm",
+  "fetched_at": "2026-12-14T06:56:36.753552928Z",
+  "page_sha256": "19a94455c58dfb5e00b50520bcc8771039408b3ba20f02d3707211678b1e8b54",
+  "attrs": {
+    "Công báo": "1111 + 1112",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2020",
+    "Ngày hiệu lực": "15/01/2021",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "08/2020/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn việc tiếp nhận tài trợ, đóng góp, nhận ủy thác của Quỹ Phát triển doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1111-1112-32498.htm",
+  "cong_bao_title": "Công báo số 1111 + 1112 ngày 2020-11-30",
+  "files": [
+    {
+      "name": "2020_1111 + 1112_08-2020-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvcocDgbqpmPsKHOgUjeb7mMke7FakhA8jz7oH4r4xa90H3yOEpZgYcSpBBY7nw9ZhAZJTI6leE7sqBtbMkYP1g~~&file_name=2020_1111+%2b+1112_08-2020-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2020_1111 + 1112_08-2020-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvcocDgbqpmPsKHOgUjeb7hbyIUkSEvCYvZGyjWVOqVd7eDnA5kXZMBkjLI--tpktpOVBTgerAwYfA_egWqsKug~~&file_name=2020_1111+%2b+1112_08-2020-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/32500/2020_1111---1112_08-2020-TT-BKHĐT.doc",
+      "sha256": "4211651997b70d654f36b35c8612b46b99c8025e91ab7782f58e144b3ee1c078",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

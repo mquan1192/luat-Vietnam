@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46359",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2025-tt-bkhcn-46359.htm",
+  "fetched_at": "2026-12-14T04:49:43.950322264Z",
+  "page_sha256": "7e2fb307bbe82e5a5bd07ca1fbdac44334cf30e119f14144477abb67fdc8a04b",
+  "attrs": {
+    "Công báo": "1489 + 1490",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "TRẦN HỒNG HÀ - NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "19/2025/TT-BKHCN",
+    "Trích yếu": "quy định kiểm toán kỹ thuật đối với chữ ký điện tử và dịch vụ tin cậy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1489-1490-46357.htm",
+  "cong_bao_title": "Công báo số 1489 + 1490 ngày 2025-10-21",
+  "files": [
+    {
+      "name": "2025_1489 + 1490_19-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGE25ZiKzoKh3YvohWvPk6k6iP8W2noJlZZ9eV2TYGzYPz-BXZYppnxoFyr66tbS7UtZjSn9ZWuFd72U0l69H6w~~&file_name=2025_1489+%2b+1490_19-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_1489 + 1490_19-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGE25ZiKzoKh3YvohWvPk6k623MkqI-hxIEbHRtxiXINLVOreulxttU22c7CXwlCSP-L_T5Zu1y5URZItKqMf_A~~&file_name=2025_1489+%2b+1490_19-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/46359/2025_1489---1490_19-2025-TT-BKHCN.doc",
+      "sha256": "f39f482ef7956d264c4399c36859b290cc2bee1b751f12ab0eedbe749cf88949",
+      "bytes": 521216,
+      "content_type": "application/msword"
+    }
+  ]
+}

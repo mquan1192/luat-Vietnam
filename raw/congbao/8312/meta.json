@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8312",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2010-tt-byt-8312.htm",
+  "fetched_at": "2026-12-14T14:01:53.018205316Z",
+  "page_sha256": "b90367f4bdb13e3558fa4b2b79c929b4d949fb23ae49a7ab8242b3a1559fe0f7",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "50/2010/TT-BYT",
+    "Trích yếu": "hướng dẫn việc kết hợp y học cổ truyền với y học hiện đại trong quá trình khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-8310.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2011-03-14",
+  "files": [
+    {
+      "name": "2011_127 + 128-50_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTrSwWw7vlhQM7wncw0vjvth44zSGThImpI874ipwYvlYrZplwYoyJlg9WU10BlOY&file_name=2011_127+%2b+128-50_2010_TT-BYT.pdf",
+      "path": "raw/congbao/8312/2011_127---128-50_2010_TT-BYT.pdf",
+      "sha256": "9aacba88bc39981183fdc16008f914822ba1a348c4ea12e591fb26c0503f725c",
+      "bytes": 285952,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -2533,5 +2533,21 @@
         "(*) Lưu ý: Tùy vào điều kiện khác biệt của từng tỉnh có thể lập các sơ đồ riêng cho các đối tượng của ngành hoặc loại tài nguyên để bảo đảm thể hiện được nội dung quy hoạch trên sơ đồ."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "112/2025/QH15",
+      "id": "congbao-468674"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2019/NĐ-CP",
+      "id": "congbao-28947"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

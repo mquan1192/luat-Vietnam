@@ -7,6 +7,8 @@ ngay_ban_hanh: 2022-01-25
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-38343.htm
 fetched_at: 2026-12-13T05:56:25.448007319+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 09/VBHN-VPQH: hợp nhất Luật Thi hành án dân sự.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:56:25.448007319+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Thi hành án dân sự. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

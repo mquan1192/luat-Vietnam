@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19151",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-06-2016-qd-ttg-19151.htm",
+  "fetched_at": "2026-12-14T09:48:47.462300379Z",
+  "page_sha256": "c5bc8a8e4f8f52b9d1afa7138ba85261354cb6917a55c0543d1b77c017ac6464",
+  "attrs": {
+    "Công báo": "211 + 212",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/02/2016",
+    "Ngày hiệu lực": "01/05/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "06/2016/QĐ-TTg",
+    "Trích yếu": "về việc miễn thuế thu nhập cá nhân đối với chuyên gia nước ngoài thực hiện chương trình, dự án viện trợ phi chính phủ nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/211-212-19149.htm",
+  "cong_bao_title": "Công báo số 211 + 212 ngày 2016-03-05",
+  "files": [
+    {
+      "name": "06_2016_QĐ-TTg(13698).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP5vc2eCN6ks_bZYLigbRuNJyUHgUEN3g4F7yy_ZP9VKhFT7Hk52IsBXCG3WrH8fQ&file_name=06_2016_Q%c4%90-TTg(13698).pdf",
+      "path": "raw/congbao/19151/06_2016_QĐ-TTg-13698-.pdf",
+      "sha256": "02ea4101f57064b27503e31300fc6e044be8f0c1dac288f68484839df6e3cffc",
+      "bytes": 280863,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

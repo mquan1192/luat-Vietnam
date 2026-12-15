@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26336",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2018-tt-bqp-26336.htm",
+  "fetched_at": "2026-12-14T08:05:56.042669561Z",
+  "page_sha256": "bfc2e617786eff2876724104e401d41f6523f6ffdd22ea76362f34d94b774e61",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/04/2018",
+    "Ngày hiệu lực": "01/06/2018",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "52/2018/TT-BQP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật về quân sự, quốc phòng do Bộ trưởng Bộ Quốc phòng ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-26332.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2018-05-08",
+  "files": [
+    {
+      "name": "2018_551 + 552_52-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK4EmwbDARb963D8xxIXQVQfB4bVJsO5CKD09jssF03I-5j9W0T7TKQB0S3jB25M23py7hu5vEvxxOJEyDh5IbA~~&file_name=2018_551+%2b+552_52-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_551 + 552_52-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK4EmwbDARb963D8xxIXQVVNKNnTwzqInSc91eW68HWg5XPNNBE9TOXiJRsWNIKBegAn13LD07cIfARU3Egexiw~~&file_name=2018_551+%2b+552_52-2018-TT-BQP.doc",
+      "path": "raw/congbao/26336/2018_551---552_52-2018-TT-BQP.doc",
+      "sha256": "003de2f0518b7704b79aa3561f3ac21cfe7c1d401887d30704f23739f20db6f6",
+      "bytes": 25821184,
+      "content_type": "application/msword"
+    }
+  ]
+}

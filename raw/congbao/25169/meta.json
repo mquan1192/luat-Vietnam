@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25169",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2017-tt-bnnptnt-25169.htm",
+  "fetched_at": "2026-12-14T08:29:00.319655879Z",
+  "page_sha256": "1fcfe259621aa436ea38e1a659b10e348cf48374aa8a5e0658eb22577ba74b78",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "26/2017/TT-BNNPTNT",
+    "Trích yếu": "quy định theo dõi diễn biến rừng và đất quy hoạch phát triển rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-25167.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2017-12-10",
+  "files": [
+    {
+      "name": "2017_909 + 910_26-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGCITPwciDQjyKTNA1S5iQ16dbCO8eJh26Xweok38oS7MC2LVLuw0C1pN4B1I7lCEJ85Sf6ZFdy2x5SY_zLjf4g~~&file_name=2017_909+%2b+910_26-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_909 + 910_26-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGCITPwciDQjyKTNA1S5iQ7O4rmqCR9iwJGyujd9B7yO7sKSdBkUJrXJdCVshD3Se_KinfkAdZPTHHl744eF6BA~~&file_name=2017_909+%2b+910_26-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/25169/2017_909---910_26-2017-TT-BNNPTNT.doc",
+      "sha256": "e4b2ba5337bd073da38d59272beb32558610501835b5ecfe568193f1147d3bcc",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

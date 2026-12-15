@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20568",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2016-tt-btnmt-20568.htm",
+  "fetched_at": "2026-12-14T09:41:18.674557502Z",
+  "page_sha256": "5c814d790dec5a0e63ad175cd630a67af31bb55575af7ca69c27d02bc98572ed",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/07/2016",
+    "Ngày hiệu lực": "09/09/2016",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "18/2016/TT-BTNMT",
+    "Trích yếu": "quy định chi tiết về hồ sơ tài nguyên hải đảo, hướng dẫn việc lập và quản lý hồ sơ tài nguyên hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-20563.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2016-08-14",
+  "files": [
+    {
+      "name": "18_2016_TT-BTNMT(15116).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaUMZl6HAVCXi-gV_PEaD3_0xQqcs6qY-QTJ2OwDRMyEdEUs1-NK13TxB71c2on55&file_name=18_2016_TT-BTNMT(15116).pdf",
+      "path": "raw/congbao/20568/18_2016_TT-BTNMT-15116-.pdf",
+      "sha256": "7e284e78d875ffe158658e812b38fe912920925ad262cf6439e60ceef955a2aa",
+      "bytes": 426130,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

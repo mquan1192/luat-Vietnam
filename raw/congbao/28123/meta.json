@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28123",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2018-tt-bldtbxh-28123.htm",
+  "fetched_at": "2026-12-14T07:41:08.988263966Z",
+  "page_sha256": "cf7f6b167c64b4bb438988e35c2b758675e8b86326e960b83d522c0bd65725a2",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "35/2018/TT-BLĐTBXH",
+    "Trích yếu": "quy định mức điều chỉnh tiền lương và thu nhập tháng đã đóng bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-28121.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2019-01-24",
+  "files": [
+    {
+      "name": "2019_83 + 84_35-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr4FLxwDBClyp8sph6fWHWhqjPVZ2cpyW4kSYFlW6ic5ipEzZ5nnNxnEU8gaX6Ip80BaT1oHYSQRPakCK3krHSQ~~&file_name=2019_83+%2b+84_35-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_83 + 84_35-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr4FLxwDBClyp8sph6fWHWkaG_zX3vXHMt6XOMoDHMUWm6-_cJNt_4T_sewpV6Xk6KkQqiliSRsrHvYn8hP2FEA~~&file_name=2019_83+%2b+84_35-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/28123/2019_83---84_35-2018-TT-BLĐTBXH.doc",
+      "sha256": "f953ed2a8394cd9e55fed1a53519bb1e97f605090f50975bad3e07f633884485",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

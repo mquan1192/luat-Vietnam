@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17064",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2015-tt-ttcp-17064.htm",
+  "fetched_at": "2026-12-14T11:56:31.937142733Z",
+  "page_sha256": "96456a3829a96fac489af9ac69ba53d86737fe2df62216b95d208e7837182edc",
+  "attrs": {
+    "Công báo": "1005+1006",
+    "Cơ quan ban hành": "TRANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "05/2015/TT-TTCP",
+    "Trích yếu": "quy định về giám sát hoạt động của Đoàn thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10051006-17054.htm",
+  "cong_bao_title": "Công báo số 1005+1006 ngày 2015-09-26",
+  "files": [
+    {
+      "name": "2015_1005+1006-05_2015_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRju120-YJKdqnPym8osg0a6dvHLxTbXPQCY5cPGQwBZHJbvNDrqVvwwo7p6JuzN6NpHVkE7i2diVGG467W1WcGw~~&file_name=2015_1005%2b1006-05_2015_TT-TTCP.pdf",
+      "path": "raw/congbao/17064/2015_1005-1006-05_2015_TT-TTCP.pdf",
+      "sha256": "10f121634f7abfc18f657d5659c2b47023b60406d81f186dd8ee6c43d661dea8",
+      "bytes": 397474,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

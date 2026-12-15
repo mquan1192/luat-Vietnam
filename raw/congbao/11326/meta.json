@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11326",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-26-2011-ttlt-bgddt-bkhcn-byt-11326.htm",
+  "fetched_at": "2026-12-14T14:50:40.577634563Z",
+  "page_sha256": "799f9d770b106772574cb6d04767ef144c07ca1c59c0efba889f27ec02016a43",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ KHOA HỌC VÀ CÔNG NGHỆ - BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "16/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN - NGUYỄN QUÂN - NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "26/2011/TTLT-BGDĐT-BKHCN-BYT",
+    "Trích yếu": "hướng dẫn tiêu chuẩn bàn ghế học sinh trường tiểu học, trường trung học cơ sở, trường trung học phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-11322.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2011-07-10",
+  "files": [
+    {
+      "name": "2011_399 + 400-26_2011_TTLT-BGDĐT-BKHCN-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRccRJ4qJUTdu4S7ou8raXHswRaD54Kxw31GQgZiwXjXHRuDAN2_1wq3HSqJeDOkwWjsh6zYilUhEZPWeR_nB8nA~~&file_name=2011_399+%2b+400-26_2011_TTLT-BGD%c4%90T-BKHCN-BYT.pdf",
+      "path": "raw/congbao/11326/2011_399---400-26_2011_TTLT-BGDĐT-BKHCN-BYT.pdf",
+      "sha256": "1fccec7c0dc93d797372116cb4bf3f96578101e3219128f480b800539dbbd729",
+      "bytes": 315584,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

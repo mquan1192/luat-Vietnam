@@ -578,5 +578,16 @@
         "Trần Thanh Mẫn"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "35/2013/QH13",
+      "id": "congbao-6398"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

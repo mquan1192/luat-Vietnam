@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31249",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2020-tt-btc-31249.htm",
+  "fetched_at": "2026-12-14T07:08:41.004351717Z",
+  "page_sha256": "2dde9df78bada5aefa8d14fdfa021107a607f2f39d331630ca9e38c7f6add4d2",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2020",
+    "Ngày hiệu lực": "08/04/2020",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "21/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 36/2019/TT-BTC ngày 17 tháng 6 năm 2019 của Bộ Tài chính hướng dẫn hoạt động kinh doanh xổ số tự chọn số điện toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-31248.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2020-04-24",
+  "files": [
+    {
+      "name": "2020_559 + 560_21-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA0j4NMmRj2rUJdPdo0ybJgK75DbGMpwHtxV_DSCChLU3QwJgfsbne3i9N0hPlDKo8AxV7YdXem73q1YfN5lqMQ~~&file_name=2020_559+%2b+560_21-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_559 + 560_21-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA0j4NMmRj2rUJdPdo0ybJuL5br8FeNiOFslC7Ji-fdsWRsBYJK0r8EP7-Ec4iHmcdQPakaV6wPMaT5mz391_Vw~~&file_name=2020_559+%2b+560_21-2020-TT-BTC.doc",
+      "path": "raw/congbao/31249/2020_559---560_21-2020-TT-BTC.doc",
+      "sha256": "85a9e73935092d233d613848c172f6f584cb95841aaf2041c58723ed3651d361",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

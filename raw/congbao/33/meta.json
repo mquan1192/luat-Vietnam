@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "33",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2010-tt-bnv-33.htm",
+  "fetched_at": "2026-12-14T12:27:15.890745769Z",
+  "page_sha256": "3916e815e71353f71b47be83325e0b2ba77ee2e74d8bf5002acdfbed487c9869",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "13/2010/TT-BNV",
+    "Trích yếu": "quy định chi tiết một số điều về tuyển dụng và nâng ngạch công chức của Nghị định số 24/2010/NĐ-CP ngày 15 tháng 3 năm 2010 cùa Chính phủ quy định về tuyển dụng, sử dụng và quản lý công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-7519.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2011-02-10",
+  "files": [
+    {
+      "name": "2011_91 + 92-13_2010_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhjrP2j3BzGpB6-EGntb7kcWX4dm_wn0av7e_082gXuw2jJPoId7wLb35BVtq5V7c&file_name=2011_91+%2b+92-13_2010_TT-BNV.pdf",
+      "path": "raw/congbao/33/2011_91---92-13_2010_TT-BNV.pdf",
+      "sha256": "7fd1a2f59d7abcd6355e743513b3594b19f85345ab5a51418b4b8341b551fee4",
+      "bytes": 598924,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

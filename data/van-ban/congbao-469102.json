@@ -274,5 +274,17 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [daky] Phạm Thị Thanh Trà |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "125/2021/NĐ-CP",
+      "id": "congbao-36421"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -231,5 +231,37 @@
         "|  | TỔ CHỨC, CÁ NHÂN (Ký tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "136/2025/NĐ-CP",
+      "id": "congbao-45098"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2023/NĐ-CP",
+      "id": "congbao-39311"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "38/2016/NĐ-CP",
+      "id": "congbao-19793"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "48/2020/NĐ-CP",
+      "id": "congbao-31257"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "90/2015/QH13",
+      "id": "congbao-18403"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

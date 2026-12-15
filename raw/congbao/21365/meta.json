@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21365",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-182-2016-tt-bqp-21365.htm",
+  "fetched_at": "2026-12-14T09:32:06.044855229Z",
+  "page_sha256": "902c97eeb9d6399eef349a7bc96297ff91f71e48759f8549abaa23df8af64732",
+  "attrs": {
+    "Công báo": "1205+1206",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "23/12/2016",
+    "Người ký": "TRUNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "182/2016/TT-BQP",
+    "Trích yếu": "hướng dẫn công khai thông tin tài chính của doanh nghiệp nhà nước thuộc Bộ Quốc phòng và doanh nghiệp có vốn góp của Nhà nước do Bộ Quốc phòng làm chủ sở hữu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12051206-21360.htm",
+  "cong_bao_title": "Công báo số 1205+1206 ngày 2016-11-25",
+  "files": [
+    {
+      "name": "182_2016_TT-BQP(15872).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRht7Mkr8oROi3cPOsFoaD3Ljri6kAmEjR8B_2G8xsBwu0QChDWNaZ2Kj_tlEyEd4J&file_name=182_2016_TT-BQP(15872).pdf",
+      "path": "raw/congbao/21365/182_2016_TT-BQP-15872-.pdf",
+      "sha256": "ceef8b8fc7c246f339c7c8ee9ce9c31f2c9e58647c4722a0830a54c7da2007da",
+      "bytes": 6174691,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

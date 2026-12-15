@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7484",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-btp-7484.htm",
+  "fetched_at": "2026-12-14T14:03:06.621184019Z",
+  "page_sha256": "725805ff8df69f12055c50ab35c3a1d946d0674cab46c93cfb7cc2acb1b1ac81",
+  "attrs": {
+    "Công báo": "87 + 88",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/01/2011",
+    "Ngày hiệu lực": "08/03/2011",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "03/2011/TT-BTP",
+    "Trích yếu": "phân cấp quản lý tài chính, tài sản, đầu tư xây dựng cơ bản cho Tổng cục Thi hành án dân sự và cơ quan thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-7465.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2011-02-07",
+  "files": [
+    {
+      "name": "2011_87 + 88-03_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHoe7G2z84_rtWWEMytZnYv4NK6fCQlzvnA1g6V5a_7sBuviGSG4WsADGkE5ereGu&file_name=2011_87+%2b+88-03_2011_TT-BTP.pdf",
+      "path": "raw/congbao/7484/2011_87---88-03_2011_TT-BTP.pdf",
+      "sha256": "aeb6b38f760dc6f9f522e1cc1141a3ffdd5eb6933c88cc80d74d8555ece0f267",
+      "bytes": 305494,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

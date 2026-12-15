@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "614",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2013-tt-bct-614.htm",
+  "fetched_at": "2026-12-14T13:05:31.241982181Z",
+  "page_sha256": "c25961b8fa1cc1c4ce93c05481d70c1a07df800942bcbafbfd16f706e6de1cb5",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "33/2013/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu thuốc lá nguyên liệu theo hạn ngạch thuế quan năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-596.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2014-01-01",
+  "files": [
+    {
+      "name": "2014_03 + 04-33_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGIIA0w-icOAROixAiLmJG4mhUYqGxm0TT-vvMTDw2ZZTUr8H0kcdc-c8o0iV4b_j&file_name=2014_03+%2b+04-33_2013_TT-BCT.pdf",
+      "path": "raw/congbao/614/2014_03---04-33_2013_TT-BCT.pdf",
+      "sha256": "f03f5c30c291fa82ccf0bd7232ef0f030d07ee179007e68859eb7760ad78a0be",
+      "bytes": 273492,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

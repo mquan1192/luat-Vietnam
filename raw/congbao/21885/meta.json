@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21885",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-303-2016-tt-btc-21885.htm",
+  "fetched_at": "2026-12-14T08:54:30.472332335Z",
+  "page_sha256": "20cfa97cc9ae2c3ee5115d6eebfcc06035ef5d0bc38cfb3761ea7f40d4172374",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "303/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn việc in, phát hành, quản lý và sử dụng các loại chứng từ thu tiền phí, lệ phí thuộc ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-21878.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2017-01-15",
+  "files": [
+    {
+      "name": "303_2016_TT-BTC(16358).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo4UrszMNTQnrLPJ910uzZ0UYJqatYaFhh03PBoKLKEV0290i1CazXKDDhjKBSH-h&file_name=303_2016_TT-BTC(16358).pdf",
+      "path": "raw/congbao/21885/303_2016_TT-BTC-16358-.pdf",
+      "sha256": "9202da08d6de6469e795444227be3785a6fcbf607a0190937c5e1c7e77189950",
+      "bytes": 685049,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

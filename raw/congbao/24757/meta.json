@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24757",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2017-tt-bct-24757.htm",
+  "fetched_at": "2026-12-14T08:34:21.307981746Z",
+  "page_sha256": "9b7d96a2894c07142105a01d1dcd3f588d641b1b0504e5945dbb082963b3b17c",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2017",
+    "Ngày hiệu lực": "26/10/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "16/2017/TT-BCT",
+    "Trích yếu": "quy định về phát triển dự án và Hợp đồng mua bán điện mẫu áp dụng cho các dự án điện mặt trời."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-24754.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2017-09-30",
+  "files": [
+    {
+      "name": "2017_725 + 726_16-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLk2soSPcK6qdwRLAGRHUTLLmaQJhh47gbyjpMuZO2O2UCMbWdyGxeeCySYgMtOvYD_JGXXCmZwThROEHaDWYIg~~&file_name=2017_725+%2b+726_16-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_725 + 726_16-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLk2soSPcK6qdwRLAGRHUTGaYypb4zZI8fyFdNpmpnRnThqkIBT2FZc3WnXzR2tsPw3KfiR4aEJef8CQjjvzudg~~&file_name=2017_725+%2b+726_16-2017-TT-BCT.doc",
+      "path": "raw/congbao/24757/2017_725---726_16-2017-TT-BCT.doc",
+      "sha256": "22dd8554605f6fa73093be486d7852399c7f804618a58ca69c471a6002d59fa5",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

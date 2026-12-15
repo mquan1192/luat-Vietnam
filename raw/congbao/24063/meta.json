@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24063",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2017-tt-bnnptnt-24063.htm",
+  "fetched_at": "2026-12-14T08:55:48.783998364Z",
+  "page_sha256": "2cac0d3a232211ba6eec0a797ce42b57a6d7ba7059d3c14e9930aeab4dac27d6",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/06/2017",
+    "Ngày hiệu lực": "10/12/2017",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "12/2017/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia về yêu cầu kỹ thuật đối với cơ sở sản xuất giống và nuôi cá rô phi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-24060.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2017-07-05",
+  "files": [
+    {
+      "name": "2017_479 + 480_12-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPeNo5_YW8DuO-hSQOBJeiTjMiVjXeifighwhuB7A-j4R4i6fgKguTtxWXsp_gMPUfeYZelhdW6x_LQpsaOHxBw~~&file_name=2017_479+%2b+480_12-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_479 + 480_12-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPeNo5_YW8DuO-hSQOBJeidgslDlrIlNUJXhaBGIxXceCluZMjpQ91J1EUnNegxro1HkhX9OrmvpKq7ZF6dUX6A~~&file_name=2017_479+%2b+480_12-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/24063/2017_479---480_12-2017-TT-BNNPTNT.doc",
+      "sha256": "6c79227b1a71368ba0447e2751f7d2db1b25db37f20ba73992dbd2339600fc2c",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

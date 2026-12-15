@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32473",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-bnnptnt-32473.htm",
+  "fetched_at": "2026-12-14T06:56:58.483182675Z",
+  "page_sha256": "75a084213c86321dbbea1fcb0885c1b17615157a2981e148a6a84fbfe6142ec5",
+  "attrs": {
+    "Công báo": "1103 + 1104",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2020",
+    "Ngày hiệu lực": "25/12/2020",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "13/2020/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 21/2018/TT-BNNPTNT ngày 15/11/2018 quy định ghi, nộp báo cáo, nhật ký khai thác thủy sản; công bố cảng cá chỉ định xác nhận nguồn gốc thủy sản từ khai thác; danh sách tàu cá khai thác thủy sản bất hợp pháp; xác nhận nguyên liệu, chứng nhận nguồn gốc thủy sản khai thác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1103-1104-32472.htm",
+  "cong_bao_title": "Công báo số 1103 + 1104 ngày 2020-11-24",
+  "files": [
+    {
+      "name": "2020_1103 + 1104_13-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuC-hfYJv3j9PrzusTbQE2YaqBUT4WAFShabtNas0WlyTL-CM4k0KddSRS21tZr6TQB2qnE5vkzac0pqU7pUCYg~~&file_name=2020_1103+%2b+1104_13-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_1103 + 1104_13-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuC-hfYJv3j9PrzusTbQE2eARgor5FqFchIFR58vKCsWPD9bOPGUgQ8uBXhN2OfZJ3kasBTGwvaoOxgBt_gd92A~~&file_name=2020_1103+%2b+1104_13-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/32473/2020_1103---1104_13-2020-TT-BNNPTNT.doc",
+      "sha256": "caeefec09a8de1a0f6d9c47bbfbf421a300bc550663b5501b266e5314eb08d9f",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

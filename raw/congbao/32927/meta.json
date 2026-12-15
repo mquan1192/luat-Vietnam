@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32927",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2020-tt-bgtvt-32927.htm",
+  "fetched_at": "2026-12-14T06:52:37.015223080Z",
+  "page_sha256": "c59c9df3641b9d1da5c7eb0ea102b8f861f747798da72c13cbacfd4389f95695",
+  "attrs": {
+    "Công báo": "79 + 80",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2020",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "37/2020/TT-BGTVT",
+    "Trích yếu": "ban hành 02 Quy chuẩn kỹ thuật quốc gia về thiết bị phục vụ quản lý đào tạo lái xe."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-32926.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2021-01-19",
+  "files": [
+    {
+      "name": "2021_79 + 80_37-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfyiYvrHVny6FSOLD7xYi_leWOpkgHFwXAP2m2dPdZrd9bdiZia9I_AxUZNciVZPq1XpnOdCptvtT0ma47obkVA~~&file_name=2021_79+%2b+80_37-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_79 + 80_37-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfyiYvrHVny6FSOLD7xYi_i9l3r3O24naKiu99dNX4rnzAd31XEH-DbYc3FaF7hBNagrqNDe_QAOB6VYB0y2G6Q~~&file_name=2021_79+%2b+80_37-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/32927/2021_79---80_37-2020-TT-BGTVT.doc",
+      "sha256": "302130747ca4ee3add938df53eeceb33eb3a65960c01768b6bc80b9b869e935f",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

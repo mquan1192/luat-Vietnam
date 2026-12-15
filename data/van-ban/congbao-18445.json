@@ -1112,5 +1112,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2004/PL-UBTVQH11"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "41/2017/QH14",
+      "id": "congbao-24114"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "144/2016/QH13",
+      "id": "congbao-19934"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2017/QH14",
+      "id": "congbao-24114"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

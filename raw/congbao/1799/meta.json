@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1799",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-141-2012-ttlt-btc-bqp-bca-1799.htm",
+  "fetched_at": "2026-12-14T09:34:36.825519876Z",
+  "page_sha256": "ac0f4f73a14280988d2df4ed548a3525023717338ba37ce6787154d500cd9299",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ CÔNG AN - BỘ QUỐC PHÒNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "22/08/2012",
+    "Ngày hiệu lực": "10/10/2012",
+    "Người ký": "THƯỢNG TƯỚNG LÊ HỮU ĐỨC - THƯỢNG TƯỚNG ĐẶNG VĂN HIẾU - TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "141/2012/TTLT-BTC-BQP-BCA",
+    "Trích yếu": "hướng dẫn cơ chế hỗ trợ tài chính đối với doanh nghiệp trực tiếp phục vụ quốc phòng, an ninh tại Nghị định số 104/2010/NĐ-CP ngày 11/10/2010 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-16682.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2012-09-12",
+  "files": [
+    {
+      "name": "2012_591 + 592-141_2012_TTLT-BTC-BQP-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUGGqsRAdFREZngciBJTbxmI01_MIiXZcBMoCJMApem81ENakvIrwocY7Q0oYS8aTTqYkc6X3PZWOgZypQjcRYA~~&file_name=2012_591+%2b+592-141_2012_TTLT-BTC-BQP-BCA.pdf",
+      "path": "raw/congbao/1799/2012_591---592-141_2012_TTLT-BTC-BQP-BCA.pdf",
+      "sha256": "c16566b581a5aff5f6b3a0ba4474f5168b9cf59daaa8d78d379aaca8d5725bd7",
+      "bytes": 254432,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

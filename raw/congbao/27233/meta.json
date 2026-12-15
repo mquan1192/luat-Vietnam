@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27233",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2018-tt-nhnn-27233.htm",
+  "fetched_at": "2026-12-14T07:55:16.775787694Z",
+  "page_sha256": "bd1f8caf3f7316bda41fe0179642b5805e39e7840871eb016df7ba330e06ba43",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "22/2018/TT-NHNN",
+    "Trích yếu": "hướng dẫn về thủ tục, hồ sơ chấp thuận danh sách dự kiến nhân sự của ngân hàng thương mại, tổ chức tín dụng phi ngân hàng và chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-27229.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2018-09-14",
+  "files": [
+    {
+      "name": "2018_907 + 908_22-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXTBA2rUH8R-PjC8ARaN-Asx7lyYzxNBqy2OQELKNEE-c_0bnANH7tkXFV587AWXk4zuPDXT97HgbyG73Dc9Tgg~~&file_name=2018_907+%2b+908_22-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_907 + 908_22-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXTBA2rUH8R-PjC8ARaN-Agk4Ulw46UAcHxWQAUOae4dL5R3uNUL4U96uWRix0Zl4OTvJePjzsuVmKik_uvSwhQ~~&file_name=2018_907+%2b+908_22-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27233/2018_907---908_22-2018-TT-NHNN.doc",
+      "sha256": "68f26d559d987ff898f68da5713b930d7deebee593087d53aa733ffc1948dc61",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

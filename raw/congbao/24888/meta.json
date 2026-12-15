@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24888",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-96-2017-tt-btc-24888.htm",
+  "fetched_at": "2026-12-14T08:33:31.870525564Z",
+  "page_sha256": "f10006d853ef9109b7aa79d577c2d739702e0373d042c621341eb2bee47e526c",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/09/2017",
+    "Ngày hiệu lực": "11/11/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "96/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 250/2016/TT-BTC ngày 11 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính hướng dẫn về phí và lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-24886.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2017-10-20",
+  "files": [
+    {
+      "name": "2017_787 + 788_96-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAoDUr7XIDyrUhFgq49AE6z_1ntvePAUsIP401gszryAkzji6O2KYpnWYyVMhjEZihcgbeTreJbEurPsSz8vetw~~&file_name=2017_787+%2b+788_96-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_787 + 788_96-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAoDUr7XIDyrUhFgq49AE66bRtpuLxU91I7he7Mccmeb0TfoVa7tPe6Kdg7H-wghu0RELIjU1xczEClR04bnhRg~~&file_name=2017_787+%2b+788_96-2017-TT-BTC.doc",
+      "path": "raw/congbao/24888/2017_787---788_96-2017-TT-BTC.doc",
+      "sha256": "dbee233bf50e0d7ff74948f054747fd69e797ca25650a00776f958b74e3cf414",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36802",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2022-tt-bct-36802.htm",
+  "fetched_at": "2026-12-14T06:19:53.635416357Z",
+  "page_sha256": "fcbcb39c075e8e07700c0df4cd8a76a8141447ad1d9e6e2dd66fee3f7933c00a",
+  "attrs": {
+    "Công báo": "239 + 240",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2022",
+    "Ngày hiệu lực": "15/03/2022",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "04/2022/TT-BCT",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn của cơ quan chuyên môn về công thương thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/239-240-36801.htm",
+  "cong_bao_title": "Công báo số 239 + 240 ngày 2022-02-20",
+  "files": [
+    {
+      "name": "2022_239 + 240_04-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1tRa9NxdkliWCR5VdFdHd1cAj7UC3CDLBzQvAtOOOWMJNUVDIiIyhM1diAoIp2km5EQWItlv1XmFjFrVvgNyDA~~&file_name=2022_239+%2b+240_04-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_239 + 240_04-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1tRa9NxdkliWCR5VdFdHd2-76vFQsugKdEAHHubYL8oFgV6nSq50DB1NBlYzCROUslwJFxKpi7vcM-S44x_dKg~~&file_name=2022_239+%2b+240_04-2022-TT-BCT.doc",
+      "path": "raw/congbao/36802/2022_239---240_04-2022-TT-BCT.doc",
+      "sha256": "fc083391da81e9a100fb5997ea6d676d2cc8d8a70f041436205e4ff0743dd27a",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

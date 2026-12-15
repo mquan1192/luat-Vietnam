@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2349",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2010-tt-byt-2349.htm",
+  "fetched_at": "2026-12-14T14:46:01.022415912Z",
+  "page_sha256": "10283795c38119e07106ed32e8637f1f1e4fb24d93eebb271893385cf7e92dc0",
+  "attrs": {
+    "Công báo": "532 + 533",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/06/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "33/2010/TT-BYT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm chất béo từ sữa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/532-533-2344.htm",
+  "cong_bao_title": "Công báo số 532 + 533 ngày 2010-09-04",
+  "files": [
+    {
+      "name": "2010_532 + 533-33_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsKiuOZkjGJz0cHyeGpP7R_InGgXin1UKryY42O6KBx96ED85Y2_j2YhRgkkaEREO&file_name=2010_532+%2b+533-33_2010_TT-BYT.pdf",
+      "path": "raw/congbao/2349/2010_532---533-33_2010_TT-BYT.pdf",
+      "sha256": "7e0595e2632b19a7f8b22d66753dcd3ebb785147167d0587d7a65a194f4dcb10",
+      "bytes": 827651,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

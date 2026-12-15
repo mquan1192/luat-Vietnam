@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28321",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2018-tt-nhnn-28321.htm",
+  "fetched_at": "2026-12-14T07:37:32.307774548Z",
+  "page_sha256": "9b56f17ee29c532bf14022b5bd96668f4ec70481f11cadf10cf81e4298188449",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2018",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "51/2018/TT-NHNN",
+    "Trích yếu": "quy định điều kiện, hồ sơ, trình tự và thủ tục chấp thuận việc góp vốn, mua cổ phần của tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-28317.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2019-02-08",
+  "files": [
+    {
+      "name": "2019_159 + 160_51-2018-TT-NHNN..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLt72eue32ynAx8Q4q51ScSdn3mvbsHns8men77Nzj7mruB4-YrspUI6Dn8qZUqXVQDeUIw_KzMWULuvwUO31TQ~~&file_name=2019_159+%2b+160_51-2018-TT-NHNN..pdf"
+    },
+    {
+      "name": "2019_159 + 160_51-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLt72eue32ynAx8Q4q51ScSHJh1bUrsnS72EwPI12ELJiAKihJTtqinXxY-DPfjmrU3GscbPtf1XcPkAdWt97mw~~&file_name=2019_159+%2b+160_51-2018-TT-NHNN.doc",
+      "path": "raw/congbao/28321/2019_159---160_51-2018-TT-NHNN.doc",
+      "sha256": "f6abce9efcc0162e06e8c2690adfc3eb27b76fa054251b6384630e8a135f647c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

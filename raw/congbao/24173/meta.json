@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24173",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2017-tt-nhnn-24173.htm",
+  "fetched_at": "2026-12-14T08:44:15.382956285Z",
+  "page_sha256": "a333e61e20f0d2ed869e693f4e5557b9c250e60ff74acefdf3ffd55d4e87fd66",
+  "attrs": {
+    "Công báo": "501 + 502",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "05/2017/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 03/2016/TT-NHNN ngày 26 tháng 02 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn một số nội dung về quản lý ngoại hối đối với việc vay, trả nợ nước ngoài của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-24172.htm",
+  "cong_bao_title": "Công báo số 501 + 502 ngày 2017-07-21",
+  "files": [
+    {
+      "name": "2017_501 + 502_05-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6-ngLFqAuBHVd8ma1Za3z3f59NianPXVUcfavSC0n8rdUNMzcZV1zHK5JSIwtZu4Tar3NN9lNDRJ8id7lcZanA~~&file_name=2017_501+%2b+502_05-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2017_501 + 502_05-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6-ngLFqAuBHVd8ma1Za3z_f7i015-Hc90DV-l2NbX7wEvIYApVl6OlcMZHWCk_qst628JZpEPqOLNulxD5RJdQ~~&file_name=2017_501+%2b+502_05-2017-TT-NHNN.doc",
+      "path": "raw/congbao/24173/2017_501---502_05-2017-TT-NHNN.doc",
+      "sha256": "3fea298db551fa31eff3472fbfbf973a9d531c4b6fb1a1a60fc22077b362c7c8",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -3293,5 +3293,75 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "id": "congbao-39279"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "id": "congbao-40056"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "id": "congbao-40522"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "07/2022/QH15",
+      "id": "congbao-37504"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "id": "congbao-469289"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "119/2010/NĐ-CP",
+      "id": "congbao-2300"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "122/2010/NĐ-CP",
+      "id": "congbao-3310"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "131/2025/QH15",
+      "id": "congbao-468691"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "id": "congbao-469388"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2018/NĐ-CP",
+      "id": "congbao-25976"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2009/QH12",
+      "id": "vanban-91038"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "42/2019/QH14",
+      "id": "congbao-29247"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "id": "congbao-2036"
+    }
+  ]
 }

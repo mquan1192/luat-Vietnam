@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "14973",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2014-tt-bgtvt-14973.htm",
+  "fetched_at": "2026-12-14T09:11:04.411747806Z",
+  "page_sha256": "6f12f1939faf977c4c0e43aea9ff359cf8e7d81ad253c8e33c962155b3109a73",
+  "attrs": {
+    "Công báo": "1043+1044 , 1045+1046",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "57/2014/TT-BGTVT",
+    "Trích yếu": "quy định về cơ sở vật chất, kỹ thuật của cơ sở dạy nghề và chương trình đào tạo thuyền viên, người lái phương tiện thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10431044-14971.htm",
+  "cong_bao_title": "Công báo số 1043+1044 ngày 2014-12-11",
+  "files": [
+    {
+      "name": "2014_1043+1044-57_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3HH_2bP7BotlxFyQtDfAwycgM8WJcMPX8CzlyBT5qyIWRrG5A7ZjKN_TAsqU2x69kUq5mon9TSiUZIU3bRplog~~&file_name=2014_1043%2b1044-57_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/14973/2014_1043-1044-57_2014_TT-BGTVT.pdf",
+      "sha256": "7f1cba2f8d35c1f6b16f26b6310b87842d5cb31ce2632b39dc8729b9b1d22b64",
+      "bytes": 1259331,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1045+1046-57_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3HH_2bP7BotlxFyQtDfAw6KqbSp6_-PrIh7e9lVTfxdhz_hgA0Fq1kYa99klVDNlyMyw4az5JIBr91jvDt2VYA~~&file_name=2014_1045%2b1046-57_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/14973/2014_1045-1046-57_2014_TT-BGTVT.pdf",
+      "sha256": "ef911637d40beaf2e226c97d4d903518b1576a5ead515ee008b29dd799829fc4",
+      "bytes": 1167657,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

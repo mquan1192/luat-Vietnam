@@ -1108,5 +1108,16 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "100/2019/NĐ-CP",
+      "id": "congbao-30341"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

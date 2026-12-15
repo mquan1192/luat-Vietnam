@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33161",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-btc-33161.htm",
+  "fetched_at": "2026-12-14T06:43:52.122901376Z",
+  "page_sha256": "cba25341307b79ddf47bdceb0e0b35c59cb09d8357f1ea2adc78cd76f50051de",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/01/2021",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "03/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn về miễn thuế, giảm thuế thu nhập doanh nghiệp đối với doanh nghiệp khoa học và công nghệ quy định tại Nghị định số 13/2019/NĐ-CP ngày 01/02/2019 của Chính phủ về doanh nghiệp khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-33159.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2021-02-11",
+  "files": [
+    {
+      "name": "2021_293 + 294_03-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhLl7DKMABhWcxhAI--UZW_eFgB0JzOTEIuy00YCEx9RRV-AWmpVB1G6FgY8C2JvLq_mEOftjDua8H6ViKD3_0w~~&file_name=2021_293+%2b+294_03-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_293 + 294_03-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhLl7DKMABhWcxhAI--UZWx-p5EGrpGlcgTEUmpD7bgvdST0pC0V-RHMtizNGEJUs3IzFYy2uHda8rHSd_BWIaw~~&file_name=2021_293+%2b+294_03-2021-TT-BTC.doc",
+      "path": "raw/congbao/33161/2021_293---294_03-2021-TT-BTC.doc",
+      "sha256": "9a489f195240ceb36ad787e5da163bbf56b44828de4d05450a2ad66e6725e75e",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

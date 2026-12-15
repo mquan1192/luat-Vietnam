@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12787",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2011-tt-nhnn-12787.htm",
+  "fetched_at": "2026-12-14T14:02:57.109953021Z",
+  "page_sha256": "7b3fa6d48048214216de76ef2932667d8041ec5dcc17799a3c419ebf42516b2d",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2011",
+    "Ngày hiệu lực": "13/11/2011",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "31/2011/TT-NHNN",
+    "Trích yếu": "quy định về kiểm tra và xử lý văn bản quy phạm pháp luật của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-12775.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2011-10-16",
+  "files": [
+    {
+      "name": "2011_527 + 528-31_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Hl2sEnRm3IGcHPMP0iEh-d8gWUrj-gCv5Wri38GejuHBg0Sv8bDg8C6lWb3GLG-AqGufMz9gOElinsWWqGQ0Q~~&file_name=2011_527+%2b+528-31_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/12787/2011_527---528-31_2011_TT-NHNN.pdf",
+      "sha256": "61b9488049c7b875f21a2b0b4d61a9bb57c5c56ca9c2063b541821871287b53f",
+      "bytes": 285986,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

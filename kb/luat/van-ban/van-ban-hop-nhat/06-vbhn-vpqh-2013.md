@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-07-11
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-7097.htm
 fetched_at: 2026-12-13T06:06:54.405915936+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 ---
 
 # Văn bản hợp nhất số 06/VBHN-VPQH: hợp nhất Luật doanh nghiệp.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:54.405915936+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật doanh nghiệp. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34976",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2021-tt-bgtvt-34976.htm",
+  "fetched_at": "2026-12-14T06:26:59.315861474Z",
+  "page_sha256": "d3637fb1ceedfacc1c0ffe9f9d8d82523dea589f6dc7278bed4a8a0b03b783ca",
+  "attrs": {
+    "Công báo": "1059 + 1060 , 1061 + 1062",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2021",
+    "Ngày hiệu lực": "15/01/2022",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "29/2021/TT-BGTVT",
+    "Trích yếu": "quy định chi tiết về quản lý, khai thác cảng hàng không, sân bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1059-1060-34975.htm",
+  "cong_bao_title": "Công báo số 1059 + 1060 ngày 2021-12-25",
+  "files": [
+    {
+      "name": "2021_1059 + 1060_29-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDaufMTIUAI0Kd7Q_B3DTxFjfAM5lN8jE4KGiMQ7yxCTeNAkcHgjvSGnrX_TX5j9hvvYpnafFx2B7ULdET-ME2g~~&file_name=2021_1059+%2b+1060_29-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_1059 + 1060_29-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDaufMTIUAI0Kd7Q_B3DTxNMjblbJ--iAmYWS1pfx2PwOh0guctXK4J8YLg9S4A_oE6s877SiTB936S8X28OiEg~~&file_name=2021_1059+%2b+1060_29-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34976/2021_1059---1060_29-2021-TT-BGTVT.doc",
+      "sha256": "52a4cc098868eb0e28f83fd8117545ecf4eb99d34c351bf08dec81080cb8b441",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_1061 + 1062_29-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDaufMTIUAI0Kd7Q_B3DTxLCkSpx2ZXWkAj1tWu9jOZFSl7NGifATFjcOOUAKHZP685hIJBdb0jreTZMoJgRvDw~~&file_name=2021_1061+%2b+1062_29-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_1061 + 1062_29-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDaufMTIUAI0Kd7Q_B3DTxMmFVulFyYNUl7ro9VDusOPVKHVaLgIPytbYulmmEloDxwzXD9fVFwsuH0mstYIFYw~~&file_name=2021_1061+%2b+1062_29-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34976/2021_1061---1062_29-2021-TT-BGTVT.doc",
+      "sha256": "17a97c1305704a7fc2acb1ef076055e1fee15985f68652fa691899103bd65a00",
+      "bytes": 2211840,
+      "content_type": "application/msword"
+    }
+  ]
+}

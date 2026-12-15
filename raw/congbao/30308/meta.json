@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30308",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2019-tt-nhnn-30308.htm",
+  "fetched_at": "2026-12-14T07:17:33.553703984Z",
+  "page_sha256": "2c34cbd41b1f2676608b2476918b491ca4acbe5480f2cb58c680d31c7fd3268f",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2019",
+    "Ngày hiệu lực": "01/05/2020",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "27/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 35/2014/TT-NHNN ngày 20 tháng 11 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định phí rút tiền mặt qua tài khoản thanh toán tại Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-30303.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2020-01-02",
+  "files": [
+    {
+      "name": "2020_03 + 04_27-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDcdMeM3h_ek_dml5MQqB3c7dwsbI681g01q_la89iVBOiTLBScGq4nVMEVPqiE6URVD4dmc4Hci3epaEc2aMEg~~&file_name=2020_03+%2b+04_27-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_03 + 04_27-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDcdMeM3h_ek_dml5MQqB3f3FuM4CwTCHfGJrn97aegaxy_TgS-GUsrx7e1oQWFEea6YToMeaeiR9P-swegSjZg~~&file_name=2020_03+%2b+04_27-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30308/2020_03---04_27-2019-TT-NHNN.doc",
+      "sha256": "ebc9e3ec7110e6c9588c251e6f5ac8909484751f2ad17f36e1e78ec05b8c7aba",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

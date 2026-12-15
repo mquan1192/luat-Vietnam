@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19532",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2016-tt-bqp-19532.htm",
+  "fetched_at": "2026-12-14T11:30:41.907353424Z",
+  "page_sha256": "06f576c30dd92d6266c989aaa10362898ed5adefe6ea2106af67bc5ef5d760aa",
+  "attrs": {
+    "Công báo": "311 + 312",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/04/2016",
+    "Ngày hiệu lực": "06/06/2016",
+    "Người ký": "TRUNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "59/2016/TT-BQP",
+    "Trích yếu": "quy định tiếp công dân trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-312-19519.htm",
+  "cong_bao_title": "Công báo số 311 + 312 ngày 2016-05-01",
+  "files": [
+    {
+      "name": "59_2016_TT-BQP(14044).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNNPm7C4_zQYJia2B0uuhWRu7mH2VPhTaCUwAh_pL1amPsP1cbR7ncQvyaLxHU5mk&file_name=59_2016_TT-BQP(14044).pdf",
+      "path": "raw/congbao/19532/59_2016_TT-BQP-14044-.pdf",
+      "sha256": "65c5aa2f984d69486713acd1b9d2b84a7dbd4f3f77de0248c28572b453323d8c",
+      "bytes": 342366,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

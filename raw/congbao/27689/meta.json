@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27689",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2018-tt-bct-27689.htm",
+  "fetched_at": "2026-12-14T07:49:14.014121871Z",
+  "page_sha256": "470bda6c8500de3521b45e5d361b84a42d2d7ab4fdac4d55d736ef30d8e90b05",
+  "attrs": {
+    "Công báo": "1077 + 1078",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2018",
+    "Ngày hiệu lực": "20/12/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "41/2018/TT-BCT",
+    "Trích yếu": "quy định về danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1077-1078-27687.htm",
+  "cong_bao_title": "Công báo số 1077 + 1078 ngày 2018-12-04",
+  "files": [
+    {
+      "name": "2018_1077 + 1078_41-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlJp4Uk_2bThQn6xGDjs85UrnSPR7E2xhd4b49RR86Im83nf2XZFjev4lexS9Z-8vhJevWAYKdI7DqWfiat_2Qg~~&file_name=2018_1077+%2b+1078_41-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_1077 + 1078_41-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlJp4Uk_2bThQn6xGDjs85cK_M19y4ka0Ax0sgQNvCeWafpMG3zRatTDIQOJ3pStnXzDPUOm2K9JUOO-mxhLBKw~~&file_name=2018_1077+%2b+1078_41-2018-TT-BCT.doc",
+      "path": "raw/congbao/27689/2018_1077---1078_41-2018-TT-BCT.doc",
+      "sha256": "cc99bfca19fc3461062c086ed4bb6dccb95da5a4b03d74bd517540e506533bf9",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

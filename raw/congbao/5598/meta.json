@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5598",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-184-2011-ttlt-btc-btp-5598.htm",
+  "fetched_at": "2026-12-14T09:31:34.330137148Z",
+  "page_sha256": "ee091bad397562f3fc842357f4e217a4bebe30e87cbab889322fb61867aa8fba",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "19/12/2011",
+    "Ngày hiệu lực": "10/02/2012",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "184/2011/TTLT-BTC-BTP",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính về kinh phí tổ chức cưỡng chế thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-14037.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2012-01-21",
+  "files": [
+    {
+      "name": "2012_107 + 108-184_2011_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0yjqRVy8dElLPHNFM6aDDUSSloaWQnACn_9S3bx9_cjolMHHMw_beaHXXU-OH2EI_EIMzeLkAkkd0gQY7gWEgA~~&file_name=2012_107+%2b+108-184_2011_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/5598/2012_107---108-184_2011_TTLT-BTC-BTP.pdf",
+      "sha256": "be343e9a0eac39ce7911110255a038589b7bf5fb463d9ee3a25caff54396e22e",
+      "bytes": 250508,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

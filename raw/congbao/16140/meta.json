@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16140",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2015-tt-bkhcn-16140.htm",
+  "fetched_at": "2026-12-14T12:00:39.090730652Z",
+  "page_sha256": "bae0964bf4f0c475f7d8929140c4a212d5efbaab4725d0e3889e912efaba1595",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2015",
+    "Ngày hiệu lực": "05/09/2015",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "12/2015/TT-BKHCN",
+    "Trích yếu": "quy định về phân tích an toàn đối với nhà máy điện hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-16136.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2015-08-26",
+  "files": [
+    {
+      "name": "2015_949 + 950-12_2015_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-RQYea_e4S7AW08dQ6wtiRYlNXpL-HTIq_pGBHVOB3O1I_J9RCoVf5KkWzqvW6qO5mgDHQz-eRwArMZB9mKqlQ~~&file_name=2015_949+%2b+950-12_2015_TT-BKHCN.pdf",
+      "path": "raw/congbao/16140/2015_949---950-12_2015_TT-BKHCN.pdf",
+      "sha256": "b592ec6c2dea05bf977b3aff29b0be4df5112a33e0d97373b7fe56db8cc28e06",
+      "bytes": 332979,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

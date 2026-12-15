@@ -86,5 +86,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "172/2025/NĐ-CP",
+      "id": "congbao-45365"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "80/2025/QH15",
+      "id": "congbao-45511"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

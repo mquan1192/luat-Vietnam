@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17835",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2015-tt-btnmt-17835.htm",
+  "fetched_at": "2026-12-14T11:55:20.858759063Z",
+  "page_sha256": "974416796ccd38d2656e7ad06a17dd45d5c1e5dbb113057095f124ee91654be2",
+  "attrs": {
+    "Công báo": "1073+1074",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "42/2015/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật quy hoạch tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10731074-17832.htm",
+  "cong_bao_title": "Công báo số 1073+1074 ngày 2015-10-30",
+  "files": [
+    {
+      "name": "2015_1073+1074-42_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFDaRBeWFT1TYfek-sjL6L1BTWEvejo9s3OfXzkLBrSo1j5NZt_patx6a7ZEiUvZxqnzjn5JNaM1GWv4JVeE4TQ~~&file_name=2015_1073%2b1074-42_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/17835/2015_1073-1074-42_2015_TT-BTNMT.pdf",
+      "sha256": "f116057e4ef449f57d97bf324c5f11c6aa60a9deafc38bbcc72767bfce3d9b36",
+      "bytes": 435404,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

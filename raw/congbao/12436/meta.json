@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12436",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2014-tt-bkhcn-12436.htm",
+  "fetched_at": "2026-12-14T12:05:08.073942299Z",
+  "page_sha256": "17f18b2ea5a8c940861ba9e5dde073044d5ec6339abd345483dfbe1368533db1",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2014",
+    "Ngày hiệu lực": "30/08/2014",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "21/2014/TT-BKHCN",
+    "Trích yếu": "quy định về đo lường đối với lượng của hàng đóng gói sẵn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-12432.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2014-08-23",
+  "files": [
+    {
+      "name": "2014_779 + 780-21_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlrBITRnZvPWXy4VHJe4XyKF5P2EJ24fxO1UDFl2GldZwiYIkpZJF0dnIA1NfjsY4H_KYsCw3sXr8z69cS-LBkQ~~&file_name=2014_779+%2b+780-21_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/12436/2014_779---780-21_2014_TT-BKHCN.pdf",
+      "sha256": "38a1688f6df7f9531a634363a61e2d0c0393e588969d6bb2d2ab4f9bc213ec86",
+      "bytes": 501684,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

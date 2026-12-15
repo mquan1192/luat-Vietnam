@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27905",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2018-tt-nhnn-27905.htm",
+  "fetched_at": "2026-12-14T07:42:29.508630191Z",
+  "page_sha256": "3a69a850f0c0ff5a9c2bb911ce1a96c43cd2622662a3f3bd4048d3cd190b67a1",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "32/2018/TT-NHNN",
+    "Trích yếu": "hướng dẫn quy trình chuyển đổi ngoại tệ của Ngân hàng Nhà nước cho các dự án được Chính phủ cam kết bảo lãnh và hỗ trợ chuyển đổi ngoại tệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-27899.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2019-01-01",
+  "files": [
+    {
+      "name": "2019_01 + 02_32-2018-TT-NHNN..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq4MbZKdV2kuhHcm_-pzu3W1s2n_E9XQMNbEWVeF4Mc2_NQrAo5yWXFf1i4XC8bLc0HK_bOfqKbOmAUQA3_jMlw~~&file_name=2019_01+%2b+02_32-2018-TT-NHNN..pdf"
+    },
+    {
+      "name": "2019_01 + 02_32-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq4MbZKdV2kuhHcm_-pzu3Rve4G5prI3G9J9fSUwjYcsi6RQFNWdqdpGEmYqwEcq9NTZ8M8UGSylhLfLAMYfDmw~~&file_name=2019_01+%2b+02_32-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27905/2019_01---02_32-2018-TT-NHNN.doc",
+      "sha256": "375dd4b2f126457bdaaed64a18c8af97c37283cc32edaaa9b1f87c9f11f0f561",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

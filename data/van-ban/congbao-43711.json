@@ -349,5 +349,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "119/2020/QH14",
+      "id": "congbao-31599"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2021/NĐ-CP",
+      "id": "congbao-33538"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

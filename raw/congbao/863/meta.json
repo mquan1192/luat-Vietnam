@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "863",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2012-tt-bct-863.htm",
+  "fetched_at": "2026-12-14T13:34:46.280090644Z",
+  "page_sha256": "3f8d3bbce3151605f241e863ba5ea52efc1bff3503f5bbcbb5fd4e2526b1471e",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "10/02/2013",
+    "Người ký": "NGUYỄN NAM HẢI",
+    "Số, ký hiệu": "46/2012/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số nội dung của Nghị định số 45/2012/NĐ-CP ngày 21 tháng 5 năm 2012 của Chính phủ về khuyến công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-837.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2013-01-20",
+  "files": [
+    {
+      "name": "2013_33 + 34-46_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDVrRZbYnHNITJioIF7D3zj8m-Ccp4Gc5tk2n9NT_dDmjH-l9tp8Xplfqk-zCs_3&file_name=2013_33+%2b+34-46_2012_TT-BCT.pdf",
+      "path": "raw/congbao/863/2013_33---34-46_2012_TT-BCT.pdf",
+      "sha256": "4ca72cf552e5207b416e1a80892b45825e252eb5dc9821b668d16f96aad72c7e",
+      "bytes": 271138,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

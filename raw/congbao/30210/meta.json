@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2019-tt-btttt-30210.htm",
+  "fetched_at": "2026-12-14T07:19:29.123588619Z",
+  "page_sha256": "864a67037f45a7fc32702965e04aca697064f38b37290ca9e78852d88f739548",
+  "attrs": {
+    "Công báo": "983 + 984",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2019",
+    "Ngày hiệu lực": "20/01/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "15/2019/TT-BTTTT",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 219/QĐ-TTg ngày 21 tháng 02 năm 2019 của Thủ tướng Chính phủ phê duyệt Đề án hỗ trợ thông tin, tuyên truyền về dân tộc, tôn giáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/983-984-30208.htm",
+  "cong_bao_title": "Công báo số 983 + 984 ngày 2019-12-22",
+  "files": [
+    {
+      "name": "2019_983 + 984_15-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPgm-4-5CatCcoFc_rKkpkAyE6-iGEhQWc_VA8EYmUPylw3xn4jzbELnb2AEQZGDG7-F6xIj7CLrQNSpqle7kdg~~&file_name=2019_983+%2b+984_15-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_983 + 984_15-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPgm-4-5CatCcoFc_rKkpkD7kt_9HsUso5o9aPj20FrOdHpQrtptcrevXoDeLotXWZ-R621mziTi1VakpBoHJAA~~&file_name=2019_983+%2b+984_15-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/30210/2019_983---984_15-2019-TT-BTTTT.doc",
+      "sha256": "cbd50dd39572be13aeb9afa742ccb533659df5a5f73ba39019a972840e7fd3bb",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    }
+  ]
+}

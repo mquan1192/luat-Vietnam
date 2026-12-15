@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28551",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-bnnptnt-28551.htm",
+  "fetched_at": "2026-12-14T07:35:19.175956051Z",
+  "page_sha256": "47febbbe11c7f53b2ac8a63c9721c28611dd0fa8a58887745a115d2dd3976725",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/02/2019",
+    "Ngày hiệu lực": "11/02/2019",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "02/2019/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục sản phẩm thức ăn chăn nuôi theo tập quán và nguyên liệu đơn được phép lưu hành tại Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-28548.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2019-03-08",
+  "files": [
+    {
+      "name": "2019_275 + 276_02-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI7Foe4T-zw21GdYRYeHORW9NDPzB1E_Jeooh2D6H65wd0jZRGohWIJ6MnTJb4_YMTY-hWIBA53hua7W3xhR5ag~~&file_name=2019_275+%2b+276_02-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_275 + 276_02-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI7Foe4T-zw21GdYRYeHORZoO3CQPXSSmYXY53OLhjXuqmyEOXgldGPvAno-w1XSGN5GDcUXVAEEDrWSu6XRz_Q~~&file_name=2019_275+%2b+276_02-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28551/2019_275---276_02-2019-TT-BNNPTNT.doc",
+      "sha256": "332adb98215e85662e80bc9fbc951edef47ea1d9eb7ba0c5ebff37fbc542e5ec",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

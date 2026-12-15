@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470566",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2026-tt-bct-470566.htm",
+  "fetched_at": "2026-12-14T04:15:25.937470218Z",
+  "page_sha256": "908b9a12ca6bfc0c996f16c19cfbef9cf0564e74f7befa334573e36d147a5922",
+  "attrs": {
+    "Công báo": "532",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2026",
+    "Ngày hiệu lực": "15/09/2026",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "55/2026/TT-BCT",
+    "Trích yếu": "Quy định mẫu báo cáo, tài liệu, giấy phép và quyết định trong hoạt động thăm dò khoáng sản"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/532-47500.htm",
+  "cong_bao_title": "Công báo số 532 ngày 2026-10-03",
+  "files": [
+    {
+      "name": "2026_532_55/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1B41R9tYlSWFAkcGYTTiGgYvYyQM9oWvbOmWv9KgSJlNRoMMdszzHgQkpiIrxg268fxN_p-pO_-B92Pf_GpYbw~~&file_name=2026_532_55%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/470566/2026_532_55-2026-TT-BCT.docx",
+      "sha256": "0587b1987a67607f386dda80f541ca2c82c0c71fa7164239c316f6a90db328c0",
+      "bytes": 362401,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_532_55/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1B41R9tYlSWFAkcGYTTiGi4QFvhs-JyiPnhJ8rKeszZCl9Uq0RlJ-czg7FAJCikOdIBvIkvAxYyuTw-7IujieA~~&file_name=2026_532_55%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

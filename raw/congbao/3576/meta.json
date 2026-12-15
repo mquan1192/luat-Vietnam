@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3576",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-19-2010-ttlt-btp-btc-ttcp-3576.htm",
+  "fetched_at": "2026-12-14T14:52:18.791384504Z",
+  "page_sha256": "2371dccd17863f8c79dae4b3549f5d6cc611ebeb918d3f1231c929a82f6e936e",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ - BỘ TÀI CHÍNH - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "26/11/2010",
+    "Ngày hiệu lực": "10/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN - ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "19/2010/TTLT-BTP-BTC-TTCP",
+    "Trích yếu": "hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động quản lý hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-5440.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2010-12-08",
+  "files": [
+    {
+      "name": "2010_715 + 716-19_2010_TTLT-BTP-BTC-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWpyztAromT-9Ja_90ZQqgLPZAW6ivqWHxIrNhYDuEUltx8pHCM1P0aSJllOEDbRiL2FLT6EzS7O5BsUc0GqOaQ~~&file_name=2010_715+%2b+716-19_2010_TTLT-BTP-BTC-TTCP.pdf",
+      "path": "raw/congbao/3576/2010_715---716-19_2010_TTLT-BTP-BTC-TTCP.pdf",
+      "sha256": "b1864045ea8c8ac4bbdede82f52d20c7a13881d8c0d4eef50cf78b2f2d4de2e0",
+      "bytes": 378304,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

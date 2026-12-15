@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19086",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2016-tt-nhnn-19086.htm",
+  "fetched_at": "2026-12-14T11:36:24.242353329Z",
+  "page_sha256": "d268e7a4bd154ceb3006a37d244aa93137d34c966b9679186776451cded799d4",
+  "attrs": {
+    "Công báo": "197 + 198",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/02/2016",
+    "Ngày hiệu lực": "22/02/2016",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "01/2016/TT-NHNN",
+    "Trích yếu": "hướng dẫn chính sách cho vay phát triển công nghiệp hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/197-198-19084.htm",
+  "cong_bao_title": "Công báo số 197 + 198 ngày 2016-02-25",
+  "files": [
+    {
+      "name": "01_2016_TT-NHNN(13646).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVSKws1_26l0_LQRTSA6rCi6bP6xpuNpaDYCskO3KYepv7A7aExtyBWf7B3LgLymu&file_name=01_2016_TT-NHNN(13646).pdf",
+      "path": "raw/congbao/19086/01_2016_TT-NHNN-13646-.pdf",
+      "sha256": "7f860aa04e9d775634b8acfb68b5c307401a62049603a9b3624fb97d2e9311a9",
+      "bytes": 333227,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

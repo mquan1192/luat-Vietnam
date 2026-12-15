@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15869",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2012-tt-bnnptnt-15869.htm",
+  "fetched_at": "2026-12-14T13:50:50.132192904Z",
+  "page_sha256": "4764b033ba08700c2e96404d27301265432b4775d031310fe6030f2434093d48",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/05/2012",
+    "Ngày hiệu lực": "21/06/2012",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "20/2012/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn trình tự thủ tục nghiệm thu thanh toán tiền chi trả dịch vụ môi trường rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-15862.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2012-05-19",
+  "files": [
+    {
+      "name": "2012_369 + 370-20_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9mMS8iVtekf1ra22nhIJIP8GkVDdUc0am_SUnYf3cTnnCvW3gVm1KjjxEOuWUuKvYK2eSewXAg8VsHmulr-OFw~~&file_name=2012_369+%2b+370-20_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/15869/2012_369---370-20_2012_TT-BNNPTNT.pdf",
+      "sha256": "5978bb114fd386b755433e47101503cf239a5fd0c3ce513412561b2018542265",
+      "bytes": 289646,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

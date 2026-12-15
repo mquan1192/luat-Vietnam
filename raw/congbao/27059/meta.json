@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27059",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2018-tt-bgddt-27059.htm",
+  "fetched_at": "2026-12-14T07:59:18.095271209Z",
+  "page_sha256": "727a5e196139856065198a367d988f18a4222b5c280b2fe50d133cdc0a1631a2",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/07/2018",
+    "Ngày hiệu lực": "11/09/2018",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "15/2018/TT-BGDĐT",
+    "Trích yếu": "quy định tổ chức hoạt động, sử dụng thư điện tử và trang thông tin điện tử của các cơ sở giáo dục đại học, các trường cao đẳng sư phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-27054.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2018-08-16",
+  "files": [
+    {
+      "name": "2018_855 + 856_15-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE2msIYvS2mQY1WoKcK3ofo1jZBYuExExT4I7-stPSAWfsT71OOLJ3Qj8L5a3Vfse4w9EKGixDtMmR65w5C4Haw~~&file_name=2018_855+%2b+856_15-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_855 + 856_15-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE2msIYvS2mQY1WoKcK3ofjtXxrGBYhqg_1RHOGFFJAWqHKkuzguD2DL0_VKMMw4sKspB2hztFxMPA0gWEavhVg~~&file_name=2018_855+%2b+856_15-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27059/2018_855---856_15-2018-TT-BGDĐT.doc",
+      "sha256": "f09260cfe2cf4b36e5f840402ed4806883092b90e99e25ee88d6bacee6591793",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

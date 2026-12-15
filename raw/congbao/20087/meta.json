@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20087",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2016-tt-bct-20087.htm",
+  "fetched_at": "2026-12-14T09:48:00.173986312Z",
+  "page_sha256": "c39bd4dbeaf0464d1ceea05e4915d48518fdce6f8bb7a5a24445d5dea35c3e3b",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "29/06/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "07/2016/TT-BCT",
+    "Trích yếu": "quy định về nguyên tắc đấu giá hạn ngạch thuế quan nhập khẩu đường năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-20084.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2016-07-15",
+  "files": [
+    {
+      "name": "07_2016_TT-BCT(14590).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8o1cUeasX-y7ZhnwzLK9KlPWg2YhJc8a2CkW8WdaOIauWsN2EjzYKQj5Fpx9ElBQ&file_name=07_2016_TT-BCT(14590).pdf",
+      "path": "raw/congbao/20087/07_2016_TT-BCT-14590-.pdf",
+      "sha256": "a586aeb6e759bba25c1044e8c5d75a5c9471255f870135665c5dd1ccbad9a0da",
+      "bytes": 301871,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

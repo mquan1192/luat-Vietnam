@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-20
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-84-vbhn-vpqh-45908.htm
 fetched_at: 2026-12-13T05:46:23.128831239+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 84/VBHN-VPQH: hợp nhất Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:46:23.128831239+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

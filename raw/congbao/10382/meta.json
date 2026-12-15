@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10382",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-33-2014-qd-ttg-10382.htm",
+  "fetched_at": "2026-12-14T12:01:31.352057886Z",
+  "page_sha256": "4c804e85c0c4fdcedce2ff34cd89e247bd7a57c06543d1fd4c8c3d0bce7435ce",
+  "attrs": {
+    "Công báo": "571 + 572",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/05/2014",
+    "Ngày hiệu lực": "15/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "33/2014/QĐ-TTg",
+    "Trích yếu": "quy định chế độ hỗ trợ sinh hoạt phí đối với Ủy viên Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Ủy viên Ủy ban Mặt trận Tổ quốc cấp tỉnh và cấp huyện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-10379.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2014-06-08",
+  "files": [
+    {
+      "name": "2014_571 + 572-33_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLUMnuA-9RlT3qmfTMjBamW_VgqhLfhxukbas7apr0ZqE45oWsJs2pTox0ppTR2gE&file_name=2014_571+%2b+572-33_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/10382/2014_571---572-33_2014_QĐ-TTg.pdf",
+      "sha256": "f099ba34a3d116dd6e3db5747f3fd45d86f0f8a1572bac4c621992fabab947ba",
+      "bytes": 291198,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

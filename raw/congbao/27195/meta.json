@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27195",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2018-tt-nhnn-27195.htm",
+  "fetched_at": "2026-12-14T07:56:22.743725861Z",
+  "page_sha256": "92fef2b48ae99935d6c8ac5f322ca02a485b1f3e3e10ae5325468b65f5780ba9",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/08/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "18/2018/TT-NHNN",
+    "Trích yếu": "quy định về an toàn hệ thống thông tin trong hoạt động ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-27192.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2018-09-04",
+  "files": [
+    {
+      "name": "2018_899 + 900_18-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLAn-iszopExSbKafz1Z-nSRK58h4tkYEKseHsfBDzGnqgoqozenUxtQmsY8fWDsFi-jyispklNeoVrGkdYBxWA~~&file_name=2018_899+%2b+900_18-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_899 + 900_18-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLAn-iszopExSbKafz1Z-nQ60sc9iS2qxEzYTUUXNy3GDMl0U0_0GtgT6XLmGTJz8zwLm0SDwYjLFS0Je91VGIw~~&file_name=2018_899+%2b+900_18-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27195/2018_899---900_18-2018-TT-NHNN.doc",
+      "sha256": "315c4187bdee9c3d4806f1f14c39805abdc728b17871eb14337aa90406c58bb5",
+      "bytes": 796160,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "28561",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2018-tt-bnnptnt-28561.htm",
+  "fetched_at": "2026-12-14T07:46:34.441026005Z",
+  "page_sha256": "36bf67b0ed5890d9043bc4705151f213cb8363ff12a060502a74f70386ed3c68",
+  "attrs": {
+    "Công báo": "281 + 282 , 283 + 284",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "33/2018/TT-BNNPTNT",
+    "Trích yếu": "quy định về điều tra, kiểm kê và theo dõi diễn biến rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/281-282-28560.htm",
+  "cong_bao_title": "Công báo số 281 + 282 ngày 2019-03-10",
+  "files": [
+    {
+      "name": "2019_281 + 282_33-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr_Wm_zothrZSr5k_SaJcE6z7MB6qCtcJyTtHD5yICPB8suuoGrRNjJgFE_Eab0TTtPz1_P1o4siRwZ-1_FqQcA~~&file_name=2019_281+%2b+282_33-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_281 + 282_33-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr_Wm_zothrZSr5k_SaJcE9CT-ttO4PrfoZz-sPRfGnsbCnL7KN9OKQ7K5A2Iq-26qnIha2yJRWNpWocKk0WjOA~~&file_name=2019_281+%2b+282_33-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28561/2019_281---282_33-2018-TT-BNNPTNT.doc",
+      "sha256": "e8cdaaf05389f4dce9b15d022d6e0bd39846c33f4efc0f4389b797715dfcf564",
+      "bytes": 3801088,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_283 + 284_33-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr_Wm_zothrZSr5k_SaJcEyqydCXyygnQc3-AXAjE7ajR5TLDEWkd7zmlAwz8dQxr5nyxjcfXBqH_AE5vP6Dv8g~~&file_name=2019_283+%2b+284_33-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_283 + 284_33-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr_Wm_zothrZSr5k_SaJcEzFfwcSl7_S07KezdRirxuWks_IY6GhQ87Tn_gmgUaqlNlV_KFknWW8kqy_CLpatKQ~~&file_name=2019_283+%2b+284_33-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28561/2019_283---284_33-2018-TT-BNNPTNT.doc",
+      "sha256": "613c65bd4c0e7e73484e12194af0dcb3023e910fffaf4e1d68df35b63304f8e5",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ pub mod http;
 pub mod kiem;
 pub mod nhap;
 pub mod ocr;
+pub mod quan_he;
 pub mod store;
 pub mod structure;
 pub mod tcvn3;

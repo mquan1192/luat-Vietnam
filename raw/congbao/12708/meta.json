@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "12708",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2011-tt-btttt-12708.htm",
+  "fetched_at": "2026-12-14T12:06:41.397499488Z",
+  "page_sha256": "b36424c44a982a09a0524cbbdfd2bdc1aa0f3226f2b689853173cb9a76cd0bc3",
+  "attrs": {
+    "Công báo": "601+ 602 , 603 + 604",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "26/2011/TT-BTTTT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-13349.htm",
+  "cong_bao_title": "Công báo số 601+ 602 ngày 2011-11-28",
+  "files": [
+    {
+      "name": "2011_601+ 602-26_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHspYTN-EB96cjWEKQyhwDLh5AWmO9PGG4VzB9WyfLPet-vAd5lotYwDMkzIS7w8OZcVJ7J-FERztXeBOhbb9JQ~~&file_name=2011_601%2b+602-26_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/12708/2011_601--602-26_2011_TT-BTTTT.pdf",
+      "sha256": "c199e2bdc624bf6fc4fd5d77a20df2b2a19f662b4d186a10babed88c8ba5e306",
+      "bytes": 1767620,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_603 + 604-26_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHspYTN-EB96cjWEKQyhwDI7ZNUllOSn_UCbmyh4pI88TnJ2VBwSU65EraA2rd-r0nALuL9evOBufkck-edohcw~~&file_name=2011_603+%2b+604-26_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/12708/2011_603---604-26_2011_TT-BTTTT.pdf",
+      "sha256": "07403b98b9eeca8ddce39d1a9be1e9bed28a5c884544083dd1b607b06a0dca13",
+      "bytes": 1288452,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

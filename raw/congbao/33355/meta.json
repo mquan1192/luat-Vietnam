@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33355",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2021-tt-btc-33355.htm",
+  "fetched_at": "2026-12-14T06:43:03.478364895Z",
+  "page_sha256": "78004eb8c9b59d8580d5e2b53aa1a606138650aa5f9dfd035ca1b5b7e88256ae",
+  "attrs": {
+    "Công báo": "431 + 432",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/02/2021",
+    "Ngày hiệu lực": "05/04/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "14/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí hải quan và lệ phí hàng hóa, phương tiện vận tải quá cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-33349.htm",
+  "cong_bao_title": "Công báo số 431 + 432 ngày 2021-03-07",
+  "files": [
+    {
+      "name": "2021_431 + 432_14-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRofflqEq98K7ICqWbT9vVO8fD9JyIpXIiYxjzQc-IWZ33lznU3QQRW1cQJw4biWwXP10e9dIP7fRBr_ElFizvtQ~~&file_name=2021_431+%2b+432_14-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_431 + 432_14-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRofflqEq98K7ICqWbT9vVO1BJJ6xpCx-nrDrG-REtl6m3k4_hd1gllHecnrjqAj4m6p-9pZj4Ki4Xwz95QNm0dQ~~&file_name=2021_431+%2b+432_14-2021-TT-BTC.doc",
+      "path": "raw/congbao/33355/2021_431---432_14-2021-TT-BTC.doc",
+      "sha256": "af9fbd7f574571caa98c62ce602e733934b15ffb84bd1067a18c9cc83669240b",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

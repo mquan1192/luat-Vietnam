@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "1396",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-btp-1396.htm",
+  "fetched_at": "2026-12-14T13:12:04.911516535Z",
+  "page_sha256": "08b74d5307c1ee37a062e3eb00d9551924c2803b0e4156f25c2c3625fb91a8f1",
+  "attrs": {
+    "Công báo": "227 + 228 , 229 + 230",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/04/2011",
+    "Ngày hiệu lực": "20/05/2011",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "08/2011/TT-BTP",
+    "Trích yếu": "hướng dẫn một số nội dung về công tác thống kê của Ngành Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/227-228-9448.htm",
+  "cong_bao_title": "Công báo số 227 + 228 ngày 2011-04-28",
+  "files": [
+    {
+      "name": "2011_227 + 228-08_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzxptL73ZM6g9B4AB4BI7skEtRK96Fqbtax8nFQedMYjRUElXEND5iHn4utWZTBgs&file_name=2011_227+%2b+228-08_2011_TT-BTP.pdf",
+      "path": "raw/congbao/1396/2011_227---228-08_2011_TT-BTP.pdf",
+      "sha256": "541697b6e8d7945820bdb425e4eeee607a6f3b4387fd18ae739acc086942466e",
+      "bytes": 2053637,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_229 + 230-08_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQps0puxccxWpQcCesjr-9jeGO73djJDYEQxQz29mHL-KqgtKDo7TRSoW_ZJJ1plW&file_name=2011_229+%2b+230-08_2011_TT-BTP.pdf",
+      "path": "raw/congbao/1396/2011_229---230-08_2011_TT-BTP.pdf",
+      "sha256": "2b6c7e7041d210c9b40d29e78b45a31abaa0c9086e84cddf2a85cb7b0ac313eb",
+      "bytes": 2033580,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

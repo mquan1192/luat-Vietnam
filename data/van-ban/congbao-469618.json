@@ -1742,5 +1742,31 @@
         "| 77 | Bộ Y tế |  |  |  |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "105/2025/QH15",
+      "id": "congbao-468667"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "11/2020/TT-BTP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "157/2020/NĐ-CP",
+      "id": "congbao-32857"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "85/2013/NĐ-CP",
+      "id": "congbao-2432"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

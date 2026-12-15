@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15071",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-38-2014-ttlt-byt-btc-15071.htm",
+  "fetched_at": "2026-12-14T12:43:08.186843923Z",
+  "page_sha256": "75003e62d38d795aa5b80882ffa464b5de16b2162f2bc850a9c725a6af2ea08e",
+  "attrs": {
+    "Công báo": "1065+1066",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "14/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "TRẦN VĂN HIẾU - NGUYỄN THANH LONG",
+    "Số, ký hiệu": "38/2014/TTLT-BYT-BTC",
+    "Trích yếu": "ban hành mức tối đa khung giá một số dịch vụ điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10651066-15066.htm",
+  "cong_bao_title": "Công báo số 1065+1066 ngày 2014-12-18",
+  "files": [
+    {
+      "name": "2014_1065+1066-38_2014_TTLT-BYT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMKxPoYLm59U99ITPHsPLZ_RezRlnlTaOtyFJSCE84E-QK5MhUrgKPIZocn5dib93P4fJp-Xy3U6j14RkEodZDQ~~&file_name=2014_1065%2b1066-38_2014_TTLT-BYT-BTC.pdf",
+      "path": "raw/congbao/15071/2014_1065-1066-38_2014_TTLT-BYT-BTC.pdf",
+      "sha256": "806c1b1f1d57fcbfd8b3552102c74477b1f43f7f4304f9ed1db9515088924055",
+      "bytes": 315859,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

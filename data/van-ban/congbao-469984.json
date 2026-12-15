@@ -564,5 +564,16 @@
         "- Công an hoặc UBND cấp xã nơi cư trú (trường hợp người Việt Nam)."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "65/2020/NĐ-CP",
+      "id": "congbao-31485"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

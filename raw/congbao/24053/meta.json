@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24053",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2017-tt-bgdt-24053.htm",
+  "fetched_at": "2026-12-14T08:59:46.460295093Z",
+  "page_sha256": "e94079da42882aa3f84d7fa60df37e8f80915d34fff886db9e7d4c1d84502b30",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2017",
+    "Ngày hiệu lực": "04/07/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "12/2017/TT-BGDÐT",
+    "Trích yếu": "ban hành Quy định về kiểm định chất lượng cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-24052.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2017-07-03",
+  "files": [
+    {
+      "name": "2017_477 + 478_12-2017-TT-BGDÐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcKj9ddnu7u4F_sPLYbQxvygcJauXwVtUZjvBJSOQ9pqY7HcdVZ4UG1zLmM_i79XcofgNy4RG1yvbUJ4rjT5W_g~~&file_name=2017_477+%2b+478_12-2017-TT-BGD%c3%90T.pdf"
+    },
+    {
+      "name": "2017_477 + 478_12-2017-TT-BGDÐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcKj9ddnu7u4F_sPLYbQxv4ayvq-EqeYX-fStCaiRNxwnfLndpB1AU5eL97BdRpHg4oVVnIFknh64XYhq5A7mhg~~&file_name=2017_477+%2b+478_12-2017-TT-BGD%c3%90T.doc",
+      "path": "raw/congbao/24053/2017_477---478_12-2017-TT-BGDÐT.doc",
+      "sha256": "f0de475fa6f726a21d908b359064dbfa54af9773cdd34dcec0ffa03c1011daee",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

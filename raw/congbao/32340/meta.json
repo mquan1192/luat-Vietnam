@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32340",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2020-tt-bnnptnt-32340.htm",
+  "fetched_at": "2026-12-14T06:57:58.745846949Z",
+  "page_sha256": "f049996ebc10cf7cd9ab1eb114b87130491de295c35aafa4f3c701172c852f53",
+  "attrs": {
+    "Công báo": "1039 + 1040 , 1041 + 1042",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2020",
+    "Ngày hiệu lực": "15/12/2020",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "11/2020/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy định kỹ thuật và định mức kinh tế - kỹ thuật cho hoạt động quy hoạch thủy lợi và điều tra cơ bản thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1039-1040-32339.htm",
+  "cong_bao_title": "Công báo số 1039 + 1040 ngày 2020-11-09",
+  "files": [
+    {
+      "name": "2020_1039 + 1040_11-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXeZBq_pV2N-cFkxdsLTLRiS5U4UAErj5J_tItzh8Jwr73IVwnbV6Y3rayCh4gFEYFSIrYEv9SD1lfPnm1qlBVg~~&file_name=2020_1039+%2b+1040_11-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_1039 + 1040_11-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXeZBq_pV2N-cFkxdsLTLRi0u99JiEXZpzFoFI-91pgTtr67gudrYg10BYs0L8HKtgriqMCXL2UQDhgldRuBAEA~~&file_name=2020_1039+%2b+1040_11-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/32340/2020_1039---1040_11-2020-TT-BNNPTNT.doc",
+      "sha256": "db5b254ce0af74d452d433fa03480a08a647bea9dc6774a9122df1344f27acc7",
+      "bytes": 1736704,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_1041 + 1042_11-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXeZBq_pV2N-cFkxdsLTLRqUrFno4KoEQg6Gpb6i65bzH7laSLJ9eW2hnO3HOG4IAPAUD-YS1XOON-Lk_NxhDgQ~~&file_name=2020_1041+%2b+1042_11-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_1041 + 1042_11-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXeZBq_pV2N-cFkxdsLTLRsL1FxbopzoaZO_ld_ODMf_P0QmiZGTc52k2kcM83FYYubQkVbaHjLG8ZR67E1XduQ~~&file_name=2020_1041+%2b+1042_11-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/32340/2020_1041---1042_11-2020-TT-BNNPTNT.doc",
+      "sha256": "95ef9e97145b82460ce25da24f1886e9b28b19b4c1493ce7a11ab7a82cf6e1c6",
+      "bytes": 1605632,
+      "content_type": "application/msword"
+    }
+  ]
+}

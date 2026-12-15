@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27875",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-166-2018-tt-bqp-27875.htm",
+  "fetched_at": "2026-12-14T07:44:13.857901355Z",
+  "page_sha256": "a588611806b76e8e9462a882d3ab65060fe80c68d5a001fbc0332b79b8a136c9",
+  "attrs": {
+    "Công báo": "1155 + 1156",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/12/2018",
+    "Ngày hiệu lực": "18/01/2019",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "166/2018/TT-BQP",
+    "Trích yếu": "quy định bảo đảm xe phục vụ Lễ Quốc tang và Lễ tang cấp Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1155-1156-27872.htm",
+  "cong_bao_title": "Công báo số 1155 + 1156 ngày 2018-12-27",
+  "files": [
+    {
+      "name": "2018_1155 + 1156_166-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAUgj8wEBGWBo7KdVNZLK4r3D9-XrYophsR3cjbVX_YGGAyEGZbHGZrAEqvCUeGOtENb2LT51fX75aUu82NAAGg~~&file_name=2018_1155+%2b+1156_166-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_1155 + 1156_166-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAUgj8wEBGWBo7KdVNZLK4gvLbtEAwwXXXXSpjyCE0YQVQfObofX2wuTrvCf9k9EcxNpew5C24KZKQE3wtmOasQ~~&file_name=2018_1155+%2b+1156_166-2018-TT-BQP.doc",
+      "path": "raw/congbao/27875/2018_1155---1156_166-2018-TT-BQP.doc",
+      "sha256": "27f49668af87a8c4f178f46341791cbb9a9a913641d2dd7b4b61265dd08e5432",
+      "bytes": 8978432,
+      "content_type": "application/msword"
+    }
+  ]
+}

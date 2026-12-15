@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19973",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-bct-19973.htm",
+  "fetched_at": "2026-12-14T11:20:29.883126980Z",
+  "page_sha256": "dde067ba8993714e55899b9b993f657951d40de5539a5a58be99679739502d24",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/06/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "06/VBHN-BCT",
+    "Trích yếu": "hợp nhất Thông tư quy định về quản lý website thương mại điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-19968.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2016-07-07",
+  "files": [
+    {
+      "name": "06_VBHN-BCT(14450).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAl3k4idD3yFaBYnUo-50GpOSRGd9LMEdFKqExNUX_NYlZv1-uCCfr1TQWsNFZM2V&file_name=06_VBHN-BCT(14450).pdf",
+      "path": "raw/congbao/19973/06_VBHN-BCT-14450-.pdf",
+      "sha256": "66f787ff29fb922ae0773c2c0a9fb10e76986e6d9e424578c59f3484a03e4948",
+      "bytes": 781888,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

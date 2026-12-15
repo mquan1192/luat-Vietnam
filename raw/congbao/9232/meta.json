@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9232",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2010-tt-bnnptnt-9232.htm",
+  "fetched_at": "2026-12-14T13:16:29.827599982Z",
+  "page_sha256": "f55401c93b9ad545667fba8d224e0d099aea84f4a1a7b0fdebefda9c29212b1a",
+  "attrs": {
+    "Công báo": "706",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "67/2010/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn thực hiện cơ chế tự chủ, tự chịu trách nhiệm của tổ chức khoa học công nghệ công lập thuộc Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/706-17769.htm",
+  "cong_bao_title": "Công báo số 706 ngày 2010-11-30",
+  "files": [
+    {
+      "name": "2010_706-67_2010_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR45bPpxdxQpAy-dBbEL1hef4SaTEpFOt1ZPimCwH0PFcPaze1Xy4_Y1ZsiqHYxtN_byhiqAzTuZ0Od58YBKOgbw~~&file_name=2010_706-67_2010_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/9232/2010_706-67_2010_TT-BNNPTNT.pdf",
+      "sha256": "d69a67da49b0da7640678bc378dbbb72beda8ce41de7993b5b63e626d0a4d55f",
+      "bytes": 1563772,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

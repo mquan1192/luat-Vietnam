@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27413",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2018-tt-btnmt-27413.htm",
+  "fetched_at": "2026-12-14T07:55:02.288585299Z",
+  "page_sha256": "9664170cadb177c40502d08697257be788938dc44a1ac3faf4b371318fea6646",
+  "attrs": {
+    "Công báo": "979 + 980 , 981 + 982",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2018",
+    "Ngày hiệu lực": "22/10/2018",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "05/2018/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Bắc Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-27410.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2018-10-16",
+  "files": [
+    {
+      "name": "2018_979 + 980_05-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBOByvhu5ciC-TEWut6SdyoCwWOjro34HUtj5PhsNzQt4MCs45d05lbEsWtw-AX58eNOWCX4iiXfYLquEORjvPQ~~&file_name=2018_979+%2b+980_05-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_979 + 980_05-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBOByvhu5ciC-TEWut6SdyjLBXGNgfgauOAcL8oEj8niV7yOpY8SRZn0lXMqnU-VdR7yApJ7yaadXBdvdSKogVQ~~&file_name=2018_979+%2b+980_05-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27413/2018_979---980_05-2018-TT-BTNMT.doc",
+      "sha256": "e2bba1fd7ed69a941222d05ee6965c8c50a7826f7a83d6205c100319641d554c",
+      "bytes": 3063808,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_981 + 982_05-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBOByvhu5ciC-TEWut6SdyjEj7mDZ7UV6ROgLjF9yGp2GUwmFNhCSbNgMUX9SsLTLnjpXrtK1qF2CAFdkxQRDXA~~&file_name=2018_981+%2b+982_05-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_981 + 982_05-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBOByvhu5ciC-TEWut6Sdyo4plajYMRbkz3lspo1iSsGTM_rPfVOcg835dvULQaUzTcU1pzCfF0thrre-ooDbtQ~~&file_name=2018_981+%2b+982_05-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27413/2018_981---982_05-2018-TT-BTNMT.doc",
+      "sha256": "5484655dd21998fb80215e21b23f64cce24bfa3f47b6df7d730b9749aa353bfa",
+      "bytes": 4128768,
+      "content_type": "application/msword"
+    }
+  ]
+}

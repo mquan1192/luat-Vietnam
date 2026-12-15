@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10279",
+  "url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-2224-byt-tcds-10279.htm",
+  "fetched_at": "2026-12-14T14:32:38.673202086Z",
+  "page_sha256": "fb917fbcfe828c529d1277ded7b0c64642a411ef657be7bc833cf559abbe3614",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Công văn",
+    "Ngày ban hành": "26/04/2011",
+    "Ngày hiệu lực": "26/04/2011",
+    "Người ký": "NGUYỄN BÁ THỦY",
+    "Số, ký hiệu": "2224/BYT-TCDS",
+    "Trích yếu": "về việc đính chính Thông tư số 10/2011/TT-BYT."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-10266.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2011-05-20",
+  "files": [
+    {
+      "name": "2011_291 + 292-2224_BYT-TCDS.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROHdFrZb98x_mdGL1RZkKjuT9W-9gyIzZAGd3Moleb9rlCbTbaYgWnAl3jJcQLyTp&file_name=2011_291+%2b+292-2224_BYT-TCDS.pdf",
+      "path": "raw/congbao/10279/2011_291---292-2224_BYT-TCDS.pdf",
+      "sha256": "7331caf34f914367999388d5f2d3725c1e57ae29e6cf86af5b5a9b6a1628fb98",
+      "bytes": 1514308,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

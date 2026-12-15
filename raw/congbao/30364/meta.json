@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "30364",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2019-tt-nhnn-30364.htm",
+  "fetched_at": "2026-12-14T07:14:24.050052220Z",
+  "page_sha256": "3b2bca5c7ea25b424c7b10820d2fd575666c5e66f293e0d1db3886aa33cf5f57",
+  "attrs": {
+    "Công báo": "27 + 28 , 29 + 30",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2019",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "31/2019/TT-NHNN",
+    "Trích yếu": "quy định hệ thống tài khoản kế toán áp dụng cho tổ chức tài chính vi mô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-30360.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2020-01-10",
+  "files": [
+    {
+      "name": "2020_27 + 28_31-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6IcJ0wWN7qjGKzsL33kxCp70E8nCNg-AtSrxVqPuufTCdWWmNDm_QKvQIKTCpBoLkA-EKQ4dl9CNrDfWobFdRA~~&file_name=2020_27+%2b+28_31-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_27 + 28_31-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6IcJ0wWN7qjGKzsL33kxCqVXQcrl9_ta9c6L765xi9sAGJFcdU7QddQCRmQHgrvkNZVKx7fwCXX-z2OxOQRE5A~~&file_name=2020_27+%2b+28_31-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30364/2020_27---28_31-2019-TT-NHNN.doc",
+      "sha256": "94f3f70b0fe1fa1b0bc5d3436e9f407b4ad441142059d8f42af0e5ff55599b53",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_29 + 30_31-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6IcJ0wWN7qjGKzsL33kxCvuH8cBpnVWxGAXTqH2-Nw_1zHZVdiTivXwGYoA2At5yaBir6WAUUTItoAAmgzb3jg~~&file_name=2020_29+%2b+30_31-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_29 + 30_31-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6IcJ0wWN7qjGKzsL33kxChB0a9nvw3YEG2rM0sX9Q3onKIasL7eps5ASELEaE4G1ByQiQJ95oACTtmW-OnQbqQ~~&file_name=2020_29+%2b+30_31-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30364/2020_29---30_31-2019-TT-NHNN.doc",
+      "sha256": "4baf8944636cfff6fc8f69e99a350117d02ad9dcdc3806199ac08281527bdc98",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

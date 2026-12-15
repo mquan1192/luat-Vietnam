@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25640",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-129-2017-tt-btc-25640.htm",
+  "fetched_at": "2026-12-14T08:26:41.802221491Z",
+  "page_sha256": "4e08697544223e8d0b8aa74202a69c6a44e3790e3dbb45e31d386d27d6d6b414",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "129/2017/TT-BTC",
+    "Trích yếu": "quy định tiêu chí đánh giá kết quả thực hành tiết kiệm, chống lãng phí trong chi thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-25635.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_225 + 226_129-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfe9jqMTzYLgIyF7GoQqcVV2LYmi8-6HeJBA2Z_sBCyWNNtf9ThBpgHNtUiEh8n6PrddlCkKGWYkhvn0WiT1PTg~~&file_name=2018_225+%2b+226_129-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_225 + 226_129-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfe9jqMTzYLgIyF7GoQqcVRltQB9zDZW6J4bVJT5h85qCfWblFJDaampOKruCcANQbZeGersBSSiFOAVvkFmU9g~~&file_name=2018_225+%2b+226_129-2017-TT-BTC.doc",
+      "path": "raw/congbao/25640/2018_225---226_129-2017-TT-BTC.doc",
+      "sha256": "24e4944133d063bed1eaff1eef4fb7b62b786bdbfc996b0adf05999b9d0f8d17",
+      "bytes": 1114112,
+      "content_type": "application/msword"
+    }
+  ]
+}

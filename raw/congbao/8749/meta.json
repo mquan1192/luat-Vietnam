@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8749",
+  "url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-722-btttt-vp-8749.htm",
+  "fetched_at": "2026-12-14T12:27:18.185483546Z",
+  "page_sha256": "7ac1e204091d50c9a3b2735a8bb4897605d7c5da073c9f461fabf6ca9daa5958",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Công văn",
+    "Ngày ban hành": "18/03/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "PHẠM QUANG HƯỞNG",
+    "Số, ký hiệu": "722/BTTTT-VP",
+    "Trích yếu": "về việc đính chính thời điểm hiệu lực thi hành Thông tư số 04/2015/TT-BTTTT."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-8743.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2015-04-02",
+  "files": [
+    {
+      "name": "2015_401 + 402-722_BTTTT-VP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROhwriLmE_BXjTNPfJ_Nc5pa_0ZPYIsGeAbGe83T0TqmLpXBsjxxnMl85PP2XsPLq&file_name=2015_401+%2b+402-722_BTTTT-VP.pdf",
+      "path": "raw/congbao/8749/2015_401---402-722_BTTTT-VP.pdf",
+      "sha256": "238e16323c2b2f654190fca928fe1fa10ab73ad6e6fa81b29fc4e00f62213b44",
+      "bytes": 620728,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

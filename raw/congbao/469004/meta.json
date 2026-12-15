@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469004",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2026-tt-bxd-469004.htm",
+  "fetched_at": "2026-12-14T04:36:35.046901682Z",
+  "page_sha256": "f0e4318cab8cbec590f3cfc24565259e36de4034c5f23570db04f7b9ea18abef",
+  "attrs": {
+    "Công báo": "143",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2026",
+    "Ngày hiệu lực": "28/01/2026",
+    "Người ký": "Nguyễn Tường Văn",
+    "Số, ký hiệu": "03/2026/TT-BXD",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định về phát triển đô thị thông minh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-47042.htm",
+  "cong_bao_title": "Công báo số 143 ngày 2026-03-11",
+  "files": [
+    {
+      "name": "2026_143_03/2026/TT-BXD.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDdqyAcupc69GRHaVM8AVnc-2BHw5m9hD1NFpTpDW_aXvsXLkS6HF9pTCDWe10LmP3D2IPj0IS4TVRYDexHqVWQ~~&file_name=2026_143_03%2f2026%2fTT-BXD.docx",
+      "path": "raw/congbao/469004/2026_143_03-2026-TT-BXD.docx",
+      "sha256": "b7bd49e871f43c04833a09a1f6f4cb312ae6833a1132592a89af724ad1ffadf2",
+      "bytes": 130703,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_143_03/2026/TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDdqyAcupc69GRHaVM8AVnSukJgopQdTkzDBhzJ08XgVRp6dPOzhK7MC9B0vN3sJAlF-kXYC4PwRnHTx8kkz94Q~~&file_name=2026_143_03%2f2026%2fTT-BXD.pdf"
+    }
+  ]
+}

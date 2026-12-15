@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40969",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2023-tt-bgtvt-40969.htm",
+  "fetched_at": "2026-12-14T05:38:16.313528748Z",
+  "page_sha256": "abff649f0b8ed2202b536832df7238efc63156f6f0db8b675ce7eeabbb88637e",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2023",
+    "Ngày hiệu lực": "01/03/2024",
+    "Người ký": "Nguyễn Duy Lâm",
+    "Số, ký hiệu": "50/2023/TT-BGTVT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Giao thông vận tải ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-40967.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2024-01-19",
+  "files": [
+    {
+      "name": "2024_91 + 92_50-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5I1w4XwROSxFL6T1TsSIBNa5rcC6E1JhGOipx751FcA90nD7n5UC_1WGHgdpkHAal4UnAF1ZHz8F7ram5qzIjA~~&file_name=2024_91+%2b+92_50-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2024_91 + 92_50-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5I1w4XwROSxFL6T1TsSIBA3UH2rHkG7duuJTfEnoLCXJvbN8r2BewhzA9F967tOh2X0ZnLTA_UkmFTtAfeIKvg~~&file_name=2024_91+%2b+92_50-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/40969/2024_91---92_50-2023-TT-BGTVT.doc",
+      "sha256": "08fbc6c5b99bcb32c101e487afcfb539b221fa550646b9a5fda22dfe39ffeace",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32174",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-83-2020-tt-btc-32174.htm",
+  "fetched_at": "2026-12-14T06:59:28.753350668Z",
+  "page_sha256": "38e221498b0638cbd7ac7417336f83d661caf8627ec3bc2286dfa33e675f0202",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/09/2020",
+    "Ngày hiệu lực": "06/11/2020",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "83/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn khoản 3 Điều 7 Quyết định số 15/2020/QĐ-TTg ngày 24 tháng 4 năm 2020 của Thủ tướng Chính phủ quy định về việc thực hiện chính sách hỗ trợ người dân gặp khó khăn do đại dịch Covid-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-32170.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2020-10-11",
+  "files": [
+    {
+      "name": "2020_943 + 944_83-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYISn0GE9onBXfgR_7-Z5Aqna6v0qAk1eIicDirRclkaa2Z33etKstH_roS80GFAh2g2VJ-oEfOirwI8G_--ceA~~&file_name=2020_943+%2b+944_83-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_943 + 944_83-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYISn0GE9onBXfgR_7-Z5AlwSm5h7ddtH9HJF3J6iPFsdGUkiIB5UuAQTz-RnBRnX7806czy3z-6fYbgWMleQQw~~&file_name=2020_943+%2b+944_83-2020-TT-BTC.doc",
+      "path": "raw/congbao/32174/2020_943---944_83-2020-TT-BTC.doc",
+      "sha256": "36eb29df157a55b17c64a5f17adbbcb520476f4ab57c3b9f1e3da4335b410134",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12881",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-byt-12881.htm",
+  "fetched_at": "2026-12-14T14:34:29.469338677Z",
+  "page_sha256": "10e1a6fc71f7fcc0298483a5a9b945f7fcb726c6a11834174b55c2287436736e",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "05/2011/TT-BYT",
+    "Trích yếu": "ban hành các Quy chuẩn kỹ thuật quốc gia đối với nước đá dùng liền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-12875.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2011-10-25",
+  "files": [
+    {
+      "name": "2011_535 + 536-05_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR14okrDAlNbVgIYp-_DUnS2otIg26xg6aPa4FAKEyOWxyGDIWt8RBQ7DLld3-3gS0&file_name=2011_535+%2b+536-05_2011_TT-BYT.pdf",
+      "path": "raw/congbao/12881/2011_535---536-05_2011_TT-BYT.pdf",
+      "sha256": "b4c85a1c632a2c98f6e94b2327ff635dfa9e7f0220704db3f78818afc41102cc",
+      "bytes": 268570,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21820",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-322-2016-tt-btc-21820.htm",
+  "fetched_at": "2026-12-14T09:24:47.543777032Z",
+  "page_sha256": "c9cbed1847350c475445f3e0af3f9c2804b397d53430c8639549b67289346c42",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2016",
+    "Ngày hiệu lực": "15/06/2017",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "322/2016/TT-BTC",
+    "Trích yếu": "về Quy chuẩn kỹ thuật quốc gia đối với phao áo cứu sinh dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-21817.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2017-01-12",
+  "files": [
+    {
+      "name": "322_2016_TT-BTC(16304).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHUzlOZSCg8JfdnHxOTRAhtFVQv_1KuCV7UGCeDwWI6bez5N7e6GVgud_MxGJR9q8&file_name=322_2016_TT-BTC(16304).pdf",
+      "path": "raw/congbao/21820/322_2016_TT-BTC-16304-.pdf",
+      "sha256": "ad590d1cc07c677bd25465b143f93e9c7a02f35bd84ab86803495b63d5c928ed",
+      "bytes": 815129,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

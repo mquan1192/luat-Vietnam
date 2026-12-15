@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1773",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2010-tt-bkhcn-1773.htm",
+  "fetched_at": "2026-12-14T14:43:43.503442129Z",
+  "page_sha256": "37ffc23e7abdd07f4cb51576a77c0674979585ddfc195c411b4af3d985f30ce1",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/07/2010",
+    "Ngày hiệu lực": "06/09/2010",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "09/2010/TT-BKHCN",
+    "Trích yếu": "về việc ban hành \"Quy chế đánh giá Phòng thí nghiệm trọng điểm\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-1752.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2010-08-14",
+  "files": [
+    {
+      "name": "2010_489 + 490-09_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3c2lq6jqolxtWLxoLiPiVJACbSkohtZqs0KSP_CKZdH1YPAKATbCsku099_UeW55&file_name=2010_489+%2b+490-09_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/1773/2010_489---490-09_2010_TT-BKHCN.pdf",
+      "sha256": "c6a0f48dde4b54e8ede1b6eb1c4a5305f67d51e457cfae9b4b4d8e31e99cf270",
+      "bytes": 381500,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

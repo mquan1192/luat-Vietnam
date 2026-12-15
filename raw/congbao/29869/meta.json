@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29869",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2019-tt-nhnn-29869.htm",
+  "fetched_at": "2026-12-14T07:23:43.498654850Z",
+  "page_sha256": "934f307ab79486a407c67888e31429ba2c782ea4a07765c1c59582b5d5d764a1",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/10/2019",
+    "Ngày hiệu lực": "09/12/2019",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "16/2019/TT-NHNN",
+    "Trích yếu": "quy định về phát hành tín phiếu Ngân hàng Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-29864.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2019-11-01",
+  "files": [
+    {
+      "name": "2019_855 + 856_16-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIbJChcP8rRePl7CWQ1eo-8ks8E60Oox9KdaCdgMtj6zanULeTL0nr2RJ5gMbKmeb4Vj5MMNhJflBOg8K1LjLUw~~&file_name=2019_855+%2b+856_16-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_855 + 856_16-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIbJChcP8rRePl7CWQ1eo-z0LIGDijL3ETDECjvflIdEI_JMcllMkItC1JQx4YyoCyZQasaSK0w0zNiINM2l6aQ~~&file_name=2019_855+%2b+856_16-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29869/2019_855---856_16-2019-TT-NHNN.doc",
+      "sha256": "012a014c0d3040ecfe2ad98344d50035409a33f3df442d968d3fdd0e28bfaa20",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

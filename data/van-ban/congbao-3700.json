@@ -2707,5 +2707,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "43/2013/QH13",
+      "id": "congbao-3699"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "85/2009/NĐ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

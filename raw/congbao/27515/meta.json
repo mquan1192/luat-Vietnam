@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27515",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2018-tt-bkhdt-27515.htm",
+  "fetched_at": "2026-12-14T07:50:49.246101827Z",
+  "page_sha256": "6d90182c53b16d6a1b13dff105ba5fc5a59975db67bd0c64e51c6ef24c8344f7",
+  "attrs": {
+    "Công báo": "1017 + 1018",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "03/2018/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn và ban hành mẫu văn bản thực hiện thủ tục đầu tư ra nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1017-1018-27514.htm",
+  "cong_bao_title": "Công báo số 1017 + 1018 ngày 2018-11-02",
+  "files": [
+    {
+      "name": "2018_1017 + 1018_03-2018-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFW2BaFPvOcxX6Igz8keuVFW1-z8JpcVT3uqBp9kFV0KPUg53LGE_1suk-shkYtk5VrV7ayOCR26fZNKAXPXpog~~&file_name=2018_1017+%2b+1018_03-2018-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2018_1017 + 1018_03-2018-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFW2BaFPvOcxX6Igz8keuVFQ0WCxp1OqbXq_AcaYzanN4CcuoWVjpe3x5xJ-ZZeCL26Y0hNUjkTvor9cKoNd7QQ~~&file_name=2018_1017+%2b+1018_03-2018-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/27515/2018_1017---1018_03-2018-TT-BKHĐT.doc",
+      "sha256": "e1f2a961358b2cf0dc43ee41d5d320b1b45e4732137f9fc5c689a9aabed7a613",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

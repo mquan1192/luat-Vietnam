@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18514",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2015-tt-bkhcn-18514.htm",
+  "fetched_at": "2026-12-14T11:46:52.998626878Z",
+  "page_sha256": "6a031253c79a294ec3961c33e27bd06a5c0a1b605e997993b3dee575c9c1949d",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2015",
+    "Ngày hiệu lực": "11/01/2016",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "26/2015/TT-BKHCN",
+    "Trích yếu": "quy định chế độ báo cáo thống kê tổng hợp về khoa học và công nghệ áp dụng đối với Sở Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-18512.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2016-01-04",
+  "files": [
+    {
+      "name": "26_2015_TT-BKHCN(13138).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt3wNbHEW0A3_D7XO_EsZ7qyiQ048oVSI2qZo6aWnU46z8UnYKtKhqOudDyHRTDEv&file_name=26_2015_TT-BKHCN(13138).pdf",
+      "path": "raw/congbao/18514/26_2015_TT-BKHCN-13138-.pdf",
+      "sha256": "35ddc18aebeb3014c15414d40bce478ec20bed1232c40e92ced350f66b6a2811",
+      "bytes": 1015969,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

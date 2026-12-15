@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30263",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2019-tt-nhnn-30263.htm",
+  "fetched_at": "2026-12-14T07:18:42.432013974Z",
+  "page_sha256": "814f7208714accda8f0987020d7eb009b99bfff748cf2a6c91cb8805b857a6b2",
+  "attrs": {
+    "Công báo": "1003 + 1004",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2019",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "26/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế cấp, sử dụng và quản lý mã tổ chức phát hành thẻ ngân hàng ban hành kèm theo Quyết định số 38/2007/QĐ-NHNN ngày 30 tháng 10 năm 2007 của Thống đốc Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1003-1004-30262.htm",
+  "cong_bao_title": "Công báo số 1003 + 1004 ngày 2019-12-29",
+  "files": [
+    {
+      "name": "2019_1003 + 1004_26-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRijgYRNZzD9djod9HsAdeN-lQcw9ibYAE4UHt0U9eHVHxN8Irf3qM82TKtLRPLUUcT88bbP9dnH7rYqTK_e57sw~~&file_name=2019_1003+%2b+1004_26-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_1003 + 1004_26-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRijgYRNZzD9djod9HsAdeN0mweYFOqK6fytQvgscp4KkHFmYCoKn860JbPIwBQKP_xUjb47K9xjS0DQ7jkyUNHQ~~&file_name=2019_1003+%2b+1004_26-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30263/2019_1003---1004_26-2019-TT-NHNN.doc",
+      "sha256": "d6e30fad70c2cc76bc6cf9240afd79de584e8c76d4c6005b44cfc98f3812f8f8",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

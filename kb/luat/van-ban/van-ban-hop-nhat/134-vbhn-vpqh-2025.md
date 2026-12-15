@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-04
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-134-vbhn-vpqh-46149.htm
 fetched_at: 2026-12-13T05:44:12.875773627+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 134/VBHN-VPQH: hợp nhất Luật Đầu tư.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:44:12.875773627+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Đại tướng Lương Tam Quang - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Đầu tư. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

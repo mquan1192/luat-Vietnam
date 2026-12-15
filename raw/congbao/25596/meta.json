@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25596",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2017-tt-btnmt-25596.htm",
+  "fetched_at": "2026-12-14T08:24:16.005735296Z",
+  "page_sha256": "4875bbd3665a698a2f7e8d0345c26af555fd78004a289b05eccbd371c327295a",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2017",
+    "Ngày hiệu lực": "08/02/2018",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "67/2017/TT-BTNMT",
+    "Trích yếu": "quy định tiêu chí, chỉ số đánh giá chất lượng dịch vụ sự nghiệp công điều tra cơ bản các điều kiện tự nhiên, tài nguyên thiên nhiên, môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-25592.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_205 + 206_67-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr-erQ-Uy9UCu_G7jnWT9pQtWqj7qctZlLjGeOswXbIpcS8lfV1-59FFQsxqfKAuLQ0htAnjD0PpRwi-AIZK12A~~&file_name=2018_205+%2b+206_67-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_205 + 206_67-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr-erQ-Uy9UCu_G7jnWT9pcWOFsIfMrhYvcvHw2Po9ac5qvAZwKFYeAWEIMi4bPz0Mx-knUHnyGN5w-opE-Jqqg~~&file_name=2018_205+%2b+206_67-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25596/2018_205---206_67-2017-TT-BTNMT.doc",
+      "sha256": "df849cf810d64c486f8d2e9d9bd7026ccd8f917123dd5b3a00ea05cd99fff8d9",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

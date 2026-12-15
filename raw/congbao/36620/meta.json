@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36620",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2021-tt-nhnn-36620.htm",
+  "fetched_at": "2026-12-14T06:22:12.161537291Z",
+  "page_sha256": "4a6d1b7a7ff5e14b70cac44001e9abc052dbee729d5b0d12d9edc3ec46a0809b",
+  "attrs": {
+    "Công báo": "143 + 144",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/03/2022",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "28/2021/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 40/2011/TT-NHNN ngày 15 tháng 12 năm 2011 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về việc cấp Giấy phép và tổ chức, hoạt động của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện của tổ chức tín dụng nước ngoài, tổ chức nước ngoài khác có hoạt động ngân hàng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-144-36616.htm",
+  "cong_bao_title": "Công báo số 143 + 144 ngày 2022-01-25",
+  "files": [
+    {
+      "name": "2022_143 + 144_28-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRitzgbrjpyteuR9Ni-rUGDTrcKsDc32Pn20h-WwmZn4q_Leilh3-ixDzACRM_re7Sh4gp_b5FmDvgK1amamxAbA~~&file_name=2022_143+%2b+144_28-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_143 + 144_28-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRitzgbrjpyteuR9Ni-rUGDcdH2s5WS7sj3MFUjRn0qTXB-VoTeU5XYukaNpbMqung1RJ6aHkMO7xcVibOpkkqaQ~~&file_name=2022_143+%2b+144_28-2021-TT-NHNN.doc",
+      "path": "raw/congbao/36620/2022_143---144_28-2021-TT-NHNN.doc",
+      "sha256": "abdb76caef614fe6c48e454002e7fb4ba2d649ad5e333db0b4b396ea93433f8b",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

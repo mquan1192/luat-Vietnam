@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25954",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2018-tt-nhnn-25954.htm",
+  "fetched_at": "2026-12-14T08:18:38.011880234Z",
+  "page_sha256": "e80b2328e92970106ae42e92e40f0cd8e0ed195eccb6af7e43b052d070cffafd",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2018",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "02/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 32/2016/TT-NHNN ngày 26/12/2016 sửa đổi, bổ sung một số điều của Thông tư số 23/2014/ TT-NHNN ngày 19/8/2014 của Ngân hàng Nhà nước Việt Nam hướng dẫn việc mở và sử dụng tài khoản thanh toán tại tổ chức cung ứng dịch vụ thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-25953.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2018-03-02",
+  "files": [
+    {
+      "name": "2018_417 + 418_02-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReUvYzr5eOVmZPimVPQMMxjUmNlf2oK3YCjAL5BnaUnAY7ZV9f9krrghkbtEkjCsLwjfWe-EPa3OD-mxuVGJrVg~~&file_name=2018_417+%2b+418_02-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_417 + 418_02-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReUvYzr5eOVmZPimVPQMMxvw4O7pqeq_EsjH_KqtiXM9CWkYq8unqrKHIsMs7wqcYJwTIR5-UZlqkSxapBxFicA~~&file_name=2018_417+%2b+418_02-2018-TT-NHNN.doc",
+      "path": "raw/congbao/25954/2018_417---418_02-2018-TT-NHNN.doc",
+      "sha256": "e376e955a273a706689ef05f57dab46ed930ccfbad71c9beb00e4fa262be3c43",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

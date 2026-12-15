@@ -7,6 +7,7 @@ ngay_ban_hanh: 2020-12-07
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-33-vbhn-vpqh-33454.htm
 fetched_at: 2026-12-13T05:57:35.946721500+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 33/VBHN-VPQH: hợp nhất Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS).
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:57:35.946721500+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS). |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

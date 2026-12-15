@@ -1,0 +1,77 @@
+{
+  "source": "congbao",
+  "id": "2047",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2010-tt-btttt-2047.htm",
+  "fetched_at": "2026-12-14T09:25:47.789648413Z",
+  "page_sha256": "39df70456adfccaab50c2fb1387eb6214a2657694a818e7e0303d2f62aee2bbc",
+  "attrs": {
+    "Công báo": "505 + 506 , 507 + 508 , 509 + 510 , 511 + 512 , 513 + 514 , 515 + 516 , 517 + 518",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2010",
+    "Ngày hiệu lực": "30/01/2011",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "18/2010/TT-BTTTT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-2046.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2010-08-27",
+  "files": [
+    {
+      "name": "2010_505 + 506-18_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWSRGR4K6I1qwJfj3LCp42Mf7qX-Q3KM6-6rTf-iTc4HIzWP_FRE2ll2aqrC6UDSi&file_name=2010_505+%2b+506-18_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/2047/2010_505---506-18_2010_TT-BTTTT.pdf",
+      "sha256": "b150d2a26fea3ed2ef0342386efb00e3697404e69db4a7b84f468cb5bc4bc2c0",
+      "bytes": 3212860,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_507 + 508-18_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm24U9Mki3fSTFCIMNJj0neeKlKRAMycdatnpqU1PnY_99rBu-u0Gdg_M-HbksvF1&file_name=2010_507+%2b+508-18_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/2047/2010_507---508-18_2010_TT-BTTTT.pdf",
+      "sha256": "b359e0bd5746b76146ed7978406e235be74c9ddc91e0e893f125e9f971624b76",
+      "bytes": 39975059,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_509 + 510-18_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvEDSoSAS2EfRHFqvjNx9AQ021BJgs036hEipKGXykshq6OF7N1WAhS1qv0oHGdZg&file_name=2010_509+%2b+510-18_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/2047/2010_509---510-18_2010_TT-BTTTT.pdf",
+      "sha256": "cd418e53a5d6323cbdb3f4112e0003836dc89389e5a5f623d8d992458e99e801",
+      "bytes": 2747615,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_511 + 512-18_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0ic34X1x5_2rCdELWJDIlLx8agX4Hx3F8zMcKo4SMxUN-aBlux_EY072W_kVf132&file_name=2010_511+%2b+512-18_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/2047/2010_511---512-18_2010_TT-BTTTT.pdf",
+      "sha256": "7aef8cf39f6b5fd72c1ecef58a09e877bc6e5036e6224dee849f813c723f921c",
+      "bytes": 2746370,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_513 + 514-18_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY8ykxF_lN68h0YDZIwkzzrvnkXGV828eopXd4a8_e5_vbk7VdeNfoDwx1gMy8FMr&file_name=2010_513+%2b+514-18_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/2047/2010_513---514-18_2010_TT-BTTTT.pdf",
+      "sha256": "3bd00b35248ef237ad0a97ec24cfbb233434fff6cf3cb4d4b08384280ab79648",
+      "bytes": 2881926,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_515 + 516-18_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwx46tfzsuURjMrSAUv2sca6HfEyiFakj26wFkwsBTLnTu5OoISg9-uQWWxPJRulN&file_name=2010_515+%2b+516-18_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/2047/2010_515---516-18_2010_TT-BTTTT.pdf",
+      "sha256": "f8ddacfb1d31c50473a2ccb83f93107a5777d1d9ad8b12b392da2aeac7169e2f",
+      "bytes": 4912889,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_517 + 518-18_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBH6hCdDa7UWk9AUuvJQH1-ULQfYN5fElr6r0ls7D6qkyHsnu2K8IpGekZxxajoIl&file_name=2010_517+%2b+518-18_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/2047/2010_517---518-18_2010_TT-BTTTT.pdf",
+      "sha256": "be679ec345b0fb5ec745a643e7ab436afe18560d57d304fa1eafeac91d37a41b",
+      "bytes": 3317908,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

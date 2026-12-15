@@ -991,5 +991,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "207/2013/NĐ-CP",
+      "id": "congbao-3608"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2010/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "50/2021/NĐ-CP",
+      "id": "congbao-33581"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

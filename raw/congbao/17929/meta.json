@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "17929",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2015-tt-bkhdt-17929.htm",
+  "fetched_at": "2026-12-14T11:52:06.977339554Z",
+  "page_sha256": "8ae01ee75bbef6cc0c479393039ebcad6019b1974fc2f3aa2b3bd3f198864f3d",
+  "attrs": {
+    "Công báo": "1117+1118 , 1119+1120 , 1121+1122",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2015",
+    "Ngày hiệu lực": "22/12/2015",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "11/2015/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết lập hồ sơ yêu cầu đối với chỉ định thầu, chào hàng cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11171118-17927.htm",
+  "cong_bao_title": "Công báo số 1117+1118 ngày 2015-11-14",
+  "files": [
+    {
+      "name": "11_2015_TT-BKHĐT(12574).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAuKQ3FJL6CTFTpHyY9L5wGmoiHGmIGAnjkD51-vkUFIAX37GVCHyopy2p-8cXvjZ&file_name=11_2015_TT-BKH%c4%90T(12574).pdf",
+      "path": "raw/congbao/17929/11_2015_TT-BKHĐT-12574-.pdf",
+      "sha256": "cbd257c1069d1b8e8f8c36d0ed1f26e38981ec54a5964c2e4b21c8ad14adb42d",
+      "bytes": 1222703,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "11_2015_TT-BKHĐT(12576).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAuKQ3FJL6CTFTpHyY9L5wKK6NR0xIHOtT92-_LwLDbqBHz7Rmjl8z7ZjgEbkoxKF&file_name=11_2015_TT-BKH%c4%90T(12576).pdf",
+      "path": "raw/congbao/17929/11_2015_TT-BKHĐT-12576-.pdf",
+      "sha256": "078160e274fda74ab749dc267568fbc9812f8202fdf98bcf207b16c8356468b0",
+      "bytes": 1211050,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "11_2015_TT-BKHĐT(12578).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAuKQ3FJL6CTFTpHyY9L5wKCmVtJhc3bUeYTACoMYTwSmJtw0okC0qoWraF0fJa2q&file_name=11_2015_TT-BKH%c4%90T(12578).pdf",
+      "path": "raw/congbao/17929/11_2015_TT-BKHĐT-12578-.pdf",
+      "sha256": "eea4c6ea3112773beb70f54815ab74a87e4c8d0308d3ef194684018b5d837064",
+      "bytes": 768221,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4972",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2011-qd-ttg-4972.htm",
+  "fetched_at": "2026-12-14T13:24:28.111292201Z",
+  "page_sha256": "45164b9e3a9501494f64d39ddd6ebca6e56551829b4c833db83feb580ba7edbb",
+  "attrs": {
+    "Công báo": "684 + 685",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/11/2010",
+    "Ngày hiệu lực": "05/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "2011/QĐ-TTg",
+    "Trích yếu": "về việc thực hiện thí điểm bảo hiểm tín dụng xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/684-685-4947.htm",
+  "cong_bao_title": "Công báo số 684 + 685 ngày 2010-11-19",
+  "files": [
+    {
+      "name": "2010_684 + 685-2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4sbuThZmS6Dr94HuonTstbHs-yawvhWwMjd__QH8yY8eGuZGJOG1tsJ2hvoc0i5a&file_name=2010_684+%2b+685-2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4972/2010_684---685-2011_QĐ-TTg.pdf",
+      "sha256": "48781b4631fdbe36da00981035e5b6292fb9ed748a292576daac5a4a0f71a0fc",
+      "bytes": 1534679,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -201,5 +201,16 @@
         "| Ghi chú: - Chỉ tiêu [10]: bao gồm các hoạt động sau: Hoạt động sản xuất, kinh doanh hàng hóa, cung cấp dịch vụ có địa điểm kinh doanh cố định; hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác; hoạt động cho thuê bất động sản; hoạt động đại lý xổ số, bảo hiểm, bán hàng đa cấp; hoạt động môi giới; hoạt động cá nhân hợp tác kinh doanh với tổ chức. - Chỉ tiêu [13]: bao gồm các nhóm ngành nghề: Hoạt động đại lý xổ số; hoạt động đại lý bảo hiểm; hoạt động đại lý bán hàng đa cấp; hoạt động môi giới; hoạt động cho thuê bất động sản; phân phối, cung cấp hàng hóa; dịch vụ, xây dựng không bao thầu nguyên vật liệu; hoạt động cho thuê tài sản trừ bất động sản; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu; hoạt động cung cấp sản phẩm nội dung thông tin số về giải trí, trò chơi điện tử, phim số, ảnh số, nhạc số, quảng cáo số; hoạt động kinh doanh khác. |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "43/2026/QH16"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

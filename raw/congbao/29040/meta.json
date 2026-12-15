@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29040",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2019-tt-bnv-29040.htm",
+  "fetched_at": "2026-12-14T07:32:09.278695246Z",
+  "page_sha256": "28085ae5676d0ab7456f05dd1f41152eb1c341e5f4213bfb1a280d7b9f701d9c",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/05/2019",
+    "Ngày hiệu lực": "15/07/2019",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "04/2019/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện mức lương cơ sở đối với các đối tượng hưởng lương, phụ cấp trong các cơ quan, tổ chức, đơn vị sự nghiệp công lập của Đảng, Nhà nước, tổ chức chính trị - xã hội và hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-29038.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2019-06-08",
+  "files": [
+    {
+      "name": "2019_471 + 472_04-2019-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFboFUtdU2F8nb18GkL7EWmcuYoecEdRiZJDrcjMuGdXJAl6QSDvoRYG3Xx-BBEQjH0VcuxfWAir7CRvFoakCVw~~&file_name=2019_471+%2b+472_04-2019-TT-BNV.pdf"
+    },
+    {
+      "name": "2019_471 + 472_04-2019-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFboFUtdU2F8nb18GkL7EWiNrdJt5FKnoGPHjPKelB5uHS0joi5cw9lzaop5IDQUAaQjmjLFzHFYRazkHoRNLbA~~&file_name=2019_471+%2b+472_04-2019-TT-BNV.doc",
+      "path": "raw/congbao/29040/2019_471---472_04-2019-TT-BNV.doc",
+      "sha256": "34ef1ce16ba28f642faa188dad77bd145ba467851e59847fe90a5e232325cf2f",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

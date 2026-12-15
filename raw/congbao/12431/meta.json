@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12431",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-4693-qd-bct-12431.htm",
+  "fetched_at": "2026-12-14T14:05:08.791757695Z",
+  "page_sha256": "5feb9afd930883ebc1af99f66cdc54573a8b1fa3c7146dcf2bdbce55e3c8653b",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/09/2011",
+    "Ngày hiệu lực": "16/09/2011",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "4693/QĐ-BCT",
+    "Trích yếu": "về việc đính chính Thông tư số 30/2011/TT-BCT ngày 10 tháng 8 năm 2011 của Bộ Công Thương quy định tạm thời về giới hạn hàm lượng cho phép của một số hóa chất độc hại trong sản phẩm điện, điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-12419.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2011-09-23",
+  "files": [
+    {
+      "name": "2011_509 + 510-4693_QĐ-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-m6R6XTSRdqpWbNVFVLsCbW3GJkJ8rmIhVxmdZPqOcWVG2QUZDw5zWDPJhwU4vP_&file_name=2011_509+%2b+510-4693_Q%c4%90-BCT.pdf",
+      "path": "raw/congbao/12431/2011_509---510-4693_QĐ-BCT.pdf",
+      "sha256": "643018f231cd5445947df81385a02a42471f11dd17f4f4cf510cdc285cb280df",
+      "bytes": 273721,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

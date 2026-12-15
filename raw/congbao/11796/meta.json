@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11796",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-03-2011-ttlt-bca-btc-11796.htm",
+  "fetched_at": "2026-12-14T15:03:29.102013582Z",
+  "page_sha256": "33aea39458c171496991194bf1793f3ae40d4d78749bd653e95fff88e93f7a2c",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "12/07/2011",
+    "Ngày hiệu lực": "26/08/2011",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP - TRUNG TƯỚNG ĐẶNG VĂN HIẾU",
+    "Số, ký hiệu": "03/2011/TTLT-BCA-BTC",
+    "Trích yếu": "hướng dẫn điều chỉnh mức trợ cấp hàng tháng đối với cán bộ, chiến sĩ Công an nhân dân hưởng trợ cấp hàng tháng theo Quyết định số 53/2010/QĐ-TTg ngày 20 tháng 8 năm 2010 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-11794.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2011-08-09",
+  "files": [
+    {
+      "name": "2011_445 + 446-03_2011_TTLT-BCA-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbp_I4LgT54FVED_PlTjlGy34sTrNcUJPiEbTiB6YkiJjkoyLX5STkUJO5T9QOZ8WXYAiuoya6QpbQhB_AAyRZQ~~&file_name=2011_445+%2b+446-03_2011_TTLT-BCA-BTC.pdf",
+      "path": "raw/congbao/11796/2011_445---446-03_2011_TTLT-BCA-BTC.pdf",
+      "sha256": "ed6264214f8e3e8f6a0d61b262ecefe3f3f350472c8dc775945301cc499391a3",
+      "bytes": 330204,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

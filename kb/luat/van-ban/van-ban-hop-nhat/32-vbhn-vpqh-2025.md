@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-27
 ngay_hieu_luc: 2019-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-32-vbhn-vpqh-44460.htm
 fetched_at: 2026-12-13T05:48:51.850058702+00:00
+linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 32/VBHN-VPQH: hợp nhất Luật Trẻ em.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:48:51.850058702+00:00
 | Ngày hiệu lực | 01/01/2019 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Trẻ em. |
+| Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

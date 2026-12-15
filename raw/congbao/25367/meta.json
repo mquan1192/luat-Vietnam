@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25367",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2017-tt-btnmt-25367.htm",
+  "fetched_at": "2026-12-14T08:27:04.670455278Z",
+  "page_sha256": "7534ce0a9d9bece18ea14edc4c23e881733d4621cb1cc52edf10557f0b306755",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "50/2017/TT-BTNMT",
+    "Trích yếu": "quy định nội dung công tác điều tra, đánh giá di sản địa chất, công viên địa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-25366.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2018-01-02",
+  "files": [
+    {
+      "name": "2018_03 + 04_50-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHXJ0rXdhpMhGtHQhF1-6b4IE_xnVQLfQzvnbuyS3O60zoNB7Opq71yCn0qK0sTPXa42KNO7S9BkrOGVYQDgZbA~~&file_name=2018_03+%2b+04_50-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_03 + 04_50-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHXJ0rXdhpMhGtHQhF1-6b_5fQMS2DZHfffMbiJmCUo19HSG28yjk3A8nT-Nd4c890Q3ta8JGzDVws0YecVwz3g~~&file_name=2018_03+%2b+04_50-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25367/2018_03---04_50-2017-TT-BTNMT.doc",
+      "sha256": "045b1a2f33bb06a53c884f8050e06f4cfa6d165b19a8c793c7983a4555baceef",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7628",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-btc-7628.htm",
+  "fetched_at": "2026-12-14T11:53:38.551037612Z",
+  "page_sha256": "571960d0de4a4b553509cd58a1901e39cc9a41f1ed682a82a34bbe013569d241",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2011",
+    "Ngày hiệu lực": "27/02/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "05/2011/TT-BTC",
+    "Trích yếu": "ban hành định mức bảo quản máy bơm nước chữa cháy dự trữ nhà nước do Tổng cục Dự trữ Nhà nước trực tiếp quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-7621.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2011-02-12",
+  "files": [
+    {
+      "name": "2011_95 + 96-05_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMtP95d4WzjZgJLflHz2-7BtC67BPONt6kp9jSSSmsCDM3wEGH1BlX1_UnEvb_hdl&file_name=2011_95+%2b+96-05_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7628/2011_95---96-05_2011_TT-BTC.pdf",
+      "sha256": "00cbdb0033fe79127a162cb6a8a774ecc93a5f6d169addb8fa8d33f79a4ada30",
+      "bytes": 340784,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -278,5 +278,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2008/QH12",
+      "id": "vanban-81142"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "70/2015/NĐ-CP",
+      "id": "congbao-16714"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "85/2016/TTLT-BQP-BYT-BTC"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

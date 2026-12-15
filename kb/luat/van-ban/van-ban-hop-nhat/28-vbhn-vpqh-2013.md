@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-12-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-28-vbhn-vpqh-1290.htm
 fetched_at: 2026-12-13T06:06:23.401115289+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
 ---
 
 # Văn bản hợp nhất số 28/VBHN-VPQH: hợp nhất Pháp lệnh Kiểm sát viên Viện kiểm sát nhân dân.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:23.401115289+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Pháp lệnh Kiểm sát viên Viện kiểm sát nhân dân. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

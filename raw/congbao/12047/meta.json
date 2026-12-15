@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12047",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-45-2011-qd-ttg-12047.htm",
+  "fetched_at": "2026-12-14T15:01:38.506504679Z",
+  "page_sha256": "ffff0979bda27363fbafb758ddb734c896ed9a2755765223169e9b895c7c6c84",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/08/2011",
+    "Ngày hiệu lực": "05/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "45/2011/QĐ-TTg",
+    "Trích yếu": "về quy định hỗ trợ một phần kinh phí đóng bảo hiếm xã hội tự nguyện đối với giáo viên mầm non có thời gian công tác từ trước năm 1995 nhưng chưa đủ điều kiện hưởng chế độ hưu trí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-12046.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2011-08-31",
+  "files": [
+    {
+      "name": "2011_467 + 468-45_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRguIPGiFBXtf8g9ogUlsBRQLa_QshHOI8CkV3jPVA3qg_1LeLs07SitZPMbiDrz7O&file_name=2011_467+%2b+468-45_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12047/2011_467---468-45_2011_QĐ-TTg.pdf",
+      "sha256": "77a6fb69b8c07d9bb9d571f8694fd97e0a6057c4f990e2a1e11656cea9c6bf58",
+      "bytes": 292617,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

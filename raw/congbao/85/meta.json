@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "85",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2012-tt-bct-85.htm",
+  "fetched_at": "2026-12-14T13:37:24.859145973Z",
+  "page_sha256": "751c1d07d41035235f46b8aa2aecd90711770eeb2a4abe8ca033b9226334c54d",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "37/2012/TT-BCT",
+    "Trích yếu": "về việc nhập khẩu theo hạn ngạch thuế quan năm 2013 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ từ Cộng hòa Dân chủ Nhân dân Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-37_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0wob5sfBVgOx2lgwvcg7lRIIwT-qbHjIPh6P3WlNKPlV4XWnjtOJWK6YkgJ8i8DC&file_name=2013_01%2b02-37_2012_TT-BCT.pdf",
+      "path": "raw/congbao/85/2013_01-02-37_2012_TT-BCT.pdf",
+      "sha256": "c1c77b5794dac3b962ed86a51acc7dd020819e8a66304767a574b6ddf316ca84",
+      "bytes": 251856,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

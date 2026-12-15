@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6442",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1051-qd-ttg-6442.htm",
+  "fetched_at": "2026-12-14T12:59:59.384847776Z",
+  "page_sha256": "dc60c009e2912b1b560830452fabd4e37e0e0ae9ee3749e8b4af5ba5e8a2e877",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/07/2013",
+    "Ngày hiệu lực": "03/07/2013",
+    "Người ký": "VŨ VĂN NINH",
+    "Số, ký hiệu": "1051/QĐ-TTg",
+    "Trích yếu": "ban hành Điều lệ về tổ chức và hoạt động của Quỹ Đổi mới công nghệ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-6426.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2013-07-13",
+  "files": [
+    {
+      "name": "2013_409 + 410-1051_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfLPfOkAd-Wv19-6FGCrbuui63eXLjAV56C3n3gH4nsOBG67gzlocgoRpAsw2tVmC&file_name=2013_409+%2b+410-1051_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6442/2013_409---410-1051_QĐ-TTg.pdf",
+      "sha256": "b41f599028c4f5a7baf9c474aeed0e9d787b6d00b43a520b0cbb9c6af1fe7761",
+      "bytes": 375397,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

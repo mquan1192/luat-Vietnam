@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3685",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-45-2014-ttlt-byt-bldtbxh-3685.htm",
+  "fetched_at": "2026-12-14T13:26:49.362821115Z",
+  "page_sha256": "aa8bd5d0b0adb1455255d6cf484c8669d6a28831a115f944eefb157183e0a61d",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "25/11/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "DOÃN MẬU DIỆP - NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "45/2014/TTLT-BYT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn khám giám định thương tật đối với thương binh và người hưởng chính sách như thương binh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-3678.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2015-01-12",
+  "files": [
+    {
+      "name": "2015_47 + 48-45_2014_TTLT-BYT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlwbO-xUKeG13K125NkezFDgxJDC_GQqVahaO3BLcjyjWgUvvr3vIN_X7oean6lQpXMawdU_F7Zi35kEB9r4wTw~~&file_name=2015_47+%2b+48-45_2014_TTLT-BYT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/3685/2015_47---48-45_2014_TTLT-BYT-BLĐTBXH.pdf",
+      "sha256": "d25fd339acf498207062963ff3e87d2d23061e3dd7d76e66acd83279b28ce06a",
+      "bytes": 371214,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

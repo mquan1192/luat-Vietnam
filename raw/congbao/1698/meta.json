@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1698",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-755-qd-ttg-1698.htm",
+  "fetched_at": "2026-12-14T09:09:27.234334795Z",
+  "page_sha256": "2c9a46d2ebb791704c40b287095d6d6f4024ddaf9feacbcf931f7129b021ceb0",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/05/2013",
+    "Ngày hiệu lực": "20/05/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "755/QĐ-TTg",
+    "Trích yếu": "phê duyệt chính sách hỗ trợ đất ở, đất sản xuất, nước sinh hoạt cho hộ đồng bào dân tộc thiểu số nghèo và hộ nghèo ở xã, thôn, bản đặc biệt khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-4973.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2013-05-31",
+  "files": [
+    {
+      "name": "2013_291 + 292-755_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6SgOdp0wktvFiGiaddklkPcMFffZZzh3mzY2maJMgil-b9fBZW4XFPVMM6DBiuCt&file_name=2013_291+%2b+292-755_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1698/2013_291---292-755_QĐ-TTg.pdf",
+      "sha256": "96e5dcd1048cbfdd862833404f457c0145e79a5f71383599cb0a4fc16c9b9122",
+      "bytes": 250106,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5482",
+  "url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-701-ttg-ktn-5482.htm",
+  "fetched_at": "2026-12-14T13:23:34.041854967Z",
+  "page_sha256": "cde5deba136d73ae40e4ffe3071615e86742f3dc8d18277a4925f948dee11631",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Công văn",
+    "Ngày ban hành": "23/05/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "701/TTg-KTN",
+    "Trích yếu": "về việc đính chính văn bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-5463.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2013-06-01",
+  "files": [
+    {
+      "name": "2013_293 + 294-701_TTg-KTN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBHUgvQZrWd1sSjhTlRDYj8XzpK2qRHIrCQsm3mU0TKkPvnTvieE5jLVlRUp2Hl_r&file_name=2013_293+%2b+294-701_TTg-KTN.pdf",
+      "path": "raw/congbao/5482/2013_293---294-701_TTg-KTN.pdf",
+      "sha256": "424a32a2f4924e7c515ffe6056bc7ee8445fec86494fbd068fd96c93dc726204",
+      "bytes": 233259,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

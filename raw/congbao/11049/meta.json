@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11049",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2011-tt-nhnn-11049.htm",
+  "fetched_at": "2026-12-14T14:08:42.554916838Z",
+  "page_sha256": "275ecc1a85522c6d20ba002bcef3bc4584d00b14e91fe1d96c2b9b2ed20b187b",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/05/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "13/2011/TT-NHNN",
+    "Trích yếu": "quy định việc mua, bán ngoại tệ của Tập đoàn kinh tế, Tổng công ty nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-11040.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2011-06-16",
+  "files": [
+    {
+      "name": "2011_367 + 368-13_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8SL3s2DXtTYywcRMmXuIdgHqFihPljim9sv31IdC1_Q-fUGLu8zmJp5i-xKMaBcOPoJm9AOvS9Q_aIuIcsxTeQ~~&file_name=2011_367+%2b+368-13_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/11049/2011_367---368-13_2011_TT-NHNN.pdf",
+      "sha256": "7c479894f5efa063637d7ce501e08ba1c552f854adca59bf7b899d4e99a847f5",
+      "bytes": 360884,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

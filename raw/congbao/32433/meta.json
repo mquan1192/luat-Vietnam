@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32433",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-87-2020-tt-btc-32433.htm",
+  "fetched_at": "2026-12-14T06:57:39.143368811Z",
+  "page_sha256": "a15ea0f19d040119f3d69a417ffb1b673cd74afb4c7533e0d2aeb5c0fef1ee20",
+  "attrs": {
+    "Công báo": "1087 + 1088",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "87/2020/TT-BTC",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia đối với thóc tẻ dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1087-1088-32432.htm",
+  "cong_bao_title": "Công báo số 1087 + 1088 ngày 2020-11-18",
+  "files": [
+    {
+      "name": "2020_1087 + 1088_87-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoywadU_YkzNG9tgO7Yp49rCiBq-5DmEdOkx02euQDkquBKY8FAelomHxgBpStmyQQ11U-wTNDXDBHFXv4frmcw~~&file_name=2020_1087+%2b+1088_87-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1087 + 1088_87-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoywadU_YkzNG9tgO7Yp49glbR0jKPXvnPIwdUjXNtWBgSuJ8R5gJIY8l_eFqJ8UUMimsiz6W2YEB4YXIcutsaQ~~&file_name=2020_1087+%2b+1088_87-2020-TT-BTC.doc",
+      "path": "raw/congbao/32433/2020_1087---1088_87-2020-TT-BTC.doc",
+      "sha256": "318f82f644502d60c52e6bab2829b8e2862bf80ffe789a897972971781d51a2a",
+      "bytes": 3981312,
+      "content_type": "application/msword"
+    }
+  ]
+}

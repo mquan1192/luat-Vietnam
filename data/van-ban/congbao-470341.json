@@ -1130,5 +1130,17 @@
         "| 64 | VI.11 | Số seal | Danh sách số seal |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "27/2011/NĐ-CP",
+      "id": "congbao-6905"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

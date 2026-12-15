@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12818",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2011-tt-bkhcn-12818.htm",
+  "fetched_at": "2026-12-14T13:52:17.508709493Z",
+  "page_sha256": "74ef622942f7f0b67e0905213b2823d4eba3a3417ef4e5191cc0a57ac1d54194",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2011",
+    "Ngày hiệu lực": "20/08/2011",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "17/2011/TT-BKHCN",
+    "Trích yếu": "quy định về Giải thưởng Chất lượng Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-12808.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2011-10-18",
+  "files": [
+    {
+      "name": "2011_529 + 530-17_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROKMbYQQj8rWfIP3qwQ-gY_IEaqhQdoNlSP0kOjooFcaa7YgCyvhfHtIC5_h1FdQm9i6JdP7PhVi4OJ3k3tCgng~~&file_name=2011_529+%2b+530-17_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/12818/2011_529---530-17_2011_TT-BKHCN.pdf",
+      "sha256": "d065e7640dbd02c363e54de6300e102efc6faa3898895dcaf7cb8f8f10db4d84",
+      "bytes": 847278,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

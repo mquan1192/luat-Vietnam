@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4095",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2013-tt-bct-4095.htm",
+  "fetched_at": "2026-12-14T13:09:46.306583730Z",
+  "page_sha256": "9eb58908801938840bb67ee780f441b0f0314817505c2f83053e402c27deea89",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2013",
+    "Ngày hiệu lực": "05/02/2014",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "34/2013/TT-BCT",
+    "Trích yếu": "công bố lộ trình thực hiện hoạt động mua bán hàng hóa và các hoạt động liên quan trực tiếp đến mua bán hàng hóa của doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-4085.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2014-02-01",
+  "files": [
+    {
+      "name": "2014_163 + 164-34_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoKFcckFZOi79_RMI9tBrTVk5bmHiSLWk07MHHee1iFBCuUD6F7Po_lMsuFTkZNJi&file_name=2014_163+%2b+164-34_2013_TT-BCT.pdf",
+      "path": "raw/congbao/4095/2014_163---164-34_2013_TT-BCT.pdf",
+      "sha256": "140b8a25b9fb2b8a42ad7e54cf6f1471d722370b5309533f6716fc772412e3d4",
+      "bytes": 348402,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

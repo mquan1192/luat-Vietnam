@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40213",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2023-tt-btp-40213.htm",
+  "fetched_at": "2026-12-14T05:47:21.200407300Z",
+  "page_sha256": "817993cd7534aaabd24e06fee4e5521a05462bdb611f5e4feca3d0fb8e1358e7",
+  "attrs": {
+    "Công báo": "1065 + 1066",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/10/2023",
+    "Ngày hiệu lực": "20/11/2023",
+    "Người ký": "MAI LƯƠNG KHÔI",
+    "Số, ký hiệu": "08/2023/TT-BTP",
+    "Trích yếu": "hướng dẫn tập sự hành nghề công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1065-1066-40210.htm",
+  "cong_bao_title": "Công báo số 1065 + 1066 ngày 2023-10-19",
+  "files": [
+    {
+      "name": "2023_1065 + 1066_08-2023-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPLyuDNReSqXHhhE4Nj0bKv_LkVfZqAYc4meDqBB_tQVHXat9T8_GhuUHBF7bRywqyPnLhhFES3XKjfVzW51voA~~&file_name=2023_1065+%2b+1066_08-2023-TT-BTP.pdf"
+    },
+    {
+      "name": "2023_1065 + 1066_08-2023-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPLyuDNReSqXHhhE4Nj0bKlkcpmhdVFiKi6gXfsCbfPi9KPgvh5p1z2AkNlmJpj5KC--EdoDlURL8V5nizAbMdw~~&file_name=2023_1065+%2b+1066_08-2023-TT-BTP.doc",
+      "path": "raw/congbao/40213/2023_1065---1066_08-2023-TT-BTP.doc",
+      "sha256": "41cb999f0fa4347d48d43b1bca7392fd921cf19e3d45d12dd58d3db6089cbe0b",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

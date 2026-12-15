@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13924",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2015-tt-btp-13924.htm",
+  "fetched_at": "2026-12-14T12:04:37.233396695Z",
+  "page_sha256": "cc395e0ce83e463f2b1e665c89b131125c763a40dac30dbaef554a360d29077f",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Người ký": "NGUYỄN THÚY HIỀN",
+    "Số, ký hiệu": "06/2015/TT-BTP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-13922.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2015-07-09",
+  "files": [
+    {
+      "name": "2015_659 + 660-06_2015_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_CGVpBxUpUjbXUcYSlJqF_ksPXwIFJJxxsDJMz48y6c_a0dnuaRvmu0gCq4gzhFS&file_name=2015_659+%2b+660-06_2015_TT-BTP.pdf",
+      "path": "raw/congbao/13924/2015_659---660-06_2015_TT-BTP.pdf",
+      "sha256": "fdb48e271a941290c4b72065977831745c754e12798d53efb0d91f14f08b8bd7",
+      "bytes": 624924,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

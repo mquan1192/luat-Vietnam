@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16786",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2012-tt-bnnptnt-16786.htm",
+  "fetched_at": "2026-12-14T13:43:52.783742743Z",
+  "page_sha256": "f6822655c5acf0c06d2c1dfb2bf0ac9b994c7fb0410e3d95164e1569853b6fc1",
+  "attrs": {
+    "Công báo": "601 + 602",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2012",
+    "Ngày hiệu lực": "27/10/2012",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "45/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung phân bón được phép sản xuất, kinh doanh và sử dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-16782.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2012-09-24",
+  "files": [
+    {
+      "name": "2012_601 + 602-45_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO3kZq3ZlP4laUDXyt0vsf_sWAb2zy9bI5tu9dzNx_chSKjc-a5XFEUnC_xtEDL0lBMr1txIf29PNGLWYJa3h6Q~~&file_name=2012_601+%2b+602-45_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16786/2012_601---602-45_2012_TT-BNNPTNT.pdf",
+      "sha256": "94212cb6583149a81b38753358e59dc0bce390a26cca59b464b05ba394af0b50",
+      "bytes": 1017249,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

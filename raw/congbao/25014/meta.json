@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25014",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2017-tt-bca-25014.htm",
+  "fetched_at": "2026-12-14T08:30:06.515367932Z",
+  "page_sha256": "4e330560cea5124d4df3511cddcd24234655aa7c21ff77661db495e82c0a5e6b",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "49/2017/TT-BCA",
+    "Trích yếu": "quy định chi tiết chế độ bồi dưỡng giám định tư pháp trong lĩnh vực kỹ thuật hình sự; thành phần, số người thực hiện nhiệm vụ khi giám định đối với trường hợp khám nghiệm tử thi, mổ tử thi và khai quật tử thi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-25013.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2017-11-18",
+  "files": [
+    {
+      "name": "2017_831 + 832_49-2017-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiRrZwUtzvscr-An-C4v5yE6YZdYNCjPq11gsiyKUeW54ce-hpcc3gs6Oh--rSMYFscP9pv-sVh71FKwxceVrrg~~&file_name=2017_831+%2b+832_49-2017-TT-BCA.pdf"
+    },
+    {
+      "name": "2017_831 + 832_49-2017-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiRrZwUtzvscr-An-C4v5yN95ftLZagiy9B0nDi87mLbkjxlkFTPDxoaWbphtEmzERXvK3vrb60x73MmKEM_JyA~~&file_name=2017_831+%2b+832_49-2017-TT-BCA.doc",
+      "path": "raw/congbao/25014/2017_831---832_49-2017-TT-BCA.doc",
+      "sha256": "8174d6e65ec4ed4e4f257a8ff184aa102d479bd078ad05ee1ac90c702fb29f0a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

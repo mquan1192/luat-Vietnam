@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32464",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2020-tt-bgddt-32464.htm",
+  "fetched_at": "2026-12-14T06:57:15.634402695Z",
+  "page_sha256": "7d04bf7fa39bf328479b46fe88008b34dee75a4c3ecf2836c1dfe345009098cf",
+  "attrs": {
+    "Công báo": "1099 + 1100 , 1101 + 1102",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/11/2020",
+    "Ngày hiệu lực": "19/12/2020",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "44/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Danh mục thiết bị dạy học tối thiểu lớp 6."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1099-1100-32461.htm",
+  "cong_bao_title": "Công báo số 1099 + 1100 ngày 2020-11-23",
+  "files": [
+    {
+      "name": "2020_1099 + 1100_44-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzcSFd_th3DIh52q8RM16qTcfbeBu7WGXjD24MtKKEOdpgCeirfVRzOTVXF_mLYNpc_-0bNxFQs9NZxIB6f8pDQ~~&file_name=2020_1099+%2b+1100_44-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_1099 + 1100_44-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzcSFd_th3DIh52q8RM16qfBrX0OQx90DMoN-XGgBerOcR0FD3L54qCQvmKcs0HSo04wJLVIjR2FOAVAhs7Dr9w~~&file_name=2020_1099+%2b+1100_44-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32464/2020_1099---1100_44-2020-TT-BGDĐT.doc",
+      "sha256": "7ef456e00b015819d38f25f81e489fdbbb3421e926114924aac4e29e7288e541",
+      "bytes": 1654784,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_1101 + 1102_44-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzcSFd_th3DIh52q8RM16qSjGQmOh0tHlcRneEjmCsDItMRCvmlZyQamwqd8mADwhO8_TTjp3c_G9v0-5-ZWqxQ~~&file_name=2020_1101+%2b+1102_44-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_1101 + 1102_44-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzcSFd_th3DIh52q8RM16qVv9RKjP1odsD7jvI6-IbYdNRIUge6mRQTcIOI2prLRZRRUxZ6MZ1lEfWg4_8D787Q~~&file_name=2020_1101+%2b+1102_44-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32464/2020_1101---1102_44-2020-TT-BGDĐT.doc",
+      "sha256": "ac47e43aca605c547e8e79997d6ce5fe41b1c5c4dff74727b0bf8808f3457c93",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

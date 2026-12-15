@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29112",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-ubdt-29112.htm",
+  "fetched_at": "2026-12-14T07:31:50.691682735Z",
+  "page_sha256": "6451b3a0eff76ac2b5bbf5619e474705c2199c255551938e6aa32c684630d3b0",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/05/2019",
+    "Ngày hiệu lực": "15/07/2019",
+    "Người ký": "ĐỖ VĂN CHIẾN",
+    "Số, ký hiệu": "01/2019/TT-UBDT",
+    "Trích yếu": "quy định chế độ báo cáo công tác dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-29109.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2019-06-26",
+  "files": [
+    {
+      "name": "2019_509 + 510_01-2019-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNrDeb5m_2kih17alzL7UxoyDqX3cIxrNn7UL8QfWHM-BlDC1AyMwwJud_KvVk0ZwtDaqO7P0z_FX16M_Ims8gA~~&file_name=2019_509+%2b+510_01-2019-TT-UBDT.pdf"
+    },
+    {
+      "name": "2019_509 + 510_01-2019-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNrDeb5m_2kih17alzL7UxmGCHi2wN-eEm3GWB5ERGBVn5VQerm3NwRg-NB3tutX-jpte5hoBYWsjH9k6tkNwEA~~&file_name=2019_509+%2b+510_01-2019-TT-UBDT.doc",
+      "path": "raw/congbao/29112/2019_509---510_01-2019-TT-UBDT.doc",
+      "sha256": "d8eed6c5c41865f8c36967283da693e57ab8ff275fee946c7db3913dd2d6bb01",
+      "bytes": 3080192,
+      "content_type": "application/msword"
+    }
+  ]
+}

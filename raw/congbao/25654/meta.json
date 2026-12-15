@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25654",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-136-2017-tt-btc-25654.htm",
+  "fetched_at": "2026-12-14T08:24:32.587617071Z",
+  "page_sha256": "a8de8a22c7f76643309853707d4ccaa9053cadb50fa2658b58ecacbf6c3b96cb",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2017",
+    "Ngày hiệu lực": "06/02/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "136/2017/TT-BTC",
+    "Trích yếu": "quy định lập, quản lý, sử dụng kinh phí chi hoạt động kinh tế đối với các nhiệm vụ chi về tài nguyên môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-25649.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_231 + 232_136-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz_fAEsq9IezZVmX5UdjRFGhZ3GBDTDjI4nOJdp-sXFTFtPJMvL_AgWJ4-dVW98uKafNmHLdyGGB2gBnNe2F0-w~~&file_name=2018_231+%2b+232_136-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_231 + 232_136-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz_fAEsq9IezZVmX5UdjRFElF-TCQm4LSHus4oy7_O9pqrARS3vY9020e3gchGV7acTDBMFLC32D87S_n6OSOcA~~&file_name=2018_231+%2b+232_136-2017-TT-BTC.doc",
+      "path": "raw/congbao/25654/2018_231---232_136-2017-TT-BTC.doc",
+      "sha256": "8b850f625bdd1552f8e7255c30f5c87c7cb2059801f6419ba3c7e5d955364207",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36828",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2022-tt-bkhdt-36828.htm",
+  "fetched_at": "2026-12-14T06:19:36.009780131Z",
+  "page_sha256": "8521ed0a413276d757570ba1fcc0b1b122a1e1382c2f7d239c36800ba9f4fb67",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2022",
+    "Ngày hiệu lực": "01/04/2022",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "02/2022/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn về công tác giám sát, đánh giá đầu tư đối với hoạt động đầu tư nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-36827.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2022-03-01",
+  "files": [
+    {
+      "name": "2022_255 + 256_02-2022-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXvx7iFP-5pliF7-iRYeSfEzjdLgwddjN7FcZAHYLznLL2ucuNjd5zymVeD6-hrAZPJ_lXdZ35ZAzOT68ynjg8w~~&file_name=2022_255+%2b+256_02-2022-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2022_255 + 256_02-2022-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXvx7iFP-5pliF7-iRYeSfDgGf-REMUurjiJ2B7dVWcxLcoNuEvnZ4tk5j85eGcOLldboEqR26VLOl_UrMRxd0Q~~&file_name=2022_255+%2b+256_02-2022-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/36828/2022_255---256_02-2022-TT-BKHĐT.doc",
+      "sha256": "908d7222b5f7951533e5278d9936ad11bf381a6a3c375f4af84a540ec88e8fdf",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

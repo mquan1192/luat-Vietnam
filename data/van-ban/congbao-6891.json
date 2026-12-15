@@ -576,5 +576,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2011/NĐ-CP",
+      "id": "congbao-802"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "35/2014/NĐ-CP",
+      "id": "congbao-6890"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "40/2019/NĐ-CP",
+      "id": "congbao-28977"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

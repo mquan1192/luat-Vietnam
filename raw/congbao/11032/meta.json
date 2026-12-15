@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11032",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-49-2014-ttlt-btc-bkhcn-11032.htm",
+  "fetched_at": "2026-12-14T13:43:02.140432715Z",
+  "page_sha256": "e59e3ff11644d3781e8a44999dfe14b8c88ce0fe4d0a0d8c7556b799c3a65095",
+  "attrs": {
+    "Công báo": "621 + 622",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "23/04/2014",
+    "Ngày hiệu lực": "08/06/2014",
+    "Người ký": "TRẦN QUỐC KHÁNH - VŨ THỊ MAI",
+    "Số, ký hiệu": "49/2014/TTLT-BTC-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý tài chính của Chương trình hỗ trợ phát triển doanh nghiệp khoa học và công nghệ và tổ chức khoa học và công nghệ công lập thực hiện cơ chế tự chủ, tự chịu trách nhiệm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-11031.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2014-06-26",
+  "files": [
+    {
+      "name": "2014_621 + 622-49_2014_TTLT-BTC-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwu2CBiUCbvySRdl1Nv63OzkKo-5nVa4QZY7YtCZDVq0ORd54N_aNbbNDxM6CeIv_a_nM2DIG-FQo2_OG3ySxjg~~&file_name=2014_621+%2b+622-49_2014_TTLT-BTC-BKHCN.pdf",
+      "path": "raw/congbao/11032/2014_621---622-49_2014_TTLT-BTC-BKHCN.pdf",
+      "sha256": "4bf736742b936622854b707004903826f4385604b05238d5c756a29d79647287",
+      "bytes": 369569,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

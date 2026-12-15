@@ -141,5 +141,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "51/2016/NĐ-CP",
+      "id": "congbao-19838"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "52/2016/NĐ-CP",
+      "id": "congbao-19839"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

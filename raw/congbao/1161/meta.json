@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1161",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-100-2010-tt-btc-1161.htm",
+  "fetched_at": "2026-12-14T11:47:21.196717648Z",
+  "page_sha256": "5666bcc750e33ac515337d143c3ed053ea925416db9b48d3c976e5184ba4a19d",
+  "attrs": {
+    "Công báo": "439 + 440",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/07/2010",
+    "Ngày hiệu lực": "23/08/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "100/2010/TT-BTC",
+    "Trích yếu": "quy định thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu gửi qua dịch vụ chuyển phát nhanh đường hàng không quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/439-440-1148.htm",
+  "cong_bao_title": "Công báo số 439 + 440 ngày 2010-08-01",
+  "files": [
+    {
+      "name": "2010_439 + 440-100_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQYDQQ44vDeD9eZxwtZKgn2UcHxUQEQNC0g-fYT-wx4Z61xq1LNKw9mzq3AV3NCoG&file_name=2010_439+%2b+440-100_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1161/2010_439---440-100_2010_TT-BTC.pdf",
+      "sha256": "d9a909aff75e8fd62b9da6f1e598814ed41d1be1d3f2254857a0cb702b8ad737",
+      "bytes": 393211,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

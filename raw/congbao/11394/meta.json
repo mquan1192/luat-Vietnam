@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11394",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2014-tt-btnmt-11394.htm",
+  "fetched_at": "2026-12-14T12:56:52.935280838Z",
+  "page_sha256": "d3a473ab8db70e85d4cea25a4204c05eab526152d617e1415a0ee33e721fccf1",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2014",
+    "Ngày hiệu lực": "08/08/2014",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "32/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về phương pháp thăm dò phóng xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-11387.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2014-07-07",
+  "files": [
+    {
+      "name": "2014_649 + 650-32_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy4BM2p8LWKMv0QsiYHhSYBbk6ucNm6NszLw_nmvFNqn7jZKoGDlzrU6YDqFP-7EHsXzfzQ99T1JVfsd6dWaXoA~~&file_name=2014_649+%2b+650-32_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/11394/2014_649---650-32_2014_TT-BTNMT.pdf",
+      "sha256": "1167e76ef6dd45e1e04fcddae51841d0f54b3c6a25b53d0ffe7ed35d85e3f188",
+      "bytes": 461581,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26922",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2018-tt-bgtvt-26922.htm",
+  "fetched_at": "2026-12-14T08:00:12.499772721Z",
+  "page_sha256": "52f64291201ddbfebe4498fb251168e9374e9f621af5ec5ab6e288bbfb25e392",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "15/08/2018",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "40/2018/TT-BGTVT",
+    "Trích yếu": "quy định về thu thập và báo cáo tiêu thụ nhiên liệu của tàu biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-26918.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2018-07-17",
+  "files": [
+    {
+      "name": "2018_783 + 784_40-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRat6v4FipQ64--rnxbA57mU-hQtMcz9eRNtJzLwL6nFPJEgeMcw6WqmF6qaGznFQtiMQqXJofshoWrizNA__zuQ~~&file_name=2018_783+%2b+784_40-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_783 + 784_40-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRat6v4FipQ64--rnxbA57meDvm9SZBEGLnUfzFWZDskJgsvEGkABlmsmn0UzoPlnRz2P9sk2U1Y2OKAYMtWXjtg~~&file_name=2018_783+%2b+784_40-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26922/2018_783---784_40-2018-TT-BGTVT.doc",
+      "sha256": "39bdba0b86c10854b2ade3378f4903c150994112a34af9e0605fc3fc6aa80aad",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

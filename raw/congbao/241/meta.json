@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "241",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2012-tt-bkhcn-241.htm",
+  "fetched_at": "2026-12-14T13:39:07.445458761Z",
+  "page_sha256": "bedeca82f06164803c6edd449aa38fc8778765e94823b4fc4e38771b29c7d872",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2012",
+    "Ngày hiệu lực": "04/01/2013",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "21/2012/TT-BKHCN",
+    "Trích yếu": "quy định về an toàn sinh học trong hoạt động nghiên cứu, phát triển công nghệ về sinh vật biến đổi gen."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-234.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2013-01-08",
+  "files": [
+    {
+      "name": "2013_07 + 08-21_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZRkxXxIitLzF998A81mjrPX0HxX0IxIFtbkO2wwr4-viJ0mHOrsC-Qw97lhwXHDA&file_name=2013_07+%2b+08-21_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/241/2013_07---08-21_2012_TT-BKHCN.pdf",
+      "sha256": "3caa3681a4c2fc60a86315777d37ee44abcadcdd31ae2437f8abdded736290ca",
+      "bytes": 350198,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

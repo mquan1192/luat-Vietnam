@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8026",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-btnmt-8026.htm",
+  "fetched_at": "2026-12-14T13:20:11.451416497Z",
+  "page_sha256": "25f7da1757c6549e58e7682860195ba7375552c9cd5f55208a9154868005b4b9",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/09/2013",
+    "Ngày hiệu lực": "21/10/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "23/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Bắc Kạn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-8025.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2013-09-22",
+  "files": [
+    {
+      "name": "2013_579 + 580-23_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVRXly1GVlbG7oIXeEs4NWhZAjsyfQ0jVC4L0Iq5y9uE65U1qY5albSo5CRH0XNbp5Wocrs4P_pdzgUrjpQWKhg~~&file_name=2013_579+%2b+580-23_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/8026/2013_579---580-23_2013_TT-BTNMT.pdf",
+      "sha256": "7ee268950ae2fc36c587260d235bc2babed84411d51651445e057a699d22bf88",
+      "bytes": 5514452,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

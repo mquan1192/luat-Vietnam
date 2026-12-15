@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7476",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-btc-7476.htm",
+  "fetched_at": "2026-12-14T11:53:49.310833001Z",
+  "page_sha256": "dc32c62fb7f32845d4c892dc31e4c6ddc2732629c32c2f343b0b280e9ac6fdea",
+  "attrs": {
+    "Công báo": "87 + 88",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/01/2011",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "06/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 103/2007/TT-BTC ngày 29/8/2007 hướng dẫn thực hiện Quyết định số 59/2007/QĐ-TTg ngày 07/5/2007 của Thủ tướng Chính phủ ban hành Quy định tiêu chuẩn, định mức và chế độ quản lý, sử dụng phương tiện đi lại trong cơ quan nhà nước, đơn vị sự nghiệp công lập và công ty nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-7465.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2011-02-07",
+  "files": [
+    {
+      "name": "2011_87 + 88-06_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5C0hwB4c3mlBeL00Rp_dVstFYiYFhrfWfATTMxeTtmn-HknslO3xQUaaFbPt1zfq&file_name=2011_87+%2b+88-06_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7476/2011_87---88-06_2011_TT-BTC.pdf",
+      "sha256": "97785624eb4237f2af047a6c371126d4296b415e2e1783a872126269a9812731",
+      "bytes": 287779,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

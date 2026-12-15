@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "3096",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2012-tt-bkhcn-3096.htm",
+  "fetched_at": "2026-12-14T12:26:55.569588073Z",
+  "page_sha256": "57323b85f4ea9cd4fd6bfd66fe72429c42cb2a60eb076084df789eeaf3a67fc8",
+  "attrs": {
+    "Công báo": "145 + 146 , 147 + 148",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "11/02/2013",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "31/2012/TT-BKHCN",
+    "Trích yếu": "hướng dẫn xác định dự án, tuyển chọn, giao trực tiếp tổ chức, cá nhân, doanh nghiệp thực hiện dự án thuộc Chương trình nghiên cứu, đào tạo và xây dựng hạ tầng kỹ thuật công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-3093.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2013-03-12",
+  "files": [
+    {
+      "name": "2013_145 + 146-31_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhW1Rhs2tpl2RIu5cprpiuszI87NZTvueJN_c4R6gA03uNnWOk-lRb698ixwB7vQc5pgL2nOh6_sJRO5dc6Redw~~&file_name=2013_145+%2b+146-31_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/3096/2013_145---146-31_2012_TT-BKHCN.pdf",
+      "sha256": "b5a7a42928177ef72df1262422d444d05529ef08a91d0a92c09f4a434d03fc25",
+      "bytes": 2275498,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_147 + 148-31_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMYiSNjxINOuEc9zVlScJK3r-unyUuvigULKI2Oe9xngeZoH47gsxbe6gLdOX9aUquEkvMEsH7fGew68Oz79QMQ~~&file_name=2013_147+%2b+148-31_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/3096/2013_147---148-31_2012_TT-BKHCN.pdf",
+      "sha256": "475cf5d0ccff0b5e1d567592b95adc74b3399d39b97e304c0f5519be95cb7273",
+      "bytes": 1902349,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

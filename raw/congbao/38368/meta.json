@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38368",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-9-2022-tt-bnv-38368.htm",
+  "fetched_at": "2026-12-14T06:01:44.367971366Z",
+  "page_sha256": "b6c50863194a0c4babf64ad9762f06c18f8c4033da9c229480f5ea59b8d4dd0f",
+  "attrs": {
+    "Công báo": "951 + 952",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2022",
+    "Ngày hiệu lực": "28/01/2023",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "9/2022/TT-BNV",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành Nội vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/951-952-38365.htm",
+  "cong_bao_title": "Công báo số 951 + 952 ngày 2022-12-26",
+  "files": [
+    {
+      "name": "2022_951 + 952_9-2022-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsF6Mf0pgLvAMiKxQXmpqzW8B2o7Pd_W5pM58dctnuXpWo2QwXQ_eeEDGblmyXJWsv1Ud5ynQ6P7CI898DSds7g~~&file_name=2022_951+%2b+952_9-2022-TT-BNV.pdf"
+    },
+    {
+      "name": "2022_951 + 952_9-2022-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsF6Mf0pgLvAMiKxQXmpqzRYE_sBpv6z1kuOuHdRmjE6cmNvl8tYMOJqsRLTqMsN9dxLeOtwBmBdxpSgZSgOc4Q~~&file_name=2022_951+%2b+952_9-2022-TT-BNV.doc",
+      "path": "raw/congbao/38368/2022_951---952_9-2022-TT-BNV.doc",
+      "sha256": "956a669a78405853b4a02a0554f76b15f33d844f4d004f6606845b003a707a42",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

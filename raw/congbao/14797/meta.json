@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14797",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-bgddt-14797.htm",
+  "fetched_at": "2026-12-14T13:53:38.351115818Z",
+  "page_sha256": "7987b8368e71323089146eb712f669ecd24054579be3d82acb73f263d4bdc8cc",
+  "attrs": {
+    "Công báo": "245 + 246",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/02/2012",
+    "Ngày hiệu lực": "02/04/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "04/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Danh mục giáo dục, đào tạo cấp IV trình độ thạc sĩ, tiến sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/245-246-14792.htm",
+  "cong_bao_title": "Công báo số 245 + 246 ngày 2012-03-07",
+  "files": [
+    {
+      "name": "2012_245 + 246-04_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmq0lNygZM52gzwv6AoFoK248Ifp3L5qxoNZ8P3O7x_5md55yA_lEM34QF5kTgYzDwjUO6EKyr9sxxj0JYBlBqw~~&file_name=2012_245+%2b+246-04_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/14797/2012_245---246-04_2012_TT-BGDĐT.pdf",
+      "sha256": "3fa7add9d27f1381e21b09aa58fc09c524366c4ca05803a3dfd632231c9337b6",
+      "bytes": 704626,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

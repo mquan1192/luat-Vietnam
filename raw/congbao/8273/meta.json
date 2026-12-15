@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8273",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2011-tt-btc-8273.htm",
+  "fetched_at": "2026-12-14T14:32:59.556265559Z",
+  "page_sha256": "d4cf753e7e252a46839c3324087271f1a31b2091a2c2c1d8e765062a1d010e3c",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/02/2011",
+    "Ngày hiệu lực": "10/04/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "23/2011/TT-BTC",
+    "Trích yếu": "về việc quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Bắc Thăng Long - Nội Bài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-8269.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2011-03-10",
+  "files": [
+    {
+      "name": "2011_119 + 120-23_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRay0RCBpSQO3JUTpnyqe3EQkAcTXmAkCQy17CNmJtqQCZqa6oEmXDTFPxHBbu-gXl&file_name=2011_119+%2b+120-23_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8273/2011_119---120-23_2011_TT-BTC.pdf",
+      "sha256": "0a10e9d44d45f6c410dfe3885c305e4d466286056eb0cd66f39fa72d59d4e913",
+      "bytes": 284900,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

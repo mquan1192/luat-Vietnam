@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470131",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2026-tt-bgddt-470131.htm",
+  "fetched_at": "2026-12-14T04:20:13.970454652Z",
+  "page_sha256": "72bbc145c9845ac91cddd4901ae142626d39e822f8d995de6281cc9995fb9a9c",
+  "attrs": {
+    "Công báo": "452",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/07/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Nguyễn Thị Quyên Thanh",
+    "Số, ký hiệu": "60/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định tiêu chuẩn, quy trình biên soạn tài liệu hướng dẫn thực hiện Chương trình giáo dục mầm non và việc lựa chọn đồ chơi, học liệu được sử dụng trong cơ sở giáo dục mầm non"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/452-47381.htm",
+  "cong_bao_title": "Công báo số 452 ngày 2026-07-30",
+  "files": [
+    {
+      "name": "2026_452_60/2026/TT-BGDĐT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdAznpg9ghX-ZJMXB8hKtZ8zyLZBVyx7OvxNgRIW-m2eh9ZdPSHR3l_cYf-ZzWPqodD7XIh2S1v7nAE4O8ACfGg~~&file_name=2026_452_60%2f2026%2fTT-BGD%c4%90T.docx",
+      "path": "raw/congbao/470131/2026_452_60-2026-TT-BGDĐT.docx",
+      "sha256": "3ac3c5e867f8d82f37c5202214effac6fd61fe037bccfa14741a2cd7045d612d",
+      "bytes": 73862,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_452_60/2026/TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdAznpg9ghX-ZJMXB8hKtZ1iRnv1uc2l7U8kbfLWpvv8-6KSjcOvvhXzPGYgmIs0OBnmopr5TWMb2Q0cG0eRZkQ~~&file_name=2026_452_60%2f2026%2fTT-BGD%c4%90T.pdf"
+    }
+  ]
+}

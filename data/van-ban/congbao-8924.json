@@ -132,5 +132,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "55/2010/QH12",
+      "id": "congbao-562"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "146/2020/NĐ-CP",
+      "id": "congbao-32736"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "21/2017/NĐ-CP",
+      "id": "congbao-22420"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

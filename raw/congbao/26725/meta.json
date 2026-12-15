@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26725",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2018-tt-btc-26725.htm",
+  "fetched_at": "2026-12-14T07:57:21.486184626Z",
+  "page_sha256": "ccec1c3752340d01e3b24c2f1e8e18ca8d0a6f272e0d7c2faf23a9433ce9995c",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2018",
+    "Ngày hiệu lực": "15/06/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "36/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí dành cho công tác đào tạo, bồi dưỡng cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-26724.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2018-06-20",
+  "files": [
+    {
+      "name": "2018_717 + 718_36-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgUgOsi01SAP1Ke7gkFIlHRIqNrFs04UBvzE0HMmQiX3k7Ar30nPajWt5CgXvjhonhRdepCfDW_F42sEB6rOWkg~~&file_name=2018_717+%2b+718_36-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_717 + 718_36-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgUgOsi01SAP1Ke7gkFIlHaxXULBciqpDHkeiUZmcwSdtFUrYXEf9qc9CQVNkejdNECwcBJbNPlEdMykmRH4GcQ~~&file_name=2018_717+%2b+718_36-2018-TT-BTC.doc",
+      "path": "raw/congbao/26725/2018_717---718_36-2018-TT-BTC.doc",
+      "sha256": "32c3be6d60315ce27f7296d1e7297d202b49e08fc0cd5a1c8c0787995bb4a3c9",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

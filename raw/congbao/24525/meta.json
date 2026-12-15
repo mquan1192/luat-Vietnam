@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24525",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2017-tt-bgtvt-24525.htm",
+  "fetched_at": "2026-12-14T08:40:54.101868902Z",
+  "page_sha256": "fa14053b73ee88cc2d12676c072f16e1985111049a7f977b931c986b7bf5ff8f",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "23/2017/TT-BGTVT",
+    "Trích yếu": "quy định về chức danh, nhiệm vụ theo chức danh của thuyền viên và đăng ký thuyền viên làm việc trên tàu biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-24524.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2017-09-03",
+  "files": [
+    {
+      "name": "2017_655 + 656_23-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-hj-Es61USZ76LXKxPIWfSpEfjhtBvDCK6ZPMfvzXe_jFwe-iKa85B_Z09VWo2SAk_okxaHB7OzY4DI_W9BrTw~~&file_name=2017_655+%2b+656_23-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_655 + 656_23-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-hj-Es61USZ76LXKxPIWfcfNnuEfZNwFQ1SVqKt-lpJ2aNi4kShc9alSHjVS5M9RBTVnv1kfWDfyGlFTIdvMjw~~&file_name=2017_655+%2b+656_23-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24525/2017_655---656_23-2017-TT-BGTVT.doc",
+      "sha256": "db8e7b79d404618cfce680f13d4d52feed8481af251e05b285b3fb31e52844b9",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

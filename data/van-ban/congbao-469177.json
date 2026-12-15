@@ -600,5 +600,17 @@
         "| Đại diện Bên ủy quyền | Đại diện Bên được ủy quyền |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "317/2025/NĐ-CP",
+      "id": "congbao-46813"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

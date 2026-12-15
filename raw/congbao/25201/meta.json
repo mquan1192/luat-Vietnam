@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25201",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2017-tt-btttt-25201.htm",
+  "fetched_at": "2026-12-14T08:27:23.432236719Z",
+  "page_sha256": "d46f05fcb650dd5ae493949c4d9b74811c7b08c52ee9364e38320bfef7b1356f",
+  "attrs": {
+    "Công báo": "931 + 932",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/11/2017",
+    "Ngày hiệu lực": "08/01/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "35/2017/TT-BTTTT",
+    "Trích yếu": "quy định về việc chuyển mạng viễn thông di động mặt đất giữ nguyên số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/931-932-25199.htm",
+  "cong_bao_title": "Công báo số 931 + 932 ngày 2017-12-12",
+  "files": [
+    {
+      "name": "2017_931 + 932_35-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0LpTfa74HKXcwuQz7Iy1kFskkcRiwPxDtbwGnQ0_Mtwy0Cg24N0Mkmnjg8ZutkZrRdvtv0qhkG7vxZrjh1gZsg~~&file_name=2017_931+%2b+932_35-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_931 + 932_35-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0LpTfa74HKXcwuQz7Iy1kM52P2uNhFwc5A2iIfl-uBa3cYVpW8v0O1VLGh4Swg4GZ6VKaXPAJmcMtUSlsReGyQ~~&file_name=2017_931+%2b+932_35-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25201/2017_931---932_35-2017-TT-BTTTT.doc",
+      "sha256": "bb20f1d2a718dbc3f7861acbc460d86bd588e560715ea2035a1b8b9651e96e99",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29996",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2019-tt-nhnn-29996.htm",
+  "fetched_at": "2026-12-14T07:22:57.140878759Z",
+  "page_sha256": "b141a54e45a4abdfbbf3927bd5963db64f232e21d5eefeaf22da07a5d7bae585",
+  "attrs": {
+    "Công báo": "919 + 920",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "18/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 43/2016/TT-NHNN ngày 30 tháng 12 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định cho vay tiêu dùng của công ty tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/919-920-29994.htm",
+  "cong_bao_title": "Công báo số 919 + 920 ngày 2019-12-01",
+  "files": [
+    {
+      "name": "2019_919 + 920_18-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbhTFukC53MDVQixsGie86mS_TzdC6NwlHsadGzJwyxo28mw-FPZVsQ55VKkBt658WsAKhCzlq0CHoPRW_fouQw~~&file_name=2019_919+%2b+920_18-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_919 + 920_18-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbhTFukC53MDVQixsGie86qScfxzRrZ8LB8FzI05Kr36lSZRA1dmFY53AsI2QTY6nxYsj-YFqk-dwYeC46JXiwQ~~&file_name=2019_919+%2b+920_18-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29996/2019_919---920_18-2019-TT-NHNN.doc",
+      "sha256": "862ad4c22c887cd495be1cf5f6800fe5d811d94082483eb8e04548301601a745",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

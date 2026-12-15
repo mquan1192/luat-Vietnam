@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23905",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2017-tt-btp-23905.htm",
+  "fetched_at": "2026-12-14T09:03:46.167374399Z",
+  "page_sha256": "e4573ef99e949dcc9ef11f42b10d07e08aecf3f4f0a1fa5fbd49fcc91d13c3aa",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/04/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "05/2017/TT-BTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 18/2013/TT-BTP ngày 20 tháng 11 năm 2013 của Bộ trưởng Bộ Tư pháp hướng dẫn cách tính thời gian thực hiện và thủ tục thanh toán chi phí thực hiện vụ việc trợ giúp pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-23901.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2017-06-06",
+  "files": [
+    {
+      "name": "2017_419 + 420_05-2017-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR10JLv7r6B_a5zzezDmIFR6N3X_3aC9HHOG1vDVv4g7lFOo1LZhO6743g3NeV8204KHpiZRCJutMF0JhzNfFOOw~~&file_name=2017_419+%2b+420_05-2017-TT-BTP.pdf"
+    },
+    {
+      "name": "2017_419 + 420_05-2017-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR10JLv7r6B_a5zzezDmIFR5n-Av6oaKAM_1Hv6MGwW6u-3Q-w0fgqGUO64EXiLPgrBR31tz3X7wxcRAR8lWl4yQ~~&file_name=2017_419+%2b+420_05-2017-TT-BTP.doc",
+      "path": "raw/congbao/23905/2017_419---420_05-2017-TT-BTP.doc",
+      "sha256": "4c675b4f85b806e9f49d893d8c366585e95a661aa8a4d70e1f39e59b72178688",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

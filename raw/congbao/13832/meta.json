@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13832",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2011-tt-bgddt-13832.htm",
+  "fetched_at": "2026-12-14T13:57:47.382722461Z",
+  "page_sha256": "561e0aa6d0ab0312a71153556706481de457651e14dca4e88d62c45c290eeffd",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "63/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình khung trung cấp chuyên nghiệp ngành Công nghệ sinh học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-13830.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2011-12-31",
+  "files": [
+    {
+      "name": "2011_665 + 666-63_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVDusy6-QzGiQ0-I92QHi_zdfCTcz0VJyIR4AKP_l0I_1mvpOJ3VEd2HfTG6iCyhkkA1pfKkrCOVf6GYoYBG3Cg~~&file_name=2011_665+%2b+666-63_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/13832/2011_665---666-63_2011_TT-BGDĐT.pdf",
+      "sha256": "f586945d362880db1cab8f8f44e986570f96149e2934d0e31702444144eecd14",
+      "bytes": 426028,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

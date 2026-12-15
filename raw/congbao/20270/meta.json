@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20270",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2016-tt-bnnptnt-20270.htm",
+  "fetched_at": "2026-12-14T11:20:47.578886627Z",
+  "page_sha256": "3bfa9ffeb265448188436b5ef5b57a7421149b00028d2b5b4f4558a7683b86c9",
+  "attrs": {
+    "Công báo": "759 + 760 , 761 + 762",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/06/2016",
+    "Ngày hiệu lực": "19/07/2016",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "13/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định về quản lý thuốc thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/759-760-20265.htm",
+  "cong_bao_title": "Công báo số 759 + 760 ngày 2016-07-22",
+  "files": [
+    {
+      "name": "13_2016_TT-BNNPTNT(14850).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREalWLny87OtN5Hk5UU1fvHgMP16uQsS0nZ2VEySSj5edgdazhGT9I4tXUD-bdNml&file_name=13_2016_TT-BNNPTNT(14850).pdf",
+      "path": "raw/congbao/20270/13_2016_TT-BNNPTNT-14850-.pdf",
+      "sha256": "89ce25a830facf36591d5846911a278f34a33c7af42b4fe45ea5fe79620c0a49",
+      "bytes": 808347,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "13_2016_TT-BNNPTNT(14852).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREalWLny87OtN5Hk5UU1fvKQxJHrtHzHi9RFfOjcVDbpj-vLvXXpAds1qQXS8wHUu&file_name=13_2016_TT-BNNPTNT(14852).pdf",
+      "path": "raw/congbao/20270/13_2016_TT-BNNPTNT-14852-.pdf",
+      "sha256": "38cc3f3b408e3c48320551942fb84a661b02c565761408582152508303bc38dd",
+      "bytes": 1960577,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

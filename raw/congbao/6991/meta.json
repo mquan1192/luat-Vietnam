@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6991",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2010-tt-btnmt-6991.htm",
+  "fetched_at": "2026-12-14T14:36:35.098479453Z",
+  "page_sha256": "b8a85bcc8509f8b597b6609929b128f80d4557814cfd0d1875538f85a3653ae2",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "40/2010/TT-BTNMT",
+    "Trích yếu": "quy định về Định mức kinh tế - kỹ thuật điều tra, khảo sát hải văn, hóa học và môi trường vùng ven bờ và hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-6987.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2011-01-16",
+  "files": [
+    {
+      "name": "2011_57 + 58-40_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1XSFdU4p-gZHsa1WwP3X2uSx-GvkziGpiWgaTUN85YclcQUH1v0WCOfxNw-gYWQy&file_name=2011_57+%2b+58-40_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/6991/2011_57---58-40_2010_TT-BTNMT.pdf",
+      "sha256": "0625eebfdd91297b3792a0cacfc0fd4ecf586a38219fcfeadb0880fe5898e34f",
+      "bytes": 585517,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

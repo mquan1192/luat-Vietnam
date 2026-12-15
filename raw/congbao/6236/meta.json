@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6236",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2014-tt-btnmt-6236.htm",
+  "fetched_at": "2026-12-14T12:28:21.719978839Z",
+  "page_sha256": "e29c946905b807510b9ee0dd3510f2f9d83c220eb5a54d9bc727325de71a16f5",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/02/2014",
+    "Ngày hiệu lực": "07/04/2014",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "13/2014/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật điều tra, đánh giá tài nguyên nước dưới đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-6232.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2014-03-10",
+  "files": [
+    {
+      "name": "2014_285 + 286-13_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCNQZJmj6WwJGHuyzQu5cq-Nn7l_Z5y9J-fwZSzT31EfgYafT0ihgZKmcNjnsqsjHWH1iHYO5NjRIkGdxTX224A~~&file_name=2014_285+%2b+286-13_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/6236/2014_285---286-13_2014_TT-BTNMT.pdf",
+      "sha256": "5f8c3df2e3fb2052653bb1f36da53ea1ed8f1668d570fc29421b0439ddf0e761",
+      "bytes": 922309,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

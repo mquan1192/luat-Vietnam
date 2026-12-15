@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18973",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2016-tt-btc-18973.htm",
+  "fetched_at": "2026-12-14T11:37:49.375644760Z",
+  "page_sha256": "0b5143f1779b6debc9704d0308e7ce65776b09e8913476a6d649b78f241c7a33",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/01/2016",
+    "Ngày hiệu lực": "29/02/2016",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "06/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí bầu cử đại biểu Quốc hội khóa XIV và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-18968.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2016-02-09",
+  "files": [
+    {
+      "name": "06_2016_TT-BTC(13542).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAmJFHW000cAIi27t69Cy88jH0ISoD6RvXIfc9zQmCZEkyvx4fzLNTBRkBK2X9-cx&file_name=06_2016_TT-BTC(13542).pdf",
+      "path": "raw/congbao/18973/06_2016_TT-BTC-13542-.pdf",
+      "sha256": "85af83fb20053afb1ad403a74ac73fa88afa51eff160d0e2e61028aaae3311b2",
+      "bytes": 334580,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

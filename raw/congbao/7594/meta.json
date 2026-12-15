@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7594",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-91-2013-tt-btc-7594.htm",
+  "fetched_at": "2026-12-14T13:23:36.175154461Z",
+  "page_sha256": "a34141fcf2f48e134b620513d45f6bf1cdd49890613946fe23b58067f5332735",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2013",
+    "Ngày hiệu lực": "01/11/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "91/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn đăng ký thành lập, tô chức và hoạt động văn phòng đại diện tô chức kinh doanh chứng khoán nước ngoài, chi nhánh công ty quản lý quỹ nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-7591.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2013-09-04",
+  "files": [
+    {
+      "name": "2013_521 + 522-91_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo1huyrFsvE3--j2fSlf4lgKs4_Zh2CCui8DbJvzpwSUJAMv_pF7TP3PCbevBQKWd&file_name=2013_521+%2b+522-91_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7594/2013_521---522-91_2013_TT-BTC.pdf",
+      "sha256": "7a77793951fc6c54ebc0c945ee5b27e1ad95c36916fcc0c123868a43707147d3",
+      "bytes": 696938,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

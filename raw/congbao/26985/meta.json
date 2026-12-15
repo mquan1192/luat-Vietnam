@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "26985",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2018-tt-btttt-26985.htm",
+  "fetched_at": "2026-12-14T08:00:03.112957052Z",
+  "page_sha256": "5877b46ebb9c29e11200e2eeb9d763d9fd774fe51d1fd5e70a85c3923e2739c2",
+  "attrs": {
+    "Công báo": "819 + 820 , 821 + 822",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "15/08/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "10/2018/TT-BTTTT",
+    "Trích yếu": "quy định chế độ báo cáo thống kê ngành Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-26983.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2018-08-01",
+  "files": [
+    {
+      "name": "2018_819 + 820_10-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQV2dhbXfrZ0a4nqwR9bTYea6VaKeUd72vkgbSIcLBQJuHISd9Q_F-QEyVEprpHrU-rWghpmvmGDuWAJmVAFhhA~~&file_name=2018_819+%2b+820_10-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_819 + 820_10-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQV2dhbXfrZ0a4nqwR9bTYXuHUfN-up1sukc7bzv2jWNSMI7Sh0sagWeqU0fkhW6IyN651cReEp7pK_twT-_jnQ~~&file_name=2018_819+%2b+820_10-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/26985/2018_819---820_10-2018-TT-BTTTT.doc",
+      "sha256": "15a74e9b6ad87c15d9b930bff1e10adfe6d884f05da05eb30eca9ce70f3e1060",
+      "bytes": 1785856,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_821 + 822_10-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQV2dhbXfrZ0a4nqwR9bTYZUdn-cHlcfyTz99zOo7WgFwlt55j3lDwgi1SycSueK-1uu46pm1DWV5o8plKFf4TQ~~&file_name=2018_821+%2b+822_10-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_821 + 822_10-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQV2dhbXfrZ0a4nqwR9bTYcCXiBjf5rU5Jnd3syK8c352n2IjY-9d-Cn5Kj66l3ADHBon7rJTMDZ6qI6q9tT-UQ~~&file_name=2018_821+%2b+822_10-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/26985/2018_821---822_10-2018-TT-BTTTT.doc",
+      "sha256": "9ae8fb8082081dd166de7dcbea54099e9ad5d43909c5f61cb05b350f84b0cb36",
+      "bytes": 1654784,
+      "content_type": "application/msword"
+    }
+  ]
+}

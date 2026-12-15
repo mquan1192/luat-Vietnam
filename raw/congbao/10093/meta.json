@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10093",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2013-tt-bgtvt-10093.htm",
+  "fetched_at": "2026-12-14T13:17:19.165402512Z",
+  "page_sha256": "bea3bb891d12cbe116df74f65828534997b680ea1b55e91e9290c7aa36791639",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/10/2013",
+    "Ngày hiệu lực": "28/11/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "31/2013/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật tiêu hao nhiên liệu cho các phương tiện chuyên dùng trong công tác quản lý, bảo trì đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-10091.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2013-12-06",
+  "files": [
+    {
+      "name": "2013_869 + 870-31_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg7T2Fjt5xWi1S5PMZ43k83rdBN_i-VaGE_wJSby_Z0ZTxxzjyd4MTCoYSjJQQKpFlqTzKA7SoIStvko8JKonvg~~&file_name=2013_869+%2b+870-31_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/10093/2013_869---870-31_2013_TT-BGTVT.pdf",
+      "sha256": "3dfce549e608704fb7c0a63a723398eb345bfcc900f8cafde0a675948fcc130d",
+      "bytes": 428877,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

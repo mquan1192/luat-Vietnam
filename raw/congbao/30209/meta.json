@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30209",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-180-2019-tt-bqp-30209.htm",
+  "fetched_at": "2026-12-14T07:19:49.013649179Z",
+  "page_sha256": "cfb54adb080862661b9f65d3c0faa3003ec908d2df14601525f8df284c30fe02",
+  "attrs": {
+    "Công báo": "983 + 984",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/12/2019",
+    "Ngày hiệu lực": "20/01/2020",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "180/2019/TT-BQP",
+    "Trích yếu": "quy định trình tự, thủ tục đề xuất, xác định nhiệm vụ khoa học và công nghệ đặt hàng trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/983-984-30208.htm",
+  "cong_bao_title": "Công báo số 983 + 984 ngày 2019-12-22",
+  "files": [
+    {
+      "name": "2019_983 + 984_180-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR77UVPnYU48cVTf4WjY0fpKhayyjFV45s8tqtR_ZXugMMgoxX06vV2ZvbSUkd6Oz3hpKrYt6gLkvnv312ThZmiQ~~&file_name=2019_983+%2b+984_180-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_983 + 984_180-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR77UVPnYU48cVTf4WjY0fpNoQDYhS181Dp9MuMoZRJesZQkrF9iKDjnGfcCidtOzfUoAhDQ6GGhZCoTzttVR0aA~~&file_name=2019_983+%2b+984_180-2019-TT-BQP.doc",
+      "path": "raw/congbao/30209/2019_983---984_180-2019-TT-BQP.doc",
+      "sha256": "15bc993f588c48a499160d764cbd3ee094073c2b886362322e1cae294b23b1e9",
+      "bytes": 5095424,
+      "content_type": "application/msword"
+    }
+  ]
+}

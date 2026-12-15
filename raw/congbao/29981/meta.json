@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29981",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2019-tt-bgddt-29981.htm",
+  "fetched_at": "2026-12-14T07:22:59.339891120Z",
+  "page_sha256": "63d4ce08ca4f6db618a7926368ab66e2fb89fbfbe3780755dea95873e198857e",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2019",
+    "Ngày hiệu lực": "22/12/2019",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "18/2019/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng thường xuyên cán bộ quản lý cơ sở giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-29977.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2019-11-28",
+  "files": [
+    {
+      "name": "2019_913 + 914_18-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrZlRo_LuKOLVV0WpNViZQII6-_fZSHr0oy7-ITZ1Qu35iJy7igHAVuSxCmdKRLbqBBTJWmozysDsLV1qtn1lbQ~~&file_name=2019_913+%2b+914_18-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_913 + 914_18-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrZlRo_LuKOLVV0WpNViZQLRizOE2sXhOeU8ZGa-4yKMk2mideqOp2wbSwmZpxaX8hjCvT0vcVz7z0QvmrkxyeA~~&file_name=2019_913+%2b+914_18-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/29981/2019_913---914_18-2019-TT-BGDĐT.doc",
+      "sha256": "97d2bf57e584a7464670af7d97dde36e2a33f5ed7a5c1761de4ff4f3e3bf18f9",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "1870",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-bkhdt-1870.htm",
+  "fetched_at": "2026-12-14T11:46:21.201878797Z",
+  "page_sha256": "97047cc01eabdf50bc44bce15e61b408844d27cea560c409dc54f5df8f8a47d6",
+  "attrs": {
+    "Công báo": "87 + 88 , 89 + 90",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2013",
+    "Ngày hiệu lực": "15/04/2013",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "01/2013/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn về đăng ký doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-1858.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2013-02-08",
+  "files": [
+    {
+      "name": "2013_87 + 88-01_2013_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPcdYPEpSvNzfvP8kkfK-odKfyznQRM8d4vROxaA3PqfL3GQH8I5RMW4msMPIR_Vc&file_name=2013_87+%2b+88-01_2013_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/1870/2013_87---88-01_2013_TT-BKHĐT.pdf",
+      "sha256": "142f201b0211904448d6b83f502823fc16ef8031babf3f738ec7073220b0e968",
+      "bytes": 1025930,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_89 + 90-01_2013_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRULTMB8-iOjdyyErU002VXIqNgVvCgOjGIx-cDrfpzImA0g4sSlS3Dbxm44ChJbaA&file_name=2013_89+%2b+90-01_2013_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/1870/2013_89---90-01_2013_TT-BKHĐT.pdf",
+      "sha256": "09d899f0e5f321f60e7be39d955418cec0ee6d0095229456576793e0be04b33f",
+      "bytes": 825840,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

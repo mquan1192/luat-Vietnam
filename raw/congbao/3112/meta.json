@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3112",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2011-tt-btc-3112.htm",
+  "fetched_at": "2026-12-14T08:42:41.050756775Z",
+  "page_sha256": "ca17568947b8e7c0a073ba5c43c3c588b30337f19ce2a31f8cdfe2b21d3a0a72",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "10/2011/TT-BTC",
+    "Trích yếu": "quy định về quản lý, sử dụng chi phí quản lý dự án của các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-7621.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2011-02-12",
+  "files": [
+    {
+      "name": "2011_95 + 96-10_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyX6OIFMHvuTORH7utvIjJAbkwORIRgiDMnmooIhstyswmiXUQ0TlX4ob4nKx-WAo&file_name=2011_95+%2b+96-10_2011_TT-BTC.pdf",
+      "path": "raw/congbao/3112/2011_95---96-10_2011_TT-BTC.pdf",
+      "sha256": "526c662ee4a7bc0dee5351b3d8e45085bde5ac7fa55d4db6bb13aaac49672457",
+      "bytes": 379208,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

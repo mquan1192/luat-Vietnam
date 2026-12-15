@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31529",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2020-tt-bct-31529.htm",
+  "fetched_at": "2026-12-14T07:05:45.980722462Z",
+  "page_sha256": "a2e42668dd08170d289598031185ace84122d5bf35b4e3210d7a5fcb02974415",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2020",
+    "Ngày hiệu lực": "31/07/2020",
+    "Người ký": "ĐỖ THẮNG HẢI",
+    "Số, ký hiệu": "10/2020/TT-BCT",
+    "Trích yếu": "bãi bỏ Thông tư số 03/2014/TT-BCT ngày 25 tháng 01 năm 2014 của Bộ trưởng Bộ Công Thương quy định về công nghệ, thiết bị sản xuất gang, thép."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-31527.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2020-06-30",
+  "files": [
+    {
+      "name": "2020_657 + 658_10-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR36saGX_II2abZfnu1jStD8905sFjEfSWCNFJvDuKYPauA8QyyZpQhXL4B1TVcocC8Cux2C_VpXppzEyBw7iFg~~&file_name=2020_657+%2b+658_10-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_657 + 658_10-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR36saGX_II2abZfnu1jStNbRpr-gKGX7U1B5z2t10hwbxFHK7cTaEmSwn5AOHVHdqY0euU0HG6nWeLvt-SvtIA~~&file_name=2020_657+%2b+658_10-2020-TT-BCT.doc",
+      "path": "raw/congbao/31529/2020_657---658_10-2020-TT-BCT.doc",
+      "sha256": "b800a731ecdcfa385ec8eaf5bf89b097a9549bc9367a498c08847493603c334d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

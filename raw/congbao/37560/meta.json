@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2022-tt-btc-37560.htm",
+  "fetched_at": "2026-12-14T06:15:08.808251187Z",
+  "page_sha256": "47bd0e9094902b35743774184153d6175dc78b4a383cc9e5ed1e07bb2a80f4e7",
+  "attrs": {
+    "Công báo": "615 + 616",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/06/2022",
+    "Ngày hiệu lực": "08/08/2022",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "38/2022/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp lệ phí cấp giấy phép hoạt động xây dựng, lệ phí cấp chứng chỉ hành nghề kiến trúc sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/615-616-37557.htm",
+  "cong_bao_title": "Công báo số 615 + 616 ngày 2022-07-24",
+  "files": [
+    {
+      "name": "2022_615 + 616_38-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwsgKeSTgA9lNvUSjEUhP5tYWnqIDjNPs-QBMLmL8SmbBQZ57cS9xe2Va8GQMm15y3fBraneRDL9dFs7Gx5Vk5g~~&file_name=2022_615+%2b+616_38-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_615 + 616_38-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwsgKeSTgA9lNvUSjEUhP5uSB4Zd0-Q3z_mhR69PQM6z2cxDU72f25R8ZQzEtyULcgWM7yPj72hLfjZq1YOi-CQ~~&file_name=2022_615+%2b+616_38-2022-TT-BTC.doc",
+      "path": "raw/congbao/37560/2022_615---616_38-2022-TT-BTC.doc",
+      "sha256": "257a0156b9fbeb15dea91be09ff0262c04c3e217644b34adfd2bd212c979237c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

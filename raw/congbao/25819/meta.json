@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25819",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2017-tt-btnmt-25819.htm",
+  "fetched_at": "2026-12-14T08:21:50.599458641Z",
+  "page_sha256": "62e7978f00d50b40ce3c0c32d7734fac3dc3d6934a4c79160670ecf00536b0d7",
+  "attrs": {
+    "Công báo": "355 + 356",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "75/2017/TT-BTNMT",
+    "Trích yếu": "quy định về bảo vệ nước dưới đất trong các hoạt động khoan, đào, thăm dò, khai thác nước dưới đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/355-356-25816.htm",
+  "cong_bao_title": "Công báo số 355 + 356 ngày 2018-02-07",
+  "files": [
+    {
+      "name": "2018_355 + 356_75-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkQGpihYgJQfndYg7vRTcmGI3HChDmvz19fubUe3YF4dda3E3Ct_e5Af-ktcvDLpTKVG8frf4yiofHzSjg8_yMA~~&file_name=2018_355+%2b+356_75-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_355 + 356_75-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkQGpihYgJQfndYg7vRTcmAxXZ_zK7lgGBGdnkxcP0fdzdBhEfHhMEl0GBUL2u7m7ZNG82_8Y4gAx0z-4xyYmjA~~&file_name=2018_355+%2b+356_75-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25819/2018_355---356_75-2017-TT-BTNMT.doc",
+      "sha256": "148db7199855579b0872bead58cb1c6a919a54c5d3d44d2c0e9339c67848a4c5",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

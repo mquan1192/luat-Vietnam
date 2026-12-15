@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42501",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2024-tt-bxd-42501.htm",
+  "fetched_at": "2026-12-14T05:26:37.579793987Z",
+  "page_sha256": "b90f80f7fe414da3a199ae82835636c11110d1d2d7de98f8cfb5ff8090985c0b",
+  "attrs": {
+    "Công báo": "947 + 948",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2024",
+    "Ngày hiệu lực": "01/02/2025",
+    "Người ký": "Bùi Xuân Dũng",
+    "Số, ký hiệu": "06/2024/TT-BXD",
+    "Trích yếu": "ban hành QCVN 10:2024/BXD Quy chuẩn kỹ thuật quốc gia về Xây dựng công trình đảm bảo tiếp cận sử dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/947-948-42500.htm",
+  "cong_bao_title": "Công báo số 947 + 948 ngày 2024-08-16",
+  "files": [
+    {
+      "name": "2024_947 + 948_06-2024-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTx8PxOR37SpWadb_5xjs6B6DJRilwvXuO0w0KxcmTHFkB8WIJTMF6W8H7Ki3pPGrS5WzG1oGDr4m5UusarcVxQ~~&file_name=2024_947+%2b+948_06-2024-TT-BXD.pdf"
+    },
+    {
+      "name": "2024_947 + 948_06-2024-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTx8PxOR37SpWadb_5xjs6LHbJCJ_jqDkySJ681NGydn188W6SqIo5lH7cuETTv2q4LoCyTw0WLtD7TNNLl_TWQ~~&file_name=2024_947+%2b+948_06-2024-TT-BXD.doc",
+      "path": "raw/congbao/42501/2024_947---948_06-2024-TT-BXD.doc",
+      "sha256": "565b2bd8cf20a30e1acb230150ed566e4539b455c81b26c8fbaf3e9705b546fd",
+      "bytes": 5849088,
+      "content_type": "application/msword"
+    }
+  ]
+}

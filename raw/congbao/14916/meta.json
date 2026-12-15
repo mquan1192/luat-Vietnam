@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14916",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2014-tt-bca-a81-14916.htm",
+  "fetched_at": "2026-12-14T12:39:56.611723192Z",
+  "page_sha256": "ba7aa06b91ee4a158757735088f144108719b7611a3515ac195f4780073ef3be",
+  "attrs": {
+    "Công báo": "1035+1036",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "12/01/2015",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "63/2014/TT-BCA-A81",
+    "Trích yếu": "quy định danh mục bí mật nhà nước độ Mật của Ban Kinh tế Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10351036-14908.htm",
+  "cong_bao_title": "Công báo số 1035+1036 ngày 2014-12-08",
+  "files": [
+    {
+      "name": "2014_1035+1036-63_2014_TT-BCA-A81.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB13G1Pb6Jl-Jk8eFnRXG0XSVpLouFNDgFPr8P8rPZFAf3dgEPUsBmCSSufMEJ3eegYCklpn9oooMBkBk25RB0w~~&file_name=2014_1035%2b1036-63_2014_TT-BCA-A81.pdf",
+      "path": "raw/congbao/14916/2014_1035-1036-63_2014_TT-BCA-A81.pdf",
+      "sha256": "a78827d507426678d3d05109c79590aa184cff3eb24e92785df3a5024da0cfad",
+      "bytes": 295822,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

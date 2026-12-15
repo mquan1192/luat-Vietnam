@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30759",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-bxd-30759.htm",
+  "fetched_at": "2026-12-14T07:11:31.806048206Z",
+  "page_sha256": "f5edf069d547279b102ac61e6cd95948997cae40a7fca2032b31022e22e58ab1",
+  "attrs": {
+    "Công báo": "243 + 244",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "22/2019/TT-BXD",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/243-244-30755.htm",
+  "cong_bao_title": "Công báo số 243 + 244 ngày 2020-02-27",
+  "files": [
+    {
+      "name": "2020_243 + 244_22-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdsKmE213JWHMvSReYHitaWHF-R2E4caV4yE04RzsRlaGqntMkJSA5nah9V8nUgRuI-n92IvP3mKK8YRQLhIGZw~~&file_name=2020_243+%2b+244_22-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_243 + 244_22-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdsKmE213JWHMvSReYHitaXdFoil_OecUvVvTv0TmgKlenrKuVX1H22HQcJjZvbHm5tgiduTrwmRMReJRVwV1dQ~~&file_name=2020_243+%2b+244_22-2019-TT-BXD.doc",
+      "path": "raw/congbao/30759/2020_243---244_22-2019-TT-BXD.doc",
+      "sha256": "7ccd6408a0129a6c98dc7a01ad6a107148e523c43bdcfacd57d24688af4bd28a",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

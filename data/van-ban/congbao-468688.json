@@ -1175,5 +1175,23 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2015/QH13",
+      "id": "congbao-18437"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "213/2026/NĐ-CP",
+      "id": "congbao-469816"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

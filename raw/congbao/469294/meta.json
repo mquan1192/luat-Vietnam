@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469294",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2026-tt-btc-469294.htm",
+  "fetched_at": "2026-12-14T04:32:56.506242721Z",
+  "page_sha256": "31d6915da60840cef4448afa71718af1febe43ede21c875605ef5b8a5e945b1d",
+  "attrs": {
+    "Công báo": "230",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2026",
+    "Ngày hiệu lực": "31/03/2026",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "36/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn về việc quản lý, sử dụng chi phí và định mức cho hoạt động quy hoạch"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/230-47148.htm",
+  "cong_bao_title": "Công báo số 230 ngày 2026-04-19",
+  "files": [
+    {
+      "name": "2026_230_36/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwIX0UmOv6Ogy5ZPIbdyWrlykXedtJMyR7pdTtqKdy6DBlD588iBKLqZDGo4SAOPFa1gX0HefKRlqI5kJ5jPfBdg~~&file_name=2026_230_36%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/469294/2026_230_36-2026-TT-BTC.docx",
+      "sha256": "078e57d4be5f9f1aecb5732e9c506a15e4be052e52402776950b8724ed604172",
+      "bytes": 418173,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_230_36/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwIX0UmOv6Ogy5ZPIbdyWrl-wSHPqq7IbqdRCH5Ek0bXE9juWuG9oVvrSEVBUYBQ7eq1xLUjE0srQoyXzVRJgi-w~~&file_name=2026_230_36%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

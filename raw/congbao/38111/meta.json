@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2022-tt-bgtvt-38111.htm",
+  "fetched_at": "2026-12-14T06:05:21.667196384Z",
+  "page_sha256": "c11c7e2a5995c1d0dc808807ed098cfa1be0c1a8b9daf972d04cd2338b0786ca",
+  "attrs": {
+    "Công báo": "811 + 812",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "Nguyễn Duy Lâm",
+    "Số, ký hiệu": "26/2022/TT-BGTVT",
+    "Trích yếu": "quy định về ban hành văn bản quy phạm pháp luật của Bộ Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/811-812-38109.htm",
+  "cong_bao_title": "Công báo số 811 + 812 ngày 2022-11-07",
+  "files": [
+    {
+      "name": "2022_811 + 812_26-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREVt1qVQsIEvR_Yn-_K8zqbostB0dlOmquI18jSt1OWczpSjgi2w0hTZXl0JyaGyw_kAMIGxD3jhVvKixUWVWmw~~&file_name=2022_811+%2b+812_26-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_811 + 812_26-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREVt1qVQsIEvR_Yn-_K8zqdSn2zWDu88nHxAMVgD-H3oBK3chJzXvO2STByfTV-5uYUBGfWdZsXEUozlu-1Nejg~~&file_name=2022_811+%2b+812_26-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38111/2022_811---812_26-2022-TT-BGTVT.doc",
+      "sha256": "89f42dc6ae3b796e737e69cde9ee31744513cc05ed783907f0a26f5cd2460a18",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

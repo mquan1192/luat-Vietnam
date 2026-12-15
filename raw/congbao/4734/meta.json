@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4734",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2013-tt-btnmt-4734.htm",
+  "fetched_at": "2026-12-14T13:09:00.338617118Z",
+  "page_sha256": "b5b29a27b7d425cd4de07c58a3201eebb88d04155b4397f8d91960a072654108",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "15/02/2014",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "51/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật công tác điều tra lũ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-4729.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2014-02-14",
+  "files": [
+    {
+      "name": "2014_203 + 204-51_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuzPXu6q6Is6o843cBRGEJDwjkdGTJblNuxV34LeKOPxB3GTLR3fPFSHAV3NpFQz8lNCKvMuF35RYBosuYSQLcQ~~&file_name=2014_203+%2b+204-51_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/4734/2014_203---204-51_2013_TT-BTNMT.pdf",
+      "sha256": "3ff514732788fa7010130630b833c8af06e37a55661ffc9a52a5cd9abef514e3",
+      "bytes": 724900,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

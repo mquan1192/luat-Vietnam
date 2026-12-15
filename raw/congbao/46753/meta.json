@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46753",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2025-tt-nhnn-46753.htm",
+  "fetched_at": "2026-12-14T04:49:28.832620741Z",
+  "page_sha256": "bd4072021becd9cb9b3c12cd1079d963231c443b38a6bdc7184f305f315f3285",
+  "attrs": {
+    "Công báo": "1685 + 1686",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/10/2025",
+    "Ngày hiệu lực": "15/10/2025",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "35/2025/TT-NHNN",
+    "Trích yếu": "quy định về cho vay đặc biệt đối với tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1685-1686-46749.htm",
+  "cong_bao_title": "Công báo số 1685 + 1686 ngày 2025-12-15",
+  "files": [
+    {
+      "name": "2025_1685 + 1686_35-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAo3NfPGqaUeOdXeHZwfjoV44V-zwCHLRe9Sq2fwHpG63PHyWnh4jpFus21svfR2Gi7tHAF3wBAJULR4T5lYRaw~~&file_name=2025_1685+%2b+1686_35-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1685 + 1686_35-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAo3NfPGqaUeOdXeHZwfjobgMpm7IC0He5KbwfbKOdx2JmAP_vfa-t6ELADSNDs-UpjXmXJ3TKNCBwDo75ilfNQ~~&file_name=2025_1685+%2b+1686_35-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46753/2025_1685---1686_35-2025-TT-NHNN.doc",
+      "sha256": "b3c60d6e29b0dfc3bd0147cd58589a57a478dfa46a67e4243fec6957523e8e1d",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

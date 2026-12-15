@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11979",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2011-tt-ttcp-11979.htm",
+  "fetched_at": "2026-12-14T12:44:29.325212671Z",
+  "page_sha256": "cd92b288d95a17af06c0cefcc0562c516b8a6e2203b5973744b6d2c26b777bb6",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2011",
+    "Ngày hiệu lực": "01/10/2011",
+    "Người ký": "TRẦN VĂN TRUYỀN",
+    "Số, ký hiệu": "07/2011/TT-TTCP",
+    "Trích yếu": "hướng dẫn quy trình tiếp công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-11967.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2011-08-18",
+  "files": [
+    {
+      "name": "2011_457 + 458-07_2011_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKLQ_eq75hlCYCFrTwPS6iVzI5sCM4qBXQgT3SUyiXEFwD9Q5YpUQL127mLC3UtzVNKfeHPfaiKMOoLUzdUeOyA~~&file_name=2011_457+%2b+458-07_2011_TT-TTCP.pdf",
+      "path": "raw/congbao/11979/2011_457---458-07_2011_TT-TTCP.pdf",
+      "sha256": "466e01e2d14d45abf7581f5eef5a217279e65c9eab1b28ef851df2a09fcd483a",
+      "bytes": 371046,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

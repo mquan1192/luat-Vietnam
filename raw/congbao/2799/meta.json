@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2799",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-bgddt-2799.htm",
+  "fetched_at": "2026-12-14T11:33:47.282633322Z",
+  "page_sha256": "e4f5fd3ae8e96933643b6e3a2aed05e8690a0292d5fb87f9269b2aaeda20bc01",
+  "attrs": {
+    "Công báo": "137 + 138",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "01/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tuyển sinh đi học nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-2787.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2013-03-08",
+  "files": [
+    {
+      "name": "2013_137 + 138-01_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRckRBsj-BPuMQ3VTgMf0BF-RfxGiBbrRjThjS0lEclgkfYmcty_UYHiJUArv-m4Ohxl9chV4rvqGzzOSj5l_rVg~~&file_name=2013_137+%2b+138-01_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/2799/2013_137---138-01_2013_TT-BGDĐT.pdf",
+      "sha256": "8a8e85453505e97104b385db43884bdc0de06c47468aa1cd6e287dc049ca43fd",
+      "bytes": 323830,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

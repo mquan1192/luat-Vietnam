@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26711",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2018-tt-byt-26711.htm",
+  "fetched_at": "2026-12-14T08:04:35.760885224Z",
+  "page_sha256": "d43526ca24ae7c168fe9e53eb79090aef88311731744f2d9a2f027ec5fbf991f",
+  "attrs": {
+    "Công báo": "711 + 712",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "12/2018/TT-BYT",
+    "Trích yếu": "quy định về tiêu chuẩn sức khỏe của nhân viên đường sắt trực tiếp phục vụ chạy tàu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-26710.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2018-06-17",
+  "files": [
+    {
+      "name": "2018_711 + 712_12-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi9p3onzahq35_H7WI9fUf0baUNvLqJ_SX87q1diH2hZoQDzTkEbyYq7gY4EZlRXliIrUaYkAm9bSerwsavqELQ~~&file_name=2018_711+%2b+712_12-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_711 + 712_12-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi9p3onzahq35_H7WI9fUfx7BDz0lDMg0j9n1GtJmbQd7SeO-tGE47pbkzABzXC4nS5r3JsaqCeU4zfn-0FNMaQ~~&file_name=2018_711+%2b+712_12-2018-TT-BYT.doc",
+      "path": "raw/congbao/26711/2018_711---712_12-2018-TT-BYT.doc",
+      "sha256": "d51f4c539440bce67ab1e042acc9d564dd345fe941034a9f23b22058232ddeda",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4301",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2012-tt-bgtvt-4301.htm",
+  "fetched_at": "2026-12-14T08:40:57.881726551Z",
+  "page_sha256": "63cef922de81527072933ea8b6ea071f1694a5af8ebb0186e9f63375d24a9f1f",
+  "attrs": {
+    "Công báo": "347 + 348",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/03/2012",
+    "Ngày hiệu lực": "20/05/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "07/2012/TT-BGTVT",
+    "Trích yếu": "quy định về chức danh, nhiệm vụ theo chức danh của thuyền viên và đăng ký thuyền viên làm việc trên tàu biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/347-348-15724.htm",
+  "cong_bao_title": "Công báo số 347 + 348 ngày 2012-04-25",
+  "files": [
+    {
+      "name": "2012_347 + 348-07_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIrqIwyXXIBk18tjnBnI5jSYAucoQeZI3h04ace2-75RqLp2dpIFhT8_F-GC5XUfBPbkXJdFY4DBxDxA2RzVAwg~~&file_name=2012_347+%2b+348-07_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/4301/2012_347---348-07_2012_TT-BGTVT.pdf",
+      "sha256": "18ed179189fead7c717a7aa9053353cc1cd8f91949ffbd4f33355fa9486b9201",
+      "bytes": 652842,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "3534",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-bkhdt-3534.htm",
+  "fetched_at": "2026-12-14T13:07:12.719677345Z",
+  "page_sha256": "0b5a06c8d8bbbb570a2fe3c4c947627bc9a9cf3ffb7b4fe495fe0c6e1d754a9b",
+  "attrs": {
+    "Công báo": "149 + 150 , 151 + 152",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/01/2014",
+    "Ngày hiệu lực": "26/02/2014",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "01/2014/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 38/2013/NĐ-CP ngày 23 tháng 4 năm 2013 của Chính phủ về quản lý và sử dụng nguồn hỗ trợ phát triển chính thức (ODA) và nguồn vốn vay ưu đãi của các nhà tài trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/149-150-3527.htm",
+  "cong_bao_title": "Công báo số 149 + 150 ngày 2014-01-27",
+  "files": [
+    {
+      "name": "2014_149 + 150-01_2014_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkwNwIrcTZHIKGzLpWhAoCsLjrrE6Ds7YtrAhlESJaptzH_WDuqd9QX_q6c2htAgXojN8NRubWigaey66XeLFLg~~&file_name=2014_149+%2b+150-01_2014_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/3534/2014_149---150-01_2014_TT-BKHĐT.pdf",
+      "sha256": "0a1a187ac716c8eda3906611e715d6523f73ae628f5f0df3f7278a7042ede187",
+      "bytes": 1109963,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_151 + 152-01_2014_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYbIGhyYElJpynY3Bsl7YtgOSSBK2sv2yxfTRdFO2CpeopG-LuarJ7-UvFEKTqBaW5o349dv391TARZXTg13mBg~~&file_name=2014_151+%2b+152-01_2014_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/3534/2014_151---152-01_2014_TT-BKHĐT.pdf",
+      "sha256": "d70ba91b87d2f8cec2bb7bd4c9bb38886a3a7bbaf361fae94d3da9b625570f02",
+      "bytes": 752163,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

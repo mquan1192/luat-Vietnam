@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44570",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2025-tt-bct-44570.htm",
+  "fetched_at": "2026-12-14T05:07:34.563252347Z",
+  "page_sha256": "7de2224b3e49478c74c9c53a20e88460f5348d08dddfa4b2b14af157fcec85ef",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2025",
+    "Ngày hiệu lực": "01/02/2025",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "13/2025/TT-BCT",
+    "Trích yếu": "quy định xác định tiền điện thanh toán trong các trường hợp thiết bị đo đếm điện không chính xác, ngừng hoạt động hoặc bị mất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-44566.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2025-03-25",
+  "files": [
+    {
+      "name": "2025_599 + 600_13-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROSpwLxtyUyeLAOmpDrNlMzpQIv8WwcKayxgpWOyWKApDT4RhxafG8E-3PXZuSqDSllOpOdzx8jI2pWy_p41JYQ~~&file_name=2025_599+%2b+600_13-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_599 + 600_13-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROSpwLxtyUyeLAOmpDrNlMye1jluTRWKAjWxsJW_5o0Sz-cHYOnZOFzwplinJx8QvETZb1cK58NX751kr5ARutQ~~&file_name=2025_599+%2b+600_13-2025-TT-BCT.doc",
+      "path": "raw/congbao/44570/2025_599---600_13-2025-TT-BCT.doc",
+      "sha256": "4bc519157fde915f54628e7d4b72f61d6cb2715a367019cb1d6a6b204a6bb51b",
+      "bytes": 458752,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7365",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-btp-7365.htm",
+  "fetched_at": "2026-12-14T14:34:42.988905361Z",
+  "page_sha256": "186590a2d278178c12580e8652fad0a27cdc20c52d8c1fa7dd97c07b8b7e84e7",
+  "attrs": {
+    "Công báo": "79 + 80",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/01/2011",
+    "Ngày hiệu lực": "25/02/2011",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH",
+    "Số, ký hiệu": "01/2011/TT-BTP",
+    "Trích yếu": "quy định mẫu, nguyên tắc cấp phát, sử dụng Thẻ Chấp hành viên, Thẻ Thẩm tra viên thi hành án và trang phục, phù hiệu, cấp hiệu công chức trong hệ thống thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-7360.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2011-01-31",
+  "files": [
+    {
+      "name": "2011_79 + 80-01_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiI_yAYOpeSPALRe1a3AG_MKH_izmtkME2ntqGG7A1_YYXKqfVPoxNhtESZHqCSGB&file_name=2011_79+%2b+80-01_2011_TT-BTP.pdf",
+      "path": "raw/congbao/7365/2011_79---80-01_2011_TT-BTP.pdf",
+      "sha256": "004a8e88268cf8e899fce4b57f310e1808378964c470bc14dac284be1cee5992",
+      "bytes": 2839699,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

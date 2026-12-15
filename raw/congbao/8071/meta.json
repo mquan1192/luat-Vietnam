@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8071",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2013-tt-nhnn-8071.htm",
+  "fetched_at": "2026-12-14T13:19:46.364699439Z",
+  "page_sha256": "8f4053c4aaf7a2e19a044e7e1b8ef0566db58502695ff4ca238f43cde3176dff",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2013",
+    "Ngày hiệu lực": "23/10/2013",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "21/2013/TT-NHNN",
+    "Trích yếu": "quy định về mạng lưới hoạt động của ngân hàng thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-8063.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2013-09-24",
+  "files": [
+    {
+      "name": "2013_583 + 584-21_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvw_WZk7WLfehkGFB_luNLtidyhLd7jf83SKnBzUbW5H2u0kI5v52_aubuvcAT5la&file_name=2013_583+%2b+584-21_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/8071/2013_583---584-21_2013_TT-NHNN.pdf",
+      "sha256": "74b97d7586efaeb882909d987909569c5278e14045924620c4aa71061b0228f7",
+      "bytes": 654628,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

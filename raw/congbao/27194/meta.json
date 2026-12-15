@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27194",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2018-tt-bgtvt-27194.htm",
+  "fetched_at": "2026-12-14T07:59:15.898049783Z",
+  "page_sha256": "85181a1e84e5870d594e827f08eda11736c520acf1d08934933ae50990f2eae8",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2018",
+    "Ngày hiệu lực": "15/09/2018",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "41/2018/TT-BGTVT",
+    "Trích yếu": "quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-27192.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2018-09-04",
+  "files": [
+    {
+      "name": "2018_899 + 900_41-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3QOMxuf1mOYFBj4qEOxAb4gHB6vyh027s3rA0V0bMWuKiKL9QKXPnkh5N0AZCU8KhVvMXrMNElbAo-YRt98yZg~~&file_name=2018_899+%2b+900_41-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_899 + 900_41-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3QOMxuf1mOYFBj4qEOxAb57jNXvo2CRK1bA28SUb00uLroMPOA6LuL6ad1K27IOyEpw76YQEz7_FYqvX7c3DCw~~&file_name=2018_899+%2b+900_41-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/27194/2018_899---900_41-2018-TT-BGTVT.doc",
+      "sha256": "f25d75dcf97f532c7bc658516f267a92a7058aeb863dddb1e1bcbe0a44e7e714",
+      "bytes": 1041920,
+      "content_type": "application/msword"
+    }
+  ]
+}

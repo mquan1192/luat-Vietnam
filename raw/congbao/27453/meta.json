@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27453",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-148-2018-tt-bqp-27453.htm",
+  "fetched_at": "2026-12-14T07:52:18.370857070Z",
+  "page_sha256": "99a37e1ff2945d7b643c9e197934267ce15c3161fd4306e101cb6cdb187165c6",
+  "attrs": {
+    "Công báo": "1005 + 1006",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2018",
+    "Ngày hiệu lực": "20/11/2018",
+    "Người ký": "THƯỢNG TƯỚNG PHAN VĂN GIANG",
+    "Số, ký hiệu": "148/2018/TT-BQP",
+    "Trích yếu": "quy định tuyển chọn và gọi công dân nhập ngũ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1005-1006-27450.htm",
+  "cong_bao_title": "Công báo số 1005 + 1006 ngày 2018-10-24",
+  "files": [
+    {
+      "name": "2018_1005 + 1006_148-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgvrdD-uqpvhysbK09rJvzhIherBpSweTLYW8q08ByL5sxOYYFn5rZHENsxpS2t3TYm1n_ZhS4AJaxNFmJNt7Lg~~&file_name=2018_1005+%2b+1006_148-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_1005 + 1006_148-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgvrdD-uqpvhysbK09rJvzvpi7_mppocqKPicfdTqG10wmtKvG15K673IcMU_8XTn-T3gdXX5lEJ1UHlOXxMiwA~~&file_name=2018_1005+%2b+1006_148-2018-TT-BQP.doc",
+      "path": "raw/congbao/27453/2018_1005---1006_148-2018-TT-BQP.doc",
+      "sha256": "b235169f2d3d9805348c9bb62f41fa68df3f823b9d47dd0388d44b1bf8daf210",
+      "bytes": 15990784,
+      "content_type": "application/msword"
+    }
+  ]
+}

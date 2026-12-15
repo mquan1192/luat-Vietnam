@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-03-26
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-51-vbhn-vpqh-44641.htm
 fetched_at: 2026-12-13T05:47:46.755761095+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp", "Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 51/VBHN-VPQH: hợp nhất Nghị quyết phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về cục, vụ và tương đương, cơ quan báo chí của Tòa án nhân dân tối cao.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:47:46.755761095+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Nghị quyết phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về cục, vụ và tương đương, cơ quan báo chí của Tòa án nhân dân tối cao. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

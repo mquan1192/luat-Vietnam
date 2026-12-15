@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46408",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2025-tt-bxd-46408.htm",
+  "fetched_at": "2026-12-14T04:49:24.688499198Z",
+  "page_sha256": "296d901ab294108dcf8bc8c9ca65fa902b251d579f4b27cf2b76951029c981df",
+  "attrs": {
+    "Công báo": "1509 + 1510 , 1511 + 1512",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2025",
+    "Ngày hiệu lực": "01/12/2025",
+    "Người ký": "Phan Văn Giang - Nguyễn Xuân Sang",
+    "Số, ký hiệu": "28/2025/TT-BXD",
+    "Trích yếu": "quy định Đặc điểm kinh tế -kỹ thuật dịch vụ đăng kiểm tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1509-1510-46406.htm",
+  "cong_bao_title": "Công báo số 1509 + 1510 ngày 2025-10-28",
+  "files": [
+    {
+      "name": "2025_1509 + 1510_28-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1kxD0se44xOAS2rXxqmhdEVTHef5Htbt8RAysvuB1lW6InUjec-6iGWrCaEO8eVWIpe-gh-Y3RhIEAtm-Cw5HQ~~&file_name=2025_1509+%2b+1510_28-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_1509 + 1510_28-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1kxD0se44xOAS2rXxqmhdE_McNa6dwXrEcwHXLQrgMTaYOh_8urL7nRmd96RIFhdV6MT7rYtGdD0FHY2bOpy8g~~&file_name=2025_1509+%2b+1510_28-2025-TT-BXD.doc",
+      "path": "raw/congbao/46408/2025_1509---1510_28-2025-TT-BXD.doc",
+      "sha256": "c5d5e363373100c662de0544df4e70f27203acc40edb89a2e0579510e20dd827",
+      "bytes": 937984,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1511 + 1512_28-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1kxD0se44xOAS2rXxqmhdBvmI9QcBUhKvB37siCFou9T0Dgwa4v7ROS_Dq2S4C95AWpxFZFtNS-LhUkLn039tQ~~&file_name=2025_1511+%2b+1512_28-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_1511 + 1512_28-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1kxD0se44xOAS2rXxqmhdH8f_OF9UyoR9VV3ug55Z9RX8yM0SDB3cmM5H7hVm5ZTFVtp6j3huLFtGpqROBDKyw~~&file_name=2025_1511+%2b+1512_28-2025-TT-BXD.doc",
+      "path": "raw/congbao/46408/2025_1511---1512_28-2025-TT-BXD.doc",
+      "sha256": "ececdd7bf7734e6cf5ad8744748f8238fbdf023134182398da2fe3aa09c541a0",
+      "bytes": 1474048,
+      "content_type": "application/msword"
+    }
+  ]
+}

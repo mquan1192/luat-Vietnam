@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31477",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2020-tt-btc-31477.htm",
+  "fetched_at": "2026-12-14T07:06:59.110641828Z",
+  "page_sha256": "f0d31e6042be81e997252ce9b65a09e50420782cafdf81fc9acbe8c73bd6412f",
+  "attrs": {
+    "Công báo": "641 + 642",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2020",
+    "Ngày hiệu lực": "06/07/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "42/2020/TT-BTC",
+    "Trích yếu": "quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09/4/2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/641-642-31475.htm",
+  "cong_bao_title": "Công báo số 641 + 642 ngày 2020-06-15",
+  "files": [
+    {
+      "name": "2020_641 + 642_42-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBYBaHNs_nW96xX4KIyBDd-ne5TpZ8SyUwPXJcv3alB29RsuAZkYvvhKp7IrSdWNtjqL7-JHzBvJmdPGOEkZ2Ag~~&file_name=2020_641+%2b+642_42-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_641 + 642_42-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBYBaHNs_nW96xX4KIyBDd44-jKh1GOiN8PgLC7kL7aTJRpWUF6WwkUupDWCLXYkCIuYAjuKQAZHWGsO9MJIKXA~~&file_name=2020_641+%2b+642_42-2020-TT-BTC.doc",
+      "path": "raw/congbao/31477/2020_641---642_42-2020-TT-BTC.doc",
+      "sha256": "efb3847a715b42f05c6015ba1670e0e01a0fb8b4dc96ab973753d8fb112de88c",
+      "bytes": 1359872,
+      "content_type": "application/msword"
+    }
+  ]
+}

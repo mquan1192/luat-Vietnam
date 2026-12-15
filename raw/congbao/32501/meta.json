@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32501",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-89-2020-tt-btc-32501.htm",
+  "fetched_at": "2026-12-14T06:56:50.590994708Z",
+  "page_sha256": "6e6cdc3f1fa2d3383a3a6f4b15c6cfb49f76eb9b9ae4492efc184bf00fd72a29",
+  "attrs": {
+    "Công báo": "1111 + 1112",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2020",
+    "Ngày hiệu lực": "26/12/2020",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "89/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 50/2017/TT-BTC ngày 15 tháng 5 năm 2017 của Bộ Tài chính hướng dẫn thi hành Nghị định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1111-1112-32498.htm",
+  "cong_bao_title": "Công báo số 1111 + 1112 ngày 2020-11-30",
+  "files": [
+    {
+      "name": "2020_1111 + 1112_89-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVnx855DHcGNcSQxJpFT9nk9hkYrZ5lTlidR2CpkpBBjN1CMOh4dSFWPGmMm1KBvMoTMWgZFaL8aO0O_JCdWZ7Q~~&file_name=2020_1111+%2b+1112_89-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1111 + 1112_89-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVnx855DHcGNcSQxJpFT9nkiEAPYx81fTe4_gfjDaqRu4cZ3e7yuKRwga8tm0ZVNj7b3BU3AyGzn2Cig1bdF9Pg~~&file_name=2020_1111+%2b+1112_89-2020-TT-BTC.doc",
+      "path": "raw/congbao/32501/2020_1111---1112_89-2020-TT-BTC.doc",
+      "sha256": "1e77c9ba1f7a9c394594872d6ec737b1223d9c1f1fb134147cd5369f66bef77b",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

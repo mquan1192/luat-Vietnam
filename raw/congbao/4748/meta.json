@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4748",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2013-tt-btc-4748.htm",
+  "fetched_at": "2026-12-14T13:28:35.920758612Z",
+  "page_sha256": "de4d368eb0e7e346e6ebf2911ec274e0b17625d1a4a92bb079b873ca09ecef62",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/04/2013",
+    "Ngày hiệu lực": "26/04/2013",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "50/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn hỗ trợ lãi suất tiền vay ngân hàng để mua tạm trữ thóc, gạo vụ Đông Xuân năm 2012 -2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-4738.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2013-05-18",
+  "files": [
+    {
+      "name": "2013_275 + 276-50_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYtowijWxoQghHzIq5uRYL3rETZ40a7kioimroIM7yGMBPED3WHaiNQiFiQ4kQW9o&file_name=2013_275+%2b+276-50_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4748/2013_275---276-50_2013_TT-BTC.pdf",
+      "sha256": "8abdc67b1b6e2725ae4e9e4c40a86ff6a84b8a0c077850695a08ea1ce5db880b",
+      "bytes": 359526,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

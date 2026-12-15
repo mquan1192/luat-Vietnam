@@ -4548,5 +4548,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "05/L/CTN",
+      "id": "vanban-1768"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "20/2000/QH10",
+      "id": "vanban-8076"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2015/QH13",
+      "id": "congbao-18457"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

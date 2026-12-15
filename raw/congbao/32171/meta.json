@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32171",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2020-tt-bgddt-32171.htm",
+  "fetched_at": "2026-12-14T07:00:52.280354924Z",
+  "page_sha256": "130e0dda1f5ce32b6f48fb4ca0c03977e7ce7507802d5e1dbc51c36079e553b5",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2020",
+    "Ngày hiệu lực": "01/11/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "33/2020/TT-BGDĐT",
+    "Trích yếu": "quy định việc thẩm định tài liệu giáo dục địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-32170.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2020-10-11",
+  "files": [
+    {
+      "name": "2020_943 + 944_33-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtioX00TBK4Jb03R6nSyeqbqknqST3DNut3i9-mmE8PF17uOBaFIkViIdRrBFkZXEn3QV8T6YewX0xy_59yl61Q~~&file_name=2020_943+%2b+944_33-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_943 + 944_33-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtioX00TBK4Jb03R6nSyeqSbvnp0yeirDNhWyb8Howo_fMAeUqaNxL7JEBOxSZ7bu3skbOq0JPeNm8U2242vfGw~~&file_name=2020_943+%2b+944_33-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32171/2020_943---944_33-2020-TT-BGDĐT.doc",
+      "sha256": "c9a9db86fe43a9a01952d9b28d6093c396d3aa8123cc9db267ea9f2081955b03",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

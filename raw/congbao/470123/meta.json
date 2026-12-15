@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470123",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-101-2026-tt-btc-470123.htm",
+  "fetched_at": "2026-12-14T04:20:22.718027337Z",
+  "page_sha256": "624db6602bf887a541708be328f54684b3c9b99c802f57758e4fafc897421b2d",
+  "attrs": {
+    "Công báo": "451",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "101/2026/TT-BTC",
+    "Trích yếu": "Quy định về tổ chức bồi dưỡng và cấp Chứng chỉ bồi dưỡng kế toán trưởng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-47380.htm",
+  "cong_bao_title": "Công báo số 451 ngày 2026-07-30",
+  "files": [
+    {
+      "name": "2026_451_101/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdAznpg9ghX-ZJMXB8hKtZ0gFzQsvwp4x2pvG2MAonXreuzPk-yhKmGenNyCYCUbviMo-CW4zUZypvz9xOJdFLg~~&file_name=2026_451_101%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/470123/2026_451_101-2026-TT-BTC.docx",
+      "sha256": "a4309468330b210d0d13a2f4684efeacf3d4e1249f6cb3cc087259c327b2c865",
+      "bytes": 120768,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_451_101/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdAznpg9ghX-ZJMXB8hKtZ0gVjfxfAl2saqMa7gi3yG5WU3a34WN7k1zHD5L6NRtrd-VmkG-X47LWp6o2R8LWxw~~&file_name=2026_451_101%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

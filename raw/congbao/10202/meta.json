@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10202",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2014-tt-btttt-10202.htm",
+  "fetched_at": "2026-12-14T12:59:29.627160144Z",
+  "page_sha256": "8d5ba8ab3622b03e34ca384fae8895cfe877c452e38605d4231ce53681148761",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2014",
+    "Ngày hiệu lực": "30/10/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "06/2014/TT-BTTTT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-10198.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2014-05-27",
+  "files": [
+    {
+      "name": "2014_531 + 532-06_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyqfFQ9LV7inSnUbORJNRhB0wVbR00zR2prQPXP6T-72sDNoL0ynPdM8P8aw0FSk6A6hjN9Aq9s0VtpGBZQn-sA~~&file_name=2014_531+%2b+532-06_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/10202/2014_531---532-06_2014_TT-BTTTT.pdf",
+      "sha256": "f5c6bb4c1817ee77840a6098b2607bbe9dc3d30a1e7f5fa89b03059552a9647a",
+      "bytes": 827331,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

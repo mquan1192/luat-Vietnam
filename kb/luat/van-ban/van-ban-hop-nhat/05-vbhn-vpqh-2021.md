@@ -7,6 +7,8 @@ ngay_ban_hanh: 2021-12-03
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-37562.htm
 fetched_at: 2026-12-13T05:56:46.445322087+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp", "Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 05/VBHN-VPQH: hợp nhất Bộ luật Tố tụng hình sự.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:56:46.445322087+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | không nêu |
 | Trích yếu | hợp nhất Bộ luật Tố tụng hình sự. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

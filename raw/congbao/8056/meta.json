@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8056",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2014-tt-byt-8056.htm",
+  "fetched_at": "2026-12-14T13:04:05.001218960Z",
+  "page_sha256": "59f64cd07c0f2412317811d9215794fe89f66b6f7f7989018dee50be09b6a32b",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2014",
+    "Ngày hiệu lực": "01/05/2014",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "07/2014/TT-BYT",
+    "Trích yếu": "quy định về Quy tắc ứng xử của công chức, viên chức, người lao động làm việc tại các cơ sở y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-8046.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2014-03-28",
+  "files": [
+    {
+      "name": "2014_403 + 404-07_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR56hAjVsTdE4MKYBzAxPJHRGrrFirhNo8qmkroRolper0GvVQbgJey6tkT84Y9Ng5&file_name=2014_403+%2b+404-07_2014_TT-BYT.pdf",
+      "path": "raw/congbao/8056/2014_403---404-07_2014_TT-BYT.pdf",
+      "sha256": "ca7b1078a9c6cb83bb17f5ffe8077659c6df12a531d0a595460c0ad01afa5c38",
+      "bytes": 337209,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

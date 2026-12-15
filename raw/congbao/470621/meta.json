@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470621",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-61-2026-tt-bct-470621.htm",
+  "fetched_at": "2026-12-14T04:14:22.232375354Z",
+  "page_sha256": "3718f6bb64cfde81628efd0abd80a7ac90c052d1cb566019ab6798bc99d3bed6",
+  "attrs": {
+    "Công báo": "547",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "61/2026/TT-BCT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về trụ sạc, trạm sạc xe điện"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-47535.htm",
+  "cong_bao_title": "Công báo số 547 ngày 2026-10-14",
+  "files": [
+    {
+      "name": "2026_547_61/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwtwiBjje--UWk85UzLUZj1K_-0WLskwshfdlkVKH0ZO2vxRhmtBQpLnb107Chy5pHoigYJwmXKPdeVSZaWsBWFw~~&file_name=2026_547_61%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/470621/2026_547_61-2026-TT-BCT.docx",
+      "sha256": "229f939400a0882d16a2ae52a0bb7e275bc4357038a0e6e0b5d6401831831bd2",
+      "bytes": 137357,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_547_61/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwtwiBjje--UWk85UzLUZj1DOAs3Wg70eW8Rjb7KZP6WhCYXAgrk1oMY6fEM-FdlAni_ZXJtY1Hyrh05t-DgWi0A~~&file_name=2026_547_61%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

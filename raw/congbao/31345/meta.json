@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31345",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2020-tt-bgtvt-31345.htm",
+  "fetched_at": "2026-12-14T07:07:31.518790462Z",
+  "page_sha256": "9b9321641a0c136d99d029ebbf057aaa002fb44f3760cc5ee548db23b9571fde",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/05/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN NHẬT",
+    "Số, ký hiệu": "10/2020/TT-BGTVT",
+    "Trích yếu": "quy định việc đặt hàng, đấu thầu cung cấp dịch vụ sự nghiệp công quản lý, bảo trì đường thủy nội địa quốc gia sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-31342.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2020-05-22",
+  "files": [
+    {
+      "name": "2020_591 + 592_10-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREyuBBKB5tCK90MoolsbhB0e8sxNdZcaTOLfvmp0NUEFHX6oiwD6908yCz2sYIwDmpLcGXqjfZxdhCNbreof4Zg~~&file_name=2020_591+%2b+592_10-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_591 + 592_10-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREyuBBKB5tCK90MoolsbhB_6StDC4QiAhY4jwltNmBJduftzpRjIQMQwpNG6tuMEgFmykUjcnoK1ffEnMV0dmDw~~&file_name=2020_591+%2b+592_10-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/31345/2020_591---592_10-2020-TT-BGTVT.doc",
+      "sha256": "e9c2f908a01002a6b28e881748d255dbdcaf46e7a2f6b8e947f9fbdb973b68d0",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

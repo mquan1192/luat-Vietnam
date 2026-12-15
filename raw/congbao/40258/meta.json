@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40258",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2023-tt-bgtvt-40258.htm",
+  "fetched_at": "2026-12-14T05:47:39.601515183Z",
+  "page_sha256": "0dfd7f109fd64dc290d59af25ab493786f17e24bad18238bbd1b3a86a0146ff2",
+  "attrs": {
+    "Công báo": "1075 + 1076",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2023",
+    "Ngày hiệu lực": "29/09/2023",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "27/2023/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực đăng kiểm phương tiện thủy nội địa và tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1075-1076-40255.htm",
+  "cong_bao_title": "Công báo số 1075 + 1076 ngày 2023-10-29",
+  "files": [
+    {
+      "name": "2023_1075 + 1076_27-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCCS2vYUORdQI2X1mu-v4LDnl7r0LJ6nznRfurp6oXaBIZ8dVkHf83TKTS8EQbjhgwU8jeVczWZyOwBzpr1VgrQ~~&file_name=2023_1075+%2b+1076_27-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_1075 + 1076_27-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCCS2vYUORdQI2X1mu-v4LHsqQtXLe4iQvBAghgft9S_90MHJuSl2a21s5PQBpjIzdEgEzmmtLeIxkWRCyCf0HA~~&file_name=2023_1075+%2b+1076_27-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/40258/2023_1075---1076_27-2023-TT-BGTVT.doc",
+      "sha256": "160b7c033113848f7adca0a2444a45703e7780a3d794d611a8e4e9d99df1de32",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

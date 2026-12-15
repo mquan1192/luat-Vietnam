@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38503",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2022-tt-bgtvt-38503.htm",
+  "fetched_at": "2026-12-14T05:59:36.239531540Z",
+  "page_sha256": "43fc7d9110d3ecc4081889d4619b96bbf2608cddc58eb71d105fe7498f1f0976",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "39/2022/TT-BGTVT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương viên chức chuyên ngành cảng vụ đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-38502.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2023-01-20",
+  "files": [
+    {
+      "name": "2023_41 + 42_39-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq2_7knHr22LXcFhA4sgDAEIAqG7JbUuoYLiQL4pNEA-fyLQ-SkkeKYBi7dZxZeeHzPA0DMhWP0VYCaJlRlKEWA~~&file_name=2023_41+%2b+42_39-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_41 + 42_39-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq2_7knHr22LXcFhA4sgDALxka8MmF5R1TNOxEwT2vL39PcTARFb9eJ4TB93UT7b0BnLfZ8i69EWgvYZFP8TtcQ~~&file_name=2023_41+%2b+42_39-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38503/2023_41---42_39-2022-TT-BGTVT.doc",
+      "sha256": "8406a35d4f99ae657b1d070611a238d1333a6574572cb2bd9382b2b968a5733f",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1375",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2011-tt-btc-1375.htm",
+  "fetched_at": "2026-12-14T13:22:23.799482910Z",
+  "page_sha256": "7eab54cc1857d77624fd4829e84e11c55945c2631bbe269dcd9075f43a6151ef",
+  "attrs": {
+    "Công báo": "259 + 260",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/04/2011",
+    "Ngày hiệu lực": "05/06/2011",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "50/2011/TT-BTC",
+    "Trích yếu": "quy định về chế độ và biểu mẫu báo cáo tình hình thực hiện vốn đầu tư xây dựng cơ bản thuộc nguồn vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/259-260-9975.htm",
+  "cong_bao_title": "Công báo số 259 + 260 ngày 2011-05-12",
+  "files": [
+    {
+      "name": "2011_259 + 260-50_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRglYD1tXxOYWR4T2uyIOWIjhBWk8R9PYNiGze8QZbCNCfe4WIfzxrWMthP1k-H2Pm&file_name=2011_259+%2b+260-50_2011_TT-BTC.pdf",
+      "path": "raw/congbao/1375/2011_259---260-50_2011_TT-BTC.pdf",
+      "sha256": "124ed69d96c4fbddc23cad6863b154a2b73991cb597efe4a6d0839975a631e23",
+      "bytes": 665069,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

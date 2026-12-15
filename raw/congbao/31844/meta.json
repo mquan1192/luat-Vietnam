@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31844",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-bxd-31844.htm",
+  "fetched_at": "2026-12-14T07:02:59.488139618Z",
+  "page_sha256": "78d679fcb230ac9dc094a56fa11b3b83816443002f6c4e0a8daa310864b90e32",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2020",
+    "Ngày hiệu lực": "15/09/2020",
+    "Người ký": "NGUYỄN ĐÌNH TOÀN",
+    "Số, ký hiệu": "03/2020/TT-BXD",
+    "Trích yếu": "quy định về hồ sơ thiết kế kiến trúc và mẫu chứng chỉ hành nghề kiến trúc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-31840.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2020-08-17",
+  "files": [
+    {
+      "name": "2020_831 + 832_03-2020-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnw5_yDK7HrdzetwKog0X-bzxlxrUNklTUBQ7PlF2sJ4nKSec8xSca74sYsLyhSf6jue1kAlwH0wYuYgDxEYVZg~~&file_name=2020_831+%2b+832_03-2020-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_831 + 832_03-2020-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnw5_yDK7HrdzetwKog0X-aD1_atiTTrxYioSk7yXyqXjesbma2aC1sGRXeJQdUm9kby6sT9e86OIi85BEOWY8g~~&file_name=2020_831+%2b+832_03-2020-TT-BXD.doc",
+      "path": "raw/congbao/31844/2020_831---832_03-2020-TT-BXD.doc",
+      "sha256": "985ae3b558ba96c0baf8b1ec11b6cacf582d7f7d326c57a3357e3cebb5f6b5dd",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

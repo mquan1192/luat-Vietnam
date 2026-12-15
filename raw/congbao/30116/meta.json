@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30116",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2019-tt-bnnptnt-30116.htm",
+  "fetched_at": "2026-12-14T07:21:28.960330523Z",
+  "page_sha256": "33846a3680b3c1e747e72fbe0125d8e7e47ef027c9480242f4d14016a5383577",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "18/2019/TT-BNNPTNT",
+    "Trích yếu": "quy định việc cung cấp thông tin, cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về trồng trọt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-30113.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2019-12-14",
+  "files": [
+    {
+      "name": "2019_949 + 950_18-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGifS3OQI0x_UsKGg_HQONMVS-KotGcVWUOA-7sGQsJUWY7Ms7_o5iW_xF76bB21OQYyn_fbXTlDIHk951Ch9SA~~&file_name=2019_949+%2b+950_18-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_949 + 950_18-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGifS3OQI0x_UsKGg_HQONIH1N2bDWZ2jYEFSTI9E-9U53k-oNie6yRdjafQRXqcRcClJFfYpTwecqHsoC6ug2Q~~&file_name=2019_949+%2b+950_18-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30116/2019_949---950_18-2019-TT-BNNPTNT.doc",
+      "sha256": "d12a0c7d9fa262c1968782730b427659b6db573a237e1957f0d32b2289a9229e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

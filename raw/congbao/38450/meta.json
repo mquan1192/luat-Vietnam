@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38450",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2022-tt-bnnptnt-38450.htm",
+  "fetched_at": "2026-12-14T06:00:23.627629171Z",
+  "page_sha256": "7beafceff21b7f08d205910bbf1f24835d5718e86b721b9adb932994754ed9e4",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "22/2022/TT-BNNPTNT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật lập quy hoạch phòng, chống lũ của tuyến sông có đê và quy hoạch đê điều."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-38447.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2023-01-14",
+  "files": [
+    {
+      "name": "2023_15 + 16_22-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1GB71AK9HklNhBnD7CT0YlIWKwy6Fy0ytn2z88E-8t3S4rvIl3PUhhc4K1ohzTfbfYSVSAXFXbjyjW6e5eJ4cg~~&file_name=2023_15+%2b+16_22-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2023_15 + 16_22-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1GB71AK9HklNhBnD7CT0YqsMCkAPc8cWIBDyWgi2oluriHukPyTIf8s5VOzU32I46FUZmu0QzllZP7yFwWjE8g~~&file_name=2023_15+%2b+16_22-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/38450/2023_15---16_22-2022-TT-BNNPTNT.doc",
+      "sha256": "d0cb37194e037e3f9672cf546bd564ffdabb7374bc908e029f23bbd3fb64178c",
+      "bytes": 1458176,
+      "content_type": "application/msword"
+    }
+  ]
+}

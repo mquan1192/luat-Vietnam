@@ -98,5 +98,37 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [Phạm Gia Túc |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "109/2025/NĐ-CP",
+      "id": "congbao-44903"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "193/2025/NĐ-CP",
+      "id": "congbao-45461"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "33/2025/NĐ-CP",
+      "id": "congbao-44504"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "35/2026/NĐ-CP",
+      "id": "congbao-468845"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "354/2026/NĐ-CP",
+      "id": "congbao-470463"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

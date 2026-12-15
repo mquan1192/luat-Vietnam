@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23985",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2017-tt-btc-23985.htm",
+  "fetched_at": "2026-12-14T09:03:25.826075594Z",
+  "page_sha256": "7543f832057089354b287bc7f8b3568417bfd67da3d5cd5e0df760c3e30ed585",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/04/2017",
+    "Ngày hiệu lực": "10/06/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "35/2017/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định phương án cải tạo, phục hồi môi trường; phương án cải tạo, phục hồi môi trường bổ sung do cơ quan trung ương thực hiện thẩm định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-23979.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2017-06-18",
+  "files": [
+    {
+      "name": "2017_449 + 450_35-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-_949xeIDJtPKGesqROBAsz2rbHOQKSc3UFcQEfXeTPMUOql7UW7CB4-_-z469vjygJBtRJYe6x9Qlzo8rr7Uw~~&file_name=2017_449+%2b+450_35-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_449 + 450_35-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-_949xeIDJtPKGesqROBAjxwoY4shyqpzrp68o03R59Ry3yZHjYmYy59fdfhRVj3E52NUJS4e-fwizv8dFsMzA~~&file_name=2017_449+%2b+450_35-2017-TT-BTC.doc",
+      "path": "raw/congbao/23985/2017_449---450_35-2017-TT-BTC.doc",
+      "sha256": "3bdba1b7d39dcb8d12c0fe6192c741cb44a233001a0625c18b0f136fb054fa81",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

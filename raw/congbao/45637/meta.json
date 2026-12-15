@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45637",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2025-tt-bnnmt-45637.htm",
+  "fetched_at": "2026-12-14T04:55:40.328084899Z",
+  "page_sha256": "ad9ecc683ec5d5a817c03d712faaac0f7c41094094e0fbda78eeedcf13967b84",
+  "attrs": {
+    "Công báo": "1003 + 1004 , 1005 + 1006",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/07/2025",
+    "Ngày hiệu lực": "02/07/2025",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "39/2025/TT-BNNMT",
+    "Trích yếu": "quy định về nội dung đề án đóng cửa mỏ khoáng sản, phương án đóng cửa mỏ khoáng sản và mẫu văn bản trong hồ sơ đóng cửa mỏ khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1003-1004-45633.htm",
+  "cong_bao_title": "Công báo số 1003 + 1004 ngày 2025-07-29",
+  "files": [
+    {
+      "name": "2025_1003 + 1004_39-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoCetM-amaDHb6PCL_C0ROZK5hVG6jTfEhiXe9CkDgu1sj-nc8BYJZ3XLcz1xyj1qaUKU-1QnISTy-qZCIXChSA~~&file_name=2025_1003+%2b+1004_39-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1003 + 1004_39-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoCetM-amaDHb6PCL_C0ROXjl_KbpYE6xRFjXHqJYzZCj5HnA37xCUM5nP3-MnCVs7FOnBmySjM_JL5vFYbsnnw~~&file_name=2025_1003+%2b+1004_39-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45637/2025_1003---1004_39-2025-TT-BNNMT.doc",
+      "sha256": "10e66f34da51b391a95e709ec32b075bfb73417a1e9b6dfbed6db3e6d48b8b62",
+      "bytes": 527872,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1005 + 1006_39-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoCetM-amaDHb6PCL_C0ROcRlvYagFlNSkVCz5s94aBid2EnwQvMuqIZ7xFZYyhoZ5pu6Fi4FtzvsvqtSjCV1ag~~&file_name=2025_1005+%2b+1006_39-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1005 + 1006_39-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoCetM-amaDHb6PCL_C0ROTuNUtxVPaX6GELXbUddjGQ018Tc23Iy-PENCt_m-3_h6ILZWf2cAbDT-PH2Tg40TA~~&file_name=2025_1005+%2b+1006_39-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45637/2025_1005---1006_39-2025-TT-BNNMT.doc",
+      "sha256": "f92c445cdd0a70b5c99f98e1f017786e96f104e92b056b1ef609d1fe6e1f7fce",
+      "bytes": 1073664,
+      "content_type": "application/msword"
+    }
+  ]
+}

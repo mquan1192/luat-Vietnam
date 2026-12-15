@@ -322,5 +322,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "11/2010/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "01/2024/NĐ-CP",
+      "id": "congbao-40891"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "125/2018/NĐ-CP",
+      "id": "congbao-27336"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

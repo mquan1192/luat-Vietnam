@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28348",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2018-tt-bxd-28348.htm",
+  "fetched_at": "2026-12-14T07:38:51.643118617Z",
+  "page_sha256": "f83887436da4f361293c78767f6cb31875721e275df260721bf0edec8be9559a",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "15/03/2019",
+    "Người ký": "NGUYỄN ĐÌNH TOÀN",
+    "Số, ký hiệu": "14/2018/TT-BXD",
+    "Trích yếu": "hướng dẫn phương pháp định giá dịch vụ nghĩa trang và dịch vụ hỏa táng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-28345.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2019-02-13",
+  "files": [
+    {
+      "name": "2019_177 + 178_14-2018-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnK0Bi810MwribdQZbgRjNQTSDLLbvinTrqQTaTEcARpIugxr1cUHnu4tUVgSsAdU-hYXjYpGmMHxOZOan3ozSg~~&file_name=2019_177+%2b+178_14-2018-TT-BXD.pdf"
+    },
+    {
+      "name": "2019_177 + 178_14-2018-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnK0Bi810MwribdQZbgRjNXiIO1kgsuqLZAmzyE4CCb_Qcxb3DnPb-DEkHpxjW-V1JToIPVZFDC3JDscfyh_VNg~~&file_name=2019_177+%2b+178_14-2018-TT-BXD.doc",
+      "path": "raw/congbao/28348/2019_177---178_14-2018-TT-BXD.doc",
+      "sha256": "e3b797d32664258a243f3922d2740e55dc845298751147692a8db2baf067b10d",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

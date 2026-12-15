@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "25399",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2017-tt-bgtvt-25399.htm",
+  "fetched_at": "2026-12-14T08:25:56.856845383Z",
+  "page_sha256": "81752538dffaa486f79ff7680d09829d8e2685d52b1f1d41f8a20aa6aa880718",
+  "attrs": {
+    "Công báo": "13 + 14 , 15 + 16",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "NGUYỄN VĂN THỂ",
+    "Số, ký hiệu": "48/2017/TT-BGTVT",
+    "Trích yếu": "quy định hệ thống chỉ tiêu thống kê và chế độ báo cáo thống kê ngành Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-25397.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2018-01-07",
+  "files": [
+    {
+      "name": "2018_13 + 14_48-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ-Ulvo26mwQkmGTB6zH10ye5CCMrDYN8L-JOQwjHMBB8efPfX3yQk4V9bPXxjudO1zxGBNxAx_ck7lBO5PHBgw~~&file_name=2018_13+%2b+14_48-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_13 + 14_48-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ-Ulvo26mwQkmGTB6zH10wNEXqxT3DfmZFEs3cAtytJ6kbZu3nkfg2o4ZsENhFqB1jEbIGD9We4MOeNsJ8n22w~~&file_name=2018_13+%2b+14_48-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25399/2018_13---14_48-2017-TT-BGTVT.doc",
+      "sha256": "ac08c8002f358cce5a02e90cabfe574e0ce04ff4b70688c0e817cee9248a9174",
+      "bytes": 1736704,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_15 + 16_48-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ-Ulvo26mwQkmGTB6zH105qmLaed5RA0y_0VSY6JA0c551_sPC8YTLWI6TRLfNjD05qmFdF33vGWkfWStPV0wA~~&file_name=2018_15+%2b+16_48-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_15 + 16_48-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ-Ulvo26mwQkmGTB6zH10ziHh6fB237ZyvVAfVafIJgJKkhd7xYZ__HRmG5bGSxlHLzls704X5343MuqonMTGg~~&file_name=2018_15+%2b+16_48-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25399/2018_15---16_48-2017-TT-BGTVT.doc",
+      "sha256": "a5f6ca54a8ab6e97be015b11e337dc998de079bd12983950c78173af9d2107db",
+      "bytes": 3080192,
+      "content_type": "application/msword"
+    }
+  ]
+}

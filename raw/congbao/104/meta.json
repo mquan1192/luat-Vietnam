@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "104",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2011-tt-btnmt-104.htm",
+  "fetched_at": "2026-12-14T12:02:20.977760792Z",
+  "page_sha256": "2cba1a5671d67b2fe9cacbdc65f73a9ce7f406bd58f3c3d3c81fb1dbb01a72ca",
+  "attrs": {
+    "Công báo": "261 + 262 , 263 + 264",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/04/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "12/2011/TT-BTNMT",
+    "Trích yếu": "quy định về Quản lý chất thải nguy hại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/261-262-10023.htm",
+  "cong_bao_title": "Công báo số 261 + 262 ngày 2011-05-12",
+  "files": [
+    {
+      "name": "2011_261 + 262-12_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBG7Zuu62nKdm7Hoa-mt5tUR7FEDChQepAjT1fNfa8XL9xJpsoT_X0n7oCjOW_Azy&file_name=2011_261+%2b+262-12_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/104/2011_261---262-12_2011_TT-BTNMT.pdf",
+      "sha256": "0aa72d11aa8fd8afd4a42423bcdeecd1e7e73f4ac028c6d0f72857d44ce663f6",
+      "bytes": 1882152,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_263 + 264-12_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMcY1dCKxdbVx1ybqA2r-Y0YAUwz1WBKgAlLlsrz0MdcT6EKTu2aZTTkKeKC0854z&file_name=2011_263+%2b+264-12_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/104/2011_263---264-12_2011_TT-BTNMT.pdf",
+      "sha256": "c1128191c452293ae63b43858fe788608b207ea86fe2d27d3f2bbf3c6a12b44d",
+      "bytes": 1356705,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

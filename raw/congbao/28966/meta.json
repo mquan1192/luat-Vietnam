@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28966",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2019-tt-btttt-28966.htm",
+  "fetched_at": "2026-12-14T07:32:37.346920854Z",
+  "page_sha256": "fed7bf5b975b089eb2cb3cf56bb3eacf64c2242e92f5749e3579fc260b5bac18",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/05/2019",
+    "Ngày hiệu lực": "21/06/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "03/2019/TT-BTTTT",
+    "Trích yếu": "quy định việc đăng, phát nội dung thông tin đối ngoại trên báo chí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-28963.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2019-05-22",
+  "files": [
+    {
+      "name": "2019_447 + 448_03-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuItrDHPxRwW-pxvcwjuLg8YpcxAc_1QRc4AHRiVtNcY3oRAyG1bo8aO3gmXvWBZ52HBKG0EF3vw1e9LEzAnoeA~~&file_name=2019_447+%2b+448_03-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_447 + 448_03-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuItrDHPxRwW-pxvcwjuLg0rtSc9WXJeF9PNPo9g8z51Ih-YfjqAEnrNl4OgnIEEQjYt0YoS1wQ0MaYxKDbiT_w~~&file_name=2019_447+%2b+448_03-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/28966/2019_447---448_03-2019-TT-BTTTT.doc",
+      "sha256": "1dabc33cc7f4dcf05f1c5f530a5a9bacabdb2468b33e1e232cceaffb202bc648",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13363",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-148-2011-tt-btc-13363.htm",
+  "fetched_at": "2026-12-14T13:44:29.964777023Z",
+  "page_sha256": "cd81bc9ee0d13bb21fd35de1c7eebbdeff9a64ed1572179ac0c70c06e2516398",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "148/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn việc lập dự toán, quản lý và sử dụng kinh phí ngân sách Nhà nước đảm bảo cho công tác điều tra tội phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-13356.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2011-11-29",
+  "files": [
+    {
+      "name": "2011_605 + 606-148_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn101CaoFJzMYr3-0HDyHZ3Ouu8PKcyYftKsBndl2giuMD5tagazspswvAKVKmvbZll8jZwrkdXnrDnZs4Slh7A~~&file_name=2011_605+%2b+606-148_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13363/2011_605---606-148_2011_TT-BTC.pdf",
+      "sha256": "91e64f71701b9c26268fcfac567919da580c182041a46296e34061a3372d382b",
+      "bytes": 235155,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

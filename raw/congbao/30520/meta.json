@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30520",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2019-tt-bxd-30520.htm",
+  "fetched_at": "2026-12-14T07:15:31.797463429Z",
+  "page_sha256": "556a967c604c7dbc25903677d33b44d42eeaf7e209a997f529e2b6598742f677",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "17/2019/TT-BXD",
+    "Trích yếu": "hướng dẫn đo bóc khối lượng xây dựng công trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-30517.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2020-01-27",
+  "files": [
+    {
+      "name": "2020_107 + 108_17-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcHglqos_b_tiwayNdjSlKI9lW9vuXiYSoMhWWAYeJ5l-C-H8cMWmOSel59dWSsrKu7jNLRLfFB9w7_x83PySYA~~&file_name=2020_107+%2b+108_17-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_107 + 108_17-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcHglqos_b_tiwayNdjSlKNE1Vl4h8bD3JzgZZxUtJvaJrbnSqHdEB4iqM8wETfx7iB49hzj0O9F1Yi6BZ1brZw~~&file_name=2020_107+%2b+108_17-2019-TT-BXD.doc",
+      "path": "raw/congbao/30520/2020_107---108_17-2019-TT-BXD.doc",
+      "sha256": "67a5d390559208a5b7b690b90c49693c34c63594ee86ee5cc0eb34066cda6bd1",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

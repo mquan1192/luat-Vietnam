@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2750",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2013-tt-bca-2750.htm",
+  "fetched_at": "2026-12-14T13:32:18.620128625Z",
+  "page_sha256": "8cc8888de7a12d7c197fc348dbd7a73a0ced75b2c61fbe4f9dbcec426c4d9bfb",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/02/2013",
+    "Ngày hiệu lực": "10/04/2013",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "10/2013/TT-BCA",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Nghị định số 90/2010/NĐ-CP ngày 18/8/2010 quy định về Cơ sở dữ liệu quốc gia về dân cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-2746.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2013-03-06",
+  "files": [
+    {
+      "name": "2013_135 + 136-10_2013_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjY9LEzFymra8JIjoYcYn6SFn3PD8gioY8sJmckDV_noqIHps8rT2ihKhODkGprRm&file_name=2013_135+%2b+136-10_2013_TT-BCA.pdf",
+      "path": "raw/congbao/2750/2013_135---136-10_2013_TT-BCA.pdf",
+      "sha256": "07a6ec77cb516cde35ec46f19769d7644d72c04e6fbf0bb0010ea3aa2941be17",
+      "bytes": 267177,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

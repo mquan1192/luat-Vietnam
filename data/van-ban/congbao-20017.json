@@ -469,5 +469,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "32/2023/NĐ-CP",
+      "id": "congbao-39589"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "53/2018/NĐ-CP",
+      "id": "congbao-26299"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "211/2025/NĐ-CP",
+      "id": "congbao-45739"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

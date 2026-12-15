@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37089",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-vpcp-37089.htm",
+  "fetched_at": "2026-12-14T06:18:07.287764346Z",
+  "page_sha256": "03a09c4a512f6eea2cd5c0cad7dda9f7f3d48987289bdc588fded7d59df9748a",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/05/2022",
+    "Ngày hiệu lực": "20/06/2022",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "01/2022/TT-VPCP",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn của Văn phòng Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-37086.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2022-05-17",
+  "files": [
+    {
+      "name": "2022_343 + 344_01-2022-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReBeVU9vLVXv035832A-V9Wtbfdv5HKkGg6yIDtgWJ13Mp-m86E57h_U8A0CN4sVlPttqhxCPghdt-MnszHwYig~~&file_name=2022_343+%2b+344_01-2022-TT-VPCP.pdf"
+    },
+    {
+      "name": "2022_343 + 344_01-2022-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReBeVU9vLVXv035832A-V9eckd9d6uZOFXTgC5cm02WGdo-YczKs06EV7lMvE3Don2Maom-MCWf_bEoUOU_OcMQ~~&file_name=2022_343+%2b+344_01-2022-TT-VPCP.doc",
+      "path": "raw/congbao/37089/2022_343---344_01-2022-TT-VPCP.doc",
+      "sha256": "9d0f14707fea59a83abfddbe8eb36edaea8b5194fcf640914b077115f5668d49",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

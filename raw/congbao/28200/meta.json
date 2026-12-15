@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28200",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2018-tt-bldtbxh-28200.htm",
+  "fetched_at": "2026-12-14T07:43:44.254106007Z",
+  "page_sha256": "cc3db07372c44dcbe889b85251c144a3503dfc314fe4cb62e5a8dd6833cd8cb6",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2018",
+    "Ngày hiệu lực": "31/01/2019",
+    "Người ký": "ĐÀO NGỌC DUNG",
+    "Số, ký hiệu": "25/2018/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, cơ cấu tổ chức, vị trí việc làm và định mức số lượng người làm việc của cơ sở cai nghiện ma túy công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-28199.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2019-01-30",
+  "files": [
+    {
+      "name": "2019_109 + 110_25-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR8tMqzNi4Sgf13kjkxurWx4Qf_c595zcfRBkPTDqBXhkHuMeNoDbLB84u6_cjqWNhJH5KBXrvV9LPEfupoqFfA~~&file_name=2019_109+%2b+110_25-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_109 + 110_25-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR8tMqzNi4Sgf13kjkxurW-45G4NTtRSbw1EvILZUPQ2HkegrLObhL3xRDfV-OPZ05gbmNPCuBvfYPAwLoZpcLA~~&file_name=2019_109+%2b+110_25-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/28200/2019_109---110_25-2018-TT-BLĐTBXH.doc",
+      "sha256": "30b27b5d994d520dea52cddf7c54dfb2832a05c86045f2277b9fd5533765df87",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

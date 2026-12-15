@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8325",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2011-tt-bgddt-8325.htm",
+  "fetched_at": "2026-12-14T12:59:11.499336643Z",
+  "page_sha256": "b45e5dd3db77b3092ad14eb56210c20c3e63346c6a999a7293ca1052b4c8d896",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/02/2011",
+    "Ngày hiệu lực": "15/04/2011",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "10/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế đào tạo trình độ thạc sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-8318.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2011-03-16",
+  "files": [
+    {
+      "name": "2011_129 + 130-10_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAj__D4v0gkNl8EFIEJs7mmdI2vKtBDTNVD7FnQMTsKGqkusBi2kL02t6_pzOfj79HoB7S9T-oro5fYtRAWHqWg~~&file_name=2011_129+%2b+130-10_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/8325/2011_129---130-10_2011_TT-BGDĐT.pdf",
+      "sha256": "b058fd88f0b6106e59b12f5550330383d53b7c93c144d6f754988fe4e90fa849",
+      "bytes": 418936,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

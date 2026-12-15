@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25338",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2017-tt-btc-25338.htm",
+  "fetched_at": "2026-12-14T08:32:02.281218007Z",
+  "page_sha256": "ef431dd029bc70b615b51d65b5065355e37910608f7fdf2b2d4038af3fbd2b21",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2017",
+    "Ngày hiệu lực": "01/12/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "103/2017/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí sự nghiệp thực hiện Chương trình mục tiêu Giáo dục nghề nghiệp - Việc làm và An toàn lao động giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-25337.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2017-12-31",
+  "files": [
+    {
+      "name": "2017_1067 + 1068_103-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVOaHwKKgS97jbiD3SMIyDx9RpGyIlz4OxHMXaWhwm9utEQVwXKSuHI7Hm6fY8waxpVFLr2uzwY1oYDG70NAJdQ~~&file_name=2017_1067+%2b+1068_103-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_1067 + 1068_103-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVOaHwKKgS97jbiD3SMIyD5z6szzWGZ9WFQB14C7UQjBOfnAthe5oF3rimfyYUOT9lb_kEyTE1Q1-mHFu9Z_cXg~~&file_name=2017_1067+%2b+1068_103-2017-TT-BTC.doc",
+      "path": "raw/congbao/25338/2017_1067---1068_103-2017-TT-BTC.doc",
+      "sha256": "ed708bb16720e24127cf730d74791a3a46d0b1f4fc74bfa36f46f73d666c6d55",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

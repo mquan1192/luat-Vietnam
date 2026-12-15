@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10012",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2012-tt-btc-10012.htm",
+  "fetched_at": "2026-12-14T09:48:35.747468191Z",
+  "page_sha256": "5b352724e67595a8e60830873b24255be7e500a4471b027a2093e4cb13a7bfa5",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2012",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "80/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn Luật Quản lý thuế về đăng ký thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-16177.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2012-06-30",
+  "files": [
+    {
+      "name": "2012_409 + 410-80_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7t8oMJIUVrUPtkTBtUJG7hbP9sjw2DgPzM_77GFWnJEVnYmTj7gqJfWpEynlGFQBykwkwOhzIEz1LHaF1ztWRQ~~&file_name=2012_409+%2b+410-80_2012_TT-BTC.pdf",
+      "path": "raw/congbao/10012/2012_409---410-80_2012_TT-BTC.pdf",
+      "sha256": "9349ef9e7a69a92836e4a3af9fa02a72d58595a117d11ede3bfcbee031db5cf0",
+      "bytes": 1066636,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

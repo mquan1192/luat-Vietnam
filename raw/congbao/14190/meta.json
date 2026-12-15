@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14190",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-201-2011-tt-btc-14190.htm",
+  "fetched_at": "2026-12-14T13:55:37.825153560Z",
+  "page_sha256": "4683883ea2efdf8d8a5982eb2e98454579990e5fba15bb8efe2901331c2501f9",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "201/2011/TT-BTC",
+    "Trích yếu": "về việc quy định lãi suất cho vay tín dụng đầu tư, tín dụng xuất khẩu của Nhà nước và mức chênh lệch lãi suất được tính hỗ trợ sau đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-14171.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2012-01-27",
+  "files": [
+    {
+      "name": "2012_131 + 132-201_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2PEZGup4vs8LWbMqYpR5z6PE5NHLNtHv8jdBSBDUxhQoeBmJUU6p6J-vkBXppQGXaATv1UgksY3Fdcpu5sw4HQ~~&file_name=2012_131+%2b+132-201_2011_TT-BTC.pdf",
+      "path": "raw/congbao/14190/2012_131---132-201_2011_TT-BTC.pdf",
+      "sha256": "e72c4cc1d3bc0c5657375125a66132445656dc2b4081f9ecc4246bc3cac20c8d",
+      "bytes": 252380,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

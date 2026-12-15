@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12825",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-54-2011-qd-ttg-12825.htm",
+  "fetched_at": "2026-12-14T13:48:21.735579311Z",
+  "page_sha256": "9494dff54e724eadeeee0090b7d2d490b7586a16c6a07b35b86e57bb0b3d17d9",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/10/2011",
+    "Ngày hiệu lực": "30/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "54/2011/QĐ-TTg",
+    "Trích yếu": "về việc gia hạn nộp thuế thu nhập doanh nghiệp năm 2011 của doanh nghiệp sử dụng nhiều lao động trong một số ngành nhằm tháo gỡ khó khăn, góp phần thúc đẩy sản xuất kinh doanh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-12821.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2011-10-21",
+  "files": [
+    {
+      "name": "2011_531 + 532-54_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjpmOxo55k8rO0y1FnbbOUnWPQ-pkHyhHO7hod-qQTRW39wFRKOXuOgTNW65q3p3tnAR3gosXHqkhpC8C0_uqg~~&file_name=2011_531+%2b+532-54_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12825/2011_531---532-54_2011_QĐ-TTg.pdf",
+      "sha256": "c6ad834de9f41d469ed90fdebd5369c99e59ef1c6a057a043ada1a2ebb245633",
+      "bytes": 221152,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

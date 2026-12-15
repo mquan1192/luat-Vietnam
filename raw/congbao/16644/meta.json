@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-135-2012-tt-btc-16644.htm",
+  "fetched_at": "2026-12-14T13:45:00.771961615Z",
+  "page_sha256": "4fd65fc8045c8a9bbdfdbb9a14b00eb27a54c8b978c9e282662e8c8b15e9b836",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "135/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn triển khai sản phẩm bảo hiểm liên kết đơn vị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-16634.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2012-09-04",
+  "files": [
+    {
+      "name": "2012_581 + 582-135_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIWcJ-ztpI2iqmlMB4-LG5obaeqzv4z0IC7_LKzVRHm1dlSqz_oDM6cbshfSNLojnZgcScZO8uXa6VYmx1iIXEA~~&file_name=2012_581+%2b+582-135_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16644/2012_581---582-135_2012_TT-BTC.pdf",
+      "sha256": "ed34e1260a8b354259c75ce9188532c2603cd27c22a41e836c9e327ed8f860e3",
+      "bytes": 523006,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

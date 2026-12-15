@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33481",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2020-tt-bgddt-33481.htm",
+  "fetched_at": "2026-12-14T06:44:07.743615094Z",
+  "page_sha256": "66421064343a6f2ebef0d977595bb48d7889cdcc99ce53f73d4f59784634416a",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "31/03/2021",
+    "Người ký": "NGÔ THỊ MINH",
+    "Số, ký hiệu": "52/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ Trường mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-33482.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2021-03-31",
+  "files": [
+    {
+      "name": "2021_487 + 488_52-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwXa78NVe3SQ4tUpzRRf3OIZfrxjDtpoPIpFN3mbO-hyoyRlS6m5YVj_KOVCXiNCAzpoXCeqC0e0wt6IcwvqRSw~~&file_name=2021_487+%2b+488_52-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33481/2021_487---488_52-2020-TT-BGDĐT.doc",
+      "sha256": "ad59138353c9e7147fd1b28898ec21ca872ea8556f103dc011f9514d10167954",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_487 + 488_52-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwXa78NVe3SQ4tUpzRRf3OCBmT2PiRM2kvFDGj_6f1s7S9qtoTB5EqAvTTat-0UAJcoKLvjDwB1dgtK1wY5bPag~~&file_name=2021_487+%2b+488_52-2020-TT-BGD%c4%90T.pdf"
+    }
+  ]
+}

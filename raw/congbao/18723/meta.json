@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18723",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-74-2015-tt-btnmt-18723.htm",
+  "fetched_at": "2026-12-14T11:41:58.520283375Z",
+  "page_sha256": "5c633dace92caf15f42e870bfe8cac14f61bd680f57ce8cddfd20f5f1132d38b",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "74/2015/TT-BTNMT",
+    "Trích yếu": "quy định về thăm dò, phân cấp trữ lượng và tài nguyên khoáng sản apatit."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-18707.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2016-01-22",
+  "files": [
+    {
+      "name": "74_2015_TT-BTNMT(13329).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRptNXFV9RIbeJLVVuqE4P82PLbyF0YP7kMzrNWfjFab3Q5u9IPpvLMw6ynclsV07p&file_name=74_2015_TT-BTNMT(13329).pdf",
+      "path": "raw/congbao/18723/74_2015_TT-BTNMT-13329-.pdf",
+      "sha256": "b61db1cc52ca929af4e5e826b462c4d628dc382fac5e3388553edf6e16bb6a5a",
+      "bytes": 391191,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25036",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2017-tt-btttt-25036.htm",
+  "fetched_at": "2026-12-14T08:29:36.096883663Z",
+  "page_sha256": "33bc17303c11346b70036570ab7466d7e101e716021f0b3281d1b6f7484bbd17",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2017",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "28/2017/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về tương thích điện từ đối với thiết bị truyền dẫn vô tuyến cố định và thiết bị phụ trợ”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-25032.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2017-11-24",
+  "files": [
+    {
+      "name": "2017_843 + 844_28-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBAdhHbaxgW5n4DCCN0TgWutRPElVBxo6NWoAWbWXO7pPJiwkxHo4yY8WtVOKwjiQy0PH2Dggl1e8jPQr0I_5tQ~~&file_name=2017_843+%2b+844_28-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_843 + 844_28-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBAdhHbaxgW5n4DCCN0TgWgNTbVNj7iNVQJg-jqdeGRQ2xSzvwr3SH7scEyh1mD7Y-pSzrioQiEx2IhEflV5ytg~~&file_name=2017_843+%2b+844_28-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25036/2017_843---844_28-2017-TT-BTTTT.doc",
+      "sha256": "19fc2eae1e79425f3c7eaa72becef228ac2e331f5501097d9ad8db0883a1ed75",
+      "bytes": 780288,
+      "content_type": "application/msword"
+    }
+  ]
+}

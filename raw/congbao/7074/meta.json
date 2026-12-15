@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7074",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2013-tt-nhnn-7074.htm",
+  "fetched_at": "2026-12-14T13:22:49.242068490Z",
+  "page_sha256": "7ee4735ce909c0b80cfb330f58f3081ea9917a4ded4d81d404d168249d550083",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2013",
+    "Ngày hiệu lực": "04/09/2013",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "18/2013/TT-NHNN",
+    "Trích yếu": "về việc bãi bỏ một số văn bản quy phạm pháp luật do Thống đốc Ngân hàng Nhà nước Việt Nam ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-7065.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2013-08-06",
+  "files": [
+    {
+      "name": "2013_457 + 458-18_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ8rk2w3xvG0gMqD09OB0EnlyDWncw9Xegj0q3HDTKvBNtlJSI0V8Wpo9aTo_8wE-&file_name=2013_457+%2b+458-18_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/7074/2013_457---458-18_2013_TT-NHNN.pdf",
+      "sha256": "8f35c02955cec8b5d343ea1276f6e52f376fd4c0d1c2eecfa4fe43fcdfa70a46",
+      "bytes": 377502,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

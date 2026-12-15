@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39140",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2023-tt-btc-39140.htm",
+  "fetched_at": "2026-12-14T05:56:27.118168926Z",
+  "page_sha256": "7b86b9b3b6641a655324ad1e311c49398b063d8e260e664bd807bca7e38638cf",
+  "attrs": {
+    "Công báo": "645 + 646 , 647 + 648",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2023",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "14/2023/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng đối với Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/645-646-39139.htm",
+  "cong_bao_title": "Công báo số 645 + 646 ngày 2023-04-03",
+  "files": [
+    {
+      "name": "2023_645 + 646_14-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkqqXzKXILmWcCKsDh2ugkYzHOVevdWM4TjoKBTpVJXhhxtRnvs6Siw2sP7NLpIxyOxmv4z4MkCupiGkuslCd3w~~&file_name=2023_645+%2b+646_14-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_645 + 646_14-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkqqXzKXILmWcCKsDh2ugkXySN603JTd1FXj3rIxJTZM5vI9ey_SN1dZnMutA6V2f0iS3LdIP9mOjsVT0mz3STA~~&file_name=2023_645+%2b+646_14-2023-TT-BTC.doc",
+      "path": "raw/congbao/39140/2023_645---646_14-2023-TT-BTC.doc",
+      "sha256": "d6123065c07273b94af10c3ca7b65b3bac105482252330cea21bbabaa959a71a",
+      "bytes": 2818048,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_647 + 648_14-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkqqXzKXILmWcCKsDh2ugkcrrUHyqBkzA18iUYgoh4IRDK5tnnTRcpRuGtOb01-WnynxLXsQelSmdSrrZYcq5Pg~~&file_name=2023_647+%2b+648_14-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_647 + 648_14-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkqqXzKXILmWcCKsDh2ugkTgGFuTbgg4AhJWgpLJn65qFSDh5cX-xboNBBTOqq2jZAhyhL4I2oOqTGXxFADFskw~~&file_name=2023_647+%2b+648_14-2023-TT-BTC.doc",
+      "path": "raw/congbao/39140/2023_647---648_14-2023-TT-BTC.doc",
+      "sha256": "0f111e9d7bb871903b6b3ae449c062409d31835eb2bcd18a5f356b442abb32ed",
+      "bytes": 2015232,
+      "content_type": "application/msword"
+    }
+  ]
+}

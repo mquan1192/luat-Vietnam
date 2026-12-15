@@ -7,6 +7,8 @@ ngay_ban_hanh: 2014-12-11
 ngay_hieu_luc: 2014-12-11
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-3083.htm
 fetched_at: 2026-12-13T06:05:34.411098663+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 12/VBHN-VPQH: hợp nhất Luật thi hành án dân sự.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:05:34.411098663+00:00
 | Ngày hiệu lực | 11/12/2014 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật thi hành án dân sự. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

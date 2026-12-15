@@ -204,5 +204,10 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

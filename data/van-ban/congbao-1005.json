@@ -564,5 +564,25 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "02/2011/QH13",
+      "id": "congbao-1007"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "64/2014/NĐ-CP",
+      "id": "congbao-11451"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2018/NĐ-CP",
+      "id": "congbao-26043"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

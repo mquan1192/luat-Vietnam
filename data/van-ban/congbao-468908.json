@@ -663,5 +663,21 @@
         "(***) Người sử dụng đất, người quản lý đất kiểm tra các thông tin về thửa đất trên đây nếu phát hiện có sai sót thì báo ngay cho đơn vị đo đạc để kiểm tra, chỉnh sửa, bổ sung; trường hợp không phát hiện sai sót thì ký xác nhận và gửi lại cho đơn vị đo đạc 01 bản, người sử dụng đất được giữ 01 bản."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "254/2025/QH15"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "31/2024/QH15",
+      "id": "congbao-41329"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15203",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-btp-15203.htm",
+  "fetched_at": "2026-12-14T11:36:50.396942893Z",
+  "page_sha256": "d333addb00969ddeb9e21681b6a6179ccfcd24009a0686e21678c7829ea29f9c",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2015",
+    "Ngày hiệu lực": "01/10/2015",
+    "Người ký": "NGUYỄN THÚY HIỀN",
+    "Số, ký hiệu": "08/2015/TT-BTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 01/2013/TT-BTP ngày 03/01/2013 của Bộ Tư pháp hướng dẫn Chế độ báo cáo thống kê thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-15200.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2015-07-20",
+  "files": [
+    {
+      "name": "2015_853 + 854-08_2015_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxO9yFlMuioGm9OMOJXCkafT53K1c9fF9wecsOMq1ZWrbhOuqN9vDZSbQDilfNSkCqucdgsD86VP5_HyoDBq81w~~&file_name=2015_853+%2b+854-08_2015_TT-BTP.pdf",
+      "path": "raw/congbao/15203/2015_853---854-08_2015_TT-BTP.pdf",
+      "sha256": "ff26869dab29fd86d9c158143d3d0fbd37ef90fba6842647cca7e53c0bcd2e3a",
+      "bytes": 858578,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

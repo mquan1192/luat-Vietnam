@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7816",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-byt-7816.htm",
+  "fetched_at": "2026-12-14T12:08:21.467778413Z",
+  "page_sha256": "f244d11e4e0bf38a0b7a5c51109753c43f3cb2b2cfd7a02d9ba8323c1e2d5899",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/01/2011",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "CAO MINH QUANG",
+    "Số, ký hiệu": "06/2011/TT-BYT",
+    "Trích yếu": "quy định về quản lý mỹ phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-7804.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2011-02-27",
+  "files": [
+    {
+      "name": "2011_107 + 108-06_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXfCYP0HOM2Vuq1CSdHp6NpVXiVcQQw3CEdFLME78xWrbWL46yPD5cB9UxHnuwidd&file_name=2011_107+%2b+108-06_2011_TT-BYT.pdf",
+      "path": "raw/congbao/7816/2011_107---108-06_2011_TT-BYT.pdf",
+      "sha256": "291578c5f4dea820235a38d44e93377cb1a6c8c11869288fde67c410db069b06",
+      "bytes": 671058,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

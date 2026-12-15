@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6354",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-45-2012-qd-ttg-6354.htm",
+  "fetched_at": "2026-12-14T13:25:12.413661901Z",
+  "page_sha256": "d66fae222ff96f5565cfc96d1de945f2317ba2129f33e9ce1d59dea1c8c3e92b",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/10/2012",
+    "Ngày hiệu lực": "15/12/2012",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "45/2012/QĐ-TTg",
+    "Trích yếu": "về tiêu chí xác định công trình viễn thông quan trọng liên quan đến an ninh quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-17014.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2012-11-01",
+  "files": [
+    {
+      "name": "2012_643 + 644-45_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROcv27sWDEipIL0xiuSczQvWF9wKm-20YqQsVWphYFtmzNh-oCSOqV6MkCFYUWn3x5p6xwWEOLdPccCfrP9H0wA~~&file_name=2012_643+%2b+644-45_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6354/2012_643---644-45_2012_QĐ-TTg.pdf",
+      "sha256": "ad72bf9394c2e71e9788e71c5ec04e21810ab4e57c82628f485d09f8c1c79b64",
+      "bytes": 217016,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

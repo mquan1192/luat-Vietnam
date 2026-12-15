@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37418",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2022-tt-btc-37418.htm",
+  "fetched_at": "2026-12-14T06:15:51.688286068Z",
+  "page_sha256": "6775540713f58c1680a73daff0b988c795da3000199ca4cc092090cc01567452",
+  "attrs": {
+    "Công báo": "513 + 514",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2022",
+    "Ngày hiệu lực": "01/08/2022",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "34/2022/TT-BTC",
+    "Trích yếu": "bãi bỏ Quyết định số 83/2005/QĐ-BTC ngày 28 tháng 11 năm 2005 của Bộ trưởng Bộ Tài chính ban hành Tiêu chuẩn Giám đốc Sở Tài chính thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/513-514-37417.htm",
+  "cong_bao_title": "Công báo số 513 + 514 ngày 2022-07-04",
+  "files": [
+    {
+      "name": "2022_513 + 514_34-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0wZKHxwcakLsky7BULUlpbw7dQmbDq47wubwO3pgq3Fl6-XDScumvPnE_CEXXP8dI35XUsMnat7i0D1NhpUs-A~~&file_name=2022_513+%2b+514_34-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_513 + 514_34-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0wZKHxwcakLsky7BULUlpZW2bj8u-MY5fzfUk7VYFpeiqT1yi-3Ag2BXWI7Zzxz-SG-b9aIph-RSOpaxniDmjA~~&file_name=2022_513+%2b+514_34-2022-TT-BTC.doc",
+      "path": "raw/congbao/37418/2022_513---514_34-2022-TT-BTC.doc",
+      "sha256": "0ab7bc61110882fc859c0b9f741f879b781980bd6c5ea3dc4d97ef8779be6420",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

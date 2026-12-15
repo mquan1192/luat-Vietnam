@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38448",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2022-tt-bgtvt-38448.htm",
+  "fetched_at": "2026-12-14T06:00:53.202191138Z",
+  "page_sha256": "a5d26e6ad4258d1a49ac554b565aa1adc923d3cfdde711604c1a7890d349e0e3",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "Nguyễn Duy Lâm",
+    "Số, ký hiệu": "35/2022/TT-BGTVT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Giao thông vận tải ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-38447.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2023-01-14",
+  "files": [
+    {
+      "name": "2023_15 + 16_35-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRuXcbiTzcagHo69G2PCA462igoiPag4vQnwNIQc-0eiiOT4x8UEmu1-3ZMCphHyojiI7Q8C95lUzCHlEpthjaQ~~&file_name=2023_15+%2b+16_35-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_15 + 16_35-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRuXcbiTzcagHo69G2PCA40vo26QI0Ee02mTxVUVCnwpBVidSAULkHtly00VDOL7ck4kqEAIsotqvCnHcbQp_3Q~~&file_name=2023_15+%2b+16_35-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38448/2023_15---16_35-2022-TT-BGTVT.doc",
+      "sha256": "aa1dd0036711b98214b3d6f9b8b4c762df1139ad97b601998403cf8272175325",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

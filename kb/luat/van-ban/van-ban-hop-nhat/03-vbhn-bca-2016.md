@@ -7,6 +7,8 @@ ngay_ban_hanh: 2016-07-27
 ngay_hieu_luc: 2016-07-27
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-bca-20599.htm
 fetched_at: 2026-12-13T14:32:56.756202736+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 03/VBHN-BCA: hợp nhất Nghị định ban hành các danh mục chất ma túy và tiền chất.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T14:32:56.756202736+00:00
 | Ngày hiệu lực | 27/07/2016 |
 | Người ký | THƯỢNG TƯỚNG TÔ LÂM |
 | Trích yếu | hợp nhất Nghị định ban hành các danh mục chất ma túy và tiền chất. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

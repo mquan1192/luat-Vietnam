@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34017",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2021-tt-nhnn-34017.htm",
+  "fetched_at": "2026-12-14T06:37:23.264795979Z",
+  "page_sha256": "25384d8859966e47e75e3dff6f6b6a6ec9210a89ad39f38c77f8cf5ae0875f23",
+  "attrs": {
+    "Công báo": "675 + 676",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/07/2021",
+    "Ngày hiệu lực": "27/10/2021",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "08/2021/TT-NHNN",
+    "Trích yếu": "quy định về cho vay đặc biệt đối với tổ chức tín dụng được kiểm soát đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-34016.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2021-07-22",
+  "files": [
+    {
+      "name": "2021_675 + 676_08-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhBLTVu28PXORqkFosqPi_FxHDRzRvyYJ0eEuAsL6UXdY1I0c57Qu_OaT_OBpxEFGGENB20sHFTbUEnob2VRS0w~~&file_name=2021_675+%2b+676_08-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_675 + 676_08-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhBLTVu28PXORqkFosqPi_K_zJ79SEvgCp2OrgMo5dkie333BuVDIIxdsZrnkaM--NbRlRldoJe5TH6o2XQCVVQ~~&file_name=2021_675+%2b+676_08-2021-TT-NHNN.doc",
+      "path": "raw/congbao/34017/2021_675---676_08-2021-TT-NHNN.doc",
+      "sha256": "8edb3ecccd578cceae57f585d611d8660e94a26e7150f567f2544b155cb783fc",
+      "bytes": 1441792,
+      "content_type": "application/msword"
+    }
+  ]
+}

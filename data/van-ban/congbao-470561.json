@@ -872,5 +872,26 @@
         "| Đồng kính gửi: - Sở Công Thương địa phương nơi thương nhân đặt trụ sở chính/có kho chuyên dùng để chứa thóc, gạo; cơ sở xay xát gạo. | NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA THƯƠNG NHÂN (Ký tên, ghi rõ họ, tên, chức danh và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/2025/NĐ-CP",
+      "id": "congbao-43794"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "107/2018/NĐ-CP",
+      "id": "congbao-27141"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "85/2024/NĐ-CP",
+      "id": "congbao-42318"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469033",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2026-tt-bct-469033.htm",
+  "fetched_at": "2026-12-14T04:35:22.381580915Z",
+  "page_sha256": "9f0bf6888d44e0c55f16a51152c34c8ee4e9a15098cf64ccae24bd4d2a63dada",
+  "attrs": {
+    "Công báo": "149",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "10/2026/TT-BCT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về dầu thực vật tinh chế"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/149-47049.htm",
+  "cong_bao_title": "Công báo số 149 ngày 2026-03-16",
+  "files": [
+    {
+      "name": "2026_149_10/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFRBEZbCE3e4sL1z5AFhqpgb19XK_QzrWLXQ7fjlNaKf_WaRNUw2RwRxGQbQ8ISwY77OAc-W8d0mGhga3H-XY3A~~&file_name=2026_149_10%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/469033/2026_149_10-2026-TT-BCT.docx",
+      "sha256": "dbad5d18a0f7f403c1af043186d24b0f0aa7b58fb48d9834f0824790eca359c3",
+      "bytes": 2873841,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_149_10/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFRBEZbCE3e4sL1z5AFhqpjklCdr0GV7nhuyQJY9OUVMKfXwSZ77VfdCUT-9dwxOUrtjE9L3stOb-kXjl84bqtw~~&file_name=2026_149_10%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

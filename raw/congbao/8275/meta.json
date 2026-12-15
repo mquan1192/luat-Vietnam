@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8275",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-bxd-8275.htm",
+  "fetched_at": "2026-12-14T11:34:49.342557273Z",
+  "page_sha256": "adce08d34abd66d3afb380587da9832180a73645801851dff1ed78f410a2e47d",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/02/2011",
+    "Ngày hiệu lực": "15/04/2011",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "02/2011/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định và công bố chỉ số giá xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-8269.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2011-03-10",
+  "files": [
+    {
+      "name": "2011_119 + 120-02_2011_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy_SBSG1AMAbhi8oC41NbKLpYMx6BvPxrTMlRjmIynx2Qn-rNn6cf0bcJUhxEd2_l&file_name=2011_119+%2b+120-02_2011_TT-BXD.pdf",
+      "path": "raw/congbao/8275/2011_119---120-02_2011_TT-BXD.pdf",
+      "sha256": "22a7aedf7cd0f796f3028a8a1b0832f89f9cc67388b3f193aa734bc7448426a4",
+      "bytes": 731163,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

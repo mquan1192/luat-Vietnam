@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28044",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2018-tt-bnnptnt-28044.htm",
+  "fetched_at": "2026-12-14T07:39:43.000347735Z",
+  "page_sha256": "0d7da8054fb818a00c7c1ab4a83a531504d6f2f9e62252038368dc5fd644edd4",
+  "attrs": {
+    "Công báo": "61 + 62",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "41/2018/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn về tổ chức và hoạt động của Hội đồng quản lý trong đơn vị sự nghiệp công lập thuộc ngành Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-62-28041.htm",
+  "cong_bao_title": "Công báo số 61 + 62 ngày 2019-01-17",
+  "files": [
+    {
+      "name": "2019_61 + 62_41-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYiuZlV3iWZIwJUogN08GerYL53Dmu77BS3zyfCoU58GS2f3CDzfnWepEOIV50QHaoO2P_RU1qRt2Sv34fqMRSw~~&file_name=2019_61+%2b+62_41-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_61 + 62_41-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYiuZlV3iWZIwJUogN08GenKMKEk6Y03OH7UkjW7L6z4TxittzGu00hLzfXgdeO9j9A2Q37z04_eIgNQPTK8iyg~~&file_name=2019_61+%2b+62_41-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28044/2019_61---62_41-2018-TT-BNNPTNT.doc",
+      "sha256": "324e4f20676f4f6598e63c8cd1cd5c8015cf5f827f8b9122f547b3fd1564e726",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

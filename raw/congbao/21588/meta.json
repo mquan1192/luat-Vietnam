@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21588",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2016-tt-bgtvt-21588.htm",
+  "fetched_at": "2026-12-14T09:06:29.389970231Z",
+  "page_sha256": "094a576b02e208fff8ed9c4af9963501a8c243776393f25b9c72a5cc3b7cd113",
+  "attrs": {
+    "Công báo": "1247+1248",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/12/2016",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "17/2016/TT-BGTVT",
+    "Trích yếu": "quy định chi tiết về quản lý, khai thác cảng hàng không, sân bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12471248-21587.htm",
+  "cong_bao_title": "Công báo số 1247+1248 ngày 2016-12-23",
+  "files": [
+    {
+      "name": "17_2016_TT-BGTVT(16091).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrr4QF6mYbkPJxniofmiKgSV4Yr8PfXndNcr-RmyoxVyfalZIi2WVsTpmJ3vCA0tX&file_name=17_2016_TT-BGTVT(16091).pdf",
+      "path": "raw/congbao/21588/17_2016_TT-BGTVT-16091-.pdf",
+      "sha256": "b9a11fdf3a5ce85c9b79ad174087439fb3da0d861113c632c8e6f9b8c2c5aab4",
+      "bytes": 823625,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

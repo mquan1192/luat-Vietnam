@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32031",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2020-tt-btttt-32031.htm",
+  "fetched_at": "2026-12-14T07:01:40.011184249Z",
+  "page_sha256": "815df799787bf4b83558179acf98285bc21e95fbfdb28c32459e5261fbc55add",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/09/2020",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "20/2020/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị điện thoại VHF sử dụng trên phương tiện cứu sinh”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-32027.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2020-09-19",
+  "files": [
+    {
+      "name": "2020_881 + 882_20-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDosGh1TbfktK_KiaYBK_w1ViIq6P_LpPmcqEhxiJ8TQK6mHpNL5geg4VceZII5s7HBMiP7uVklG818nWc-wClQ~~&file_name=2020_881+%2b+882_20-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_881 + 882_20-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDosGh1TbfktK_KiaYBK_w1A4YPFvlMU89Zhu1_XUWUAg7uVTmDFskjEDclBIl0loF5e-3xMkCFdMtsvo6q8oWQ~~&file_name=2020_881+%2b+882_20-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32031/2020_881---882_20-2020-TT-BTTTT.doc",
+      "sha256": "6d00f6453aec6a33e8342510fc77648b9f20fc5f976951b930f7b01243b6d3da",
+      "bytes": 1441792,
+      "content_type": "application/msword"
+    }
+  ]
+}

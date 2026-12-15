@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5889",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2012-tt-bnnptnt-5889.htm",
+  "fetched_at": "2026-12-14T13:25:46.900611169Z",
+  "page_sha256": "bacff560fb600c12c826b05c988d5a8686e2d7d4fb89977cc257474cc31abdf8",
+  "attrs": {
+    "Công báo": "371 + 372",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2012",
+    "Ngày hiệu lực": "14/05/2012",
+    "Người ký": "DIỆP KỈNH TẦN",
+    "Số, ký hiệu": "15/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung thuốc thú y, chế phẩm sinh học, vi sinh vật, hóa chất dung trong thú y được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/371-372-15882.htm",
+  "cong_bao_title": "Công báo số 371 + 372 ngày 2012-05-21",
+  "files": [
+    {
+      "name": "2012_371 + 372-15_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb3hbVzaL6cBLAWZNyYiGCT8X1lU2oS9h9Il7ujeHIDkATog2kEgMVQNjT5E0OwV8V2Zjy4qzPIfTo4zqCPRLwA~~&file_name=2012_371+%2b+372-15_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5889/2012_371---372-15_2012_TT-BNNPTNT.pdf",
+      "sha256": "25f4e35a4c347805fb1fbfaf3e5d8fdf2229f36ca53275d6bafd821be81e77af",
+      "bytes": 852725,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

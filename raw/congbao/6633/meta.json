@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6633",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2014-tt-btc-6633.htm",
+  "fetched_at": "2026-12-14T13:05:43.120746986Z",
+  "page_sha256": "9d81d09e565c341aecdbcc6ebbf721e8cda33d128ad7e0cc0b0a88de99afe988",
+  "attrs": {
+    "Công báo": "317 + 318",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2014",
+    "Ngày hiệu lực": "01/04/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "16/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí cầu Rạch Miều, quốc lọ 60."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/317-318-6626.htm",
+  "cong_bao_title": "Công báo số 317 + 318 ngày 2014-03-14",
+  "files": [
+    {
+      "name": "2014_317 + 318-16_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSIvFMqIPcdBBbTsEx7KSbfpMe97d1peDNhlcvcc_CczaD5vcFl5bVXGHlTONTqSj&file_name=2014_317+%2b+318-16_2014_TT-BTC.pdf",
+      "path": "raw/congbao/6633/2014_317---318-16_2014_TT-BTC.pdf",
+      "sha256": "36313ec8dd4dbf9c0466dbdea1638ef43e34e393a06697d0eeae107ea1c0696e",
+      "bytes": 286729,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

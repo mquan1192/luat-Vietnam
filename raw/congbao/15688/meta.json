@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15688",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2014-tt-ubdt-15688.htm",
+  "fetched_at": "2026-12-14T12:37:21.804181384Z",
+  "page_sha256": "35965dcee2cb96de39d402d5c8499949cf3487f2d222cc54a76a2599043fc650",
+  "attrs": {
+    "Công báo": "1183+1184",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2014",
+    "Ngày hiệu lực": "24/01/2015",
+    "Người ký": "GIÀNG SEO PHỬ",
+    "Số, ký hiệu": "05/2014/TT-UBDT",
+    "Trích yếu": "quy định về rà soát, hệ thống hóa, hợp nhất văn bản quy phạm pháp luật thuộc phạm vi quản lý nhà nước của Ủy ban Dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11831184-15679.htm",
+  "cong_bao_title": "Công báo số 1183+1184 ngày 2014-12-31",
+  "files": [
+    {
+      "name": "2014_1183+1184-05_2014_TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhhPVxOgBbGC_OPibIX-b5GqSXg5uRn8a6ZtaVA9L0bKDte3LRN_ZC8Q5ew1uptXTf7fz-LxfAOfMw3SzA0uFUg~~&file_name=2014_1183%2b1184-05_2014_TT-UBDT.pdf",
+      "path": "raw/congbao/15688/2014_1183-1184-05_2014_TT-UBDT.pdf",
+      "sha256": "13dc33175c178b52e619d2e45b2bdb9211d315acef194f1f98a520cbe54bb7e9",
+      "bytes": 846976,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

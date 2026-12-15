@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25588",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2017-tt-btttt-25588.htm",
+  "fetched_at": "2026-12-14T08:22:47.558530835Z",
+  "page_sha256": "f0b2238b5dd1b00c84b923e4381ae5264299b38021ee29ca98e64e652c1130c4",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "43/2017/TT-BTTTT",
+    "Trích yếu": "quy định mức giá cước tối đa dịch vụ trên mạng truyền số liệu chuyên dùng của các cơ quan Đảng, Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-25584.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_203 + 204_43-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXfuHEhquQfwhgE-s47MxLLgDiPovCIkwjGd9vFFVEGHepN-wtC5DvfAMLYr0LBYFGcwRELZ13jVkZw41Mld4VQ~~&file_name=2018_203+%2b+204_43-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_203 + 204_43-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXfuHEhquQfwhgE-s47MxLKNVPu9kSEqK-RFCmxrEZmwo7b_Ix6OvmOGgdzzQBuIXbu9QP9Hxbxg-VhHX6tFn9w~~&file_name=2018_203+%2b+204_43-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25588/2018_203---204_43-2017-TT-BTTTT.doc",
+      "sha256": "681bc2de6b4fe42ac3e483790ceaaae6d75e68c494cffc35f6f210ddca0bbd5d",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

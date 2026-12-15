@@ -277,5 +277,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "55/2023/NĐ-CP",
+      "id": "congbao-39875"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "75/2021/NĐ-CP",
+      "id": "congbao-34053"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

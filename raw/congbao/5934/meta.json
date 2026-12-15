@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5934",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2014-tt-btnmt-5934.htm",
+  "fetched_at": "2026-12-14T13:04:56.203574811Z",
+  "page_sha256": "df9a29843eeda88e80f3e6685422afb2ec32dbb7c4dfd7ded1e76b05c5d280be",
+  "attrs": {
+    "Công báo": "271 + 272 , 273 + 274",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2014",
+    "Ngày hiệu lực": "31/03/2014",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "05/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Bắc Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-5931.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2014-03-07",
+  "files": [
+    {
+      "name": "2014_271 + 272-05_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiq2BQRKSKZ844FHIAI2a_90f0kO-kOcXQEqr6kKaiAaKtJ-xieZTJ0R3tBfHQXTJJfPvM3GlSp9SaOcqgix1CA~~&file_name=2014_271+%2b+272-05_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5934/2014_271---272-05_2014_TT-BTNMT.pdf",
+      "sha256": "adf813d616574e97e29a32805055bf98bc0fa63d07dfe6746f960fc2afe58684",
+      "bytes": 2534455,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_273 + 274-05_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5BdYhn0_tTJx4o2QkEiduxAi1WbrJo8x2WFrPkBR88_sHYSlR9z1SPKnoQ_NpfuFuvZra5HVV1hr5SwwMxHqmg~~&file_name=2014_273+%2b+274-05_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5934/2014_273---274-05_2014_TT-BTNMT.pdf",
+      "sha256": "5b7c7284bfce6e1dcd686f94aaffae67f317ff66ce843a9ee303ba7300ba07ae",
+      "bytes": 2368010,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

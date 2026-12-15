@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27990",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2018-tt-btttt-27990.htm",
+  "fetched_at": "2026-12-14T07:42:15.137375122Z",
+  "page_sha256": "3cd73b0a8e5ede7d679444eef5be655c55da7562d064895fd0a18e77fcd86ab6",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2018",
+    "Ngày hiệu lực": "12/02/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "18/2018/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số Điều của Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của Bộ trưởng Bộ Thông tin và Truyền thông quy định Danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-27989.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2019-01-09",
+  "files": [
+    {
+      "name": "2019_33 + 34_18-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR20M8z8aohBJpkXHlzp5CDt44fJ3qmd2QsnANg0fDkn9IHt5nU0kjFXVThoroqhJoFqC165Du5j62ml4AKPJZgg~~&file_name=2019_33+%2b+34_18-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_33 + 34_18-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR20M8z8aohBJpkXHlzp5CDse1LEtIRygF99e9AEG1PCxU-GZ1jVBhZxCft2v8jlp2TW6ruID6dFi3LwMAM37tZg~~&file_name=2019_33+%2b+34_18-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/27990/2019_33---34_18-2018-TT-BTTTT.doc",
+      "sha256": "2d42853302904e2c6989d2255ab061daf0e37ba76b95695da09b6bdd029194de",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

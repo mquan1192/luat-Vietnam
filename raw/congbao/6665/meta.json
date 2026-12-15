@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6665",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2013-tt-nhnn-6665.htm",
+  "fetched_at": "2026-12-14T11:19:26.003531450Z",
+  "page_sha256": "f00fae0158ba0fc46ef4a963d5269a67c91d61e9a7e76851b5d4efc227c47e7e",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "19/2013/TT-NHNN",
+    "Trích yếu": "quy định về việc mua, bán và xử lý nợ xấu của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-8063.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2013-09-24",
+  "files": [
+    {
+      "name": "2013_583 + 584-19_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLhWz84DtyxQRqlx4wZ-yORxQcI-fdgujYQy9c7dDUDGsrGHmrfvuYKo3wsQ2lm6g&file_name=2013_583+%2b+584-19_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/6665/2013_583---584-19_2013_TT-NHNN.pdf",
+      "sha256": "5e0e9d4323d812ae9324f95be99a405bcaf1961eda1d1f46efc7390c15704443",
+      "bytes": 571622,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

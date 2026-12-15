@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11439",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-92-2011-tt-btc-11439.htm",
+  "fetched_at": "2026-12-14T14:07:23.593558585Z",
+  "page_sha256": "db255f28f77568083f275cbe15fc5df9fcb45041a39b448fbe6400597efee823",
+  "attrs": {
+    "Công báo": "401+ 402",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2011",
+    "Ngày hiệu lực": "10/08/2011",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "92/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện trợ cấp khó khăn đối với người lao động trong doanh nghiệp theo Quyết định số 471/QĐ-TTg ngày 30/3/2011 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-11426.htm",
+  "cong_bao_title": "Công báo số 401+ 402 ngày 2011-07-12",
+  "files": [
+    {
+      "name": "2011_401+ 402-92_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcoSYEWUNg7ZHNOQ3KxIDCY9ZZE_rzOYT0DJbCeDOon8JmqT6WT04ADhzX5e1pB4k&file_name=2011_401%2b+402-92_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11439/2011_401--402-92_2011_TT-BTC.pdf",
+      "sha256": "c3d267d939e9b6ea205281c2c0a5ec7418bbb618e74b143cec0c8585bc0638dc",
+      "bytes": 285063,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

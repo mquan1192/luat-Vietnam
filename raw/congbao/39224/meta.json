@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39224",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2023-tt-bgtvt-39224.htm",
+  "fetched_at": "2026-12-14T05:55:18.469772917Z",
+  "page_sha256": "3d742d5ef35681ec589f806b387ddaf3909d297200bcab1f27d35e0bbd812511",
+  "attrs": {
+    "Công báo": "683 + 684",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/04/2023",
+    "Ngày hiệu lực": "01/11/2023",
+    "Người ký": "Nguyễn Danh Huy",
+    "Số, ký hiệu": "04/2023/TT-BGTVT",
+    "Trích yếu": "ban hành 03 Quy chuẩn kỹ thuật quốc gia về linh kiện, thiết bị của phương tiện giao thông đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/683-684-39223.htm",
+  "cong_bao_title": "Công báo số 683 + 684 ngày 2023-04-28",
+  "files": [
+    {
+      "name": "2023_683 + 684_04-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzZ-lHvLjaBa8_QxuBZw1yzo_JQRskMAZy3qwZhOwM8WiidOjQXDcZjWc3ND7OeONeaXLD_Gr-HfjJaFSCMW0hg~~&file_name=2023_683+%2b+684_04-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_683 + 684_04-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzZ-lHvLjaBa8_QxuBZw1y4C4AF20SiAb-sEHr0rvIsYIihit16GOMkhAmxi1ow70_fFL_xVTvKCZZkNXvu3Y3g~~&file_name=2023_683+%2b+684_04-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/39224/2023_683---684_04-2023-TT-BGTVT.doc",
+      "sha256": "9fcf6d83aff2e199464e0e40a3f3b191d43a8d058615820927a2f46444f959cf",
+      "bytes": 10862592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27960",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2018-tt-nhnn-27960.htm",
+  "fetched_at": "2026-12-14T07:41:47.015222354Z",
+  "page_sha256": "1a6ea4cc5e8c1ad0c3717a757aecbc110f7b911dcfad19093665f8d12ad9e765",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2018",
+    "Ngày hiệu lực": "08/02/2019",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "38/2018/TT-NHNN",
+    "Trích yếu": "quy định việc nhập khẩu hàng hóa phục vụ hoạt động in, đúc tiền của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-27955.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2019-01-04",
+  "files": [
+    {
+      "name": "2019_15 + 16_38-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh3GKOUFMr3VCcpaVYmLls1y_IQxlkdO7zO10G2jan140tmsgKTuV25pOPirTRSFJ0UyK9w3t7x1aQRHH-AITCg~~&file_name=2019_15+%2b+16_38-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_15 + 16_38-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh3GKOUFMr3VCcpaVYmLls-qxOebLQEEzDIiW9PbJza8bTzh9FzBzNUXQ4kocMf5qT8J-qm6sOfpY15adURoqpg~~&file_name=2019_15+%2b+16_38-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27960/2019_15---16_38-2018-TT-NHNN.doc",
+      "sha256": "1d379630d4c0eaca0038f1795a1b6f6ad84ebd3682e3058271e64ab7b9671397",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28756",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2019-tt-bgtvt-28756.htm",
+  "fetched_at": "2026-12-14T07:34:37.695080239Z",
+  "page_sha256": "b576d25b71209ca8fd25aae0f71247ce923bb26cf9c3164308df5447d4cdb087",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/03/2019",
+    "Ngày hiệu lực": "25/04/2019",
+    "Người ký": "NGUYỄN NHẬT",
+    "Số, ký hiệu": "12/2019/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật các hao phí ca máy cho các phương tiện chuyên dùng trong công tác quản lý, bảo trì đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-28755.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2019-04-03",
+  "files": [
+    {
+      "name": "2019_373 + 374_12-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB3i-RNpUpNooo2QHr8cxhQnYykroq5WSkfRjzCctnWRomAh5orjLViYIyuD8zBxlKwMlNlU6ncU-1KbbH7WXGA~~&file_name=2019_373+%2b+374_12-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_373 + 374_12-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB3i-RNpUpNooo2QHr8cxhYdLdrVQ8_nj4oWlCP3Q-P2e6xuVMCIhwrtBzJLKEZltsCmnx7KnwHswH8Vfs74kSQ~~&file_name=2019_373+%2b+374_12-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/28756/2019_373---374_12-2019-TT-BGTVT.doc",
+      "sha256": "893a4e576d954a64e04b9111b4f775a658c79e6b04eb65c47737cf9d9298f43f",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

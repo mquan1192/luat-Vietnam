@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24055",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2017-tt-btc-24055.htm",
+  "fetched_at": "2026-12-14T09:02:39.326205099Z",
+  "page_sha256": "54f32668a566f687e0d027281f1f54d0a5f2a466d32c5c94df3e9922e729c566",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/04/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "38/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn thanh toán chi phí hồi hương cho thuyền viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-24052.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2017-07-03",
+  "files": [
+    {
+      "name": "2017_477 + 478_38-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXds6EkOfPu1DZI6SzqsY1lQyszEqaw0KHHU-6x3PLK9XRD2H2CsBODfmiO4ewHAwAfhcn8J-GNOjVDdFR6FL-g~~&file_name=2017_477+%2b+478_38-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_477 + 478_38-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXds6EkOfPu1DZI6SzqsY1kh_OSxiYDPWzfPLNsh6F4DvS6por2upDN2BrlweXfn48sLgr4y0WM_ztRsIZjy8Ig~~&file_name=2017_477+%2b+478_38-2017-TT-BTC.doc",
+      "path": "raw/congbao/24055/2017_477---478_38-2017-TT-BTC.doc",
+      "sha256": "f1829904d6a31a93aeec783ce4b6b9ca73584ae940f8a5674e84c4d201bc426d",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

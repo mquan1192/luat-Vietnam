@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9803",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-btnmt-9803.htm",
+  "fetched_at": "2026-12-14T14:30:57.623681028Z",
+  "page_sha256": "d912e60bb94729e967aa195c2fa605d14b00c709646aeca3dda8eeb3209ea7f4",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "31/03/2011",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "09/2011/TT-BTNMT",
+    "Trích yếu": "quy định đấu thầu cung cấp dịch vụ sự nghiệp công sử dụng ngân sách nhà nước về đo đạc đất đai phục vụ cấp giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-9802.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2011-05-09",
+  "files": [
+    {
+      "name": "2011_249 + 250-09_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgFxe9KMCJOHtTm1GmMhyAu7cr1cwAe7nRqdl9t9MAkA8_YInZ1CPlUGssGsBm4rIlHe-Hv8qal07EkkW4rrKLg~~&file_name=2011_249+%2b+250-09_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/9803/2011_249---250-09_2011_TT-BTNMT.pdf",
+      "sha256": "b6fa04e531d78545dba3b9934f7213748e2ee94f401eb6b65289dc884d0afdcd",
+      "bytes": 825864,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

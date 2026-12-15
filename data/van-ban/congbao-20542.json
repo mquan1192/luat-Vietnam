@@ -118,5 +118,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "141/2013/NĐ-CP",
+      "id": "congbao-3032"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "204/2004/NĐ-CP",
+      "id": "vanban-13651"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "07/2026/NĐ-CP",
+      "id": "congbao-468751"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

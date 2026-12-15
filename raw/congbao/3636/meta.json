@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3636",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-ttcp-3636.htm",
+  "fetched_at": "2026-12-14T13:30:59.482906944Z",
+  "page_sha256": "a3b0ef7e3f482e50b88847c0ad99921af4cd9c348ade5e29c67288ab434af951",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2013",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "01/2013/TT-TTCP",
+    "Trích yếu": "quy định về hoạt động theo dõi, đôn dóc, kiểm tra việc thực hiện kết luận, kiến nghị, quyết định xử lý về thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-3622.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2013-03-29",
+  "files": [
+    {
+      "name": "2013_177 + 178-01_2013_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPjWZ5gMbv-XgoobZjKE-B7Q1qbzNEu5SzAcip70VlqpezFRvcTR2kzQlo7sRwjJ1&file_name=2013_177+%2b+178-01_2013_TT-TTCP.pdf",
+      "path": "raw/congbao/3636/2013_177---178-01_2013_TT-TTCP.pdf",
+      "sha256": "05d213f5355d8e7eb600fa03ebb9ee57c3c60d8bc97aa9bf20837668f9d0e3af",
+      "bytes": 261384,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

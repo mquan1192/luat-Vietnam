@@ -240,5 +240,16 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2012/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "135/2007/QĐ-TT"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

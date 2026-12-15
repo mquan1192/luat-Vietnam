@@ -7,6 +7,8 @@ ngay_ban_hanh: 2019-07-05
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-29581.htm
 fetched_at: 2026-12-13T06:00:24.521367012+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 16/VBHN-VPQH: hợp nhất Luật Giao thông đường thủy nội địa.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:00:24.521367012+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Giao thông đường thủy nội địa. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

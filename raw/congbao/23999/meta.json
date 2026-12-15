@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23999",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2017-tt-btc-23999.htm",
+  "fetched_at": "2026-12-14T08:59:58.886017840Z",
+  "page_sha256": "fbfaac5e7f34bad8d190b9535573e527ea1a0190c1c7418bbab74cec3baf9b44",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2017",
+    "Ngày hiệu lực": "03/07/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "53/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành Nghị định số 69/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về điều kiện kinh doanh dịch vụ mua bán nợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-23998.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2017-06-20",
+  "files": [
+    {
+      "name": "2017_455 + 456_53-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQjRzlCUNLXkuo3W7sSyrq-pTcShJgKfQmcjXzP4LdsbLnOzTbq430HWphHScJsds6U7L5MG5FdittNk63thLNg~~&file_name=2017_455+%2b+456_53-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_455 + 456_53-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQjRzlCUNLXkuo3W7sSyrq3M2aSCuTH7pgtaLoTbYJP-Mj4Cqiu5CaIAzS553eCwXJIbA2132l1F7vFFqvL7psw~~&file_name=2017_455+%2b+456_53-2017-TT-BTC.doc",
+      "path": "raw/congbao/23999/2017_455---456_53-2017-TT-BTC.doc",
+      "sha256": "e37908d4ad580c985b88cc89fc1e5e70a71bdce870d3e8a03d06b19c290262c6",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

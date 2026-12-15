@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15435",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2012-tt-nhnn-15435.htm",
+  "fetched_at": "2026-12-14T13:52:35.999435261Z",
+  "page_sha256": "e9e69769399d32a78e734f0aed093a1de5bb59e5258e3935a6e23281e45a37f5",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/03/2012",
+    "Ngày hiệu lực": "02/05/2012",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "07/2012/TT-NHNN",
+    "Trích yếu": "quy định về trang thái ngoại tệ của các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-15427.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2012-04-06",
+  "files": [
+    {
+      "name": "2012_299 + 300-07_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnP-qTTU5N3w4fuPSQ6UbxKasNWmeRvuvh7va6FaDvKSjmNI9usGVqMprYkgmIMv6_mbo6jmSIsrc6JBwGzsvUA~~&file_name=2012_299+%2b+300-07_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/15435/2012_299---300-07_2012_TT-NHNN.pdf",
+      "sha256": "87f2b923ece2f843d44fecf22237061fb77587a60731d750e2a1b1770454997a",
+      "bytes": 249922,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

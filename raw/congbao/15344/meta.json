@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15344",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2015-tt-ttcp-15344.htm",
+  "fetched_at": "2026-12-14T12:01:01.333279145Z",
+  "page_sha256": "0dec0b4c73a7520b1c9d2be7024d37cfae62cb89b91a99a49fde015e73e9ec61",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/07/2015",
+    "Ngày hiệu lực": "15/09/2015",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "04/2015/TT-TTCP",
+    "Trích yếu": "quy định công tác bảo vệ bí mật nhà nước trong ngành Thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-15337.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2015-07-28",
+  "files": [
+    {
+      "name": "2015_869 + 870-04_2015_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt8w8_ejLumBqc0PHGFVfWvk3YKAd_3SESURICqNupx4eaa4jbpC71cnLju-c0uvsyITlO5aRuUAXn9BBzgQZiw~~&file_name=2015_869+%2b+870-04_2015_TT-TTCP.pdf",
+      "path": "raw/congbao/15344/2015_869---870-04_2015_TT-TTCP.pdf",
+      "sha256": "3069f46a9b3393d9ae5ccf40bc02d47e54aeaf1259a4417d16354385fa3807ca",
+      "bytes": 364339,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

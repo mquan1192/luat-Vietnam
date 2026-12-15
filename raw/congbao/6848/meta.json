@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6848",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-209-2010-tt-btc-6848.htm",
+  "fetched_at": "2026-12-14T14:36:50.185152733Z",
+  "page_sha256": "7c9b834218f36819b048f1ed5c05053d209a9188885d5e41577baa69b40b9008",
+  "attrs": {
+    "Công báo": "49 + 50",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2010",
+    "Ngày hiệu lực": "03/02/2011",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "209/2010/TT-BTC",
+    "Trích yếu": "quy định giao dịch điện tử trong hoạt động nghiệp vụ Kho bạc Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-6845.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2011-01-12",
+  "files": [
+    {
+      "name": "2011_49 + 50-209_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUjngyUpPyA4qsJBTV3VPSxalrWS_YzpG2LrCZFUFIggNUxIz3xQdj_EtC7CfD1Cn&file_name=2011_49+%2b+50-209_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6848/2011_49---50-209_2010_TT-BTC.pdf",
+      "sha256": "1302facce79314f6216db372882c3634c2dea0bae00240558f06ae24bc6062fa",
+      "bytes": 305143,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

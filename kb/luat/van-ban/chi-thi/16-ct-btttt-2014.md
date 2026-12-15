@@ -7,6 +7,8 @@ ngay_ban_hanh: 2014-04-07
 ngay_hieu_luc: 2014-04-07
 nguon: https://congbao.chinhphu.vn/van-ban/chi-thi-so-16-ct-btttt-9203.htm
 fetched_at: 2026-12-14T00:25:15.582400203+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Chỉ thị số 16/CT-BTTTT: về tăng cường quản lý và nâng cao chất lượng dịch vụ viễn thông.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-14T00:25:15.582400203+00:00
 | Ngày hiệu lực | 07/04/2014 |
 | Người ký | NGUYỄN BẮC SON |
 | Trích yếu | về tăng cường quản lý và nâng cao chất lượng dịch vụ viễn thông. |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

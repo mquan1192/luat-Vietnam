@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17669",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2010-tt-bct-17669.htm",
+  "fetched_at": "2026-12-14T14:44:04.309718849Z",
+  "page_sha256": "46f7d78f9af707e083cde8b8b86bb139a7f75cc1427cade0904b5011faf9699a",
+  "attrs": {
+    "Công báo": "438",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/07/2010",
+    "Ngày hiệu lực": "05/09/2010",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "29/2010/TT-BCT",
+    "Trích yếu": "về việc nhập khẩu ôtô chưa qua sử dụng bị đục sửa số khung, máy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/438-17663.htm",
+  "cong_bao_title": "Công báo số 438 ngày 2010-07-31",
+  "files": [
+    {
+      "name": "2010_438-29_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC2LArkNC23bYBc-1yCHu18mrimQXh7igbdh6clqF69ZP0TPHGzp1vIocD6NZWS4S&file_name=2010_438-29_2010_TT-BCT.pdf",
+      "path": "raw/congbao/17669/2010_438-29_2010_TT-BCT.pdf",
+      "sha256": "02cf3e8772335a2ce014e0035ff11e32cdd270a27b126efe4afe08922c42f41f",
+      "bytes": 267559,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

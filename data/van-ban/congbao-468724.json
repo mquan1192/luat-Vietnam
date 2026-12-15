@@ -1832,5 +1832,16 @@
         "Ghi chú: Ghi cụ thể tên của Tổ chức Dịch vụ việc làm công."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "74/2025/QH15",
+      "id": "congbao-45562"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

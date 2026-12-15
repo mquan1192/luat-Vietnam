@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "757",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2011-tt-nhnn-757.htm",
+  "fetched_at": "2026-12-14T13:34:55.083130072Z",
+  "page_sha256": "26b3f2b6819bcf78f18c48a71f10147f16da80668d44d506370dd34051980859",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2011",
+    "Ngày hiệu lực": "06/10/2011",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "32/2011/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 11/2011/TT-NHNN ngày 29/4/2011 của Ngân hàng Nhà nước Việt Nam quy định về chấm dứt huy động và cho vay vốn bằng vàng của tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-12821.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2011-10-21",
+  "files": [
+    {
+      "name": "2011_531 + 532-32_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1MnhGoppXogu9ISoUTZpLUxFvMMduajCcqI9isON86oHwKqOM4D3Gb43eEPieZHi&file_name=2011_531+%2b+532-32_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/757/2011_531---532-32_2011_TT-NHNN.pdf",
+      "sha256": "a4463da12b1e3081a3504329487df79f93ea90f2d21f5e60dc639bf3d0ff9f61",
+      "bytes": 359813,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

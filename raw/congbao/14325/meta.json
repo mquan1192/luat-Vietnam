@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14325",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-205-2011-tt-btc-14325.htm",
+  "fetched_at": "2026-12-14T13:55:25.297765510Z",
+  "page_sha256": "005692de88419dc0f40695a206bc91d2fa364ffd31a1e2c3f4e0980b3cb30a83",
+  "attrs": {
+    "Công báo": "145 + 146",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "02/07/2012",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "205/2011/TT-BTC",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về dự trữ nhà nước đối với gạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-14311.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2012-01-31",
+  "files": [
+    {
+      "name": "2012_145 + 146-205_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9HSDW8oayFy9jyVAh5TeP-Wxc2UH5GzmQdtWH9JSB_7Uff1x6zHKV40288VpNGM8MAjLAAyuOw-8G8po4_j4Fw~~&file_name=2012_145+%2b+146-205_2011_TT-BTC.pdf",
+      "path": "raw/congbao/14325/2012_145---146-205_2011_TT-BTC.pdf",
+      "sha256": "2385e222e7c643d74f344e6a2fae809ee1a4d69d99e908daa151678def3cd8dd",
+      "bytes": 400733,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

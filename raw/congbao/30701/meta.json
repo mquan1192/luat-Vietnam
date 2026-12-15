@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30701",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-bgddt-30701.htm",
+  "fetched_at": "2026-12-14T07:11:01.646952990Z",
+  "page_sha256": "8f04ccba90c6bb941128a06516aae8db3951a69a706b60b521abb3683624ee4f",
+  "attrs": {
+    "Công báo": "227 + 228",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/01/2020",
+    "Ngày hiệu lực": "15/03/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "01/2020/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn việc lựa chọn sách giáo khoa trong cơ sở giáo dục phổ thông"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/227-228-30698.htm",
+  "cong_bao_title": "Công báo số 227 + 228 ngày 2020-02-20",
+  "files": [
+    {
+      "name": "2020_227 + 228_01-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4YHigzP53evjROaeUKOl1xQ7DJUxUkOLaeBZW9A0y57agmHyAYIZ5lSXFUioDDhqVxKixIAQ5crembxBHh6zbg~~&file_name=2020_227+%2b+228_01-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_227 + 228_01-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4YHigzP53evjROaeUKOl19BjMgnDzCGYsJI5RpxqTVIVu_e64mUVSOx7C7rAuydbzkRrrB_4EMwoHv_e8CVHGA~~&file_name=2020_227+%2b+228_01-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/30701/2020_227---228_01-2020-TT-BGDĐT.doc",
+      "sha256": "a239e06c575e60cd41d084d882e008fb57971c8345cd0b9edcaa1d3d6962e05b",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

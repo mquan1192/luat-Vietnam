@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27403",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1299-qd-ttg-27403.htm",
+  "fetched_at": "2026-12-14T07:33:14.897078879Z",
+  "page_sha256": "3ef243aa4cdcdb624fea206c4f6e33a24ef5ffa13d679ee00c0826ffb0065169",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/10/2018",
+    "Ngày hiệu lực": "03/10/2018",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "1299/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án “Xây dựng văn hóa ứng xử trong trường học giai đoạn 2018 - 2025”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-27399.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2018-10-14",
+  "files": [
+    {
+      "name": "2018_973 + 974_1299-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvTgnlu5_G9WyOUaolg0Tjs_pLP5rl_14w4T_1qgdKGwNYeZcytKD7qYqjwCST73r6Y__Q_BBjlefMmXpYewO2w~~&file_name=2018_973+%2b+974_1299-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_973 + 974_1299-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvTgnlu5_G9WyOUaolg0Tjgq3Rva_JYkLD6rR4RVrmmso_GaP19rZqtvZxQn-N0fD81tCxahlB_BROoo9cBl6dQ~~&file_name=2018_973+%2b+974_1299-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27403/2018_973---974_1299-QĐ-TTg.doc",
+      "sha256": "1e00e1925e9849b0e81501646f5491c1211d1ac16c0e06be3a687a5470260b68",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

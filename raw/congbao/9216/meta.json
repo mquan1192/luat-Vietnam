@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9216",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2011-tt-btc-9216.htm",
+  "fetched_at": "2026-12-14T12:24:43.270654891Z",
+  "page_sha256": "20883fdb0888994f2ec928b93a4d60e6629dc4b869c2d55178d4c0381a69d571",
+  "attrs": {
+    "Công báo": "213 + 214",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/03/2011",
+    "Ngày hiệu lực": "10/05/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "39/2011/TT-BTC",
+    "Trích yếu": "về việc sửa đổi, bổ sung Thông tư số 83/2007/TT-BTC ngày 16/7/2007 của Bộ Tài chính hướng dẫn thực hiện Quyết định số 09/2007/ QĐ-TTg ngày 19/01/2007 và Thông tư số 175/2009/TT- BTC ngày 09/9/2009 của Bộ Tài chính hướng dẫn một số nội dung của Quyết định số 140/2008/QĐ-TTg ngày 21/10/2008 của Thủ tướng Chính phủ về việc sắp xếp lại, xử lý nhà, đất thuộc sở hữu nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/213-214-9204.htm",
+  "cong_bao_title": "Công báo số 213 + 214 ngày 2011-04-19",
+  "files": [
+    {
+      "name": "2011_213 + 214-39_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtUV5pjQbILEoyf3brik4lDrAI165lhwNOGdSwK91M6nHfwq0cc4rNt5xUWXsnhRL&file_name=2011_213+%2b+214-39_2011_TT-BTC.pdf",
+      "path": "raw/congbao/9216/2011_213---214-39_2011_TT-BTC.pdf",
+      "sha256": "88bc59764fe3ec873f0140443fa372200c0f97d92598c5332d0de1d127cf6057",
+      "bytes": 342026,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

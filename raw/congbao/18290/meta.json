@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18290",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-07-2015-ttlt-ttcp-nhnn-18290.htm",
+  "fetched_at": "2026-12-14T14:53:15.247079028Z",
+  "page_sha256": "951a4904b24ff19caf82c5fca1a4bc7a983d88e3af259e000534037f17321696",
+  "attrs": {
+    "Công báo": "1215+1216",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ - NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "25/11/2015",
+    "Ngày hiệu lực": "10/01/2016",
+    "Người ký": "HUỲNH PHONG TRANH - NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "07/2015/TTLT-TTCP-NHNN",
+    "Trích yếu": "hướng dẫn việc phong tỏa tài khoản của đối tượng thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12151216-18287.htm",
+  "cong_bao_title": "Công báo số 1215+1216 ngày 2015-12-22",
+  "files": [
+    {
+      "name": "07_2015_TTLT-TTCP-NHNN(12872).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7vNm6x7I6VrzcmQuN9LlWYabDyTKuKGywRFzqOy9KuuV7WBcZ3gKDQXSXAy46NLZZk_U_JT7G-v4lTNKYlw7UA~~&file_name=07_2015_TTLT-TTCP-NHNN(12872).pdf",
+      "path": "raw/congbao/18290/07_2015_TTLT-TTCP-NHNN-12872-.pdf",
+      "sha256": "c3758ff74f30e346fcce2050f2dce18c2470a1232763d18ebfec1dc334b47231",
+      "bytes": 323551,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

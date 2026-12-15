@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5664",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2013-tt-bct-5664.htm",
+  "fetched_at": "2026-12-14T13:26:05.204325714Z",
+  "page_sha256": "ded11b00a1db9fb32ba86b5e92deace80abd5bf6028060e3867d15805fdf5e56",
+  "attrs": {
+    "Công báo": "311 + 312",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2013",
+    "Ngày hiệu lực": "30/05/2013",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "10/2013/TT-BCT",
+    "Trích yếu": "ban hành mẫu đơn đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-312-5656.htm",
+  "cong_bao_title": "Công báo số 311 + 312 ngày 2013-06-11",
+  "files": [
+    {
+      "name": "2013_311 + 312-10_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbC5m4tQSqCfMawxZl5lzyzXwz_FIPl0gbDYZPidbfsQ4BiSOmgIPTUwDjTraludW&file_name=2013_311+%2b+312-10_2013_TT-BCT.pdf",
+      "path": "raw/congbao/5664/2013_311---312-10_2013_TT-BCT.pdf",
+      "sha256": "343c36248064688a13f395cf89289793a24ab5c7fc1ae65bd9888eeb568b66ba",
+      "bytes": 362131,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

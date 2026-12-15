@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24822",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-btttt-24822.htm",
+  "fetched_at": "2026-12-14T08:34:16.976227972Z",
+  "page_sha256": "19e34089df38770dc056d0de46fd382fa2da3a8e38d0b6ec95aa9c40d37f313f",
+  "attrs": {
+    "Công báo": "757 + 758",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2017",
+    "Ngày hiệu lực": "01/11/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "20/2017/TT-BTTTT",
+    "Trích yếu": "quy định về điều phối, ứng cứu sự cố an toàn thông tin mạng trên toàn quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-24818.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2017-10-06",
+  "files": [
+    {
+      "name": "2017_757 + 758_20-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr7Kb48QOYY8tEXK3ndammmHMt41nDcZh2Kjxf46q1CRmFbJecweORnLUL0rJfJlUde1e7lW0fhJVo_NMN-vFAw~~&file_name=2017_757+%2b+758_20-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_757 + 758_20-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr7Kb48QOYY8tEXK3ndammrp281iayv9yG1Rv4uWTXO82p3jJ9JZ1RA9IwhC5jGdGFXbKD6yKKbjucZhdxZ-Glg~~&file_name=2017_757+%2b+758_20-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24822/2017_757---758_20-2017-TT-BTTTT.doc",
+      "sha256": "2784988286372b1e013a165062e3730436b47826c07ca8188f751e4c6b34590d",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

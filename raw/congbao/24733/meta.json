@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2017-tt-byt-24733.htm",
+  "fetched_at": "2026-12-14T08:34:45.771579030Z",
+  "page_sha256": "4cb964afc856592abcc3ddf0d59eee44c89483cf7a3c5bcdd2fd81cef8662b2a",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/09/2017",
+    "Ngày hiệu lực": "01/11/2017",
+    "Người ký": "TRƯƠNG QUỐC CƯỜNG",
+    "Số, ký hiệu": "36/2017/TT-BYT",
+    "Trích yếu": "bãi bỏ Thông tư số 03/2017/ TT-BYT ngày 22 tháng 3 năm 2017 của Bộ trưởng Bộ Y tế về việc ban hành Quy chuẩn kỹ thuật quốc gia QCVN 5-1:2017/BYT đối với các sản phẩm sữa dạng lỏng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-24728.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2017-09-26",
+  "files": [
+    {
+      "name": "2017_707 + 708_36-2017-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ4N71Y9xL94aFKCakE5CTLkCYiWz7eTzs1d_rJ2SsMaLKbcWbNeLp1cjK2bpU6KO1dsj7nOw3XMAw3EUBW_K_Q~~&file_name=2017_707+%2b+708_36-2017-TT-BYT.pdf"
+    },
+    {
+      "name": "2017_707 + 708_36-2017-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ4N71Y9xL94aFKCakE5CTNSZaI5VGzz1bUe3L_g_wnOYucBN6qHQfzoD27Khqm_j_90FW69HovyQyyMI8p715A~~&file_name=2017_707+%2b+708_36-2017-TT-BYT.doc",
+      "path": "raw/congbao/24733/2017_707---708_36-2017-TT-BYT.doc",
+      "sha256": "f82e162ff0c4642d0be485eda01e440c06533d20b5338be9c781e28e87e2546b",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

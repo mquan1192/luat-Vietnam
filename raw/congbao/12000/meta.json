@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12000",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2011-tt-btnmt-12000.htm",
+  "fetched_at": "2026-12-14T12:49:02.433544666Z",
+  "page_sha256": "b3931987517e1e1ed8a785f201d0b897a391920e93b02e76fa9877f3fa19fb01",
+  "attrs": {
+    "Công báo": "461+ 462",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2011",
+    "Ngày hiệu lực": "15/09/2011",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "28/2011/TT-BTNMT",
+    "Trích yếu": "quy định quy trình kỹ thuật quan trắc môi trường không khí xung quanh và tiếng ồn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-11993.htm",
+  "cong_bao_title": "Công báo số 461+ 462 ngày 2011-08-21",
+  "files": [
+    {
+      "name": "2011_461+ 462-28_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7Npz907bPT9j0q8kqgWh3DJVRLHyr4WRCWw-dldV2_lb7oEmMxWsiZaETSlvMPD31PVCvNyIzW6Rv8GyYev6zA~~&file_name=2011_461%2b+462-28_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/12000/2011_461--462-28_2011_TT-BTNMT.pdf",
+      "sha256": "ec30902375da80f1a920014cd9877b79bfcc7f02eff2bd9d00ceee30b461c8a0",
+      "bytes": 339666,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26966",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-btttt-26966.htm",
+  "fetched_at": "2026-12-14T08:00:08.867454602Z",
+  "page_sha256": "e6088939431bb07ec9a9065cfa966a215e901341b1ef11999d2641cb4d4129f3",
+  "attrs": {
+    "Công báo": "811 + 812",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "15/08/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "09/2018/TT-BTTTT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong ngành Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/811-812-26963.htm",
+  "cong_bao_title": "Công báo số 811 + 812 ngày 2018-07-28",
+  "files": [
+    {
+      "name": "2018_811 + 812_09-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFa3cjnARbeAUtQd40a2Sn9BxGoPBreFtpSj_AY5f0MZuatRTnCcNrkDri4vWiZtE6Xcf11uS9IaJ9hwxaFfLjg~~&file_name=2018_811+%2b+812_09-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_811 + 812_09-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFa3cjnARbeAUtQd40a2SnzhTTAxQl7xFvBYoFnAt1aCvTbKUrGPMeWVfaHUbxXbpbS4BglZKlV7cI3DeKxWn5g~~&file_name=2018_811+%2b+812_09-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/26966/2018_811---812_09-2018-TT-BTTTT.doc",
+      "sha256": "9fa65eb172a7371e6c8aa2fd4e60d4bab3157f0799c1f668a862f823f97358bd",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

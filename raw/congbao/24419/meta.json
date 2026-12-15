@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24419",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2017-tt-btc-24419.htm",
+  "fetched_at": "2026-12-14T08:42:08.195982510Z",
+  "page_sha256": "86f9b0e87ee8527e425bdd3cc41a77baef0965b26b9d404a08b322d4a295198d",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/07/2017",
+    "Ngày hiệu lực": "05/09/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "75/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 55/2016/TT-BTC ngày 23/3/2016 của Bộ Tài chính quy định một số nội dung về quản lý tài chính đối với dự án đầu tư theo hình thức đối tác công tư và chi phí lựa chọn nhà đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-24416.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2017-08-17",
+  "files": [
+    {
+      "name": "2017_591 + 592_75-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzwnynO16dAxKT_i2k4pWEw03HN0q9fa8pmjUv0-vx-mZkJi8GAe8Pi8evnvwBjpv8tdgUeXpKrr785LE3Hxf8A~~&file_name=2017_591+%2b+592_75-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_591 + 592_75-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzwnynO16dAxKT_i2k4pWE3DTYlzRFfpeh8YR0_U_3fLTRXgTkd7bQ0yDMvVY7EwxxnkERa4YDgulCSn9Vh5C3g~~&file_name=2017_591+%2b+592_75-2017-TT-BTC.doc",
+      "path": "raw/congbao/24419/2017_591---592_75-2017-TT-BTC.doc",
+      "sha256": "257c5f7f9d0c93d869976449028e6ca785f484fa127dd6c6652d84a43d543016",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

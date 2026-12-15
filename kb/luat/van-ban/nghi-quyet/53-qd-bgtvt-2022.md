@@ -7,6 +7,8 @@ ngay_ban_hanh: 2022-01-13
 ngay_hieu_luc: 2022-01-13
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-qd-bgtvt-36736.htm
 fetched_at: 2026-12-13T23:13:46.063814692+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông", "Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết số 53/QĐ- BGTVT: về việc công bố Danh mục văn bản quy phạm pháp luật về giao thông vận tải hết hiệu lực thi hành 06 tháng cuối năm 2021.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T23:13:46.063814692+00:00
 | Ngày hiệu lực | 13/01/2022 |
 | Người ký | NGUYỄN VĂN THỂ |
 | Trích yếu | về việc công bố Danh mục văn bản quy phạm pháp luật về giao thông vận tải hết hiệu lực thi hành 06 tháng cuối năm 2021. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông; Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

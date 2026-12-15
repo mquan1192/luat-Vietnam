@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "43",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-bnv-43.htm",
+  "fetched_at": "2026-12-14T12:50:12.486518422Z",
+  "page_sha256": "7d80d73a13354870697ca9302c02ee558bef6b0eaff5227607855364d2df0b53",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2011",
+    "Ngày hiệu lực": "10/03/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "02/2011/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 42/2010/NĐ-CP ngày 15 tháng 4 năm 2010 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thi đua, Khen thưởng và Luật Sửa đổi, bổ sung một số điều của Luật Thi đua, Khen thưởng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-7804.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2011-02-27",
+  "files": [
+    {
+      "name": "2011_107 + 108-02_2011_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4zHyPBasrkPx1qCZWJeH9e9OpaX1SC2eyNxIvHL_Uc1qC5KOHTjZxpPxm6SEMJn_&file_name=2011_107+%2b+108-02_2011_TT-BNV.pdf",
+      "path": "raw/congbao/43/2011_107---108-02_2011_TT-BNV.pdf",
+      "sha256": "fb2d3570bb60f5d6f1702af4caf1fd05c9f612ee75ee630dca783df6608fc3ba",
+      "bytes": 516850,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

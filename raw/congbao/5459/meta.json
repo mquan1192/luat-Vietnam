@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5459",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-188-2010-tt-btc-5459.htm",
+  "fetched_at": "2026-12-14T14:37:09.868868568Z",
+  "page_sha256": "45bc7cdaa1b78272472c00b01880235ecd0b4790ac0d9d47350ae31f78115156",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2010",
+    "Ngày hiệu lực": "06/01/2011",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "188/2010/TT-BTC",
+    "Trích yếu": "quy định tiêu thức phân cấp nguồn thu và phân chia các khoản thu giữa ngân sách các cấp chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-5440.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2010-12-08",
+  "files": [
+    {
+      "name": "2010_715 + 716-188_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbLhNUiTN28tCDoVI89kNvLtWsw-cp-tovsniN9wR1ACIvYuXlm09MP3pHW5tT8cK3mYSTEPNc4FHp0UdEi6ATA~~&file_name=2010_715+%2b+716-188_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5459/2010_715---716-188_2010_TT-BTC.pdf",
+      "sha256": "e8e2d6e6ae1131943108a98bc625d901893ebe2a53a105ba6ba34714c275cfce",
+      "bytes": 287843,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

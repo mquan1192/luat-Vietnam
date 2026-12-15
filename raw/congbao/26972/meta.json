@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26972",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2018-tt-btp-26972.htm",
+  "fetched_at": "2026-12-14T08:01:35.661808264Z",
+  "page_sha256": "5da8d780a397edb028bcb724b281cefa03e4025c03f01e0841ec5eda81762115",
+  "attrs": {
+    "Công báo": "813 + 814",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/06/2018",
+    "Ngày hiệu lực": "21/07/2018",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "05/2018/TT-BTP",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong ngành Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-26970.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2018-07-30",
+  "files": [
+    {
+      "name": "2018_813 + 814_05-2018-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtTaJk9nohkB2rKxTCsAFziCnS36T_LqZGf5eAIbcOzGPICvfM1q6gUxh5eDuTz4gy9y-PDOQ5daRMiaKHFNzrA~~&file_name=2018_813+%2b+814_05-2018-TT-BTP.pdf"
+    },
+    {
+      "name": "2018_813 + 814_05-2018-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtTaJk9nohkB2rKxTCsAFzoD4CUvJSdxteLQj-2vaoSLXoJxM646JXwwgbYV9t_dD5iNXw8QOGFEJP7pChMNQ8w~~&file_name=2018_813+%2b+814_05-2018-TT-BTP.doc",
+      "path": "raw/congbao/26972/2018_813---814_05-2018-TT-BTP.doc",
+      "sha256": "7ba1ea1361ffa5455e482937dc99db3978ceadef415faec00c8a33141aeb0758",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

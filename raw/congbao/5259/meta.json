@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5259",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-195-2014-tt-btc-5259.htm",
+  "fetched_at": "2026-12-14T12:36:03.112768310Z",
+  "page_sha256": "9adb2b100d3a613cb8fada617fcf02ed48f17bbf6b067998f05b312e86f3480d",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/12/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "195/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn đánh giá, xếp loại doanh nghiệp bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-5255.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2015-02-01",
+  "files": [
+    {
+      "name": "2015_177 + 178-195_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7hJsK3uczaVRyzmmnqVBKgKaZUVM00Pns9y9s406EW9b2xO75RWJQwhgJrfe5oqw4i5h2nF_35JgvSXE_Lu_Ww~~&file_name=2015_177+%2b+178-195_2014_TT-BTC.pdf",
+      "path": "raw/congbao/5259/2015_177---178-195_2014_TT-BTC.pdf",
+      "sha256": "31ede722f9091b97be5e1aa929c66fe956b6380374183363516a01b5dcbcc299",
+      "bytes": 831994,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "720",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-18-2012-ttlt-byt-bgtvt-720.htm",
+  "fetched_at": "2026-12-14T15:01:09.818645273Z",
+  "page_sha256": "61aac6a8a9da7795ad88fe658b6453879bf053819221de2e0b55132cf019e39f",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "05/11/2012",
+    "Ngày hiệu lực": "22/12/2012",
+    "Người ký": "PHẠM QUÝ TIÊU - NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "18/2012/TTLT-BYT-BGTVT",
+    "Trích yếu": "quy định tiêu chuẩn sức khỏe của nhân viên hàng không và điều kiện đối với cơ sở y tế thực hiện việc khám sức khỏe cho nhân viên hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-712.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2013-01-16",
+  "files": [
+    {
+      "name": "2013_21 + 22-18_2012_TTLT-BYT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR-PPQDAXdUREH34_wO2k600aDwuC-mn2QRA05aZzyTAlG81de2UQAiZBA9suGy1-R1zdyYef7IY43UlXpvs_Iw~~&file_name=2013_21+%2b+22-18_2012_TTLT-BYT-BGTVT.pdf",
+      "path": "raw/congbao/720/2013_21---22-18_2012_TTLT-BYT-BGTVT.pdf",
+      "sha256": "29b4ba6d82c5331dd4be1b74e1b530c3db25574c3eb2257abde22e0d38e9f6b0",
+      "bytes": 489900,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

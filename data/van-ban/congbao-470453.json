@@ -207,5 +207,16 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "40/2019/QH14",
+      "id": "congbao-29249"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

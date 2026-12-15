@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29896",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2019-tt-bgtvt-29896.htm",
+  "fetched_at": "2026-12-14T07:23:22.450789158Z",
+  "page_sha256": "27439f6d52f5b17ba86fcf0a49051c4799edcc458133c8d85d6107a879e4380f",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "42/2019/TT-BGTVT",
+    "Trích yếu": "quy định tiêu chí, kiểm tra, giám sát, đánh giá, nghiệm thu chất lượng dịch vụ sự nghiệp công bảo đảm an toàn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-29893.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2019-11-11",
+  "files": [
+    {
+      "name": "2019_871 + 872_42-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2B9i3p3cWDlbpEh3kNwY0qaEG_A-DcGsXLIAaRqBL4Qa0QhGH7oKY7vnDGDtaBuIk4YemYuiS0amW43pB0665w~~&file_name=2019_871+%2b+872_42-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_871 + 872_42-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2B9i3p3cWDlbpEh3kNwY0sGRHbrCGk80QBNn0czuI_01Cl3JVkCyUyAfD6UEK2v82ZBL7HvID53A_EygRZEAtw~~&file_name=2019_871+%2b+872_42-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29896/2019_871---872_42-2019-TT-BGTVT.doc",
+      "sha256": "73356d17e658d2bbf7158e5a7920e663ec7a0f00ca0463adb9966bf157702bea",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2280",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-142-qd-bxd-2280.htm",
+  "fetched_at": "2026-12-14T13:42:48.105448057Z",
+  "page_sha256": "a82428c8309eb5dba8cce00cf610eb927b4ed714353d3b16853743ce48808634",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/02/2013",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "142/QĐ-BXD",
+    "Trích yếu": "về việc đính chính Thông tư số 06/2012/TT-BXD ngày 10/10/2012 của Bộ Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-2254.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2013-02-20",
+  "files": [
+    {
+      "name": "2013_121 + 122-142_QĐ-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj3ZY7orR6YPfxi2NvdPJZLnQ9AKQvSpuvqYB6Zjy_z4y-6KJEBOIBFRMgBztj9cI&file_name=2013_121+%2b+122-142_Q%c4%90-BXD.pdf",
+      "path": "raw/congbao/2280/2013_121---122-142_QĐ-BXD.pdf",
+      "sha256": "81119ebe76b54fa44447d5665592a12af66b4814376a40db0c0b0acbb481f228",
+      "bytes": 258038,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

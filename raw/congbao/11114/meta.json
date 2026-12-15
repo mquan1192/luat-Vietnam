@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2011-tt-bnnptnt-11114.htm",
+  "fetched_at": "2026-12-14T14:08:15.044928414Z",
+  "page_sha256": "dedabe8a09b249551718fceb8e51a1786927d6274607971d50dcde5e4cf2b913",
+  "attrs": {
+    "Công báo": "375 + 376",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/06/2011",
+    "Ngày hiệu lực": "07/12/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "43/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về khảo nghiệm, kiểm định giống vật nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-11112.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2011-06-22",
+  "files": [
+    {
+      "name": "2011_375 + 376-43_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtwe9zjU1Aw59w780HsVE97RwD_h-9MvADbNf0_VhsNo7B0aB8BRkFNysjzQyxU1rWoBuYnqucP1O4pnTTX64uQ~~&file_name=2011_375+%2b+376-43_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/11114/2011_375---376-43_2011_TT-BNNPTNT.pdf",
+      "sha256": "f84d60f3f73fd2264c0edcccd09d0099827506b99ddc9dd7157290ab80320090",
+      "bytes": 409568,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

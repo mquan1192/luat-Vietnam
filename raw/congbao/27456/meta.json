@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27456",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-86-2018-tt-btc-27456.htm",
+  "fetched_at": "2026-12-14T07:53:54.322293130Z",
+  "page_sha256": "6cd6ff1d258864603900413080b526a9553c82816ccef3b49e03f7d30ddff86e",
+  "attrs": {
+    "Công báo": "1005 + 1006",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/09/2018",
+    "Ngày hiệu lực": "05/11/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "86/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý và sử dụng kinh phí sự nghiệp thực hiện Chương trình mục tiêu Giáo dục vùng núi, vùng dân tộc thiểu số, vùng khó khăn giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1005-1006-27450.htm",
+  "cong_bao_title": "Công báo số 1005 + 1006 ngày 2018-10-24",
+  "files": [
+    {
+      "name": "2018_1005 + 1006_86-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw3B1dYLyTuSfwuePJ5O3IMGLS3B6gjTSBwpgcuTA1wKdzArBx8Jdse9ZfGsl1gwFHlqdD-KxTFBgCOJVxgOACQ~~&file_name=2018_1005+%2b+1006_86-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1005 + 1006_86-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw3B1dYLyTuSfwuePJ5O3IP220DlY1e6F_8rqjtINpy-jOK5fdscdIncCFyDDmizCm9dMlsKrxgHCRxhR4IUCoQ~~&file_name=2018_1005+%2b+1006_86-2018-TT-BTC.doc",
+      "path": "raw/congbao/27456/2018_1005---1006_86-2018-TT-BTC.doc",
+      "sha256": "766003414785c028ab757c1aaeeb36879c0a4c7867c04cb76ac75f0546f484b8",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

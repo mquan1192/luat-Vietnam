@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6939",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2010-tt-bct-6939.htm",
+  "fetched_at": "2026-12-14T14:36:07.507699775Z",
+  "page_sha256": "f0a4b3f37d66bb7c44d302512efb16fbcbee9b4f12dd47aeb9f5c0ca177d0aa5",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2010",
+    "Ngày hiệu lực": "14/02/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "43/2010/TT-BCT",
+    "Trích yếu": "quy định công tác quản lý an toàn trong ngành Công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-6927.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2011-01-13",
+  "files": [
+    {
+      "name": "2011_51 + 52-43_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdpJ8Nl1nl7PRrdtXxrnC79Efwavl64s6WEpkTX_3S4kSU7H8QZ8ZlqKAX4A3gLQ-&file_name=2011_51+%2b+52-43_2010_TT-BCT.pdf",
+      "path": "raw/congbao/6939/2011_51---52-43_2010_TT-BCT.pdf",
+      "sha256": "827f59b6f056781a47f7ec861f61aa8c51a6fbe35cd851aae35edf107f141a22",
+      "bytes": 279866,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

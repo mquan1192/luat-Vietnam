@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15221",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-27-2015-qd-ttg-15221.htm",
+  "fetched_at": "2026-12-14T09:05:19.926196684Z",
+  "page_sha256": "20f8d268f4e1b81d7d8fd2f5586f24204e950dc0f525fd5c83a87fa9d2ad1cfb",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/07/2015",
+    "Ngày hiệu lực": "25/08/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "27/2015/QĐ-TTg",
+    "Trích yếu": "về tiêu chuẩn nhà ở công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-15218.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2015-07-22",
+  "files": [
+    {
+      "name": "2015_857 + 858-27_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk7nYO7_orAuM-CMA0QJHBFmQm3ZaJMIlpED0GS6cgw8cHOlF-88yEpsePt2DZ8pwgk7kXlovKXTDkoFer65j5w~~&file_name=2015_857+%2b+858-27_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/15221/2015_857---858-27_2015_QĐ-TTg.pdf",
+      "sha256": "6465e803e824395c55a224ac20cd2d1a4e764487592799859e1a1d212d2676b2",
+      "bytes": 319859,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

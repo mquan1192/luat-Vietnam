@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33205",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2021-tt-btc-33205.htm",
+  "fetched_at": "2026-12-14T06:43:42.961991634Z",
+  "page_sha256": "d6063dd76f5f3cb66f9273a96825121a494696e8eb7e4cd24fa4d93ede9d964a",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2021",
+    "Ngày hiệu lực": "12/03/2021",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "10/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý hành nghề dịch vụ làm thủ tục về thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-33202.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2021-02-20",
+  "files": [
+    {
+      "name": "2021_309 + 310_10-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR32aUoRmWFO0KV_Couf4DHndkVIfRtIu8H9rCyHCiR1R6RQh81dKvjA1oLunQbsG75qwpmEmtyWjxEtTgt5JPpA~~&file_name=2021_309+%2b+310_10-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_309 + 310_10-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR32aUoRmWFO0KV_Couf4DHpdlaFuFjKmp8o_AEDNH3QOKtnVGgSUk-TIsjl75WR24XZrGAMNSaoNy1JhvyfIBVw~~&file_name=2021_309+%2b+310_10-2021-TT-BTC.doc",
+      "path": "raw/congbao/33205/2021_309---310_10-2021-TT-BTC.doc",
+      "sha256": "de885e2e1bdb2ba5fb262205930c47bffe75dbb287abd0d3d44ef56ad5c0c6d8",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

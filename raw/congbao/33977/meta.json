@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33977",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2021-tt-bxd-33977.htm",
+  "fetched_at": "2026-12-14T06:38:34.669663441Z",
+  "page_sha256": "b5c193da5a9acc0475504f156e7b08f585a40ba457b7eb84316d3ecc85b34f4b",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2021",
+    "Ngày hiệu lực": "28/08/2021",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "04/2021/TT-BXD",
+    "Trích yếu": "hướng dẫn xuất khẩu khoáng sản làm vật liệu xây dựng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-33969.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2021-07-12",
+  "files": [
+    {
+      "name": "2021_665 + 666_04-2021-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh4rSH1HNM6Hc-j2SgO2-ewMLwdOKY2uGm1Fv_Nzz0xdZwmSshnDxSMuj_oXeJhB4kDxsDQqInxt_ANDZNM8lYA~~&file_name=2021_665+%2b+666_04-2021-TT-BXD.pdf"
+    },
+    {
+      "name": "2021_665 + 666_04-2021-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh4rSH1HNM6Hc-j2SgO2-e53ERubU15tfHaBIl_0BGVlkUcNNKKf6fH7FYxvUahi6G9x7Fzzu6KU7pu1O6zIW5w~~&file_name=2021_665+%2b+666_04-2021-TT-BXD.doc",
+      "path": "raw/congbao/33977/2021_665---666_04-2021-TT-BXD.doc",
+      "sha256": "3b100ccc71f5a2a99c39696dbb2d214d748b16f222a59044bd50bc5629e9cd30",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

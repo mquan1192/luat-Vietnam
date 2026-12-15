@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36804",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2022-tt-bnv-36804.htm",
+  "fetched_at": "2026-12-14T06:19:47.029103582Z",
+  "page_sha256": "a8ffdc30dd78c398005e7ca85a8f0eec846ccce857f2e7cc6bbfbfd74b1f9f4f",
+  "attrs": {
+    "Công báo": "239 + 240",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/01/2022",
+    "Ngày hiệu lực": "15/03/2022",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "02/2022/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện điều chỉnh mức trợ cấp hằng tháng từ ngày 01 tháng 01 năm 2022 đối với cán bộ xã, phường, thị trấn đã nghỉ việc theo Quyết định số 130-CP ngày 20 tháng 6 năm 1975 của Hội đồng Chính phủ và Quyết định số 111-HĐBT ngày 13 tháng 10 năm 1981 của Hội đồng Bộ trưởng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/239-240-36801.htm",
+  "cong_bao_title": "Công báo số 239 + 240 ngày 2022-02-20",
+  "files": [
+    {
+      "name": "2022_239 + 240_02-2022-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWxDPxTX-5Oznz5uEW-9nqrix31cU5vcvdCaqvdw8q_fD9bYRzYbTn2LEJQd5AhhdaCi00zlUoMBQIpNeV5sRIA~~&file_name=2022_239+%2b+240_02-2022-TT-BNV.pdf"
+    },
+    {
+      "name": "2022_239 + 240_02-2022-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWxDPxTX-5Oznz5uEW-9nqpKHw-r13ITInoPMp-DshiVn-gV1NqLWh9a8C6UrmY4JWHaNCtywLZoQkNG2l4s7SQ~~&file_name=2022_239+%2b+240_02-2022-TT-BNV.doc",
+      "path": "raw/congbao/36804/2022_239---240_02-2022-TT-BNV.doc",
+      "sha256": "5d2b11b4504b7277067541cbb980205768c17452e3c6e6303d9eec2f52f0b50d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

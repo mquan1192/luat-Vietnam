@@ -2756,5 +2756,43 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "56/2005/QH11",
+      "id": "vanban-29935"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "99/2015/NĐ-CP",
+      "id": "congbao-17921"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "03/2022/QH15",
+      "id": "congbao-36795"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2019/NĐ-CP",
+      "id": "congbao-28774"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2021/NĐ-CP",
+      "id": "congbao-33533"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2023/QH15",
+      "id": "congbao-40856"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

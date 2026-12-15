@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3432",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-btnmt-3432.htm",
+  "fetched_at": "2026-12-14T13:31:23.614137350Z",
+  "page_sha256": "5a74a52f49f9a1238da76c9cc8dea7b317e162d291583d80f3e003624174fb9b",
+  "attrs": {
+    "Công báo": "169 + 170",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2013",
+    "Ngày hiệu lực": "15/04/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "02/2013/TT-BTNMT",
+    "Trích yếu": "quy định việc lập bản đồ hiện trạng, bản vẽ mặt cắt hiện trạng khu vực được phép khai thác khoáng sản; thống kê, kiểm kê trữ lượng khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-170-3427.htm",
+  "cong_bao_title": "Công báo số 169 + 170 ngày 2013-03-25",
+  "files": [
+    {
+      "name": "2013_169 + 170-02_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ZJLcJ-mekCtVagTDZJiWG1EO0xSu4384xw4lYHPyroHYDiT6yW7aAMZLWCqWI89kjqqNbKEZ7Cvkerf0hAEdg~~&file_name=2013_169+%2b+170-02_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/3432/2013_169---170-02_2013_TT-BTNMT.pdf",
+      "sha256": "f0e471bec6041cda45e9d5c3ad8043db09ddadc33f5383878b188ae61d64dce5",
+      "bytes": 430816,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

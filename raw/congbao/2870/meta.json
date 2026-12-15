@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2870",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2012-tt-byt-2870.htm",
+  "fetched_at": "2026-12-14T13:14:25.459309480Z",
+  "page_sha256": "912a5e0968dbfcd0033171e1eef26af652b695e6ef8606617573d6a8345080c2",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2012",
+    "Ngày hiệu lực": "01/09/2012",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "11/2012/TT-BYT",
+    "Trích yếu": "hướng dẫn lập Hồ sơ mời thầu mua thuốc trong các cơ sở y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-16662.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2012-09-10",
+  "files": [
+    {
+      "name": "2012_589 + 590-11_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgg3cKoAGdBULaAcQL_5jU9YO4-1fJ6dDuSWcddRmIghMyVtr4vLkf5q5kuPxDg-l&file_name=2012_589+%2b+590-11_2012_TT-BYT.pdf",
+      "path": "raw/congbao/2870/2012_589---590-11_2012_TT-BYT.pdf",
+      "sha256": "e7796582e8c89fbe35b6085f979ca760e8895ce6f8ccc3484aa00e48bb09e80d",
+      "bytes": 657779,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

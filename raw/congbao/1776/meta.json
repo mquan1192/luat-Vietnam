@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1776",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-106-2010-tt-btc-1776.htm",
+  "fetched_at": "2026-12-14T13:07:29.283851877Z",
+  "page_sha256": "b10b06861c3e9226381d824ada833348710ad683d508ecac2edaead025b6edcd",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2010",
+    "Ngày hiệu lực": "09/09/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "106/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn lệ phí cấp giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-1752.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2010-08-14",
+  "files": [
+    {
+      "name": "2010_489 + 490-106_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReNO8eO9gnuVxcbD-IRuMHO03FMUzzHytS9WJ07Ff9kAWPiwmC9MhftOalOAFSPNP&file_name=2010_489+%2b+490-106_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1776/2010_489---490-106_2010_TT-BTC.pdf",
+      "sha256": "b92e52ba95d369a1f115aa2712c4f410ccacf19a1e54fba6c4fd9f6028b92eb8",
+      "bytes": 264882,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

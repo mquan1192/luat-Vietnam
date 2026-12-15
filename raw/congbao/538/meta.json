@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "538",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2012-tt-bnv-538.htm",
+  "fetched_at": "2026-12-14T08:44:26.390973193Z",
+  "page_sha256": "48fb43ffef0ba8fa19ba27f654d8be47079c3248f662012d8793af63c83a21d3",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2012",
+    "Ngày hiệu lực": "07/01/2013",
+    "Người ký": "VĂN TẤT THU",
+    "Số, ký hiệu": "07/2012/TT-BNV",
+    "Trích yếu": "hướng dẫn quản lý văn bản, lập hồ sơ và nộp lưu hồ sơ, tài liệu vào Lưu trữ cơ quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-531.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2013-01-12",
+  "files": [
+    {
+      "name": "2013_15 + 16-07_2012_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXbmBy0wMeOECia1amBIVqjp6MbtV-LReuF4Kr3LV9Wt5nu0NwDoOjWHzkpPap7TE&file_name=2013_15+%2b+16-07_2012_TT-BNV.pdf",
+      "path": "raw/congbao/538/2013_15---16-07_2012_TT-BNV.pdf",
+      "sha256": "d7432e0e9efaeae6dee27aed0e5d3be238ded5d3344166f9ca44568598f8b3ec",
+      "bytes": 455214,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

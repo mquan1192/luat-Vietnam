@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33966",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-btttt-33966.htm",
+  "fetched_at": "2026-12-14T06:38:56.842744562Z",
+  "page_sha256": "40d37714f15a117cbd4575dca477bf1b1dbe03ad4014f24ee629ee02547ca891",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2021",
+    "Ngày hiệu lực": "15/08/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "03/2021/TT-BTTTT",
+    "Trích yếu": "quy định tiêu chuẩn, điều kiện, nội dung, hình thức thi hoặc xét thăng hạng chức danh nghề nghiệp viên chức chuyên ngành Thông tin và Truyền thông"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-33961.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2021-07-11",
+  "files": [
+    {
+      "name": "2021_663 + 664_03-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0OSbhdbEJwrHqoQHS0bp8s_y0vAncBA7hd_8Lk0txrCBltWVQWiEHlcKaO9ojGbZAknCSzsJw8os1vZBiReCJQ~~&file_name=2021_663+%2b+664_03-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_663 + 664_03-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0OSbhdbEJwrHqoQHS0bp8p3dMxa5MBzk7WWwqL6MH38dLsnzutTQsipVe1KpacRAaTNFc4xgFS81JsBkjc23zw~~&file_name=2021_663+%2b+664_03-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/33966/2021_663---664_03-2021-TT-BTTTT.doc",
+      "sha256": "08f49e4e991a8d35d0efb543838dfaf9a0eb84c203eb1a77ce749e4814fb21b7",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

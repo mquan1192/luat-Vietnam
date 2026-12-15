@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34907",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-99-2021-tt-btc-34907.htm",
+  "fetched_at": "2026-12-14T06:27:58.720302548Z",
+  "page_sha256": "7a3b8b25b2cb20d31566e553cfc9b686a41e432bd4099b8103d23db4556171f4",
+  "attrs": {
+    "Công báo": "1029 + 1030",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "99/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ kế toán đối với các khoản vay, trả nợ của Chính phủ, chính quyền địa phương; thống kê, theo dõi các khoản nợ cho vay lại và bảo lãnh Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1029-1030-34904.htm",
+  "cong_bao_title": "Công báo số 1029 + 1030 ngày 2021-12-10",
+  "files": [
+    {
+      "name": "2021_1029 + 1030_99-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfkashQG1m7-5eTdx35D9cBeKCthDplLdHTR7iSl_kEfhfnpbabNM6_Fami-LTa7zv2P4Zz8kC6teDCTAvqxN-w~~&file_name=2021_1029+%2b+1030_99-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_1029 + 1030_99-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfkashQG1m7-5eTdx35D9cNpg8BuXCUo-YKkWpBpKdJg57ZvvDMen77AAY4PPb0wITcCunG1ooaMzslm7ZVj7yA~~&file_name=2021_1029+%2b+1030_99-2021-TT-BTC.doc",
+      "path": "raw/congbao/34907/2021_1029---1030_99-2021-TT-BTC.doc",
+      "sha256": "74164952d5661d723bf9723ceaadecaa92fc31a53588ebd637c8cd20ba87fe13",
+      "bytes": 1736704,
+      "content_type": "application/msword"
+    }
+  ]
+}

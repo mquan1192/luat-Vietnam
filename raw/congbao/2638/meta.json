@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2638",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-bgddt-2638.htm",
+  "fetched_at": "2026-12-14T13:00:50.349827307Z",
+  "page_sha256": "3af6fdd0ab42b47c436de4d34c2adfda32ae2f88595cf6e81a8e29cee9f70153",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/01/2013",
+    "Ngày hiệu lực": "22/03/2013",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "02/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành Quỵ chế tuyển sinh trung học cơ sở và tuyển sinh trung học phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-2635.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2013-02-26",
+  "files": [
+    {
+      "name": "2013_127 + 128-02_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMFxdkPX06OhR7IPbnVkyibrWocOGoJpWHbflpYgyJXXeBHWhDxpE1H8BGSisk_0rHicPIxehsxacWNKQY8gx6w~~&file_name=2013_127+%2b+128-02_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/2638/2013_127---128-02_2013_TT-BGDĐT.pdf",
+      "sha256": "08f611d97549a8eb500a4e3e37411baecbe30895760a91f8002c01125c6084c0",
+      "bytes": 288313,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

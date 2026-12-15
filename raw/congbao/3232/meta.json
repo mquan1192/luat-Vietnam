@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3232",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-136-2010-tt-btc-3232.htm",
+  "fetched_at": "2026-12-14T13:55:11.259260582Z",
+  "page_sha256": "57a1d8e1dadb21fd81340618060e1b7d6578b6b4cfa33c2395e67d42c44959df",
+  "attrs": {
+    "Công báo": "581+ 582",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/09/2010",
+    "Ngày hiệu lực": "28/10/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "136/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp và quản lý sử dụng phí, lệ phí trong công tác thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-3221.htm",
+  "cong_bao_title": "Công báo số 581+ 582 ngày 2010-10-07",
+  "files": [
+    {
+      "name": "2010_581+ 582-136_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB-5UOPONbiujslfIKwkfim6RhKE69vNaL0WoA0kl5XtmDvt81FyV5PboDSrLOP6T&file_name=2010_581%2b+582-136_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3232/2010_581--582-136_2010_TT-BTC.pdf",
+      "sha256": "b423a3d0926b708e3632ea206b8dc4aa911f1a6e714f211cccd0f3f9d3bbe5d9",
+      "bytes": 453664,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

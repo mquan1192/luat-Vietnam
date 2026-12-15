@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12819",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2011-tt-bnnptnt-12819.htm",
+  "fetched_at": "2026-12-14T14:02:17.849767160Z",
+  "page_sha256": "872c7b0a85145ec2d8c0d4576c1f9f21e3880f4ffab8782640559872c3872efe",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2011",
+    "Ngày hiệu lực": "19/11/2011",
+    "Người ký": "NGUYỄN THỊ XUÂN THU",
+    "Số, ký hiệu": "65/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung sản phẩm xử lý, cải tạo môi trường nuôi trồng thủy sản được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-12808.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2011-10-18",
+  "files": [
+    {
+      "name": "2011_529 + 530-65_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYbiDMMmOqUMDMbrVGR8PMc2OJX9dq08wPYqULiRc4IjDLRJDI8uxVNfbsR6XJ4qmAwJt5duBktM9qRRZ66uEnA~~&file_name=2011_529+%2b+530-65_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/12819/2011_529---530-65_2011_TT-BNNPTNT.pdf",
+      "sha256": "94202cf3ec51576d5ffe382c657e8a6cc2e7b3a17fd3f407672020ccff5966fc",
+      "bytes": 1319380,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

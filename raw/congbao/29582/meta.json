@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29582",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2019-tt-bkhcn-29582.htm",
+  "fetched_at": "2026-12-14T07:30:29.133206008Z",
+  "page_sha256": "7dd9de5022947c4614ff320e9914356c35a67976060d8a5687468de9b47937d4",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2019",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "05/2019/TT-BKHCN",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ về nhãn hàng hóa"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-29578.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2019-09-05",
+  "files": [
+    {
+      "name": "2019_731 + 732_05-2019-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRidRYwM3O1SbQXzdQfsUNGIeAcsyMM9AIyKXTYjAHgbAYiarx_cmioAJHLn6-K9N56MtqMVjt3gh6K9wdL9w3OA~~&file_name=2019_731+%2b+732_05-2019-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2019_731 + 732_05-2019-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRidRYwM3O1SbQXzdQfsUNGCp0cGT4wNn5EHiDezN9Nad-fXkMywrTA5QL2PUgyUlhbqSS5hl5-UpZEgzHJvwXlg~~&file_name=2019_731+%2b+732_05-2019-TT-BKHCN.doc",
+      "path": "raw/congbao/29582/2019_731---732_05-2019-TT-BKHCN.doc",
+      "sha256": "c18341885717d10cbf197d0bd16a88ea6d56fd94a8ebe593456269a03716082e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26719",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2018-tt-bca-26719.htm",
+  "fetched_at": "2026-12-14T08:03:24.586453835Z",
+  "page_sha256": "e8364cf15baf0777ee4a3253ad63fd48e1b1ca97971d2f2dbe6b3f401249f708",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "14/2018/TT-BCA",
+    "Trích yếu": "quy định về mẫu, quản lý và sử dụng Giấy bảo vệ đặc biệt của lực lượng Cảnh vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-26718.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2018-06-18",
+  "files": [
+    {
+      "name": "2018_715 + 716_14-2018-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROdoJWdZVL8z0CxO6ywB5dQHNn9-QkEhgOpnitaN0sV-LuUNRzQWRgd458abXw1NceecanCQDzch7xfYIm7-oaw~~&file_name=2018_715+%2b+716_14-2018-TT-BCA.pdf"
+    },
+    {
+      "name": "2018_715 + 716_14-2018-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROdoJWdZVL8z0CxO6ywB5dcGxIvSgZehOCMv3NZvIQAn9C89DX5SKWpwhZzrJgQ2zcfpBXIL-zDFFggcQICTJCg~~&file_name=2018_715+%2b+716_14-2018-TT-BCA.doc",
+      "path": "raw/congbao/26719/2018_715---716_14-2018-TT-BCA.doc",
+      "sha256": "fa10abd1d9f84b86e9c93983ea6eef0a535f649b3cfe09d1a13b3cce3b12e022",
+      "bytes": 2097152,
+      "content_type": "application/msword"
+    }
+  ]
+}

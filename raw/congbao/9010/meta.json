@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9010",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2011-tt-bct-9010.htm",
+  "fetched_at": "2026-12-14T14:07:50.430131894Z",
+  "page_sha256": "5d462824332e9256d2c7ef06bcccf3e2bd51e9d5341f54bed17dce5655d1aef1",
+  "attrs": {
+    "Công báo": "197 + 198",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/03/2011",
+    "Ngày hiệu lực": "09/05/2011",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "07/2011/TT-BCT",
+    "Trích yếu": "quy định Danh mục Hàng tiêu dùng để phục vụ việc xác định thời hạn nộp thuế nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/197-198-9008.htm",
+  "cong_bao_title": "Công báo số 197 + 198 ngày 2011-04-15",
+  "files": [
+    {
+      "name": "2011_197 + 198-07_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMEOv2KvDOD-iIT0kAaNHs0N7mMfiUmTARYmPCfwS0v1ktkyIrG-ziEvpsiKXICcD&file_name=2011_197+%2b+198-07_2011_TT-BCT.pdf",
+      "path": "raw/congbao/9010/2011_197---198-07_2011_TT-BCT.pdf",
+      "sha256": "253b1fd7de1f48dbea4ce33810fa1f873e49378948f0d68dff59f9b0dbe931b0",
+      "bytes": 492682,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31280",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-bkhdt-31280.htm",
+  "fetched_at": "2026-12-14T07:08:55.357582533Z",
+  "page_sha256": "b48053d1f47ef357db5bd163a7ec58822379700937fb43e8efc936ffad150a38",
+  "attrs": {
+    "Công báo": "569 + 570",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2020",
+    "Ngày hiệu lực": "01/06/2020",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "03/2020/TT-BKHĐT",
+    "Trích yếu": "Quy định Quy trình kiểm tra việc sử dụng số liệu, thông tin thống kê nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/569-570-31278.htm",
+  "cong_bao_title": "Công báo số 569 + 570 ngày 2020-04-30",
+  "files": [
+    {
+      "name": "2020_569 + 570_03-2020-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvPQs9T05qeduAWZD4-2WWdzViojs8dTL82Q-0XkL2_qifAgnMrivLX2kABFoDhyN4trGAKJgND6nnOEB_gG--Q~~&file_name=2020_569+%2b+570_03-2020-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2020_569 + 570_03-2020-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvPQs9T05qeduAWZD4-2WWQcge_nKBTqzMSctPraTEZEhaDaMQi_lfWsk9dVVZ_FpKbbbFLpuQY26vCkIGdzxyw~~&file_name=2020_569+%2b+570_03-2020-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/31280/2020_569---570_03-2020-TT-BKHĐT.doc",
+      "sha256": "ee2c232f974cd446dd80fe88cc18620249d05aaf177ff25717040a9941d45e18",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

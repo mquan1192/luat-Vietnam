@@ -166,5 +166,17 @@
         "(9) Ký hiệu người soạn thảo văn bản và số lượng bản phát hành (nếu cần)."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "143/2013/NĐ-CP",
+      "id": "congbao-6470"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

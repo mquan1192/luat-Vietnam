@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3175",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2010-tt-bnv-3175.htm",
+  "fetched_at": "2026-12-14T14:41:34.152534196Z",
+  "page_sha256": "220d7b7b6234d518f74215dc04ffe6fe0865b9186f2ec0ba751cdbb4c65d9656",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/09/2010",
+    "Ngày hiệu lực": "26/10/2010",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "09/2010/TT-BNV",
+    "Trích yếu": "ban hành tiêu chuẩn nghiệp vụ các ngạch công chức chuyên ngành kế toán, thuế, hải quan, dự trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-3169.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2010-10-04",
+  "files": [
+    {
+      "name": "2010_577 + 578-09_2010_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc8OkNWa83eJS0hpYyaN-b0mSo3xpOIAqOLYMCc8bi9i0RGB5hwKwOA7Hdt--c3pK&file_name=2010_577+%2b+578-09_2010_TT-BNV.pdf",
+      "path": "raw/congbao/3175/2010_577---578-09_2010_TT-BNV.pdf",
+      "sha256": "4491ec3604f2596d369876c716db5dec283fbfc4f344f132a40541d20127d9cc",
+      "bytes": 420894,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

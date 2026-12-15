@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9959",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2015-tt-btc-9959.htm",
+  "fetched_at": "2026-12-14T09:46:58.031732282Z",
+  "page_sha256": "c47809127e2703f014449f8adc3557322d80c94bd22ef065b997d115a91508bc",
+  "attrs": {
+    "Công báo": "501 + 502",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/03/2015",
+    "Ngày hiệu lực": "01/04/2015",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "39/2015/TT-BTC",
+    "Trích yếu": "quy định về trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-9953.htm",
+  "cong_bao_title": "Công báo số 501 + 502 ngày 2015-04-17",
+  "files": [
+    {
+      "name": "2015_501 + 502-39_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-EfY-dfu8cndtIR7clLrXfxQvvIrKExSlMgM6Ik0w9XNE2Rsj8idaUKNJVvaO-7E&file_name=2015_501+%2b+502-39_2015_TT-BTC.pdf",
+      "path": "raw/congbao/9959/2015_501---502-39_2015_TT-BTC.pdf",
+      "sha256": "7fe3309756512c4e20b9b2ec65bdfb93ffa06adcfd7140863786831113d20e2c",
+      "bytes": 798129,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

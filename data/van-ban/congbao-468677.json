@@ -232,5 +232,16 @@
         "Trần Thanh Mẫn"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "07/2017/QH14",
+      "id": "congbao-24239"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

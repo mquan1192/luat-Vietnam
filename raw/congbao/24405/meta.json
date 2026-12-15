@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "24405",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2017-tt-bgtvt-24405.htm",
+  "fetched_at": "2026-12-14T08:41:13.486947347Z",
+  "page_sha256": "1756dfd8e4b714fb074d8330a06323a78ad15da6bb82f7e81d403ad85fc141bb",
+  "attrs": {
+    "Công báo": "585 + 586 , 587 + 588",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "25/2017/TT-BGTVT",
+    "Trích yếu": "quy định về các biểu mẫu giấy chứng nhận, sổ an toàn kỹ thuật và bảo vệ môi trường cấp cho tàu biển, phương tiện thủy nội địa và sản phẩm công nghiệp sử dụng cho phương tiện thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-24403.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2017-08-14",
+  "files": [
+    {
+      "name": "2017_585 + 586_25-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi_K4cmHnIeeeIEOk_k6ZfmyV2mpaMcQc87wKlclrjbGrWZJEkbxJdlMqOK7OrQw8iVjN5U0VThzyjcJ5dJYTBg~~&file_name=2017_585+%2b+586_25-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_585 + 586_25-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi_K4cmHnIeeeIEOk_k6Zft9Fm7gW6g5RUOK77RcXbA_0hqKmDQ2nSjvjxuSC97B2q7tmS6FVWwMESatuacl8ow~~&file_name=2017_585+%2b+586_25-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24405/2017_585---586_25-2017-TT-BGTVT.doc",
+      "sha256": "fcec4d5de8c59847ce8baf75b73d15855ed4c22901d0e9492759d692ab40171b",
+      "bytes": 19742720,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_587 + 588_25-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi_K4cmHnIeeeIEOk_k6ZflV_v0xiwtPvJv2_qep0NypwfFnbaaX-dqmCuQUHd3UzdCcgNPnLjHo4IEEqqG4h8w~~&file_name=2017_587+%2b+588_25-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_587 + 588_25-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi_K4cmHnIeeeIEOk_k6ZftW9b2nMOHcQQLnGy11BzfblwMcQwVOwTqSJFfvWkGY8aAmTJtKAeD75GUI8YgW4lQ~~&file_name=2017_587+%2b+588_25-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24405/2017_587---588_25-2017-TT-BGTVT.doc",
+      "sha256": "00a8486b340ea49fd6f68c843a49530d4b75139865a23bbcec2d107f148ee7a4",
+      "bytes": 2277376,
+      "content_type": "application/msword"
+    }
+  ]
+}

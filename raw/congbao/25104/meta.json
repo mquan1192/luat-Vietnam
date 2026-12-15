@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25104",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2017-tt-bct-25104.htm",
+  "fetched_at": "2026-12-14T08:30:18.094167933Z",
+  "page_sha256": "c7d5edacaaaef23cfbe6106a635200ee76618a47090c3ce9140254d836a60ebb",
+  "attrs": {
+    "Công báo": "875 + 876",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/10/2017",
+    "Ngày hiệu lực": "01/05/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "21/2017/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng formaldehyt và các amin thơm chuyển hóa từ thuốc nhuộm azo trong sản phẩm dệt may."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/875-876-25103.htm",
+  "cong_bao_title": "Công báo số 875 + 876 ngày 2017-12-05",
+  "files": [
+    {
+      "name": "2017_875 + 876_21-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5GZJ3KibYb-ZVHOr2-En71j3ToEybKPY3NZpbR-YEtFWam1rt7l8oDKIPa-PzUckuC_1va4Z7warlq_46qBuXQ~~&file_name=2017_875+%2b+876_21-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_875 + 876_21-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5GZJ3KibYb-ZVHOr2-En7xOknPHYKuwKKwuSs4OXlla5Rqc4qMicQVxZAogEeEUYohufN-6h5JjE0TKXuA7Byg~~&file_name=2017_875+%2b+876_21-2017-TT-BCT.doc",
+      "path": "raw/congbao/25104/2017_875---876_21-2017-TT-BCT.doc",
+      "sha256": "a5f4279de6ef17350d18d115c900d2616b8e1ca95564d400a12d1cb174aeff26",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

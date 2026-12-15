@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30067",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2019-tt-bct-30067.htm",
+  "fetched_at": "2026-12-14T07:22:34.042245519Z",
+  "page_sha256": "22e50449fd72882e37c3b4749ebb604598ced8d65baf5c51c3b41de97bc2527f",
+  "attrs": {
+    "Công báo": "937 + 938",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2019",
+    "Ngày hiệu lực": "23/12/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "21/2019/TT-BCT",
+    "Trích yếu": "quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do ASEAN - Hồng Công, Trung Quốc"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/937-938-30063.htm",
+  "cong_bao_title": "Công báo số 937 + 938 ngày 2019-12-10",
+  "files": [
+    {
+      "name": "2019_937 + 938_21-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPzPKMmgJt-k4rtsTOU4mWGpCGDb5S8dDpRHZZ_b5cMB-aJuSTHzxjhgxHnXMa65qr6pHfHxMMDscUyCd_QV-4w~~&file_name=2019_937+%2b+938_21-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_937 + 938_21-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPzPKMmgJt-k4rtsTOU4mWENbKfnPsdYKpbT3srtyVRwJkKqD7mXFSy9WZHPoYvBN9AY9A6XfJc6Xf2ch9Z2kPg~~&file_name=2019_937+%2b+938_21-2019-TT-BCT.doc",
+      "path": "raw/congbao/30067/2019_937---938_21-2019-TT-BCT.doc",
+      "sha256": "e486e04d6c4a05a302030b2dc2cd273f845f9ea52d79f2cb8042bb26ae2819dc",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

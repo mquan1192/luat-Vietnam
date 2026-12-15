@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20558",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2016-tt-bnnptnt-20558.htm",
+  "fetched_at": "2026-12-14T09:41:15.058626628Z",
+  "page_sha256": "2eccdc44461ad0147fa9de68c4c4746b47513cdf07a97b3a1dd9103883fdb0e1",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2016",
+    "Ngày hiệu lực": "26/01/2017",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "27/2016/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia lĩnh vực thức ăn chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-20556.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2016-08-12",
+  "files": [
+    {
+      "name": "27_2016_TT-BNNPTNT(15082).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1-2S33nR-2QNZVLX1mUA-XGizTYNQTSyfnnx8awuk1-N2_Pts_q6JWwhJR1c5xwS&file_name=27_2016_TT-BNNPTNT(15082).pdf",
+      "path": "raw/congbao/20558/27_2016_TT-BNNPTNT-15082-.pdf",
+      "sha256": "1d2750fdcf0ed029dd055b410a33548b74e374103448044a656ea8db7d736608",
+      "bytes": 501546,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "918",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-76-2013-qd-ttg-918.htm",
+  "fetched_at": "2026-12-14T14:58:28.347013384Z",
+  "page_sha256": "5c6a7ed84a11f75b49f5d93b46f20e5cf1db9876f8ae7ad97de113f26d786856",
+  "attrs": {
+    "Công báo": "1005+1006",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/12/2013",
+    "Ngày hiệu lực": "05/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "76/2013/QĐ-TTg",
+    "Trích yếu": "quy định chế độ chi đón tiếp, thăm hỏi, chúc mừng đối với một số đối tượng do Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Ủy ban Mặt trận Tổ quốc cấp tỉnh, cấp huyện thực hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10051006-11025.htm",
+  "cong_bao_title": "Công báo số 1005+1006 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1005+1006-76_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2onkyEjZs6JKfkp7Ajy8WN-pklExCqVuzkh1vicU9JZ1l0poio__RU2ZbDjEib-J&file_name=2013_1005%2b1006-76_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/918/2013_1005-1006-76_2013_QĐ-TTg.pdf",
+      "sha256": "6c5fbea57aa6a79ea748a5235803c40f3d430752e18e36aec105c028d81a9bdc",
+      "bytes": 299668,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

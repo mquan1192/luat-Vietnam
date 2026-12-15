@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8356",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2013-tt-btp-8356.htm",
+  "fetched_at": "2026-12-14T13:18:56.097836879Z",
+  "page_sha256": "92cef281a9c3ffd313cff8c36bba35035ee1bedf05c9029d1b76a0dd383ad567",
+  "attrs": {
+    "Công báo": "629 + 630",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/09/2013",
+    "Ngày hiệu lực": "01/11/2013",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "13/2013/TT-BTP",
+    "Trích yếu": "quy định tiêu chuẩn chức danh công chức giữ chức vụ lãnh đạo, quản lý thuộc Cục Thi hành án dân sự và Chi cục Thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/629-630-8352.htm",
+  "cong_bao_title": "Công báo số 629 + 630 ngày 2013-10-01",
+  "files": [
+    {
+      "name": "2013_629 + 630-13_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqXFEqAXgLNZweg7eeuYGoKGv9hwK1QWbtu4FZbZhgeY2TCtz54DYqY-Wm5SgjL5d&file_name=2013_629+%2b+630-13_2013_TT-BTP.pdf",
+      "path": "raw/congbao/8356/2013_629---630-13_2013_TT-BTP.pdf",
+      "sha256": "ec9c60b2fa1470a807cc8a9705a3d105838084808f4ba0b5359a759c93c4ff66",
+      "bytes": 417173,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

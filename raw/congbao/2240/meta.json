@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2240",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-198-2010-tt-btc-2240.htm",
+  "fetched_at": "2026-12-14T13:34:08.030564860Z",
+  "page_sha256": "ec09811c59d5b90d36c96c275ff6aea23cf228b34299a78d67408ca4cd2a6dac",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2010",
+    "Ngày hiệu lực": "22/01/2011",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "198/2010/TT-BTC",
+    "Trích yếu": "quy định sửa đổi, bổ sung Mục lục ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-6139.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2010-12-25",
+  "files": [
+    {
+      "name": "2010_733 + 734-198_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3G84F4wRYna0ZcJd4C8SOOc2jfhbEYwE-J7v1drFMm9cd25XR9FntoZ2Yh-RTthpuXbj4F1lN1wgT_gawpqONA~~&file_name=2010_733+%2b+734-198_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2240/2010_733---734-198_2010_TT-BTC.pdf",
+      "sha256": "2e26ea23d113ee508c769851e7bcdca8ad0e024ede243861838762c52c53f087",
+      "bytes": 274041,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

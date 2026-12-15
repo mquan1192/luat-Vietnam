@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "16394",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2012-tt-bnnptnt-16394.htm",
+  "fetched_at": "2026-12-14T13:48:09.509538049Z",
+  "page_sha256": "6e5949447d49c3d3bbf2b1d2c06b479c2b49007436106e149bc2ee86ae2572f5",
+  "attrs": {
+    "Công báo": "461 + 462 , 463 + 464 , 465 + 466",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2012",
+    "Ngày hiệu lực": "19/12/2012",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "24/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia về khảo nghiệm giống cây trồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-16390.htm",
+  "cong_bao_title": "Công báo số 461 + 462 ngày 2012-07-29",
+  "files": [
+    {
+      "name": "2012_461 + 462-24_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDcDgaToQgDWnaM_of-LbZTVF6zIh0XDj0BYOL2LiV7zQJflqXFOvB4QLxu3IQOS45G20bAgOMuhrt7kzAoZGMQ~~&file_name=2012_461+%2b+462-24_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16394/2012_461---462-24_2012_TT-BNNPTNT.pdf",
+      "sha256": "7845400610dfb27a8205a80436164e6a539600006eaae731a48d25ec54d4e7b9",
+      "bytes": 8411774,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_463 + 464-24_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDcDgaToQgDWnaM_of-LbZdqYmv5oLd0KidnHwyd4nA4KX_NIas1k1ddmQkaAdT6Cg0C1kJWt-bVi6cD2Im4QYA~~&file_name=2012_463+%2b+464-24_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16394/2012_463---464-24_2012_TT-BNNPTNT.pdf",
+      "sha256": "47f1e9e007fcb78cefdd9b89697f94a0934423936f7d199d492e1689808ba215",
+      "bytes": 4990418,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_465 + 466-24_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDcDgaToQgDWnaM_of-LbZSsW78F9nSpVSoXEoLiKzsnmVpXPmYlnGk88s5QdeJz0u7NA3kSrP4mKHr3CHuIhTA~~&file_name=2012_465+%2b+466-24_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16394/2012_465---466-24_2012_TT-BNNPTNT.pdf",
+      "sha256": "f3b639d71263b8ed8297bd70719c52cb4afc96052c628516e7aacad6168a050b",
+      "bytes": 2001149,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

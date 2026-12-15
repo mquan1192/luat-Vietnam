@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32221",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2020-tt-bgddt-32221.htm",
+  "fetched_at": "2026-12-14T06:58:43.822676006Z",
+  "page_sha256": "36f613b48ebd093f10cab5fef11142b132926ae57200faaab9983d69294345cf",
+  "attrs": {
+    "Công báo": "965 + 966",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2020",
+    "Ngày hiệu lực": "20/11/2020",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "36/2020/TT-BGDĐT",
+    "Trích yếu": "quy định chế độ làm việc của giảng viên trường cao đẳng sư phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/965-966-32219.htm",
+  "cong_bao_title": "Công báo số 965 + 966 ngày 2020-10-19",
+  "files": [
+    {
+      "name": "2020_965 + 966_36-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZnXI36lz4Qih3NtSllyeDcTDri_r0MJY2FCqHGyLRm_MW0WVXUAr8Hu_3CgLlxXkvLx1yUnMBBe4Z2LVPL4Tug~~&file_name=2020_965+%2b+966_36-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_965 + 966_36-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZnXI36lz4Qih3NtSllyeDY9DO6wpSI-XwuAVIXw0fKkr5x9uGu_F8LWld00rER_9MLXs2WX_B2aB-VJDdJ7iWg~~&file_name=2020_965+%2b+966_36-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32221/2020_965---966_36-2020-TT-BGDĐT.doc",
+      "sha256": "e5c123950509c2bbc40c1791dcd8cb90c090c5c3ae84a93f88879a052543ba1b",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

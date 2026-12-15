@@ -365,5 +365,36 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "168/2017/NĐ-CP",
+      "id": "congbao-26028"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "54/2019/NĐ-CP",
+      "id": "congbao-29135"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "78/NQ-CP",
+      "id": "congbao-24486"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "93/2020/NĐ-CP",
+      "id": "congbao-31929"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2024/NĐ-CP",
+      "id": "congbao-41516"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

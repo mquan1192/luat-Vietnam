@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31569",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2020-tt-btc-31569.htm",
+  "fetched_at": "2026-12-14T07:05:51.863595138Z",
+  "page_sha256": "3ebf7e148e01e188644d9110065b5db2c38a908f57a52717979c093725cc50f5",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/06/2020",
+    "Ngày hiệu lực": "30/07/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "55/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý kinh phí đào tạo lưu học sinh nước ngoài diện Hiệp định học tập tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-31562.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2020-07-08",
+  "files": [
+    {
+      "name": "2020_665 + 666_55-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG5X-SOyYnDINxyD0M5fnx7GtG_Zhgtqv0jH0ise2gebX5VO9U0qe_gxnHKQixHxB7eg0V1zQmNtgBN0U5envWA~~&file_name=2020_665+%2b+666_55-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_665 + 666_55-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG5X-SOyYnDINxyD0M5fnx-RqClXlI21fHAA9lS4w6nVKu11a2rcZ29N1mf1GOAUc4rA6HZSaORGR1DQ5mcalIA~~&file_name=2020_665+%2b+666_55-2020-TT-BTC.doc",
+      "path": "raw/congbao/31569/2020_665---666_55-2020-TT-BTC.doc",
+      "sha256": "dd5728148366b7d921c5a17d0dba409520e62a28bde7905e6f364adf95723f7d",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

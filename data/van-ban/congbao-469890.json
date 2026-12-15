@@ -255,5 +255,16 @@
         "(4) Năm báo cáo."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/2017/NĐ-CP",
+      "id": "congbao-22252"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

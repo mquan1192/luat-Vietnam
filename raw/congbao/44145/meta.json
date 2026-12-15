@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44145",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2025-tt-bgddt-44145.htm",
+  "fetched_at": "2026-12-14T05:07:11.428585909Z",
+  "page_sha256": "4b442a64ad4a2374a80ad46c706892191e1d87c74f29b0b741e83762e04f49e2",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/02/2025",
+    "Ngày hiệu lực": "25/03/2025",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "03/2025/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn về Hội đồng quản lý trong đơn vị sự nghiệp công lập thuộc lĩnh vực giáo dục và đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-44142.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2025-02-21",
+  "files": [
+    {
+      "name": "2025_333 + 334_03-2025-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUkE_vfwMWUfXcaSWkGGP74V-AXgkG8qYXdw8b2TDleSxIBPWphhV6PxwW7wrsqLw4sJDnHG9DLaADuPuIbiFTQ~~&file_name=2025_333+%2b+334_03-2025-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2025_333 + 334_03-2025-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUkE_vfwMWUfXcaSWkGGP714XqIFKraKAHzwivVndMPkW4W2MPTkCMxXjoNjR5FSx397AT5Ahn6ElhSZyQM08IA~~&file_name=2025_333+%2b+334_03-2025-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/44145/2025_333---334_03-2025-TT-BGDĐT.doc",
+      "sha256": "53e86bd31b2e6cb69db3ea14292d40c4579ec74c327b76d4cbdb0598f8947183",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

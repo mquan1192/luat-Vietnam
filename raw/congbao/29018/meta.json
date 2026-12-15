@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29018",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2019-tt-btc-29018.htm",
+  "fetched_at": "2026-12-14T07:33:17.093333141Z",
+  "page_sha256": "523dd7277ed5a0fdf0e26dd447705617e1700d4b9e7ef1695177c36f3ffe5f12",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/04/2019",
+    "Ngày hiệu lực": "03/06/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "21/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn việc bán cổ phần lần đầu và chuyển nhượng vốn nhà nước theo phương thức dựng sổ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-29017.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2019-06-03",
+  "files": [
+    {
+      "name": "2019_463 + 464_21-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_SAaF1tfnAIcZDMphBPazLG-eZxesKeWmuBiNW8ETqgSklKGEvUpT0Td7Ox4zNaqhWFrlODvXC2U4nMDhcjXvw~~&file_name=2019_463+%2b+464_21-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_463 + 464_21-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_SAaF1tfnAIcZDMphBPazA-ZnrvVAYGSQTB5VMfK2DSe4EwLJV3Oghhr_it-oI8aU6Q-giAvuLH3lThf_yMBHQ~~&file_name=2019_463+%2b+464_21-2019-TT-BTC.doc",
+      "path": "raw/congbao/29018/2019_463---464_21-2019-TT-BTC.doc",
+      "sha256": "b541230ec04491273091947308f8b7df099792f9dd3f861bb820af3ddac7c346",
+      "bytes": 1441792,
+      "content_type": "application/msword"
+    }
+  ]
+}

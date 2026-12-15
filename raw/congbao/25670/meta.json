@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25670",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2017-tt-bca-25670.htm",
+  "fetched_at": "2026-12-14T08:23:23.828152958Z",
+  "page_sha256": "5ac80a5f079554c64556cf1ec862a7d1a77e2f349930738a2158d6241aac12e3",
+  "attrs": {
+    "Công báo": "259 + 260",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "64/2017/TT-BCA",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 15/2014/TT-BCA ngày 04/4/2014 của Bộ trưởng Bộ Công an quy định về đăng ký xe."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/259-260-25669.htm",
+  "cong_bao_title": "Công báo số 259 + 260 ngày 2018-02-01",
+  "files": [
+    {
+      "name": "2018_259 + 260_64-2017-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqY4tYGEwt3k77sbdmgSORTYL3ZA1frSmGB8i3tPkLA1-1E3Pl_M173ZRyXp2nZ1J0XTqzaAZHdQ5-BA_ds0m8Q~~&file_name=2018_259+%2b+260_64-2017-TT-BCA.pdf"
+    },
+    {
+      "name": "2018_259 + 260_64-2017-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqY4tYGEwt3k77sbdmgSORSszFQw-gq46dDOu1sfhKJqbJdNsx3mDF4SRKZNQPmBXGjPF1CGCwJO4DHQJMdQheA~~&file_name=2018_259+%2b+260_64-2017-TT-BCA.doc",
+      "path": "raw/congbao/25670/2018_259---260_64-2017-TT-BCA.doc",
+      "sha256": "b905575d1a8dc08b833e0b46b5acd3b214ea0cd203f23faadab77a7d773337a2",
+      "bytes": 1490944,
+      "content_type": "application/msword"
+    }
+  ]
+}

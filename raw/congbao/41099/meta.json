@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41099",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2024-tt-btc-41099.htm",
+  "fetched_at": "2026-12-14T05:37:33.101182860Z",
+  "page_sha256": "f5bd5d588a1de7f36f431704c84b00eb601d29baa5c3a0ae09508e52037fb5f0",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/01/2024",
+    "Ngày hiệu lực": "01/03/2024",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "01/2024/TT-BTC",
+    "Trích yếu": "quy định thời hạn bảo quản hồ sơ, tài liệu chuyên môn, nghiệp vụ ngành Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-41098.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2024-01-28",
+  "files": [
+    {
+      "name": "2024_183 + 184_01-2024-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVe7ejCDjBOTtW6ik-Xhj7Z2exSBWZVzCWeQJKM59BsLpwORwpXsWQ-XKwKLjZ9vBVLtbm2XVNtv0o6IABjLyYg~~&file_name=2024_183+%2b+184_01-2024-TT-BTC.pdf"
+    },
+    {
+      "name": "2024_183 + 184_01-2024-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVe7ejCDjBOTtW6ik-Xhj7SmGvOXLAwfPEzvvT1XVgQsY7RPoMAcCoMcMIv4DnOyGTBnmWknjYZiD-c6McnDYXg~~&file_name=2024_183+%2b+184_01-2024-TT-BTC.doc",
+      "path": "raw/congbao/41099/2024_183---184_01-2024-TT-BTC.doc",
+      "sha256": "0887a7dc127e43438d69c468a72b154850294ea6e33f1317feb5d937d1d61436",
+      "bytes": 2162688,
+      "content_type": "application/msword"
+    }
+  ]
+}

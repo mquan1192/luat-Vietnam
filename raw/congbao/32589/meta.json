@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32589",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2020-tt-tandtc-32589.htm",
+  "fetched_at": "2026-12-14T06:56:16.044114486Z",
+  "page_sha256": "c4c4416a8d7ad11a258f5de848347f61c278be67db1684cdd59785962909f374",
+  "attrs": {
+    "Công báo": "1153 + 1154",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "04/2020/TT-TANDTC",
+    "Trích yếu": "quy định chi tiết quy trình bổ nhiệm, bổ nhiệm lại, miễn nhiệm, khen thưởng, xử lý vi phạm; cấp và thu hồi thẻ hòa giải viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1153-1154-32586.htm",
+  "cong_bao_title": "Công báo số 1153 + 1154 ngày 2020-12-14",
+  "files": [
+    {
+      "name": "2020_1153 + 1154_04-2020-TT-TANDTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV4TYfKIJV3g-I-qEnvA07MaEMxNJhScdAEPE287AraR20D1w6AYZmEUAAtPAAhahUM9MAF1pjlBi8Z6gmZ3M-Q~~&file_name=2020_1153+%2b+1154_04-2020-TT-TANDTC.pdf"
+    },
+    {
+      "name": "2020_1153 + 1154_04-2020-TT-TANDTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV4TYfKIJV3g-I-qEnvA07E8HlY6Muf10EgU7VNhg_hiXcVVRVyEgtZkKKKAZ8WcqHCtvmsVMUqybYLmnBjyf9w~~&file_name=2020_1153+%2b+1154_04-2020-TT-TANDTC.doc",
+      "path": "raw/congbao/32589/2020_1153---1154_04-2020-TT-TANDTC.doc",
+      "sha256": "000aed14f9b03758e6abc607c0e9b337ba126c9c48d7ed160f43fd9bb0f69386",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

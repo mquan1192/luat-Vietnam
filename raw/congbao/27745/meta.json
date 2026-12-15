@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27745",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-109-2018-tt-btc-27745.htm",
+  "fetched_at": "2026-12-14T07:48:10.268913900Z",
+  "page_sha256": "f4af033038e1a5c1b21d3e84278cef61e388bcbcf712504c76e6310b56025b8e",
+  "attrs": {
+    "Công báo": "1105 + 1106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "109/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ kế toán áp dụng cho Quỹ Tích lũy trả nợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1105-1106-27744.htm",
+  "cong_bao_title": "Công báo số 1105 + 1106 ngày 2018-12-13",
+  "files": [
+    {
+      "name": "2018_1105 + 1106_109-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_pk71uwRSnXVizvL4bYwzMvs0mYNX7AeLXfz5PutdBCnbOSMZqDAzG4n2bQqJmOCLg79JTJMRQaN7ecNEuE-KQ~~&file_name=2018_1105+%2b+1106_109-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1105 + 1106_109-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_pk71uwRSnXVizvL4bYwzB1WGDcabk2HOqRW9e88g5HuIBxfF1LiUtLTthIUY01B2B03xAhsWC724cttr6bLVw~~&file_name=2018_1105+%2b+1106_109-2018-TT-BTC.doc",
+      "path": "raw/congbao/27745/2018_1105---1106_109-2018-TT-BTC.doc",
+      "sha256": "0524a0f4c1bf27f4a01a508232d238a6d9f81f181466d427d5193500e405dcc6",
+      "bytes": 1949696,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "442",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2011-tt-btttt-442.htm",
+  "fetched_at": "2026-12-14T13:36:49.573682346Z",
+  "page_sha256": "8a723cb53385416b3aa39d7fe33ec37d9d1b358f872e8763bd56ee0f606f9358",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "19/2011/TT-BTTTT",
+    "Trích yếu": "quy định về áp dụng tiêu chuẩn định dạng tài liệu mở trong cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-11507.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2011-07-18",
+  "files": [
+    {
+      "name": "2011_407 + 408-19_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbcz-ZmSDeN-Oov0chdU6fmi5nTfizbOHBqX1DF3c1RQ98cUyXQ0YVXlo7KT8nS9E&file_name=2011_407+%2b+408-19_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/442/2011_407---408-19_2011_TT-BTTTT.pdf",
+      "sha256": "7b09a8eaaccb348cb2bc69525a403e2a877e23d649a437a74402b9a4ecec4079",
+      "bytes": 307662,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

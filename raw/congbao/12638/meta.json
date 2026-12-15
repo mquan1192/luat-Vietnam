@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12638",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2011-tt-bgddt-12638.htm",
+  "fetched_at": "2026-12-14T14:04:22.173332773Z",
+  "page_sha256": "d56254cc9a5a9948102f64a29a062b75a013baed5629840c5a2897c31b2bdcd8",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/08/2011",
+    "Ngày hiệu lực": "13/10/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "38/2011/TT-BGDĐT",
+    "Trích yếu": "Ban hành Danh mục tối thiểu thiết bị dạy học môn Vật lý, Hóa học, Sinh học, Tin học và Ngoại ngữ - Trường trung học phổ thông chuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-12634.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2011-10-08",
+  "files": [
+    {
+      "name": "2011_521 + 522-38_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu8gyVHisLvSthLobaTC01Gcd4PyuVSpftSz-uUTGcbV2hH0s7IJxYIIhqw2XR55j9BzSsCIATUH_tq3vRvsbjw~~&file_name=2011_521+%2b+522-38_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12638/2011_521---522-38_2011_TT-BGDĐT.pdf",
+      "sha256": "d07f79f0ae1a6d895069da1fd94c315d5c5e4b0a80a7960f75134be39bd2fe83",
+      "bytes": 2074295,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

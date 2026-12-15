@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46110",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2025-tt-bct-46110.htm",
+  "fetched_at": "2026-12-14T04:51:58.647817473Z",
+  "page_sha256": "e9ac8b785fd3454415cd3327968b7cd6fff56a72afca2447328ff2239d1008ab",
+  "attrs": {
+    "Công báo": "1321 + 1322",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2025",
+    "Ngày hiệu lực": "26/08/2025",
+    "Người ký": "Nguyễn Văn Cường - Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "47/2025/TT-BCT",
+    "Trích yếu": "quy định về xây dựng, ban hành và tổ chức thi hành văn bản quy phạm pháp luật của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1321-1322-46108.htm",
+  "cong_bao_title": "Công báo số 1321 + 1322 ngày 2025-09-14",
+  "files": [
+    {
+      "name": "2025_1321 + 1322_47-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRNxpuE2GV3kI4LB52bQKVUCpM-hXyWs6jUBjaoMRs4iccf4qe81sU0mesrXbdHUQgCl0TK3sd0PepI2zK-v6xw~~&file_name=2025_1321+%2b+1322_47-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_1321 + 1322_47-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRNxpuE2GV3kI4LB52bQKVWAzxDtGjaBKFChoZtwvk0rSg-TritjwjoiufojuyhnFbGnAcWI_i56msFMt9Mzs-g~~&file_name=2025_1321+%2b+1322_47-2025-TT-BCT.doc",
+      "path": "raw/congbao/46110/2025_1321---1322_47-2025-TT-BCT.doc",
+      "sha256": "dc782ce9204e5c83582ac6c4a5ddb7cdc2431ae40f771d881d1967edc99ae603",
+      "bytes": 801280,
+      "content_type": "application/msword"
+    }
+  ]
+}

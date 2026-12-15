@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-86-2025-tt-bnnmt-468733.htm",
+  "fetched_at": "2026-12-14T04:39:06.612715317Z",
+  "page_sha256": "e5d6b99875683640b7829ce5119a1cfb654ead337e86d0e74c22e0bd4178d28a",
+  "attrs": {
+    "Công báo": "53",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Hoàng Trung",
+    "Số, ký hiệu": "86/2025/TT-BNNMT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng phân bón"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-46951.htm",
+  "cong_bao_title": "Công báo số 53 ngày 2026-01-24",
+  "files": [
+    {
+      "name": "2026_53_86/2025/TT-BNNMT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZsqhJfP0EMuZ_Q17huCWslmu6rwFzp1PuST4TtVhB-njSIl1THlsfgjWwF3gQQTv&file_name=2026_53_86%2f2025%2fTT-BNNMT.docx",
+      "path": "raw/congbao/468733/2026_53_86-2025-TT-BNNMT.docx",
+      "sha256": "1992434ea0a5a737780614f0f0845ab991897995730dffecd22a6ba28a98480c",
+      "bytes": 292085,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_53_86/2025/TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwndm4_9-mJAkqBJMmPie2CXaWRzwoDwLaQx71bX4bUeI2ry4tXOlJIYnuvbgFyTUL&file_name=2026_53_86%2f2025%2fTT-BNNMT.pdf"
+    }
+  ]
+}

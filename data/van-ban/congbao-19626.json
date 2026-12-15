@@ -2111,5 +2111,38 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2005/QH11",
+      "id": "vanban-14757"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "163/2025/NĐ-CP",
+      "id": "congbao-45343"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "54/2017/NĐ-CP",
+      "id": "congbao-23714"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "44/2024/QH15",
+      "id": "congbao-43548"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "88/2023/NĐ-CP",
+      "id": "congbao-40616"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

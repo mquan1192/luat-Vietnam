@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33615",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2021-tt-btc-33615.htm",
+  "fetched_at": "2026-12-14T06:42:02.454800561Z",
+  "page_sha256": "c0e4aa2c84f820ab6bab06ea9760c6f2253fcbf26d90cfa7a9f06c0ee4cc1ac3",
+  "attrs": {
+    "Công báo": "549 + 550",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "17/05/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "24/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/549-550-33614.htm",
+  "cong_bao_title": "Công báo số 549 + 550 ngày 2021-04-18",
+  "files": [
+    {
+      "name": "2021_549 + 550_24-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR2kRIctgG6x6Yc7gbVnm-R54QVWtlRlUF0J4W6lkQpF6RbhKiCXGsdGhB6e4quKzPnmqMww2Z7FKCPXX-HjyiA~~&file_name=2021_549+%2b+550_24-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_549 + 550_24-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR2kRIctgG6x6Yc7gbVnm-aP5ugrAF2XDm4krUO0AdCWKiZV3SL_oSHUQEow3RZ2XyBgDXynDaw1faffxv-ywUA~~&file_name=2021_549+%2b+550_24-2021-TT-BTC.doc",
+      "path": "raw/congbao/33615/2021_549---550_24-2021-TT-BTC.doc",
+      "sha256": "78ea4d6c312f325ad897f890dec6da062176c19be72428a14485a1934fad9e08",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

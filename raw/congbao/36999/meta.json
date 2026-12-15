@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36999",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2022-tt-nhnn-36999.htm",
+  "fetched_at": "2026-12-14T06:18:41.930074705Z",
+  "page_sha256": "4bde1a065ca1ee0814ee574816d4929d70957c796d2802dc9f2716e17fa24651",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2022",
+    "Ngày hiệu lực": "24/05/2022",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "02/2022/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 08/2021/TT-NHNN ngày 06 tháng 7 năm 2021 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về cho vay đặc biệt đối với tổ chức tín dụng được kiểm soát đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-36998.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2022-04-18",
+  "files": [
+    {
+      "name": "2022_305 + 306_02-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9TzV3-imM5bnEoTkPDeuqSzqNcERzcbcduJWhxt2XIVepXJGWil_c9ifOY3ZRQYDqd4vgMt9OEeb-iuR6-a_yA~~&file_name=2022_305+%2b+306_02-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_305 + 306_02-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9TzV3-imM5bnEoTkPDeuqWM6O16--Um7BJG-SNwoHQQajgXesWB6wayiI1UjpA2D3CJa3TNTAgOMwto9YxHz3A~~&file_name=2022_305+%2b+306_02-2022-TT-NHNN.doc",
+      "path": "raw/congbao/36999/2022_305---306_02-2022-TT-NHNN.doc",
+      "sha256": "74d1e5f5e7090f146edd4d511328067622c8ec4815446777e5f8db787aaff327",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

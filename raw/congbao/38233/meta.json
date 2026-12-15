@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38233",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2022-tt-bgddt-38233.htm",
+  "fetched_at": "2026-12-14T06:03:29.677456638Z",
+  "page_sha256": "d3909d0c48b0e2d834d955d84f2d0b78f6f1cfb0d7fe497bab347295aed57d25",
+  "attrs": {
+    "Công báo": "877 + 878",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2022",
+    "Ngày hiệu lực": "07/01/2023",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "16/2022/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định tiêu chuẩn thư viện cơ sở giáo dục mầm non và phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-38232.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2022-12-03",
+  "files": [
+    {
+      "name": "2022_877 + 878_16-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyb1aa0OjkgkM_YjOtTe6_JCvitZzTQ_VdOLBRhMSfYYJP3M9EirABYjPqeIbNyzWbkN6fzw2F3uX75dvBa6_YQ~~&file_name=2022_877+%2b+878_16-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_877 + 878_16-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyb1aa0OjkgkM_YjOtTe6_FFVV-egsReXmbbb00mZnzGssPtIcR_j0xE9V8xUr0VYeNOU2gMpkgk5ppuHcMI6Jw~~&file_name=2022_877+%2b+878_16-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/38233/2022_877---878_16-2022-TT-BGDĐT.doc",
+      "sha256": "70b06667ace67ca500a2f3db7408181dd4cbbc3c35eae1ce7a12be585e504e41",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

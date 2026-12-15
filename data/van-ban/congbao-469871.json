@@ -358,5 +358,26 @@
         "|  | ĐẠI DIỆN CỦA THƯƠNG NHÂN (Ký tên, ghi rõ chức danh và đóng dấu hoặc sử dụng chữ ký điện tử/chữ ký số theo quy định) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "128/2024/NĐ-CP",
+      "id": "congbao-42886"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2005/QH11",
+      "id": "vanban-14765"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "81/2028/NĐ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

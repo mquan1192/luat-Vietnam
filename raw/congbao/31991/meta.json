@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "31991",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-78-2020-tt-btc-31991.htm",
+  "fetched_at": "2026-12-14T07:02:15.326676195Z",
+  "page_sha256": "b9d6ea5242cb702d48e68be53bce132a24787b62ce0fc5f14d2e3b4e50140b81",
+  "attrs": {
+    "Công báo": "865 + 866 , 867 + 868",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/08/2020",
+    "Ngày hiệu lực": "01/10/2020",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "78/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán nghiệp vụ thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/865-866-31989.htm",
+  "cong_bao_title": "Công báo số 865 + 866 ngày 2020-09-11",
+  "files": [
+    {
+      "name": "2020_865 + 866_78-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVJYLSYVkbJGGsMx8gNBWj8PQXq24gKWN65kSlJtRKQ7vDiQxCZ2a8PmRwNp5AAlp-Z55nFVEP58Z98nh7OHqqw~~&file_name=2020_865+%2b+866_78-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_865 + 866_78-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVJYLSYVkbJGGsMx8gNBWjwNB-tt_l2Dl8P0pdKVO-XTV5h8h9qlHdKXr5N05GqbEu3tGsWtemBExKdX0fdaCWQ~~&file_name=2020_865+%2b+866_78-2020-TT-BTC.doc",
+      "path": "raw/congbao/31991/2020_865---866_78-2020-TT-BTC.doc",
+      "sha256": "1e86c5544c7eb1ad4d968495e7cf981af78d903a05349ab231f8eecccd1e4de1",
+      "bytes": 1425408,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_867 + 868_78-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVJYLSYVkbJGGsMx8gNBWj7m25TLna1Bl1VkhIMfwlWCeiihco336FggIFfVibujk5UHBBwJdLyvS9qWsvz5gIQ~~&file_name=2020_867+%2b+868_78-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_867 + 868_78-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVJYLSYVkbJGGsMx8gNBWj_J35Wq2GjthgxuhyYKtcB4gP5lkhXI7K1Kzo3kHy2C7DMsll34eLT4MHbKWEAMXpQ~~&file_name=2020_867+%2b+868_78-2020-TT-BTC.doc",
+      "path": "raw/congbao/31991/2020_867---868_78-2020-TT-BTC.doc",
+      "sha256": "b46b55fe95f7f57afee207cd34538d6cb5c5237fc9b79c4338cd885977226a49",
+      "bytes": 910848,
+      "content_type": "application/msword"
+    }
+  ]
+}

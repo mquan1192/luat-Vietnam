@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2029",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-119-2010-tt-btc-2029.htm",
+  "fetched_at": "2026-12-14T09:09:31.590603539Z",
+  "page_sha256": "cf6b32fbecee7a2dd9814d09db16465f29f289bbaa7803117b0ca8c0d898d216",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/08/2010",
+    "Ngày hiệu lực": "01/10/2010",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "119/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn về thu, quản lý, sử dụng nguồn thu phí bảo đảm hàng hải và cơ chế tài chính trong lĩnh vực cung ứng dịch vụ công ích bảo đảm an toàn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-2000.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2010-08-23",
+  "files": [
+    {
+      "name": "2010_501+ 502-119_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVdABBs_h3lRRbyYTe9ZqdQ0fZzBwWb9UjFXUXxYa3BuWSfyF0v6UV67xMKmRQtMN&file_name=2010_501%2b+502-119_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2029/2010_501--502-119_2010_TT-BTC.pdf",
+      "sha256": "2906a49173e472fdf03ceb5b60191d5c134babe8921b796c5212dd49e1c6d7fa",
+      "bytes": 328853,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13076",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2014-tt-bgtvt-13076.htm",
+  "fetched_at": "2026-12-14T12:51:13.094717283Z",
+  "page_sha256": "e5b5dbd6266e23b48d92a2ba6e014ba10b5eeb81c225a9dc91393e59fa9842f0",
+  "attrs": {
+    "Công báo": "873 + 874",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/08/2014",
+    "Ngày hiệu lực": "01/11/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "35/2014/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Quảng Ninh và khu vực quản lý của Cảng vụ Hàng hải Quảng Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/873-874-13071.htm",
+  "cong_bao_title": "Công báo số 873 + 874 ngày 2014-09-24",
+  "files": [
+    {
+      "name": "2014_873 + 874-35_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRueSSh159_Y79pNOBDURwBVT-LZf1I5jBRDWS8tOyqVvdkjeH6YoEsUVoYGxPUso0MMZ1SakB6N3yWiVj1Np1gA~~&file_name=2014_873+%2b+874-35_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/13076/2014_873---874-35_2014_TT-BGTVT.pdf",
+      "sha256": "e4e61b1db94fc7340dba66025ec77a43cdb21c31d8fdb90f431d493ca9572336",
+      "bytes": 428552,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

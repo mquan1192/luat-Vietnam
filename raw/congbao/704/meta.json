@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "704",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2010-tt-btnmt-704.htm",
+  "fetched_at": "2026-12-14T14:44:58.046025117Z",
+  "page_sha256": "5a054f1bd01e51a8091216bf53cec889d1f08e427e4e73dcf1af4cf5acca8cbb",
+  "attrs": {
+    "Công báo": "406 + 407 , 408 + 409",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2010",
+    "Ngày hiệu lực": "15/08/2010",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "10/2010/TT-BTNMT",
+    "Trích yếu": "quy định về Định mức kinh tế - kỹ thuật khảo sát, đo đạc tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/406-407-695.htm",
+  "cong_bao_title": "Công báo số 406 + 407 ngày 2010-07-21",
+  "files": [
+    {
+      "name": "2010_406 + 407-10_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4-6CgnlNlonhzrdzxOEe-d_qxOHXIP_n37KkNebbj2rl8BEssDDmjib4KJzUgvqz&file_name=2010_406+%2b+407-10_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/704/2010_406---407-10_2010_TT-BTNMT.pdf",
+      "sha256": "736f4e3a74ae98523ade9ae4c608e5bcbc580bda957a19d305ae94d39b059a94",
+      "bytes": 2131644,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_408 + 409-10_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu8iCerRLn6tRyDZvkLl1KhEzv8yF0K6HVDZJo6Mc585D8_LohAMwC2fR3XX3n5se&file_name=2010_408+%2b+409-10_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/704/2010_408---409-10_2010_TT-BTNMT.pdf",
+      "sha256": "6e4ac61502d2d9a2ee07b3239c14c62c14e8325a5aa7cbe918e074961923ff10",
+      "bytes": 837530,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

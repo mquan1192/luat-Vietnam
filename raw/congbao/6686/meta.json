@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6686",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2015-tt-btc-6686.htm",
+  "fetched_at": "2026-12-14T12:30:12.001852386Z",
+  "page_sha256": "2e4ff34c3420718d41a9c69fd3f72738642e179a5a48edf1561619952aa0f536",
+  "attrs": {
+    "Công báo": "277 + 278",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/01/2015",
+    "Ngày hiệu lực": "20/03/2015",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "11/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế tài chính cho hoạt động tư vấn, phản biện và giám định xã hội của Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/277-278-6678.htm",
+  "cong_bao_title": "Công báo số 277 + 278 ngày 2015-02-26",
+  "files": [
+    {
+      "name": "2015_277 + 278-11_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVPJVz-zp0Lg1tMu0-kwiXskyaRTEE-xMZOrcI6m5fQQjrJVn0X9PSH1WETb2fMYG&file_name=2015_277+%2b+278-11_2015_TT-BTC.pdf",
+      "path": "raw/congbao/6686/2015_277---278-11_2015_TT-BTC.pdf",
+      "sha256": "721598f178f23b5ad395613d3c46c4834c131f402e6dc90bfbc2788248d778a8",
+      "bytes": 350663,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

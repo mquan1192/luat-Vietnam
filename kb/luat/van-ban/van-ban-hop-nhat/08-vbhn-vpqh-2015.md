@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2015-12-31
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-18898.htm
 fetched_at: 2026-12-13T06:05:11.510349370+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin", "Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 08/VBHN-VPQH: hợp nhất Luật giáo dục đại học.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:05:11.510349370+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật giáo dục đại học. |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin; Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -513,5 +513,32 @@
         "|  | ........, ngày.... tháng.... năm....... ĐẠI DIỆN NHÀ TRƯỜNG (Ký tên, đóng dấu, ghi rõ họ tên) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "142/2025/NĐ-CP",
+      "id": "congbao-45154"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "143/2025/NĐ-CP",
+      "id": "congbao-45094"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2019/NĐ-CP",
+      "id": "congbao-28480"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "43/2019/QH14",
+      "id": "congbao-29267"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

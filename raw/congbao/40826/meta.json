@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40826",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2023-tt-bct-40826.htm",
+  "fetched_at": "2026-12-14T05:41:56.743647592Z",
+  "page_sha256": "13818914f96c881c36c74e29083c2f6efcaecdce8dc7627bfaf244da29a98633",
+  "attrs": {
+    "Công báo": "25 + 26",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2023",
+    "Ngày hiệu lực": "06/02/2024",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "37/2023/TT-BCT",
+    "Trích yếu": "quy định về hạn ngạch thuế quan nhập khẩu mặt hàng muối, trứng gia cầm năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/25-26-40825.htm",
+  "cong_bao_title": "Công báo số 25 + 26 ngày 2024-01-04",
+  "files": [
+    {
+      "name": "2024_25 + 26_37-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvEyZ9X9HP1uzaaSrzqeNIh4_ykbgnnAbUHVKFaIqHMcNKJrgHlXUTuLWCE2COp1zgoYeCHJcGre1KiiIpLwxfA~~&file_name=2024_25+%2b+26_37-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2024_25 + 26_37-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvEyZ9X9HP1uzaaSrzqeNInyGKiMiP-srMYCkbK-41rgOTBL-bbZtRuZBCj1RZU0-F30HSQdlsjf_qnRfzXvDmQ~~&file_name=2024_25+%2b+26_37-2023-TT-BCT.doc",
+      "path": "raw/congbao/40826/2024_25---26_37-2023-TT-BCT.doc",
+      "sha256": "1fdcd7ac8ecf7730e6775959ece7cfa9b1afd1459ba5943ceb3323eac08a3316",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

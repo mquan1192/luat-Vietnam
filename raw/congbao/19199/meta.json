@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19199",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-btttt-19199.htm",
+  "fetched_at": "2026-12-14T11:36:22.046716712Z",
+  "page_sha256": "6793b57440f2764164be0c05eb6a63d8aaad1cb610adb05fd1d48269b4b8bbf9",
+  "attrs": {
+    "Công báo": "227 + 228",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/02/2016",
+    "Ngày hiệu lực": "01/04/2016",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "04/2016/TT-BTTTT",
+    "Trích yếu": "quy định mức giá cước tối đa của dịch vụ công ích trong hoạt động phát hành báo chí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/227-228-19197.htm",
+  "cong_bao_title": "Công báo số 227 + 228 ngày 2016-03-15",
+  "files": [
+    {
+      "name": "04_2016_TT-BTTTT(13745).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgSQsbZXJm-xX3XYEYCXyaVgals2jxniJuMWcrWtCFHg5SU-25Q9YSDvS5pCRvnDs&file_name=04_2016_TT-BTTTT(13745).pdf",
+      "path": "raw/congbao/19199/04_2016_TT-BTTTT-13745-.pdf",
+      "sha256": "e767c94df994b66c33ad94e206b81c37302fdb996bd6d9be1da071cf0dadd733",
+      "bytes": 290288,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "21074",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2016-tt-bkhdt-21074.htm",
+  "fetched_at": "2026-12-14T09:36:42.970576029Z",
+  "page_sha256": "d2660dd9029ef99ad8d5cfe6e1966a519158018ad30bb5ce27c4ad045a5c2897",
+  "attrs": {
+    "Công báo": "1127+1128 , 1129+1130",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2016",
+    "Ngày hiệu lực": "15/11/2016",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "15/2016/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn lập hồ sơ mời sơ tuyển, hồ sơ mời thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư theo hình thức đối tác công tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11271128-21073.htm",
+  "cong_bao_title": "Công báo số 1127+1128 ngày 2016-10-17",
+  "files": [
+    {
+      "name": "15_2016_TT-BKHĐT(15619).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREuCE6hGnxjzS9UEmVNIsysF-wlO2FPW0-blkjBYXfAeAdTew3J4eCrGBXs-kSVEo&file_name=15_2016_TT-BKH%c4%90T(15619).pdf",
+      "path": "raw/congbao/21074/15_2016_TT-BKHĐT-15619-.pdf",
+      "sha256": "3f71fbdb8e1422ae8e3f3cb9d847b4c716776edc7f7784385bc2356a32f66101",
+      "bytes": 806930,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "15_2016_TT-BKHĐT(15621).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREuCE6hGnxjzS9UEmVNIsyseuTHG1HBSSJ4T7f1zIusLloi9TDYK2IoG1SXtWsR4n&file_name=15_2016_TT-BKH%c4%90T(15621).pdf",
+      "path": "raw/congbao/21074/15_2016_TT-BKHĐT-15621-.pdf",
+      "sha256": "7a52ad24704e5217a9b1aefe35e9e1a04baad2342bca632a4bff6eb5c87fd271",
+      "bytes": 1283799,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

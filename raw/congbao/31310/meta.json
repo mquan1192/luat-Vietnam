@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31310",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2020-tt-btc-31310.htm",
+  "fetched_at": "2026-12-14T07:08:28.966070997Z",
+  "page_sha256": "bda92b29264a9e8a8cbbab1ff9a2eb04efc20d8c319d79d1f5a060e52ed4e5d7",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/04/2020",
+    "Ngày hiệu lực": "30/05/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "24/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 20/2016/TT-BTC ngày 03/02/2016 của Bộ Tài chính hướng dẫn thực hiện cơ chế quản lý tài chính về bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và chi phí quản lý bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-31305.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2020-05-09",
+  "files": [
+    {
+      "name": "2020_581 + 582_24-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiLfU5wlfmsWnAyKhaLJaaJd1Azf5w0w8G32Jkz6EKU-bFM_WrauALzdGYkHWTt_xaoM6oDCaGejZgPk2HS5kyw~~&file_name=2020_581+%2b+582_24-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_581 + 582_24-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiLfU5wlfmsWnAyKhaLJaaMFI-E8fUfnfEOg-Yaf6t1YBIHF0pz4t-vx6HPxkJ-uWimrNmmzdfu0aOHNV7YJOYw~~&file_name=2020_581+%2b+582_24-2020-TT-BTC.doc",
+      "path": "raw/congbao/31310/2020_581---582_24-2020-TT-BTC.doc",
+      "sha256": "5f183c30d148477f82dd4435c7c91b5b25d4837cc7584e87638f6d6c7ea22379",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

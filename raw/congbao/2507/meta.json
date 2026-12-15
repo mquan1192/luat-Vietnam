@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2507",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2010-tt-ttcp-2507.htm",
+  "fetched_at": "2026-12-14T12:44:27.174313699Z",
+  "page_sha256": "da52e5af856b9efa5dec315ef87b7722b964a768b656cd052f4c59368413a291",
+  "attrs": {
+    "Công báo": "556 + 557",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2010",
+    "Ngày hiệu lực": "11/10/2010",
+    "Người ký": "TRẦN VĂN TRUYỀN",
+    "Số, ký hiệu": "04/2010/TT-TTCP",
+    "Trích yếu": "quy định Quy trình xử lý đơn khiếu nại, đơn tố cáo, đơn phản ánh, kiến nghị liên quan đến khiếu nại, tố cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/556-557-2486.htm",
+  "cong_bao_title": "Công báo số 556 + 557 ngày 2010-09-16",
+  "files": [
+    {
+      "name": "2010_556 + 557-04_2010_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAtDev15ZCMOXM0pADBjcjznak8wvRTnsMIYBeeaEL68mt6wYtPH2mA3bW3KNgE-n&file_name=2010_556+%2b+557-04_2010_TT-TTCP.pdf",
+      "path": "raw/congbao/2507/2010_556---557-04_2010_TT-TTCP.pdf",
+      "sha256": "8b9f6b553ddc067fe4d957a5361e053ef28511f9f507bc85c3797fe399d4c8c3",
+      "bytes": 340269,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

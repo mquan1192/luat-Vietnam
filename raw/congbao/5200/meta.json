@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5200",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-btnmt-5200.htm",
+  "fetched_at": "2026-12-14T12:31:26.060485295Z",
+  "page_sha256": "c0227ccc523c41ab1df943f7f0cf47014b066b1da9bd732ebd68bc041aa87285",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/01/2015",
+    "Ngày hiệu lực": "24/02/2015",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "01/2015/TT-BTNMT",
+    "Trích yếu": "2015 ban hành Định mức kinh tế - kỹ thuật quan trắc và dự báo tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-5193.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2015-01-30",
+  "files": [
+    {
+      "name": "2015_171 + 172-01_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4g1Dx6TgoHOTndBXD2kRIhOW3r-_MxZQE8tUX2tErP4swqme7ccHcsKZsQFasklkWG4XacnlgykDYZQ8R5uTTw~~&file_name=2015_171+%2b+172-01_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/5200/2015_171---172-01_2015_TT-BTNMT.pdf",
+      "sha256": "dbc285b01b31969dc213b6780ebd232476584125057a82540860a8b2649b2d34",
+      "bytes": 1040362,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

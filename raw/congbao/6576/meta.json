@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "6576",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-71-2010-tt-bnnptnt-6576.htm",
+  "fetched_at": "2026-12-14T14:37:16.301747762Z",
+  "page_sha256": "cf408de4c929d6ce47bbefbeeb167777c053ffd7b64d5e114cd7d388c3194204",
+  "attrs": {
+    "Công báo": "19 + 20 , 21 + 22",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2010",
+    "Ngày hiệu lực": "10/06/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "71/2010/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-6571.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2011-01-06",
+  "files": [
+    {
+      "name": "2011_19 + 20-71_2010_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6UKmQqFQZafcjHReXtWzIoP38Mqh-izidj260nu6bcI3ncsSIwZRFbenCisQEovCIjjkoyp17L6WlCM7_YxODg~~&file_name=2011_19+%2b+20-71_2010_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/6576/2011_19---20-71_2010_TT-BNNPTNT.pdf",
+      "sha256": "a3f3cc6455a7af2e740145078913ecf99c0608b5023a0e2a07c99ca6fb0361ce",
+      "bytes": 4317941,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_21 + 22-71_2010_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnsJxThUscVOzFCA5VA-cMlncRUjkKgj-h5tAA40cWutVKB5bUUwbwqcn-E_54D4qvXylTc_lGYrpcZnkPtZsYQ~~&file_name=2011_21+%2b+22-71_2010_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/6576/2011_21---22-71_2010_TT-BNNPTNT.pdf",
+      "sha256": "e30ac2d005857987dfd5cde30b8afd2a811e978229626dd39bb46e6c175a0e8f",
+      "bytes": 577524,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

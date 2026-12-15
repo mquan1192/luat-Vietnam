@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23803",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2017-tt-bgtvt-23803.htm",
+  "fetched_at": "2026-12-14T09:02:54.487574246Z",
+  "page_sha256": "0ff12cd4eafa519cb61a6a9d3c86ae6ea3dc5449550f3d40be513ff01ca8aa2c",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/04/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "13/2017/TT-BGTVT",
+    "Trích yếu": "quy định về chứng chỉ chuyên môn đại lý tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-23800.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2017-05-29",
+  "files": [
+    {
+      "name": "2017_381 + 382_13-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlnhewBE_yAZ6wmjcBz1cFtJ_dH0KLz5JDL9kWmlIfnHV8Az1WgO5bUqEFg0oDima12YNxETFXvRpXy-RZ5Kw-g~~&file_name=2017_381+%2b+382_13-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_381 + 382_13-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlnhewBE_yAZ6wmjcBz1cFt9PS1d4NS2QC7UXITdB4E4waZP2rZ_YI-8NvTjflyUm_as3OmUC7iQaP1cONGoAMg~~&file_name=2017_381+%2b+382_13-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/23803/2017_381---382_13-2017-TT-BGTVT.doc",
+      "sha256": "f4380b4a9449685f539ef16d13d81da93d556d137926fed01edde14a4e7d607f",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20317",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-107-2016-tt-bqp-20317.htm",
+  "fetched_at": "2026-12-14T09:46:15.840412917Z",
+  "page_sha256": "8328beed2fb39b426acd86cf49a57dc9d66aa376503a919d9c2c3ece280852c7",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "TRUNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "107/2016/TT-BQP",
+    "Trích yếu": "quy định về khám bệnh, chữa bệnh đối với quân nhân chuyên nghiệp có đủ 15 năm trở lên công tác trong Bộ Quốc phòng đã về phục viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-20316.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2016-07-28",
+  "files": [
+    {
+      "name": "107_2016_TT-BQP(14875).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmek5O3sDpZ7tbKtKz2CTezPSDnRd0zUKQpovOVO2PYkvguNU_RvoHkHMNk0xf6YP&file_name=107_2016_TT-BQP(14875).pdf",
+      "path": "raw/congbao/20317/107_2016_TT-BQP-14875-.pdf",
+      "sha256": "74386d339f7dfd140965b53c81134af33b66ffcb94f904b154b41edcfbedbc4c",
+      "bytes": 7941328,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

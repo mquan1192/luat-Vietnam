@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21720",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2016-tt-btnmt-21720.htm",
+  "fetched_at": "2026-12-14T09:21:59.695816520Z",
+  "page_sha256": "7cec1d4a86dee987dab248c78a957aab4b9dc1ba00b47f6dd87e6ac9da31bbfa",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2016",
+    "Ngày hiệu lực": "10/02/2017",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "41/2016/TT-BTNMT",
+    "Trích yếu": "quy định về Quy trình kỹ thuật dự báo, cảnh báo hiện tượng khí tượng thủy văn nguy hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-21713.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2017-01-05",
+  "files": [
+    {
+      "name": "41_2016_TT-BTNMT(16212).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwtK5fVbMBx6syCk8fEwkaQpTCVU7UGuN6w0mHsEu8f_0VFu4d0qSx6yzFeLZHHac&file_name=41_2016_TT-BTNMT(16212).pdf",
+      "path": "raw/congbao/21720/41_2016_TT-BTNMT-16212-.pdf",
+      "sha256": "ba580c7ea3ef8e0c8e0fab8d79afce6f5b621138deeb69b9a899ff32b8839f60",
+      "bytes": 873106,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

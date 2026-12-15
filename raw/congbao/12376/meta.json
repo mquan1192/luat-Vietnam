@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12376",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-04-2014-ttlt-bkhdt-btc-12376.htm",
+  "fetched_at": "2026-12-14T09:14:33.092852578Z",
+  "page_sha256": "242cef963887dadeee8c72329dce5f3f2c481997e3036a867afaca36bf45a2b9",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "13/08/2014",
+    "Ngày hiệu lực": "26/09/2014",
+    "Người ký": "TRẦN VĂN HIẾU - ĐẶNG HUY ĐÔNG",
+    "Số, ký hiệu": "04/2014/TTLT-BKHĐT-BTC",
+    "Trích yếu": "hướng dẫn trợ giúp đào tạo, bồi dưỡng nguồn nhân lực cho các doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-12552.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2014-09-01",
+  "files": [
+    {
+      "name": "2014_797 + 798-04_2014_TTLT-BKHĐT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-o6Labay7sqMcG1L0sxeTOdxgOE05noeDFGrqI6WrEpDsK1DoOU5YUHMq5LKxflnffM8F6OwB5L0jtL4TzJASQ~~&file_name=2014_797+%2b+798-04_2014_TTLT-BKH%c4%90T-BTC.pdf",
+      "path": "raw/congbao/12376/2014_797---798-04_2014_TTLT-BKHĐT-BTC.pdf",
+      "sha256": "3c78f6d44a38ad64b9b4ae581a3bf6e5418cbe8fb92355785525bccc4f374b18",
+      "bytes": 1050401,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

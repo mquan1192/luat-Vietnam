@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17829",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2015-tt-bgtvt-17829.htm",
+  "fetched_at": "2026-12-14T08:41:24.524452617Z",
+  "page_sha256": "fbb9cd3bc4c817e69a928b75d165c2d4ff95bcde5cbe47de1a1b9653cd7e7e5e",
+  "attrs": {
+    "Công báo": "1071+1072",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/09/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "48/2015/TT-BGTVT",
+    "Trích yếu": "quy định về đăng kiểm phương tiện thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10711072-17827.htm",
+  "cong_bao_title": "Công báo số 1071+1072 ngày 2015-10-29",
+  "files": [
+    {
+      "name": "2015_1071+1072-48_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgYgGMQJ0JkeJwlIuuL_8rkx-0a9-_ZBW1j7ryj4j2RPDVMyOeR6YpqnTO83hvA9TspFhuOseCqEny7kh-vwoNg~~&file_name=2015_1071%2b1072-48_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/17829/2015_1071-1072-48_2015_TT-BGTVT.pdf",
+      "sha256": "23a1461baceb37f1e3e6f06e6f04b4bb5befd7ccabd44f481be1160c0f6b1fc1",
+      "bytes": 735518,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

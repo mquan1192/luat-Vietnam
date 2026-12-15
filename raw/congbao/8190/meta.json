@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "8190",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-199-2014-tt-btc-8190.htm",
+  "fetched_at": "2026-12-14T12:35:24.002620246Z",
+  "page_sha256": "4fad0093891e3cb6dce91d234549de9f9104086c9536a55644afbad1f626a2d4",
+  "attrs": {
+    "Công báo": "377 + 378 , 379 + 380",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2014",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "199/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng đối với doanh nghiệp bảo hiểm nhân thọ và doanh nghiệp tái bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-8184.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2015-03-27",
+  "files": [
+    {
+      "name": "2015_377 + 378-199_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMHcPguH692cWzbMG6jygtN-zcNTEE_ra1oGgJ9mrTit9Ng8JjJpTfFsGiRG7b_nDBLEpb3MjRVRVRgZ4jPPLqQ~~&file_name=2015_377+%2b+378-199_2014_TT-BTC.pdf",
+      "path": "raw/congbao/8190/2015_377---378-199_2014_TT-BTC.pdf",
+      "sha256": "d47c4ae7a80d068a83d9b6a3b5fb1132206181db2ce15205fd03f2d928061fdb",
+      "bytes": 931958,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_379 + 380-199_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZVq1SH5XhcwsoG1wQcfMaXIuILF8H-nkMU8viKh2vYsH33hQfcOYZH5d5BAeXmXmxksnNhE3Wzv3DMd1kCZ47Q~~&file_name=2015_379+%2b+380-199_2014_TT-BTC.pdf",
+      "path": "raw/congbao/8190/2015_379---380-199_2014_TT-BTC.pdf",
+      "sha256": "010f304d0b93fb62a69bdb134070b32468ea33e0577541bbc0c35ad7af65c8a1",
+      "bytes": 1119558,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

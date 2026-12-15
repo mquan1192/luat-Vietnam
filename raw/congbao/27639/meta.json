@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27639",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2018-tt-btc-27639.htm",
+  "fetched_at": "2026-12-14T07:58:48.054604198Z",
+  "page_sha256": "8a000bdb968c2d7f0e2f16b1764c703819b40e8a0f010c469f5ddc8b75547d73",
+  "attrs": {
+    "Công báo": "1061 + 1062 , 1063 + 1064",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2018",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "65/2018/TT-BTC",
+    "Trích yếu": "quy định Hệ thống chỉ tiêu thống kê ngành Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1061-1062-27638.htm",
+  "cong_bao_title": "Công báo số 1061 + 1062 ngày 2018-11-28",
+  "files": [
+    {
+      "name": "2018_1061 + 1062_65-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSmXtuCENmfAHovjzjcRfbIF5j0Ho5InnmQ5BHbbLlV1NVGdFR260ADnWmy_vWAfVV8E5TIwXZL73Kis3S04d9Q~~&file_name=2018_1061+%2b+1062_65-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1061 + 1062_65-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSmXtuCENmfAHovjzjcRfbJQvfpuoRUBpaaLeh_KH36hnlNkkEhvQPecL-AUAQP2w8ZWJM-LcYGdx4Q3nEh_igw~~&file_name=2018_1061+%2b+1062_65-2018-TT-BTC.doc",
+      "path": "raw/congbao/27639/2018_1061---1062_65-2018-TT-BTC.doc",
+      "sha256": "0592ff4fb34cfc9bc2c382cea42ad5c6d3f8de307302ab896390e32f3a5bcf15",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_1063 + 1064_65-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSmXtuCENmfAHovjzjcRfbDfGH6ymAll_zDoXkKU7z8WscJj38Pd94xtFuzNh7KjBpQ3CyyzYBV31VDbNFsnmow~~&file_name=2018_1063+%2b+1064_65-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1063 + 1064_65-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSmXtuCENmfAHovjzjcRfbIuANpSBoe3svwWkthyiH8noNgVzg7KyBLdSCmL5tvZZrda5a-Q7QWLDnSPOi4eXBQ~~&file_name=2018_1063+%2b+1064_65-2018-TT-BTC.doc",
+      "path": "raw/congbao/27639/2018_1063---1064_65-2018-TT-BTC.doc",
+      "sha256": "7b4971ccffe781d9f3eb14823bcc39022785bc41580740f3979a5373f7408c82",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

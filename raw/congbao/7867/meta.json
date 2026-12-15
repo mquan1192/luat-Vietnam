@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7867",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-0707-qd-bct-7867.htm",
+  "fetched_at": "2026-12-14T14:36:09.920049053Z",
+  "page_sha256": "a1c508babf1e7a00e0a4a4e4e845bc0d0bd565e3a677a02ff888d5db8f7adef6",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/02/2011",
+    "Ngày hiệu lực": "16/02/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "0707/QĐ-BCT",
+    "Trích yếu": "về việc đính chính Thông tư số 43/2010/TT-BCT ngày 29 tháng 12 năm 2010 của Bộ Công thương quy định công tác quản lý an toàn trong ngành Công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-7836.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2011-02-28",
+  "files": [
+    {
+      "name": "2011_109 + 110-0707_QĐ-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbResfEwohy2KovmxBB1tI_bSmP74_PklR9Ur0pXDTOXksTELYvrPol913lQ0E5QiJC&file_name=2011_109+%2b+110-0707_Q%c4%90-BCT.pdf",
+      "path": "raw/congbao/7867/2011_109---110-0707_QĐ-BCT.pdf",
+      "sha256": "236f94aea7fdd7af7fc1687c89846842b222d483076d8765133722d783fb5da5",
+      "bytes": 1533960,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

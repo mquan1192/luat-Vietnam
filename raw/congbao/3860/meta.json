@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3860",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-183-2013-tt-btc-3860.htm",
+  "fetched_at": "2026-12-14T11:54:36.113951528Z",
+  "page_sha256": "5b721bd216b6ed8843ec8fe51f4187371b85bb31a6b225c8192f221830557324",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2013",
+    "Ngày hiệu lực": "18/01/2014",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "183/2013/TT-BTC",
+    "Trích yếu": "về kiểm toán độc lập đối với đơn vị có lợi ích công chúng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-3847.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2014-01-30",
+  "files": [
+    {
+      "name": "2014_159 + 160-183_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0E32Xld4PHy1o0NcWa8R-Oy7JqwRhJ1BV1IN1qVYkyJBSLAuRyMB5aYO2RmBfc8RINprLT8-oDvPNx0gbWfcbA~~&file_name=2014_159+%2b+160-183_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3860/2014_159---160-183_2013_TT-BTC.pdf",
+      "sha256": "d0778a51d65ecc15987008e601dbe09caa9fd9dcb86afa12420d91ccb9a432de",
+      "bytes": 418465,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

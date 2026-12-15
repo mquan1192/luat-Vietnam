@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12466",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2011-tt-bgddt-12466.htm",
+  "fetched_at": "2026-12-14T12:52:41.584954649Z",
+  "page_sha256": "d4f8ef35fe8e7ae909f5a7901cc08675b08235d5c13bf2ade4a5b99c1704b97b",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/10/2011",
+    "Ngày hiệu lực": "26/11/2011",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "45/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về quy trình và chu kỳ kiểm định chất lượng giáo dục trường mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-13227.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2011-11-17",
+  "files": [
+    {
+      "name": "2011_589 + 590-45_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8TJ4Yp83Fph18ixU39PInZ8RWs-LfKb5S0lt-lb0WJmXMgUX-qfG5MVoI3adbbEpUjFcynyGWgkwmpzM-yYhKg~~&file_name=2011_589+%2b+590-45_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12466/2011_589---590-45_2011_TT-BGDĐT.pdf",
+      "sha256": "08340689f23b596104a4c6a9b682b7b4ff2da4112a619e198aa21f8ce17717b6",
+      "bytes": 346441,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

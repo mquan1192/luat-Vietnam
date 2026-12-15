@@ -624,5 +624,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "146/2024/NĐ-CP",
+      "id": "congbao-43150"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "43/2019/NĐ-CP",
+      "id": "congbao-28994"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

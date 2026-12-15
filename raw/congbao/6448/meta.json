@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6448",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2010-tt-btnmt-6448.htm",
+  "fetched_at": "2026-12-14T14:37:03.125263752Z",
+  "page_sha256": "826fcc1e0740a4df2e97f4f05ec14569cf0c0d5a9f51dd7fa38840597b66a691",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "36/2010/TT-BTNMT",
+    "Trích yếu": "quy định về Định mức kinh tế - kỹ thuật điều tra khảo sát, đánh giá hệ sinh thái san hô, hệ sinh thái cỏ biển và đất ngập nước vùng ven biển và hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-6447.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2011-01-03",
+  "files": [
+    {
+      "name": "2011_07 + 08-36_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3YWs_nhHtuhxwJ3Yt9Ii_SbhrOdL8eGJuKQEqVkPY3TUR0V7-4BppI6zRiUqcOh_&file_name=2011_07+%2b+08-36_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/6448/2011_07---08-36_2010_TT-BTNMT.pdf",
+      "sha256": "930d1cfa78ea07c2d38a04657323e7d9431b14eb39f02cb9d16bcb8109325317",
+      "bytes": 662779,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30123",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2019-tt-bnnptnt-30123.htm",
+  "fetched_at": "2026-12-14T07:21:26.761459424Z",
+  "page_sha256": "cc14f6027acca5a38d43a90c2e982e3f8814474d025ea1c5d189e6dcff9498e6",
+  "attrs": {
+    "Công báo": "953 + 954",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "19/2019/TT-BNNPTNT",
+    "Trích yếu": "quy định việc thu gom, xử lý, sử dụng phụ phẩm cây trồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/953-954-30121.htm",
+  "cong_bao_title": "Công báo số 953 + 954 ngày 2019-12-15",
+  "files": [
+    {
+      "name": "2019_953 + 954_19-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkj61ZHJWwr1Wd9RwA0_AO8WLl9wI4BojKRngkJtpYksJhZM42rN-Tt6zf2KdUM-8vDL-ZygrW8UKky80pmtXPA~~&file_name=2019_953+%2b+954_19-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_953 + 954_19-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkj61ZHJWwr1Wd9RwA0_AOyWNgVJgDxVLM2sL5coQC8kg3O8PDggSUP6gvs-Qxyv9IZEX8eH_1tVzi9pUDUbq7g~~&file_name=2019_953+%2b+954_19-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30123/2019_953---954_19-2019-TT-BNNPTNT.doc",
+      "sha256": "74cbe2c23d65c4bfe4703d9ef4204bfa7834c097252bcedb0bb09ad472d3763f",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

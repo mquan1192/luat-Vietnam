@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32033",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2020-tt-bct-32033.htm",
+  "fetched_at": "2026-12-14T07:01:44.408958292Z",
+  "page_sha256": "5f90d1e9add80cf4ffc689f85d7840b47c8fff9a7f638516483c79051a640733",
+  "attrs": {
+    "Công báo": "883 + 884",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2020",
+    "Ngày hiệu lực": "15/10/2020",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "20/2020/TT-BCT",
+    "Trích yếu": "quy định về việc áp dụng hạn ngạch thuế quan nhập khẩu thuốc lá nguyên liệu và trứng gia cầm có xuất xứ từ các nước thành viên của Liên minh Kinh tế Á Âu năm 2020, 2021, 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-32032.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2020-09-20",
+  "files": [
+    {
+      "name": "2020_883 + 884_20-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHgmdtZ6EGT0xxidmFSMZmxGr4UTTm0O0agQ0uTBpAan1kvhMYJd5FxXKvyUOjpoP5mfp7aymBTPxYHUCyQ9k9w~~&file_name=2020_883+%2b+884_20-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_883 + 884_20-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHgmdtZ6EGT0xxidmFSMZm9urWvRP8R0_AY5bxEYyaZvsu16RzxDIvyLu95zl8K9uRpYrTcGAv9yEcD8OI6ssMQ~~&file_name=2020_883+%2b+884_20-2020-TT-BCT.doc",
+      "path": "raw/congbao/32033/2020_883---884_20-2020-TT-BCT.doc",
+      "sha256": "16a2180edf7d9dda7bf9266b51bf2e0c3f695b44c834732b23ddb514ef3d5fcf",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

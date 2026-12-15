@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19403",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-bkhcn-19403.htm",
+  "fetched_at": "2026-12-14T11:32:18.000090190Z",
+  "page_sha256": "d0d0cf004cd68c9106eb8729ea85ff2427ada778aad0f0ea10badabc6ac6a981",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2016",
+    "Ngày hiệu lực": "01/06/2016",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "04/2016/TT-BKHCN",
+    "Trích yếu": "quy định về thẩm định báo cáo đánh giá an toàn bức xạ trong hoạt động thăm dò, khai thác quặng phóng xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-19402.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2016-04-14",
+  "files": [
+    {
+      "name": "04_2016_TT-BKHCN(13943).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgOAXbtXcPoKAtzLbIpcG2dTtPRQ_2P1j-FEteuCDbf6evAw893PHJD_7Ogzr_Erb&file_name=04_2016_TT-BKHCN(13943).pdf",
+      "path": "raw/congbao/19403/04_2016_TT-BKHCN-13943-.pdf",
+      "sha256": "bac8c06f2e947436928b110455c22601377b7edc6bdd99c60ee6f57922143b0b",
+      "bytes": 365698,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

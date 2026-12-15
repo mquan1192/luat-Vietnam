@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26706",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2018-tt-bct-26706.htm",
+  "fetched_at": "2026-12-14T08:02:20.431457353Z",
+  "page_sha256": "da68445efd51493612d3d638dc46b67a7431d10518adce958b097299d0729122",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/05/2018",
+    "Ngày hiệu lực": "15/07/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "10/2018/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 40/2018/NĐ-CP ngày 12 tháng 3 năm 2018 của Chính phủ về quản lý hoạt động kinh doanh theo phương thức đa cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-26705.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2018-06-16",
+  "files": [
+    {
+      "name": "2018_709 + 710_10-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFfABIlnxgF8zRk69x-FltHWJSSivB8irEgtTNke_Y9tq2RXxIDT1s2XlivRn7_IWnk8x1vepGMD4FHmw93vzgA~~&file_name=2018_709+%2b+710_10-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_709 + 710_10-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFfABIlnxgF8zRk69x-FltB9U1IoYYhUgj1HNN0hgorcsviOeGm36CSCOmifhxT8hZYUBnjngEv2b-bvuL_SmxA~~&file_name=2018_709+%2b+710_10-2018-TT-BCT.doc",
+      "path": "raw/congbao/26706/2018_709---710_10-2018-TT-BCT.doc",
+      "sha256": "269905f5f2a4ff69c1f3b7e0d244164547c5793022c017d9e5817855e6785ed4",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

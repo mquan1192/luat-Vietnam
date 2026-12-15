@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29519",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2019-tt-btc-29519.htm",
+  "fetched_at": "2026-12-14T07:27:27.089997057Z",
+  "page_sha256": "c01ad4c0a12ac51597561fedb3188d5432430be63a92f12c9a65b5e30c8482ba",
+  "attrs": {
+    "Công báo": "689 + 690",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2019",
+    "Ngày hiệu lực": "30/09/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "51/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán, thanh quyết toán kinh phí biên soạn, thẩm định tài liệu giáo dục của địa phương thực hiện chương trình, sách giáo khoa giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/689-690-29518.htm",
+  "cong_bao_title": "Công báo số 689 + 690 ngày 2019-09-01",
+  "files": [
+    {
+      "name": "2019_689 + 690_51-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0UuFkzf6yY3OQUsdTrw9Fqwgt3Dm6zcRbPbr3q3tWW-JPokttyhMEsyKTIxKAaNCKwnc8jtIDBZ-_YfZDpm6lA~~&file_name=2019_689+%2b+690_51-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_689 + 690_51-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0UuFkzf6yY3OQUsdTrw9Fu6Kqh3j1ip-CihrV4gP40ptw3yid2j6F7Sb5tgsN-URAh6DdpD1Mfs_VNKAwIpKqQ~~&file_name=2019_689+%2b+690_51-2019-TT-BTC.doc",
+      "path": "raw/congbao/29519/2019_689---690_51-2019-TT-BTC.doc",
+      "sha256": "ba1e6422309543a43d4f31fe488607d60f45ae3deff9495b415e155558500399",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

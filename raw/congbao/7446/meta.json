@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7446",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2011-qd-ttg-7446.htm",
+  "fetched_at": "2026-12-14T11:36:33.081847186Z",
+  "page_sha256": "7fea6358bff674aea1c5948f32845013c20ac9bbb81a61fa08a2d3c5f1538a7a",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/01/2011",
+    "Ngày hiệu lực": "10/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/2011/QĐ-TTg",
+    "Trích yếu": "về quản lý tài chính đối với Bảo hiểm xã hội Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-7444.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2011-02-04",
+  "files": [
+    {
+      "name": "2011_85 + 86-04_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA5GcFRAc4YJHP97rhvZ--sLiHvcUsfnvTqY6T2XHXcPLyJTJjv1iTw-A-45fer_1&file_name=2011_85+%2b+86-04_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7446/2011_85---86-04_2011_QĐ-TTg.pdf",
+      "sha256": "0e4a01f59f041c39147b9b69dee5029e3fc8fd15cd02329f323e980d2a7f98c9",
+      "bytes": 317809,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

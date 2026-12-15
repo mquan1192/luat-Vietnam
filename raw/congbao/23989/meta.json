@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23989",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2017-tt-btc-23989.htm",
+  "fetched_at": "2026-12-14T09:02:56.687766329Z",
+  "page_sha256": "10e5cc755e8fa18aa184ed695dd2a761a24aad3b1b7d43d8415ce77bc10fd30f",
+  "attrs": {
+    "Công báo": "451 + 452",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2017",
+    "Ngày hiệu lực": "15/06/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "36/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 217/2013/TT-BTC ngày 31 tháng 12 năm 2013 hướng dẫn thực hiện xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-23988.htm",
+  "cong_bao_title": "Công báo số 451 + 452 ngày 2017-06-20",
+  "files": [
+    {
+      "name": "2017_451 + 452_36-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR57VVQIA1WqdcXMvhnKqkmBES8n6sdymWAMaSEqmNTC18pJeP2WlNKL4F9RE3IM5RGT67e5ggt0oQDn8x7-umOQ~~&file_name=2017_451+%2b+452_36-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_451 + 452_36-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR57VVQIA1WqdcXMvhnKqkmEsyhF5kvpsXvojKLwAiQ3MwEvHk5r-I3TeC-DuSgKi4Zqekyij8et5k_KKmq5nbjQ~~&file_name=2017_451+%2b+452_36-2017-TT-BTC.doc",
+      "path": "raw/congbao/23989/2017_451---452_36-2017-TT-BTC.doc",
+      "sha256": "a218c2c0b13a15375c29ab288439c99088be74ad32c55322285746a3559728c7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

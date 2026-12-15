@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37928",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2022-tt-btc-37928.htm",
+  "fetched_at": "2026-12-14T06:07:06.349836143Z",
+  "page_sha256": "6459e6896ddb8080b2b8b7f2030e9551fc351dbd7c17d9a1cadd5c68492b3333",
+  "attrs": {
+    "Công báo": "741 + 742",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/09/2022",
+    "Ngày hiệu lực": "31/10/2022",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "57/2022/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 148/2021/NĐ-CP ngày 31 tháng 12 năm 2021 của Chính phủ về quản lý, sử dụng nguồn thu từ chuyển đổi sở hữu doanh nghiệp, đơn vị sự nghiệp công lập, nguồn thu từ chuyển nhượng vốn nhà nước và chênh lệch vốn chủ sở hữu lớn hơn vốn điều lệ tại doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/741-742-37926.htm",
+  "cong_bao_title": "Công báo số 741 + 742 ngày 2022-10-04",
+  "files": [
+    {
+      "name": "2022_741 + 742_57-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRox4o7vmW-h1EKTjajqlSAcaMVERzwo8bBySwdypgzZMOayfY7IPyqQlRNXt-L2yjEHNJbhNlCFqxniAcEmXVzQ~~&file_name=2022_741+%2b+742_57-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_741 + 742_57-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRox4o7vmW-h1EKTjajqlSAfYHDZ42ACYKsksLKqeQxL9eOOQtTGLC8EsIQ9mNFftkA4vtRuIT7u8u1Cl7pAokkA~~&file_name=2022_741+%2b+742_57-2022-TT-BTC.doc",
+      "path": "raw/congbao/37928/2022_741---742_57-2022-TT-BTC.doc",
+      "sha256": "64036963d061f92f6f51e2c0b8692519e50e81d2713ccc175d8d14e87741b0af",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

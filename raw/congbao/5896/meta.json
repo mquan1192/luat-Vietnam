@@ -1,0 +1,61 @@
+{
+  "source": "congbao",
+  "id": "5896",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2014-tt-btnmt-5896.htm",
+  "fetched_at": "2026-12-14T13:05:04.008222420Z",
+  "page_sha256": "de57adcdd9dc09cc7798baaa22ec2f5d4c1ca4c626f14f39ab202e46eed58c0a",
+  "attrs": {
+    "Công báo": "257 + 258 , 259 + 260 , 261 + 262 , 263 + 264 , 265 + 266",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2014",
+    "Ngày hiệu lực": "31/03/2014",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "03/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ phần đất liền tỉnh Nghệ An."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-5895.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2014-03-05",
+  "files": [
+    {
+      "name": "2014_257 + 258-03_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRux2lvJvs7D7rpoQyaTfUD8-Tml-qwG7okfgNqjOdREyx_IGoPzKTiEVQX7jrK55XVf9Lcy4hbhpTXKiqcWDQIQ~~&file_name=2014_257+%2b+258-03_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5896/2014_257---258-03_2014_TT-BTNMT.pdf",
+      "sha256": "276f804ed22d60d941845b109bbf5a51b9fc9b09efbb683f66b708f1e684b8d3",
+      "bytes": 2970893,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_259 + 260-03_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREM7EAffuRUi5SkwoCHWTS8qy9Ik7Ld-jQs1UBhJjUPwQMzpwVsOaTJ3ffnFRhMBOrF41fPY2BIv9NwueTbfOzw~~&file_name=2014_259+%2b+260-03_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5896/2014_259---260-03_2014_TT-BTNMT.pdf",
+      "sha256": "e2a88b6248f811dd63614ddcbe2587a55b1ccebc146d5081c3658ba87ec62d56",
+      "bytes": 2394754,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_261 + 262-03_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKnVKY9nW9h2co8tgbjIH0vrEirJ6cqY3X-siMOkGUjZH4sKmmu3nrtW9G92VrLrbl4ne2PgM6c4sK9RBtvNedQ~~&file_name=2014_261+%2b+262-03_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5896/2014_261---262-03_2014_TT-BTNMT.pdf",
+      "sha256": "903eaac8bd40966979b25313fa01a58dda640b508e0695f39c5a9ec60f127d72",
+      "bytes": 3282573,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_263 + 264-03_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKIp6cwBQ70h3c3MIKAfRj4wo8AO2qeakcQRN6UP8OzhS6Xi-BMthiFTS8xOEcAO05LWIS-Njwe_bnkZ2vxRPVw~~&file_name=2014_263+%2b+264-03_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5896/2014_263---264-03_2014_TT-BTNMT.pdf",
+      "sha256": "bb289e7dd8c08373dbf03d581dabb57be3d9d05dd8189f7a2a36398de39e1f30",
+      "bytes": 3148158,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_265 + 266-03_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI_PYgu9nWejFsleD6zIx7Tk53uPEjONreLhYNnSBLaN5By4Rl5Jk1sKKfAl8ivUAZhD8iue-qdC1JdfhoWMtTw~~&file_name=2014_265+%2b+266-03_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5896/2014_265---266-03_2014_TT-BTNMT.pdf",
+      "sha256": "908314118c1552a28719d0526dc110f39ad3d09452d730a41572176b0f5c003d",
+      "bytes": 3248128,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

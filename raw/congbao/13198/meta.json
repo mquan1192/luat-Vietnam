@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13198",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2011-tt-btnmt-13198.htm",
+  "fetched_at": "2026-12-14T11:49:16.705453398Z",
+  "page_sha256": "2dce7ec3a1a7c4d99cf33f649f206bae4bd8228621d954a6191ac5720e16f449",
+  "attrs": {
+    "Công báo": "581+ 582",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2011",
+    "Ngày hiệu lực": "05/12/2011",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "38/2011/TT-BTNMT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong ngành tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-13193.htm",
+  "cong_bao_title": "Công báo số 581+ 582 ngày 2011-11-11",
+  "files": [
+    {
+      "name": "2011_581+ 582-38_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRysb9AHisvPS_dWJicoQkURucUvx5qRfoT8K713W43EU5pcovX_HFFZnNBUm5pExpH7TphmkwAOuFJmigJaAuTg~~&file_name=2011_581%2b+582-38_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/13198/2011_581--582-38_2011_TT-BTNMT.pdf",
+      "sha256": "112b7dd87a87d1ccbbe0d7ec47da96e34ece0eac5eb470ed45f15907e4d672db",
+      "bytes": 493472,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

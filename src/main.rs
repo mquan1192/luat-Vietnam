@@ -382,5 +382,16 @@ fn run_build(store: &Store) -> Result<()> {
         s.loi,
         s.canh_bao
     );
+    if let Some(g) = &s.goi {
+        eprintln!(
+            "Gói {}/ (Thông tư, Quyết định; không vào git): {} văn bản, {} điều, {} chưa có toàn văn; kiểm tra: {} lỗi, {} cảnh báo.",
+            build::GOI_DIR,
+            build::fmt_num(g.docs),
+            build::fmt_num(g.dieu),
+            g.no_text,
+            g.loi,
+            g.canh_bao
+        );
+    }
     Ok(())
 }

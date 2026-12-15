@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25291",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2017-tt-btttt-25291.htm",
+  "fetched_at": "2026-12-14T08:28:37.282588467Z",
+  "page_sha256": "809104bea2847d453b121b0f12a485d556a116cd6b9bce7baf67871112f35619",
+  "attrs": {
+    "Công báo": "1041 + 1042",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "31/2017/TT-BTTTT",
+    "Trích yếu": "quy định hoạt động giám sát an toàn hệ thống thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1041-1042-25289.htm",
+  "cong_bao_title": "Công báo số 1041 + 1042 ngày 2017-12-22",
+  "files": [
+    {
+      "name": "2017_1041 + 1042_31-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuIc73BxLvxz9yzk-MQRJBIt1K3QWGBj0OnHTg_tvkCP1jTiGdZdDjbfTpNjzkpnT4dZi4EhLbLg8yW5xfIbt1A~~&file_name=2017_1041+%2b+1042_31-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_1041 + 1042_31-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuIc73BxLvxz9yzk-MQRJBN0153OkahmxFExumBvc4UhcydjadrjRRrAfDJIvHMU1c4uu_k2V_NbGT2n-ApGkng~~&file_name=2017_1041+%2b+1042_31-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25291/2017_1041---1042_31-2017-TT-BTTTT.doc",
+      "sha256": "b1211ca6dc854b7d8790f931957d6e1b6fbd587b3022eec8ae0e2429b24c83b2",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45691",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2025-tt-nhnn-45691.htm",
+  "fetched_at": "2026-12-14T04:56:26.627724712Z",
+  "page_sha256": "42c3e48bce3f5fbd90bc0d4fb938a6b260d25d6680cda250b2864a9ce6780027",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "14/08/2025",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "15/2025/TT-NHNN",
+    "Trích yếu": "hướng dẫn về cơ cấu viên chức theo chức danh nghề nghiệp và định mức số lượng người làm việc trong đơn vị sự nghiệp công lập thuộc lĩnh vực ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-45687.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2025-08-03",
+  "files": [
+    {
+      "name": "2025_1033 + 1034_15-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSnM6h78U7TpbZLBwr4PYD16yLbcc_u7dWbITs5PWDIOSPvz41R3Bq3dJNZ7wfR43a-xZC-GD00-fzYvVHTfZ-g~~&file_name=2025_1033+%2b+1034_15-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1033 + 1034_15-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSnM6h78U7TpbZLBwr4PYD1DQmgc2-f_eAz1U0ovVgU0YGTW4iAFPwuLD8StW41edA7nIeb999Hc7t_uKiEzMag~~&file_name=2025_1033+%2b+1034_15-2025-TT-NHNN.doc",
+      "path": "raw/congbao/45691/2025_1033---1034_15-2025-TT-NHNN.doc",
+      "sha256": "81766c0af3633144d6d7f138c6d2c560dca00c5328bddd3692318fe85991b723",
+      "bytes": 125440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2410",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2010-tt-bca-v24-2410.htm",
+  "fetched_at": "2026-12-14T13:09:39.554545722Z",
+  "page_sha256": "1e2e948633d5d2e2ef8d713f70b78324d5754f9def9820fb86f8c7980399a0e7",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2010",
+    "Ngày hiệu lực": "28/02/2011",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "63/2010/TT-BCA-V24",
+    "Trích yếu": "hướng dẫn quản lý và giải quyết khiếu nại, tố cáo trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-6927.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2011-01-13",
+  "files": [
+    {
+      "name": "2011_51 + 52-63_2010_TT-BCA-V24.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm8flALSpxHKAdTPjh2HldYErvadGArvyEpw2T8uhwTaaC3dxDNTriSuPvmmXUlIdEgowoHBHMuKfy7jFEXXyXA~~&file_name=2011_51+%2b+52-63_2010_TT-BCA-V24.pdf",
+      "path": "raw/congbao/2410/2011_51---52-63_2010_TT-BCA-V24.pdf",
+      "sha256": "54ca106e1a6751ae8eac277c30a985c903750cd518ddd343963afef6b82c354b",
+      "bytes": 359117,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

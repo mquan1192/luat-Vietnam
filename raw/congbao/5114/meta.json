@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2014-tt-nhnn-5114.htm",
+  "fetched_at": "2026-12-14T12:32:40.866825480Z",
+  "page_sha256": "78af31184ce706220dc9c82f3870ef83c1bef871b14b382a2fc5cbc6d78eb40a",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "48/2014/TT-NHNN",
+    "Trích yếu": "quy định việc phát ngôn và cung cấp thông tin của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-5098.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2015-01-24",
+  "files": [
+    {
+      "name": "2015_151 + 152-48_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqEOHE2saHGLEAUI2IQuFBgXuS9CujrDyeNyCvoAF0gRdZ4I2FoDpkXCu8cISA8C1PqARcu1aIzoQo5fVlrg8Xw~~&file_name=2015_151+%2b+152-48_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/5114/2015_151---152-48_2014_TT-NHNN.pdf",
+      "sha256": "93f065ad35b9bedf9d8ba3505a09b2456ed72b4faf81cd5591e0594ccb36741b",
+      "bytes": 390516,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

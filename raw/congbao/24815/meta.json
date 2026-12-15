@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24815",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-85-2017-tt-btc-24815.htm",
+  "fetched_at": "2026-12-14T08:37:50.411979919Z",
+  "page_sha256": "9d541c5e7b65fe1edadab20618330571cb7bbd5edc49e1c42fd2665e747b5582",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2017",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "85/2017/TT-BTC",
+    "Trích yếu": "quy định việc quyết toán tình hình sử dụng vốn đầu tư nguồn ngân sách nhà nước theo niên độ ngân sách hàng năm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-24812.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2017-10-04",
+  "files": [
+    {
+      "name": "2017_753 + 754_85-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrx-NxdoQZROqLBk4ZKZ1ilUre0V55eJ5M7DcSFlz2E7AdjdWp0btJaoXfwE1vsrw-NLW57z_JgxkbQATlKCOew~~&file_name=2017_753+%2b+754_85-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_753 + 754_85-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrx-NxdoQZROqLBk4ZKZ1isT6t4V28YaAOcO36bWOwxVveTnbzyVhWbEskPwF21IvjRo8JY0JBvSocpj4cmoFSA~~&file_name=2017_753+%2b+754_85-2017-TT-BTC.doc",
+      "path": "raw/congbao/24815/2017_753---754_85-2017-TT-BTC.doc",
+      "sha256": "c259c2f2316359b791f4f404d042ed7c2f127f58c66cbb4389228e7437fd5e15",
+      "bytes": 4374528,
+      "content_type": "application/msword"
+    }
+  ]
+}

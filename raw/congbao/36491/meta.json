@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36491",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2021-tt-btttt-36491.htm",
+  "fetched_at": "2026-12-14T06:22:43.190056185Z",
+  "page_sha256": "c7b1ba2270f5f19a13894dcc76c99ac938e97405733f3c07403d22c407be8d28",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/12/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "26/2021/TT-BTTTT",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức, quy chế hoạt động của Hội đồng quản lý và tiêu chuẩn, điều kiện bổ nhiệm, miễn nhiệm các thành viên Hội đồng quản lý, Chủ tịch Hội đồng quản lý trong đơn vị sự nghiệp công lập thuộc lĩnh vực thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-36487.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2022-01-18",
+  "files": [
+    {
+      "name": "2022_91 + 92_26-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy4PWi2W-DNPMPe9XT6oOUEzDhE6qCQfHoLlqwsvQxkVZdxw3cQPhzoD9DsrSuI7nEQb1RpQof_U2AKeFgBg88g~~&file_name=2022_91+%2b+92_26-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_91 + 92_26-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy4PWi2W-DNPMPe9XT6oOUDienF-RO3eJ_SmqsOs4CV-jtLjJvxzhjkwYUo3d-MtGSZ68DHy8RvJsduWXHpJdew~~&file_name=2022_91+%2b+92_26-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/36491/2022_91---92_26-2021-TT-BTTTT.doc",
+      "sha256": "cfbfe9d6c2523da31e61193bd7e9a0dd55b3978324c320e1671453eea4fd7170",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

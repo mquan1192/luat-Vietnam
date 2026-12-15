@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4513",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2013-tt-btc-4513.htm",
+  "fetched_at": "2026-12-14T11:35:48.067120039Z",
+  "page_sha256": "f3086061997055b627852559e5c4e7f6e8279d0123d1c890b868900c575a0958",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "36/2013/TT-BTC",
+    "Trích yếu": "về việc quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ Trạm thu phí Mỹ Lộc, tỉnh Nam Định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-4502.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2013-04-27",
+  "files": [
+    {
+      "name": "2013_223 + 224-36_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRESNKK_FxifODq7ZErVZgTSsob54GLSvnNTU7E0KdiOY131IJhMcyXPec64ZnsCBE&file_name=2013_223+%2b+224-36_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4513/2013_223---224-36_2013_TT-BTC.pdf",
+      "sha256": "8200034ec0c58b417646f89fcf505ecda401706b2d926ccefd030a0fa9fb4d6c",
+      "bytes": 231944,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

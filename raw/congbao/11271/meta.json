@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11271",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2011-tt-bct-11271.htm",
+  "fetched_at": "2026-12-14T14:07:52.445064623Z",
+  "page_sha256": "40b132214adc9813695470c0de220566cd00f74ba52540a33df311f6be15eaee",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2011",
+    "Ngày hiệu lực": "30/07/2011",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "23/2011/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn trong nhà máy tuyển khoáng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-11270.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2011-07-01",
+  "files": [
+    {
+      "name": "2011_391 + 392-23_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtUvh1lyllTmeDc0qo-t1M2rDfaRlPhQkIrYwqMMHU2KYqOoFaXUQNzpzoEVRJX1T&file_name=2011_391+%2b+392-23_2011_TT-BCT.pdf",
+      "path": "raw/congbao/11271/2011_391---392-23_2011_TT-BCT.pdf",
+      "sha256": "85ac6af248b472b9e434b387425044ebc2abd0b2765385e2e508f6c80fd5baad",
+      "bytes": 632967,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9502",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2013-tt-bldtbxh-9502.htm",
+  "fetched_at": "2026-12-14T13:16:42.921389168Z",
+  "page_sha256": "783112ed14b6b2f5a10e104716a17082dfd61a8ad6fe120848b6ce6b79782712",
+  "attrs": {
+    "Công báo": "813 + 814",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "BÙI HỒNG LĨNH",
+    "Số, ký hiệu": "26/2013/TT-BLĐTBXH",
+    "Trích yếu": "ban hành danh mục công việc không được sử dụng lao động nữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-9500.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2013-11-23",
+  "files": [
+    {
+      "name": "2013_813 + 814-26_2013_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIoJZZZUoim-mYVniLHvh5BGvjIrZDCE8cCknWhqmB8Wp_kJBx8F9HW38x21R3p-N9TLI_eEYaJ7pDW1tCj6iyQ~~&file_name=2013_813+%2b+814-26_2013_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/9502/2013_813---814-26_2013_TT-BLĐTBXH.pdf",
+      "sha256": "be08e549b6077de635fdd6a0bdc84925b6cce06c6ad981a83408d5cf97aeafc1",
+      "bytes": 349450,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

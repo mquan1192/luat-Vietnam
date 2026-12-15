@@ -2390,5 +2390,27 @@
         "| Nơi nhận: - Như trên; - …; - Lưu: VT. | THỦ TRƯỞNG CƠ QUAN, ĐƠN VỊ (Ký tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "205/2026/NĐ-CP",
+      "id": "congbao-469767"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "222/2026/NĐ-CP",
+      "id": "congbao-469846"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "264/2026/NĐ-CP",
+      "id": "congbao-469963"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45015",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2025-tt-btp-45015.htm",
+  "fetched_at": "2026-12-14T05:02:14.019559384Z",
+  "page_sha256": "ed39de7df60825ec147e323a27f4c4355c37ee2f220888574c15e3d15ef8bd5e",
+  "attrs": {
+    "Công báo": "757 + 758 , 759 + 760",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "MAI LƯƠNG KHÔI",
+    "Số, ký hiệu": "05/2025/TT-BTP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-45024.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2025-06-18",
+  "files": [
+    {
+      "name": "2025_757 + 758_05-2025-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCYcuQQ4MAATLuLwV8HK1_HDrtE86E0d2-C0F1hTk5b3_SCshoKCUt6JnrXGYX57y30BFkJLgMoIXcwsE-34uTg~~&file_name=2025_757+%2b+758_05-2025-TT-BTP.doc",
+      "path": "raw/congbao/45015/2025_757---758_05-2025-TT-BTP.doc",
+      "sha256": "d73d060ddb3b9a3a0bac4216a3cf223e720c067802296b3fa8206e6081d64226",
+      "bytes": 1277952,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_757 + 758_05-2025-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCYcuQQ4MAATLuLwV8HK1_Pf5dAUO4dX5YrJ7gXZWRg3QFatSIDPi4H29rdnCXuxp-kzShIPS4XU2yl-BeoSQ-g~~&file_name=2025_757+%2b+758_05-2025-TT-BTP.pdf"
+    },
+    {
+      "name": "2025_759 + 760_05-2025-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCYcuQQ4MAATLuLwV8HK1_CBpQaZjVVNnqVUxacMRPo2m3ntQpR49H2azIGzmG4fvEKBgueWqycTbgtqhmNEuNg~~&file_name=2025_759+%2b+760_05-2025-TT-BTP.pdf"
+    },
+    {
+      "name": "2025_759 + 760_05-2025-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCYcuQQ4MAATLuLwV8HK1_ClpWJJ0E6_Iqp7G0AUC-PA_3afuyEiwwm0IhERheKU6hCtU56gUwr8dmKoqLDz1Ew~~&file_name=2025_759+%2b+760_05-2025-TT-BTP.doc",
+      "path": "raw/congbao/45015/2025_759---760_05-2025-TT-BTP.doc",
+      "sha256": "b26267ec935b3e352eb30b40f7575bf05e60b60d756431437387465eab473011",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

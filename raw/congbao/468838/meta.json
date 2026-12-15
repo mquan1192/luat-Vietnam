@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468838",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2026-tt-bgddt-468838.htm",
+  "fetched_at": "2026-12-14T04:36:51.867252583Z",
+  "page_sha256": "17f57feb6e91f999777d59f377bbc75d72b96f8aef5a3579ae34a7865f388c3f",
+  "attrs": {
+    "Công báo": "87",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/01/2026",
+    "Ngày hiệu lực": "20/01/2026",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "01/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định thẩm quyền tuyển dụng nhà giáo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-46985.htm",
+  "cong_bao_title": "Công báo số 87 ngày 2026-02-06",
+  "files": [
+    {
+      "name": "2026_87_01/2026/TT-BGDĐT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwK4BPKzabv4my2DloPWYUydfLu64PbUJdo28CVOOTmYuIary91qM9q1naQGqB1wQ2&file_name=2026_87_01%2f2026%2fTT-BGD%c4%90T.docx",
+      "path": "raw/congbao/468838/2026_87_01-2026-TT-BGDĐT.docx",
+      "sha256": "c543c73265184722f6967c4c6eef068dab23d6703f9dd3f5d8638d427fa12232",
+      "bytes": 37854,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_87_01/2026/TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwK4BPKzabv4my2DloPWYUyctwqdKMWzM0Drk9C7Pv8IMTg0okxyvo36B94QWdsHCIXExFUdBpUqRexMeeX4wDsg~~&file_name=2026_87_01%2f2026%2fTT-BGD%c4%90T.pdf"
+    }
+  ]
+}

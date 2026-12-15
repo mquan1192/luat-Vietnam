@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3312",
+  "url": "https://congbao.chinhphu.vn/van-ban/so-181-2012-tt-btc-3312.htm",
+  "fetched_at": "2026-12-14T13:16:38.518551120Z",
+  "page_sha256": "3991e8c06ad95ac08c63cb142d513a168f1db5a21e50e6eebda27c7fc64b4eb8",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "",
+    "Ngày ban hành": "24/10/2012",
+    "Ngày hiệu lực": "",
+    "Người ký": "",
+    "Số, ký hiệu": "181/2012/TT-BTC",
+    "Trích yếu": ""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-17080.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2012-11-09",
+  "files": [
+    {
+      "name": "2012_649 + 650-181_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2pINIfJLwf3JNuFD0ScMsWgpMu3YgDznsOIxowtsYbklRxo5KmUGYp1MosCD686zgiSb-YxrcC9jc4OeAWok6Q~~&file_name=2012_649+%2b+650-181_2012_TT-BTC.pdf",
+      "path": "raw/congbao/3312/2012_649---650-181_2012_TT-BTC.pdf",
+      "sha256": "911cb70d14d8926d6a575f4c5e8508607553442916aac6edd8a83a030eb09ee2",
+      "bytes": 244806,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11464",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-81-2014-tt-btc-11464.htm",
+  "fetched_at": "2026-12-14T12:55:57.859438641Z",
+  "page_sha256": "dbcb91e5477d31cfae31b19ec0875afc5700f3f7c0eda94e56a5cda4f9d00548",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/06/2014",
+    "Ngày hiệu lực": "10/08/2014",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "81/2014/TT-BTC",
+    "Trích yếu": "quy định về chế độ cung cấp thông tin, báo cáo đối với các chương trình, dự án vay vốn được cấp bảo lãnh Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-11462.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2014-07-11",
+  "files": [
+    {
+      "name": "2014_659 + 660-81_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_kTD3IID3ECNwQScJ0YLZo0pyoFJhLfhmCh3f1xRqSHvudamwXRWt1GmYkdEvx8h&file_name=2014_659+%2b+660-81_2014_TT-BTC.pdf",
+      "path": "raw/congbao/11464/2014_659---660-81_2014_TT-BTC.pdf",
+      "sha256": "afd7f95d6e5d262e2fa4c2b9601d5954d218d2101ffa9c1d4b43ac39e64e0cf4",
+      "bytes": 420486,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

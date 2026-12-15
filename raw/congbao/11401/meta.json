@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2015-tt-btnmt-11401.htm",
+  "fetched_at": "2026-12-14T12:22:40.019018427Z",
+  "page_sha256": "a613edb04acadd7936512c9e0b234d0298d114214c26f9b6fe63dc387c7c806b",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/04/2015",
+    "Ngày hiệu lực": "09/06/2015",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "19/2015/TT-BTNMT",
+    "Trích yếu": "quy định chi tiết việc thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường và mẫu giấy chứng nhận."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-11400.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2015-05-21",
+  "files": [
+    {
+      "name": "2015_557 + 558-19_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQe9AEo1FYb6Vs4rHfA9m7gwoiYJKmKA8FJpB_K4wMrjn6k3Qg0S5YwI_uNC-JJOLP-Bt2IbvsMZUo39RveOEFg~~&file_name=2015_557+%2b+558-19_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/11401/2015_557---558-19_2015_TT-BTNMT.pdf",
+      "sha256": "1fc70b6fe1040844dda558b77773d6f13b179da962c01a31f80f61e0308333bf",
+      "bytes": 2065685,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

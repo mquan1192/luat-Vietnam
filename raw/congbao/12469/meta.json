@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12469",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-102-2014-tt-btc-12469.htm",
+  "fetched_at": "2026-12-14T11:30:47.742958762Z",
+  "page_sha256": "d3e9ae5284f85abdc804326f27c96adc3182359dae07d6243823811bf8bcedee",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/08/2014",
+    "Ngày hiệu lực": "25/09/2014",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "102/2014/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 24/2005/TT-BTC ngày 01/4/2005 của Bộ Tài chính hướng dẫn thực hiện Quy chế quản lý tài chính đối với Ngân hàng Chính sách xã hội ban hành kèm theo Quyết định số 180/2002/QĐ-TTg ngày 19/12/2002 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-12464.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2014-08-25",
+  "files": [
+    {
+      "name": "2014_783 + 784-102_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5_YZpt_X3SJcIUHzJAiWTITvyZ0Gb89otP72CV8d5aE3zfmgVWg9nMlHy66YoFc8t0o8O1IS47_jZJFVgttc1Q~~&file_name=2014_783+%2b+784-102_2014_TT-BTC.pdf",
+      "path": "raw/congbao/12469/2014_783---784-102_2014_TT-BTC.pdf",
+      "sha256": "03a4b75173bb45c6538a7f7556f432a324fa712bc4b331f2396cd41852ec6502",
+      "bytes": 282594,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

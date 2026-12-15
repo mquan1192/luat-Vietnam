@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24532",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-87-2017-tt-btc-24532.htm",
+  "fetched_at": "2026-12-14T08:38:25.801763935Z",
+  "page_sha256": "10f8cc2efa5b43d8a2119d357de565ac45c6e03908891dd4a897efbfe633caa3",
+  "attrs": {
+    "Công báo": "661 + 662",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2017",
+    "Ngày hiệu lực": "10/10/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "87/2017/TT-BTC",
+    "Trích yếu": "quy định chỉ tiêu an toàn tài chính và biện pháp xử lý đối với tổ chức kinh doanh chứng khoán không đáp ứng chỉ tiêu an toàn tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/661-662-24530.htm",
+  "cong_bao_title": "Công báo số 661 + 662 ngày 2017-09-05",
+  "files": [
+    {
+      "name": "2017_661 + 662_87-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmZcdnV8FeOfmT4EchSuSZtdiV5Kiog2-NYrFwTu-queBhRAqHLvQXITwKbFiUjddUpq708e7Ve1Kj3GJPL1XbQ~~&file_name=2017_661+%2b+662_87-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_661 + 662_87-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmZcdnV8FeOfmT4EchSuSZiKi3ABAXNcDjRnRi5t7-GcxJe0jdJtq8a4yNvoAT5-Fh3ObWTuTDG9AwsYIgo11Bg~~&file_name=2017_661+%2b+662_87-2017-TT-BTC.doc",
+      "path": "raw/congbao/24532/2017_661---662_87-2017-TT-BTC.doc",
+      "sha256": "fe3346c973b312f79e93d932edd8e7f6f129c0f1092342cde94df50d7b11d2c8",
+      "bytes": 53657600,
+      "content_type": "application/msword"
+    }
+  ]
+}

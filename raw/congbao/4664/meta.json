@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4664",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-759-qd-btc-4664.htm",
+  "fetched_at": "2026-12-14T09:47:18.360046997Z",
+  "page_sha256": "2dfa0fb1d691a8462737b67f35197a5d0f8c85ba24e7bcd84cb21cd3cf77f9de",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/04/2013",
+    "Ngày hiệu lực": "16/04/2013",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "759/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 08/2013/TT-BTC ngày 10/01/2013 của Bộ Tài chính hướng dẫn thực hiện kế toán nhà nước áp dụng cho Hệ thống thông tin quản lý Ngân sách và Kho bạc (TABMIS)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-4651.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2013-05-14",
+  "files": [
+    {
+      "name": "2013_257 + 258-759_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdAo5U5UwtKW8TrAy23rm06bsGzilrFO6o9a_tRWM1tzeEt0pOQ3TUg0_PhDdDn6K&file_name=2013_257+%2b+258-759_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/4664/2013_257---258-759_QĐ-BTC.pdf",
+      "sha256": "550c3a7be1ba36244370f80901c731fa1e03c2a12c7f5e77eaaf0ebe2207f5b7",
+      "bytes": 1339641,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

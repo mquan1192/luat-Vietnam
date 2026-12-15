@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10696",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2013-tt-btttt-10696.htm",
+  "fetched_at": "2026-12-14T13:11:40.631809905Z",
+  "page_sha256": "062e6dc96d971bee9358e7405b625d9e333e66d5e57723d59cc1c2022915db51",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2013",
+    "Ngày hiệu lực": "18/01/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "20/2013/TT-BTTTT",
+    "Trích yếu": "quy định mức giá cước tối đa đối với dịch vụ bưu chính phổ cập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-10687.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2013-12-20",
+  "files": [
+    {
+      "name": "2013_913 + 914-20_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgbKCTLDZmTfXcQmXlpPuq_CRoyruk53sJm4d0GQ42Ize1bq-RMJKHzlN1GIOD781sj4fPsqSFb28iL119pq2Hg~~&file_name=2013_913+%2b+914-20_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/10696/2013_913---914-20_2013_TT-BTTTT.pdf",
+      "sha256": "e8a26ea9147b28821c9994e7eed3e3cfaab16f886fef5b6ee3c2c059d3b981fa",
+      "bytes": 330866,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

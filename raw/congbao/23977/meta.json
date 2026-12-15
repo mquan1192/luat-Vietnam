@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23977",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2017-tt-btnmt-23977.htm",
+  "fetched_at": "2026-12-14T08:59:24.535299023Z",
+  "page_sha256": "a3b364112b04b01ed8a23bf47ed117d0307932b0acf4934c4ee377a373f6f297",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/05/2017",
+    "Ngày hiệu lực": "12/07/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "06/2017/TT-BTNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật công tác điều tra địa chất khoáng sản biển độ sâu từ 300 đến 2.500m nước và đánh giá tiềm năng khí hydrate các vùng biển Việt Nam tỷ lệ 1:500.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-23976.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2017-06-17",
+  "files": [
+    {
+      "name": "2017_447 + 448_06-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYGXsFMhCPiy7bGNpbgAiomxDCnbv3yrDQ19BBP2oYMVje2MQpuKgOQ9OGU-3GX7hy5_E594em-p4jkibOfymMA~~&file_name=2017_447+%2b+448_06-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_447 + 448_06-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYGXsFMhCPiy7bGNpbgAiotzDYo5HZrn6Zzx0l3D2tSLz3v5a_tp85Y-zePx2IlciZQYcmQKr-YmWIGl9Jr3_ZQ~~&file_name=2017_447+%2b+448_06-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/23977/2017_447---448_06-2017-TT-BTNMT.doc",
+      "sha256": "3b922200e0cab529a8a0e33e1ebfaf18b5f66caedc1283f7f44ca0355952077b",
+      "bytes": 3014656,
+      "content_type": "application/msword"
+    }
+  ]
+}

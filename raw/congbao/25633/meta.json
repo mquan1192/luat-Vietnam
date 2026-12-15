@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25633",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2017-tt-btttt-25633.htm",
+  "fetched_at": "2026-12-14T08:22:27.496379912Z",
+  "page_sha256": "4e27c5571ac49788c72951d680561559fa8d28c5798bf8cea547b97b775bbfcb",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "47/2017/TT-BTTTT",
+    "Trích yếu": "quy định hạn mức khuyến mại đối với dịch vụ thông tin di động mặt đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-25629.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2018-01-29",
+  "files": [
+    {
+      "name": "2018_223 + 224_47-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKZnIduIjAIf9onWEjNkTJwX6PHbP3qQjyfOLyXq41zQlwJ6Uloi8EKR_iR3oYyAr0ifj7PUWxHCWNBjacYVlPg~~&file_name=2018_223+%2b+224_47-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_223 + 224_47-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKZnIduIjAIf9onWEjNkTJ0fxboTIiTtE3ThESK7VZv_xXAiJ771R79SzNj2GqojZQoBQJS1-vK-3-FKaiJwF7Q~~&file_name=2018_223+%2b+224_47-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25633/2018_223---224_47-2017-TT-BTTTT.doc",
+      "sha256": "3d6f04234db5088db8c56b1d57fc6e228d81f3ebdc0352c1fde567bd1bdaaee0",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

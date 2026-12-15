@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15423",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2014-tt-bgddt-15423.htm",
+  "fetched_at": "2026-12-14T12:37:54.225401288Z",
+  "page_sha256": "47785d957e02956e6f7a3bce059c2ffb38108e089f63fabd67d76b5ddd2973ec",
+  "attrs": {
+    "Công báo": "1151+1152",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2014",
+    "Ngày hiệu lực": "20/01/2015",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "39/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình khung trung cấp chuyên nghiệp nhóm ngành Văn thư - Lưu trữ - Bảo tàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11511152-15421.htm",
+  "cong_bao_title": "Công báo số 1151+1152 ngày 2014-12-26",
+  "files": [
+    {
+      "name": "2014_1151+1152-39_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcFrk0dBmhAQ8oRGZ6fEwLXtRtOIh8PGCe--WLN8p_CJ6GVe57YDP9uvWXOMgNlC6KYfYvplEFHg3DVl-FIvQDw~~&file_name=2014_1151%2b1152-39_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15423/2014_1151-1152-39_2014_TT-BGDĐT.pdf",
+      "sha256": "53b8a03b1948b1c1442edde2b09351fbc68b07989f9d7e200ca808f694e94973",
+      "bytes": 748912,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

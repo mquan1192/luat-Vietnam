@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7255",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2013-tt-bct-7255.htm",
+  "fetched_at": "2026-12-14T12:22:49.642890711Z",
+  "page_sha256": "24aefe41bf75f4b3911e83a7fda930d09e07bafd7f238518f684df35c6d598d6",
+  "attrs": {
+    "Công báo": "483 + 484",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/08/2013",
+    "Ngày hiệu lực": "15/10/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "20/2013/TT-BCT",
+    "Trích yếu": "quy định về Kế hoạch và Biện pháp phòng ngừa, ứng phó sự cố hóa chất trong lĩnh vực công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/483-484-7253.htm",
+  "cong_bao_title": "Công báo số 483 + 484 ngày 2013-08-16",
+  "files": [
+    {
+      "name": "2013_483 + 484-20_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnjbigOvspJ0cPN0_h9Bhbs5TRrjT3ycX3qAwhz71uBYb_daA5msOZaHzFzOv5FEd&file_name=2013_483+%2b+484-20_2013_TT-BCT.pdf",
+      "path": "raw/congbao/7255/2013_483---484-20_2013_TT-BCT.pdf",
+      "sha256": "2131608399758262ab7ca550b1b347be36046db0ac32aaa4b15f53f998a21169",
+      "bytes": 578119,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

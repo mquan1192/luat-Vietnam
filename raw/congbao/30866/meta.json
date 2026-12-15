@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30866",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-btp-30866.htm",
+  "fetched_at": "2026-12-14T07:10:12.957090151Z",
+  "page_sha256": "8ba1f0e9111fbfa64872d3854bf15e007c49a137620d9c78164253c47f131c25",
+  "attrs": {
+    "Công báo": "287 + 288",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/03/2020",
+    "Ngày hiệu lực": "20/04/2020",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "01/2020/TT-BTP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 23/2015/NĐ-CP ngày 16 tháng 02 năm 2015 của Chính phủ về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký và chứng thực hợp đồng, giao dịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/287-288-30864.htm",
+  "cong_bao_title": "Công báo số 287 + 288 ngày 2020-03-19",
+  "files": [
+    {
+      "name": "2020_287 + 288_01-2020-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYfRP5BckrEnpe5dH08rMOYB9-AvJAQymVR_JJWI5Jid6DOJ7cS_svpZuBOjkCDiuIneXI3E7TdSq8OjgFcs-MA~~&file_name=2020_287+%2b+288_01-2020-TT-BTP.pdf"
+    },
+    {
+      "name": "2020_287 + 288_01-2020-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYfRP5BckrEnpe5dH08rMOR6d6w3vS3Ex-WfmVtLRmG7103bfAy9hNZxYkwQNYNJ7ew-HvH2aaswtpECx5NbkLA~~&file_name=2020_287+%2b+288_01-2020-TT-BTP.doc",
+      "path": "raw/congbao/30866/2020_287---288_01-2020-TT-BTP.doc",
+      "sha256": "fa30360f83c9a80164e6f193e552852f6d29110069b31d85e7fd21172dbd4bf3",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

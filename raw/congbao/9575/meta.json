@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9575",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-12-2012-qd-ttg-9575.htm",
+  "fetched_at": "2026-12-14T13:15:53.864256282Z",
+  "page_sha256": "27dc7ad7351e9c2a22c40ca9dfd09eb96bc79cbb591dfaaa95d97f957e82b23c",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/02/2012",
+    "Ngày hiệu lực": "02/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "12/2012/QĐ-TTg",
+    "Trích yếu": "thí điểm một số cơ chế tài chính đặc thù của Cục Hàng không Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-14601.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2012-02-26",
+  "files": [
+    {
+      "name": "2012_173 + 174-12_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQy1rjYK17cPz9e5wcnkowa4qgZCCM4oUl3kfty9jTZtwSmc33EVaCXlhWoCUVgnr&file_name=2012_173+%2b+174-12_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9575/2012_173---174-12_2012_QĐ-TTg.pdf",
+      "sha256": "ea8d79706f638a2f8589b3071b6a552d6b6b9a152218443ffcb31ef64836c7da",
+      "bytes": 213769,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

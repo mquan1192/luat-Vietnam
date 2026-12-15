@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12415",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2014-tt-nhnn-12415.htm",
+  "fetched_at": "2026-12-14T12:53:13.853791368Z",
+  "page_sha256": "8f227e648e0882fa61f29f2cbb2baed0285519d7c0b699a4f3f13a4139e15ea3",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2014",
+    "Ngày hiệu lực": "15/09/2014",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "17/2014/TT-NHNN",
+    "Trích yếu": "quy định về phân loại, đóng gói, giao nhận kim khí quý, đá quý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-12413.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2014-08-21",
+  "files": [
+    {
+      "name": "2014_777 + 778-17_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ7oU_vPH07BIzYg33FJCtcP6SL_rKbsj0ekzFlhw2RV0vMk3vhOr5fDYo75qwithwLg0hOxXfFYSQ7O-OMRLOg~~&file_name=2014_777+%2b+778-17_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/12415/2014_777---778-17_2014_TT-NHNN.pdf",
+      "sha256": "cc8a85923285b570cdba1476cfec2503fc577837144978c9b3d93c87ae3bc3d8",
+      "bytes": 394539,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

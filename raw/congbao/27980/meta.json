@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27980",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2018-tt-bgddt-27980.htm",
+  "fetched_at": "2026-12-14T07:42:01.910415284Z",
+  "page_sha256": "618d26165ece4274102e73949ef24c6c1a98ceff187b05467573b214f2da93f4",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2018",
+    "Ngày hiệu lực": "09/02/2019",
+    "Người ký": "LÊ HẢI AN",
+    "Số, ký hiệu": "29/2018/TT-BGDĐT",
+    "Trích yếu": "quy định khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-27977.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2019-01-08",
+  "files": [
+    {
+      "name": "2019_29 + 30_29-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuZNUyqgn-E_KqNOB320k-9v2fSAu4wMkKNmzxflAWT4JkZMKo0oN3uERe4RnLpGP2HcRPI1wg1Wnzu1Ec0E8PQ~~&file_name=2019_29+%2b+30_29-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_29 + 30_29-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuZNUyqgn-E_KqNOB320k--hgAOXs8mxeBRpsF7MTPiCsWs9r_FKE8XF6qsEkybpvHiDS4J-ohUQ0rry_D9FtZg~~&file_name=2019_29+%2b+30_29-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27980/2019_29---30_29-2018-TT-BGDĐT.doc",
+      "sha256": "154a2541090e76cbace881bf8b46dc5fb47bd78cdc57c16879bfa8172be3a878",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

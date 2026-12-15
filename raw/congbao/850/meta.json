@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "850",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-bct-850.htm",
+  "fetched_at": "2026-12-14T13:09:04.762923562Z",
+  "page_sha256": "5238c9e21cec47f30f0c01cf44366603e2040a1597c6ea95f084969c8974f4ce",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/02/2012",
+    "Ngày hiệu lực": "30/03/2012",
+    "Người ký": "NGUYỄN NAM HẢI",
+    "Số, ký hiệu": "04/2012/TT-BCT",
+    "Trích yếu": "quy định phân loại và ghi nhãn hóa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-14601.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2012-02-26",
+  "files": [
+    {
+      "name": "2012_173 + 174-04_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTJ6wm56ow1a99Agmvl9NYCeoZJKm9YAiayLRH-mt4TCUBa9XE80INetOwm-RAReh&file_name=2012_173+%2b+174-04_2012_TT-BCT.pdf",
+      "path": "raw/congbao/850/2012_173---174-04_2012_TT-BCT.pdf",
+      "sha256": "2ab4c3eb77ede9887f71ca568cb094d33d8476a8309a66cf6c254d00c0e2e81d",
+      "bytes": 1159797,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4835",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2013-tt-btc-4835.htm",
+  "fetched_at": "2026-12-14T08:55:22.656178015Z",
+  "page_sha256": "5d4fb595db5683e93f8ebdb62530d52556f4865efa1765e47d98d838f3bb7f99",
+  "attrs": {
+    "Công báo": "281 + 282",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/05/2013",
+    "Ngày hiệu lực": "18/06/2013",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "52/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn hỗ trợ tổ chức, đơn vị sử dụng lao động là người dân tộc thiểu số tại khu vực miền núi, vùng đặc biệt khó khăn theo Quyết định số 42/2012/QĐ-TTg ngày 08/10/2012 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/281-282-4820.htm",
+  "cong_bao_title": "Công báo số 281 + 282 ngày 2013-05-22",
+  "files": [
+    {
+      "name": "2013_281 + 282-52_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz-U128twrMRv9pepineSHvodB7oIYn-GHJfUdBOEDC-KEcoxPz258xZHkX0dMJnM&file_name=2013_281+%2b+282-52_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4835/2013_281---282-52_2013_TT-BTC.pdf",
+      "sha256": "655752a2ea768e15eed36537664c7f7d70117cb6f12b217b29d1ec4258c0293d",
+      "bytes": 321862,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29972",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2019-tt-nhnn-29972.htm",
+  "fetched_at": "2026-12-14T07:22:04.563451179Z",
+  "page_sha256": "3ee00fefda57ae5f3791145975e5a56827d1eccef3bbeffb68ca82829af795fa",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2019",
+    "Ngày hiệu lực": "14/11/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "20/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 35/2013/TT-NHNN ngày 31/12/2013 hướng dẫn thực hiện một số quy định về phòng, chống rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-29969.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2019-11-26",
+  "files": [
+    {
+      "name": "2019_911 + 912_20-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7j20dJVqD4CLntzHJIEEu2AYoIPvVel554C855VzdIsT9TMY1_IS6vr39stKMvREpFAyGQl_puM9qj0Is7c2tg~~&file_name=2019_911+%2b+912_20-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_911 + 912_20-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7j20dJVqD4CLntzHJIEEu04aGWaGDiiX84MNc0LHCy2U1umT2ceiVwMfOZlFniMNUa4kyZPiJo16z7v5bjeIlA~~&file_name=2019_911+%2b+912_20-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29972/2019_911---912_20-2019-TT-NHNN.doc",
+      "sha256": "e5ba8b74c82367e1737d86acf76df9e16d6b4662381bbb5d41394cac04dc8a21",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

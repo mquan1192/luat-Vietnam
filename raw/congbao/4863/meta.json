@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4863",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2013-tt-bkhcn-4863.htm",
+  "fetched_at": "2026-12-14T09:38:22.376924219Z",
+  "page_sha256": "2a48a7eec2f9757dbc609984e5fca2b9212611829a30c6a233a75f77acf027d4",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/03/2013",
+    "Ngày hiệu lực": "16/05/2013",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "11/2013/TT-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý Dự án khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-4860.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2013-05-25",
+  "files": [
+    {
+      "name": "2013_285 + 286-11_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9FRZ_-v5VD0Qb8Q5E6dtacdLPsdKYV-7oSBK2lYAg0z7cmLjOuWk5stzEUZgvxBroYNofqjVPMbkpg8jbDyHpA~~&file_name=2013_285+%2b+286-11_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/4863/2013_285---286-11_2013_TT-BKHCN.pdf",
+      "sha256": "32d222b0658f4c3799758b093a4c7d9ab95745954f6b1ad192828f3800b5d764",
+      "bytes": 660099,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

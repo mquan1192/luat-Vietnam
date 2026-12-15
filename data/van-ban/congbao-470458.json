@@ -238,5 +238,28 @@
         "| 137 | ” ” Hoạt động dịch vụ hỗ trợ cấp thị thực của cơ sở kinh doanh được uỷ quyền |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "143/2025/QH15",
+      "id": "congbao-468703"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "364/2026/NĐ-CP",
+      "id": "congbao-470544"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "364/2026/NĐ-CP",
+      "id": "congbao-470544"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

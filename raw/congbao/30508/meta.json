@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30508",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-83-2019-tt-btc-30508.htm",
+  "fetched_at": "2026-12-14T07:20:55.093986491Z",
+  "page_sha256": "2970895aea8e54a014606cd8d9f2bb5c6ab82e3bf9ccca49ff8cb3e9818800f2",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/11/2019",
+    "Ngày hiệu lực": "06/01/2020",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "83/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 57/2016/TT-BTC ngày 29/3/2016 của Bộ Tài chính hướng dẫn chế độ thu nộp và hạch toán các khoản đóng góp vào Quỹ Dịch vụ viễn thông công ích Việt Nam và việc chuyển giao tài sản hình thành từ nguồn kinh phí của Quỹ Dịch vụ viễn thông công ích Việt Nam đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-30505.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2020-01-26",
+  "files": [
+    {
+      "name": "2020_101 + 102_83-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNsKOV-SEBBj6YV0g2j03m_jn4DOxq4CKaulP8gXQ11-sWuDUAkweSoWhnl6BrAJKPhx78rQhcaTx8JhAml_Juw~~&file_name=2020_101+%2b+102_83-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_101 + 102_83-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNsKOV-SEBBj6YV0g2j03m2wayCgdP-_uU-aCGyReyQc-Phk5guKX3dmpqLXbcMuO7hXWk7qHY88g5yQd5d3USQ~~&file_name=2020_101+%2b+102_83-2019-TT-BTC.doc",
+      "path": "raw/congbao/30508/2020_101---102_83-2019-TT-BTC.doc",
+      "sha256": "0c41e8f29093e1cf834959e8bb185f0cf817691e2a36c045717ab6efbe85de9c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

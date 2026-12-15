@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26116",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2018-tt-btc-26116.htm",
+  "fetched_at": "2026-12-14T08:19:03.761725280Z",
+  "page_sha256": "2317eb7bc5cdb5ae56c3db94d01756f45cfe1b22415ba0cfdf5177a722be464d",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/02/2018",
+    "Ngày hiệu lực": "01/04/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "15/2018/TT-BTC",
+    "Trích yếu": "quy định về chi phí phát hành, hoán đổi, mua lại, thanh toán gốc, lãi trái phiếu Chính phủ, trái phiếu được Chính phủ bảo lãnh và trái phiếu chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-26112.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2018-03-23",
+  "files": [
+    {
+      "name": "2018_467 + 468_15-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJxqAywXviszKms5iyFISCzSq3zJ-SSZ-DYnRdIPpoa255JiTwAasa3pPEgWO_Tl9eHRhz-7IhgxkJrxoBakRAA~~&file_name=2018_467+%2b+468_15-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_467 + 468_15-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJxqAywXviszKms5iyFISCxvY0_cRLQgaKq7rVzDMvi-ayjneF1A0SBHmTgsT5zB7qoUduHvUGADUSQN0IWmd7w~~&file_name=2018_467+%2b+468_15-2018-TT-BTC.doc",
+      "path": "raw/congbao/26116/2018_467---468_15-2018-TT-BTC.doc",
+      "sha256": "ebf9b5baa4e1f74459b5aa2743b00b85919139a45747ca771fb6828029aad9d5",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

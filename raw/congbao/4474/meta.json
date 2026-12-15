@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "4474",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-228-2012-tt-btc-4474.htm",
+  "fetched_at": "2026-12-14T13:35:58.418051119Z",
+  "page_sha256": "8d5d76c1ab9b6066fb53040d183652c01e181496597a0ed7d17cd512e852acec",
+  "attrs": {
+    "Công báo": "217 + 218 , 219 + 220",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "228/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thành lập và quản lý quỹ đầu tư bất động sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-4473.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2013-04-25",
+  "files": [
+    {
+      "name": "2013_217 + 218-228_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh88tfDF-ELyNe8f1uNwNEdox4n-D-Z-PvRdRdwZSy6orxoEdtJid2X61zv2cSJH-ddOHIqe9iLlQArHdQHBbIA~~&file_name=2013_217+%2b+218-228_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4474/2013_217---218-228_2012_TT-BTC.pdf",
+      "sha256": "e26da512f8879e8d3e995581829948e05e9becb808c958c02c9bdadb53b3306f",
+      "bytes": 973249,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_219 + 220-228_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh88tfDF-ELyNe8f1uNwNEVSfnly0Tdj4VLqSmyY6q7Pf6FAzbthqml6rkGvdjC4KR8lMxIntcWL17mg0AnbqaA~~&file_name=2013_219+%2b+220-228_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4474/2013_219---220-228_2012_TT-BTC.pdf",
+      "sha256": "f0e8c153f4dbe99b3f0b464d4231b6eb3341671cb7d2a8f81a579925ee307ed2",
+      "bytes": 849488,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

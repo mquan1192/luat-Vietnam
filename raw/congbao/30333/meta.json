@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30333",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2019-tt-nhnn-30333.htm",
+  "fetched_at": "2026-12-14T07:17:31.317665878Z",
+  "page_sha256": "15bea8ba7e8dd46176495a1304aa1dec8bf4d423b55bb6c4c9526a52bbf2ca9b",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2019",
+    "Ngày hiệu lực": "01/04/2020",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "28/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 19/2016/TT-NHNN ngày 30 tháng 6 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về hoạt động thẻ ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-30332.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2020-01-06",
+  "files": [
+    {
+      "name": "2020_19 + 20_28-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReRT3MN3WZQaMmWykDDtmkD12sixj_DuKnaJjTrQGb1aa91bQvNeBvlUWOBEquI8zlGA31DiMFK-XmrYqCVIEfw~~&file_name=2020_19+%2b+20_28-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_19 + 20_28-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReRT3MN3WZQaMmWykDDtmkBtESEfVe3RA5A76XarbRbixnVAiwjcEUVl1q8U-LinmynsbyZVlU1IkomY1FuWbxg~~&file_name=2020_19+%2b+20_28-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30333/2020_19---20_28-2019-TT-NHNN.doc",
+      "sha256": "b7e1dc247d85eded98e23d2f5e3049460c66a826b0ba0be9e31beb2a6f3f74b2",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

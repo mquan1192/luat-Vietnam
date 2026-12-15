@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24536",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-198-2017-tt-bqp-24536.htm",
+  "fetched_at": "2026-12-14T08:37:21.033406126Z",
+  "page_sha256": "4f024c3c6308a3a7d46b5eb11f0b36431522b57111c6dcb8ec036aeca613a17d",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "198/2017/TT-BQP",
+    "Trích yếu": "ban hành Quy trình kiểm định kỹ thuật an toàn đối với Cáp và quang cẩu tên lửa sử dụng trong Bộ Quốc phòng (QTKĐ 02:2017/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-24533.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2017-09-06",
+  "files": [
+    {
+      "name": "2017_663 + 664_198-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsDo-UnkXtWbK3I9QfuYMW_4Ff2dDxYAMkArhyk_ZYRLkIRuThujoeXLqk00UDzKR159_XBXz9_GVjFt0yLLZug~~&file_name=2017_663+%2b+664_198-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_663 + 664_198-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsDo-UnkXtWbK3I9QfuYMW_EVJC1XGOt8GOTXburs6NPcXfjfTq7Cp5LqqeJ0QrEDeEVkBcLWw90pGWNFneAUZA~~&file_name=2017_663+%2b+664_198-2017-TT-BQP.doc",
+      "path": "raw/congbao/24536/2017_663---664_198-2017-TT-BQP.doc",
+      "sha256": "878d6a7d426db0364ff4757c1f6de075e027a4e40e657d8eb6b0ce86c36cbce1",
+      "bytes": 19267584,
+      "content_type": "application/msword"
+    }
+  ]
+}

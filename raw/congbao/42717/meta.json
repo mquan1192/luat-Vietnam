@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42717",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2024-tt-bct-42717.htm",
+  "fetched_at": "2026-12-14T05:25:18.598977600Z",
+  "page_sha256": "d66c517096a28f0d11d9919ba8e0215bd0e67835622b60c8f797a10401bcda74",
+  "attrs": {
+    "Công báo": "1051 + 1052",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2024",
+    "Ngày hiệu lực": "01/11/2024",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "15/2024/TT-BCT",
+    "Trích yếu": "quy định một số nội dung về thanh tra chuyên ngành Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-42716.htm",
+  "cong_bao_title": "Công báo số 1051 + 1052 ngày 2024-09-19",
+  "files": [
+    {
+      "name": "2024_1051 + 1052_15-2024-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGrEG_P3hFtE29xEbeZyNs7eEXXKISq5QO99vTv-Hekb44RmC5v04Nwzsd1IhwmvM6f9TUPTPwnnsXxMeAuPlSA~~&file_name=2024_1051+%2b+1052_15-2024-TT-BCT.pdf"
+    },
+    {
+      "name": "2024_1051 + 1052_15-2024-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGrEG_P3hFtE29xEbeZyNs-TdJ2NBXtJE71UCZNG0s93QpncZPI6RBIYApsAplDT3WZpBXJ5S4JRuieiBK9Oj6g~~&file_name=2024_1051+%2b+1052_15-2024-TT-BCT.doc",
+      "path": "raw/congbao/42717/2024_1051---1052_15-2024-TT-BCT.doc",
+      "sha256": "c94c4cb0b33100307fa39fb0c34003cca894b812574e1d73fff3fbe8f5714fba",
+      "bytes": 2244608,
+      "content_type": "application/msword"
+    }
+  ]
+}

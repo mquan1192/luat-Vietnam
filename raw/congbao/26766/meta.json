@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26766",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2018-tt-btc-26766.htm",
+  "fetched_at": "2026-12-14T08:03:41.825661314Z",
+  "page_sha256": "02259a0eac97bf4ee53f2a5178945989416fc0ba197afd5c26bf2775ae19653a",
+  "attrs": {
+    "Công báo": "741 + 742",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "46/2018/TT-BTC",
+    "Trích yếu": "quy định chi tiết chi phí thực tế để in, sao, chụp và gửi thông tin theo quy định tại khoản 2 Điều 12 Luật Tiếp cận thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/741-742-26764.htm",
+  "cong_bao_title": "Công báo số 741 + 742 ngày 2018-06-26",
+  "files": [
+    {
+      "name": "2018_741 + 742_46-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNRlddYx-Bd7VI3qL4xEASc95fhOHWLxTssuowkeTrwqV-LLzeWww9rcNrMq3SVCZEamA-gCS5iMuE5zXVr_ykQ~~&file_name=2018_741+%2b+742_46-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_741 + 742_46-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNRlddYx-Bd7VI3qL4xEASR17KD8K1bu4kROEc-z_4pIi0s9eZlXoVeMzvgnHsTXwF2lhb7EN9zt_w6jvFrFClg~~&file_name=2018_741+%2b+742_46-2018-TT-BTC.doc",
+      "path": "raw/congbao/26766/2018_741---742_46-2018-TT-BTC.doc",
+      "sha256": "378d02f5116b9e792a813cc68a6cbee96fb3aedc43ed4fd00388658eeae661f4",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

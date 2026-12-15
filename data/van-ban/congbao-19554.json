@@ -306,5 +306,33 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "28/2015/NĐ-CP",
+      "id": "congbao-8733"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "113/2012/TT-BTC"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "212/2025/NĐ-CP",
+      "id": "congbao-45740"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "212/2025/NĐ-CP",
+      "id": "congbao-45740"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

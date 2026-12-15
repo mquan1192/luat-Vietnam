@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1237",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2010-tt-btttt-1237.htm",
+  "fetched_at": "2026-12-14T09:20:06.820706308Z",
+  "page_sha256": "3d4b9a45a2910eb3b8cc2204843c814137c3b5504d5ab2b3b280e7f7b6a3c023",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/07/2010",
+    "Ngày hiệu lực": "01/10/2010",
+    "Người ký": "ĐỖ QUÝ DOÃN",
+    "Số, ký hiệu": "16/2010/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn việc cấp giấy phép hoạt động báo chí in, xuất bản số phụ, xuất bản phụ trương, xuất bản đặc sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-1235.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2010-08-06",
+  "files": [
+    {
+      "name": "2010_445 + 446-16_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfjQwsFMI8N11ZvISTm3zeauzu5RVVQOfwwJ0s-ApbwYFms7LWdE4-AJGpmGArbId&file_name=2010_445+%2b+446-16_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/1237/2010_445---446-16_2010_TT-BTTTT.pdf",
+      "sha256": "12cce4e5d91ab442963569bf375828e7eafe61c6938fa911e081d5f5c4bb9e1d",
+      "bytes": 390796,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

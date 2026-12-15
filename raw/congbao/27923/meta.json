@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27923",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2018-tt-btnmt-27923.htm",
+  "fetched_at": "2026-12-14T07:47:47.645063105Z",
+  "page_sha256": "2562e153e9b7d1be00e26edf5891a215d578faa2e185908e4f428d6c64260f9f",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "24/2018/TT-BTNMT",
+    "Trích yếu": "quy định về kiểm tra, thẩm định, nghiệm thu chất lượng sản phẩm đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-27921.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2019-01-03",
+  "files": [
+    {
+      "name": "2019_09 + 10_24-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2KPjN9ZFJ18ZJXJq4PVi64uA_TzV4AsjmP_p5anlG69R8kKHrP7vUcAcek3N1uGdeSlE6eDBJK4blDUHq7reOA~~&file_name=2019_09+%2b+10_24-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_09 + 10_24-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2KPjN9ZFJ18ZJXJq4PVi64by_nm7ZididH8rEmdj6CDlAcbbzvQNGCGFaUDq9xl_qWdI1LxJNCwC2R2-W0p0CA~~&file_name=2019_09+%2b+10_24-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27923/2019_09---10_24-2018-TT-BTNMT.doc",
+      "sha256": "39bbfbeb54d688003043059652f50df932b6517956a26c16c4090df89fa36c5e",
+      "bytes": 1753088,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32853",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2020-tt-nhnn-32853.htm",
+  "fetched_at": "2026-12-14T06:45:45.964786380Z",
+  "page_sha256": "c9ab46774b00feb1038491354f8025523231db881a502a1588185052baf65750",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "20/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 47/2014/TT-NHNN ngày 31 tháng 12 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định các yêu cầu kỹ thuật về an toàn bảo mật đối với trang thiết bị phục vụ thanh toán thẻ ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-32846.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2021-01-10",
+  "files": [
+    {
+      "name": "2021_33 + 34_20-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH0_itd3jvWyESZrfl9n1SIzeKQgueVMNCuYMd2l94iL4uF95u8JX5vcWjFp15ekcQCUtsvFQAfSQLuoGbHWLoA~~&file_name=2021_33+%2b+34_20-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_33 + 34_20-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH0_itd3jvWyESZrfl9n1SNdLWBSV4Dx_YtGsGzemCK8h4HPjmpeimjXagsXiWR-5i0lkySdkR67UpHc9dHW-Lw~~&file_name=2021_33+%2b+34_20-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32853/2021_33---34_20-2020-TT-NHNN.doc",
+      "sha256": "d72d0340205ff01786a7fe1c8e83f24df1aad22b49f5876cdb80e226e460a86d",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469803",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-85-2026-tt-bca-469803.htm",
+  "fetched_at": "2026-12-14T04:26:46.742422421Z",
+  "page_sha256": "e7febfbfb8f8fc797abb84e9ade98117127e0c4fb571f99de001687db912a2b6",
+  "attrs": {
+    "Công báo": "360",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "85/2026/TT-BCA",
+    "Trích yếu": "Quy định về khen thưởng phạm nhân, tổ, đội phạm nhân và xử lý phạm nhân vi phạm"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/360-47280.htm",
+  "cong_bao_title": "Công báo số 360 ngày 2026-06-30",
+  "files": [
+    {
+      "name": "2026_360_85/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwzHTO3UARVkA5Mk_hppCr4BW8lDe88Jzv2vASaXCLcCUcDPojBxwS6JrW85nn8oCHrVOk5Me4AJ4Hxat6spbbTw~~&file_name=2026_360_85%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469803/2026_360_85-2026-TT-BCA.docx",
+      "sha256": "6fb5d10e7cb6a605ba33fc3cdf658a280a713f1a1fc537ef1f7a3e2bb1f547ef",
+      "bytes": 68515,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_360_85/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwzHTO3UARVkA5Mk_hppCr4DwCBDw7rvgR7RKaLPg22l6kPTDn4ZkZNZZiaiaSEhEaRMBCQpxtIx8K_idR20BMbw~~&file_name=2026_360_85%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

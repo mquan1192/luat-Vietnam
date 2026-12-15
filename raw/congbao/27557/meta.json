@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27557",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2018-tt-nhnn-27557.htm",
+  "fetched_at": "2026-12-14T07:50:34.686734155Z",
+  "page_sha256": "ab578506be7760d421ba43f12c416127d368adb85b8f21882956f7b138383968",
+  "attrs": {
+    "Công báo": "1025 + 1026",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2018",
+    "Ngày hiệu lực": "10/12/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "25/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 10/2015/TT-NHNN ngày 22 tháng 7 năm 2015 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn thực hiện một số nội dung của Nghị định số 55/2015/NĐ-CP ngày 09 tháng 6 năm 2015 của Chính phủ về chính sách tín dụng phục vụ phát triển nông nghiệp, nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1025-1026-27552.htm",
+  "cong_bao_title": "Công báo số 1025 + 1026 ngày 2018-11-06",
+  "files": [
+    {
+      "name": "2018_1025 + 1026_25-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP8YUCiIMJ41I9f9I8hDrUSmIZpefVlNJPv1EHK04vqpYGa_wu9evK51biqnKCJY-7p99s-yuk4lc3YjxJvFNBA~~&file_name=2018_1025+%2b+1026_25-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_1025 + 1026_25-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP8YUCiIMJ41I9f9I8hDrUV0NbbX94SuWh2ui4vqM1zSKdYM2kAhRemR7QlTBpFujZjKaJRxfos4AZdXSnW1V6w~~&file_name=2018_1025+%2b+1026_25-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27557/2018_1025---1026_25-2018-TT-NHNN.doc",
+      "sha256": "1f6e0270b483fe4ed5d5d4afe40240c1b282c0fdfe0e3d1de4c7ced8f5509451",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

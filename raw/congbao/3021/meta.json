@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3021",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-186-2014-tt-btc-3021.htm",
+  "fetched_at": "2026-12-14T11:48:31.450143655Z",
+  "page_sha256": "5ae1b9381f1db42b28124b27449f16cc25c0328a19c7942ef4b46a011ac27f70",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2014",
+    "Ngày hiệu lực": "22/01/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "186/2014/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Chương 98 quy định mã hàng hóa và mức thuế suất thuế nhập khẩu ưu đãi riêng đối với một số nhóm mặt hàng của Biểu thuế nhập khẩu ưu đãi ban hành kèm theo Thông tư sô 164/2013/TT-BTC ngày 15/11/2013 của Bộ Tài chính,"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-3020.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2015-01-08",
+  "files": [
+    {
+      "name": "2015_35 + 36-186_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE71OA71AMy0Q92XprFWns941aTUGIkATxBKbLUDjfZUJRQu6gW3LeMvWJccJHMRj&file_name=2015_35+%2b+36-186_2014_TT-BTC.pdf",
+      "path": "raw/congbao/3021/2015_35---36-186_2014_TT-BTC.pdf",
+      "sha256": "546249829dac5a95b292edd78a733c26165feb7deaaf425a10440b366bb036d3",
+      "bytes": 309858,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

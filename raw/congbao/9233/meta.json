@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9233",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2013-tt-bnnptnt-9233.htm",
+  "fetched_at": "2026-12-14T13:16:24.408807232Z",
+  "page_sha256": "e580a11d614e232c7da081192f90ba40b2a5dba5a6bd13a4aa5db883b7ca3491",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/10/2013",
+    "Ngày hiệu lực": "06/12/2013",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "43/2013/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn thực hiện quản lý nhiệm vụ khoa học công nghệ, quản lý tài chính của nhiệm vụ khoa học công nghệ và công tác tổ chức cán bộ của các tổ chức khoa học công nghệ công lập trực thuộc Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-9221.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2013-11-08",
+  "files": [
+    {
+      "name": "2013_773 + 774-43_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjaQfC-atr-zLb80lk3fqr8H57fAczscPSEvQzGYOef2NRIMMmXoDRBZuXTlu-tMvZReIR-uIG-azilSiTZcxQ~~&file_name=2013_773+%2b+774-43_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/9233/2013_773---774-43_2013_TT-BNNPTNT.pdf",
+      "sha256": "ad61f62dce6cd6b481a9a0f3a0ee443827ee093ab1240b8bafa3d4f5ae2807da",
+      "bytes": 396037,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

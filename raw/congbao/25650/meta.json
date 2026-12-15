@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25650",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2017-tt-bgtvt-25650.htm",
+  "fetched_at": "2026-12-14T08:22:20.892582148Z",
+  "page_sha256": "2196838b8c93eb88ec023a04df1b0b61f012780f5e9ba9da06c9bb91065ea2b5",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "51/2017/TT-BGTVT",
+    "Trích yếu": "quy định về đăng kiểm viên và nhân viên nghiệp vụ đăng kiểm tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-25649.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_231 + 232_51-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJn7bBdpAoQ1hu5So336Pk0jrvM79ZPiqJrgoHz5f4AgugafBhjqK_2yt-IrQgSOq_bLvJ2HS-M1GSJ85RJZZYw~~&file_name=2018_231+%2b+232_51-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_231 + 232_51-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJn7bBdpAoQ1hu5So336PkxWF4eoCrjw0T4uEWNWC1GEpSsGgwXTkMa-XAzYiA-xb5Fa6a3eJG0CPIQjPBEfYCA~~&file_name=2018_231+%2b+232_51-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25650/2018_231---232_51-2017-TT-BGTVT.doc",
+      "sha256": "1f181e13b33b1dda0ccd5d5d0ed6958d810be2eeba340f60db02b3344f792326",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

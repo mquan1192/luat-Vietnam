@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25302",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2017-tt-btttt-25302.htm",
+  "fetched_at": "2026-12-14T08:27:11.224551921Z",
+  "page_sha256": "eb8d501de68681c53a6c14c5549804a23e4f3de53d7b0b26531e5b8e4b3adf2d",
+  "attrs": {
+    "Công báo": "1043 + 1044",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "36/2017/TT-BTTTT",
+    "Trích yếu": "quy định bộ phận tham mưu và hoạt động thanh tra của cơ quan được giao thực hiện chức năng thanh tra chuyên ngành thuộc Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1043-1044-25298.htm",
+  "cong_bao_title": "Công báo số 1043 + 1044 ngày 2017-12-23",
+  "files": [
+    {
+      "name": "2017_1043 + 1044_36-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcKgTqgZbmBcTL0n6-q9eN1S51ymPWFrIDSnufMCQMaLj63_dA1qLpoUAJUEUBQiaCQ7IGbdB_77cTrU7Tub9LQ~~&file_name=2017_1043+%2b+1044_36-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_1043 + 1044_36-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcKgTqgZbmBcTL0n6-q9eN7fESciGgtq_qo-ocWmJ1Pa8RSJFZN-oorKdOutL1GMIlDivX0IbluxSuX_tFoJBsg~~&file_name=2017_1043+%2b+1044_36-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25302/2017_1043---1044_36-2017-TT-BTTTT.doc",
+      "sha256": "e0dd1ae8d7455bd2a3ada25db0bbd8ce6a74c512c0750336e2f1d41f055f71fc",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}
