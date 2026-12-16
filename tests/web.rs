@@ -108,6 +108,11 @@ fn search_and_render() {
         assert!(page.contains(must), "trang chủ thiếu: {must}");
     }
     assert!(page.contains("không có văn bản nào đang chờ ngày có hiệu lực"));
+    // Dòng thời gian: kho chưa có văn bản năm 2026 nên đánh dấu năm mới nhất có văn bản.
+    assert!(
+        page.contains(r#"class="nay" aria-current="date" style="--h:100.0%;--i:0" data-y="2024""#)
+    );
+    assert!(page.contains(r#"<span>Năm 2024</span><b class="num">1</b>"#));
 
     // Danh mục: tìm không dấu theo tên, đếm rõ số văn bản, bảng và bộ lọc gỡ được.
     let dm = |q: &str, kieu: &str| {

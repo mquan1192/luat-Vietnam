@@ -691,23 +691,34 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
     if let (Some((&y0, _)), Some((&y1, _))) = (by_year.first_key_value(), by_year.last_key_value())
     {
         let max = by_year.values().copied().max().unwrap_or(1).max(1);
+        // Năm hiện tại (giờ Việt Nam) luôn được đánh dấu và mở sẵn trong khung; kho chưa có văn bản
+        // năm nay thì đánh dấu năm mới nhất có văn bản.
+        let nay = chrono::Datelike::year(&today).clamp(y0, y1);
+        let n_nay = by_year.get(&nay).copied().unwrap_or(0);
         let _ = write!(
             s,
-            r##"<section id="nam" class="blk"><h2 class="sec">{ICON_SO}Dòng thời gian ban hành</h2><div class="namw g"><p class="namt" aria-live="polite"><b class="num" id="nam-y">{y0} – {y1}</b><span id="nam-n">{} văn bản trong kho, bấm vào một cột để xem văn bản của năm đó</span></p><div class="nam" style="--n:{}">"##,
+            r##"<section id="nam" class="blk"><h2 class="sec">{ICON_SO}Dòng thời gian ban hành</h2><div class="namw g"><div class="namh"><p class="namt" aria-live="polite"><b class="num" id="nam-y">{y0} – {y1}</b><span id="nam-n">{} văn bản trong kho, bấm vào một cột để xem văn bản của năm đó</span></p><a class="nayl" href="{b}/danh-muc?nam={nay}"><span>Năm {nay}</span><b class="num">{}</b><small>văn bản</small></a></div><div class="namc"><button class="namb" type="button" data-d="-1" aria-label="Xem các năm trước" hidden>‹</button><div class="nam" style="--n:{}">"##,
             fmt_num(app.catalog.len()),
+            fmt_num(n_nay),
             y1 - y0 + 1
         );
         for (k, y) in (y0..=y1).enumerate() {
             let n = by_year.get(&y).copied().unwrap_or(0);
-            // Hai số cuối cho mọi năm để nhãn không bị cắt trong cột hẹp; năm đủ nằm ở aria-label.
+            // Hai số cuối để nhãn vừa cột hẹp (năm đủ nằm ở aria-label và ô "Năm nay");
+            // đầu thập kỷ đậm hơn, năm nay tô vàng.
             let label = format!("{:02}", y % 100);
+            let cls = match (y == nay, y % 10 == 0) {
+                (true, _) => r#" class="nay" aria-current="date""#,
+                (false, true) => r#" class="tk""#,
+                _ => "",
+            };
             let _ = write!(
                 s,
-                r#"<a href="{b}/danh-muc?nam={y}" style="--h:{h:.1}%;--i:{k}" data-y="{y}" data-n="{n}" aria-label="Năm {y}: {n} văn bản"><i></i><span class="num">{label}</span></a>"#,
+                r#"<a href="{b}/danh-muc?nam={y}"{cls} style="--h:{h:.1}%;--i:{k}" data-y="{y}" data-n="{n}" aria-label="Năm {y}: {n} văn bản"><i></i><span class="num">{label}</span></a>"#,
                 h = n as f64 / max as f64 * 100.0
             );
         }
-        s.push_str("</div></div></section>");
+        s.push_str(r#"</div><button class="namb" type="button" data-d="1" aria-label="Xem các năm sau" hidden>›</button></div></div></section>"#);
     }
 
     // 5. Danh sách văn bản: ba nhóm, xem dạng thẻ hoặc bảng. Không có JavaScript thì hiện lần lượt cả ba nhóm dạng thẻ.

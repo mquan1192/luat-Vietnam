@@ -423,8 +423,23 @@
   /* Dòng thời gian: rê hoặc đưa tiêu điểm vào cột nào thì đọc số của năm đó */
   const ny = document.getElementById('nam-y'), nn = document.getElementById('nam-n'), nam = ov.querySelector('.nam');
   if (ny && nn && nam) {
-    // Cột rộng tối thiểu 24px nên dòng thời gian có thể cuộn ngang: mở sẵn ở các năm gần nhất.
-    nam.scrollLeft = nam.scrollWidth;
+    // Cột rộng tối thiểu 24px nên dòng thời gian có thể cuộn ngang: luôn mở sẵn sao cho năm nay
+    // nằm sát mép phải khung (cả khi đổi cỡ cửa sổ, khi phông chữ tải xong). Hai nút ‹ › cuộn
+    // từng đoạn; mép trái mờ dần khi còn năm cũ hơn ở bên trái.
+    const nay = nam.querySelector('a.nay') || $$('a', nam).pop();
+    const ve = () => { if (nay) nam.scrollLeft = nay.offsetLeft + nay.offsetWidth - nam.clientWidth + 8; };
+    const bt = $$('.namb', nam.parentElement);
+    const mep = () => {
+      const l = nam.scrollLeft > 4, r = nam.scrollLeft + nam.clientWidth < nam.scrollWidth - 4;
+      nam.classList.toggle('ml', l); nam.classList.toggle('mr', r);
+      for (const b of bt) { b.hidden = !(l || r); b.disabled = b.dataset.d < 0 ? !l : !r; }
+    };
+    for (const b of bt) b.addEventListener('click', () => nam.scrollBy({ left: b.dataset.d * nam.clientWidth * 0.8, behavior: calm ? 'auto' : 'smooth' }));
+    nam.addEventListener('scroll', mep, { passive: true });
+    let tay = false;
+    nam.addEventListener('pointerdown', () => { tay = true; }, { once: true });
+    const lai = () => { if (!tay) ve(); mep(); };
+    lai(); addEventListener('resize', lai); if (document.fonts) document.fonts.ready.then(lai);
     const y0 = ny.textContent, n0 = nn.textContent;
     const off = () => { $$('a.on', nam).forEach(x => x.classList.remove('on')); ny.textContent = y0; nn.textContent = n0; };
     for (const a of $$('a', nam)) {

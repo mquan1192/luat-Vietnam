@@ -447,6 +447,22 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .nam span{height:20px;font-size:12px;line-height:20px;text-align:center;color:var(--mute);overflow:hidden}
 .nam a:hover i,.nam a:focus-visible i,.nam a.on i{background:linear-gradient(var(--goldf),var(--gold));transform:scaleY(1.04)}
 .nam a:hover span,.nam a.on span{color:var(--ink);font-weight:600}
+.namh{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 16px}
+.nayl{display:inline-flex;align-items:baseline;gap:6px;padding:6px 12px;border:1px solid color-mix(in srgb,var(--goldf) 60%,var(--line));border-radius:999px;color:var(--ink);text-decoration:none;font:500 14px var(--sans)}
+.nayl b{font:800 18px/1 var(--serif);color:var(--gold)}
+.nayl small{color:var(--mute);font-size:13px}
+.nayl:hover,.nayl:focus-visible{border-color:var(--goldf);background:var(--wash)}
+.namc{position:relative;display:flex;align-items:center;gap:6px}
+.namc .nam{flex:1;min-width:0}
+.nam.ml{-webkit-mask-image:linear-gradient(90deg,transparent,#000 48px);mask-image:linear-gradient(90deg,transparent,#000 48px)}
+.nam.ml.mr{-webkit-mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent)}
+.nam.mr:not(.ml){-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent)}
+.namb{flex:none;align-self:center;width:32px;height:44px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:600 20px/1 var(--sans);cursor:pointer}
+.namb:hover:not(:disabled){border-color:var(--pri);color:var(--pri)}
+.namb:disabled{opacity:.35;cursor:default}
+.nam a.tk span{color:var(--ink);font-weight:600}
+.nam a.nay i{background:linear-gradient(var(--goldf),var(--gold))}
+.nam a.nay span{color:var(--gold);font-weight:700}
 /* E. danh sách */
 .tabbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:18px}
 .tabs{position:relative;display:flex;gap:4px;padding:4px;border-radius:8px;background:var(--glass);border:1px solid var(--rim)}
