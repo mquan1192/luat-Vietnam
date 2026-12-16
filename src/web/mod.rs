@@ -101,6 +101,8 @@ pub struct App {
     pub loai_counts: Vec<(String, usize)>,
     pub years: Vec<String>,
     pub search: search::Search,
+    /// Số ký hiệu (chuẩn hóa bằng `thieu::norm`) → mã văn bản, để nối các số hiệu nhắc trong nội dung.
+    pub so_map: HashMap<String, String>,
 }
 
 pub struct Config {
@@ -201,6 +203,15 @@ impl App {
                 .enumerate()
                 .map(|(i, c)| (c.id.clone(), i))
                 .collect(),
+            so_map: {
+                // Danh mục xếp mới trước: số hiệu trùng thì giữ bản đầu (mới nhất).
+                let mut m = HashMap::new();
+                for c in cat.van_ban.iter().filter(|c| c.so_ky_hieu.contains('/')) {
+                    m.entry(crate::thieu::norm(&c.so_ky_hieu))
+                        .or_insert_with(|| c.id.clone());
+                }
+                m
+            },
             catalog: cat.van_ban,
             loai_counts,
             years,

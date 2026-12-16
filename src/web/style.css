@@ -201,6 +201,17 @@ h2.sec+.res{margin-top:0;border-top:0}
 .art:hover .p,.art h4 .p:focus-visible{opacity:1}
 .art h4 .p:hover{color:var(--pri)}
 .body p{margin:0 0 10px;max-width:70ch;font:18px/1.72 var(--serif)}
+.body p.k{padding-left:1.7em;text-indent:-1.7em;margin-top:14px}
+.body p.d{padding-left:3.1em;text-indent:-1.4em}
+.body p.g{padding-left:1.7em}
+.body p.g.gk{padding-left:3.1em}
+.body p.g.gd{padding-left:4.4em}
+.body p.k:target,.body p.d:target{background:var(--mark);border-radius:4px;box-shadow:0 0 0 6px var(--mark)}
+.body a.kn{display:inline-block;min-width:1.4em;text-indent:0;font-weight:700;color:var(--pri);text-decoration:none}
+.body a.kn:hover,.body a.kn:focus-visible{text-decoration:underline}
+.body a.xr{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--pri) 55%,transparent);text-underline-offset:3px}
+.body a.xr:hover{color:var(--pri)}
+mark.hl{padding:0 1px;border-radius:2px;background:color-mix(in srgb,var(--goldf) 45%,transparent);color:inherit}
 .body table{display:block;max-width:100%;overflow-x:auto;margin:12px 0;border-collapse:collapse;font-size:15px}
 .body td{padding:6px 10px;border:1px solid var(--line);vertical-align:top}
 .copy{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--mute);font:500 13px var(--sans);cursor:pointer;transition:color var(--t1),border-color var(--t1),transform var(--t1)}

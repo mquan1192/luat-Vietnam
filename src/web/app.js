@@ -130,6 +130,74 @@
     });
   }
 
+  /* Bấm số khoản, điểm: chép đúng khoản / điểm kèm trích dẫn và nguồn (vẫn nhảy tới neo như liên kết thường) */
+  document.addEventListener('click', async e => {
+    const a = e.target.closest('a.kn'); if (!a) return;
+    const p = a.parentElement, art = p.closest('.art'); if (!art) return;
+    const dieu = $('h4', art).firstChild.textContent.replace(/\.$/, '').trim();
+    const m = p.id.match(/-k(\d+)(?:-(.+))?$|-([a-zđ])$/) || [];
+    const ps = [p]; let ten = dieu, n = p.nextElementSibling;
+    if (p.classList.contains('k')) {
+      ten = 'khoản ' + m[1] + ' ' + dieu;
+      while (n && n.matches('p.d,p.g')) { ps.push(n); n = n.nextElementSibling; }
+    } else {
+      ten = 'điểm ' + (m[2] || m[3]) + (m[1] ? ' khoản ' + m[1] : '') + ' ' + dieu;
+      while (n && n.matches('p.gd')) { ps.push(n); n = n.nextElementSibling; }
+    }
+    const text = ps.map(x => x.innerText).join('\n') + '\n\n' + ten + ', ' + (cite ? cite.dataset.cite : '') + '\n' + location.origin + location.pathname + '#' + p.id;
+    try { await navigator.clipboard.writeText(text); toast('Đã chép ' + ten + ' kèm nguồn'); } catch (_) { /* trình duyệt chặn: vẫn nhảy tới neo */ }
+  });
+
+  /* Rê chuột hoặc focus vào "khoản 2 Điều 5": xem trước nội dung chỗ được trỏ tới */
+  const peek = e => {
+    const a = e.target.closest && e.target.closest('a.xr[href^="#"]'); if (!a || a.title) return;
+    const el = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (!el) return;
+    const t = el.innerText.replace(/\s*(Thêm vào sổ|Chép trích dẫn|§)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+    a.title = t.length > 420 ? t.slice(0, 420) + '…' : t;
+  };
+  document.addEventListener('mouseover', peek);
+  document.addEventListener('focusin', peek);
+
+  /* Mở từ kết quả tìm (?hl=): tô các từ đã tìm trong điều được trỏ tới (gõ không dấu vẫn tô) */
+  const hl = new URLSearchParams(location.search).get('hl');
+  if (hl) {
+    const fold = x => x.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
+    const want = new Set(hl.split(/[\s"()]+/).filter(w => w.length > 1).map(fold));
+    const tgt = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const root = (tgt && tgt.closest('.art')) || $('.body .art');
+    if (want.size && root) {
+      const nodes = [], tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      while (tw.nextNode()) if (!tw.currentNode.parentElement.closest('h4,button,a.kn')) nodes.push(tw.currentNode);
+      let left = 200;
+      for (const t of nodes) {
+        if (left <= 0) break;
+        const parts = t.data.split(/([\p{L}\p{N}]+)/u);
+        if (!parts.some((x, i) => i % 2 && want.has(fold(x)))) continue;
+        const f = document.createDocumentFragment();
+        parts.forEach((x, i) => {
+          if (i % 2 && left > 0 && want.has(fold(x))) { const mk = document.createElement('mark'); mk.className = 'hl'; mk.textContent = x; f.append(mk); left--; }
+          else if (x) f.append(x);
+        });
+        t.replaceWith(f);
+      }
+    }
+  }
+  /* Nội dung dài dùng content-visibility: chiều cao ước lượng làm lệch vị trí neo lúc mới mở.
+     Cuộn lại tới neo sau khi trang dựng xong. */
+  if (location.hash) {
+    const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el) {
+      // Mỗi lần cuộn, các khối phía trên được dựng thật và đổi chiều cao: lặp tới khi neo đứng yên.
+      let n = 0, prev = NaN;
+      const fix = () => {
+        el.scrollIntoView({ block: 'start', behavior: 'instant' });
+        const top = Math.round(el.getBoundingClientRect().top);
+        if (top !== prev && ++n < 8) { prev = top; setTimeout(fix, 90); }
+      };
+      requestAnimationFrame(fix);
+    }
+  }
+
   /* Con ấn nện xuống khi phiếu nguồn hiện ra, phiếu rung một nhịp */
   const st = $('.stamp'), box = $('.box');
   if (st && box && 'IntersectionObserver' in window && !still.matches) {

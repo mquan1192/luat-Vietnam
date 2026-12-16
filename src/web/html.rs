@@ -1509,12 +1509,25 @@ fn so_btn(cls: &str, dieu: &str, title: &str, vb: &str, url: &str, snip: &str, q
     s
 }
 
+/// Đường dẫn tới văn bản kèm `?hl=` (trang văn bản tô từ khóa đã tìm), giữ neo điều ở cuối.
+fn voi_hl(app: &App, id: &str, anchor: &str, q: &str) -> String {
+    let mut u = format!("{}/van-ban/{id}", app.base);
+    if !q.trim().is_empty() {
+        let _ = write!(u, "?hl={}", qs(q.trim()));
+    }
+    if !anchor.is_empty() {
+        let _ = write!(u, "#{anchor}");
+    }
+    u
+}
+
 fn hit_li(app: &App, h: &super::search::Hit, q: &str, in_group: bool) -> String {
     let href = if h.anchor.is_empty() {
         format!("{}/van-ban/{}", app.base, h.id)
     } else {
         format!("{}/van-ban/{}#{}", app.base, h.id, h.anchor)
     };
+    let link = voi_hl(app, &h.id, &h.anchor, q);
     let cat = app.by_id.get(&h.id).map(|&i| &app.catalog[i]);
     let src = if in_group {
         String::new()
@@ -1557,8 +1570,8 @@ fn hit_li(app: &App, h: &super::search::Hit, q: &str, in_group: bool) -> String 
     };
     let btn = so_btn("", &so, &t, &h.title, &href, &plain(&h.snippet_html), q);
     format!(
-        r#"<li class="hit{het}"><div class="dieu">{left}</div><div><h3><a href="{href}">{t}</a>{tt}</h3>{vb_line}<p class="snip">{snip}</p>{src}<div class="hact">{btn}</div></div></li>"#,
-        href = esc(&href),
+        r#"<li class="hit{het}"><div class="dieu">{left}</div><div><h3><a href="{link}">{t}</a>{tt}</h3>{vb_line}<p class="snip">{snip}</p>{src}<div class="hact">{btn}</div></div></li>"#,
+        link = esc(&link),
         t = esc(&t),
         snip = h.snippet_html,
         het = cat.map_or("", |c| het_cls(&c.tinh_trang)),
@@ -1769,7 +1782,7 @@ pub fn results_ex(
         let mut cach = vec!["thu hẹp bằng cột bên trái".to_string()];
         // Nhiều từ mà chưa có ngoặc kép: gợi ý tìm đúng cụm (khớp liền nhau, ít kết quả lạc hơn).
         let cum = q.trim();
-        if cum.split_whitespace().count() > 1 && !cum.contains('"') {
+        if cum.split_whitespace().count() > 1 && !cum.contains('"') && r.mo_rong.is_empty() {
             cach.push(format!(
                 r#"<a href="{}">tìm đúng cụm “{}”</a>"#,
                 tim_url(app, &format!("\"{cum}\""), f, xem, 0),
@@ -1863,6 +1876,247 @@ pub fn results_ex(
             canon: None,
         },
     )
+}
+
+/// Dòng nội dung trong một điều: khoản ("2. ..."), điểm ("a) ..."), gạch đầu dòng, hay đoạn thường.
+#[derive(Debug, PartialEq, Eq)]
+pub enum Dong<'a> {
+    Khoan(&'a str, &'a str),
+    Diem(&'a str, &'a str),
+    Gach,
+    Thuong,
+}
+
+/// Nhận dạng dòng theo cách viết văn bản quy phạm (Nghị định 30/2020/NĐ-CP): khoản đánh số
+/// Ả Rập kèm dấu chấm, điểm là chữ cái thường kèm ngoặc đơn. Trả (số/chữ, phần còn lại).
+pub fn dong_loai(line: &str) -> Dong<'_> {
+    let t = line.trim_start();
+    let so: usize = t.bytes().take_while(u8::is_ascii_digit).count();
+    if (1..=3).contains(&so) {
+        let rest = &t[so..];
+        if let Some(r) = rest.strip_prefix(". ") {
+            if !r.trim().is_empty() {
+                return Dong::Khoan(&t[..so], r);
+            }
+        }
+    }
+    let mut it = t.char_indices();
+    if let (Some((_, c)), Some((i, ')'))) = (it.next(), it.next()) {
+        if (c.is_ascii_lowercase() || c == 'đ') && t[i + 1..].starts_with(' ') {
+            return Dong::Diem(&t[..i], t[i + 1..].trim_start());
+        }
+    }
+    if ["- ", "– ", "+ ", "• "].iter().any(|p| t.starts_with(p)) {
+        return Dong::Gach;
+    }
+    Dong::Thuong
+}
+
+/// Trạng thái khi dựng nội dung một văn bản: điều, khoản đang mở và các neo có trong trang.
+struct Ngu<'a> {
+    app: &'a App,
+    id: &'a str,
+    /// Neo của điều đang dựng (rỗng ngoài điều).
+    art: String,
+    khoan: Option<String>,
+    trong_diem: bool,
+    neo: std::collections::HashSet<String>,
+}
+
+fn re_so_hieu() -> &'static regex::Regex {
+    static R: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    R.get_or_init(|| regex::Regex::new(r"\b\d{1,4}/\d{4}/[A-ZĐÐ][A-ZĐÐ0-9\-]*[A-ZĐÐ0-9]").unwrap())
+}
+
+fn re_dieu() -> &'static regex::Regex {
+    static R: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    R.get_or_init(|| {
+        regex::Regex::new(r"(?:điểm ([a-zđ]) )?(?:khoản (\d{1,3}) )?Điều (\d{1,4}[a-zđ]?\b|này)")
+            .unwrap()
+    })
+}
+
+const LOAI_VB: [&str; 11] = [
+    "Luật",
+    "Bộ luật",
+    "Hiến pháp",
+    "Pháp lệnh",
+    "Nghị định",
+    "Nghị quyết",
+    "Thông tư",
+    "Quyết định",
+    "Chỉ thị",
+    "Lệnh",
+    "Văn bản",
+];
+
+impl Ngu<'_> {
+    /// Neo cụ thể nhất có trong trang: điểm, rồi khoản, rồi điều.
+    fn neo_toi(&self, dieu: &str, khoan: Option<&str>, diem: Option<&str>) -> Option<String> {
+        let a = super::search::anchor_of(dieu);
+        let mut cands = Vec::new();
+        match (khoan, diem) {
+            (Some(k), Some(x)) => cands.push(format!("{a}-k{k}-{x}")),
+            (None, Some(x)) => cands.push(format!("{a}-{x}")),
+            _ => {}
+        }
+        if let Some(k) = khoan {
+            cands.push(format!("{a}-k{k}"));
+        }
+        cands.push(a);
+        cands.into_iter().find(|c| self.neo.contains(c))
+    }
+
+    /// Nối liên kết vào đoạn đã thoát ký tự: số hiệu văn bản có trong kho, và "khoản 2 Điều 5",
+    /// "Điều này" trỏ trong cùng văn bản. "Điều 5 của Luật X" (văn bản khác) giữ nguyên.
+    fn lien_ket(&self, t: &str) -> String {
+        let mut out = String::with_capacity(t.len() + 32);
+        let mut last = 0;
+        for m in re_so_hieu().find_iter(t) {
+            let Some(id) = self.app.so_map.get(&crate::thieu::norm(m.as_str())) else {
+                continue;
+            };
+            if id == self.id {
+                continue;
+            }
+            out.push_str(&t[last..m.start()]);
+            let _ = write!(
+                out,
+                r#"<a class="xr" href="{}/van-ban/{}">{}</a>"#,
+                self.app.base,
+                id,
+                m.as_str()
+            );
+            last = m.end();
+        }
+        out.push_str(&t[last..]);
+        let t = out;
+        let mut out = String::with_capacity(t.len() + 32);
+        let mut last = 0;
+        for c in re_dieu().captures_iter(&t) {
+            let m = c.get(0).unwrap();
+            let rest = &t[m.end()..];
+            let sau = rest.strip_prefix(" của ").unwrap_or(rest).trim_start();
+            let khac = rest.starts_with(" của ")
+                || LOAI_VB
+                    .iter()
+                    .any(|l| sau.starts_with(l) && !sau[l.len()..].starts_with(" này"));
+            let noi_bo = LOAI_VB
+                .iter()
+                .any(|l| sau.starts_with(l) && sau[l.len()..].starts_with(" này"));
+            if khac && !noi_bo {
+                continue;
+            }
+            let dieu = &c[3];
+            let dieu = if dieu == "này" {
+                match self.art.strip_prefix("dieu-") {
+                    Some(d) => d.to_string(),
+                    None => continue,
+                }
+            } else {
+                dieu.to_string()
+            };
+            let Some(neo) = self.neo_toi(
+                &dieu,
+                c.get(2).map(|x| x.as_str()),
+                c.get(1).map(|x| x.as_str()),
+            ) else {
+                continue;
+            };
+            if neo == self.art && c.get(2).is_none() {
+                // "Điều này" trỏ về chính điều đang đọc: không cần liên kết.
+                continue;
+            }
+            out.push_str(&t[last..m.start()]);
+            let _ = write!(out, r##"<a class="xr" href="#{neo}">{}</a>"##, m.as_str());
+            last = m.end();
+        }
+        out.push_str(&t[last..]);
+        out
+    }
+
+    /// Một dòng nội dung: bảng giữ như cũ; trong điều thì tách khoản, điểm, gạch đầu dòng.
+    fn dong(&mut self, s: &mut String, line: &str, in_table: &mut bool) {
+        if line.starts_with("| ") && line.ends_with(" |") {
+            render_line(s, line, in_table);
+            return;
+        }
+        if *in_table {
+            s.push_str("</table>");
+            *in_table = false;
+        }
+        if self.art.is_empty() {
+            let _ = write!(s, "<p>{}</p>", self.lien_ket(&esc(line)));
+            return;
+        }
+        match dong_loai(line) {
+            Dong::Khoan(k, rest) => {
+                let id = format!("{}-k{k}", self.art);
+                let _ = write!(
+                    s,
+                    r##"<p class="k" id="{id}"><a class="kn" href="#{id}" title="Liên kết tới khoản {k}">{k}.</a> {}</p>"##,
+                    self.lien_ket(&esc(rest))
+                );
+                self.khoan = Some(k.to_string());
+                self.trong_diem = false;
+            }
+            Dong::Diem(x, rest) => {
+                let id = match &self.khoan {
+                    Some(k) => format!("{}-k{k}-{x}", self.art),
+                    None => format!("{}-{x}", self.art),
+                };
+                let _ = write!(
+                    s,
+                    r##"<p class="d" id="{id}"><a class="kn" href="#{id}" title="Liên kết tới điểm {x}">{x})</a> {}</p>"##,
+                    self.lien_ket(&esc(rest))
+                );
+                self.trong_diem = true;
+            }
+            Dong::Gach => {
+                let _ = write!(
+                    s,
+                    r#"<p class="g{}">{}</p>"#,
+                    if self.trong_diem {
+                        " gd"
+                    } else if self.khoan.is_some() {
+                        " gk"
+                    } else {
+                        ""
+                    },
+                    self.lien_ket(&esc(line.trim_start()))
+                );
+            }
+            Dong::Thuong => {
+                let _ = write!(s, "<p>{}</p>", self.lien_ket(&esc(line)));
+            }
+        }
+    }
+}
+
+/// Mọi neo điều, khoản, điểm của văn bản (để chỉ nối liên kết tới chỗ có thật).
+fn neo_van_ban(d: &VanBan) -> std::collections::HashSet<String> {
+    let mut out = std::collections::HashSet::new();
+    for n in d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu) {
+        let a = super::search::anchor_of(&n.so);
+        let mut khoan: Option<&str> = None;
+        for l in &n.noi_dung {
+            match dong_loai(l) {
+                Dong::Khoan(k, _) => {
+                    out.insert(format!("{a}-k{k}"));
+                    khoan = Some(k);
+                }
+                Dong::Diem(x, _) => {
+                    out.insert(match khoan {
+                        Some(k) => format!("{a}-k{k}-{x}"),
+                        None => format!("{a}-{x}"),
+                    });
+                }
+                _ => {}
+            }
+        }
+        out.insert(a);
+    }
+    out
 }
 
 fn render_line(s: &mut String, line: &str, in_table: &mut bool) {
@@ -2194,6 +2448,14 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     let mut body = String::new();
     let mut in_table = false;
     let mut in_art = false;
+    let mut ngu = Ngu {
+        app,
+        id: &d.id,
+        art: String::new(),
+        khoan: None,
+        trong_diem: false,
+        neo: neo_van_ban(d),
+    };
     // Cấp tiêu đề cho trình đọc màn hình: h1 là tên văn bản; Phần / Chương cấp 2, Mục cấp 3,
     // Điều nằm ngay dưới cấp đang mở (không nhảy cấp khi chương không có mục).
     let (mut sec_open, mut muc_open) = (false, false);
@@ -2279,8 +2541,15 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         } else {
             let _ = write!(body, "<{tag}{lvl}>{}</{tag}>", esc(&n.heading()));
         }
+        ngu.art = if n.kind == Kind::Dieu {
+            super::search::anchor_of(&n.so)
+        } else {
+            String::new()
+        };
+        ngu.khoan = None;
+        ngu.trong_diem = false;
         for line in &n.noi_dung {
-            render_line(&mut body, line, &mut in_table);
+            ngu.dong(&mut body, line, &mut in_table);
         }
     }
     if in_table {

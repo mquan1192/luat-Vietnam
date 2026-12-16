@@ -835,3 +835,44 @@ fn tim_mo_rong_dong_nghia() {
     assert!(r.mo_rong.is_empty());
     let _ = fs::remove_dir_all(&root);
 }
+
+#[test]
+fn khoan_diem_va_lien_ket() {
+    use html::{dong_loai, Dong};
+    assert_eq!(
+        dong_loai("2. Giấy tờ phải xuất trình"),
+        Dong::Khoan("2", "Giấy tờ phải xuất trình")
+    );
+    assert_eq!(
+        dong_loai("đ) Trường hợp khác;"),
+        Dong::Diem("đ", "Trường hợp khác;")
+    );
+    assert_eq!(dong_loai("- Gạch đầu dòng"), Dong::Gach);
+    assert_eq!(dong_loai("2024. Năm"), Dong::Thuong);
+    assert_eq!(dong_loai("1.1. Mục con"), Dong::Thuong);
+
+    let root = fixture("khoan");
+    let app = load_app(&root);
+    let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    d.cau_truc[2].noi_dung = vec![
+        "Đất được sử dụng như sau:".into(),
+        "1. Đất nông nghiệp có thời hạn 50 năm.".into(),
+        "a) Trường hợp theo điểm b khoản 1 Điều này;".into(),
+        "b) Trường hợp tại Điều 1 Luật này và Điều 5 của Luật Nhà ở.".into(),
+        "- gạch dưới điểm".into(),
+        "2. Căn cứ Luật số 31/2024/QH15 và Nghị định 99/2099/NĐ-CP.".into(),
+    ];
+    let page = html::van_ban(&app, &d);
+    assert!(page.contains(r##"<p class="k" id="dieu-2-k1"><a class="kn" href="#dieu-2-k1""##));
+    assert!(page.contains(r#"<p class="d" id="dieu-2-k1-a">"#));
+    assert!(page.contains(r#"<p class="g gd">"#));
+    // Trỏ trong văn bản: tới đúng điểm, tới điều khác của "Luật này".
+    assert!(page.contains(r##"<a class="xr" href="#dieu-2-k1-b">điểm b khoản 1 Điều này</a>"##));
+    assert!(page.contains(r##"<a class="xr" href="#dieu-1">Điều 1</a> Luật này"##));
+    // "Điều 5 của Luật Nhà ở" là văn bản khác: không nối.
+    assert!(!page.contains(r##"href="#dieu-5""##));
+    // Chính văn bản này, hoặc số hiệu không có trong kho: không nối.
+    assert!(!page.contains(r#"class="xr" href="/luat/van-ban/congbao-1""#));
+    assert!(page.contains("Nghị định 99/2099/NĐ-CP"));
+    let _ = fs::remove_dir_all(&root);
+}
