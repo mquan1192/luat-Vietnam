@@ -128,6 +128,8 @@ pub struct Filt<'a> {
     pub nam: &'a str,
     pub lv: &'a str,
     pub tt: &'a str,
+    /// true = tìm đúng từ đã gõ, không mở rộng theo từ điển đồng nghĩa.
+    pub dung: bool,
 }
 
 pub const TINH_TRANG: [&str; 3] = ["con_hieu_luc", "het_hieu_luc", "chua_co_hieu_luc"];
@@ -151,6 +153,8 @@ pub struct Results {
     pub lv: Vec<(String, usize)>,
     /// Số văn bản theo tình trạng hiệu lực (đã áp các bộ lọc khác), theo thứ tự `TINH_TRANG`.
     pub tt: Vec<(String, usize)>,
+    /// Các cụm đã được mở rộng theo từ điển (trống nếu tìm đúng từ đã gõ).
+    pub mo_rong: Vec<super::tu_dien::MoRong>,
 }
 
 /// Bộ thu mọi mục khớp kèm điểm: (giá trị `vbn`, điểm, địa chỉ).
@@ -296,12 +300,13 @@ fn gan_ho(meta: &[DocMeta]) -> Vec<u32> {
     (0..meta.len()).map(|i| goc(&mut cha, i) as u32).collect()
 }
 
-/// Hệ số ưu tiên văn bản mới: 1,0 cho văn bản trước 1990, tăng đều tới 1,12 cho năm 2026 trở đi.
-/// Đủ để xếp bản mới lên trên bản cũ gần như trùng chữ, không lấn át độ khớp.
+/// Hệ số ưu tiên văn bản mới: 1,0 cho văn bản trước 2000, tăng đều tới 1,3 cho năm 2026 trở đi.
+/// Người tra thường cần văn bản đang áp dụng: bản mới lên trên bản cũ khớp gần ngang nhau,
+/// nhưng một văn bản cũ khớp rõ hơn nhiều vẫn đứng trên.
 fn he_so_moi(d: Option<chrono::NaiveDate>) -> f32 {
     use chrono::Datelike;
-    let y = d.map(|d| d.year()).unwrap_or(1990);
-    1.0 + 0.12 * ((y - 1990).clamp(0, 36) as f32 / 36.0)
+    let y = d.map(|d| d.year()).unwrap_or(2000);
+    1.0 + 0.3 * ((y - 2000).clamp(0, 26) as f32 / 26.0)
 }
 
 fn schema() -> (Schema, Fields) {
@@ -533,13 +538,20 @@ impl Search {
         qp.set_field_boost(f.heading_kd, 1.5);
         qp.set_field_boost(f.body_kd, 0.5);
         qp.set_field_boost(f.vb_kd, 0.7);
-        let (main, _errors) = qp.parse_query_lenient(&q);
+        // Truy vấn thường (chỉ chữ, số): mở rộng cách nói đời thường, viết tắt theo từ điển.
+        let thuong = q.chars().all(|c| c.is_alphanumeric() || c.is_whitespace());
+        let (q_tim, mo_rong) = match (thuong && !fl.dung)
+            .then(|| super::tu_dien::mo_rong(&q))
+            .flatten()
+        {
+            Some((q2, m)) => (q2, m),
+            None => (q.clone(), Vec::new()),
+        };
+        let (main, _errors) = qp.parse_query_lenient(&q_tim);
         // Gõ nhiều từ thường (chưa có ngoặc kép, toán tử): mục có các từ đứng liền nhau đúng thứ
         // tự được cộng điểm, để "luong co so" xếp "lương cơ sở" lên trên "so sánh ... lương".
         let words: Vec<&str> = q.split_whitespace().collect();
-        let tron = words.len() > 1
-            && words.len() <= 8
-            && q.chars().all(|c| c.is_alphanumeric() || c.is_whitespace());
+        let tron = words.len() > 1 && words.len() <= 8 && thuong;
         let scored: Box<dyn Query> = if tron {
             let (cum, _) = qp.parse_query_lenient(&format!("\"{}\"", words.join(" ")));
             Box::new(BooleanQuery::new(vec![
@@ -562,6 +574,10 @@ impl Search {
         let diem = |vb: usize, s: Score| -> f32 {
             let m = &self.meta[vb];
             let mut s = s * he_so_moi(m.ngay_ban_hanh);
+            // Văn bản đã hết hiệu lực xuống dưới văn bản đang áp dụng khớp ngang nhau.
+            if m.tinh_trang == "het_hieu_luc" {
+                s *= 0.6;
+            }
             if luat_truoc && LOAI_LUAT.contains(&m.loai.as_str()) {
                 s += 12.0;
             }
@@ -663,6 +679,7 @@ impl Search {
         let total = by_vb.len();
         let total_dieu: usize = by_vb.values().map(|a| a.so_dieu).sum();
 
+        let nhieu_tu = q.split_whitespace().count() > 1;
         let mut snip = SnippetGenerator::create(&searcher, &*main, f.body)?;
         snip.set_max_num_chars(240);
         let make_hit = |addr: DocAddress| -> Result<Hit> {
@@ -673,7 +690,7 @@ impl Search {
                     .unwrap_or("")
                     .to_string()
             };
-            let mut snippet_html = snip.snippet_from_doc(&d).to_html();
+            let mut snippet_html = gop_to(&snip.snippet_from_doc(&d).to_html(), nhieu_tu);
             if snippet_html.trim().is_empty() {
                 // Gõ không dấu: bộ tô sáng không khớp được trường có dấu, lấy đoạn đầu.
                 let body = s(f.body);
@@ -724,6 +741,7 @@ impl Search {
                 nam: nam_v,
                 lv: lv_v,
                 tt: tt_v,
+                mo_rong,
             });
         }
 
@@ -799,8 +817,39 @@ impl Search {
             nam: nam_v,
             lv: lv_v,
             tt: tt_v,
+            mo_rong,
         })
     }
+}
+
+/// Gộp các âm tiết được tô liền nhau thành một cụm (`<b>kiểm</b> <b>định</b>` → `<b>kiểm định</b>`).
+/// Truy vấn nhiều từ: bỏ tô âm tiết đứng lẻ (chữ "xe", "cơ" rải khắp đoạn làm rối mắt), trừ khi
+/// đoạn trích không còn cụm nào thì giữ nguyên.
+pub fn gop_to(html: &str, nhieu_tu: bool) -> String {
+    static RE_GOP: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    static RE_B: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    let gop = RE_GOP
+        .get_or_init(|| regex::Regex::new(r"</b>(\s+)<b>").unwrap())
+        .replace_all(html, "$1")
+        .into_owned();
+    if !nhieu_tu {
+        return gop;
+    }
+    let re_b = RE_B.get_or_init(|| regex::Regex::new(r"<b>([^<]*)</b>").unwrap());
+    if !re_b
+        .captures_iter(&gop)
+        .any(|c| c[1].split_whitespace().count() > 1)
+    {
+        return gop;
+    }
+    re_b.replace_all(&gop, |c: &regex::Captures| {
+        if c[1].split_whitespace().count() > 1 {
+            c[0].to_string()
+        } else {
+            c[1].to_string()
+        }
+    })
+    .into_owned()
 }
 
 /// Dấu vân tay của phần danh mục ảnh hưởng tới chỉ mục (thứ tự, loại, trích yếu).
@@ -844,6 +893,18 @@ mod tests {
             trich_yeu: ty.into(),
             ..Default::default()
         }
+    }
+
+    #[test]
+    fn to_theo_cum() {
+        let h = "a <b>kiểm</b> <b>định</b> xe <b>xe</b> b";
+        assert_eq!(gop_to(h, false), "a <b>kiểm định</b> xe <b>xe</b> b");
+        assert_eq!(gop_to(h, true), "a <b>kiểm định</b> xe xe b");
+        // Không có cụm nào: giữ các âm tiết lẻ.
+        assert_eq!(
+            gop_to("<b>xe</b> và <b>cơ</b>", true),
+            "<b>xe</b> và <b>cơ</b>"
+        );
     }
 
     #[test]

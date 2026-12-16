@@ -2,6 +2,7 @@
 
 pub mod html;
 pub mod search;
+pub mod tu_dien;
 
 use crate::store::Manifest;
 use anyhow::{Context, Result};
@@ -55,6 +56,34 @@ struct Catalog {
     van_ban: Vec<CatItem>,
 }
 
+/// Trích yếu nói tới phương tiện (xe cơ giới, tàu biển, tàu bay...) mà bộ xếp lĩnh vực theo từ khóa
+/// của kho chưa xếp vào giao thông (vd. "kiểm định xe cơ giới" bị xếp vào môi trường vì có chữ
+/// "bảo vệ môi trường"): web đặt giao thông lên đầu, giữ tối đa 2 lĩnh vực. Chỉ chỉnh khi hiển thị;
+/// lần dựng dữ liệu sau có thể đưa luật này vào `quan_he::linh_vuc`.
+fn bo_sung_linh_vuc(c: &mut CatItem) {
+    const GT: &str = "Đất đai, xây dựng, giao thông";
+    const KW: [&str; 10] = [
+        "xe cơ giới",
+        "xe máy chuyên dùng",
+        "đăng kiểm",
+        "kiểm định xe",
+        "giấy phép lái xe",
+        "xe mô tô",
+        "xe gắn máy",
+        "xe ô tô",
+        "tàu biển",
+        "tàu bay",
+    ];
+    if c.linh_vuc.iter().any(|l| l == GT) {
+        return;
+    }
+    let t = c.trich_yeu.to_lowercase();
+    if KW.iter().any(|k| t.contains(k)) {
+        c.linh_vuc.insert(0, GT.to_string());
+        c.linh_vuc.truncate(2);
+    }
+}
+
 pub struct App {
     pub data_root: PathBuf,
     /// Tiền tố đường dẫn khi chạy sau reverse proxy, vd. "/luat".
@@ -72,6 +101,8 @@ pub struct App {
     pub loai_counts: Vec<(String, usize)>,
     pub years: Vec<String>,
     pub search: search::Search,
+    /// Số ký hiệu (chuẩn hóa bằng `thieu::norm`) → mã văn bản, để nối các số hiệu nhắc trong nội dung.
+    pub so_map: HashMap<String, String>,
 }
 
 pub struct Config {
@@ -114,6 +145,9 @@ impl App {
             if let Some(l) = crate::build::loai_theo_so(&c.so_ky_hieu) {
                 c.loai = l.to_string();
             }
+        }
+        for c in cat.van_ban.iter_mut() {
+            bo_sung_linh_vuc(c);
         }
         let mut counts: BTreeMap<String, usize> = BTreeMap::new();
         for c in &cat.van_ban {
@@ -169,6 +203,15 @@ impl App {
                 .enumerate()
                 .map(|(i, c)| (c.id.clone(), i))
                 .collect(),
+            so_map: {
+                // Danh mục xếp mới trước: số hiệu trùng thì giữ bản đầu (mới nhất).
+                let mut m = HashMap::new();
+                for c in cat.van_ban.iter().filter(|c| c.so_ky_hieu.contains('/')) {
+                    m.entry(crate::thieu::norm(&c.so_ky_hieu))
+                        .or_insert_with(|| c.id.clone());
+                }
+                m
+            },
             catalog: cat.van_ban,
             loai_counts,
             years,
@@ -206,6 +249,9 @@ struct ListQ {
     /// Cách xem kết quả tìm: "" gom theo văn bản, "dieu" từng điều, "luat" ưu tiên luật trước.
     #[serde(default)]
     xem: String,
+    /// "1" = tìm đúng từ đã gõ (không mở rộng đồng nghĩa).
+    #[serde(default)]
+    dung: String,
     /// Kiểu hiển thị danh mục: "" thẻ, "bang".
     #[serde(default)]
     kieu: String,
@@ -262,6 +308,117 @@ fn exact_so(app: &App, q: &str) -> Option<String> {
     (hits.len() == 1).then(|| hits[0].id.clone())
 }
 
+/// Loại văn bản theo cách gõ (đã gập dấu), kể cả viết tắt.
+fn loai_go(s: &str) -> Option<&'static str> {
+    Some(match s {
+        "luat" => "Luật",
+        "bo luat" => "Bộ luật",
+        "nghi dinh" | "nd" => "Nghị định",
+        "thong tu" | "tt" => "Thông tư",
+        "thong tu lien tich" | "ttlt" => "Thông tư liên tịch",
+        "quyet dinh" | "qd" => "Quyết định",
+        "nghi quyet" | "nq" => "Nghị quyết",
+        _ => return None,
+    })
+}
+
+/// Tìm văn bản theo cách gõ tắt: số hiệu đủ ("31/2024/QH15"), loại + số ("nghị định 43",
+/// "nđ 168/2024"), hoặc tên luật ("Luật Đất đai"). Nhiều bản trùng thì lấy bản mới nhất.
+fn tim_van_ban(app: &App, ten: &str) -> Option<String> {
+    if let Some(id) = exact_so(app, ten) {
+        return Some(id);
+    }
+    let g = tu_dien::gap(ten);
+    let g = g.trim().trim_end_matches('.');
+    let re = regex::Regex::new(
+        r"^(luat|bo luat|nghi dinh|nd|thong tu lien tich|ttlt|thong tu|tt|quyet dinh|qd|nghi quyet|nq)\s+(?:so\s+)?(\d+)(?:/(\d{4}))?$",
+    )
+    .ok()?;
+    let moi = |v: Vec<&CatItem>| {
+        v.into_iter()
+            .max_by_key(|c| c.ngay_ban_hanh)
+            .map(|c| c.id.clone())
+    };
+    if let Some(m) = re.captures(g) {
+        let loai = loai_go(&m[1])?;
+        let so = format!("{}/", &m[2]);
+        let nam = m.get(3).map(|x| format!("{}/{}/", &m[2], x.as_str()));
+        return moi(app
+            .catalog
+            .iter()
+            .filter(|c| c.loai == loai && c.so_ky_hieu.starts_with(&so))
+            .filter(|c| nam.as_ref().is_none_or(|n| c.so_ky_hieu.starts_with(n)))
+            .collect());
+    }
+    // Tên luật: trích yếu là đúng tên (bỏ chữ "luật" đầu), không tính luật sửa đổi.
+    let ten = g
+        .strip_prefix("bo luat ")
+        .or_else(|| g.strip_prefix("luat "))?
+        .trim();
+    if ten.is_empty() {
+        return None;
+    }
+    moi(app
+        .catalog
+        .iter()
+        .filter(|c| c.loai == "Luật" || c.loai == "Bộ luật")
+        .filter(|c| {
+            let t = tu_dien::gap(&c.trich_yeu);
+            let t = t.trim().trim_end_matches('.');
+            let t = t
+                .strip_prefix("bo luat ")
+                .or_else(|| t.strip_prefix("luat "))
+                .unwrap_or(t);
+            t == ten
+        })
+        .collect())
+}
+
+/// "Điều 100 Luật Đất đai", "điều 34 nghị định 43", "Đ5 47/2024/TT-BGTVT": mở thẳng tới điều.
+fn dieu_cua_van_ban(app: &App, q: &str) -> Option<String> {
+    let re = regex::Regex::new(
+        r"(?i)^\s*(?:điều|dieu|đ\.?)\s*(\d+[a-zđ]?)\.?\s+(?:của\s+|cua\s+)?(.+)$",
+    )
+    .ok()?;
+    let m = re.captures(q)?;
+    let id = tim_van_ban(app, &m[2])?;
+    let so = m[1].to_lowercase();
+    let co = search::load_doc(&app.data_root, &id)
+        .map(|d| {
+            d.cau_truc
+                .iter()
+                .any(|n| n.kind == crate::structure::Kind::Dieu && n.so.to_lowercase() == so)
+        })
+        .unwrap_or(false);
+    Some(if co {
+        format!("{}/van-ban/{id}#{}", app.base, search::anchor_of(&so))
+    } else {
+        format!("{}/van-ban/{id}", app.base)
+    })
+}
+
+/// Cụm "còn hiệu lực", "hiện hành", "mới nhất" trong câu tìm: bỏ khỏi câu, đổi thành bộ lọc.
+fn tach_hieu_luc(q: &str) -> Option<String> {
+    let w: Vec<&str> = q.split_whitespace().collect();
+    let g: Vec<String> = w.iter().map(|x| tu_dien::gap(x)).collect();
+    for cum in [
+        &["con", "hieu", "luc"][..],
+        &["dang", "co", "hieu", "luc"][..],
+        &["hien", "hanh"][..],
+        &["moi", "nhat"][..],
+    ] {
+        let n = cum.len();
+        if let Some(i) =
+            (0..=g.len().saturating_sub(n)).find(|&i| g.len() >= n && g[i..i + n] == *cum)
+        {
+            let rest: Vec<&str> = w[..i].iter().chain(w[i + n..].iter()).copied().collect();
+            let rest = rest.join(" ");
+            return (!rest.trim().is_empty()).then_some(rest);
+        }
+    }
+    None
+}
+
 async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     let query = q.q.trim().to_string();
     if query.is_empty() {
@@ -269,6 +426,25 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     }
     if let Some(id) = exact_so(&app, &query) {
         return axum::response::Redirect::to(&format!("{}/van-ban/{id}", app.base)).into_response();
+    }
+    if let Some(u) = dieu_cua_van_ban(&app, &query) {
+        return axum::response::Redirect::to(&u).into_response();
+    }
+    if q.tt.is_empty() {
+        if let Some(rest) = tach_hieu_luc(&query) {
+            let mut u = format!("{}/tim?q={}&tt=con_hieu_luc", app.base, html::qs(&rest));
+            for (k, v) in [
+                ("loai", &q.loai),
+                ("nam", &q.nam),
+                ("lv", &q.lv),
+                ("xem", &q.xem),
+            ] {
+                if !v.is_empty() {
+                    u.push_str(&format!("&{k}={}", html::qs(v)));
+                }
+            }
+            return axum::response::Redirect::to(&u).into_response();
+        }
     }
     let page = q.trang.unwrap_or(1).clamp(1, 50) - 1;
     let app2 = app.clone();
@@ -279,6 +455,7 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
         _ => "",
     };
     let luat = xem == "luat";
+    let dung = q.dung == "1";
     let che_do = if xem == "dieu" {
         search::Xem::Dieu
     } else {
@@ -291,6 +468,7 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
             nam: &nam,
             lv: &lv,
             tt: &tt,
+            dung,
         };
         app2.search
             .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat, che_do)
@@ -305,6 +483,7 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
                 nam: &q.nam,
                 lv: &q.lv,
                 tt: &q.tt,
+                dung,
             },
             xem,
             page,
@@ -504,7 +683,7 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
 /// trang nhà phải thêm các dòng này (xem README, mục "Máy tìm kiếm").
 async fn robots(State(app): St) -> Response {
     let b = &app.base;
-    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\n");
+    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\n");
     if let Some(u) = &app.site_url {
         s.push_str(&format!("Sitemap: {u}/sitemap.xml\n"));
     }
@@ -546,6 +725,96 @@ async fn sitemap(State(app): St) -> Response {
             (header::CACHE_CONTROL, "public, max-age=3600"),
         ],
         s,
+    )
+        .into_response()
+}
+
+#[derive(Deserialize, Default)]
+struct GoiYQ {
+    #[serde(default)]
+    q: String,
+}
+
+/// Gợi ý khi gõ ở ô tìm: số hiệu văn bản (khi có chữ số), tên luật, cụm trong từ điển.
+/// Trả mảng `[giá trị, nhãn]`; trình duyệt hiện trong `<datalist>`.
+pub fn goi_y(app: &App, q: &str) -> Vec<(String, String)> {
+    let q = q.trim();
+    let n = q.chars().count();
+    if !(2..=60).contains(&n) {
+        return Vec::new();
+    }
+    let mut out: Vec<(String, String)> = Vec::new();
+    let them = |v: String, l: String, out: &mut Vec<(String, String)>| {
+        if !out.iter().any(|(x, _)| *x == v) {
+            out.push((v, l));
+        }
+    };
+    let nhan = |c: &CatItem| {
+        let ty: String = c.trich_yeu.trim().chars().take(90).collect();
+        let nam = c.nam();
+        if nam.is_empty() {
+            format!("{} · {ty}", c.loai)
+        } else {
+            format!("{} {nam} · {ty}", c.loai)
+        }
+    };
+    let moi = |a: &&CatItem, b: &&CatItem| b.ngay_ban_hanh.cmp(&a.ngay_ban_hanh);
+    if q.chars().any(|c| c.is_ascii_digit()) {
+        let k = crate::thieu::norm(q);
+        let mut v: Vec<&CatItem> = app
+            .catalog
+            .iter()
+            .filter(|c| crate::thieu::norm(&c.so_ky_hieu).starts_with(&k))
+            .collect();
+        v.sort_by(moi);
+        for c in v.into_iter().take(6) {
+            them(c.so_ky_hieu.clone(), nhan(c), &mut out);
+        }
+    }
+    let f = tu_dien::gap(q);
+    let mut luat: Vec<&CatItem> = app
+        .catalog
+        .iter()
+        .filter(|c| c.loai == "Luật" || c.loai == "Bộ luật" || c.loai == "Hiến pháp")
+        .filter(|c| tu_dien::gap(&c.trich_yeu).contains(&f))
+        .collect();
+    // Tên ngắn trước (đúng "Luật Đất đai" hơn là các luật sửa đổi nhắc tới nó), cùng độ dài thì bản mới trước.
+    luat.sort_by(|a, b| {
+        a.trich_yeu
+            .chars()
+            .count()
+            .cmp(&b.trich_yeu.chars().count())
+            .then(b.ngay_ban_hanh.cmp(&a.ngay_ban_hanh))
+    });
+    for c in luat.into_iter().take(4) {
+        let ty: String = c
+            .trich_yeu
+            .trim()
+            .trim_end_matches('.')
+            .chars()
+            .take(90)
+            .collect();
+        let l = match c.nam() {
+            n if n.is_empty() => ty,
+            n => format!("{ty} ({n})"),
+        };
+        them(c.so_ky_hieu.clone(), l, &mut out);
+    }
+    for t in tu_dien::goi_y(q, 5) {
+        them(t, "Cụm hay tìm".into(), &mut out);
+    }
+    out.truncate(10);
+    out
+}
+
+async fn goi_y_api(State(app): St, Query(q): Query<GoiYQ>) -> Response {
+    let body = serde_json::to_string(&goi_y(&app, &q.q)).unwrap_or_else(|_| "[]".into());
+    (
+        [
+            (header::CONTENT_TYPE, "application/json; charset=utf-8"),
+            (header::CACHE_CONTROL, "public, max-age=3600"),
+        ],
+        body,
     )
         .into_response()
 }
@@ -612,6 +881,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/manifest.webmanifest", get(manifest))
         .route("/static/fonts/{name}", get(font))
         .route("/healthz", get(healthz))
+        .route("/goi-y", get(goi_y_api))
         .route("/robots.txt", get(robots))
         .route("/sitemap.xml", get(sitemap))
         .fallback(not_found)
