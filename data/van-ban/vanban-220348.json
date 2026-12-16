@@ -1,0 +1,32 @@
+{
+  "id": "vanban-220348",
+  "so_ky_hieu": "49/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-09",
+  "trich_yeu": "Về phân bổ ngân sách trung ương năm 2027",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220348&classid=1",
+    "fetched_at": "2026-12-16T07:31:42.587889793Z",
+    "page_sha256": "26f252be47a836057a67203980b86424027f68dd5f0eb591e450877a8b4db860",
+    "files": [
+      {
+        "name": "d02_nq49_phanbonstw2027-1-.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/d02_nq49_phanbonstw2027-1-.pdf",
+        "path": "raw/vanban/220348/d02_nq49_phanbonstw2027-1-.pdf",
+        "sha256": "2418941a522c67f843ed2a0f06340157da8c2a847467e1c713b1583c41e95ae9",
+        "bytes": 6412843,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/49-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218980",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218980&classid=1",
+  "fetched_at": "2026-12-16T07:47:41.516127494Z",
+  "page_sha256": "2bf311aa8d6f27268f825167802de42945a68ec3b011ba501d54ad37e5e44ceb",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/07/2026",
+    "Ngày hiệu lực": "07/09/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "38/2026/QĐ-TTg",
+    "Trích yếu": "Quy định Khung cơ cấu hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "38_2026_qd-ttg_23072026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/38_2026_qd-ttg_23072026-signed.signed.pdf",
+      "path": "raw/vanban/218980/38_2026_qd-ttg_23072026-signed.signed.pdf",
+      "sha256": "4818b92f86c99b23de3318a452f9f85c84014bd39d5a479cc05013f97816da0d",
+      "bytes": 5932645,
+      "content_type": "application/pdf"
+    }
+  ]
+}

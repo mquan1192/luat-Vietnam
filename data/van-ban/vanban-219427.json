@@ -1,0 +1,35 @@
+{
+  "id": "vanban-219427",
+  "so_ky_hieu": "35/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-08-24",
+  "ngay_hieu_luc": "2026-09-20",
+  "trich_yeu": "Về việc di chuyển 02 di tích lịch sử - văn hóa trong phạm vi thực hiện Dự án đầu tư xây dựng tuyến đường kết nối Cảng hàng không quốc tế Gia Bình với Thủ đô Hà Nội theo quy định tại Điều 2 của Nghị quyết số 256/2025/QH15 của Quốc hội",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219427&classid=1",
+    "fetched_at": "2026-12-16T07:33:13.544458234Z",
+    "page_sha256": "6a31370f78becb6b7633e0e4287cc4bb846ce172d7d01febf1e3bae52e63d8ab",
+    "files": [
+      {
+        "name": "nq35.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq35.signed.pdf",
+        "path": "raw/vanban/219427/nq35.signed.pdf",
+        "sha256": "76ab37422bb1ae0fc00f47d31434489ce4b5c1c5438b3a00d579c3f62ad7c30d",
+        "bytes": 877149,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/35-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

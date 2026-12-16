@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213302",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213302&classid=1",
+  "fetched_at": "2026-12-16T07:58:40.687075653Z",
+  "page_sha256": "677146683c6b60c48b9a0464d4c9b882b5fb074098bafe9e4b0e7d2551842201",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/04/2025",
+    "Ngày hiệu lực": "20/05/2025",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "08/2025/QĐ-TTg",
+    "Trích yếu": "Về chế độ bồi dưỡng giám định tư pháp"
+  },
+  "files": [
+    {
+      "name": "08-2025-qd-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/08-2025-qd-ttg.signed.pdf",
+      "path": "raw/vanban/213302/08-2025-qd-ttg.signed.pdf",
+      "sha256": "0d7661ceeff65d143918e8e7503a176b3235ccae13ce8418fdc138c813f3f41d",
+      "bytes": 603425,
+      "content_type": "application/pdf"
+    }
+  ]
+}

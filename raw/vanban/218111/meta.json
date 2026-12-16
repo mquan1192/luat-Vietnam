@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218111",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218111&classid=1",
+  "fetched_at": "2026-12-16T07:51:29.176858802Z",
+  "page_sha256": "2333dcfae7d863a67ee9d39ee9b6d123e6ecf978704be88222322123381d1f20",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "23/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Danh mục công nghệ cao được ưu tiên đầu tư phát triển và Danh mục sản phẩm công nghệ cao được khuyến khích phát triển"
+  },
+  "files": [
+    {
+      "name": "23-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/23-ttg.signed.pdf",
+      "path": "raw/vanban/218111/23-ttg.signed.pdf",
+      "sha256": "052f5ad70f70114c89b5aebb2a655523678e37c0fec8a9f55469028b6d62f403",
+      "bytes": 497789,
+      "content_type": "application/pdf"
+    }
+  ]
+}

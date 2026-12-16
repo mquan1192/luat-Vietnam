@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219550",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219550&classid=1",
+  "fetched_at": "2026-12-16T07:45:07.964325998Z",
+  "page_sha256": "fa22e46be39e233e97553d914efabfab4b1f06432deb915ccac338ffced70cd6",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/09/2026",
+    "Ngày hiệu lực": "01/11/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "46/2026/QĐ-TTg",
+    "Trích yếu": "Hướng dẫn xác định dự án xanh, dự án đáp ứng tiêu chí tuần hoàn và áp dụng khung tiêu chuẩn môi trường, xã hội, quản trị"
+  },
+  "files": [
+    {
+      "name": "46_2026_qd-ttg_17092026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/46_2026_qd-ttg_17092026-signed.signed.pdf",
+      "path": "raw/vanban/219550/46_2026_qd-ttg_17092026-signed.signed.pdf",
+      "sha256": "244aaa7f252b416683ff255915a3e27b8d946124025b5c5bb128961efca13365",
+      "bytes": 31982793,
+      "content_type": "application/pdf"
+    }
+  ]
+}

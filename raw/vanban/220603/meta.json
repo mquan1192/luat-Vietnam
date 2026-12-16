@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220603",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220603&classid=1",
+  "fetched_at": "2026-12-16T07:43:37.903995981Z",
+  "page_sha256": "910e7852b291998284587d8cf1d010d44ab80ec0bf802f7ed7e37686a0d5e7e5",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "55/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 34/2025/QĐ-TTg ngày 15 tháng 9 năm 2025 của Thủ tướng Chính phủ về Quỹ Hỗ trợ việc làm ngoài nước"
+  },
+  "files": [
+    {
+      "name": "55_2026_qdttg_11122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/55_2026_qdttg_11122026-signed.signed.pdf",
+      "path": "raw/vanban/220603/55_2026_qdttg_11122026-signed.signed.pdf",
+      "sha256": "b37bf625c25ef7dc69956d662e3c9add737a7bb39344cf688fba973c11b435cd",
+      "bytes": 1306259,
+      "content_type": "application/pdf"
+    }
+  ]
+}

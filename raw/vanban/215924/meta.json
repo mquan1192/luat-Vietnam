@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215924",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215924&classid=1",
+  "fetched_at": "2026-12-16T07:35:23.681654837Z",
+  "page_sha256": "14889e7efdea4465189ac0168fd63832cbd252395266ab6a6bd50c6b30f1244e",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/11/2025",
+    "Ngày hiệu lực": "10/11/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "241/2025/QH15",
+    "Trích yếu": "Bầu Phó Chủ tịch Quốc hội khóa XV"
+  },
+  "files": [
+    {
+      "name": "nq241.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/nq241.pdf",
+      "path": "raw/vanban/215924/nq241.pdf",
+      "sha256": "e1c757b6d2a7875eb832f3999890f67bf5bf883eb648aa6502e7a38ebf7441c1",
+      "bytes": 725313,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215102",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215102&classid=1",
+  "fetched_at": "2026-12-16T07:57:20.153759363Z",
+  "page_sha256": "58280f6943f2e142b274e8e33eca60a9455274cdb16dc99912d344b719383d9b",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/09/2025",
+    "Ngày hiệu lực": "02/09/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "31/2025/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều các Quyết định của Thủ tướng Chính phủ về thực hiện thủ tục biên phòng điện tử tại các cửa khẩu do Bộ Quốc phòng quản lý"
+  },
+  "files": [
+    {
+      "name": "31-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/31-ttg.signed.pdf",
+      "path": "raw/vanban/215102/31-ttg.signed.pdf",
+      "sha256": "342b6b3b232ff29cba9c0bc8ff9af451f727a6cd99832d1a5eb677947974d1aa",
+      "bytes": 488677,
+      "content_type": "application/pdf"
+    }
+  ]
+}

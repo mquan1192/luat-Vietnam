@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220193",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220193&classid=1",
+  "fetched_at": "2026-12-16T07:44:07.878395839Z",
+  "page_sha256": "083ab87b6d4371e5c439be2fa243ef40f4b777baf2d39d1cdd0aa6c973c406bd",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "51/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy chế tổ chức, hoạt động và cơ chế phối hợp của Mạng lưới các cơ quan thông báo và hỏi đáp về hàng rào kỹ thuật trong thương mại"
+  },
+  "files": [
+    {
+      "name": "51_2026_qdttg_03112026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/51_2026_qdttg_03112026-signed.signed.pdf",
+      "path": "raw/vanban/220193/51_2026_qdttg_03112026-signed.signed.pdf",
+      "sha256": "2769d5e14414ce547fa5fd8d842dec2b4c016d314768cb2b7edadeabf9d737f1",
+      "bytes": 4520467,
+      "content_type": "application/pdf"
+    }
+  ]
+}

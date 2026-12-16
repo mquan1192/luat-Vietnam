@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218369",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218369&classid=1",
+  "fetched_at": "2026-12-16T07:41:58.664475394Z",
+  "page_sha256": "856cc9b578d766d27804c8381dffb6ca527f07a04b1d0edb66ac6a9ee81ebb29",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/06/2026",
+    "Ngày hiệu lực": "23/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "201/2026/NĐ-CР",
+    "Trích yếu": "Sửa đổi, bổ sung thuế suất thuế xuất khẩu của một số mặt hàng tại Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan"
+  },
+  "files": [
+    {
+      "name": "201-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/201-ndcp.signed.pdf",
+      "path": "raw/vanban/218369/201-ndcp.signed.pdf",
+      "sha256": "8a2997d439f7a923b617d7781d0a3148cff229c0ac9656db03c367daaa25d666",
+      "bytes": 245543,
+      "content_type": "application/pdf"
+    }
+  ]
+}

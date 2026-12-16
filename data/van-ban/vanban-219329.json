@@ -1,0 +1,33 @@
+{
+  "id": "vanban-219329",
+  "so_ky_hieu": "40/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-08-24",
+  "trich_yeu": "Về điều chỉnh chủ trương đầu tư Dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219329&classid=1",
+    "fetched_at": "2026-12-16T07:32:40.413937076Z",
+    "page_sha256": "d64f0e66551cd4387f7d8f7f84c816e783c7e182c88147b454ff065dce5bdbfe",
+    "files": [
+      {
+        "name": "nq40vedieuchinhchutruongdalc-hn-hp-trinhkychungthuc-.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq40vedieuchinhchutruongdalc-hn-hp-trinhkychungthuc-.signed.pdf",
+        "path": "raw/vanban/219329/nq40vedieuchinhchutruongdalc-hn-hp-trinhkychungthuc-.signed.pdf",
+        "sha256": "f33c7f5db69e6f1770b2eb8be3c41ca523ab44ecc0615b9f13ec3fe0bbfbadf7",
+        "bytes": 1408911,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/40-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ]
+}

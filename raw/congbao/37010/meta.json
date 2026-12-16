@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37010",
+  "url": "https://congbao.chinhphu.vn/van-ban/phap-lenh-so-01-2022-ubtvqh15-37010.htm",
+  "fetched_at": "2026-12-16T05:49:31.451860497Z",
+  "page_sha256": "122329acfb80fbb31cc65b022d5954938bec4054ccfac472c27c720b3065a133",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Pháp lệnh",
+    "Ngày ban hành": "24/03/2022",
+    "Ngày hiệu lực": "24/03/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "01/2022/UBTVQH15",
+    "Trích yếu": "pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiện bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-37008.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2022-04-19",
+  "files": [
+    {
+      "name": "2022_307 + 308_01-2022-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx04n7J_YZDODn64H8gmV35Eym5oVzqv1ywmMYxVy8DC8FOfLjWt-bLpU4T84UNbntbnAlKq2ISrGBjo0l-5APw~~&file_name=2022_307+%2b+308_01-2022-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_307 + 308_01-2022-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx04n7J_YZDODn64H8gmV3_UM70pVH7-4KpL5eb_VkIbDUCQNGkOnqecZjQzS4foSy3AAfWocqhwTEL5Y7zG1nw~~&file_name=2022_307+%2b+308_01-2022-UBTVQH15.doc",
+      "path": "raw/congbao/37010/2022_307---308_01-2022-UBTVQH15.doc",
+      "sha256": "89237cf38f9abe87fd1a485b922e2e07c56d092631502e927a883f052690ba46",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

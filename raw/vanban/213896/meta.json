@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213896",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213896&classid=1",
+  "fetched_at": "2026-12-16T07:43:26.455715011Z",
+  "page_sha256": "b4d48209e91e9cc3f2805d95c131c7bf3dddb9af17c9377d751315bdc83d82f2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "124/2025/NĐ-CP",
+    "Trích yếu": "Quy định về phân quyền, phân cấp; phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực công tác dân tộc, tín ngưỡng, tôn giáo"
+  },
+  "files": [
+    {
+      "name": "124-cp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/124-cp.signed.pdf",
+      "path": "raw/vanban/213896/124-cp.signed.pdf",
+      "sha256": "ddb6143f36b7402c327dd50a28101e5ab11c577b79afeb2a2fad4b80550800d2",
+      "bytes": 1255538,
+      "content_type": "application/pdf"
+    }
+  ]
+}

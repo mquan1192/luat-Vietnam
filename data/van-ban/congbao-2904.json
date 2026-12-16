@@ -480,5 +480,17 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "432/2026/NĐ-CP",
+      "id": "congbao-472059"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "432/2026/NĐ-CР",
+      "id": "vanban-220457"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

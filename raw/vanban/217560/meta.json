@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217560",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217560&classid=1",
+  "fetched_at": "2026-12-16T07:52:16.115373132Z",
+  "page_sha256": "a4eeeac6e3ab976944f8ecfa3ac86a26557316f97aa54195e72117f40f43d48f",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2026",
+    "Ngày hiệu lực": "16/05/2026",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "13/2026/QĐ-TTg",
+    "Trích yếu": "Quy định lộ trình áp dụng Quy chuẩn kỹ thuật quốc gia về khí thải xe mô tô, xe gắn máy tham gia giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "13-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/13-ttg.signed.pdf",
+      "path": "raw/vanban/217560/13-ttg.signed.pdf",
+      "sha256": "0b64d5b180131baaa036f96b2c228111161c262235c3e956a32175b6c77f76ad",
+      "bytes": 313726,
+      "content_type": "application/pdf"
+    }
+  ]
+}

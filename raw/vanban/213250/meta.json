@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213250",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213250&classid=1",
+  "fetched_at": "2026-12-16T07:58:43.406615957Z",
+  "page_sha256": "862704ebd259cf92719cb41a2a2d8827b039d19599757ff1dc6a74954ad86ce6",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2025",
+    "Ngày hiệu lực": "31/03/2025",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "07/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về khung giá của mức giá bán lẻ điện bình quân"
+  },
+  "files": [
+    {
+      "name": "07-qdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/07-qdttg.signed.pdf",
+      "path": "raw/vanban/213250/07-qdttg.signed.pdf",
+      "sha256": "53e7d40c49ae5cd70d654152f93b65777d103e91d9c71301da304e8727b57548",
+      "bytes": 162238,
+      "content_type": "application/pdf"
+    }
+  ]
+}

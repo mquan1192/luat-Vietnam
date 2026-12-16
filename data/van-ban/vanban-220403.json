@@ -1,0 +1,34 @@
+{
+  "id": "vanban-220403",
+  "so_ky_hieu": "52/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-13",
+  "ngay_hieu_luc": "2026-11-13",
+  "trich_yeu": "Cho thôi làm nhiệm vụ đại biểu Quốc hội khóa XVI đối với ông Hồ Sỹ Hùng",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220403&classid=1",
+    "fetched_at": "2026-12-16T07:31:20.648709491Z",
+    "page_sha256": "6f1329e5610e1b63856560835cbebbdef88457440252e552c8172d9c48ca19e6",
+    "files": [
+      {
+        "name": "nq52_0001_1794564968181.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/nq52_0001_1794564968181.signed.pdf",
+        "path": "raw/vanban/220403/nq52_0001_1794564968181.signed.pdf",
+        "sha256": "99a58d9f17a55be50ab8480a9aacd70bd6189fe1f78e700b66121b0cf0620ae1",
+        "bytes": 805086,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/52-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

@@ -9,16 +9,16 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
-| [Luật](#luat) | 574 |
+| [Luật](#luat) | 581 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2154 |
+| [Nghị quyết](#nghi-quyet) | 2191 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 5 |
-| [Nghị định](#nghi-dinh) | 3644 |
-| [Pháp lệnh](#phap-lenh) | 12 |
-| [Quyết định](#quyet-dinh) | 2 |
+| [Nghị định](#nghi-dinh) | 3679 |
+| [Pháp lệnh](#phap-lenh) | 25 |
+| [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
 | [Thông tư](#thong-tu) | 8 |
-| [Văn bản hợp nhất](#van-ban-hop-nhat) | 678 |
+| [Văn bản hợp nhất](#van-ban-hop-nhat) | 730 |
 | [Đính chính](#dinh-chinh) | 5 |
 
 ## Chỉ thị
@@ -345,6 +345,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [50/2026/QH16](luat/50-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Bộ luật Tố tụng hình sự |
+| [51/2026/QH16](luat/51-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Thể dục, thể thao, Luật Du lịch, Luật Thư viện, Luật Điện ảnh, Luật Di sản văn hóa, Luật Quảng cáo, Luật Báo chí |
+| [53/2026/QH16](luat/53-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội |
+| [56/2026/QH16](luat/56-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Nhà ở |
+| [60/2026/QH16](luat/60-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật Đấu thầu |
+| [61/2026/QH16](luat/61-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ |
+| [62/2026/QH16](luat/62-2026-qh16.md) | 21/11/2026 | 01/01/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập |
 | [16/2026/QH16](luat/16-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Hòa giải ở cơ sở |
 | [17/2026/QH16](luat/17-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Xuất bản |
 | [18/2026/QH16](luat/18-2026-qh16.md) | 24/08/2026 | 01/10/2026 | QUỐC HỘI | Luật Phát triển đô thị |
@@ -933,10 +940,21 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [404/NQ-CP](nghi-quyet/404-nq-cp-2026.md) | 23/11/2026 | 23/11/2026 | CHÍNH PHỦ | Về việc chuyển giao, sắp xếp các đơn vị sự nghiệp công lập đang tạm giao Tập đoàn Dệt may Việt Nam quản lý |
 | [402/NQ-CP](nghi-quyet/402-nq-cp-2026.md) | 21/11/2026 | 21/11/2026 | CHÍNH PHỦ | Chương trình hành động của Chính phủ thực hiện Nghị quyết số 81/2023/QH15 ngày 09 tháng 01 năm 2023 của Quốc hội về Quy hoạch tổng thể quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050 và Nghị quyết số 252/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của Nghị quyết số 81/2023/QH15 |
 | [403/NQ-CP](nghi-quyet/403-nq-cp-2026.md) | 21/11/2026 | 21/11/2026 | CHÍNH PHỦ | Ban hành Kế hoạch tổng thể quản trị xuất siêu và phòng tránh các rủi ro trong hoạt động thương mại quốc tế giai đoạn 2026–2030 |
+| [55/2026/QH16](nghi-quyet/55-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chất vấn tại Kỳ họp thứ 2, Quốc hội khóa XVI |
+| [57/2026/QH16](nghi-quyet/57-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Quảng Ngãi - Kon Tum |
+| [58/2026/QH16](nghi-quyet/58-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Mộc Châu - Sơn La - Điện Biên, địa phận tỉnh Sơn La |
+| [59/2026/QH16](nghi-quyet/59-2026-qh16.md) | 21/11/2026 | 01/01/2027 | Quốc hội | Về một số cơ chế, chính sách đặc thù phát triển du lịch Việt Nam |
+| [63/2026/QH16](nghi-quyet/63-2026-qh16.md) | 21/11/2026 | 21/11/2026 | Quốc hội | Về chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp để tháo gỡ khó khăn cho người nộp thuế |
+| [64/2026/QH16](nghi-quyet/64-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Kỳ họp thứ 2, Quốc hội khóa XVI |
+| [54/2026/QH16](nghi-quyet/54-2026-qh16.md) | 20/11/2026 | 03/12/2026 | Quốc hội | Về việc thi hành Bộ luật Hình sự số 36/2026/QH16 |
+| [52/2026/QH16](nghi-quyet/52-2026-qh16.md) | 13/11/2026 | 13/11/2026 | Quốc hội | Cho thôi làm nhiệm vụ đại biểu Quốc hội khóa XVI đối với ông Hồ Sỹ Hùng |
 | [48/2026/NQ-CP](nghi-quyet/48-2026-nq-cp.md) | 11/11/2026 | 11/11/2026 | CHÍNH PHỦ | Tiếp tục kéo dài hỗ trợ mức đóng bảo hiểm y tế đối với người dân tộc thiểu số đang sinh sống tại địa bàn các xã khu vực II, khu vực III, thôn đặc biệt khó khăn thuộc vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2016-2020 mà các xã này không còn trong danh sách của giai đoạn 2021-2025 |
 | [46/2026/NQ-CP](nghi-quyet/46-2026-nq-cp.md) | 10/11/2026 | 25/12/2026 | CHÍNH PHỦ | Về việc chia cổ tức của Tổng công ty Hàng hải Việt Nam - CTCP |
 | [47/2026/NQ-CP](nghi-quyet/47-2026-nq-cp.md) | 10/11/2026 | 10/11/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung Nghị quyết số 16/2026/NQ-CP ngày 07 tháng 4 năm 2026 của Chính phủ quy định về cơ chế, chính sách tháo gỡ khó khăn, vướng mắc đối với dự án đầu tư theo hình thức Xây dựng - Chuyển giao |
 | [358/NQ-CP](nghi-quyet/358-nq-cp-2026.md) | 09/11/2026 | 09/11/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 27-NQ/TW ngày 28 tháng 8 năm 2026 của Bộ Chính trị về phát triển các vùng và tổ chức không gian phát triển quốc gia trong giai đoạn mới |
+| [48/2026/QH16](nghi-quyet/48-2026-qh16.md) | 09/11/2026 |  | Quốc hội | Về dự toán ngân sách nhà nước năm 2027 |
+| [49/2026/QH16](nghi-quyet/49-2026-qh16.md) | 09/11/2026 |  | Quốc hội | Về phân bổ ngân sách trung ương năm 2027 |
+| [47/2026/QH16](nghi-quyet/47-2026-qh16.md) | 07/11/2026 |  | Quốc hội | Về Kế hoạch phát triển kinh tế - xã hội năm 2027 |
 | [353/NQ-CP](nghi-quyet/353-nq-cp-2026.md) | 06/11/2026 |  | CHÍNH PHỦ | Phiên họp Chính phủ thường kỳ tháng 10 năm 2026 |
 | [45/2026/NQ-CP](nghi-quyet/45-2026-nq-cp.md) | 31/10/2026 | 01/11/2026 | CHÍNH PHỦ | Ban hành quy định về thuế tiêu thụ đặc biệt đối với xăng |
 | [44/2026/NQ-CP](nghi-quyet/44-2026-nq-cp.md) | 30/10/2026 | 30/10/2026 | CHÍNH PHỦ | Về giải pháp tháo gỡ khó khăn trong triển khai hợp đồng lao động điện tử theo quy định tại Nghị định số 337/2025/NĐ-CP ngày 24 tháng 12 năm 2025 của Chính phủ |
@@ -957,6 +975,17 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [66.25/2026/NQ-CP](nghi-quyet/66-25-2026-nq-cp.md) | 04/09/2026 | 15/09/2026 | CHÍNH PHỦ | Về xử lý khó khăn, vướng mắc liên quan đến chức năng, nhiệm vụ, quyền hạn quản lý nhà nước về khu công nghiệp, địa chất, khoáng sản |
 | [258/NQ-CP](nghi-quyet/258-nq-cp-2026.md) | 31/08/2026 |  | CHÍNH PHỦ | Về nhiệm vụ, giải pháp chủ yếu đẩy mạnh công tác cải cách thủ tục hành chính, góp phần thúc đẩy tăng trưởng hai con số giai đoạn 2026 - 2030 |
 | [39/2026/NQ-CP](nghi-quyet/39-2026-nq-cp.md) | 25/08/2026 | 25/08/2026 | CHÍNH PHỦ | Về cơ chế chuyển tiếp sử dụng nhãn, bao bì hàng hóa đã in tên cũ khi doanh nghiệp thay đổi tên nhưng không thay đổi pháp nhân và chủ thể chịu trách nhiệm về hàng hóa |
+| [34/2026/QH16](nghi-quyet/34-2026-qh16.md) | 24/08/2026 | 01/01/2027 | Quốc hội | Về công tác phòng, chống tội phạm và vi phạm pháp luật, công tác của Viện kiểm sát nhân dân, của Tòa án nhân dân và công tác thi hành án |
+| [35/2026/QH16](nghi-quyet/35-2026-qh16.md) | 24/08/2026 | 20/09/2026 | Quốc hội | Về việc di chuyển 02 di tích lịch sử - văn hóa trong phạm vi thực hiện Dự án đầu tư xây dựng tuyến đường kết nối Cảng hàng không quốc tế Gia Bình với Thủ đô Hà Nội theo quy định tại Điều 2 của Nghị quyết số 256/2025/QH15 của Quốc hội |
+| [36/2026/QH16](nghi-quyet/36-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Về việc thành lập thành phố Quảng Ninh |
+| [37/2026/QH16](nghi-quyet/37-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Về cơ chế, chính sách đặc thù để xử lý vi phạm pháp luật liên quan đến kinh tế nhà nước, kinh tế tư nhân và ứng dụng khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số |
+| [38/2026/QH16](nghi-quyet/38-2026-qh16.md) | 24/08/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 5 - Vùng Thủ đô Hà Nội |
+| [39/2026/QH16](nghi-quyet/39-2026-qh16.md) | 24/08/2026 | 20/09/2026 | Quốc hội | Về việc thành lập thành phố Bắc Ninh |
+| [40/2026/QH16](nghi-quyet/40-2026-qh16.md) | 24/08/2026 |  | Quốc hội | Về điều chỉnh chủ trương đầu tư Dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng |
+| [41/2026/QH16](nghi-quyet/41-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Quy định cơ chế, chính sách đặc thù tháo gỡ khó khăn, vướng mắc trong việc thực hiện các dự án, công trình phục vụ Hội nghị cấp cao AРЕС 2027 tại đặc khu Phú Quốc, tỉnh An Giang |
+| [43/2026/QH16](nghi-quyet/43-2026-qh16.md) | 24/08/2026 | 24/08/2026 | Quốc hội | Về giảm thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp đối với cá nhân và doanh nghiệp |
+| [44/2026/QH16](nghi-quyet/44-2026-qh16.md) | 24/08/2026 | 24/08/2026 | Quốc hội | Về việc tách Dự án điện hạt nhân Ninh Thuận thành các dự án độc lập |
+| [46/2026/QH16](nghi-quyet/46-2026-qh16.md) | 24/08/2026 | 24/08/2026 | Quốc hội | Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phát triển văn hóa - xã hội, nông thôn, dân tộc và miền núi giai đoạn 2026 - 2035 |
 | [38/2026/NQ-CP](nghi-quyet/38-2026-nq-cp.md) | 20/08/2026 | 20/08/2026 | CHÍNH PHỦ | Quy định chế độ, mức đài thọ của Chính phủ Việt Nam cho đại biểu tham dự các hội nghị trong Năm APEC 2027 |
 | [229/NQ-CP](nghi-quyet/229-nq-cp-2026.md) | 13/08/2026 | 13/08/2026 | CHÍNH PHỦ | Về việc ban hành Kế hoạch của Chính phủ thực hiện Nghị quyết số 21-NQ/TW ngày 28 tháng 7 năm 2026 của Ban Chấp hành Trung ương Đảng khóa XIV về quan điểm, định hướng sửa đổi Luật Đất đai và các luật có liên quan và Kế hoạch số 07-KH/TW ngày 28 tháng 7 năm 2026 của Bộ Chính trị thực hiện Nghị quyết số 21-NQ/TW |
 | [401/NQ-UBTVQH16](nghi-quyet/401-nq-ubtvqh16-2026.md) | 12/08/2026 | 10/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân thành phố Hải Phòng khóa XVII, nhiệm kỳ 2026-2031 |
@@ -993,6 +1022,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [166/NQ-CP](nghi-quyet/166-nq-cp-2026.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Kết luận số 26-KL/TW ngày 24 tháng 4 năm 2026 của Bộ Chính trị về phòng, chống sụt lún, sạt lở, ngập úng, hạn hán, xâm nhập mặn vùng đồng bằng sông Cửu Long giai đoạn 2026 - 2035 |
 | [167/NQ-CP](nghi-quyet/167-nq-cp-2026.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | Về áp dụng chính sách tinh giản biên chế đối với người làm việc tại Ban Chỉ huy quân sự xã, phường, đặc khu nghỉ việc do tổ chức lại Ban Chỉ huy quân sự xã, phường, đặc khu theo Nghị quyết số 66.12/2026/NQ-CP ngày 26 tháng 01 năm 2026 của Chính phủ |
 | [33/2026/NQ-CP](nghi-quyet/33-2026-nq-cp.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | Về việc xử lý vướng mắc về thời hạn lập hồ sơ giảm thuế đối với hàng hóa nhập khẩu đang chịu sự kiểm tra giám sát hải quan bị thiệt hại do hỏa hoạn |
+| [66.21/2026/NQ-CP](nghi-quyet/66-21-2026-nq-cp.md) | 26/06/2026 | 31/08/2026 | Chính phủ | Về việc ban hành cơ chế, chính sách đặc thù để tháo gỡ khó khăn, vướng mắc trong triển khai đấu giá tài sản trực tuyến theo quy định của Luật Đấu giá tài sản |
 | [32/2026/NQ-CP](nghi-quyet/32-2026-nq-cp.md) | 25/06/2026 | 25/06/2026 | CHÍNH PHỦ | Ban hành cơ chế, chính sách bảo đảm đưa Bệnh viện Bạch Mai cơ sở Ninh Bình và Bệnh viện Hữu nghị Việt Đức cơ sở Ninh Bình vào vận hành |
 | [31/2026/NQ-CP](nghi-quyet/31-2026-nq-cp.md) | 24/06/2026 | 24/06/2026 | CHÍNH PHỦ | Về các cơ chế, chính sách đặc thù nhằm đẩy nhanh tiến độ xử lý, khai thác nhà, đất dôi dư sau khi sắp xếp, tinh gọn tổ chức bộ máy của hệ thống chính trị, sắp xếp đơn vị hành chính |
 | [161/NQ-CP](nghi-quyet/161-nq-cp-2026.md) | 22/06/2026 | 22/06/2026 | CHÍNH PHỦ | Về việc bãi bỏ các quy định có liên quan đến việc dành tối thiểu 10% số thu ngân sách từ đất đai để thực hiện công tác đo đạc, đăng ký đất đai, cấp Giấy chứng nhận, xây dựng cơ sở dữ liệu đất đai và đăng ký biến động, chỉnh lý hồ sơ địa chính |
@@ -1024,6 +1054,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [23/2026/NQ-CP](nghi-quyet/23-2026-nq-cp.md) | 29/04/2026 | 29/04/2026 | CHÍNH PHỦ | Về cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính và cắt giảm điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Giáo dục và Đào tạo |
 | [24/2026/NQ-CP](nghi-quyet/24-2026-nq-cp.md) | 29/04/2026 | 29/04/2026 | CHÍNH PHỦ | Cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh lĩnh vực quốc phòng, nội vụ, tài chính, xây dựng, ngoại giao, tư pháp, ngân hàng |
 | [113/NQ-CP](nghi-quyet/113-nq-cp-2026.md) | 25/04/2026 | 25/04/2026 | CHÍNH PHỦ | Về thanh toán các chi phí khám bệnh, chữa bệnh bảo hiểm y tế vượt dự toán, vượt tổng mức thanh toán giai đoạn năm 2018 - 2022 |
+| [28/2026/QH16](nghi-quyet/28-2026-qh16.md) | 24/04/2026 | 01/07/2026 | Quốc hội | Về phát triển văn hóa Việt Nam |
+| [29/2026/QH16](nghi-quyet/29-2026-qh16.md) | 24/04/2026 | 01/05/2026 | Quốc hội | Cơ chế, chính sách đặc thù để xử lý vi phạm pháp luật về đất đai của tổ chức, cá nhân xảy ra trước khi Luật Đất đai năm 2024 có hiệu lực và tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài |
+| [30/2026/QH16](nghi-quyet/30-2026-qh16.md) | 24/04/2026 | 30/04/2026 | Quốc hội | Về việc thành lập thành phố Đồng Nai |
+| [31/2026/QH16](nghi-quyet/31-2026-qh16.md) | 24/04/2026 |  | Quốc hội | Kỳ họp thứ Nhất, Quốc hội khóa XVI |
 | [02/2026/NQ-HĐTP](nghi-quyet/02-2026-nq-hdtp.md) | 17/04/2026 | 01/06/2026 | HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO | Hướng dẫn áp dụng một số quy định của Luật Phục hồi, phá sản |
 | [109/NQ-CP](nghi-quyet/109-nq-cp-2026.md) | 16/04/2026 | 16/04/2026 | CHÍNH PHỦ | Cập nhật, bổ sung Chương trình hành động của Chính phủ thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng và Kết luận số 18-KL/TW của Trung ương về Kế hoạch phát triển kinh tế - xã hội, tài chính quốc gia và vay, trả nợ công, đầu tư công trung hạn 5 năm 2026 - 2030 gắn với thực hiện mục tiêu phấn đấu tăng trưởng “2 con số" |
 | [105/NQ-CP](nghi-quyet/105-nq-cp-2026.md) | 08/04/2026 |  | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Kết luận số 210-KL/TW ngày 12 tháng 11 năm 2025 của Ban Chấp hành Trung ương Đảng khóa XIII về tiếp tục xây dựng, hoàn thiện tổ chức bộ máy của hệ thống chính trị trong thời gian tới |
@@ -1068,6 +1102,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [66.11/2026/NQ-CP](nghi-quyet/66-11-2026-nq-cp.md) | 06/01/2026 | 06/01/2026 | CHÍNH PHỦ | Quy định xử lý khó khăn, vướng mắc về đấu giá quyền sử dụng đất trong trường hợp giao đất ở theo quy định của Luật Đất đai |
 | [66.10/2025/NQ-CP](nghi-quyet/66-10-2025-nq-cp.md) | 15/12/2025 | 15/12/2025 | CHÍNH PHỦ | về sử dụng chung công trình hạ tầng kỹ thuật, cơ sở hạ tầng viễn thông của cơ quan, tổ chức, doanh nghiệp để thực hiện nhiệm vụ quốc phòng, bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội. |
 | [408/NQ-CP](nghi-quyet/408-nq-cp-2025.md) | 13/12/2025 | 13/12/2025 | CHÍNH PHỦ | ban hành Kế hoạch thực hiện công tác bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026 - 2031. |
+| [255/2025/QH15](nghi-quyet/255-2025-qh15.md) | 11/12/2025 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Vinh - Thanh Thủy |
+| [256/2025/QH15](nghi-quyet/256-2025-qh15.md) | 11/12/2025 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng Cảng hàng không quốc tế Gia Bình |
+| [262/2025/QH15](nghi-quyet/262-2025-qh15.md) | 11/12/2025 |  | Quốc hội | Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia về chăm sóc sức khỏe, dân số và phát triển giai đoạn 2026 - 2035 |
+| [263/2025/QH15](nghi-quyet/263-2025-qh15.md) | 11/12/2025 |  | Quốc hội | Về tiếp tục thực hiện các nghị quyết của Quốc hội khóa XIV và khóa XV về giám sát chuyên đề và chất vấn |
+| [265/2025/QH15](nghi-quyet/265-2025-qh15.md) | 11/12/2025 |  | Quốc hội | Kỳ họp thứ 10, Quốc hội khóa XV |
+| [248/2025/QH15](nghi-quyet/248-2025-qh15.md) | 10/12/2025 | 01/01/2026 | Quốc hội | Về một số cơ chế, chính sách đặc thù, vượt trội để thực hiện đột phá phát triển giáo dục và đào tạo |
+| [252/2025/QH15](nghi-quyet/252-2025-qh15.md) | 10/12/2025 |  | Quốc hội | Sửa đổi, bổ sung một số điều của Nghị quyết số 81/2023/QH15 ngày 09 tháng 01 năm 2023 của Quốc hội về Quy hoạch tổng thể quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050 |
 | [403/NQ-CP](nghi-quyet/403-nq-cp-2025.md) | 10/12/2025 | 10/12/2025 | CHÍNH PHỦ | về việc giao chỉ tiêu phát triển đối tượng tham gia bảo hiểm xã hội đến năm 2030. |
 | [405/NQ-CP](nghi-quyet/405-nq-cp-2025.md) | 10/12/2025 | 10/12/2025 | CHÍNH PHỦ | về kéo dài thời gian giải quyết chính sách, chế độ với người làm việc ngoài chỉ tiêu biên chế tại các Hội do Đảng và Nhà nước giao nhiệm vụ ở cấp tỉnh, cấp huyện trước ngày 01 tháng 7 năm 2025 tại Nghị quyết số 07/2025/NQ-CP ngày 17 tháng 9 năm 2025 của Chính phủ về chính sách, chế độ đối với đối tượng chịu sự tác động do thực hiện sắp xếp tổ chức bộ máy, đơn vị hành chính các cấp theo Kết luận số 183-KL/TW ngày 01 tháng 8 năm 2025 của Bộ Chính trị, Ban Bí thư. |
 | [406/NQ-CP](nghi-quyet/406-nq-cp-2025.md) | 10/12/2025 | 10/12/2025 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 11 năm 2025. |
@@ -1094,8 +1135,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [1908/NQ-UBTVQH15](nghi-quyet/1908-nq-ubtvqh15.md) | 21/11/2025 | 18/11/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Hà Tĩnh khóa XVIII, nhiệm kỳ 2021 - 2026. |
 | [1894/NQ-UBTVQH15](nghi-quyet/1894-nq-ubtvqh15-2025.md) | 17/11/2025 | 17/11/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả miễn nhiệm Chủ tịch Hội đồng nhân dân thành phố Hà Nội, nhiệm kỳ 2021 - 2026. |
 | [66.7/2025/NQ-CP](nghi-quyet/66-7-2025-nq-cp.md) | 15/11/2025 | 01/01/2026 | CHÍNH PHỦ | quy định cắt giảm, đơn giản hóa thủ tục hành chính dựa trên dữ liệu. |
+| [246/2025/QH15](nghi-quyet/246-2025-qh15.md) | 14/11/2025 |  | Quốc hội | Về phân bổ ngân sách trung ương năm 2026 |
 | [246/2025/UBTVQH15](nghi-quyet/246-2025-ubtvqh15.md) | 14/11/2025 | 01/01/1900 | QUỐC HỘI | về phân bổ ngân sách trung ương năm 2026. |
 | [244/2025/QH15](nghi-quyet/244-2025-qh15.md) | 13/11/2025 | 13/11/2025 | QUỐC HỘI | về Kế hoạch phát triển kinh tế - xã hội năm 2026. |
+| [245/2025/QH15](nghi-quyet/245-2025-qh15.md) | 13/11/2025 |  | Quốc hội | Về dự toán ngân sách nhà nước năm 2026 |
 | [245/2025/UBTVQH15](nghi-quyet/245-2025-ubtvqh15.md) | 13/11/2025 | 01/01/1900 | QUỐC HỘI | về dự toán ngân sách nhà nước năm 2026. |
 | [366/NQ-CP](nghi-quyet/366-nq-cp-2025.md) | 12/11/2025 | 12/11/2025 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 10 năm 2025. |
 | [1891/NQ-UBTVQH15](nghi-quyet/1891-nq-ubtvqh15-2025.md) | 10/11/2025 | 10/11/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | dự kiến số lượng, cơ cấu, thành phần đại biểu Quốc hội khóa XVI. |
@@ -1141,6 +1184,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [99/2025/UBTVQH15](nghi-quyet/99-2025-ubtvqh15.md) | 25/09/2025 | 01/10/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | ban hành Quy chế tổ chức và hoạt động của Đoàn Hội thẩm. |
 | [66.4/2025/NQ-CP](nghi-quyet/66-4-2025-nq-cp.md) | 21/09/2025 | 21/09/2025 | CHÍNH PHỦ | về việc ban hành các cơ chế, chính sách đặc thù nhằm tháo gỡ khó khăn trong triển khai Luật Địa chất và khoáng sản năm 2024. |
 | [282/NQ-CP](nghi-quyet/282-nq-cp-2025.md) | 15/09/2025 | 15/09/2025 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 72-NQ/TW ngày 09 tháng 9 năm 2025 của Bộ Chính trị về một số giải pháp đột phá, tăng cường bảo vệ, chăm sóc và nâng cao sức khỏe Nhân dân. |
+| [66.3/2025/NQ-CP](nghi-quyet/66-3-2025-nq-cp.md) | 15/09/2025 | 15/09/2025 | Chính phủ | Tháo gỡ, xử lý vướng mắc để triển khai các dự án trong thời gian Quy hoạch sử dụng đất quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050 chưa được phê duyệt điều chỉnh |
 | [663/2025/NQ-CP](nghi-quyet/663-2025-nq-cp.md) | 15/09/2025 | 15/09/2025 | CHÍNH PHỦ | tháo gỡ, xử lý vướng mắc để triển khai các dự án trong thời gian Quy hoạch sử dụng đất quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050 chưa được phê duyệt điều chỉnh. |
 | [05/2025/NQ-CP](nghi-quyet/05-2025-nq-cp.md) | 09/09/2025 | 09/09/2025 | CHÍNH PHỦ | về việc triển khai thí điểm thị trường tài sản mã hóa tại Việt Nam. |
 | [273/NQ-CP](nghi-quyet/273-nq-cp-2025.md) | 09/09/2025 | 09/09/2025 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 8 năm 2025. |
@@ -3099,8 +3143,22 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [440/2026/NĐ-CP](nghi-dinh/440-2026-nd-cp.md) | 13/12/2026 | 01/02/2027 | Chính phủ | Quy định chi tiết một số điều của Luật Hợp tác xã |
+| [439/2026/NĐ-CP](nghi-dinh/439-2026-nd-cp.md) | 11/12/2026 | 01/02/2027 | Chính phủ | Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu |
+| [437/2026/NĐ-CP](nghi-dinh/437-2026-nd-cp.md) | 08/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CР ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan |
+| [438/2026/NĐ-CP](nghi-dinh/438-2026-nd-cp.md) | 08/12/2026 | 01/02/2027 | Chính phủ | Quy định Cơ sở dữ liệu về di cư |
+| [435/2026/NĐ-CP](nghi-dinh/435-2026-nd-cp.md) | 05/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác |
+| [436/2026/NĐ-CР](nghi-dinh/436-2026-nd-c.md) | 05/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt |
+| [434/2026/NĐ-CР](nghi-dinh/434-2026-nd-c.md) | 04/12/2026 | 04/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng |
+| [433/2026/NĐ-CP](nghi-dinh/433-2026-nd-cp.md) | 03/12/2026 | 03/12/2026 | Chính phủ | Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch |
+| [432/2026/NĐ-CP](nghi-dinh/432-2026-nd-cp.md) | 01/12/2026 | 01/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài |
+| [432/2026/NĐ-CР](nghi-dinh/432-2026-nd-c.md) | 01/12/2026 | 01/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài |
+| [427/2026/NĐ-CP](nghi-dinh/427-2026-nd-cp.md) | 30/11/2026 | 01/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CР ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền |
 | [428/2026/NĐ-CP](nghi-dinh/428-2026-nd-cp.md) | 30/11/2026 | 15/01/2027 | CHÍNH PHỦ | Về kinh doanh casino |
 | [429/2026/NĐ-CP](nghi-dinh/429-2026-nd-cp.md) | 30/11/2026 | 10/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng, được sửa đổi, bổ sung bởi Nghị định số 109/2025/NĐ-CP, Nghị định số 193/2025/NĐ-CP, Nghị định số 35/2026/NĐ-CP và Nghị định số 354/2026/NĐ-CP |
+| [430/2026/NĐ-CP](nghi-dinh/430-2026-nd-cp.md) | 30/11/2026 | 20/01/2027 | CHÍNH PHỦ | Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội |
+| [430/2026/NĐ-CР](nghi-dinh/430-2026-nd-c.md) | 30/11/2026 | 20/01/2027 | Chính phủ | Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội |
+| [431/2026/NĐ-CP](nghi-dinh/431-2026-nd-cp.md) | 30/11/2026 | 15/01/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 49/2024/NĐ-CР ngày 10 tháng 5 năm 2024 của Chính phủ quy định về hoạt động thông tin cơ sở |
 | [424/2026/NĐ-CP](nghi-dinh/424-2026-nd-cp.md) | 27/11/2026 | 01/02/2027 | CHÍNH PHỦ | Quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp |
 | [425/2026/NĐ-CP](nghi-dinh/425-2026-nd-cp.md) | 27/11/2026 | 15/01/2027 | CHÍNH PHỦ | Quy định cơ chế hoạt động, cơ chế quản lý tài chính đặc thù đối với Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam |
 | [426/2026/NĐ-CP](nghi-dinh/426-2026-nd-cp.md) | 27/11/2026 | 27/11/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 49/2019/NĐ-CP ngày 06 tháng 6 năm 2019 của Chính phủ quy định chi tiết và biện pháp thi hành một số điều của Luật Công an nhân dân được sửa đổi, bổ sung bởi Nghị định số 57/2023/NĐ-CP ngày 11 tháng 8 năm 2023 và Nghị định số 184/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ |
@@ -3146,7 +3204,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [383/2026/NĐ-CP](nghi-dinh/383-2026-nd-cp.md) | 08/10/2026 | 01/11/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 09/2026/NĐ-CP ngày 10 tháng 01 năm 2026 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tư pháp |
 | [382/2026/NĐ-CP](nghi-dinh/382-2026-nd-cp.md) | 06/10/2026 | 06/10/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 94/2025/NĐ-СР ngày 29 tháng 4 năm 2025 của Chính phủ quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng |
 | [379/2026/NĐ-CP](nghi-dinh/379-2026-nd-cp.md) | 02/10/2026 | 16/11/2026 | CHÍNH PHỦ | Quy định tiêu chuẩn, định mức sử dụng xe ô tô |
+| [379/2026/NĐ-CР](nghi-dinh/379-2026-nd-c.md) | 02/10/2026 | 16/11/2026 | Chính phủ | Quy định tiêu chuẩn, định mức sử dụng xe ô tô |
+| [381/2026/NĐ-CP](nghi-dinh/381-2026-nd-cp.md) | 02/10/2026 | 02/10/2026 | Chính phủ | Quy định phụ cấp công vụ đối với cán bộ, công chức làm việc trong các cơ quan của Đảng, Nhà nước, Mặt trận Tổ quốc Việt Nam, tổ chức chính trị xã hội trực thuộc Mặt trận Tổ quốc Việt Nam ở xã, phường, đặc khu |
 | [376/2026/NĐ-CP](nghi-dinh/376-2026-nd-cp.md) | 01/10/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính |
+| [376/2026/NĐ-СР](nghi-dinh/376-2026-nd.md) | 01/10/2026 | 01/10/2026 | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính |
 | [377/2026/NĐ-CP](nghi-dinh/377-2026-nd-cp.md) | 01/10/2026 | 01/10/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều của Luật Đầu tư theo phương thức đối tác công tư |
 | [378/2026/NĐ-CP](nghi-dinh/378-2026-nd-cp.md) | 01/10/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Luật Phát triển đô thị |
 | [373/2026/NĐ-CP](nghi-dinh/373-2026-nd-cp.md) | 30/09/2026 | 30/09/2026 | CHÍNH PHỦ | Về chuyển đơn vị sự nghiệp công lập thành doanh nghiệp |
@@ -3159,13 +3220,16 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [371/2026/NĐ-CP](nghi-dinh/371-2026-nd-cp.md) | 25/09/2026 | 15/11/2026 | CHÍNH PHỦ | Quy định chi tiết việc tuyển dụng, quản lý người lao động Việt Nam làm việc cho các tổ chức, cá nhân nước ngoài tại Việt Nam |
 | [366/2026/NĐ-CP](nghi-dinh/366-2026-nd-cp.md) | 24/09/2026 | 24/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 104/2018/NĐ-CP ngày 08 tháng 8 năm 2018 của Chính phủ quy định chi tiết một số điều của Luật sửa đổi, bổ sung một số điều của Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài và Nghị định số 08/2019/NĐ-CP ngày 23 tháng 01 năm 2019 của Chính phủ quy định một số chế độ đối với thành viên cơ quan Việt Nam ở nước ngoài được sửa đổi, bổ sung bởi Nghị định số 51/2024/NĐ-CP ngày 15 tháng 5 năm 2024 |
 | [365/2026/NĐ-CP](nghi-dinh/365-2026-nd-cp.md) | 23/09/2026 | 01/10/2026 | CHÍNH PHỦ | Về kinh doanh xuất, nhập khẩu gạo |
+| [365/2026/NĐ-СР](nghi-dinh/365-2026-nd.md) | 23/09/2026 | 01/10/2026 | Chính phủ | Về kinh doanh xuất, nhập khẩu gạo |
 | [364/2026/NĐ-CP](nghi-dinh/364-2026-nd-cp.md) | 21/09/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Nghị quyết số 24/2026/QH16 ngày 24 tháng 4 năm 2026 của Quốc hội về việc thí điểm thực hiện chế định luật sư công |
+| [364/2026/NĐ-CР](nghi-dinh/364-2026-nd-c.md) | 21/09/2026 | 01/10/2026 | Chính phủ | Quy định chi tiết một số điều và biện pháp thi hành Nghị quyết số 24/2026/QH16 ngày 24 tháng 4 năm 2026 của Quốc hội về việc thí điểm thực hiện chế định luật sư công |
 | [363/2026/NĐ-CP](nghi-dinh/363-2026-nd-cp.md) | 19/09/2026 | 11/11/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực dữ liệu |
 | [362/2026/NĐ-CP](nghi-dinh/362-2026-nd-cp.md) | 18/09/2026 | 02/11/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 95/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực thống kê được sửa đổi, bổ sung bởi Nghị định số 100/2021/NĐ-CP ngày 15 tháng 11 năm 2021 của Chính phủ |
 | [359/2026/NĐ-CP](nghi-dinh/359-2026-nd-cp.md) | 17/09/2026 | 06/11/2026 | CHÍNH PHỦ | Về thành lập, tổ chức, hoạt động và cơ chế tài chính của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam |
 | [360/2026/NĐ-CP](nghi-dinh/360-2026-nd-cp.md) | 17/09/2026 | 17/09/2026 | CHÍNH PHỦ | Quy định về điều kiện đầu tư và hoạt động của cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục thường xuyên và cơ sở giáo dục khác thuộc hệ thống giáo dục quốc dân |
 | [361/2026/NĐ-CP](nghi-dinh/361-2026-nd-cp.md) | 17/09/2026 | 17/09/2026 | CHÍNH PHỦ | Quy định về điều kiện đầu tư và hoạt động trong giáo dục nghề nghiệp, giáo dục đại học và kiểm định chất lượng giáo dục |
 | [357/2026/NĐ-CP](nghi-dinh/357-2026-nd-cp.md) | 15/09/2026 | 01/11/2026 | CHÍNH PHỦ | Về quản lý, sử dụng nguồn thu từ cơ cấu lại vốn nhà nước tại doanh nghiệp, chuyển đơn vị sự nghiệp công lập thành công ty cổ phần |
+| [357/2026/NĐ-CР](nghi-dinh/357-2026-nd-c.md) | 15/09/2026 | 01/11/2026 | Chính phủ | Về quản lý, sử dụng nguồn thu từ cơ cấu lại vốn nhà nước tại doanh nghiệp, chuyển đơn vị sự nghiệp công lập thành công ty cổ phần |
 | [358/2026/NĐ-CP](nghi-dinh/358-2026-nd-cp.md) | 15/09/2026 | 30/10/2026 | CHÍNH PHỦ | Về cơ chế hoạt động và quản lý tài chính của Công ty trách nhiệm hữu hạn một thành viên Mua bán nợ Việt Nam |
 | [356/2026/NĐ-CP](nghi-dinh/356-2026-nd-cp.md) | 14/09/2026 | 01/12/2026 | CHÍNH PHỦ | Bãi bỏ một số nghị định của Chính phủ |
 | [351/2026/NĐ-CP](nghi-dinh/351-2026-nd-cp.md) | 11/09/2026 | 15/09/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương |
@@ -3205,6 +3269,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [321/2026/NĐ-CP](nghi-dinh/321-2026-nd-cp.md) | 15/08/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định mức hưởng trợ cấp, phụ cấp và các chế độ ưu đãi người có công với cách mạng |
 | [319/2026/NĐ-CP](nghi-dinh/319-2026-nd-cp.md) | 13/08/2026 | 01/07/2027 | CHÍNH PHỦ | Quy định về thiết bị giám sát hành trình, thiết bị ghi nhận hình ảnh người lái xe, thiết bị ghi nhận hình ảnh khoang chở khách trên phương tiện giao thông đường bộ |
 | [320/2026/NĐ-CP](nghi-dinh/320-2026-nd-cp.md) | 13/08/2026 | 28/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 69/2024/NĐ-CP ngày 25 tháng 6 năm 2024 của Chính phủ quy định về định danh và xác thực điện tử |
+| [320/2026/NĐ-CР](nghi-dinh/320-2026-nd-c.md) | 13/08/2026 | 28/09/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 69/2024/NĐ-CР ngày 25 tháng 6 năm 2024 của Chính phủ quy định về định danh và xác thực điện tử |
 | [318/2026/NĐ-CP](nghi-dinh/318-2026-nd-cp.md) | 12/08/2026 | 12/08/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Phục hồi, phá sản về các trường hợp không áp dụng đối với hợp đồng phái sinh có điều khoản về thanh toán ròng |
 | [316/2026/NĐ-CP](nghi-dinh/316-2026-nd-cp.md) | 11/08/2026 | 01/10/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 135/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ về chế độ tài chính đối với tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và giám sát tài chính, đánh giá hiệu quả đầu tư vốn nhà nước tại tổ chức tín dụng do Nhà nước nắm giữ 100% vốn điều lệ và tổ chức tín dụng có vốn nhà nước |
 | [317/2026/NĐ-CP](nghi-dinh/317-2026-nd-cp.md) | 11/08/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định về tổ chức, quản lý và sử dụng Quỹ Học bổng Quốc gia |
@@ -3217,6 +3282,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [309/2026/NĐ-CP](nghi-dinh/309-2026-nd-cp.md) | 05/08/2026 | 05/08/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 118/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại Bộ phận Một cửa và Cổng Dịch vụ công quốc gia, được sửa đổi, bổ sung bởi Nghị định số 367/2025/NĐ-СР |
 | [310/2026/NĐ-CP](nghi-dinh/310-2026-nd-cp.md) | 05/08/2026 | 05/08/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 45/2020/NĐ-CP ngày 08 tháng 4 năm 2020 của Chính phủ về thực hiện thủ tục hành chính trên môi trường điện tử, được sửa đổi, bổ sung bởi Nghị định số 68/2024/NĐ-CP, Nghị định số 69/2024/NĐ-CP và Nghị định số 118/2025/NĐ-CP |
 | [307/2026/NĐ-CP](nghi-dinh/307-2026-nd-cp.md) | 04/08/2026 | 20/09/2026 | CHÍNH PHỦ | Quy định về lựa chọn, công nhận, chính sách đối với người có uy tín trong vùng đồng bào dân tộc thiểu số và chính sách thăm hỏi, chúc mừng, tặng quà, động viên, gặp mặt, biểu dương, tôn vinh đối với một số tổ chức, cá nhân người dân tộc thiểu số |
+| [307/2026/NĐ-СР](nghi-dinh/307-2026-nd.md) | 04/08/2026 | 20/09/2026 | Chính phủ | Quy định về lựa chọn, công nhận, chính sách đối với người có uy tín trong vùng đồng bào dân tộc thiểu số và chính sách thăm hỏi, chúc mừng, tặng quà, động viên, gặp mặt, biểu dương, tôn vinh đối với một số tổ chức, cá nhân người dân tộc thiểu số |
 | [304/2026/NĐ-CP](nghi-dinh/304-2026-nd-cp.md) | 03/08/2026 | 01/10/2026 | CHÍNH PHỦ | Huy động tiềm lực khoa học và công nghệ, kỹ thuật phục vụ hoạt động của Công an nhân dân |
 | [305/2026/NĐ-CP](nghi-dinh/305-2026-nd-cp.md) | 03/08/2026 | 17/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 28/2019/NĐ-CP ngày 20 tháng 3 năm 2019 của Chính phủ quy định về tố cáo và giải quyết tố cáo trong Quân đội nhân dân |
 | [306/2026/NĐ-CP](nghi-dinh/306-2026-nd-cp.md) | 03/08/2026 | 03/08/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao |
@@ -3235,6 +3301,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [288/2026/NĐ-CP](nghi-dinh/288-2026-nd-cp.md) | 21/07/2026 | 21/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 122/2021/NĐ-CP ngày 28 tháng 12 năm 2021 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư |
 | [289/2026/NĐ-CP](nghi-dinh/289-2026-nd-cp.md) | 21/07/2026 | 01/10/2026 | CHÍNH PHỦ | Về quản lý, bảo đảm an ninh, trật tự tại cửa khẩu cảng do Bộ Công an quản lý |
 | [290/2026/NĐ-CP](nghi-dinh/290-2026-nd-cp.md) | 21/07/2026 | 15/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 06/2013/NĐ-CP ngày 09 tháng 01 năm 2013 của Chính phủ quy định về bảo vệ cơ quan, doanh nghiệp |
+| [290/2026/NĐ-CР](nghi-dinh/290-2026-nd-c.md) | 21/07/2026 | 15/09/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 06/2013/NĐ-CP ngày 09 tháng 01 năm 2013 của Chính phủ quy định về bảo vệ cơ quan, doanh nghiệp |
 | [291/2026/NĐ-CP](nghi-dinh/291-2026-nd-cp.md) | 21/07/2026 | 21/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 125/2020/NĐ-СР ngày 19 tháng 10 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính về thuế, hóa đơn được sửa đổi, bổ sung bởi Nghị định số 102/2021/NĐ-CP ngày 16 tháng 11 năm 2021 của Chính phủ và Nghị định số 310/2025/NĐ-CP ngày 02 tháng 12 năm 2025 của Chính phủ |
 | [285/2026/NĐ-CP](nghi-dinh/285-2026-nd-cp.md) | 17/07/2026 | 01/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2019/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực thể thao được sửa đổi, bổ sung bởi Nghị định số 129/2021/NĐ-CP |
 | [286/2026/NĐ-CP](nghi-dinh/286-2026-nd-cp.md) | 17/07/2026 | 15/09/2026 | CHÍNH PHỦ | Quy định cơ chế phối hợp giữa các bộ, cơ quan ngang bộ, Ủy ban nhân dân tỉnh, thành phố trong công tác quản lý nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam |
@@ -3243,6 +3310,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [283/2026/NĐ-CP](nghi-dinh/283-2026-nd-cp.md) | 15/07/2026 | 10/09/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
 | [282/2026/NĐ-CP](nghi-dinh/282-2026-nd-cp.md) | 14/07/2026 | 14/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và hướng dẫn thi hành Nghị quyết số 28/2026/QH16 ngày 24 tháng 4 năm 2026 của Quốc hội về phát triển văn hóa Việt Nam |
 | [280/2026/NĐ-CP](nghi-dinh/280-2026-nd-cp.md) | 13/07/2026 | 13/07/2026 | CHÍNH PHỦ | Quy định về tổ chức, hoạt động và quản lý, đầu tư vốn nhà nước, giám sát, đánh giá hiệu quả đầu tư vốn tại Bảo hiểm tiền gửi Việt Nam |
+| [280/2026/NĐ-CР](nghi-dinh/280-2026-nd-c.md) | 13/07/2026 | 13/07/2026 | Chính phủ | Quy định về tổ chức, hoạt động và quản lý, đầu tư vốn nhà nước, giám sát, đánh giá hiệu quả đầu tư vốn tại Bảo hiểm tiền gửi Việt Nam |
 | [281/2026/NĐ-CP](nghi-dinh/281-2026-nd-cp.md) | 13/07/2026 | 31/08/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 123/2024/NĐ-CP ngày 04 tháng 10 năm 2024 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực đất đai |
 | [279/2026/NĐ-CP](nghi-dinh/279-2026-nd-cp.md) | 12/07/2026 | 12/07/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo |
 | [277/2026/NĐ-CP](nghi-dinh/277-2026-nd-cp.md) | 09/07/2026 | 09/07/2026 | CHÍNH PHỦ | Về Hạ tầng văn hóa số |
@@ -3268,6 +3336,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [253/2026/NĐ-CP](nghi-dinh/253-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập cá nhân |
 | [254/2026/NĐ-CP](nghi-dinh/254-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử |
 | [255/2026/NĐ-CP](nghi-dinh/255-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về quản lý thuế đối với các giao dịch liên kết của những doanh nghiệp có quan hệ liên kết |
+| [255/2026/NĐ-CР](nghi-dinh/255-2026-nd-c.md) | 30/06/2026 | 01/07/2026 | Chính phủ | Quy định về quản lý thuế đối với các giao dịch liên kết của những doanh nghiệp có quan hệ liên kết |
 | [256/2026/NĐ-CP](nghi-dinh/256-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về phù hiệu, cấp hiệu, trang phục và biến hiệu của công chức thuế |
 | [257/2026/NĐ-CP](nghi-dinh/257-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định biện pháp tổ chức quản lý người bị áp dụng biện pháp tư pháp bắt buộc chữa bệnh trong thời gian điều trị tại cơ sở khám bệnh, chữa bệnh |
 | [258/2026/NĐ-CP](nghi-dinh/258-2026-nd-cp.md) | 30/06/2026 | 30/06/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều về cơ chế, chính sách phát huy nguồn lực nhằm nâng cao hiệu quả hội nhập quốc tế theo Nghị quyết số 250/2025/QH15 của Quốc hội |
@@ -3283,6 +3352,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [234/2026/NĐ-CP](nghi-dinh/234-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về xử lý kỷ luật viên chức |
 | [235/2026/NĐ-CP](nghi-dinh/235-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Về hợp đồng thực hiện công việc trong đơn vị sự nghiệp công lập |
 | [236/2026/NĐ-CP](nghi-dinh/236-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 151/2024/NĐ-CP ngày 15 tháng 11 năm 2024 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Trật tự, an toàn giao thông đường bộ được sửa đổi, bổ sung bởi Nghị định số 184/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ |
+| [236/2026/NĐ-CР](nghi-dinh/236-2026-nd-c.md) | 26/06/2026 | 01/07/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 151/2024/NĐ-CP ngày 15 tháng 11 năm 2024 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Trật tự, an toàn giao thông đường bộ được sửa đổi, bổ sung bởi Nghị định số 184/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ |
 | [237/2026/NĐ-CP](nghi-dinh/237-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết thi hành một số điều của Luật Báo chí |
 | [238/2026/NĐ-CP](nghi-dinh/238-2026-nd-cp.md) | 26/06/2026 | 15/08/2026 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 168/2024/NĐ-CР ngày 26 tháng 12 năm 2024 của Chính phủ quy định xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ; trừ điểm, phục hồi điểm giấy phép lái xe |
 | [239/2026/NĐ-CP](nghi-dinh/239-2026-nd-cp.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 81/2028/NĐ-CP ngày 22 tháng 5 năm 2018 của Chính phủ quy định chi tiết Luật Thương mại về hoạt động xúc tiến thương mại đã được sửa đổi, bổ sung theo Nghị định số 128/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ |
@@ -3296,6 +3366,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [230/2026/NĐ-CP](nghi-dinh/230-2026-nd-cp.md) | 25/06/2026 | 25/06/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 28/2018/NĐ-СР ngày 01 tháng 3 năm 2018 của Chính phủ quy định chi tiết Luật Quản lý ngoại thương về một số biện pháp phát triển ngoại thương đã được sửa đổi, bổ sung theo Nghị định số 14/2024/NĐ-CP ngày 07 tháng 02 năm 2024 của Chính phủ |
 | [231/2026/NĐ-CP](nghi-dinh/231-2026-nd-cp.md) | 25/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về quản lý, giám sát, giáo dục người chấp hành án hình sự tại cộng đồng |
 | [224/2026/NĐ-CP](nghi-dinh/224-2026-nd-cp.md) | 24/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Luật Chuyển đổi số |
+| [224/2026/NĐ-CР](nghi-dinh/224-2026-nd-c.md) | 24/06/2026 | 01/07/2026 | Chính phủ | Quy định chi tiết một số điều và biện pháp thi hành Luật Chuyển đổi số |
 | [225/2026/NĐ-CP](nghi-dinh/225-2026-nd-cp.md) | 24/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ |
 | [227/2026/NĐ-CP](nghi-dinh/227-2026-nd-cp.md) | 24/06/2026 | 24/06/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều về thúc đẩy tham gia tổ chức, diễn đàn, mạng lưới hợp tác; hội nhập quốc tế của địa phương; khoán chi nghiên cứu phục vụ hội nhập quốc tế và một số cơ chế, chính sách đặc thù theo Nghị quyết số 250/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội |
 | [223/2026/NĐ-CP](nghi-dinh/223-2026-nd-cp.md) | 23/06/2026 | 01/07/2026 | CHÍNH PHỦ | về tàu bay và khai thác tàu bay |
@@ -3308,6 +3379,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [213/2026/NĐ-CP](nghi-dinh/213-2026-nd-cp.md) | 18/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Thi hành tạm giữ, tạm giam và cấm đi khỏi nơi cư trú |
 | [214/2026/NĐ-CP](nghi-dinh/214-2026-nd-cp.md) | 18/06/2026 | 05/08/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực trồng trọt, bảo vệ và kiểm dịch thực vật |
 | [215/2026/NĐ-CP](nghi-dinh/215-2026-nd-cp.md) | 18/06/2026 | 01/07/2026 | CHÍNH PHỦ | Về an ninh hàng không |
+| [215/2026/NĐ-CР](nghi-dinh/215-2026-nd-c.md) | 18/06/2026 | 01/07/2026 | Chính phủ | Về an ninh hàng không |
 | [216/2026/NĐ-CP](nghi-dinh/216-2026-nd-cp.md) | 18/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Lý lịch tư pháp |
 | [212/2026/NĐ-CP](nghi-dinh/212-2026-nd-cp.md) | 17/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về điều kiện năng lực hoạt động xây dựng, Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng |
 | [211/2026/NĐ-CP](nghi-dinh/211-2026-nd-cp.md) | 16/06/2026 | 05/08/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính về chăn nuôi |
@@ -3317,10 +3389,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [208/2026/NĐ-CP](nghi-dinh/208-2026-nd-cp.md) | 15/06/2026 | 01/07/2026 | CHÍNH PHỦ | Về vận tải hàng không |
 | [209/2026/NĐ-CP](nghi-dinh/209-2026-nd-cp.md) | 15/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý vật liệu xây dựng |
 | [210/2026/NĐ-CP](nghi-dinh/210-2026-nd-cp.md) | 15/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về hợp đồng xây dựng |
+| [210/2026/NĐ-CР](nghi-dinh/210-2026-nd-c.md) | 15/06/2026 | 01/07/2026 | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về hợp đồng xây dựng |
 | [203/2026/NĐ-CP](nghi-dinh/203-2026-nd-cp.md) | 11/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về thi hành án tử hình bằng tiêm thuốc độc |
 | [204/2026/NĐ-CP](nghi-dinh/204-2026-nd-cp.md) | 11/06/2026 | 01/08/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực thú y |
 | [201/2026/NĐ-CP](nghi-dinh/201-2026-nd-cp.md) | 08/06/2026 | 23/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung thuế suất thuế xuất khẩu của một số mặt hàng tại Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan |
+| [201/2026/NĐ-CР](nghi-dinh/201-2026-nd-c.md) | 08/06/2026 | 23/07/2026 | Chính phủ | Sửa đổi, bổ sung thuế suất thuế xuất khẩu của một số mặt hàng tại Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan |
 | [202/2026/NĐ-CP](nghi-dinh/202-2026-nd-cp.md) | 08/06/2026 | 01/03/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 10/2022/NĐ-CP ngày 15 tháng 01 năm 2022 của Chính phủ quy định về lệ phí trước bạ |
+| [202/2026/NĐ-CР](nghi-dinh/202-2026-nd-c.md) | 08/06/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 10/2022/NĐ-CP ngày 15 tháng 01 năm 2022 của Chính phủ quy định về lệ phí trước bạ |
 | [199/2026/NĐ-CP](nghi-dinh/199-2026-nd-cp.md) | 05/06/2026 | 20/07/2026 | CHÍNH PHỦ | Quy định chính sách hỗ trợ phục vụ |
 | [200/2026/NĐ-CP](nghi-dinh/200-2026-nd-cp.md) | 05/06/2026 | 05/06/2026 | CHÍNH PHỦ | Quy định về chào bán, giao dịch trái phiếu doanh nghiệp riêng lẻ tại thị trường trong nước và chào bán trái phiếu doanh nghiệp ra thị trường quốc tế |
 | [197/2026/NĐ-CP](nghi-dinh/197-2026-nd-cp.md) | 03/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định Cơ sở dữ liệu quốc gia về tiếp công dân, xử lý đơn, giải quyết khiếu nại, tố cáo |
@@ -3330,13 +3405,16 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [192/2026/NĐ-CP](nghi-dinh/192-2026-nd-cp.md) | 30/05/2026 | 15/07/2026 | CHÍNH PHỦ | Quy định một số chế độ phụ cấp đặc thù trong lĩnh vực y tế; hỗ trợ hằng tháng đối với nhân viên y tế thôn, tổ dân phố và cô đỡ thôn, bản |
 | [190/2026/NĐ-CP](nghi-dinh/190-2026-nd-cp.md) | 29/05/2026 | 13/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Tình trạng khẩn cấp |
 | [191/2026/NĐ-CP](nghi-dinh/191-2026-nd-cp.md) | 29/05/2026 | 29/05/2026 | CHÍNH PHỦ | Ban hành Quy chế làm việc của Chính phủ |
+| [191/2026/NĐ-CР](nghi-dinh/191-2026-nd-c.md) | 29/05/2026 | 29/05/2026 | Chính phủ | Ban hành Quy chế làm việc của Chính phủ |
 | [189/2026/NĐ-CP](nghi-dinh/189-2026-nd-cp.md) | 28/05/2026 | 15/07/2026 | CHÍNH PHỦ | Quy định về phát hành, phổ biến phim phục vụ nhiệm vụ chính trị |
 | [187/2026/NĐ-CP](nghi-dinh/187-2026-nd-cp.md) | 27/05/2026 | 27/05/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Phục hồi, phá sản về việc thay đổi người đại diện theo pháp luật của doanh nghiệp có vốn nhà nước sau khi Tòa án thụ lý đơn yêu cầu áp dụng thủ tục phục hồi; hoạt động và giám sát hoạt động của doanh nghiệp, hợp tác xã sau khi có quyết định mở thủ tục phá sản |
+| [187/2026/NĐ-CР](nghi-dinh/187-2026-nd-c.md) | 27/05/2026 | 27/05/2026 | Chính phủ | Quy định chi tiết một số điều của Luật Phục hồi, phá sản về việc thay đổi người đại diện theo pháp luật của doanh nghiệp có vốn nhà nước sau khi Tòa án thụ lý đơn yêu cầu áp dụng thủ tục phục hồi; hoạt động và giám sát hoạt động của doanh nghiệp, hợp tác xã sau khi có quyết định mở thủ tục phá sản |
 | [188/2026/NĐ-CP](nghi-dinh/188-2026-nd-cp.md) | 27/05/2026 | 15/07/2026 | CHÍNH PHỦ | Quy định chính sách cho học sinh trường phổ thông nội trú và trường phổ thông nội trú tại các xã biên giới đất liền |
 | [185/2026/NĐ-CP](nghi-dinh/185-2026-nd-cp.md) | 26/05/2026 | 26/05/2026 | CHÍNH PHỦ | Quy định về tổ chức, hoạt động của thôn, tổ dân phố và chế độ, chính sách đối với người hoạt động không chuyên trách ở thôn, tổ dân phố |
 | [186/2026/NĐ-CP](nghi-dinh/186-2026-nd-cp.md) | 26/05/2026 | 15/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp đã được sửa đổi, bổ sung một số điều theo Nghị định số 126/2021/NĐ-CP ngày 30 tháng 12 năm 2021 và Nghị định số 46/2024/NĐ-CP ngày 04 tháng 5 năm 2024 của Chính phủ |
 | [183/2026/NĐ-CP](nghi-dinh/183-2026-nd-cp.md) | 25/05/2026 | 10/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 03/2022/NĐ-CP ngày 06 tháng 01 năm 2022 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực phòng, chống thiên tai; thủy lợi; đê điều |
 | [184/2026/NĐ-CP](nghi-dinh/184-2026-nd-cp.md) | 25/05/2026 | 01/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 59/2019/NĐ-CP ngày 01 tháng 7 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tham nhũng đã được sửa đổi, bổ sung một số điều tại Nghị định số 134/2021/NĐ-CP ngày 30 tháng 12 năm 2021 của Chính phủ |
+| [184/2026/NĐ-CР](nghi-dinh/184-2026-nd-c.md) | 25/05/2026 | 01/07/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 59/2019/NĐ-CP ngày 01 tháng 7 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tham nhũng đã được sửa đổi, bổ sung một số điều tại Nghị định số 134/2021/NĐ-CP ngày 30 tháng 12 năm 2021 của Chính phủ |
 | [182/2026/NĐ-CP](nghi-dinh/182-2026-nd-cp.md) | 22/05/2026 | 07/07/2026 | CHÍNH PHỦ | Quy định chế độ phụ cấp ưu đãi theo nghề đối với nhà giáo, cán bộ quản lý cơ sở giáo dục và nhân sự hỗ trợ giáo dục công tác trong các cơ sở giáo dục công lập |
 | [180/2026/NĐ-CP](nghi-dinh/180-2026-nd-cp.md) | 21/05/2026 | 15/07/2026 | CHÍNH PHỦ | Quy định về dịch vụ hấp thụ và lưu giữ các-bon của rừng |
 | [181/2026/NĐ-CP](nghi-dinh/181-2026-nd-cp.md) | 21/05/2026 | 21/05/2026 | CHÍNH PHỦ | Quy định về quản lý người giữ chức danh, chức vụ và người đại diện phần vốn nhà nước tại doanh nghiệp |
@@ -3746,6 +3824,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [121/2025/NĐ-CP](nghi-dinh/121-2025-nd-cp.md) | 11/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về phân quyền, phân cấp trong lĩnh vực quản lý nhà nước của Bộ Tư pháp. |
 | [122/2025/NĐ-CP](nghi-dinh/122-2025-nd-cp.md) | 11/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về phân quyền, phân cấp trong lĩnh vực quản lý thuế. |
 | [123/2025/NĐ-CP](nghi-dinh/123-2025-nd-cp.md) | 11/06/2025 | 11/06/2025 | CHÍNH PHỦ | quy định chi tiết về thiết kế kỹ thuật tổng thể và cơ chế đặc thù cho một số dự án đường sắt. |
+| [124/2025/NĐ-CP](nghi-dinh/124-2025-nd-cp.md) | 11/06/2025 | 01/07/2025 | Chính phủ | Quy định về phân quyền, phân cấp; phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực công tác dân tộc, tín ngưỡng, tôn giáo |
 | [125/2025/NĐ-CP](nghi-dinh/125-2025-nd-cp.md) | 11/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Tài chính. |
 | [126/2025/NĐ-CP](nghi-dinh/126-2025-nd-cp.md) | 11/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về phân quyền, phân cấp trong lĩnh vực dự trữ quốc gia. |
 | [127/2025/NĐ-CP](nghi-dinh/127-2025-nd-cp.md) | 11/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về phân cấp thẩm quyền quản lý nhà nước trong lĩnh vực quản lý, sử dụng tài sản công. |
@@ -6748,9 +6827,21 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [04/2026/UBTVQH16](phap-lenh/04-2026-ubtvqh16.md) | 15/07/2026 | 01/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Pháp lệnh Chi phí tố tụng |
+| [03/2026/UBTVQH16](phap-lenh/03-2026-ubtvqh16.md) | 08/07/2026 | 01/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Trình tự, thủ tục tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi đi cai nghiện bắt buộc |
+| [05/2026/UBTVQH16](phap-lenh/05-2026-ubtvqh16.md) | 08/07/2026 | 01/01/2027 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của pháp lệnh ưu đãi người có công với cách mạng |
+| [01/2026/UBTVQH16](phap-lenh/01-2026-ubtvqh16.md) | 10/06/2026 | 01/07/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Pháp lệnh Hợp nhất văn bản quy phạm pháp luật |
+| [02/2026/UBTVQH16](phap-lenh/02-2026-ubtvqh16.md) | 10/06/2026 | 01/07/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa án nhân dân |
+| [09/2025/UBTVQH15](phap-lenh/09-2025-ubtvqh15.md) | 03/12/2025 | 15/12/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Cảnh sát môi trường |
+| [08/2025/UBTVQH15](phap-lenh/08-2025-ubtvqh15.md) | 27/06/2025 | 01/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | sửa đổi, bổ sung một số điều của Pháp lệnh Thủ tục bắt giữ tàu biển, Pháp lệnh Thủ tục bắt giữ tàu bay, Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiên bắt buộc, Pháp lệnh Xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng, Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa án nhân dân và Pháp lệnh Chi phí tố tụng. |
+| [06/2025/UBTVQH15](phap-lenh/06-2025-ubtvqh15.md) | 13/03/2025 | 19/05/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quản lý, bảo vệ Khu Di tích Lăng Chủ tịch Hồ Chí Minh. |
+| [03/2022/UBTVQH15](phap-lenh/03-2022-ubtvqh15.md) | 13/12/2022 | 01/02/2023 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại tòa án nhân dân. |
+| [01/2022/UBTVQH15](phap-lenh/01-2022-ubtvqh15.md) | 24/03/2022 | 24/03/2022 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiện bắt buộc. |
+| [01/2018/UBTVQH14](phap-lenh/01-2018-ubtvqh14.md) | 22/12/2018 | 01/01/2019 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | sửa đổi, bổ sung một số điều của 04 pháp lệnh có liên quan đến quy hoạch. |
 | [11/2016/UBTVQH13](phap-lenh/11-2016-ubtvqh13.md) | 08/03/2016 | 01/09/2016 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quản lý thị trường. |
 | [10/2014/UBTVQH13](phap-lenh/10-2014-ubtvqh13.md) | 23/12/2014 | 05/06/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Cảnh sát môi trường. |
 | [09/2014/UBTVQH13](phap-lenh/09-2014-ubtvqh13.md) | 20/01/2014 | 20/01/2014 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | pháp lệnh trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa án nhân dân. |
+| [08/2013/UBTVQH13](phap-lenh/08-2013-ubtvqh13.md) | 23/12/2013 | 01/07/2014 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | pháp lệnh Cảnh sát cơ động. |
 | [07/2013/UBTVQH13](phap-lenh/07-2013-ubtvqh13.md) | 12/07/2013 | 01/03/2014 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Pháp lệnh sửa đổi, bổ sung một số điều của pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ. |
 | [06/2013/UBTVQH13](phap-lenh/06-2013-ubtvqh13.md) | 18/03/2013 | 01/01/2014 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối. |
 | [05/2012/UBTVQH13](phap-lenh/05-2012-ubtvqh13.md) | 20/10/2012 | 01/01/2013 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh quy định danh hiệu vinh dự Nhà nước "Bà mẹ Việt Nam anh hùng". |
@@ -6760,11 +6851,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [01/2012/UBTVQH13](phap-lenh/01-2012-ubtvqh13.md) | 22/03/2012 | 01/07/2012 | CHỦ TỊCH NƯỚC | Hợp nhất văn bản quy phạm pháp luật. |
 | [16/2011/UBTVQH12](phap-lenh/16-2011-ubtvqh12.md) | 30/06/2011 | 01/01/2012 | CHỦ TỊCH NƯỚC | Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ. |
 | [14/2011/UBTVQH12](phap-lenh/14-2011-ubtvqh12.md) | 19/02/2011 | 01/07/2011 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Thẩm phán và Hội thẩm Tòa án nhân dân. |
+| [15/2011/UBTVQH12](phap-lenh/15-2011-ubtvqh12.md) | 19/02/2011 | 01/07/2011 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Pháp lệnh Sửa đổi, bổ sung một số điều của Pháp lệnh Kiểm sát viên Viện kiểm sát nhân dân. |
 
 ## Quyết định
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [36/2025/QĐ-TTg](quyet-dinh/36-2025-qd-ttg.md) | 29/09/2025 |  | Thủ tướng Chính phủ | Ban hành Hệ thống ngành kinh tế Việt Nam |
 | [26/2012/QĐ-TTg](quyet-dinh/26-2012-qd-ttg.md) | 08/06/2012 |  |  |  |
 | [19/2011/QĐ-TTg](quyet-dinh/19-2011-qd-ttg.md) | 23/03/2011 |  |  | Về việc thí điểm thực hiện tiếp nhận bản khai hàng hóa, các chứng từ có liên quan và thông quan điện tử đối với tàu biển nhập cảnh, xuất cảnh |
 
@@ -6797,6 +6890,58 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [172/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/172-2026-vbhn-lq-vpqh.md) | 01/10/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Bộ luật Tố tụng hình sự |
+| [166/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/166-2026-vbhn-lq-vpqh.md) | 30/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Thủy sản |
+| [167/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/167-2026-vbhn-lq-vpqh.md) | 30/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Khí tượng thủy văn |
+| [168/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/168-2026-vbhn-lq-vpqh.md) | 30/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Phí và lệ phí |
+| [169/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/169-2026-vbhn-lq-vpqh.md) | 30/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Đê điều |
+| [170/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/170-2026-vbhn-lq-vpqh.md) | 30/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Bảo vệ bí mật nhà nước |
+| [171/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/171-2026-vbhn-lq-vpqh.md) | 30/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Xử lý vi phạm hành chính |
+| [160/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/160-2026-vbhn-lq-vpqh.md) | 29/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Sở hữu trí tuệ |
+| [161/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/161-2026-vbhn-lq-vpqh.md) | 29/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Trách nhiệm bồi thường của Nhà nước |
+| [162/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/162-2026-vbhn-lq-vpqh.md) | 29/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Quản lý thuế |
+| [163/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/163-2026-vbhn-lq-vpqh.md) | 29/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Tổ chức cơ quan điều tra hình sự |
+| [164/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/164-2026-vbhn-lq-vpqh.md) | 29/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Phòng, chống tham nhũng |
+| [165/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/165-2026-vbhn-lq-vpqh.md) | 29/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Xuất bản |
+| [154/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/154-2026-vbhn-lq-vpqh.md) | 28/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Giao dịch điện tử |
+| [155/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/155-2026-vbhn-lq-vpqh.md) | 28/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Thủy lợi |
+| [156/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/156-2026-vbhn-lq-vpqh.md) | 28/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Hải quan |
+| [157/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/157-2026-vbhn-lq-vpqh.md) | 28/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Quy hoạch đô thị và nông thôn |
+| [158/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/158-2026-vbhn-lq-vpqh.md) | 28/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Kiến trúc |
+| [159/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/159-2026-vbhn-lq-vpqh.md) | 28/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Phòng, chống rửa tiền |
+| [148/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/148-2026-vbhn-lq-vpqh.md) | 25/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Chăn nuôi |
+| [149/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/149-2026-vbhn-lq-vpqh.md) | 25/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Địa chất và khoáng sản |
+| [150/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/150-2026-vbhn-lq-vpqh.md) | 25/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Tài nguyên nước |
+| [151/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/151-2026-vbhn-lq-vpqh.md) | 25/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Bảo vệ và kiểm dịch thực vật |
+| [152/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/152-2026-vbhn-lq-vpqh.md) | 25/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Trồng trọt |
+| [153/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/153-2026-vbhn-lq-vpqh.md) | 25/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Thú y |
+| [140/2026/VBHN-PL-VPQH](van-ban-hop-nhat/140-2026-vbhn-pl-vpqh.md) | 23/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Pháp lệnh Ngoại hối |
+| [141/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/141-2026-vbhn-lq-vpqh.md) | 23/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Ngân hàng Nhà nước Việt Nam |
+| [142/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/142-2026-vbhn-lq-vpqh.md) | 23/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Đầu tư |
+| [143/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/143-2026-vbhn-lq-vpqh.md) | 23/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Các tổ chức tín dụng |
+| [144/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/144-2026-vbhn-lq-vpqh.md) | 23/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Đường bộ |
+| [145/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/145-2026-vbhn-lq-vpqh.md) | 23/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
+| [146/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/146-2026-vbhn-lq-vpqh.md) | 23/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Xây dựng |
+| [147/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/147-2026-vbhn-lq-vpqh.md) | 23/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Quốc phòng |
+| [135/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/135-2026-vbhn-lq-vpqh.md) | 21/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Viễn thông |
+| [136/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/136-2026-vbhn-lq-vpqh.md) | 21/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Tần số vô tuyến điện |
+| [137/2026/VBHN-NQ-VPQH](van-ban-hop-nhat/137-2026-vbhn-nq-vpqh.md) | 21/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Nghị quyết về thí điểm một số cơ chế, chính sách đặc thù phát triển Thành phố Hồ Chí Minh |
+| [138/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/138-2026-vbhn-lq-vpqh.md) | 21/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Chuyển giao công nghệ |
+| [139/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/139-2026-vbhn-lq-vpqh.md) | 21/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Dân quân tự vệ |
+| [131/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/131-2026-vbhn-lq-vpqh.md) | 18/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng |
+| [132/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/132-2026-vbhn-lq-vpqh.md) | 18/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Phòng thủ dân sự |
+| [133/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/133-2026-vbhn-lq-vpqh.md) | 18/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Nghĩa vụ quân sự |
+| [134/2026/VBHN-NQ-VPQH](van-ban-hop-nhat/134-2026-vbhn-nq-vpqh.md) | 18/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Nghị quyết Về tổ chức chính quyền đô thị và thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng |
+| [127/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/127-2026-vbhn-lq-vpqh.md) | 17/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Lực lượng dự bị động viên |
+| [128/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/128-2026-vbhn-lq-vpqh.md) | 17/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Sĩ quan Quân đội nhân dân Việt Nam |
+| [129/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/129-2026-vbhn-lq-vpqh.md) | 17/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Phòng không nhân dân |
+| [130/2026/VBHN-LQ-VPQH](van-ban-hop-nhat/130-2026-vbhn-lq-vpqh.md) | 17/09/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Luật Biên phòng Việt Nam |
+| [123/2026/VBHN-PL-VPQH](van-ban-hop-nhat/123-2026-vbhn-pl-vpqh.md) | 05/08/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Pháp lệnh Ưu đãi người có công với cách mạng |
+| [124/2026/VBHN-NQTV-VPQH](van-ban-hop-nhat/124-2026-vbhn-nqtv-vpqh.md) | 05/08/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Nghị quyết Ban hành Quy chế làm việc của Ủy ban Thường vụ Quốc hội |
+| [125/2026/VBHN-NQTV-VPQH](van-ban-hop-nhat/125-2026-vbhn-nqtv-vpqh.md) | 05/08/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Nghị quyết Quy định Danh mục nhiệm vụ, hoạt động và định mức khoán chi cho từng nhiệm vụ, hoạt động đối với nội dung thẩm tra, thông qua văn bản quy phạm pháp luật của Quốc hội, Ủy ban Thường vụ Quốc hội và thẩm tra, phê chuẩn, quyết định việc gia nhập điều ước quốc tế, tổ chức quốc tế thuộc thẩm quyền của Quốc hội |
+| [121/2026/VBHN-PL-VPQH](van-ban-hop-nhat/121-2026-vbhn-pl-vpqh.md) | 04/08/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Pháp lệnh Chi phí tố tụng |
+| [122/2026/VBHN-NQ-VPQH](van-ban-hop-nhat/122-2026-vbhn-nq-vpqh.md) | 04/08/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Nghị quyết Về một số cơ chế, chính sách đặc biệt đầu tư xây dựng Dự án điện hạt nhân Ninh Thuận |
+| [120/2026/VBHN-NQTV-VPQH](van-ban-hop-nhat/120-2026-vbhn-nqtv-vpqh.md) | 01/08/2026 |  | VĂN PHÒNG QUỐC HỘI | Hợp nhất Nghị quyết Ban hành Quy chế làm việc mẫu của Hội đồng Dân tộc và các Ủy ban của Quốc hội |
 | [115/VBHN-VPQH](van-ban-hop-nhat/115-vbhn-vpqh-2026.md) | 22/05/2026 |  | VĂN PHÒNG QUỐC HỘI | hợp nhất Luật Thi đua, khen thưởng |
 | [111/VBHN-VPQH](van-ban-hop-nhat/111-vbhn-vpqh-2026.md) | 20/05/2026 |  | VĂN PHÒNG QUỐC HỘI | hợp nhất Luật Thuế tiêu thụ đặc biệt |
 | [112/VBHN-VPQH](van-ban-hop-nhat/112-vbhn-vpqh-2026.md) | 20/05/2026 |  | VĂN PHÒNG QUỐC HỘI | hợp nhất Luật Thuế Thu nhập cá nhân |

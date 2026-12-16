@@ -1,0 +1,72 @@
+{
+  "id": "vanban-220664",
+  "so_ky_hieu": "51/2026/QH16",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-21",
+  "ngay_hieu_luc": "2027-03-01",
+  "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Thể dục, thể thao, Luật Du lịch, Luật Thư viện, Luật Điện ảnh, Luật Di sản văn hóa, Luật Quảng cáo, Luật Báo chí",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220664&classid=1",
+    "fetched_at": "2026-12-16T07:59:47.601942100Z",
+    "page_sha256": "d2a236bb5af540acd45f5e62eb8e20dfe7b04b58a92fa7435fafda2f563a3f62",
+    "files": [
+      {
+        "name": "luat51vevanhoascan_0001.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat51vevanhoascan_0001.signed.pdf",
+        "path": "raw/vanban/220664/luat51vevanhoascan_0001.signed.pdf",
+        "sha256": "44b726533a2157075d95175e6aa8400c76b39a2a2e7857a9b99f37414055f03a",
+        "bytes": 18421437,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/51-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "05/2022/QH15",
+      "id": "congbao-37500"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "09/2017/QH14",
+      "id": "congbao-24241"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "126/2025/QH15",
+      "id": "congbao-468687"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "16/2012/QH13",
+      "id": "congbao-3433"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2024/QH15",
+      "id": "congbao-43550"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "46/2019/QH14",
+      "id": "congbao-30235"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "77/2006/QH11",
+      "id": "vanban-30036"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

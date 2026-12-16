@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "216616",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216616&classid=1",
+  "fetched_at": "2026-12-16T07:34:52.797462689Z",
+  "page_sha256": "74730d81329a256dd9184c9a58c18981601c38165a5725430a9fc70bf11bc2f0",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "252/2025/QH15",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị quyết số 81/2023/QH15 ngày 09 tháng 01 năm 2023 của Quốc hội về Quy hoạch tổng thể quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050"
+  },
+  "files": [
+    {
+      "name": "nq-252.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/nq-252.pdf",
+      "path": "raw/vanban/216616/nq-252.pdf",
+      "sha256": "9d90507514939fcc611e3c88cd6b8d32e7769bd30c2a3fda95661167f423d713",
+      "bytes": 19531898,
+      "content_type": "application/pdf"
+    }
+  ]
+}

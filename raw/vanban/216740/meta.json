@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "216740",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216740&classid=1",
+  "fetched_at": "2026-12-16T07:34:35.562403165Z",
+  "page_sha256": "372e1a7c4dce015a61a595ac808f2712121f4bb706d5bbe6d54435da715f306d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "255/2025/QH15",
+    "Trích yếu": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Vinh - Thanh Thủy"
+  },
+  "files": [
+    {
+      "name": "d71_nq255_daduongbocaotocvinh-thanhthuy.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/d71_nq255_daduongbocaotocvinh-thanhthuy.pdf",
+      "path": "raw/vanban/216740/d71_nq255_daduongbocaotocvinh-thanhthuy.pdf",
+      "sha256": "9d0a7551f53c4ec0279fe2dd28cc77ba091cb9d522b939da7644ddc6190063ef",
+      "bytes": 1756148,
+      "content_type": "application/pdf"
+    }
+  ]
+}

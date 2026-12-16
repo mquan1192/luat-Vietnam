@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213511",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213511&classid=1",
+  "fetched_at": "2026-12-16T07:58:23.783004821Z",
+  "page_sha256": "d2b86d996b0bc654d2d71d2c9a9e3b0088ad6d9249bbc42d3dc67f3c99c810c1",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/04/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "12/2025/QĐ-TTg",
+    "Trích yếu": "Quy định tiêu chí đối với chức danh chuyên gia, nhà khoa học đầu ngành, tổng công trình sư trong lĩnh vực công nghiệp quốc phòng, an ninh"
+  },
+  "files": [
+    {
+      "name": "12-qdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/12-qdttg.signed.pdf",
+      "path": "raw/vanban/213511/12-qdttg.signed.pdf",
+      "sha256": "0b8b31d75b6953a48277941185c3cf0363d3c66cdf97d24bffa9cdd28f126139",
+      "bytes": 552049,
+      "content_type": "application/pdf"
+    }
+  ]
+}

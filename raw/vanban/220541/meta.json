@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220541",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541&classid=1",
+  "fetched_at": "2026-12-16T07:38:00.361073547Z",
+  "page_sha256": "9fe38efbbe07e8c78e0bbba3f3f94af7d80e85b7ac7298f026c6ae23d5d51667",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2026",
+    "Ngày hiệu lực": "04/12/2026",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "434/2026/NĐ-CР",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng"
+  },
+  "files": [
+    {
+      "name": "434_2026_ndcp_03122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/434_2026_ndcp_03122026-signed.signed.pdf",
+      "path": "raw/vanban/220541/434_2026_ndcp_03122026-signed.signed.pdf",
+      "sha256": "7bb32b177f1c0ad3c5e9f23e655f74d9edfeaaaff44e1f19cd1d66626fcf91c6",
+      "bytes": 16102566,
+      "content_type": "application/pdf"
+    }
+  ]
+}

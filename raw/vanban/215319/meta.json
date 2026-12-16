@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "215319",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215319&classid=1",
+  "fetched_at": "2026-12-16T07:43:12.922142446Z",
+  "page_sha256": "00f5f5363ccdb4107c54e50b09e3899aefe1849135ef3774ef373f6dd542814d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/09/2025",
+    "Ngày hiệu lực": "11/09/2025",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "243/2025/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Đầu tư theo phương thức đối tác công tư"
+  },
+  "files": [
+    {
+      "name": "243-cp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/243-cp.signed.pdf",
+      "path": "raw/vanban/215319/243-cp.signed.pdf",
+      "sha256": "6f28e9fe263c849f31dc0a7deb1c0580f21b545476f1793f6378ebe321e574b8",
+      "bytes": 3819896,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "243-pl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/243-pl.pdf",
+      "path": "raw/vanban/215319/243-pl.pdf",
+      "sha256": "f7eeea838d46182dc1d74b1332353203ad584d4a6e3966aa16cec3d1fb2ba86c",
+      "bytes": 2889795,
+      "content_type": "application/pdf"
+    }
+  ]
+}

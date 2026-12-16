@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216839",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216839&classid=1",
+  "fetched_at": "2026-12-16T07:52:36.988640785Z",
+  "page_sha256": "77b819c430182c3f7e8ec3c33de223679127867072f28f79eb204fef9079ad2b",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/01/2026",
+    "Ngày hiệu lực": "16/03/2026",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "07/2026/QĐ-TTg",
+    "Trích yếu": "Về việc thành lập, quản lý và sử dụng Quỹ phòng, chống tội phạm"
+  },
+  "files": [
+    {
+      "name": "07-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/07-ttg.signed.pdf",
+      "path": "raw/vanban/216839/07-ttg.signed.pdf",
+      "sha256": "50a9e686806f56d53956d3b056cfbab8e29aaadb6fec9c4b7436200d2f560fca",
+      "bytes": 355359,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220518",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220518&classid=1",
+  "fetched_at": "2026-12-16T07:31:17.175322830Z",
+  "page_sha256": "36be0764a2afbabe15ce4384ee4ce128092576596940f55ceb02735998e51645",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "03/12/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "54/2026/QH16",
+    "Trích yếu": "Về việc thi hành Bộ luật Hình sự số 36/2026/QH16"
+  },
+  "files": [
+    {
+      "name": "nq54thihanhblhs.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nq54thihanhblhs.signed.pdf",
+      "path": "raw/vanban/220518/nq54thihanhblhs.signed.pdf",
+      "sha256": "21f6704c6b46304dcbe92331f9c029f7905903b3c8e4968aba011a0af6218892",
+      "bytes": 5465899,
+      "content_type": "application/pdf"
+    }
+  ]
+}

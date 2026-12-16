@@ -1,0 +1,33 @@
+{
+  "id": "vanban-220525",
+  "so_ky_hieu": "58/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-21",
+  "trich_yeu": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Mộc Châu - Sơn La - Điện Biên, địa phận tỉnh Sơn La",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220525&classid=1",
+    "fetched_at": "2026-12-16T07:30:47.153391626Z",
+    "page_sha256": "937808424c917315b5b25c1c930e8e3e6eec3c8c67f22032efaca064f469b550",
+    "files": [
+      {
+        "name": "d27_nq58_nqctdtdamc-sl-db.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/d27_nq58_nqctdtdamc-sl-db.signed.pdf",
+        "path": "raw/vanban/220525/d27_nq58_nqctdtdamc-sl-db.signed.pdf",
+        "sha256": "74c5df5f67ceed60d006b322e975471e9b1845d4e305202a697dc4724a1b208d",
+        "bytes": 2322299,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/58-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ]
+}

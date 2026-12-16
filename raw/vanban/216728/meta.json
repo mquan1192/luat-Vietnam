@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216728",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216728&classid=1",
+  "fetched_at": "2026-12-16T07:52:52.004477207Z",
+  "page_sha256": "52c78c3a2dbc97be3988b41ed90b18528227b1e63be26f4b2a908df2f20dfabf",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/01/2026",
+    "Ngày hiệu lực": "20/01/2026",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "3/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy chế xây dựng, quản lý, thực hiện Chương trình Thương hiệu quốc gia Việt Nam ban hành kèm theo Quyết định số 30/2019/QĐ-TTg ngày 08 tháng 10 năm 2019 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "03-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/03-ttg.signed.pdf",
+      "path": "raw/vanban/216728/03-ttg.signed.pdf",
+      "sha256": "e9ab3a72d8f5e96c5ee509d2a1a05ba60b24a220f22b8630e57e5910a57f8700",
+      "bytes": 527655,
+      "content_type": "application/pdf"
+    }
+  ]
+}

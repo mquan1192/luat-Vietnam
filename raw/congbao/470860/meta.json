@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470860",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2030-qd-ttg-470860.htm",
+  "fetched_at": "2026-12-16T06:11:50.479218911Z",
+  "page_sha256": "4800126f3e4603f836fcd4f4a4d5bae1318ba113160587c6f58386c3350e0ebe",
+  "attrs": {
+    "Công báo": "568",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/10/2026",
+    "Ngày hiệu lực": "22/10/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "2030/QĐ-TTg",
+    "Trích yếu": "Về việc kiện toàn thành viên Ủy ban Quốc gia về người cao tuổi Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/568-47588.htm",
+  "cong_bao_title": "Công báo số 568 ngày 2026-11-03",
+  "files": [
+    {
+      "name": "2026_568_2030/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRPSyINSkwsCUbtojXaMC4RxPZrYsMPzXPsQ3a5kAp-HZXYJ0omCbzX0lDV2E2L0VXbaYD3TjeXZN611Rl2BE5A~~&file_name=2026_568_2030%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470860/2026_568_2030-QĐ-TTg.docx",
+      "sha256": "82c34ab7f56e485adcc4061cdd6c6a3ac2266fb0a262d0a5d245ab6fe6fc6cea",
+      "bytes": 64311,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_568_2030/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRPSyINSkwsCUbtojXaMC4Ya-8Uk4SdBikN7jKyFmXMUD3xvXtykr2sGnWyGuWVXnhzf898STCRnHH7TgtMFucQ~~&file_name=2026_568_2030%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

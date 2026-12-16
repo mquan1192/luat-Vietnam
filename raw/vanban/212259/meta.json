@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212259",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212259&classid=1",
+  "fetched_at": "2026-12-16T07:59:02.201895147Z",
+  "page_sha256": "2408c97b31f7ba124988cbe911787ca929e923598ecfb01c03214274aef42d89",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/01/2025",
+    "Ngày hiệu lực": "18/02/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "01/2025/QĐ-TTg",
+    "Trích yếu": "Bãi bỏ toàn bộ Quyết định số 78/2010/QĐ-TTg ngày 30 tháng 11 năm 2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế"
+  },
+  "files": [
+    {
+      "name": "01-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/01-ttg.signed.pdf",
+      "path": "raw/vanban/212259/01-ttg.signed.pdf",
+      "sha256": "3fea0b9078cf1f264c04875fdd046845fc47ac1608a25b0f35d5004cfb95c699",
+      "bytes": 165003,
+      "content_type": "application/pdf"
+    }
+  ]
+}

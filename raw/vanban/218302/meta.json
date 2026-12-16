@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218302",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218302&classid=1",
+  "fetched_at": "2026-12-16T07:50:55.864918929Z",
+  "page_sha256": "97b9b0066ce5fa8c06bdd0a470f9c51d62cbd96b1b1f8c066fc8a8f761317f48",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "28/2026/QĐ-TTg",
+    "Trích yếu": "Quy định trình tự, thủ tục, thẩm quyền cấp và quản lý thẻ đi lại doanh nhân APEC"
+  },
+  "files": [
+    {
+      "name": "28-qdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/28-qdttg.signed.pdf",
+      "path": "raw/vanban/218302/28-qdttg.signed.pdf",
+      "sha256": "a7cbef4a6c228aea846cda38c494c946fbdac19dffa53985b9432d27437a9aad",
+      "bytes": 1392096,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "vanban-218861",
+  "so_ky_hieu": "280/2026/NĐ-CР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-07-13",
+  "ngay_hieu_luc": "2026-07-13",
+  "trich_yeu": "Quy định về tổ chức, hoạt động và quản lý, đầu tư vốn nhà nước, giám sát, đánh giá hiệu quả đầu tư vốn tại Bảo hiểm tiền gửi Việt Nam",
+  "nguoi_ky": "Nguyễn Văn Thắng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218861&classid=1",
+    "fetched_at": "2026-12-16T07:41:07.427420519Z",
+    "page_sha256": "1f50c014ab3e87573048592f6eca93bd8723ad401792c686acdd60e8215a88f5",
+    "files": [
+      {
+        "name": "280-ndcp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/280-ndcp.signed.pdf",
+        "path": "raw/vanban/218861/280-ndcp.signed.pdf",
+        "sha256": "e19741a30e853feaa496b3903e706e3c0c9db030209f22e2f828af67ffc1db9c",
+        "bytes": 1202721,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/280-2026-nd-c.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

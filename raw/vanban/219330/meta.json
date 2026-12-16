@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219330",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219330&classid=1",
+  "fetched_at": "2026-12-16T07:32:26.334451735Z",
+  "page_sha256": "48529d553f3ef1c1872c0c00b67eeb86491753cfb9c9142e8d1a091ed3eb4936",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2026",
+    "Ngày hiệu lực": "24/08/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "43/2026/QH16",
+    "Trích yếu": "Về giảm thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp đối với cá nhân và doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "nq43vegiamthuetncntndn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq43vegiamthuetncntndn.signed.pdf",
+      "path": "raw/vanban/219330/nq43vegiamthuetncntndn.signed.pdf",
+      "sha256": "7da8b9edd159ed39e068ff87613a143150ac0ef1f886c1189cf63f680b1ffb28",
+      "bytes": 825922,
+      "content_type": "application/pdf"
+    }
+  ]
+}

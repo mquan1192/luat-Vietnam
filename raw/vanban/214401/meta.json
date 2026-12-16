@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214401",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214401&classid=1",
+  "fetched_at": "2026-12-16T07:35:51.770833552Z",
+  "page_sha256": "f3df5b48202adbf50588292f7bc60cf2e67aac72399e43a055cbb53862af4616",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2025",
+    "Ngày hiệu lực": "26/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "217/2025/QH15",
+    "Trích yếu": "Về miễn, hỗ trợ học phí đối với trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "217qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/217qh.signed.pdf",
+      "path": "raw/vanban/214401/217qh.signed.pdf",
+      "sha256": "24700981b5d668353b61953c0ee25588db7d396e0d88b91b028947c5e69f87f2",
+      "bytes": 161423,
+      "content_type": "application/pdf"
+    }
+  ]
+}

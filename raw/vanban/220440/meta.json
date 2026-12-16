@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220440",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220440&classid=1",
+  "fetched_at": "2026-12-16T07:39:01.465969465Z",
+  "page_sha256": "78e383037dd7c9b96d364c63d37bab75e6861a037025d2220102357c8ed1b075",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "427/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CР ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền"
+  },
+  "files": [
+    {
+      "name": "427_2026_ndcp_30112026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/427_2026_ndcp_30112026-signed.signed.pdf",
+      "path": "raw/vanban/220440/427_2026_ndcp_30112026-signed.signed.pdf",
+      "sha256": "bc3c80e3d1b3256ab0f37c7addefaa9df0e8fbc99807f7a12889d0e71899b875",
+      "bytes": 2677454,
+      "content_type": "application/pdf"
+    }
+  ]
+}

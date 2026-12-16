@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213782",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213782&classid=1",
+  "fetched_at": "2026-12-16T07:58:17.654807677Z",
+  "page_sha256": "e36ee3bc7f6d1f74fd1d0c0bd6914fb95930dc893e30a1fa825c04ab15fe92c0",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2025",
+    "Ngày hiệu lực": "29/05/2025",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "14/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về cơ cấu biểu giá bán lẻ điện"
+  },
+  "files": [
+    {
+      "name": "14-2025-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/5/14-2025-ttg.signed.pdf",
+      "path": "raw/vanban/213782/14-2025-ttg.signed.pdf",
+      "sha256": "733bfe8f53bbf8b320e2b501711bd4617768197f7f5bc0f1279236ded7569053",
+      "bytes": 317281,
+      "content_type": "application/pdf"
+    }
+  ]
+}

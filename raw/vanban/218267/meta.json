@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218267",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218267&classid=1",
+  "fetched_at": "2026-12-16T07:51:11.864785566Z",
+  "page_sha256": "529e00a2e3d9cc52e1239dfe8b7f01cdf6b0bd262605a1b8f0d1db20a331c90a",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/05/2026",
+    "Ngày hiệu lực": "22/05/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "26/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Bộ tiêu chí và quy trình đánh giá, phân hạng sản phẩm mỗi xã một sản phẩm"
+  },
+  "files": [
+    {
+      "name": "26-ttg-2026.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/26-ttg-2026.signed.pdf",
+      "path": "raw/vanban/218267/26-ttg-2026.signed.pdf",
+      "sha256": "1916672a65212ad2591e2cc91718c626717c4f81b81457743da4374a72dfdd7a",
+      "bytes": 6793843,
+      "content_type": "application/pdf"
+    }
+  ]
+}

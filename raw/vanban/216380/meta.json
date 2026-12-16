@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216380",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216380&classid=1",
+  "fetched_at": "2026-12-16T07:53:07.167834396Z",
+  "page_sha256": "5a259f69718e99c9fc31e9508a6740a0128df0be18d3133016ab1a7af5c8688c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2025",
+    "Ngày hiệu lực": "14/02/2026",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "52/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về đối tượng, thẩm quyền, trình tự, thủ tục cấp tem \"AB\" để xuất cảnh sang Cộng hòa Cuba, Cộng hòa dân chủ nhân dân Lào và Cộng hòa nhân dân Trung Hoa"
+  },
+  "files": [
+    {
+      "name": "52-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/52-ttg.signed.pdf",
+      "path": "raw/vanban/216380/52-ttg.signed.pdf",
+      "sha256": "b04b2962548820345e3b2ec8fb56ddf3816cc4d0281b8ff9c103eaf710ba0d38",
+      "bytes": 518409,
+      "content_type": "application/pdf"
+    }
+  ]
+}

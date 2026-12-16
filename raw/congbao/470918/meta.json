@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470918",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-50-2026-qd-ttg-470918.htm",
+  "fetched_at": "2026-12-16T06:11:20.872980237Z",
+  "page_sha256": "076522aef1c2e941d0ff1f6b5086398fd6d97853c86564b36f1a5e80fb1b136f",
+  "attrs": {
+    "Công báo": "578",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "50/2026/QĐ-TTg",
+    "Trích yếu": "Về tín dụng đối với học sinh, sinh viên"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/578-47601.htm",
+  "cong_bao_title": "Công báo số 578 ngày 2026-11-13",
+  "files": [
+    {
+      "name": "2026_578_50/2026/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwlq08LqbBiD-i5sn4TU8FAG00y7fDemReVXm8BDuUUBpQ8mB_nRxRIG94ysDSSOm0T4T8-bS9FB9KTgSTevV0ZA~~&file_name=2026_578_50%2f2026%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470918/2026_578_50-2026-QĐ-TTg.docx",
+      "sha256": "d84b1e144a75fef1caaaacc658be9bf58c01c9fed49709877097f901aeb4a94b",
+      "bytes": 69362,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_578_50/2026/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwlq08LqbBiD-i5sn4TU8FAFg_i03UgmqQLGQDhJdkYNF_Ro24213sZ5ZczXJUbOd0sWpPo-9qn6R1-NP7MFmTfQ~~&file_name=2026_578_50%2f2026%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

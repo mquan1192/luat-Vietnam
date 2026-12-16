@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219786",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219786&classid=1",
+  "fetched_at": "2026-12-16T07:39:11.455439562Z",
+  "page_sha256": "56f1a0fe97986ae84855e425c2888c033c47077beb2173975b5bc6260c8b1283",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/10/2026",
+    "Ngày hiệu lực": "02/10/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "381/2026/NĐ-CP",
+    "Trích yếu": "Quy định phụ cấp công vụ đối với cán bộ, công chức làm việc trong các cơ quan của Đảng, Nhà nước, Mặt trận Tổ quốc Việt Nam, tổ chức chính trị xã hội trực thuộc Mặt trận Tổ quốc Việt Nam ở xã, phường, đặc khu"
+  },
+  "files": [
+    {
+      "name": "381_2026_nd-cp_02102026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/381_2026_nd-cp_02102026-signed.signed.pdf",
+      "path": "raw/vanban/219786/381_2026_nd-cp_02102026-signed.signed.pdf",
+      "sha256": "6595531978949c359c2c719da54ef584c70062a71931b417b74522981ae64d9b",
+      "bytes": 1330199,
+      "content_type": "application/pdf"
+    }
+  ]
+}

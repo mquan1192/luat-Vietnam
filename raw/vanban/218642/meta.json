@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218642",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218642&classid=1",
+  "fetched_at": "2026-12-16T07:41:11.493134011Z",
+  "page_sha256": "49e643055458b6861c507bd3a5f7ac18e81dff48bc8a8bd3ce9514b8cbc7f7b8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "262/2026/NĐ-CP",
+    "Trích yếu": "Quy định về hoạt động báo chí của cơ quan báo chí nước ngoài, cơ quan đại diện nước ngoài, tổ chức nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "262-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/262-ndcp.signed.pdf",
+      "path": "raw/vanban/218642/262-ndcp.signed.pdf",
+      "sha256": "877d6215201c9a42fdd034069dc27d9b16403487783f69ae2e486674c2b471f6",
+      "bytes": 1231520,
+      "content_type": "application/pdf"
+    }
+  ]
+}

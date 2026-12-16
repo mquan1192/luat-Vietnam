@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470963",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2213-qd-ttg-470963.htm",
+  "fetched_at": "2026-12-16T06:10:37.422952633Z",
+  "page_sha256": "6af9e18a40c7f010f95245fb69efd2b96e1c8a7f171f1bde393d7a6d99912d2e",
+  "attrs": {
+    "Công báo": "586",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/11/2026",
+    "Ngày hiệu lực": "13/11/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "2213/QĐ-TTg",
+    "Trích yếu": "Về việc ban hành Quy trình vận hành liên hồ chứa trên lưu vực sông Cả"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/586-47613.htm",
+  "cong_bao_title": "Công báo số 586 ngày 2026-11-25",
+  "files": [
+    {
+      "name": "2026_586_2213/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwgjbEM8KKY1ParDeOeZPWisDjeI9VKzqrAlbU4U2a-sTFK2opX6ofZPRJjucdX5x1pmQiaKHv_0Eql6fW4-hKKA~~&file_name=2026_586_2213%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470963/2026_586_2213-QĐ-TTg.docx",
+      "sha256": "e6093323647b9db3a63e2f809e115991dfb35d31df33461e7240eea592fdab56",
+      "bytes": 435533,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_586_2213/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwgjbEM8KKY1ParDeOeZPWineOf-aqioo7cLEooj-6lXAK_dGT66kBrTyYJg-PUdWKvaEKbOklruv_VyYUnvTvwg~~&file_name=2026_586_2213%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

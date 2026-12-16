@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215723",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215723&classid=1",
+  "fetched_at": "2026-12-16T07:53:54.515232044Z",
+  "page_sha256": "731f6b94281e14a0b902f9a0d1df804aaeaa3bd987c6d720fdcc9a5f9635c66d",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/10/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "39/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về xây dựng, quản lý, khai thác Tủ sách pháp luật điện tử quốc gia, Tủ sách pháp luật tại cơ quan, đơn vị của lực lượng vũ trang nhân dân"
+  },
+  "files": [
+    {
+      "name": "39-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/39-ttg.signed.pdf",
+      "path": "raw/vanban/215723/39-ttg.signed.pdf",
+      "sha256": "23c85665f7d3dcbe72326cd89bde5a8c7d562554600de2fc2e975579627c7dd2",
+      "bytes": 216340,
+      "content_type": "application/pdf"
+    }
+  ]
+}

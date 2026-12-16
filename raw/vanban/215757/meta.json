@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215757",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215757&classid=1",
+  "fetched_at": "2026-12-16T07:53:51.888953054Z",
+  "page_sha256": "4071f13c2574bf13c3b3f40fc507b4611f4a599c267e9ddcbe0a48d468941ffb",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/10/2025",
+    "Ngày hiệu lực": "31/10/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "40/2025/QĐ-TTg",
+    "Trích yếu": "Về tiêu chí, trình tự, thủ tục công nhận xã đảo và xã An toàn khu trong thời kỳ kháng chiến chống Pháp và chống Mỹ"
+  },
+  "files": [
+    {
+      "name": "40-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/40-ttg.signed.pdf",
+      "path": "raw/vanban/215757/40-ttg.signed.pdf",
+      "sha256": "7cc4db8f0f3fd449a9e7595b6e804c59e4dfa413b6c7e8cc135f0b7998134f29",
+      "bytes": 380108,
+      "content_type": "application/pdf"
+    }
+  ]
+}

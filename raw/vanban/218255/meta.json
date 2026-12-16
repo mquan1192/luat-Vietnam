@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218255",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218255&classid=1",
+  "fetched_at": "2026-12-16T07:42:09.078292217Z",
+  "page_sha256": "29a0e0373a4e9e5b44419e8a5541b5736ae54aa3a28e98191b7f2266405c1e75",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "184/2026/NĐ-CР",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 59/2019/NĐ-CP ngày 01 tháng 7 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tham nhũng đã được sửa đổi, bổ sung một số điều tại Nghị định số 134/2021/NĐ-CP ngày 30 tháng 12 năm 2021 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "184-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/184-ndcp.signed.pdf",
+      "path": "raw/vanban/218255/184-ndcp.signed.pdf",
+      "sha256": "ddcaaac48c01f73e0333c738804c9c2d448c8ee76acdc8d6ef14b49fbd47a913",
+      "bytes": 621051,
+      "content_type": "application/pdf"
+    }
+  ]
+}

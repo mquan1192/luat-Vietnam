@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218633",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218633&classid=1",
+  "fetched_at": "2026-12-16T07:41:42.350862043Z",
+  "page_sha256": "d8ef1b20b284756cad3591277b9b420aeba4883c577ed3ef23d371a7def21e56",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "224/2026/NĐ-CР",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp thi hành Luật Chuyển đổi số"
+  },
+  "files": [
+    {
+      "name": "224-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/224-ndcp.signed.pdf",
+      "path": "raw/vanban/218633/224-ndcp.signed.pdf",
+      "sha256": "3e7d8dee7f5ab6c79a0198a61b78cdf561ba42f53c11a7dc90d2d4cc3a3628b2",
+      "bytes": 5012676,
+      "content_type": "application/pdf"
+    }
+  ]
+}

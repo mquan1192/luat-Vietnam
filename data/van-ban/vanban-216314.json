@@ -1,0 +1,33 @@
+{
+  "id": "vanban-216314",
+  "so_ky_hieu": "263/2025/QH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2025-12-11",
+  "trich_yeu": "Về tiếp tục thực hiện các nghị quyết của Quốc hội khóa XIV và khóa XV về giám sát chuyên đề và chất vấn",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216314&classid=1",
+    "fetched_at": "2026-12-16T07:34:20.940237262Z",
+    "page_sha256": "88bba4ff3613f0530c9b9ebc42d4f4dd691457d8c0caca2ed10c16424990ff95",
+    "files": [
+      {
+        "name": "nq263.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/nq263.pdf",
+        "path": "raw/vanban/216314/nq263.pdf",
+        "sha256": "4b0d93d5028332f2dd1dae0ac07924ca8075cf7e303332210315925375f01c72",
+        "bytes": 25329113,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/263-2025-qh15.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ]
+}

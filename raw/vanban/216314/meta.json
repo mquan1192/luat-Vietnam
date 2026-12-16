@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "216314",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216314&classid=1",
+  "fetched_at": "2026-12-16T07:34:20.940237262Z",
+  "page_sha256": "88bba4ff3613f0530c9b9ebc42d4f4dd691457d8c0caca2ed10c16424990ff95",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "263/2025/QH15",
+    "Trích yếu": "Về tiếp tục thực hiện các nghị quyết của Quốc hội khóa XIV và khóa XV về giám sát chuyên đề và chất vấn"
+  },
+  "files": [
+    {
+      "name": "nq263.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/nq263.pdf",
+      "path": "raw/vanban/216314/nq263.pdf",
+      "sha256": "4b0d93d5028332f2dd1dae0ac07924ca8075cf7e303332210315925375f01c72",
+      "bytes": 25329113,
+      "content_type": "application/pdf"
+    }
+  ]
+}

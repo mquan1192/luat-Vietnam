@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217674",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217674&classid=1",
+  "fetched_at": "2026-12-16T07:52:08.611600072Z",
+  "page_sha256": "5412d76bd9d37828f32fd07719575bb856ecd3b48648687c4f4630e1224b1895",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/2026",
+    "Ngày hiệu lực": "06/04/2026",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "15/2026/QĐ-TTg",
+    "Trích yếu": "Về việc quản lý sử dụng phí cho vay lại và phần trích phí bảo lãnh tại Bộ Tài chính giai đoạn 2026 - 2030"
+  },
+  "files": [
+    {
+      "name": "15-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/15-ttg.signed.pdf",
+      "path": "raw/vanban/217674/15-ttg.signed.pdf",
+      "sha256": "6ad851042881986a9d0c5080fb2b97fda44f8d4239a947c4ccf4223706e8a492",
+      "bytes": 271063,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219914",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219914&classid=1",
+  "fetched_at": "2026-12-16T07:44:22.483918055Z",
+  "page_sha256": "3934c406c29c5087ffcba1df81edc76cc976c30fe8587aacc7c4f03fc4b11518",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/10/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "48/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 155/2007/QĐ-TTg ngày 25 tháng 9 năm 2007 của Thủ tướng Chính phủ và Quy chế phối hợp liên ngành phòng, chống tệ nạn mại dâm ban hành kèm theo Quyết định số 155/2007/QĐ-TTg"
+  },
+  "files": [
+    {
+      "name": "48_2026_qd-ttg_09102026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/48_2026_qd-ttg_09102026-signed.signed.pdf",
+      "path": "raw/vanban/219914/48_2026_qd-ttg_09102026-signed.signed.pdf",
+      "sha256": "c8cfe0ab4062db493245681c7b55574749872dc63e3abf1fba7092f116445176",
+      "bytes": 2073510,
+      "content_type": "application/pdf"
+    }
+  ]
+}

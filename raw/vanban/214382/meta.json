@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214382",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214382&classid=1",
+  "fetched_at": "2026-12-16T07:35:33.107412430Z",
+  "page_sha256": "abd82eef209a710111f925074f02c65b934e003ebb410dd4e5fe203ad0368a16",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "226/2025/QH15",
+    "Trích yếu": "Về thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Hải Phòng"
+  },
+  "files": [
+    {
+      "name": "226qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/226qh.signed.pdf",
+      "path": "raw/vanban/214382/226qh.signed.pdf",
+      "sha256": "7acda031b4df6bcd53a08170c22329fb09cc451bd2f5ee155ca4453664526122",
+      "bytes": 1002067,
+      "content_type": "application/pdf"
+    }
+  ]
+}

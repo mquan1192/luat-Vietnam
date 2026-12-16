@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218499",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218499&classid=1",
+  "fetched_at": "2026-12-16T07:41:47.274877539Z",
+  "page_sha256": "8ea1fb9993817072804666af586e25dffafd32cd79d533ee998775bc8b58af93",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "215/2026/NĐ-CР",
+    "Trích yếu": "Về an ninh hàng không"
+  },
+  "files": [
+    {
+      "name": "215-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/215-ndcp.signed.pdf",
+      "path": "raw/vanban/218499/215-ndcp.signed.pdf",
+      "sha256": "00ba56cbfa1156c6d55b417f8b92f69fcc889c621262aac64da0c548d8a32152",
+      "bytes": 2698501,
+      "content_type": "application/pdf"
+    }
+  ]
+}

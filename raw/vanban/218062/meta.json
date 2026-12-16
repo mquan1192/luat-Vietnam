@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218062",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218062&classid=1",
+  "fetched_at": "2026-12-16T07:33:39.017837498Z",
+  "page_sha256": "6e8e5f4e540a7b0b476a47744950e3d716240dc1031acdf96191271315d35b13",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/04/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "29/2026/QH16",
+    "Trích yếu": "Cơ chế, chính sách đặc thù để xử lý vi phạm pháp luật về đất đai của tổ chức, cá nhân xảy ra trước khi Luật Đất đai năm 2024 có hiệu lực và tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài"
+  },
+  "files": [
+    {
+      "name": "d20_nq29_nqchechexulyvpdatdai.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/d20_nq29_nqchechexulyvpdatdai.pdf",
+      "path": "raw/vanban/218062/d20_nq29_nqchechexulyvpdatdai.pdf",
+      "sha256": "a52759faf8037d773e329523dade708d840bd93657a212ff887fd7f0ac3c4624",
+      "bytes": 7148423,
+      "content_type": "application/pdf"
+    }
+  ]
+}

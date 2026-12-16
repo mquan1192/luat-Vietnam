@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217115",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217115&classid=1",
+  "fetched_at": "2026-12-16T07:52:27.867849207Z",
+  "page_sha256": "1717aa45ca2ade9b593d670f280d8c938b245377e6ad21f513ba5bc448c2c956",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/03/2026",
+    "Ngày hiệu lực": "20/04/2026",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "09/2026/QĐ-TTg",
+    "Trích yếu": "Thành lập và ban hành Quy chế hoạt động Quỹ phòng thủ dân sự trung ương"
+  },
+  "files": [
+    {
+      "name": "09-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/09-ttg.signed.pdf",
+      "path": "raw/vanban/217115/09-ttg.signed.pdf",
+      "sha256": "82cc6676204b230f416c8003b98a03136fa2ed21f0acec629eb71573c3bfcc7f",
+      "bytes": 241025,
+      "content_type": "application/pdf"
+    }
+  ]
+}

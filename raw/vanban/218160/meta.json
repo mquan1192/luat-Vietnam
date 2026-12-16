@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218160",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218160&classid=1",
+  "fetched_at": "2026-12-16T07:51:20.457738025Z",
+  "page_sha256": "0500d18ca635bde960b0b824538072c9c1edf46e4294be70d238381673f26f94",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "24/2026/QĐ-TTg",
+    "Trích yếu": "Bãi bỏ Quyết định số 67/2013/QĐ-TTg ngày 12 tháng 11 năm 2013 của Thủ tướng Chính phủ về việc áp dụng cơ chế quản lý tài chính đối với Cục Đăng kiểm Việt Nam"
+  },
+  "files": [
+    {
+      "name": "24-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/24-ttg.signed.pdf",
+      "path": "raw/vanban/218160/24-ttg.signed.pdf",
+      "sha256": "e88778db8d794fbaadc1903b940d6f0fc9266b55e9d56143932c646eda3c63da",
+      "bytes": 168290,
+      "content_type": "application/pdf"
+    }
+  ]
+}

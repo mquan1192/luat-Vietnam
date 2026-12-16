@@ -1,0 +1,47 @@
+{
+  "id": "vanban-216616",
+  "so_ky_hieu": "252/2025/QH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2025-12-10",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị quyết số 81/2023/QH15 ngày 09 tháng 01 năm 2023 của Quốc hội về Quy hoạch tổng thể quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216616&classid=1",
+    "fetched_at": "2026-12-16T07:34:52.797462689Z",
+    "page_sha256": "74730d81329a256dd9184c9a58c18981601c38165a5725430a9fc70bf11bc2f0",
+    "files": [
+      {
+        "name": "nq-252.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/nq-252.pdf",
+        "path": "raw/vanban/216616/nq-252.pdf",
+        "sha256": "9d90507514939fcc611e3c88cd6b8d32e7769bd30c2a3fda95661167f423d713",
+        "bytes": 19531898,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/252-2025-qh15.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "81/2023/QH15",
+      "id": "congbao-38739"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "402/NQ-CP",
+      "id": "congbao-471978"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214354",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214354&classid=1",
+  "fetched_at": "2026-12-16T07:57:50.462826081Z",
+  "page_sha256": "8216c9522c51e16ecd0ed91d4cdd607d85563970387456502304c6c6565553cd",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "20/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành danh mục dữ liệu quan trọng, dữ liệu cốt lõi"
+  },
+  "files": [
+    {
+      "name": "20qd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/20qd.signed.pdf",
+      "path": "raw/vanban/214354/20qd.signed.pdf",
+      "sha256": "56258777329df0e2950d572f8b7d83c842cc1f01b57e6662e6b3c25968059c43",
+      "bytes": 380950,
+      "content_type": "application/pdf"
+    }
+  ]
+}

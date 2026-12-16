@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "215088",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215088&classid=1",
+  "fetched_at": "2026-12-16T07:57:29.541821414Z",
+  "page_sha256": "5d677b5da4574b21e89a02d409f617ec95ea636a618e1481e5e7f8c070eb6606",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/08/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "29/2025/QĐ-TTg",
+    "Trích yếu": "Về tín dụng đối với học sinh, sinh viên, học viên thạc sĩ, nghiên cứu sinh học các ngành khoa học, công nghệ, kỹ thuật và toán"
+  },
+  "files": [
+    {
+      "name": "29-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/29-ttg.signed.pdf",
+      "path": "raw/vanban/215088/29-ttg.signed.pdf",
+      "sha256": "d77c41019c50d7d438eb471ef698903b194fc5de55d3f8ff860e3e5f8912c636",
+      "bytes": 530641,
+      "content_type": "application/pdf"
+    }
+  ]
+}

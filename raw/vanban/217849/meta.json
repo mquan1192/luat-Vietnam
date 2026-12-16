@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217849",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217849&classid=1",
+  "fetched_at": "2026-12-16T07:52:01.358848692Z",
+  "page_sha256": "abc16f54f5fe592b04409194ed9b8a0208959e48f81c49b547ffa197ac91cdf4",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/04/2026",
+    "Ngày hiệu lực": "01/06/2026",
+    "Người ký": "Lê Minh Hưng",
+    "Số, ký hiệu": "17/2026/QĐ-TTg",
+    "Trích yếu": "Chấm dứt hoạt động, giải thể Ủy ban An toàn giao thông Quốc gia và Ban An toàn giao thông các địa phương"
+  },
+  "files": [
+    {
+      "name": "17-2026-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/17-2026-ttg.signed.pdf",
+      "path": "raw/vanban/217849/17-2026-ttg.signed.pdf",
+      "sha256": "e6d123a5900025dfe4aaaf31bc074156a14f31d7539ddd668ab5a6a8c771dca9",
+      "bytes": 415696,
+      "content_type": "application/pdf"
+    }
+  ]
+}

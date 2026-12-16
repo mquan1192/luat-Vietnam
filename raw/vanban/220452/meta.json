@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "220452",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220452&classid=1",
+  "fetched_at": "2026-12-16T07:30:12.974740861Z",
+  "page_sha256": "68b214a07c829535812cd5ee817276b6bbb5c900b55bb241068510a6d84416f8",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "64/2026/QH16",
+    "Trích yếu": "Kỳ họp thứ 2, Quốc hội khóa XVI"
+  },
+  "files": [
+    {
+      "name": "nq64.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nq64.signed.pdf",
+      "path": "raw/vanban/220452/nq64.signed.pdf",
+      "sha256": "467fe0a4dab131d0bb2db52655697ba109c3dc33bf60c91595a172d6e2096fe8",
+      "bytes": 25791788,
+      "content_type": "application/pdf"
+    }
+  ]
+}

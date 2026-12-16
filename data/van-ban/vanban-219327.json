@@ -1,0 +1,33 @@
+{
+  "id": "vanban-219327",
+  "so_ky_hieu": "38/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-08-24",
+  "trich_yeu": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 5 - Vùng Thủ đô Hà Nội",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219327&classid=1",
+    "fetched_at": "2026-12-16T07:32:52.086148052Z",
+    "page_sha256": "7bccbcb1e6b36a274c7ed02595517536e4c2401b7aad711e80a0e17f3022b04d",
+    "files": [
+      {
+        "name": "nq38-vanhdai5.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq38-vanhdai5.signed.pdf",
+        "path": "raw/vanban/219327/nq38-vanhdai5.signed.pdf",
+        "sha256": "75bc6c155bcf2df9f588e731b59f51af160abfa2e78ea07ff876d4cc764af90e",
+        "bytes": 3490867,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/38-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Đất đai, xây dựng, giao thông"
+  ]
+}

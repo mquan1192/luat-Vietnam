@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218861",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218861&classid=1",
+  "fetched_at": "2026-12-16T07:41:07.427420519Z",
+  "page_sha256": "1f50c014ab3e87573048592f6eca93bd8723ad401792c686acdd60e8215a88f5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/07/2026",
+    "Ngày hiệu lực": "13/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "280/2026/NĐ-CР",
+    "Trích yếu": "Quy định về tổ chức, hoạt động và quản lý, đầu tư vốn nhà nước, giám sát, đánh giá hiệu quả đầu tư vốn tại Bảo hiểm tiền gửi Việt Nam"
+  },
+  "files": [
+    {
+      "name": "280-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/280-ndcp.signed.pdf",
+      "path": "raw/vanban/218861/280-ndcp.signed.pdf",
+      "sha256": "e19741a30e853feaa496b3903e706e3c0c9db030209f22e2f828af67ffc1db9c",
+      "bytes": 1202721,
+      "content_type": "application/pdf"
+    }
+  ]
+}

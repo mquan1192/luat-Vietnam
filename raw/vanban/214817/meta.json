@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214817",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214817&classid=1",
+  "fetched_at": "2026-12-16T07:57:34.038091233Z",
+  "page_sha256": "a9ca4ea2e85f90ca3fa033f49be56a6deaff3058fd1eefc37b5c098ffcec8063",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/08/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "27/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về xã, phường, đặc khu đạt chuẩn tiếp cận pháp luật"
+  },
+  "files": [
+    {
+      "name": "27qd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/27qd.signed.pdf",
+      "path": "raw/vanban/214817/27qd.signed.pdf",
+      "sha256": "92d40f56a956c64ce58532146e009349c2bea7179f1c4b9b3e303a66368c8b7b",
+      "bytes": 342627,
+      "content_type": "application/pdf"
+    }
+  ]
+}

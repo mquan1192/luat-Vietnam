@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220170",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220170&classid=1",
+  "fetched_at": "2026-12-16T07:44:17.986482957Z",
+  "page_sha256": "7aaa3adf219f2c64c5362337600dae2e88027fa7c81215d53a36dc6bbea68dc6",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2026",
+    "Ngày hiệu lực": "15/12/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "49/2026/QĐ-TTg",
+    "Trích yếu": "Quy định hồ sơ, trình tự, thủ tục xác định dự án đầu tư sử dụng công nghệ lạc hậu, tiềm ẩn nguy cơ gây ô nhiễm môi trường, thâm dụng tài nguyên"
+  },
+  "files": [
+    {
+      "name": "49_2026_qd-ttg_30102026_2-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/49_2026_qd-ttg_30102026_2-signed.signed.pdf",
+      "path": "raw/vanban/220170/49_2026_qd-ttg_30102026_2-signed.signed.pdf",
+      "sha256": "c7b4288bcce5d18f1252a6ffa5b3bafbd82f15b560d3548689d1a7baff547db9",
+      "bytes": 10080885,
+      "content_type": "application/pdf"
+    }
+  ]
+}

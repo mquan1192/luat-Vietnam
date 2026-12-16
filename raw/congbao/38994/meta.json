@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38994",
+  "url": "https://congbao.chinhphu.vn/van-ban/phap-lenh-so-03-2022-ubtvqh15-38994.htm",
+  "fetched_at": "2026-12-16T05:49:29.271982434Z",
+  "page_sha256": "8aa4ef7f30cbc134afad1f893acf63596f4e527c364304127c0abaa31305b626",
+  "attrs": {
+    "Công báo": "569 + 570",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Pháp lệnh",
+    "Ngày ban hành": "13/12/2022",
+    "Ngày hiệu lực": "01/02/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "03/2022/UBTVQH15",
+    "Trích yếu": "trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại tòa án nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/569-570-38992.htm",
+  "cong_bao_title": "Công báo số 569 + 570 ngày 2023-03-04",
+  "files": [
+    {
+      "name": "2023_569 + 570_03-2022-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwFCRrQ8FOgN2awVt9n2ROqIlv0y9qTKJNQJxTJPDEUN1rgvbvQ_2M3osD38tPAeSDdFipwhxkK09ThCcFIZmYA~~&file_name=2023_569+%2b+570_03-2022-UBTVQH15.pdf"
+    },
+    {
+      "name": "2023_569 + 570_03-2022-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwFCRrQ8FOgN2awVt9n2ROlANRGWiRZsVng4TpC8QDQwfXq1NSm7l0j_SgAfCOYSxmGrkhnqAfRf_Z5dmx9hqzg~~&file_name=2023_569+%2b+570_03-2022-UBTVQH15.doc",
+      "path": "raw/congbao/38994/2023_569---570_03-2022-UBTVQH15.doc",
+      "sha256": "82182d8bfe740952baad716ead8ceaf958dd49f1b7b728d448ffe16f126f14b5",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

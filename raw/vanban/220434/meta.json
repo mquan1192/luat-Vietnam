@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220434",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220434&classid=1",
+  "fetched_at": "2026-12-16T07:43:48.708294802Z",
+  "page_sha256": "82ec987308559ee345cdfb2b8f0c6632508cc91f60463b4f1f8e5fa9bd413e92",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/11/2026",
+    "Ngày hiệu lực": "27/11/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "54/2026/QĐ-TTg",
+    "Trích yếu": "Về việc gửi, nhận, xử lý, phát hành và lưu trữ văn bản điện tử bí mật nhà nước giữa các cơ quan trong hệ thống hành chính nhà nước"
+  },
+  "files": [
+    {
+      "name": "54_2026_qdttg_27112026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/54_2026_qdttg_27112026-signed.signed.pdf",
+      "path": "raw/vanban/220434/54_2026_qdttg_27112026-signed.signed.pdf",
+      "sha256": "2d3475523df6e17e7de64dfe6fc2404d89554493f7228b8dc7584afbe1194d95",
+      "bytes": 9593623,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220459",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220459&classid=1",
+  "fetched_at": "2026-12-16T07:38:55.417774374Z",
+  "page_sha256": "c3234648804df88bac1c05efd1df85602ceb954b58866c15b293fecb2586bb96",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "20/01/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "430/2026/NĐ-CР",
+    "Trích yếu": "Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội"
+  },
+  "files": [
+    {
+      "name": "430_2026_ndcp_30112026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/430_2026_ndcp_30112026-signed.signed.pdf",
+      "path": "raw/vanban/220459/430_2026_ndcp_30112026-signed.signed.pdf",
+      "sha256": "d1e931b3a657f0ce338b4f90b8940e194462092930ea9f356fee2807f93dbafa",
+      "bytes": 8345377,
+      "content_type": "application/pdf"
+    }
+  ]
+}

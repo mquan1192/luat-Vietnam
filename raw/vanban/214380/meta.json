@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214380",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214380&classid=1",
+  "fetched_at": "2026-12-16T07:36:02.048283585Z",
+  "page_sha256": "3765606353f94645426fcee653fd7c997ef25260d2a127d5dcacf60dd95305d3",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "205/2025/QH15",
+    "Trích yếu": "Về việc thí điểm Viện kiểm sát nhân dân khởi kiện vụ án dân sự để bảo vệ quyền dân sự của các chủ thể là nhóm dễ bị tổn thương hoặc bảo vệ lợi ích công"
+  },
+  "files": [
+    {
+      "name": "205qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/205qh.signed.pdf",
+      "path": "raw/vanban/214380/205qh.signed.pdf",
+      "sha256": "a71ecb473c8a571d423250417e0b30285cfef073d0e98e196dfd84e51a955ff1",
+      "bytes": 424732,
+      "content_type": "application/pdf"
+    }
+  ]
+}

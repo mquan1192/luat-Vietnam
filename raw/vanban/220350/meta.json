@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "220350",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220350&classid=1",
+  "fetched_at": "2026-12-16T07:31:35.771643735Z",
+  "page_sha256": "9b6c68399e6a8f5b15ca63731def9d55e9ecbdf94105e2a0f17e28b81f15c667",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "50/2026/QH16",
+    "Trích yếu": "Phê chuẩn quyết toán ngân sách nhà nước năm 2025"
+  },
+  "files": [
+    {
+      "name": "nq50_quyettoannsnn2025_2dcb24592dc3dd6674b31c937707bf24.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/nq50_quyettoannsnn2025_2dcb24592dc3dd6674b31c937707bf24.pdf",
+      "path": "raw/vanban/220350/nq50_quyettoannsnn2025_2dcb24592dc3dd6674b31c937707bf24.pdf",
+      "sha256": "c72a05a7f7a708c5e1b628b025d7483ed1bb0840d3947ca5417592cf7c6962b7",
+      "bytes": 11404772,
+      "content_type": "application/pdf"
+    }
+  ]
+}

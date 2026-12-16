@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470805",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1965-qd-ttg-470805.htm",
+  "fetched_at": "2026-12-16T06:12:04.382794076Z",
+  "page_sha256": "bd2a5abfaeb41155dfd3837d697cfaef863544a29c854f5914ca02c030ceeb51",
+  "attrs": {
+    "Công báo": "560",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/10/2026",
+    "Ngày hiệu lực": "12/10/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "1965/QĐ-TTg",
+    "Trích yếu": "Phê duyệt Đề án \"Hệ thống học liệu số quốc gia đối với giáo dục phổ thông\""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/560-47565.htm",
+  "cong_bao_title": "Công báo số 560 ngày 2026-10-23",
+  "files": [
+    {
+      "name": "2026_560_1965/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9PYgTKA7dIXOZCdQzgTP-wCkSuqP1eH477ci5DoAVfZbupAqcfeboCUwFJx4dMvourT2Spb52nvFVZkPKghWOg~~&file_name=2026_560_1965%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470805/2026_560_1965-QĐ-TTg.docx",
+      "sha256": "e7c1697db8e161406e683aeb6589037ee62321b64bda8dea641eac0bd8154544",
+      "bytes": 67991,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_560_1965/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9PYgTKA7dIXOZCdQzgTP--AsN3F6egLqhdFiVHRa57_jrTZ1nEkND0Rx4ADSF1JZ7wdckWT8U2YWHs2sKpe9Rw~~&file_name=2026_560_1965%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219798",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219798&classid=1",
+  "fetched_at": "2026-12-16T07:39:41.824057070Z",
+  "page_sha256": "0e95ea0c991bc174d2056312036128440b684846b05d5330ef1b37e386ad8d1f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/10/2026",
+    "Ngày hiệu lực": "16/11/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "379/2026/NĐ-CР",
+    "Trích yếu": "Quy định tiêu chuẩn, định mức sử dụng xe ô tô"
+  },
+  "files": [
+    {
+      "name": "379_2026_nd-cp_02102026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/379_2026_nd-cp_02102026-signed.signed.pdf",
+      "path": "raw/vanban/219798/379_2026_nd-cp_02102026-signed.signed.pdf",
+      "sha256": "52fa23e23b15c0a926a625850be7f412076e1a7e5cb8e38bda0265741ee67c3d",
+      "bytes": 24587093,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218961",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218961&classid=1",
+  "fetched_at": "2026-12-16T07:41:03.888739406Z",
+  "page_sha256": "f5208c0b852fd73d384525b3891b3a600ac0978e77489d90313ccb295e7bc47f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/07/2026",
+    "Ngày hiệu lực": "15/09/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "290/2026/NĐ-CР",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 06/2013/NĐ-CP ngày 09 tháng 01 năm 2013 của Chính phủ quy định về bảo vệ cơ quan, doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "290_2026_nd-cp_21072026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/290_2026_nd-cp_21072026-signed.signed.pdf",
+      "path": "raw/vanban/218961/290_2026_nd-cp_21072026-signed.signed.pdf",
+      "sha256": "f75369ebaef6393a95c5e1d9d760bb63c03a973bd7323c2af55f7761f969cb2d",
+      "bytes": 2527284,
+      "content_type": "application/pdf"
+    }
+  ]
+}

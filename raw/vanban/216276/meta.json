@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216276",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216276&classid=1",
+  "fetched_at": "2026-12-16T07:53:16.398039009Z",
+  "page_sha256": "98ae5652d47e8a605f4e269cb3bdafc7b8cc6b898e8f90cc411680dea7d4b600",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "49/2025/QĐ-TTg",
+    "Trích yếu": "Giải thể và chấm dứt hoạt động của Quỹ Bảo hộ công dân và pháp nhân Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "49qd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/49qd.signed.pdf",
+      "path": "raw/vanban/216276/49qd.signed.pdf",
+      "sha256": "1b98037cb80e69d36f66c59d4d202efb926b865059718f17c509861645ee1b8a",
+      "bytes": 174501,
+      "content_type": "application/pdf"
+    }
+  ]
+}

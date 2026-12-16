@@ -1,0 +1,32 @@
+{
+  "id": "vanban-220349",
+  "so_ky_hieu": "48/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-09",
+  "trich_yeu": "Về dự toán ngân sách nhà nước năm 2027",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220349&classid=1",
+    "fetched_at": "2026-12-16T07:31:47.874666126Z",
+    "page_sha256": "4dce1e0da282394d978df2153e91043b75f1918ff948a6ac74912ebf5baacb95",
+    "files": [
+      {
+        "name": "d01_nq48_dutoannsnn2027.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/d01_nq48_dutoannsnn2027.pdf",
+        "path": "raw/vanban/220349/d01_nq48_dutoannsnn2027.pdf",
+        "sha256": "3ba4a82c92321667722fcd051369e33c7f30ac528b99123e1669b61a999f1fe8",
+        "bytes": 4109175,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/48-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ]
+}

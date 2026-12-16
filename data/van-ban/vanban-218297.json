@@ -1,0 +1,34 @@
+{
+  "id": "vanban-218297",
+  "so_ky_hieu": "191/2026/NĐ-CР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-05-29",
+  "ngay_hieu_luc": "2026-05-29",
+  "trich_yeu": "Ban hành Quy chế làm việc của Chính phủ",
+  "nguoi_ky": "Lê Minh Hưng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218297&classid=1",
+    "fetched_at": "2026-12-16T07:42:03.525191123Z",
+    "page_sha256": "39cacbb3cd459cc8c75335bbbcb64515b91f9221373696e66153672134f5c398",
+    "files": [
+      {
+        "name": "191-ndcp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/191-ndcp.signed.pdf",
+        "path": "raw/vanban/218297/191-ndcp.signed.pdf",
+        "sha256": "da003c8a3dcb7715bb746428457670c92f3a5b67ae6ed8044e998d37b16c9301",
+        "bytes": 2001318,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/191-2026-nd-c.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

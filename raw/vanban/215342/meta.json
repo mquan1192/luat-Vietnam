@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215342",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215342&classid=1",
+  "fetched_at": "2026-12-16T07:57:13.548335589Z",
+  "page_sha256": "3c6dd42e89d2722af7c394287a74f0c61d4c1f6ff00613bc1546f1d37234d777",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "33/2025/QĐ-TTg",
+    "Trích yếu": "Về Mạng truyền số liệu chuyên dùng phục vụ các cơ quan Đảng, Nhà nước"
+  },
+  "files": [
+    {
+      "name": "33-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/33-ttg.signed.pdf",
+      "path": "raw/vanban/215342/33-ttg.signed.pdf",
+      "sha256": "0ff6cf3dd2efdff6d61faeffe4a3add49d0ce3f40b4c3b9ff2c3810265b4a97d",
+      "bytes": 611808,
+      "content_type": "application/pdf"
+    }
+  ]
+}

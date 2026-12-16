@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215833",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215833&classid=1",
+  "fetched_at": "2026-12-16T07:53:48.437897297Z",
+  "page_sha256": "ee74e5e79cbcb255f66c8565c534940a33529a849416ade59aa4aca893346c04",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/11/2025",
+    "Ngày hiệu lực": "10/11/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "41/2025/QĐ-TTg",
+    "Trích yếu": "Quy định nguyên tắc, tiêu chí, định mức phân bổ vốn ngân sách trung ương và tỷ lệ vốn đối ứng của ngân sách địa phương thực hiện Chương trình mục tiêu quốc gia về phát triển văn hóa giai đoạn 2025 - 2035"
+  },
+  "files": [
+    {
+      "name": "41-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/41-ttg.signed.pdf",
+      "path": "raw/vanban/215833/41-ttg.signed.pdf",
+      "sha256": "11111fddf3991da1e32eec003f517c5fe028f5825553def8025946d2f949abc6",
+      "bytes": 525018,
+      "content_type": "application/pdf"
+    }
+  ]
+}

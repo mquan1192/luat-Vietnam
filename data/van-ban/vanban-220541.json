@@ -1,0 +1,34 @@
+{
+  "id": "vanban-220541",
+  "so_ky_hieu": "434/2026/NĐ-CР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-12-04",
+  "ngay_hieu_luc": "2026-12-04",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
+  "nguoi_ky": "Phan Văn Giang",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541&classid=1",
+    "fetched_at": "2026-12-16T07:38:00.361073547Z",
+    "page_sha256": "9fe38efbbe07e8c78e0bbba3f3f94af7d80e85b7ac7298f026c6ae23d5d51667",
+    "files": [
+      {
+        "name": "434_2026_ndcp_03122026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/434_2026_ndcp_03122026-signed.signed.pdf",
+        "path": "raw/vanban/220541/434_2026_ndcp_03122026-signed.signed.pdf",
+        "sha256": "7bb32b177f1c0ad3c5e9f23e655f74d9edfeaaaff44e1f19cd1d66626fcf91c6",
+        "bytes": 16102566,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/434-2026-nd-c.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

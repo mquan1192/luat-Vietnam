@@ -1,0 +1,31 @@
+{
+  "id": "vanban-218009",
+  "so_ky_hieu": "30/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-04-24",
+  "ngay_hieu_luc": "2026-04-30",
+  "trich_yeu": "Về việc thành lập thành phố Đồng Nai",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218009&classid=1",
+    "fetched_at": "2026-12-16T07:33:32.016196090Z",
+    "page_sha256": "4de8da710aa847909de692703d090e012232ba2cfceeab1e8322d203f439a29e",
+    "files": [
+      {
+        "name": "nq30_nqthanhlaptpdongnai.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/nq30_nqthanhlaptpdongnai.pdf",
+        "path": "raw/vanban/218009/nq30_nqthanhlaptpdongnai.pdf",
+        "sha256": "7e29f9973149c2f86ba72c2c05a979da1a0656f7fc40590bf818eb9cb3321ecb",
+        "bytes": 1289601,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/30-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "tinh_trang": "con_hieu_luc"
+}

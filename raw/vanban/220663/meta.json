@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220663",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220663&classid=1",
+  "fetched_at": "2026-12-16T07:59:55.651342894Z",
+  "page_sha256": "5888f00699e12fc7d5090828168090ba37af8611b1feae2fa71bcc595bc4320b",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "50/2026/QH16",
+    "Trích yếu": "Bộ luật Tố tụng hình sự"
+  },
+  "files": [
+    {
+      "name": "luat50boluattotunghinhsu.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat50boluattotunghinhsu.signed.pdf",
+      "path": "raw/vanban/220663/luat50boluattotunghinhsu.signed.pdf",
+      "sha256": "9312130773978be4ac77419971f363997c67bbb2920966d68a6bd7c42b895cf6",
+      "bytes": 21807578,
+      "content_type": "application/pdf"
+    }
+  ]
+}

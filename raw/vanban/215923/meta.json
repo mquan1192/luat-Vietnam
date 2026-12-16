@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215923",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215923&classid=1",
+  "fetched_at": "2026-12-16T07:35:20.318275864Z",
+  "page_sha256": "fa99ced0e590fb6be6c6ea3c6f445a688720118929b054fc88ac5ed35f128d2f",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/11/2025",
+    "Ngày hiệu lực": "10/11/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "242/2025/QH15",
+    "Trích yếu": "Bầu Chánh án Tòa án nhân dân tối cao nước Cộng hòa xã hội chủ nghĩa Việt Nam nhiệm kỳ 2021 - 2026"
+  },
+  "files": [
+    {
+      "name": "nq242.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/nq242.pdf",
+      "path": "raw/vanban/215923/nq242.pdf",
+      "sha256": "9bcf2f0958873bf781cbd3e1863161805b3eb39d8aa6be4deb5b0329b425f570",
+      "bytes": 676345,
+      "content_type": "application/pdf"
+    }
+  ]
+}

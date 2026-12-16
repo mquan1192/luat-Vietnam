@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470531",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-128-2026-vbhn-lq-vpqh-470531.htm",
+  "fetched_at": "2026-12-16T06:21:58.422345897Z",
+  "page_sha256": "3d96ff20a5ef130c762f472a7c54bb578618d578fbb6c7d8263381ae2eeaf285",
+  "attrs": {
+    "Công báo": "523-VBHN",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "17/09/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "128/2026/VBHN-LQ-VPQH",
+    "Trích yếu": "Hợp nhất Luật Sĩ quan Quân đội nhân dân Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-vbhn-47488.htm",
+  "cong_bao_title": "Công báo số 523-VBHN ngày 2026-09-24",
+  "files": [
+    {
+      "name": "2026_523-VBHN_128/2026/VBHN-LQ-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRzTe4JwK4fBfO2B1qhBWZUgKIKLKWAWH5K1Y5fDoO_fyDsKCvew30QYuwtw5Cl2ja_MJvC3O7MsWxhB8N11iww~~&file_name=2026_523-VBHN_128%2f2026%2fVBHN-LQ-VPQH.docx",
+      "path": "raw/congbao/470531/2026_523-VBHN_128-2026-VBHN-LQ-VPQH.docx",
+      "sha256": "177a6e329112d8eef2afe4a6597988a85717b8eaf789ec2e72acc15076d706c9",
+      "bytes": 86250,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_523-VBHN_128/2026/VBHN-LQ-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRzTe4JwK4fBfO2B1qhBWZVIQas03EiyJtz0__buE_9uQj_B4ZGcfYQnz4SwMjdFxgiuIB81WwXsQqAHpPvqQTA~~&file_name=2026_523-VBHN_128%2f2026%2fVBHN-LQ-VPQH.pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213963",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213963&classid=1",
+  "fetched_at": "2026-12-16T07:58:09.446039631Z",
+  "page_sha256": "698faec83cb89d51e68534994a27d72884835a97241b89117abd863ceb54b0a3",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "16/06/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "16/2025/QĐ-TTg",
+    "Trích yếu": "Về việc giải thể Ủy ban Giám sát tài chính Quốc gia"
+  },
+  "files": [
+    {
+      "name": "16-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/16-ttg.signed.pdf",
+      "path": "raw/vanban/213963/16-ttg.signed.pdf",
+      "sha256": "f465a6a10a04d93cdc3ccfeb7fc5006626857c169aed779aea7e073fca8ff549",
+      "bytes": 564914,
+      "content_type": "application/pdf"
+    }
+  ]
+}

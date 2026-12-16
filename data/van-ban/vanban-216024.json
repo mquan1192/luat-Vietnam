@@ -1,0 +1,32 @@
+{
+  "id": "vanban-216024",
+  "so_ky_hieu": "246/2025/QH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2025-11-14",
+  "trich_yeu": "Về phân bổ ngân sách trung ương năm 2026",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216024&classid=1",
+    "fetched_at": "2026-12-16T07:35:04.114277827Z",
+    "page_sha256": "272ca2807c191d8825c4ecddd60ff34e900640f65e4d9dbed9ea00ad0a091a65",
+    "files": [
+      {
+        "name": "246_qh15.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/246_qh15.pdf",
+        "path": "raw/vanban/216024/246_qh15.pdf",
+        "sha256": "a356b79f2cb9043588bbd7d7c7a13ab978ea4073af578dd090f009480da4626b",
+        "bytes": 6877522,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/246-2025-qh15.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ]
+}

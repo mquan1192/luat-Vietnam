@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214514",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214514&classid=1",
+  "fetched_at": "2026-12-16T07:57:47.752335571Z",
+  "page_sha256": "10346d42cde6b4550da65819c0ba247f4049e94f4175b70b32c050486b60f97d",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/2025",
+    "Ngày hiệu lực": "10/07/2025",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "22/2025/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Quyết định của Thủ tướng Chính phủ về chế độ, chính sách đối với đối tượng tham gia kháng chiến, chiến tranh bảo vệ Tổ quốc và làm nhiệm vụ quốc tế thuộc lĩnh vực quản lý nhà nước của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "22-2025-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/22-2025-ttg.signed.pdf",
+      "path": "raw/vanban/214514/22-2025-ttg.signed.pdf",
+      "sha256": "c505b497ffaef63a711b3cc7ced49fa6d3830a285c5d6f1747b2ad6772ce7d11",
+      "bytes": 309054,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213950",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213950&classid=1",
+  "fetched_at": "2026-12-16T07:58:13.375163554Z",
+  "page_sha256": "b0f7c7b33d0c5b86647b6d644e09692c186bc9da1c8c6b80483fb435d7287f45",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "15/2025/QĐ-TTg",
+    "Trích yếu": "Quy định tiêu chuẩn, định mức sử dụng máy móc, thiết bị"
+  },
+  "files": [
+    {
+      "name": "15-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/15-ttg.signed.pdf",
+      "path": "raw/vanban/213950/15-ttg.signed.pdf",
+      "sha256": "7bd9617c958cd9b9491ea9fa87ef7166fec0cc7d1196f04d91bfb4796c9656af",
+      "bytes": 882367,
+      "content_type": "application/pdf"
+    }
+  ]
+}

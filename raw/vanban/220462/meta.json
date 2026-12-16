@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220462",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220462&classid=1",
+  "fetched_at": "2026-12-16T08:00:00.713386298Z",
+  "page_sha256": "7444549c3f9bd2c50728f7d0e9be615a5e72e85bbb192f16099a8295d39db157",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "20/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "53/2026/QH16",
+    "Trích yếu": "Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phòng, chống ma túy và tội phạm giai đoạn 2026 - 2035"
+  },
+  "files": [
+    {
+      "name": "d10_nq53_ctdtctmtqgvepcmtvatp2026-2035.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/d10_nq53_ctdtctmtqgvepcmtvatp2026-2035.signed.pdf",
+      "path": "raw/vanban/220462/d10_nq53_ctdtctmtqgvepcmtvatp2026-2035.signed.pdf",
+      "sha256": "35c566d63d6f11575e43f957d6214985f9e60956974f266b36c79a4f2715b5fc",
+      "bytes": 10785014,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217864",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217864&classid=1",
+  "fetched_at": "2026-12-16T07:51:58.726591090Z",
+  "page_sha256": "58080bcbe3026e6ab145e79f5b36aa5c05af2b5537ce3edc6d72b4a6e9543063",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/04/2026",
+    "Ngày hiệu lực": "18/04/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "18/2026/QĐ-TTg",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Nghị quyết số 70/2025/UBTVQH15 ngày 07 tháng 02 năm 2025 được sửa đổi, bổ sung một số điều tại Nghị quyết số 120/2026/UBTVQH15 ngày 03 tháng 02 năm 2026 của Ủy ban Thường vụ Quốc hội quy định về nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư công nguồn ngân sách nhà nước giai đoạn 2026 - 2030"
+  },
+  "files": [
+    {
+      "name": "18-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/18-ttg.signed.pdf",
+      "path": "raw/vanban/217864/18-ttg.signed.pdf",
+      "sha256": "f0676d634dc7310b1935ca82c6f341956ad9ff8d39a5da154f5a2292f13ab0e1",
+      "bytes": 534600,
+      "content_type": "application/pdf"
+    }
+  ]
+}

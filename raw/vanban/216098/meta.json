@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "216098",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216098&classid=1",
+  "fetched_at": "2026-12-16T07:53:31.557562694Z",
+  "page_sha256": "923e9ad1335fe155fd8db59edd75f5796c6668a782316ca060236c3c34c1e19a",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2025",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "45/2025/QĐ-TTg",
+    "Trích yếu": "Quy định đối tượng thuê nhà ở công vụ tại các địa phương thuộc diện sắp xếp đơn vị hành chính cấp tỉnh"
+  },
+  "files": [
+    {
+      "name": "45-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/45-ttg.signed.pdf",
+      "path": "raw/vanban/216098/45-ttg.signed.pdf",
+      "sha256": "32756c1333e26c705dcc4ab2b7d899f7a46fb50977be5351b7bd130ddd3948e4",
+      "bytes": 193630,
+      "content_type": "application/pdf"
+    }
+  ]
+}

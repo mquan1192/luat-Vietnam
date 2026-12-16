@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212969",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212969&classid=1",
+  "fetched_at": "2026-12-16T07:58:49.663630606Z",
+  "page_sha256": "b5d0b1558494237fd35f963de15e5a2b5fb05ede2843877418e14c31406c43b1",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2025",
+    "Ngày hiệu lực": "15/04/2025",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "05/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy chế tổ chức và hoạt động của Hội đồng Y khoa Quốc gia"
+  },
+  "files": [
+    {
+      "name": "05-2ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/05-2ttg.signed.pdf",
+      "path": "raw/vanban/212969/05-2ttg.signed.pdf",
+      "sha256": "c215f5ef0219414d1caa268205f8876e6cedcc81db8c8197c57441854eb25858",
+      "bytes": 752986,
+      "content_type": "application/pdf"
+    }
+  ]
+}

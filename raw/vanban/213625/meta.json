@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213625",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213625&classid=1",
+  "fetched_at": "2026-12-16T07:58:20.251298375Z",
+  "page_sha256": "a52d67b502ef4aa4f0123c82a76df2275487238d0e38aef33f9a634fe6c6dc39",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/05/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "13/2025/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 22/2021/QĐ-TTg ngày 02 tháng 7 năm 2021 của Thủ tướng Chính phủ về Tiêu chí phân loại doanh nghiệp nhà nước, doanh nghiệp có vốn nhà nước thực hiện chuyển đổi sở hữu, sắp xếp lại, thoái vốn giai đoạn 2021 - 2025"
+  },
+  "files": [
+    {
+      "name": "13-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/5/13-ttg.signed.pdf",
+      "path": "raw/vanban/213625/13-ttg.signed.pdf",
+      "sha256": "8852d54d0f6a2ab35b7a07659feff6065be510ba7b02a6bd5ed00c55b08de0a4",
+      "bytes": 279742,
+      "content_type": "application/pdf"
+    }
+  ]
+}

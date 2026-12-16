@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217981",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217981&classid=1",
+  "fetched_at": "2026-12-16T07:51:52.702589328Z",
+  "page_sha256": "8ebe4c03e3034638f14c7fd660aec8b04b2f931c9833f01a591b2d9f3f8e0f39",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/04/2026",
+    "Ngày hiệu lực": "28/04/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "19/2026/QĐ-TTg",
+    "Trích yếu": "Quy định điều kiện, trình tự, thủ tục, hồ sơ xét, công nhận, công bố và thu hồi quyết định công nhận xã đạt chuẩn nông thôn mới, xã đạt nông thôn mới hiện đại và tỉnh, thành phố hoàn thành nhiệm vụ xây dựng nông thôn mới giai đoạn 2026 - 2030"
+  },
+  "files": [
+    {
+      "name": "19-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/19-ttg.signed.pdf",
+      "path": "raw/vanban/217981/19-ttg.signed.pdf",
+      "sha256": "6e745841d0e8e23f1506ae0ce97e34ec6f93abcd5cf33e8559146f87acf66fd8",
+      "bytes": 2065252,
+      "content_type": "application/pdf"
+    }
+  ]
+}

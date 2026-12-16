@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215218",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215218&classid=1",
+  "fetched_at": "2026-12-16T07:57:16.719401080Z",
+  "page_sha256": "27a7cd3335d27d49fbf4e26a26d790d39a509c1769df4e9f55f2d113246fafca",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/09/2025",
+    "Ngày hiệu lực": "01/11/2025",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "32/2025/QĐ-TTg",
+    "Trích yếu": "Về Mạng bưu chính phục vụ cơ quan Đảng, Nhà nước"
+  },
+  "files": [
+    {
+      "name": "32-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/32-ttg.signed.pdf",
+      "path": "raw/vanban/215218/32-ttg.signed.pdf",
+      "sha256": "0255689bbca3836087cd070110a0841ebc32adcfd21788ec916c84550d274971",
+      "bytes": 435896,
+      "content_type": "application/pdf"
+    }
+  ]
+}

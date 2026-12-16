@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217103",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217103&classid=1",
+  "fetched_at": "2026-12-16T07:52:30.208682511Z",
+  "page_sha256": "a66c24910bfc089963a715921dfca895455e7614a2b3a31f4f64220f6d02be78",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/03/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "08/2026/QĐ-TTg",
+    "Trích yếu": "Về tín dụng đối với người sau cai nghiện ma túy"
+  },
+  "files": [
+    {
+      "name": "08-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/08-ttg.signed.pdf",
+      "path": "raw/vanban/217103/08-ttg.signed.pdf",
+      "sha256": "1a66eea25d8d643df142fa116cef59c94177f031fbf5c1e278c4059b6f19b3af",
+      "bytes": 384663,
+      "content_type": "application/pdf"
+    }
+  ]
+}

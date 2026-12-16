@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470534",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-131-2026-vbhn-lq-vpqh-470534.htm",
+  "fetched_at": "2026-12-16T06:21:13.799389732Z",
+  "page_sha256": "d1b714e69b4be630514d23d41d120e49b68c3996c04edf5dd4e10701c81d7dce",
+  "attrs": {
+    "Công báo": "524-VBHN",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "18/09/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "131/2026/VBHN-LQ-VPQH",
+    "Trích yếu": "Hợp nhất Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/524-vbhn-47493.htm",
+  "cong_bao_title": "Công báo số 524-VBHN ngày 2026-09-24",
+  "files": [
+    {
+      "name": "2026_524-VBHN_131/2026/VBHN-LQ-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRzTe4JwK4fBfO2B1qhBWZY3w3edbskb532rUeTvykCpG4pIplF7sdj56Ir8kYYTX5l_sgrlA3pchMQgfDd-XUg~~&file_name=2026_524-VBHN_131%2f2026%2fVBHN-LQ-VPQH.docx",
+      "path": "raw/congbao/470534/2026_524-VBHN_131-2026-VBHN-LQ-VPQH.docx",
+      "sha256": "34f3f20954a9ef6e64f858000f70179f358306a82d1bcab03202e6877c2b2a0d",
+      "bytes": 80779,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_524-VBHN_131/2026/VBHN-LQ-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRzTe4JwK4fBfO2B1qhBWZVItE_ccWWYOfoSv8mI3vwj6Rg82et-MjEruUWfSXB3Y4OQf-vqYC-K_NU1RymSW_A~~&file_name=2026_524-VBHN_131%2f2026%2fVBHN-LQ-VPQH.pdf"
+    }
+  ]
+}

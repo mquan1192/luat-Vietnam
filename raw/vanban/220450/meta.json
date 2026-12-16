@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "220450",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220450&classid=1",
+  "fetched_at": "2026-12-16T07:31:25.059402563Z",
+  "page_sha256": "bf656332f34d03b2c777b2286d3bc0711e92f18681a5f9f747dec2669a51321b",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "51/2026/QH16",
+    "Trích yếu": "Về việc kết thúc thực hiện Nghị quyết số 38/2004/QH11 và Nghị quyết số 66/2013/QH13 của Quốc hội về chủ trương đầu tư xây dựng đường Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "nq51.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nq51.signed.pdf",
+      "path": "raw/vanban/220450/nq51.signed.pdf",
+      "sha256": "ad708dff50ea3b44af3df8e5faca4b4e7b1dfe38de7b0ec9d879add215578279",
+      "bytes": 2387576,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "vanban-220404",
+  "so_ky_hieu": "55/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-21",
+  "trich_yeu": "Về chất vấn tại Kỳ họp thứ 2, Quốc hội khóa XVI",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220404&classid=1",
+    "fetched_at": "2026-12-16T07:31:02.433322160Z",
+    "page_sha256": "fb73a0210070b567eaee461c08a1249d1eacd3f9ae1e73acfb2cf02e3728ea2b",
+    "files": [
+      {
+        "name": "d04_nq55_nqchatvankyhop2-1-.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/d04_nq55_nqchatvankyhop2-1-.signed.pdf",
+        "path": "raw/vanban/220404/d04_nq55_nqchatvankyhop2-1-.signed.pdf",
+        "sha256": "723376526997126578d83b62c2a0a2cfe7dc91cf13a5452154a163a1c5be9c61",
+        "bytes": 5559601,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/55-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ]
+}

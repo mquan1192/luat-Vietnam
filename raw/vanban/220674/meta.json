@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220674",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220674&classid=1",
+  "fetched_at": "2026-12-16T07:59:21.541232474Z",
+  "page_sha256": "aea5a6536108d26ec5910a6cbd5beb729363c1175b213354a89d54ba9842eed4",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "60/2026/QH16",
+    "Trích yếu": "Luật Đấu thầu"
+  },
+  "files": [
+    {
+      "name": "luat60dauthau2026-qh16_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat60dauthau2026-qh16_0001.signed.pdf",
+      "path": "raw/vanban/220674/luat60dauthau2026-qh16_0001.signed.pdf",
+      "sha256": "5e0baa183f617bacd1f3252636c2a126619bacc3675f94b1f188dc8c81cc3fe9",
+      "bytes": 22056351,
+      "content_type": "application/pdf"
+    }
+  ]
+}

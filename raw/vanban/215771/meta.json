@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215771",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215771&classid=1",
+  "fetched_at": "2026-12-16T07:42:46.552525290Z",
+  "page_sha256": "9b47598d31dd3ca47f9a5c402d9df3c4792e7ed1c0024656e92b05cc955b4cf6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/11/2025",
+    "Ngày hiệu lực": "03/11/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "286/2025/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực quản lý, sử dụng tài sản công"
+  },
+  "files": [
+    {
+      "name": "286-nd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/286-nd.signed.pdf",
+      "path": "raw/vanban/215771/286-nd.signed.pdf",
+      "sha256": "68376b5f19590525afe6510f032ddea9b1b4e8c52111ca2946c3866955fad142",
+      "bytes": 2069383,
+      "content_type": "application/pdf"
+    }
+  ]
+}

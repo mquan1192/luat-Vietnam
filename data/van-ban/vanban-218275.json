@@ -1,0 +1,42 @@
+{
+  "id": "vanban-218275",
+  "so_ky_hieu": "187/2026/NĐ-CР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-05-27",
+  "ngay_hieu_luc": "2026-05-27",
+  "trich_yeu": "Quy định chi tiết một số điều của Luật Phục hồi, phá sản về việc thay đổi người đại diện theo pháp luật của doanh nghiệp có vốn nhà nước sau khi Tòa án thụ lý đơn yêu cầu áp dụng thủ tục phục hồi; hoạt động và giám sát hoạt động của doanh nghiệp, hợp tác xã sau khi có quyết định mở thủ tục phá sản",
+  "nguoi_ky": "Nguyễn Văn Thắng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218275&classid=1",
+    "fetched_at": "2026-12-16T07:42:05.922441634Z",
+    "page_sha256": "aea10ea74de9644e285e7b167f78402e49ae901cdd2a3a8f32d74c452feca2a7",
+    "files": [
+      {
+        "name": "187-ndcp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/187-ndcp.signed.pdf",
+        "path": "raw/vanban/218275/187-ndcp.signed.pdf",
+        "sha256": "255914371bfe4fba6d18e1aeb1aded62b73137220d46c1bdc3c05e5da9a5ce3c",
+        "bytes": 514097,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/187-2026-nd-c.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "142/2025/QH15",
+      "id": "congbao-468702"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

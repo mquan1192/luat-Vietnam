@@ -1,0 +1,35 @@
+{
+  "id": "vanban-218597",
+  "so_ky_hieu": "66.21/2026/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-06-26",
+  "ngay_hieu_luc": "2026-08-31",
+  "trich_yeu": "Về việc ban hành cơ chế, chính sách đặc thù để tháo gỡ khó khăn, vướng mắc trong triển khai đấu giá tài sản trực tuyến theo quy định của Luật Đấu giá tài sản",
+  "nguoi_ky": "Lê Tiến Châu",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218597&classid=1",
+    "fetched_at": "2026-12-16T07:41:21.035197252Z",
+    "page_sha256": "4675a1760c418b7c88e539ab078fc505a563f6900a99849d382653afc5bff0e4",
+    "files": [
+      {
+        "name": "66.21-nqcp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/66.21-nqcp.signed.pdf",
+        "path": "raw/vanban/218597/66.21-nqcp.signed.pdf",
+        "sha256": "70c6a86b7a16d236b51f5cdb840440d01a73b0c3c280c3efa1e0e453948bc608",
+        "bytes": 375644,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/66-21-2026-nq-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

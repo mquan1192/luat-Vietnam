@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215519",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215519&classid=1",
+  "fetched_at": "2026-12-16T07:54:08.492605700Z",
+  "page_sha256": "382ba419350887c17c70cb2237a199abf16939bd6e5cf6cf8e2912b501f2d821",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/10/2025",
+    "Ngày hiệu lực": "20/11/2025",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "37/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy hoạch phổ tần số vô tuyến điện quốc gia"
+  },
+  "files": [
+    {
+      "name": "37-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/37-ttg.signed.pdf",
+      "path": "raw/vanban/215519/37-ttg.signed.pdf",
+      "sha256": "27df00f9c9d7ba433edc832730439eb16262abb5fd2bc43e5add84cea2060c62",
+      "bytes": 8455859,
+      "content_type": "application/pdf"
+    }
+  ]
+}

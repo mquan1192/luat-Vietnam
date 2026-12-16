@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220461",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220461&classid=1",
+  "fetched_at": "2026-12-16T07:30:37.709948754Z",
+  "page_sha256": "45d482e7c3643695c03be0b3c729057298b057d220cf471337808af03d9d4871",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "03/12/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "60/2026/QH16",
+    "Trích yếu": "Về việc thi hành Bộ luật Tố tụng hình sự số 50/2026/QH16"
+  },
+  "files": [
+    {
+      "name": "nghiquyet60vethihanhbltths.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nghiquyet60vethihanhbltths.signed.pdf",
+      "path": "raw/vanban/220461/nghiquyet60vethihanhbltths.signed.pdf",
+      "sha256": "18b491b22ce3117f9d88f3ddfc8cca1073279a65adfd308f87b2ddd89318e3df",
+      "bytes": 4553243,
+      "content_type": "application/pdf"
+    }
+  ]
+}

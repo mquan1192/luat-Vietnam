@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215036",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215036&classid=1",
+  "fetched_at": "2026-12-16T07:57:31.806778745Z",
+  "page_sha256": "4bf80d56a1ff49f5980749214debeb08abaf0a5da96f87009029ccbd5f023518",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2025",
+    "Ngày hiệu lực": "24/08/2025",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "28/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành tiêu chí xác định tuyến, địa bàn trọng điểm phức tạp về ma túy, địa bàn không ma túy"
+  },
+  "files": [
+    {
+      "name": "28-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/28-ttg.signed.pdf",
+      "path": "raw/vanban/215036/28-ttg.signed.pdf",
+      "sha256": "bb84d3168bf801156c750c9471dc4cd92fb2a8d2b9d984209bf1c02c6ce77ef6",
+      "bytes": 288202,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220405",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220405&classid=1",
+  "fetched_at": "2026-12-16T07:30:23.072455370Z",
+  "page_sha256": "e9842f5e61e794c4c0d33886d1b64ccee252fa8d2acc429dd4b2b1e835dc69bc",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "62/2026/QH16",
+    "Trích yếu": "Về việc điều chỉnh địa giới đơn vị hành chính giữa thành phố Hà Nội và tỉnh Phú Thọ"
+  },
+  "files": [
+    {
+      "name": "nq62.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/nq62.signed.pdf",
+      "path": "raw/vanban/220405/nq62.signed.pdf",
+      "sha256": "2be5b292f87a2cae1224dd80f1b9a1ce79edb20f7e9f9de97d4041fe20cfcd81",
+      "bytes": 1230394,
+      "content_type": "application/pdf"
+    }
+  ]
+}

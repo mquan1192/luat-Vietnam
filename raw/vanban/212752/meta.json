@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212752",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212752&classid=1",
+  "fetched_at": "2026-12-16T07:58:52.047998407Z",
+  "page_sha256": "0a7d052780a3710f02b1be86a5f19ff97a348d8329138504f153959d051300a8",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/02/2025",
+    "Ngày hiệu lực": "01/04/2025",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "04/2025/QĐ-TTg",
+    "Trích yếu": "Về chế độ bồi dưỡng đối với thành viên Ủy ban Cạnh tranh Quốc gia, người tiến hành tố tụng cạnh tranh, người giám định, người phiên dịch, người làm chứng"
+  },
+  "files": [
+    {
+      "name": "04-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/04-ttg.signed.pdf",
+      "path": "raw/vanban/212752/04-ttg.signed.pdf",
+      "sha256": "d24d6d91ef11cafdb2a2db7a1b83db64d9ac355862cbb27425a9ca88ccef2b4f",
+      "bytes": 217296,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215447",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215447&classid=1",
+  "fetched_at": "2026-12-16T07:57:07.051516672Z",
+  "page_sha256": "06680db42a7cd87553f5cac26d72b5518e6e9e2605e33900db72f68c0773902c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/09/2025",
+    "Ngày hiệu lực": "25/09/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "35/2025/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 39/2021/QĐ-TTg ngày 30 tháng 12 năm 2021 của Thủ tướng Chính phủ quy định nguyên tắc, tiêu chí, định mức phân bổ vốn ngân sách trung ương và tỉ lệ vốn đối ứng của ngân sách địa phương thực hiện Chương trình mục tiêu quốc gia phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021 - 2030, giai đoạn I: từ 2021 đến năm 2025, đã được sửa đổi, bổ sung và bãi bỏ một số điều tại Quyết định số 18/2023/QĐ-TTg ngày 01 tháng 7 năm 2023 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "35-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/35-ttg.signed.pdf",
+      "path": "raw/vanban/215447/35-ttg.signed.pdf",
+      "sha256": "78c196599e1e2e60c052e59fb43ff1cf0edf664e66564cd59b39dfe1229c6269",
+      "bytes": 286261,
+      "content_type": "application/pdf"
+    }
+  ]
+}

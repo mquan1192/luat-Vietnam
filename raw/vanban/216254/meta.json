@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216254",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216254&classid=1",
+  "fetched_at": "2026-12-16T07:42:39.465240375Z",
+  "page_sha256": "758f94252876e115d27cd7199d85a6bc64973332b0c7a1ccc2c9d58d648d0967",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2025",
+    "Ngày hiệu lực": "17/01/2026",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "327/2025/NĐ-CP",
+    "Trích yếu": "Quy định về chính sách nhập cảnh, xuất cảnh, cư trú đối với người nước ngoài tại Trung tâm tài chính quốc tế tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "327-nd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/327-nd.signed.pdf",
+      "path": "raw/vanban/216254/327-nd.signed.pdf",
+      "sha256": "dfec1646a0056aadb405bb7484712e57792e20852ef911e167174efb1ee8a4a2",
+      "bytes": 331019,
+      "content_type": "application/pdf"
+    }
+  ]
+}

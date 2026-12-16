@@ -1,0 +1,35 @@
+{
+  "id": "vanban-218499",
+  "so_ky_hieu": "215/2026/NĐ-CР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-06-18",
+  "ngay_hieu_luc": "2026-07-01",
+  "trich_yeu": "Về an ninh hàng không",
+  "nguoi_ky": "Phạm Gia Túc",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218499&classid=1",
+    "fetched_at": "2026-12-16T07:41:47.274877539Z",
+    "page_sha256": "8ea1fb9993817072804666af586e25dffafd32cd79d533ee998775bc8b58af93",
+    "files": [
+      {
+        "name": "215-ndcp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/215-ndcp.signed.pdf",
+        "path": "raw/vanban/218499/215-ndcp.signed.pdf",
+        "sha256": "00ba56cbfa1156c6d55b417f8b92f69fcc889c621262aac64da0c548d8a32152",
+        "bytes": 2698501,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/215-2026-nd-c.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

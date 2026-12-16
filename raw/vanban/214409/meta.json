@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214409",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214409&classid=1",
+  "fetched_at": "2026-12-16T07:57:56.412243923Z",
+  "page_sha256": "ca17d110489784f9dae174d95a1bb5a47597f83bf782d8ffecba8d18dda67de3",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "19/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành Bảng danh mục và mã số các đơn vị hành chính Việt Nam"
+  },
+  "files": [
+    {
+      "name": "19ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/19ttg.signed.pdf",
+      "path": "raw/vanban/214409/19ttg.signed.pdf",
+      "sha256": "2fd391335947affbfb86fa2b9438f0fdca90694e80887e205266542c3236aea1",
+      "bytes": 2631808,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470540",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-137-2026-vbhn-nq-vpqh-470540.htm",
+  "fetched_at": "2026-12-16T06:20:48.005896472Z",
+  "page_sha256": "9512f6aa289ca3f2b701c395801533668f7a4182ec634bfb6e10f951fd5589de",
+  "attrs": {
+    "Công báo": "525-VBHN",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/09/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "137/2026/VBHN-NQ-VPQH",
+    "Trích yếu": "Hợp nhất Nghị quyết về thí điểm một số cơ chế, chính sách đặc thù phát triển Thành phố Hồ Chí Minh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/525-vbhn-47494.htm",
+  "cong_bao_title": "Công báo số 525-VBHN ngày 2026-09-24",
+  "files": [
+    {
+      "name": "2026_525-VBHN_137/2026/VBHN-NQ-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRzTe4JwK4fBfO2B1qhBWZeVXHgW_KMN7KUnaMdb_I9poIPsCmW1mrNYO6IWwPIr8ZbOLv4rweIPvB4GT9J3epQ~~&file_name=2026_525-VBHN_137%2f2026%2fVBHN-NQ-VPQH.docx",
+      "path": "raw/congbao/470540/2026_525-VBHN_137-2026-VBHN-NQ-VPQH.docx",
+      "sha256": "aa731b5ac7fa7a5c1659e3f7aadd4ca6b862d2ecdf1174f6d39d889f4af98f20",
+      "bytes": 102446,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_525-VBHN_137/2026/VBHN-NQ-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRzTe4JwK4fBfO2B1qhBWZVXqMRv5KYJd5t6crFrCRrO_ijbVaLdGOlqpB2swDbjcyKjL5I_9Em8vDnhFbGItNQ~~&file_name=2026_525-VBHN_137%2f2026%2fVBHN-NQ-VPQH.pdf"
+    }
+  ]
+}

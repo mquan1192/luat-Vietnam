@@ -1,0 +1,51 @@
+{
+  "source": "vanban",
+  "id": "218625",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218625&classid=1",
+  "fetched_at": "2026-12-16T07:50:42.060454562Z",
+  "page_sha256": "09ba5238a9954731ecc67ffc6fd6a08f072efb20d0fc5bc70b6acf46c0cb5d4e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "14/08/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "32/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Hệ thống ngành sản phẩm Việt Nam"
+  },
+  "files": [
+    {
+      "name": "32-qdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/32-qdttg.signed.pdf",
+      "path": "raw/vanban/218625/32-qdttg.signed.pdf",
+      "sha256": "ca11e891f39ed1b653feffdcc2c415463e685deaf2aa0e68fe5d954b06586f00",
+      "bytes": 176997,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "32_2026_qd-ttg_29062026_1-signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/32_2026_qd-ttg_29062026_1-signed.pdf",
+      "path": "raw/vanban/218625/32_2026_qd-ttg_29062026_1-signed.pdf",
+      "sha256": "36b09cfe6d6a68f21a000508145cd9707ec9310a4c18bf7cb12f4ccb649ee53b",
+      "bytes": 69992407,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "32_2026_qd-ttg_29062026_2-signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/32_2026_qd-ttg_29062026_2-signed.pdf",
+      "path": "raw/vanban/218625/32_2026_qd-ttg_29062026_2-signed.pdf",
+      "sha256": "e14ccfcf04087e8ab5375429461f0d0650018f2f30f5c1d7fcc29f6eadfec00f",
+      "bytes": 65778339,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "32_2026_qd-ttg_29062026_3-signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/32_2026_qd-ttg_29062026_3-signed.pdf",
+      "path": "raw/vanban/218625/32_2026_qd-ttg_29062026_3-signed.pdf",
+      "sha256": "59af91be9d5c8c8313bb5110c8b900d9bfcb21d466f218852b1fc6f527020276",
+      "bytes": 79040784,
+      "content_type": "application/pdf"
+    }
+  ]
+}

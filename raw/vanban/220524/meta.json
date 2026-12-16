@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "220524",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220524&classid=1",
+  "fetched_at": "2026-12-16T07:30:56.079375803Z",
+  "page_sha256": "9c00b063e6ee6cbacc97ebef8cfefe5b788c35473a296c4e071ab39b10e221f7",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "56/2026/QH16",
+    "Trích yếu": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Bảo Hà - Lai Châu, đoạn Bảo Hà - Tân Phong"
+  },
+  "files": [
+    {
+      "name": "d26_nq56_nqctdtdabaoha-laichau.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/d26_nq56_nqctdtdabaoha-laichau.signed.pdf",
+      "path": "raw/vanban/220524/d26_nq56_nqctdtdabaoha-laichau.signed.pdf",
+      "sha256": "09a8cc72712ada4c1a9b565f4256a9249a3feac2abc016a31b63b0894c37536d",
+      "bytes": 2306479,
+      "content_type": "application/pdf"
+    }
+  ]
+}

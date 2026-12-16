@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214617",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214617&classid=1",
+  "fetched_at": "2026-12-16T07:57:44.662230360Z",
+  "page_sha256": "353fd2a7d3f05cd397c91e9f7accf9a6de025d19af2b9ae7e1e4530fa4729e92",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/07/2025",
+    "Ngày hiệu lực": "16/07/2025",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "24/2025/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy chế hoạt động ứng phó sự cố tràn dầu ban hành kèm theo Quyết định số 12/2021/QĐ-TTg ngày 24 tháng 3 năm 2021 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "24-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/24-ttg.signed.pdf",
+      "path": "raw/vanban/214617/24-ttg.signed.pdf",
+      "sha256": "ca25be6e885aca51ce1758ee869cf43b36c092730ea83cd0c68bf2a51a20cfdf",
+      "bytes": 200138,
+      "content_type": "application/pdf"
+    }
+  ]
+}

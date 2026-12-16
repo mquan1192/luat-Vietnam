@@ -1,0 +1,41 @@
+{
+  "id": "vanban-220666",
+  "so_ky_hieu": "53/2026/QH16",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-21",
+  "ngay_hieu_luc": "2027-03-01",
+  "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220666&classid=1",
+    "fetched_at": "2026-12-16T07:31:10.006463080Z",
+    "page_sha256": "1cb16d79ceadec8d4646a34fa17a0754cf8f500e2f3a8fa5e52f092b6e185338",
+    "files": [
+      {
+        "name": "luat53sdbsluatbaohiemxahoi_0001.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat53sdbsluatbaohiemxahoi_0001.signed.pdf",
+        "path": "raw/vanban/220666/luat53sdbsluatbaohiemxahoi_0001.signed.pdf",
+        "sha256": "f3f8ade858785bf5f1c0914f043bcd684e611661c20871251f1bb53fd8d8b2fb",
+        "bytes": 5810568,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/53-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2024/QH15",
+      "id": "congbao-42576"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

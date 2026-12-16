@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214995",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214995&classid=1",
+  "fetched_at": "2026-12-16T07:43:18.925209302Z",
+  "page_sha256": "840da00d1caf9eea42bffd3bb31fafd974c8e3c2462e39f4d682a0cfa0aebe58",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/08/2025",
+    "Ngày hiệu lực": "18/08/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "228/2025/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực kiểm toán độc lập"
+  },
+  "files": [
+    {
+      "name": "228-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/228-ndcp.signed.pdf",
+      "path": "raw/vanban/214995/228-ndcp.signed.pdf",
+      "sha256": "628388c4b24e3909f9bae5a55e43c6f9319b6373d772a2b17b9dbb758f4ba247",
+      "bytes": 1878565,
+      "content_type": "application/pdf"
+    }
+  ]
+}
