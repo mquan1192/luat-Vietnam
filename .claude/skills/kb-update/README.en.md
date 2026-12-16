@@ -2,7 +2,7 @@
 
 # kb-update: write to the KB with checks, publish a new version
 
-A skill of the `kb` plugin, version 2.1.0. Paths in this README are relative to the plugin folder (`plugins/kb/`) unless they are said to be in the project.
+A skill of the `kb` plugin, version 2.1.0. Paths in this README are relative to the plugin folder (`plugins/q-kb/`) unless they are said to be in the project.
 
 ## 1. What it does, when to use it
 
@@ -17,12 +17,12 @@ The skill **runs only when you type it** (`disable-model-invocation: true`), bec
 
 | You type (plugin) | The skill does |
 |---|---|
-| `/kb:update demo/main` | First time: sets up the engine; creates an empty KB for part `demo/main` |
-| `/kb:update ingest demo/main projects/demo/main/docs/spec.md` | Reads the document, writes KB pages, publishes |
-| `/kb:update add demo/main The default port is 8080 (agreed 30/11)` | Writes it to that part's `notes.md`, with the source |
-| `/kb:update publish [request IDs]` | Publishes what is staged and reviewed |
-| `/kb:update codemap demo/main` | Generates code index pages (classes, functions, `path:line`) |
-| `/kb:update` (no argument) | Open requests, then new / changed sources of each part, then one publish |
+| `/q-kb:update demo/main` | First time: sets up the engine; creates an empty KB for part `demo/main` |
+| `/q-kb:update ingest demo/main projects/demo/main/docs/spec.md` | Reads the document, writes KB pages, publishes |
+| `/q-kb:update add demo/main The default port is 8080 (agreed 30/11)` | Writes it to that part's `notes.md`, with the source |
+| `/q-kb:update publish [request IDs]` | Publishes what is staged and reviewed |
+| `/q-kb:update codemap demo/main` | Generates code index pages (classes, functions, `path:line`) |
+| `/q-kb:update` (no argument) | Open requests, then new / changed sources of each part, then one publish |
 
 Folder install: type `/kb-update …` (skill in `.claude/skills/kb-update/`).
 
@@ -31,7 +31,7 @@ Folder install: type `/kb-update …` (skill in `.claude/skills/kb-update/`).
 ### Before anything (`skills/update/SKILL.md` § 0)
 1. Reads `kb.config.json`. Version 1 keys still count: `languages.reply` = `language`, `manager.solo` = `mode`.
 2. No `kb.config.json` or no `.qkb/engine/` → dry-runs `python <skill folder>/../../setup/install.py --target . --init-data` (macOS / Linux: `python3`) and shows the plan; only after you agree does it run again with `--apply`.
-3. `team` mode: writes only when `.qkb/local/kb-manager.json` exists (the KB manager's machine marker); otherwise it stops and points to `/kb:request` (folder install: `/kb-request`).
+3. `team` mode: writes only when `.qkb/local/kb-manager.json` exists (the KB manager's machine marker); otherwise it stops and points to `/q-kb:request` (folder install: `/kb-request`).
 4. A project that came from a data pack (`.qkb/packs/<project>/PACK.json`) is read-only.
 5. A new `<project>/<part>` → creates the empty KB with `kb_scaffold.py` (dry run, then `--apply`).
 
@@ -95,19 +95,19 @@ Final report (in the `language` setting): new KB version · sources ingested / f
 Needs: Claude Code; Python 3.10+ with SQLite FTS5; `bash` for the hooks (Windows: Git Bash).
 
 **The `kb` plugin alone**:
-1. `/plugin marketplace add <bundle folder>` (the unzipped `ai-skills-v2.1.0.zip`; from GitHub: `mquan1192/ai-skills`)
-2. `/plugin install kb@ai-skills`
-3. Open a new session in the project folder and type `/kb:update <project>/<part>`. The skill shows the install plan (`--init-data`: engine and config only); it writes only after you agree.
+1. `/plugin marketplace add <bundle folder>` (the unzipped `qkit-v3.1.0.zip`; from GitHub: `mquan1192/ai-skills`)
+2. `/plugin install q-kb@qkit`
+3. Open a new session in the project folder and type `/q-kb:update <project>/<part>`. The skill shows the install plan (`--init-data`: engine and config only); it writes only after you agree.
 
 What the installer writes in the project: `.qkb/engine/` (engine, scripts, hook copies, page templates, string tables), `.qkb/config.json`, `.qkb/.gitignore`, `kb.config.json`, the install record `.qkb/install-record.json` and backups in `.qkb/backup/`. It never writes into `kb/`.
 
 **Folder install**: `python setup/install.py --target <project>` (dry run), add `--apply`. This adds `.claude/skills/kb-*/` and hook entries in `.claude/settings.json`.
 
-**Team mode**: `python setup/install.py --target <project> --mode team --apply`; on the KB manager's machine add `--manager`. Everyone else uses `/kb:request`.
+**Team mode**: `python setup/install.py --target <project> --mode team --apply`; on the KB manager's machine add `--manager`. Everyone else uses `/q-kb:request`.
 
 **With the other plugins**: no other plugin is needed; installing others does not change how this skill writes.
 
-**Portable package (Windows x64)**: `ai-skills-v2.1.0-portable.zip` holds an embedded Python 3.12 (SQLite FTS5) and the plugin zip; `install-all.cmd --target <project> kb` (dry run), add `--apply`; `setx AI_SKILLS_PYTHON "<folder>\python\python.exe"`.
+**Portable package (Windows x64)**: `qkit-v3.1.0-portable.zip` holds an embedded Python 3.12 (SQLite FTS5) and the plugin zip; `install-all.cmd --target <project> q-kb` (dry run), add `--apply`; `setx AI_SKILLS_PYTHON "<folder>\python\python.exe"`.
 
 **From version 1** (`setup/rename-map.json`): the old skills (update, ingest, add, publish) become `kb-update` with the modes `ingest`, `add` and `publish`. The two old hooks are renamed `kb_session.py` and `kb_guard.py`; the version 1 hook that printed on every turn is removed.
 - Automatic: `python setup/migrate.py --target <project>` (dry run, prints the changes), add `--apply`. The script backs up before each step, converts the version 1 install record, runs the version 2 installer, places redirect skills under the old names (kept until 3.0.0) and writes `MIGRATE-REPORT.md`; `kb/` is not touched. Undo: `--rollback <stamp>`.
@@ -141,15 +141,15 @@ What the installer writes in the project: `.qkb/engine/` (engine, scripts, hook 
 
 | Symptom | What to do |
 |---|---|
-| The skill stops and points to `/kb:request` | `mode: team` and this machine has no `.qkb/local/kb-manager.json`. The KB manager installs with `--mode team --manager --apply` |
+| The skill stops and points to `/q-kb:request` | `mode: team` and this machine has no `.qkb/local/kb-manager.json`. The KB manager installs with `--mode team --manager --apply` |
 | A publish was rolled back | The report lists the new broken links (file, line, written path). Fix them in staging and run `publish` again |
 | A lock older than one working day | Reported to you, not removed silently (`references/team.md`) |
 | The installer did not overwrite a file you edited | The new copy is in `.qkb/pending/` for a manual merge |
 
 ### Tests
 
-From `plugins/kb/`:
+From `plugins/q-kb/`:
 - `python -I -B tests/run_tests.py` (skills, hooks, installer, engine); `--quick` leaves out the engine tests.
 - `python -I -B tests/test_codemap.py`: tests of `codemap.py` on `tests/fixtures/codemap/`, with red-proof cases (old anchor form, HTML anchor, missing page, golden mismatch, leaked string literal).
 - `python -I -B tests/red_proof.py`: the tests must FAIL on deliberately broken copies and PASS on the real plugin.
-- Live Claude Code checks: `tests/smoke/smoke.json` (case `KB-3`: `/kb:update demo/main` → `kb/VERSION` goes up, a `[demo/main]` line at the top of `kb/CHANGELOG.md`, 0 broken links).
+- Live Claude Code checks: `tests/smoke/smoke.json` (case `KB-3`: `/q-kb:update demo/main` → `kb/VERSION` goes up, a `[demo/main]` line at the top of `kb/CHANGELOG.md`, 0 broken links).

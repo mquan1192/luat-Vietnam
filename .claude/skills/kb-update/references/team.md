@@ -6,15 +6,15 @@ Read when: `mode` is `team` in `kb.config.json`.
 
 - One person, the KB manager, writes the KB. Their checkout is marked by `.qkb/local/kb-manager.json`
   (written by `setup/install.py --mode team --manager --apply`; it is per machine and not shared).
-- Everyone else writes only request files, with `/kb:request` (cài kiểu thư mục: `/kb-request`) (a manual-only skill). Raw sources are
+- Everyone else writes only request files, with `/q-kb:request` (cài kiểu thư mục: `/q-kb-request`) (a manual-only skill). Raw sources are
   added by the user.
-- Without the marker, kb-update stops before any write and points to `/kb:request`.
+- Without the marker, q-kb:update stops before any write and points to `/q-kb:request`.
 
 ## Folders (all under `work_folder`, default `.qkb/work/`)
 
 | Folder | Content | Who writes |
 |---|---|---|
-| `requests/` | one file per request: `<prefix>YYYYMMDD-HHMM-<topic>.md`, prefix = first of `request_prefixes`; files with any listed prefix are read | anyone (`/kb:request`) |
+| `requests/` | one file per request: `<prefix>YYYYMMDD-HHMM-<topic>.md`, prefix = first of `request_prefixes`; files with any listed prefix are read | anyone (`/q-kb:request`) |
 | `locks/` | one file per document being updated: `<doc path with / replaced by __>.lock` | the manager |
 | `staging/` | draft copies, same relative path as the target; `_rollback/` holds the state saved before a publish | the manager |
 

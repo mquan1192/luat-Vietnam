@@ -6,7 +6,7 @@ disable-model-invocation: true
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash(python -E -s -B .qkb/engine/scripts/qkb.py status *), Bash(python -E -s -B .qkb/engine/scripts/qkb.py changes *), Bash(python -E -s -B .qkb/engine/scripts/qkb.py update *), Bash(python -E -s -B .qkb/engine/scripts/qkb.py verify *), Bash(python -E -s -B .qkb/engine/scripts/qkb.py query *), Bash(python -E -s -B .qkb/engine/scripts/qkb.py read *), Bash(python -E -s -B .qkb/engine/scripts/kb_scaffold.py *), Bash(python -E -s -B .qkb/engine/scripts/codemap.py *), Bash(python3 -E -s -B .qkb/engine/scripts/qkb.py status *), Bash(python3 -E -s -B .qkb/engine/scripts/qkb.py changes *), Bash(python3 -E -s -B .qkb/engine/scripts/qkb.py update *), Bash(python3 -E -s -B .qkb/engine/scripts/qkb.py verify *), Bash(python3 -E -s -B .qkb/engine/scripts/qkb.py query *), Bash(python3 -E -s -B .qkb/engine/scripts/qkb.py read *), Bash(python3 -E -s -B .qkb/engine/scripts/kb_scaffold.py *), Bash(python3 -E -s -B .qkb/engine/scripts/codemap.py *)
 ---
 
-# kb-update
+# q-kb:update
 
 The one skill that writes the KB. Safety steps always stay: lock, write to staging, review, publish with a new
 version, link gate with roll back, changelog. Run from the project root; paths below are root-relative.

@@ -1,22 +1,31 @@
 """auto.py - one quiet reminder line per turn that names the right /plugin:skill.
 
-Hook use (one command per plugin and event; the processes share one decision):
-  python -I -B <plugin>/lib/aiskills/auto.py hook --plugin <plugin> [--root <project>]     (stdin: hook JSON)
+Hook use (3.0: the q-core plugin is the router, one process per event for all plugins):
+  python -I -B <q-core>/lib/aiskills/auto.py hook --plugin q-core [--root <project>]       (stdin: hook JSON)
+  python -I -B <plugin>/lib/aiskills/auto.py hook --plugin <plugin> --register             (SessionStart only)
+  --register records the plugin as present for this session and exits without output and without a decision.
+  Without --register any plugin may still decide (2.x layout: one command per plugin and event, see below).
 Commands (print a table, or JSON with --json; --scope defaults to user):
   auto.py status [--json] [--root <project>]
+  auto.py go-verify [--failed N]  hooks/run-hook.sh only: check go/bin/q.exe (SHA-256 + selftest) before the Go router
+                                  answers; writes go/bin/q.exe.ok or q.exe.bad, prints nothing (gorouter.py)
+  auto.py selftest [--json]       one hook run in a temporary state folder: exit 0 and "selftest: OK <ms>" when the
+                                  router path works (read input, record state, one line, a repeat stays silent)
   auto.py on  <key | all> [--scope user|project] [--json] [--root <project>]
   auto.py off <key | all> [--scope user|project] [--json] [--root <project>]
 
 Nine items (key, number = priority; the smallest number wins when several match, one line per turn at most):
   1 kb-first  2 debug  3 writing-prompt  4 figure  5 review  6 writing-file  7 code-check  8 kb-fresh  9 context
-Switches: ~/.claude/ai-skills.auto.json (user) and <project>/.claude/ai-skills.auto.json (project); a missing file,
+Switches: ~/.claude/qkit.auto.json (user) and <project>/.claude/qkit.auto.json (project); before 3.1.0 the name was
+ai-skills.auto.json: it is read while the new file is missing, on / off write the new file. A missing file,
 a missing key or a broken file counts as on; an item runs only when no scope says false ("off wins").
-State: <claude home>/ai-skills/state/<hash of project path>.json, last 50 sessions; it holds item keys, times,
+State: <claude home>/qkit/state/<hash of project path>.json, last 50 sessions; it holds item keys, times,
 session ids, the plugin names present and the turn counters, never a prompt. The claude home is
 $CLAUDE_CONFIG_DIR or ~/.claude.
-Several plugins run this file for one event: they race for a lock file (O_CREAT | O_EXCL, named by session and
-event hash); the winner looks at all items of the plugins present (they record themselves at SessionStart), the
-others exit 0 without output.
+The router (or, in the 2.x layout, each plugin) takes a lock file per event (O_CREAT | O_EXCL, named by session and
+event hash) before it decides: a second process for the same event (an old plugin next to q-core, or q-core
+enabled in two scopes) exits 0 without output. The decision looks at all items of the plugins present (they record
+themselves at SessionStart with --register).
 Silent (exit 0, no output) when: enabled is false or the item is off; the session is a sub-agent (agent_type /
 agent_id in the input); the plugin or file the item needs is missing; nothing matches; the item was already said in
 this turn; any error; or more than 2 seconds passed (AI_SKILLS_AUTO_TIMEOUT overrides, for tests). The one
@@ -43,13 +52,15 @@ from aiskills import config as aconfig  # noqa: E402 - sibling module, shared/ a
 from aiskills import auto_chain  # noqa: E402 - the 10-step design chain
 
 RULES_FILE = os.path.join(HERE, "auto.rules.json")
-SWITCH_FILE = "ai-skills.auto.json"
+SWITCH_FILE = "qkit.auto.json"
+OLD_SWITCH_FILE = "ai-skills.auto.json"    # name before 3.1.0
 TIMEOUT = 2.0
 KEEP_SESSIONS = 50
 MAX_LINE = 200
 SETTLE = 0.2                       # SessionStart: the winner waits a moment for the other plugins to register
 LOCK_TTL = 10.0
 SCOPES = ("user", "project")
+ROUTER = "q-core"                   # the plugin whose hooks.json runs this file for every event (3.0)
 EVENTS = ("SessionStart", "UserPromptSubmit", "PostToolUse", "PostToolUseFailure")
 EDIT_TOOLS = ("Write", "Edit", "MultiEdit", "NotebookEdit")
 SHELL_TOOLS = ("Bash", "PowerShell")
@@ -60,21 +71,21 @@ TAIL_BYTES = 262144
 
 # (number, key, plugin that must be present or None, needs kb.config.json)
 ITEMS = [
-    (1, "kb-first", "kb", True),
-    (2, "debug", "code", False),
-    (3, "writing-prompt", "writing-style", False),
-    (4, "figure", "design", False),
-    (5, "review", "review", False),
-    (6, "writing-file", "writing-style", False),
-    (7, "code-check", "code", False),
-    (8, "kb-fresh", "kb", True),
-    (9, "context", "flow", False),
+    (1, "kb-first", "q-kb", True),
+    (2, "debug", "q-code", False),
+    (3, "writing-prompt", "q-write", False),
+    (4, "figure", "q-design", False),
+    (5, "review", "q-review", False),
+    (6, "writing-file", "q-write", False),
+    (7, "code-check", "q-code", False),
+    (8, "kb-fresh", "q-kb", True),
+    (9, "context", "q-flow", False),
 ]
 KEYS = [item[1] for item in ITEMS]
 NUMBER = dict((item[1], item[0]) for item in ITEMS)
 CLEARED_BY_SKILL = {
-    "writing-file": ("writing-style:check", "check"),
-    "code-check": ("code:change", "change"),
+    "writing-file": ("q-write:edit", "check"),
+    "code-check": ("q-code:change", "change"),
 }
 _CJK = re.compile("[぀-ヿ㐀-鿿ｦ-ﾟ]")
 _RULES = {}
@@ -103,13 +114,21 @@ def claude_home():
 
 def state_folder():
     # AI_SKILLS_STATE_DIR (same variable as the 2.2 hooks) keeps eval and test runs out of the real Claude home
-    return os.environ.get("AI_SKILLS_STATE_DIR") or os.path.join(claude_home(), "ai-skills", "state")
+    return os.environ.get("AI_SKILLS_STATE_DIR") or os.path.join(claude_home(), "qkit", "state")
 
 
 def switch_path(scope, project):
+    """The switch file of a scope: where on / off write."""
     if scope == "user":
         return os.path.join(claude_home(), SWITCH_FILE)
     return os.path.join(project, ".claude", SWITCH_FILE)
+
+
+def switch_source(scope, project):
+    """The switch file to read: the old name while the new file is missing."""
+    path = switch_path(scope, project)
+    old = os.path.join(os.path.dirname(path), OLD_SWITCH_FILE)
+    return old if not os.path.isfile(path) and os.path.isfile(old) else path
 
 
 def keyword_pattern(keyword):
@@ -154,7 +173,7 @@ def effective(project):
     The off-wins rule: an item runs only when no scope holds false for it."""
     found, warnings, paths = {}, [], {}
     for scope in SCOPES:
-        paths[scope] = switch_path(scope, project)
+        paths[scope] = switch_source(scope, project)
         data, warn = read_switch(paths[scope])
         found[scope] = data
         if warn:
@@ -405,13 +424,21 @@ def match_kb_first(prompt, project):
     return False
 
 
+WRITING_GROUPS = (                 # first group that matches wins (a mail to translate is a translation)
+    ("digest", "/q-write:digest"),
+    ("translate", "/q-write:translate"),
+    ("glossary", "/q-write:glossary"),
+    ("mail", "/q-write:mail"),
+    ("write", "/q-write:edit"),
+)
+
+
 def match_writing(prompt):
     """Skill text for item 3, or ''."""
     words = rules()["keywords"]["writing-prompt"]
-    if has_word(prompt, words["digest"]):
-        return "/writing-style:digest"
-    if has_word(prompt, words["translate"]) or has_word(prompt, words["write"]):
-        return "/writing-style:check"
+    for group, skill in WRITING_GROUPS:
+        if has_word(prompt, words.get(group) or []):
+            return skill
     return ""
 
 
@@ -419,9 +446,9 @@ def match_figure(prompt):
     words = rules()["keywords"]["figure"]
     found = []
     if has_word(prompt, words["chart"]):
-        found.append("/design:chart")
+        found.append("/q-design:chart")
     if has_word(prompt, words["diagram"]):
-        found.append("/design:diagram")
+        found.append("/q-design:diagram")
     return " / ".join(found)
 
 
@@ -429,7 +456,7 @@ def match_review_prompt(prompt):
     words = rules()["keywords"]["review"]
     if not has_word(prompt, words["outbound"]):
         return ""
-    return "/review:code" if has_word(prompt, words["code"]) else "/review:design"
+    return "/q-review:code" if has_word(prompt, words["code"]) else "/q-review:design"
 
 
 def chat_command(prompt):
@@ -695,7 +722,7 @@ def candidates(data, event, eff, entry, present, project):
         if ready("debug") and is_test_command(command) and code not in (None, 0):
             out.append(Candidate("debug", "debug"))
         if event == "PostToolUse" and ready("kb-fresh") and is_extract_command(command):
-            out.append(Candidate("kb-fresh", "kb-fresh", skill="/kb:update"))
+            out.append(Candidate("kb-fresh", "kb-fresh", skill="/q-kb:update"))
         if ready("writing-file") and event == "PostToolUse":
             cwd = data.get("cwd") if isinstance(data.get("cwd"), str) else None
             docs = command_files(project, command, rules()["extensions"]["writing-file"], cwd)
@@ -709,7 +736,7 @@ def candidates(data, event, eff, entry, present, project):
         ext = ext_of(rel)
         if ready("review") and ext in rules()["extensions"]["review-file"] \
                 and any(re.search(p, rel, re.IGNORECASE) for p in rules()["patterns"]["review-file"]):
-            out.append(Candidate("review", "review", skill="/review:design"))
+            out.append(Candidate("review", "review", skill="/q-review:design"))
         if ready("writing-file") and ext in rules()["extensions"]["writing-file"]:
             def effect(e, ext=ext):
                 e.setdefault("pending", {})["writing-file"] = {"turn": turn, "again": False, "ext": ext}
@@ -751,14 +778,14 @@ def session_line(data, eff, lang, project, kb_hint):
         names = line_text("session-off", lang, names=", ".join(offs))
         text = line_text("session", lang, on=len(KEYS) - len(offs), total=len(KEYS), off=names)
     if kb_hint:
-        text = (text + line_text("session-kb", lang)) if text else line_text("kb-fresh", lang, skill="/kb:index")
+        text = (text + line_text("session-kb", lang)) if text else line_text("kb-fresh", lang, skill="/q-kb:index")
     return fit(text)
 
 
 def kb_fresh_at_start(data, eff, present, project):
     if data.get("source") not in ("startup", "clear", "compact"):
         return False
-    if "kb" in present:              # the kb plugin's own SessionStart hook (kb_session.py) gives the KB line
+    if "q-kb" in present:              # the kb plugin's own SessionStart hook (kb_session.py) gives the KB line
         return False
     if not item_ready("kb-fresh", eff, present, project):
         return False
@@ -791,7 +818,7 @@ def decide(data, caller, project, store, eff):
         mark = auto_chain.suffix(sys.modules[__name__], entry, present, project) \
             if eff["enabled"] and eff["chains"]["design"] and data.get("source") == "compact" else ""
         if mark:                         # " · " only between two parts, and the joined line still fits
-            line = fit(line + " · " + mark if line else "[ai-skills] " + mark)
+            line = fit(line + " · " + mark if line else "[qkit] " + mark)
         return line, None
     if event == "UserPromptSubmit":
         mode = chat_command(prompt or "")
@@ -857,15 +884,23 @@ def run_hook(args):
     data = json.loads(raw) if raw else {}
     if not isinstance(data, dict):
         return
+    event, line = handle(data, args.plugin or "", args.root, args.register)
+    if line:
+        emit(event, line)
+
+
+def handle(data, caller, root_arg="", register_only=False, folder=None):
+    """(event, line to print or '') for one hook input; the line is already recorded in the state file."""
     event = data.get("hook_event_name")
     sid = str(data.get("session_id") or "")
     if event not in EVENTS or not sid or agent_session(data):
-        return
+        return event, ""
+    if register_only and (event != "SessionStart" or not caller):
+        return event, ""                            # --register does nothing on the other events
     cwd = data.get("cwd")
-    project = os.path.abspath(args.root or os.environ.get("CLAUDE_PROJECT_DIR")
+    project = os.path.abspath(root_arg or os.environ.get("CLAUDE_PROJECT_DIR")
                               or (cwd if isinstance(cwd, str) and cwd else os.getcwd()))
-    store = Store(project)
-    caller = args.plugin or ""
+    store = Store(project, folder)
     if event == "SessionStart" and caller:
         root = os.environ.get("CLAUDE_PLUGIN_ROOT") or os.path.dirname(os.path.dirname(HERE))
         source = data.get("source")
@@ -879,14 +914,47 @@ def run_hook(args):
             if source == "clear":
                 e.pop("chain", None)                # the design chain closes at /clear, not at compact
         store.update(sid, register)
+        if register_only:
+            return event, ""
     eff = effective(project)
     if not claim(store.folder, sid, event_key(data)):
-        return
+        return event, ""
     line, apply = decide(data, caller, project, store, eff)
     if apply is not None and not store.update(sid, apply):
-        return                                      # could not record it: stay silent
-    if line:
-        emit(event, line)
+        return event, ""                            # could not record it: stay silent
+    return event, line
+
+
+def selftest():
+    """(ok, ms, detail): the router path in a temporary state folder and project; reads no user file but the
+    switch files (a chat command about the auto switches gets its line even when they are off)."""
+    start = time.time()
+    folder = tempfile.mkdtemp(prefix="aiskills-selftest-")
+    try:
+        project = os.path.join(folder, "project")
+        os.makedirs(project)
+        state = os.path.join(folder, "state")
+        sid = "selftest-%d" % os.getpid()
+        base = {"session_id": sid, "cwd": project}
+        steps = []
+        _e, line = handle(dict(base, hook_event_name="SessionStart", source="startup"), "q-kb", project, True, state)
+        entry = Store(project, state).session(sid)
+        steps.append(("register", line == "" and "q-kb" in (entry.get("plugins") or {})))
+        prompt = dict(base, hook_event_name="UserPromptSubmit", prompt="auto status")
+        _e, line = handle(prompt, ROUTER, project, False, state)
+        steps.append(("line", "status --json" in line))
+        _e, again = handle(prompt, ROUTER, project, False, state)
+        steps.append(("once", again == ""))
+        steps.append(("turn", int(Store(project, state).session(sid).get("turn") or 0) == 1))
+    except Exception as exc:  # noqa: BLE001 - a selftest reports, it does not crash
+        steps = [("error", False)]
+        detail = "%s: %s" % (type(exc).__name__, exc)
+    else:
+        detail = ", ".join("%s %s" % (name, "ok" if ok else "FAIL") for name, ok in steps)
+    finally:
+        import shutil
+        shutil.rmtree(folder, ignore_errors=True)
+    return all(ok for _n, ok in steps), round((time.time() - start) * 1000, 1), detail
 
 
 # ---------------------------------------------------------------- commands
@@ -929,7 +997,7 @@ def switch(project, action, target, scope, as_json):
         print("unknown key %r; use one of: %s, all" % (target, ", ".join(KEYS)), file=sys.stderr)
         return 2
     path = switch_path(scope, project)
-    data, warn = read_switch(path)
+    data, warn = read_switch(switch_source(scope, project))
     if warn:
         print("not written: %s" % warn, file=sys.stderr)
         return 2
@@ -954,6 +1022,11 @@ def main(argv=None):
     hook = sub.add_parser("hook")
     hook.add_argument("--plugin", default="")
     hook.add_argument("--root", default="")
+    hook.add_argument("--register", action="store_true")
+    test = sub.add_parser("selftest")
+    test.add_argument("--json", action="store_true")
+    goverify = sub.add_parser("go-verify")  # hooks/run-hook.sh before it lets go/bin/q.exe answer (gorouter.py)
+    goverify.add_argument("--failed", default=None)
     for name in ("status", "on", "off"):
         p = sub.add_parser(name)
         if name != "status":
@@ -965,9 +1038,20 @@ def main(argv=None):
     if args.cmd == "hook":
         run_hook(args)
         return 0
+    if args.cmd == "go-verify":
+        from aiskills import gorouter  # noqa: E402 - sibling module, only for this command
+        gorouter.verify(failed=args.failed)
+        return 0
     if args.cmd is None:
         parser.print_usage(sys.stderr)
         return 2
+    if args.cmd == "selftest":
+        ok, ms, detail = selftest()
+        if args.json:
+            print(json.dumps({"schema": 1, "ok": ok, "ms": ms, "detail": detail}, ensure_ascii=True))
+        else:
+            print("selftest: %s %.1f ms (%s)" % ("OK" if ok else "FAIL", ms, detail))
+        return 0 if ok else 1
     project = os.path.abspath(args.root or os.environ.get("CLAUDE_PROJECT_DIR") or os.getcwd())
     if args.cmd == "status":
         print_status(status_data(project), args.json)
@@ -976,7 +1060,7 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1 and sys.argv[1] == "hook":
+    if len(sys.argv) > 1 and sys.argv[1] in ("hook", "go-verify"):
         try:                                       # a hook never breaks the turn
             main()
         except BaseException:  # noqa: B036
