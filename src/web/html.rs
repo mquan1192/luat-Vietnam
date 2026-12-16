@@ -35,7 +35,7 @@ pub fn qs(s: &str) -> String {
 }
 
 /// Đặt chế độ sáng / tối trước khi vẽ để không nháy sai màu. Không có JavaScript thì trang dùng bản sáng.
-pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var h=new Date().getHours();d.dataset.pref=m;d.dataset.mode=m==='auto'?(h>=6&&h<18?'light':'dark'):m;try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c}catch(e){}})()"#;
+pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var h=new Date().getHours();d.dataset.pref=m;d.dataset.mode=m==='auto'?(h>=6&&h<18?'light':'dark'):m;try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}})()"#;
 
 const ICON_MODE: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg>"#;
 const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
@@ -93,6 +93,7 @@ const ICON_IN: &str = ic!(
 const ICON_GH: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>"#;
 const REPO: &str = "https://github.com/mquan1192/luat-Vietnam";
 const ICON_LEN: &str = ic!("", r#"<path d="M12 19V5M6 11l6-6 6 6"/>"#);
+const ICON_LOC: &str = ic!("", r#"<path d="M4 6h16M7 12h10M10 18h4"/>"#);
 
 /// Phác họa bản đồ Việt Nam (có Hoàng Sa, Trường Sa) với cán cân nằm trong khúc cong chữ S.
 /// Đường bờ: Natural Earth 1:50m (phạm vi công cộng); các chấm đảo là vị trí gần đúng.
@@ -234,13 +235,14 @@ pub fn layout(app: &App, p: Page) -> String {
 <main>{hero}<div class="wrap page">{body}</div></main>
 <footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a></p></div></div></footer>
 <datalist id="gy"></datalist>
-<button class="totop" type="button" aria-label="Lên đầu trang" hidden>{ICON_LEN}</button>
+<button class="totop lg" type="button" aria-label="Lên đầu trang" hidden><span class="lg__lens" aria-hidden="true"></span>{ICON_LEN}</button>
 <dialog id="helpDlg" aria-labelledby="helpT"><header><h2 id="helpT">Hướng dẫn nhanh</h2><button class="tbtn" type="button" id="helpClose">Đóng</button></header>
 <ol class="steps"><li><div><strong>Tìm</strong><span>Gõ từ khóa, số hiệu (ví dụ 31/2024/QH15) hoặc tên văn bản, có dấu hay không dấu. Gõ đúng số hiệu sẽ mở thẳng văn bản; khi đang gõ, ô tìm gợi ý số hiệu và tên luật.</span></div></li>
-<li><div><strong>Thu hẹp</strong><span>Kết quả nhiều thì chọn loại văn bản, năm ở cột bên trái, hoặc đổi cách xem: gom theo văn bản, từng điều.</span></div></li>
+<li><div><strong>Thu hẹp</strong><span>Kết quả nhiều thì chọn loại văn bản, năm ở bộ lọc, hoặc đổi cách xem: gom theo văn bản, từng điều.</span></div></li>
 <li><div><strong>Đọc và kiểm nguồn</strong><span>Dùng mục lục, thẻ Đọc nhanh và ô tìm trong văn bản để tới đúng điều. Phiếu nguồn cho biết văn bản lấy từ đâu, ngày tải và mã SHA-256 của bản gốc.</span></div></li>
 <li><div><strong>Ghi vào sổ</strong><span>Bấm "Thêm vào sổ" ở điều cần giữ. Sổ nằm trong trình duyệt này, đổi máy sẽ không thấy.</span></div></li>
 <li><div><strong>Xuất ra</strong><span>Trong Sổ ghi, chọn Markdown hoặc Prompt cho AI rồi chép.</span></div></li></ol>
+<p class="kinh" hidden><label><input type="checkbox" id="kinhDac"> Tắt hiệu ứng kính (nền đặc, dễ đọc hơn)</label></p>
 <p class="more"><a href="{b}/huong-dan">Xem hướng dẫn đầy đủ</a></p></dialog>
 <aside class="drawer" id="soDrawer" role="dialog" aria-label="Sổ ghi" aria-hidden="true" hidden><header><h2>Sổ ghi</h2><span class="num" id="soCount"></span><button class="tbtn" type="button" id="soClose" aria-label="Đóng sổ ghi">Đóng</button></header>
 <div class="list" id="soList"></div>
@@ -1184,6 +1186,12 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         cur(p.loai.is_empty()),
         fmt_num(base.iter().filter(|c| lv_ok(c) && tt_ok(c)).count())
     );
+    // Bảy loại nhiều văn bản nhất hiện sẵn; các loại còn lại gom vào "Thêm N loại" (tự mở khi đang chọn một loại trong đó).
+    const LOAI_HIEN: usize = 7;
+    let mut them = String::new();
+    let mut them_n = 0;
+    let mut them_mo = false;
+    let mut hien = 0;
     for (l, _) in &app.loai_counts {
         let n = base
             .iter()
@@ -1192,16 +1200,41 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         if (n == 0 && l != p.loai) || l.is_empty() {
             continue;
         }
-        let _ = write!(
-            s,
+        let chip = format!(
             r#"<a class="chip" href="{}"{}>{}<small>{}</small></a>"#,
             dm_url(app, &pairs, &[("loai", l)]),
             cur(l == p.loai),
             esc(l),
             fmt_num(n)
         );
+        if hien < LOAI_HIEN {
+            s.push_str(&chip);
+            hien += 1;
+        } else {
+            them.push_str(&chip);
+            them_n += 1;
+            them_mo |= l == p.loai;
+        }
+    }
+    if them_n > 0 {
+        let _ = write!(
+            s,
+            r#"<details class="chmore"{}><summary>Thêm {them_n} loại</summary><div class="chips">{them}</div></details>"#,
+            if them_mo { " open" } else { "" }
+        );
     }
     s.push_str("</nav>");
+
+    // Lĩnh vực và tình trạng: gom vào một hàng thu gọn, tự mở khi đang lọc theo một trong hai.
+    let _ = write!(
+        s,
+        r#"<details class="dmmore"{}><summary>Lọc theo lĩnh vực, tình trạng hiệu lực</summary>"#,
+        if p.lv.is_empty() && p.tt.is_empty() {
+            ""
+        } else {
+            " open"
+        }
+    );
 
     // Lĩnh vực: chip theo từng nhóm, kèm số văn bản trong phạm vi đang lọc.
     let _ = write!(
@@ -1277,7 +1310,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             fmt_num(n)
         );
     }
-    s.push_str("</nav>");
+    s.push_str("</nav></details>");
 
     // Bộ lọc đang bật: bấm để gỡ từng cái.
     if filtered {
@@ -1512,7 +1545,7 @@ fn lv_ten(v: &str) -> &str {
 
 /// Cột lọc bên trái: mỗi dòng là một liên kết thường (không cần JavaScript), bấm lần nữa để bỏ lọc.
 fn facets(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Results) -> String {
-    let mut s = String::from(r#"<aside class="fac" aria-label="Lọc kết quả">"#);
+    let mut s = String::from(r#"<aside class="fac" id="loc" aria-label="Lọc kết quả">"#);
     // `kind`: loai | nam | lv | tt. Bấm một dòng đang bật thì bỏ lọc đó.
     let block = |s: &mut String, h: &str, note: &str, rows: &[(String, usize)], kind: &str| {
         let rows: Vec<&(String, usize)> =
@@ -1888,8 +1921,17 @@ pub fn results_ex(
         if r.total == 0 {
             String::new()
         } else {
+            // Cách xem gom theo văn bản: các văn bản cùng họ gộp lại, nên số kết quả nhỏ hơn số văn bản.
+            let gop = if xem != "dieu" && r.so_muc < r.total {
+                format!(
+                    "; gộp văn bản cùng chủ đề còn {} kết quả",
+                    fmt_num(r.so_muc)
+                )
+            } else {
+                String::new()
+            };
             format!(
-                r#"<p class="lede num">{} văn bản, {} điều khớp.</p>"#,
+                r#"<p class="lede num">{} văn bản, {} điều khớp{gop}.</p>"#,
                 fmt_num(r.total),
                 fmt_num(r.total_dieu)
             )
@@ -1898,9 +1940,23 @@ pub fn results_ex(
     s.push_str(r#"<div class="srch">"#);
     s.push_str(&facets(app, q, f, xem, r));
     s.push_str(r#"<div class="srr">"#);
+    // Màn hẹp: cột lọc nằm sau kết quả, nút này nhảy tới đó (không cần JavaScript).
+    let bat = [f.loai, f.nam, f.lv, f.tt]
+        .iter()
+        .filter(|v| !v.is_empty())
+        .count();
+    let _ = write!(
+        s,
+        r##"<a class="tolo" href="#loc">{ICON_LOC}Bộ lọc{}</a>"##,
+        if bat > 0 {
+            format!(r#" <b class="num">{bat} đang bật</b>"#)
+        } else {
+            String::new()
+        }
+    );
     s.push_str(&mo_rong_line(app, q, f, xem, &r.mo_rong));
     if r.so_muc > 200 {
-        let mut cach = vec!["thu hẹp bằng cột bên trái".to_string()];
+        let mut cach = vec![r##"thu hẹp bằng <a href="#loc">bộ lọc</a>"##.to_string()];
         // Nhiều từ mà chưa có ngoặc kép: gợi ý tìm đúng cụm (khớp liền nhau, ít kết quả lạc hơn).
         let cum = q.trim();
         if cum.split_whitespace().count() > 1 && !cum.contains('"') && r.mo_rong.is_empty() {
@@ -2301,7 +2357,7 @@ fn tim_trong(d: &VanBan) -> String {
         return String::new();
     }
     String::from(
-        r#"<div class="tvb" role="search" aria-label="Tìm trong văn bản này" hidden><label for="tvbQ">Tìm trong văn bản này</label><div class="tvb-r"><input id="tvbQ" type="search" autocomplete="off" placeholder="Gõ từ cần tìm, phím / để mở nhanh" aria-describedby="tvbN"><button type="button" id="tvbP" aria-label="Điều khớp trước">↑</button><button type="button" id="tvbX" aria-label="Điều khớp sau">↓</button></div><p id="tvbN" class="num" aria-live="polite"></p></div>"#,
+        r#"<div class="tvb lg" role="search" aria-label="Tìm trong văn bản này" hidden><span class="lg__lens" aria-hidden="true"></span><label for="tvbQ">Tìm trong văn bản này</label><div class="tvb-r"><input id="tvbQ" type="search" autocomplete="off" placeholder="Gõ từ cần tìm, phím / để mở nhanh" aria-describedby="tvbN"><button type="button" id="tvbP" aria-label="Điều khớp trước">↑</button><button type="button" id="tvbX" aria-label="Điều khớp sau">↓</button></div><p id="tvbN" class="num" aria-live="polite"></p></div>"#,
     )
 }
 

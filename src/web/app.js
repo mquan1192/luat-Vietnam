@@ -565,3 +565,192 @@
     });
   }
 })();
+
+/* ---------- Kính lỏng (liquid glass) cho lớp nổi ----------
+   Lấy từ Q Kit 3.1.0, skill q-design:liquid-glass, đường A (liquid-glass.js, mã gốc của bộ skill, không gói ngoài).
+   Chỉ Chromium bẻ cong viền; trình duyệt khác giữ kính mờ trong style.css. */
+/* Optional refraction for liquid-glass.css (skill q-design:liquid-glass, path A). Original code, no package, no network.
+   Not affiliated with Apple. Without this file the glass is frosted; nothing else changes.
+   For each .lg it draws a displacement map of the element's own size (a rounded box whose edge pushes the picture
+   inwards), puts it in an inline SVG filter and sets --lg-filter. Only Chromium applies an SVG filter in
+   backdrop-filter; other engines keep the frosted look. Stops for reduced transparency, more contrast, forced
+   colours and <html data-lg-solid>. Call LiquidGlass.start() after the elements exist; stop() undoes everything. */
+(function (root) {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  var QUERIES = ["(prefers-reduced-transparency: reduce)", "(prefers-contrast: more)", "(forced-colors: active)"];
+  var MAX_SURFACES = 3, MAX_SIDE = 1200;
+  var state = null, serial = 0;
+
+  function chromium() {
+    var data = root.navigator && root.navigator.userAgentData;
+    return !!(data && data.brands && data.brands.some(function (b) { return b.brand === "Chromium"; })) &&
+      !!(root.CSS && root.CSS.supports("backdrop-filter", "url(#a) blur(1px)"));
+  }
+  function allowed() {
+    return !document.documentElement.hasAttribute("data-lg-solid") &&
+      !QUERIES.some(function (q) { return root.matchMedia(q).matches; });
+  }
+  /* red = shift in x, green = shift in y, 128 = none; the shift grows over the last "edge" px before the border */
+  function map(w, h, radius, edge) {
+    var canvas = document.createElement("canvas");
+    canvas.width = w; canvas.height = h;
+    var ctx = canvas.getContext("2d");
+    if (!ctx) return null;
+    var image = ctx.createImageData(w, h), px = image.data;
+    var r = Math.min(radius, w / 2, h / 2);
+    for (var y = 0; y < h; y++) {
+      for (var x = 0; x < w; x++) {
+        var dx = x + 0.5 - w / 2, dy = y + 0.5 - h / 2;
+        var qx = Math.abs(dx) - (w / 2 - r), qy = Math.abs(dy) - (h / 2 - r);
+        var ox = Math.max(qx, 0), oy = Math.max(qy, 0), len = Math.hypot(ox, oy);
+        var inside = r - len - Math.min(Math.max(qx, qy), 0);          /* distance to the border, px */
+        var t = Math.max(0, Math.min(1, 1 - inside / edge)), push = t * t * t;
+        var nx = len ? ox / len : (qx > qy ? 1 : 0), ny = len ? oy / len : (qx > qy ? 0 : 1);
+        var i = (y * w + x) * 4;
+        px[i] = 128 - Math.sign(dx) * nx * push * 127;
+        px[i + 1] = 128 - Math.sign(dy) * ny * push * 127;
+        px[i + 2] = 128; px[i + 3] = 255;
+      }
+    }
+    ctx.putImageData(image, 0, 0);
+    return canvas.toDataURL();
+  }
+  function node(name, attributes, parent) {
+    var el = document.createElementNS(NS, name);
+    Object.keys(attributes).forEach(function (k) { el.setAttribute(k, attributes[k]); });
+    parent.appendChild(el);
+    return el;
+  }
+  function clear(el) { el.style.removeProperty("--lg-filter"); el.removeAttribute("data-lg"); }
+  function draw(item) {
+    var w = Math.round(item.el.offsetWidth), h = Math.round(item.el.offsetHeight);
+    if (!w || !h || w > MAX_SIDE || h > MAX_SIDE) { clear(item.el); return; }
+    if (item.w === w && item.h === h && item.el.hasAttribute("data-lg")) return;
+    var radius = parseFloat(root.getComputedStyle(item.el).borderTopLeftRadius) || 0;
+    if (/%/.test(root.getComputedStyle(item.el).borderTopLeftRadius)) radius = Math.min(w, h) / 2;
+    var url = map(w, h, radius, Math.max(10, Math.min(w, h) * 0.35));
+    if (!url) { clear(item.el); return; }
+    item.w = w; item.h = h;
+    item.filter.textContent = "";
+    item.filter.setAttribute("width", w); item.filter.setAttribute("height", h);   /* px: "100%" of a 0 x 0 svg is 0 */
+    node("feImage", { href: url, x: 0, y: 0, width: w, height: h, result: "map", preserveAspectRatio: "none" }, item.filter);
+    node("feDisplacementMap", { "in": "SourceGraphic", in2: "map", scale: state.scale, xChannelSelector: "R", yChannelSelector: "G" }, item.filter);
+    item.el.style.setProperty("--lg-filter", "url(#" + item.filter.id + ") blur(" + state.blur + "px) saturate(1.6)");
+    item.el.setAttribute("data-lg", "refract");
+  }
+  function refresh() {
+    if (!state) return;
+    var on = allowed();
+    state.items.forEach(function (item) { if (on) draw(item); else clear(item.el); });
+  }
+  function start(options) {
+    stop();
+    if (!chromium()) return false;
+    var o = options || {};
+    var found = Array.prototype.slice.call(document.querySelectorAll(o.selector || ".lg"), 0, MAX_SURFACES)
+      .filter(function (el) { return el.querySelector(":scope > .lg__lens"); });
+    if (!found.length) return false;
+    var svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("width", "0"); svg.setAttribute("height", "0"); svg.setAttribute("aria-hidden", "true");
+    svg.style.position = "absolute";
+    state = { svg: svg, scale: o.scale || 70, blur: o.blur === undefined ? 3 : o.blur, items: [], queries: [] };
+    found.forEach(function (el) {
+      serial += 1;
+      state.items.push({ el: el, w: 0, h: 0, filter: node("filter", {
+        id: "lg-refract-" + serial, filterUnits: "userSpaceOnUse", primitiveUnits: "userSpaceOnUse",
+        x: 0, y: 0, width: 1, height: 1, "color-interpolation-filters": "sRGB" }, svg) });
+    });
+    document.body.appendChild(svg);
+    state.resize = new ResizeObserver(refresh);
+    found.forEach(function (el) { state.resize.observe(el); });
+    state.attribute = new MutationObserver(refresh);
+    state.attribute.observe(document.documentElement, { attributes: true, attributeFilter: ["data-lg-solid"] });
+    QUERIES.forEach(function (q) { var m = root.matchMedia(q); m.addEventListener("change", refresh); state.queries.push(m); });
+    refresh();
+    return true;
+  }
+  function stop() {
+    if (!state) return;
+    state.resize.disconnect(); state.attribute.disconnect();
+    state.queries.forEach(function (m) { m.removeEventListener("change", refresh); });
+    state.items.forEach(function (item) { clear(item.el); });
+    state.svg.remove();
+    state = null;
+  }
+  root.LiquidGlass = { start: start, stop: stop, refresh: refresh };
+})(window);
+
+(() => {
+  const d = document.documentElement;
+  const $ = (s, r = document) => r.querySelector(s);
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Ô "Tắt hiệu ứng kính" trong hộp Hướng dẫn: Safari không có truy vấn giảm trong suốt nên cần công tắc riêng */
+  const kinh = $('#kinhDac');
+  if (kinh) {
+    kinh.closest('.kinh').hidden = false;
+    kinh.checked = d.hasAttribute('data-lg-solid');
+    kinh.addEventListener('change', () => {
+      d.toggleAttribute('data-lg-solid', kinh.checked);
+      try { if (kinh.checked) localStorage.setItem('luat-kinh', 'dac'); else localStorage.removeItem('luat-kinh'); } catch (e) { /* chế độ riêng tư */ }
+    });
+  }
+
+  /* Thanh tác vụ nổi ở đáy màn hẹp (≤760px, CSS quyết định hiện): Tìm · Lọc hoặc Mục lục · Sổ ghi · Đầu trang */
+  const ICO = {
+    tim: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/>',
+    loc: '<path d="M4 6h16M7 12h10M10 18h4"/>',
+    toc: '<path d="M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6"/>',
+    so: '<path d="M6 3h12v18l-6-4-6 4z"/><path d="M9.5 8h5"/>',
+    len: '<path d="M12 19V5M6 11l6-6 6 6"/>'
+  };
+  const svg = k => '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICO[k] + '</svg>';
+  const nav = document.createElement('nav');
+  nav.className = 'mbar lg';
+  nav.setAttribute('aria-label', 'Tác vụ nhanh');
+  nav.innerHTML = '<span class="lg__lens" aria-hidden="true"></span>';
+  const item = (k, label, act) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'lg__item';
+    b.innerHTML = svg(k) + '<span>' + label + '</span>';
+    b.addEventListener('click', act);
+    nav.appendChild(b);
+    return b;
+  };
+  const go = el => el.scrollIntoView({ behavior: still.matches ? 'auto' : 'smooth', block: 'start' });
+  item('tim', 'Tìm', () => {
+    const i = $('.hq input[type=search]') || $('form.q input[type=search], form.q input[name=q]');
+    if (!i) return;
+    scrollTo({ top: 0, behavior: still.matches ? 'auto' : 'smooth' });
+    i.focus({ preventScroll: true });
+  });
+  const loc = $('#loc'), toc = $('details.toc');
+  if (loc) {
+    const n = document.querySelector('.tolo b');
+    const b = item('loc', 'Bộ lọc', () => { go(loc); const a = loc.querySelector('a'); if (a) a.focus({ preventScroll: true }); });
+    if (n) { const c = document.createElement('b'); c.className = 'num'; c.textContent = n.textContent.replace(/\D+/g, ''); b.appendChild(c); }
+  } else if (toc) {
+    item('toc', 'Mục lục', () => { toc.open = true; go(toc); });
+  }
+  const soBtn = $('#soBtn'), soN = $('#soN');
+  if (soBtn && !soBtn.hidden) {
+    const b = item('so', 'Sổ ghi', () => soBtn.click());
+    if (soN) {
+      const c = document.createElement('b'); c.className = 'num';
+      const sync = () => { c.textContent = soN.textContent; c.hidden = soN.textContent === '0'; };
+      new MutationObserver(sync).observe(soN, { childList: true, characterData: true, subtree: true }); sync();
+      b.appendChild(c);
+    }
+  }
+  item('len', 'Đầu trang', () => scrollTo({ top: 0, behavior: still.matches ? 'auto' : 'smooth' }));
+  document.body.appendChild(nav);
+  d.classList.add('has-mbar');
+
+  /* Bật khúc xạ: tối đa 3 lớp, chỉ những lớp đang hiện (ẩn bằng display:none thì kích thước 0, script tự bỏ qua) */
+  if (window.LiquidGlass) {
+    const run = () => LiquidGlass.start({ selector: '.tvb.lg, .totop.lg, .mbar.lg' });
+    run();
+    matchMedia('(max-width:760px)').addEventListener('change', run);
+  }
+})();
