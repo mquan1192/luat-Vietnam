@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470219",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-123-2026-vbhn-pl-vpqh-470219.htm",
+  "fetched_at": "2026-12-16T06:28:09.068268027Z",
+  "page_sha256": "44cc6ed52053542bd406461d18024f12cdf41e5c072a0dda60b81e6dc200811c",
+  "attrs": {
+    "Công báo": "462-VBHN",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "05/08/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "123/2026/VBHN-PL-VPQH",
+    "Trích yếu": "Hợp nhất Pháp lệnh Ưu đãi người có công với cách mạng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/462-vbhn-47403.htm",
+  "cong_bao_title": "Công báo số 462-VBHN ngày 2026-08-07",
+  "files": [
+    {
+      "name": "2026_462-VBHN_123/2026/VBHN-PL-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwR1Q8CE8c4fR5-UrRjx7b32X36ZRd4e1uoB3YXO2EXEywxPuRlu3Ywmh_Ofp-5kR1Ut9lBOfzWyKLD7CH0PgFBQ~~&file_name=2026_462-VBHN_123%2f2026%2fVBHN-PL-VPQH.docx",
+      "path": "raw/congbao/470219/2026_462-VBHN_123-2026-VBHN-PL-VPQH.docx",
+      "sha256": "4807027a72ed8905e3ade38d7527c7af3df2dde6d0da2821a8469cd09224c279",
+      "bytes": 83739,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_462-VBHN_123/2026/VBHN-PL-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwR1Q8CE8c4fR5-UrRjx7b36q2aurdNthWWqpbmr6l6wABsFMrpw1__bb2oWQ2aax2BXEXeJQYXfqF60e-6r_1TQ~~&file_name=2026_462-VBHN_123%2f2026%2fVBHN-PL-VPQH.pdf"
+    }
+  ]
+}

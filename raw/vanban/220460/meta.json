@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220460",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220460&classid=1",
+  "fetched_at": "2026-12-16T07:30:32.152473264Z",
+  "page_sha256": "979740a69f7e26fdfc1d23c21bdd9b1824983da5118ff632f06206b06fea9dea",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "61/2026/QH16",
+    "Trích yếu": "Thực hiện thí điểm cơ chế thu hồi và xử lý tài sản liên quan đến tội phạm không qua kết tội"
+  },
+  "files": [
+    {
+      "name": "nghiquyetso61thuchienthidiemcochethuhoivaxulytaisanlienquandentoiphamkhongquathutuckettoi.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nghiquyetso61thuchienthidiemcochethuhoivaxulytaisanlienquandentoiphamkhongquathutuckettoi.signed.pdf",
+      "path": "raw/vanban/220460/nghiquyetso61thuchienthidiemcochethuhoivaxulytaisanlienquandentoiphamkhongquathutuckettoi.signed.pdf",
+      "sha256": "81ca5cbb4973ab574a5010d0c2538f674905b039857c6ddec2482cde9232da7e",
+      "bytes": 8603882,
+      "content_type": "application/pdf"
+    }
+  ]
+}

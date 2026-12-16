@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220670",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220670&classid=1",
+  "fetched_at": "2026-12-16T07:59:31.272648979Z",
+  "page_sha256": "7392f2d4163d097bdbacc381ad1bdfc9827eee9dd49723f7b40e8b51345f7cf5",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "56/2026/QH16",
+    "Trích yếu": "Luật Nhà ở"
+  },
+  "files": [
+    {
+      "name": "luat56nhao.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat56nhao.signed.pdf",
+      "path": "raw/vanban/220670/luat56nhao.signed.pdf",
+      "sha256": "cdb36f595323efb77e3fc51d341fbbfe97dab8963606dd83c3688e992c839c40",
+      "bytes": 24324892,
+      "content_type": "application/pdf"
+    }
+  ]
+}

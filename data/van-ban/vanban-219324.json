@@ -1,0 +1,34 @@
+{
+  "id": "vanban-219324",
+  "so_ky_hieu": "34/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-08-24",
+  "ngay_hieu_luc": "2027-01-01",
+  "trich_yeu": "Về công tác phòng, chống tội phạm và vi phạm pháp luật, công tác của Viện kiểm sát nhân dân, của Tòa án nhân dân và công tác thi hành án",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219324&classid=1",
+    "fetched_at": "2026-12-16T07:33:22.158339054Z",
+    "page_sha256": "1e8bde11e1c2325cf7377105f56b2ed2048c891f63b78add6a77c58b271ebdef",
+    "files": [
+      {
+        "name": "nq34-nqctacphongchongtpvppl-ctvksnd-tand.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq34-nqctacphongchongtpvppl-ctvksnd-tand.signed.pdf",
+        "path": "raw/vanban/219324/nq34-nqctacphongchongtpvppl-ctvksnd-tand.signed.pdf",
+        "sha256": "996e2eac40f223d52117317f2705be8c8a29a9f5b2c0ba68ad5d145c56b063ad",
+        "bytes": 5050159,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/34-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

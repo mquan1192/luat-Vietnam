@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217335",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217335&classid=1",
+  "fetched_at": "2026-12-16T07:52:22.296200073Z",
+  "page_sha256": "0b1968fd012ae9d654d98e1890a3c7fe8311d3566449878a1221a72d70ecf2ad",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/03/2026",
+    "Ngày hiệu lực": "19/05/2026",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "11/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Danh mục cơ sở dữ liệu quốc gia"
+  },
+  "files": [
+    {
+      "name": "11-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/11-ttg.signed.pdf",
+      "path": "raw/vanban/217335/11-ttg.signed.pdf",
+      "sha256": "8aed494b3367560d9fc510e1c07d5e8ca5bc0198df9a6fe49fde5f574d983074",
+      "bytes": 604253,
+      "content_type": "application/pdf"
+    }
+  ]
+}

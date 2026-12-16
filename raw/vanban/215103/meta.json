@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215103",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215103&classid=1",
+  "fetched_at": "2026-12-16T07:57:23.819706465Z",
+  "page_sha256": "048c12c234e8ca7c8d9ea969bd1a9837771335a6068d16768d32d6eb0b36ddc0",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/08/2025",
+    "Ngày hiệu lực": "15/10/2025",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "30/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy chế phối hợp trong đấu tranh, ngăn chặn hoạt động của tổ chức, cá nhân ở nước ngoài tài trợ tiền, tài sản cho đối tượng trong nước hoạt động xâm phạm an ninh quốc gia, khủng bố"
+  },
+  "files": [
+    {
+      "name": "30-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/30-ttg.signed.pdf",
+      "path": "raw/vanban/215103/30-ttg.signed.pdf",
+      "sha256": "5f3f820598af191492eb89d0b90191431d18efd4aa4ba4f8b8ef0a88238b8971",
+      "bytes": 488646,
+      "content_type": "application/pdf"
+    }
+  ]
+}

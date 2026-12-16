@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214692",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214692&classid=1",
+  "fetched_at": "2026-12-16T07:57:42.255379060Z",
+  "page_sha256": "39da5cb52fb6deaa1355da2f05e0adf66af2162a9f1b4c95d4affc177452b085",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/07/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "25/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về xây dựng cơ sở dữ liệu và chế độ báo cáo trực tuyến trên Hệ thống trong giám sát, đánh giá các chương trình mục tiêu quốc gia"
+  },
+  "files": [
+    {
+      "name": "25-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/25-ttg.signed.pdf",
+      "path": "raw/vanban/214692/25-ttg.signed.pdf",
+      "sha256": "bee68d666fa527901e4a2d039e6c71fac7194b71a981cc80987665899bedd6df",
+      "bytes": 1064438,
+      "content_type": "application/pdf"
+    }
+  ]
+}

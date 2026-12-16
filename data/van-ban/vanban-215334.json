@@ -1,0 +1,34 @@
+{
+  "id": "vanban-215334",
+  "so_ky_hieu": "66.3/2025/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2025-09-15",
+  "ngay_hieu_luc": "2025-09-15",
+  "trich_yeu": "Tháo gỡ, xử lý vướng mắc để triển khai các dự án trong thời gian Quy hoạch sử dụng đất quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050 chưa được phê duyệt điều chỉnh",
+  "nguoi_ky": "Trần Hồng Hà",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215334&classid=1",
+    "fetched_at": "2026-12-16T07:43:01.088617733Z",
+    "page_sha256": "571e6991d92990dab4c6c8300af292607e29faf7f5a196c3ef9d743ea426bc76",
+    "files": [
+      {
+        "name": "66.3-cp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/66.3-cp.signed.pdf",
+        "path": "raw/vanban/215334/66.3-cp.signed.pdf",
+        "sha256": "9398ff9dfcafc33b50f6c1f62d77cf7e31f66e840e6c4a064449ccd426c08c1d",
+        "bytes": 303237,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/66-3-2025-nq-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

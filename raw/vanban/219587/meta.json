@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219587",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219587&classid=1",
+  "fetched_at": "2026-12-16T07:40:19.156780713Z",
+  "page_sha256": "77ec34acc0e707f8a325b2280875ea1ce4ee42589b7fbe79b7163ed834a20d46",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/09/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "364/2026/NĐ-CР",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp thi hành Nghị quyết số 24/2026/QH16 ngày 24 tháng 4 năm 2026 của Quốc hội về việc thí điểm thực hiện chế định luật sư công"
+  },
+  "files": [
+    {
+      "name": "364_2026_nd-cp_21092026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/364_2026_nd-cp_21092026-signed.signed.pdf",
+      "path": "raw/vanban/219587/364_2026_nd-cp_21092026-signed.signed.pdf",
+      "sha256": "a426cf147efff0606c55452abf86287c90f569a666a87e0def21ce6a9efd6361",
+      "bytes": 13954625,
+      "content_type": "application/pdf"
+    }
+  ]
+}

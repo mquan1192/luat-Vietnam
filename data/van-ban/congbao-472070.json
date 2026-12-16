@@ -1,0 +1,540 @@
+{
+  "id": "congbao-472070",
+  "so_ky_hieu": "430/2026/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2026-11-30",
+  "ngay_hieu_luc": "2027-01-20",
+  "trich_yeu": "Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội",
+  "nguoi_ky": "Phạm Thị Thanh Trà",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-430-2026-nd-cp-472070.htm",
+    "fetched_at": "2026-12-16T06:09:44.028959038Z",
+    "page_sha256": "fc42110b9c2ec158aca10a9a4719d4ef3549a4bc687fde0b95dcfcf78aedd6de",
+    "cong_bao": "Công báo số 640 ngày 2026-12-14",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/640-47670.htm",
+    "files": [
+      {
+        "name": "2026_640_430/2026/NĐ-CP.docx",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_1K0QT5ZRnNvPTolDYUOqaB5dcjzYYcuJz3Th4QdxTVJ6aPJnUiWjrafxolr5V0kaesWypnu-cCeu1YK6d5PIg~~&file_name=2026_640_430%2f2026%2fN%c4%90-CP.docx",
+        "path": "raw/congbao/472070/2026_640_430-2026-NĐ-CP.docx",
+        "sha256": "78dc93cd43c82b4e5db4c56e08c2bc40c8a632178368c07816c4546b39401270",
+        "bytes": 79517,
+        "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      },
+      {
+        "name": "2026_640_430/2026/NĐ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_1K0QT5ZRnNvPTolDYUOqZ8m2vQpIwsuvowfNB_WzQhFovOZQ0gQxWpM1ogdYWfLszacnKAFAmAnLaprTs8CJA~~&file_name=2026_640_430%2f2026%2fN%c4%90-CP.pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/430-2026-nd-cp.md",
+  "so_dieu": 32,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ —— Số: 430/2026/NĐ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ———————————— Hà Nội, ngày 30 tháng 11 năm 2026 |",
+        "NGHỊ ĐỊNH",
+        "Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội",
+        "Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;",
+        "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;",
+        "Căn cứ Luật Người cao tuổi số 39/2009/QH12;",
+        "Căn cứ Luật Người khuyết tật số 51/2010/QH12;",
+        "Căn cứ Luật Trẻ em số 102/2016/QH13;",
+        "Căn cứ Luật Giao dịch điện tử số 20/2023/QH15;",
+        "Căn cứ Luật Lưu trữ số 33/2024/QH15;",
+        "Căn cứ Luật Bảo hiểm xã hội số 41/2024/QH15;",
+        "Căn cứ Luật Dữ liệu số 60/2024/QH15;",
+        "Căn cứ Luật Việc làm số 74/2025/QH15;",
+        "Căn cứ Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15;",
+        "Căn cứ Luật An ninh mạng số 116/2025/QH15;",
+        "Căn cứ Luật Bảo vệ bí mật nhà nước số 117/2025/QH15;",
+        "Căn cứ Luật Phòng, chống ma túy số 120/2025/QH15;",
+        "Căn cứ Luật Chuyển đổi số số 148/2025/QH15;",
+        "Căn cứ Pháp lệnh Ưu đãi người có công với cách mạng số 02/2020/UBTVQH14 được sửa đổi, bổ sung bởi Pháp lệnh số 05/2026/UBTVQH16;",
+        "Theo đề nghị của Bộ trưởng Bộ Nội vụ;",
+        "Chính phủ ban hành Nghị định quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "QUY ĐỊNH CHUNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nghị định này quy định việc xây dựng, thu thập, cập nhật, quản lý, duy trì, kết nối, chia sẻ, khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội; bảo đảm hạ tầng kỹ thuật, an ninh mạng và an ninh dữ liệu; hệ thống thông tin về an sinh xã hội; trách nhiệm của các cơ quan, tổ chức, cá nhân có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nghị định này áp dụng đối với cơ quan, tổ chức, cá nhân tham gia trực tiếp hoặc có liên quan đến việc xây dựng, thu thập, cập nhật, quản lý, duy trì, kết nối, chia sẻ, khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Giải thích từ ngữ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:",
+        "1. Cơ sở dữ liệu quốc gia về an sinh xã hội là cơ sở dữ liệu dùng chung, chứa thông tin về đối tượng hưởng chính sách an sinh xã hội, chính sách, chế độ được hưởng và kết quả thực hiện chính sách đối với từng đối tượng.",
+        "2. Đối tượng hưởng chính sách an sinh xã hội là cá nhân, hộ gia đình thuộc diện được hưởng một hoặc nhiều chính sách an sinh xã hội theo quy định của pháp luật về từng chính sách."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Nguyên tắc chung",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Cơ sở dữ liệu quốc gia về an sinh xã hội được xây dựng, thu thập, cập nhật, quản lý, duy trì, kết nối, chia sẻ, khai thác, sử dụng thống nhất trên phạm vi toàn quốc. Việc tạo lập, xác nhận, cập nhật, cung cấp và sử dụng dữ liệu trong Cơ sở dữ liệu quốc gia về an sinh xã hội phải bảo đảm đúng thẩm quyền. Việc kết nối, tích hợp thông tin, dữ liệu trong Cơ sở dữ liệu quốc gia về an sinh xã hội không làm thay đổi thẩm quyền quản lý thông tin, dữ liệu của cơ quan, tổ chức có liên quan.",
+        "2. Việc xây dựng Cơ sở dữ liệu quốc gia về an sinh xã hội bảo đảm phù hợp với Khung kiến trúc tổng thể quốc gia số, Khung kiến trúc dữ liệu quốc gia, Khung quản trị, quản lý dữ liệu quốc gia, Từ điển dữ liệu dùng chung; áp dụng tiêu chuẩn, tuân thủ quy chuẩn kỹ thuật và quy định kỹ thuật; kế thừa nền tảng, hạ tầng dùng chung, thông tin, dữ liệu của các cơ sở dữ liệu, hệ thống thông tin có liên quan, bảo đảm hiệu quả, không đầu tư trùng lặp.",
+        "3. Cơ sở dữ liệu quốc gia về an sinh xã hội không chứa dữ liệu chủ trùng lặp với cơ sở dữ liệu quốc gia khác, ngoại trừ số định danh đối tượng theo quy định. Việc quản lý dữ liệu phải phân biệt rõ dữ liệu chủ, dữ liệu tham chiếu và dữ liệu khác theo chức năng, mục đích sử dụng của từng loại dữ liệu; xác định rõ nguồn tạo lập và cơ quan, tổ chức chịu trách nhiệm cập nhật.",
+        "4. Thông tin, dữ liệu định danh từ Cơ sở dữ liệu quốc gia về dân cư, Hệ thống định danh và xác thực điện tử và các nguồn hợp pháp khác được sử dụng để xác định cá nhân, hộ gia đình hưởng chính sách an sinh xã hội và liên kết dữ liệu về cùng một đối tượng trong hồ sơ an sinh xã hội số theo quy định tại Điều 10 Nghị định này.",
+        "5. Thông tin, dữ liệu trong Cơ sở dữ liệu quốc gia về an sinh xã hội được thu thập, khai báo một lần; được cập nhật đầy đủ, chính xác, kịp thời và chia sẻ, tái sử dụng theo quy định của pháp luật. Cơ quan nhà nước có trách nhiệm khai thác, sử dụng thông tin, dữ liệu đã có, sẵn sàng chia sẻ và đáp ứng yêu cầu khai thác, sử dụng hợp pháp; không yêu cầu tổ chức, cá nhân cung cấp lại, trừ trường hợp cần cập nhật, xác minh do thông tin, dữ liệu có thay đổi, chưa đầy đủ, chưa chính xác hoặc trường hợp khác theo quy định của pháp luật.",
+        "6. Việc xây dựng, thu thập, cập nhật, quản lý, duy trì, kết nối, chia sẻ, khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội phải đúng mục đích, phạm vi, đối tượng và thẩm quyền; bảo đảm an ninh mạng, an ninh dữ liệu, bảo vệ dữ liệu cá nhân và bí mật nhà nước theo quy định.",
+        "7. Các phương thức tiếp cận, khai thác, sử dụng thông tin, dữ liệu trong Cơ sở dữ liệu quốc gia về an sinh xã hội bảo đảm thuận lợi, dễ sử dụng, phù hợp với nhu cầu, khả năng và điều kiện của người cao tuổi, người khuyết tật và người yếu thế theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Quản lý Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Chính phủ thống nhất quản lý Cơ sở dữ liệu quốc gia về an sinh xã hội.",
+        "2. Bộ Nội vụ là cơ quan chủ quản Cơ sở dữ liệu quốc gia về an sinh xã hội, chịu trách nhiệm trước Chính phủ về việc tổ chức xây dựng, cập nhật, quản lý, duy trì và bảo đảm việc khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội.",
+        "3. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân các tỉnh, thành phố theo chức năng, nhiệm vụ, quyền hạn được giao, chịu trách nhiệm về tính hợp pháp, chính xác, đầy đủ, kịp thời của dữ liệu do mình tạo lập, xác nhận, cập nhật, cung cấp; tổ chức kết nối, chia sẻ dữ liệu thuộc phạm vi quản lý với Cơ sở dữ liệu quốc gia về an sinh xã hội và phối hợp với Bộ Nội vụ trong việc quản lý, khai thác, sử dụng dữ liệu theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Kinh phí bảo đảm",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Kinh phí thực hiện việc xây dựng, nâng cấp, quản lý, vận hành, duy trì, khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội được bảo đảm từ ngân sách nhà nước và các nguồn hợp pháp khác theo quy định của pháp luật.",
+        "2. Việc quản lý, sử dụng kinh phí phải bảo đảm đúng mục đích, hiệu quả, công khai, minh bạch và tuân thủ quy định của pháp luật về ngân sách nhà nước và pháp luật có liên quan."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "CƠ SỞ DỮ LIỆU QUỐC GIA VỀ AN SINH XÃ HỘI"
+    },
+    {
+      "kind": "muc",
+      "so": "1",
+      "tieu_de": "XÂY DỰNG, THU THẬP, CẬP NHẬT, QUẢN LÝ, DUY TRÌ, KẾT NỐI, CHIA SẺ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ AN SINH XÃ HỘI",
+      "vi_tri": "Chương II"
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Mục tiêu, phạm vi và thành phần dữ liệu của Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 1",
+      "noi_dung": [
+        "1. Cơ sở dữ liệu quốc gia về an sinh xã hội được xây dựng, thu thập, cập nhật, quản lý, duy trì, kết nối, chia sẻ để:",
+        "a) Phục vụ quản lý nhà nước, theo dõi, giám sát việc thực hiện chính sách an sinh xã hội; cung cấp thông tin phục vụ xác định đối tượng, chế độ được hưởng và kết quả thực hiện chính sách an sinh xã hội; hỗ trợ phát hiện việc hưởng, chi trả chính sách an sinh xã hội không đúng quy định của pháp luật;",
+        "b) Cung cấp, chia sẻ dữ liệu phục vụ giải quyết thủ tục hành chính, cắt giảm, đơn giản hóa thành phần hồ sơ, giấy tờ và cung cấp dịch vụ công về an sinh xã hội theo quy định của pháp luật;",
+        "c) Phục vụ thống kê, tổng hợp, phân tích, đánh giá, xây dựng chính sách và công tác chỉ đạo, điều hành trong lĩnh vực an sinh xã hội; hỗ trợ giải quyết kịp thời các chính sách an sinh xã hội đối với người dân, hộ gia đình theo quy định của pháp luật.",
+        "2. Phạm vi dữ liệu của Cơ sở dữ liệu quốc gia về an sinh xã hội bao gồm thông tin, dữ liệu về đối tượng hưởng chính sách, chính sách, chế độ được hưởng, căn cứ xác định việc hưởng và kết quả thực hiện chính sách đối với từng đối tượng; thông tin, dữ liệu về cơ sở trợ giúp xã hội có liên quan đến việc thực hiện chính sách, thuộc các lĩnh vực sau đây:",
+        "a) Việc làm, thu nhập và giảm nghèo;",
+        "b) Bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp;",
+        "c) Trợ giúp xã hội;",
+        "d) Ưu đãi người có công với cách mạng;",
+        "đ) Bảo đảm mức tối thiểu về các dịch vụ xã hội cơ bản, gồm giáo dục, y tế, nhà ở, nước sạch và thông tin;",
+        "e) Các chế độ, chính sách hỗ trợ khác về an sinh xã hội theo quy định của pháp luật.",
+        "3. Dữ liệu trong Cơ sở dữ liệu quốc gia về an sinh xã hội bao gồm:",
+        "a) Dữ liệu chủ về quan hệ hưởng chính sách an sinh xã hội của cá nhân, hộ gia đình, gồm thông tin nhận diện quan hệ hưởng, đối tượng, chính sách được hưởng, căn cứ xác lập, mức hưởng, thời gian hưởng và tình trạng hưởng; không bao gồm nội dung đã được xác định là dữ liệu chủ của cơ sở dữ liệu quốc gia khác, ngoại trừ số định danh đối tượng;",
+        "b) Dữ liệu tham chiếu là bản sao dữ liệu chủ từ cơ sở dữ liệu khác được khai thác, sử dụng theo quy định của pháp luật;",
+        "c) Dữ liệu khác gồm thông tin nghiệp vụ thực hiện, chi trả, hỗ trợ; thông tin, tài liệu làm căn cứ xác minh; dữ liệu đặc tả, lịch sử xử lý, kết quả tổng hợp, phân tích không thuộc dữ liệu chủ hoặc dữ liệu tham chiếu quy định tại điểm a và điểm b khoản này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Nguồn dữ liệu của Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 1",
+      "noi_dung": [
+        "Dữ liệu thuộc phạm vi quy định tại Điều 7 Nghị định này được hình thành và cập nhật từ các nguồn dữ liệu sau đây:",
+        "1. Dữ liệu được kết nối, chia sẻ từ các cơ sở dữ liệu, hệ thống thông tin:",
+        "a) Cơ sở dữ liệu về người có công với cách mạng;",
+        "b) Cơ sở dữ liệu đối tượng trợ giúp xã hội;",
+        "c) Cơ sở dữ liệu trẻ em;",
+        "d) Cơ sở dữ liệu hộ nghèo và hộ cận nghèo;",
+        "đ) Cơ sở dữ liệu giải quyết hưởng bảo hiểm thất nghiệp;",
+        "e) Cơ sở dữ liệu người cai nghiện ma túy và sau cai nghiện ma túy;",
+        "g) Cơ sở dữ liệu cơ sở trợ giúp xã hội;",
+        "h) Cơ sở dữ liệu người khuyết tật;",
+        "i) Cơ sở dữ liệu người cao tuổi;",
+        "k) Các cơ sở dữ liệu, hệ thống thông tin quy định tại Điều 9 Nghị định này.",
+        "2. Kết quả giải quyết thủ tục hành chính, quyết định, văn bản xác nhận và kết quả thực hiện nghiệp vụ về an sinh xã hội do cơ quan, tổ chức có thẩm quyền tạo lập, xác nhận.",
+        "3. Dữ liệu được thu thập, tạo lập từ việc số hóa hồ sơ, tài liệu về đối tượng, việc hưởng và thực hiện chính sách an sinh xã hội.",
+        "4. Thông tin, tài liệu do cơ quan, tổ chức, cá nhân cung cấp khi đề xuất sửa đổi, bổ sung dữ liệu. Việc sử dụng thông tin, tài liệu này để cập nhật, hiệu chỉnh dữ liệu phải căn cứ vào kết quả kiểm tra, xác minh hoặc kết quả giải quyết thủ tục hành chính theo thẩm quyền, trừ trường hợp chủ thể dữ liệu cá nhân được tự chỉnh sửa dữ liệu của mình theo quy định của pháp luật về bảo vệ dữ liệu cá nhân.",
+        "5. Nguồn dữ liệu khác được thu thập, cung cấp, chia sẻ theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Các cơ sở dữ liệu, hệ thống thông tin kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 1",
+      "noi_dung": [
+        "1. Cơ sở dữ liệu quốc gia về an sinh xã hội kết nối, chia sẻ dữ liệu với các cơ sở dữ liệu, hệ thống thông tin sau đây:",
+        "a) Cơ sở dữ liệu quốc gia về dân cư để khai thác, đối soát thông tin định danh cá nhân, thông tin cư trú và thông tin về quan hệ hộ gia đình của đối tượng hưởng chính sách an sinh xã hội;",
+        "b) Cơ sở dữ liệu hộ tịch để khai thác thông tin về đăng ký khai sinh, khai tử, thay đổi, cải chính, bổ sung thông tin, dữ liệu hộ tịch của đối tượng hưởng chính sách an sinh xã hội;",
+        "c) Cơ sở dữ liệu quốc gia về giáo dục và đào tạo và các cơ sở dữ liệu chuyên ngành về giáo dục và đào tạo để khai thác thông tin về người học cần thiết cho việc xác định, thực hiện chính sách an sinh xã hội và kết quả hỗ trợ người học theo quy định của pháp luật;",
+        "d) Các cơ sở dữ liệu, hệ thống thông tin thuộc lĩnh vực dân tộc và tôn giáo để khai thác thông tin về các xã, thôn thuộc vùng đồng bào dân tộc thiểu số và miền núi, các dân tộc còn gặp nhiều khó khăn, có khó khăn đặc thù, phục vụ xác định địa bàn, đối tượng áp dụng chính sách an sinh xã hội;",
+        "đ) Cơ sở dữ liệu quốc gia về y tế và các cơ sở dữ liệu chuyên ngành y tế có liên quan để khai thác thông tin y tế cần thiết làm căn cứ thực hiện chính sách an sinh xã hội và thông tin về kết quả hỗ trợ y tế đối với đối tượng hưởng chính sách theo quy định của pháp luật;",
+        "e) Cơ sở dữ liệu quốc gia về bảo hiểm để khai thác thông tin về việc tham gia, đóng, hưởng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và thời gian đóng bảo hiểm thất nghiệp được bảo lưu, phục vụ thực hiện chính sách an sinh xã hội;",
+        "g) Cơ sở dữ liệu về nhà ở và thị trường bất động sản để khai thác thông tin về đối tượng được hưởng chính sách hỗ trợ về nhà ở, chính sách nhà ở xã hội và kết quả thực hiện chính sách đối với từng đối tượng;",
+        "h) Các cơ sở dữ liệu, hệ thống thông tin thuộc phạm vi quản lý của Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam để khai thác thông tin về đối tượng, nội dung và kết quả hỗ trợ từ các chương trình, hoạt động an sinh xã hội, từ thiện được cơ quan này quản lý theo quy định của pháp luật;",
+        "i) Các cơ sở dữ liệu, hệ thống thông tin thuộc phạm vi quản lý của Trung ương Hội Chữ thập đỏ Việt Nam để khai thác thông tin về đối tượng, nội dung và kết quả trợ giúp nhân đạo được tổ chức này quản lý theo quy định của pháp luật;",
+        "k) Các cơ sở dữ liệu, hệ thống thông tin khác có thông tin liên quan đến việc thực hiện chính sách an sinh xã hội, được kết nối, chia sẻ theo quy định của pháp luật.",
+        "2. Việc kết nối, chia sẻ, khai thác dữ liệu quy định tại khoản 1 Điều này chỉ được thực hiện đối với thông tin cần thiết, thuộc phạm vi và nội dung dữ liệu quy định tại Điều 7 và Phụ lục ban hành kèm theo Nghị định này; bảo đảm đúng mục đích, thẩm quyền và tuân thủ quy định của pháp luật về dữ liệu, bảo vệ dữ liệu cá nhân và pháp luật chuyên ngành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Hồ sơ an sinh xã hội số",
+      "vi_tri": "Chương II > Mục 1",
+      "noi_dung": [
+        "1. Hồ sơ an sinh xã hội số là tập hợp thông tin, dữ liệu về cá nhân hoặc hộ gia đình hưởng chính sách an sinh xã hội được tổ chức, liên kết trong Cơ sở dữ liệu quốc gia về an sinh xã hội, bao gồm thông tin nhận diện đối tượng, chính sách, chế độ được hưởng, căn cứ xác định việc hưởng và kết quả thực hiện từng chính sách, chế độ trong phạm vi quy định tại Điều 7 và Phụ lục ban hành kèm theo Nghị định này. Thông tin về thân nhân, thành viên hộ gia đình chỉ được liên kết trong hồ sơ khi cần thiết cho việc xác định, thực hiện chính sách an sinh xã hội và theo quy định của pháp luật.",
+        "2. Mỗi cá nhân, hộ gia đình hưởng chính sách an sinh xã hội được quản lý bằng một hồ sơ an sinh xã hội số thống nhất, liên kết thông tin về các chính sách, chế độ được hưởng và kết quả thực hiện từng chính sách, chế độ. Hồ sơ được tạo lập, cập nhật từ các nguồn thông tin, dữ liệu quy định tại Điều 8 và Điều 9 Nghị định này. Cá nhân, hộ gia đình không phải thực hiện thủ tục đăng ký để được tạo lập hồ sơ an sinh xã hội số.",
+        "3. Mã hồ sơ an sinh xã hội số được xác định như sau:",
+        "a) Đối với đối tượng là cá nhân, mã hồ sơ an sinh xã hội số là số định danh cá nhân của đối tượng;",
+        "b) Đối với đối tượng là hộ gia đình, mã hồ sơ an sinh xã hội số được xác lập bảo đảm tính duy nhất, ổn định và liên kết với số định danh cá nhân của chủ hộ, thành viên hộ gia đình theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Bảo vệ dữ liệu cá nhân",
+      "vi_tri": "Chương II > Mục 1",
+      "noi_dung": [
+        "1. Việc thu thập, cập nhật, kết nối, chia sẻ, khai thác và sử dụng dữ liệu cá nhân trong Cơ sở dữ liệu quốc gia về an sinh xã hội phải đúng mục đích, phạm vi, thẩm quyền và tuân thủ quy định của pháp luật về bảo vệ dữ liệu cá nhân, pháp luật về dữ liệu và pháp luật có liên quan.",
+        "2. Cơ quan chủ quản các cơ sở dữ liệu chuyên ngành có dữ liệu được đồng bộ, kết nối, chia sẻ với Cơ sở dữ liệu quốc gia về an sinh xã hội phối hợp với Bộ Nội vụ rà soát, xác định dữ liệu cá nhân cơ bản, dữ liệu cá nhân nhạy cảm và phạm vi dữ liệu được kết nối, chia sẻ, khai thác, sử dụng trên Cơ sở dữ liệu quốc gia về an sinh xã hội theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Phương thức thu thập, cập nhật dữ liệu",
+      "vi_tri": "Chương II > Mục 1",
+      "noi_dung": [
+        "1. Dữ liệu thuộc phạm vi quy định tại Điều 7 Nghị định này được thu thập, cập nhật thông qua các phương thức sau đây:",
+        "a) Kết nối, chia sẻ, trích xuất, đồng bộ dữ liệu từ các cơ sở dữ liệu, hệ thống thông tin quy định tại Điều 8 và Điều 9 Nghị định này;",
+        "b) Tạo lập, cập nhật trực tiếp trên Hệ thống thông tin về an sinh xã hội bởi cơ quan, tổ chức có thẩm quyền trên cơ sở kết quả giải quyết thủ tục hành chính, hoạt động nghiệp vụ, hồ sơ, tài liệu hợp pháp;",
+        "c) Tiếp nhận thông tin, tài liệu do cơ quan, tổ chức, cá nhân cung cấp qua Cổng thông tin về an sinh xã hội, Ứng dụng định danh quốc gia VNeID.",
+        "2. Dữ liệu được kết nối, chia sẻ từ các cơ sở dữ liệu, hệ thống thông tin khác phải được cập nhật, điều chỉnh tại nguồn theo thẩm quyền và đồng bộ vào Cơ sở dữ liệu quốc gia về an sinh xã hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Chuẩn hóa, đối soát và xác thực dữ liệu ban đầu",
+      "vi_tri": "Chương II > Mục 1",
+      "noi_dung": [
+        "Việc chuẩn hóa, đối soát và xác thực dữ liệu ban đầu được thực hiện theo các bước sau:",
+        "1. Chuẩn hóa dữ liệu lịch sử: Cơ quan quản lý cơ sở dữ liệu chuyên ngành chủ trì rà soát, làm sạch, chuẩn hóa các tập dữ liệu an sinh xã hội đang được lưu trữ dưới dạng giấy hoặc trong các phần mềm rời rạc trước khi tích hợp, kết nối, đồng bộ với Cơ sở dữ liệu quốc gia về an sinh xã hội; cơ quan, tổ chức có liên quan phối hợp thực hiện theo chức năng, nhiệm vụ được giao.",
+        "2. Đối soát dữ liệu ban đầu:",
+        "a) Trước khi cập nhật vào Cơ sở dữ liệu quốc gia về an sinh xã hội, dữ liệu do cơ quan quản lý cơ sở dữ liệu chuyên ngành gửi đến phải được kiểm tra, đối soát và xử lý theo quy định kỹ thuật. Trường hợp phát hiện dữ liệu chưa đầy đủ hoặc có sai lệch, Bộ Nội vụ thông báo cho cơ quan chủ quản cơ sở dữ liệu chuyên ngành để kiểm tra, xác minh, hiệu chỉnh và đồng bộ lại dữ liệu;",
+        "b) Sau khi dữ liệu được cập nhật vào Cơ sở dữ liệu quốc gia về an sinh xã hội, Bộ Nội vụ chủ trì tổ chức đối soát thông tin định danh của đối tượng với thông tin tương ứng trong Cơ sở dữ liệu quốc gia về dân cư. Việc đối soát được thực hiện tự động thông qua kết nối, khai thác Cơ sở dữ liệu quốc gia về dân cư, trong phạm vi dữ liệu được phép khai thác, sử dụng. Trường hợp phát hiện sai lệch, Bộ Nội vụ phối hợp với cơ quan quản lý dữ liệu nguồn kiểm tra, xác minh và xử lý theo Điều 14 Nghị định này;",
+        "c) Đối với trường hợp chưa được cấp số định danh cá nhân hoặc số định danh tương ứng, hồ sơ lịch sử của người đã chết hoặc dữ liệu dân cư chưa đầy đủ, Bộ Nội vụ hướng dẫn cơ chế định danh thay thế, lập danh sách trường hợp ngoại lệ để tiếp tục xác minh, đồng thời không làm gián đoạn quyền hưởng chính sách của đối tượng trong thời gian xử lý.",
+        "3. Kiểm tra và xác thực: Dữ liệu được đồng bộ, cập nhật vào Cơ sở dữ liệu quốc gia về an sinh xã hội phải được các cơ quan chủ quản cơ sở dữ liệu ký số, xác thực bằng chữ ký số chuyên dùng công vụ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Hiệu chỉnh dữ liệu sai lệch trong Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 1",
+      "noi_dung": [
+        "1. Cơ quan, tổ chức quản lý, cung cấp dữ liệu có trách nhiệm kiểm tra, xác minh, hiệu chỉnh dữ liệu sai lệch thuộc phạm vi quản lý khi phát hiện hoặc nhận được phản ánh, đề nghị của cơ quan, tổ chức, cá nhân theo quy định của pháp luật.",
+        "2. Trách nhiệm hiệu chỉnh dữ liệu được xác định như sau:",
+        "a) Trường hợp xác định sai lệch dữ liệu tại nguồn dữ liệu, cơ quan, tổ chức có thẩm quyền quản lý dữ liệu nguồn thực hiện kiểm tra, xác minh, hiệu chỉnh và cập nhật dữ liệu theo quy định của pháp luật;",
+        "b) Trường hợp xác định sai lệch dữ liệu phát sinh trong quá trình tiếp nhận, tích hợp, quản lý, lưu trữ hoặc chia sẻ dữ liệu tại Cơ sở dữ liệu quốc gia về an sinh xã hội, Bộ Nội vụ phối hợp với cơ quan chủ quản cơ sở dữ liệu chuyên ngành để kiểm tra, xác minh, hiệu chỉnh và đồng bộ lại dữ liệu;",
+        "c) Trường hợp sai lệch phát sinh do chuyển đổi, tích hợp, lưu trữ hoặc xử lý trong Cơ sở dữ liệu quốc gia về an sinh xã hội, Bộ Nội vụ chủ trì thực hiện quy trình kiểm tra, hiệu chỉnh dữ liệu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Kết nối, chia sẻ dữ liệu với các cơ sở dữ liệu, hệ thống thông tin khác",
+      "vi_tri": "Chương II > Mục 1",
+      "noi_dung": [
+        "1. Việc kết nối, chia sẻ dữ liệu giữa Cơ sở dữ liệu quốc gia về an sinh xã hội với các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành, hệ thống thông tin thuộc phạm vi kết nối, chia sẻ dữ liệu bắt buộc giữa các cơ quan thuộc hệ thống chính trị thực hiện theo quy định.",
+        "2. Bộ Nội vụ và các cơ quan chủ quản các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành, hệ thống thông tin có kết nối, trong phạm vi quản lý, có trách nhiệm bảo đảm hoạt động kết nối, chia sẻ dữ liệu bắt buộc được ổn định, liên tục; phối hợp xử lý sự cố, khắc phục gián đoạn và khôi phục kết nối dữ liệu bắt buộc theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "2",
+      "tieu_de": "KHAI THÁC, SỬ DỤNG CƠ SỞ DỮ LIỆU QUỐC GIA VỀ AN SINH XÃ HỘI",
+      "vi_tri": "Chương II"
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Đối tượng khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 2",
+      "noi_dung": [
+        "1. Cơ quan đảng, cơ quan nhà nước, Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội để thực hiện chức năng, nhiệm vụ, quyền hạn được giao.",
+        "2. Cơ quan, tổ chức khác được giao thực hiện nhiệm vụ liên quan đến xây dựng, tổ chức thực hiện chính sách, cung cấp dịch vụ và chi trả chế độ an sinh xã hội.",
+        "3. Cá nhân khai thác, sử dụng dữ liệu về an sinh xã hội của mình hoặc của người khác mà mình có quyền đại diện theo quy định của pháp luật.",
+        "4. Cơ quan, tổ chức, cá nhân khác được khai thác, sử dụng dữ liệu về an sinh xã hội theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Cách thức khai thác Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 2",
+      "noi_dung": [
+        "1. Cơ sở dữ liệu quốc gia về an sinh xã hội được khai thác, sử dụng thông qua các cách thức sau đây:",
+        "a) Truy cập Cổng thông tin về an sinh xã hội, Hệ thống thông tin về an sinh xã hội;",
+        "b) Truy cập Cổng Dịch vụ công quốc gia, Ứng dụng định danh quốc gia VNeID;",
+        "c) Kết nối, chia sẻ dữ liệu giữa Cơ sở dữ liệu quốc gia về an sinh xã hội với các cơ sở dữ liệu, hệ thống thông tin có liên quan theo quy định tại Điều 15 Nghị định này;",
+        "d) Khai thác thông qua Cơ sở dữ liệu tổng hợp quốc gia theo quy định của pháp luật về dữ liệu;",
+        "đ) Gửi yêu cầu khai thác thông tin, dữ liệu theo quy định;",
+        "e) Các cách thức khác về khai thác Cơ sở dữ liệu quốc gia về an sinh xã hội theo quy định của pháp luật.",
+        "2. Việc khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội bằng phương thức trực tuyến không phụ thuộc địa giới hành chính và phải bảo đảm đúng phạm vi, mục đích, quyền khai thác, sử dụng của cơ quan, tổ chức, cá nhân theo quy định. Công dân Việt Nam ở nước ngoài được khai thác thông tin, dữ liệu về mình theo quy định của pháp luật. Việc chuyển, xử lý dữ liệu xuyên biên giới thực hiện theo pháp luật về dữ liệu, bảo vệ dữ liệu cá nhân và pháp luật có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Phạm vi, mục đích và trách nhiệm khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 2",
+      "noi_dung": [
+        "1. Việc khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội phải bảo đảm đúng phạm vi, mục đích theo quy định; phục vụ việc thực hiện chính sách phù hợp với điều kiện, nhu cầu của từng cá nhân, hộ gia đình.",
+        "2. Cơ quan đảng, cơ quan nhà nước được khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội phục vụ công tác lãnh đạo, chỉ đạo, điều hành, quản lý nhà nước, thống kê, phân tích, dự báo, xây dựng và đánh giá kết quả thực hiện chính sách an sinh xã hội phù hợp với chức năng, nhiệm vụ, quyền hạn theo quy định.",
+        "3. Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội có liên quan được khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội phục vụ việc tham gia xây dựng, thực hiện chính sách an sinh xã hội, giám sát, phản biện xã hội và thực hiện các quyền, trách nhiệm khác theo quy định của pháp luật.",
+        "4. Cơ quan, tổ chức thực hiện chính sách an sinh xã hội, chi trả trợ cấp an sinh xã hội, cơ quan chuyên môn về an sinh xã hội các cấp được khai thác, sử dụng dữ liệu trên Cơ sở dữ liệu quốc gia về an sinh xã hội để kiểm tra, rà soát đối tượng và thực thi chính sách an sinh xã hội theo thẩm quyền.",
+        "5. Cá nhân, người đại diện, người giám hộ hợp pháp hoặc người được ủy quyền theo quy định của pháp luật được khai thác, sử dụng thông tin, dữ liệu trên Cơ sở dữ liệu quốc gia về an sinh xã hội để kiểm tra, đối soát thông tin về hồ sơ an sinh xã hội số, thông tin về kết quả hưởng chính sách an sinh xã hội; kiến nghị, phản ánh, yêu cầu điều chỉnh khi phát hiện sai lệch thông tin.",
+        "6. Các tổ chức xã hội - nghề nghiệp, tổ chức từ thiện, tài trợ và các tổ chức khác được khai thác dữ liệu từ Cơ sở dữ liệu quốc gia về an sinh xã hội phù hợp với tôn chỉ, mục đích của tổ chức theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "3",
+      "tieu_de": "BẢO ĐẢM HẠ TẦNG, AN NINH MẠNG VÀ AN NINH DỮ LIỆU CỦA CƠ SỞ DỮ LIỆU QUỐC GIA VỀ AN SINH XÃ HỘI",
+      "vi_tri": "Chương II"
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Bảo đảm hạ tầng của Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 3",
+      "noi_dung": [
+        "1. Hệ thống thông tin về an sinh xã hội, Cơ sở dữ liệu quốc gia về an sinh xã hội được triển khai trên hạ tầng kỹ thuật của Trung tâm dữ liệu quốc gia theo quy định.",
+        "2. Bộ Công an chịu trách nhiệm cung cấp, quản lý, vận hành hạ tầng kỹ thuật của Trung tâm dữ liệu quốc gia phục vụ Hệ thống thông tin về an sinh xã hội, Cơ sở dữ liệu quốc gia về an sinh xã hội theo phương án được cấp có thẩm quyền phê duyệt.",
+        "3. Bộ Nội vụ chịu trách nhiệm quản lý, vận hành Hệ thống thông tin về an sinh xã hội, Cơ sở dữ liệu quốc gia về an sinh xã hội; quản lý, sử dụng hiệu quả tài nguyên hạ tầng kỹ thuật được cung cấp; phối hợp với Bộ Công an xác định nhu cầu, yêu cầu kỹ thuật, giám sát hoạt động, xử lý sự cố, bảo đảm hệ thống hoạt động ổn định, liên tục và đáp ứng yêu cầu mở rộng trong quá trình khai thác, sử dụng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Bảo đảm an ninh mạng và an ninh dữ liệu",
+      "vi_tri": "Chương II > Mục 3",
+      "noi_dung": [
+        "1. Hệ thống thông tin về an sinh xã hội, Cơ sở dữ liệu quốc gia về an sinh xã hội được xác định, phê duyệt và thực hiện phương án bảo đảm an toàn hệ thống thông tin theo cấp độ theo quy định của pháp luật.",
+        "2. Bộ Nội vụ thực hiện trách nhiệm của cơ quan chủ quản Cơ sở dữ liệu quốc gia về an sinh xã hội, bảo đảm an ninh mạng, an ninh dữ liệu và bảo vệ dữ liệu cá nhân đối với Hệ thống thông tin về an sinh xã hội, Cơ sở dữ liệu quốc gia về an sinh xã hội và hoạt động xử lý dữ liệu thuộc phạm vi quản lý; áp dụng biện pháp kỹ thuật để phòng ngừa, ngăn chặn hành vi tấn công mạng và hành vi có liên quan đến tấn công mạng theo quy định.",
+        "3. Bộ Công an chịu trách nhiệm cung cấp, quản lý, vận hành hạ tầng kỹ thuật, bảo đảm an ninh mạng, an ninh dữ liệu đối với hạ tầng kỹ thuật thuộc phạm vi quản lý tại Trung tâm dữ liệu quốc gia phục vụ Hệ thống thông tin về an sinh xã hội, Cơ sở dữ liệu quốc gia về an sinh xã hội; thực hiện quản lý nhà nước về an ninh mạng theo thẩm quyền; hướng dẫn, phối hợp với Bộ Nội vụ triển khai các biện pháp bảo đảm an ninh mạng, an ninh dữ liệu, kiểm tra, đánh giá, phát hiện và khắc phục điểm yếu, lỗ hổng an ninh mạng, phòng ngừa, ứng phó và xử lý sự cố an ninh mạng."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "4",
+      "tieu_de": "HỆ THỐNG THÔNG TIN VỀ AN SINH XÃ HỘI",
+      "vi_tri": "Chương II"
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Hệ thống thông tin về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 4",
+      "noi_dung": [
+        "Hệ thống thông tin về an sinh xã hội do Bộ Nội vụ làm chủ quản, sử dụng hạ tầng quy định tại Điều 19 Nghị định này, bao gồm Cơ sở dữ liệu quốc gia về an sinh xã hội, Cổng thông tin về an sinh xã hội và các ứng dụng phục vụ tạo lập, cập nhật, quản lý, kết nối, chia sẻ, khai thác, sử dụng và phân tích dữ liệu an sinh xã hội theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Cổng thông tin về an sinh xã hội",
+      "vi_tri": "Chương II > Mục 4",
+      "noi_dung": [
+        "1. Cổng thông tin về an sinh xã hội là thành phần của Hệ thống thông tin về an sinh xã hội, cung cấp thông tin về chính sách an sinh xã hội, dịch vụ dữ liệu; phục vụ cơ quan, tổ chức, cá nhân tra cứu, khai thác thông tin, dữ liệu và gửi phản ánh, đề nghị hiệu chỉnh thông tin theo quy định của pháp luật.",
+        "2. Thông tin, dữ liệu công khai trên Cổng thông tin về an sinh xã hội bao gồm:",
+        "a) Chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước về an sinh xã hội;",
+        "b) Thông tin về các chính sách, chương trình, đề án, hoạt động hỗ trợ an sinh xã hội theo quy định của pháp luật;",
+        "c) Thông tin được phép công khai về cơ quan, tổ chức, cá nhân tham gia hoạt động an sinh xã hội và các hoạt động vận động, hỗ trợ an sinh xã hội;",
+        "d) Thông tin tổng hợp, thống kê về tình hình thực hiện chính sách an sinh xã hội;",
+        "đ) Dữ liệu mở được công bố và thông tin khác về an sinh xã hội được phép công khai theo quy định của pháp luật.",
+        "3. Thông tin, dữ liệu trong hồ sơ an sinh xã hội số, thông tin về chính sách, chế độ được hưởng và kết quả thực hiện chính sách đối với từng đối tượng được cung cấp, khai thác theo phạm vi, mục đích và trách nhiệm của cơ quan, tổ chức, cá nhân quy định tại Điều 16 và Điều 18 Nghị định này.",
+        "4. Cổng thông tin về an sinh xã hội được kết nối, tích hợp với Cổng Dịch vụ công quốc gia, Ứng dụng định danh quốc gia VNeID và các hệ thống thông tin có liên quan để cung cấp, chia sẻ thông tin, dữ liệu và dịch vụ về an sinh xã hội theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Kết nối, chia sẻ dữ liệu với hệ thống thông tin của tổ chức dịch vụ chi trả",
+      "vi_tri": "Chương II > Mục 4",
+      "noi_dung": [
+        "1. Hệ thống thông tin về an sinh xã hội được kết nối, chia sẻ dữ liệu với hệ thống thông tin của các cơ quan, tổ chức thực hiện chính sách an sinh xã hội và tổ chức dịch vụ chi trả để phục vụ quản lý, theo dõi, kiểm tra, đối soát kết quả chi trả chính sách an sinh xã hội theo quy định của pháp luật.",
+        "2. Dữ liệu được kết nối, chia sẻ bao gồm thông tin cần thiết về đối tượng hưởng chính sách, chế độ, mức hưởng, khoản phải chi trả và kết quả chi trả thực tế; bảo đảm đúng mục đích, phạm vi được phép và tuân thủ pháp luật về bảo vệ dữ liệu cá nhân.",
+        "3. Cơ quan, tổ chức thực hiện chính sách an sinh xã hội chịu trách nhiệm về thông tin đối tượng, chế độ, mức hưởng và khoản phải chi trả thuộc thẩm quyền; tổ chức dịch vụ chi trả chịu trách nhiệm về thông tin kết quả chi trả do mình thực hiện và cung cấp. Bộ Nội vụ tổ chức tiếp nhận, cập nhật, đối soát dữ liệu và phối hợp xử lý sai lệch dữ liệu theo quy định của Nghị định này."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC CÓ LIÊN QUAN"
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "tieu_de": "Trách nhiệm của Bộ Nội vụ",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Chủ trì hướng dẫn, theo dõi, đôn đốc việc thực hiện Nghị định này.",
+        "2. Tổ chức xây dựng, thu thập, cập nhật, quản lý, duy trì Cơ sở dữ liệu quốc gia về an sinh xã hội, Hệ thống thông tin về an sinh xã hội; chủ trì, phối hợp với các cơ quan có liên quan thực hiện chuẩn hóa, kết nối, chia sẻ, đồng bộ dữ liệu, bảo đảm chất lượng dữ liệu và phục vụ khai thác, sử dụng theo quy định của pháp luật.",
+        "3. Ban hành theo thẩm quyền quy định kỹ thuật về cấu trúc dữ liệu trao đổi, kết nối, chia sẻ dữ liệu và quy chế khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội theo quy định của pháp luật.",
+        "4. Công bố thông tin về dữ liệu được phép khai thác, dịch vụ chia sẻ dữ liệu; công bố danh mục dữ liệu mở và tổ chức cung cấp dữ liệu mở của Cơ sở dữ liệu quốc gia về an sinh xã hội theo quy định của pháp luật.",
+        "5. Chủ trì xây dựng, quản lý, cập nhật Cơ sở dữ liệu người hưởng chính sách ưu đãi người có công với cách mạng và Cơ sở dữ liệu giải quyết hưởng bảo hiểm thất nghiệp; phối hợp với các bộ, cơ quan, địa phương trong việc kết nối, chia sẻ, đối soát dữ liệu thuộc phạm vi quản lý theo quy định của pháp luật.",
+        "6. Thực hiện trách nhiệm của cơ quan chủ quản về bảo đảm an ninh mạng, an ninh dữ liệu và bảo vệ dữ liệu cá nhân đối với Cơ sở dữ liệu quốc gia về an sinh xã hội và Hệ thống thông tin về an sinh xã hội; phối hợp với Bộ Công an, Ban Cơ yếu Chính phủ và các cơ quan có liên quan thực hiện kiểm tra, đánh giá, bảo đảm an ninh mạng theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Trách nhiệm của Bộ Công an",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Chịu trách nhiệm cung cấp, quản lý, vận hành hạ tầng kỹ thuật, bảo đảm an ninh mạng, an ninh dữ liệu đối với hạ tầng kỹ thuật thuộc phạm vi quản lý tại Trung tâm dữ liệu quốc gia phục vụ Hệ thống thông tin về an sinh xã hội, Cơ sở dữ liệu quốc gia về an sinh xã hội; thực hiện quản lý nhà nước về an ninh mạng theo thẩm quyền; hướng dẫn, phối hợp với Bộ Nội vụ triển khai các biện pháp bảo đảm an ninh mạng, an ninh dữ liệu, kiểm tra, đánh giá, phát hiện và khắc phục điểm yếu, lỗ hổng an ninh mạng, phòng ngừa, ứng phó và xử lý sự cố an ninh mạng.",
+        "2. Chủ trì hướng dẫn Bộ Nội vụ kết nối, khai thác Cơ sở dữ liệu quốc gia về dân cư và Hệ thống định danh và xác thực điện tử với Cơ sở dữ liệu quốc gia về an sinh xã hội theo quy định của pháp luật.",
+        "3. Phối hợp với Bộ Nội vụ kết nối, tích hợp Cổng thông tin về an sinh xã hội với Cổng Dịch vụ công quốc gia, Ứng dụng định danh quốc gia VNeID; cung cấp thông tin, dữ liệu và các tiện ích về an sinh xã hội trên VNeID theo quy định của pháp luật.",
+        "4. Chủ trì xây dựng, quản lý, cập nhật Cơ sở dữ liệu người cai nghiện ma túy và sau cai nghiện ma túy; phối hợp với Bộ Nội vụ kết nối, chia sẻ dữ liệu thuộc phạm vi quản lý với Cơ sở dữ liệu quốc gia về an sinh xã hội theo quy định tại Điều 7 và Phụ lục ban hành kèm theo Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Trách nhiệm của Bộ Y tế",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Chủ trì xây dựng, quản lý, cập nhật Cơ sở dữ liệu quốc gia về y tế, Cơ sở dữ liệu đối tượng trợ giúp xã hội, Cơ sở dữ liệu trẻ em, Cơ sở dữ liệu cơ sở trợ giúp xã hội, Cơ sở dữ liệu người khuyết tật, Cơ sở dữ liệu người cao tuổi; phối hợp với Bộ Nội vụ thực hiện chuẩn hóa, kết nối, chia sẻ, đồng bộ dữ liệu thuộc phạm vi quản lý với Cơ sở dữ liệu quốc gia về an sinh xã hội theo quy định tại Điều 7 và Phụ lục ban hành kèm theo Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "tieu_de": "Trách nhiệm của Bộ Nông nghiệp và Môi trường",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Chủ trì xây dựng, quản lý, cập nhật Cơ sở dữ liệu hộ nghèo và hộ cận nghèo; phối hợp với Bộ Nội vụ thực hiện chuẩn hóa, kết nối, chia sẻ, đồng bộ dữ liệu thuộc phạm vi quản lý với Cơ sở dữ liệu quốc gia về an sinh xã hội theo quy định tại Điều 7 và Phụ lục ban hành kèm theo Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "tieu_de": "Trách nhiệm của Ban Cơ yếu Chính phủ",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Chủ trì, phối hợp với Bộ Nội vụ, Bộ Công an triển khai các giải pháp mật mã cơ yếu, cung cấp và hướng dẫn sử dụng dịch vụ chứng thực chữ ký số chuyên dùng công vụ phục vụ kết nối, chia sẻ, đồng bộ dữ liệu với Cơ sở dữ liệu quốc gia về an sinh xã hội theo chức năng, nhiệm vụ, quyền hạn và quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "tieu_de": "Trách nhiệm của các bộ, cơ quan ngang bộ",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Theo chức năng, nhiệm vụ, quyền hạn được giao, phối hợp với Bộ Nội vụ tổ chức thực hiện các quy định của Nghị định này.",
+        "2. Xây dựng, cập nhật các cơ sở dữ liệu thuộc phạm vi quản lý có liên quan đến lĩnh vực an sinh xã hội phù hợp với quy định về chuẩn dữ liệu, bảo mật dữ liệu; chia sẻ với Cơ sở dữ liệu quốc gia về an sinh xã hội; chịu trách nhiệm về tính đầy đủ, chính xác và chất lượng dữ liệu được cung cấp.",
+        "3. Hướng dẫn địa phương xây dựng, quản lý, cập nhật cơ sở dữ liệu chuyên ngành thuộc lĩnh vực quản lý nhà nước, bảo đảm kết nối, chia sẻ, đồng bộ dữ liệu với Cơ sở dữ liệu quốc gia về an sinh xã hội; bảo đảm nguồn lực theo thẩm quyền để thực hiện việc thu thập, chuẩn hóa, cập nhật, quản lý, khai thác và sử dụng dữ liệu thuộc phạm vi quản lý."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "30",
+      "tieu_de": "Trách nhiệm của Ủy ban nhân dân các tỉnh, thành phố",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Tổ chức khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội phục vụ quản lý nhà nước, giải quyết thủ tục hành chính và thực hiện chính sách an sinh xã hội trên địa bàn; phối hợp với Bộ Nội vụ và các cơ quan có liên quan kiểm tra, đối soát, hiệu chỉnh dữ liệu theo thẩm quyền.",
+        "2. Hướng dẫn, phối hợp với các tổ chức chính trị - xã hội cùng cấp tuyên truyền, phổ biến, hỗ trợ các tổ chức, cá nhân có liên quan khai thác, sử dụng Cơ sở dữ liệu quốc gia về an sinh xã hội đúng mục đích, phạm vi và quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "31",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành từ ngày 20 tháng 01 năm 2027."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "32",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC DỮ LIỆU CHỦ, DỮ LIỆU THAM CHIẾU TRONG CƠ SỞ DỮ LIỆU QUỐC GIA VỀ AN SINH XÃ HỘI",
+      "noi_dung": [
+        "(Kèm theo Nghị định số 430/2026/NĐ-CP ngày 30 tháng 11 năm 2026 của Chính phủ)",
+        "I. DỮ LIỆU CHỦ VỀ QUAN HỆ HƯỞNG CHÍNH SÁCH AN SINH XÃ HỘI TRONG CƠ SỞ DỮ LIỆU QUỐC GIA VỀ AN SINH XÃ HỘI",
+        "| TT | Thông tin, dữ liệu | Nguồn tạo lập, xác nhận, cung cấp |",
+        "| 1 | Thông tin, dữ liệu nhận diện quan hệ hưởng chính sách của đối tượng, gắn với số định danh đối tượng hưởng, chính sách và căn cứ giải quyết hưởng. | Hệ thống thông tin về an sinh xã hội quản lý thông tin nhận diện quan hệ hưởng; số định danh đối tượng và thông tin căn cứ hưởng được đồng bộ. |",
+        "| 2 | Nhóm, loại đối tượng được xác định hưởng chính sách, chế độ an sinh xã hội cụ thể. | Quyết định, văn bản xác nhận hoặc kết quả giải quyết của cơ quan có thẩm quyền xác định đối tượng được hưởng chính sách, chế độ an sinh xã hội theo quy định của pháp luật. |",
+        "| 3 | Chính sách, chế độ được xác định cho hưởng đối với đối tượng. | Cơ quan giải quyết hoặc xác nhận việc hưởng; danh mục chính sách, chế độ do cơ quan có thẩm quyền ban hành. |",
+        "| 4 | Căn cứ hưởng chính sách, chế độ: Số, ký hiệu, ngày ban hành, cơ quan ban hành quyết định, văn bản xác nhận hoặc thông tin xác định kết quả giải quyết của cơ quan có thẩm quyền; ngày có hiệu lực (nếu có). | Quyết định, văn bản hoặc kết quả giải quyết hưởng do cơ quan có thẩm quyền ban hành, xác nhận theo pháp luật chuyên ngành. |",
+        "| 5 | Thời gian hưởng chính sách, chế độ: Thời điểm bắt đầu hưởng, thời điểm kết thúc hưởng hoặc thời hạn hưởng (nếu có). | Cơ quan có thẩm quyền quyết định, xác nhận việc hưởng; dữ liệu gốc tại cơ sở dữ liệu, hệ thống nghiệp vụ quản lý kết quả giải quyết. |",
+        "| 6 | Nội dung, mức hưởng và chu kỳ hưởng theo chính sách, chế độ; hình thức hỗ trợ bằng tiền, hiện vật hoặc dịch vụ, nếu có. | Kết quả giải quyết hưởng của cơ quan có thẩm quyền; không xác định mức hưởng căn cứ riêng vào số tiền, hiện vật hoặc dịch vụ thực tế đã chi trả, cấp phát. |",
+        "| 7 | Tình trạng hưởng và thời điểm thay đổi tình trạng hưởng theo kết quả giải quyết, điều chỉnh hoặc chấm dứt hưởng của cơ quan có thẩm quyền. | Cơ quan có thẩm quyền quyết định, xác nhận thay đổi tình trạng hưởng theo pháp luật chuyên ngành. |",
+        "II. DỮ LIỆU THAM CHIẾU TRONG CƠ SỞ DỮ LIỆU QUỐC GIA VỀ AN SINH XÃ HỘI",
+        "| TT | Thông tin, dữ liệu | Nguồn tạo lập, xác nhận, cung cấp |",
+        "| 1 | Số định danh cá nhân của người hưởng, người đại diện hoặc người nhận có liên quan đến từng chính sách. | Cơ sở dữ liệu quốc gia về dân cư. |",
+        "| 2 | Họ, chữ đệm và tên; giới tính; ngày, tháng, năm sinh của cá nhân liên quan đến hồ sơ hưởng. | Cơ sở dữ liệu quốc gia về dân cư. |",
+        "| 3 | Thông tin về dân tộc của đối tượng trong trường hợp cần thiết để xác định điều kiện, mức hưởng chính sách an sinh xã hội | Cơ sở dữ liệu quốc gia về dân cư. |",
+        "| 4 | Thông tin về thường trú, tạm trú, nơi ở hiện tại của đối tượng tại thời điểm phục vụ giải quyết chính sách. | Cơ sở dữ liệu quốc gia về dân cư. |",
+        "| 5 | Thông tin khai tử, ngày, tháng, năm chết của đối tượng. | Cơ sở dữ liệu quốc gia về dân cư; dữ liệu đăng ký khai tử được đối chiếu theo pháp luật về hộ tịch. |",
+        "| 6 | Thông tin về chủ hộ, thành viên hộ gia đình và quan hệ của thành viên với chủ hộ. | Cơ sở dữ liệu quốc gia về dân cư. |",
+        "| 7 | Thông tin về tài khoản hưởng an sinh xã hội được tích hợp trên Ứng dụng định danh quốc gia VNeID. | Hệ thống định danh và xác thực điện tử; dữ liệu người hưởng cung cấp và được cơ quan, tổ chức thực hiện chi trả xác nhận theo thẩm quyền. |",
+        "| 8 | Mã số bảo hiểm xã hội. | Cơ sở dữ liệu quốc gia về bảo hiểm. |",
+        "| 9 | Thông tin thẻ bảo hiểm y tế, mã mức hưởng, thời hạn có giá trị sử dụng và tình trạng tham gia bảo hiểm y tế. | Cơ sở dữ liệu quốc gia về bảo hiểm. |",
+        "| 10 | Thông tin về quá trình đóng, hưởng bảo hiểm xã hội. | Cơ sở dữ liệu quốc gia về bảo hiểm. |",
+        "| 11 | Thông tin về quá trình đóng, hưởng bảo hiểm thất nghiệp và thời gian đóng được bảo lưu. | Cơ sở dữ liệu quốc gia về bảo hiểm; thông tin giải quyết hưởng bảo hiểm thất nghiệp được đối chiếu với nguồn do Bộ Nội vụ quản lý. |",
+        "| 12 | Thông tin về người học và cơ sở giáo dục thuộc dữ liệu chủ của Cơ sở dữ liệu quốc gia về giáo dục và đào tạo, phục vụ chính sách an sinh xã hội. | Cơ sở dữ liệu quốc gia về giáo dục và đào tạo. |"
+      ]
+    }
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

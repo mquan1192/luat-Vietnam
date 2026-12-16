@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214546",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214546&classid=1",
+  "fetched_at": "2026-12-16T07:43:22.101830385Z",
+  "page_sha256": "4710b328a7b56a02aa9b7641aad95035d9370d31e61d32e7325dc63d45291404",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/07/2025",
+    "Ngày hiệu lực": "11/07/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "204/2025/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết trình tự, thủ tục lập dự toán, thanh toán kinh phí chi trả chi phí tố tụng"
+  },
+  "files": [
+    {
+      "name": "204-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/204-ndcp.signed.pdf",
+      "path": "raw/vanban/214546/204-ndcp.signed.pdf",
+      "sha256": "5909e779c4e172ec69a9cd135139e0a2870d4af4b5471b88652561229926e594",
+      "bytes": 540318,
+      "content_type": "application/pdf"
+    }
+  ]
+}

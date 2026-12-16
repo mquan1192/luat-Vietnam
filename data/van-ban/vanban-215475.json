@@ -1,0 +1,52 @@
+{
+  "id": "vanban-215475",
+  "so_ky_hieu": "36/2025/QĐ-TTg",
+  "loai": "Quyết định",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "2025-09-29",
+  "trich_yeu": "Ban hành Hệ thống ngành kinh tế Việt Nam",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215475&classid=1",
+    "fetched_at": "2026-12-16T07:57:03.903266449Z",
+    "page_sha256": "0484351e66238c3c22402eb7d1d12bc2665ab24706327e9b3d0f08d8af42d74b",
+    "files": [
+      {
+        "name": "36-ttg.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/36-ttg.signed.pdf",
+        "path": "raw/vanban/215475/36-ttg.signed.pdf",
+        "sha256": "9dbd4bb0ce91ffe9caecb8e98211ead0465072a5a4c7063bf1d2b5aeed639491",
+        "bytes": 196199,
+        "content_type": "application/pdf"
+      },
+      {
+        "name": "36-1.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/36-1.pdf",
+        "path": "raw/vanban/215475/36-1.pdf",
+        "sha256": "3f15b73c77a90c2f631b8bd6e6378120246d44b5d900716c19419bfbbe977883",
+        "bytes": 16106271,
+        "content_type": "application/pdf"
+      },
+      {
+        "name": "36-2.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/36-2.pdf",
+        "path": "raw/vanban/215475/36-2.pdf",
+        "sha256": "38396edcc8467ac464b0a3de4867543511753d9539d84f4cf9d587ecf862ce5d",
+        "bytes": 63839836,
+        "content_type": "application/pdf"
+      },
+      {
+        "name": "36-3.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/36-3.pdf",
+        "path": "raw/vanban/215475/36-3.pdf",
+        "sha256": "eda62895725ef92f906bcda18361ee26e9a12141553ee4df4eaf097d82d42ce4",
+        "bytes": 88782197,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/quyet-dinh/36-2025-qd-ttg.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie)."
+}

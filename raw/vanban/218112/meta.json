@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218112",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218112&classid=1",
+  "fetched_at": "2026-12-16T07:42:11.458944491Z",
+  "page_sha256": "620a611d7895ee69388268ba97aa6eb16e63aa5198ccfc27707b26cf64154c4d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/05/2026",
+    "Ngày hiệu lực": "20/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "27/2026/NQ-CP",
+    "Trích yếu": "Về việc kết thúc hoạt động và giải thể Quỹ Hỗ trợ Phụ nữ nghèo"
+  },
+  "files": [
+    {
+      "name": "27-nqcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/27-nqcp.signed.pdf",
+      "path": "raw/vanban/218112/27-nqcp.signed.pdf",
+      "sha256": "f85138f4c26f3360c91592e88d293d59814f5419b153eddb6b441f469374a340",
+      "bytes": 182602,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220517",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220517&classid=1",
+  "fetched_at": "2026-12-16T07:30:19.510353727Z",
+  "page_sha256": "5f5c800c52565028db45a381d26788766196f489d15377ad0e431cc809651b8c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "21/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "63/2026/QH16",
+    "Trích yếu": "Về chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp để tháo gỡ khó khăn cho người nộp thuế"
+  },
+  "files": [
+    {
+      "name": "nghiquyet63xoanothue_fn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nghiquyet63xoanothue_fn.signed.pdf",
+      "path": "raw/vanban/220517/nghiquyet63xoanothue_fn.signed.pdf",
+      "sha256": "bf419915c99e8534e222ae176d4e2e92aa5821b58c45a4b807e6e986f6578c80",
+      "bytes": 1794213,
+      "content_type": "application/pdf"
+    }
+  ]
+}

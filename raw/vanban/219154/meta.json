@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "219154",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219154&classid=1",
+  "fetched_at": "2026-12-16T07:47:14.702417688Z",
+  "page_sha256": "91492233b8e29b1a681dfe764eb854736683cd20d2cf954472c206e7383d860e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/08/2026",
+    "Ngày hiệu lực": "25/09/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "42/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Danh mục lĩnh vực, cơ sở phát thải khí nhà kính phải thực hiện kiểm kê khí nhà kính (cập nhật)"
+  },
+  "files": [
+    {
+      "name": "42_2026_qd-ttg_10082026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/42_2026_qd-ttg_10082026-signed.signed.pdf",
+      "path": "raw/vanban/219154/42_2026_qd-ttg_10082026-signed.signed.pdf",
+      "sha256": "8664fcb6ebe366379de7d339f008e3685affd524e65766057a8c989556a2c57f",
+      "bytes": 1551273,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "42_2026_qd-ttg_10082026_1-signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/42_2026_qd-ttg_10082026_1-signed.pdf",
+      "path": "raw/vanban/219154/42_2026_qd-ttg_10082026_1-signed.pdf",
+      "sha256": "34afd2ba5ba0bf06a6051a42bc25633ee03da2030ac06afdf3a61e51047ad613",
+      "bytes": 84421667,
+      "content_type": "application/pdf"
+    }
+  ]
+}

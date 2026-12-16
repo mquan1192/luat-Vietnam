@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213424",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213424&classid=1",
+  "fetched_at": "2026-12-16T07:58:30.780947944Z",
+  "page_sha256": "f9b1619e5c28728a7203935f0c810452d7e7494f8fb6d9c3f3ad2f3ba56eb653",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/04/2025",
+    "Ngày hiệu lực": "03/06/2025",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "10/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về việc thành lập, tổ chức, hoạt động của trung tâm giáo dục quốc phòng và an ninh"
+  },
+  "files": [
+    {
+      "name": "10-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/10-ttg.signed.pdf",
+      "path": "raw/vanban/213424/10-ttg.signed.pdf",
+      "sha256": "678d97058e67e7ada31b939337f7d338edd866b34bd7f2c782b8afa02890e360",
+      "bytes": 743883,
+      "content_type": "application/pdf"
+    }
+  ]
+}

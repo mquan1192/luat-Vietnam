@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212288",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212288&classid=1",
+  "fetched_at": "2026-12-16T07:58:58.912585368Z",
+  "page_sha256": "f1be4e0bd57c01ac56ca6c7a23ecb4f2c84de766f074d057b450f6c8f4cc3dee",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/01/2025",
+    "Ngày hiệu lực": "01/03/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "02/2025/QĐ-TTg",
+    "Trích yếu": "Về cơ chế xử lý rủi ro tín dụng tại Ngân hàng Phát triển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "02-ttg1.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/02-ttg1.signed.pdf",
+      "path": "raw/vanban/212288/02-ttg1.signed.pdf",
+      "sha256": "628960fe985af07f20fac7fe12afdab4f2c085f3ad79709a1e03d6fed96706e4",
+      "bytes": 812923,
+      "content_type": "application/pdf"
+    }
+  ]
+}

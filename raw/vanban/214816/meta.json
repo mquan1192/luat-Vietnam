@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214816",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214816&classid=1",
+  "fetched_at": "2026-12-16T07:57:37.745915265Z",
+  "page_sha256": "f8e89b8f3cd44fb68aab8f7d350452f1eae1b7ffbc046058c90a44be0f850d98",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/08/2025",
+    "Ngày hiệu lực": "20/09/2025",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "26/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về thành phần và nhiệm vụ, quyền hạn của Hội đồng phối hợp phổ biến, giáo dục pháp luật"
+  },
+  "files": [
+    {
+      "name": "26qd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/26qd.signed.pdf",
+      "path": "raw/vanban/214816/26qd.signed.pdf",
+      "sha256": "98e1e269b1aee9c3daac2411de286b6810ffb51f94a5baeb8219e8398f9c6479",
+      "bytes": 472124,
+      "content_type": "application/pdf"
+    }
+  ]
+}

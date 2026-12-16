@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220647",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220647&classid=1",
+  "fetched_at": "2026-12-16T07:36:43.956071117Z",
+  "page_sha256": "f53a5960e9d259fd5228407f5d5e060c1f2609e7ec6003c00b7c04e24cf1d9f4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "440/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Hợp tác xã"
+  },
+  "files": [
+    {
+      "name": "440_2026_ndcp_13122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/440_2026_ndcp_13122026-signed.signed.pdf",
+      "path": "raw/vanban/220647/440_2026_ndcp_13122026-signed.signed.pdf",
+      "sha256": "439824146b2dd51583b62d84820a74822a8984213e2fe5fac01424dde85f28f4",
+      "bytes": 17087871,
+      "content_type": "application/pdf"
+    }
+  ]
+}

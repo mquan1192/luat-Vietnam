@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470231",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-120-2026-vbhn-nqtv-vpqh-470231.htm",
+  "fetched_at": "2026-12-16T06:28:28.484297781Z",
+  "page_sha256": "293a11ee79335f7bd0a383ec6de308bdab760de7c0491ca9d132725e4ac703b6",
+  "attrs": {
+    "Công báo": "467-VBHN",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "01/08/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "120/2026/VBHN-NQTV-VPQH",
+    "Trích yếu": "Hợp nhất Nghị quyết Ban hành Quy chế làm việc mẫu của Hội đồng Dân tộc và các Ủy ban của Quốc hội"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-vbhn-47405.htm",
+  "cong_bao_title": "Công báo số 467-VBHN ngày 2026-08-10",
+  "files": [
+    {
+      "name": "2026_467-VBHN_120/2026/VBHN-NQTV-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1JsW7vquAWxjJ-FYdghEDjPIQ0UPRq2iGPA6ju1_jDoiE3FBGXJmvUEyh9jLc7DWBs1NDIjdFg-g1cSxeoXF4Q~~&file_name=2026_467-VBHN_120%2f2026%2fVBHN-NQTV-VPQH.docx",
+      "path": "raw/congbao/470231/2026_467-VBHN_120-2026-VBHN-NQTV-VPQH.docx",
+      "sha256": "6c2df351ea08bc1cb973b2a887ae3e60ce54bb36971b1e2182c91883662fd8df",
+      "bytes": 72657,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_467-VBHN_120/2026/VBHN-NQTV-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1JsW7vquAWxjJ-FYdghEDhdwm-JNfQusv8uQdDLKeP1XHpu5sD8nU12pzeP0pLkhaW72H3LgkhgFhM2VK7s5RQ~~&file_name=2026_467-VBHN_120%2f2026%2fVBHN-NQTV-VPQH.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "vanban-220402",
+  "so_ky_hieu": "47/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-07",
+  "trich_yeu": "Về Kế hoạch phát triển kinh tế - xã hội năm 2027",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220402&classid=1",
+    "fetched_at": "2026-12-16T07:32:00.449800469Z",
+    "page_sha256": "e7ea099d2cd28b25db8e213acc430ac579705795e864fc9ccbdd5ac4a977790e",
+    "files": [
+      {
+        "name": "d03_nq47_khphattrienktxh2027.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/d03_nq47_khphattrienktxh2027.signed.pdf",
+        "path": "raw/vanban/220402/d03_nq47_khphattrienktxh2027.signed.pdf",
+        "sha256": "097f7a73a92818913a17674c0cc42a7ced20ddd1d5099949ed9454e6cdb422f0",
+        "bytes": 4804351,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/47-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie)."
+}

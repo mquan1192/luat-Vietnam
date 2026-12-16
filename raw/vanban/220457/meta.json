@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220457",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220457&classid=1",
+  "fetched_at": "2026-12-16T07:38:32.351154053Z",
+  "page_sha256": "9607260715d87993520676cbb19a3f472f3b009a515c8f02fad6b057580ad713",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/12/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "432/2026/NĐ-CР",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài"
+  },
+  "files": [
+    {
+      "name": "432_2026_ndcp_01122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/432_2026_ndcp_01122026-signed.signed.pdf",
+      "path": "raw/vanban/220457/432_2026_ndcp_01122026-signed.signed.pdf",
+      "sha256": "bd9460372357c8d22bbd78ec3d300da5cbbdfca64b130931e2f481a46b4e4f9c",
+      "bytes": 967956,
+      "content_type": "application/pdf"
+    }
+  ]
+}

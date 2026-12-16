@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218875",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218875&classid=1",
+  "fetched_at": "2026-12-16T07:47:49.481789259Z",
+  "page_sha256": "2b49ae710b88a51378f4ae743a63422ebcd2573fcc90cd652996b33da2ae4dbf",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/07/2026",
+    "Ngày hiệu lực": "14/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "36/2026/QĐ-TTg",
+    "Trích yếu": "Quy định nguyên tắc, tiêu chí, định mức phân bổ ngân sách trung ương và tỷ lệ vốn đối ứng của ngân sách địa phương, các cơ sở giáo dục đại học, trường cao đẳng thực hiện Chương trình mục tiêu quốc gia hiện đại hóa, nâng cao chất lượng giáo dục và đào tạo giai đoạn 2026 - 2035, giai đoạn I: từ năm 2026 đến năm 2030"
+  },
+  "files": [
+    {
+      "name": "36-2026-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/36-2026-ttg.signed.pdf",
+      "path": "raw/vanban/218875/36-2026-ttg.signed.pdf",
+      "sha256": "548f5fa079fc70e52d6e0fa5dbd7159a865227d9e2da715a07178facf3dd6707",
+      "bytes": 1093998,
+      "content_type": "application/pdf"
+    }
+  ]
+}

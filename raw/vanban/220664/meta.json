@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220664",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220664&classid=1",
+  "fetched_at": "2026-12-16T07:59:47.601942100Z",
+  "page_sha256": "d2a236bb5af540acd45f5e62eb8e20dfe7b04b58a92fa7435fafda2f563a3f62",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "51/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Thể dục, thể thao, Luật Du lịch, Luật Thư viện, Luật Điện ảnh, Luật Di sản văn hóa, Luật Quảng cáo, Luật Báo chí"
+  },
+  "files": [
+    {
+      "name": "luat51vevanhoascan_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat51vevanhoascan_0001.signed.pdf",
+      "path": "raw/vanban/220664/luat51vevanhoascan_0001.signed.pdf",
+      "sha256": "44b726533a2157075d95175e6aa8400c76b39a2a2e7857a9b99f37414055f03a",
+      "bytes": 18421437,
+      "content_type": "application/pdf"
+    }
+  ]
+}

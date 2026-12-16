@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219332",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219332&classid=1",
+  "fetched_at": "2026-12-16T07:32:13.262295324Z",
+  "page_sha256": "4709f76b739e9b28ac9341aaa035686a4aeb6a99bb999e074bbf55203e249f95",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2026",
+    "Ngày hiệu lực": "24/08/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "46/2026/QH16",
+    "Trích yếu": "Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phát triển văn hóa - xã hội, nông thôn, dân tộc và miền núi giai đoạn 2026 - 2035"
+  },
+  "files": [
+    {
+      "name": "nq46qh_ctmtqg_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq46qh_ctmtqg_0001.signed.pdf",
+      "path": "raw/vanban/219332/nq46qh_ctmtqg_0001.signed.pdf",
+      "sha256": "79f5a46d8b39d1f72dcab4ef5716ed52dc96194f606361d860b6608cd77c77cd",
+      "bytes": 15296031,
+      "content_type": "application/pdf"
+    }
+  ]
+}

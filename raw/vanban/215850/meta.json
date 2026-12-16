@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215850",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215850&classid=1",
+  "fetched_at": "2026-12-16T07:53:44.676194350Z",
+  "page_sha256": "374fc3ef535a1689875fb2f67d51353a0ad1367f02fb29211a5502f19fbc27b7",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/11/2025",
+    "Ngày hiệu lực": "12/11/2025",
+    "Người ký": "Mai Văn Chính",
+    "Số, ký hiệu": "42/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành Bộ tiêu chí quốc gia về phát triển văn hóa toàn diện các cấp giai đoạn 2025 - 2030"
+  },
+  "files": [
+    {
+      "name": "42-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/42-ttg.signed.pdf",
+      "path": "raw/vanban/215850/42-ttg.signed.pdf",
+      "sha256": "cf7f14eb4dd88749e4f19a082fd2ba56c801624541492aba6f0799ee40ebc30d",
+      "bytes": 1036506,
+      "content_type": "application/pdf"
+    }
+  ]
+}

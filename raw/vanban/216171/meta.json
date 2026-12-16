@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216171",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216171&classid=1",
+  "fetched_at": "2026-12-16T07:53:28.687280221Z",
+  "page_sha256": "77c7c0e60d899f85c8e5eabd235266c5af4e3c31cb7888281bc76fe0e5a6f06c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2025",
+    "Ngày hiệu lực": "01/02/2026",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "46/2025/QĐ-TTg",
+    "Trích yếu": "Về việc bãi bỏ toàn bộ Quyết định số 53/2012/QĐ-TTg ngày 22 tháng 11 năm 2012 của Thủ tướng Chính phủ về việc ban hành lộ trình áp dụng tỉ lệ phối trộn nhiên liệu sinh học với nhiên liệu truyền thống"
+  },
+  "files": [
+    {
+      "name": "46-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/46-ttg.signed.pdf",
+      "path": "raw/vanban/216171/46-ttg.signed.pdf",
+      "sha256": "bb162dc61be8d779935e0ea46298a3027cf6287c7fcf4b0756e5e252b0c5926f",
+      "bytes": 152455,
+      "content_type": "application/pdf"
+    }
+  ]
+}

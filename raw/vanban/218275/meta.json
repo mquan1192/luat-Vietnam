@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218275",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218275&classid=1",
+  "fetched_at": "2026-12-16T07:42:05.922441634Z",
+  "page_sha256": "aea10ea74de9644e285e7b167f78402e49ae901cdd2a3a8f32d74c452feca2a7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/05/2026",
+    "Ngày hiệu lực": "27/05/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "187/2026/NĐ-CР",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Phục hồi, phá sản về việc thay đổi người đại diện theo pháp luật của doanh nghiệp có vốn nhà nước sau khi Tòa án thụ lý đơn yêu cầu áp dụng thủ tục phục hồi; hoạt động và giám sát hoạt động của doanh nghiệp, hợp tác xã sau khi có quyết định mở thủ tục phá sản"
+  },
+  "files": [
+    {
+      "name": "187-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/187-ndcp.signed.pdf",
+      "path": "raw/vanban/218275/187-ndcp.signed.pdf",
+      "sha256": "255914371bfe4fba6d18e1aeb1aded62b73137220d46c1bdc3c05e5da9a5ce3c",
+      "bytes": 514097,
+      "content_type": "application/pdf"
+    }
+  ]
+}

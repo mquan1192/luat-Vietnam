@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215367",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215367&classid=1",
+  "fetched_at": "2026-12-16T07:57:10.495530782Z",
+  "page_sha256": "4d0533f1d608787e55562044b40c4c6fc9206e92de9b461adabe43040fb960b2",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2025",
+    "Ngày hiệu lực": "15/09/2024",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "34/2025/QĐ-TTg",
+    "Trích yếu": "Về Quỹ Hỗ trợ việc làm ngoài nước"
+  },
+  "files": [
+    {
+      "name": "34-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/34-ttg.signed.pdf",
+      "path": "raw/vanban/215367/34-ttg.signed.pdf",
+      "sha256": "3a9dad2174883768af0d4cb8efbf3fdfdf8e2880c93bc0b51a961ec9306168e1",
+      "bytes": 966512,
+      "content_type": "application/pdf"
+    }
+  ]
+}

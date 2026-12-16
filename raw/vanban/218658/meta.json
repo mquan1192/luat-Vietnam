@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218658",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218658&classid=1",
+  "fetched_at": "2026-12-16T07:47:57.859967824Z",
+  "page_sha256": "f12f8d67c518b6ffde37b8d786100c76d1b6460e0a50883c0ba2ee45f4b85e25",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "15/08/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "33/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Danh mục hệ thống trí tuệ nhân tạo có rủi ro cao"
+  },
+  "files": [
+    {
+      "name": "33-qdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/33-qdttg.signed.pdf",
+      "path": "raw/vanban/218658/33-qdttg.signed.pdf",
+      "sha256": "f51e30980912a04ac347e34577779b42545285ad2df3c9f0cec5929b69a0e99b",
+      "bytes": 603597,
+      "content_type": "application/pdf"
+    }
+  ]
+}

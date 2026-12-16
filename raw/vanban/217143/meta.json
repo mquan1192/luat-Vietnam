@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217143",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217143&classid=1",
+  "fetched_at": "2026-12-16T07:52:25.408812049Z",
+  "page_sha256": "64ddcf08346328cb93d2201d24cf29b707310820ba8b24d98aea7a0d8b2c3a8c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/03/2026",
+    "Ngày hiệu lực": "09/03/2026",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "10/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 15/2025/QĐ-TTg ngày 14 tháng 6 năm 2025 của Thủ tướng Chính phủ quy định tiêu chuẩn, định mức sử dụng máy móc, thiết bị"
+  },
+  "files": [
+    {
+      "name": "10-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/10-ttg.signed.pdf",
+      "path": "raw/vanban/217143/10-ttg.signed.pdf",
+      "sha256": "f46a7c0e113be4a3707f4e4e3cca2fd1c4800c6058314efc28e5d8c9116e051c",
+      "bytes": 467665,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "vanban-218961",
+  "so_ky_hieu": "290/2026/NĐ-CР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-07-21",
+  "ngay_hieu_luc": "2026-09-15",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 06/2013/NĐ-CP ngày 09 tháng 01 năm 2013 của Chính phủ quy định về bảo vệ cơ quan, doanh nghiệp",
+  "nguoi_ky": "Phạm Gia Túc",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218961&classid=1",
+    "fetched_at": "2026-12-16T07:41:03.888739406Z",
+    "page_sha256": "f5208c0b852fd73d384525b3891b3a600ac0978e77489d90313ccb295e7bc47f",
+    "files": [
+      {
+        "name": "290_2026_nd-cp_21072026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/290_2026_nd-cp_21072026-signed.signed.pdf",
+        "path": "raw/vanban/218961/290_2026_nd-cp_21072026-signed.signed.pdf",
+        "sha256": "f75369ebaef6393a95c5e1d9d760bb63c03a973bd7323c2af55f7761f969cb2d",
+        "bytes": 2527284,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/290-2026-nd-c.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2013/NĐ-CP",
+      "id": "congbao-1061"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

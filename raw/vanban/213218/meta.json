@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213218",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213218&classid=1",
+  "fetched_at": "2026-12-16T07:58:45.983731959Z",
+  "page_sha256": "56bff9ecae284435bd740595463bd4631c531847c5b5d01633a68fe492d5cf5f",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/03/2025",
+    "Ngày hiệu lực": "19/05/2025",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "06/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về việc đặt hàng giữa Ngân hàng Nhà nước Việt Nam với cơ sở in, đúc tiền để in tiền giấy, sản xuất tiền kim loại"
+  },
+  "files": [
+    {
+      "name": "06-2025ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/06-2025ttg.signed.pdf",
+      "path": "raw/vanban/213218/06-2025ttg.signed.pdf",
+      "sha256": "2bc10e1adfc570ed928283c469578db97fcb668b25134895724468e402056136",
+      "bytes": 207242,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213969",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213969&classid=1",
+  "fetched_at": "2026-12-16T07:58:05.037542508Z",
+  "page_sha256": "895c569bfcce25cf25a9d6f93e80c37aba733027fbc0bd77e268cd51a74e5fb7",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "16/06/2025",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "17/2025/QĐ-TTg",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Học viện Chiến lược Khoa học và Công nghệ trực thuộc Bộ Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "17-2025ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/17-2025ttg.signed.pdf",
+      "path": "raw/vanban/213969/17-2025ttg.signed.pdf",
+      "sha256": "e774b634159a0b0e94cd383dc84c1289fcbd6407210712e72037c9818bb071cb",
+      "bytes": 360403,
+      "content_type": "application/pdf"
+    }
+  ]
+}

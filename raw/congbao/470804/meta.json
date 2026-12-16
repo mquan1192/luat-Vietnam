@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470804",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1964-qd-ttg-470804.htm",
+  "fetched_at": "2026-12-16T06:12:06.583983536Z",
+  "page_sha256": "780852e52940658361877f594e886398807ebea6691323e8e193051e0c4f2f4c",
+  "attrs": {
+    "Công báo": "559",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/10/2026",
+    "Ngày hiệu lực": "12/10/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "1964/QĐ-TTg",
+    "Trích yếu": "Về việc ban hành Chỉ số bảo đảm an ninh mạng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-47562.htm",
+  "cong_bao_title": "Công báo số 559 ngày 2026-10-22",
+  "files": [
+    {
+      "name": "2026_559_1964/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9rIrN4jboBnmWton2pxzK-HeElh3yuk4hHwuMWOhUBmY3DYB1Dawovgf_izRL1NbMnC4HF804HW04uVmFS1qXQ~~&file_name=2026_559_1964%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470804/2026_559_1964-QĐ-TTg.docx",
+      "sha256": "560198af77f9f2eea4f02b655e6491abcc1699affd8ad58975da933aacaa76eb",
+      "bytes": 220782,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_559_1964/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9rIrN4jboBnmWton2pxzK57uqA345_-12UHs6aeL5gke5i95uAWaoqpkdFDLMvyzcWx5snXF5fAXKECj84Sx6Q~~&file_name=2026_559_1964%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

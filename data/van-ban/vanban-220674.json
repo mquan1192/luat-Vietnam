@@ -1,0 +1,34 @@
+{
+  "id": "vanban-220674",
+  "so_ky_hieu": "60/2026/QH16",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-21",
+  "ngay_hieu_luc": "2027-03-01",
+  "trich_yeu": "Luật Đấu thầu",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220674&classid=1",
+    "fetched_at": "2026-12-16T07:59:21.541232474Z",
+    "page_sha256": "aea5a6536108d26ec5910a6cbd5beb729363c1175b213354a89d54ba9842eed4",
+    "files": [
+      {
+        "name": "luat60dauthau2026-qh16_0001.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat60dauthau2026-qh16_0001.signed.pdf",
+        "path": "raw/vanban/220674/luat60dauthau2026-qh16_0001.signed.pdf",
+        "sha256": "5e0baa183f617bacd1f3252636c2a126619bacc3675f94b1f188dc8c81cc3fe9",
+        "bytes": 22056351,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/60-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

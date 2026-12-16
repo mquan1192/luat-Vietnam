@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216206",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216206&classid=1",
+  "fetched_at": "2026-12-16T07:53:22.499899518Z",
+  "page_sha256": "bf8ae8a83fdb288220b5eb7faf5e849a13a64ad5b4397b4ac2668272476aebcd",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2025",
+    "Ngày hiệu lực": "30/01/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "48/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy chế tiếp nhận, xử lý phản ánh, kiến nghị trên Hệ thống thông tin tiếp nhận, xử lý phản ánh, kiến nghị về văn bản quy phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "48-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/48-ttg.signed.pdf",
+      "path": "raw/vanban/216206/48-ttg.signed.pdf",
+      "sha256": "093e2e3d45a658ca5494673ee8b233b42067c1fdf3ac1ac491a42b3b11d18799",
+      "bytes": 559161,
+      "content_type": "application/pdf"
+    }
+  ]
+}

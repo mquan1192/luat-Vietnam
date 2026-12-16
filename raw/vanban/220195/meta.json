@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220195",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220195&classid=1",
+  "fetched_at": "2026-12-16T07:39:07.098490337Z",
+  "page_sha256": "9558ece322796405e43623e03b608ddc301ce127d14520256f76e89ed57ab573",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "50/2026/QĐ-TTg",
+    "Trích yếu": "Về tín dụng đối với học sinh, sinh viên"
+  },
+  "files": [
+    {
+      "name": "50_2026_qdttg_02112026-signed-1-.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/50_2026_qdttg_02112026-signed-1-.signed.pdf",
+      "path": "raw/vanban/220195/50_2026_qdttg_02112026-signed-1-.signed.pdf",
+      "sha256": "8f16b188e4f685a4c51a7e1559c0dd204cfbda97e55730d7737127f074e80181",
+      "bytes": 4189940,
+      "content_type": "application/pdf"
+    }
+  ]
+}

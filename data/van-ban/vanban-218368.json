@@ -1,0 +1,42 @@
+{
+  "id": "vanban-218368",
+  "so_ky_hieu": "202/2026/NĐ-CР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-06-08",
+  "ngay_hieu_luc": "2027-03-01",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 10/2022/NĐ-CP ngày 15 tháng 01 năm 2022 của Chính phủ quy định về lệ phí trước bạ",
+  "nguoi_ky": "Nguyễn Văn Thắng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218368&classid=1",
+    "fetched_at": "2026-12-16T07:41:53.022069025Z",
+    "page_sha256": "ece87e4e5aaa872b2915b2b1ade68179a37caf12bf797a84c0499b5e40031c1e",
+    "files": [
+      {
+        "name": "202-ndcp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/202-ndcp.signed.pdf",
+        "path": "raw/vanban/218368/202-ndcp.signed.pdf",
+        "sha256": "7fa408ed395a8aed93390a0421374dd40f0b5af3379f9cf7e5876e8e3dd6dabe",
+        "bytes": 152903,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/202-2026-nd-c.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "10/2022/NĐ-CP",
+      "id": "congbao-36658"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

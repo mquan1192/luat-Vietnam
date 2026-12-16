@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216319",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216319&classid=1",
+  "fetched_at": "2026-12-16T07:53:14.244866365Z",
+  "page_sha256": "85a44f67028976b123b53d045c8267caf12c2266f64a0f701631f903ada43401",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2025",
+    "Ngày hiệu lực": "20/02/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "50/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy chế tự kiểm tra văn bản quy phạm pháp luật do Chính phủ, Thủ tướng Chính phủ ban hành hoặc liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "50-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/50-ttg.signed.pdf",
+      "path": "raw/vanban/216319/50-ttg.signed.pdf",
+      "sha256": "0cdb8360a27b351e99074417d97b4a1e14ed81171567c88eded81b906ff35740",
+      "bytes": 516629,
+      "content_type": "application/pdf"
+    }
+  ]
+}

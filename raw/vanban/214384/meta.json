@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "214384",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214384&classid=1",
+  "fetched_at": "2026-12-16T07:35:37.936981818Z",
+  "page_sha256": "addc1001bcaaa6fa1e5c4045d2e2061b874fc063f46afc34cce4146f3fb2a758",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "224/2025/QH15",
+    "Trích yếu": "Về chất vấn tại Kỳ họp thứ 9, Quốc hội khóa XV"
+  },
+  "files": [
+    {
+      "name": "224qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/224qh.signed.pdf",
+      "path": "raw/vanban/214384/224qh.signed.pdf",
+      "sha256": "930f0268c822badad6ba57ddf10f8db5ed43b2461199494f5dce47507df4a144",
+      "bytes": 355581,
+      "content_type": "application/pdf"
+    }
+  ]
+}

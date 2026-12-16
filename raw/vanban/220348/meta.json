@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "220348",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220348&classid=1",
+  "fetched_at": "2026-12-16T07:31:42.587889793Z",
+  "page_sha256": "26f252be47a836057a67203980b86424027f68dd5f0eb591e450877a8b4db860",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "49/2026/QH16",
+    "Trích yếu": "Về phân bổ ngân sách trung ương năm 2027"
+  },
+  "files": [
+    {
+      "name": "d02_nq49_phanbonstw2027-1-.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/d02_nq49_phanbonstw2027-1-.pdf",
+      "path": "raw/vanban/220348/d02_nq49_phanbonstw2027-1-.pdf",
+      "sha256": "2418941a522c67f843ed2a0f06340157da8c2a847467e1c713b1583c41e95ae9",
+      "bytes": 6412843,
+      "content_type": "application/pdf"
+    }
+  ]
+}

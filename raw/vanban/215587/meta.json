@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215587",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215587&classid=1",
+  "fetched_at": "2026-12-16T07:53:57.565606582Z",
+  "page_sha256": "41a554ca4203d25c80727d3a7cdf34cbc4b55114f6483342c51289b87b1eb5d1",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/10/2025",
+    "Ngày hiệu lực": "01/12/2025",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "38/2025/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy chế quản lý hoạt động Cảng quốc tế Cam Ranh - Bộ Quốc phòng ban hành kèm theo Quyết định số 25/2016/QĐ-TTg ngày 27 tháng 6 năm 2016 của Thủ tướng Chính phủ, được sửa đổi, bổ sung tại Quyết định số 29/2019/QĐ-TTg ngày 03 tháng 10 năm 2019 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "38qd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/38qd.signed.pdf",
+      "path": "raw/vanban/215587/38qd.signed.pdf",
+      "sha256": "bea37d041e9d18743c4a9048bd6ca89dc0af0e1f234795e7462511e68978aae8",
+      "bytes": 760539,
+      "content_type": "application/pdf"
+    }
+  ]
+}

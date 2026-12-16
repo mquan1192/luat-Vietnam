@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "216025",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216025&classid=1",
+  "fetched_at": "2026-12-16T07:35:09.288369789Z",
+  "page_sha256": "dce6efaeb77e5910433c4626d7ad6515879ae5ed513cde6b853c30b0f6e92e98",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/11/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "245/2025/QH15",
+    "Trích yếu": "Về dự toán ngân sách nhà nước năm 2026"
+  },
+  "files": [
+    {
+      "name": "245_qh15.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/245_qh15.pdf",
+      "path": "raw/vanban/216025/245_qh15.pdf",
+      "sha256": "215770a8d5df74e937b625859e48475bfd0cebfdbbbfbae811588b83d4bd9152",
+      "bytes": 3714427,
+      "content_type": "application/pdf"
+    }
+  ]
+}

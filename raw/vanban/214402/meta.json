@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214402",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214402&classid=1",
+  "fetched_at": "2026-12-16T07:35:53.994841095Z",
+  "page_sha256": "80de3a922c4a94a529a71f85ce267f20940b4edd6fe5fced604a8aea15dec779",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "216/2025/QH15",
+    "Trích yếu": "Về việc kéo dài thời hạn miễn thuế sử dụng đất nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "216qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/216qh.signed.pdf",
+      "path": "raw/vanban/214402/216qh.signed.pdf",
+      "sha256": "11a6bee4ce9742ed505e8456b5b26bfa2af5b3cfc1cad93c4f878d952065cf83",
+      "bytes": 137180,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220529",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220529&classid=1",
+  "fetched_at": "2026-12-16T07:37:45.189128982Z",
+  "page_sha256": "9c5f777f61fd1680667546d3d1ec940208353d1699e7eda65882999ac357e25f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "435/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác"
+  },
+  "files": [
+    {
+      "name": "435_2026_ndcp_05122026_1-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/435_2026_ndcp_05122026_1-signed.signed.pdf",
+      "path": "raw/vanban/220529/435_2026_ndcp_05122026_1-signed.signed.pdf",
+      "sha256": "d7c76c14c9b6425514f76177fb5ed960bf251bc599c59858ef220ef2595b277f",
+      "bytes": 290431,
+      "content_type": "application/pdf"
+    }
+  ]
+}

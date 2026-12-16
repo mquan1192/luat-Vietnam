@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219704",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219704&classid=1",
+  "fetched_at": "2026-12-16T07:44:38.053556488Z",
+  "page_sha256": "bbc5a858160281cc47e49e36a5a992f215394838b0d70c65d56c6fd7bc28081e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "30/09/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "47/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Bộ Chỉ số đánh giá công tác phòng, chống tham nhũng, lãng phí, tiêu cực"
+  },
+  "files": [
+    {
+      "name": "47_2026_qd-ttg_30092026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/47_2026_qd-ttg_30092026-signed.signed.pdf",
+      "path": "raw/vanban/219704/47_2026_qd-ttg_30092026-signed.signed.pdf",
+      "sha256": "468d90d47dde29246cc1da20ed5131a669ce23a9d1bc9d1c091b9b8c65837b15",
+      "bytes": 16573225,
+      "content_type": "application/pdf"
+    }
+  ]
+}

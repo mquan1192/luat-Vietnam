@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219623",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219623&classid=1",
+  "fetched_at": "2026-12-16T07:40:07.666258470Z",
+  "page_sha256": "57b553751d6e2d9b00414e6a717e461cbc8db2954714bfb2ac11a85d74621a4c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/09/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "365/2026/NĐ-СР",
+    "Trích yếu": "Về kinh doanh xuất, nhập khẩu gạo"
+  },
+  "files": [
+    {
+      "name": "365_2026_nd-cp_23092026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/365_2026_nd-cp_23092026-signed.signed.pdf",
+      "path": "raw/vanban/219623/365_2026_nd-cp_23092026-signed.signed.pdf",
+      "sha256": "279c89c3a31dd6a86c5d2a692e1759d0b1457f923afd593670498c82b94e6879",
+      "bytes": 15001713,
+      "content_type": "application/pdf"
+    }
+  ]
+}

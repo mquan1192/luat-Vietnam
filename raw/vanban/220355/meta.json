@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220355",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220355&classid=1",
+  "fetched_at": "2026-12-16T07:43:51.409083156Z",
+  "page_sha256": "341594499b05caf6e37a70250022fe025dc9b0d06e9590316cd9ff629bfc0958",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/11/2026",
+    "Ngày hiệu lực": "23/11/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "53/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 28/QĐ-TTg ngày 24/8/2025 của Thủ tướng Chính phủ ban hành tiêu chí xác định tuyến, địa bàn trọng điểm phức tạp về ma túy, địa bàn không ma túy"
+  },
+  "files": [
+    {
+      "name": "53_2026_qdttg_23112026_1-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/53_2026_qdttg_23112026_1-signed.signed.pdf",
+      "path": "raw/vanban/220355/53_2026_qdttg_23112026_1-signed.signed.pdf",
+      "sha256": "5b5d4cbc52369ae0340b28aba4c6701373a105dd6d12faa0c63eb382647288b8",
+      "bytes": 281910,
+      "content_type": "application/pdf"
+    }
+  ]
+}

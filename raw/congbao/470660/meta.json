@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470660",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-163-2026-vbhn-lq-vpqh-470660.htm",
+  "fetched_at": "2026-12-16T06:18:44.419701046Z",
+  "page_sha256": "9895654f2844c7c2f1a270367c8f53af6dfb84bcb7b56f3550fc4d0473675d08",
+  "attrs": {
+    "Công báo": "541-VBHN",
+    "Cơ quan ban hành": "VĂN PHÒNG QUỐC HỘI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "29/09/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Lê Quang Mạnh",
+    "Số, ký hiệu": "163/2026/VBHN-LQ-VPQH",
+    "Trích yếu": "Hợp nhất Luật Tổ chức cơ quan điều tra hình sự"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/541-vbhn-47528.htm",
+  "cong_bao_title": "Công báo số 541-VBHN ngày 2026-10-06",
+  "files": [
+    {
+      "name": "2026_541-VBHN_163/2026/VBHN-LQ-VPQH.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB4E2RK6IhwBefCl_RBdHTSgvwjk5QDm2Sq8MEyMzqDqcO4ud19LJg_fZzWM1AqzNgCO6M_703GB_godA97aDuQ~~&file_name=2026_541-VBHN_163%2f2026%2fVBHN-LQ-VPQH.docx",
+      "path": "raw/congbao/470660/2026_541-VBHN_163-2026-VBHN-LQ-VPQH.docx",
+      "sha256": "64508ad2c36dc64abb4aedf5cefdaa58dd10dbb76c14df8a71a71c9320cb997d",
+      "bytes": 96237,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_541-VBHN_163/2026/VBHN-LQ-VPQH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB4E2RK6IhwBefCl_RBdHTVr_xwFi35__o7Zcw_3fvxz8c3A3SxjbgN-GnJAmGArkwvaCc7pWnCk3uBEMB7xdUw~~&file_name=2026_541-VBHN_163%2f2026%2fVBHN-LQ-VPQH.pdf"
+    }
+  ]
+}

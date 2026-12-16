@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "217093",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217093&classid=1",
+  "fetched_at": "2026-12-16T07:42:16.659275520Z",
+  "page_sha256": "d774c965ed92492ca2d343cb6c79372cf8f69672ca41b7a804994ed70bcc4d96",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/02/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "63/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp thi hành Luật Bảo vệ bí mật nhà nước"
+  },
+  "files": [
+    {
+      "name": "63-ndcp2026.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/63-ndcp2026.pdf",
+      "path": "raw/vanban/217093/63-ndcp2026.pdf",
+      "sha256": "84d9a9290c2f13c610d58e8257ba997702812816f8ef111f2c526399c8ef9b91",
+      "bytes": 598937,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "63-pl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/63-pl.pdf",
+      "path": "raw/vanban/217093/63-pl.pdf",
+      "sha256": "94577a0746baaf19b3e8e8daa4060272d7f3af704ebc75534ec2866149cbf1bf",
+      "bytes": 529473,
+      "content_type": "application/pdf"
+    }
+  ]
+}

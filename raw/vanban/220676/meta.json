@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220676",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220676&classid=1",
+  "fetched_at": "2026-12-16T07:59:10.906170428Z",
+  "page_sha256": "67e496e50ed4f879c75c2201b9ead053e6886b047af9146eb24d2555d1fb36ab",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "62/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập"
+  },
+  "files": [
+    {
+      "name": "luat62_sdbsluatketoanvaluatkiemtoandoclap.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat62_sdbsluatketoanvaluatkiemtoandoclap.signed.pdf",
+      "path": "raw/vanban/220676/luat62_sdbsluatketoanvaluatkiemtoandoclap.signed.pdf",
+      "sha256": "bd18ef0fb0277efc04a69a4fa6f4452ee4987790f928eeb5a1553af3c687a85f",
+      "bytes": 3396793,
+      "content_type": "application/pdf"
+    }
+  ]
+}

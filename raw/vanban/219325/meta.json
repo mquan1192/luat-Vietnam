@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219325",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219325&classid=1",
+  "fetched_at": "2026-12-16T07:33:09.141923042Z",
+  "page_sha256": "675a9f90bf9d676fd3ca2f906d951a2777e98362a9b765650ad122835a2a8c2f",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "36/2026/QH16",
+    "Trích yếu": "Về việc thành lập thành phố Quảng Ninh"
+  },
+  "files": [
+    {
+      "name": "nq36.nqtl_tpqn_0001_1.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq36.nqtl_tpqn_0001_1.signed.pdf",
+      "path": "raw/vanban/219325/nq36.nqtl_tpqn_0001_1.signed.pdf",
+      "sha256": "298a37d37ffb9a9ff05b33f368cf11ca1c603cde068ecbc014d710c7ac0597e2",
+      "bytes": 1566162,
+      "content_type": "application/pdf"
+    }
+  ]
+}

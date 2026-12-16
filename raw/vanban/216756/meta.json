@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216756",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216756&classid=1",
+  "fetched_at": "2026-12-16T07:52:48.317041866Z",
+  "page_sha256": "5137ffab926271cd42c94f57876cc4c862bbd7b70a07d1b04fc1f776efc7c75a",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/01/2026",
+    "Ngày hiệu lực": "10/02/2026",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "04/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy chế hoạt động ứng phó sự cố tràn dầu"
+  },
+  "files": [
+    {
+      "name": "04-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/04-ttg.signed.pdf",
+      "path": "raw/vanban/216756/04-ttg.signed.pdf",
+      "sha256": "9919fc36f4d02b9e796506a34c1b00c28858c06694951d0da31cf3748d6a5b96",
+      "bytes": 2328369,
+      "content_type": "application/pdf"
+    }
+  ]
+}

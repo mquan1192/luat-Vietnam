@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213370",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213370&classid=1",
+  "fetched_at": "2026-12-16T07:58:36.062380656Z",
+  "page_sha256": "149c6fc7c33301702e3483d6db5ff9c9a98a66aecd73787b4c17e4d7ae5590a3",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/04/2025",
+    "Ngày hiệu lực": "14/04/2025",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "09/2025/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung Quyết định số 20/2020/QĐ-TTg ngày 22 tháng 7 năm 2020 của Thủ tướng Chính phủ về mã định danh điện tử của các cơ quan, tổ chức phục vụ kết nối, chia sẻ dữ liệu với các bộ, ngành, địa phương"
+  },
+  "files": [
+    {
+      "name": "09-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/09-ttg.signed.pdf",
+      "path": "raw/vanban/213370/09-ttg.signed.pdf",
+      "sha256": "c0cb7cfa928514698e6f3ed9dd99512477ade776a50c1a2f187521bb1b5d38c1",
+      "bytes": 205928,
+      "content_type": "application/pdf"
+    }
+  ]
+}

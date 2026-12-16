@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219331",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219331&classid=1",
+  "fetched_at": "2026-12-16T07:32:18.028795640Z",
+  "page_sha256": "7566f5ddd6de4bd42296f931fb289bdd02a9c34a28067f287445bbb1aad308ba",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2026",
+    "Ngày hiệu lực": "24/08/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "44/2026/QH16",
+    "Trích yếu": "Về việc tách Dự án điện hạt nhân Ninh Thuận thành các dự án độc lập"
+  },
+  "files": [
+    {
+      "name": "nq44.2026.qh16_nqtachduan-hnninhthuanthanhcacduan-oclap.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq44.2026.qh16_nqtachduan-hnninhthuanthanhcacduan-oclap.signed.pdf",
+      "path": "raw/vanban/219331/nq44.2026.qh16_nqtachduan-hnninhthuanthanhcacduan-oclap.signed.pdf",
+      "sha256": "569290f310af2db4b2e43137f86b05a9b3102f4eb746708b82df8edb2499d1a3",
+      "bytes": 314644,
+      "content_type": "application/pdf"
+    }
+  ]
+}

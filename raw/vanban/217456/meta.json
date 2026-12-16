@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217456",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217456&classid=1",
+  "fetched_at": "2026-12-16T07:52:19.169317582Z",
+  "page_sha256": "8aa875d0cd8113b0635fa9af43dd6b675fa7667dd0d952acbe6beb802832834a",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2026",
+    "Ngày hiệu lực": "15/05/2026",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "12/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy chế bảo lãnh cho doanh nghiệp nhỏ và vừa vay vốn tại ngân hàng thương mại ban hành kèm theo Quyết định số 03/2011/QĐ-TTg ngày 10 tháng 01 năm 2011 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "12-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/12-ttg.signed.pdf",
+      "path": "raw/vanban/217456/12-ttg.signed.pdf",
+      "sha256": "ed2a3dfdc453b052cea1981d81ba2ba1541e51d658f9c599d984da6c13f43276",
+      "bytes": 362723,
+      "content_type": "application/pdf"
+    }
+  ]
+}

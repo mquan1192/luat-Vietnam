@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "220349",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220349&classid=1",
+  "fetched_at": "2026-12-16T07:31:47.874666126Z",
+  "page_sha256": "4dce1e0da282394d978df2153e91043b75f1918ff948a6ac74912ebf5baacb95",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "48/2026/QH16",
+    "Trích yếu": "Về dự toán ngân sách nhà nước năm 2027"
+  },
+  "files": [
+    {
+      "name": "d01_nq48_dutoannsnn2027.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/d01_nq48_dutoannsnn2027.pdf",
+      "path": "raw/vanban/220349/d01_nq48_dutoannsnn2027.pdf",
+      "sha256": "3ba4a82c92321667722fcd051369e33c7f30ac528b99123e1669b61a999f1fe8",
+      "bytes": 4109175,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219111",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219111&classid=1",
+  "fetched_at": "2026-12-16T07:47:25.563777833Z",
+  "page_sha256": "7e1a29143d7a159de8a4df2c869d3909f5da16a7d01fbe5ca9620f6e3949e480",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/08/2026",
+    "Ngày hiệu lực": "05/08/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "40/2026/QĐ-TTg",
+    "Trích yếu": "Về Tiêu chí phân loại doanh nghiệp để thực hiện cơ cấu lại vốn nhà nước tại doanh nghiệp nhà nước, doanh nghiệp có vốn nhà nước"
+  },
+  "files": [
+    {
+      "name": "40_2026_qd-ttg_05082026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/40_2026_qd-ttg_05082026-signed.signed.pdf",
+      "path": "raw/vanban/219111/40_2026_qd-ttg_05082026-signed.signed.pdf",
+      "sha256": "a909ed99c3f3c31fe94bc5b3b75f9748ceec7210cb7b5a1d4f4379041207881d",
+      "bytes": 5561862,
+      "content_type": "application/pdf"
+    }
+  ]
+}

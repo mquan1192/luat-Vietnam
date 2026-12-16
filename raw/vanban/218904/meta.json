@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218904",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218904&classid=1",
+  "fetched_at": "2026-12-16T07:47:45.208404845Z",
+  "page_sha256": "a12b58358349b758e426817d9888a03d589975b5dc2567780548df88cd658769",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/07/2026",
+    "Ngày hiệu lực": "14/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "37/2026/QĐ-TTg",
+    "Trích yếu": "Quy định nguyên tắc, tiêu chí, định mức phân bổ ngân sách trung ương và tỷ lệ vốn đối ứng ngân sách địa phương thực hiện Chương trình mục tiêu quốc gia về chăm sóc sức khỏe, dân số và phát triển giai đoạn 2026 - 2035, giai đoạn I: từ năm 2026 đến năm 2030"
+  },
+  "files": [
+    {
+      "name": "37-qdttg2026.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/37-qdttg2026.signed.pdf",
+      "path": "raw/vanban/218904/37-qdttg2026.signed.pdf",
+      "sha256": "f30def60a1434cd9a3921bccd518c8c3677253793be84e2c1acef3400d2ea5b9",
+      "bytes": 600831,
+      "content_type": "application/pdf"
+    }
+  ]
+}

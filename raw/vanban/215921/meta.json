@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215921",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215921&classid=1",
+  "fetched_at": "2026-12-16T07:35:13.027945830Z",
+  "page_sha256": "2f2f247cf85124347a03be752d9942b62a73fc21c8114924f6778a85ee6f31ce",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/11/2025",
+    "Ngày hiệu lực": "10/11/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "243/2025/QH15",
+    "Trích yếu": "Phê chuẩn đề nghị của Chủ tịch Hội đồng bầu cử quốc gia về một số Phó Chủ tịch và Ủy viên Hội đồng bầu cử quốc gia"
+  },
+  "files": [
+    {
+      "name": "nq243.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/nq243.pdf",
+      "path": "raw/vanban/215921/nq243.pdf",
+      "sha256": "9b0b88ec466dbb3bbf7bda637eb1278596cf9692e07488f62c85d8e27a68c54a",
+      "bytes": 1315457,
+      "content_type": "application/pdf"
+    }
+  ]
+}

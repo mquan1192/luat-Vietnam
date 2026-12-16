@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218002",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218002&classid=1",
+  "fetched_at": "2026-12-16T07:51:48.084672022Z",
+  "page_sha256": "fff51c03dfd27325bb6ef0393bbe23515e66dbf0cce7365cdd6745e0de7f0483",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/04/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "21/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Danh mục công nghệ chiến lược và Danh mục sản phẩm công nghệ chiến lược"
+  },
+  "files": [
+    {
+      "name": "21-qd-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/21-qd-ttg.signed.pdf",
+      "path": "raw/vanban/218002/21-qd-ttg.signed.pdf",
+      "sha256": "7fa1e81eadc858e41a1284a1fef7ca9175ddeb0532d04b268786431dde989a81",
+      "bytes": 223693,
+      "content_type": "application/pdf"
+    }
+  ]
+}

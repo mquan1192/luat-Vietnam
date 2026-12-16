@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218868",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218868&classid=1",
+  "fetched_at": "2026-12-16T07:47:53.033203961Z",
+  "page_sha256": "a65a11eff8063b7dc15da714ebc0b9dab90c5e32104c9f64a92f0adfdab7c5b4",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/07/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "35/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy chế quản lý, vận hành, khai thác Cổng Pháp luật quốc gia"
+  },
+  "files": [
+    {
+      "name": "35-2026-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/35-2026-ttg.signed.pdf",
+      "path": "raw/vanban/218868/35-2026-ttg.signed.pdf",
+      "sha256": "50d86b8dadc6a758b369e3a3621605126b7c083487d8d677f6b78f9744a470ec",
+      "bytes": 478146,
+      "content_type": "application/pdf"
+    }
+  ]
+}

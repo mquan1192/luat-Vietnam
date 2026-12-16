@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "216312",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216312&classid=1",
+  "fetched_at": "2026-12-16T07:33:56.174458113Z",
+  "page_sha256": "f6892be9e9abe554048c97a5465a608d5508329f38b00e97f2785b8c04d4ce34",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "265/2025/QH15",
+    "Trích yếu": "Kỳ họp thứ 10, Quốc hội khóa XV"
+  },
+  "files": [
+    {
+      "name": "nq265.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/nq265.pdf",
+      "path": "raw/vanban/216312/nq265.pdf",
+      "sha256": "dc6dcfae0c8863cb726c8d0c6d40d3a28765ac565b7070b0b8a2fe7898fc05ea",
+      "bytes": 7654456,
+      "content_type": "application/pdf"
+    }
+  ]
+}

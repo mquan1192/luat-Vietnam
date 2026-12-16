@@ -3,44 +3,62 @@
     "congbao": {
       "chi-thi-l4": {
         "ten": "Chỉ thị",
-        "checked_at": "2026-12-14T00:16:03.409946410Z",
-        "last_run": "2026-12-14T00:16:03.409946410Z",
+        "checked_at": "2026-12-16T06:13:04.906338960Z",
+        "last_run": "2026-12-16T06:13:04.906338960Z",
+        "complete": true
+      },
+      "hien-phap-l26": {
+        "ten": "Hiến pháp",
+        "checked_at": "2026-12-16T05:48:58.410165044Z",
+        "last_run": "2026-12-16T05:48:58.410165044Z",
+        "complete": true
+      },
+      "lenh-l12": {
+        "ten": "Lệnh",
+        "checked_at": "2026-12-16T05:49:48.694717743Z",
+        "last_run": "2026-12-16T05:49:48.694717743Z",
         "complete": true
       },
       "luat-l13": {
         "ten": "Luật",
-        "checked_at": "2026-12-13T05:23:51.971788530Z",
-        "last_run": "2026-12-13T05:23:51.971788530Z",
+        "checked_at": "2026-12-16T05:49:02.078902255Z",
+        "last_run": "2026-12-16T05:49:02.078902255Z",
         "complete": true
       },
       "nghi-dinh-l1": {
         "ten": "Nghị định",
-        "checked_at": "2026-12-13T14:06:17.876874273Z",
-        "last_run": "2026-12-13T14:06:17.876874273Z",
+        "checked_at": "2026-12-16T06:09:37.159756909Z",
+        "last_run": "2026-12-16T06:09:37.159756909Z",
         "complete": true
       },
       "nghi-quyet-l6": {
         "ten": "Nghị quyết",
-        "checked_at": "2026-12-13T22:36:53.191611087Z",
-        "last_run": "2026-12-13T22:36:53.191611087Z",
+        "checked_at": "2026-12-16T07:29:30.413571517Z",
+        "last_run": "2026-12-16T07:29:30.413571517Z",
         "complete": true
       },
       "nghi-quyet-lien-tich-l28": {
         "ten": "Nghị quyết liên tịch",
-        "checked_at": "2026-12-14T00:15:54.186080520Z",
-        "last_run": "2026-12-14T00:15:54.186080520Z",
+        "checked_at": "2026-12-16T06:09:36.349224400Z",
+        "last_run": "2026-12-16T06:09:36.349224400Z",
+        "complete": true
+      },
+      "phap-lenh-l14": {
+        "ten": "Pháp lệnh",
+        "checked_at": "2026-12-16T05:49:02.669259959Z",
+        "last_run": "2026-12-16T05:49:02.669259959Z",
         "complete": true
       },
       "thong-tu-l3": {
         "ten": "Thông tư",
-        "checked_at": "2026-12-14T14:09:39.937201622Z",
-        "last_run": "2026-12-14T14:09:39.937201622Z",
+        "checked_at": "2026-12-16T06:13:06.914837212Z",
+        "last_run": "2026-12-16T06:13:06.914837212Z",
         "complete": true
       },
       "thong-tu-lien-tich-l5": {
         "ten": "Thông tư liên tịch",
-        "checked_at": "2026-12-14T14:47:06.619665931Z",
-        "last_run": "2026-12-14T14:47:06.619665931Z",
+        "checked_at": "2026-12-16T06:13:26.376162383Z",
+        "last_run": "2026-12-16T06:13:26.376162383Z",
         "complete": true
       },
       "van-ban-hop-nhat-l7#vbhn-vpqh": {
@@ -52,6 +70,11 @@
       }
     },
     "vanban": {
+      "chinh-phu": {
+        "ten": "Chính phủ",
+        "last_run": "2026-12-16T08:01:34.795654150Z",
+        "complete": false
+      },
       "chinh-phu#nghi-dinh": {
         "ten": "Chính phủ",
         "checked_at": "2026-12-13T18:59:52.897205056Z",
@@ -67,8 +90,18 @@
       "quoc-hoi": {
         "ten": "Quốc hội",
         "checked_at": "2026-12-13T11:33:35.889909414Z",
-        "last_run": "2026-12-13T11:33:35.889909414Z",
+        "last_run": "2026-12-16T08:01:21.039596918Z",
         "complete": true
+      },
+      "thu-tuong": {
+        "ten": "Thủ tướng Chính phủ",
+        "last_run": "2026-12-16T08:01:56.896027131Z",
+        "complete": false
+      },
+      "ubtvqh": {
+        "ten": "Ủy ban Thường vụ Quốc hội",
+        "last_run": "2026-12-16T08:01:30.444984696Z",
+        "complete": false
       }
     }
   }

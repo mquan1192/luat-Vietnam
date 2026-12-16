@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220456",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220456&classid=1",
+  "fetched_at": "2026-12-16T07:38:39.463287451Z",
+  "page_sha256": "cb2cd0c8c2441ebb4637d2a5fe098c009c5abbb1f58ce65934b742ef39e4c223",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "431/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 49/2024/NĐ-CР ngày 10 tháng 5 năm 2024 của Chính phủ quy định về hoạt động thông tin cơ sở"
+  },
+  "files": [
+    {
+      "name": "431_2026_ndcp_30112026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/431_2026_ndcp_30112026-signed.signed.pdf",
+      "path": "raw/vanban/220456/431_2026_ndcp_30112026-signed.signed.pdf",
+      "sha256": "76506e1c47a1cba91b75162e26b2d6a873fc82795119fb8d0e764fa56470b1b7",
+      "bytes": 2748806,
+      "content_type": "application/pdf"
+    }
+  ]
+}

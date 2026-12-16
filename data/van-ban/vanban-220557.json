@@ -1,0 +1,34 @@
+{
+  "id": "vanban-220557",
+  "so_ky_hieu": "438/2026/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-12-08",
+  "ngay_hieu_luc": "2027-02-01",
+  "trich_yeu": "Quy định Cơ sở dữ liệu về di cư",
+  "nguoi_ky": "Phan Văn Giang",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220557&classid=1",
+    "fetched_at": "2026-12-16T07:37:15.489279962Z",
+    "page_sha256": "5de9f5bb4b93c5b4e65c4d4b9841b2cd263387eb31ecaaca3a0f6b62b2c83135",
+    "files": [
+      {
+        "name": "438_2026_ndcp_08122026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/438_2026_ndcp_08122026-signed.signed.pdf",
+        "path": "raw/vanban/220557/438_2026_ndcp_08122026-signed.signed.pdf",
+        "sha256": "f48e7c42f38d6fbfa5009e90956d0696678ebec17df80eae27f3e9497e3e6fc1",
+        "bytes": 17243750,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/438-2026-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

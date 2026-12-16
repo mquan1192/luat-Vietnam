@@ -1,0 +1,34 @@
+{
+  "id": "vanban-220670",
+  "so_ky_hieu": "56/2026/QH16",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-21",
+  "ngay_hieu_luc": "2027-07-01",
+  "trich_yeu": "Luật Nhà ở",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220670&classid=1",
+    "fetched_at": "2026-12-16T07:59:31.272648979Z",
+    "page_sha256": "7392f2d4163d097bdbacc381ad1bdfc9827eee9dd49723f7b40e8b51345f7cf5",
+    "files": [
+      {
+        "name": "luat56nhao.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat56nhao.signed.pdf",
+        "path": "raw/vanban/220670/luat56nhao.signed.pdf",
+        "sha256": "cdb36f595323efb77e3fc51d341fbbfe97dab8963606dd83c3688e992c839c40",
+        "bytes": 24324892,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/56-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

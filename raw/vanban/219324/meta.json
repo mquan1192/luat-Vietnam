@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219324",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219324&classid=1",
+  "fetched_at": "2026-12-16T07:33:22.158339054Z",
+  "page_sha256": "1e8bde11e1c2325cf7377105f56b2ed2048c891f63b78add6a77c58b271ebdef",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "34/2026/QH16",
+    "Trích yếu": "Về công tác phòng, chống tội phạm và vi phạm pháp luật, công tác của Viện kiểm sát nhân dân, của Tòa án nhân dân và công tác thi hành án"
+  },
+  "files": [
+    {
+      "name": "nq34-nqctacphongchongtpvppl-ctvksnd-tand.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq34-nqctacphongchongtpvppl-ctvksnd-tand.signed.pdf",
+      "path": "raw/vanban/219324/nq34-nqctacphongchongtpvppl-ctvksnd-tand.signed.pdf",
+      "sha256": "996e2eac40f223d52117317f2705be8c8a29a9f5b2c0ba68ad5d145c56b063ad",
+      "bytes": 5050159,
+      "content_type": "application/pdf"
+    }
+  ]
+}

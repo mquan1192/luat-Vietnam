@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "220523",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220523&classid=1",
+  "fetched_at": "2026-12-16T07:30:51.554167763Z",
+  "page_sha256": "5a01c4f94cb1a32f95234be6cbaa2c8adac0fc649a9375093c573f0e841a2030",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "57/2026/QH16",
+    "Trích yếu": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Quảng Ngãi - Kon Tum"
+  },
+  "files": [
+    {
+      "name": "d28_nq57_nqctdtdaqn-kt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/d28_nq57_nqctdtdaqn-kt.signed.pdf",
+      "path": "raw/vanban/220523/d28_nq57_nqctdtdaqn-kt.signed.pdf",
+      "sha256": "7625f30c59d3361295b54a8080c581a16f8d98111c67a00f2e3e7553ea229e16",
+      "bytes": 2206310,
+      "content_type": "application/pdf"
+    }
+  ]
+}

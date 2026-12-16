@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216354",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216354&classid=1",
+  "fetched_at": "2026-12-16T07:53:11.422467024Z",
+  "page_sha256": "1380afa2e03b0a576ec6eb2f203f5ac8e0eebbb19ef104f723c03ce4d341cc74",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2025",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "51/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành Bộ tiêu chí quốc gia về nông thôn mới giai đoạn 2026 - 2030"
+  },
+  "files": [
+    {
+      "name": "51-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/51-ttg.signed.pdf",
+      "path": "raw/vanban/216354/51-ttg.signed.pdf",
+      "sha256": "020be1f471cc7376aab0866458ac6ce620c9734715939370eff78659af6a9c5e",
+      "bytes": 632187,
+      "content_type": "application/pdf"
+    }
+  ]
+}

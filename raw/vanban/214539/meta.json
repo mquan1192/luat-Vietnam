@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "214539",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214539&classid=1",
+  "fetched_at": "2026-12-16T07:35:42.051612806Z",
+  "page_sha256": "b2736fcaa3243526895c3903f0652f27b3015479d7b5e42f6efb2384daca7e20",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "223/2025/QH15",
+    "Trích yếu": "Bổ sung dự toán thu ngân sách nhà nước năm 2023 và phê chuẩn quyết toán ngân sách nhà nước năm 2023"
+  },
+  "files": [
+    {
+      "name": "223-qh15.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/223-qh15.signed.pdf",
+      "path": "raw/vanban/214539/223-qh15.signed.pdf",
+      "sha256": "f3aa5957e52b3976c878adb74610c5feee8a9381ca0a3b42c2cebdade7e2e078",
+      "bytes": 1360242,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218619",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218619&classid=1",
+  "fetched_at": "2026-12-16T07:50:45.135463018Z",
+  "page_sha256": "ad0640ccdc035969322d96a00ffc0772d132ca886fb54a947f38687731e93f4b",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "14/08/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "31/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập"
+  },
+  "files": [
+    {
+      "name": "31-qdtt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/31-qdtt.signed.pdf",
+      "path": "raw/vanban/218619/31-qdtt.signed.pdf",
+      "sha256": "0ddf19ed4a0481a130bc54d7368aab8426b47a3ca8a70e975efa126a79a3e264",
+      "bytes": 370813,
+      "content_type": "application/pdf"
+    }
+  ]
+}

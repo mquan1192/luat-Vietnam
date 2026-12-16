@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216430",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216430&classid=1",
+  "fetched_at": "2026-12-16T07:53:00.765849716Z",
+  "page_sha256": "5827a17331b05720c0a4eaccbc6bf91111f35711a038be299884454a8d023060",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/2026",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "01/2026/QĐ-TTg",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Thi đua, khen thưởng"
+  },
+  "files": [
+    {
+      "name": "01-qdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/01-qdttg.signed.pdf",
+      "path": "raw/vanban/216430/01-qdttg.signed.pdf",
+      "sha256": "a8aa6eeb20bbcee8dc4528406edfc7f56dc70ebe8454587b18d7650764d09ebf",
+      "bytes": 3513253,
+      "content_type": "application/pdf"
+    }
+  ]
+}

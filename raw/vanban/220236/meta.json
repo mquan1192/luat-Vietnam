@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220236",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220236&classid=1",
+  "fetched_at": "2026-12-16T07:43:57.375406652Z",
+  "page_sha256": "a50bbc1a3c851fca63c2008a5390b3ff5220caae29c63d0a25dab199a908f592",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "52/2026/QĐ-TTg",
+    "Trích yếu": "Quy định cơ chế phối hợp xử lý nhiễu có hại giữa đài vô tuyến điện phục vụ kinh tế - xã hội với đài vô tuyến điện phục vụ mục đích quốc phòng, an ninh"
+  },
+  "files": [
+    {
+      "name": "52_2026_qdttg_10112026_3-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/52_2026_qdttg_10112026_3-signed.signed.pdf",
+      "path": "raw/vanban/220236/52_2026_qdttg_10112026_3-signed.signed.pdf",
+      "sha256": "f2e370307d9c0a62117044a58c7c08b57695cfaceab045e1188b3300b8146063",
+      "bytes": 339272,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "52_2026_qdttg_10112026_5-signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/52_2026_qdttg_10112026_5-signed.pdf",
+      "path": "raw/vanban/220236/52_2026_qdttg_10112026_5-signed.pdf",
+      "sha256": "fbc726bb4b58e2fb0a8be170ff89336127108c75d93ad4cb37687f74136b7885",
+      "bytes": 192949,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218833",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218833&classid=1",
+  "fetched_at": "2026-12-16T07:47:55.378979027Z",
+  "page_sha256": "48b18a223843083b7132bde488859be658ad2d32c8d7018be258f2e40d6f7cd6",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/07/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "34/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 24/2023/QĐ-TTg ngày 22 tháng 9 năm 2023 của Thủ tướng Chính phủ quy định điều kiện xác định người bị phơi nhiễm với HIV, người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp"
+  },
+  "files": [
+    {
+      "name": "34-2026-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/34-2026-ttg.signed.pdf",
+      "path": "raw/vanban/218833/34-2026-ttg.signed.pdf",
+      "sha256": "ed3434748941dcd4a5c94b07e2fdf16424b1fde7e344c79557ca99b11629b17e",
+      "bytes": 198442,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216568",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216568&classid=1",
+  "fetched_at": "2026-12-16T07:52:55.413907185Z",
+  "page_sha256": "3845e39afca54792e5796eefc35d94b76515e192b12db9fe2b3ad11c03d369c8",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/01/2026",
+    "Ngày hiệu lực": "08/01/2026",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "02/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bố sung một số điều của các Quyết định để cắt giảm, đơn giản hóa thủ tục hành chính liên quan đến hoạt động sản xuất, kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "02-ttg-2026.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/02-ttg-2026.signed.pdf",
+      "path": "raw/vanban/216568/02-ttg-2026.signed.pdf",
+      "sha256": "e402575c90b381f15b5df4261a6fd581d822d44c78896eb605b1e2306a5e093c",
+      "bytes": 649429,
+      "content_type": "application/pdf"
+    }
+  ]
+}

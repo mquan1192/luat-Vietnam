@@ -1,0 +1,34 @@
+{
+  "id": "vanban-220518",
+  "so_ky_hieu": "54/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-20",
+  "ngay_hieu_luc": "2026-12-03",
+  "trich_yeu": "Về việc thi hành Bộ luật Hình sự số 36/2026/QH16",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220518&classid=1",
+    "fetched_at": "2026-12-16T07:31:17.175322830Z",
+    "page_sha256": "36be0764a2afbabe15ce4384ee4ce128092576596940f55ceb02735998e51645",
+    "files": [
+      {
+        "name": "nq54thihanhblhs.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nq54thihanhblhs.signed.pdf",
+        "path": "raw/vanban/220518/nq54thihanhblhs.signed.pdf",
+        "sha256": "21f6704c6b46304dcbe92331f9c029f7905903b3c8e4968aba011a0af6218892",
+        "bytes": 5465899,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/54-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

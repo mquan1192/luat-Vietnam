@@ -1,0 +1,42 @@
+{
+  "id": "vanban-213896",
+  "so_ky_hieu": "124/2025/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2025-06-11",
+  "ngay_hieu_luc": "2025-07-01",
+  "trich_yeu": "Quy định về phân quyền, phân cấp; phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực công tác dân tộc, tín ngưỡng, tôn giáo",
+  "nguoi_ky": "Nguyễn Hòa Bình",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213896&classid=1",
+    "fetched_at": "2026-12-16T07:43:26.455715011Z",
+    "page_sha256": "b4d48209e91e9cc3f2805d95c131c7bf3dddb9af17c9377d751315bdc83d82f2",
+    "files": [
+      {
+        "name": "124-cp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/124-cp.signed.pdf",
+        "path": "raw/vanban/213896/124-cp.signed.pdf",
+        "sha256": "ddb6143f36b7402c327dd50a28101e5ab11c577b79afeb2a2fad4b80550800d2",
+        "bytes": 1255538,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/124-2025-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "414/2026/NĐ-CP",
+      "id": "congbao-472047"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

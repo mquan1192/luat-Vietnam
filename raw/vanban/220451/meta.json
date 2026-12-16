@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220451",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220451&classid=1",
+  "fetched_at": "2026-12-16T07:30:42.476126578Z",
+  "page_sha256": "a95c1d61ecf99ac1d76af99994bcb684ec7cfe44a81b0c25054f71741afc2278",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "59/2026/QH16",
+    "Trích yếu": "Về một số cơ chế, chính sách đặc thù phát triển du lịch Việt Nam"
+  },
+  "files": [
+    {
+      "name": "nq59.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nq59.signed.pdf",
+      "path": "raw/vanban/220451/nq59.signed.pdf",
+      "sha256": "f39b351459bfe7a1b59c6d8c71230dd8bb92d171f0149d5e598d6cedd3112d23",
+      "bytes": 1089213,
+      "content_type": "application/pdf"
+    }
+  ]
+}

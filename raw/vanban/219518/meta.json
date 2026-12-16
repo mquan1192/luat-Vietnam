@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219518",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219518&classid=1",
+  "fetched_at": "2026-12-16T07:40:30.257331846Z",
+  "page_sha256": "19938d30b0c3b2efe5c2d7e2ad920b704729cec74334dddf9343978f1c5a08de",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2026",
+    "Ngày hiệu lực": "01/11/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "357/2026/NĐ-CР",
+    "Trích yếu": "Về quản lý, sử dụng nguồn thu từ cơ cấu lại vốn nhà nước tại doanh nghiệp, chuyển đơn vị sự nghiệp công lập thành công ty cổ phần"
+  },
+  "files": [
+    {
+      "name": "357_2026_nd-cp_15092026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/357_2026_nd-cp_15092026-signed.signed.pdf",
+      "path": "raw/vanban/219518/357_2026_nd-cp_15092026-signed.signed.pdf",
+      "sha256": "9fb29ad6ac850f7884573d9427b06d34225fb6a5ee01f9b53159836feab3e923",
+      "bytes": 10733495,
+      "content_type": "application/pdf"
+    }
+  ]
+}

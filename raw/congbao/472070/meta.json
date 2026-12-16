@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472070",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-430-2026-nd-cp-472070.htm",
+  "fetched_at": "2026-12-16T06:09:44.028959038Z",
+  "page_sha256": "fc42110b9c2ec158aca10a9a4719d4ef3549a4bc687fde0b95dcfcf78aedd6de",
+  "attrs": {
+    "Công báo": "640",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "20/01/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "430/2026/NĐ-CP",
+    "Trích yếu": "Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/640-47670.htm",
+  "cong_bao_title": "Công báo số 640 ngày 2026-12-14",
+  "files": [
+    {
+      "name": "2026_640_430/2026/NĐ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_1K0QT5ZRnNvPTolDYUOqaB5dcjzYYcuJz3Th4QdxTVJ6aPJnUiWjrafxolr5V0kaesWypnu-cCeu1YK6d5PIg~~&file_name=2026_640_430%2f2026%2fN%c4%90-CP.docx",
+      "path": "raw/congbao/472070/2026_640_430-2026-NĐ-CP.docx",
+      "sha256": "78dc93cd43c82b4e5db4c56e08c2bc40c8a632178368c07816c4546b39401270",
+      "bytes": 79517,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_640_430/2026/NĐ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_1K0QT5ZRnNvPTolDYUOqZ8m2vQpIwsuvowfNB_WzQhFovOZQ0gQxWpM1ogdYWfLszacnKAFAmAnLaprTs8CJA~~&file_name=2026_640_430%2f2026%2fN%c4%90-CP.pdf"
+    }
+  ]
+}

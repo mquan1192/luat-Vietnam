@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218310",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218310&classid=1",
+  "fetched_at": "2026-12-16T07:50:59.341028572Z",
+  "page_sha256": "3ea8260f7d91886377af2bf77dba1d4f59c96f1b2afd529404e21bd624464767",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2026",
+    "Ngày hiệu lực": "13/07/2026",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "27/2026/QĐ-TTg",
+    "Trích yếu": "Quy định việc tiếp nhận, điều phối nguồn lực cứu trợ, hỗ trợ từ nước ngoài và việc đưa lực lượng, phương tiện của Việt Nam ra nước ngoài tham gia hoạt động ứng phó, khắc phục hậu quả, hỗ trợ nhân đạo, cứu trợ thảm họa"
+  },
+  "files": [
+    {
+      "name": "27-qdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/27-qdttg.signed.pdf",
+      "path": "raw/vanban/218310/27-qdttg.signed.pdf",
+      "sha256": "8e7b5d62a7851862888459be0d14ee7291ac711d88aa4acc808bda6377ecbba1",
+      "bytes": 883699,
+      "content_type": "application/pdf"
+    }
+  ]
+}

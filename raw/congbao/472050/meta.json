@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472050",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-54-2026-qd-ttg-472050.htm",
+  "fetched_at": "2026-12-16T06:10:04.078978656Z",
+  "page_sha256": "b4302b38d34e68b8fddc946ed9edb0a6a10fb2f06034f2e3f25eac78bb8949bc",
+  "attrs": {
+    "Công báo": "596",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/11/2026",
+    "Ngày hiệu lực": "27/11/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "54/2026/QĐ-TTg",
+    "Trích yếu": "Về việc gửi, nhận, xử lý, phát hành và lưu trữ văn bản điện tử bí mật nhà nước giữa các cơ quan trong hệ thống hành chính nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/596-47624.htm",
+  "cong_bao_title": "Công báo số 596 ngày 2026-12-08",
+  "files": [
+    {
+      "name": "2026_596_54/2026/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRsJkgt9PJMrESeSS2soDMcGAU4DCb25K11LzgmUnMFy81CdEeCsVnQCZyYj7pzlEGAJAa26QRDki20vdtP7B7Q~~&file_name=2026_596_54%2f2026%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/472050/2026_596_54-2026-QĐ-TTg.docx",
+      "sha256": "ca4eaf3ff2a6cd11af73689521bed0e336fce75bca3c9696984bba3d351eb423",
+      "bytes": 86878,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_596_54/2026/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRsJkgt9PJMrESeSS2soDMVOzLyPHZEAIVwkPLlARyPhl5img8FdafG3WQD4dUptSypjN3osZl3i38Xd5QxVzxg~~&file_name=2026_596_54%2f2026%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "vanban-216313",
+  "so_ky_hieu": "262/2025/QH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2025-12-11",
+  "trich_yeu": "Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia về chăm sóc sức khỏe, dân số và phát triển giai đoạn 2026 - 2035",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216313&classid=1",
+    "fetched_at": "2026-12-16T07:34:27.645037910Z",
+    "page_sha256": "6398f41c90959d68ab89ed4a560fd44cd0c624485b9ae467946a020293e5c65c",
+    "files": [
+      {
+        "name": "nq262.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/nq262.pdf",
+        "path": "raw/vanban/216313/nq262.pdf",
+        "sha256": "2413422c22f7db3e6c318cdcd4b10b270e32e187ae777b83e8512be6a734743e",
+        "bytes": 4056893,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/262-2025-qh15.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Y tế, dược, thực phẩm"
+  ]
+}

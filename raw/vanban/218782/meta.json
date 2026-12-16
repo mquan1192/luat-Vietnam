@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218782",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218782&classid=1",
+  "fetched_at": "2026-12-16T07:41:18.164510570Z",
+  "page_sha256": "c0c7dea309e969b2f32e52cfbc5be7a8af4d1f3c9cc92c2fb212e7c6b183e43a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "255/2026/NĐ-CР",
+    "Trích yếu": "Quy định về quản lý thuế đối với các giao dịch liên kết của những doanh nghiệp có quan hệ liên kết"
+  },
+  "files": [
+    {
+      "name": "255-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/255-ndcp.signed.pdf",
+      "path": "raw/vanban/218782/255-ndcp.signed.pdf",
+      "sha256": "05b6477e9b52543eb94bdb5c38b97ca1b4e8d5edd1ef77df94e1f9b1f6ec9a18",
+      "bytes": 3152168,
+      "content_type": "application/pdf"
+    }
+  ]
+}

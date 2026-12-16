@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214218",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214218&classid=1",
+  "fetched_at": "2026-12-16T07:35:56.562415762Z",
+  "page_sha256": "01af6f10616dfb4f8bf6232c97edc13305560d5cbf38ea51f0140e27827f14cd",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "214/2025/QH15",
+    "Trích yếu": "Bầu Chủ tịch Hội đồng Dân tộc của Quốc hội khóa XV"
+  },
+  "files": [
+    {
+      "name": "214-qh15.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/214-qh15.signed.pdf",
+      "path": "raw/vanban/214218/214-qh15.signed.pdf",
+      "sha256": "fb88bb9c96d23b0c08e60f31dcba7757f401344ee389b76047fce45c1830315c",
+      "bytes": 135000,
+      "content_type": "application/pdf"
+    }
+  ]
+}

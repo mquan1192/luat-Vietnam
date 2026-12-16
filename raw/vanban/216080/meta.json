@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216080",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216080&classid=1",
+  "fetched_at": "2026-12-16T07:53:37.110665401Z",
+  "page_sha256": "e34fcd945e0db6fa085fc4bec61307f0b37676b326e22558e577f9970c5c650e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/12/2025",
+    "Ngày hiệu lực": "20/01/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "44/2025/QĐ-TTg",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "44-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/44-ttg.signed.pdf",
+      "path": "raw/vanban/216080/44-ttg.signed.pdf",
+      "sha256": "a2b8351eee66ed7a7258717e8a633656344b31d41600e1fe9192ebb83bd61440",
+      "bytes": 307238,
+      "content_type": "application/pdf"
+    }
+  ]
+}

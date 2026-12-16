@@ -1,0 +1,31 @@
+{
+  "id": "vanban-219325",
+  "so_ky_hieu": "36/2026/QH16",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-08-24",
+  "ngay_hieu_luc": "2026-09-01",
+  "trich_yeu": "Về việc thành lập thành phố Quảng Ninh",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219325&classid=1",
+    "fetched_at": "2026-12-16T07:33:09.141923042Z",
+    "page_sha256": "675a9f90bf9d676fd3ca2f906d951a2777e98362a9b765650ad122835a2a8c2f",
+    "files": [
+      {
+        "name": "nq36.nqtl_tpqn_0001_1.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq36.nqtl_tpqn_0001_1.signed.pdf",
+        "path": "raw/vanban/219325/nq36.nqtl_tpqn_0001_1.signed.pdf",
+        "sha256": "298a37d37ffb9a9ff05b33f368cf11ca1c603cde068ecbc014d710c7ac0597e2",
+        "bytes": 1566162,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/36-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "tinh_trang": "con_hieu_luc"
+}

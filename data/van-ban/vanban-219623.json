@@ -1,0 +1,34 @@
+{
+  "id": "vanban-219623",
+  "so_ky_hieu": "365/2026/NĐ-СР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-09-23",
+  "ngay_hieu_luc": "2026-10-01",
+  "trich_yeu": "Về kinh doanh xuất, nhập khẩu gạo",
+  "nguoi_ky": "Phạm Gia Túc",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219623&classid=1",
+    "fetched_at": "2026-12-16T07:40:07.666258470Z",
+    "page_sha256": "57b553751d6e2d9b00414e6a717e461cbc8db2954714bfb2ac11a85d74621a4c",
+    "files": [
+      {
+        "name": "365_2026_nd-cp_23092026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/365_2026_nd-cp_23092026-signed.signed.pdf",
+        "path": "raw/vanban/219623/365_2026_nd-cp_23092026-signed.signed.pdf",
+        "sha256": "279c89c3a31dd6a86c5d2a692e1759d0b1457f923afd593670498c82b94e6879",
+        "bytes": 15001713,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/365-2026-nd.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

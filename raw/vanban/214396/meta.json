@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "214396",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214396&classid=1",
+  "fetched_at": "2026-12-16T07:35:27.029072585Z",
+  "page_sha256": "2e50fc1d4988ecf55e738c338a7d020bc99180cf5d79085bdee354ba7e4754a1",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "227/2025/QH15",
+    "Trích yếu": "Kỳ họp thứ 9, Quốc hội khóa XV"
+  },
+  "files": [
+    {
+      "name": "227qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/227qh.signed.pdf",
+      "path": "raw/vanban/214396/227qh.signed.pdf",
+      "sha256": "a320262b293be2bf72a2a2da3aab1c942365bb4a296938aa56d81452ef82e121",
+      "bytes": 690465,
+      "content_type": "application/pdf"
+    }
+  ]
+}

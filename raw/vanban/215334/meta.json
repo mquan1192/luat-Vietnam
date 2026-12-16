@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215334",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215334&classid=1",
+  "fetched_at": "2026-12-16T07:43:01.088617733Z",
+  "page_sha256": "571e6991d92990dab4c6c8300af292607e29faf7f5a196c3ef9d743ea426bc76",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "66.3/2025/NQ-CP",
+    "Trích yếu": "Tháo gỡ, xử lý vướng mắc để triển khai các dự án trong thời gian Quy hoạch sử dụng đất quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050 chưa được phê duyệt điều chỉnh"
+  },
+  "files": [
+    {
+      "name": "66.3-cp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/66.3-cp.signed.pdf",
+      "path": "raw/vanban/215334/66.3-cp.signed.pdf",
+      "sha256": "9398ff9dfcafc33b50f6c1f62d77cf7e31f66e840e6c4a064449ccd426c08c1d",
+      "bytes": 303237,
+      "content_type": "application/pdf"
+    }
+  ]
+}

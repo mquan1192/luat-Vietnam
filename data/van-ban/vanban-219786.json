@@ -1,0 +1,34 @@
+{
+  "id": "vanban-219786",
+  "so_ky_hieu": "381/2026/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-10-02",
+  "ngay_hieu_luc": "2026-10-02",
+  "trich_yeu": "Quy định phụ cấp công vụ đối với cán bộ, công chức làm việc trong các cơ quan của Đảng, Nhà nước, Mặt trận Tổ quốc Việt Nam, tổ chức chính trị xã hội trực thuộc Mặt trận Tổ quốc Việt Nam ở xã, phường, đặc khu",
+  "nguoi_ky": "Phạm Thị Thanh Trà",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219786&classid=1",
+    "fetched_at": "2026-12-16T07:39:11.455439562Z",
+    "page_sha256": "56f1a0fe97986ae84855e425c2888c033c47077beb2173975b5bc6260c8b1283",
+    "files": [
+      {
+        "name": "381_2026_nd-cp_02102026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/381_2026_nd-cp_02102026-signed.signed.pdf",
+        "path": "raw/vanban/219786/381_2026_nd-cp_02102026-signed.signed.pdf",
+        "sha256": "6595531978949c359c2c719da54ef584c70062a71931b417b74522981ae64d9b",
+        "bytes": 1330199,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/381-2026-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

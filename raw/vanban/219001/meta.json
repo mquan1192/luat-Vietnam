@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219001",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219001&classid=1",
+  "fetched_at": "2026-12-16T07:40:54.742199534Z",
+  "page_sha256": "ffb58574735ee54276d3eab7decffbed0736e924c000929f0399dc063e071f6b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/07/2026",
+    "Ngày hiệu lực": "26/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "66.24/2026/NQ-CP",
+    "Trích yếu": "Về xử lý khó khăn, vướng mắc trong quy định về lập, phân bổ và giao dự toán chi sự nghiệp cho hoạt động khoa học, công nghệ và đổi mới sáng tạo"
+  },
+  "files": [
+    {
+      "name": "66.24_2026_nq-cp_26072026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/66.24_2026_nq-cp_26072026-signed.signed.pdf",
+      "path": "raw/vanban/219001/66.24_2026_nq-cp_26072026-signed.signed.pdf",
+      "sha256": "5dd13ab418657839b59d314d05eb2a97b3a73bb6ddfdb04444287eda6e640cbc",
+      "bytes": 2636042,
+      "content_type": "application/pdf"
+    }
+  ]
+}

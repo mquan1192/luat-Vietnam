@@ -1,0 +1,34 @@
+{
+  "id": "vanban-219518",
+  "so_ky_hieu": "357/2026/NĐ-CР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-09-15",
+  "ngay_hieu_luc": "2026-11-01",
+  "trich_yeu": "Về quản lý, sử dụng nguồn thu từ cơ cấu lại vốn nhà nước tại doanh nghiệp, chuyển đơn vị sự nghiệp công lập thành công ty cổ phần",
+  "nguoi_ky": "Nguyễn Văn Thắng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219518&classid=1",
+    "fetched_at": "2026-12-16T07:40:30.257331846Z",
+    "page_sha256": "19938d30b0c3b2efe5c2d7e2ad920b704729cec74334dddf9343978f1c5a08de",
+    "files": [
+      {
+        "name": "357_2026_nd-cp_15092026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/357_2026_nd-cp_15092026-signed.signed.pdf",
+        "path": "raw/vanban/219518/357_2026_nd-cp_15092026-signed.signed.pdf",
+        "sha256": "9fb29ad6ac850f7884573d9427b06d34225fb6a5ee01f9b53159836feab3e923",
+        "bytes": 10733495,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/357-2026-nd-c.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

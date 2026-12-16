@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "218061",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218061&classid=1",
+  "fetched_at": "2026-12-16T07:33:27.443425661Z",
+  "page_sha256": "3f4fc50e165ae2d096fcedcfc02c0f7fcdf2c9dfd9487be454201406ceefd93b",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/04/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "31/2026/QH16",
+    "Trích yếu": "Kỳ họp thứ Nhất, Quốc hội khóa XVI"
+  },
+  "files": [
+    {
+      "name": "d19_nq31_nqkyhopthunhat.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/d19_nq31_nqkyhopthunhat.pdf",
+      "path": "raw/vanban/218061/d19_nq31_nqkyhopthunhat.pdf",
+      "sha256": "2456856fb116d6341e2d6402e677cb0030490a68d1b843ef17d530b0e342e924",
+      "bytes": 3461664,
+      "content_type": "application/pdf"
+    }
+  ]
+}

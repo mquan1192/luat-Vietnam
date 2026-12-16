@@ -1,0 +1,33 @@
+{
+  "id": "vanban-216741",
+  "so_ky_hieu": "256/2025/QH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2025-12-11",
+  "trich_yeu": "Về chủ trương đầu tư Dự án đầu tư xây dựng Cảng hàng không quốc tế Gia Bình",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216741&classid=1",
+    "fetched_at": "2026-12-16T07:34:30.908495719Z",
+    "page_sha256": "9acdc85382d543d1768a48860832d052eb29b0afb813843b2ec0a6d435cf68f6",
+    "files": [
+      {
+        "name": "d72_nq256_daxaydungchkqtgiabinh.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/d72_nq256_daxaydungchkqtgiabinh.pdf",
+        "path": "raw/vanban/216741/d72_nq256_daxaydungchkqtgiabinh.pdf",
+        "sha256": "5a702f8e7829ed824e6aac56a95e2a3d0a635735cb44fe030a199076e6315bc0",
+        "bytes": 1241434,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/256-2025-qh15.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ]
+}

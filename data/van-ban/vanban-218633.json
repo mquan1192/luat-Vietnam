@@ -1,0 +1,41 @@
+{
+  "id": "vanban-218633",
+  "so_ky_hieu": "224/2026/NĐ-CР",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-06-24",
+  "ngay_hieu_luc": "2026-07-01",
+  "trich_yeu": "Quy định chi tiết một số điều và biện pháp thi hành Luật Chuyển đổi số",
+  "nguoi_ky": "Hồ Quốc Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218633&classid=1",
+    "fetched_at": "2026-12-16T07:41:42.350862043Z",
+    "page_sha256": "d8ef1b20b284756cad3591277b9b420aeba4883c577ed3ef23d371a7def21e56",
+    "files": [
+      {
+        "name": "224-ndcp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/224-ndcp.signed.pdf",
+        "path": "raw/vanban/218633/224-ndcp.signed.pdf",
+        "sha256": "3e7d8dee7f5ab6c79a0198a61b78cdf561ba42f53c11a7dc90d2d4cc3a3628b2",
+        "bytes": 5012676,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/224-2026-nd-c.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "148/2025/QH15",
+      "id": "congbao-468708"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vanban-220551",
+  "so_ky_hieu": "437/2026/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-12-08",
+  "ngay_hieu_luc": "2027-03-01",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CР ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+  "nguoi_ky": "Nguyễn Văn Thắng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+    "fetched_at": "2026-12-16T07:37:21.969685121Z",
+    "page_sha256": "74fcb2ecc321066a78f0b09110a70dc7007e12dce82a2a575ae0e1a6ccd21de5",
+    "files": [
+      {
+        "name": "437_2026_ndcp_08122026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/437_2026_ndcp_08122026-signed.signed.pdf",
+        "path": "raw/vanban/220551/437_2026_ndcp_08122026-signed.signed.pdf",
+        "sha256": "4255fd832d0e9ab21559209a7ed56294c9788fd1f0ad788e32d7ba7ef7cb20fd",
+        "bytes": 3259613,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/437-2026-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "46/2020/NĐ-C"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

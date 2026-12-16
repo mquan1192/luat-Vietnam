@@ -303,5 +303,12 @@
     "Đất đai, xây dựng, giao thông",
     "Tài chính, thuế, ngân hàng"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "435/2026/NĐ-CP",
+      "id": "vanban-220529"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

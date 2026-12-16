@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218008",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218008&classid=1",
+  "fetched_at": "2026-12-16T07:33:42.260573931Z",
+  "page_sha256": "091270d1d809cd4190e9aae66843f3f652727c9c2d147d2c3ba6935fda3c8672",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/04/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "28/2026/QH16",
+    "Trích yếu": "Về phát triển văn hóa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "nq28phattrienvanhoa.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/nq28phattrienvanhoa.pdf",
+      "path": "raw/vanban/218008/nq28phattrienvanhoa.pdf",
+      "sha256": "831e6178d646ca551b51b7cd706b2ea56992df18689227ae1ced8b30bde08e4c",
+      "bytes": 334960,
+      "content_type": "application/pdf"
+    }
+  ]
+}

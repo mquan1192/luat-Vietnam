@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220546",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546&classid=1",
+  "fetched_at": "2026-12-16T07:37:42.354080259Z",
+  "page_sha256": "ff52db1bbdbb89d679f86bc3f32d98e361d6a6b09e23610525219e03645e6285",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "436/2026/NĐ-CР",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt"
+  },
+  "files": [
+    {
+      "name": "436_2026_ndcp_05122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/436_2026_ndcp_05122026-signed.signed.pdf",
+      "path": "raw/vanban/220546/436_2026_ndcp_05122026-signed.signed.pdf",
+      "sha256": "b818d747e04b81321ff82d9cb8707bd86dd89bec71067b743a86be04e54ec145",
+      "bytes": 18403075,
+      "content_type": "application/pdf"
+    }
+  ]
+}

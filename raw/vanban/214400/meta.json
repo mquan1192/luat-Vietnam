@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214400",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214400&classid=1",
+  "fetched_at": "2026-12-16T07:35:49.157898576Z",
+  "page_sha256": "7a59a9e5d50195cc6c8f958a995a2ea28ee9f6eea89bc844d7262b551d683082",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2025",
+    "Ngày hiệu lực": "26/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "218/2025/QH15",
+    "Trích yếu": "Về phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi"
+  },
+  "files": [
+    {
+      "name": "218qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/218qh.signed.pdf",
+      "path": "raw/vanban/214400/218qh.signed.pdf",
+      "sha256": "d68a11cd9e1da0c90883a7bc566eb0f7bc2c38ab6603a41c33a76aa15b736ecd",
+      "bytes": 171909,
+      "content_type": "application/pdf"
+    }
+  ]
+}

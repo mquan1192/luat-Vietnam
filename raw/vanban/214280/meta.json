@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "214280",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214280&classid=1",
+  "fetched_at": "2026-12-16T07:58:01.104815518Z",
+  "page_sha256": "dc093019e720872a3be887a95a3051ccdbf585fb46680dabe70d30c75e4f9f1c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "18/2025/QĐ-TTg",
+    "Trích yếu": "Quy định về trình tự, thủ tục phê duyệt điều chỉnh cục bộ Quy hoạch đô thị và nông thôn được Thủ tướng Chính phủ phê duyệt do Ủy ban nhân dân cấp tỉnh tổ chức lập"
+  },
+  "files": [
+    {
+      "name": "18-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/18-ttg.signed.pdf",
+      "path": "raw/vanban/214280/18-ttg.signed.pdf",
+      "sha256": "ad0d3f15036727be7ea6dd83594ddd959e145cee0939f6e7d5528aef5e1ba62e",
+      "bytes": 282785,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1216-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/1216-bxd.signed.pdf",
+      "path": "raw/vanban/214280/1216-bxd.signed.pdf",
+      "sha256": "7c5dd5af2b8faa9aa149d319b731f762a90f15c8394e273552a83517fe6770be",
+      "bytes": 195925,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218979",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218979&classid=1",
+  "fetched_at": "2026-12-16T07:47:31.783011539Z",
+  "page_sha256": "5940dc1dd36fc7dae1b9ae61e7ffba1635f0698531d6996eaeff3173fe7edf8d",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/07/2026",
+    "Ngày hiệu lực": "07/09/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "39/2026/QĐ-TTg",
+    "Trích yếu": "Quy định về Khung trình độ quốc gia Việt Nam"
+  },
+  "files": [
+    {
+      "name": "39_2026_qd-ttg_23072026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/39_2026_qd-ttg_23072026-signed.signed.pdf",
+      "path": "raw/vanban/218979/39_2026_qd-ttg_23072026-signed.signed.pdf",
+      "sha256": "fb97faa64d9d06523c546affc74c5f451501809164abef88e8ca082af32f0cbc",
+      "bytes": 5499240,
+      "content_type": "application/pdf"
+    }
+  ]
+}

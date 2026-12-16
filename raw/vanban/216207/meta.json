@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216207",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216207&classid=1",
+  "fetched_at": "2026-12-16T07:53:26.162224313Z",
+  "page_sha256": "a3737cce8afae02ee39cbd00286f2217b35638ecaa7dc9a22fa3693ae2a3a330",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2025",
+    "Ngày hiệu lực": "25/01/2026",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "47/2025/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy chế phối hợp hoạt động của các cơ quan tham gia hợp tác ASEAN"
+  },
+  "files": [
+    {
+      "name": "47-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/47-ttg.signed.pdf",
+      "path": "raw/vanban/216207/47-ttg.signed.pdf",
+      "sha256": "d652066b86f099a7b8c3f85955a3bceaf4268f2b71d42af4db4c9be43f3cebcd",
+      "bytes": 1340539,
+      "content_type": "application/pdf"
+    }
+  ]
+}

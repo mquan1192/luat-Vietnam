@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214209",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214209&classid=1",
+  "fetched_at": "2026-12-16T07:36:03.922073029Z",
+  "page_sha256": "d3181c5382299e74ae2c906afb9942bba4b7d27328d4c769d7181ed97e7a85ba",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "204/2025/QH15",
+    "Trích yếu": "Về giảm thuế giá trị gia tăng"
+  },
+  "files": [
+    {
+      "name": "204-qh15.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/204-qh15.signed.pdf",
+      "path": "raw/vanban/214209/204-qh15.signed.pdf",
+      "sha256": "a90d18a8c64d77e4818d3f79ee80a944e18c24024b932f74750f8a391c769630",
+      "bytes": 137738,
+      "content_type": "application/pdf"
+    }
+  ]
+}

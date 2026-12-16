@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218075",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218075&classid=1",
+  "fetched_at": "2026-12-16T07:51:41.663763253Z",
+  "page_sha256": "701c450930258ea8e0ba444b1de2643f4665126e507f0e4a006f33dd329a179b",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/05/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "22/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 08/2025/QĐ-TTg ngày 04 tháng 4 năm 2025 của Thủ tướng Chính phủ về chế độ bồi dưỡng giám định tư pháp"
+  },
+  "files": [
+    {
+      "name": "22-ttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/22-ttg.signed.pdf",
+      "path": "raw/vanban/218075/22-ttg.signed.pdf",
+      "sha256": "751f664d4fbf796900190e94c181f84752bf6f8ab157cce2a3ca14492b283d11",
+      "bytes": 251799,
+      "content_type": "application/pdf"
+    }
+  ]
+}

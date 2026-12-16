@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218297",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218297&classid=1",
+  "fetched_at": "2026-12-16T07:42:03.525191123Z",
+  "page_sha256": "39cacbb3cd459cc8c75335bbbcb64515b91f9221373696e66153672134f5c398",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2026",
+    "Ngày hiệu lực": "29/05/2026",
+    "Người ký": "Lê Minh Hưng",
+    "Số, ký hiệu": "191/2026/NĐ-CР",
+    "Trích yếu": "Ban hành Quy chế làm việc của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "191-ndcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/191-ndcp.signed.pdf",
+      "path": "raw/vanban/218297/191-ndcp.signed.pdf",
+      "sha256": "da003c8a3dcb7715bb746428457670c92f3a5b67ae6ed8044e998d37b16c9301",
+      "bytes": 2001318,
+      "content_type": "application/pdf"
+    }
+  ]
+}
