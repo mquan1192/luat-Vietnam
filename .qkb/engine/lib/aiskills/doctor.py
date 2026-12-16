@@ -10,7 +10,7 @@ Checks:
   launcher    $AI_SKILLS_PYTHON, when set, names an existing file
   no-python   the marker run-hook.sh leaves when it found no Python 3.8+ (<project>/.workflow/local/no-python):
               present -> the hooks did not run since that time (the reminders and the clear guard were off)
-  config      which project configs exist (.workflow/workflow.config.json, .ai-skills.json)
+  config      which project configs exist (.workflow/workflow.config.json, .qkit.json or its old name .ai-skills.json)
   install     each folder install of the project (<state folder>/install-record.json) against the plugin's
               MANIFEST.json: version older or newer than the plugin, installed files that are missing
   copies      installed scripts (.py, .sh) still exactly as the installer wrote them but different from every file
@@ -26,11 +26,19 @@ Checks:
               places (two settings files, two hooks.json of enabled plugins, or a settings file and a hooks.json);
               D6 a 2.2.0 reminder hook (flow_context.py, kb_route.py, style_remind.py) still registered next to
               auto.py, which took over its reminders in 2.3. A script that already has a D4 line gets no D5 / D6.
+              D7 (3.1.0) plugins of both marketplaces enabled: a <plugin>@ai-skills key next to a <plugin>@qkit key
+              (the 2.x names or the 3.0 alias next to Q Kit): skills and reminders may run twice. The line points to
+              tools/install/upgrade.ps1, then to switching the old keys off; never to removing a marketplace.
               Redirect skills under old names are INFO: they stay on purpose until "remove_in".
-  auto        the auto reminders of 2.3 (auto.py): a switch file ai-skills.auto.json (user: <claude home>, project:
+  auto        the auto reminders of 2.3 (auto.py): a switch file qkit.auto.json (user: <claude home>, project:
               .claude/) that is not valid JSON or holds a key auto.py does not know (WARN: a broken file counts as
-              all on); a presence mark in the state file (<claude home>/ai-skills/state/) that names a plugin folder
+              all on); a presence mark in the state file (<claude home>/qkit/state/) that names a plugin folder
               which is gone (WARN: auto.py then names skills of a plugin that is not there)
+  router      3.0: q-core runs auto.py for every event, the other plugins only record themselves at SessionStart
+              (--register). WARN: a reminder plugin is enabled but q-core is not (no reminder lines); hooks.json
+              of q-core does not run auto.py --plugin q-core on one of the four events; an enabled plugin still runs
+              auto.py on UserPromptSubmit / PostToolUse / PostToolUseFailure (2.x layout: one more process per
+              event). FAIL: auto.py selftest (a hook run in a temporary state folder) does not pass.
   rename      a skill name that 2.3 changed (rename-map.json rows with "since": "2.3.0", no redirect skill) still in
               use: an old skill folder in .claude/skills/, or the old name in CLAUDE.md, AGENTS.md, .claude/rules/*.md
               or a settings file -> WARN with the places, then the table old -> new (INFO, one line per name)
@@ -46,7 +54,7 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MARKER = ".workflow/local/no-python"
-CONFIGS = (".workflow/workflow.config.json", ".ai-skills.json")
+CONFIGS = (".workflow/workflow.config.json", ".qkit.json", ".ai-skills.json")
 RECORD = "install-record.json"
 COUPLINGS = os.path.join(HERE, "couplings.json")
 # the rename table: <plugin>/setup/rename-map.json in a plugin, shared/rename-map.json in the repository
@@ -383,7 +391,7 @@ def dup_rows(root, couplings, plugin=None):
     skills = os.path.join(root, ".claude", "skills")
     redirects = []
     for e in entries:
-        if e.get("kind") != "skill" or e.get("since") == RENAME_SINCE:   # 2.3 renames: check "rename"
+        if e.get("kind") != "skill" or e.get("since"):   # 2.3 renames: check "rename"; 3.0 rows: the installer
             continue
         md = os.path.join(skills, e["old"], "SKILL.md")
         if not os.path.isfile(md):
@@ -433,9 +441,34 @@ def dup_rows(root, couplings, plugin=None):
                                             "line (or keep the folder install and disable the plugin)"
                              % (script, name, names(where))))
     rows.extend(twice_rows(commands + plugin_hooks(plugin, enabled), d4))
+    rows.extend(market_rows(root))
     if not any(r[0] == "WARN" for r in rows):
         rows.insert(0, ("OK", "dup", "no skill or hook installed twice"))
     return rows
+
+
+OLD_MARKET, NEW_MARKET = "ai-skills", "qkit"
+
+
+def market_rows(root):
+    """D7: keys of both marketplaces switched on (any settings file): <plugin>@ai-skills next to <plugin>@qkit."""
+    old, new = [], []
+    for path in settings_files(root):
+        data = read_json(path)
+        enabled = data.get("enabledPlugins") if isinstance(data, dict) else None
+        for key, on in (enabled.items() if isinstance(enabled, dict) else ()):
+            if on is True and str(key).endswith("@" + OLD_MARKET):
+                old.append("%s (%s)" % (key, short(root, path)))
+            elif on is True and str(key).endswith("@" + NEW_MARKET):
+                new.append(key)
+    if not (old and new):
+        return []
+    return [("WARN", "dup", "D7 plugins of both marketplaces are enabled: %s next to %d %s key(s); skills and reminders "
+                            "may run twice. Run tools/install/upgrade.ps1 -Target <project> of the Q Kit folder (a dry run; "
+                            "-Apply writes, with a backup). If it stops or has nothing to do, set the @%s key(s) above to "
+                            "false in the files named. Do not remove a marketplace by hand: that deletes the options and "
+                            "data of its plugins in every project"
+             % (", ".join(sorted(old)), len(new), "@" + NEW_MARKET, OLD_MARKET))]
 
 
 # ---------------------------------------------------------------- auto reminders (2.3)
@@ -451,7 +484,7 @@ def auto_rows(root):
     rows = []
     found = []
     for scope in auto.SCOPES:
-        path = auto.switch_path(scope, root)
+        path = auto.switch_source(scope, root)
         if not os.path.isfile(path):
             continue
         found.append(scope)
@@ -485,6 +518,86 @@ def auto_rows(root):
     if not rows:
         rows.append(("OK", "auto", "switch files %s, presence marks point to existing folders"
                      % ("readable (%s)" % ", ".join(found) if found else "absent (all items on)")))
+    return rows
+
+
+# ---------------------------------------------------------------- router (3.0)
+
+ROUTER_EVENTS = ("SessionStart", "UserPromptSubmit", "PostToolUse", "PostToolUseFailure")
+
+
+def router_folder(plugin):
+    """The q-core plugin folder: the plugin folder itself, or the folder q-core next to it; None when absent."""
+    if not plugin:
+        return None
+    for folder in (plugin, os.path.join(os.path.dirname(plugin), "q-core")):
+        meta = read_json(os.path.join(folder, "MANIFEST.json"))
+        name = meta.get("plugin") if isinstance(meta, dict) else None
+        if (name or os.path.basename(os.path.normpath(folder))) == "q-core" and os.path.isdir(folder):
+            return folder
+    return None
+
+
+def router_rows(root, plugin=None):
+    """WARN when the reminders have no router or a 2.x plugin still runs auto.py per event; FAIL on a bad selftest."""
+    try:
+        sys.path.insert(0, os.path.dirname(HERE))
+        from aiskills import auto  # noqa: E402 - sibling module
+    except Exception:  # noqa: BLE001 - an older plugin without auto.py
+        return []
+    finally:
+        sys.path.pop(0)
+    rows = []
+    router = getattr(auto, "ROUTER", "q-core")
+    enabled = enabled_plugins(root)
+    reminders = sorted(set(i[2] for i in auto.ITEMS if i[2]) & set(enabled))
+    if reminders and router not in enabled:
+        rows.append(("WARN", "router", "%s is not enabled: %s give no reminder lines (3.0 runs them through %s); "
+                                       "/plugin install %s, or ignore this when you do not want the reminders"
+                     % (router, names(reminders), router, router)))
+    folder = router_folder(plugin)
+    if folder:
+        data = read_json(os.path.join(folder, "hooks", "hooks.json"))
+        hooks = data.get("hooks") if isinstance(data, dict) else None
+        missing = []
+        for event in ROUTER_EVENTS:
+            found = 0
+            for group in (hooks.get(event) if isinstance(hooks, dict) else None) or []:
+                for hook in (group.get("hooks") if isinstance(group, dict) else None) or []:
+                    call = script_call(hook.get("command") or "") if isinstance(hook, dict) else None
+                    if call and call[0] == AUTO_SCRIPT and "--plugin %s" % router in call[1] \
+                            and "--register" not in call[1]:
+                        found += 1
+            if found != 1:
+                missing.append("%s (%d)" % (event, found))
+        if missing:
+            rows.append(("WARN", "router", "hooks/hooks.json of %s should run auto.py hook --plugin %s once per event; "
+                                           "not so for %s: reinstall the plugin" % (router, router, names(missing))))
+    old = set()
+    for where, event, command in plugin_hooks(plugin, enabled):
+        call = script_call(command)
+        if call and call[0] == AUTO_SCRIPT and event in ROUTER_EVENTS[1:] and "--plugin %s" % router not in call[1]:
+            old.add(where.replace(" hooks.json", ""))
+    if old:
+        rows.append(("WARN", "router", "%s still run auto.py on every event (2.x layout): each event starts one more "
+                                       "Python process; update them to 3.0" % names(sorted(old))))
+    ok, ms, detail = auto.selftest()
+    rows.append(("OK" if ok else "FAIL", "router", "auto.py selftest %s in %.0f ms (%s)"
+                 % ("passed" if ok else "FAILED", ms, detail)))
+    if folder:  # 3.0.1: which router answers (Go first, experimental; Python fallback), read-only
+        try:
+            sys.path.insert(0, os.path.dirname(HERE))
+            from aiskills import gorouter  # noqa: E402 - sibling module (shared/aiskills, copied into every plugin)
+            level, text = gorouter.status(folder)
+            rows.append((level, "router", text))
+        except Exception:  # noqa: BLE001 - an older copy without gorouter.py
+            pass
+        finally:
+            sys.path.pop(0)
+    if ok and not [r for r in rows if r[0] == "WARN"]:
+        rows.insert(0, ("OK", "router", "%s decides the reminder lines; the other plugins only record themselves"
+                                        % router if router in enabled or folder else
+                        "no reminder plugin enabled here; nothing to route"))
     return rows
 
 
@@ -575,6 +688,7 @@ def check(root, plugin=None):
     rows.extend(dup_rows(root, couplings, plugin))
     rows.extend(rename_rows(root))
     rows.extend(auto_rows(root))
+    rows.extend(router_rows(root, plugin))
     return rows
 
 
