@@ -775,3 +775,63 @@ fn trang_chu_theo_linh_vuc_va_du_lieu_cu() {
     assert!(r.total > 0);
     let _ = fs::remove_dir_all(&root);
 }
+
+#[test]
+fn tim_dieu_va_hieu_luc_trong_cau() {
+    // "Điều 2 Luật Đất đai" mở thẳng văn bản (neo #dieu-2 nằm ở Location, trình duyệt tự cuộn).
+    let r = get(
+        "/luat",
+        "/luat/tim?q=%C4%90i%E1%BB%81u+2+Lu%E1%BA%ADt+%C4%90%E1%BA%A5t+%C4%91ai",
+    );
+    assert_eq!(r.url().path(), "/luat/van-ban/congbao-1");
+    // Không dấu, viết tắt số hiệu.
+    let r = get("/luat", "/luat/tim?q=dieu+1+luat+31%2F2024");
+    assert_eq!(r.url().path(), "/luat/van-ban/congbao-1");
+    // "còn hiệu lực" trong câu thành bộ lọc.
+    let r = get(
+        "/luat",
+        "/luat/tim?q=%C4%91%E1%BA%A5t+%C4%91ai+c%C3%B2n+hi%E1%BB%87u+l%E1%BB%B1c",
+    );
+    assert!(r.url().query().unwrap().contains("tt=con_hieu_luc"));
+    assert!(!r.url().query().unwrap().contains("hi%E1%BB%87u"));
+}
+
+#[test]
+fn tim_mo_rong_dong_nghia() {
+    let root = fixture("morong");
+    let p = root.join("data/van-ban/congbao-1.json");
+    let doc = fs::read_to_string(&p).unwrap().replace(
+        "chế độ sở hữu đất đai",
+        "cấp giấy chứng nhận quyền sử dụng đất",
+    );
+    fs::write(&p, doc).unwrap();
+    let app = load_app(&root);
+    // "sổ đỏ" không có trong văn bản nhưng khớp "quyền sử dụng đất" qua từ điển.
+    let r = app
+        .search
+        .search_ex(
+            "sổ đỏ",
+            Default::default(),
+            0,
+            10,
+            false,
+            luat::web::search::Xem::VanBan,
+        )
+        .unwrap();
+    assert_eq!(r.total, 1);
+    assert_eq!(r.mo_rong[0].go, "sổ đỏ");
+    let page = html::results_ex(&app, "sổ đỏ", Default::default(), "", 0, &r, 20);
+    assert!(page.contains(r#"class="morong""#) && page.contains("dung=1"));
+    // Tìm đúng từ đã gõ: không mở rộng, không ra.
+    let f = luat::web::search::Filt {
+        dung: true,
+        ..Default::default()
+    };
+    let r = app
+        .search
+        .search_ex("sổ đỏ", f, 0, 10, false, luat::web::search::Xem::VanBan)
+        .unwrap();
+    assert_eq!(r.total, 0);
+    assert!(r.mo_rong.is_empty());
+    let _ = fs::remove_dir_all(&root);
+}

@@ -1376,6 +1376,9 @@ fn tim_url(app: &App, q: &str, f: Filt, xem: &str, page: usize) -> String {
             let _ = write!(u, "&amp;{k}={}", qs(v));
         }
     }
+    if f.dung {
+        u.push_str("&amp;dung=1");
+    }
     if page > 0 {
         let _ = write!(u, "&amp;trang={}", page + 1);
     }
@@ -1679,6 +1682,38 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
     s
 }
 
+/// Dòng "Đã tìm thêm": cho người dùng thấy máy đã hiểu cụm đời thường thành cụm nào trong văn bản,
+/// kèm lối tắt tìm đúng từ đã gõ. Khi đang tìm đúng từ, đưa lối quay lại tìm mở rộng.
+fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, m: &[super::tu_dien::MoRong]) -> String {
+    if f.dung {
+        if super::tu_dien::mo_rong(q).is_none() {
+            return String::new();
+        }
+        return format!(
+            r#"<p class="morong">Đang tìm đúng từ đã gõ. <a href="{}">Tìm cả cách viết trong văn bản</a></p>"#,
+            tim_url(app, q, Filt { dung: false, ..f }, xem, 0)
+        );
+    }
+    if m.is_empty() {
+        return String::new();
+    }
+    let ds: Vec<String> = m
+        .iter()
+        .map(|x| {
+            format!(
+                "<b>{}</b> → {}",
+                esc(&x.go),
+                x.them.iter().map(|t| esc(t)).collect::<Vec<_>>().join(", ")
+            )
+        })
+        .collect();
+    format!(
+        r#"<p class="morong">Đã tìm thêm theo cách viết trong văn bản: {}. <a href="{}">Tìm đúng từ đã gõ</a></p>"#,
+        ds.join("; "),
+        tim_url(app, q, Filt { dung: true, ..f }, xem, 0)
+    )
+}
+
 #[allow(clippy::too_many_arguments)]
 pub fn results(
     app: &App,
@@ -1729,6 +1764,7 @@ pub fn results_ex(
     s.push_str(r#"<div class="srch">"#);
     s.push_str(&facets(app, q, f, xem, r));
     s.push_str(r#"<div class="srr">"#);
+    s.push_str(&mo_rong_line(app, q, f, xem, &r.mo_rong));
     if r.so_muc > 200 {
         let mut cach = vec!["thu hẹp bằng cột bên trái".to_string()];
         // Nhiều từ mà chưa có ngoặc kép: gợi ý tìm đúng cụm (khớp liền nhau, ít kết quả lạc hơn).
@@ -1807,6 +1843,7 @@ pub fn results_ex(
             ("lv", f.lv),
             ("tt", f.tt),
             ("xem", xem),
+            ("dung", if f.dung { "1" } else { "" }),
         ]
         .into_iter()
         .filter(|(k, v)| *k == "q" || !v.is_empty())
