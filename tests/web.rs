@@ -108,6 +108,11 @@ fn search_and_render() {
         assert!(page.contains(must), "trang chủ thiếu: {must}");
     }
     assert!(page.contains("không có văn bản nào đang chờ ngày có hiệu lực"));
+    // Dòng thời gian: kho chưa có văn bản năm 2026 nên đánh dấu năm mới nhất có văn bản.
+    assert!(
+        page.contains(r#"class="nay" aria-current="date" style="--h:100.0%;--i:0" data-y="2024""#)
+    );
+    assert!(page.contains(r#"<span>Năm 2024</span><b class="num">1</b>"#));
 
     // Danh mục: tìm không dấu theo tên, đếm rõ số văn bản, bảng và bộ lọc gỡ được.
     let dm = |q: &str, kieu: &str| {
@@ -156,7 +161,9 @@ fn search_and_render() {
 
     // Gom theo văn bản (mặc định): mỗi văn bản một nhóm, mở sẵn ba nhóm đầu.
     assert!(page.contains(r#"<details class="grp" open>"#));
-    assert!(page.contains("Luật 31/2024/QH15 · 1 điều khớp"));
+    // Tiêu đề nhóm là loại + số hiệu; trích yếu là dòng phụ.
+    assert!(page.contains(r#"<strong class="num">Luật 31/2024/QH15</strong>"#));
+    assert!(page.contains(r#"<small class="num">1 điều khớp</small>"#));
     assert!(page.contains(r#"<nav class="views""#));
     assert!(page.contains(r#"<a class="pill" href="/luat/tim?q=th%E1%BB%9Di+h%E1%BA%A1n+s%E1%BB%AD+d%E1%BB%A5ng+%C4%91%E1%BA%A5t&amp;xem=dieu">Từng điều</a>"#));
     // Nút thêm vào sổ: ẩn khi chưa có JavaScript, mang đủ dữ liệu.
@@ -374,43 +381,30 @@ fn huong_dan_route() {
 }
 
 #[test]
-fn so_do_van_ban() {
-    let root = fixture("sodo");
-    let app = App::load(Config {
-        data_root: root.clone(),
-        index_dir: root.join(".index"),
-        base: "/luat".into(),
-        goc_base: None,
-        site_url: None,
-    })
-    .unwrap();
+fn doc_nhanh_va_tim_trong_van_ban() {
+    let root = fixture("nhanh");
+    let app = load_app(&root);
     let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
-    let nodes = |n: usize| -> Vec<luat::structure::Node> {
-        let mut v = vec![];
-        for i in 1..=n {
-            v.push(
-                serde_json::json!({"kind": "chuong", "so": format!("{i}"), "tieu_de": "QUY ĐỊNH"}),
-            );
-            v.push(serde_json::json!({"kind": "dieu", "so": format!("{i}"), "tieu_de": "Điều mẫu", "noi_dung": ["Nội dung."]}));
-        }
-        v.into_iter()
-            .map(|x| serde_json::from_value(x).unwrap())
-            .collect()
-    };
-    // Hai chương: không vẽ sơ đồ.
-    d.cau_truc = nodes(2);
-    assert!(!html::van_ban(&app, &d).contains(r#"class="sodo""#));
-    // Ba chương: sơ đồ SVG dựng sẵn, mỗi chương là một liên kết tới đúng chỗ.
-    d.cau_truc = nodes(3);
+    // Hai điều: không có ô tìm trong văn bản; có lối tắt "Phạm vi điều chỉnh".
     let page = html::van_ban(&app, &d);
-    assert!(page.contains(r#"<details class="sodo"><summary>Sơ đồ văn bản</summary>"#));
-    assert!(!page.contains(r#"<details class="sodo" open"#));
-    assert_eq!(page.matches(r##"<a class="sn" href="#m"##).count(), 3);
-    assert!(page.contains("<title>Chương 2. QUY ĐỊNH, 1 điều</title>"));
-    // Trên 24 chương: lưới thẻ thay cho vòng tròn.
-    d.cau_truc = nodes(25);
+    assert!(!page.contains(r#"class="tvb""#));
+    assert!(page.contains(r##"<nav class="dnhanh" aria-label="Đọc nhanh"><b>Đọc nhanh</b><a href="#dieu-1">Phạm vi điều chỉnh"##));
+    assert!(!page.contains("sodo"));
+    // Đủ năm điều: có ô tìm (ẩn khi không có JavaScript) và đủ lối tắt.
+    d.cau_truc = ["Phạm vi điều chỉnh", "Đối tượng áp dụng", "Giải thích từ ngữ", "Quy định chung", "Hiệu lực thi hành"]
+        .iter()
+        .enumerate()
+        .map(|(i, t)| {
+            serde_json::from_value(serde_json::json!({"kind": "dieu", "so": format!("{}", i + 1), "tieu_de": t, "noi_dung": ["Nội dung."]}))
+                .unwrap()
+        })
+        .collect();
+    d.so_dieu = 5;
     let page = html::van_ban(&app, &d);
-    assert!(page.contains(r#"class="cchips""#) && !page.contains("<svg class=\"sodo-svg\""));
+    assert!(page
+        .contains(r#"<div class="tvb" role="search" aria-label="Tìm trong văn bản này" hidden>"#));
+    assert_eq!(page.matches(r#"<small class="num">Điều "#).count(), 4);
+    assert!(page.contains(r##"<a href="#dieu-5">Hiệu lực thi hành"##));
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -719,27 +713,8 @@ fn van_ban_lien_quan_va_het_hieu_luc() {
     assert!(page.contains("Sửa đổi, bổ sung") && page.contains("Bị làm hết hiệu lực bởi"));
     // Cắt ở 12 mục, phần còn lại trong "Xem thêm".
     assert!(page.contains("Xem thêm 4 văn bản"));
-    // Chưa đủ ba chương: không có sơ đồ.
-    assert!(!page.contains(r#"class="sodo""#));
-    // Đủ ba chương: vòng ngoài một nút cho mỗi loại quan hệ, nối tới khối liên quan.
-    d.cau_truc = (1..=3)
-        .flat_map(|i| {
-            vec![
-                serde_json::json!({"kind": "chuong", "so": format!("{i}"), "tieu_de": "QUY ĐỊNH"}),
-                serde_json::json!({"kind": "dieu", "so": format!("{i}"), "tieu_de": "Điều mẫu", "noi_dung": ["Nội dung."]}),
-            ]
-        })
-        .map(|x| serde_json::from_value(x).unwrap())
-        .collect();
-    let page = html::van_ban(&app, &d);
-    assert_eq!(
-        page.matches(r##"<a class="sr" href="#lien-quan">"##)
-            .count(),
-        3
-    );
-    assert!(
-        page.contains("Thay thế 2") && page.contains("Sửa đổi 1") && page.contains("Hướng dẫn 14")
-    );
+    // Sơ đồ văn bản đã bỏ (16/12/2026): không còn vòng tròn chương hay nút quan hệ.
+    assert!(!page.contains("sodo") && !page.contains(r#"class="sr""#));
     // Văn bản không quan hệ, còn hiệu lực: không có khối, không có cảnh báo, không có nút ngoài.
     let d1 = luat::web::search::load_doc(&root, "congbao-1").unwrap();
     let p1 = html::van_ban(&app, &d1);
@@ -762,6 +737,13 @@ fn trang_chu_theo_linh_vuc_va_du_lieu_cu() {
     assert!(home.find("Bắt đầu từ đâu") < home.find("Theo lĩnh vực"));
     assert_eq!(home.matches(r#"class="g lvc"#).count(), 13);
     assert!(home.contains(r#"href="/luat/danh-muc?lv=-""#));
+    // Lối vào theo tình huống đứng trước phần tổng quan; chân trang có liên kết mã nguồn.
+    assert!(home.contains(r#"<h2 id="tinhT">Tra theo tình huống</h2>"#));
+    assert!(home.find("Tra theo tình huống") < home.find("Bắt đầu từ đâu"));
+    assert!(home.contains(r#"<a class="gh" href="https://github.com/mquan1192/luat-Vietnam""#));
+    assert!(
+        home.contains(r#"list="gy" autocomplete="off""#) && home.contains(r#"<datalist id="gy">"#)
+    );
     let _ = fs::remove_dir_all(&root);
     // Dữ liệu cũ, không có ba trường mới: mọi trang vẫn dựng được và không có huy hiệu.
     let root = fixture("lv-cu");
@@ -771,7 +753,138 @@ fn trang_chu_theo_linh_vuc_va_du_lieu_cu() {
     let d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
     let page = html::van_ban(&app, &d);
     assert!(!page.contains("stt") && !page.contains("lien-quan") && !page.contains("warn het"));
+    // Nút ở tiêu đề điều gọn thành biểu tượng (nhãn vẫn đọc được bằng trình đọc màn hình); có nút in.
+    assert!(page.contains(r#"<span class="hb"><button class="so-add ic" type="button" hidden"#));
+    assert!(page.contains(r#"<button class="inb" type="button" hidden title="In điều này">"#));
+    assert!(
+        page.contains(r##"<a class="tonguon" href="#nguon">"##)
+            && page.contains(r#"<div class="box" id="nguon">"#)
+    );
+    assert!(page.contains(r#"<span class="cochu" role="group" aria-label="Cỡ chữ" hidden>"#));
     let r = app.search.search("đất", None, None, 0, 10).unwrap();
     assert!(r.total > 0);
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn tim_dieu_va_hieu_luc_trong_cau() {
+    // "Điều 2 Luật Đất đai" mở thẳng văn bản (neo #dieu-2 nằm ở Location, trình duyệt tự cuộn).
+    let r = get(
+        "/luat",
+        "/luat/tim?q=%C4%90i%E1%BB%81u+2+Lu%E1%BA%ADt+%C4%90%E1%BA%A5t+%C4%91ai",
+    );
+    assert_eq!(r.url().path(), "/luat/van-ban/congbao-1");
+    // Không dấu, viết tắt số hiệu.
+    let r = get("/luat", "/luat/tim?q=dieu+1+luat+31%2F2024");
+    assert_eq!(r.url().path(), "/luat/van-ban/congbao-1");
+    // "còn hiệu lực" trong câu thành bộ lọc.
+    let r = get(
+        "/luat",
+        "/luat/tim?q=%C4%91%E1%BA%A5t+%C4%91ai+c%C3%B2n+hi%E1%BB%87u+l%E1%BB%B1c",
+    );
+    assert!(r.url().query().unwrap().contains("tt=con_hieu_luc"));
+    assert!(!r.url().query().unwrap().contains("hi%E1%BB%87u"));
+}
+
+#[test]
+fn tim_mo_rong_dong_nghia() {
+    let root = fixture("morong");
+    let p = root.join("data/van-ban/congbao-1.json");
+    let doc = fs::read_to_string(&p).unwrap().replace(
+        "chế độ sở hữu đất đai",
+        "cấp giấy chứng nhận quyền sử dụng đất",
+    );
+    fs::write(&p, doc).unwrap();
+    let app = load_app(&root);
+    // "sổ đỏ" không có trong văn bản nhưng khớp "quyền sử dụng đất" qua từ điển.
+    let r = app
+        .search
+        .search_ex(
+            "sổ đỏ",
+            Default::default(),
+            0,
+            10,
+            false,
+            luat::web::search::Xem::VanBan,
+        )
+        .unwrap();
+    assert_eq!(r.total, 1);
+    assert_eq!(r.mo_rong[0].go, "sổ đỏ");
+    let page = html::results_ex(&app, "sổ đỏ", Default::default(), "", 0, &r, 20);
+    assert!(page.contains(r#"class="morong""#) && page.contains("dung=1"));
+    // Tìm đúng từ đã gõ: không mở rộng, không ra.
+    let f = luat::web::search::Filt {
+        dung: true,
+        ..Default::default()
+    };
+    let r = app
+        .search
+        .search_ex("sổ đỏ", f, 0, 10, false, luat::web::search::Xem::VanBan)
+        .unwrap();
+    assert_eq!(r.total, 0);
+    assert!(r.mo_rong.is_empty());
+    // Trang không có kết quả: lối đi tiếp thay cho một câu chung chung.
+    let f = luat::web::search::Filt {
+        dung: true,
+        loai: "Nghị định",
+        ..Default::default()
+    };
+    let page = html::results_ex(&app, "\"sổ đỏ\"", f, "", 0, &r, 20);
+    assert!(page.contains(r#"<div class="empty khong">"#));
+    assert!(
+        page.contains(
+            r#"<a href="/luat/tim?q=%22s%E1%BB%95+%C4%91%E1%BB%8F%22&amp;dung=1">Bỏ bộ lọc</a>"#
+        ),
+        "{page}"
+    );
+    assert!(page.contains("Bỏ ngoặc kép: <a"));
+    // Gợi ý khi gõ: số hiệu (có chữ số), tên luật; quá ngắn thì không gợi ý.
+    let g = luat::web::goi_y(&app, "31/20");
+    assert_eq!(g[0].0, "31/2024/QH15");
+    assert!(luat::web::goi_y(&app, "dat dai")
+        .iter()
+        .any(|(v, l)| v == "31/2024/QH15" && l == "Luật Đất đai (2024)"));
+    assert!(luat::web::goi_y(&app, "d").is_empty());
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn khoan_diem_va_lien_ket() {
+    use html::{dong_loai, Dong};
+    assert_eq!(
+        dong_loai("2. Giấy tờ phải xuất trình"),
+        Dong::Khoan("2", "Giấy tờ phải xuất trình")
+    );
+    assert_eq!(
+        dong_loai("đ) Trường hợp khác;"),
+        Dong::Diem("đ", "Trường hợp khác;")
+    );
+    assert_eq!(dong_loai("- Gạch đầu dòng"), Dong::Gach);
+    assert_eq!(dong_loai("2024. Năm"), Dong::Thuong);
+    assert_eq!(dong_loai("1.1. Mục con"), Dong::Thuong);
+
+    let root = fixture("khoan");
+    let app = load_app(&root);
+    let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    d.cau_truc[2].noi_dung = vec![
+        "Đất được sử dụng như sau:".into(),
+        "1. Đất nông nghiệp có thời hạn 50 năm.".into(),
+        "a) Trường hợp theo điểm b khoản 1 Điều này;".into(),
+        "b) Trường hợp tại Điều 1 Luật này và Điều 5 của Luật Nhà ở.".into(),
+        "- gạch dưới điểm".into(),
+        "2. Căn cứ Luật số 31/2024/QH15 và Nghị định 99/2099/NĐ-CP.".into(),
+    ];
+    let page = html::van_ban(&app, &d);
+    assert!(page.contains(r##"<p class="k" id="dieu-2-k1"><a class="kn" href="#dieu-2-k1""##));
+    assert!(page.contains(r#"<p class="d" id="dieu-2-k1-a">"#));
+    assert!(page.contains(r#"<p class="g gd">"#));
+    // Trỏ trong văn bản: tới đúng điểm, tới điều khác của "Luật này".
+    assert!(page.contains(r##"<a class="xr" href="#dieu-2-k1-b">điểm b khoản 1 Điều này</a>"##));
+    assert!(page.contains(r##"<a class="xr" href="#dieu-1">Điều 1</a> Luật này"##));
+    // "Điều 5 của Luật Nhà ở" là văn bản khác: không nối.
+    assert!(!page.contains(r##"href="#dieu-5""##));
+    // Chính văn bản này, hoặc số hiệu không có trong kho: không nối.
+    assert!(!page.contains(r#"class="xr" href="/luat/van-ban/congbao-1""#));
+    assert!(page.contains("Nghị định 99/2099/NĐ-CP"));
     let _ = fs::remove_dir_all(&root);
 }

@@ -1,0 +1,125 @@
+# Từ điển tìm kiếm: cách nói đời thường, viết tắt -> cách viết trong văn bản pháp luật.
+#
+# Mỗi dòng:  từ gõ 1, từ gõ 2 = cách viết trong văn bản 1, cách viết 2 ; nghĩa rộng 1, nghĩa rộng 2
+# - Bên trái dấu "=": cụm người dùng hay gõ (so khớp cả không dấu, cả cụm, không tách âm tiết).
+# - Giữa "=" và ";": cụm văn bản dùng cho cùng khái niệm (điểm ngang từ gõ).
+# - Sau ";": nghĩa rộng hơn (điểm thấp), giúp kéo văn bản chung về đúng chủ đề.
+# Mỗi cụm trong một dòng được tìm như một cụm liền (cụm từ), không tách lẻ.
+# Thêm dòng mới khi thấy truy vấn thật không ra kết quả; chạy `cargo test` để kiểm cú pháp.
+
+# Giao thông, phương tiện
+đăng kiểm, đi đăng kiểm, đăng kiểm xe = kiểm định, kiểm định an toàn kỹ thuật, kiểm định xe cơ giới, chu kỳ kiểm định ; xe cơ giới
+bán tải, xe bán tải, pick up, pick-up = pickup, ô tô tải, ô tô chở hàng ; ô tô, xe cơ giới
+xe tải = ô tô tải, ô tô chở hàng ; xe cơ giới
+xe con, ô tô con, xe hơi, xe 4 chỗ, xe 7 chỗ = ô tô chở người, xe ô tô chở người ; ô tô
+xe máy, xe số, xe tay ga = xe mô tô, xe gắn máy ; xe cơ giới
+xe điện, xe máy điện = xe gắn máy điện, xe mô tô điện, xe đạp điện ; xe cơ giới
+bằng lái, bằng lái xe, gplx = giấy phép lái xe
+cà vẹt, cavet, giấy tờ xe = chứng nhận đăng ký xe, giấy chứng nhận đăng ký xe ; đăng ký xe
+biển số = biển số xe ; đăng ký xe
+sang tên xe = chuyển quyền sở hữu xe, đăng ký sang tên ; đăng ký xe
+phạt nguội = hình ảnh, thiết bị kỹ thuật nghiệp vụ ; xử phạt vi phạm hành chính
+nồng độ cồn, uống rượu lái xe, say rượu lái xe = nồng độ cồn trong máu hoặc hơi thở
+vượt đèn đỏ = tín hiệu đèn giao thông
+csgt, cảnh sát giao thông = cảnh sát giao thông ; tuần tra, kiểm soát
+mũ bảo hiểm = mũ bảo hiểm cho người đi mô tô
+phí đường bộ, phí bảo trì đường bộ = phí sử dụng đường bộ
+trạm bot, phí bot = trạm thu phí, dịch vụ sử dụng đường bộ
+niên hạn xe = niên hạn sử dụng
+
+# Đất đai, nhà ở, xây dựng
+sổ đỏ, sổ hồng, bìa đỏ = giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở ; giấy chứng nhận
+làm sổ đỏ, cấp sổ đỏ = cấp giấy chứng nhận quyền sử dụng đất, đăng ký đất đai
+qsdđ, qsdd = quyền sử dụng đất
+đất thổ cư = đất ở
+tách thửa, tách sổ = tách thửa đất, phân chia thửa đất
+đền bù, đền bù đất, đền bù giải tỏa = bồi thường, hỗ trợ, tái định cư ; thu hồi đất
+giấy phép xây nhà, xin phép xây dựng = giấy phép xây dựng
+chung cư = nhà chung cư
+mua nhà, mua bán nhà = mua bán nhà ở, chuyển nhượng
+công chứng, sang tên = công chứng, chuyển nhượng, đăng ký biến động
+bảng giá đất = bảng giá đất, giá đất
+
+# Lao động, tiền lương, bảo hiểm
+hđlđ, hợp đồng lao động = hợp đồng lao động
+nlđ = người lao động
+nsdlđ = người sử dụng lao động
+nghỉ việc, xin nghỉ việc, nghỉ ngang = đơn phương chấm dứt hợp đồng lao động, chấm dứt hợp đồng lao động
+đuổi việc, cho thôi việc = sa thải, kỷ luật sa thải, đơn phương chấm dứt hợp đồng lao động
+trợ cấp thôi việc = trợ cấp thôi việc, trợ cấp mất việc làm
+lương tối thiểu = mức lương tối thiểu, lương tối thiểu vùng
+lương cơ bản = lương cơ sở, mức lương cơ sở, mức lương tối thiểu
+tăng ca, làm thêm = làm thêm giờ, giờ làm thêm
+nghỉ phép, phép năm = nghỉ hằng năm, nghỉ phép năm
+nghỉ đẻ, nghỉ sinh, thai sản = chế độ thai sản, nghỉ thai sản
+nghỉ hưu, về hưu = lương hưu, tuổi nghỉ hưu, hưu trí
+bhxh = bảo hiểm xã hội
+bhyt = bảo hiểm y tế
+bhtn = bảo hiểm thất nghiệp
+trợ cấp thất nghiệp = bảo hiểm thất nghiệp
+bảo hiểm 1 lần, rút bảo hiểm 1 lần, rút bhxh, bhxh 1 lần, bhxh một lần, rút bhxh 1 lần = bảo hiểm xã hội một lần
+kpcđ, kinh phí công đoàn = kinh phí công đoàn
+tai nạn lao động = tai nạn lao động, bệnh nghề nghiệp
+thử việc = thử việc, hợp đồng thử việc
+
+# Thuế, kế toán, hóa đơn
+tncn, thuế tncn = thu nhập cá nhân, thuế thu nhập cá nhân
+tndn, thuế tndn = thu nhập doanh nghiệp, thuế thu nhập doanh nghiệp
+gtgt, vat, thuế vat = giá trị gia tăng, thuế giá trị gia tăng
+ttđb, thuế ttđb = tiêu thụ đặc biệt
+thuế đất, thuế nhà đất = thuế sử dụng đất phi nông nghiệp, tiền sử dụng đất
+thuế môn bài, môn bài = lệ phí môn bài
+thuế khoán, hộ kinh doanh = hộ kinh doanh, cá nhân kinh doanh, phương pháp khoán
+quyết toán thuế = quyết toán thuế, khai quyết toán
+giảm trừ gia cảnh, người phụ thuộc = giảm trừ gia cảnh
+hóa đơn đỏ, hđđt, hóa đơn điện tử = hóa đơn điện tử, hóa đơn giá trị gia tăng ; hóa đơn
+chậm nộp, phạt chậm nộp, nộp chậm = tiền chậm nộp, chậm nộp tờ khai, quá thời hạn nộp hồ sơ khai thuế
+mst, mã số thuế = mã số thuế, đăng ký thuế
+chế độ kế toán = chế độ kế toán, kế toán doanh nghiệp
+khấu hao = khấu hao tài sản cố định, trích khấu hao
+lệ phí trước bạ, thuế trước bạ = lệ phí trước bạ
+
+# Doanh nghiệp, đầu tư, thương mại
+mở công ty, thành lập công ty = thành lập doanh nghiệp, đăng ký doanh nghiệp
+giấy phép kinh doanh, gpkd = giấy chứng nhận đăng ký doanh nghiệp, đăng ký kinh doanh
+tnhh = trách nhiệm hữu hạn
+cổ phần, cty cổ phần = công ty cổ phần
+giải thể công ty = giải thể doanh nghiệp
+vốn điều lệ = vốn điều lệ
+xuất nhập khẩu, xnk = xuất khẩu, nhập khẩu
+hải quan = hải quan, thủ tục hải quan
+khuyến mãi = khuyến mại
+bán hàng online, bán hàng qua mạng = thương mại điện tử
+
+# Dân sự, gia đình, hành chính
+ly hôn, ly dị = ly hôn
+kết hôn, đăng ký kết hôn = đăng ký kết hôn, kết hôn
+nuôi con = nuôi con, cấp dưỡng, quyền nuôi con
+thừa kế, chia thừa kế, di chúc = thừa kế, di chúc, di sản
+cccd, căn cước, cmnd, chứng minh thư = căn cước, căn cước công dân, thẻ căn cước
+hộ khẩu, tạm trú, đăng ký tạm trú = cư trú, đăng ký thường trú, đăng ký tạm trú
+khai sinh, giấy khai sinh = đăng ký khai sinh
+hộ chiếu = hộ chiếu, xuất cảnh
+vay tiền, cho vay = hợp đồng vay tài sản, cho vay
+lãi suất = lãi suất
+đặt cọc = đặt cọc
+khiếu nại, tố cáo = khiếu nại, tố cáo
+
+# Hình sự, xử phạt
+đánh nhau, gây thương tích = cố ý gây thương tích, gây rối trật tự công cộng
+trộm, ăn trộm, trộm cắp = trộm cắp tài sản
+lừa đảo = lừa đảo chiếm đoạt tài sản
+ma túy = ma túy, chất ma túy
+cờ bạc, đánh bạc = đánh bạc, tổ chức đánh bạc
+phạt hành chính = xử phạt vi phạm hành chính
+
+# Loại văn bản viết tắt (kèm số: "nđ 168", "tt 47")
+nđ, nd = nghị định
+tt = thông tư
+ttlt = thông tư liên tịch
+qđ, qd = quyết định
+nq = nghị quyết
+blds = bộ luật dân sự
+blhs = bộ luật hình sự
+blld, blđ = bộ luật lao động
+vbhn = văn bản hợp nhất

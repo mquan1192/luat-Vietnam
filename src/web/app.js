@@ -36,6 +36,7 @@
 
   /* Chiều cao thanh đầu trang, để mục lục dính và điểm nhảy không bị che */
   const top = $('.top');
+  if (top) d.style.setProperty('--topH', top.offsetHeight + 'px');
   if (top && 'ResizeObserver' in window) {
     new ResizeObserver(() => d.style.setProperty('--topH', top.offsetHeight + 'px')).observe(top);
   }
@@ -84,10 +85,28 @@
     const nav = $('nav', toc), links = new Map($$('a.lv3', toc).map(a => [a.getAttribute('href').slice(1), a]));
     if (matchMedia('(max-width:1080px)').matches) toc.open = false;
     let cur = null;
+    /* Văn bản dài nhiều chương: mục lục chỉ mở chương đang đọc, các chương khác thu lại một dòng.
+       Bấm tên chương để mở chương đó; khi đang lọc bằng ô tìm trong văn bản thì hiện hết. */
+    const chuong = $$('a.lv1', nav), cua = new Map();
+    let moC = null;
+    const moChuong = g => {
+      if (!toc.classList.contains('thu') || g === moC) return;
+      moC = g;
+      for (const h of chuong) h.setAttribute('aria-expanded', h === g);
+      for (const [a, h] of cua) a.classList.toggle('tc', h !== g);
+    };
+    if (chuong.length > 2 && links.size > 30) {
+      toc.classList.add('thu');
+      let g = null;
+      for (const a of $$('a', nav)) { if (a.classList.contains('lv1')) g = a; else if (g) cua.set(a, g); }
+      for (const h of chuong) h.addEventListener('click', () => moChuong(h));
+      moChuong(chuong[0]);
+    }
     const mark = id => {
       const a = links.get(id); if (!a || a === cur) return;
       if (cur) cur.classList.remove('on');
       cur = a; a.classList.add('on');
+      if (cua.has(a)) moChuong(cua.get(a));
       nav.style.setProperty('--y', a.offsetTop + 'px'); nav.style.setProperty('--h', a.offsetHeight + 'px');
       const t = a.offsetTop - nav.clientHeight / 2;
       if (toc.open && (a.offsetTop < nav.scrollTop || a.offsetTop > nav.scrollTop + nav.clientHeight - 40)) nav.scrollTo({ top: t, behavior: still.matches ? 'auto' : 'smooth' });
@@ -101,9 +120,17 @@
   }
   /* Nhảy tới Điều trong cùng trang: nháy nền một nhịp */
   document.addEventListener('click', e => {
-    const a = e.target.closest('a[href^="#"]'); if (!a) return;
-    const el = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
-    if (!el || !el.classList.contains('art')) return;
+    const a = e.target.closest('a[href^="#"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const id = decodeURIComponent(a.getAttribute('href').slice(1));
+    const el = id && document.getElementById(id); if (!el) return;
+    // Tự cuộn (đúng chỗ dù content-visibility đổi chiều cao), vẫn ghi neo lên thanh địa chỉ.
+    // Gồm cả đích nằm sau phần nội dung dài (vd. nút Phiếu nguồn trên màn hẹp).
+    if (el.closest('.body') || el.closest('.doc')) {
+      e.preventDefault();
+      history.pushState(null, '', '#' + id);
+      den(el, pad());
+    }
+    if (!el.classList.contains('art')) return;
     el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
   });
 
@@ -130,6 +157,139 @@
     });
   }
 
+  /* In: nút ở mỗi điều chỉ in điều đó (kèm tên văn bản và Phiếu nguồn); nút đầu trang in cả văn bản */
+  for (const b of $$('.inb')) {
+    b.hidden = false;
+    b.addEventListener('click', () => {
+      const art = b.closest('.art');
+      if (art) { document.body.classList.add('in1'); art.classList.add('in-nay'); }
+      print();
+    });
+  }
+  addEventListener('afterprint', () => {
+    document.body.classList.remove('in1');
+    for (const a of $$('.in-nay')) a.classList.remove('in-nay');
+  });
+
+  /* Cỡ chữ nội dung văn bản: 5 mức, nhớ trong trình duyệt (đầu trang đã đặt sẵn để không giật) */
+  const co = $('.cochu');
+  if (co) {
+    co.hidden = false;
+    const de = document.documentElement, [nho, lon] = $$('button', co);
+    const ve = () => { const c = +(de.dataset.co || 2); nho.disabled = c <= 1; lon.disabled = c >= 5; };
+    for (const b of [nho, lon]) b.addEventListener('click', () => {
+      const c = Math.min(5, Math.max(1, +(de.dataset.co || 2) + +b.dataset.c));
+      if (c === 2) delete de.dataset.co; else de.dataset.co = c;
+      try { if (c === 2) localStorage.removeItem('luat-co'); else localStorage.setItem('luat-co', c); } catch (_) { /* chế độ riêng tư */ }
+      ve();
+    });
+    ve();
+  }
+
+  /* Gợi ý khi gõ: số hiệu, tên luật, cụm hay tìm; trình duyệt hiện trong <datalist> */
+  const gy = $('#gy');
+  if (gy && window.fetch) {
+    const nho = new Map();
+    let tm, cuoi = '';
+    const dien = (list) => gy.replaceChildren(...list.map(([v, l]) => Object.assign(document.createElement('option'), { value: v, label: l })));
+    for (const inp of $$('input[list="gy"]')) {
+      const url = inp.form.getAttribute('action').replace(/\/tim$/, '') + '/goi-y?q=';
+      inp.addEventListener('input', () => {
+        clearTimeout(tm);
+        const q = inp.value.trim();
+        if (q.length < 2 || q === cuoi) return;
+        tm = setTimeout(async () => {
+          cuoi = q;
+          if (nho.has(q)) return dien(nho.get(q));
+          try {
+            const r = await fetch(url + encodeURIComponent(q));
+            if (!r.ok) return;
+            const list = await r.json();
+            nho.set(q, list);
+            if (inp.value.trim() === q) dien(list);
+          } catch (_) { /* mất mạng: bỏ qua gợi ý */ }
+        }, 160);
+      });
+    }
+  }
+
+  /* Bấm số khoản, điểm: chép đúng khoản / điểm kèm trích dẫn và nguồn (vẫn nhảy tới neo như liên kết thường) */
+  document.addEventListener('click', async e => {
+    const a = e.target.closest('a.kn'); if (!a) return;
+    const p = a.parentElement, art = p.closest('.art'); if (!art) return;
+    const dieu = $('h4', art).firstChild.textContent.replace(/\.$/, '').trim();
+    const m = p.id.match(/-k(\d+)(?:-(.+))?$|-([a-zđ])$/) || [];
+    const ps = [p]; let ten = dieu, n = p.nextElementSibling;
+    if (p.classList.contains('k')) {
+      ten = 'khoản ' + m[1] + ' ' + dieu;
+      while (n && n.matches('p.d,p.g')) { ps.push(n); n = n.nextElementSibling; }
+    } else {
+      ten = 'điểm ' + (m[2] || m[3]) + (m[1] ? ' khoản ' + m[1] : '') + ' ' + dieu;
+      while (n && n.matches('p.gd')) { ps.push(n); n = n.nextElementSibling; }
+    }
+    const text = ps.map(x => x.innerText).join('\n') + '\n\n' + ten + ', ' + (cite ? cite.dataset.cite : '') + '\n' + location.origin + location.pathname + '#' + p.id;
+    try { await navigator.clipboard.writeText(text); toast('Đã chép ' + ten + ' kèm nguồn'); } catch (_) { /* trình duyệt chặn: vẫn nhảy tới neo */ }
+  });
+
+  /* Cuộn cửa sổ để `el` nằm cách mép trên `off` px. Nội dung dài dùng content-visibility: các khối
+     phía trên được dựng thật khi cuộn qua và đổi chiều cao (trình duyệt còn tự neo cuộn), nên kiểm
+     lại sau mỗi nhịp tới khi đúng chỗ. Không dùng scrollIntoView vì nó cuộn cả khối cha. */
+  const pad = () => parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 80;
+  const den = (el, off) => {
+    let n = 0;
+    const fix = () => {
+      const t = el.getBoundingClientRect().top;
+      if (Math.abs(t - off) <= 2 || n++ > 10) return;
+      scrollTo({ top: t + scrollY - off, behavior: 'instant' });
+      setTimeout(fix, 90);
+    };
+    fix();
+  };
+
+  /* Rê chuột hoặc focus vào "khoản 2 Điều 5": xem trước nội dung chỗ được trỏ tới */
+  const peek = e => {
+    const a = e.target.closest && e.target.closest('a.xr[href^="#"]'); if (!a || a.title) return;
+    const el = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (!el) return;
+    const t = el.innerText.replace(/\s*(Thêm vào sổ|Chép trích dẫn|§)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+    a.title = t.length > 420 ? t.slice(0, 420) + '…' : t;
+  };
+  document.addEventListener('mouseover', peek);
+  document.addEventListener('focusin', peek);
+
+  /* Mở từ kết quả tìm (?hl=): tô các từ đã tìm trong điều được trỏ tới (gõ không dấu vẫn tô) */
+  const hl = new URLSearchParams(location.search).get('hl');
+  if (hl) {
+    const fold = x => x.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
+    const want = new Set(hl.split(/[\s"()]+/).filter(w => w.length > 1).map(fold));
+    const tgt = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const root = (tgt && tgt.closest('.art')) || $('.body .art');
+    if (want.size && root) {
+      const nodes = [], tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      while (tw.nextNode()) if (!tw.currentNode.parentElement.closest('h4,button,a.kn')) nodes.push(tw.currentNode);
+      let left = 200;
+      for (const t of nodes) {
+        if (left <= 0) break;
+        const parts = t.data.split(/([\p{L}\p{N}]+)/u);
+        // Truy vấn nhiều từ: chỉ tô âm tiết nằm trong cụm khớp (có âm tiết khớp kề bên), tránh tô lẻ tẻ.
+        const hit = parts.map((x, i) => i % 2 === 1 && want.has(fold(x)));
+        const keep = hit.map((h, i) => h && (want.size < 2 || (hit[i - 2] && /^\s+$/.test(parts[i - 1])) || (hit[i + 2] && /^\s+$/.test(parts[i + 1]))));
+        if (!keep.some(Boolean)) continue;
+        const f = document.createDocumentFragment();
+        parts.forEach((x, i) => {
+          if (keep[i] && left > 0) { const mk = document.createElement('mark'); mk.className = 'hl'; mk.textContent = x; f.append(mk); left--; }
+          else if (x) f.append(x);
+        });
+        t.replaceWith(f);
+      }
+    }
+  }
+  /* Nội dung dài dùng content-visibility: chiều cao ước lượng làm lệch vị trí neo lúc mới mở.
+     Cuộn lại tới neo sau khi trang dựng xong. */
+  if (location.hash) {
+    const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el) requestAnimationFrame(() => den(el, pad()));
+  }
+
   /* Con ấn nện xuống khi phiếu nguồn hiện ra, phiếu rung một nhịp */
   const st = $('.stamp'), box = $('.box');
   if (st && box && 'IntersectionObserver' in window && !still.matches) {
@@ -142,15 +302,56 @@
     io.observe(box);
   }
 
-  /* Sơ đồ văn bản: bấm một chương thì hiện mục và điều ở khung bên cạnh thay vì nhảy trang */
-  for (const dg of $$('.sodo')) {
-    const nodes = $$('.sn', dg), panels = $$('.sodo-c', dg), hint = $('.sodo-h', dg);
-    const show = k => {
-      nodes.forEach(n => n.toggleAttribute('aria-current', n.dataset.c === k));
-      panels.forEach(p => { p.hidden = p.dataset.c !== k; });
-      if (hint) hint.hidden = true;
+  /* Tìm trong văn bản này: lọc mục lục theo điều khớp, ↑ ↓ / Enter nhảy giữa các điều khớp, phím / mở nhanh */
+  const tvb = $('.tvb');
+  if (tvb) {
+    tvb.hidden = false;
+    const inp = $('#tvbQ', tvb), out = $('#tvbN', tvb), arts = $$('.body .art');
+    const fold = x => x.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
+    const txt = new Map(), tocA = new Map($$('.toc a.lv3').map(a => [a.getAttribute('href').slice(1), a]));
+    let hits = [], at = -1, tm;
+    const run = () => {
+      const w = fold(inp.value).split(/\s+/).filter(Boolean);
+      for (const a of arts) a.classList.remove('tvb-on');
+      hits = [];
+      if (w.length) for (const a of arts) {
+        if (!txt.has(a)) txt.set(a, fold(a.textContent));
+        if (w.every(x => txt.get(a).includes(x))) hits.push(a);
+      }
+      const ids = new Set(hits.map(h => h.id));
+      for (const [id, l] of tocA) l.classList.toggle('tvb-an', w.length > 0 && !ids.has(id));
+      if (toc) toc.classList.toggle('loc', w.length > 0);
+      for (const h of hits) h.classList.add('tvb-on');
+      at = -1;
+      out.textContent = !w.length ? '' : hits.length ? hits.length + ' điều khớp. Enter hoặc ↓ để tới điều kế tiếp.' : 'Không có điều nào chứa đủ các từ này.';
     };
-    for (const n of nodes) n.addEventListener('click', e => { e.preventDefault(); show(n.dataset.c); });
+    const go = d => {
+      if (!hits.length) return;
+      at = (at + d + hits.length) % hits.length;
+      const el = hits[at];
+      // Cuộn cửa sổ (không dùng scrollIntoView: nó cuộn cả khối cha), chừa chỗ cho thanh đầu trang
+      // và ô tìm đang dính; lặp vài nhịp vì content-visibility đổi chiều cao các khối phía trên.
+      den(el, pad());
+      el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+      out.textContent = 'Điều khớp ' + (at + 1) + '/' + hits.length + ' (' + $('h4', el).firstChild.textContent.replace(/\.$/, '') + ').';
+    };
+    inp.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(run, 180); });
+    inp.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === 'ArrowDown') {
+        e.preventDefault(); clearTimeout(tm);
+        if (!hits.length) run();
+        go(e.shiftKey ? -1 : 1);
+      } else if (e.key === 'ArrowUp') { e.preventDefault(); go(-1); }
+      else if (e.key === 'Escape') { inp.value = ''; run(); }
+    });
+    $('#tvbX', tvb).addEventListener('click', () => go(1));
+    $('#tvbP', tvb).addEventListener('click', () => go(-1));
+    addEventListener('keydown', e => {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target;
+      if (t.closest && t.closest('input,textarea,select,[contenteditable]')) return;
+      e.preventDefault(); inp.focus(); inp.select();
+    });
   }
 
   /* Hướng dẫn nhanh: nút ? mở hộp thoại; không có JavaScript thì là liên kết tới trang /huong-dan */
@@ -302,8 +503,23 @@
   /* Dòng thời gian: rê hoặc đưa tiêu điểm vào cột nào thì đọc số của năm đó */
   const ny = document.getElementById('nam-y'), nn = document.getElementById('nam-n'), nam = ov.querySelector('.nam');
   if (ny && nn && nam) {
-    // Cột rộng tối thiểu 24px nên dòng thời gian có thể cuộn ngang: mở sẵn ở các năm gần nhất.
-    nam.scrollLeft = nam.scrollWidth;
+    // Cột rộng tối thiểu 24px nên dòng thời gian có thể cuộn ngang: luôn mở sẵn sao cho năm nay
+    // nằm sát mép phải khung (cả khi đổi cỡ cửa sổ, khi phông chữ tải xong). Hai nút ‹ › cuộn
+    // từng đoạn; mép trái mờ dần khi còn năm cũ hơn ở bên trái.
+    const nay = nam.querySelector('a.nay') || $$('a', nam).pop();
+    const ve = () => { if (nay) nam.scrollLeft = nay.offsetLeft + nay.offsetWidth - nam.clientWidth + 8; };
+    const bt = $$('.namb', nam.parentElement);
+    const mep = () => {
+      const l = nam.scrollLeft > 4, r = nam.scrollLeft + nam.clientWidth < nam.scrollWidth - 4;
+      nam.classList.toggle('ml', l); nam.classList.toggle('mr', r);
+      for (const b of bt) { b.hidden = !(l || r); b.disabled = b.dataset.d < 0 ? !l : !r; }
+    };
+    for (const b of bt) b.addEventListener('click', () => nam.scrollBy({ left: b.dataset.d * nam.clientWidth * 0.8, behavior: calm ? 'auto' : 'smooth' }));
+    nam.addEventListener('scroll', mep, { passive: true });
+    let tay = false;
+    nam.addEventListener('pointerdown', () => { tay = true; }, { once: true });
+    const lai = () => { if (!tay) ve(); mep(); };
+    lai(); addEventListener('resize', lai); if (document.fonts) document.fonts.ready.then(lai);
     const y0 = ny.textContent, n0 = nn.textContent;
     const off = () => { $$('a.on', nam).forEach(x => x.classList.remove('on')); ny.textContent = y0; nn.textContent = n0; };
     for (const a of $$('a', nam)) {
