@@ -84,10 +84,28 @@
     const nav = $('nav', toc), links = new Map($$('a.lv3', toc).map(a => [a.getAttribute('href').slice(1), a]));
     if (matchMedia('(max-width:1080px)').matches) toc.open = false;
     let cur = null;
+    /* Văn bản dài nhiều chương: mục lục chỉ mở chương đang đọc, các chương khác thu lại một dòng.
+       Bấm tên chương để mở chương đó; khi đang lọc bằng ô tìm trong văn bản thì hiện hết. */
+    const chuong = $$('a.lv1', nav), cua = new Map();
+    let moC = null;
+    const moChuong = g => {
+      if (!toc.classList.contains('thu') || g === moC) return;
+      moC = g;
+      for (const h of chuong) h.setAttribute('aria-expanded', h === g);
+      for (const [a, h] of cua) a.classList.toggle('tc', h !== g);
+    };
+    if (chuong.length > 2 && links.size > 30) {
+      toc.classList.add('thu');
+      let g = null;
+      for (const a of $$('a', nav)) { if (a.classList.contains('lv1')) g = a; else if (g) cua.set(a, g); }
+      for (const h of chuong) h.addEventListener('click', () => moChuong(h));
+      moChuong(chuong[0]);
+    }
     const mark = id => {
       const a = links.get(id); if (!a || a === cur) return;
       if (cur) cur.classList.remove('on');
       cur = a; a.classList.add('on');
+      if (cua.has(a)) moChuong(cua.get(a));
       nav.style.setProperty('--y', a.offsetTop + 'px'); nav.style.setProperty('--h', a.offsetHeight + 'px');
       const t = a.offsetTop - nav.clientHeight / 2;
       if (toc.open && (a.offsetTop < nav.scrollTop || a.offsetTop > nav.scrollTop + nav.clientHeight - 40)) nav.scrollTo({ top: t, behavior: still.matches ? 'auto' : 'smooth' });
@@ -135,6 +153,62 @@
       } catch (e) { toast('Trình duyệt không cho chép. Hãy bôi đen để chép tay.'); }
       setTimeout(() => { c.classList.remove('done'); label.textContent = idle; }, 1800);
     });
+  }
+
+  /* In: nút ở mỗi điều chỉ in điều đó (kèm tên văn bản và Phiếu nguồn); nút đầu trang in cả văn bản */
+  for (const b of $$('.inb')) {
+    b.hidden = false;
+    b.addEventListener('click', () => {
+      const art = b.closest('.art');
+      if (art) { document.body.classList.add('in1'); art.classList.add('in-nay'); }
+      print();
+    });
+  }
+  addEventListener('afterprint', () => {
+    document.body.classList.remove('in1');
+    for (const a of $$('.in-nay')) a.classList.remove('in-nay');
+  });
+
+  /* Cỡ chữ nội dung văn bản: 5 mức, nhớ trong trình duyệt (đầu trang đã đặt sẵn để không giật) */
+  const co = $('.cochu');
+  if (co) {
+    co.hidden = false;
+    const de = document.documentElement, [nho, lon] = $$('button', co);
+    const ve = () => { const c = +(de.dataset.co || 2); nho.disabled = c <= 1; lon.disabled = c >= 5; };
+    for (const b of [nho, lon]) b.addEventListener('click', () => {
+      const c = Math.min(5, Math.max(1, +(de.dataset.co || 2) + +b.dataset.c));
+      if (c === 2) delete de.dataset.co; else de.dataset.co = c;
+      try { if (c === 2) localStorage.removeItem('luat-co'); else localStorage.setItem('luat-co', c); } catch (_) { /* chế độ riêng tư */ }
+      ve();
+    });
+    ve();
+  }
+
+  /* Gợi ý khi gõ: số hiệu, tên luật, cụm hay tìm; trình duyệt hiện trong <datalist> */
+  const gy = $('#gy');
+  if (gy && window.fetch) {
+    const nho = new Map();
+    let tm, cuoi = '';
+    const dien = (list) => gy.replaceChildren(...list.map(([v, l]) => Object.assign(document.createElement('option'), { value: v, label: l })));
+    for (const inp of $$('input[list="gy"]')) {
+      const url = inp.form.getAttribute('action').replace(/\/tim$/, '') + '/goi-y?q=';
+      inp.addEventListener('input', () => {
+        clearTimeout(tm);
+        const q = inp.value.trim();
+        if (q.length < 2 || q === cuoi) return;
+        tm = setTimeout(async () => {
+          cuoi = q;
+          if (nho.has(q)) return dien(nho.get(q));
+          try {
+            const r = await fetch(url + encodeURIComponent(q));
+            if (!r.ok) return;
+            const list = await r.json();
+            nho.set(q, list);
+            if (inp.value.trim() === q) dien(list);
+          } catch (_) { /* mất mạng: bỏ qua gợi ý */ }
+        }, 160);
+      });
+    }
   }
 
   /* Bấm số khoản, điểm: chép đúng khoản / điểm kèm trích dẫn và nguồn (vẫn nhảy tới neo như liên kết thường) */
@@ -194,10 +268,13 @@
       for (const t of nodes) {
         if (left <= 0) break;
         const parts = t.data.split(/([\p{L}\p{N}]+)/u);
-        if (!parts.some((x, i) => i % 2 && want.has(fold(x)))) continue;
+        // Truy vấn nhiều từ: chỉ tô âm tiết nằm trong cụm khớp (có âm tiết khớp kề bên), tránh tô lẻ tẻ.
+        const hit = parts.map((x, i) => i % 2 === 1 && want.has(fold(x)));
+        const keep = hit.map((h, i) => h && (want.size < 2 || (hit[i - 2] && /^\s+$/.test(parts[i - 1])) || (hit[i + 2] && /^\s+$/.test(parts[i + 1]))));
+        if (!keep.some(Boolean)) continue;
         const f = document.createDocumentFragment();
         parts.forEach((x, i) => {
-          if (i % 2 && left > 0 && want.has(fold(x))) { const mk = document.createElement('mark'); mk.className = 'hl'; mk.textContent = x; f.append(mk); left--; }
+          if (keep[i] && left > 0) { const mk = document.createElement('mark'); mk.className = 'hl'; mk.textContent = x; f.append(mk); left--; }
           else if (x) f.append(x);
         });
         t.replaceWith(f);
@@ -241,6 +318,7 @@
       }
       const ids = new Set(hits.map(h => h.id));
       for (const [id, l] of tocA) l.classList.toggle('tvb-an', w.length > 0 && !ids.has(id));
+      if (toc) toc.classList.toggle('loc', w.length > 0);
       for (const h of hits) h.classList.add('tvb-on');
       at = -1;
       out.textContent = !w.length ? '' : hits.length ? hits.length + ' điều khớp. Enter hoặc ↓ để tới điều kế tiếp.' : 'Không có điều nào chứa đủ các từ này.';

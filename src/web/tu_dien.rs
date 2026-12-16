@@ -13,6 +13,8 @@ const NGUON: &str = include_str!("tu-dien.txt");
 /// Một khái niệm: các cụm người dùng gõ (đã gập dấu, tách từ), cụm văn bản, nghĩa rộng.
 #[derive(Debug)]
 struct KhaiNiem {
+    /// Cụm gõ đầu tiên, giữ nguyên dấu, để hiện làm gợi ý.
+    nhan: String,
     go: Vec<Vec<String>>,
     van_ban: Vec<String>,
     rong: Vec<String>,
@@ -68,7 +70,9 @@ fn doc(src: &str) -> Vec<KhaiNiem> {
                 .filter(|w| !w.is_empty())
                 .collect();
             let van_ban = cum(vb);
+            let nhan = cum(trai).into_iter().next().unwrap_or_default();
             (!go.is_empty() && !van_ban.is_empty()).then(|| KhaiNiem {
+                nhan,
                 go,
                 van_ban,
                 rong: cum(rong),
@@ -91,6 +95,62 @@ pub fn kiem() -> (usize, usize) {
         .count();
     let n = tu_dien().len();
     (n, dong - n)
+}
+
+/// Gợi ý khi gõ: cụm trong từ điển có một cách gõ bắt đầu bằng `q` (đã gập dấu), rồi tới cụm chứa `q`.
+pub fn goi_y(q: &str, toi_da: usize) -> Vec<String> {
+    let f = tach(q).join(" ");
+    if f.is_empty() {
+        return Vec::new();
+    }
+    let mut dau = Vec::new();
+    let mut giua = Vec::new();
+    for k in tu_dien() {
+        let ghep: Vec<String> = k.go.iter().map(|g| g.join(" ")).collect();
+        if ghep.iter().any(|g| g.starts_with(&f)) {
+            dau.push(k.nhan.clone());
+        } else if ghep.iter().any(|g| g.contains(&f)) {
+            giua.push(k.nhan.clone());
+        }
+    }
+    dau.extend(giua);
+    dau.dedup();
+    dau.truncate(toi_da);
+    dau
+}
+
+/// Gợi ý cho trang không có kết quả: khái niệm có cách gõ chung ít nhất một từ (hai chữ trở lên)
+/// với truy vấn, ưu tiên khái niệm chung nhiều từ nhất.
+pub fn gan_giong(q: &str, toi_da: usize) -> Vec<String> {
+    let w: Vec<String> = tach(q)
+        .into_iter()
+        .filter(|x| x.chars().count() > 1)
+        .collect();
+    if w.is_empty() {
+        return Vec::new();
+    }
+    let mut diem: Vec<(usize, &str)> = tu_dien()
+        .iter()
+        .filter_map(|k| {
+            let n =
+                k.go.iter()
+                    .map(|g| w.iter().filter(|x| g.contains(x)).count())
+                    .max()
+                    .unwrap_or(0);
+            (n > 0).then_some((n, k.nhan.as_str()))
+        })
+        .collect();
+    diem.sort_by_key(|x| std::cmp::Reverse(x.0));
+    let mut out: Vec<String> = Vec::new();
+    for (_, t) in diem {
+        if gap(t) != gap(q) && !out.iter().any(|o| o == t) {
+            out.push(t.to_string());
+        }
+        if out.len() == toi_da {
+            break;
+        }
+    }
+    out
 }
 
 fn trich(s: &str) -> String {
@@ -164,6 +224,15 @@ mod tests {
         let (n, hong) = kiem();
         assert!(n > 50, "từ điển quá ít khái niệm: {n}");
         assert_eq!(hong, 0, "có dòng sai cú pháp trong tu-dien.txt");
+    }
+
+    #[test]
+    fn goi_y_va_gan_giong() {
+        let g = goi_y("dang ki", 5);
+        assert!(g.iter().any(|x| x.starts_with("đăng kiểm")), "{g:?}");
+        assert!(goi_y("", 5).is_empty());
+        let n = gan_giong("đăng kiểm xe máy cũ", 4);
+        assert!(!n.is_empty() && n.len() <= 4, "{n:?}");
     }
 
     #[test]

@@ -679,6 +679,7 @@ impl Search {
         let total = by_vb.len();
         let total_dieu: usize = by_vb.values().map(|a| a.so_dieu).sum();
 
+        let nhieu_tu = q.split_whitespace().count() > 1;
         let mut snip = SnippetGenerator::create(&searcher, &*main, f.body)?;
         snip.set_max_num_chars(240);
         let make_hit = |addr: DocAddress| -> Result<Hit> {
@@ -689,7 +690,7 @@ impl Search {
                     .unwrap_or("")
                     .to_string()
             };
-            let mut snippet_html = snip.snippet_from_doc(&d).to_html();
+            let mut snippet_html = gop_to(&snip.snippet_from_doc(&d).to_html(), nhieu_tu);
             if snippet_html.trim().is_empty() {
                 // Gõ không dấu: bộ tô sáng không khớp được trường có dấu, lấy đoạn đầu.
                 let body = s(f.body);
@@ -821,6 +822,36 @@ impl Search {
     }
 }
 
+/// Gộp các âm tiết được tô liền nhau thành một cụm (`<b>kiểm</b> <b>định</b>` → `<b>kiểm định</b>`).
+/// Truy vấn nhiều từ: bỏ tô âm tiết đứng lẻ (chữ "xe", "cơ" rải khắp đoạn làm rối mắt), trừ khi
+/// đoạn trích không còn cụm nào thì giữ nguyên.
+pub fn gop_to(html: &str, nhieu_tu: bool) -> String {
+    static RE_GOP: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    static RE_B: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    let gop = RE_GOP
+        .get_or_init(|| regex::Regex::new(r"</b>(\s+)<b>").unwrap())
+        .replace_all(html, "$1")
+        .into_owned();
+    if !nhieu_tu {
+        return gop;
+    }
+    let re_b = RE_B.get_or_init(|| regex::Regex::new(r"<b>([^<]*)</b>").unwrap());
+    if !re_b
+        .captures_iter(&gop)
+        .any(|c| c[1].split_whitespace().count() > 1)
+    {
+        return gop;
+    }
+    re_b.replace_all(&gop, |c: &regex::Captures| {
+        if c[1].split_whitespace().count() > 1 {
+            c[0].to_string()
+        } else {
+            c[1].to_string()
+        }
+    })
+    .into_owned()
+}
+
 /// Dấu vân tay của phần danh mục ảnh hưởng tới chỉ mục (thứ tự, loại, trích yếu).
 fn meta_fp(meta: &[DocMeta]) -> String {
     let mut s = String::new();
@@ -862,6 +893,18 @@ mod tests {
             trich_yeu: ty.into(),
             ..Default::default()
         }
+    }
+
+    #[test]
+    fn to_theo_cum() {
+        let h = "a <b>kiểm</b> <b>định</b> xe <b>xe</b> b";
+        assert_eq!(gop_to(h, false), "a <b>kiểm định</b> xe <b>xe</b> b");
+        assert_eq!(gop_to(h, true), "a <b>kiểm định</b> xe xe b");
+        // Không có cụm nào: giữ các âm tiết lẻ.
+        assert_eq!(
+            gop_to("<b>xe</b> và <b>cơ</b>", true),
+            "<b>xe</b> và <b>cơ</b>"
+        );
     }
 
     #[test]

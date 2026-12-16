@@ -35,7 +35,7 @@ pub fn qs(s: &str) -> String {
 }
 
 /// Đặt chế độ sáng / tối trước khi vẽ để không nháy sai màu. Không có JavaScript thì trang dùng bản sáng.
-pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var h=new Date().getHours();d.dataset.pref=m;d.dataset.mode=m==='auto'?(h>=6&&h<18?'light':'dark'):m})()"#;
+pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var h=new Date().getHours();d.dataset.pref=m;d.dataset.mode=m==='auto'?(h>=6&&h<18?'light':'dark'):m;try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c}catch(e){}})()"#;
 
 const ICON_MODE: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg>"#;
 const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
@@ -86,6 +86,12 @@ const ICON_SOGHI: &str = ic!(
     "",
     r#"<path d="M6 3h12v18l-6-4-6 4z"/><path d="M9.5 8h5"/>"#
 );
+const ICON_IN: &str = ic!(
+    "",
+    r#"<path d="M7 9V3h10v6M7 18H4v-7h16v7h-3"/><path d="M7 14h10v7H7z"/>"#
+);
+const ICON_GH: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>"#;
+const REPO: &str = "https://github.com/mquan1192/luat-Vietnam";
 const ICON_LEN: &str = ic!("", r#"<path d="M12 19V5M6 11l6-6 6 6"/>"#);
 
 /// Phác họa bản đồ Việt Nam (có Hoàng Sa, Trường Sa) với cán cân nằm trong khúc cong chữ S.
@@ -196,7 +202,7 @@ pub fn layout(app: &App, p: Page) -> String {
         r#"<span class="gap"></span>"#.to_string()
     } else {
         format!(
-            r#"<form class="hq" action="{b}/tim" method="get" role="search"><input type="search" name="q" value="{qv}" placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
+            r#"<form class="hq" action="{b}/tim" method="get" role="search"><input type="search" name="q" value="{qv}" placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" list="gy" autocomplete="off"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
             qv = esc(p.q)
         )
     };
@@ -226,10 +232,11 @@ pub fn layout(app: &App, p: Page) -> String {
 <button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Theo giờ</span></button>
 </div></header>
 <main>{hero}<div class="wrap page">{body}</div></main>
-<footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}/huong-dan">Hướng dẫn sử dụng</a></p></div></div></footer>
+<footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a></p></div></div></footer>
+<datalist id="gy"></datalist>
 <button class="totop" type="button" aria-label="Lên đầu trang" hidden>{ICON_LEN}</button>
 <dialog id="helpDlg" aria-labelledby="helpT"><header><h2 id="helpT">Hướng dẫn nhanh</h2><button class="tbtn" type="button" id="helpClose">Đóng</button></header>
-<ol class="steps"><li><div><strong>Tìm</strong><span>Gõ từ khóa, số hiệu (ví dụ 31/2024/QH15) hoặc tên văn bản, có dấu hay không dấu. Gõ đúng số hiệu sẽ mở thẳng văn bản.</span></div></li>
+<ol class="steps"><li><div><strong>Tìm</strong><span>Gõ từ khóa, số hiệu (ví dụ 31/2024/QH15) hoặc tên văn bản, có dấu hay không dấu. Gõ đúng số hiệu sẽ mở thẳng văn bản; khi đang gõ, ô tìm gợi ý số hiệu và tên luật.</span></div></li>
 <li><div><strong>Thu hẹp</strong><span>Kết quả nhiều thì chọn loại văn bản, năm ở cột bên trái, hoặc đổi cách xem: gom theo văn bản, từng điều.</span></div></li>
 <li><div><strong>Đọc và kiểm nguồn</strong><span>Dùng mục lục, thẻ Đọc nhanh và ô tìm trong văn bản để tới đúng điều. Phiếu nguồn cho biết văn bản lấy từ đâu, ngày tải và mã SHA-256 của bản gốc.</span></div></li>
 <li><div><strong>Ghi vào sổ</strong><span>Bấm "Thêm vào sổ" ở điều cần giữ. Sổ nằm trong trình duyệt này, đổi máy sẽ không thấy.</span></div></li>
@@ -460,6 +467,104 @@ fn ten_gon(it: &CatItem) -> String {
 }
 
 /// Phần tổng quan dưới ô tìm ở trang chủ: sáu mục, số liệu lấy từ danh mục.
+/// Lối vào theo tình huống thường gặp (kế toán, nhân sự, người dân): nhãn đời thường, truy vấn đã thử.
+const TINH_HUONG: [(&str, &str); 10] = [
+    ("Đăng kiểm ô tô", "đăng kiểm ô tô"),
+    ("Phạt lỗi giao thông", "xử phạt vi phạm giao thông đường bộ"),
+    ("Bảo hiểm xã hội", "bảo hiểm xã hội bắt buộc"),
+    ("Hợp đồng lao động", "hợp đồng lao động"),
+    ("Nghỉ việc, trợ cấp thôi việc", "trợ cấp thôi việc"),
+    ("Chế độ thai sản", "chế độ thai sản"),
+    ("Thuế thu nhập cá nhân", "giảm trừ gia cảnh"),
+    ("Hóa đơn điện tử", "hóa đơn điện tử"),
+    ("Thành lập doanh nghiệp", "đăng ký thành lập doanh nghiệp"),
+    (
+        "Sổ đỏ, giấy chứng nhận đất",
+        "cấp giấy chứng nhận quyền sử dụng đất",
+    ),
+];
+
+fn tinh_huong(app: &App) -> String {
+    let mut s = String::from(
+        r#"<section class="tinh" aria-labelledby="tinhT"><h2 id="tinhT">Tra theo tình huống</h2><div class="tinh-l">"#,
+    );
+    for (nhan, q) in TINH_HUONG {
+        let _ = write!(
+            s,
+            r#"<a href="{}/tim?q={}"><b>{}</b><small>{}</small></a>"#,
+            app.base,
+            qs(q),
+            esc(nhan),
+            esc(q)
+        );
+    }
+    s.push_str("</div></section>");
+    s
+}
+
+/// Trang không có kết quả: nói rõ, rồi đưa lối đi tiếp (bỏ lọc, bỏ ngoặc kép, cách gõ gần giống).
+fn khong_co(app: &App, q: &str, f: Filt, xem: &str) -> String {
+    let mut s = String::from(concat!(
+        r#"<div class="empty khong">"#,
+        ic!(
+            "lech",
+            r#"<path d="M12 5v15M8 20h8M5 9l14-4M5 9l-2.5 6h5zM2.5 15a2.5 2.5 0 0 0 5 0M19 5l-2.5 6h5zM16.5 11a2.5 2.5 0 0 0 5 0"/>"#
+        ),
+        "<div><p><b>Không tìm thấy điều nào khớp.</b> Anh chị có thể thử:</p><ul>"
+    ));
+    let co_loc = !(f.loai.is_empty() && f.nam.is_empty() && f.lv.is_empty() && f.tt.is_empty());
+    if co_loc {
+        let bo = Filt {
+            dung: f.dung,
+            ..Filt::default()
+        };
+        let _ = write!(
+            s,
+            r#"<li><a href="{}">Bỏ bộ lọc</a> và tìm lại trong toàn kho.</li>"#,
+            tim_url(app, q, bo, xem, 0)
+        );
+    }
+    let tron = q.replace('"', "");
+    let tron = tron.trim();
+    let gan = super::tu_dien::gan_giong(tron, 4);
+    if q.contains('"') && !tron.is_empty() {
+        let _ = write!(
+            s,
+            r#"<li>Bỏ ngoặc kép: <a href="{}">{}</a>.</li>"#,
+            tim_url(app, tron, f, xem, 0),
+            esc(tron)
+        );
+    } else {
+        let w: Vec<&str> = tron.split_whitespace().collect();
+        // Có cách gõ gần giống thì đó là gợi ý tốt hơn; chỉ khuyên bớt từ khi không có.
+        if w.len() > 3 && gan.is_empty() {
+            let gon = w[..2].join(" ");
+            let _ = write!(
+                s,
+                r#"<li>Gõ ít từ hơn, chỉ giữ từ chính, ví dụ <a href="{}">{}</a>.</li>"#,
+                tim_url(app, &gon, f, xem, 0),
+                esc(&gon)
+            );
+        }
+    }
+    if !gan.is_empty() {
+        s.push_str("<li>Cách gõ gần giống: ");
+        let v: Vec<String> = gan
+            .iter()
+            .map(|g| format!(r#"<a href="{}">{}</a>"#, tim_url(app, g, f, xem, 0), esc(g)))
+            .collect();
+        s.push_str(&v.join(", "));
+        s.push_str(".</li>");
+    }
+    let _ = write!(
+        s,
+        r#"<li>Gõ số hiệu nếu đã biết (ví dụ 45/2019/QH14), hoặc <a href="{}/danh-muc?q={}">tìm trong tên văn bản ở Danh mục</a>.</li></ul></div></div>"#,
+        app.base,
+        qs(tron)
+    );
+    s
+}
+
 fn overview(app: &App, today: chrono::NaiveDate) -> String {
     let b = &app.base;
     let loai_n = |l: &str| {
@@ -834,7 +939,7 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
 <p class="lede">Tìm tới từng điều. Mỗi văn bản ghi rõ lấy từ đâu, tải ngày nào và mã đối chiếu với bản gốc.</p>
 <form class="q" action="{b}/tim" method="get" role="search">
 <div class="scope" role="radiogroup" aria-label="Phạm vi tìm">{scope}</div>
-<div class="row"><div class="field"><input id="tim" type="search" name="q" required placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản"></div><button class="btn">{ICON_BUA}<span>Tìm điều luật</span></button></div>
+<div class="row"><div class="field"><input id="tim" type="search" name="q" required placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" list="gy" autocomplete="off"></div><button class="btn">{ICON_BUA}<span>Tìm điều luật</span></button></div>
 </form>
 <p class="try">Thử nhanh {tries}</p>
 <ul class="asof num"><li>{ICON_LICH}<b>{asof}</b>dữ liệu tổng hợp đến ngày</li><li>{ICON_VB}<b>{nvb}</b>văn bản</li><li>{ICON_CAN}<b>{nd}</b>điều đã tách</li><li>{ICON_COT}<b>{nl}</b>loại văn bản</li></ul>
@@ -843,7 +948,7 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
         nd = fmt_num(total_dieu),
         nl = app.loai_counts.len(),
     );
-    let s = overview(app, today);
+    let s = format!("{}{}", tinh_huong(app), overview(app, today));
     layout(
         app,
         Page {
@@ -1516,7 +1621,12 @@ fn so_btn(cls: &str, dieu: &str, title: &str, vb: &str, url: &str, snip: &str, q
     if !q.is_empty() {
         let _ = write!(s, r#" data-q="{}""#, esc(q));
     }
-    s.push_str(r#"><span>Thêm vào sổ</span></button>"#);
+    if cls == "ic" {
+        let _ = write!(s, r#" title="Thêm vào sổ">{ICON_SOGHI}"#);
+    } else {
+        s.push('>');
+    }
+    s.push_str(r#"<span>Thêm vào sổ</span></button>"#);
     s
 }
 
@@ -1610,32 +1720,31 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
     for (n, g) in nhom.iter().enumerate() {
         let d = &g.dau;
         let cat = app.by_id.get(&d.id).map(|&i| &app.catalog[i]);
-        let (name, mut sub) = match cat {
-            Some(c) => (ten_gon(c), loai_so(c)),
+        // Tiêu đề là loại + số hiệu (ngắn, dễ nhận ra), trích yếu là dòng phụ cắt ở hai dòng.
+        let (mut name, mut ty) = match cat {
+            Some(c) => (loai_so(c), ten_gon(c)),
             None => (
                 d.hits.first().map(|h| h.title.clone()).unwrap_or_default(),
                 String::new(),
             ),
         };
+        if name.is_empty() {
+            name = std::mem::take(&mut ty);
+        }
         if let Some(y) = cat
             .map(|c| c.nam())
-            .filter(|y| !y.is_empty() && !sub.contains(y.as_str()))
+            .filter(|y| !y.is_empty() && !name.contains(y.as_str()))
         {
-            let _ = write!(sub, " ({y})");
+            let _ = write!(name, " ({y})");
         }
         let dem = if d.so_dieu == 0 {
             "khớp tên văn bản".to_string()
         } else {
             format!("{} điều khớp", fmt_num(d.so_dieu))
         };
-        let sub = if sub.is_empty() {
-            dem
-        } else {
-            format!("{sub} · {dem}")
-        };
         let _ = write!(
             s,
-            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong>{name}</strong>{tt}<small class="num">{sub}</small></span></summary><ol class="gli">"#,
+            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong class="num">{name}</strong>{tt}<em class="ty" title="{ty}">{ty}</em><small class="num">{dem}</small></span></summary><ol class="gli">"#,
             open = if n < 3 { " open" } else { "" },
             k = if d.so_dieu == 0 {
                 "VB".to_string()
@@ -1643,7 +1752,8 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
                 fmt_num(d.so_dieu)
             },
             name = esc(&name),
-            sub = esc(&sub),
+            ty = esc(&ty),
+            dem = esc(&dem),
             tt = cat.map_or(String::new(), |c| tt_badge(&c.tinh_trang)),
         );
         for h in &d.hits {
@@ -1842,14 +1952,7 @@ pub fn results_ex(
         pill("luat", "Ưu tiên luật trước")
     );
     if r.so_muc == 0 {
-        s.push_str(concat!(
-            r#"<p class="empty">"#,
-            ic!(
-                "lech",
-                r#"<path d="M12 5v15M8 20h8M5 9l14-4M5 9l-2.5 6h5zM2.5 15a2.5 2.5 0 0 0 5 0M19 5l-2.5 6h5zM16.5 11a2.5 2.5 0 0 0 5 0"/>"#
-            ),
-            "<span>Không tìm thấy điều nào khớp. Hãy thử từ khóa ngắn hơn, bỏ bộ lọc, hoặc đặt cụm từ trong ngoặc kép để tìm đúng cụm.</span></p>"
-        ));
+        s.push_str(&khong_co(app, q, f, xem));
     } else {
         if xem == "dieu" {
             s.push_str(r#"<ol class="res">"#);
@@ -2365,7 +2468,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
                 .take(300)
                 .collect();
             let sobtn = so_btn(
-                "",
+                "ic",
                 &n.so,
                 &n.tieu_de,
                 &format!("{title}: {}", d.trich_yeu),
@@ -2375,7 +2478,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             );
             let _ = write!(
                 body,
-                r##"<section class="art" id="{a}"><h4{lvl}><span>Điều {so}.</span> <span class="t">{ten}</span> <a class="p" href="#{a}" title="Liên kết tới điều này" aria-label="Liên kết tới Điều {so}">§</a>{sobtn}<button class="copy" type="button" hidden>{ICON_COPY}<span>Chép trích dẫn</span></button></h4>"##,
+                r##"<section class="art" id="{a}"><h4{lvl}><span>Điều {so}.</span> <span class="t">{ten}</span> <a class="p" href="#{a}" title="Liên kết tới điều này" aria-label="Liên kết tới Điều {so}">§</a><span class="hb">{sobtn}<button class="copy" type="button" hidden title="Chép trích dẫn">{ICON_COPY}<span>Chép trích dẫn</span></button><button class="inb" type="button" hidden title="In điều này">{ICON_IN}<span>In điều này</span></button></span></h4>"##,
                 a = esc(&a),
                 so = esc(&n.so),
                 ten = esc(&n.tieu_de),
@@ -2589,7 +2692,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r#"<div class="{cls}">{toc_html}<article data-cite="{cite}"><p class="kind">{loai}, {cq}</p><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{nhanh}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"#,
+        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{nhanh}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
         cite = esc(&cite),
         loai = esc(&d.loai),
         cq = esc(&or_none(&d.co_quan)),
@@ -2642,7 +2745,7 @@ pub fn huong_dan(app: &App) -> String {
         &mut s,
         3,
         "Đọc văn bản",
-        "Trang văn bản có mục lục để nhảy tới từng chương, mục, điều. Thẻ \"Đọc nhanh\" dẫn thẳng tới phạm vi điều chỉnh, đối tượng áp dụng, giải thích từ ngữ, hiệu lực thi hành; ô \"Tìm trong văn bản này\" (phím /) lọc mục lục và nhảy giữa các điều khớp. Khoản, điểm được tách dòng; bấm số khoản hoặc điểm để lấy liên kết và chép đúng khoản, điểm đó kèm nguồn. Câu như \"khoản 2 Điều 5\", \"Điều này\" và số hiệu văn bản có trong kho đều bấm được. Nút \"Chép trích dẫn\" ở mỗi điều chép nội dung điều kèm dòng nguồn. Đầu trang văn bản có huy hiệu tình trạng hiệu lực (còn hiệu lực, hết hiệu lực, chưa có hiệu lực) và các chip lĩnh vực; văn bản được ghi nhận là hết hiệu lực có thêm thanh cảnh báo. Khi kho nhận ra văn bản sửa đổi, hướng dẫn, thay thế hoặc bãi bỏ một phần, cột bên phải có khối \"Văn bản liên quan\" (văn bản này tác động tới, và bị tác động bởi), mỗi số hiệu có trong kho đều bấm mở được. Lĩnh vực, tình trạng và quan hệ đều do máy tự phân loại, nên đối chiếu văn bản gốc.",
+        "Trang văn bản có mục lục để nhảy tới từng chương, mục, điều. Thẻ \"Đọc nhanh\" dẫn thẳng tới phạm vi điều chỉnh, đối tượng áp dụng, giải thích từ ngữ, hiệu lực thi hành; ô \"Tìm trong văn bản này\" (phím /) lọc mục lục và nhảy giữa các điều khớp. Khoản, điểm được tách dòng; bấm số khoản hoặc điểm để lấy liên kết và chép đúng khoản, điểm đó kèm nguồn. Câu như \"khoản 2 Điều 5\", \"Điều này\" và số hiệu văn bản có trong kho đều bấm được. Ba nút nhỏ cạnh tên mỗi điều: thêm vào sổ, chép trích dẫn kèm dòng nguồn, in riêng điều đó. Nút A−/A+ ở đầu văn bản đổi cỡ chữ (trình duyệt nhớ lựa chọn); nút In in cả văn bản kèm Phiếu nguồn. Đầu trang văn bản có huy hiệu tình trạng hiệu lực (còn hiệu lực, hết hiệu lực, chưa có hiệu lực) và các chip lĩnh vực; văn bản được ghi nhận là hết hiệu lực có thêm thanh cảnh báo. Khi kho nhận ra văn bản sửa đổi, hướng dẫn, thay thế hoặc bãi bỏ một phần, cột bên phải có khối \"Văn bản liên quan\" (văn bản này tác động tới, và bị tác động bởi), mỗi số hiệu có trong kho đều bấm mở được. Lĩnh vực, tình trạng và quan hệ đều do máy tự phân loại, nên đối chiếu văn bản gốc.",
         r#"<div class="hd-demo"><span class="so-add hd-fake"><span>Chép trích dẫn</span></span><span>bấm số khoản, điểm để chép đúng chỗ</span></div>"#,
     );
     sec(

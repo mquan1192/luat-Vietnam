@@ -683,7 +683,7 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
 /// trang nhà phải thêm các dòng này (xem README, mục "Máy tìm kiếm").
 async fn robots(State(app): St) -> Response {
     let b = &app.base;
-    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\n");
+    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\n");
     if let Some(u) = &app.site_url {
         s.push_str(&format!("Sitemap: {u}/sitemap.xml\n"));
     }
@@ -725,6 +725,96 @@ async fn sitemap(State(app): St) -> Response {
             (header::CACHE_CONTROL, "public, max-age=3600"),
         ],
         s,
+    )
+        .into_response()
+}
+
+#[derive(Deserialize, Default)]
+struct GoiYQ {
+    #[serde(default)]
+    q: String,
+}
+
+/// Gợi ý khi gõ ở ô tìm: số hiệu văn bản (khi có chữ số), tên luật, cụm trong từ điển.
+/// Trả mảng `[giá trị, nhãn]`; trình duyệt hiện trong `<datalist>`.
+pub fn goi_y(app: &App, q: &str) -> Vec<(String, String)> {
+    let q = q.trim();
+    let n = q.chars().count();
+    if !(2..=60).contains(&n) {
+        return Vec::new();
+    }
+    let mut out: Vec<(String, String)> = Vec::new();
+    let them = |v: String, l: String, out: &mut Vec<(String, String)>| {
+        if !out.iter().any(|(x, _)| *x == v) {
+            out.push((v, l));
+        }
+    };
+    let nhan = |c: &CatItem| {
+        let ty: String = c.trich_yeu.trim().chars().take(90).collect();
+        let nam = c.nam();
+        if nam.is_empty() {
+            format!("{} · {ty}", c.loai)
+        } else {
+            format!("{} {nam} · {ty}", c.loai)
+        }
+    };
+    let moi = |a: &&CatItem, b: &&CatItem| b.ngay_ban_hanh.cmp(&a.ngay_ban_hanh);
+    if q.chars().any(|c| c.is_ascii_digit()) {
+        let k = crate::thieu::norm(q);
+        let mut v: Vec<&CatItem> = app
+            .catalog
+            .iter()
+            .filter(|c| crate::thieu::norm(&c.so_ky_hieu).starts_with(&k))
+            .collect();
+        v.sort_by(moi);
+        for c in v.into_iter().take(6) {
+            them(c.so_ky_hieu.clone(), nhan(c), &mut out);
+        }
+    }
+    let f = tu_dien::gap(q);
+    let mut luat: Vec<&CatItem> = app
+        .catalog
+        .iter()
+        .filter(|c| c.loai == "Luật" || c.loai == "Bộ luật" || c.loai == "Hiến pháp")
+        .filter(|c| tu_dien::gap(&c.trich_yeu).contains(&f))
+        .collect();
+    // Tên ngắn trước (đúng "Luật Đất đai" hơn là các luật sửa đổi nhắc tới nó), cùng độ dài thì bản mới trước.
+    luat.sort_by(|a, b| {
+        a.trich_yeu
+            .chars()
+            .count()
+            .cmp(&b.trich_yeu.chars().count())
+            .then(b.ngay_ban_hanh.cmp(&a.ngay_ban_hanh))
+    });
+    for c in luat.into_iter().take(4) {
+        let ty: String = c
+            .trich_yeu
+            .trim()
+            .trim_end_matches('.')
+            .chars()
+            .take(90)
+            .collect();
+        let l = match c.nam() {
+            n if n.is_empty() => ty,
+            n => format!("{ty} ({n})"),
+        };
+        them(c.so_ky_hieu.clone(), l, &mut out);
+    }
+    for t in tu_dien::goi_y(q, 5) {
+        them(t, "Cụm hay tìm".into(), &mut out);
+    }
+    out.truncate(10);
+    out
+}
+
+async fn goi_y_api(State(app): St, Query(q): Query<GoiYQ>) -> Response {
+    let body = serde_json::to_string(&goi_y(&app, &q.q)).unwrap_or_else(|_| "[]".into());
+    (
+        [
+            (header::CONTENT_TYPE, "application/json; charset=utf-8"),
+            (header::CACHE_CONTROL, "public, max-age=3600"),
+        ],
+        body,
     )
         .into_response()
 }
@@ -791,6 +881,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/manifest.webmanifest", get(manifest))
         .route("/static/fonts/{name}", get(font))
         .route("/healthz", get(healthz))
+        .route("/goi-y", get(goi_y_api))
         .route("/robots.txt", get(robots))
         .route("/sitemap.xml", get(sitemap))
         .fallback(not_found)

@@ -161,7 +161,9 @@ fn search_and_render() {
 
     // Gom theo văn bản (mặc định): mỗi văn bản một nhóm, mở sẵn ba nhóm đầu.
     assert!(page.contains(r#"<details class="grp" open>"#));
-    assert!(page.contains("Luật 31/2024/QH15 · 1 điều khớp"));
+    // Tiêu đề nhóm là loại + số hiệu; trích yếu là dòng phụ.
+    assert!(page.contains(r#"<strong class="num">Luật 31/2024/QH15</strong>"#));
+    assert!(page.contains(r#"<small class="num">1 điều khớp</small>"#));
     assert!(page.contains(r#"<nav class="views""#));
     assert!(page.contains(r#"<a class="pill" href="/luat/tim?q=th%E1%BB%9Di+h%E1%BA%A1n+s%E1%BB%AD+d%E1%BB%A5ng+%C4%91%E1%BA%A5t&amp;xem=dieu">Từng điều</a>"#));
     // Nút thêm vào sổ: ẩn khi chưa có JavaScript, mang đủ dữ liệu.
@@ -734,6 +736,13 @@ fn trang_chu_theo_linh_vuc_va_du_lieu_cu() {
     assert!(home.find("Bắt đầu từ đâu") < home.find("Theo lĩnh vực"));
     assert_eq!(home.matches(r#"class="g lvc"#).count(), 13);
     assert!(home.contains(r#"href="/luat/danh-muc?lv=-""#));
+    // Lối vào theo tình huống đứng trước phần tổng quan; chân trang có liên kết mã nguồn.
+    assert!(home.contains(r#"<h2 id="tinhT">Tra theo tình huống</h2>"#));
+    assert!(home.find("Tra theo tình huống") < home.find("Bắt đầu từ đâu"));
+    assert!(home.contains(r#"<a class="gh" href="https://github.com/mquan1192/luat-Vietnam""#));
+    assert!(
+        home.contains(r#"list="gy" autocomplete="off""#) && home.contains(r#"<datalist id="gy">"#)
+    );
     let _ = fs::remove_dir_all(&root);
     // Dữ liệu cũ, không có ba trường mới: mọi trang vẫn dựng được và không có huy hiệu.
     let root = fixture("lv-cu");
@@ -743,6 +752,14 @@ fn trang_chu_theo_linh_vuc_va_du_lieu_cu() {
     let d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
     let page = html::van_ban(&app, &d);
     assert!(!page.contains("stt") && !page.contains("lien-quan") && !page.contains("warn het"));
+    // Nút ở tiêu đề điều gọn thành biểu tượng (nhãn vẫn đọc được bằng trình đọc màn hình); có nút in.
+    assert!(page.contains(r#"<span class="hb"><button class="so-add ic" type="button" hidden"#));
+    assert!(page.contains(r#"<button class="inb" type="button" hidden title="In điều này">"#));
+    assert!(
+        page.contains(r##"<a class="tonguon" href="#nguon">"##)
+            && page.contains(r#"<div class="box" id="nguon">"#)
+    );
+    assert!(page.contains(r#"<span class="cochu" role="group" aria-label="Cỡ chữ" hidden>"#));
     let r = app.search.search("đất", None, None, 0, 10).unwrap();
     assert!(r.total > 0);
     let _ = fs::remove_dir_all(&root);
@@ -805,6 +822,28 @@ fn tim_mo_rong_dong_nghia() {
         .unwrap();
     assert_eq!(r.total, 0);
     assert!(r.mo_rong.is_empty());
+    // Trang không có kết quả: lối đi tiếp thay cho một câu chung chung.
+    let f = luat::web::search::Filt {
+        dung: true,
+        loai: "Nghị định",
+        ..Default::default()
+    };
+    let page = html::results_ex(&app, "\"sổ đỏ\"", f, "", 0, &r, 20);
+    assert!(page.contains(r#"<div class="empty khong">"#));
+    assert!(
+        page.contains(
+            r#"<a href="/luat/tim?q=%22s%E1%BB%95+%C4%91%E1%BB%8F%22&amp;dung=1">Bỏ bộ lọc</a>"#
+        ),
+        "{page}"
+    );
+    assert!(page.contains("Bỏ ngoặc kép: <a"));
+    // Gợi ý khi gõ: số hiệu (có chữ số), tên luật; quá ngắn thì không gợi ý.
+    let g = luat::web::goi_y(&app, "31/20");
+    assert_eq!(g[0].0, "31/2024/QH15");
+    assert!(luat::web::goi_y(&app, "dat dai")
+        .iter()
+        .any(|(v, l)| v == "31/2024/QH15" && l == "Luật Đất đai (2024)"));
+    assert!(luat::web::goi_y(&app, "d").is_empty());
     let _ = fs::remove_dir_all(&root);
 }
 
