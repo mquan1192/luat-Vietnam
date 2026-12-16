@@ -101,9 +101,16 @@
   }
   /* Nhảy tới Điều trong cùng trang: nháy nền một nhịp */
   document.addEventListener('click', e => {
-    const a = e.target.closest('a[href^="#"]'); if (!a) return;
-    const el = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
-    if (!el || !el.classList.contains('art')) return;
+    const a = e.target.closest('a[href^="#"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const id = decodeURIComponent(a.getAttribute('href').slice(1));
+    const el = id && document.getElementById(id); if (!el) return;
+    // Tự cuộn (đúng chỗ dù content-visibility đổi chiều cao), vẫn ghi neo lên thanh địa chỉ.
+    if (el.closest('.body')) {
+      e.preventDefault();
+      history.pushState(null, '', '#' + id);
+      den(el, pad());
+    }
+    if (!el.classList.contains('art')) return;
     el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
   });
 
@@ -148,6 +155,21 @@
     try { await navigator.clipboard.writeText(text); toast('Đã chép ' + ten + ' kèm nguồn'); } catch (_) { /* trình duyệt chặn: vẫn nhảy tới neo */ }
   });
 
+  /* Cuộn cửa sổ để `el` nằm cách mép trên `off` px. Nội dung dài dùng content-visibility: các khối
+     phía trên được dựng thật khi cuộn qua và đổi chiều cao (trình duyệt còn tự neo cuộn), nên kiểm
+     lại sau mỗi nhịp tới khi đúng chỗ. Không dùng scrollIntoView vì nó cuộn cả khối cha. */
+  const pad = () => parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 80;
+  const den = (el, off) => {
+    let n = 0;
+    const fix = () => {
+      const t = el.getBoundingClientRect().top;
+      if (Math.abs(t - off) <= 2 || n++ > 10) return;
+      scrollTo({ top: t + scrollY - off, behavior: 'instant' });
+      setTimeout(fix, 90);
+    };
+    fix();
+  };
+
   /* Rê chuột hoặc focus vào "khoản 2 Điều 5": xem trước nội dung chỗ được trỏ tới */
   const peek = e => {
     const a = e.target.closest && e.target.closest('a.xr[href^="#"]'); if (!a || a.title) return;
@@ -186,16 +208,7 @@
      Cuộn lại tới neo sau khi trang dựng xong. */
   if (location.hash) {
     const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (el) {
-      // Mỗi lần cuộn, các khối phía trên được dựng thật và đổi chiều cao: lặp tới khi neo đứng yên.
-      let n = 0, prev = NaN;
-      const fix = () => {
-        el.scrollIntoView({ block: 'start', behavior: 'instant' });
-        const top = Math.round(el.getBoundingClientRect().top);
-        if (top !== prev && ++n < 8) { prev = top; setTimeout(fix, 90); }
-      };
-      requestAnimationFrame(fix);
-    }
+    if (el) requestAnimationFrame(() => den(el, pad()));
   }
 
   /* Con ấn nện xuống khi phiếu nguồn hiện ra, phiếu rung một nhịp */
@@ -210,15 +223,55 @@
     io.observe(box);
   }
 
-  /* Sơ đồ văn bản: bấm một chương thì hiện mục và điều ở khung bên cạnh thay vì nhảy trang */
-  for (const dg of $$('.sodo')) {
-    const nodes = $$('.sn', dg), panels = $$('.sodo-c', dg), hint = $('.sodo-h', dg);
-    const show = k => {
-      nodes.forEach(n => n.toggleAttribute('aria-current', n.dataset.c === k));
-      panels.forEach(p => { p.hidden = p.dataset.c !== k; });
-      if (hint) hint.hidden = true;
+  /* Tìm trong văn bản này: lọc mục lục theo điều khớp, ↑ ↓ / Enter nhảy giữa các điều khớp, phím / mở nhanh */
+  const tvb = $('.tvb');
+  if (tvb) {
+    tvb.hidden = false;
+    const inp = $('#tvbQ', tvb), out = $('#tvbN', tvb), arts = $$('.body .art');
+    const fold = x => x.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
+    const txt = new Map(), tocA = new Map($$('.toc a.lv3').map(a => [a.getAttribute('href').slice(1), a]));
+    let hits = [], at = -1, tm;
+    const run = () => {
+      const w = fold(inp.value).split(/\s+/).filter(Boolean);
+      for (const a of arts) a.classList.remove('tvb-on');
+      hits = [];
+      if (w.length) for (const a of arts) {
+        if (!txt.has(a)) txt.set(a, fold(a.textContent));
+        if (w.every(x => txt.get(a).includes(x))) hits.push(a);
+      }
+      const ids = new Set(hits.map(h => h.id));
+      for (const [id, l] of tocA) l.classList.toggle('tvb-an', w.length > 0 && !ids.has(id));
+      for (const h of hits) h.classList.add('tvb-on');
+      at = -1;
+      out.textContent = !w.length ? '' : hits.length ? hits.length + ' điều khớp. Enter hoặc ↓ để tới điều kế tiếp.' : 'Không có điều nào chứa đủ các từ này.';
     };
-    for (const n of nodes) n.addEventListener('click', e => { e.preventDefault(); show(n.dataset.c); });
+    const go = d => {
+      if (!hits.length) return;
+      at = (at + d + hits.length) % hits.length;
+      const el = hits[at];
+      // Cuộn cửa sổ (không dùng scrollIntoView: nó cuộn cả khối cha), chừa chỗ cho thanh đầu trang
+      // và ô tìm đang dính; lặp vài nhịp vì content-visibility đổi chiều cao các khối phía trên.
+      den(el, pad());
+      el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+      out.textContent = 'Điều khớp ' + (at + 1) + '/' + hits.length + ' (' + $('h4', el).firstChild.textContent.replace(/\.$/, '') + ').';
+    };
+    inp.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(run, 180); });
+    inp.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === 'ArrowDown') {
+        e.preventDefault(); clearTimeout(tm);
+        if (!hits.length) run();
+        go(e.shiftKey ? -1 : 1);
+      } else if (e.key === 'ArrowUp') { e.preventDefault(); go(-1); }
+      else if (e.key === 'Escape') { inp.value = ''; run(); }
+    });
+    $('#tvbX', tvb).addEventListener('click', () => go(1));
+    $('#tvbP', tvb).addEventListener('click', () => go(-1));
+    addEventListener('keydown', e => {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target;
+      if (t.closest && t.closest('input,textarea,select,[contenteditable]')) return;
+      e.preventDefault(); inp.focus(); inp.select();
+    });
   }
 
   /* Hướng dẫn nhanh: nút ? mở hộp thoại; không có JavaScript thì là liên kết tới trang /huong-dan */

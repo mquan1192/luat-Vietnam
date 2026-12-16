@@ -374,43 +374,29 @@ fn huong_dan_route() {
 }
 
 #[test]
-fn so_do_van_ban() {
-    let root = fixture("sodo");
-    let app = App::load(Config {
-        data_root: root.clone(),
-        index_dir: root.join(".index"),
-        base: "/luat".into(),
-        goc_base: None,
-        site_url: None,
-    })
-    .unwrap();
+fn doc_nhanh_va_tim_trong_van_ban() {
+    let root = fixture("nhanh");
+    let app = load_app(&root);
     let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
-    let nodes = |n: usize| -> Vec<luat::structure::Node> {
-        let mut v = vec![];
-        for i in 1..=n {
-            v.push(
-                serde_json::json!({"kind": "chuong", "so": format!("{i}"), "tieu_de": "QUY ĐỊNH"}),
-            );
-            v.push(serde_json::json!({"kind": "dieu", "so": format!("{i}"), "tieu_de": "Điều mẫu", "noi_dung": ["Nội dung."]}));
-        }
-        v.into_iter()
-            .map(|x| serde_json::from_value(x).unwrap())
-            .collect()
-    };
-    // Hai chương: không vẽ sơ đồ.
-    d.cau_truc = nodes(2);
-    assert!(!html::van_ban(&app, &d).contains(r#"class="sodo""#));
-    // Ba chương: sơ đồ SVG dựng sẵn, mỗi chương là một liên kết tới đúng chỗ.
-    d.cau_truc = nodes(3);
+    // Hai điều: không có ô tìm trong văn bản; có lối tắt "Phạm vi điều chỉnh".
     let page = html::van_ban(&app, &d);
-    assert!(page.contains(r#"<details class="sodo"><summary>Sơ đồ văn bản</summary>"#));
-    assert!(!page.contains(r#"<details class="sodo" open"#));
-    assert_eq!(page.matches(r##"<a class="sn" href="#m"##).count(), 3);
-    assert!(page.contains("<title>Chương 2. QUY ĐỊNH, 1 điều</title>"));
-    // Trên 24 chương: lưới thẻ thay cho vòng tròn.
-    d.cau_truc = nodes(25);
+    assert!(!page.contains(r#"class="tvb""#));
+    assert!(page.contains(r##"<nav class="dnhanh" aria-label="Đọc nhanh"><b>Đọc nhanh</b><a href="#dieu-1">Phạm vi điều chỉnh"##));
+    assert!(!page.contains("sodo"));
+    // Đủ năm điều: có ô tìm (ẩn khi không có JavaScript) và đủ lối tắt.
+    d.cau_truc = ["Phạm vi điều chỉnh", "Đối tượng áp dụng", "Giải thích từ ngữ", "Quy định chung", "Hiệu lực thi hành"]
+        .iter()
+        .enumerate()
+        .map(|(i, t)| {
+            serde_json::from_value(serde_json::json!({"kind": "dieu", "so": format!("{}", i + 1), "tieu_de": t, "noi_dung": ["Nội dung."]}))
+                .unwrap()
+        })
+        .collect();
+    d.so_dieu = 5;
     let page = html::van_ban(&app, &d);
-    assert!(page.contains(r#"class="cchips""#) && !page.contains("<svg class=\"sodo-svg\""));
+    assert!(page.contains(r#"<div class="tvb" role="search" hidden>"#));
+    assert_eq!(page.matches(r#"<small class="num">Điều "#).count(), 4);
+    assert!(page.contains(r##"<a href="#dieu-5">Hiệu lực thi hành"##));
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -719,27 +705,8 @@ fn van_ban_lien_quan_va_het_hieu_luc() {
     assert!(page.contains("Sửa đổi, bổ sung") && page.contains("Bị làm hết hiệu lực bởi"));
     // Cắt ở 12 mục, phần còn lại trong "Xem thêm".
     assert!(page.contains("Xem thêm 4 văn bản"));
-    // Chưa đủ ba chương: không có sơ đồ.
-    assert!(!page.contains(r#"class="sodo""#));
-    // Đủ ba chương: vòng ngoài một nút cho mỗi loại quan hệ, nối tới khối liên quan.
-    d.cau_truc = (1..=3)
-        .flat_map(|i| {
-            vec![
-                serde_json::json!({"kind": "chuong", "so": format!("{i}"), "tieu_de": "QUY ĐỊNH"}),
-                serde_json::json!({"kind": "dieu", "so": format!("{i}"), "tieu_de": "Điều mẫu", "noi_dung": ["Nội dung."]}),
-            ]
-        })
-        .map(|x| serde_json::from_value(x).unwrap())
-        .collect();
-    let page = html::van_ban(&app, &d);
-    assert_eq!(
-        page.matches(r##"<a class="sr" href="#lien-quan">"##)
-            .count(),
-        3
-    );
-    assert!(
-        page.contains("Thay thế 2") && page.contains("Sửa đổi 1") && page.contains("Hướng dẫn 14")
-    );
+    // Sơ đồ văn bản đã bỏ (16/12/2026): không còn vòng tròn chương hay nút quan hệ.
+    assert!(!page.contains("sodo") && !page.contains(r#"class="sr""#));
     // Văn bản không quan hệ, còn hiệu lực: không có khối, không có cảnh báo, không có nút ngoài.
     let d1 = luat::web::search::load_doc(&root, "congbao-1").unwrap();
     let p1 = html::van_ban(&app, &d1);
