@@ -36,6 +36,7 @@
 
   /* Chiều cao thanh đầu trang, để mục lục dính và điểm nhảy không bị che */
   const top = $('.top');
+  if (top) d.style.setProperty('--topH', top.offsetHeight + 'px');
   if (top && 'ResizeObserver' in window) {
     new ResizeObserver(() => d.style.setProperty('--topH', top.offsetHeight + 'px')).observe(top);
   }

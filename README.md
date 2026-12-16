@@ -1,8 +1,60 @@
-# Luật Việt Nam: kho tra cứu văn bản pháp luật
+<div align="center">
 
-Kho này thu thập văn bản pháp luật từ nguồn chính thống của Nhà nước, lưu bản gốc kèm nguồn, rồi tổng hợp thành bộ KB (Markdown) để tra cứu tới từng điều. Giai đoạn sau sẽ có web tra cứu chạy trên máy chủ nhà.
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7a0c12,55:b91c1c,100:d9a520&amp;height=190&amp;section=header&amp;text=Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Tra%20%C4%91%C3%BAng%20%C4%91i%E1%BB%81u%20lu%E1%BA%ADt%20%C2%B7%20Th%E1%BA%A5y%20r%C3%B5%20ngu%E1%BB%93n%20g%E1%BB%91c&amp;descSize=18&amp;descAlignY=58&amp;animation=fadeIn" width="100%" alt="Luật Việt Nam · Tra đúng điều luật, thấy rõ nguồn gốc" />
 
-Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-ban/TONG-HOP.md) (trang này ghi rõ dữ liệu đã đối chiếu với nguồn đến ngày nào, theo từng loại văn bản).
+<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=21&amp;pause=1300&amp;color=B91C1C&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=H%C6%A1n+18.000+v%C4%83n+b%E1%BA%A3n%2C+h%C6%A1n+310.000+%C4%91i%E1%BB%81u;G%C3%B5+%22%C4%91%C4%83ng+ki%E1%BB%83m+b%C3%A1n+t%E1%BA%A3i%22+v%E1%BA%ABn+ra+%C4%91%C3%BAng+th%C3%B4ng+t%C6%B0;M%E1%BB%97i+v%C4%83n+b%E1%BA%A3n+ghi+ngu%E1%BB%93n+v%C3%A0+m%C3%A3+%C4%91%E1%BB%91i+chi%E1%BA%BFu+b%E1%BA%A3n+g%E1%BB%91c" alt="Hơn 18.000 văn bản; gõ đời thường vẫn ra đúng văn bản; mỗi văn bản ghi nguồn" />
+
+Web tra cứu văn bản pháp luật Việt Nam tới từng điều, khoản, điểm. Viết bằng Rust, chạy trên máy chủ nhà.
+
+[![Mở web](https://img.shields.io/badge/M%E1%BB%9F_web-qhome.cloud%2Fluat-b91c1c?style=for-the-badge)](https://qhome.cloud/luat/)
+[![Rust](https://img.shields.io/badge/Rust-axum_%C2%B7_Tantivy-8a1c12?style=for-the-badge&logo=rust&logoColor=white)](#web-tra-cứu)
+[![Phát hành](https://img.shields.io/github/v/release/mquan1192/luat-Vietnam?style=for-the-badge&color=d9a520&label=b%E1%BA%A3n)](https://github.com/mquan1192/luat-Vietnam/releases)
+[![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Apache_2.0-555?style=for-the-badge)](LICENSE)
+
+<img src="docs/anh/trang-chu.jpg" width="88%" alt="Trang chủ: ô tìm, số văn bản, số điều đã tách" />
+
+</div>
+
+## ✨ Dùng để làm gì
+
+| | |
+|---|---|
+| 🔎 **Tìm như nói chuyện** | Gõ có dấu hay không dấu, viết tắt (`nđ`, `tncn`, `bhxh`) hay cách nói đời thường (`sổ đỏ`, `bán tải`, `đăng kiểm`). Máy tự tìm thêm theo cách văn bản thật sự viết và nói rõ đã hiểu thế nào. |
+| 🎯 **Tới thẳng chỗ cần đọc** | Gõ `Điều 5 Luật Đất đai` hay đúng số hiệu `31/2024/QH15` là mở luôn văn bản, nhảy tới điều. Kết quả gom theo văn bản, bản mới nhất đứng đầu. |
+| 📖 **Đọc dễ** | Khoản, điểm tách dòng; "khoản 2 Điều 5", "Điều này" và số hiệu văn bản khác bấm được. Thẻ Đọc nhanh, ô tìm trong văn bản (phím `/`), mục lục thu theo chương, chữ to nhỏ tùy ý. |
+| 🧾 **Rõ nguồn gốc** | Mỗi văn bản có Phiếu nguồn: lấy từ đâu, đăng Công báo số nào, file gốc kèm SHA-256, ngày tải. Chép một điều, khoản hay điểm là có sẵn dòng trích dẫn. |
+| 🗂️ **Sổ ghi cho AI** | Gom các điều cần dùng, thêm ghi chú, xuất Markdown hoặc thành prompt "chỉ dựa vào các điều này" để hỏi AI. |
+| 🏷️ **Lọc và theo dõi** | Lọc theo loại, năm, lĩnh vực, tình trạng hiệu lực; trang chủ có văn bản sắp có hiệu lực, dòng thời gian ban hành, lối vào theo tình huống. |
+
+## 📸 Ảnh màn hình
+
+<table>
+<tr>
+<td width="50%"><img src="docs/anh/tim-kiem.jpg" alt="Kết quả tìm cho đăng kiểm bán tải"><br><sub><b>Tìm "đăng kiểm bán tải"</b>: máy hiểu thành kiểm định, ô tô tải, pickup và đưa thông tư đúng lên đầu.</sub></td>
+<td width="50%"><img src="docs/anh/van-ban.jpg" alt="Trang văn bản Luật Đất đai"><br><sub><b>Trang văn bản</b>: mục lục, Đọc nhanh, tìm trong văn bản, Phiếu nguồn.</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/anh/tinh-huong.jpg" alt="Tra theo tình huống và tổng quan"><br><sub><b>Tra theo tình huống</b>: lối vào cho kế toán, nhân sự, người dân.</sub></td>
+<td width="50%" align="center"><img src="docs/anh/dien-thoai.jpg" width="46%" alt="Đọc trên điện thoại"><br><sub><b>Trên điện thoại</b>: khoản, điểm tách dòng, bấm số để chép đúng chỗ.</sub></td>
+</tr>
+</table>
+
+## 📊 Con số
+
+| Văn bản | Điều đã tách | Loại văn bản | Nguồn |
+|:---:|:---:|:---:|:---:|
+| **hơn 18.000** | **hơn 310.000** | **17** | Công báo, vanban.chinhphu.vn |
+
+Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-ban/TONG-HOP.md) (dữ liệu đã đối chiếu với nguồn đến ngày nào, theo từng loại văn bản).
+
+> [!NOTE]
+> Đây là trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc ghi ở Phiếu nguồn.
+
+---
+
+## 🧱 Kỹ thuật
+
+Kho này thu thập văn bản pháp luật từ nguồn chính thống của Nhà nước, lưu bản gốc kèm nguồn, tổng hợp thành bộ KB (Markdown) và dựng web tra cứu `luat-web` (Rust, axum + Tantivy). Các mục dưới đây dành cho người vận hành và phát triển.
 
 ## Phạm vi hiện tại
 
@@ -13,7 +65,7 @@ Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-
 | Nguồn Bộ pháp điển (phapdien.moj.gov.vn) | Chưa dùng được: máy chủ ngắt kết nối từ môi trường thu thập. |
 | Bộ KB | `kb/luat/van-ban/`, một trang cho mỗi văn bản, tách Phần / Chương / Mục / Điều. Thông tư, Thông tư liên tịch, Quyết định nằm trong gói `goi/` (xem dưới). |
 | Trường suy ra | `linh_vuc` (12 nhóm gom từ chủ đề Bộ pháp điển, theo từ khóa trích yếu), `quan_he` / `bi_tac_dong` (sửa đổi, hướng dẫn, làm hết hiệu lực, bãi bỏ một phần; nhận từ trích yếu và điều "Hiệu lực thi hành"), `tinh_trang` (còn / chưa có / hết hiệu lực theo dữ liệu trong kho, tính tới mốc tổng hợp). Đều là phân loại tự động, phải đối chiếu văn bản gốc. |
-| Web tra cứu | `luat-web` (Rust, axum + Tantivy): tìm tới từng điều, gõ có dấu hoặc không dấu, lọc theo loại / năm, trang văn bản có mục lục và nguồn. Xem mục "Web tra cứu". |
+| Web tra cứu | `luat-web` (Rust, axum + Tantivy): tìm tới từng điều, gõ có dấu hoặc không dấu, lọc theo loại / năm, trang văn bản có mục lục, khoản / điểm tách dòng và nguồn. Xem mục "Web tra cứu". |
 
 ## Cấu trúc thư mục
 
@@ -117,7 +169,7 @@ cargo build --release
 - Danh mục (`/danh-muc`): hiện rõ số văn bản đang có và số khớp bộ lọc; tìm theo tên hoặc số hiệu (có dấu, không dấu), lọc theo loại (kèm số đếm) và năm, sắp xếp, xem dạng thẻ hoặc bảng, 20 / 50 / 100 văn bản mỗi trang; phân trang đánh số và ô nhảy tới trang. Mọi lựa chọn nằm trên URL nên gửi liên kết cho người khác được.
 - Lần đầu chạy dựng chỉ mục vào `<data>/.index` (khoảng 10 giây, ~100 MB đĩa); dữ liệu đổi thì tự dựng lại.
 - Đo trên 1.047 văn bản / 62.502 điều: RAM khi chạy ~60-75 MB (đỉnh ~110 MB lúc dựng chỉ mục), trang tìm kiếm 3-5 ms, 600 yêu cầu song song 32 luồng trong ~1 giây.
-- Trang: `/` (tìm kiếm, thống kê), `/tim?q=&loai=&nam=`, `/danh-muc`, `/tong-hop`, `/van-ban/<mã>#dieu-<số>`, `/healthz`. Gõ đúng số hiệu (vd. `45/2013/QH13`) mở thẳng văn bản.
+- Trang: `/` (tìm kiếm, thống kê), `/tim?q=&loai=&nam=`, `/danh-muc`, `/tong-hop`, `/van-ban/<mã>#dieu-<số>` (khoản, điểm: `#dieu-5-k2`, `#dieu-5-k2-a`), `/goi-y?q=` (gợi ý khi gõ, JSON), `/healthz`. Gõ đúng số hiệu (vd. `45/2013/QH13`) mở thẳng văn bản.
 - HTML dựng ở máy chủ, nén gzip, in được. Tắt JavaScript trang vẫn tìm, lọc, đọc và mở nguồn bình thường; `src/web/app.js` chỉ thêm phần tăng cường (sáng / tối theo giờ, chép trích dẫn kèm nguồn, vạch mục lục, hiệu ứng).
 - Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, sáng từ 06:00, tối từ 18:00 theo giờ máy người xem, nút trên thanh đầu trang đổi vòng Theo giờ / Sáng / Tối. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
 - Nguồn: mỗi kết quả tìm và mỗi dòng danh mục có dòng nguồn; trang văn bản có Phiếu nguồn (tên nguồn theo `nguon.ten`, số Công báo nếu có, file gốc kèm SHA-256, ngày tải). Ấn "Đã đối chiếu nguồn" chỉ hiện khi nội dung trích thẳng từ file gốc có SHA-256 và không có `ghi_chu`. Văn bản có `ghi_chu` chứa "OCR" hiện cảnh báo nổi bật ở đầu trang.
