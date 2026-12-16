@@ -124,7 +124,8 @@
     const id = decodeURIComponent(a.getAttribute('href').slice(1));
     const el = id && document.getElementById(id); if (!el) return;
     // Tự cuộn (đúng chỗ dù content-visibility đổi chiều cao), vẫn ghi neo lên thanh địa chỉ.
-    if (el.closest('.body')) {
+    // Gồm cả đích nằm sau phần nội dung dài (vd. nút Phiếu nguồn trên màn hẹp).
+    if (el.closest('.body') || el.closest('.doc')) {
       e.preventDefault();
       history.pushState(null, '', '#' + id);
       den(el, pad());

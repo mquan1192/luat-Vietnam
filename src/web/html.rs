@@ -202,7 +202,7 @@ pub fn layout(app: &App, p: Page) -> String {
         r#"<span class="gap"></span>"#.to_string()
     } else {
         format!(
-            r#"<form class="hq" action="{b}/tim" method="get" role="search"><input type="search" name="q" value="{qv}" placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" list="gy" autocomplete="off"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
+            r#"<form class="hq" action="{b}/tim" method="get" role="search" aria-label="Tìm trong kho văn bản"><input type="search" name="q" value="{qv}" placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" list="gy" autocomplete="off"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
             qv = esc(p.q)
         )
     };
@@ -937,7 +937,7 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
         r#"<section class="hero"><div class="wrap"><div class="ht">
 <h1><span>Tra đúng điều luật.</span><span>Thấy rõ nguồn gốc.</span></h1>
 <p class="lede">Tìm tới từng điều. Mỗi văn bản ghi rõ lấy từ đâu, tải ngày nào và mã đối chiếu với bản gốc.</p>
-<form class="q" action="{b}/tim" method="get" role="search">
+<form class="q" action="{b}/tim" method="get" role="search" aria-label="Tìm trong kho văn bản">
 <div class="scope" role="radiogroup" aria-label="Phạm vi tìm">{scope}</div>
 <div class="row"><div class="field"><input id="tim" type="search" name="q" required placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" list="gy" autocomplete="off"></div><button class="btn">{ICON_BUA}<span>Tìm điều luật</span></button></div>
 </form>
@@ -2301,7 +2301,7 @@ fn tim_trong(d: &VanBan) -> String {
         return String::new();
     }
     String::from(
-        r#"<div class="tvb" role="search" hidden><label for="tvbQ">Tìm trong văn bản này</label><div class="tvb-r"><input id="tvbQ" type="search" autocomplete="off" placeholder="Gõ từ cần tìm, phím / để mở nhanh" aria-describedby="tvbN"><button type="button" id="tvbP" aria-label="Điều khớp trước">↑</button><button type="button" id="tvbX" aria-label="Điều khớp sau">↓</button></div><p id="tvbN" class="num" aria-live="polite"></p></div>"#,
+        r#"<div class="tvb" role="search" aria-label="Tìm trong văn bản này" hidden><label for="tvbQ">Tìm trong văn bản này</label><div class="tvb-r"><input id="tvbQ" type="search" autocomplete="off" placeholder="Gõ từ cần tìm, phím / để mở nhanh" aria-describedby="tvbN"><button type="button" id="tvbP" aria-label="Điều khớp trước">↑</button><button type="button" id="tvbX" aria-label="Điều khớp sau">↓</button></div><p id="tvbN" class="num" aria-live="polite"></p></div>"#,
     )
 }
 

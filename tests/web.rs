@@ -401,7 +401,8 @@ fn doc_nhanh_va_tim_trong_van_ban() {
         .collect();
     d.so_dieu = 5;
     let page = html::van_ban(&app, &d);
-    assert!(page.contains(r#"<div class="tvb" role="search" hidden>"#));
+    assert!(page
+        .contains(r#"<div class="tvb" role="search" aria-label="Tìm trong văn bản này" hidden>"#));
     assert_eq!(page.matches(r#"<small class="num">Điều "#).count(), 4);
     assert!(page.contains(r##"<a href="#dieu-5">Hiệu lực thi hành"##));
     let _ = fs::remove_dir_all(&root);

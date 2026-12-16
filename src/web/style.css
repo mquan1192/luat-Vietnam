@@ -413,8 +413,8 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .moc:not(.first) .dem{min-width:84px}.moc:not(.first) .dem b{font-size:36px}
 .moc h3{margin:2px 0 10px;font:600 18px/1.35 var(--serif)}
 .moc ul{margin:0;padding:0;list-style:none;display:grid;gap:2px}
-.moc li a{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;padding:7px 8px;margin-inline:-8px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4;transition:background var(--t2),transform var(--t2) var(--snap)}
-.moc li a b{color:var(--pri);font-weight:600;font-size:13.5px;white-space:nowrap}
+.moc li a{display:grid;grid-template-columns:136px minmax(0,1fr);gap:10px;padding:7px 8px;margin-inline:-8px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4;transition:background var(--t2),transform var(--t2) var(--snap)}
+.moc li a b{color:var(--pri);font-weight:600;font-size:13.5px;overflow-wrap:anywhere}
 .moc li a:hover,.moc li a:focus-visible{background:var(--wash);transform:translateX(4px)}
 .moc li.more{padding:6px 0 0;color:var(--mute);font-size:14px}
 /* B. lối vào */
@@ -780,7 +780,8 @@ dialog#helpDlg::backdrop{background:rgb(20 6 8/.55)}
 .fac .fonly:hover{color:var(--pri)}
 .fac .fonly[aria-current]{color:var(--onpri)}
 .fac .fnote{margin-bottom:6px}
-.side.hasrel{position:static}
+/* Cột nguồn có thêm Văn bản liên quan: vẫn dính khi cuộn, tự cuộn riêng nếu dài hơn màn hình (chừa chỗ cho con dấu) */
+@media(min-width:1081px){.side.hasrel{top:calc(var(--topH) + 12px);max-height:calc(100vh - var(--topH) - 24px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:32px 14px 16px 0;margin:-32px -14px 0 0}}
 .rel{margin-top:16px}
 .rel h3{margin:14px 0 4px;font:700 14px/1.35 var(--sans)}
 .rel h4{margin:10px 0 2px;font:600 12.5px/1.4 var(--sans);color:var(--mute)}
@@ -852,7 +853,8 @@ html[data-co="5"]{--co:1.33}
 .toc.thu a.lv1[aria-expanded=true]::after{transform:rotate(90deg)}
 .tinh{margin:0 0 40px}
 .tinh h2{margin:0 0 14px;font-size:20px}
-.tinh-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
+.tinh-l{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:900px){.tinh-l{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .tinh-l a{display:grid;align-content:start;gap:3px;padding:12px 14px;border:1px solid var(--gline,var(--line));border-radius:10px;background:var(--glass2,var(--paper));color:var(--ink);text-decoration:none;transition:border-color var(--t1),transform var(--t1)}
 .tinh-l a:hover{border-color:var(--pri);transform:translateY(-1px)}
 .tinh-l b{font-weight:600}
