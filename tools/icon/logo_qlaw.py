@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh logo QLaw: cán cân bạc trong vòng chữ Q vàng, theo nét logo QHome.
+"""Sinh logo QLaw: chữ Q là kính lúp vàng nét mảnh soi cán cân bạc bên trong, theo nét logo QHome.
 
 Chỉ dùng thư viện chuẩn. Chạy từ gốc repo:
 
@@ -32,19 +32,21 @@ DUOI = [("0", "#FFF1B8"), ("0.45", "#F6C552"), ("1", "#8F520C")]  # đuôi Q: v�
 # Nền ô ứng dụng: đỏ son sẫm, màu chủ của trang (theme_color #7C0B13).
 NEN = [("0", "#6E0C15"), ("0.55", "#3E060C"), ("1", "#1E0306")]
 
-# Hình học vòng Q, tính theo bán kính ngoài R = 1.
-R_TRONG = 0.74  # bán kính trong của vòng (vòng dày 26 % như QHome)
-HO = [(180.0, 0.075), (-52.0, 0.075)]  # chỗ hở: (góc độ, rộng); 0° = phải, góc dương = xuôi chiều kim đồng hồ
-DUOI_GOC = 50.0  # góc đuôi Q so với phương ngang, chéo xuống phải
-DUOI_TU, DUOI_DEN = 0.58, 1.36  # đuôi chạy từ bán kính này tới bán kính kia
-DUOI_RONG = 0.20
+# Hình học chữ Q kính lúp, tính theo bán kính ngoài của vành kính R = 1.
+R_TRONG = 0.91  # vành kính mảnh (dày 9 % R)
+R_TRONG_NHO = 0.84  # bản 16-48 px: vành dày hơn để khỏi mất nét
+HO = []  # chỗ hở trên vành: (góc độ, rộng); để trống = vành kín như mắt kính lúp
+DUOI_GOC = 50.0  # góc cán kính (đuôi Q) so với phương ngang, chéo xuống phải
+CO_TU, CO_DEN, CO_RONG = 0.97, 1.13, 0.11  # cổ cán: nối vành với tay cầm
+DUOI_TU, DUOI_DEN = 1.13, 1.85  # tay cầm chạy từ bán kính này tới bán kính kia
+DUOI_RONG = 0.24
 
 # Ô ứng dụng: góc bo 22,5 % cạnh, viền vàng 1 % cạnh, huy hiệu ~80 %.
 BO_GOC = 0.225
 VIEN = 0.01
 
 # Cán cân vẽ trong hệ 200 x 200 (giữ tâm xoay .cmb 100,52, .cml 38,52, .cmr 162,52 của style.css).
-K = 133.33  # số đơn vị hệ 200 ứng với R = 1
+K = 124.0  # số đơn vị hệ 200 ứng với R = 1 (cán cân to ra như được phóng dưới kính)
 # ----------------------------------------------------------------
 
 
@@ -57,9 +59,13 @@ def stops(ds) -> str:
     return "".join(f'<stop offset="{o}" stop-color="{c}"/>' for o, c in ds)
 
 
-def vong_q(cx: float, cy: float, r: float) -> str:
-    """Đường bao các cung của vòng Q, mép chỗ hở song song (như QHome)."""
-    ri = r * R_TRONG
+def vong_q(cx: float, cy: float, r: float, ri: float) -> str:
+    """Vành kính: vòng kín (tô evenodd), hoặc các cung có chỗ hở mép song song như QHome."""
+    if not HO:
+        return (
+            f"M{f(cx - r)} {f(cy)}a{f(r)} {f(r)} 0 1 0 {f(2 * r)} 0a{f(r)} {f(r)} 0 1 0 {f(-2 * r)} 0Z"
+            f"M{f(cx - ri)} {f(cy)}a{f(ri)} {f(ri)} 0 1 0 {f(2 * ri)} 0a{f(ri)} {f(ri)} 0 1 0 {f(-2 * ri)} 0Z"
+        )
     ho = sorted(((g % 360), w * r) for g, w in HO)
     doan = []
     for i, (g, w) in enumerate(ho):
@@ -88,21 +94,22 @@ def vong_q(cx: float, cy: float, r: float) -> str:
 
 
 def duoi_q(cx: float, cy: float, r: float) -> str:
+    """Cán kính lúp = đuôi Q: cổ mảnh nối vành, tay cầm to dần, đầu bo tròn."""
     a = math.radians(DUOI_GOC)
     ux, uy = math.cos(a), math.sin(a)
     px, py = -uy, ux
-    h = DUOI_RONG * r / 2
-    p0 = (cx + ux * DUOI_TU * r, cy + uy * DUOI_TU * r)
-    p1 = (cx + ux * DUOI_DEN * r, cy + uy * DUOI_DEN * r)
-    # đầu đuôi vát chéo nhẹ như QHome: mép dưới dài hơn mép trên
-    v = 0.06 * r
-    pts = [
-        (p0[0] + px * h, p0[1] + py * h),
-        (p1[0] + px * h + ux * v, p1[1] + py * h + uy * v),
-        (p1[0] - px * h - ux * v, p1[1] - py * h - uy * v),
-        (p0[0] - px * h, p0[1] - py * h),
-    ]
-    return "M" + "L".join(f"{f(x)} {f(y)}" for x, y in pts) + "Z"
+
+    def p(t: float, n: float) -> tuple[float, float]:
+        return cx + ux * t * r + px * n * r, cy + uy * t * r + py * n * r
+
+    c, h = CO_RONG / 2, DUOI_RONG / 2
+    pts = [p(CO_TU, c), p(CO_DEN, c), p(DUOI_TU + 0.04, h * 0.8), p(DUOI_DEN - h, h)]
+    e1 = p(DUOI_DEN - h, -h)
+    back = [p(DUOI_TU + 0.04, -h * 0.8), p(CO_DEN, -c), p(CO_TU, -c)]
+    d = "M" + "L".join(f"{f(x)} {f(y)}" for x, y in pts)
+    d += f"A{f(h * r)} {f(h * r)} 0 0 0 {f(e1[0])} {f(e1[1])}"
+    d += "L" + "L".join(f"{f(x)} {f(y)}" for x, y in back) + "Z"
+    return d
 
 
 def can_can(nho: bool, lop: dict[str, str]) -> str:
@@ -160,7 +167,7 @@ def defs_chung(cx: float, cy: float, r: float, bong_dy: float, bong_mo: float) -
     """Gradient userSpaceOnUse theo hệ toạ độ ngoài (vòng, đuôi) và hệ 200 (cán cân)."""
     x0, y0, x1, y1 = cx - r, cy - r, cx + r, cy + r
     a = math.radians(DUOI_GOC)
-    t0 = (cx + math.cos(a) * DUOI_TU * r, cy + math.sin(a) * DUOI_TU * r)
+    t0 = (cx + math.cos(a) * CO_TU * r, cy + math.sin(a) * CO_TU * r)
     t1 = (cx + math.cos(a) * DUOI_DEN * r, cy + math.sin(a) * DUOI_DEN * r)
     return (
         f'<linearGradient id="ql-vang" gradientUnits="userSpaceOnUse" x1="{f(x0)}" y1="{f(y0)}" x2="{f(x1)}" y2="{f(y1)}">{stops(VANG)}</linearGradient>'
@@ -169,6 +176,7 @@ def defs_chung(cx: float, cy: float, r: float, bong_dy: float, bong_mo: float) -
         f'<linearGradient id="ql-sang" gradientUnits="userSpaceOnUse" x1="{f(x0)}" y1="{f(y0)}" x2="{f(cx + r / 2)}" y2="{f(cy + r / 2)}"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
         f'<linearGradient id="ql-toi" gradientUnits="userSpaceOnUse" x1="{f(cx - r / 5)}" y1="{f(cy - r / 5)}" x2="{f(x1)}" y2="{f(y1)}"><stop offset="0" stop-opacity="0"/><stop offset="1" stop-opacity=".3"/></linearGradient>'
         f'<linearGradient id="ql-bong" gradientUnits="userSpaceOnUse" x1="0" y1="{f(y0)}" x2="0" y2="{f(cy + r * 0.1)}"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".5" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
+        f'<radialGradient id="ql-kinh" gradientUnits="userSpaceOnUse" cx="{f(cx - r * 0.3)}" cy="{f(cy - r * 0.35)}" r="{f(r * 1.2)}"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".6" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
         f'<filter id="ql-do" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="{f(bong_dy)}" stdDeviation="{f(bong_dy * 1.1)}" flood-color="#000" flood-opacity="{bong_mo}"/></filter>'
     )
 
@@ -176,27 +184,35 @@ def defs_chung(cx: float, cy: float, r: float, bong_dy: float, bong_mo: float) -
 def kim_loai(d: str, nen: str, net: float) -> str:
     """Một mảng kim loại: màu nền, bóng trắng nửa trên, viền sáng trên trái, viền tối dưới phải."""
     return (
-        f'<path d="{d}" fill="{nen}"/>'
-        f'<path d="{d}" fill="url(#ql-bong)"/>'
+        f'<path d="{d}" fill="{nen}" fill-rule="evenodd"/>'
+        f'<path d="{d}" fill="url(#ql-bong)" fill-rule="evenodd"/>'
         f'<path d="{d}" fill="none" stroke="url(#ql-sang)" stroke-width="{f(net)}"/>'
         f'<path d="{d}" fill="none" stroke="url(#ql-toi)" stroke-width="{f(net)}"/>'
     )
 
 
 def huy_hieu(cx: float, cy: float, r: float, nho: bool, lop: dict[str, str], lop_q: str = "", lop_duoi: str = "") -> str:
-    """Vòng Q + cán cân + đuôi; đuôi vẽ sau cùng để đè ngang qua vòng."""
-    net = max(0.5, r * 0.025)
+    """Kính lúp chữ Q: mặt kính, cán cân bên trong, vệt sáng trên kính, vành, cán kính."""
+    net = max(0.5, r * 0.02)
+    ri = r * (R_TRONG_NHO if nho else R_TRONG)
     w = 200 * r / K
     can = f'<svg class="{lop["svg"]}" x="{f(cx - w / 2)}" y="{f(cy - w / 2 - r * 0.06)}" width="{f(w)}" height="{f(w)}" viewBox="0 0 200 200" overflow="visible">{can_can(nho, lop)}</svg>'
-    dq = vong_q(cx, cy, r)
+    dq = vong_q(cx, cy, r, ri)
     dd = duoi_q(cx, cy, r)
-    # bóng tối mảnh dưới đuôi để thấy đuôi nằm trên vòng
-    bong_duoi = f'<path d="{dd}" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="{f(net * 2.2)}" stroke-linejoin="round"/>'
+    # mặt kính: lớp sáng rất nhẹ, rồi vệt lóa cong ở góc trên trái (vẽ đè lên cán cân)
+    mat = f'<circle cx="{f(cx)}" cy="{f(cy)}" r="{f(ri)}" fill="url(#ql-kinh)"/>'
+    ro = ri * 0.84
+    g0, g1 = math.radians(196), math.radians(248)
+    loa = (
+        ""
+        if nho
+        else f'<path d="M{f(cx + ro * math.cos(g0))} {f(cy + ro * math.sin(g0))}A{f(ro)} {f(ro)} 0 0 1 {f(cx + ro * math.cos(g1))} {f(cy + ro * math.sin(g1))}" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="{f(r * 0.045)}" stroke-linecap="round"/>'
+    )
     return (
         f'<g filter="url(#ql-do)">'
+        f"{mat}{can}{loa}"
+        f'<g class="{lop_duoi}">{kim_loai(dd, "url(#ql-duoi)", net)}</g>'
         f'<g class="{lop_q}">{kim_loai(dq, "url(#ql-vang)", net)}</g>'
-        f"{can}"
-        f'<g class="{lop_duoi}">{bong_duoi}{kim_loai(dd, "url(#ql-duoi)", net)}</g>'
         "</g>"
     )
 
@@ -207,21 +223,23 @@ def o_ung_dung(canh: float, nho: bool, lop=None, tran=False, them="") -> str:
     s = canh
     vien = s * VIEN
     if tran:
-        r = s * 0.26  # vùng an toàn 80 %: cả huy hiệu nằm trong vòng tròn 40 % cạnh
+        r = s * 0.22  # vùng an toàn 80 %: cả huy hiệu nằm trong vòng tròn 40 % cạnh
         nen = f'<rect width="{f(s)}" height="{f(s)}" fill="url(#ql-nen)"/>'
     else:
-        r = s * 0.335
+        r = s * 0.30
         rx = s * BO_GOC
         nen = (
             f'<rect width="{f(s)}" height="{f(s)}" rx="{f(rx)}" fill="url(#ql-nen)"/>'
             f'<rect width="{f(s)}" height="{f(s)}" rx="{f(rx)}" fill="url(#ql-quang)"/>'
             f'<rect x="{f(vien / 2)}" y="{f(vien / 2)}" width="{f(s - vien)}" height="{f(s - vien)}" rx="{f(rx - vien / 2)}" fill="none" stroke="url(#ql-vang-o)" stroke-width="{f(vien if not nho else max(vien, s / 40))}"/>'
         )
-    # dời tâm vòng lên trái một chút để cả vòng + đuôi cân giữa ô
-    cx, cy = s * 0.47, s * 0.47
-    if nho and not tran:
-        r = s * 0.38
-        cx = cy = s * 0.46
+    # dời tâm kính lên trái để cả kính + cán cân giữa ô
+    cx, cy = s * 0.45, s * 0.42
+    if tran:
+        cx, cy = s * 0.46, s * 0.44
+    elif nho:
+        r = s * 0.31
+        cx, cy = s * 0.44, s * 0.41
     d = (
         f'<linearGradient id="ql-nen" x1="0" y1="0" x2="1" y2="1">{stops(NEN)}</linearGradient>'
         f'<radialGradient id="ql-quang" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#C2161F" stop-opacity=".45"/><stop offset="1" stop-color="#C2161F" stop-opacity="0"/></radialGradient>'
