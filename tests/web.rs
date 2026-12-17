@@ -325,6 +325,70 @@ fn logo_route() {
     }
 }
 
+/// Tên thương hiệu QLaw (tên cũ: Tra cứu luật) ở tiêu đề trang, thanh đầu trang, thẻ chia sẻ và manifest.
+#[test]
+fn ten_thuong_hieu_qlaw() {
+    // Gốc /qlaw riêng để thư mục mẫu không trùng với các test khác (chạy song song).
+    let base = "/qlaw";
+    let home = get(base, "/qlaw/").text().unwrap();
+    assert!(home.contains("<title>Trang chủ | QLaw</title>"), "title");
+    assert!(home.contains(r#"<meta property="og:site_name" content="QLaw">"#));
+    assert!(home.contains(r#"<meta property="og:title" content="Trang chủ | QLaw">"#));
+    assert!(home.contains(r#"<meta name="apple-mobile-web-app-title" content="QLaw">"#));
+    assert!(home.contains(r#"</svg>QLaw</a>"#), "tên ở thanh đầu trang");
+    assert!(!home.contains("| Tra cứu luật</title>"));
+    let hd = get(base, "/qlaw/huong-dan").text().unwrap();
+    assert!(hd.contains("<title>Hướng dẫn sử dụng | QLaw</title>"));
+    assert!(hd.contains("QLaw là tên mới của Luật Việt Nam"));
+    let m: serde_json::Value =
+        serde_json::from_str(&get(base, "/qlaw/manifest.webmanifest").text().unwrap()).unwrap();
+    assert_eq!(m["short_name"], "QLaw");
+    assert!(m["name"].as_str().unwrap().starts_with("QLaw"));
+    let logo = get(base, "/qlaw/static/logo.svg").text().unwrap();
+    assert!(logo.contains(r#"aria-label="QLaw""#));
+}
+
+/// Đọc cạnh ảnh PNG từ khối IHDR; None nếu không phải PNG.
+fn png_size(b: &[u8]) -> Option<(u32, u32)> {
+    if b.len() < 24 || &b[..8] != b"\x89PNG\r\n\x1a\n" || &b[12..16] != b"IHDR" {
+        return None;
+    }
+    let n = |i: usize| u32::from_be_bytes([b[i], b[i + 1], b[i + 2], b[i + 3]]);
+    Some((n(16), n(20)))
+}
+
+/// Icon QLaw: mỗi file tồn tại, là PNG, đúng cạnh; favicon.ico chứa bản 16, 32, 48.
+#[test]
+fn icon_qlaw_dung_kich_thuoc() {
+    for (path, canh) in [
+        ("/static/icons/favicon-16.png", 16),
+        ("/static/icons/favicon-32.png", 32),
+        ("/static/icons/favicon-48.png", 48),
+        ("/static/icons/apple-touch-icon.png", 180),
+        ("/static/icons/icon-192.png", 192),
+        ("/static/icons/icon-512.png", 512),
+        ("/static/icons/icon-maskable-512.png", 512),
+    ] {
+        let res = get("/qlaw", &format!("/qlaw{path}"));
+        assert_eq!(res.status(), 200, "{path}");
+        assert_eq!(res.headers()["content-type"], "image/png", "{path}");
+        let b = res.bytes().unwrap();
+        assert_eq!(png_size(&b), Some((canh, canh)), "{path}");
+    }
+    let ico = get("/qlaw", "/qlaw/static/icons/favicon.ico")
+        .bytes()
+        .unwrap();
+    assert_eq!(&ico[..4], &[0, 0, 1, 0], "đầu file ICO");
+    let n = u16::from_le_bytes([ico[4], ico[5]]) as usize;
+    let mut canh: Vec<u8> = (0..n).map(|i| ico[6 + 16 * i]).collect();
+    canh.sort_unstable();
+    assert_eq!(canh, [16, 32, 48]);
+    let svg = get("/qlaw", "/qlaw/static/icons/favicon.svg")
+        .text()
+        .unwrap();
+    assert!(svg.starts_with("<svg") && !svg.contains("<script"));
+}
+
 #[test]
 fn icon_routes() {
     for base in ["", "/luat"] {

@@ -92,6 +92,8 @@ const ICON_IN: &str = ic!(
 );
 const ICON_GH: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>"#;
 const REPO: &str = "https://github.com/mquan1192/luat-Vietnam";
+/// Tên thương hiệu hiển thị (tên cũ: Tra cứu luật / Luật Việt Nam). Repo, đường dẫn, biến môi trường giữ tên cũ.
+pub const SITE: &str = "QLaw";
 const ICON_LEN: &str = ic!("", r#"<path d="M12 19V5M6 11l6-6 6 6"/>"#);
 const ICON_LOC: &str = ic!("", r#"<path d="M4 6h16M7 12h10M10 18h4"/>"#);
 
@@ -174,9 +176,9 @@ fn seo_head(app: &App, p: &Page) -> String {
         h,
         r#"
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Tra cứu luật">
+<meta property="og:site_name" content="{SITE}">
 <meta property="og:locale" content="vi_VN">
-<meta property="og:title" content="{t}">
+<meta property="og:title" content="{t} | {SITE}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{img}">"#,
         t = esc(p.title),
@@ -211,7 +213,9 @@ pub fn layout(app: &App, p: Page) -> String {
         r#"<!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title} | Tra cứu luật</title>
+<title>{title} | {SITE}</title>
+<meta name="application-name" content="{SITE}">
+<meta name="apple-mobile-web-app-title" content="{SITE}">
 {seo}
 <script>{HEAD_JS}</script>
 <link rel="preload" href="{b}/static/fonts/be-vietnam-pro-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -225,7 +229,7 @@ pub fn layout(app: &App, p: Page) -> String {
 </head><body>
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
-<a class="brand" href="{b}/">{DAU_TRANG}Tra cứu luật</a>
+<a class="brand" href="{b}/">{DAU_TRANG}{SITE}</a>
 <nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a></nav>
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
@@ -2775,7 +2779,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
 pub fn huong_dan(app: &App) -> String {
     let b = &app.base;
     let mut s = String::from(
-        r#"<h1>Hướng dẫn sử dụng</h1><p class="lede">Trang này giới thiệu sáu việc chính khi tra cứu: tìm, thu hẹp, đọc, kiểm nguồn, ghi lại và xem tổng quan kho.</p><div class="hd">"#,
+        r#"<h1>Hướng dẫn sử dụng</h1><p class="lede">QLaw là tên mới của Luật Việt Nam (trước đây là trang Tra cứu luật). Trang này giới thiệu sáu việc chính khi tra cứu: tìm, thu hẹp, đọc, kiểm nguồn, ghi lại và xem tổng quan kho.</p><div class="hd">"#,
     );
     let sec = |s: &mut String, n: u8, h: &str, p: &str, demo: &str| {
         let _ = write!(
