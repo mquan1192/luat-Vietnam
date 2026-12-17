@@ -556,12 +556,28 @@ fonts!(
     "source-serif-4-latin-wght-normal.woff2",
 );
 
-/// Bộ icon: favicon, icon màn hình chính iOS, icon cài ứng dụng (PWA). Dựng từ ấn son đầu trang.
+/// Bộ icon: favicon, icon màn hình chính iOS, icon cài ứng dụng (PWA).
+/// Sinh bằng tools/icon/logo_qlaw.py (SVG) và tools/icon/chup_icon.js (PNG, ICO).
 const ICONS: &[(&str, &str, &[u8])] = &[
     (
         "favicon.ico",
         "image/x-icon",
         include_bytes!("icons/favicon.ico"),
+    ),
+    (
+        "favicon-16.png",
+        "image/png",
+        include_bytes!("icons/favicon-16.png"),
+    ),
+    (
+        "favicon-32.png",
+        "image/png",
+        include_bytes!("icons/favicon-32.png"),
+    ),
+    (
+        "favicon-48.png",
+        "image/png",
+        include_bytes!("icons/favicon-48.png"),
     ),
     (
         "favicon.svg",
@@ -613,7 +629,7 @@ async fn favicon() -> Response {
 async fn manifest(State(app): St) -> Response {
     let b = &app.base;
     let body = format!(
-        r##"{{"name":"Tra cứu luật Việt Nam","short_name":"Tra cứu luật","lang":"vi","start_url":"{b}/","scope":"{b}/","display":"standalone","background_color":"#F7F4F0","theme_color":"#7C0B13","icons":[{{"src":"{b}/static/icons/icon-192.png","sizes":"192x192","type":"image/png"}},{{"src":"{b}/static/icons/icon-512.png","sizes":"512x512","type":"image/png"}},{{"src":"{b}/static/icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}}]}}"##
+        r##"{{"name":"QLaw · Tra cứu luật Việt Nam","short_name":"QLaw","lang":"vi","start_url":"{b}/","scope":"{b}/","display":"standalone","background_color":"#F7F4F0","theme_color":"#7C0B13","icons":[{{"src":"{b}/static/icons/icon-192.png","sizes":"192x192","type":"image/png"}},{{"src":"{b}/static/icons/icon-512.png","sizes":"512x512","type":"image/png"}},{{"src":"{b}/static/icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}}]}}"##
     );
     (
         [
