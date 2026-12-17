@@ -34,19 +34,20 @@ NEN = [("0", "#6E0C15"), ("0.55", "#3E060C"), ("1", "#1E0306")]
 
 # Hình học chữ Q kính lúp, tính theo bán kính ngoài của vành kính R = 1.
 R_TRONG = 0.91  # vành kính mảnh (dày 9 % R)
-R_TRONG_NHO = 0.84  # bản 16-48 px: vành dày hơn để khỏi mất nét
+R_TRONG_NHO = 0.86  # bản 16-48 px: vành dày hơn để khỏi mất nét
 HO = []  # chỗ hở trên vành: (góc độ, rộng); để trống = vành kín như mắt kính lúp
 DUOI_GOC = 50.0  # góc cán kính (đuôi Q) so với phương ngang, chéo xuống phải
-CO_TU, CO_DEN, CO_RONG = 0.97, 1.13, 0.11  # cổ cán: nối vành với tay cầm
-DUOI_TU, DUOI_DEN = 1.13, 1.85  # tay cầm chạy từ bán kính này tới bán kính kia
-DUOI_RONG = 0.24
+CO_TU, CO_DEN, CO_RONG = 0.97, 1.05, 0.13  # cổ cán: nối vành với tay cầm
+DUOI_TU, DUOI_DEN = 1.04, 1.36  # tay cầm ngắn như đuôi chữ Q chạy từ bán kính này tới bán kính kia
+DUOI_RONG = 0.17
 
 # Ô ứng dụng: góc bo 22,5 % cạnh, viền vàng 1 % cạnh, huy hiệu ~80 %.
 BO_GOC = 0.225
 VIEN = 0.01
 
 # Cán cân vẽ trong hệ 200 x 200 (giữ tâm xoay .cmb 100,52, .cml 38,52, .cmr 162,52 của style.css).
-K = 124.0  # số đơn vị hệ 200 ứng với R = 1 (cán cân to ra như được phóng dưới kính)
+K = 114.0  # số đơn vị hệ 200 ứng với R = 1 (cán cân to ra như được phóng dưới kính)
+K_NHO = 122.0  # bản 16-48 px (vành dày hơn nên cán cân nhỏ lại chút)
 # ----------------------------------------------------------------
 
 
@@ -195,7 +196,7 @@ def huy_hieu(cx: float, cy: float, r: float, nho: bool, lop: dict[str, str], lop
     """Kính lúp chữ Q: mặt kính, cán cân bên trong, vệt sáng trên kính, vành, cán kính."""
     net = max(0.5, r * 0.02)
     ri = r * (R_TRONG_NHO if nho else R_TRONG)
-    w = 200 * r / K
+    w = 200 * r / (K_NHO if nho else K)
     can = f'<svg class="{lop["svg"]}" x="{f(cx - w / 2)}" y="{f(cy - w / 2 - r * 0.06)}" width="{f(w)}" height="{f(w)}" viewBox="0 0 200 200" overflow="visible">{can_can(nho, lop)}</svg>'
     dq = vong_q(cx, cy, r, ri)
     dd = duoi_q(cx, cy, r)
@@ -223,10 +224,10 @@ def o_ung_dung(canh: float, nho: bool, lop=None, tran=False, them="") -> str:
     s = canh
     vien = s * VIEN
     if tran:
-        r = s * 0.22  # vùng an toàn 80 %: cả huy hiệu nằm trong vòng tròn 40 % cạnh
+        r = s * 0.28  # vùng an toàn 80 %: cả huy hiệu nằm trong vòng tròn 40 % cạnh
         nen = f'<rect width="{f(s)}" height="{f(s)}" fill="url(#ql-nen)"/>'
     else:
-        r = s * 0.30
+        r = s * 0.385
         rx = s * BO_GOC
         nen = (
             f'<rect width="{f(s)}" height="{f(s)}" rx="{f(rx)}" fill="url(#ql-nen)"/>'
@@ -234,12 +235,9 @@ def o_ung_dung(canh: float, nho: bool, lop=None, tran=False, them="") -> str:
             f'<rect x="{f(vien / 2)}" y="{f(vien / 2)}" width="{f(s - vien)}" height="{f(s - vien)}" rx="{f(rx - vien / 2)}" fill="none" stroke="url(#ql-vang-o)" stroke-width="{f(vien if not nho else max(vien, s / 40))}"/>'
         )
     # dời tâm kính lên trái để cả kính + cán cân giữa ô
-    cx, cy = s * 0.45, s * 0.42
-    if tran:
-        cx, cy = s * 0.46, s * 0.44
-    elif nho:
-        r = s * 0.31
-        cx, cy = s * 0.44, s * 0.41
+    cx, cy = s * 0.51, s * 0.48
+    if nho and not tran:
+        r = s * 0.40
     d = (
         f'<linearGradient id="ql-nen" x1="0" y1="0" x2="1" y2="1">{stops(NEN)}</linearGradient>'
         f'<radialGradient id="ql-quang" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#C2161F" stop-opacity=".45"/><stop offset="1" stop-color="#C2161F" stop-opacity="0"/></radialGradient>'
