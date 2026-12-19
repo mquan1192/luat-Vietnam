@@ -10,6 +10,7 @@ pub mod ocr;
 pub mod quan_he;
 pub mod store;
 pub mod structure;
+pub mod tai_goc;
 pub mod tcvn3;
 pub mod thieu;
 pub mod vanban;

@@ -49,7 +49,8 @@ enum Cmd {
     },
     /// Thu thập từ Hệ thống văn bản Chính phủ (vanban.chinhphu.vn), bỏ qua số hiệu đã có, rồi dựng lại KB.
     Vanban {
-        /// Cơ quan, cách nhau dấu phẩy: quoc-hoi, ubtvqh, chu-tich-nuoc, chinh-phu, hoi-dong-chinh-phu, thu-tuong.
+        /// Cơ quan, cách nhau dấu phẩy: quoc-hoi, ubtvqh, chu-tich-nuoc, chinh-phu, hoi-dong-chinh-phu, thu-tuong;
+        /// moi-co-quan = mọi cơ quan trung ương (cả bộ, ngành), bỏ văn bản UBND, HĐND.
         #[arg(long, default_value = "quoc-hoi")]
         co_quan: String,
         /// Loại văn bản: luat, nghi-dinh, nghi-quyet, quyet-dinh, chi-thi.
@@ -80,13 +81,31 @@ enum Cmd {
         dpi: u32,
         #[arg(long)]
         limit: Option<usize>,
+        /// Không dựng lại KB sau khi OCR.
+        #[arg(long)]
+        no_build: bool,
     },
     /// Dựng data/ và kb/ từ raw/ (không cần mạng).
     Build,
     /// Báo lỗi thiếu điều / văn bản bị cắt theo data/kiem-tra.json (sinh khi build); có lỗi thì thoát mã 1.
     KiemTra,
     /// Chuyển các bản gốc .doc (Word 97) sang .docx bằng LibreOffice để trích được toàn văn.
-    ChuyenDoc,
+    ChuyenDoc {
+        /// Không dựng lại KB sau khi chuyển.
+        #[arg(long)]
+        no_build: bool,
+    },
+    /// Tải lại file gốc của văn bản đang chờ OCR hoặc chờ chuyển .doc/.rtf (máy mới clone không có
+    /// file gốc); sau đó chạy `luat chuyen-doc` và `luat ocr`.
+    TaiGoc {
+        /// Chỉ tải một loại: pdf (chờ OCR) hoặc word (.doc/.rtf chờ chuyển). Mặc định cả hai.
+        #[arg(long)]
+        chi: Option<String>,
+        #[arg(long)]
+        limit: Option<usize>,
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+    },
     /// Tải PDF cho các văn bản chưa có file gốc (nguồn không có bản Word), rồi dựng lại KB.
     BoSungPdf {
         #[arg(long, default_value_t = 1000)]
@@ -269,10 +288,44 @@ fn main() -> Result<()> {
                 std::process::exit(2);
             }
         }
-        Cmd::Ocr { dpi, limit } => {
+        Cmd::Ocr {
+            dpi,
+            limit,
+            no_build,
+        } => {
             let n = luat::ocr::run(&store, dpi, limit)?;
             eprintln!("Đã OCR {n} file.");
-            run_build(&store)?;
+            if !no_build {
+                run_build(&store)?;
+            }
+        }
+        Cmd::TaiGoc {
+            chi,
+            limit,
+            delay_ms,
+        } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên");
+            }
+            let chi = match chi.as_deref() {
+                None => None,
+                Some("pdf") => Some(luat::tai_goc::Can::Pdf),
+                Some("word") => Some(luat::tai_goc::Can::Word),
+                Some(x) => bail!("--chi chỉ nhận pdf hoặc word, không phải '{x}'"),
+            };
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let st = luat::tai_goc::run(&mut f, &store, chi, limit)?;
+            eprintln!(
+                "Đã tải lại {} file của {} văn bản, {} file khác bản đã ghi, {} lỗi.",
+                st.files,
+                st.van_ban,
+                st.doi_noi_dung,
+                st.errors.len()
+            );
+            for e in &st.errors {
+                eprintln!("  lỗi: {e}");
+            }
+            eprintln!("Tiếp theo: `luat chuyen-doc --no-build`, `luat ocr`.");
         }
         Cmd::BoSungPdf { delay_ms } => {
             if delay_ms < 1000 {
@@ -283,10 +336,12 @@ fn main() -> Result<()> {
             eprintln!("Đã tải {n} PDF.");
             run_build(&store)?;
         }
-        Cmd::ChuyenDoc => {
+        Cmd::ChuyenDoc { no_build } => {
             let n = build::convert_docs(&store)?;
             eprintln!("Đã chuyển {n} file .doc.");
-            run_build(&store)?;
+            if !no_build {
+                run_build(&store)?;
+            }
         }
         Cmd::Thieu { top } => {
             let manifest = store.load_manifest()?;

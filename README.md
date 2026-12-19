@@ -117,8 +117,19 @@ Nguồn chính thống thứ hai, Hệ thống văn bản Chính phủ (vanban.c
 ./target/release/luat vanban                 # luật của Quốc hội 1992 đến nay, bỏ qua số hiệu đã có
 ./target/release/luat vanban --co-quan ubtvqh --tat-ca   # thêm pháp lệnh, nghị quyết của UBTVQH
 ./target/release/luat vanban --co-quan chinh-phu --loai nghi-dinh   # Nghị định cũ của Chính phủ (cả hoi-dong-chinh-phu)
+./target/release/luat vanban --co-quan moi-co-quan --tu-nam 2026 --tat-ca   # mọi cơ quan trung ương (cả bộ, ngành), bỏ văn bản UBND, HĐND
 ./target/release/luat ocr                    # nhận dạng chữ cho PDF scan (cần tesseract-ocr, tesseract-ocr-vie)
 ```
+
+Máy mới clone không có file gốc, nên văn bản còn ghi chú "chưa nhận dạng chữ" hoặc "chưa chuyển đổi" phải tải lại file trước khi xử lý:
+
+```bash
+./target/release/luat tai-goc                # tải lại đúng các file đang chờ OCR / chờ chuyển, đối chiếu sha256
+./target/release/luat chuyen-doc --no-build
+./target/release/luat ocr                    # OCR xong thì dựng lại KB
+```
+
+`deploy/luat-cap-nhat.sh` (chạy hằng ngày trên máy nhà) làm đủ chuỗi: Công báo mọi loại, vanban.chinhphu.vn năm hiện tại, chuyển .doc, OCR, rồi dựng KB một lần.
 
 File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, nhập tay.
 

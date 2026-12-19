@@ -23,7 +23,18 @@ pub const CO_QUAN: &[(&str, &str, &str)] = &[
     ("chinh-phu", "2", "Chính phủ"),
     ("hoi-dong-chinh-phu", "168", "Hội đồng Chính phủ"),
     ("thu-tuong", "3", "Thủ tướng Chính phủ"),
+    // Mọi cơ quan trung ương (bộ, ngành): tên cơ quan lấy ở trang chi tiết.
+    (MOI_CO_QUAN, "0", ""),
 ];
+
+/// Khóa `--co-quan` để đọc danh sách của mọi cơ quan trong năm.
+pub const MOI_CO_QUAN: &str = "moi-co-quan";
+
+/// Văn bản của địa phương (UBND, HĐND): kho chỉ thu văn bản trung ương.
+fn la_dia_phuong(so: &str) -> bool {
+    let s = so.to_uppercase();
+    s.contains("UBND") || s.contains("HĐND")
+}
 
 /// Loại văn bản lọc theo đầu trích yếu: (khóa dòng lệnh, các tiền tố viết thường).
 pub const LOAI: &[(&str, &[&str])] = &[
@@ -280,9 +291,11 @@ fn fetch_doc(f: &mut Fetcher, store: &Store, row: &Row, co_quan: &str) -> Result
     attrs
         .entry("Ngày ban hành".into())
         .or_insert_with(|| row.ngay.clone());
-    attrs
-        .entry("Cơ quan ban hành".into())
-        .or_insert_with(|| co_quan.to_string());
+    if !co_quan.is_empty() {
+        attrs
+            .entry("Cơ quan ban hành".into())
+            .or_insert_with(|| co_quan.to_string());
+    }
     attrs.insert("Nguồn".into(), TEN_NGUON.into());
     // Loại: trang ghi "Luật"; "Bộ luật" gộp vào "Luật" như Công báo.
     if let Some(l) = attrs.get_mut("Loại văn bản") {
@@ -386,13 +399,21 @@ pub fn crawl(
                 Ok(r) => r,
                 Err(e) => {
                     ok = false;
-                    st.errors.push(format!("{ten} {year}: {e:#}"));
+                    st.errors.push(format!("{key} {year}: {e:#}"));
                     continue;
                 }
             };
-            eprintln!("{ten} {year}: {} văn bản trong danh sách", rows.len());
+            let nhan = if ten.is_empty() {
+                "Mọi cơ quan"
+            } else {
+                ten
+            };
+            eprintln!("{nhan} {year}: {} văn bản trong danh sách", rows.len());
             for row in rows {
                 if !o.tat_ca && !la_loai(o.loai, &row.trich_yeu) {
+                    continue;
+                }
+                if *key == MOI_CO_QUAN && la_dia_phuong(&row.so) {
                     continue;
                 }
                 let so = crate::thieu::norm(&row.so);
@@ -430,7 +451,11 @@ pub fn crawl(
                 format!("{key}#{}", o.loai)
             })
             .or_insert_with(|| LoaiState {
-                ten: ten.to_string(),
+                ten: if ten.is_empty() {
+                    "Mọi cơ quan trung ương".to_string()
+                } else {
+                    ten.to_string()
+                },
                 ..Default::default()
             });
         entry.last_run = Some(started);
@@ -478,6 +503,9 @@ mod tests {
         assert!(la_luat("Bộ Luật Lao động"));
         assert!(la_loai("nghi-dinh", "Nghị định quy định chi tiết"));
         assert!(!la_loai("nghi-dinh", "Luật Đất đai"));
+        assert!(la_dia_phuong("12/2026/QĐ-UBND"));
+        assert!(la_dia_phuong("05/2026/NQ-HĐND"));
+        assert!(!la_dia_phuong("70/2026/TT-BNNMT"));
         assert_eq!(rows[0].files.len(), 1);
         assert!(has_page(LIST_HTML, 2));
         assert!(!has_page(LIST_HTML, 3));

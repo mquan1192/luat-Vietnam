@@ -64,9 +64,16 @@ pub fn ocr_pdf(pdf: &Path, dpi: u32) -> Result<String> {
         .collect();
     imgs.sort();
     // Nhận dạng song song theo số nhân CPU (mỗi tesseract một luồng); ghép lại đúng thứ tự trang.
-    let workers = std::thread::available_parallelism()
-        .map(|n| n.get())
-        .unwrap_or(1)
+    // LUAT_OCR_LUONG giới hạn số luồng (mỗi tesseract dùng vài trăm MB RAM).
+    let workers = std::env::var("LUAT_OCR_LUONG")
+        .ok()
+        .and_then(|v| v.parse::<usize>().ok())
+        .filter(|n| *n > 0)
+        .unwrap_or_else(|| {
+            std::thread::available_parallelism()
+                .map(|n| n.get())
+                .unwrap_or(1)
+        })
         .min(imgs.len().max(1));
     let one = |img: &PathBuf| -> Result<String> {
         let out = Command::new("tesseract")

@@ -149,6 +149,39 @@ fn nfc(s: &str) -> String {
     s.nfc().collect()
 }
 
+/// Đổi chữ Kirin trông giống chữ Latinh về chữ Latinh. Nguồn có số hiệu gõ lẫn chữ Kirin
+/// ("436/2026/NĐ-CР" với "Р" Kirin): không đổi thì gõ đúng số hiệu không khớp, và bản cùng số
+/// hiệu ở nguồn khác không được nhận là trùng.
+pub fn la_tinh(s: &str) -> std::borrow::Cow<'_, str> {
+    if !s.chars().any(|c| ('\u{400}'..='\u{4ff}').contains(&c)) {
+        return std::borrow::Cow::Borrowed(s);
+    }
+    const KIRIN: &str = "АВЕКМНОРСТХаеорсху";
+    const LATIN: &str = "ABEKMHOPCTXaeopcxy";
+    let doi: Vec<(char, char)> = KIRIN.chars().zip(LATIN.chars()).collect();
+    std::borrow::Cow::Owned(
+        s.chars()
+            .map(|c| {
+                doi.iter()
+                    .find(|(k, _)| *k == c)
+                    .map(|(_, l)| *l)
+                    .unwrap_or(c)
+            })
+            .collect(),
+    )
+}
+
+/// Tên file KB theo số hiệu; số hiệu không có năm (vd. 44/VBHN-VPQH lặp lại mỗi năm) thêm năm
+/// ban hành cho khỏi trùng. `id` = "<nguồn>-<mã>", dùng khi không có số hiệu.
+fn so_slug(so: &str, id: &str, ban_hanh: Option<NaiveDate>) -> String {
+    let has_year = regex::Regex::new(r"(19|20)\d{2}").unwrap().is_match(so);
+    match (so.is_empty(), has_year, ban_hanh) {
+        (true, _, _) => id.to_string(),
+        (false, false, Some(d)) => format!("{}-{}", slugify(so), d.format("%Y")),
+        _ => slugify(so),
+    }
+}
+
 pub fn parse_date(s: &str) -> Option<NaiveDate> {
     NaiveDate::parse_from_str(s.trim(), "%d/%m/%Y").ok()
 }
@@ -611,19 +644,13 @@ fn bu_thuoc_tinh(loai: String, trich_yeu: String, so: &str, cau_truc: &[Node]) -
 
 fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
     let a = |k: &str| m.attrs.get(k).map(|v| nfc(v)).unwrap_or_default();
-    let so = a("Số, ký hiệu");
-    let (loai, trich_yeu) = sua_loai(a("Loại văn bản"), a("Trích yếu"));
+    let so = la_tinh(&a("Số, ký hiệu")).into_owned();
+    let (loai, trich_yeu) = sua_loai(a("Loại văn bản"), la_tinh(&a("Trích yếu")).into_owned());
     let (cau_truc, ghi_chu) = extract(store, m)?;
     let (loai, trich_yeu) = bu_thuoc_tinh(loai, trich_yeu, &so, &cau_truc);
     let loai_dir = slugify(if loai.is_empty() { "khac" } else { &loai });
     let ban_hanh = parse_date(&a("Ngày ban hành"));
-    // Số hiệu không có năm (vd. 44/VBHN-VPQH lặp lại mỗi năm): thêm năm ban hành cho khỏi trùng.
-    let has_year = regex::Regex::new(r"(19|20)\d{2}").unwrap().is_match(&so);
-    let so_slug = match (so.is_empty(), has_year, ban_hanh) {
-        (true, _, _) => format!("{}-{}", m.source, m.id),
-        (false, false, Some(d)) => format!("{}-{}", slugify(&so), d.format("%Y")),
-        _ => slugify(&so),
-    };
+    let so_slug = so_slug(&so, &format!("{}-{}", m.source, m.id), ban_hanh);
     Ok(VanBan {
         id: format!("{}-{}", m.source, m.id),
         so_dieu: cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count(),
@@ -736,6 +763,18 @@ fn build_set(
             .join(format!("{}-{}.json", m.source, m.id));
         if !has_local_original(store, &m) && cached.exists() {
             let mut d: VanBan = serde_json::from_slice(&fs::read(&cached)?)?;
+            // Bản trích trước khi đổi chữ Kirin trong số hiệu, trích yếu: đổi ngay, đặt lại tên file KB.
+            if let std::borrow::Cow::Owned(so) = la_tinh(&d.so_ky_hieu) {
+                d.so_ky_hieu = so;
+                let thu_muc = d.kb_path.rsplit_once('/').map_or("", |x| x.0).to_string();
+                d.kb_path = format!(
+                    "{thu_muc}/{}.md",
+                    so_slug(&d.so_ky_hieu, &d.id, d.ngay_ban_hanh)
+                );
+            }
+            if let std::borrow::Cow::Owned(ty) = la_tinh(&d.trich_yeu) {
+                d.trich_yeu = ty;
+            }
             if d.loai.trim().is_empty() || d.trich_yeu.trim().is_empty() {
                 // Bản trích trước khi có bù thuộc tính: bù ngay, chuyển file KB khỏi thư mục "khac".
                 let truoc = d.loai.clone();

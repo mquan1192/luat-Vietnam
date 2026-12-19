@@ -1853,11 +1853,13 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
     s
 }
 
-/// Dòng "Đã tìm thêm": cho người dùng thấy máy đã hiểu cụm đời thường thành cụm nào trong văn bản,
-/// kèm lối tắt tìm đúng từ đã gõ. Khi đang tìm đúng từ, đưa lối quay lại tìm mở rộng.
-fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, m: &[super::tu_dien::MoRong]) -> String {
+/// Dòng "Đã tìm thêm": cho người dùng thấy máy đã hiểu câu hỏi thế nào (cụm đời thường thành cụm
+/// nào trong văn bản, từ hỏi nào đã bỏ, có nới điều kiện không), kèm lối tắt tìm đúng từ đã gõ.
+/// Khi đang tìm đúng từ, đưa lối quay lại tìm mở rộng.
+fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Results) -> String {
     if f.dung {
-        if super::tu_dien::mo_rong(q).is_none() {
+        let pt = super::tu_dien::phan_tich(q);
+        if pt.mo_rong.is_empty() && pt.da_bo.is_empty() {
             return String::new();
         }
         return format!(
@@ -1865,22 +1867,46 @@ fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, m: &[super::tu_dien::MoR
             tim_url(app, q, Filt { dung: false, ..f }, xem, 0)
         );
     }
-    if m.is_empty() {
+    let mut cau: Vec<String> = Vec::new();
+    if !r.mo_rong.is_empty() {
+        let ds: Vec<String> = r
+            .mo_rong
+            .iter()
+            .map(|x| {
+                format!(
+                    "<b>{}</b> → {}",
+                    esc(&x.go),
+                    x.them.iter().map(|t| esc(t)).collect::<Vec<_>>().join(", ")
+                )
+            })
+            .collect();
+        cau.push(format!(
+            "Đã tìm thêm theo cách viết trong văn bản: {}.",
+            ds.join("; ")
+        ));
+    }
+    if !r.da_bo.is_empty() {
+        let ds: Vec<String> = r
+            .da_bo
+            .iter()
+            .map(|x| format!("<b>{}</b>", esc(x)))
+            .collect();
+        cau.push(format!(
+            "Không bắt buộc từ hỏi: {} (văn bản pháp luật không viết các từ này).",
+            ds.join(", ")
+        ));
+    }
+    if r.noi {
+        cau.push(
+            "Ít điều khớp đủ mọi từ, nên kết quả gồm cả điều thiếu một từ của câu hỏi.".into(),
+        );
+    }
+    if cau.is_empty() {
         return String::new();
     }
-    let ds: Vec<String> = m
-        .iter()
-        .map(|x| {
-            format!(
-                "<b>{}</b> → {}",
-                esc(&x.go),
-                x.them.iter().map(|t| esc(t)).collect::<Vec<_>>().join(", ")
-            )
-        })
-        .collect();
     format!(
-        r#"<p class="morong">Đã tìm thêm theo cách viết trong văn bản: {}. <a href="{}">Tìm đúng từ đã gõ</a></p>"#,
-        ds.join("; "),
+        r#"<p class="morong">{} <a href="{}">Tìm đúng từ đã gõ</a></p>"#,
+        cau.join(" "),
         tim_url(app, q, Filt { dung: true, ..f }, xem, 0)
     )
 }
@@ -1958,7 +1984,7 @@ pub fn results_ex(
             String::new()
         }
     );
-    s.push_str(&mo_rong_line(app, q, f, xem, &r.mo_rong));
+    s.push_str(&mo_rong_line(app, q, f, xem, r));
     if r.so_muc > 200 {
         let mut cach = vec![r##"thu hẹp bằng <a href="#loc">bộ lọc</a>"##.to_string()];
         // Nhiều từ mà chưa có ngoặc kép: gợi ý tìm đúng cụm (khớp liền nhau, ít kết quả lạc hơn).
@@ -2791,7 +2817,7 @@ pub fn huong_dan(app: &App) -> String {
         &mut s,
         1,
         "Tìm điều luật",
-        "Gõ từ khóa, số hiệu hoặc tên văn bản vào ô tìm, có dấu hay không dấu đều được. Gõ đúng số hiệu (ví dụ 31/2024/QH15) sẽ mở thẳng văn bản. Mặc định mỗi văn bản là một kết quả, kèm tối đa ba điều khớp nhất; từ khóa khớp được tô sáng trong đoạn trích. Văn bản cùng chủ đề ban hành lại qua nhiều năm (ví dụ nghị định lương cơ sở, các lần hợp nhất một luật) gộp vào bản mới nhất, các bản trước ghi gọn bên dưới. Các từ đứng liền nhau đúng thứ tự được xếp trên; đặt cụm từ trong ngoặc kép để chỉ tìm đúng cụm. Cách nói đời thường và viết tắt được tìm thêm theo cách viết trong văn bản (ví dụ \"đăng kiểm bán tải\" tìm cả \"kiểm định\", \"ô tô tải\", \"pickup\"; \"tncn\" là \"thu nhập cá nhân\"), dòng \"Đã tìm thêm\" cho biết đã hiểu thế nào và có lối tìm đúng từ đã gõ. Gõ \"Điều 100 Luật Đất đai\" hay \"điều 5 nghị định 168/2024\" để mở thẳng điều đó; thêm \"còn hiệu lực\" vào câu để chỉ lấy văn bản còn hiệu lực. Văn bản đã hết hiệu lực xếp sau văn bản đang áp dụng.",
+        "Gõ từ khóa, số hiệu hoặc tên văn bản vào ô tìm, có dấu hay không dấu đều được. Gõ đúng số hiệu (ví dụ 31/2024/QH15) sẽ mở thẳng văn bản. Mặc định mỗi văn bản là một kết quả, kèm tối đa ba điều khớp nhất; từ khóa khớp được tô sáng trong đoạn trích. Văn bản cùng chủ đề ban hành lại qua nhiều năm (ví dụ nghị định lương cơ sở, các lần hợp nhất một luật) gộp vào bản mới nhất, các bản trước ghi gọn bên dưới. Các từ đứng liền nhau đúng thứ tự được xếp trên; đặt cụm từ trong ngoặc kép để chỉ tìm đúng cụm. Cách nói đời thường và viết tắt được tìm thêm theo cách viết trong văn bản (ví dụ \"đăng kiểm bán tải\" tìm cả \"kiểm định\", \"ô tô tải\", \"pickup\"; \"tncn\" là \"thu nhập cá nhân\"), dòng \"Đã tìm thêm\" cho biết đã hiểu thế nào và có lối tìm đúng từ đã gõ. Gõ \"Điều 100 Luật Đất đai\" hay \"điều 5 nghị định 168/2024\" để mở thẳng điều đó; thêm \"còn hiệu lực\" vào câu để chỉ lấy văn bản còn hiệu lực. Văn bản đã hết hiệu lực xếp sau văn bản đang áp dụng. Hỏi cả câu cũng được (ví dụ \"cách tính lương hưu\", \"nghỉ thai sản được bao nhiêu tháng\"): các từ để hỏi như \"cách\", \"bao nhiêu\", \"như thế nào\" không bắt buộc phải có trong điều luật, và luật, nghị định gốc của vấn đề xếp trên văn bản hướng dẫn riêng cho một ngành.",
         r#"<div class="hd-demo"><span class="hd-q">thoi han su dung dat</span><span>tìm ra cả <mark>thời hạn sử dụng đất</mark></span></div>"#,
     );
     sec(

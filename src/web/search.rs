@@ -28,7 +28,22 @@ use tantivy::{
 use unicode_normalization::UnicodeNormalization;
 
 /// Đổi số này khi đổi schema để chỉ mục tự dựng lại.
-const SCHEMA_VERSION: &str = "2";
+const SCHEMA_VERSION: &str = "3";
+
+/// File cạnh chỉ mục, ghi khi dựng chỉ mục vì lúc đó mới đọc từng văn bản (theo thứ tự danh mục).
+const FILE_TAC_DONG: &str = "tac-dong.json";
+
+/// Số liệu quan hệ của một văn bản dùng khi xếp hạng.
+#[derive(Debug, Clone, Copy, Default, serde::Serialize, serde::Deserialize)]
+struct TacDong {
+    /// Số văn bản khác hướng dẫn, sửa đổi, thay thế... văn bản này.
+    so: u32,
+    /// Văn bản này hướng dẫn thi hành các văn bản đều đã hết hiệu lực.
+    goc_het: bool,
+}
+
+/// Dưới ngưỡng này (số văn bản khớp đủ mọi từ) thì câu dài được tìm lại, cho thiếu một từ.
+const NGUONG_NOI: usize = 30;
 
 #[derive(Clone, Copy)]
 pub struct Fields {
@@ -77,6 +92,8 @@ pub struct Search {
     nam_of: Vec<String>,
     /// Mã "họ" của mỗi văn bản: văn bản cùng loại, cùng cơ quan, cùng chủ đề chung một mã.
     ho: Vec<u32>,
+    /// Hệ số ưu tiên văn bản gốc của mỗi văn bản (xem `he_so_goc`).
+    goc: Vec<f32>,
 }
 
 /// Loại văn bản được đẩy lên khi chọn "Ưu tiên luật trước".
@@ -155,6 +172,10 @@ pub struct Results {
     pub tt: Vec<(String, usize)>,
     /// Các cụm đã được mở rộng theo từ điển (trống nếu tìm đúng từ đã gõ).
     pub mo_rong: Vec<super::tu_dien::MoRong>,
+    /// Cụm hỏi, từ đệm đã bỏ khi tìm ("cách", "bao nhiêu"), đúng như gõ.
+    pub da_bo: Vec<String>,
+    /// true = ít văn bản khớp đủ mọi từ, kết quả gồm cả mục thiếu một từ của câu hỏi.
+    pub noi: bool,
 }
 
 /// Bộ thu mọi mục khớp kèm điểm: (giá trị `vbn`, điểm, địa chỉ).
@@ -309,6 +330,29 @@ fn he_so_moi(d: Option<chrono::NaiveDate>) -> f32 {
     1.0 + 0.3 * ((y - 2000).clamp(0, 26) as f32 / 26.0)
 }
 
+/// Hệ số ưu tiên văn bản gốc. Câu hỏi chung ("cách tính lương hưu") cần luật và nghị định khung
+/// trước văn bản cho một nhóm riêng có cùng tên điều; văn bản được nhiều văn bản khác hướng dẫn,
+/// sửa đổi là văn bản khung. Mức nhẹ: văn bản khớp rõ hơn hẳn vẫn đứng trên.
+fn he_so_goc(m: &DocMeta, t: TacDong) -> f32 {
+    let loai = match m.loai.as_str() {
+        "Luật" | "Bộ luật" | "Hiến pháp" | "Pháp lệnh" => 1.25,
+        // Văn bản hợp nhất của Văn phòng Quốc hội là bản hợp nhất luật, pháp lệnh.
+        "Văn bản hợp nhất" if m.so_ky_hieu.contains("VPQH") => 1.25,
+        "Nghị định" => 1.12,
+        "Văn bản hợp nhất" => 1.08,
+        "Thông tư" | "Thông tư liên tịch" => 1.0,
+        _ => 0.9,
+    };
+    // Luật đã hết hiệu lực thì văn bản quy định chi tiết nó phần lớn cũng không còn áp dụng, dù kho
+    // chưa ghi nhận tình trạng: xếp sau văn bản hướng dẫn luật hiện hành.
+    let het = if t.goc_het && m.tinh_trang != "het_hieu_luc" {
+        0.7
+    } else {
+        1.0
+    };
+    loai * (1.0 + 0.03 * t.so.min(10) as f32) * het
+}
+
 fn schema() -> (Schema, Fields) {
     let mut b = Schema::builder();
     let text = |tok: &str, stored: bool| {
@@ -421,7 +465,11 @@ impl Search {
             }
             let index = Index::create_in_dir(index_dir, schema)?;
             register_tokenizers(&index);
-            Self::fill(&index, f, data_root, &meta)?;
+            let tac_dong = Self::fill(&index, f, data_root, &meta)?;
+            fs::write(
+                index_dir.join(FILE_TAC_DONG),
+                serde_json::to_vec(&tac_dong)?,
+            )?;
             fs::write(&fp_path, &fp)?;
             index
         };
@@ -432,6 +480,16 @@ impl Search {
             .try_into()?;
         let ho = gan_ho(&meta);
         let nam_of = meta.iter().map(DocMeta::nam).collect();
+        // Thiếu file (chỉ mục dựng bởi bản cũ) thì coi như chưa có số liệu, không dừng máy chủ.
+        let tac_dong: Vec<TacDong> = fs::read(index_dir.join(FILE_TAC_DONG))
+            .ok()
+            .and_then(|b| serde_json::from_slice(&b).ok())
+            .unwrap_or_default();
+        let goc = meta
+            .iter()
+            .enumerate()
+            .map(|(i, m)| he_so_goc(m, tac_dong.get(i).copied().unwrap_or_default()))
+            .collect();
         Ok(Search {
             index,
             reader,
@@ -439,15 +497,34 @@ impl Search {
             meta,
             nam_of,
             ho,
+            goc,
         })
     }
 
-    fn fill(index: &Index, f: Fields, data_root: &Path, meta: &[DocMeta]) -> Result<()> {
+    /// Nạp mọi văn bản vào chỉ mục. Trả số văn bản tác động tới từng văn bản (thứ tự danh mục).
+    fn fill(index: &Index, f: Fields, data_root: &Path, meta: &[DocMeta]) -> Result<Vec<TacDong>> {
+        use super::tu_dien::la_tinh;
+        let het: std::collections::HashSet<&str> = meta
+            .iter()
+            .filter(|m| m.tinh_trang == "het_hieu_luc")
+            .map(|m| m.id.as_str())
+            .collect();
+        let mut tac_dong = Vec::with_capacity(meta.len());
         // Một luồng, 50 MB, đọc từng văn bản một: chậm hơn chút nhưng giữ RAM thấp trên máy nhà.
         let mut w = index.writer_with_num_threads(1, 50_000_000)?;
         for (i, m) in meta.iter().enumerate() {
             let d = load_doc(data_root, &m.id)?;
             let d = &d;
+            let goc: Vec<&crate::quan_he::QuanHe> =
+                d.quan_he.iter().filter(|q| q.loai == "huong_dan").collect();
+            tac_dong.push(TacDong {
+                so: d.bi_tac_dong.len() as u32,
+                goc_het: !goc.is_empty()
+                    && goc
+                        .iter()
+                        .all(|q| q.id.as_deref().is_some_and(|id| het.contains(id))),
+            });
+            let so = la_tinh(&d.so_ky_hieu);
             let vbn = (i as u64) * 2;
             // Loại và trích yếu lấy từ danh mục (đã bù khi nguồn để trống).
             let ty = if m.trich_yeu.is_empty() {
@@ -455,12 +532,13 @@ impl Search {
             } else {
                 &m.trich_yeu
             };
-            let title = if d.so_ky_hieu.is_empty() {
+            let ty = la_tinh(ty);
+            let title = if so.is_empty() {
                 format!("{}: {}", m.loai, ty)
             } else {
-                format!("{} {}: {}", m.loai, d.so_ky_hieu, ty)
+                format!("{} {}: {}", m.loai, so, ty)
             };
-            let vb = format!("{} {} {} {}", m.loai, d.so_ky_hieu, ty, d.co_quan);
+            let vb = format!("{} {} {} {}", m.loai, so, ty, d.co_quan);
             let intro: String = d
                 .cau_truc
                 .iter()
@@ -474,6 +552,7 @@ impl Search {
                         .join(" ")
                 })
                 .unwrap_or_default();
+            let intro = la_tinh(&intro).into_owned();
             w.add_document(doc!(
                 f.id => d.id.clone(), f.kind => "vb", f.anchor => "", f.title => title.clone(),
                 f.heading => title.clone(), f.heading_kd => title.clone(),
@@ -482,8 +561,8 @@ impl Search {
                 f.vbn => vbn,
             ))?;
             for n in d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu) {
-                let body = n.noi_dung.join("\n");
-                let heading = n.heading();
+                let body = la_tinh(&n.noi_dung.join("\n")).into_owned();
+                let heading = la_tinh(&n.heading()).into_owned();
                 w.add_document(doc!(
                     f.id => d.id.clone(), f.kind => "dieu", f.anchor => anchor_of(&n.so), f.title => title.clone(),
                     f.heading => heading.clone(), f.heading_kd => heading,
@@ -495,7 +574,7 @@ impl Search {
         }
         w.commit()?;
         w.wait_merging_threads()?;
-        Ok(())
+        Ok(tac_dong)
     }
 
     /// Tìm từng điều (giữ cho mã cũ và kiểm thử).
@@ -527,7 +606,7 @@ impl Search {
         xem: Xem,
     ) -> Result<Results> {
         let f = self.f;
-        let q: String = q.nfc().collect();
+        let q: String = super::tu_dien::la_tinh(&q.nfc().collect::<String>()).into_owned();
         let mut qp = QueryParser::for_index(
             &self.index,
             vec![f.heading, f.body, f.vb, f.heading_kd, f.body_kd, f.vb_kd],
@@ -538,36 +617,93 @@ impl Search {
         qp.set_field_boost(f.heading_kd, 1.5);
         qp.set_field_boost(f.body_kd, 0.5);
         qp.set_field_boost(f.vb_kd, 0.7);
-        // Truy vấn thường (chỉ chữ, số): mở rộng cách nói đời thường, viết tắt theo từ điển.
+        // Truy vấn thường (chỉ chữ, số): mở rộng cách nói đời thường, viết tắt theo từ điển, và bỏ
+        // cụm hỏi ("cách", "như thế nào", "bao nhiêu") mà văn bản pháp luật không viết.
         let thuong = q.chars().all(|c| c.is_alphanumeric() || c.is_whitespace());
-        let (q_tim, mo_rong) = match (thuong && !fl.dung)
-            .then(|| super::tu_dien::mo_rong(&q))
-            .flatten()
-        {
-            Some((q2, m)) => (q2, m),
-            None => (q.clone(), Vec::new()),
+        let pt = if thuong && !fl.dung {
+            super::tu_dien::phan_tich(&q)
+        } else {
+            super::tu_dien::PhanTich {
+                tu: q.split_whitespace().map(str::to_string).collect(),
+                ..Default::default()
+            }
         };
-        let (main, _errors) = qp.parse_query_lenient(&q_tim);
+        let q_tim = if pt.phan.is_empty() {
+            q.clone()
+        } else {
+            pt.phan.join(" ")
+        };
+        // Từ chỉ ý hỏi ("thủ tục", "điều kiện"): không bắt buộc, có thì cộng điểm.
+        let them_y = |bat_buoc: Box<dyn Query>| -> Box<dyn Query> {
+            if pt.tuy.is_empty() {
+                return bat_buoc;
+            }
+            let mut sub: Vec<(Occur, Box<dyn Query>)> = vec![(Occur::Must, bat_buoc)];
+            for t in &pt.tuy {
+                sub.push((Occur::Should, qp.parse_query_lenient(t).0));
+            }
+            Box::new(BooleanQuery::new(sub))
+        };
+        let mut main = them_y(qp.parse_query_lenient(&q_tim).0);
         // Gõ nhiều từ thường (chưa có ngoặc kép, toán tử): mục có các từ đứng liền nhau đúng thứ
         // tự được cộng điểm, để "luong co so" xếp "lương cơ sở" lên trên "so sánh ... lương".
-        let words: Vec<&str> = q.split_whitespace().collect();
-        let tron = words.len() > 1 && words.len() <= 8 && thuong;
-        let scored: Box<dyn Query> = if tron {
-            let (cum, _) = qp.parse_query_lenient(&format!("\"{}\"", words.join(" ")));
-            Box::new(BooleanQuery::new(vec![
+        // Từng cặp từ liền nhau cũng được cộng điểm: từ tiếng Việt phần lớn ghép từ hai âm tiết, cặp
+        // đứng liền ("lương hưu", "thử việc") cho biết đúng từ, không phải hai âm tiết rải rác.
+        let tron = pt.tu.len() > 1 && pt.tu.len() <= 8 && thuong;
+        let cham = |main: &dyn Query| -> Box<dyn Query> {
+            if !tron {
+                return main.box_clone();
+            }
+            let (cum, _) = qp.parse_query_lenient(&format!("\"{}\"", pt.tu.join(" ")));
+            let mut sub: Vec<(Occur, Box<dyn Query>)> = vec![
                 (Occur::Must, main.box_clone()),
                 (Occur::Should, Box::new(BoostQuery::new(cum, 2.0))),
-            ]))
-        } else {
-            main.box_clone()
+            ];
+            if pt.tu.len() > 2 {
+                for w in pt.tu.windows(2) {
+                    let (cap, _) = qp.parse_query_lenient(&format!("\"{} {}\"", w[0], w[1]));
+                    sub.push((Occur::Should, Box::new(BoostQuery::new(cap, 0.6))));
+                }
+            }
+            Box::new(BooleanQuery::new(sub))
         };
         let searcher = self.reader.searcher();
-        let all = searcher.search(
-            &*scored,
-            &MoiMuc {
-                field: "vbn".into(),
-            },
-        )?;
+        let thu = MoiMuc {
+            field: "vbn".into(),
+        };
+        let mut all = searcher.search(&*cham(&*main), &thu)?;
+        // Câu dài mà ít văn bản khớp đủ mọi từ: tìm lại, cho thiếu một phần (hai phần khi câu từ 7
+        // phần). Văn bản viết "không quá 180 ngày", người hỏi gõ "tối đa": bắt đủ từ sẽ loại điều
+        // đúng. Mục khớp đủ vẫn có điểm cao hơn nên đứng trên.
+        let so_vb = |all: &[(u64, Score, DocAddress)]| {
+            all.iter()
+                .map(|x| x.0 / 2)
+                .collect::<std::collections::HashSet<_>>()
+                .len()
+        };
+        let mut noi = false;
+        if pt.phan.len() >= 4 {
+            let du = so_vb(&all);
+            if du < NGUONG_NOI {
+                let thieu = if pt.phan.len() >= 7 { 2 } else { 1 };
+                let sub: Vec<(Occur, Box<dyn Query>)> = pt
+                    .phan
+                    .iter()
+                    .map(|p| (Occur::Should, qp.parse_query_lenient(p).0))
+                    .collect();
+                let can = sub.len() - thieu;
+                let long = them_y(Box::new(BooleanQuery::with_minimum_required_clauses(
+                    sub, can,
+                )));
+                let all2 = searcher.search(&*cham(&*long), &thu)?;
+                if so_vb(&all2) > du {
+                    all = all2;
+                    main = long;
+                    noi = true;
+                }
+            }
+        }
+        let (mo_rong, da_bo) = (pt.mo_rong.clone(), pt.da_bo.clone());
 
         // Điểm từng mục sau khi cộng ưu tiên (luật trước, văn bản mới).
         let n_vb = self.meta.len();
@@ -578,6 +714,7 @@ impl Search {
             if m.tinh_trang == "het_hieu_luc" {
                 s *= 0.6;
             }
+            s *= self.goc[vb];
             if luat_truoc && LOAI_LUAT.contains(&m.loai.as_str()) {
                 s += 12.0;
             }
@@ -679,7 +816,7 @@ impl Search {
         let total = by_vb.len();
         let total_dieu: usize = by_vb.values().map(|a| a.so_dieu).sum();
 
-        let nhieu_tu = q.split_whitespace().count() > 1;
+        let nhieu_tu = pt.tu.len() > 1;
         let mut snip = SnippetGenerator::create(&searcher, &*main, f.body)?;
         snip.set_max_num_chars(240);
         let make_hit = |addr: DocAddress| -> Result<Hit> {
@@ -742,6 +879,8 @@ impl Search {
                 lv: lv_v,
                 tt: tt_v,
                 mo_rong,
+                da_bo,
+                noi,
             });
         }
 
@@ -818,6 +957,8 @@ impl Search {
             lv: lv_v,
             tt: tt_v,
             mo_rong,
+            da_bo,
+            noi,
         })
     }
 }

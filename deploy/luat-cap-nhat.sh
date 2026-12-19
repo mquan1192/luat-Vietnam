@@ -13,8 +13,25 @@ if [ ! -x "$LUAT_BIN" ]; then
   cargo build --release --quiet --bin luat
   LUAT_BIN=./target/release/luat
 fi
-"$LUAT_BIN" crawl --loai luat || rc=$?
-"$LUAT_BIN" crawl --loai van-ban-hop-nhat --chi-gom vbhn-vpqh || rc=$?
+# Công báo: mọi loại văn bản quy phạm. Mỗi loại chỉ đọc vài trang danh sách đầu (văn bản mới nằm
+# ở đó); không lấy "lenh" (lệnh công bố) và không đi hết lịch sử quyết định cá biệt.
+CB_LOAI="${LUAT_CB_LOAI:-luat,phap-lenh,nghi-quyet,nghi-quyet-lien-tich,nghi-dinh,quyet-dinh,chi-thi,thong-tu,thong-tu-lien-tich}"
+"$LUAT_BIN" crawl --loai "$CB_LOAI" --max-pages "${LUAT_CB_TRANG:-5}" --no-build || rc=$?
+"$LUAT_BIN" crawl --loai van-ban-hop-nhat --chi-gom vbhn-vpqh --no-build || rc=$?
+# vanban.chinhphu.vn đăng sớm hơn Công báo khoảng hai tuần (thường là PDF scan). Lấy từ năm của
+# 30 ngày trước để không sót văn bản cuối tháng 12.
+TU_NAM="$(TZ=Asia/Ho_Chi_Minh date -d '30 days ago' +%Y)"
+"$LUAT_BIN" vanban --co-quan quoc-hoi,ubtvqh,chinh-phu,thu-tuong,moi-co-quan \
+  --tu-nam "$TU_NAM" --tat-ca --no-build || rc=$?
+# Chuyển .doc/.rtf và nhận dạng chữ PDF scan nếu máy có công cụ; thiếu thì văn bản vẫn vào kho,
+# kèm ghi chú "chưa chuyển đổi" / "chưa nhận dạng chữ" (bù sau bằng `luat tai-goc`).
+if command -v soffice >/dev/null 2>&1 || command -v libreoffice >/dev/null 2>&1; then
+  "$LUAT_BIN" chuyen-doc --no-build || rc=$?
+fi
+if command -v tesseract >/dev/null 2>&1 && tesseract --list-langs 2>/dev/null | grep -qx vie; then
+  "$LUAT_BIN" ocr --no-build || rc=$?
+fi
+"$LUAT_BIN" build || rc=$?
 if git status --porcelain raw data kb | grep -q .; then
   git add raw data kb
   git commit -m "Cập nhật dữ liệu $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
