@@ -177,7 +177,7 @@ Quy tắc thu thập:
 
 ## "Tổng hợp đến ngày" được tính thế nào
 
-Mỗi loại văn bản ghi `checked_at` vào `data/manifest.json` khi lần chạy đi tới phần dữ liệu đã có (hoặc hết danh sách) mà không có lỗi. Mốc "tổng hợp đến ngày" của cả kho là `checked_at` sớm nhất trong các loại đã thu. Lần chạy dừng sớm vì `--limit`, `--max-pages` hay lỗi chỉ cập nhật "lần chạy gần nhất", không đẩy mốc này lên.
+Mỗi loại văn bản ghi `checked_at` vào `data/manifest.json` khi lần chạy đi tới phần dữ liệu đã có (hoặc hết danh sách) mà không có lỗi. Mốc "tổng hợp đến ngày" của cả kho là `checked_at` sớm nhất trong các loại đã thu. Lần chạy dừng sớm vì `--limit`, `--max-pages` hay lỗi chỉ cập nhật "lần chạy gần nhất", không đẩy mốc này lên. Với vanban.chinhphu.vn, lần chạy từ một năm gần đây (cập nhật hằng ngày, `--tu-nam <năm> --tat-ca --moi-nhat`) chỉ dời mốc của những mục từng thu đủ mà nó phủ được: không lỗi, và danh sách 500 văn bản mới nhất có gặp văn bản đã có trong kho. Kho không theo dõi lệnh công bố luật của Chủ tịch nước (`.../L-CTN`).
 
 ## Web tra cứu
 
@@ -221,7 +221,7 @@ File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải 
 - Nếu bản phát hành đã được tạo tay trên trang Releases trước khi workflow chạy, workflow chỉ đưa file lên (`gh release upload --clobber`).
 
 - Dữ liệu (`data/`, `kb/`) vẫn lấy bằng `git pull` trong `/opt/luat/repo`; script cài tự kéo `main` (tắt bằng `LUAT_KHONG_KEO_DU_LIEU=1`).
-- Gói Thông tư, Quyết định (`goi/`, ~2 GB giải nén) không nằm trong git: máy thu thập chạy `deploy/dong-goi-du-lieu.sh <tag>` để đưa `luat-du-lieu-goi.tar.gz` lên bản phát hành; script cài tải gói của bản đó (nếu có) vào `/opt/luat/repo/goi` (tắt bằng `LUAT_KHONG_TAI_GOI=1`). Web tự gộp danh mục gói; chỉ mục tìm kiếm cho ~18.500 văn bản (điều, cùng phụ lục và nội dung ngoài điều) cần ~1,3 GB đĩa, dựng lần đầu khoảng 2 đến 3 phút, RAM đỉnh khoảng 550 MB (`MemoryMax=1G`).
+- Gói Thông tư, Quyết định (`goi/`, ~2 GB giải nén) không nằm trong git: máy thu thập chạy `deploy/dong-goi-du-lieu.sh <tag>` để đưa `luat-du-lieu-goi.tar.gz` lên bản phát hành; script cài tải gói của bản đó (nếu có) vào `/opt/luat/repo/goi` (tắt bằng `LUAT_KHONG_TAI_GOI=1`). Web tự gộp danh mục gói; chỉ mục tìm kiếm cho ~19.500 văn bản (điều, cùng phụ lục và nội dung ngoài điều) cần ~1,3 GB đĩa, dựng lần đầu khoảng 2 đến 3 phút, RAM đỉnh khoảng 550 MB (`MemoryMax=1G`).
 - Yêu cầu máy nhà: Linux x86_64, glibc từ 2.35 (Ubuntu 22.04, Debian 12 trở lên). Máy khác thì build tại chỗ bằng `cargo build --release`.
 - Tiết kiệm phút Actions: `release` chỉ chạy theo tag, `ci` chỉ chạy khi có pull request, `cap-nhat` mỗi ngày một lần. Repo public nên Actions hiện không tính phút; nếu sau này chuyển private và hết phút free thì build ở máy nhà như cũ, `deploy/luat-cap-nhat.sh` tự dùng `cargo` khi không thấy `/opt/luat/current/luat`.
 

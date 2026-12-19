@@ -5,7 +5,7 @@
 use crate::http::Fetcher;
 use crate::store::{sha256_hex, FileRef, LoaiState, Manifest, RawMeta, Store};
 use anyhow::{Context, Result};
-use chrono::{Datelike, Utc};
+use chrono::{DateTime, Datelike, Utc};
 use scraper::{Html, Selector};
 use std::collections::{BTreeMap, HashSet};
 
@@ -34,6 +34,12 @@ pub const MOI_CO_QUAN: &str = "moi-co-quan";
 fn la_dia_phuong(so: &str) -> bool {
     let s = so.to_uppercase();
     s.contains("UBND") || s.contains("HĐND")
+}
+
+/// Lệnh của Chủ tịch nước công bố luật, pháp lệnh ("31/2026/L-CTN"): chỉ một trang, không có
+/// quy định nào để tra, và luật được công bố đã có trong kho. Không thu.
+fn la_lenh_cong_bo(so: &str) -> bool {
+    so.trim().to_uppercase().ends_with("/L-CTN")
 }
 
 /// Loại văn bản lọc theo đầu trích yếu: (khóa dòng lệnh, các tiền tố viết thường).
@@ -312,7 +318,10 @@ pub fn bo_trung(rows: &mut Vec<Row>) {
 /// Danh sách văn bản của một cơ quan trong một năm (đi hết các trang). Một lần tìm chỉ trả tối đa
 /// 500 dòng; năm nào chạm trần đó thì tìm lại theo từng lĩnh vực rồi gộp, lĩnh vực nào còn chạm
 /// trần thì báo để biết danh sách có thể chưa đủ.
-fn list_year(f: &mut Fetcher, org: &str, year: i32, moi_nhat: bool) -> Result<Vec<Row>> {
+///
+/// Giá trị thứ hai là true khi danh sách có thể chưa đủ: còn chạm trần sau khi tách lĩnh vực, hoặc
+/// chạm trần ở chế độ `moi_nhat` (chỉ có 500 văn bản mới nhất).
+fn list_year(f: &mut Fetcher, org: &str, year: i32, moi_nhat: bool) -> Result<(Vec<Row>, bool)> {
     let first = f.get_text(LIST)?;
     let hidden = hidden_fields(&first);
     let q = Tim {
@@ -323,6 +332,7 @@ fn list_year(f: &mut Fetcher, org: &str, year: i32, moi_nhat: bool) -> Result<Ve
         gioi_han: TRAN_KET_QUA,
     };
     let (mut rows, total) = tim_het_trang(f, &hidden, &q)?;
+    let mut cham_tran = total >= TRAN_KET_QUA && moi_nhat;
     if total >= TRAN_KET_QUA && !moi_nhat {
         eprintln!("  năm {year}: chạm trần {TRAN_KET_QUA} kết quả, tìm lại theo từng lĩnh vực");
         for cat in select_values(&first, "drdDocCategory") {
@@ -338,12 +348,13 @@ fn list_year(f: &mut Fetcher, org: &str, year: i32, moi_nhat: bool) -> Result<Ve
                 eprintln!(
                     "  ! năm {year}, lĩnh vực {cat} vẫn chạm trần {TRAN_KET_QUA}, có thể thiếu"
                 );
+                cham_tran = true;
             }
             rows.extend(more);
         }
     }
     bo_trung(&mut rows);
-    Ok(rows)
+    Ok((rows, cham_tran))
 }
 
 /// Tra một số hiệu bằng ô từ khóa, mọi cơ quan, mọi năm.
@@ -493,8 +504,10 @@ pub fn crawl(
             .context("cơ quan không hỗ trợ")?;
         let started = Utc::now();
         let mut ok = true;
+        // Danh sách của mọi năm đã đọc đều nối được với phần đã có trong kho.
+        let mut noi = true;
         'years: for year in (o.tu_nam..=o.den_nam).rev() {
-            let rows = match list_year(f, org, year, o.moi_nhat) {
+            let (rows, cham_tran) = match list_year(f, org, year, o.moi_nhat) {
                 Ok(r) => r,
                 Err(e) => {
                     ok = false;
@@ -508,7 +521,11 @@ pub fn crawl(
                 ten
             };
             eprintln!("{nhan} {year}: {} văn bản trong danh sách", rows.len());
+            let mut gap_da_co = false;
             for row in rows {
+                if la_lenh_cong_bo(&row.so) {
+                    continue;
+                }
                 if !o.tat_ca && !la_loai(o.loai, &row.trich_yeu) {
                     continue;
                 }
@@ -518,6 +535,7 @@ pub fn crawl(
                 let so = crate::thieu::norm(&row.so);
                 if have.contains(&so) || store.has_raw(SOURCE, &row.docid) {
                     st.skipped += 1;
+                    gap_da_co = true;
                     continue;
                 }
                 match fetch_doc(f, store, &row, ten) {
@@ -538,36 +556,77 @@ pub fn crawl(
                     break 'years;
                 }
             }
+            // Danh sách bị cắt ở 500 dòng mới nhất mà không dòng nào đã có trong kho: giữa lần
+            // chạy trước và lần này có thể còn văn bản chưa thấy.
+            if cham_tran && !gap_da_co {
+                noi = false;
+            }
         }
-        let full_range = o.tu_nam <= 1992 && o.den_nam >= Utc::now().year();
-        let entry = manifest
-            .sources
-            .entry(SOURCE.into())
-            .or_default()
-            .entry(if o.loai == "luat" || o.tat_ca {
-                (*key).to_string()
-            } else {
-                format!("{key}#{}", o.loai)
-            })
-            .or_insert_with(|| LoaiState {
-                ten: if ten.is_empty() {
-                    "Mọi cơ quan trung ương".to_string()
-                } else {
-                    ten.to_string()
-                },
-                ..Default::default()
-            });
-        entry.last_run = Some(started);
-        if ok && full_range {
-            entry.checked_at = Some(started);
-            entry.complete = true;
-        }
+        ghi_moc(
+            manifest.sources.entry(SOURCE.into()).or_default(),
+            key,
+            ten,
+            o,
+            started,
+            ok,
+            noi,
+        );
         store.save_manifest(manifest)?;
         if stop {
             break;
         }
     }
     Ok(st)
+}
+
+/// Ghi kết quả một lần chạy của cơ quan `key` vào manifest.
+///
+/// Lần chạy đủ dải năm (từ 1992 tới năm nay) không lỗi thì mục của nó "đã thu đủ". Lần chạy tăng
+/// dần (từ một năm gần đây, vd. cập nhật hằng ngày) chỉ dời mốc "đã thu đủ tới" của những mục
+/// từng thu đủ mà nó phủ được: không lỗi, danh sách nối được với phần đã có (`noi`), tới năm nay,
+/// và bắt đầu không muộn hơn năm của mốc cũ. `--tat-ca` phủ mọi loại của cơ quan đó; `--tat-ca`
+/// trên "mọi cơ quan" phủ mọi mục của nguồn này.
+fn ghi_moc(
+    muc: &mut BTreeMap<String, LoaiState>,
+    key: &str,
+    ten: &str,
+    o: &VanbanOpts,
+    started: DateTime<Utc>,
+    ok: bool,
+    noi: bool,
+) {
+    let nam_nay = started.year();
+    let rieng = if o.loai == "luat" || o.tat_ca {
+        key.to_string()
+    } else {
+        format!("{key}#{}", o.loai)
+    };
+    let entry = muc.entry(rieng.clone()).or_insert_with(|| LoaiState {
+        ten: if ten.is_empty() {
+            "Mọi cơ quan trung ương".to_string()
+        } else {
+            ten.to_string()
+        },
+        ..Default::default()
+    });
+    entry.last_run = Some(started);
+    if !ok || o.den_nam < nam_nay {
+        return;
+    }
+    if o.tu_nam <= 1992 {
+        entry.checked_at = Some(started);
+        entry.complete = true;
+    }
+    if !noi {
+        return;
+    }
+    for (k, e) in muc.iter_mut() {
+        let phu =
+            *k == rieng || (o.tat_ca && (key == MOI_CO_QUAN || k.split('#').next() == Some(key)));
+        if phu && e.complete && e.checked_at.is_some_and(|c| o.tu_nam <= c.year()) {
+            e.checked_at = Some(started);
+        }
+    }
 }
 
 pub struct BuOpts {
@@ -721,6 +780,8 @@ mod tests {
         assert!(la_dia_phuong("12/2026/QĐ-UBND"));
         assert!(la_dia_phuong("05/2026/NQ-HĐND"));
         assert!(!la_dia_phuong("70/2026/TT-BNNMT"));
+        assert!(la_lenh_cong_bo("31/2026/L-CTN"));
+        assert!(!la_lenh_cong_bo("40/2026/QH16"));
         assert_eq!(rows[0].files.len(), 1);
         assert!(has_page(LIST_HTML, 2));
         assert!(!has_page(LIST_HTML, 3));
@@ -755,5 +816,91 @@ mod tests {
         assert_eq!(d.attrs["Số, ký hiệu"], "35/2018/QH14");
         assert_eq!(d.files.len(), 1);
         assert_eq!(file_name(&d.files[0]), "35.2018.qh14.pdf");
+    }
+
+    #[test]
+    fn moc_cua_lan_chay_tang_dan() {
+        use chrono::TimeZone;
+        let cu = Utc.with_ymd_and_hms(2026, 12, 13, 0, 0, 0).unwrap();
+        let nay = Utc.with_ymd_and_hms(2026, 12, 19, 0, 0, 0).unwrap();
+        let du = |c| LoaiState {
+            checked_at: Some(c),
+            complete: true,
+            ..Default::default()
+        };
+        let moi = || {
+            let mut m: BTreeMap<String, LoaiState> = BTreeMap::new();
+            m.insert("quoc-hoi".into(), du(cu));
+            m.insert("chinh-phu#nghi-dinh".into(), du(cu));
+            m.insert("hoi-dong-chinh-phu#nghi-dinh".into(), du(cu));
+            m
+        };
+        let o = |tu_nam, tat_ca| VanbanOpts {
+            co_quan: vec![],
+            tu_nam,
+            den_nam: 2026,
+            tat_ca,
+            loai: "luat",
+            limit: None,
+            moi_nhat: true,
+        };
+        // Cập nhật hằng ngày của Chính phủ: dời mốc mục nghị định, mục riêng vẫn "chưa đủ".
+        let mut m = moi();
+        ghi_moc(
+            &mut m,
+            "chinh-phu",
+            "Chính phủ",
+            &o(2026, true),
+            nay,
+            true,
+            true,
+        );
+        assert_eq!(m["chinh-phu#nghi-dinh"].checked_at, Some(nay));
+        assert_eq!(m["chinh-phu"].checked_at, None);
+        assert!(!m["chinh-phu"].complete);
+        assert_eq!(m["quoc-hoi"].checked_at, Some(cu));
+        // Mọi cơ quan: phủ cả cơ quan không còn ban hành văn bản.
+        ghi_moc(&mut m, MOI_CO_QUAN, "", &o(2026, true), nay, true, true);
+        assert_eq!(m["quoc-hoi"].checked_at, Some(nay));
+        assert_eq!(m["hoi-dong-chinh-phu#nghi-dinh"].checked_at, Some(nay));
+        // Có lỗi, danh sách không nối được, hoặc bắt đầu sau năm của mốc cũ: giữ mốc cũ.
+        for (tu_nam, ok, noi) in [(2026, false, true), (2026, true, false), (2027, true, true)] {
+            let mut m = moi();
+            ghi_moc(
+                &mut m,
+                "quoc-hoi",
+                "Quốc hội",
+                &o(tu_nam, true),
+                nay,
+                ok,
+                noi,
+            );
+            assert_eq!(m["quoc-hoi"].checked_at, Some(cu));
+            assert_eq!(m["quoc-hoi"].last_run, Some(nay));
+        }
+        // Không --tat-ca: chỉ mục của chính loại đó.
+        let mut m = moi();
+        ghi_moc(
+            &mut m,
+            "chinh-phu",
+            "Chính phủ",
+            &o(2026, false),
+            nay,
+            true,
+            true,
+        );
+        assert_eq!(m["chinh-phu#nghi-dinh"].checked_at, Some(cu));
+        // Đủ dải năm: mục riêng thành "đã thu đủ".
+        ghi_moc(
+            &mut m,
+            "chinh-phu",
+            "Chính phủ",
+            &o(1992, true),
+            nay,
+            true,
+            false,
+        );
+        assert_eq!(m["chinh-phu"].checked_at, Some(nay));
+        assert!(m["chinh-phu"].complete);
     }
 }

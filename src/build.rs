@@ -651,11 +651,25 @@ pub fn loai_theo_so(so: &str) -> Option<&'static str> {
     Some(loai)
 }
 
+/// Số hiệu văn bản của Quốc hội không mang mã loại ("40/2026/QH16"). Khi trang nguồn để trống
+/// loại, nhận Luật, Bộ luật theo đầu trích yếu (kho xếp Bộ luật chung loại "Luật").
+fn loai_quoc_hoi(so: &str, trich_yeu: &str) -> Option<&'static str> {
+    let tail = so.trim().rsplit('/').next()?;
+    let qh = tail
+        .strip_prefix("QH")
+        .is_some_and(|n| !n.is_empty() && n.chars().all(|c| c.is_ascii_digit()));
+    let t = trich_yeu.trim_start().to_lowercase();
+    (qh && (t.starts_with("luật ") || t.starts_with("bộ luật "))).then_some("Luật")
+}
+
 /// Trang nguồn đôi khi để trống loại và trích yếu (thường là văn bản chỉ có PDF). Bù loại theo số
 /// ký hiệu, trích yếu theo dòng ngay sau tên loại in hoa ở phần mở đầu ("NGHỊ ĐỊNH" → dòng sau).
 fn bu_thuoc_tinh(loai: String, trich_yeu: String, so: &str, cau_truc: &[Node]) -> (String, String) {
     let loai = if loai.trim().is_empty() {
-        loai_theo_so(so).map(str::to_string).unwrap_or(loai)
+        loai_theo_so(so)
+            .or_else(|| loai_quoc_hoi(so, &trich_yeu))
+            .map(str::to_string)
+            .unwrap_or(loai)
     } else {
         loai
     };
@@ -1473,6 +1487,15 @@ mod tests {
         assert_eq!(super::loai_theo_so("19/2011/QĐ-TTg"), Some("Quyết định"));
         assert_eq!(super::loai_theo_so("1605/TTg-KGVX"), Some("Công văn"));
         assert_eq!(super::loai_theo_so("45/2013/QH13"), None);
+        assert_eq!(
+            super::loai_quoc_hoi("40/2026/QH16", "Luật Xử lý vi phạm hành chính"),
+            Some("Luật")
+        );
+        assert_eq!(
+            super::loai_quoc_hoi("55/2026/QH16", "Nghị quyết về kế hoạch"),
+            None
+        );
+        assert_eq!(super::loai_quoc_hoi("12/2026/NĐ-CP", "Luật ..."), None);
     }
 
     use super::*;

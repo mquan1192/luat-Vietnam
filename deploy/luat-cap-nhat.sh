@@ -18,8 +18,10 @@ if [ ! -x "$LUAT_BIN" ]; then
   LUAT_BIN=./target/release/luat
 fi
 # Công báo: mọi loại văn bản quy phạm. Mỗi loại chỉ đọc vài trang danh sách đầu (văn bản mới nằm
-# ở đó); không lấy "lenh" (lệnh công bố) và không đi hết lịch sử quyết định cá biệt.
-CB_LOAI="${LUAT_CB_LOAI:-luat,phap-lenh,nghi-quyet,nghi-quyet-lien-tich,nghi-dinh,quyet-dinh,chi-thi,thong-tu,thong-tu-lien-tich}"
+# ở đó), không đi hết lịch sử quyết định cá biệt. "hien-phap" hầu như không có văn bản mới nhưng
+# vẫn phải đọc: ngày "tổng hợp đến" của kho là mốc cũ nhất trong các loại đã thu. Kho không theo
+# dõi "lenh" (lệnh công bố luật: không có quy định để tra), nên manifest không có mục đó.
+CB_LOAI="${LUAT_CB_LOAI:-hien-phap,luat,phap-lenh,nghi-quyet,nghi-quyet-lien-tich,nghi-dinh,quyet-dinh,chi-thi,thong-tu,thong-tu-lien-tich}"
 "$LUAT_BIN" crawl --loai "$CB_LOAI" --max-pages "${LUAT_CB_TRANG:-5}" --no-build || rc=$?
 "$LUAT_BIN" crawl --loai van-ban-hop-nhat --chi-gom vbhn-vpqh --no-build || rc=$?
 # vanban.chinhphu.vn đăng sớm hơn Công báo khoảng hai tuần (thường là PDF scan). Lấy từ năm của
