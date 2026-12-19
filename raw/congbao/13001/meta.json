@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13001",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2012-qd-ktnn-13001.htm",
+  "fetched_at": "2026-12-19T17:57:16.223977918Z",
+  "page_sha256": "c3c1d06e5e9a7c9bb6ac3a26084583bd4f7dc36824dba16a9a9b208da1b18a3f",
+  "attrs": {
+    "Công báo": "413 + 414",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/06/2012",
+    "Ngày hiệu lực": "04/08/2012",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "07/2012/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của Đoàn kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/413-414-16218.htm",
+  "cong_bao_title": "Công báo số 413 + 414 ngày 2012-07-03",
+  "files": [
+    {
+      "name": "2012_413 + 414-07_2012_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvop0Nhwh42k87EqSLgiYPGQ9X4sBop2lUby2DusWBe9zTbHPOQlVYkQstvr7DbLRr-TIpSP98l_79Jv9zNpvVQ~~&file_name=2012_413+%2b+414-07_2012_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/13001/2012_413---414-07_2012_QĐ-KTNN.pdf",
+      "sha256": "22cbf6520e2490eadcb962f610776045d55b60ffea1aec00690bb1970f9773d0",
+      "bytes": 373193,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

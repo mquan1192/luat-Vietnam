@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217844",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217844&classid=1",
+  "fetched_at": "2026-12-19T18:37:14.923417962Z",
+  "page_sha256": "fe59cc8e2b0e6be89a1c992503d2e2e5b3f063d7da9816261a97f0b23705b819",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/04/2026",
+    "Ngày hiệu lực": "15/04/2026",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "42/2026/TT-BTC",
+    "Trích yếu": "Quy định biểu mẫu công bố thông tin về nợ công"
+  },
+  "files": [
+    {
+      "name": "42-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/42-btc.pdf",
+      "path": "raw/vanban/217844/42-btc.pdf",
+      "sha256": "414263ddb9e2fdb0d84b4669a22e7a84c368de3d5c078d6656c297d459c248da",
+      "bytes": 912439,
+      "content_type": "application/pdf"
+    }
+  ]
+}

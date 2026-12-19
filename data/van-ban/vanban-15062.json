@@ -1319,7 +1319,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "Bộ Tài chính hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "Thủ tướng",
         "Nơi nhận:",
@@ -1354,6 +1359,22 @@
       "loai": "huong_dan",
       "so_ky_hieu": "29/2001/QH10",
       "id": "vanban-9623"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2001/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2001/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2015/NĐ-CP",
+      "id": "congbao-5390"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

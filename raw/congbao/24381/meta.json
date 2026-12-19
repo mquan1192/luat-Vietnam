@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24381",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-36-2017-qd-ttg-24381.htm",
+  "fetched_at": "2026-12-19T17:52:17.683744702Z",
+  "page_sha256": "8101314a76977b43dcb94f94e88edcf6245f8dd53d534f9c57b1ce90614202ad",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/07/2017",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "36/2017/QĐ-TTg",
+    "Trích yếu": "về việc thành lập Khu kinh tế Thái Bình, tỉnh Thái Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-24377.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2017-08-08",
+  "files": [
+    {
+      "name": "2017_575 + 576_36-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0r4sbqhEOTdkQBel5ATu0jgoiitW0ELQ9wzbVY5CAJNOSe7-8S7ExIHzErAl53GJCds48pi7Rwb88vVz2DPx3Q~~&file_name=2017_575+%2b+576_36-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_575 + 576_36-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0r4sbqhEOTdkQBel5ATu0v0xhhHTm4AbuJjPKBy2bsEGiVjJB9_J2SE7R7JsupEXuGsmCWYEkpqcVfSBdtc4zQ~~&file_name=2017_575+%2b+576_36-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24381/2017_575---576_36-2017-QĐ-TTg.doc",
+      "sha256": "feacd2a0a9f82d0652832cf1ac553589d8791e02a2f4cae9a9c66191c853693b",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

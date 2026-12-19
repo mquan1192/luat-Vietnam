@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "193656",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=193656&classid=1",
+  "fetched_at": "2026-12-19T18:22:11.477615143Z",
+  "page_sha256": "ae9a90798b4f18cee6df9345d7bf37677d629c060ed1128dfa7ec6395ae3d126",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/03/2018",
+    "Ngày hiệu lực": "05/05/2018",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "43/2018/TT-BQP",
+    "Trích yếu": "Quy định nội dung chi, mức chi bảo đảm cho hoạt động nghiệp vụ thi hành án, kinh phí cưỡng chế thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "43-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/05/43-bqp.signed.pdf",
+      "path": "raw/vanban/193656/43-bqp.signed.pdf",
+      "sha256": "bf2726a7a6ae5b4600715299d987a0cd8463afcd89d7dff491da1e1044fed7e7",
+      "bytes": 438248,
+      "content_type": "application/pdf"
+    }
+  ]
+}

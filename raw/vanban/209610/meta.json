@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209610",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209610&classid=1",
+  "fetched_at": "2026-12-19T18:08:34.536800322Z",
+  "page_sha256": "c5dcdf3e1f67993e67c1bf345b09194bd4ea83e03f9c19a17dc6bebece3f7393",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "01/03/2024",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "48/2023/TT-BCT",
+    "Trích yếu": "Quy định danh mục các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương và thời hạn người có chức vụ, quyền hạn trong lĩnh vực đó sau khi thôi giữ chức vụ, quyền hạn không được thành lập, giữ chức danh, chức vụ quản lý, điều hành doanh nghiệp tư nhân, công ty trách nhiệm hữu hạn, công ty cổ phần, công ty hợp danh, hợp tác xã"
+  },
+  "files": [
+    {
+      "name": "48-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/48-bct.signed.pdf",
+      "path": "raw/vanban/209610/48-bct.signed.pdf",
+      "sha256": "2d6ef8ad73f492d05862ae84c0466e3e46b4ce379cc55e77390f94c2c01e2bd7",
+      "bytes": 259197,
+      "content_type": "application/pdf"
+    }
+  ]
+}

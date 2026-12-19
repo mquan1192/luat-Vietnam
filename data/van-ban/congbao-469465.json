@@ -105,7 +105,12 @@
       "tieu_de": "Điều khoản chuyển tiếp",
       "noi_dung": [
         "1. Đối với hồ sơ đề nghị giải quyết thủ tục hành chính được đơn giản hóa thuộc các lĩnh vực quy định tại Điều 3 và các Phụ lục ban hành kèm theo Nghị quyết này đã được cơ quan có thẩm quyền tiếp nhận hoặc đã được đóng dấu bưu chính trước ngày Nghị quyết này có hiệu lực thì thực hiện theo quy định của pháp luật đang có hiệu lực điều chỉnh trong lĩnh vực đó tại thời điểm hồ sơ được tiếp nhận, phù hợp với thời điểm áp dụng của từng quy định theo Điều 5 Nghị quyết này.",
-        "2. Đối với hồ sơ đề nghị giải quyết thủ tục hành chính được cắt giảm thuộc các lĩnh vực quy định tại Điều 3 và các Phụ lục ban hành kèm theo Nghị quyết này đã được cơ quan có thẩm quyền tiếp nhận hoặc đã được đóng dấu bưu chính trước ngày Nghị quyết này có hiệu lực thì dừng việc giải quyết thủ tục hành chính, hoàn trả hồ sơ cho cá nhân, tổ chức nếu có yêu cầu.",
+        "2. Đối với hồ sơ đề nghị giải quyết thủ tục hành chính được cắt giảm thuộc các lĩnh vực quy định tại Điều 3 và các Phụ lục ban hành kèm theo Nghị quyết này đã được cơ quan có thẩm quyền tiếp nhận hoặc đã được đóng dấu bưu chính trước ngày Nghị quyết này có hiệu lực thì dừng việc giải quyết thủ tục hành chính, hoàn trả hồ sơ cho cá nhân, tổ chức nếu có yêu cầu."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     },
@@ -630,6 +635,23 @@
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "237/2026/NĐ-CP",
+      "id": "congbao-469862"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "242/2026/NĐ-CP",
+      "id": "congbao-469887"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "292/2026/NĐ-CP",
+      "id": "congbao-470149"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

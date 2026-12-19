@@ -221,6 +221,7 @@ linh_vuc: ["Đất đai, xây dựng, giao thông"]
   - Điều 151. Hiệu lực thi hành
   - Điều 152. 46 (được bãi bỏ)
   - Điều 153. Hướng dẫn thi hành
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -2050,9 +2051,13 @@ _20/VBHN-VPQH · Chương IX_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 20/VBHN-VPQH Hà Nội, ngày 18 tháng 12 năm 2013 CHỦ NHIỆM Nguyễn Hạnh Phúc
 

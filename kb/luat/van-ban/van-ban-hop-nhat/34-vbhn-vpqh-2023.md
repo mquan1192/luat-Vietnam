@@ -257,5 +257,7 @@ Văn bản của chính quyền địa phương ở quận, phường được b
 
 3. Các quận, phường tại thành phố Đà Nẵng được thành lập kể từ ngày Nghị quyết này có hiệu lực thi hành được áp dụng mô hình chính quyền đô thị theo quy định tại Nghị quyết này. Việc chuyển tiếp hoạt động của chính quyền địa phương tại các đơn vị hành chính này thực hiện theo hướng dẫn của Ủy ban Thường vụ Quốc hội./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 34/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

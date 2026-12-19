@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220471",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220471&classid=1",
+  "fetched_at": "2026-12-19T16:41:17.199644768Z",
+  "page_sha256": "6affe336341c71a528a8944bf771ec455c57b7e3769bbac4284603e574e7df52",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "59/2026/TT-BYT",
+    "Trích yếu": "Quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế"
+  },
+  "files": [
+    {
+      "name": "59-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-byt.signed.pdf",
+      "path": "raw/vanban/220471/59-byt.signed.pdf",
+      "sha256": "72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f",
+      "bytes": 1156133,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "59-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-byt-kem.pdf",
+      "path": "raw/vanban/220471/59-byt-kem.pdf",
+      "sha256": "515a38bb9db52feda20ffa70d841f6640b3f595d875a9e50e7bf2913dbd86694",
+      "bytes": 1580386,
+      "content_type": "application/pdf"
+    }
+  ]
+}

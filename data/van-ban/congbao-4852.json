@@ -70,7 +70,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 27 tháng 6 năm 2013.",
         "2. Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Y tế trong phạm vi chức năng, nhiệm vụ, quyền hạn được giao có trách nhiệm tổ chức thực hiện và hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -88,5 +93,12 @@
       "id": "congbao-4851"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2020/NĐ-CP",
+      "id": "congbao-31107"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

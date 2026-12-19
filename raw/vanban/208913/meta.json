@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "208913",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=208913&classid=1",
+  "fetched_at": "2026-12-19T18:10:43.325416569Z",
+  "page_sha256": "31bf7392e79ae7f7f5647aca98979484e4adca0ef12d0e1dfb20aeb733d8ba8b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/11/2023",
+    "Ngày hiệu lực": "19/12/2023",
+    "Người ký": "Vũ Hải Sản",
+    "Số, ký hiệu": "82/2023/TT-BQP",
+    "Trích yếu": "Quy định điều chỉnh trợ cấp hằng tháng đối với quân nhân, người làm công tác cơ yếu hưởng lương như đối với quân nhân đã phục viên, xuất ngũ, thôi việc"
+  },
+  "files": [
+    {
+      "name": "82-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/11/82-bqp.signed.pdf",
+      "path": "raw/vanban/208913/82-bqp.signed.pdf",
+      "sha256": "fb784545819dad1810e085012c7e583cb9ad66f91755f7b5d98098f104a54ee4",
+      "bytes": 279160,
+      "content_type": "application/pdf"
+    }
+  ]
+}

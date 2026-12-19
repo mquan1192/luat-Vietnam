@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219159",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219159&classid=1",
+  "fetched_at": "2026-12-19T18:36:05.394458750Z",
+  "page_sha256": "c072a017c5f3dabb22633d576768f80fa5cc5a918fdc5fdb7bdf53cd4c1fb24a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "17/2026/TT-BNV",
+    "Trích yếu": "Ban hành đơn giá dịch vụ sự nghiệp công sử dụng Quỹ bảo hiểm thất nghiệp"
+  },
+  "files": [
+    {
+      "name": "17-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/17-bnv.signed.pdf",
+      "path": "raw/vanban/219159/17-bnv.signed.pdf",
+      "sha256": "c0d87ed8f20d6383ea70b4c8f758feac173d94eb9393e0d8d8289b15818be388",
+      "bytes": 1951748,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -123,7 +123,12 @@
       "so": "5",
       "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.",
       "noi_dung": [
-        "Bộ trưởng các Bộ: Khoa học và Công nghệ, Nội vụ, Tư pháp, Kế hoạch và Đầu tư, Tài chính, Chủ tịch Ủy ban nhân dân thành phố Hà Nội và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Bộ trưởng các Bộ: Khoa học và Công nghệ, Nội vụ, Tư pháp, Kế hoạch và Đầu tư, Tài chính, Chủ tịch Ủy ban nhân dân thành phố Hà Nội và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |"
       ]
     }
@@ -131,6 +136,13 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "167/NQ-CP",
+      "id": "congbao-40200"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

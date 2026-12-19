@@ -635,13 +635,40 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn, tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     }
   ],
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "102/2021/NĐ-CP",
+      "id": "congbao-34839"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "48/2018/NĐ-CP",
+      "id": "congbao-26187"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "80/2019/NĐ-CP",
+      "id": "congbao-29894"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2013/NĐ-CP",
+      "id": "congbao-7760"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

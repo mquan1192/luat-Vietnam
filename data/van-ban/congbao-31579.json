@@ -312,7 +312,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, cơ quan, tổ chức liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, cơ quan, tổ chức liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -693,6 +698,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "48/2019/QH14",
       "id": "congbao-30243"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2016/NĐ-CP",
+      "id": "congbao-18679"
     }
   ],
   "bi_tac_dong": [

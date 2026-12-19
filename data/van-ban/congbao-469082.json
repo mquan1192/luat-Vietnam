@@ -80,10 +80,20 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày 10 tháng 3 năm 2026.",
-        "2. Trong quá trình thực hiện, trường hợp có khó khăn, vướng mắc các cơ quan, đơn vị báo cáo Bộ Tài chính, Bộ Giáo dục và Đào tạo để chủ trì, phối hợp với các bộ, ngành có liên quan hướng dẫn, xử lý hoặc trình cấp có thẩm quyền xem xét, chỉ đạo.",
+        "2. Trong quá trình thực hiện, trường hợp có khó khăn, vướng mắc các cơ quan, đơn vị báo cáo Bộ Tài chính, Bộ Giáo dục và Đào tạo để chủ trì, phối hợp với các bộ, ngành có liên quan hướng dẫn, xử lý hoặc trình cấp có thẩm quyền xem xét, chỉ đạo."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Quốc Dũng |",
-        "| CHÍNH PHỦ _______ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ |",
-        "DANH MỤC",
+        "| CHÍNH PHỦ _______ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC",
+      "noi_dung": [
         "Nghị định của Chính phủ, quyết định của Thủ tướng Chính phủ tiếp tục được áp dụng toàn bộ hoặc một phần",
         "từ ngày 01 tháng 01 năm 2026 và từ ngày 01 tháng 3 năm 2026",
         "(Kèm theo Nghị quyết số 10/2026/NQ-CP ngày 10 tháng 3 năm 2026 của Chính phủ)",
@@ -123,38 +133,6 @@
         "| B. DANH MỤC NGHỊ ĐỊNH TIẾP TỤC ĐƯỢC ÁP DỤNG TỪ NGÀY 01/3/2026 |",
         "|  | Luật Đầu tư số 143/2025/QH15 | Luật Đầu tư số 61/2020/QH14 | 6. Nghị định số 31/2021/NĐ-CP quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư được sửa đổi, bổ sung một số điều theo Nghị định số 35/2022/NĐ-CP, Nghị định số 96/2023/NĐ-CP, Nghị định số 10/2024/NĐ-CP, Nghị định số 23/2024/NĐ-CP, Nghị định số 115/2024/NĐ-CP, Nghị định số 05/2025/NĐ-CP, Nghị định số 19/2025/NĐ-CP, Nghị định số 97/2025/NĐ-CP, Nghị định số 163/2025/NĐ-CP, Nghị định số 168/2025/NĐ-CP và Nghị định số 239/2025/NĐ-CP | Toàn bộ văn bản trừ các quy định tại: điểm d, đ khoản 1 Điều 30 (Thủ tục chấp thuận nhà đầu tư); điểm d khoản 4 và khoản 5 Điều 33 (Thủ tục chấp thuận chủ trương đầu tư của Ủy ban nhân dân cấp tỉnh); điểm c, d khoản 2 Điều 45 (Thủ tục điều chỉnh dự án đầu tư thuộc thẩm quyền chấp thuận chủ trương đầu tư của Ủy ban nhân dân cấp tỉnh); điểm d, đ khoản 8 Điều 48 (Điều chỉnh dự án đầu tư trong trường hợp nhà đầu tư chuyển nhượng một phần hoặc toàn bộ dự án đầu tư); Điều 75, 76, 77 (Thủ tục cấp, điều chỉnh giấy chứng nhận đăng ký đầu tư ra nước ngoài đối với dự án thuộc diện chấp thuận chủ trương đầu tư ra nước ngoài) |"
       ]
-    }
-  ],
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "08/2012/QH13",
-      "id": "congbao-109"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "124/2025/QH15",
-      "id": "congbao-468685"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "125/2025/QH15",
-      "id": "congbao-468686"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "38/2013/QH13",
-      "id": "congbao-3071"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "74/2014/QH13",
-      "id": "congbao-6256"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "74/2025/QH15",
-      "id": "congbao-45562"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -546,11 +546,28 @@
       "tieu_de": "Trách nhiệm tổ chức thực hiện",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "10/2025/NĐ-CP",
+      "id": "congbao-43911"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "193/2025/NĐ-CP",
+      "id": "congbao-45461"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

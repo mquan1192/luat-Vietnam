@@ -510,7 +510,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ trưởng Bộ Y tế chịu trách nhiệm hướng dẫn, tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -527,5 +532,12 @@
       "so_ky_hieu": "79/2006/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2017/NĐ-CP",
+      "id": "congbao-23714"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -629,7 +629,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưởng Bộ Khoa học và Công nghệ chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, cơ quan nhà nước khác ở Trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan có trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, cơ quan nhà nước khác ở Trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -640,6 +645,11 @@
     "Giáo dục, khoa học, thông tin"
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "60/2019/NĐ-CP",
+      "id": "congbao-29207"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "60/2019/NĐ-CP",

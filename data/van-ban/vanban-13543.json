@@ -693,7 +693,12 @@
       "so": "51",
       "vi_tri": "Chương VIII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -721,5 +726,15 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "167/1999/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "172/1999/NĐ-CP"
+    }
   ]
 }

@@ -194,10 +194,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I DANH SÁCH CÁC NƯỚC CÓ CÔNG DÂN ĐƯỢC THÍ ĐIỂM CẤP THỊ THỰC ĐIỆN TỬ (Kèm theo Nghị định số 07/2017/NĐ-CP ngày 25 tháng 01 năm 2017 của Chính phủ)",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH SÁCH CÁC NƯỚC CÓ CÔNG DÂN ĐƯỢC THÍ ĐIỂM CẤP THỊ THỰC ĐIỆN TỬ (Kèm theo Nghị định số 07/2017/NĐ-CP ngày 25 tháng 01 năm 2017 của Chính phủ)",
+      "noi_dung": [
         "STT",
         "ICAO",
         "TÊN",
@@ -285,8 +296,14 @@
         "NOR",
         "Vương quốc Na-uy Norway",
         "SVK",
-        "Xlô-va-ki-a Slovakia",
-        "Phụ lục II DANH SÁCH CỬA KHẨU CHO PHÉP NGƯỜI NƯỚC NGOÀI NHẬP CẢNH, XUẤT CẢNH BẰNG THỊ THỰC ĐIỆN TỬ (Kèm theo Nghị định số 07/2017/NĐ-CP ngày 25 tháng 01 năm 2017 của Chính phủ) I. DANH SÁCH CỬA KHẨU ĐƯỜNG KHÔNG",
+        "Xlô-va-ki-a Slovakia"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH SÁCH CỬA KHẨU CHO PHÉP NGƯỜI NƯỚC NGOÀI NHẬP CẢNH, XUẤT CẢNH BẰNG THỊ THỰC ĐIỆN TỬ (Kèm theo Nghị định số 07/2017/NĐ-CP ngày 25 tháng 01 năm 2017 của Chính phủ) I. DANH SÁCH CỬA KHẨU ĐƯỜNG KHÔNG",
+      "noi_dung": [
         "1. Sân bay quốc tế Nội Bài;",
         "2. Sân bay quốc tế Tân Sơn Nhất;",
         "3. Sân bay quốc tế Cam Ranh;",

@@ -524,7 +524,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ Khoa học và Công nghệ chịu trách nhiệm đôn đốc, kiểm tra thực hiện Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -536,10 +541,20 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "50/2022/NĐ-CP",
+      "id": "congbao-37650"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "27/2020/NĐ-CP",
       "id": "congbao-30842"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "263/2025/NĐ-CP",
+      "id": "congbao-46402"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

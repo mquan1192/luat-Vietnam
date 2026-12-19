@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "202552",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=202552&classid=1",
+  "fetched_at": "2026-12-19T18:14:10.992524897Z",
+  "page_sha256": "3390a4eca0757c821f85d57944062c058407dc896cff316f93edb5a0ab81cebf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "16/02/2021",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "172/2020/TT-BQP",
+    "Trích yếu": "Ban hành chương trình, nội dung; chương trình khung bồi dưỡng kiến thức quốc phòng và an ninh"
+  },
+  "files": [
+    {
+      "name": "172-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/01/172-bqp.signed.pdf",
+      "path": "raw/vanban/202552/172-bqp.signed.pdf",
+      "sha256": "803ae290653d17471a24630a89b06eaa66c7b913b5a4146c59ed909c564066ec",
+      "bytes": 753510,
+      "content_type": "application/pdf"
+    }
+  ]
+}

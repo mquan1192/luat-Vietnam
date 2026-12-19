@@ -869,7 +869,12 @@
         "2. Bộ trưởng Bộ Tài chính có trách nhiệm chỉ đạo:",
         "a) Hằng năm, Cục Thống kê có trách nhiệm cung cấp kịp thời cho Bảo hiểm xã hội Việt Nam chỉ số giá tiêu dùng bình quân năm tính theo gốc so sánh bình quân năm 1994 để xác định hệ số điều chỉnh tiền lương làm căn cứ đóng bảo hiểm xã hội theo quy định tại khoản 2 Điều 16 của Nghị định này;",
         "b) Hằng năm, Bảo hiểm xã hội Việt Nam có trách nhiệm công khai hệ số điều chỉnh tiền lương làm căn cứ đóng bảo hiểm xã hội quy định tại khoản 2 Điều 16 của Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -1000,9 +1005,24 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "135/2020/NĐ-CP",
+      "id": "congbao-32525"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "41/2024/QH15",
       "id": "congbao-42576"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "115/2015/NĐ-CP",
+      "id": "congbao-18101"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "143/2018/NĐ-CP",
+      "id": "congbao-27485"
     }
   ],
   "bi_tac_dong": [

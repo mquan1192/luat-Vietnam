@@ -177,7 +177,12 @@
       "tieu_de": "Trách nhiệm thi hành Nghị định",
       "noi_dung": [
         "1. Bộ trưởng Bộ Giáo dục và Đào tạo chủ trì hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -203,13 +208,18 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "99/2019/NĐ-CP",
-      "id": "congbao-30348"
-    },
-    {
-      "loai": "thay_the",
       "so_ky_hieu": "48/2015/NĐ-CP",
       "id": "congbao-12080"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "50/2022/NĐ-CP",
+      "id": "congbao-37650"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "99/2019/NĐ-CP",
+      "id": "congbao-30348"
     },
     {
       "loai": "thay_the",

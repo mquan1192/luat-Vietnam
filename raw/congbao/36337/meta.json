@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36337",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-37-2021-qd-ttg-36337.htm",
+  "fetched_at": "2026-12-19T17:39:43.087204393Z",
+  "page_sha256": "675ffe69d54cfde05ef8a214bb359063ee90bc2e1d74fb6fa9001d6dd34aa76d",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "37/2021/QĐ-TTg",
+    "Trích yếu": "về Mạng bưu chính phục vụ cơ quan Đảng, Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-36336.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2022-01-02",
+  "files": [
+    {
+      "name": "2022_05 + 06_37-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7fZZwRyMdhtyXVcpdu8b7oaMUEz9j9Ja7j4L-FjiiHnP7dH57i2OAWBq8dKjOaBZ0TJDbY3Lo7sufdlfZPDtBw~~&file_name=2022_05+%2b+06_37-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_05 + 06_37-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7fZZwRyMdhtyXVcpdu8b7n5-maDxI8P7c2Ob2aysQ6KLt0-r3nOvWUNuxJOwkP51vXyjNPtp0M_CnrY_VSyQsg~~&file_name=2022_05+%2b+06_37-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/36337/2022_05---06_37-2021-QĐ-TTg.doc",
+      "sha256": "b9cd82e0bfefb5f1427bcc82a47f5ef30c450672494166508d31d780ea609ca6",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

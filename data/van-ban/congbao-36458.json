@@ -78,7 +78,12 @@
       "so": "3",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -108,7 +113,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "91/2023/NĐ-CP",
       "id": "congbao-40663"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2026/NĐ-CP",
+      "id": "congbao-468792"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

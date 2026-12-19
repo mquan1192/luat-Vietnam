@@ -501,7 +501,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "Bộ trưởng Bộ Công nghiệp hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chÝnh phñ",
         "Thñ tíng",
         "N¬i nhËn:",
@@ -536,6 +541,16 @@
       "loai": "huong_dan",
       "so_ky_hieu": "28/2004/QH11",
       "id": "vanban-13657"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "169/2003/NĐ-CP",
+      "id": "vanban-12474"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2001/NĐ-CP",
+      "id": "vanban-9503"
     }
   ],
   "bi_tac_dong": [

@@ -640,6 +640,8 @@ _08/VBHN-VPQH · Chương IV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 XÁC THỰC VĂN BẢN HỢP NHẤT CHỦ NHIỆM
 
 Nguyễn Hạnh Phúc

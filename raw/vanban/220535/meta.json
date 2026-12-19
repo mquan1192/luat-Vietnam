@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220535",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220535&classid=1",
+  "fetched_at": "2026-12-19T16:38:55.209836256Z",
+  "page_sha256": "7dae52afd199d6a8f8d67e92c1c6813d35d0864fd24eb18ce6ae9e49c93a2b30",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "171/2026/TT-BTC",
+    "Trích yếu": "Ban hành Quy chế quản lý, vận hành, khai thác và sử dụng thông tin, dữ liệu của Cơ sở dữ liệu quốc gia về tài chính"
+  },
+  "files": [
+    {
+      "name": "171-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/171-btc.signed.pdf",
+      "path": "raw/vanban/220535/171-btc.signed.pdf",
+      "sha256": "d1e78a1e6f8f6fa582f3197c243201eaff4e6d42b5e0b50bdbf6dbe412afd069",
+      "bytes": 4810154,
+      "content_type": "application/pdf"
+    }
+  ]
+}

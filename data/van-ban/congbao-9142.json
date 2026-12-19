@@ -618,7 +618,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Thống đốc Ngân hàng Nhà nước chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Chánh Thanh tra, giám sát ngân hàng chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Chánh Thanh tra, giám sát ngân hàng chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -627,6 +632,12 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "91/1999/NĐ-CP"
+    }
   ],
   "bi_tac_dong": [
     {
@@ -638,7 +649,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "43/2019/NĐ-CP",
       "id": "congbao-28994"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2025/NĐ-CP",
+      "id": "congbao-44289"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -674,7 +674,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưởng Bộ Khoa học và Công nghệ có trách nhiệm hướng dẫn, kiểm tra, đôn đốc việc thi hành Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -688,9 +693,19 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "47/2020/NĐ-CP",
+      "id": "congbao-31112"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "20/2023/QH15",
       "id": "congbao-39848"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "47/2024/NĐ-CP",
+      "id": "congbao-41890"
     }
   ],
   "tinh_trang": "con_hieu_luc"

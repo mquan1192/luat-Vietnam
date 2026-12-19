@@ -856,7 +856,12 @@
         "1. Nghị định này có hiệu lực thi hành từ ngày ký ban hành.",
         "2. Nghị định này thay thế Nghị định số 29/2014/NĐ-CP ngày 10 tháng 4 năm 2014 của Chính phủ quy định về thẩm quyền, thủ tục xác lập quyền sở hữu của Nhà nước về tài sản và quản lý, xử lý tài sản được xác lập quyền sở hữu toàn dân và Nghị định số 96/2009/NĐ-CP ngày 30 tháng 10 năm 2009 của Chính phủ về việc xử lý tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được phát hiện hoặc tìm thấy thuộc đất liền, các hải đảo và vùng biển Việt Nam.",
         "3. Đối với tài sản được xác lập quyền sở hữu toàn dân trước ngày Nghị định này có hiệu lực thi hành, nhưng chưa được cơ quan, người có thẩm quyền phê duyệt phương án xử lý thì thực hiện việc quản lý, xử lý theo quy định tại Nghị định này. Trường hợp tài sản đã có quyết định phê duyệt phương án xử lý trước ngày Nghị định này có hiệu lực thi hành nhưng chưa hoàn thành việc xử lý thì tiếp tục xử lý và quản lý, sử dụng số tiền thu được từ xử lý tài sản theo quy định tại Nghị định này.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -981,5 +986,23 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2014/NĐ-CP",
+      "id": "congbao-5074"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2009/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "77/2025/NĐ-CP",
+      "id": "congbao-44697"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

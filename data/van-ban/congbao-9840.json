@@ -417,7 +417,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng quy định tại Điều 2 Nghị định này chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng quy định tại Điều 2 Nghị định này chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -426,6 +431,17 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/2002/NĐ-CP",
+      "id": "vanban-11077"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "81/2008/NĐ-CP"
+    }
   ],
   "bi_tac_dong": [
     {

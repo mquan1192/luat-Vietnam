@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217906",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217906&classid=1",
+  "fetched_at": "2026-12-19T18:33:08.823762675Z",
+  "page_sha256": "bdc5c6e02c5a5c4ece1ac4afeaf2fd3166f05782c6b2e5c6f4b6cf940713a407",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/04/2026",
+    "Ngày hiệu lực": "14/04/2026",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "29/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định danh mục nhiệm vụ, hoạt động, định mức khoán chi cho từng nhiệm vụ, hoạt động trong soạn thảo, thẩm định thông tư, thông tư liên tịch và lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước bảo đảm cho công tác xây dựng pháp luật thuộc trách nhiệm quản lý nhà nước của Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "29-bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/29-bgddt.pdf",
+      "path": "raw/vanban/217906/29-bgddt.pdf",
+      "sha256": "31a4d127ef153e3174097d289ac0201f5385582e2459e6a357c208bbc522723a",
+      "bytes": 10821578,
+      "content_type": "application/pdf"
+    }
+  ]
+}

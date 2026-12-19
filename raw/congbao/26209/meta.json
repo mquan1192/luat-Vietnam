@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26209",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-13-2018-qd-ttg-26209.htm",
+  "fetched_at": "2026-12-19T17:50:20.150323287Z",
+  "page_sha256": "bc0c2a17ac933836df088b07394d81a16143b07460333a8512b4f00a5249328d",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/03/2018",
+    "Ngày hiệu lực": "01/05/2018",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "13/2018/QĐ-TTg",
+    "Trích yếu": "quy định về điều kiện, hồ sơ, trình tự đề nghị chấp thuận mức cấp tín dụng tối đa vượt giới hạn của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-26207.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2018-04-03",
+  "files": [
+    {
+      "name": "2018_493 + 494_13-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpJPdbh60rAUHHjzcOqawfKpPmthWkckWymrv3-EAzFWvtKf5Io41chxy1FDKZa8jKqq2FE0Ut3g7UdxIUZVPqQ~~&file_name=2018_493+%2b+494_13-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_493 + 494_13-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpJPdbh60rAUHHjzcOqawfHSgyK1Jx28XwibZCU3aQ-kRM0o4tF9p9ux8mOd94g1CtTq_aQe9i6LvGyQ8GMqTEw~~&file_name=2018_493+%2b+494_13-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26209/2018_493---494_13-2018-QĐ-TTg.doc",
+      "sha256": "dcc7da05eec895beb01d3b7ebfc9c2be0049dc3b035eca22640767b6a8c42850",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

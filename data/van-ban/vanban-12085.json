@@ -561,7 +561,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "Bộ Lao động - Thương binh và Xã hội, các Bộ và cơ quan liên quan có trách nhiệm phối hợp hướng dẫn thực hiện Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng Cơ quan ngang Bộ, Thủ trưởng Cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng Cơ quan ngang Bộ, Thủ trưởng Cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -594,6 +599,10 @@
       "loai": "huong_dan",
       "so_ky_hieu": "10/2012/QH13",
       "id": "congbao-2771"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "152/1999/NĐ-CP"
     }
   ]
 }

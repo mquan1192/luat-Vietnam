@@ -411,10 +411,21 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Khoa học và Công nghệ có trách nhiệm hướng dẫn thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I NỘI DUNG BẮT BUỘC PHẢI THỂ HIỆN TRÊN NHÃN THEO TÍNH CHẤT CỦA HÀNG HÓA (Kèm theo Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ)",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "NỘI DUNG BẮT BUỘC PHẢI THỂ HIỆN TRÊN NHÃN THEO TÍNH CHẤT CỦA HÀNG HÓA (Kèm theo Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ)",
+      "noi_dung": [
         "TT",
         "TẤN NHỂM HÀNG HỂA",
         "Lương thực",
@@ -855,8 +866,14 @@
         "d) Thông số kỹ thuật;",
         "đ) Năm sản xuất;",
         "e) Hướng dẫn sử dụng;",
-        "g) Thông tin cảnh báo (nếu có).",
-        "Phụ lục II QUY ĐỊNH CÁCH GHI ĐỊNH LƯỢNG CỦA HÀNG HÓA (Kèm theo Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ)",
+        "g) Thông tin cảnh báo (nếu có)."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "QUY ĐỊNH CÁCH GHI ĐỊNH LƯỢNG CỦA HÀNG HÓA (Kèm theo Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ)",
+      "noi_dung": [
         "1. Cách thể hiện một số đơn vị đo được dùng để ghi định lượng trên nhãn hàng hóa STT",
         "ĐƠN VỊ ĐO",
         "CÁCH THỂ HIỆN",
@@ -918,8 +935,14 @@
         "- Nếu sợi, thanh được tạo thành từ - Ghi tiết diện/sợi, số lượng sợi và chiều dài hoặc khối lượng tịnh của sợi hoặc nhiều sợi nhỏ hơn.",
         "thanh.",
         "- Ghi thêm chiều dày lớp vỏ bọc.",
-        "- Nếu sợi, thanh có vỏ bọc.",
-        "Phụ lục III QUY ĐỊNH CÁCH GHI NGÀY SẢN XUẤT, HẠN SỬ DỤNG VÀ MỐC THỜI GIAN KHÁC CỦA HÀNG HÓA (Kèm theo Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ)",
+        "- Nếu sợi, thanh có vỏ bọc."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "QUY ĐỊNH CÁCH GHI NGÀY SẢN XUẤT, HẠN SỬ DỤNG VÀ MỐC THỜI GIAN KHÁC CỦA HÀNG HÓA (Kèm theo Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ)",
+      "noi_dung": [
         "1. Cách ghi ngày sản xuất, hạn sử dụng STT",
         "TRƯỜNG HỢP",
         "CÁCH GHI",
@@ -976,8 +999,14 @@
         "Giống cây trồng; giống vật nuôi Các sản phẩm từ dầu Khí đồng hành và khí Ngày kiểm tra xuất xưởng.",
         "mỏ hydrocarbon khác.",
         "Giống cây trồng, vật nuôi.",
-        "Ngày xuất xưởng hoặc ngày xuất bán.",
-        "Phụ lục IV QUY ĐỊNH CÁCH GHI VỀ THÀNH PHẦN, THÀNH PHẦN ĐỊNH LƯỢNG CỦA HÀNG HÓA (Kèm theo Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ)",
+        "Ngày xuất xưởng hoặc ngày xuất bán."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "QUY ĐỊNH CÁCH GHI VỀ THÀNH PHẦN, THÀNH PHẦN ĐỊNH LƯỢNG CỦA HÀNG HÓA (Kèm theo Nghị định số 43/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ)",
+      "noi_dung": [
         "1. Cách ghi thành phần, thành phần định lượng thực hiện theo quy định tại Điều 16 của Nghị định này STT",
         "TRƯỜNG HỢP",
         "CÁCH GHI",
@@ -1033,8 +1062,14 @@
         "- Ghi thêm dung lượng nạp.",
         "chịu áp lực.",
         "Phân bón Phân bón.",
-        "Thành phần định lượng.",
-        "Phụ lục V QUY ĐỊNH CÁCH GHI KHÁC VỀ THỄNG SỐ KỸ THUẬT, THỄNG TIN, CẢNH BÁO VỆ SINH, AN TOÀN CỦA HÀNG HỂA (Kốm theo Nghị định số 43/2017/NĐ-CP ngày 14 thỏng 4 năm 2017 của Chớnh phủ) LOẠI HÀNG HỂA Phụ gia thực phẩm",
+        "Thành phần định lượng."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "V",
+      "tieu_de": "QUY ĐỊNH CÁCH GHI KHÁC VỀ THỄNG SỐ KỸ THUẬT, THỄNG TIN, CẢNH BÁO VỆ SINH, AN TOÀN CỦA HÀNG HỂA (Kốm theo Nghị định số 43/2017/NĐ-CP ngày 14 thỏng 4 năm 2017 của Chớnh phủ) LOẠI HÀNG HỂA Phụ gia thực phẩm",
+      "noi_dung": [
         "MẶT HÀNG",
         "Chất phụ gia thực phẩm Thuốc thú y, vắc xin, chế Thuốc thú y.",
         "phẩm sinh học dùng trong thuốc thú y",
@@ -1103,10 +1138,20 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "111/2021/NĐ-CP",
+      "id": "congbao-34952"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "111/2021/NĐ-CP",
       "id": "congbao-34952"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2026/NĐ-CP",
+      "id": "congbao-468865"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

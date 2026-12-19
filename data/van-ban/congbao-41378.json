@@ -612,7 +612,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Bộ trưởng Bộ Khoa học và Công nghệ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, cơ quan nhà nước khác ở trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan có trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Khoa học và Công nghệ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, cơ quan nhà nước khác ở trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |"
       ]
     },
@@ -1164,6 +1169,13 @@
       "loai": "thay_the",
       "so_ky_hieu": "78/2014/NĐ-CP",
       "id": "congbao-10509"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "263/2025/NĐ-CP",
+      "id": "congbao-46402"
     }
   ],
   "tinh_trang": "con_hieu_luc"

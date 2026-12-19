@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "185700",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=185700&classid=1",
+  "fetched_at": "2026-12-19T18:28:36.279350126Z",
+  "page_sha256": "f268c2d8c43b63a8a27d8bcd1acf371f0a8b049e7f874bb0cdc748f348aa75e1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "64/2016/TT-BQP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và mối quan hệ công tác của Ban Quản lý Nhà tang lễ Quốc gia phía Nam"
+  },
+  "files": [
+    {
+      "name": "64-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/07/64-bqp.signed.pdf",
+      "path": "raw/vanban/185700/64-bqp.signed.pdf",
+      "sha256": "2efac021b9cbd9f7776162ec88256dbbc02494bf9faac9718bcc8c6e81f0a860",
+      "bytes": 194350,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30483",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2020-qd-ttg-30483.htm",
+  "fetched_at": "2026-12-19T17:44:35.721070690Z",
+  "page_sha256": "a56efd78154d5ed7abf96bc53f690df18a0c35b9e6f43f8bd721937eed423215",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/01/2020",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "02/2020/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 29/2014/QĐ-TTg ngày 26 tháng 4 năm 2014 về tín dụng đối với hộ gia đình và người nhiễm HIV, người sau cai nghiện ma túy, người điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế, người bán dâm hoàn lương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-30482.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2020-01-23",
+  "files": [
+    {
+      "name": "2020_85 + 86_02-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREaL4miRtoBTMbtNJg3dKWbVzi7eA2KAaBi67zLF4dxwd-0-vBVIIK-NB1Eizm2qNBvV8qgT9T4OJScv5NgIOhA~~&file_name=2020_85+%2b+86_02-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_85 + 86_02-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREaL4miRtoBTMbtNJg3dKWaO03FIvXOabN8HngraPhuZj1I-WDJp1qgq6ZmVwii1i__J2CQoYHSfSuM4dl7BjzA~~&file_name=2020_85+%2b+86_02-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30483/2020_85---86_02-2020-QĐ-TTg.doc",
+      "sha256": "3f4aa6c3e79a4206d79912b63b300c1b08bc67f20d512811205080895680e7d7",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

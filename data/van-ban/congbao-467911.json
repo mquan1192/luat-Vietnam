@@ -487,7 +487,12 @@
         "1. Căn cứ quy định tại Nghị định này, các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương có trách nhiệm:",
         "a) Quy định hoặc phân cấp quy định cụ thể tiêu chuẩn của từng chức danh công chức lãnh đạo, quản lý bảo đảm phù hợp với vị trí việc làm và yêu cầu nhiệm vụ, đặc điểm của bộ, ngành, địa phương, cơ quan, tổ chức, đơn vị thuộc thẩm quyền nhưng không được thấp hơn quy định tại Nghị định này. Trường hợp không yêu cầu tiêu chuẩn cao hơn thì không phải ban hành quy định và áp dụng trực tiếp quy định tại Nghị định này;",
         "b) Căn cứ quy định của Đảng, quy định của pháp luật chuyên ngành và Nghị định này, quy định hoặc phân cấp quy định cụ thể tiêu chuẩn chức danh viên chức quản lý trong đơn vị sự nghiệp công lập thuộc phạm vi quản lý, bảo đảm phù hợp với đặc thù của từng vị trí việc làm, tính chất nghề nghiệp và yêu cầu nhiệm vụ của viên chức quản lý.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, người đứng đầu các cơ quan quy định tại khoản 2, khoản 3 Điều 1 Nghị định này, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, người đứng đầu các cơ quan quy định tại khoản 2, khoản 3 Điều 1 Nghị định này, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     }
@@ -495,6 +500,13 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2024/NĐ-CP",
+      "id": "congbao-41457"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

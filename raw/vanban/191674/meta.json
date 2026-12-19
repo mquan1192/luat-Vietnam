@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191674",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191674&classid=1",
+  "fetched_at": "2026-12-19T18:25:49.650812942Z",
+  "page_sha256": "4467387949a75b79f1114c2b38e80efdd1cd4233800e2ba72f1d41edaead82b0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/08/2017",
+    "Ngày hiệu lực": "25/09/2017",
+    "Người ký": "Trần Đơn",
+    "Số, ký hiệu": "186/2017/TT-BQP",
+    "Trích yếu": "Quy định quản lý cho thuê, bán nhà ở cũ thuộc sở hữu nhà nước do Bộ Quốc phòng đang quản lý"
+  },
+  "files": [
+    {
+      "name": "186-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/186-bqp.signed.pdf",
+      "path": "raw/vanban/191674/186-bqp.signed.pdf",
+      "sha256": "77515e0cc5fec9e87a2ccef8cfe180729e2852ec3b3ec926eb5ea513669c6284",
+      "bytes": 1455045,
+      "content_type": "application/pdf"
+    }
+  ]
+}

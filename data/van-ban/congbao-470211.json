@@ -276,7 +276,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an chịu trách nhiệm tổ chức thực hiện và hướng dẫn Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thực hiện Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
@@ -287,7 +292,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "169/2007/NĐ-CP"
     }
   ],

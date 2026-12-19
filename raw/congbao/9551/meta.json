@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9551",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-29-2014-qd-ttg-9551.htm",
+  "fetched_at": "2026-12-19T18:01:40.061640923Z",
+  "page_sha256": "c3ae00dc86e37df12a97e7a42ea46257030eb29d1ac6773d2868e26c4e98e602",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/04/2014",
+    "Ngày hiệu lực": "15/06/2014",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "29/2014/QĐ-TTg",
+    "Trích yếu": "về tín dụng đối với hộ gia đình và người nhiễm HIV, người sau cai nghiện ma túy, người điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế, người bán dâm hoàn lương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-9549.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2014-05-08",
+  "files": [
+    {
+      "name": "2014_479 + 480-29_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUjKCfWTXgh_6J27h1j-or-03niu47b4EPIyHvle7CHKWFcPbqS_7c9XGZ8Xd7C-8&file_name=2014_479+%2b+480-29_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9551/2014_479---480-29_2014_QĐ-TTg.pdf",
+      "sha256": "1ba01c1a167938a92a2238c33a157f3c86249088fe35d6d0beff38c4a5c9a375",
+      "bytes": 310721,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

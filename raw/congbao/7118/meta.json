@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7118",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-20-2014-qd-ttg-7118.htm",
+  "fetched_at": "2026-12-19T18:02:01.828201924Z",
+  "page_sha256": "c03457136b4ba7662a4553be10ae2042b39b8eb4351d9be1ecbb8d54c67c7a58",
+  "attrs": {
+    "Công báo": "345 + 346",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/03/2014",
+    "Ngày hiệu lực": "01/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "20/2014/QĐ-TTg",
+    "Trích yếu": "về việc thành lập Khu kinh tế cửa khẩu tỉnh Cao Bằng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-346-7115.htm",
+  "cong_bao_title": "Công báo số 345 + 346 ngày 2014-03-23",
+  "files": [
+    {
+      "name": "2014_345 + 346-20_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvvXnJRlisB02rHE2iXEqFfEtae2hZsaIHy_UeCEZAzveFb-jSQIZMK5qtBBg-GUd&file_name=2014_345+%2b+346-20_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7118/2014_345---346-20_2014_QĐ-TTg.pdf",
+      "sha256": "c8f6705bacae01ecba82b40fdd7e668c9d1307dba7e3c2232c9c1c95c636be44",
+      "bytes": 284059,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

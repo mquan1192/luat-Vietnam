@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220643",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220643&classid=1",
+  "fetched_at": "2026-12-19T16:34:52.606040170Z",
+  "page_sha256": "cc398a9bab1c6e44aa3c5739cb5cc7f33ee9dcd74ec1ea387fad43ffcdccfaf8",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "31/2026/QH16",
+    "Trích yếu": "Luật Nuôi con nuôi"
+  },
+  "files": [
+    {
+      "name": "luat31nuoiconnuoi.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat31nuoiconnuoi.signed.pdf",
+      "path": "raw/vanban/220643/luat31nuoiconnuoi.signed.pdf",
+      "sha256": "cc65feb74bc249190df3c27d2f5a37550920d800e00c8461c07b1bbbf56aacc0",
+      "bytes": 13969182,
+      "content_type": "application/pdf"
+    }
+  ]
+}

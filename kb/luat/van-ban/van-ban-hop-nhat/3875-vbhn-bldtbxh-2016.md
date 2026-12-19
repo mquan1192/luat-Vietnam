@@ -216,9 +216,13 @@ Các Bộ, cơ quan ngang Bộ, Cơ quan thuộc Chính phủ, Tổ chức chín
 
 Trong quá trình thực hiện, nếu có vướng mắc, đề nghị phản ánh kịp thời về Bộ Lao động - Thương binh và Xã hội để nghiên cứu, giải quyết./.
 
+### Phần cuối
+
 BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 3875/VBHN-BLĐTBXH Hà Nội, ngày 06 tháng 10 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Huỳnh Văn Tí Khoản này được bổ sung theo quy định tại Khoản 40, Điều 1 Thông tư số 11/2016/TT-BLĐTBXH ngày 16 tháng 6 năm 2016 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành về việc sửa đổi, bổ sung Điều 1 Thông tư số 18/2015/TT-BLĐTBXH ngày 16 tháng 6 năm 2015 của Bộ Lao động Thương binh và Xã hội, có hiệu lực từ ngày 30 tháng 8 năm 2016.
 

@@ -558,6 +558,8 @@ _43/VBHN-NHNN · Chương VI_
 
 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.
 
+### Phần cuối
+
 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

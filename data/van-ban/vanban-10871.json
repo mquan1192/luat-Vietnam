@@ -1228,7 +1228,12 @@
         "Hồ sơ xin kết hôn, công nhận việc kết hôn, nhận con ngoài giá thú, nuôi con nuôi, công nhận việc nuôi con nuôi, nhận đỡ đầu giữa công dân Việt Nam và người nước ngoài đã được cơ quan có thẩm quyền của Việt Nam tiếp nhận trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục được giải quyết theo quy định của Nghị định số 184/CP ngày 30 tháng 11 năm 1994 của Chính phủ.",
         "Bãi bỏ Quyết định số 142/2000/QĐ-TTg ngày 11 tháng 12 năm 2000 của Thủ tướng Chính phủ ban hành Quy chế thực hiện Hiệp định hợp tác về nuôi con nuôi giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và nước Cộng hoà Pháp.",
         "2. Bộ trưởng Bộ Tư pháp có trách nhiệm hướng dẫn và tổ chức thi hành Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -1257,25 +1262,31 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "142/2000/QĐ-TT"
-    },
-    {
       "loai": "huong_dan",
       "so_ky_hieu": "22/2000/QH10",
       "id": "vanban-9621"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "142/2000/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "184/CP",
+      "id": "vanban-124"
     }
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "24/2013/NĐ-CP",
-      "id": "congbao-2851"
-    },
-    {
       "loai": "sua_doi",
       "so_ky_hieu": "69/NĐ-CP",
       "id": "vanban-15352"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2013/NĐ-CP",
+      "id": "congbao-2851"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

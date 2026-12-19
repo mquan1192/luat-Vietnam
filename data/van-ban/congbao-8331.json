@@ -1059,7 +1059,12 @@
         "2. Áp dụng các quy định của Nghị định này để xử lý đối với các hành vi vi phạm xảy ra trước ngày Nghị định này có hiệu lực như sau:",
         "Các quy định về xử phạt vi phạm hành chính trong lĩnh vực kế toán có lợi cho cá nhân, tổ chức vi phạm hành chính được áp dụng đối với hành vi xảy ra trước thời điểm Nghị định này có hiệu lực mà sau đó mới bị phát hiện hoặc đang xem xét, giải quyết.",
         "3. Đối với quyết định xử phạt vi phạm hành chính trong lĩnh vực kế toán đã được ban hành hoặc đã được thi hành xong trước thời điểm Nghị định này có hiệu lực thi hành, mà cá nhân, tổ chức bị xử phạt vi phạm hành chính còn khiếu nại thì áp dụng quy định của Nghị định số 185/2004/NĐ-CP ngày 04 tháng 11 năm 2004, Nghị định số 39/2011/NĐ-CP ngày 26 tháng 5 năm 2011 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực kế toán để giải quyết.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1069,5 +1074,19 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "185/2004/NĐ-CP",
+      "id": "vanban-13542"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2018/NĐ-CP",
+      "id": "congbao-26145"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

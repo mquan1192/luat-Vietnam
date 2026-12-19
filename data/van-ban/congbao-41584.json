@@ -858,7 +858,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |"
       ]
     },
@@ -1894,14 +1899,27 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "76/2002/QĐ-TT"
-    }
-  ],
-  "bi_tac_dong": [
+      "so_ky_hieu": "77/2016/NĐ-CP",
+      "id": "congbao-20305"
+    },
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "26/2026/NĐ-CP",
-      "id": "congbao-468804"
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2018/NĐ-CP",
+      "id": "congbao-25546"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/2020/NĐ-CP",
+      "id": "congbao-30717"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "38/2014/NĐ-CP",
+      "id": "congbao-4240"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "76/2002/QĐ-TT"
     }
   ],
   "tinh_trang": "con_hieu_luc"

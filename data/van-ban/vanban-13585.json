@@ -65,7 +65,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương; Hội đồng quản trị, Tổng giám đốc, Giám đốc doanh nghiệp nhà nước hoạt động kinh doanh chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương; Hội đồng quản trị, Tổng giám đốc, Giám đốc doanh nghiệp nhà nước hoạt động kinh doanh chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nơi nhận :",
@@ -91,8 +96,13 @@
         "các Vụ, Cục, các đơn vị trực thuộc,",
         "- Lưu : KTTH (5), Văn thư.",
         "| chính phủ --------- |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
-        "|  |  | ---------------------------------------------------------------------------- | P |",
-        "QUY CHẾ",
+        "|  |  | ---------------------------------------------------------------------------- | P |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "QUY CHẾ",
+      "noi_dung": [
         "Quản lý tài chính của công ty nhà nước",
         "và quản lý vốn nhà nước đầu tư vào doanh nghiệp khác",
         "(Ban hành kèm theo Nghị định số 199/2004/NĐ-CP",

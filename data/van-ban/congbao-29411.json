@@ -379,7 +379,12 @@
       "noi_dung": [
         "1. Bộ Tài chính có trách nhiệm hướng dẫn việc sử dụng tài sản công để thanh toán cho Nhà đầu tư thực hiện Dự án BT.",
         "2. Bộ Kế hoạch và Đầu tư có trách nhiệm hướng dẫn Khoản 3 Điều 1 Nghị định này.",
-        "3. Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức việc sử dụng tài sản công để thanh toán cho Nhà đầu tư thực hiện Dự án BT theo đúng quy định của pháp luật./.",
+        "3. Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức việc sử dụng tài sản công để thanh toán cho Nhà đầu tư thực hiện Dự án BT theo đúng quy định của pháp luật./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -391,7 +396,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "23/2015/QĐ-TT"
     }
   ],

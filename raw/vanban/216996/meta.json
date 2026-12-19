@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "216996",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216996&classid=1",
+  "fetched_at": "2026-12-19T18:32:18.300978361Z",
+  "page_sha256": "eb5d5bbba1fe1f2eabf4dfa3ff6a215c0e8f2c1848bbb23b9a15fc75e1c271ce",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/02/2026",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "Nguyễn Văn Sinh",
+    "Số, ký hiệu": "08/2026/TT-BXD",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực nhà ở"
+  },
+  "files": [
+    {
+      "name": "08-bxd.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/08-bxd.pdf",
+      "path": "raw/vanban/216996/08-bxd.pdf",
+      "sha256": "3c7cb429ad2cc232cf3ff6359ebeee11224761768b5e0e24a2b711cde7d3a16b",
+      "bytes": 390819,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "08-bxd-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/08-bxd-kem.pdf",
+      "path": "raw/vanban/216996/08-bxd-kem.pdf",
+      "sha256": "0311ff10ff1cf5bd22d61d5fef89612174ee31a236e654efda845986fa8a447c",
+      "bytes": 401297,
+      "content_type": "application/pdf"
+    }
+  ]
+}

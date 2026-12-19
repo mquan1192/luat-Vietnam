@@ -496,7 +496,12 @@
         "6. Hồ sơ đề nghị chuyển đổi Văn phòng công chứng được tổ chức và hoạt động theo loại hình doanh nghiệp tư nhân thành Văn phòng công chứng được tổ chức và hoạt động theo loại hình công ty hợp danh đã được Sở Tư pháp tiếp nhận trước ngày Nghị định này có hiệu lực mà chưa có quyết định cho phép chuyển đổi thì tiếp tục thực hiện theo quy định tại Nghị định số 104/2025/NĐ-CP.",
         "7. Hợp đồng bảo hiểm trách nhiệm nghề nghiệp của công chứng viên được giao kết trước ngày Nghị định này có hiệu lực thì tiếp tục thực hiện theo quy định của pháp luật tại thời điểm giao kết cho đến khi hết thời hạn hợp đồng; việc giao kết hợp đồng mới hoặc gia hạn hợp đồng bảo hiểm kể từ ngày Nghị định này có hiệu lực thi hành thì thực hiện theo quy định của Nghị định này.",
         "8. Bộ Tư pháp hướng dẫn chuẩn dữ liệu, cấu trúc dữ liệu, phương thức kết nối, yêu cầu kỹ thuật, lộ trình tích hợp, đồng bộ dữ liệu công chứng trong cơ sở dữ liệu công chứng của các địa phương vào cơ sở dữ liệu công chứng do Bộ Tư pháp xây dựng và các vấn đề có liên quan. Ngân sách địa phương chi trả kinh phí phục vụ việc kết nối, tích hợp, đồng bộ dữ liệu công chứng tại địa phương vào cơ sở dữ liệu công chứng do Bộ Tư pháp xây dựng.",
-        "9. Quyết định bổ nhiệm, miễn nhiệm, bổ nhiệm lại công chứng viên đã được Bộ trưởng Bộ Tư pháp ban hành tiếp tục được sử dụng cho đến khi được sửa đổi, bổ sung, thay thế, bãi bỏ, hủy bỏ, thu hồi theo quyết định của Chủ tịch Ủy ban nhân dân cấp tỉnh có thẩm quyền theo quy định của pháp luật.",
+        "9. Quyết định bổ nhiệm, miễn nhiệm, bổ nhiệm lại công chứng viên đã được Bộ trưởng Bộ Tư pháp ban hành tiếp tục được sử dụng cho đến khi được sửa đổi, bổ sung, thay thế, bãi bỏ, hủy bỏ, thu hồi theo quyết định của Chủ tịch Ủy ban nhân dân cấp tỉnh có thẩm quyền theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Tiến Châu |"
       ]
     }
@@ -506,6 +511,11 @@
     "Dân sự, gia đình, tư pháp"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "121/2025/NĐ-CP",
+      "id": "congbao-45071"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "104/2025/NĐ-CP",

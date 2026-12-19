@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220659",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220659&classid=1",
+  "fetched_at": "2026-12-19T16:33:05.588391687Z",
+  "page_sha256": "2111a119018e5d7f070fe8c8d8c70397587012db357504871361b1eab59c05ce",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "46/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "luat46.qh16sdbsmsdcualuatbvmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat46.qh16sdbsmsdcualuatbvmt.signed.pdf",
+      "path": "raw/vanban/220659/luat46.qh16sdbsmsdcualuatbvmt.signed.pdf",
+      "sha256": "a39b48897c1492a9bc65544c8910aae7425b146b808d8a86be47d05ab9e3b585",
+      "bytes": 15902067,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -955,5 +955,18 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Lao động, việc làm, an sinh xã hội"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "69/2003/NĐ-CP",
+      "id": "vanban-11974"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2006/NĐ-CP",
+      "id": "vanban-15258"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

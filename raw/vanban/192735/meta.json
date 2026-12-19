@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "192735",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192735&classid=1",
+  "fetched_at": "2026-12-19T18:23:23.485125631Z",
+  "page_sha256": "0463fc27e86dd9fa875f291d494cb7428801a4245a288f43ad7a94986efef0e5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "06/2017/TT-BKHĐT",
+    "Trích yếu": "Quy định chi tiết việc cung cấp thông tin về đấu thầu, báo cáo tình hình thực hiện hoạt động đấu thầu về lựa chọn nhà thầu"
+  },
+  "files": [
+    {
+      "name": "06-bkhdt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/01/06-bkhdt.signed.pdf",
+      "path": "raw/vanban/192735/06-bkhdt.signed.pdf",
+      "sha256": "66fb822cc9a7619f489149c774b10bf0a8d7c99277d7821c062d325f33fa10aa",
+      "bytes": 705107,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -163,7 +163,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "ưBộ trưởng Bộ Ngoại giao, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "ưBộ trưởng Bộ Ngoại giao, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -190,5 +195,19 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/CP"
+    }
   ]
 }

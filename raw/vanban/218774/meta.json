@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "218774",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218774&classid=1",
+  "fetched_at": "2026-12-19T18:36:26.266446085Z",
+  "page_sha256": "256ac1ed4f95ffa3ea7c282425063776228620e51298e79b6b92fbecef33a8ee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Người ký": "Nguyễn Minh Hằng",
+    "Số, ký hiệu": "09/2026/TT-BNG",
+    "Trích yếu": "Quy định phân cấp thẩm quyền quản lý tài chính, ngân sách, tài sản công và hoạt động ứng dụng công nghệ thông tin sử dụng kinh phí chi thường xuyên ngân sách nhà nước của Bộ Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "09-bng.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/09-bng.signed.pdf",
+      "path": "raw/vanban/218774/09-bng.signed.pdf",
+      "sha256": "bafb842be777bc231fe79ac1a1fdb5d2f612e65a6e5688092bf1a13ac1d3b05f",
+      "bytes": 2014697,
+      "content_type": "application/pdf"
+    }
+  ]
+}

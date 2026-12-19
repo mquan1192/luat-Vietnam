@@ -321,10 +321,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Bộ trưởng Bộ Tài chính, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương; Hội đồng thành viên, Tổng Giám đốc hoặc Giám đốc doanh nghiệp kinh doanh xổ số; Hội đồng quản trị, Tổng Giám đốc Sở Giao dịch Chứng khoán, Trung tâm Lưu ký Chứng khoán Việt Nam và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Tài chính, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương; Hội đồng thành viên, Tổng Giám đốc hoặc Giám đốc doanh nghiệp kinh doanh xổ số; Hội đồng quản trị, Tổng Giám đốc Sở Giao dịch Chứng khoán, Trung tâm Lưu ký Chứng khoán Việt Nam và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 122/2017/NĐ-CP ngày 13 tháng 11 năm 2017 của Chính phủ) Mẫu số 01 Báo cáo tình hình hoạt động kinh doanh Mẫu số 02 Báo cáo tình hình tiêu thụ vé Mẫu số 03 Báo cáo tình hình thực hiện kỳ hạn nợ và đảm bảo thanh toán của đại lý xổ số Mẫu số 04 Báo cáo tình hình chi trả hoa hồng đại lý và chi ủy quyền trả thưởng Mẫu số 05 Báo cáo tình hình quản lý, sử dụng vốn và tài sản nhà nước Mẫu số 06 Báo cáo tình hình doanh thu phát sinh theo từng địa bàn và tình hình phân bổ nguồn thu ngân sách cho từng địa phương",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 122/2017/NĐ-CP ngày 13 tháng 11 năm 2017 của Chính phủ) Mẫu số 01 Báo cáo tình hình hoạt động kinh doanh Mẫu số 02 Báo cáo tình hình tiêu thụ vé Mẫu số 03 Báo cáo tình hình thực hiện kỳ hạn nợ và đảm bảo thanh toán của đại lý xổ số Mẫu số 04 Báo cáo tình hình chi trả hoa hồng đại lý và chi ủy quyền trả thưởng Mẫu số 05 Báo cáo tình hình quản lý, sử dụng vốn và tài sản nhà nước Mẫu số 06 Báo cáo tình hình doanh thu phát sinh theo từng địa bàn và tình hình phân bổ nguồn thu ngân sách cho từng địa phương",
+      "noi_dung": [
         "VÉ"
       ]
     }
@@ -336,15 +346,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "394/2026/NĐ-CP",
       "id": "congbao-470868"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "59/2021/NĐ-CP",
-      "id": "congbao-33848"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

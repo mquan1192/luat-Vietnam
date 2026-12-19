@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4471",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2013-qd-ktnn-4471.htm",
+  "fetched_at": "2026-12-19T18:03:58.869183151Z",
+  "page_sha256": "f78c6f2e99511bcc2598a2d73780d34b8d4ce9a7e3ff9c880d1d97392ddf4b3a",
+  "attrs": {
+    "Công báo": "215 + 216",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/04/2013",
+    "Ngày hiệu lực": "18/05/2013",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "03/2013/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán Báo cáo quyết toán Ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/215-216-4467.htm",
+  "cong_bao_title": "Công báo số 215 + 216 ngày 2013-04-24",
+  "files": [
+    {
+      "name": "2013_215 + 216-03_2013_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4VCTFQijtnEnTxg1MCDQ9a9RKwcD9l_obzrDFdgjVn29SbJwLKBSjOc0n5sPxurH&file_name=2013_215+%2b+216-03_2013_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/4471/2013_215---216-03_2013_QĐ-KTNN.pdf",
+      "sha256": "1722e71b525dca18e4eb1370034ee75a08edb7e9f7eb1875a1e49c97b0aee6b7",
+      "bytes": 377599,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

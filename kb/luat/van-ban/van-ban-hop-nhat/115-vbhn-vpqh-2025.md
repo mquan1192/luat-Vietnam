@@ -2800,5 +2800,7 @@ Pháp lệnh Thi hành án dân sự năm 2004 hết hiệu lực kể từ ngà
 
 Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 115/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

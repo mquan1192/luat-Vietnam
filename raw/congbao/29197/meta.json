@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29197",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-23-2019-qd-ttg-29197.htm",
+  "fetched_at": "2026-12-19T17:45:48.760753708Z",
+  "page_sha256": "d3a99e2095d64af146fd6da0216f43fe158f37c00defd36ab250187e58621e8e",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/06/2019",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "23/2019/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-29195.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2019-07-10",
+  "files": [
+    {
+      "name": "2019_547 + 548_23-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1P-ZFVpBKbLgFg5xxOIvV_KzyLU5ymJkSEoS92ARZBzSv7zbjnOyyil75ymJz7EvfaGu6yykfr4-21KAkEBtwg~~&file_name=2019_547+%2b+548_23-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_547 + 548_23-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1P-ZFVpBKbLgFg5xxOIvVyRe46fhGe5-t45iC8BiN8481W-A2UZbrA4X-x04zbX0f62Gnymc7qHYot14k4d4DA~~&file_name=2019_547+%2b+548_23-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/29197/2019_547---548_23-2019-QĐ-TTg.doc",
+      "sha256": "e6a273b27a8891e2044948c1ee9730125a501446fdf3488399e50f360e3aa7a4",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

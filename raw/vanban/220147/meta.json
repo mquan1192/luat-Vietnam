@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220147",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220147&classid=1",
+  "fetched_at": "2026-12-19T16:46:38.478450384Z",
+  "page_sha256": "f0dcdd6b747b5569ffea4f53bcfc663c28f67cbf2e988678508d84baddc7724b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/11/2026",
+    "Ngày hiệu lực": "01/11/2026",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "44/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2022/TT-BYT của Bộ trưởng Bộ Y tế quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "44-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/44-byt.signed.pdf",
+      "path": "raw/vanban/220147/44-byt.signed.pdf",
+      "sha256": "6f4b6e2b02ef7e2b13fbaa1922503935e71202cc831f91e417dc8b3d0ca03a3e",
+      "bytes": 863635,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "187973",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=187973&classid=1",
+  "fetched_at": "2026-12-19T18:27:57.489032931Z",
+  "page_sha256": "c227c8d95b46f1a960b8fa571c082ce52453f0469b5011393a9576fbfa7d0d0c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2016",
+    "Ngày hiệu lực": "01/02/2017",
+    "Người ký": "Nguyễn Viết Tiến",
+    "Số, ký hiệu": "43/2016/TT-BYT",
+    "Trích yếu": "Quy định thời gian tập sự theo chức danh nghề nghiệp viên chức chuyên ngành y tế"
+  },
+  "files": [
+    {
+      "name": "43-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/01/43-byt.signed.pdf",
+      "path": "raw/vanban/187973/43-byt.signed.pdf",
+      "sha256": "60bdc12dbdc21fa008b83c5e635c6febccb3e45f8836160e17a31f9355e1fada",
+      "bytes": 193326,
+      "content_type": "application/pdf"
+    }
+  ]
+}

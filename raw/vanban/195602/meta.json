@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "195602",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195602&classid=1",
+  "fetched_at": "2026-12-19T18:19:45.769344573Z",
+  "page_sha256": "2cc86ad3fd83704339e5b256f99edaeee7c68d54eb44a18c96bad3094a2adc3e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "Nguyễn Ngọc Thiện",
+    "Số, ký hiệu": "34/2018/TT-BVHTTDL",
+    "Trích yếu": "Quy định về cơ sở vật chất, trang thiết bị và tập huấn nhân viên chuyên môn đối với môn Đấu kiếm thể thao"
+  },
+  "files": [
+    {
+      "name": "34-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/12/34-bvhttdl.pdf",
+      "path": "raw/vanban/195602/34-bvhttdl.pdf",
+      "sha256": "41986b101ae18ca0209e1b17f4762793c3a93b0517627a7f7c9c01ac3e1353fa",
+      "bytes": 373698,
+      "content_type": "application/pdf"
+    }
+  ]
+}

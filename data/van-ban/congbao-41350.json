@@ -74,7 +74,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày ký ban hành.",
         "2. Giấy chứng nhận đăng ký hoạt động hàng không chung và Giấy chứng nhận đăng ký sử dụng thương hiệu đã được cấp trước ngày Nghị định này có hiệu lực tiếp tục có giá trị đến khi Giấy chứng nhận bị hủy bỏ.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -345,5 +350,12 @@
       "id": "congbao-20503"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "208/2026/NĐ-CP",
+      "id": "congbao-469770"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

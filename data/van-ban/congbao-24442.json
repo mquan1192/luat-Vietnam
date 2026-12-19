@@ -219,7 +219,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 25 tháng 9 năm 2017.",
-        "2. Nghị định này bãi bỏ khoản 3a Điều 3, khoản 3a Điều 5, khoản 3a Điều 6 Nghị định số 55/2011/NĐ-CP ngày 04 tháng 7 năm 2011 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của tổ chức pháp chế (đã được sửa đổi, bổ sung tại Điều 4 Nghị định số 48/2013/NĐ-CP ngày 14 tháng 5 năm 2013 của Chính phủ sửa đổi, bổ sung một số điều của các nghị định liên quan đến kiểm soát thủ tục hành chính); bãi bỏ cụm từ “kiểm soát thủ tục hành chính” tại điểm c khoản 2 Điều 174 Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật./.",
+        "2. Nghị định này bãi bỏ khoản 3a Điều 3, khoản 3a Điều 5, khoản 3a Điều 6 Nghị định số 55/2011/NĐ-CP ngày 04 tháng 7 năm 2011 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của tổ chức pháp chế (đã được sửa đổi, bổ sung tại Điều 4 Nghị định số 48/2013/NĐ-CP ngày 14 tháng 5 năm 2013 của Chính phủ sửa đổi, bổ sung một số điều của các nghị định liên quan đến kiểm soát thủ tục hành chính); bãi bỏ cụm từ “kiểm soát thủ tục hành chính” tại điểm c khoản 2 Điều 174 Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -227,6 +232,18 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "34/2016/NĐ-CP",
+      "id": "congbao-19699"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "55/2011/NĐ-CP",
+      "id": "congbao-4468"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

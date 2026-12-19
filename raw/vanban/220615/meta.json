@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220615",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220615&classid=1",
+  "fetched_at": "2026-12-19T16:36:56.310928854Z",
+  "page_sha256": "2f7552abd8602c586a373f75288a158917fdd9ed1f03c586a8aaec8b98f0af3e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "175/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý kinh phí đào tạo cho lưu học sinh Lào và Campuchia (diện Hiệp định) học tập tại Việt Nam sử dụng nguồn vốn viện trợ của Chính phủ Việt Nam"
+  },
+  "files": [
+    {
+      "name": "175-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/175-btc.signed.pdf",
+      "path": "raw/vanban/220615/175-btc.signed.pdf",
+      "sha256": "0c9cb38a95cfcb9e374038ba4a70fde4bb1e39df042f72f9826c0cdedba72fe6",
+      "bytes": 3127949,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -66,6 +66,16 @@ fetched_at: 2026-12-14T09:34:48.227100064+00:00
 - **Chương VIII. ĐIỀU KHOẢN THI HÀNH6**
   - Điều 28. Hiệu lực thi hành
   - Điều 29. Tổ chức thực hiện
+- **Phụ lục**
+- **Phụ lục 01a. MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (Mặt trước)**
+- **Phụ lục 01b. MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (mặt sau) Phần trả bằng tiền mặt:**
+- **Phụ lục 02. BẢNG KÊ NỘP SÉC Phần dành cho khách hàng lập Số bảng kê:**
+- **Phụ lục 03. LỆNH THU Phần dành cho khách hàng lập ....., ngày....../....../......**
+- **Phụ lục 04. GIẤY BIÊN NHẬN ......... ngày....../.. .../......**
+- **Phụ lục 05. Người bị ký phát .......(ngân hàng)..........**
+- **Phụ lục 06. Người bị ký phát .......(ngân hàng)..........**
+- **Phụ lục 07. Mẫu số: S01/CIC Người bị ký phát (ngân hàng)................**
+- **Phụ lục 08. CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......, ngày... tháng..... năm....**
 
 ## Toàn văn
 
@@ -603,6 +613,8 @@ _47/VBHN-NHNN · Chương VIII_
 
 Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng giám đốc (Giám đốc) ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, ngân hàng chính sách, ngân hàng hợp tác xã, quỹ tín dụng nhân dân, tổ chức tài chính vi mô chịu trách nhiệm tổ chức thực hiện Thông tư này./.
 
+### Phụ lục
+
 Điều 5, 6 và Điều 7 của Thông tư số 30/2016/TT-NHNN sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán, có hiệu lực kể từ ngày 28 tháng 11 năm 2016 quy định như sau:
 
 “Điều 5. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 28 tháng 11 năm 2016.
@@ -615,9 +627,9 @@ Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn 
 
 Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị (Hội đồng thành viên), Tổng Giám đốc (Giám đốc) các tổ chức cung ứng dịch vụ thanh toán, các tổ chức cung ứng dịch vụ trung gian thanh toán, các tổ chức, cá nhân khác có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này./.”
 
-Phụ lục 01a MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (Mặt trước)
+### Phụ lục 01a. MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (Mặt trước)
 
-Phụ lục 01b MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (mặt sau) Phần trả bằng tiền mặt:
+### Phụ lục 01b. MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (mặt sau) Phần trả bằng tiền mặt:
 
 Thanh toán vào tài khoản số:
 
@@ -679,7 +691,7 @@ Mặt sau:
 
 6. Thiết kế nội dung phần cuống séc và mặt sau của tờ séc có tính tham khảo.
 
-Phụ lục 02 BẢNG KÊ NỘP SÉC Phần dành cho khách hàng lập Số bảng kê:
+### Phụ lục 02. BẢNG KÊ NỘP SÉC Phần dành cho khách hàng lập Số bảng kê:
 
 Ngày.../.../......
 
@@ -717,7 +729,7 @@ Kế toán Ngày.... tháng..... năm.....
 
 Kiểm soát (Ký tên, đóng dấu) Người bị ký phát (ngân hàng)...
 
-Phụ lục 03 LỆNH THU Phần dành cho khách hàng lập ....., ngày....../....../......
+### Phụ lục 03. LỆNH THU Phần dành cho khách hàng lập ....., ngày....../....../......
 
 Căn cứ thông báo của quý ngân hàng về việc tờ séc số:.............................................
 
@@ -745,7 +757,7 @@ Số tiền từ chối thanh toán (Bằng số)...............................
 
 Kế toán Kiểm soát (Ký tên, đóng dấu)
 
-Phụ lục 04 GIẤY BIÊN NHẬN ......... ngày....../.. .../......
+### Phụ lục 04. GIẤY BIÊN NHẬN ......... ngày....../.. .../......
 
 Kính gửi:........... (Ngân hàng thanh toán séc).....................
 
@@ -775,7 +787,7 @@ Người lập giấy ký vào một trong hai ô thích hợp dưới đây Ng�
 
 Kế toán Kiểm soát Ký tên, đóng dấu
 
-Phụ lục 05 Người bị ký phát .......(ngân hàng)..........
+### Phụ lục 05. Người bị ký phát .......(ngân hàng)..........
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -821,7 +833,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 06 Người bị ký phát .......(ngân hàng)..........
+### Phụ lục 06. Người bị ký phát .......(ngân hàng)..........
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -867,7 +879,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 07 Mẫu số: S01/CIC Người bị ký phát (ngân hàng)................
+### Phụ lục 07. Mẫu số: S01/CIC Người bị ký phát (ngân hàng)................
 
 Số hiệu:.......................
 
@@ -925,7 +937,7 @@ Cung cấp và khai thác thông tin theo 1 trong các phương thức sau:
 
 (Mọi thông tin chi tiết xem trên WEB site CIC địa chỉ http://www.creditinfo.org.vn hoặc điện thoại số 04 33824473).
 
-Phụ lục 08 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......, ngày... tháng..... năm....
+### Phụ lục 08. CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......, ngày... tháng..... năm....
 
 GIẤY ĐỀ NGHỊ ĐĂNG KÝ MẪU SÉC TRẮNG
 

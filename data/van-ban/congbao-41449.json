@@ -314,7 +314,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
-        "2. Bộ Nội vụ chịu trách nhiệm theo dõi, kiểm tra thực hiện Nghị định này./.",
+        "2. Bộ Nội vụ chịu trách nhiệm theo dõi, kiểm tra thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -419,10 +424,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "152/2025/NĐ-CP",
       "id": "congbao-45160"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219629",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219629&classid=1",
+  "fetched_at": "2026-12-19T16:49:45.522022122Z",
+  "page_sha256": "9bfcbc5cd689873e88c7f010ff67fc2ccd19338ddc3b15fadcace817d4fe9be7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/09/2026",
+    "Ngày hiệu lực": "10/11/2026",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "41/2026/TT-BNNMT",
+    "Trích yếu": "Ban hành định mức kinh tế - kỹ thuật giám sát bằng công nghệ viễn thám đối với một số nội dung, hạng mục trong khai thác mỏ lộ thiên"
+  },
+  "files": [
+    {
+      "name": "41-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/41-bnnmt.signed.pdf",
+      "path": "raw/vanban/219629/41-bnnmt.signed.pdf",
+      "sha256": "3351f92ffb8819da84d54cfa0d7c6a0b47fe7835a2154e224051437e5c62b4cc",
+      "bytes": 2456468,
+      "content_type": "application/pdf"
+    }
+  ]
+}

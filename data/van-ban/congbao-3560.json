@@ -307,10 +307,20 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ Tài chính chủ trì, phối hợp với các Bộ, cơ quan liên quan hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC CHI TIẾT HÀNG DỰ TRỮ QUỐC GIA VÀ PHÂN CÔNG CƠ QUAN QUẢN LÝ HÀNG DỰ TRỮ QUỐC GIA (Ban hành kèm theo Nghị định số 94/2013/NĐ-CP ngày 21 tháng 8 năm 2013 của Chính phủ) TT",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC CHI TIẾT HÀNG DỰ TRỮ QUỐC GIA VÀ PHÂN CÔNG CƠ QUAN QUẢN LÝ HÀNG DỰ TRỮ QUỐC GIA (Ban hành kèm theo Nghị định số 94/2013/NĐ-CP ngày 21 tháng 8 năm 2013 của Chính phủ) TT",
+      "noi_dung": [
         "I",
         "Danh mục hàng Phân công quản lý",
         "1. Lương thực:",
@@ -402,19 +412,19 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "huong_dan",
+      "so_ky_hieu": "22/2012/QH13",
+      "id": "congbao-3559"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "196/2004/NĐ-CP",
       "id": "vanban-13572"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "43/2012/NĐ-CP",
       "id": "congbao-1518"
-    },
-    {
-      "loai": "huong_dan",
-      "so_ky_hieu": "22/2012/QH13",
-      "id": "congbao-3559"
     }
   ],
   "bi_tac_dong": [
@@ -422,7 +432,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "128/2015/NĐ-CP",
       "id": "congbao-18331"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "345/2026/NĐ-CP",
+      "id": "congbao-470393"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

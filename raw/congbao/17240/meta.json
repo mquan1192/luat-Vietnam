@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17240",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-43-2015-qd-ttg-17240.htm",
+  "fetched_at": "2026-12-19T17:58:55.862885491Z",
+  "page_sha256": "60fdd753d947d493aee1456436e4c9dca3c1d7e8508db1eb4ca7cb432471678b",
+  "attrs": {
+    "Công báo": "1007+1008",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "43/2015/QĐ-TTg",
+    "Trích yếu": "quy định chế độ bồi dưỡng đối với cán bộ, chiến sĩ Công an nhân dân trực tiếp làm công tác quản lý, giáo dục, khám chữa bệnh với đối tượng bị nhiễm HIV/AIDS."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10071008-17235.htm",
+  "cong_bao_title": "Công báo số 1007+1008 ngày 2015-09-27",
+  "files": [
+    {
+      "name": "2015_1007+1008-43_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbHn0loJXWCyDkxAxG-DVBj9L71z3ijn05I_xHrexTLkBDhR20s-yU0p_tHwBslyh7KBpSc5mf3WBtxAQro5mNw~~&file_name=2015_1007%2b1008-43_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/17240/2015_1007-1008-43_2015_QĐ-TTg.pdf",
+      "sha256": "c06612acc436b601a2a70e8a91a20ecc64569b75ecf91a8fcb5c4177e8c4e0d7",
+      "bytes": 291486,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

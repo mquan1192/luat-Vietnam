@@ -866,5 +866,7 @@ _142/VBHN-VPQH · Chương VI_
 
 2. Pháp lệnh Bảo vệ công trình quốc phòng và khu quân sự số 32-L/CTN hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 142/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 05 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

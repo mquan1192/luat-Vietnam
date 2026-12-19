@@ -1273,10 +1273,21 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) của tổ chức tín dụng Việt Nam; Chủ tịch Hội đồng thành viên và Tổng giám đốc của Công ty Quản lý tài sản và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.",
+        "Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) của tổ chức tín dụng Việt Nam; Chủ tịch Hội đồng thành viên và Tổng giám đốc của Công ty Quản lý tài sản và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Điều 3. Tổ chức thực hiện",
-        "Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) của tổ chức tín dụng Việt Nam; Chủ tịch Hội đồng thành viên và Tổng giám đốc của Công ty Quản lý tài sản chịu trách nhiệm tổ chức thi hành Thông tư này./. ”",
-        "Phụ lục số 01. Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn trước khi đề nghị gia hạn60 Đơn vị: triệu đồng Chỉ tiêu Năm 1 Năm 2 Năm 3 Năm 4 Năm...",
+        "Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) của tổ chức tín dụng Việt Nam; Chủ tịch Hội đồng thành viên và Tổng giám đốc của Công ty Quản lý tài sản chịu trách nhiệm tổ chức thi hành Thông tư này./. ”"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "01",
+      "tieu_de": "Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn trước khi đề nghị gia hạn60 Đơn vị: triệu đồng Chỉ tiêu Năm 1 Năm 2 Năm 3 Năm 4 Năm...",
+      "noi_dung": [
         "Năm n",
         "1. Tổng số TPĐB nắm giữ Trong đó:",
         "1.1. TPĐB dự kiến nhận mới trong năm 1.2. TPĐB đề nghị gia hạn",
@@ -1297,8 +1308,14 @@
         "5. Chỉ tiêu (4) Trích lập dự phòng TPĐB: Số tiền dự phòng cụ thể theo từng năm tổ chức tín dụng phải trích đối với tổng số TPĐB nắm giữ tính theo thời gian gốc. Trong đó:",
         "- Chỉ tiêu (4.1) Trích lập dự phòng TPĐB nhận mới trong năm: Số tiền dự phòng cụ thể theo từng năm tổ chức tín dụng phải trích đối với TPĐB nhận mới trong năm tính theo thời gian gốc;",
         "- Chỉ tiêu (4.2) Trích lập dự phòng TPĐB đề nghị gia hạn: Số tiền dự phòng cụ thể theo từng năm tổ chức tín dụng phải trích đối với TPĐB đề nghị gia hạn tính theo thời gian gốc.",
-        "6. Chỉ tiêu (5) Chênh lệch thu chi trước thuế: Chênh lệch thu chi trước thuế (chưa gồm trích lập dự phòng TPĐB) tại Chỉ tiêu (2) trừ (-) Trích lập dự phòng TPĐB tại Chỉ tiêu (4).",
-        "Phụ lục số 02. Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn sau khi đề nghị gia hạn61 Đơn vị: triệu đồng Chỉ tiêu Năm Năm Năm Năm Năm Năm ...",
+        "6. Chỉ tiêu (5) Chênh lệch thu chi trước thuế: Chênh lệch thu chi trước thuế (chưa gồm trích lập dự phòng TPĐB) tại Chỉ tiêu (2) trừ (-) Trích lập dự phòng TPĐB tại Chỉ tiêu (4)."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "02",
+      "tieu_de": "Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn sau khi đề nghị gia hạn61 Đơn vị: triệu đồng Chỉ tiêu Năm Năm Năm Năm Năm Năm ...",
+      "noi_dung": [
         "n",
         "1. Tổng số TPĐB nắm giữ Trong đó:",
         "1.1. TPĐB dự kiến nhận mới trong năm 1.2. TPĐB đề nghị gia hạn",

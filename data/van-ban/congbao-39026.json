@@ -66,8 +66,19 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./.",
-        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHƯƠNG TRÌNH HÀNH ĐỘNG",
+      "noi_dung": [
         "| CHÍNH PHỦ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "CHƯƠNG TRÌNH HÀNH ĐỘNG",
         "Thực hiện Nghị quyết số 19-NQ/TW ngày 16 tháng 6 năm 2022",
@@ -284,13 +295,6 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp",
     "Bộ máy nhà nước, cán bộ, công chức"
-  ],
-  "bi_tac_dong": [
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "112/NQ-CP",
-      "id": "congbao-30174"
-    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

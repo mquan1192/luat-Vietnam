@@ -585,6 +585,8 @@ _16/VBHN-VPQH · Chương VI_
 
 Chính phủ quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI | XÁC THỰC VĂN BẢN HỢP NHẤT |
 |---|---|
 | Số: 16/VBHN-VPQH | Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |

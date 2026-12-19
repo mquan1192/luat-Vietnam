@@ -1731,6 +1731,8 @@ _09/VBHN-VPQH · Chương VI_
 
 Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

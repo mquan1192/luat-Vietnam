@@ -225,10 +225,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục 1 DANH MỤC SẢN PHẨM, DỊCH VỤ MẬT MÃ DÂN SỰ (Kèm theo Nghị định số 58/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ)",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "1",
+      "tieu_de": "DANH MỤC SẢN PHẨM, DỊCH VỤ MẬT MÃ DÂN SỰ (Kèm theo Nghị định số 58/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ)",
+      "noi_dung": [
         "I. DANH MỤC SẢN PHẨM MẬT MÃ DÂN SỰ TT",
         "Tên sản phẩm, thiết bị Sản phẩm sinh khóa mật mã, quản lý hoặc lưu trữ khóa mật mã Thành phần mật mã trong hệ thống PKI Sản phẩm bảo mật dữ liệu lưu giữ Sản phẩm bảo mật dữ liệu trao đổi trên mạng Sản phẩm bảo mật luồng IP và bảo mật kênh Sản phẩm bảo mật thoại tương tự và thoại số Sản phẩm bảo mật vô tuyến Sản phẩm bảo mật Fax, điện báo Giải thích:",
         "1. Sản phẩm mật mã dân sự được mô tả là các hệ thống, thiết bị, các mô-đun và mạch tích hợp, các phần mềm được thiết kế chuyên dụng nhằm mục đích bảo vệ thông tin bằng kỹ thuật mật mã sử dụng “thuật toán mật mã đối xứng” hoặc “thuật toán mật mã không đối xứng”.",
@@ -258,8 +269,14 @@
         "- - - Loại khác",
         "- Bộ phận và phụ kiện",
         "- - Loại khác:",
-        "- - - Loại khác Thành phần mật mã kết hợp với máy fax, điện báo Sản phẩm bảo mật fax, điện báo Sản phẩm bảo mật fax, điện báo Sản phẩm bảo mật fax, điện báo Sản phẩm bảo mật fax, điện báo Mô tả chức năng mật mã",
-        "Phụ lục II DANH MỤC SẢN PHẨM MẬT MÃ DÂN SỰ XUẤT KHẨU, NHẬP KHẨU THEO GIẤY PHÉP (Kèm theo Nghị định số 58/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mã HS 84.43",
+        "- - - Loại khác Thành phần mật mã kết hợp với máy fax, điện báo Sản phẩm bảo mật fax, điện báo Sản phẩm bảo mật fax, điện báo Sản phẩm bảo mật fax, điện báo Sản phẩm bảo mật fax, điện báo Mô tả chức năng mật mã"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH MỤC SẢN PHẨM MẬT MÃ DÂN SỰ XUẤT KHẨU, NHẬP KHẨU THEO GIẤY PHÉP (Kèm theo Nghị định số 58/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mã HS 84.43",
+      "noi_dung": [
         "8471.50.90 8471.70",
         "8471.50",
         "8471.49 8471.49.90",
@@ -354,8 +371,14 @@
         "- Trường hợp chỉ liệt kê mã 4 số thì toàn bộ các mã 8 số thuộc nhóm 4 số này đều được áp dụng.",
         "- Trường hợp chỉ liệt kê mã 6 số thì toàn bộ các mã 8 số thuộc phân nhóm 6 số này đều được áp dụng.",
         "- Trường hợp liệt kê chi tiết đến mã 8 số thì chỉ những mã 8 số đó mới được áp dụng.",
-        "- Danh mục sản phẩm mật mã dân sự xuất khẩu, nhập khẩu theo giấy phép chỉ áp dụng đối với các thiết bị mà cả mã số HS, tên gọi và mô tả chức năng mật mã trùng với mã số HS tên gọi và mô tả chức năng mật mã hàng hóa thuộc Danh mục.",
-        "Phụ lục III (Kèm theo Nghị định số 58/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự Mẫu số 02 Đơn đề nghị sửa đổi, bổ sung/cấp lại/gia hạn Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự Mẫu số 03 Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự Mẫu số 04 Đơn đề nghị cấp Giấy phép xuất khẩu/nhập khẩu sản phẩm mật mã dân sự Mẫu số 05 Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã dân sự Mẫu số 01 (Tên doanh nghiệp)",
+        "- Danh mục sản phẩm mật mã dân sự xuất khẩu, nhập khẩu theo giấy phép chỉ áp dụng đối với các thiết bị mà cả mã số HS, tên gọi và mô tả chức năng mật mã trùng với mã số HS tên gọi và mô tả chức năng mật mã hàng hóa thuộc Danh mục."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "(Kèm theo Nghị định số 58/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự Mẫu số 02 Đơn đề nghị sửa đổi, bổ sung/cấp lại/gia hạn Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự Mẫu số 03 Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự Mẫu số 04 Đơn đề nghị cấp Giấy phép xuất khẩu/nhập khẩu sản phẩm mật mã dân sự Mẫu số 05 Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã dân sự Mẫu số 01 (Tên doanh nghiệp)",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:............",
         "......, ngày... tháng... năm...",
@@ -473,6 +496,12 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "73/2007/NĐ-CP"
+    }
   ],
   "bi_tac_dong": [
     {

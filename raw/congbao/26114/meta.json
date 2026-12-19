@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26114",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2018-qd-ttg-26114.htm",
+  "fetched_at": "2026-12-19T17:50:18.105669103Z",
+  "page_sha256": "ca0b6c2f000c5b2539881e9eadffc231615c8f805b74f619e6bf1b4573f2e04e",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/03/2018",
+    "Ngày hiệu lực": "01/05/2018",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "14/2018/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế phối hợp cấp phép, kiểm tra, kiểm soát và xử lý vi phạm đối với tổ chức, cá nhân nước ngoài tiến hành nghiên cứu khoa học trong vùng biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-26112.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2018-03-23",
+  "files": [
+    {
+      "name": "2018_467 + 468_14-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZM_ZnMwECji1OHFWuzpvB0QlHH_gztsY-MafjStue8--Anh4_2eQpbBKFyme1aZscjHXXg1hvmQ14I_E7ffaHg~~&file_name=2018_467+%2b+468_14-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_467 + 468_14-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZM_ZnMwECji1OHFWuzpvB2x66zERNynhY0nV3PzfX0DH3fm4ITluenYPXspFzdSSfr621EfNjA4n7dD66detJw~~&file_name=2018_467+%2b+468_14-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26114/2018_467---468_14-2018-QĐ-TTg.doc",
+      "sha256": "773c2e8b4303eded793402048ab06eb8ada344b88f3cf07d3c511e19f72668da",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "190585",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=190585&classid=1",
+  "fetched_at": "2026-12-19T18:27:00.189157117Z",
+  "page_sha256": "8809f76576a71e816197fb3b804aa794b21a4d5b60fe029beda3f9765ae13f05",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2017",
+    "Ngày hiệu lực": "15/07/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "142/2017/TT-BQP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn của cơ quan, đơn vị thực hiện công tác an toàn, vệ sinh lao động trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "142-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/08/142-bqp.signed.pdf",
+      "path": "raw/vanban/190585/142-bqp.signed.pdf",
+      "sha256": "5438c2022979f5a7c3776ba58be5a77c9feffeb5318447f544ddfc2d205fa80d",
+      "bytes": 1551707,
+      "content_type": "application/pdf"
+    }
+  ]
+}

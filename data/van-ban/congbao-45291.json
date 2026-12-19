@@ -83,8 +83,19 @@
       "tieu_de": "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.",
       "noi_dung": [
         "Chủ nhiệm Ủy ban Công tác đại biểu của Quốc hội, Tổng Thư ký Quốc hội - Chủ nhiệm Văn phòng Quốc hội, Đoàn đại biểu Quốc hội tỉnh Tuyên Quang và các ông, bà có tên tại Điều 1, Điều 2 và Điều 3 theo trách nhiệm thi hành Nghị quyết này.",
-        "(Nghị quyết này thay thế Nghị quyết số 1695/NQ-UBTVQH15, ngày 24/6/2025 của Ủy ban Thường vụ Quốc hội).",
-        "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |",
+        "(Nghị quyết này thay thế Nghị quyết số 1695/NQ-UBTVQH15, ngày 24/6/2025 của Ủy ban Thường vụ Quốc hội)."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH SÁCH ĐẠI BIỂU QUỐC HỘI KHÓA XV",
+      "noi_dung": [
         "| ỦY BAN THƯỜNG VỤ QUỐC HỘI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 25 tháng 6 năm 2025 |",
         "DANH SÁCH ĐẠI BIỂU QUỐC HỘI KHÓA XV",
         "TỈNH TUYÊN QUANG",
@@ -101,6 +112,13 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "1695/NQ-UBTVQH15",
+      "id": "congbao-45234"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

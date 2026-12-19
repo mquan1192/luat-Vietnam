@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219262",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219262&classid=1",
+  "fetched_at": "2026-12-19T18:36:00.751997099Z",
+  "page_sha256": "21dc625b8ee2bc9e7424aacc8855887775ebb757809eb19f497cead29012998b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/08/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "118/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn đối tượng, phạm vi và thể thức áp dụng Chuẩn mực quốc tế về kế toán tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "118-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/118-btc.signed.pdf",
+      "path": "raw/vanban/219262/118-btc.signed.pdf",
+      "sha256": "4901890e724f640a655ec8c5a8155527f3b6973d442270d6d2cd46ab08876ae1",
+      "bytes": 388403,
+      "content_type": "application/pdf"
+    }
+  ]
+}

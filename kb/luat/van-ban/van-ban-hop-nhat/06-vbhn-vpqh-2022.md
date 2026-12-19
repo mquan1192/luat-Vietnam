@@ -1429,5 +1429,7 @@ _06/VBHN-VPQH · Chương X_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 06/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 25 tháng 01 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

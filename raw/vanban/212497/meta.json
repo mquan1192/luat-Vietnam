@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212497",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212497&classid=1",
+  "fetched_at": "2026-12-19T18:05:25.373156517Z",
+  "page_sha256": "fa830d5a917d02249a5fe89fc57d42f8340d637e5dd4b7caea71a7339540137a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/01/2025",
+    "Ngày hiệu lực": "17/01/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "1/2025/TT-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách, chế độ đối với cán bộ, công chức, viên chức và người lao động trong thực hiện sắp xếp tổ chức bộ máy của hệ thống chính trị"
+  },
+  "files": [
+    {
+      "name": "01-bnv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/01-bnv.pdf",
+      "path": "raw/vanban/212497/01-bnv.pdf",
+      "sha256": "2566f3588ae2f8e81d5bb8fa39a2d7440a3d1b473b8e7726cdabc6d5b0cf0789",
+      "bytes": 737602,
+      "content_type": "application/pdf"
+    }
+  ]
+}

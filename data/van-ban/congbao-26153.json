@@ -505,7 +505,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ Kế hoạch và Đầu tư có trách nhiệm phối hợp với các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương triển khai Nghị định này, định kỳ hàng năm báo cáo Thủ tướng Chính phủ tình hình thực hiện.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -545,7 +550,18 @@
       "loai": "huong_dan",
       "so_ky_hieu": "04/2017/QH14",
       "id": "congbao-24225"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "56/2009/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2021/NĐ-CP",
+      "id": "congbao-34251"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

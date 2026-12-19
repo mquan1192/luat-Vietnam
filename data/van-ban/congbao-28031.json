@@ -925,7 +925,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Bộ trưởng Bộ Quốc phòng, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Quốc phòng, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -933,6 +938,12 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "117/2008/NĐ-CP"
+    }
   ],
   "bi_tac_dong": [
     {

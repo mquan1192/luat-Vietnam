@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "195888",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195888&classid=1",
+  "fetched_at": "2026-12-19T18:19:28.378205457Z",
+  "page_sha256": "0a168b00a6344756e70eedb57aabaab981efa3fb9ca183ce2e3c8f72ccca8289",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/12/2018",
+    "Ngày hiệu lực": "30/01/2019",
+    "Người ký": "Ngô Xuân Lịch",
+    "Số, ký hiệu": "170/2018/TT-BQP",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định số 102/2018/NĐ-CP ngày 20 tháng 7 năm 2018 của Chính phủ quy định chế độ hỗ trợ và một số chế độ đãi ngộ khác đối với người Việt Nam có công với cách mạng, người tham gia kháng chiến, chiến tranh bảo vệ Tổ quốc và làm nhiệm vụ quốc tế đang định cư ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "170-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/01/170-bqp.pdf",
+      "path": "raw/vanban/195888/170-bqp.pdf",
+      "sha256": "d95e8ea903462a768f8f3f17f457d2d76092821e6d49e6e9e883ae73785f556a",
+      "bytes": 1201322,
+      "content_type": "application/pdf"
+    }
+  ]
+}

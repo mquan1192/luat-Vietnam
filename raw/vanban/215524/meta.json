@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215524",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215524&classid=1",
+  "fetched_at": "2026-12-19T18:01:40.991706413Z",
+  "page_sha256": "1a72ab499154c30512e92b13b79e272d5b122b96ee41a591812881c89112f8b6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2025",
+    "Ngày hiệu lực": "20/11/2025",
+    "Người ký": "Lê Anh Tuấn",
+    "Số, ký hiệu": "26/2025/TT-BXD",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 37/2023/TT-BGTVT ngày 13 tháng 12 năm 2023 của Bộ trưởng Bộ Giao thông vận tải về quản lý hoạt động vận tải đường bộ qua biên giới"
+  },
+  "files": [
+    {
+      "name": "26-bxd.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/26-bxd.pdf",
+      "path": "raw/vanban/215524/26-bxd.pdf",
+      "sha256": "4c759287b8533cd88351a2483d50adbc1bfae5d170bac818e73ac4a53b597e34",
+      "bytes": 551856,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -547,7 +547,12 @@
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 3 năm 2025.",
         "2. Bãi bỏ Điều 3, Điều 5 Nghị định số 22/2023/NĐ-CP ngày 12 tháng 5 năm 2023 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định liên quan đến hoạt động kinh doanh trong lĩnh vực tài nguyên và môi trường.",
         "3. Bãi bỏ khoản 3 Điều 9 Nghị định số 23/2020/NĐ-CP ngày 24 tháng 02 năm 2020 của Chính phủ quy định về quản lý cát, sỏi lòng sông và bảo vệ lòng, bờ, bãi sông.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -1509,5 +1514,24 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "22/2023/NĐ-CP",
+      "id": "congbao-39311"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2020/NĐ-CP",
+      "id": "congbao-30795"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "193/2025/NĐ-CP",
+      "id": "congbao-45461"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

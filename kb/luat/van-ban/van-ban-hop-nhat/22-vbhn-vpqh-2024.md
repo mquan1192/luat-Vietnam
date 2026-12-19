@@ -1447,5 +1447,7 @@ _22/VBHN-VPQH · Chương X_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 22/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

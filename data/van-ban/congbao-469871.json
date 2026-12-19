@@ -203,7 +203,12 @@
       "tieu_de": "Điều khoản chuyển tiếp",
       "noi_dung": [
         "1. Các hồ sơ hợp lệ đã nộp trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục thực hiện theo trình tự, thủ tục quy định tại Nghị định số 81/2018/NĐ-CP ngày 22 tháng 5 năm 2018 của Chính phủ quy định chi tiết Luật Thương mại về hoạt động xúc tiến thương mại đã được sửa đổi, bổ sung theo Nghị định số 128/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ, Nghị quyết số 19/2026/NQ-CP ngày 29 tháng 4 năm 2026 của Chính phủ cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Công Thương. Đối với các hồ sơ thực hiện thủ tục hành chính nộp kể từ ngày Nghị định này có hiệu lực thi hành thì thực hiện theo trình tự, thủ tục quy định tại Nghị định này.",
-        "2. Giải thưởng không có người trúng thưởng của chương trình khuyến mại mang tính may rủi quy định tại Điều 13 Nghị định số 81/2018/NĐ-CP đã được cơ quan quản lý nhà nước có thẩm quyền xác nhận việc đăng ký thực hiện chương trình khuyến mại trước ngày Nghị định này có hiệu lực thi hành thì sẽ thực hiện theo quy định tại Nghị định số 81/2018/NĐ-CP. Đối với giải thưởng không có người trúng thưởng của chương trình khuyến mại mang tính may rủi quy định tại Điều 13 Nghị định số 81/2018/NĐ-CP đã được cơ quan quản lý nhà nước có thẩm quyền xác nhận việc đăng ký thực hiện chương trình khuyến mại sau ngày Nghị định này có hiệu lực thi hành thì thực hiện theo quy định tại Nghị định này.",
+        "2. Giải thưởng không có người trúng thưởng của chương trình khuyến mại mang tính may rủi quy định tại Điều 13 Nghị định số 81/2018/NĐ-CP đã được cơ quan quản lý nhà nước có thẩm quyền xác nhận việc đăng ký thực hiện chương trình khuyến mại trước ngày Nghị định này có hiệu lực thi hành thì sẽ thực hiện theo quy định tại Nghị định số 81/2018/NĐ-CP. Đối với giải thưởng không có người trúng thưởng của chương trình khuyến mại mang tính may rủi quy định tại Điều 13 Nghị định số 81/2018/NĐ-CP đã được cơ quan quản lý nhà nước có thẩm quyền xác nhận việc đăng ký thực hiện chương trình khuyến mại sau ngày Nghị định này có hiệu lực thi hành thì thực hiện theo quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     },
@@ -364,6 +369,11 @@
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "146/2025/NĐ-CP",
+      "id": "congbao-45086"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "128/2024/NĐ-CP",

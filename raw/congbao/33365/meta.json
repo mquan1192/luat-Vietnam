@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33365",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2021-qd-ktnn-33365.htm",
+  "fetched_at": "2026-12-19T17:41:26.333551968Z",
+  "page_sha256": "b9ce84507380db508da77d1b557a55c3395b3cdc25c5eaf8ff184106e5b1e066",
+  "attrs": {
+    "Công báo": "435 + 436",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/02/2021",
+    "Ngày hiệu lực": "24/02/2021",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "01/2021/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định khiếu nại, khởi kiện và trả lời kiến nghị trong hoạt động kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/435-436-33363.htm",
+  "cong_bao_title": "Công báo số 435 + 436 ngày 2021-03-09",
+  "files": [
+    {
+      "name": "2021_435 + 436_01-2021-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReTN0rO86UkzY6zzdFQ7atWy3XyKO3hSG_DUELUfom0j_zt7Obs6P17Txn47ciX8qkLUaaJ_7zIfA3E9eRiW3Cg~~&file_name=2021_435+%2b+436_01-2021-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2021_435 + 436_01-2021-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReTN0rO86UkzY6zzdFQ7atVa1E1n7HJMgTHnU6B48S92_YVy5pHJ1uXtaheLAk2BJmmF-M-KNXGYS0cIMN4fNxw~~&file_name=2021_435+%2b+436_01-2021-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/33365/2021_435---436_01-2021-QĐ-KTNN.doc",
+      "sha256": "bddbd8c1bf07777ca3256ec81de608cbaa1f874945369938f6a7b100739669a3",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

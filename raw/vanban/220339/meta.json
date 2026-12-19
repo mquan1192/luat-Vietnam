@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220339",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220339&classid=1",
+  "fetched_at": "2026-12-19T16:45:26.608703565Z",
+  "page_sha256": "285814fbe6f98e571c4c75eeac6b68319597a43f84c9927bc4cfd7b1aea9f1e1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Cao Huy",
+    "Số, ký hiệu": "31/2026/TT-BNV",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nội vụ ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "31-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/31-bnv.signed.pdf",
+      "path": "raw/vanban/220339/31-bnv.signed.pdf",
+      "sha256": "6360c4c587cd6bcfc1fa5e8682ecc1ab22346fd5ae48b6cec804e1569d7abe88",
+      "bytes": 871699,
+      "content_type": "application/pdf"
+    }
+  ]
+}

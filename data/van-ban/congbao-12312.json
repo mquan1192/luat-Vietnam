@@ -90,10 +90,20 @@
       "so": "4",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục MẪU ĐƠN ĐỀ NGHỊ CẤP PHÉP BAY (Ban hành kèm theo Nghị định số 79/2011/NĐ-CP ngày 05 tháng 9 năm 2011 của Chính phủ) _________",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU ĐƠN ĐỀ NGHỊ CẤP PHÉP BAY (Ban hành kèm theo Nghị định số 79/2011/NĐ-CP ngày 05 tháng 9 năm 2011 của Chính phủ) _________",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc SOCIALIST REPUBLIC OF VIETNAM Independence - Freedom - Happiness __________________________________________",
         "ĐƠN ĐỀ NGHỊ CẤP PHÉP BAY APPLICATION FORM FOR REQUEST OF FLIGHT AUTHORIZATION",
@@ -139,6 +149,18 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "1/ĐNCPB"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "2/TLKTPTB"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "36/2008/NĐ-CP"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "36/2008/NĐ-CP"
     },
@@ -150,6 +172,13 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "58/2010/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "288/2025/NĐ-CP",
+      "id": "congbao-46557"
     }
   ],
   "tinh_trang": "con_hieu_luc"

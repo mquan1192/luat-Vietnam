@@ -1446,7 +1446,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -1518,6 +1523,30 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "06/2010/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "161/2018/NĐ-CP",
+      "id": "congbao-27727"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2010/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2003/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "93/2010/NĐ-CP",
+      "id": "congbao-2383"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
@@ -1533,6 +1562,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "116/2024/NĐ-CP",
       "id": "congbao-42773"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "170/2025/NĐ-CP",
+      "id": "congbao-45361"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -1162,7 +1162,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Các bộ, Ủy ban nhân dân cấp tỉnh có trách nhiệm hướng dẫn thi hành các điều, khoản được giao trong Nghị định này và rà soát các văn bản đã ban hành để sửa đổi, bổ sung hoặc thay thế cho phù hợp với quy định tại Nghị định này để có hiệu lực đồng thời với Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Bùi Thanh Sơn |"
       ]
     },
@@ -1715,6 +1720,16 @@
       "loai": "huong_dan",
       "so_ky_hieu": "61/2024/QH15",
       "id": "congbao-43586"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/2014/NĐ-CP",
+      "id": "congbao-6339"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2020/NĐ-CP",
+      "id": "congbao-31279"
     }
   ],
   "tinh_trang": "con_hieu_luc"

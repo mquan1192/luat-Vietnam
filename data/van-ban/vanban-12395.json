@@ -473,7 +473,12 @@
       "tieu_de": "Bộ Tài chính hướng dẫn thi hành Nghị định này.",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -506,6 +511,25 @@
       "loai": "sua_doi",
       "so_ky_hieu": "13/2008/QH12",
       "id": "vanban-70797"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2002/NĐ-CP",
+      "id": "vanban-11336"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "76/2002/NĐ-CP",
+      "id": "vanban-14118"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/2000/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "95/2002/NĐ-CP",
+      "id": "vanban-11197"
     }
   ],
   "bi_tac_dong": [

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36816",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2022-qd-ttg-36816.htm",
+  "fetched_at": "2026-12-19T17:39:10.772346710Z",
+  "page_sha256": "4f06fc3d9444728cb152fc8eab6bd2e7d6b1d6c4c44e953efe5dac8e3798fd37",
+  "attrs": {
+    "Công báo": "243 + 244",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/02/2022",
+    "Ngày hiệu lực": "15/04/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "03/2022/QĐ-TTg",
+    "Trích yếu": "về tiêu chuẩn, định mức nhà ở công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/243-244-36815.htm",
+  "cong_bao_title": "Công báo số 243 + 244 ngày 2022-02-24",
+  "files": [
+    {
+      "name": "2022_243 + 244_03-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLcWB9GbJ3NI8X0KKw-ziqicIUZ0omU63Q_V-hpCa4Po34j2NMFVhuo17b2vAEHdsJwue7VDQ9UvMCZXx6t2v6w~~&file_name=2022_243+%2b+244_03-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_243 + 244_03-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLcWB9GbJ3NI8X0KKw-ziqlLYa_uwTFDRW0CCSmDpefgt1seC7NxKsq53kzMPzKG-6KZ6iPvvHJualIMQOo_sVw~~&file_name=2022_243+%2b+244_03-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/36816/2022_243---244_03-2022-QĐ-TTg.doc",
+      "sha256": "0074a50d97091d54d9cce8fc4b2ce9536c54fdc7f15227720c2973cb32ab5f98",
+      "bytes": 1458176,
+      "content_type": "application/msword"
+    }
+  ]
+}

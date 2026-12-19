@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27874",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-50-2018-qd-ttg-27874.htm",
+  "fetched_at": "2026-12-19T17:47:40.445117611Z",
+  "page_sha256": "6cbe887ab03f32ff1f4dd2952a99930b8083c0049cf6a4481453f7e474cc81d0",
+  "attrs": {
+    "Công báo": "1155 + 1156",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/12/2018",
+    "Ngày hiệu lực": "30/01/2019",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "50/2018/QĐ-TTg",
+    "Trích yếu": "quy định đối tượng thủy sản nuôi chủ lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1155-1156-27872.htm",
+  "cong_bao_title": "Công báo số 1155 + 1156 ngày 2018-12-27",
+  "files": [
+    {
+      "name": "2018_1155 + 1156_50-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTXs52UieaLgQJDF_bA8wnJhuZ3J_NhcqKGzDK2awmV40kLDDHZeaHwcweOmcnV19FIv74LNuyVMoCj2CpImGWg~~&file_name=2018_1155+%2b+1156_50-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_1155 + 1156_50-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTXs52UieaLgQJDF_bA8wnH_8vV9PnUvOEzud5BikTiMEfoDkPTEe-i4KqBjf8FbiaKdDvInW4iJ8tw_lBRTAtw~~&file_name=2018_1155+%2b+1156_50-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27874/2018_1155---1156_50-2018-QĐ-TTg.doc",
+      "sha256": "4e9b56b30369d4f884fb07e65eb3a20f7bdc5872f0514bd7dbb40b5e9a8d3a86",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

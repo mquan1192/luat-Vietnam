@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220667",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220667&classid=1",
+  "fetched_at": "2026-12-19T16:32:12.564513896Z",
+  "page_sha256": "cde21d959de4a84460661481323fc91e0995fae20b2b40647c4ef5ee1a0c0c68",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "54/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Trẻ em, Luật Người khuyết tật, Luật Khám bệnh, chữa bệnh, Luật Dược, Luật Người cao tuổi và Luật Bảo hiểm y tế"
+  },
+  "files": [
+    {
+      "name": "luatso54luatsdbs6luatveyte_final.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso54luatsdbs6luatveyte_final.signed.pdf",
+      "path": "raw/vanban/220667/luatso54luatsdbs6luatveyte_final.signed.pdf",
+      "sha256": "cf28e66fe17efd5d5fc1b6502d812f38e5aa0a07b372f63484122b9e46e144a7",
+      "bytes": 1136279,
+      "content_type": "application/pdf"
+    }
+  ]
+}

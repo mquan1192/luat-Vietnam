@@ -332,7 +332,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Nghị định này có hiệu lực từ ngày 01 tháng 10 năm 2001, mọi quy định trước đây trái với Nghị định này đều bãi bỏ ./.",
+        "Nghị định này có hiệu lực từ ngày 01 tháng 10 năm 2001, mọi quy định trước đây trái với Nghị định này đều bãi bỏ ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -358,5 +363,13 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "181/2004/NĐ-CP",
+      "id": "vanban-13535"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

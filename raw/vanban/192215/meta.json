@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "192215",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192215&classid=1",
+  "fetched_at": "2026-12-19T17:53:18.656993501Z",
+  "page_sha256": "b423203a245c627ec1e1ab5fb1c3aab395debfccf1143a75c9084aaec5ac526c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/11/2017",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "49/2017/QH14",
+    "Trích yếu": "Về dự toán ngân sách nhà nước năm 2018"
+  },
+  "files": [
+    {
+      "name": "49.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/49.signed.pdf",
+      "path": "raw/vanban/192215/49.signed.pdf",
+      "sha256": "b4be6b91aebeb6915706091bdbe6c855cc2181af9d2d3fdd0b160c961c865e30",
+      "bytes": 321285,
+      "content_type": "application/pdf"
+    }
+  ]
+}

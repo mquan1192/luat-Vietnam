@@ -1574,7 +1574,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "1. Bộ Kế hoạch và Đầu tư ban hành biểu mẫu áp dụng trong đăng ký doanh nghiệp theo quy định tại Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -1583,5 +1588,24 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2018/NĐ-CP",
+      "id": "congbao-27193"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/2015/NĐ-CP",
+      "id": "congbao-17267"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "168/2025/NĐ-CP",
+      "id": "congbao-45354"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

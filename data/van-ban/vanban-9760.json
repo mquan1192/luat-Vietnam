@@ -318,7 +318,12 @@
       "so": "24",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan trực thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan trực thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -339,7 +344,12 @@
         "- VPCP : BTCN, CÁC PCN, CÁC VỤ, CỤC,",
         "các đơn vị trực thuộc,",
         "- Lưu : KG, Văn thư.",
-        "Danh mục",
+        "Danh mục"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "Văn bản pháp luật được áp dụng để xử lý và xử phạt vi phạm hành chính",
         "trong việc bảo vệ quyền lợi người tiêu dùng",
         "----------",

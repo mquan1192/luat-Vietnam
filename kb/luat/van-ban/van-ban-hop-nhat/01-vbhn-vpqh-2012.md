@@ -961,6 +961,8 @@ _01/VBHN-VPQH · Chương V_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Pháp lệnh này./.
 
+### Phần cuối
+
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Hà Nội, ngày 30 tháng 7 năm 2012 CHỦ NHIỆM Nguyễn Hạnh Phúc

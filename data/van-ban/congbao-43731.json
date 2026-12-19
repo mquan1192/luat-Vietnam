@@ -68,11 +68,21 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |  |",
         "CHÍNH PHỦ CỆ̃NG HÒA XÃ HỆ̃I CHỦ NGHĨA VIẬ́T NAM",
-        "Độc lập - Tự do - Hạnh phúc",
-        "KẾ HOẠCH",
+        "Độc lập - Tự do - Hạnh phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "KẾ HOẠCH",
+      "noi_dung": [
         "Thực hiện Nghị quyết số 1157/NQ-UBTVQH15",
         "ngày 28 tháng 8 năm 2024 của Ủy ban Thường vụ Quốc hội giám sát",
         "chuyên đề về thực hiện chính sách, pháp luật về đổi mới hệ thống tổ chức và quản lý, nâng cao chất lượng, hiệu quả hoạt động của các",

@@ -408,10 +408,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Y tế có trách nhiệm hướng dẫn, tổ chức và kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục CÁC MẪU BIÊN BẢN VÀ QUYẾT ĐỊNH SỬ DỤNG TRONG XỬ PHẠT VI PHẠM HÀNH CHÍNH VỀ KHÁM BỆNH, CHỮA BỆNH (Ban hành kèm theo Nghị định số 96/2011/NĐ-CP ngày 21 tháng 10 năm 2011 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CÁC MẪU BIÊN BẢN VÀ QUYẾT ĐỊNH SỬ DỤNG TRONG XỬ PHẠT VI PHẠM HÀNH CHÍNH VỀ KHÁM BỆNH, CHỮA BỆNH (Ban hành kèm theo Nghị định số 96/2011/NĐ-CP ngày 21 tháng 10 năm 2011 của Chính phủ)",
+      "noi_dung": [
         "1. Mẫu biên bản số 01: Biên bản vi phạm hành chính về khám bệnh, chữa bệnh.",
         "2. Mẫu biên bản số 02: Biên bản tạm giữ tang vật, phương tiện vi phạm hành chính.",
         "3. Mẫu biên bản số 03: Biên bản khám người theo thủ tục hành chính.",
@@ -1158,12 +1168,6 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Y tế, dược, thực phẩm"
-  ],
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "45/2005/NĐ-CP"
-    }
   ],
   "bi_tac_dong": [
     {

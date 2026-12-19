@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24485",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-38-2017-qd-ttg-24485.htm",
+  "fetched_at": "2026-12-19T17:51:59.675636463Z",
+  "page_sha256": "1cff6ecde7eb5f9e286fc8aff8e858c985e407dbd4d719d63cb2b7bc8ce28fa1",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/08/2017",
+    "Ngày hiệu lực": "05/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "38/2017/QĐ-TTg",
+    "Trích yếu": "quy định việc chuyển cửa khẩu đối với hàng nhập khẩu về làm thủ tục hải quan tại cảng cạn ICD Mỹ Đình, thành phố Hà Nội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-24482.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2017-08-30",
+  "files": [
+    {
+      "name": "2017_643 + 644_38-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRykY8KD520i-D4UxlHX1tc9Ba3VM6LpHKB3pEi4AwAD85lJm-uPLX-RifC5uCEHwXk9dvbHF6gg45iu0nIJc3qw~~&file_name=2017_643+%2b+644_38-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_643 + 644_38-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRykY8KD520i-D4UxlHX1tc3A2KHRhYus2U-2qliwC6VKLkHTXAi_TZU3dxTNBm3skPI1yvHV18nUkgz1VaM5cLw~~&file_name=2017_643+%2b+644_38-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24485/2017_643---644_38-2017-QĐ-TTg.doc",
+      "sha256": "2d425f04b35d95b15a8507f5300361fbfa8db9148e5cd5df882a9ce76c5cf58e",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -360,10 +360,20 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng Số IMO:.....................",
-        "IMO Number Lần cập nhật gần nhất:........................",
+        "IMO Number Lần cập nhật gần nhất:........................"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "Last Updated Ghi chú:..................................................................................................................................................................................................",
         "Remarks Thuyền trưởng ký tên:......................................",
         "Signature of Master Thời giờ nghỉ ngơi tối thiểu của thuyền viên được áp dụng phù hợp với Công ước Lao động Hàng hải năm 2006 và Công ước quốc tế về tiêu chuẩn huấn luyện, cấp chứng chỉ và trực ca của thuyền viên năm 1978 và sửa đổi năm 2010 (Công ước STCW).",
@@ -372,8 +382,14 @@
         "Minimum Hours of Rest: Minimum Hours of Rest shall not be less than: 10 hours in any 24 hours period; and 77 hours in any 07 days period.",
         "Thời giờ làm việc hàng ngày khi Thời giờ làm việc hàng ngày khi tàu Tổng số thời giờ nghỉ ngơi tàu hành trình trên biển ở tại cảng Total Daily Rest Hours Scheduled Daily Work Hours at Sea Scheduled Daily Work Hours in Port Chức danh Ghi chú Nhiệm vụ khác Nhiệm vụ khác Position/Rank Remarks Trực ca Trực ca Tại ngoài trực ca ngoài trực ca Trên biển Watchkeeping:",
         "Watchkeeping cảng Non - Watchkeeping Non - Watchkeeping At Sea (from - to) (from - to) In Port duties: (from - to) duties: (from - to) Quốc tịch: Việt Nam Flag of Ship",
-        "BẢNG PHÂN CỄNG CỄNG VIỆC TRẤN TÀU (TABLE OF SHIPBOARD WORKING ARRANGEMENTS)",
-        "Phụ lục I (Ban hành kèm theo Nghị định số 121/2014/NĐ-CP ngày 24 tháng 12 năm 2014 của Chính phủ) Tên tàu:....................",
+        "BẢNG PHÂN CỄNG CỄNG VIỆC TRẤN TÀU (TABLE OF SHIPBOARD WORKING ARRANGEMENTS)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 121/2014/NĐ-CP ngày 24 tháng 12 năm 2014 của Chính phủ) Tên tàu:....................",
+      "noi_dung": [
         "Name of ship Thời giờ nghỉ ngơi trong Ghi chú 24 vòng 24 giờ Remarks Hours of rest in 24 h period Tôi khẳng định rằng Bản ghi này phản ánh chính xác về thời giờ nghỉ ngơi của thuyền viên có liên quan.",
         "I agree that this record is an accurate reflection of the hours of rest of the seafarer concerned.",
         "Tên/chữ ký của thuyền trưởng hoặc người được ủy quyền:........................................ Chữ ký của thuyền viên....................................",
@@ -388,9 +404,13 @@
         "Thuyền viên trực ca:",
         "Có  Không  Month and year Watchkeeper Yes No Đánh dấu “X” vào khoảng thời gian nghỉ ngơi, hoặc dùng đường kẻ liên tục.",
         "Please mark periods of rest with an “X”, or using a continuous line.",
-        "BẢN GHI THỜI GIỜ NGHỈ NGƠI (RECORDS OF HOURS OF REST)",
-        "Phụ lục II (Ban hành kèm theo Nghị định số 121/2014/NĐ-CP ngày 24 tháng 12 năm 2014 của Chính phủ)"
+        "BẢN GHI THỜI GIỜ NGHỈ NGƠI (RECORDS OF HOURS OF REST)"
       ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 121/2014/NĐ-CP ngày 24 tháng 12 năm 2014 của Chính phủ)"
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",

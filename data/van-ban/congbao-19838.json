@@ -182,7 +182,12 @@
         "5. Hội đồng thành viên hoặc Chủ tịch công ty mẹ tại Điều 1 Nghị định này, căn cứ vào nội dung quản lý lao động, tiền lương, tiền thưởng tại Nghị định này để tổ chức quản lý lao động, tiền lương, tiền thưởng đối với người lao động làm việc trong công ty do công ty mẹ nắm giữ 100% vốn điều lệ.",
         "6. Đối với tổ chức được thành lập và hoạt động theo mô hình công ty trách nhiệm hữu hạn một thành viên do nhà nước nắm giữ 100% vốn điều lệ theo quy định của Luật chứng khoán, Luật các tổ chức tín dụng, Luật bảo hiểm tiền gửi, quỹ tài chính nhà nước ngoài ngân sách, tổ chức xử lý mua bán nợ của nhà nước đang áp dụng cơ chế tiền lương theo mô hình công ty trách nhiệm hữu hạn một thành viên do nhà nước nắm giữ 100% vốn điều lệ, căn cứ nguyên tắc quy định tại Nghị định này, Bộ Lao động - Thương binh và Xã hội hướng dẫn quản lý lao động, xác định tiền lương gắn với năng suất lao động và hiệu quả hoạt động phù hợp với tính chất đặc thù của các tổ chức, sau khi thống nhất ý kiến với các Bộ, ngành liên quan.",
         "7. Tổ chức chính trị, tổ chức chính trị - xã hội xem xét, quyết định việc áp dụng các quy định tại Nghị định này đối với người lao động làm việc trong công ty do tổ chức chính trị, tổ chức chính trị - xã hội nắm giữ 100% vốn điều lệ.",
-        "8. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Hội đồng thành viên hoặc Chủ tịch công ty trách nhiệm hữu hạn một thành viên do Nhà nước nắm giữ 100% vốn điều lệ chịu trách nhiệm thi hành Nghị định này./.",
+        "8. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Hội đồng thành viên hoặc Chủ tịch công ty trách nhiệm hữu hạn một thành viên do Nhà nước nắm giữ 100% vốn điều lệ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -192,12 +197,24 @@
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "50/2013/NĐ-CP",
+      "id": "congbao-4122"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "21/2024/NĐ-CP",
       "id": "congbao-41384"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2025/NĐ-CP",
+      "id": "congbao-44512"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

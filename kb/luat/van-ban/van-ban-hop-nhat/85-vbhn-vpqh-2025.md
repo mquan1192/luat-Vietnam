@@ -1542,5 +1542,7 @@ _85/VBHN-VPQH · Chương X_
 
 3. Trong quá trình triển khai thực hiện công tác bầu cử, nếu có phát sinh vướng mắc, giao Hội đồng Bầu cử quốc gia chủ động điều chỉnh thời gian phù hợp với thực tế các bước tiến hành và hướng dẫn các tổ chức phụ trách bầu cử thực hiện đúng quy định./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 85/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 20 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

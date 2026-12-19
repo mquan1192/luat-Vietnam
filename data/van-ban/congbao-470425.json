@@ -161,13 +161,30 @@
         "3. Các quy định sau đây hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực:",
         "a) Nghị định số 56/2011/NĐ-CP ngày 04 tháng 7 năm 2011 của Chính phủ quy định chế độ phụ cấp ưu đãi theo nghề đối với công chức, viên chức công tác tại các cơ sở y tế công lập;",
         "b) Điểm b khoản 2 Điều 2 và Điều 8 Nghị định số 26/2016/NĐ-CP ngày 06 tháng 4 năm 2016 của Chính phủ quy định chế độ trợ cấp, phụ cấp đối với công chức, viên chức và người lao động làm việc tại các cơ sở quản lý người nghiện ma tuý, người sau cai nghiện ma tuý và cơ sở trợ giúp xã hội công lập.",
-        "4. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "4. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     }
   ],
   "linh_vuc": [
     "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "26/2016/NĐ-CP",
+      "id": "congbao-19435"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "56/2011/NĐ-CP",
+      "id": "congbao-1616"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

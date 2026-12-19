@@ -710,7 +710,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn có trách nhiệm hướng dẫn, tổ chức và kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -719,12 +724,29 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "139/2013/NĐ-CP",
+      "id": "congbao-9226"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "65/2019/NĐ-CP",
+      "id": "congbao-29324"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "65/2019/NĐ-CP",
       "id": "congbao-29324"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2022/NĐ-CP",
+      "id": "congbao-36535"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

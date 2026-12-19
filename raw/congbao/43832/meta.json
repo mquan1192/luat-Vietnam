@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43832",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2025-qd-ttg-43832.htm",
+  "fetched_at": "2026-12-19T17:32:02.259133792Z",
+  "page_sha256": "33a4fef090b57e5883496c3228f7f5dd7cc8bf72b3352d1a7e6652bceba5e37f",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/01/2025",
+    "Ngày hiệu lực": "01/03/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "02/2025/QĐ-TTg",
+    "Trích yếu": "về cơ chế xử lý rủi ro tín dụng tại Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-43831.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2025-01-24",
+  "files": [
+    {
+      "name": "2025_153 + 154_02-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2XviCMGshLRYPSFYVKHxNK_bPLx8RMYVrEEssrLb-QTUlK7r7cEd_YpqzH7orY4pHgMxbuXaYiACTCEmKASUqA~~&file_name=2025_153+%2b+154_02-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_153 + 154_02-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2XviCMGshLRYPSFYVKHxNFSLjzagt9KB6DW5CYFCykn_-0v9vBtl1H6gXN-P2ebyqLblW9BAyOTl5cJcWJy-HQ~~&file_name=2025_153+%2b+154_02-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/43832/2025_153---154_02-2025-QĐ-TTg.doc",
+      "sha256": "94905a54c088addf15550b5762142cb1ce594f53905594709051bd2b1a1ddbf6",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

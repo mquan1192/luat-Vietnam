@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17202",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2012-qd-ktnn-17202.htm",
+  "fetched_at": "2026-12-19T17:55:32.251468815Z",
+  "page_sha256": "e53b895d686f275741ba1c652a3fa3cd260b0c960a71ad88387b08ae98460aaf",
+  "attrs": {
+    "Công báo": "669 + 670",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/11/2012",
+    "Ngày hiệu lực": "20/12/2012",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "08/2012/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định danh mục hồ sơ kiểm toán; chế độ nộp lưu, bảo quản, khai thác và hủy hồ sơ kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/669-670-17198.htm",
+  "cong_bao_title": "Công báo số 669 + 670 ngày 2012-11-28",
+  "files": [
+    {
+      "name": "2012_669 + 670-08_2012_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaM4DDnphlrzCnYm0sPq-59_vjxwF3LdQZtybhVQHnw4Pc8RP6mJLxcGXSmxO7olES2X1nw-E19Qmp_AU9iuj2A~~&file_name=2012_669+%2b+670-08_2012_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/17202/2012_669---670-08_2012_QĐ-KTNN.pdf",
+      "sha256": "bd8b2d158ad42deb9cb8c840ca846b7fe6a02161c901e695e9803cf1e05ea7d6",
+      "bytes": 271513,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

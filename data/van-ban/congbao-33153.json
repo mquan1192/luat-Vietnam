@@ -1383,7 +1383,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương VIII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -1543,12 +1548,24 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2015/NĐ-CP",
+      "id": "congbao-17855"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "20/2024/NĐ-CP",
       "id": "congbao-41367"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "205/2026/NĐ-CP",
+      "id": "congbao-469767"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

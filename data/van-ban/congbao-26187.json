@@ -158,7 +158,12 @@
       "tieu_de": "Hiệu lực thi hành và tổ chức thực hiện:",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 10 tháng 5 năm 2018.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -170,12 +175,22 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "98/2013/NĐ-CP",
+      "id": "congbao-7760"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "98/2013/NĐ-CP",
       "id": "congbao-7760"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "389/2026/NĐ-CP",
+      "id": "congbao-470828"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "80/2019/NĐ-CP",

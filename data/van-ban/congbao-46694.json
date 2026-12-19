@@ -90,7 +90,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     }
@@ -101,6 +106,11 @@
     "Tài nguyên, môi trường, nông nghiệp"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "26/2019/NĐ-CP",
+      "id": "congbao-28727"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "17/2003/QH11",
@@ -117,5 +127,12 @@
       "id": "congbao-41659"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2026/NĐ-CP",
+      "id": "congbao-468858"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1073,5 +1073,7 @@ _138/VBHN-VPQH · Chương VIII_
 
 Người được xác định là nạn nhân trước ngày Luật này có hiệu lực thi hành và người dưới 18 tuổi đi cùng thì được hưởng chế độ hỗ trợ theo quy định của Luật Phòng, chống mua bán người số 66/2011/QH12./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 138/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 05 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

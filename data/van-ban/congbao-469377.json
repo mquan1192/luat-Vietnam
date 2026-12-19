@@ -132,7 +132,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
-        "2. Nghị định này thay thế Nghị định số 60/2018/NĐ-CP ngày 20 tháng 4 năm 2018 của Chính phủ quy định chi tiết nội dung chế độ báo cáo thống kê cấp quốc gia.",
+        "2. Nghị định này thay thế Nghị định số 60/2018/NĐ-CP ngày 20 tháng 4 năm 2018 của Chính phủ quy định chi tiết nội dung chế độ báo cáo thống kê cấp quốc gia."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     },
@@ -5525,6 +5530,13 @@
         "3. Nguồn số liệu",
         "Dữ liệu hành chính."
       ]
+    }
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2018/NĐ-CP",
+      "id": "congbao-26344"
     }
   ],
   "tinh_trang": "con_hieu_luc"

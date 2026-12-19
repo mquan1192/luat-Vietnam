@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "205719",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205719&classid=1",
+  "fetched_at": "2026-12-19T18:12:11.641544066Z",
+  "page_sha256": "022d16ff52c04d24cce74a35cefa3c8e7cea9606d93840e231fb5d4f80e5b4fc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/04/2022",
+    "Ngày hiệu lực": "10/06/2022",
+    "Người ký": "Vũ Hải Sản",
+    "Số, ký hiệu": "35/2022/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 116/2015/TT-BQP ngày 01 tháng 10 năm 2015 của Bộ trưởng Bộ Quốc phòng quy định tiêu chuẩn vật chất hậu cần đối với học viên cơ yếu"
+  },
+  "files": [
+    {
+      "name": "35-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/04/35-bqp.signed.pdf",
+      "path": "raw/vanban/205719/35-bqp.signed.pdf",
+      "sha256": "06e10519e9151b35609cf5119c99a25227794866298b69cdcb25f51231d15412",
+      "bytes": 295841,
+      "content_type": "application/pdf"
+    }
+  ]
+}

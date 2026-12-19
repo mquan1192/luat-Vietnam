@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220490",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220490&classid=1",
+  "fetched_at": "2026-12-19T16:44:38.584753016Z",
+  "page_sha256": "0cbbb0661ee0a21baee7734375ea6db2fbc0725886b88ce01179bee8d77cc549",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/11/2026",
+    "Ngày hiệu lực": "11/01/2027",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "98/2026/TT-BGDĐT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 04/2025/TT-BGDĐT ngày 17 tháng 02 năm 2025 của Bộ trưởng Bộ Giáo dục và Đào tạo quy định về kiểm định chất lượng chương trình đào tạo các trình độ của giáo dục đại học"
+  },
+  "files": [
+    {
+      "name": "98-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/98-bgddt.signed.pdf",
+      "path": "raw/vanban/220490/98-bgddt.signed.pdf",
+      "sha256": "aa8c0096ca06d5790f818c358420db15b4beb237049980fa2b331d5c15154930",
+      "bytes": 5954721,
+      "content_type": "application/pdf"
+    }
+  ]
+}

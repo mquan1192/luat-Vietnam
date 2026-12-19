@@ -139,7 +139,12 @@
       "so": "6",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Chủ tịch Viện Khoa học xã hội Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Chủ tịch Viện Khoa học xã hội Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -169,9 +174,8 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "23/CP",
-      "id": "vanban-3126"
+      "loai": "thay_the",
+      "so_ky_hieu": "23/CP"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217281",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217281&classid=1",
+  "fetched_at": "2026-12-19T18:39:24.380250681Z",
+  "page_sha256": "687d03b72855789e26cbc3911c8b764cd5eac1911526c17efb4f25dd72e1ff0e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/03/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "03/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định về định mức kinh tế - kỹ thuật dịch vụ bảo tồn, phục dựng, tái hiện và phát huy các giá trị văn hóa truyền thống đặc sắc; sưu tầm, bảo quản, trưng bày giới thiệu các tài liệu, hiện vật văn hóa vật thể và phi vật thể của đồng bào các dân tộc Việt Nam; bảo tồn làng, bản văn hóa truyền thống của các dân tộc thiểu số có nguy cơ mai một"
+  },
+  "files": [
+    {
+      "name": "03-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/03-bvhttdl.pdf",
+      "path": "raw/vanban/217281/03-bvhttdl.pdf",
+      "sha256": "1817009ad1f8df3628cb895f6dbae6742920a5c4a91f709b52dea0960f14bfd3",
+      "bytes": 2113252,
+      "content_type": "application/pdf"
+    }
+  ]
+}

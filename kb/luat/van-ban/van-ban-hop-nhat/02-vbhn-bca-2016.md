@@ -793,6 +793,8 @@ _02/VBHN-BCA · Chương V_
 
 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phô trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ../.
 
+### Phần cuối
+
 BỘ CÔNG AN XÁC THỰC VĂN BẢN HỢP NHÁT
 
 Số: 02/VBHN-BCA Hà Nội, ngày 24 tháng 6 năm 2016 BỘ TRƯƠNG Thượng tướng Tô Lâm

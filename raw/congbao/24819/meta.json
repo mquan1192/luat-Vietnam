@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24819",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-43-2017-qd-ttg-24819.htm",
+  "fetched_at": "2026-12-19T17:51:40.492284756Z",
+  "page_sha256": "0c7644c8fcf5a2c124b29a4922a8d7d48fe1c1c54e70b3b297be6756ce26fa6b",
+  "attrs": {
+    "Công báo": "757 + 758",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/09/2017",
+    "Ngày hiệu lực": "15/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "43/2017/QĐ-TTg",
+    "Trích yếu": "quy định trách nhiệm thực hiện thủ tục đối với tàu bay xuất cảnh, nhập cảnh, quá cảnh thông qua Cơ chế một cửa quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-24818.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2017-10-06",
+  "files": [
+    {
+      "name": "2017_757 + 758_43-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWrC_Sc_8H7lRwNc8Ywv6eVHB3eAcxzceeeTD4TH4aYaEHhM_hZhtqjST-mckXwYU310T5BpGZ9oXgrvBW5T-5w~~&file_name=2017_757+%2b+758_43-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_757 + 758_43-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWrC_Sc_8H7lRwNc8Ywv6efzthr2sMqf_mfUmAADBpwpJVD2KGoPBkknwnbPmwg6USUo_bScifp9CmoHeq5PLbQ~~&file_name=2017_757+%2b+758_43-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24819/2017_757---758_43-2017-QĐ-TTg.doc",
+      "sha256": "51a9b637b2c40c6a4f47e59aedaf6f686f1636b17de613b1af2c23cdaedf4604",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214032",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214032&classid=1",
+  "fetched_at": "2026-12-19T18:04:12.824703149Z",
+  "page_sha256": "6baa6228b2da9ac84883194c2de6e777e63cf09bc46e4d517d412ec2ed1e50bc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/05/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "30/2025/TT-BQP",
+    "Trích yếu": "Quy định về trọng điểm phòng không nhân dân; thành phần, nhiệm vụ cơ quan tham mưu, giúp việc chỉ huy phòng không nhân dân các cấp; tổ chức lực lượng phòng không nhân dân; bề mặt giới hạn chướng ngại vật trong khu vực trận địa phòng không; tiêu chí bảo đảm an toàn phòng không đối với từng loại vũ khí, khí tài, trang bị kỹ thuật của trận địa phòng không và danh mục trang bị cho lực lượng phòng không nhân dân"
+  },
+  "files": [
+    {
+      "name": "30-tt-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/30-tt-bqp.signed.pdf",
+      "path": "raw/vanban/214032/30-tt-bqp.signed.pdf",
+      "sha256": "63c1604984dbf3b79953c8212bbf3297f2693850de63d3d3a185489263809b01",
+      "bytes": 848679,
+      "content_type": "application/pdf"
+    }
+  ]
+}

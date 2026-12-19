@@ -1432,13 +1432,23 @@
         "- Văn bản đề nghị của Ủy ban nhân dân cấp tỉnh (đối với khu rừng nằm trên địa bàn từ hai tỉnh, thành phố trực thuộc trung ương trở lên) hoặc văn bản đề nghị của Ủy ban nhân dân cấp xã (đối với khu rừng nằm trên địa bàn một tỉnh, thành phố trực thuộc trung ương);",
         "- Báo cáo thẩm định phương án thành lập của Hội đồng thẩm định.",
         "(Xin gửi kèm theo dự thảo Quyết định và hồ sơ liên quan)",
-        "…(2)… báo cáo và kính trình …(1)… xem xét, phê duyệt./.",
+        "…(2)… báo cáo và kính trình …(1)… xem xét, phê duyệt./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận: - Như trên; - ……; - Lưu: VT, …… | CỤC LÂM NGHIỆP VÀ KIỂM LÂM/ SỞ NÔNG NGHIỆP VÀ MÔI TRƯỜNG (Ký, ghi rõ họ tên và đóng dấu) |",
         "* Ghi chú:",
         "(1) Bộ trưởng Bộ Nông nghiệp và Môi trường đối với khu rừng nằm trên địa bàn từ hai tỉnh, thành phố trực thuộc trung ương trở lên hoặc Chủ tịch Ủy ban nhân dân cấp tỉnh đối với khu rừng nằm trên địa bàn một tỉnh, thành phố trực thuộc trung ương.",
         "(2) Cục Lâm nghiệp và Kiểm lâm đối với khu rừng nằm trên địa bàn từ hai tỉnh, thành phố trực thuộc trung ương trở lên hoặc Sở Nông nghiệp và Môi trường đối với khu rừng nằm trên địa bàn một tỉnh, thành phố trực thuộc trung ương.",
-        "Mẫu số 02",
-        "PHƯƠNG ÁN THÀNH LẬP KHU RỪNG ĐẶC DỤNG",
+        "Mẫu số 02"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "PHƯƠNG ÁN THÀNH LẬP KHU RỪNG ĐẶC DỤNG",
+      "noi_dung": [
         "HOẶC KHU RỪNG PHÒNG HỘ",
         "MỞ ĐẦU",
         "Khái quát chung về tầm quan trọng của các hệ sinh thái tự nhiên của khu rừng; các giá trị của nguồn gen sinh vật rừng, đặc biệt là các loài đặc hữu, nguy cấp, quý, hiếm có phân bố tự nhiên trong khu vực này, hoặc là hành lang di chuyển của chúng; chức năng phòng hộ của khu rừng. Nêu bật được sự cần thiết phải xây dựng phương án thành lập khu rừng."
@@ -3664,6 +3674,38 @@
   ],
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "131/2025/NĐ-CP",
+      "id": "congbao-45085"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2025/NĐ-CP",
+      "id": "congbao-45098"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2019/NĐ-CP",
+      "id": "congbao-28311"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "140/2024/NĐ-CP",
+      "id": "congbao-43050"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2021/NĐ-CP",
+      "id": "congbao-33523"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "84/2021/NĐ-CP",
+      "id": "congbao-34497"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -586,5 +586,7 @@ _89/VBHN-VPQH · Chương VIII_
 
 Ủy ban thường vụ Quốc hội, Chính phủ phối hợp với Đoàn Chủ tịch Ủy ban trung ương Mặt trận Tổ quốc Việt Nam quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 89/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 22 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

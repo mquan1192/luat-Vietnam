@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218919",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218919&classid=1",
+  "fetched_at": "2026-12-19T18:33:21.682168709Z",
+  "page_sha256": "53d365211995df172ae2058f069983dbdd7fb7be484386ef08892a62c37f4586",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "54/2026/TT-BXD",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 20/2026/TT-BXD ngày 15/5/2026 của Bộ trưởng Bộ Xây dựng quy định về quản lý nhà nước chuyên ngành tại cảng thủy nội địa, bến thủy nội địa, khu neo đậu và quản lý hoạt động hoa tiêu đường thủy nội địa và Thông tư số 21/2026/TT-BXD ngày 15/5/2026 của Bộ trưởng Bộ Xây dựng quy định về quản lý kết cấu hạ tầng đường thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "54-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/54-bxd.signed.pdf",
+      "path": "raw/vanban/218919/54-bxd.signed.pdf",
+      "sha256": "58b9cc1ab77e3ef263ae6736aca1356880648e78f8e0189a57bd10f272227774",
+      "bytes": 902728,
+      "content_type": "application/pdf"
+    }
+  ]
+}

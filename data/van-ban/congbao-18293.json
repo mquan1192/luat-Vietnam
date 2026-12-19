@@ -89,7 +89,12 @@
       "so": "4",
       "tieu_de": "Quy định chuyển tiếp",
       "noi_dung": [
-        "Các tổ chức, cá nhân kinh doanh hai tiền chất APAAN và GBL thực hiện các quy định về quản lý tiền chất theo Nghị định này và các văn bản có liên quan kể từ ngày 01 tháng 7 năm 2016./.",
+        "Các tổ chức, cá nhân kinh doanh hai tiền chất APAAN và GBL thực hiện các quy định về quản lý tiền chất theo Nghị định này và các văn bản có liên quan kể từ ngày 01 tháng 7 năm 2016./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -109,10 +114,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "73/2018/NĐ-CP",
       "id": "congbao-26561"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

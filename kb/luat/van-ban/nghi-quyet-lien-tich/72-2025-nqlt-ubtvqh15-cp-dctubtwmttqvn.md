@@ -25,6 +25,13 @@ tinh_trang: con_hieu_luc
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Làm hết hiệu lực: 525/2012/NQLT/UBTVQH13 (kho chưa có)
+- Làm hết hiệu lực: 753/2005/UBTVQH11 (kho chưa có)
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-72-2025-nqlt-ubtvqh15-cp-dctubtwmttqvn-44329.htm> (tải lúc 14/12/2026 07:15 (giờ VN))
@@ -980,6 +987,8 @@ _72/2025/NQLT/UBTVQH15-CP-ĐCTUBTWMTTQVN · Chương VII_
 1. Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.
 
 2. Nghị quyết này thay thế Nghị quyết liên tịch số 525/2012/NQLT/UBTVQH13 -ĐCTUBTWMTTQVN ngày 27 tháng 9 năm 2012 của Ủy ban Thường vụ Quốc hội và Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam về việc tiếp xúc cử tri của đại biểu Quốc hội và Nghị quyết số 753/2005/UBTVQH11 ngày 02 tháng 4 năm 2005 của Ủy ban Thường vụ Quốc hội ban hành Quy chế hoạt động của Hội đồng nhân dân./.
+
+### Phần cuối
 
 | TM. ĐOÀN CHỦ TỊCH ỦY BAN TRUNG ƯƠNG MẶT TRẬN TỔ QUỐC VIỆT NAM CHỦ TỊCH Đỗ Văn Chiến | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |
 |---|---|---|

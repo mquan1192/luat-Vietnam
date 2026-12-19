@@ -548,7 +548,12 @@
         "6. Quy định chuyển tiếp đối với nội dung phân định thẩm quyền trong lĩnh vực kiến trúc",
         "a) Trường hợp các danh mục công trình kiến trúc có giá trị, quy chế quản lý kiến trúc đã được cơ quan có thẩm quyền phê duyệt thì tiếp tục được áp dụng, sử dụng theo quy định của pháp luật cho đến khi hết thời hạn hoặc được sửa đổi, bổ sung, thay thế theo quy định;",
         "b) Trường hợp danh mục công trình kiến trúc có giá trị, quy chế quản lý kiến trúc đã được Hội đồng thẩm định thông qua hoặc Hội đồng nhân dân thông qua, nhưng chưa được phê duyệt thuộc thẩm quyền của Ủy ban nhân dân cấp tỉnh thì Ủy ban nhân dân cấp tỉnh căn cứ kết quả thẩm định hoặc ý kiến Hội đồng nhân dân để tiếp tục thực hiện;",
-        "c) Trường hợp quy chế quản lý kiến trúc điểm dân cư nông thôn đã được Hội đồng thẩm định thông qua hoặc Hội đồng nhân dân thông qua, nhưng chưa được phê duyệt thuộc thẩm quyền Ủy ban nhân dân huyện thì Ủy ban nhân dân cấp xã căn cứ kết quả thẩm định hoặc ý kiến Hội đồng nhân dân để tiếp tục thực hiện trong phạm vi quản lý của mình./.",
+        "c) Trường hợp quy chế quản lý kiến trúc điểm dân cư nông thôn đã được Hội đồng thẩm định thông qua hoặc Hội đồng nhân dân thông qua, nhưng chưa được phê duyệt thuộc thẩm quyền Ủy ban nhân dân huyện thì Ủy ban nhân dân cấp xã căn cứ kết quả thẩm định hoặc ý kiến Hội đồng nhân dân để tiếp tục thực hiện trong phạm vi quản lý của mình./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     },
@@ -625,8 +630,33 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "123/2026/NĐ-CP",
+      "id": "congbao-469299"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "207/2026/NĐ-CP",
       "id": "congbao-469769"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "217/2026/NĐ-CP",
+      "id": "congbao-469819"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "241/2026/NĐ-CP",
+      "id": "congbao-469914"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "258/2025/NĐ-CP",
+      "id": "congbao-46364"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2026/NĐ-CP",
+      "id": "congbao-468845"
     }
   ],
   "tinh_trang": "con_hieu_luc"

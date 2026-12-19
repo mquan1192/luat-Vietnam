@@ -161,7 +161,12 @@
       "so": "6",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng Bộ Giáo dục và Đào tạo, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Giáo dục và Đào tạo, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Tiến Châu |"
       ]
     }
@@ -169,6 +174,13 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2025/NĐ-CP",
+      "id": "congbao-44441"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

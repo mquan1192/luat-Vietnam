@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217221",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217221&classid=1",
+  "fetched_at": "2026-12-19T18:37:42.084744466Z",
+  "page_sha256": "022e66d681abcf1826bf9ee0828ce884ed456e184c92fca8824937d5c1b200d4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/03/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "04/2026/TT-BYT",
+    "Trích yếu": "Quy định việc phân cấp giải quyết thủ tục hành chính đối với việc bổ sung kỹ thuật thuộc danh mục kỹ thuật loại đặc biệt"
+  },
+  "files": [
+    {
+      "name": "04-byt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/04-byt.pdf",
+      "path": "raw/vanban/217221/04-byt.pdf",
+      "sha256": "d5429b6df95c1db4bb6a0be73fe215444145c911ca02aa61dfc904e248c43dc6",
+      "bytes": 4527831,
+      "content_type": "application/pdf"
+    }
+  ]
+}

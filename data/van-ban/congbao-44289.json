@@ -164,7 +164,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Thống đốc Ngân hàng Nhà nước, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Thống đốc Ngân hàng Nhà nước, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -182,6 +187,21 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "146/2024/NĐ-CP",
       "id": "congbao-43150"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2022/NĐ-CP",
+      "id": "congbao-38359"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2014/NĐ-CP",
+      "id": "congbao-9142"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2019/NĐ-CP",
+      "id": "congbao-28994"
     }
   ],
   "bi_tac_dong": [

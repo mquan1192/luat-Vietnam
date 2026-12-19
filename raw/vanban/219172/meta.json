@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219172",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219172&classid=1",
+  "fetched_at": "2026-12-19T18:33:28.129103392Z",
+  "page_sha256": "146a3a70d95573b015d90cdd12650441412b692ee83665362102ed9e52b19c68",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/08/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Nguyễn Tiến Hải",
+    "Số, ký hiệu": "18/2026/TT-BNV",
+    "Trích yếu": "Quy định tặng Kỷ niệm chương “Vì sự nghiệp ngành Nội vụ”"
+  },
+  "files": [
+    {
+      "name": "18-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/18-bnv.signed.pdf",
+      "path": "raw/vanban/219172/18-bnv.signed.pdf",
+      "sha256": "cfa18362523f84062b10efe508c9d15ae2be62cddcd5944482cbb9346d4d9fb0",
+      "bytes": 1749960,
+      "content_type": "application/pdf"
+    }
+  ]
+}

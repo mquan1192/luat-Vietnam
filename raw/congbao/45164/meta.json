@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45164",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-17-2025-qd-ttg-45164.htm",
+  "fetched_at": "2026-12-19T17:30:06.546727228Z",
+  "page_sha256": "cbba224e9cda5240bb57be26f2441dd8c6f9379854df84b4ce16f1ca80fd7d86",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "16/06/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "17/2025/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Học viện Chiến lược Khoa học và Công nghệ trực thuộc Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-45161.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_819 + 820_17-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8tQ6x_c9beA3cS6wM-GStPoXqOHCYXayL3gVUMPYNBcKqP0sKsqFXOsz762B3XrrIBrk5KtZyztlGHeEvoafYQ~~&file_name=2025_819+%2b+820_17-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_819 + 820_17-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8tQ6x_c9beA3cS6wM-GStF0OagyoDENS2nE-d6lpGlTgAevzgOntnRca-3oDek7YTcy765JAwVzKb2kjrjBoZg~~&file_name=2025_819+%2b+820_17-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/45164/2025_819---820_17-2025-QĐ-TTg.doc",
+      "sha256": "2b014c67e6529d0a0bda8961b53e49931012cfdec973d1473450e716c7c76c85",
+      "bytes": 458752,
+      "content_type": "application/msword"
+    }
+  ]
+}

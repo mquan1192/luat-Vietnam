@@ -554,10 +554,20 @@
       "noi_dung": [
         "1. Giao Bộ Tài chính có trách nhiệm xây dựng hệ thống xử lý dữ liệu điện tử để tiếp nhận, xử lý, theo dõi, quản lý hàng hóa đưa vào, đưa ra, bán tại cửa hàng miễn thuế và hướng dẫn các vướng mắc phát sinh đối với hoạt động kinh doanh hàng miễn thuế.",
         "2. Các bộ căn cứ chức năng nhiệm vụ hướng dẫn thực hiện kiểm tra chất lượng sản phẩm, hàng hóa và vệ sinh an toàn thực phẩm đối với hàng hóa tạm nhập khẩu đã được thông quan bán tại cửa hàng miễn thuế.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục QUY ĐỊNH VỊ TRÍ DÁN TEM \"VIET NAM DUTY NOT PAID” ĐỐI VỚI HÀNG HÓA KINH DOANH HÀNG MIỄN THUẾ (Kèm theo Nghị định số 167/2016/NĐ-CP ngày 27 tháng 12 năm 2016 của Chính phủ)",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "QUY ĐỊNH VỊ TRÍ DÁN TEM \"VIET NAM DUTY NOT PAID” ĐỐI VỚI HÀNG HÓA KINH DOANH HÀNG MIỄN THUẾ (Kèm theo Nghị định số 167/2016/NĐ-CP ngày 27 tháng 12 năm 2016 của Chính phủ)",
+      "noi_dung": [
         "1. Thuốc lá: Dán ở đầu tút thuốc. Đối với thuốc lá sợi, dán tem ở vị trí nắp hộp đảm bảo khi mở nắp để lấy sợi thuốc thì tem sẽ rách và không thể sử dụng lại.",
         "2. Rượu chai (bao gồm cả hũ, bình): Dán tem vắt qua nơi rượu có thể được lấy ra trên bao bì chứa sản phẩm rượu (nắp chai, nắp hũ, nắp bình, vòi rượu...) đảm bảo khi mở chai thì tem sẽ rách và không thể sử dụng lại. Đối với các loại rượu đựng trong hộp cần bảo quản đặc biệt của nhà sản xuất (gắn xi, chì...) thì dán vào vị trí trên hộp đảm bảo khi mở hộp lấy chai thì tem sẽ rách và không thể sử dụng lại.",
         "3. Bia các loại: Dán ở vỏ thùng carton. Đối với bia đựng trong thùng chứa từ 3 lít trở lên thì dán vào nắp thùng.",
@@ -692,12 +702,38 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2010/TT-BCT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "148/2013/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "207/2015/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2009/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "39/2015/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2013/QĐ-TT"
+    }
+  ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "100/2020/NĐ-CP",
       "id": "congbao-31988"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

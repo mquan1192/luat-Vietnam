@@ -135,6 +135,7 @@ tinh_trang: con_hieu_luc
   - Điều 72. Dự toán, thanh toán kinh phí chi trả chi phí tố tụng
 - **Chương XII. ĐIỀU KHOẢN THI HÀNH**
   - Điều 73. Hiệu lực thi hành
+- **Phụ lục. DANH MỤC**
 
 ## Toàn văn
 
@@ -1012,10 +1013,12 @@ _150/VBHN-VPQH · Chương XII_
 
 2. Pháp lệnh Chi phí giám định, định giá; chi phí cho người làm chứng, người phiên dịch trong tố tụng số 02/2012/UBTVQH13 hết hiệu lực kể từ ngày Pháp lệnh này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 150/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 05 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|
 
-DANH MỤC
+### Phụ lục. DANH MỤC
 
 MỘT SỐ CHI PHÍ TỐ TỤNG
 

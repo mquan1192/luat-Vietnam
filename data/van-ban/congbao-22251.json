@@ -184,7 +184,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ trưởng Bộ Thông tin và Truyền thông chịu trách nhiệm tổ chức triển khai, kiểm tra việc thực hiện Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -194,5 +199,12 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "237/2026/NĐ-CP",
+      "id": "congbao-469862"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

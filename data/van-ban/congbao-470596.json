@@ -254,7 +254,12 @@
         "b) Phối hợp thanh tra, kiểm tra việc thực hiện các quy định liên quan đến tuyển dụng, quản lý người lao động Việt Nam làm việc cho tổ chức, cá nhân nước ngoài tại Việt Nam nhằm phòng ngừa việc lợi dụng quan hệ lao động để thực hiện hành vi xâm phạm lợi ích, an ninh quốc gia hoặc hoạt động ngoài phạm vi được cấp phép.",
         "5. Trách nhiệm của Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương",
         "Phối hợp với Bộ Ngoại giao và các cơ quan có thẩm quyền trong công tác tuyển dụng, quản lý người lao động Việt Nam làm việc cho tổ chức, cá nhân nước ngoài tại Việt Nam ở địa phương.",
-        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     },
@@ -444,7 +449,7 @@
   ],
   "quan_he": [
     {
-      "loai": "thay_the",
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "152/2020/NĐ-CP",
       "id": "congbao-32864"
     }

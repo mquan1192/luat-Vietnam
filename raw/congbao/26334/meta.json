@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26334",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-2018-qd-ttg-26334.htm",
+  "fetched_at": "2026-12-19T17:49:52.207400608Z",
+  "page_sha256": "3546db934761860c27a49f4b9055d707932ce5f8ec752c2ac96b562212243b8c",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/04/2018",
+    "Ngày hiệu lực": "05/06/2018",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "19/2018/QĐ-TTg",
+    "Trích yếu": "quy định tiêu chí, thẩm quyền, trình tự, thủ tục công nhận doanh nghiệp nông nghiệp ứng dụng công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-26332.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2018-05-08",
+  "files": [
+    {
+      "name": "2018_551 + 552_19-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROeZjtNCtbIDzIIJWX9f0Z-y2CzeiarOWVMVCE-GQPJ13dxjyA-HMPcQelPZZtOfq3-DR6VO8xpfQya8RQSM09Q~~&file_name=2018_551+%2b+552_19-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_551 + 552_19-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROeZjtNCtbIDzIIJWX9f0Z7-sVPE6dHxCDLY5LsTADK7s5yiSwyboVUeerg_ygVa1iL1xheYYtySxMXLZb3NJfw~~&file_name=2018_551+%2b+552_19-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26334/2018_551---552_19-2018-QĐ-TTg.doc",
+      "sha256": "7c7ec7d8efc0b0c56ebf23579e188a034598c012c5ee86097d42f9b8fd938a85",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

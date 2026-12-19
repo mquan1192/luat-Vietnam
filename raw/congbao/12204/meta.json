@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12204",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2011-qd-ktnn-12204.htm",
+  "fetched_at": "2026-12-19T18:07:01.394546309Z",
+  "page_sha256": "bbaccd212b51116dd460083fe4b632b7af47086970c95e47af563ddfc8a408c7",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/07/2011",
+    "Ngày hiệu lực": "12/09/2011",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "02/2011/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định niêm phong tài liệu, kiểm tra tài khoản của đơn vị được kiểm toán và cá nhân có liên quan trong hoạt động kiểm toán của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-12189.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2011-09-03",
+  "files": [
+    {
+      "name": "2011_487 + 488-02_2011_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrvhjDkABgBjYyaLGDpSE77Xc1YM5px0CXxXZ2xgbiG1e7rv7Ys10ayh8msKMmgrf717b6-qgMLB0nTKi7wUV0w~~&file_name=2011_487+%2b+488-02_2011_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/12204/2011_487---488-02_2011_QĐ-KTNN.pdf",
+      "sha256": "135c3a7607ca5d99f94bb2577a52c02b45b9d17a016d5825cf7ec293e86d2a2c",
+      "bytes": 499284,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

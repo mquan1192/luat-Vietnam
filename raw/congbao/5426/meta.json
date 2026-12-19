@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5426",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-74-2010-qd-ttg-5426.htm",
+  "fetched_at": "2026-12-19T18:04:46.991444430Z",
+  "page_sha256": "b23c54759ac40c4d1976600e496d9e00af948a8144de7f5302a10bb1a324a038",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/11/2010",
+    "Ngày hiệu lực": "06/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "74/2010/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của Cục Kiểm soát thủ tục hành chính trực thuộc Văn phòng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-5422.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2010-12-04",
+  "files": [
+    {
+      "name": "2010_713 + 714-74_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRftfbMQTi82zpLGEBJj6QMzJ_n8PD7ivgpVYGHx_UFi6TE8gh7GHv9lpBmGCkjVsf&file_name=2010_713+%2b+714-74_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5426/2010_713---714-74_2010_QĐ-TTg.pdf",
+      "sha256": "39377559ee82b19b20c4c4e94b140d6575f93358be3e98ca1feda8b32d7b37a5",
+      "bytes": 289064,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

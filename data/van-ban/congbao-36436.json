@@ -236,12 +236,22 @@
         "1. Bộ Tài nguyên và Môi trường chủ trì, phối hợp với các bộ, ngành có liên quan hướng dẫn, tổ chức thực hiện Nghị định này.",
         "2. Bộ Kế hoạch và Đầu tư có trách nhiệm chia sẻ, cung cấp thông tin về đăng ký doanh nghiệp từ cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp phục vụ công tác thẩm định cấp giấy phép hoạt động đo đạc và bản đồ.",
         "3. Bảo hiểm xã hội Việt Nam có trách nhiệm chia sẻ, cung cấp thông tin về quá trình đóng bảo hiểm xã hội của lực lượng kỹ thuật về đo đạc và bản đồ từ cơ sở dữ liệu quốc gia về bảo hiểm phục vụ công tác thẩm định hồ sơ đề nghị cấp giấy phép hoạt động đo đạc và bản đồ, đánh giá hồ sơ đề nghị cấp chứng chỉ hành nghề đo đạc và bản đồ.",
-        "4. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "4. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
-        "Lê Văn Thành",
-        "Phụ lục IA",
+        "Lê Văn Thành"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IA",
+      "noi_dung": [
         "(Kèm theo Nghị định số 136/2021/NĐ-CP",
         "ngày 31 tháng 12 năm 2021 của Chính phủ)",
         "________________________",
@@ -679,8 +689,13 @@
         "| 2 |  |  |  |  |",
         "| 3 |  |  |  |  |",
         "Tôi xin cam đoan nội dung bản khai này là đúng sự thật, nếu sai tôi hoàn toàn chịu trách nhiệm trước pháp luật.",
-        "| XÁC NHẬN CỦA TỔ CHỨC (Ghi rõ chức vụ, họ, tên; ký và đóng dấu) | ..., ngày... tháng... năm... NGƯỜI KHAI (Ký và ghi rõ họ, tên) |",
-        "Phụ lục IB",
+        "| XÁC NHẬN CỦA TỔ CHỨC (Ghi rõ chức vụ, họ, tên; ký và đóng dấu) | ..., ngày... tháng... năm... NGƯỜI KHAI (Ký và ghi rõ họ, tên) |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IB",
+      "noi_dung": [
         "SỐ LƯỢNG, TRÌNH ĐỘ CỦA NHÂN VIÊN",
         "KỸ THUẬT VỀ ĐO ĐẠC VÀ BẢN ĐỒ",
         "(Kèm theo Nghị định số 136/2021/NĐ-CP",

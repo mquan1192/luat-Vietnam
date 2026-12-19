@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16913",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-39-2012-qd-ttg-16913.htm",
+  "fetched_at": "2026-12-19T18:05:03.072741181Z",
+  "page_sha256": "e3f4380e85f1f35ab4fa736c165eacdfd0d8943dde93e4e82cd828070e07eab4",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/10/2012",
+    "Ngày hiệu lực": "01/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "39/2012/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý cây cảnh, cây bóng mát, cây cổ thụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-16909.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2012-10-16",
+  "files": [
+    {
+      "name": "2012_627 + 628-39_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxlk5FPMM9tro9f4p4qL19C05-HQtR0l-rWl3bikyuooCjyu0SYsoItCR9wze3q69qRFo7XPA3NWdMTCG_B_EIg~~&file_name=2012_627+%2b+628-39_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/16913/2012_627---628-39_2012_QĐ-TTg.pdf",
+      "sha256": "0dd5902be3164d548150e2f59ceba85efd2b3a7d046048b8c1a0937ad20efeff",
+      "bytes": 366005,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

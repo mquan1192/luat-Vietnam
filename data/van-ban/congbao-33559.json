@@ -1788,7 +1788,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Văn hóa, Thể thao và Du lịch chủ trì phối hợp với các Bộ, ngành có liên quan hướng dẫn, tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -1796,6 +1801,28 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "115/2018/NĐ-CP",
+      "id": "congbao-27230"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "28/2017/NĐ-CP",
+      "id": "congbao-22516"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "158/2013/NĐ-CP",
+      "id": "congbao-9565"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "56/2006/NĐ-CP",
+      "id": "vanban-15301"
+    }
   ],
   "bi_tac_dong": [
     {
@@ -1807,7 +1834,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "128/2022/NĐ-CP",
       "id": "congbao-38435"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87/2026/NĐ-CP",
+      "id": "congbao-469359"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

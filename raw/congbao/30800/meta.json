@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30800",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2020-qd-ttg-30800.htm",
+  "fetched_at": "2026-12-19T17:44:14.959162278Z",
+  "page_sha256": "59f25a2771f5d44bcbbd802f7cc1ec5c4c31e10177ccb60240c2644a78e7ef8a",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/02/2020",
+    "Ngày hiệu lực": "26/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "07/2020/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số Điều của Quyết định số 02/2016/QĐ-TTg ngày 28 tháng 01 năm 2016 của Thủ tướng Chính phủ về việc quy định điều kiện công bố dịch, công bố hết dịch bệnh truyền nhiễm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-30799.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2020-03-04",
+  "files": [
+    {
+      "name": "2020_257 + 258_07-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKIfL4KO8PuIoa5uJcCtC6ldSl6jQjGPw9U7AWwAiXRS56789mJFpx0ewc8kvBf40Hi5GsB86z8kPJT40vLzh_A~~&file_name=2020_257+%2b+258_07-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_257 + 258_07-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKIfL4KO8PuIoa5uJcCtC6hbyP7-DiqvzyLiuf87We9b_NKkCZv9Fx2Y-U7HbVg0A2lH7O1WsetPxfIuYO4sfWw~~&file_name=2020_257+%2b+258_07-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30800/2020_257---258_07-2020-QĐ-TTg.doc",
+      "sha256": "9d5e3b3f8fee6a90bad85cea1263d3ed36db16030154cd06a9d751477d9ec962",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214508",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214508&classid=1",
+  "fetched_at": "2026-12-19T18:03:26.167896067Z",
+  "page_sha256": "61627e7714b1068af27dcd10edd20d1a4aaa95432366b870e2722bc66479d941",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Võ Minh Lương",
+    "Số, ký hiệu": "62/2025/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 93/2024/TT-BQP ngày 08 tháng 11 năm 2024 của Bộ trưởng Bộ Quốc phòng quy định và hướng dẫn công tác thi đua, khen thưởng về Dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "62-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/62-bqp.signed.pdf",
+      "path": "raw/vanban/214508/62-bqp.signed.pdf",
+      "sha256": "7b00a5adbaa5ac1d0b7d96a0b79a88ad931af5e5a9f56a9aabc4f751163ddc62",
+      "bytes": 203473,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219388",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219388&classid=1",
+  "fetched_at": "2026-12-19T16:51:08.776788085Z",
+  "page_sha256": "dd40b3eb5a90c020f3f00c617493c57e860c663cf9914710d7be02b221e2dd37",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/09/2026",
+    "Ngày hiệu lực": "02/09/2026",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "126/2026/TT-BQP",
+    "Trích yếu": "Ban hành Danh mục sản phẩm mật mã dân sự có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ trưởng Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "126-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/126-bqp.signed.pdf",
+      "path": "raw/vanban/219388/126-bqp.signed.pdf",
+      "sha256": "6480ab3cd113d1400e409b51b358ad24d37ea062827a6faee92a5be0a09f5d64",
+      "bytes": 3202088,
+      "content_type": "application/pdf"
+    }
+  ]
+}

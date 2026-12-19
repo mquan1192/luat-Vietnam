@@ -1146,5 +1146,7 @@ _03/VBHN-VPQH · Chương VIII_
 
 Chính phủ quy định chi tiết các điều, khoản được giao và Chương V của Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 03/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 06 tháng 8 năm 2021 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

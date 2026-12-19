@@ -927,7 +927,12 @@
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, căn cứ chức năng, nhiệm vụ được giao có trách nhiệm triển khai thực hiện Nghị định này.",
         "2. Bộ Tài chính có trách nhiệm hướng dẫn, tổ chức triển khai giải pháp hóa đơn điện tử.",
-        "3. Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chỉ đạo các cơ quan, đơn vị trên địa bàn phối hợp để triển khai thực hiện Nghị định này./.",
+        "3. Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chỉ đạo các cơ quan, đơn vị trên địa bàn phối hợp để triển khai thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng [daky] |"
       ]
     },
@@ -1010,9 +1015,24 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "41/2022/NĐ-CP",
+      "id": "congbao-37387"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "108/2025/QH15",
       "id": "congbao-468670"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "123/2020/NĐ-CP",
+      "id": "congbao-32290"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "70/2025/NĐ-CP",
+      "id": "congbao-44623"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38151",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2022-qd-ktnn-38151.htm",
+  "fetched_at": "2026-12-19T17:37:58.403823060Z",
+  "page_sha256": "7c75e54544ce3b597441d38aa4d8f7b5bfe6545610fcb44d83935fe870198dea",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/11/2022",
+    "Ngày hiệu lực": "18/12/2022",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "02/2022/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định theo dõi, kiểm tra việc thực hiện kết luận, kiến nghị kiểm toán của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-38149.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2022-11-16",
+  "files": [
+    {
+      "name": "2022_837 + 838_02-2022-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI_nrVSSYQP7myCT9X3YYNnnQnZje0m__WcW5OEZLqavSFFcfiC4mB1o5Kv6UsXFqSkbg872tW_AE9lNJHpeT0Q~~&file_name=2022_837+%2b+838_02-2022-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2022_837 + 838_02-2022-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI_nrVSSYQP7myCT9X3YYNtGF2Z4fW3uFNc_AoY_5Z5hiDG8DP-5aWCdp8hfw28LquPmyMxmh9b8Q9zC3Lx_CeA~~&file_name=2022_837+%2b+838_02-2022-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/38151/2022_837---838_02-2022-QĐ-KTNN.doc",
+      "sha256": "2dad289fba7959afa307a1a641a0496627b650871a0a8e10f82f018c3b660522",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

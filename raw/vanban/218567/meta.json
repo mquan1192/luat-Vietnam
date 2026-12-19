@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218567",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218567&classid=1",
+  "fetched_at": "2026-12-19T18:37:07.909333221Z",
+  "page_sha256": "41bc788f41b7506c3d0c13028eb4b0727cce6303f0d930972faae0842f19fc18",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/05/2026",
+    "Ngày hiệu lực": "14/05/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "53/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn xác định nguồn, lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện chính sách tinh giản biên chế"
+  },
+  "files": [
+    {
+      "name": "53-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/53-btc.pdf",
+      "path": "raw/vanban/218567/53-btc.pdf",
+      "sha256": "e82c357a30700d26b75c7d29d6845d6a49b5345ee3cf5f5d18332a640f716390",
+      "bytes": 4019575,
+      "content_type": "application/pdf"
+    }
+  ]
+}

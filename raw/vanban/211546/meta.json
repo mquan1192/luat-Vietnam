@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "211546",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211546&classid=1",
+  "fetched_at": "2026-12-19T18:07:20.041539322Z",
+  "page_sha256": "4fd1d03f5da372162d70938d2018a384062a87617962806080d7417a5ed2c3c1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/10/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Lê Huy Vịnh",
+    "Số, ký hiệu": "69/2024/TT-BQP",
+    "Trích yếu": "Quy định về đăng ký, quản lý, sử dụng xe cơ giới, xe máy chuyên dùng thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "69-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/10/69-bqp.signed.pdf",
+      "path": "raw/vanban/211546/69-bqp.signed.pdf",
+      "sha256": "8515756a80a80cd19be207db3d160515108e08840b37be623a86d7a12f16631e",
+      "bytes": 1187326,
+      "content_type": "application/pdf"
+    }
+  ]
+}

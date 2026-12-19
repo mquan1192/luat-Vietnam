@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44430",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2025-qd-ttg-44430.htm",
+  "fetched_at": "2026-12-19T17:31:29.169823381Z",
+  "page_sha256": "4da144a62e89ab4e7a852e232bdc7f83998f53e593f5c8724b9e358d0561a190",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/02/2025",
+    "Ngày hiệu lực": "15/04/2025",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "05/2025/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của Hội đồng Y khoa Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-44429.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2025-03-17",
+  "files": [
+    {
+      "name": "2025_515 + 516_05-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVAM3Y-rRnAaOKG_G3dLUhDp1lgQXOPVvjwktBS-7mu_CGIfdbA8a5Inw2wifnfGjUCXfYbWQU5TSqIWKu18bCQ~~&file_name=2025_515+%2b+516_05-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_515 + 516_05-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVAM3Y-rRnAaOKG_G3dLUhMLU2ZMxmOIPKSJMn38ohFx2h5FASvbhFTeLnPx6rsDq-57Sm29njwYWAkXqPRecEg~~&file_name=2025_515+%2b+516_05-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/44430/2025_515---516_05-2025-QĐ-TTg.doc",
+      "sha256": "5fc1e65e8f9567955e5179d6c356c22ed5c1a4ff5e822c20e0c6f6bc2a063ea3",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -349,6 +349,11 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "44/2025/NĐ-CP",
+      "id": "congbao-44512"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "61/2017/NĐ-CP",
       "id": "congbao-23808"
     },
@@ -361,7 +366,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "34/2015/NĐ-CP",
       "id": "congbao-9860"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "359/2026/NĐ-CP",
+      "id": "congbao-470495"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

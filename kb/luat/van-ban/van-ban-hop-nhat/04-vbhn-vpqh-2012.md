@@ -1154,6 +1154,8 @@ _04/VBHN-VPQH · Chương X_
 
 Việt Nam hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Hà Nội, ngày 12 tháng 9 năm 2012 CHỦ NHIỆM Nguyễn Hạnh Phúc

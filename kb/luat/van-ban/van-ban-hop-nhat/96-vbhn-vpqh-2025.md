@@ -2392,5 +2392,7 @@ _96/VBHN-VPQH · Chương VII_
 
 Chính phủ rà soát nợ đọng xây dựng cơ bản theo quy định của Luật Đầu tư công số 39/2019/QH14, báo cáo Quốc hội xem xét, quyết định./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 96/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 22 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

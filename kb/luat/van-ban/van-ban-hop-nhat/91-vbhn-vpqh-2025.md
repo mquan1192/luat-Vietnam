@@ -1329,5 +1329,7 @@ _91/VBHN-VPQH · Chương X_
 
 Thỏa thuận vay được ký kết, công cụ nợ được phát hành hoặc được cấp bảo lãnh Chính phủ trước ngày Luật này có hiệu lực thi hành được thực hiện theo quy định của Luật Quản lý nợ công số 29/2009/QH12./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 91/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 22 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

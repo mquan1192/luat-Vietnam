@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46601",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-42-2025-qd-ttg-46601.htm",
+  "fetched_at": "2026-12-19T17:28:02.980805339Z",
+  "page_sha256": "bdf724ef6443e22104868bbc11d2eb6c6732f3c2ced003ab2fc07c53aec3bd9c",
+  "attrs": {
+    "Công báo": "1617 + 1618",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/11/2025",
+    "Ngày hiệu lực": "12/11/2025",
+    "Người ký": "Mai Văn Chính",
+    "Số, ký hiệu": "42/2025/QĐ-TTg",
+    "Trích yếu": "ban hành Bộ tiêu chí quốc gia về phát triển văn hóa toàn diện các cấp giai đoạn 2025 - 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1617-1618-46600.htm",
+  "cong_bao_title": "Công báo số 1617 + 1618 ngày 2025-11-26",
+  "files": [
+    {
+      "name": "2025_1617 + 1618_42-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtGA8pqyfWTijW6Lrmi5j4wChq4wY9YYVjcq2yCqSHiTFT2ba8lu1s05ZBiJwEUNmzJc6PwoQuhJERfNIwZKDgA~~&file_name=2025_1617+%2b+1618_42-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_1617 + 1618_42-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtGA8pqyfWTijW6Lrmi5j479PR8Wp5jKeOWearQISIU9a5EjruVIrNv4yIwyheJsXAvALgjMIygDFvGL8cTnssA~~&file_name=2025_1617+%2b+1618_42-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/46601/2025_1617---1618_42-2025-QĐ-TTg.doc",
+      "sha256": "618c7ec30cfc4160fbcbe18279e2597dee25413cef3ecece2f99790a3ecba7f4",
+      "bytes": 461312,
+      "content_type": "application/msword"
+    }
+  ]
+}

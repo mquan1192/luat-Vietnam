@@ -207,7 +207,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
         "1. Bộ Thông tin và Truyền thông chủ trì, phối hợp với các Bộ, ngành liên quan hướng dẫn, tổ chức triển khai Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cá nhân, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cá nhân, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -236,6 +241,11 @@
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "14/2022/NĐ-CP",
+      "id": "congbao-36772"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "15/2020/NĐ-CP",

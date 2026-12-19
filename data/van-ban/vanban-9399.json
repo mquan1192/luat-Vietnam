@@ -356,7 +356,12 @@
       "tieu_de": "Kiểm tra và xử lý vi phạm",
       "vi_tri": "Chương 4",
       "noi_dung": [
-        "Bên mời thầu chịu trách nhiệm về việc tuân thủ Quy chế này. Cơ quan thẩm định kết quả đấu thầu có trách nhiệm kiểm tra việc tuân thủ đó thông qua quá trình thẩm định kết quả đấu thầu để báo cáo Thủ tướng Chính phủ xem xét xử lý. Báo cáo về tuân thủ Quy chế được viết thành một mục riêng trong báo cáo thẩm định kết quả đấu thầu. Những vi phạm Quy chế đều bị xử lý theo pháp luật hiện hành ./.",
+        "Bên mời thầu chịu trách nhiệm về việc tuân thủ Quy chế này. Cơ quan thẩm định kết quả đấu thầu có trách nhiệm kiểm tra việc tuân thủ đó thông qua quá trình thẩm định kết quả đấu thầu để báo cáo Thủ tướng Chính phủ xem xét xử lý. Báo cáo về tuân thủ Quy chế được viết thành một mục riêng trong báo cáo thẩm định kết quả đấu thầu. Những vi phạm Quy chế đều bị xử lý theo pháp luật hiện hành ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Phan Văn Khải"
@@ -366,5 +371,13 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "95/2015/NĐ-CP",
+      "id": "congbao-17828"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -247,10 +247,21 @@
         "m) Thông tư số 73/2016/TT-BTC ngày 20 tháng 5 năm 2016 của Bộ trưởng Bộ Tài chính sửa đổi, bổ sung mức thuế suất thuế xuất khẩu đối với mặt hàng than làm từ mùn cưa thuộc nhóm 44.02 tại Biểu thuế xuất khẩu ban hành kèm theo Thông tư số 182/2015/TT-BTC ngày 16 tháng 11 năm 2015 của Bộ trưởng Bộ Tài chính;",
         "n) Thông tư số 98/2016/TT-BTC ngày 29 tháng 6 năm 2016 của Bộ trưởng Bộ Tài chính bổ sung danh mục nhóm mặt hàng và mức thuế suất thuế nhập khẩu ưu đãi riêng đối với mặt hàng trứng Artemia vào Chương 98 của Biểu thuế nhập khẩu ưu đãi ban hành kèm theo Thông tư số 182/2015/TT-BTC ngày 16 tháng 11 năm 2015 của Bộ trưởng Bộ Tài chính.",
         "3. Bộ Công Thương chủ trì, phối hợp với các bộ, ngành liên quan để công bố cụ thể và quy định phương thức điều hành nhập khẩu đối với từng mặt hàng thuộc diện áp dụng hạn ngạch thuế quan.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I BIỂU THUẾ XUẤT KHẨU THEO DANH MỤC MẶT HÀNG CHỊU THUẾ (Kèm theo Nghị định số 122/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ) STT Mã hàng 03.01 0301.11 0301.11.10 0301.11.91 0301.11.92 0301.11.93 0301.11.94 0301.11.95 0301.11.99 0301.19 0301.19.10 0301.19.90",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "BIỂU THUẾ XUẤT KHẨU THEO DANH MỤC MẶT HÀNG CHỊU THUẾ (Kèm theo Nghị định số 122/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ) STT Mã hàng 03.01 0301.11 0301.11.10 0301.11.91 0301.11.92 0301.11.93 0301.11.94 0301.11.95 0301.11.99 0301.19 0301.19.10 0301.19.90",
+      "noi_dung": [
         "0301.91.00 0301.92.00 0301.93 0301.93.10 0301.93.90 0301.94.00 0301.95.00 0301.99",
         "Mô tả hàng hóa Cá sống",
         "- Cá cảnh:",
@@ -19599,6 +19610,60 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2016/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "111/2012/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2016/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "182/2015/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2013/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "25/2016/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/2016/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "36/2011/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2016/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2016/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "73/2016/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2014/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2016/TT-BTC"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
@@ -19629,7 +19694,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "57/2020/NĐ-CP",
       "id": "congbao-31434"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2023/NĐ-CP",
+      "id": "congbao-39522"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

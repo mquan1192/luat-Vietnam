@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213383",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213383&classid=1",
+  "fetched_at": "2026-12-19T18:04:37.434363900Z",
+  "page_sha256": "ab767cf0cffb66f4f166a6791c98515790e502485bad1ad10e7d15174cc6bb7a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/03/2025",
+    "Ngày hiệu lực": "05/05/2025",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "07/2025/TT-BGDĐT",
+    "Trích yếu": "Quy định về liên kết đào tạo giữa cơ sở giáo dục đại học Việt Nam và cơ sở giáo dục đại học nước ngoài trình độ đại học, thạc sĩ và tiến sĩ"
+  },
+  "files": [
+    {
+      "name": "07-bgd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/07-bgd.signed.pdf",
+      "path": "raw/vanban/213383/07-bgd.signed.pdf",
+      "sha256": "6a10742bd7839a5b1bc6418a304f56916b2c32af74bcbe43f15bfe48667d1ee8",
+      "bytes": 319969,
+      "content_type": "application/pdf"
+    }
+  ]
+}

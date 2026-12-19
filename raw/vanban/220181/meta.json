@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220181",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220181&classid=1",
+  "fetched_at": "2026-12-19T16:46:49.764413288Z",
+  "page_sha256": "3c0fdedd5c1220f3b86fd6feb4badf2ac3f988dc9ce0c4b5dd7c668ca91ea91d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2026",
+    "Ngày hiệu lực": "15/12/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "92/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định việc công nhận chứng chỉ để sử dụng trong hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "92-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/92-bgddt.signed.pdf",
+      "path": "raw/vanban/220181/92-bgddt.signed.pdf",
+      "sha256": "334281d9265c0f0493818a06da2d96f057c2ab7ee9fe5f4d7d85d2b72fc606cb",
+      "bytes": 7372728,
+      "content_type": "application/pdf"
+    }
+  ]
+}

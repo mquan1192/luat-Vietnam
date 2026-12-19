@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219781",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219781&classid=1",
+  "fetched_at": "2026-12-19T16:48:20.949229224Z",
+  "page_sha256": "2cfa5e5b01ea4c2a8df20953db496314bfcc902525160577e8842c22344a3e65",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "146/2026/TT-BTC",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng trong ngành Tài chính"
+  },
+  "files": [
+    {
+      "name": "146-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/146-btc.signed.pdf",
+      "path": "raw/vanban/219781/146-btc.signed.pdf",
+      "sha256": "90cd9c5ddbd707a691b88b5da9a2ec8ff94b1785fe546fafd4eb7519d58f1665",
+      "bytes": 1260507,
+      "content_type": "application/pdf"
+    }
+  ]
+}

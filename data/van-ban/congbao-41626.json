@@ -623,10 +623,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cá nhân, đơn vị có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cá nhân, đơn vị có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG",
-        "Trần Hồng Hà",
-        "Phụ lục I DANH MỤC HÀNG NGUY HIỂM (Kèm theo Nghị định số 34/2024/NĐ-CP ngày 31 tháng 3 năm 2024 của Chính phủ)",
+        "Trần Hồng Hà"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC HÀNG NGUY HIỂM (Kèm theo Nghị định số 34/2024/NĐ-CP ngày 31 tháng 3 năm 2024 của Chính phủ)",
+      "noi_dung": [
         "TT (1)",
         "Tên gọi và mô tả Nhãn Số Số Loại, hiệu, hiệu hiệu nhóm biểu nguy UN hàng trưng hiểm (3) (4) (5) (6)",
         "(2)",
@@ -2459,8 +2470,14 @@
         "+6.1 6.1",
         "+3",
         "+8",
-        "+6.1",
-        "Phụ lục I DANH MỤC HÀNG NGUY HIỂM (Kèm theo Nghị định số 34/2024/NĐ-CP ngày 31 tháng 3 năm 2024 của Chính phủ) Nhãn Số Số Loại, hiệu, hiệu TT Tên gọi và mô tả hiệu nhóm biểu nguy UN hàng trưng hiểm (1) (2) (3) (4) (5) (6) 1600 2-CLOPROPAN 2-CHLOROPROPANE 2356 3 1601 CYCLOHEXYLAMIN CYCLOHEXYLAMINE 2357 8",
+        "+6.1"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC HÀNG NGUY HIỂM (Kèm theo Nghị định số 34/2024/NĐ-CP ngày 31 tháng 3 năm 2024 của Chính phủ) Nhãn Số Số Loại, hiệu, hiệu TT Tên gọi và mô tả hiệu nhóm biểu nguy UN hàng trưng hiểm (1) (2) (3) (4) (5) (6) 1600 2-CLOPROPAN 2-CHLOROPROPANE 2356 3 1601 CYCLOHEXYLAMIN CYCLOHEXYLAMINE 2357 8",
+      "noi_dung": [
         "+3 1602 CYCLOOCTATETRAEN CYCLOOCTATETRAENE 2358 3",
         "+6.1 338 1603 DIALLYLAMIN DIALLYLAMINE 2359 3",
         "+8 1604 DIALLYL ETE DIALLYL ETHER 2360 3",
@@ -5558,9 +5575,13 @@
         "CHẤT DIPHENYMETHANE-4, DIPHENYMETHANE-4, 4'-DIISOCYANATE 4'- DIISOCYANATE CHẤT ĐỘC HẠI VỚI MÔI ENVIROMETALLY HAZARDOUS 2920 TRƯỜNG, THỂ RẮN, N.O.S., SUBSTANCE SOLID, N.O.S.",
         "BỊ NÓNG CHÁY CHẤT ĐỘC HẠI VỚI MÔI ENVIROMETALLY HAZARDOUS TRƯỜNG, THỂ LỎNG, N.O.S. SUBSTANCE LIQUID, N.O.S.",
         "2.3+8",
-        "none none none none none none",
-        "Phụ lục II SỐ HIỆU NGUY HIỂM (Kèm theo Nghị định số 34/2024/NĐ-CP ngày 31 tháng 3 năm 2024 của Chính phủ)"
+        "none none none none none none"
       ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "SỐ HIỆU NGUY HIỂM (Kèm theo Nghị định số 34/2024/NĐ-CP ngày 31 tháng 3 năm 2024 của Chính phủ)"
     },
     {
       "kind": "muc",
@@ -5740,6 +5761,13 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2020/NĐ-CP",
+      "id": "congbao-31105"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -1323,7 +1323,12 @@
       "so": "86",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương và Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương và Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -1356,18 +1361,28 @@
       "loai": "huong_dan",
       "so_ky_hieu": "83/2015/QH13",
       "id": "congbao-15368"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/1999/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87/CP",
+      "id": "vanban-3239"
     }
   ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "163/2016/NĐ-CP",
-      "id": "congbao-21682"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "43/2006/NĐ-CP",
       "id": "vanban-15218"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163/2016/NĐ-CP",
+      "id": "congbao-21682"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

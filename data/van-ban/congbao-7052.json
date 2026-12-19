@@ -96,8 +96,18 @@
       "kind": "dieu",
       "so": "7",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
-        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ THỦ TƯỚNG"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "Nguyễn Tấn Dũng Danh mục I CÁC CHẤT MA TÚY TUYỆT ĐỐI CẤM SỬ DỤNG TRONG Y HỌC VÀ ĐỜI SỐNG XÃ HỘI; VIỆC SỬ DỤNG CÁC CHẤT NÀY TRONG PHÂN TÍCH, KIỂM NGHIỆM, NGHIÊN CỨU KHOA HỌC, ĐIỀU TRA TỘI PHẠM THEO QUY ĐỊNH ĐẶC BIỆT CỦA CƠ QUAN CÓ THẨM QUYỀN (Ban hành kèm theo Nghị định số 82/2013/NĐ-CP ngày 19 tháng 7 năm 2013 của Chính phủ) TT Tên chất Tên khoa học 3-O-acetyltetrahydro - 7 - α - (1 Acetorphine hydroxyl - 1 - methylbutyl) - 6, 14 endoetheno - oripavine Acetyl-alphaN- [1 - (α - methylphenethyl) - 4 methylfenanyl piperidyl] acetanilide α - 3 - acetoxy - 6 - dimethylamino Alphacetylmethadol 4,4 - diphenylheptane N- [1 - (α - methylphenethyl) - 4 Alpha-methylfentanyl peperidyl] propionanilide N- [1 - ( β - hydroxyphenethyl) - 4 Beta-hydroxyfentanyl peperidyl] propionanilide N- [1 - (β - hydroxyphenethyl) - 3 Beta-hydroxymethylmethyl - 4 - piperidyl] propinona3-fentanyl nilide 2,5 - dimethoxy - 4 - bromoamBrolamphetamine (DOB) phetamine Cần sa và các chế phẩm từ cần sa Cathinone (-) - α - aminopropiophenone Desomorphine Dihydrodeoxymorphine DET N, N - diethyltryptamine Delta-9(6aR, 10aR) - 6a, 7, 8, 10a - tetrahydro tetrahydrocanabinol 6, 6, 9 - trimethyl - 3 - pentyl - 6H và các đồng phân dibenzo [b,d] pyran - l - ol (±) - 2,5 - dimethoxy - α - methylDMA phenylethylamine Mã thông tin CAS 25333-77-1 101860-00-8 17199-58-5 79704-88-4 78995-10-5 78995-14-9 64638-07-9 8063-14-7 71031-15-7 427-00-9 7558-72-7 1972-08-3 2801-68-5",
         "TT",
         "Tên chất Tên khoa học Mã thông tin CAS",
@@ -636,6 +646,27 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "133/2003/NĐ-CP",
+      "id": "vanban-12345"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/2011/NĐ-CP",
+      "id": "congbao-7051"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2001/NĐ-CP",
+      "id": "vanban-9763"
+    }
   ],
   "bi_tac_dong": [
     {

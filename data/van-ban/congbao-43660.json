@@ -89,5 +89,19 @@
     "Tài chính, thuế, ngân hàng",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2023/UBTVQH15",
+      "id": "congbao-40774"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "109/2025/UBTVQH15",
+      "id": "congbao-46552"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

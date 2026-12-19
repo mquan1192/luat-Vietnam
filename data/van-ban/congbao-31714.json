@@ -324,7 +324,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -424,10 +429,6 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "152/2007/QĐ-TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "194/2001/QĐ-TT"
     },
     {
@@ -442,7 +443,32 @@
       "loai": "huong_dan",
       "so_ky_hieu": "43/2019/QH14",
       "id": "congbao-29267"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2013/NĐ-CP",
+      "id": "congbao-1105"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "152/2007/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/2011/NĐ-CP",
+      "id": "congbao-23"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "75/2006/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2026/NĐ-CP",
+      "id": "congbao-469072"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

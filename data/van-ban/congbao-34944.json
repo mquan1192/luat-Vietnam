@@ -1011,7 +1011,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính |"
       ]
     },
@@ -1431,7 +1436,35 @@
       "loai": "huong_dan",
       "so_ky_hieu": "73/2021/QH14",
       "id": "congbao-33659"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "133/2002/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2009/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2011/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2003/NĐ-CP",
+      "id": "vanban-11892"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2001/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163/2026/NĐ-CP",
+      "id": "congbao-469635"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-06-25",
   "ngay_hieu_luc": "2026-06-25",
-  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 28/2018/NĐ-СР ngày 01 tháng 3 năm 2018 của Chính phủ quy định chi tiết Luật Quản lý ngoại thương về một số biện pháp phát triển ngoại thương đã được sửa đổi, bổ sung theo Nghị định số 14/2024/NĐ-CP ngày 07 tháng 02 năm 2024 của Chính phủ",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 28/2018/NĐ-CP ngày 01 tháng 3 năm 2018 của Chính phủ quy định chi tiết Luật Quản lý ngoại thương về một số biện pháp phát triển ngoại thương đã được sửa đổi, bổ sung theo Nghị định số 14/2024/NĐ-CP ngày 07 tháng 02 năm 2024 của Chính phủ",
   "nguoi_ky": "Phạm Gia Túc",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -261,7 +261,12 @@
       "so": "17",
       "tieu_de": "Điều khoản chuyển tiếp",
       "noi_dung": [
-        "Các hồ sơ thực hiện thủ tục hành chính nộp trước ngày Nghị định này có hiệu lực thi hành thì áp dụng quy định của Nghị định số 28/2018/NĐ-CP ngày 01 tháng 3 năm 2018, Nghị định số 14/2024/NĐ-CP ngày 07 tháng 02 năm 2024 và Nghị quyết số 19/2026/NQ-CP ngày 29 tháng 4 năm 2026 của Chính phủ cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Công Thương.",
+        "Các hồ sơ thực hiện thủ tục hành chính nộp trước ngày Nghị định này có hiệu lực thi hành thì áp dụng quy định của Nghị định số 28/2018/NĐ-CP ngày 01 tháng 3 năm 2018, Nghị định số 14/2024/NĐ-CP ngày 07 tháng 02 năm 2024 và Nghị quyết số 19/2026/NQ-CP ngày 29 tháng 4 năm 2026 của Chính phủ cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Công Thương."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     },
@@ -374,6 +379,10 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "12/2019/QĐ-TT"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "05/2017/QH14",
       "id": "congbao-24234"
@@ -385,7 +394,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "28/2018/NĐ"
+      "so_ky_hieu": "28/2018/NĐ-CP",
+      "id": "congbao-26056"
     }
   ],
   "tinh_trang": "con_hieu_luc"

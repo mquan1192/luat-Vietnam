@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220322",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220322&classid=1",
+  "fetched_at": "2026-12-19T16:46:17.858781339Z",
+  "page_sha256": "188b8ced2e4e87852936c71e425171d7164df364f97dedcd2a7e9ff4a80483de",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/11/2026",
+    "Ngày hiệu lực": "06/11/2026",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "68/2026/TT-BKHCN",
+    "Trích yếu": "Quy định tiêu chí, hồ sơ và trình tự, thủ tục đánh giá, lựa chọn đề xuất phát triển trung tâm nghiên cứu, thử nghiệm quốc gia, phòng thí nghiệm trọng điểm quốc gia, tập trung cho công nghệ chiến lược"
+  },
+  "files": [
+    {
+      "name": "68-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/68-bkhcn.signed.pdf",
+      "path": "raw/vanban/220322/68-bkhcn.signed.pdf",
+      "sha256": "f00dbc2791603e568beb949d15d3419628568349fb28adbda8d2815108725a23",
+      "bytes": 9834159,
+      "content_type": "application/pdf"
+    }
+  ]
+}

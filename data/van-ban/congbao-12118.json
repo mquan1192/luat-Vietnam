@@ -862,7 +862,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Trong trường hợp cần thiết, cơ quan quản lý cạnh tranh có quyền đề nghị Bộ Tài chính phối hợp trong việc xác định khoản lợi nhuận thu được từ việc thực hiện hành vi vi phạm quy định tại Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -877,7 +882,19 @@
       "loai": "huong_dan",
       "so_ky_hieu": "27/2004/QH11",
       "id": "vanban-13656"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "120/2005/NĐ-CP",
+      "id": "vanban-14894"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "75/2019/NĐ-CP",
+      "id": "congbao-29759"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

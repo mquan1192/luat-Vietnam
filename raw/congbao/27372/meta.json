@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27372",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-41-2018-qd-ttg-27372.htm",
+  "fetched_at": "2026-12-19T17:48:29.283018121Z",
+  "page_sha256": "a7f8087c5ac977a7c14305b3d36de488137f5ad2bb56b06ceb414c382e5993db",
+  "attrs": {
+    "Công báo": "963 + 964",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/09/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/2018/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Thuế thuộc Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/963-964-27369.htm",
+  "cong_bao_title": "Công báo số 963 + 964 ngày 2018-10-07",
+  "files": [
+    {
+      "name": "2018_963 + 964_41-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTO-YR9xkmHM62g8gLUfqEnc5VCcux2qTpSWt1-Mo2X9jnegBRM73xQQzsawgfGc_Y9oZsdJBpgtF64vbqq3DoA~~&file_name=2018_963+%2b+964_41-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_963 + 964_41-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTO-YR9xkmHM62g8gLUfqEpdvwpXgwvfL6Nb73_Ew1spSs4m9iPlw2jN3_4eLGAFJybs-DzkKFtQ8LHstSdcSsA~~&file_name=2018_963+%2b+964_41-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27372/2018_963---964_41-2018-QĐ-TTg.doc",
+      "sha256": "916c04c37e72f5cc1843359748d9b117df59439969f8a8c45f6275466e017aa8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

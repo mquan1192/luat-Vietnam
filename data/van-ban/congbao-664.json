@@ -338,10 +338,21 @@
         "7. Bộ Tài chính có trách nhiệm:",
         "a) Quy định tiêu chí thiết bị, máy móc nêu tại điểm a; linh kiện, chi tiết, bộ phận rời, phụ tùng, giá lắp, khuôn mẫu, phụ kiện đi kèm để lắp ráp đồng bộ với thiết bị, máy móc phương tiện vận tải chuyên dùng nêu tại điểm c khoản 6 Điều 12 và điều kiện xác định hàng hóa xuất khẩu được chế biến từ toàn bộ nguyên liệu nhập khẩu không phải nộp thuế xuất khẩu nêu tại khoản 4 Điều 15 Nghị định này;",
         "b) Hướng dẫn cụ thể việc thi hành Nghị định này.",
-        "8. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "8. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH MỤC LĨNH VỰC ĐƯỢC ƯU ĐÃI VỀ THUẾ NHẬP KHẨU (Ban hành kốm theo Nghị định số 87/2010/NĐ-CP ngày 13 thỏng 8 năm 2010 của Chớnh phủ) A. DANH MỤC LĨNH VỰC ĐẶC BIỆT KHUYẾN KHÍCH ĐẦU TƯ I. SẢN XUẤT VẬT LIỆU MỚI, NĂNG LƯỢNG MỚI; SẢN XUẤT SẢN PHẨM CỄNG NGHỆ CAO, CỄNG NGHỆ SINH HỌC, CỄNG NGHỆ THỄNG TIN; CƠ KHÍ CHẾ TẠO",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC LĨNH VỰC ĐƯỢC ƯU ĐÃI VỀ THUẾ NHẬP KHẨU (Ban hành kốm theo Nghị định số 87/2010/NĐ-CP ngày 13 thỏng 8 năm 2010 của Chớnh phủ) A. DANH MỤC LĨNH VỰC ĐẶC BIỆT KHUYẾN KHÍCH ĐẦU TƯ I. SẢN XUẤT VẬT LIỆU MỚI, NĂNG LƯỢNG MỚI; SẢN XUẤT SẢN PHẨM CỄNG NGHỆ CAO, CỄNG NGHỆ SINH HỌC, CỄNG NGHỆ THỄNG TIN; CƠ KHÍ CHẾ TẠO",
+      "noi_dung": [
         "1. Sản xuất vật liệu composit, các loại vật liệu xây dựng nhẹ, vật liệu quý hiếm.",
         "2. Sản xuất thép cao cấp, hợp kim, kim loại đặc biệt, sắt xốp.",
         "3. Đầu tư xây dựng các dự án nguồn điện từ năng lượng mặt trời, năng lượng gió, khí sinh vật, địa nhiệt, thủy triều.",
@@ -421,9 +432,13 @@
         "vận tải bằng công-ten-nơ.",
         "37. Sản xuất đồ chơi trẻ em.",
         "38. Sản xuất bột giấy.",
-        "39. Dệt vải, hoàn thiện các sản phẩm dệt; sản xuất tơ, sợi các loại; thuộc, sơ chế da./.",
-        "Phụ lục II DANH MỤC CÁC NHÓM TRANG THIẾT BỊ CHỈ ĐƯỢC MIỄN THUẾ NHẬP KHẨU LẦN ĐẦU (Ban hành kèm theo Nghị định số 87/2010/NĐ-CP ngày 13 tháng 8 năm 2010 của Chính phủ) STT Trang thiết bị Hệ thống cung cấp nước các loại Hệ thống điều hòa và thông gió Hệ thống phòng cháy và chống cháy Hệ thống xử lý rác và nước thải Hệ thống vận chuyển (thang máy) Hệ thống giặt là Hệ thống thiết bị bảo vệ Máy móc trang thiết bị y tế Máy rút tiền, thanh toán tiền tự động"
+        "39. Dệt vải, hoàn thiện các sản phẩm dệt; sản xuất tơ, sợi các loại; thuộc, sơ chế da./."
       ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH MỤC CÁC NHÓM TRANG THIẾT BỊ CHỈ ĐƯỢC MIỄN THUẾ NHẬP KHẨU LẦN ĐẦU (Ban hành kèm theo Nghị định số 87/2010/NĐ-CP ngày 13 tháng 8 năm 2010 của Chính phủ) STT Trang thiết bị Hệ thống cung cấp nước các loại Hệ thống điều hòa và thông gió Hệ thống phòng cháy và chống cháy Hệ thống xử lý rác và nước thải Hệ thống vận chuyển (thang máy) Hệ thống giặt là Hệ thống thiết bị bảo vệ Máy móc trang thiết bị y tế Máy rút tiền, thanh toán tiền tự động"
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
@@ -436,14 +451,29 @@
       "loai": "huong_dan",
       "so_ky_hieu": "45/2005/QH11",
       "id": "vanban-93625"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "149/2005/NĐ-CP",
+      "id": "vanban-15045"
     }
   ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "118/2015/NĐ-CP",
+      "id": "congbao-18123"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "12/2015/NĐ-CP",
       "id": "congbao-6680"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "134/2016/NĐ-CP",
+      "id": "congbao-21147"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

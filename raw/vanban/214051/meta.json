@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214051",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214051&classid=1",
+  "fetched_at": "2026-12-19T18:03:53.928185220Z",
+  "page_sha256": "4e4969cc114532097019bfbd86e063ff6e8e526eef6086aed5d9b92a5052278a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "36/2025/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều tại các Thông tư của Bộ trưởng Bộ Tài chính trong lĩnh vực quản lý, sử dụng tài sản công"
+  },
+  "files": [
+    {
+      "name": "36-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/36-btc.pdf",
+      "path": "raw/vanban/214051/36-btc.pdf",
+      "sha256": "9a565a2891be4f414782a954cb641722fbfda60ed26ca9c7499d9e348e3d4fa6",
+      "bytes": 3079854,
+      "content_type": "application/pdf"
+    }
+  ]
+}

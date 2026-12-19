@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "199459",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=199459&classid=1",
+  "fetched_at": "2026-12-19T18:15:34.757294082Z",
+  "page_sha256": "ead0d1482b2e116be30386257c0da73a237fb38b1c596fb578af110753d762c1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/03/2020",
+    "Ngày hiệu lực": "21/04/2020",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "25/2020/TT-BQP",
+    "Trích yếu": "Quy định về xây dựng, ban hành và áp dụng tiêu chuẩn, quy chuẩn kỹ thuật trong lĩnh vực quân sự, quốc phòng"
+  },
+  "files": [
+    {
+      "name": "52-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/03/52-bqp.signed.pdf",
+      "path": "raw/vanban/199459/52-bqp.signed.pdf",
+      "sha256": "c15af1dc0191eaa9b3cabc364c45537e839aecb74fee22928ba05ff70bf7e140",
+      "bytes": 1743980,
+      "content_type": "application/pdf"
+    }
+  ]
+}

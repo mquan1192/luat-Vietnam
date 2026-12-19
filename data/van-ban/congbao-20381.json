@@ -368,7 +368,12 @@
         "Cơ quan cấp:",
         "đã đăng ký làm đại lý đổi ngoại tệ cho... (tên tổ chức tín dụng ủy quyền) tại các địa điểm sau:",
         "Stt n Tên đại lý đổi ngoại tệ Đại lý đổi ngoại tệ số 1 Đại lý đổi ngoại tệ số 2 Đại lý đổi ngoại tệ số 3 Đại lý đổi ngoại tệ số n Địa chỉ Điện thoại, Fax",
-        "Điều 2. Trong quá trình thực hiện hoạt động đại lý đổi ngoại tệ,... (tên tổ chức kinh tế) phải chấp hành đúng các quy định pháp luật hiện hành về đại lý đổi ngoại tệ và các quy định pháp luật khác có liên quan.",
+        "Điều 2. Trong quá trình thực hiện hoạt động đại lý đổi ngoại tệ,... (tên tổ chức kinh tế) phải chấp hành đúng các quy định pháp luật hiện hành về đại lý đổi ngoại tệ và các quy định pháp luật khác có liên quan."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Nơi nhận:",
         "- Tên tổ chức kinh tế;",
         "- Tên tổ chức tín dụng ủy quyền;",
@@ -376,8 +381,14 @@
         "(nơi tổ chức kinh tế đặt trụ sở chính để biết, theo dõi);",
         "- Lưu NHNN chi nhánh...",
         "GIÁM ĐỐC",
-        "(Ký tên & đóng dấu)",
-        "Phụ lục 3 Tên TCKT Tên/Số Đại lý đổi ngoại tệ:",
+        "(Ký tên & đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "3",
+      "tieu_de": "Tên TCKT Tên/Số Đại lý đổi ngoại tệ:",
+      "noi_dung": [
         "Địa chỉ: (nơi đặt bàn đổi ngoại tệ) ĐT:",
         "......, ngày... tháng... năm.......",
         "Kính gửi: Ngân hàng Nhà nước Việt Nam Chi nhánh tỉnh,thành phố........",
@@ -386,13 +397,25 @@
         "Tổng (Tỷ giá quy đổi ra USD đối với ngoại tệ không phải là đô la Mỹ lấy vào thời điểm báo cáo) LẬP BIỂU",
         "KIỂM SOÁT",
         "GIÁM ĐỐC",
-        "(Ký tên & đóng dấu)",
-        "Phụ lục 4 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh, thành phố............",
+        "(Ký tên & đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "4",
+      "tieu_de": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh, thành phố............",
+      "noi_dung": [
         "Kớnh gửi: NGÂN HÀNG NHÀ NƯỚC (VỤ QUẢN Lí NGOẠI HỐI) BÁO CÁO TÈNH HÈNH HOẠT ĐỘNG CỦA ĐẠI Lí ĐỔI NGOẠI TỆ (Quý....... năm..........) Số lượng Đại lý Doanh số mua ngoại tệ (quy USD) Doanh số bỏn ngoại tệ cho khỏch hàng (quy USD) Doanh số bỏn cho TCTD (quy USD) Tổng cộng LẬP BIỂU",
         "KIỂM SOÁT",
         "GIÁM ĐỐC",
-        "(Ký tên & đóng dấu)",
-        "Phụ lục 531 (Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) TỔ CHỨC KINH TẾ Số:",
+        "(Ký tên & đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "531",
+      "tieu_de": "(Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) TỔ CHỨC KINH TẾ Số:",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ...., ngày.... tháng.... năm....",
         "ĐƠN ĐĂNG KÝ THAY ĐỔI ĐẠI LÝ ĐỔI NGOẠI TỆ",
@@ -415,8 +438,14 @@
         "... (Tên tổ chức kinh tế) xin cam kết chịu trách nhiệm trước pháp luật về tính trung thực, chính xác của nội dung trong đơn và các hồ sơ, tài liệu kèm theo.",
         "Trong quá trình thực hiện hoạt động đại lý đổi ngoại tệ,... (tên tổ chức kinh tế) cam kết chấp hành nghiêm túc các quy định pháp luật hiện hành về đại lý đổi ngoại tệ và các quy định pháp luật khác có liên quan.",
         "NGƯỜI ĐẠI DIỆN HỢP PHÁP",
-        "(Ký tên, đóng dấu)",
-        "Phụ lục 632 (Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...",
+        "(Ký tên, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "632",
+      "tieu_de": "(Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...",
+      "noi_dung": [
         "Độc lập - Tự do - Hạnh phúc Số:",
         "...., ngày.... tháng.... năm....",
         "GIẤY CHỨNG NHẬN ĐĂNG KÝ THAY ĐỔI ĐẠI LÝ ĐỔI NGOẠI TỆ",

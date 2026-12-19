@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19184",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2016-qd-ttg-19184.htm",
+  "fetched_at": "2026-12-19T17:57:53.626034924Z",
+  "page_sha256": "57bed482bbc98573f360fb16ff35b5835ebaa983140690dbb69b3d7cced5c4e6",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/03/2016",
+    "Ngày hiệu lực": "01/05/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "09/2016/QĐ-TTg",
+    "Trích yếu": "về tín dụng đối với học sinh, sinh viên Y khoa sau khi đã tốt nghiệp, trong thời gian thực hành tại các cơ sở khám bệnh, chữa bệnh để được cấp chứng chỉ hành nghề."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-19182.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2016-03-14",
+  "files": [
+    {
+      "name": "09_2016_QĐ-TTg(13729).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI-jCOfWF_62m_uJVoS2JA1JLO1xYlqMkbaB5Gy8tqsB1W-60l4IOLkChNVqS19iu&file_name=09_2016_Q%c4%90-TTg(13729).pdf",
+      "path": "raw/congbao/19184/09_2016_QĐ-TTg-13729-.pdf",
+      "sha256": "d9afc05caf6bf05b30033d87608bb4aca87cda16e1a9a457ade21a0ae6623967",
+      "bytes": 308024,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220530",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220530&classid=1",
+  "fetched_at": "2026-12-19T16:37:11.493374723Z",
+  "page_sha256": "6bd02e64ad00fe1fe8988a16e95f1009f7267e81735b7f3c9512dea54ba3edfd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "21/2026/TT-BTP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp"
+  },
+  "files": [
+    {
+      "name": "21-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/21-btp.signed.pdf",
+      "path": "raw/vanban/220530/21-btp.signed.pdf",
+      "sha256": "2ed64f51bbcc9bf6432fb5b4bfb07a52bf0d1fe6c9c518643d5c96c4860fad0f",
+      "bytes": 501367,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "21-btp-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/21-btp-kem.pdf",
+      "path": "raw/vanban/220530/21-btp-kem.pdf",
+      "sha256": "119a33f6cd4deaeea8a5b6913693395723b0c7478834c46961bbae4ff36a23c2",
+      "bytes": 401540,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217173",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217173&classid=1",
+  "fetched_at": "2026-12-19T18:00:31.525072449Z",
+  "page_sha256": "8bf04a3637a906e474fc77eca860310d29aafbbde4626ceace0b7ba02c5e8a5f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/03/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "19/2026/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 338/2016/TT-BTC ngày 28 tháng 12 năm 2016 của Bộ trưởng Bộ Tài chính quy định lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước bảo đảm cho công tác xây dựng văn bản quy phạm pháp luật và hoàn thiện hệ thống pháp luật và Thông tư số 42/2022/TT-BTC ngày 06 tháng 7 năm 2022 của Bộ trưởng Bộ Tài chính sửa đổi, bổ sung một số Điều của Thông tư số 338/2016/TT-BTC"
+  },
+  "files": [
+    {
+      "name": "19-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/19-btc.pdf",
+      "path": "raw/vanban/217173/19-btc.pdf",
+      "sha256": "b5a90b188f388fcabc21b33307cda4eeb0535e0193e69a56ab672f8b5af93dc9",
+      "bytes": 717854,
+      "content_type": "application/pdf"
+    }
+  ]
+}

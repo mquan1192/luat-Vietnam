@@ -92,7 +92,12 @@
       "kind": "dieu",
       "so": "6",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -106,7 +111,11 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "97/NQ-CP",
-      "id": "congbao-469324"
+      "id": "congbao-24850"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/2012/QĐ-TT"
     }
   ],
   "tinh_trang": "con_hieu_luc"

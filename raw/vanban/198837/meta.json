@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198837",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198837&classid=1",
+  "fetched_at": "2026-12-19T18:15:57.491462420Z",
+  "page_sha256": "16da72e617a2b33c5354e713e59ed9ce993d8e1d245b650bc4450b2b60a87a2a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2019",
+    "Ngày hiệu lực": "11/02/2020",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "195/2019/TT-BQP",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp thi hành Nghị định số 18/2019/NĐ-CP ngày 01 tháng 02 năm 2019 của Chính phủ về quản lý và thực hiện hoạt động khắc phục hậu quả bom mìn vật nổ sau chiến tranh"
+  },
+  "files": [
+    {
+      "name": "195-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/01/195-bqp.signed.pdf",
+      "path": "raw/vanban/198837/195-bqp.signed.pdf",
+      "sha256": "37d3241182153a55d1a5e7de0e729e66823cc5d343d17643c19cc51d0f0c13db",
+      "bytes": 3062123,
+      "content_type": "application/pdf"
+    }
+  ]
+}

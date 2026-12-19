@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "15576",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2012-qd-ktnn-15576.htm",
+  "fetched_at": "2026-12-19T17:55:59.696356719Z",
+  "page_sha256": "80da1db8b9be2073df2bb6056ee5bdddb8baa50699fb2d05303e75becf482302",
+  "attrs": {
+    "Công báo": "333 + 334 , 335 + 336 , 337 + 338",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/03/2012",
+    "Ngày hiệu lực": "12/05/2012",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "01/2012/QĐ-KTNN",
+    "Trích yếu": "ban hành Hệ thống mẫu biểu hồ sơ kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-15575.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2012-04-20",
+  "files": [
+    {
+      "name": "2012_333 + 334-01_2012_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4MRsivhVkKlWNZ9sxqrVzWNx8EanFbOJJ1rRsKv-G7ubiO-LEJmfNBnTJyygwMp9Y6ZHYO-YBNtD9JO1gY9LTg~~&file_name=2012_333+%2b+334-01_2012_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/15576/2012_333---334-01_2012_QĐ-KTNN.pdf",
+      "sha256": "cc4e2cd51b3603472592136b62c5bfa53ca0c91a9ef863d916e2f81ce14b279d",
+      "bytes": 3437528,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_335 + 336-01_2012_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4MRsivhVkKlWNZ9sxqrVza1kr_5zRGhouto8BZkPAXZLlPyWhEQY7DTkHTbVmv2lYQkAZqOnsm1vVwz5J_aZuw~~&file_name=2012_335+%2b+336-01_2012_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/15576/2012_335---336-01_2012_QĐ-KTNN.pdf",
+      "sha256": "fa75ef86a483c2bbd4d49159a456bf66a5594032741cae6fae0281940b1d197e",
+      "bytes": 3324949,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_337 + 338-01_2012_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4MRsivhVkKlWNZ9sxqrVzR3Is8m4H74paAWSa_nEHSjRLXmWxAz3Evzq4MTqjRH30LN56YmtEVVeGJn-1IIqYQ~~&file_name=2012_337+%2b+338-01_2012_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/15576/2012_337---338-01_2012_QĐ-KTNN.pdf",
+      "sha256": "997b2c1826b62f2d594ef4b69bf0542bc1968124b85b41177e4959c7fe3b3767",
+      "bytes": 2703692,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

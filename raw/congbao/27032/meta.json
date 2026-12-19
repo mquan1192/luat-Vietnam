@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27032",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-30-2018-qd-ttg-27032.htm",
+  "fetched_at": "2026-12-19T17:49:03.680917205Z",
+  "page_sha256": "8ad6dbe2542dcba15941f7b3eec047f981a9daab9fe639dbbc337031cbc945d8",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/07/2018",
+    "Ngày hiệu lực": "15/09/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/2018/QĐ-TTg",
+    "Trích yếu": "quy định trình tự, thủ tục xác nhận hàng hóa sử dụng trực tiếp cho phát triển hoạt động ươm tạo công nghệ, ươm tạo doanh nghiệp khoa học và công nghệ, đổi mới công nghệ; phương tiện vận tải chuyên dùng trong dây chuyền công nghệ sử dụng trực tiếp cho hoạt động sản xuất của dự án đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-27031.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2018-08-06",
+  "files": [
+    {
+      "name": "2018_841 + 842_30-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9iDLfQJed7M9_2ITNpcf6T68y5bqjUsWw0jg0aGCLKWfM8EL_D37j1UFxmleyxfumFpSC9PCEOeycBLXtXj3IQ~~&file_name=2018_841+%2b+842_30-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_841 + 842_30-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9iDLfQJed7M9_2ITNpcf6X1ewUVpFot2QvH1FEeY95hdI0B8rgrh7iULt1g-IGkolg9j-pRtYP91gl7GeLTKwA~~&file_name=2018_841+%2b+842_30-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27032/2018_841---842_30-2018-QĐ-TTg.doc",
+      "sha256": "f640faf961e7d7c2ea877db4c435374bc8c2695ac499bef7db1a851823d5e257",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

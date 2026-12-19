@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220341",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220341&classid=1",
+  "fetched_at": "2026-12-19T16:44:59.434904432Z",
+  "page_sha256": "506955e552e07ffc6b6c1822ca8af41367a99c9b436eeeaa003e3b18c37274a3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/11/2026",
+    "Ngày hiệu lực": "10/01/2027",
+    "Người ký": "Lê Đức Luận",
+    "Số, ký hiệu": "47/2026/TT-BYT",
+    "Trích yếu": "Quy định phân cấp thẩm quyền của Bộ trưởng Bộ Y tế trong quản lý tài chính và quản lý, sử dụng tài sản công tại các cơ quan, đơn vị thuộc phạm vi quản lý của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "47-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/47-byt.signed.pdf",
+      "path": "raw/vanban/220341/47-byt.signed.pdf",
+      "sha256": "aad5b4a2ae9055df7b2d9df0db3eac2b0f30a120f031ab662bb890c223b3c110",
+      "bytes": 921671,
+      "content_type": "application/pdf"
+    }
+  ]
+}

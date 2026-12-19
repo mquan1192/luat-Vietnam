@@ -403,7 +403,12 @@
         "1. Xử lý chuyển tiếp:",
         "Trường hợp dự án nhà ở tái định cư đã được lập và trình phê duyệt hoặc trình chấp thuận đầu tư trước ngày Nghị định này có hiệu lực thi hành nhưng chưa được phê duyệt, chưa được chấp thuận đầu tư hoặc đã được phê duyệt, chấp thuận đầu tư nhưng Chủ đầu tư có đề nghị thay đổi nội dung dự án thì việc lập, thẩm định, phê duyệt dự án, chấp thuận đầu tư và triển khai các bước tiếp theo phải thực hiện theo những quy định của Nghị định này, đảm bảo tính đồng bộ, hiệu quả của dự án và quyền lợi hợp pháp của các bên liên quan.",
         "2. Nghị định này có hiệu lực thi hành kể từ ngày 30 tháng 9 năm 2013.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -413,5 +418,12 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "99/2015/NĐ-CP",
+      "id": "congbao-17921"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

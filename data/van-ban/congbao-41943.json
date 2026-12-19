@@ -802,7 +802,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -926,6 +931,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "45/2018/NĐ-CP",
       "id": "congbao-26206"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "159/2018/NĐ-CP",
+      "id": "congbao-27723"
     }
   ],
   "tinh_trang": "con_hieu_luc"

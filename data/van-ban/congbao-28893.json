@@ -782,7 +782,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 17 tháng 6 năm 2019.",
         "2. Bãi bỏ Nghị định số 10/2013/NĐ-CP ngày 11 tháng 01 năm 2013 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng giao thông đường bộ.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -1003,10 +1008,17 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "10/2013/NĐ-CP",
       "id": "congbao-650"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2024/NĐ-CP",
+      "id": "congbao-41819"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

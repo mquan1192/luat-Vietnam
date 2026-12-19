@@ -54,6 +54,10 @@ fetched_at: 2026-12-14T09:47:31.547625245+00:00
   - Điều 13. 22 (được bãi bỏ)
   - Điều 14. Kiểm tra và xử lý vi phạm
   - Điều 15. Chế độ báo cáo
+- **Phụ lục 3. Tên TCKT Tên/Số Đại lý đổi ngoại tệ:**
+- **Phụ lục 4. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh, thành phố............**
+- **Phụ lục 531. (Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) TỔ CHỨC KINH TẾ Số:**
+- **Phụ lục 632. (Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...**
 
 ## Toàn văn
 
@@ -507,6 +511,8 @@ Stt n Tên đại lý đổi ngoại tệ Đại lý đổi ngoại tệ số 1 
 
 Điều 2. Trong quá trình thực hiện hoạt động đại lý đổi ngoại tệ,... (tên tổ chức kinh tế) phải chấp hành đúng các quy định pháp luật hiện hành về đại lý đổi ngoại tệ và các quy định pháp luật khác có liên quan.
 
+### Phần cuối
+
 Nơi nhận:
 
 - Tên tổ chức kinh tế;
@@ -523,7 +529,7 @@ GIÁM ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 3 Tên TCKT Tên/Số Đại lý đổi ngoại tệ:
+### Phụ lục 3. Tên TCKT Tên/Số Đại lý đổi ngoại tệ:
 
 Địa chỉ: (nơi đặt bàn đổi ngoại tệ) ĐT:
 
@@ -543,7 +549,7 @@ GIÁM ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 4 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh, thành phố............
+### Phụ lục 4. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh, thành phố............
 
 Kớnh gửi: NGÂN HÀNG NHÀ NƯỚC (VỤ QUẢN Lí NGOẠI HỐI) BÁO CÁO TÈNH HÈNH HOẠT ĐỘNG CỦA ĐẠI Lí ĐỔI NGOẠI TỆ (Quý....... năm..........) Số lượng Đại lý Doanh số mua ngoại tệ (quy USD) Doanh số bỏn ngoại tệ cho khỏch hàng (quy USD) Doanh số bỏn cho TCTD (quy USD) Tổng cộng LẬP BIỂU
 
@@ -553,7 +559,7 @@ GIÁM ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 531 (Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) TỔ CHỨC KINH TẾ Số:
+### Phụ lục 531. (Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) TỔ CHỨC KINH TẾ Số:
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -601,7 +607,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 632 (Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...
+### Phụ lục 632. (Ban hành kèm theo Thông tư số 11/2016/TT-NHNN ngày 29/6/2016 sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ, hoạt động đại lý đổi ngoại tệ, bàn đổi ngoại tệ của cá nhân) NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...
 
 Độc lập - Tự do - Hạnh phúc Số:
 

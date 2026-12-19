@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7468",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2011-qd-ttg-7468.htm",
+  "fetched_at": "2026-12-19T17:58:25.284194165Z",
+  "page_sha256": "5945a9b4aa5f75947f3eeb366debd0258b937005feaea42a910fec243d428a1f",
+  "attrs": {
+    "Công báo": "87 + 88",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/01/2011",
+    "Ngày hiệu lực": "10/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/2011/QĐ-TTg",
+    "Trích yếu": "phê duyệt Quy hoạch phát triển giao thông vận tải vùng kinh tế trọng điếm miền Trung đến năm 2020 và định hướng đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-7465.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2011-02-07",
+  "files": [
+    {
+      "name": "2011_87 + 88-07_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqRy1rbappl5-S5nrC3XesE7iuHgxGqKvvxsxtWirDj40nhaosP9ZhE9QaVVktMUU&file_name=2011_87+%2b+88-07_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7468/2011_87---88-07_2011_QĐ-TTg.pdf",
+      "sha256": "f07b9c51aea59072147e25c462481c77054d59126f27511d178d679c824e0af6",
+      "bytes": 342830,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

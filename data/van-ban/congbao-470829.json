@@ -167,7 +167,12 @@
         "1. Các đối tượng đã nộp hồ sơ và được cơ quan có thẩm quyền tiếp nhận trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục được giải quyết theo quy định tại Nghị định số 112/2017/NĐ-CP, Nghị định số 344/2025/NĐ-CP và các văn bản quy phạm pháp luật có liên quan.",
         "2. Thanh niên xung phong cơ sở ở miền Nam chết từ ngày 20 tháng 11 năm 2017 đến trước ngày Nghị định này có hiệu lực thi hành mà chưa được giải quyết chế độ trợ cấp một lần và không còn lưu giữ giấy tờ để giải quyết chế độ trợ cấp mai táng quy định tại Nghị định số 112/2017/NĐ-CP thì thân nhân được lập hồ sơ đề nghị xem xét hưởng chế độ trợ cấp một lần bằng 3.600.000 đồng quy định tại khoản 3 Điều 4 Nghị định số 112/2017/NĐ-CP nếu đáp ứng đủ điều kiện theo quy định.",
         "3. Các văn bản dẫn chiếu tại Nghị định này được sửa đổi, bổ sung hoặc thay thế bằng văn bản khác thì nội dung dẫn chiếu được thực hiện theo các văn bản mới.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố chịu trách nhiệm thi hành Nghị định này.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     },
@@ -614,6 +619,16 @@
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "129/2025/NĐ-CP",
+      "id": "congbao-45076"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "344/2025/NĐ-CP",
+      "id": "congbao-468131"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "112/2017/NĐ-CP",

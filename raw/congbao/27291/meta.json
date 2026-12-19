@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27291",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-37-2018-qd-ttg-27291.htm",
+  "fetched_at": "2026-12-19T17:48:40.479509091Z",
+  "page_sha256": "bee5c462f7daee67c421802910747b8202b4ad82491453a2b1a642f62e0bb4dd",
+  "attrs": {
+    "Công báo": "933 + 934",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/08/2018",
+    "Ngày hiệu lực": "15/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "37/2018/QĐ-TTg",
+    "Trích yếu": "ban hành quy định tiêu chuẩn, thủ tục xét công nhận đạt tiêu chuẩn và bổ nhiệm chức danh giáo sư, phó giáo sư; thủ tục xét hủy bỏ công nhận chức danh và miễn nhiệm chức danh giáo sư, phó giáo sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/933-934-27290.htm",
+  "cong_bao_title": "Công báo số 933 + 934 ngày 2018-09-25",
+  "files": [
+    {
+      "name": "2018_933 + 934_37-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbsXkMbc-XSkkSMsHrsjQrDtd3YA36uLnhs2PtdXz3rCSh5zTjZnoh6eE_nNeYgFtrq0wGsGi3gUfqf18Y28plA~~&file_name=2018_933+%2b+934_37-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_933 + 934_37-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbsXkMbc-XSkkSMsHrsjQrIWLzs9VPeSqILdNCAGmLKo2b8jH5fbozjYU7dxBjYj5zZT_1EBRabKK5LMX5e61Nw~~&file_name=2018_933+%2b+934_37-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27291/2018_933---934_37-2018-QĐ-TTg.doc",
+      "sha256": "e9fc85236225ff667cc00e2dba331718f58d1117290dc442c1863084aedfd075",
+      "bytes": 1294336,
+      "content_type": "application/msword"
+    }
+  ]
+}

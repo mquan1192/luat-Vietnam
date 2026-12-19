@@ -94,7 +94,12 @@
       "so": "3",
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh trong phạm vi chức năng, nhiệm vụ của mình có trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh trong phạm vi chức năng, nhiệm vụ của mình có trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -111,5 +116,12 @@
       "so_ky_hieu": "108/2009/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2015/NĐ-CP",
+      "id": "congbao-6863"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

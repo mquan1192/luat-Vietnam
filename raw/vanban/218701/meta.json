@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218701",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218701&classid=1",
+  "fetched_at": "2026-12-19T18:33:38.073125344Z",
+  "page_sha256": "5049b6d78d55ef302f3d9ea24cacceb012887d3f103eabb90cb28c34bb9063fa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "15/2026/TT-BNV",
+    "Trích yếu": "Sửa đổi, bổ sung một số nội dung của Thông tư liên tịch số 11/2005/TTLT-BNV-BLĐTBXH-BTC-UBDT ngày 05 tháng 01 năm 2005 của Bộ trưởng Bộ Nội vụ, Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Bộ trưởng Bộ Tài chính và Bộ trưởng, Chủ nhiệm Ủy ban Dân tộc về hướng dẫn thực hiện chế độ phụ cấp khu vực"
+  },
+  "files": [
+    {
+      "name": "15-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/15-bnv.signed.pdf",
+      "path": "raw/vanban/218701/15-bnv.signed.pdf",
+      "sha256": "30b25b49f1cddea2539fedcee6e1a7e533da10bc2ff00cfce92d23f2971b39e5",
+      "bytes": 7203533,
+      "content_type": "application/pdf"
+    }
+  ]
+}

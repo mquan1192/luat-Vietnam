@@ -168,7 +168,12 @@
       "so": "6",
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -177,6 +182,34 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "102/2009/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "195/2013/NĐ-CP",
+      "id": "congbao-4253"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "47/2011/NĐ-CP",
+      "id": "congbao-226"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "72/2013/NĐ-CP",
+      "id": "congbao-2542"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "147/2024/NĐ-CP",
+      "id": "congbao-43155"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

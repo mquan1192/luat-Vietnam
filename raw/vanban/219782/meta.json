@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219782",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219782&classid=1",
+  "fetched_at": "2026-12-19T16:48:17.277019120Z",
+  "page_sha256": "e3030436af5281125b5ecb57cd35a0d513b209c2de562d720eb69853835051e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/2026",
+    "Ngày hiệu lực": "15/04/2027",
+    "Người ký": "Lương Tam Quang",
+    "Số, ký hiệu": "169/2026/TT-BCA",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về sinh trắc học giọng nói"
+  },
+  "files": [
+    {
+      "name": "169-bca.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/169-bca.signed.pdf",
+      "path": "raw/vanban/219782/169-bca.signed.pdf",
+      "sha256": "e816ec4807d5914b0a6687025e6df21cfffe0cf6892b13ecb0e3010343d2e91f",
+      "bytes": 5775626,
+      "content_type": "application/pdf"
+    }
+  ]
+}

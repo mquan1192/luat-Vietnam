@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25725",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-06-2018-qd-ttg-25725.htm",
+  "fetched_at": "2026-12-19T17:50:51.560515140Z",
+  "page_sha256": "8eca47ab3ba115cb1add8c7ee6c72c85266edfe05eb215dd62527faa5902c8d4",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/01/2018",
+    "Ngày hiệu lực": "12/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "06/2018/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Biển và Hải đảo Việt Nam trực thuộc Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-25724.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2018-02-03",
+  "files": [
+    {
+      "name": "2018_291 + 292_06-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjwIdZA2lAh1k7l5RRINaxUDkmL4EsraKsvziGwBdAzy2xmEQkA4jggJDGyDzrCZ_iptBT6Z6KeZkyAFaQPTt8A~~&file_name=2018_291+%2b+292_06-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_291 + 292_06-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjwIdZA2lAh1k7l5RRINaxc9Ez06XphsFHTAmcp1OYvd7QEEpKhV0-Eny3cojVG2AO5Rowj8JWOsPyfiQMKdrQw~~&file_name=2018_291+%2b+292_06-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/25725/2018_291---292_06-2018-QĐ-TTg.doc",
+      "sha256": "98b1e7e51b908d127fa9893132d13df98b7938453166c4ea551a951957b708d7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

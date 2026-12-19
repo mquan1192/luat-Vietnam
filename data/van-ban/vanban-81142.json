@@ -822,6 +822,11 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "32/2013/QH13",
+      "id": "congbao-6394"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "97/2015/QH13",
       "id": "congbao-18431"
     },
@@ -859,6 +864,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "51/2024/QH15",
       "id": "congbao-43559"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2026/QH16",
+      "id": "vanban-220667"
     },
     {
       "loai": "sua_doi",

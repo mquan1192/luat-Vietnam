@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218893",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218893&classid=1",
+  "fetched_at": "2026-12-19T18:33:01.446721833Z",
+  "page_sha256": "79dee3018e92bcc2c531679bc6a620deb8d4114d964e997d9a73c0ec207ae496",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "15/08/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "52/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về liên thông giữa trung học nghề, trung cấp, cao đẳng và đại học"
+  },
+  "files": [
+    {
+      "name": "52-bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/52-bgddt.pdf",
+      "path": "raw/vanban/218893/52-bgddt.pdf",
+      "sha256": "ff8334cad5da86d6f510d69407e626e4f0d261cc8c17955b0feb2a05cfcc2d77",
+      "bytes": 3396627,
+      "content_type": "application/pdf"
+    }
+  ]
+}

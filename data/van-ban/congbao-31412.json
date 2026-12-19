@@ -1558,7 +1558,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 25 tháng 5 năm 2020 và thay thế Nghị định số 16/2016/NĐ-CP ngày 16 tháng 3 năm 2016 và Nghị định số 132/2018/NĐ-CP ngày 01 tháng 10 năm 2018 của Chính phủ về quản lý và sử dụng vốn hỗ trợ phát triển chính thức (ODA) và nguồn vốn vay ưu đãi của các nhà tài trợ nước ngoài.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "[Nguyễn Xuân Phúc"
@@ -2014,5 +2019,24 @@
   "linh_vuc": [
     "Đối ngoại, hội nhập"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "132/2018/NĐ-CP",
+      "id": "congbao-27400"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2016/NĐ-CP",
+      "id": "congbao-19303"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "114/2021/NĐ-CP",
+      "id": "congbao-36333"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

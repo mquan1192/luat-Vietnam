@@ -213,7 +213,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an chịu trách nhiệm tổ chức thực hiện và hướng dẫn, kiểm tra, đôn đốc việc thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -224,5 +229,12 @@
     "Hình sự, an ninh, quốc phòng",
     "Dân sự, gia đình, tư pháp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "65/2020/NĐ-CP",
+      "id": "congbao-31485"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33526",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2021-qd-ttg-33526.htm",
+  "fetched_at": "2026-12-19T17:41:06.249681307Z",
+  "page_sha256": "ccda02646beb69fbf773c39be6e855f1287aafdf4b4b65cf744b3679fcb35118",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/03/2021",
+    "Ngày hiệu lực": "15/05/2021",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "14/2021/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều Quyết định số 53/2013/QĐ-TTg ngày 13 tháng 9 năm 2013 của Thủ tướng Chính phủ về việc tạm nhập khẩu, tái xuất khẩu, tiêu hủy, chuyển nhượng đối với xe ô tô, xe hai bánh gắn máy của đối tượng được hưởng quyền ưu đãi, miễn trừ tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-33522.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2021-04-07",
+  "files": [
+    {
+      "name": "2021_509 + 510_14-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC5jhD1AvmWwQwUBBGZG4XExuN4aKrjuuiF9M8ddf6STIOKpfcMRL0IYKWgud4OBnCADgdcwsUmrzyG48_4RhdQ~~&file_name=2021_509+%2b+510_14-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_509 + 510_14-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC5jhD1AvmWwQwUBBGZG4XF9HnuSAiqb2r1mXq7rUNvvtiTGP8hyBNpSH55Bg9iphmHecZf9CI2ipTC_eTv3dAw~~&file_name=2021_509+%2b+510_14-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33526/2021_509---510_14-2021-QĐ-TTg.doc",
+      "sha256": "95cc9ebc842538397c39eca3aea66b4525fb3567c93796a27c5a953e4bdfa8eb",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -63,6 +63,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng", "Giáo dục, khoa học, thông 
 - **Chương VII. ĐIỀU KHOẢN THI HÀNH3**
   - Điều 21. Hiệu lực thi hành
   - Điều 22. Trách nhiệm thi hành
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -454,9 +455,13 @@ _29/VBHN-NHNN · Chương VII_
 
 3. Trong vòng 12 tháng kể từ ngày Nghị định này có hiệu lực thi hành, các doanh nghiệp có ngành nghề kinh doanh dịch vụ thông tin tín dụng đang hoạt động phải tiến hành hoàn thiện các điều kiện hoạt động theo quy định tại Điều 7 Nghị định này. Quá thời hạn trên, nếu doanh nghiệp không bảo đảm các điều kiện hoạt động và chưa được Ngân hàng Nhà nước Việt Nam cấp Giấy chứng nhận đủ điều kiện hoạt động thông tin tín dụng thì doanh nghiệp phải chấm dứt hoạt động thông tin tín dụng và chuyển đổi ngành nghề kinh doanh phù hợp./.
 
+### Phần cuối
+
 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 29/VBHN-NHNN Hà Nội, ngày 08 tháng 7 năm 2016 KT. THỐNG ĐỐC PHÓ THỐNG ĐỐC Nguyễn Đồng Tiến
 

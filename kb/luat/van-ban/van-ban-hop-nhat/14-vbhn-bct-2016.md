@@ -49,6 +49,9 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Doanh nghiệp, �
   - Điều 10. Thời hạn xử lý cụm công nghiệp hình thành trước khi Quy chế có hiệu lực
   - Điều 11. Hiệu lực thi hành4
   - Điều 12. Trách nhiệm thi hành
+- **Phụ lục. UBND TỈNH……...........**
+- **Phụ lục 1. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH LỚN HƠN 75 HA**
+- **Phụ lục 2. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH KHỄNG QUÁ 75 HA**
 
 ## Toàn văn
 
@@ -334,11 +337,15 @@ _14/VBHN-BCT · Chương III_
 
 4. Trong quá trình thực hiện Thông tư này, nếu có vướng mắc, các cơ quan, đơn vị, cá nhân liên quan phản ánh kịp thời về Bộ Công Thương và Bộ Kế hoạch và Đầu tư để xem xét, thống nhất giải quyết./.
 
+### Phần cuối
+
 BỘ CÔNG THƯƠNG
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Số: 14/VBHN-BCT Hà Nội, ngày 12 tháng 9 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Hoàng Quốc Vượng
+
+### Phụ lục. UBND TỈNH……...........
 
 Điều 2 của Thông tư số 17/2016/TT-BCT ngày 30 tháng 8 năm 2016 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung Điều 10 Thông tư số 31/2012/TTLT-BCT-BKHĐT ngày 10 tháng 10 năm 2012 hướng dẫn xử lý cụm công nghiệp hình thành trước khi Quy chế quản lý cụm công nghiệp ban hành kèm theo Quyết định số 105/2009/QĐ-TTg ngày 19 tháng 8 năm 2009 của Thủ tướng Chính phủ có hiệu lực, có hiệu lực kể từ ngày 30 tháng 8 năm 2016 quy định như sau:
 
@@ -364,7 +371,7 @@ SỞ CÔNG THƯƠNG TỈNH...........
 
 Tên Diện tích (ha) Tỉnh/thành phố: ………………...
 
-Phụ lục 1. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH LỚN HƠN 75 HA
+### Phụ lục 1. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH LỚN HƠN 75 HA
 
 TT
 
@@ -390,4 +397,4 @@ TT
 
 Diện tích (ha) Tỉnh/thành phố:………………...
 
-Phụ lục 2. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH KHỄNG QUÁ 75 HA
+### Phụ lục 2. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH KHỄNG QUÁ 75 HA

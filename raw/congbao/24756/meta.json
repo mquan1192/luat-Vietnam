@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24756",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-41-2017-qd-ttg-24756.htm",
+  "fetched_at": "2026-12-19T17:51:45.695593656Z",
+  "page_sha256": "ac7ba4d2777be4e43eb85fdba030e2246e1f50eac6749065e7749383b3a3534d",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/09/2017",
+    "Ngày hiệu lực": "01/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/2017/QĐ-TTg",
+    "Trích yếu": "quy định trình tự, thủ tục điều chuyển công trình điện được đầu tư bằng vốn nhà nước sang Tập đoàn Điện lực Việt Nam quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-24754.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2017-09-30",
+  "files": [
+    {
+      "name": "2017_725 + 726_41-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH4UC46a0-qW29MaoJ5cdcwPl7iDXTJFzqu0jM6JGjc-sNKUO4ZuC1pqePHcIetFzpv5MZkTMMACjtJstYHRgyw~~&file_name=2017_725+%2b+726_41-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_725 + 726_41-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH4UC46a0-qW29MaoJ5cdc8be67GHTI4zPbvROZ8vU7SABiHjnVEweqEKrjITDmqYObI3lYToZtofnFrV_6vjzg~~&file_name=2017_725+%2b+726_41-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24756/2017_725---726_41-2017-QĐ-TTg.doc",
+      "sha256": "0131e74b0e5342066d9946c346c0f8de165c4689a19e103635642265d9ca37fb",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

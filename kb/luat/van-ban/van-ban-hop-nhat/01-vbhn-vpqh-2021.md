@@ -102,6 +102,8 @@ QUYẾT NGHỊ:
 
 2. Nghị quyết số 1269/2011/UBTVQH12 ngày 14 tháng 7 năm 2011 của Ủy ban Thường vụ Quốc hội về Biểu thuế bảo vệ môi trường đã được sửa đổi, bổ sung theo Nghị quyết số 888a/2015/UBTVQH13 ngày 10 tháng 3 năm 2015 hết hiệu lực thi hành kể từ ngày Nghị quyết này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 01/VBHN-VPQH |  | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 06 tháng 8 năm 2021 |
 |---|---|---|
 |  |  | CHỦ NHIỆM Bùi Văn Cường |

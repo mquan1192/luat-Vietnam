@@ -323,7 +323,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 10 tháng 12 năm 2017 và áp dụng từ năm ngân sách 2017.",
-        "2. Bãi bỏ Nghị định số 107/2011/NĐ-CP ngày 24 tháng 11 năm 2011 của Chính phủ quy định chi tiết điểm c khoản 2 Điều 15 Luật cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài./.",
+        "2. Bãi bỏ Nghị định số 107/2011/NĐ-CP ngày 24 tháng 11 năm 2011 của Chính phủ quy định chi tiết điểm c khoản 2 Điều 15 Luật cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -335,7 +340,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "107/2011/NĐ-CP",
       "id": "congbao-13448"
     }

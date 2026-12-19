@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31456",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-17-2020-qd-ttg-31456.htm",
+  "fetched_at": "2026-12-19T17:43:35.027768579Z",
+  "page_sha256": "b5150bc3c493e19a37ef4ceae7182be0eca4ef55a09c4ddff67d4b4898073c84",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/05/2020",
+    "Ngày hiệu lực": "15/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "17/2020/QĐ-TTg",
+    "Trích yếu": "về việc áp dụng cơ chế quản lý tài chính, thu nhập đặc thù đối với Cục Bảo vệ thực vật, Cục Thú y và Cục Quản lý chất lượng nông lâm sản và thủy sản thuộc Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-31453.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2020-06-08",
+  "files": [
+    {
+      "name": "2020_635 + 636_17-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJO5mg1OTAfDrakl1ObGWFt4kSr45Rmagt8lnCTJG7idwGJbLA1_OnSUjyeMDstVkyrVb7B_3xJxwbeofPdIcog~~&file_name=2020_635+%2b+636_17-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_635 + 636_17-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJO5mg1OTAfDrakl1ObGWFvJNmYv-pdP2gDR1rHJrRM2et4gQJKtKrGV4RWEXZXXd_E5875FZ5gLj13T7nZKOOQ~~&file_name=2020_635+%2b+636_17-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31456/2020_635---636_17-2020-QĐ-TTg.doc",
+      "sha256": "50a839653c12c463c8d39c514827e39d7f1de43d356a6627b825331eb29bb7b8",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

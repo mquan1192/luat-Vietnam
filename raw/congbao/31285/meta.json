@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31285",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-15-2020-qd-ttg-31285.htm",
+  "fetched_at": "2026-12-19T17:43:44.947404523Z",
+  "page_sha256": "28b967aec2ad7b75e14d30d0d11be048c13fdfafcdf4bc3c01e692d506227c44",
+  "attrs": {
+    "Công báo": "571 + 572",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/04/2020",
+    "Ngày hiệu lực": "24/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "15/2020/QĐ-TTg",
+    "Trích yếu": "quy định về việc thực hiện các chính sách hỗ trợ người dân gặp khó khăn do đại dịch COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-31282.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2020-05-01",
+  "files": [
+    {
+      "name": "2020_571 + 572_15-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQmlGZDSqI-HnB2ZpN-kBWk8bZBGnZJdqPN1WavY65f-zyFKnPjL-aZbenrIB9tfLsL6QA09SyucEIA9DfD9sQw~~&file_name=2020_571+%2b+572_15-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_571 + 572_15-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQmlGZDSqI-HnB2ZpN-kBWjNnzB9Y6kRUsbmjg5_-mHa81aUyh5UtJie6hYCvB7QjOb-gnDmBoQogAesOz3tujw~~&file_name=2020_571+%2b+572_15-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31285/2020_571---572_15-2020-QĐ-TTg.doc",
+      "sha256": "e14be1607eb22a4c0aa2ab010863ebd16e44c0354fa16ff34e69df97a42d840b",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

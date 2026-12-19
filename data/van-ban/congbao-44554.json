@@ -70,11 +70,28 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Nghị quyết số 32/NQ-CP ngày 15 tháng 3 năm 2022 và Nghị quyết số 128/NQ-CP ngày 14 tháng 8 năm 2023 của Chính phủ hết hiệu lực kể từ ngày 15 tháng 3 năm 2025./.",
+        "Nghị quyết số 32/NQ-CP ngày 15 tháng 3 năm 2022 và Nghị quyết số 128/NQ-CP ngày 14 tháng 8 năm 2023 của Chính phủ hết hiệu lực kể từ ngày 15 tháng 3 năm 2025./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Bùi Thanh Sơn |"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "128/NQ-CP",
+      "id": "congbao-40004"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/NQ-CP",
+      "id": "congbao-36926"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

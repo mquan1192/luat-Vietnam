@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219783",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219783&classid=1",
+  "fetched_at": "2026-12-19T16:48:12.913716679Z",
+  "page_sha256": "3f6f350b3a8b695f2b150240808dafa532844db890565a76f53456ceea738c14",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/2026",
+    "Ngày hiệu lực": "15/04/2027",
+    "Người ký": "Lương Tam Quang",
+    "Số, ký hiệu": "170/2026/TT-BCA",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về sinh trắc học mống mắt"
+  },
+  "files": [
+    {
+      "name": "170-bca.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/170-bca.signed.pdf",
+      "path": "raw/vanban/219783/170-bca.signed.pdf",
+      "sha256": "b2bb80a58310c90f2721dfc2b301a79eed69eef9c9e3c4c0ac5281050b5e8905",
+      "bytes": 3573446,
+      "content_type": "application/pdf"
+    }
+  ]
+}

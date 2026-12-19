@@ -87,10 +87,21 @@
         "a) Các địa bàn quy định tại Phụ lục I kèm theo Nghị định này thực hiện từ ngày 01 tháng 01 năm 2011;",
         "b) Các địa bàn được điều chỉnh vùng áp dụng mức lương tối thiểu vùng quy định tại Phụ lục II kèm theo Nghị định này thực hiện từ ngày 01 tháng 7 năm 2011.",
         "2. Bãi bỏ Nghị định số 98/2009/NĐ-CP ngày 30 tháng 10 năm 2009 của Chính phủ quy định mức lương tối thiểu vùng đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, doanh nghiệp chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, doanh nghiệp chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH MỤC ĐỊA BÀN ÁP DỤNG MỨC LƯƠNG TỐI THIỂU VÙNG TỪ NGÀY 01 THÁNG 01 NĂM 2011 (Ban hành kèm theo Nghị định số 107/2010/NĐ-CP ngày 29 tháng 10 năm 2010 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC ĐỊA BÀN ÁP DỤNG MỨC LƯƠNG TỐI THIỂU VÙNG TỪ NGÀY 01 THÁNG 01 NĂM 2011 (Ban hành kèm theo Nghị định số 107/2010/NĐ-CP ngày 29 tháng 10 năm 2010 của Chính phủ)",
+      "noi_dung": [
         "1. Vùng I, gồm các địa bàn:",
         "- Các quận thuộc thành phố Hà Nội;",
         "- Các quận thuộc thành phố Hồ Chí Minh.",
@@ -157,8 +168,14 @@
         "- Các thị xã Châu Đốc, Tân Châu thuộc tỉnh An Giang;",
         "- Thị xã Ngã Bảy và các huyện Châu Thành, Châu Thành A thuộc tỉnh Hậu Giang;",
         "- Các huyện Năm Căn, Cái Nước, U Minh, Trần Văn Thời thuộc tỉnh Cà Mau.",
-        "4. Vùng IV, gồm các địa bàn còn lại./.",
-        "Phụ lục II DANH MỤC ĐỊA BÀN ĐƯỢC ĐIỀU CHỈNH ÁP DỤNG MỨC LƯƠNG TỐI THIỂU VÙNG TỪ NGÀY 01 THÁNG 7 NĂM 2011 (Ban hành kèm theo Nghị định số 107/2010/NĐ-CP ngày 29 tháng 10 năm 2010 của Chính phủ)",
+        "4. Vùng IV, gồm các địa bàn còn lại./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH MỤC ĐỊA BÀN ĐƯỢC ĐIỀU CHỈNH ÁP DỤNG MỨC LƯƠNG TỐI THIỂU VÙNG TỪ NGÀY 01 THÁNG 7 NĂM 2011 (Ban hành kèm theo Nghị định số 107/2010/NĐ-CP ngày 29 tháng 10 năm 2010 của Chính phủ)",
+      "noi_dung": [
         "1. Vùng I, gồm các địa bàn:",
         "- Các huyện Củ Chi, Hóc Môn, Bình Chánh, Nhà Bè thuộc thành phố Hồ Chí Minh;",
         "- Thành phố Biên Hòa và các huyện Nhơn Trạch, Long Thành, Vĩnh Cửu, Trảng Bom thuộc tỉnh Đồng Nai;",
@@ -179,7 +196,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "98/2009/NĐ-CP"
     }
   ],

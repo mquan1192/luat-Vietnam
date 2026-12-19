@@ -58,7 +58,12 @@
       "tieu_de": "Hiệu lực và trách nhiệm thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -70,10 +75,22 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "26/2017/NĐ-CP",
+      "id": "congbao-22486"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "26/2017/NĐ-CP",
       "id": "congbao-22486"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "81/2022/NĐ-CP",
+      "id": "congbao-38052"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

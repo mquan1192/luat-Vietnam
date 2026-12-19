@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "194794",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194794&classid=1",
+  "fetched_at": "2026-12-19T17:52:51.587864808Z",
+  "page_sha256": "cc54a4fc2c141ed8d96dcb01f4207123e01cf20036b79af8017a90ded67ec636",
+  "attrs": {
+    "Cơ quan ban hành": "Ủy ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/08/2018",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "564/2018/UBTVQH14",
+    "Trích yếu": "Quy định về kinh phí thực hiện chính sách tinh giản biên chế của Tổng cục Thuế các năm 2018, 2019, 2020 và xử lý kinh phí đã tạm ứng để thực hiện chính sách tinh giản biên chế từ năm 2012 trở về trước"
+  },
+  "files": [
+    {
+      "name": "564.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/09/564.signed.pdf",
+      "path": "raw/vanban/194794/564.signed.pdf",
+      "sha256": "d9338aa069ceb51785a75e2091f0899dd8c0bb45231276b770b15ed781df3536",
+      "bytes": 163197,
+      "content_type": "application/pdf"
+    }
+  ]
+}

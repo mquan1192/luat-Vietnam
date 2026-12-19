@@ -683,5 +683,7 @@ _37/VBHN-VPQH · Chương IV_
 
 2. Đối với các trường hợp Nhà nước đã thực hiện việc trưng mua, trưng dụng tài sản của các tổ chức, hộ gia đình, cá nhân, cộng đồng dân cư trước ngày Luật này có hiệu lực thi hành thì thực hiện theo các quy định của pháp luật tại thời điểm trưng mua, trưng dụng./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 37/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 12 năm 2019 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

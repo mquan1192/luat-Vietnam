@@ -578,10 +578,20 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Công Thương quy định cụ thể và hướng dẫn thực hiện các điều khoản được giao trong Nghị định này.",
         "Bộ Tài chính phối hợp với Bộ Công Thương trong việc xây dựng để ban hành theo thẩm quyền hoặc trình các cấp có thẩm quyền ban hành các quy định và hướng dẫn hải quan liên quan đến việc xuất khẩu, nhập khẩu các hóa chất Bảng theo quy định của Công ước Cấm vũ khí hóa học.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC HÓA CHẤT BẢNG (Ban hành kèm theo Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ) HÓA CHẤT BẢNG 1 STT Tên hóa chất Số CAS Mã số HS A Các hóa chất độc 1 Các hợp chất O-Alkyl (< C10, gồm cả cycloalkyl) 2931.00 alkyl (Me, Et, n-Pr hoặc i-Pr)-phosphonofluoridate, Ví dụ:",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC HÓA CHẤT BẢNG (Ban hành kèm theo Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ) HÓA CHẤT BẢNG 1 STT Tên hóa chất Số CAS Mã số HS A Các hóa chất độc 1 Các hợp chất O-Alkyl (< C10, gồm cả cycloalkyl) 2931.00 alkyl (Me, Et, n-Pr hoặc i-Pr)-phosphonofluoridate, Ví dụ:",
+      "noi_dung": [
         "Sarin: O-Isopropylmethylphosphonofluoridate 107-44-8 2931.00 Soman: O-Pinacolyl methylphosphonofluoridate 96-64-0 2931.00 2 Các hợp chất O-Alkyl (< C10, gồm cả cycloalkyl) 2931.00 N,N-dialkyl (Me, Et, n-Pr hoặc i-Pr) - phosphoramidocyanidate Ví dụ:",
         "Tabun: O-Ethyl N,N-dimethyl phosphoramidocyanidate 77-81-6 2931.00 3 Các hợp chất O-Alkyl (H or < C10, gồm cả cycloalkyl) 2930.90 S-2-dialkyl (Me, Et, n-Pr hoặc i-Pr)-aminoethyl alkyl (Me, Et, n-Pr hoặc i-Pr) phosphonothiolate và các muối alkyl hóa hoặc proton hóa tương ứng Ví dụ:",
         "VX: O-Ethyl S-2-diisopropylaminoethyl methyl 50782-69-9 2930.90 phosphonothiolate 4 Các chất khí gây bỏng chứa Lưu huỳnh (Sulfur mustards):",
@@ -626,5 +636,24 @@
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2005/NĐ-CP",
+      "id": "vanban-14832"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "77/2016/NĐ-CP",
+      "id": "congbao-20305"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2024/NĐ-CP",
+      "id": "congbao-41584"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

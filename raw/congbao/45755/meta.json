@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45755",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-26-2025-qd-ttg-45755.htm",
+  "fetched_at": "2026-12-19T17:29:37.964477019Z",
+  "page_sha256": "bb6e1a99339ca96d4dec60c989450cedd359fa3a4145244a318524dd8488f34e",
+  "attrs": {
+    "Công báo": "1055 + 1056",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/08/2025",
+    "Ngày hiệu lực": "20/09/2025",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "26/2025/QĐ-TTg",
+    "Trích yếu": "quy định về thành phần và nhiệm vụ, quyền hạn của Hội đồng phối hợp phổ biến, giáo dục pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1055-1056-45754.htm",
+  "cong_bao_title": "Công báo số 1055 + 1056 ngày 2025-08-12",
+  "files": [
+    {
+      "name": "2025_1055 + 1056_26-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqT1gGvB92ctcT12BPVcSB8vdDFxc5drsI-QB-N9v581Q-BEaOLk1hO-lUvzfE9i2yfXN0Jj4sM13g2aLH3hvqg~~&file_name=2025_1055+%2b+1056_26-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_1055 + 1056_26-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqT1gGvB92ctcT12BPVcSB8rhqgNdhxLStRn5Y4OYnPzqjuTKYGlytOoSrx5Z7rMHMKJRmLqyirKtv2cpGncbrw~~&file_name=2025_1055+%2b+1056_26-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/45755/2025_1055---1056_26-2025-QĐ-TTg.doc",
+      "sha256": "c9a7cfb76e92c5612b97e9e9e4d1d61c71e4caf1bb7f0a3aa7191ec494090338",
+      "bytes": 141824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -2845,10 +2845,21 @@
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2016.",
         "2. Nghị định số 24/2009/NĐ-CP ngày 05 tháng 3 năm 2009 của Chính phủ quy định chi tiết và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật;",
         "Nghị định số 91/2006/NĐ-CP ngày 06 tháng 9 năm 2006 của Chính phủ quy định chi tiết thi hành một số điều của Luật ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân; Nghị định số 40/2010/NĐ-CP ngày 12 tháng 4 năm 2010 của Chính phủ về kiểm tra, xử lý văn bản quy phạm pháp luật; Nghị định số 100/2010/NĐ-CP ngày 28 tháng 9 năm 2010 của Chính phủ về Công báo;",
-        "Nghị định số 16/2013/NĐ-CP ngày 06 tháng 02 năm 2013 của Chính phủ về rà soát, hệ thống hóa văn bản quy phạm pháp luật hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành./.",
+        "Nghị định số 16/2013/NĐ-CP ngày 06 tháng 02 năm 2013 của Chính phủ về rà soát, hệ thống hóa văn bản quy phạm pháp luật hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I (Kèm theo Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ) Mẫu số 01 Mẫu số 02 Mẫu số 03 Mẫu số 04 Mẫu số 05 Mẫu số 06 Mẫu số 07 Mẫu số 08 Mẫu số 09 Mẫu số 10 Nghị định của Chính phủ (quy định trực tiếp)",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "(Kèm theo Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ) Mẫu số 01 Mẫu số 02 Mẫu số 03 Mẫu số 04 Mẫu số 05 Mẫu số 06 Mẫu số 07 Mẫu số 08 Mẫu số 09 Mẫu số 10 Nghị định của Chính phủ (quy định trực tiếp)",
+      "noi_dung": [
         "- Nghị định của Chính phủ (ban hành Quy định/Quy chế/Điều lệ/ Danh mục...)",
         "- Mẫu Quy định/Quy chế/Điều lệ/Danh mục... ban hành kèm theo Nghị định Nghị quyết liên tịch giữa Chính phủ với Đoàn Chủ tịch Ủy ban trung ương Mặt trận Tổ quốc Việt Nam Quyết định của Thủ tướng Chính phủ (quy định trực tiếp)",
         "- Quyết định của Thủ tướng Chính phủ (ban hành Quy định/Quy chế/Điều lệ/Danh mục...)",
@@ -4568,6 +4579,11 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "92/2017/NĐ-CP",
+      "id": "congbao-24442"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "154/2020/NĐ-CP",
       "id": "congbao-32969"
@@ -4576,7 +4592,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "59/2024/NĐ-CP",
       "id": "congbao-41974"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/2025/NĐ-CP",
+      "id": "congbao-44704"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

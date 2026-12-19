@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6755",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-41-2013-qd-ttg-6755.htm",
+  "fetched_at": "2026-12-19T18:03:24.035242642Z",
+  "page_sha256": "1a6f853f9eb6daf0fff6e15a38a25ef88bbc5afb7a82dceb1b96d598205a2e78",
+  "attrs": {
+    "Công báo": "435 + 436",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "41/2013/QĐ-TTg",
+    "Trích yếu": "về một số chế độ, chính sách đối với Liên hiệp các tổ chức hữu nghị Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/435-436-6753.htm",
+  "cong_bao_title": "Công báo số 435 + 436 ngày 2013-07-25",
+  "files": [
+    {
+      "name": "2013_435 + 436-41_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROGva_9_0MbD7hD4kFmupb76pM_Bs-MrqH7DJZRwIWw7wEQkCZBSM0qhYV9tllOsO&file_name=2013_435+%2b+436-41_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6755/2013_435---436-41_2013_QĐ-TTg.pdf",
+      "sha256": "ec613a92e8f3f7d8ef4db76833a01bd0343f6926385d5248030470341a0b531d",
+      "bytes": 345704,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

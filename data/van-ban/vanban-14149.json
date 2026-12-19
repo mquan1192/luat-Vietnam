@@ -195,7 +195,12 @@
       "so": "12",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản lý và Tổng Giám đốc Bảo hiểm xã hội Việt Nam chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản lý và Tổng Giám đốc Bảo hiểm xã hội Việt Nam chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -227,12 +232,15 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "19/CP",
-      "id": "vanban-3120"
+      "so_ky_hieu": "58/1998/NĐ-CP"
     },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "606/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "19/CP"
     }
   ]
 }

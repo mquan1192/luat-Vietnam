@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220536",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220536&classid=1",
+  "fetched_at": "2026-12-19T16:38:40.463483732Z",
+  "page_sha256": "d50d6862ed0ad826bfdfda329a26ccdb6edb758e22668e074e924b524f42fb84",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "08/12/2026",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "174/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số quy định của Nghị định số 394/2026/NĐ-CР ngày 23 tháng 10 năm 2026 của Chính phủ quy định một số nội dung đặc thù về cơ chế quản lý tài chính đối với doanh nghiệp kinh doanh xổ số"
+  },
+  "files": [
+    {
+      "name": "174-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/174-btc.signed.pdf",
+      "path": "raw/vanban/220536/174-btc.signed.pdf",
+      "sha256": "131f3611b8862537e8528d1b7fc749540e63c6d9346e72db8e67f1b7446c4386",
+      "bytes": 3570285,
+      "content_type": "application/pdf"
+    }
+  ]
+}

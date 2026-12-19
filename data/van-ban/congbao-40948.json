@@ -173,7 +173,12 @@
         "b) Đối với cơ sở giáo dục nghề nghiệp, giáo dục đại học công lập",
         "Các cơ sở giáo dục nghề nghiệp, giáo dục đại học công lập đã ban hành mức thu học phí năm học 2023 - 2024 theo quy định tại Nghị định số 81/2021/NĐ-CP thực hiện rà soát, điều chỉnh theo quy định của Nghị định này.",
         "c) Đối với các cơ sở giáo dục đã được phê duyệt phương án tự chủ tài chính theo quy định tại Nghị định số 60/2021/NĐ-CP ngày 21 tháng 6 năm 2021 của Chính phủ quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập được tiếp tục thực hiện cơ chế thu học phí tương ứng với mức độ tự chủ tài chính đã phê duyệt. Trường hợp việc thực hiện thu học phí theo quy định tại Nghị định này dẫn đến có biến động về nguồn thu làm thay đổi mức độ tự chủ tài chính đã được phê duyệt, các cơ sở giáo dục có trách nhiệm rà soát lại các khoản thu, chi, báo cáo cơ quan quản lý cấp trên rà soát, chịu trách nhiệm thẩm định để phê duyệt lại phương án tự chủ tài chính cho thời gian còn lại của thời kỳ ổn định theo quy định tại Nghị định số 60/2021/NĐ-CP.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     }
@@ -190,5 +195,12 @@
       "id": "congbao-34258"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "238/2025/NĐ-CP",
+      "id": "congbao-46152"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

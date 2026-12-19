@@ -374,10 +374,20 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 5 năm 2025 và thay thế Nghị định số 116/2016/NĐ-CP ngày 18 tháng 7 năm 2016 về quy định chính sách hỗ trợ học sinh và trường phổ thông ở xã, thôn đặc biệt khó khăn và Thông tư liên tịch số 109/2009/TTLT/BTC-BGDĐT ngày 29 tháng 5 năm 2009 của Bộ Tài chính và Bộ Giáo dục và Đào tạo về hướng dẫn một số chế độ tài chính đối với học sinh các trường phổ thông dân tộc nội trú và các trường dự bị đại học dân tộc.",
         "2. Các chính sách quy định tại Nghị định số 116/2016/NĐ-CP và Thông tư liên tịch số 109/2009/TTLT/BTC-BGDĐT được thực hiện đến hết năm 2024. Chính sách quy định tại Nghị định này được thực hiện từ năm 2025.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG",
-        "Lê Thành Long",
-        "Phụ lục (Kèm theo Nghị định số 66/2025/NĐ-CP ngày 12 tháng 3 năm 2025 của Chính phủ) Mẫu số 01 Đơn đề nghị hưởng chính sách trẻ em nhà trẻ bán trú Mẫu số 02 Danh sách trẻ em nhà trẻ bán trú (dùng cho các cơ sở giáo dục có trẻ em nhà trẻ bán trú) Mẫu số 03 Tổng hợp kinh phí hỗ trợ trẻ em nhà trẻ bán trú (dùng cho Phòng Giáo dục và Đào tạo) Mẫu số 04 Đơn đề nghị hưởng chính sách học sinh bán trú (dùng cho học sinh tiểu học, trung học cơ sở, trung học phổ thông).",
+        "Lê Thành Long"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 66/2025/NĐ-CP ngày 12 tháng 3 năm 2025 của Chính phủ) Mẫu số 01 Đơn đề nghị hưởng chính sách trẻ em nhà trẻ bán trú Mẫu số 02 Danh sách trẻ em nhà trẻ bán trú (dùng cho các cơ sở giáo dục có trẻ em nhà trẻ bán trú) Mẫu số 03 Tổng hợp kinh phí hỗ trợ trẻ em nhà trẻ bán trú (dùng cho Phòng Giáo dục và Đào tạo) Mẫu số 04 Đơn đề nghị hưởng chính sách học sinh bán trú (dùng cho học sinh tiểu học, trung học cơ sở, trung học phổ thông).",
+      "noi_dung": [
         "Mẫu số 05 Đơn đề nghị hưởng chính sách học viên bán trú (dùng cho học viên đang học tại các cơ sở giáo dục thường xuyên).",
         "Mẫu số 06 Danh sách học sinh, học viên đề nghị được hưởng chính sách học sinh bán trú, học viên bán trú Dự toán đề nghị cấp kinh phí hỗ trợ tiền ăn, tiền ở và hỗ trợ gạo cho Mẫu số 07 học sinh bán trú, học viên bán trú (dùng cho Phòng Giáo dục và Đào tạo, Sở Giáo dục và Đào tạo) Mẫu số 08 Mẫu văn bản đề nghị Mẫu số 09 Mẫu quyết định phê duyệt Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ ĐƯỢC HƯỞNG CHÍNH SÁCH TRẺ EM NHÀ TRẺ BÁN TRÚ (Dùng cho trẻ em nhà trẻ) Kính gửi: Cơ sở giáo dục mầm non....................",
         "Tôi là………………………………………………………………………….....",
@@ -499,6 +509,17 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "109/2009/TTLT/BTC-BGDĐT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2016/NĐ-CP",
+      "id": "congbao-20497"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

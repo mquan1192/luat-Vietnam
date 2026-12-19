@@ -201,7 +201,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 10 tháng 4 năm 2019.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -361,5 +366,17 @@
       "id": "congbao-21150"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2022/NĐ-CP",
+      "id": "congbao-36658"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

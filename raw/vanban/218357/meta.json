@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218357",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218357&classid=1",
+  "fetched_at": "2026-12-19T18:37:03.679453665Z",
+  "page_sha256": "0fb5fbed9540e5fbda7a3ed291b5bc41c01e32273b77d8e5b955860c5552bebb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2026",
+    "Ngày hiệu lực": "29/05/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "59/2026/TT-BTC",
+    "Trích yếu": "Quy định xét duyệt và tổng hợp quyết toán năm"
+  },
+  "files": [
+    {
+      "name": "59-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/59-btc.pdf",
+      "path": "raw/vanban/218357/59-btc.pdf",
+      "sha256": "5a72d2da69ec61ad5f8a01d2c0181e5f4e4a6c69a6997bbc5608d880f97d93ee",
+      "bytes": 8424536,
+      "content_type": "application/pdf"
+    }
+  ]
+}

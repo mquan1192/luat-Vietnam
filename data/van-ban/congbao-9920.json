@@ -2424,7 +2424,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VIII",
       "noi_dung": [
-        "Bộ trưởng Bộ Thông tin và Truyền thông, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Thông tin và Truyền thông, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -2434,17 +2439,60 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
-  "bi_tac_dong": [
+  "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "15/2020/NĐ-CP",
-      "id": "congbao-30682"
+      "so_ky_hieu": "106/2011/NĐ-CP",
+      "id": "congbao-4047"
     },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "28/2009/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2011/NĐ-CP",
+      "id": "congbao-9919"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2011/NĐ-CP",
+      "id": "congbao-9915"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "83/2011/NĐ-CP",
+      "id": "congbao-9916"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2008/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "49/2017/NĐ-CP",
       "id": "congbao-23639"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/2022/NĐ-CP",
+      "id": "congbao-36772"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2020/NĐ-CP",
+      "id": "congbao-30682"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1844,5 +1844,7 @@ _23/VBHN-VPQH · Chương VIII_
 
 2. Khoản 4 Điều 80 của Luật này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2017./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 23/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

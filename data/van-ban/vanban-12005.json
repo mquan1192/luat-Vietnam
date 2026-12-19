@@ -598,7 +598,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | Tm. chính phủ |",
         "|  | Thủ tướng |",
         "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTT Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc TW, - Văn phòng Trung ương và các Ban của Đảng, - UB Quốc phòng và An ninh của Quốc hội, - Văn phòng Quốc hội, - Văn phòng Chủ tịch nước, - Toà án nhân dân tối cao, - Viện kiểm sát nhân dân tối cao, - Cơ quan TW của các đoàn thể, - Công báo, - VPCP : BTCN, các PCN, các Vụ, Cục, các đơn vị trực thuộc, - Lưu : NC (3), VT. | Phan Văn Khải đã ký |"
@@ -609,5 +614,11 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/CP"
+    }
   ]
 }

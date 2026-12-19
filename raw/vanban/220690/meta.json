@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220690",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220690&classid=1",
+  "fetched_at": "2026-12-19T16:36:31.521342498Z",
+  "page_sha256": "adba48698c7e1bb2fd039784ddaab324bd4842c0081684568e500b82382eccc5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2026",
+    "Ngày hiệu lực": "26/01/2027",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "179/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Chương trình phát triển 1.000 doanh nghiệp tiên phong giai đoạn 2026 - 2030 ban hành kèm theo Quyết định số 631/QĐ-TTg ngày 06 tháng 4 năm 2026 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "179-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/179-btc.signed.pdf",
+      "path": "raw/vanban/220690/179-btc.signed.pdf",
+      "sha256": "e7f04d798cbe390b240d8b320e2352753cd99d480bf8ede27f79969eecf8bfcc",
+      "bytes": 2680449,
+      "content_type": "application/pdf"
+    }
+  ]
+}

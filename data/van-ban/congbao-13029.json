@@ -82,7 +82,12 @@
       "so": "4",
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
-        "Nghị quyết này có hiệu lực thi hành kể từ ngày ký và thay thế Nghị quyết số 84/NQ-CP ngày 12 tháng 12 năm 2012 của Chính phủ phân công cho Thủ tướng Chính phủ thay mặt Chính phủ thực hiện một số công việc về điều ước quốc tế./.",
+        "Nghị quyết này có hiệu lực thi hành kể từ ngày ký và thay thế Nghị quyết số 84/NQ-CP ngày 12 tháng 12 năm 2012 của Chính phủ phân công cho Thủ tướng Chính phủ thay mặt Chính phủ thực hiện một số công việc về điều ước quốc tế./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -93,5 +98,19 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "84/NQ-CP",
+      "id": "congbao-13028"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/NQ-CP",
+      "id": "congbao-21425"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

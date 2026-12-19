@@ -1417,7 +1417,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VIII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Vũ Đức Đam |"
       ]
     },
@@ -3140,6 +3145,11 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2018/NĐ-CP",
+      "id": "congbao-27432"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "15/2012/QH13",
       "id": "congbao-915"
@@ -3148,7 +3158,53 @@
       "loai": "huong_dan",
       "so_ky_hieu": "73/2021/QH14",
       "id": "congbao-33659"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "135/2004/NĐ-CP",
+      "id": "vanban-13006"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "136/2016/NĐ-CP",
+      "id": "congbao-20878"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "147/2003/NĐ-CP",
+      "id": "vanban-12385"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "221/2013/NĐ-CP",
+      "id": "congbao-2658"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2018/NĐ-CP",
+      "id": "congbao-26568"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2009/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2010/NĐ-CP",
+      "id": "congbao-2575"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2011/NĐ-CP",
+      "id": "congbao-12892"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163/2026/NĐ-CP",
+      "id": "congbao-469635"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

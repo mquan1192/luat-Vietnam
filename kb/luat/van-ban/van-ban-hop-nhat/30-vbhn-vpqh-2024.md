@@ -41,6 +41,7 @@ tinh_trang: con_hieu_luc
   - Điều 2
   - Điều 4
   - Điều 5
+- **Phụ lục. BẢNG LƯƠNG CHỨC VỤ ĐỐI VỚI CÁN BỘ LÃNH ĐẠO CỦA NHÀ NƯỚC**
 
 ## Toàn văn
 
@@ -96,10 +97,12 @@ Nghị quyết số 35 NQ/UBTVQHK9 ngày 17/5/1993 của Ủy ban Thường vụ
 
 Chính phủ hướng dẫn thi hành Nghị quyết này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 30/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|
 
-BẢNG LƯƠNG CHỨC VỤ ĐỐI VỚI CÁN BỘ LÃNH ĐẠO CỦA NHÀ NƯỚC
+### Phụ lục. BẢNG LƯƠNG CHỨC VỤ ĐỐI VỚI CÁN BỘ LÃNH ĐẠO CỦA NHÀ NƯỚC
 
 (Ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11
 

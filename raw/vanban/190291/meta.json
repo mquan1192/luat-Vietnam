@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "190291",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=190291&classid=1",
+  "fetched_at": "2026-12-19T18:27:06.899432047Z",
+  "page_sha256": "4f377b890aeca4bcc9459ff945456212c9a9b4f92a23b189fc9d7fa71f1b1fb5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/05/2017",
+    "Ngày hiệu lực": "20/07/2017",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "135/2017/TT-BQP",
+    "Trích yếu": "Quy định về quản lý, bảo quản vật chứng là chất độc và một số vật chứng cần có điều kiện bảo quản đặc biệt trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "135-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/07/135-bqp.signed.pdf",
+      "path": "raw/vanban/190291/135-bqp.signed.pdf",
+      "sha256": "f79cefa1093350507a51f3c989d87bee77a3e5995fbc6f0603a3d67f8796c74a",
+      "bytes": 213213,
+      "content_type": "application/pdf"
+    }
+  ]
+}

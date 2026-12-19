@@ -215,9 +215,21 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "16/1999/QH10",
+      "id": "vanban-7231"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "16/1999/QH10",
       "id": "vanban-7231"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "99/2015/NĐ-CP",
+      "id": "congbao-17921"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "193139",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=193139&classid=1",
+  "fetched_at": "2026-12-19T18:22:59.435570585Z",
+  "page_sha256": "3dd216e8824dc39ede64f9043c28ef7165bf77fe5205d63f2eae0d0e887a3ce4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "Trần Tuấn Anh",
+    "Số, ký hiệu": "35/2017/TT-BCT",
+    "Trích yếu": "Bãi bỏ Thông tư số 53/2015/TT-BCT ngày 30 tháng 12 năm 2015 của Bộ trưởng Bộ Công Thương quy định chi tiết việc đăng ký danh mục hàng nhập khẩu, tạm nhập - tái xuất của nhà thầu nước ngoài trong lĩnh vực xây dựng tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "35-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/03/35-bct.signed.pdf",
+      "path": "raw/vanban/193139/35-bct.signed.pdf",
+      "sha256": "c1c71fad706c2862646bdab911af858f39784f8e3a7ff8f780a533a591be2038",
+      "bytes": 152431,
+      "content_type": "application/pdf"
+    }
+  ]
+}

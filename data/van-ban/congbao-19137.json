@@ -152,10 +152,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục BIỂU KHUNG MỨC PHÍ BẢO VỆ MỄI TRƯỜNG ĐỐI VỚI KHAI THÁC KHOÁNG SẢN (Ban hành kốm theo Nghị định số 12/2016/NĐ-CP ngày 19 thỏng 02 năm 2016 của Chớnh phủ) Số TT I Loại khoỏng sản QUẶNG KHOÁNG SẢN KIM LOẠI Quặng sắt Quặng măng-gan Quặng ti-tan (titan) Quặng vàng Quặng đất hiếm Quặng bạch kim Quặng bạc, Quặng thiếc Quặng vôn-phờ-ram (wolfram), Quặng ăng-ti-mon (antimon) 9 Quặng chỡ, Quặng kẽm 10 Quặng nhụm, Quặng bụ-xớt (bauxite) 11 Quặng đồng, Quặng ni-ken (niken) 12 Quặng cromit Quặng cụ-ban (coban), Quặng mô-lip-đen 13 (molipden), Quặng thủy ngõn, Quặng ma-nhờ (magie), Quặng va-na-đi (vanadi) 14 Quặng khoỏng sản kim loại khỏc II KHOÁNG SẢN KHỄNG KIM LOẠI Đá ốp lỏt, làm mỹ nghệ (granit, gabro, đá hoa, bazan) Đá Block Quặng đá quý: Kim cương, ru-bi (rubi), Sa-phia (sapphire), E-mô-rốt (emerald), A-lếch-xan-đờ-rít (alexandrite), ễ-pan (opan) quý màu đen, A-dớt, Rô-đô-lít (rodolite), Py-rốp (pyrope), Bờ-rin (berin), Sờ-pi-nen Đơn vị tớnh Mức thu tối thiểu (đồng) Mức thu tối đa (đồng) Tấn Tấn Tấn Tấn Tấn Tấn Tấn Tấn",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "BIỂU KHUNG MỨC PHÍ BẢO VỆ MỄI TRƯỜNG ĐỐI VỚI KHAI THÁC KHOÁNG SẢN (Ban hành kốm theo Nghị định số 12/2016/NĐ-CP ngày 19 thỏng 02 năm 2016 của Chớnh phủ) Số TT I Loại khoỏng sản QUẶNG KHOÁNG SẢN KIM LOẠI Quặng sắt Quặng măng-gan Quặng ti-tan (titan) Quặng vàng Quặng đất hiếm Quặng bạch kim Quặng bạc, Quặng thiếc Quặng vôn-phờ-ram (wolfram), Quặng ăng-ti-mon (antimon) 9 Quặng chỡ, Quặng kẽm 10 Quặng nhụm, Quặng bụ-xớt (bauxite) 11 Quặng đồng, Quặng ni-ken (niken) 12 Quặng cromit Quặng cụ-ban (coban), Quặng mô-lip-đen 13 (molipden), Quặng thủy ngõn, Quặng ma-nhờ (magie), Quặng va-na-đi (vanadi) 14 Quặng khoỏng sản kim loại khỏc II KHOÁNG SẢN KHỄNG KIM LOẠI Đá ốp lỏt, làm mỹ nghệ (granit, gabro, đá hoa, bazan) Đá Block Quặng đá quý: Kim cương, ru-bi (rubi), Sa-phia (sapphire), E-mô-rốt (emerald), A-lếch-xan-đờ-rít (alexandrite), ễ-pan (opan) quý màu đen, A-dớt, Rô-đô-lít (rodolite), Py-rốp (pyrope), Bờ-rin (berin), Sờ-pi-nen Đơn vị tớnh Mức thu tối thiểu (đồng) Mức thu tối đa (đồng) Tấn Tấn Tấn Tấn Tấn Tấn Tấn Tấn",
+      "noi_dung": [
         "40.000 30.000 50.000 180.000 40.000 180.000 180.000 30.000",
         "60.000 50.000 70.000 270.000 60.000 270.000 270.000 50.000",
         "Tấn Tấn Tấn Tấn Tấn",
@@ -192,5 +202,19 @@
     "Tài nguyên, môi trường, nông nghiệp",
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "74/2011/NĐ-CP",
+      "id": "congbao-12257"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "164/2016/NĐ-CP",
+      "id": "congbao-21818"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

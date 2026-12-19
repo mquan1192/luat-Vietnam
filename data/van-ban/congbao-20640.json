@@ -462,10 +462,20 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ trưởng Bộ Y tế có trách nhiệm hướng dẫn khoản 2 Điều 3, khoản 2 Điều 4, khoản 2 Điều 9 và kiểm tra việc thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 103/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) ____________ Mẫu số 01 Biển báo nguy hiểm sinh học Mẫu số 02 Đơn đề nghị cấp Giấy chứng nhận an toàn sinh học Mẫu số 03 Bản kê khai nhân sự của phòng xét nghiệm Mẫu số 04 Bản kê khai về thiết bị y tế của phòng xét nghiệm Mẫu số 05 Đơn đề nghị cấp lại Giấy chứng nhận an toàn sinh học Mẫu số 06 Phiếu tiếp nhận hồ sơ đề nghị cấp mới, cấp lại Giấy chứng nhận an toàn sinh học Mẫu số 07 Giấy chứng nhận an toàn sinh học Mẫu số 08 Bản tự công bố cơ sở xét nghiệm đạt tiêu chuẩn an toàn sinh học Mẫu số 01",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 103/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) ____________ Mẫu số 01 Biển báo nguy hiểm sinh học Mẫu số 02 Đơn đề nghị cấp Giấy chứng nhận an toàn sinh học Mẫu số 03 Bản kê khai nhân sự của phòng xét nghiệm Mẫu số 04 Bản kê khai về thiết bị y tế của phòng xét nghiệm Mẫu số 05 Đơn đề nghị cấp lại Giấy chứng nhận an toàn sinh học Mẫu số 06 Phiếu tiếp nhận hồ sơ đề nghị cấp mới, cấp lại Giấy chứng nhận an toàn sinh học Mẫu số 07 Giấy chứng nhận an toàn sinh học Mẫu số 08 Bản tự công bố cơ sở xét nghiệm đạt tiêu chuẩn an toàn sinh học Mẫu số 01",
+      "noi_dung": [
         "NGUY HIỂM SINH HỌC",
         "Cấp độ an toàn sinh học:................................................................................................",
         "Người chịu trách nhiệm về an toàn sinh học:................................................................",
@@ -595,5 +605,12 @@
       "id": "congbao-2487"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "165/2026/NĐ-CP",
+      "id": "congbao-469583"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

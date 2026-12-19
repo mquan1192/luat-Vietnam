@@ -167,7 +167,12 @@
         "1. Nghị định này có hiệu lực từ ngày 10 tháng 12 năm 2021.",
         "2. Các cơ quan được giao xây dựng chương trình bồi dưỡng kiến thức, kỹ năng quản lý nhà nước theo tiêu chuẩn ngạch công chức, theo tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành, theo yêu cầu vị trí việc làm lãnh đạo, quản lý tại khoản 6 Điều 1 Nghị định này phải ban hành chương trình trước ngày 01 tháng 7 năm 2022.",
         "3. Cán bộ, công chức, viên chức có chứng chỉ hoàn thành các chương trình bồi dưỡng quy định tại khoản 3, khoản 4, khoản 5, khoản 6, khoản 7 Điều 17 Nghị định số 101/2017/NĐ-CP hoặc đã được bổ nhiệm vào chức vụ, ngạch công chức, chức danh nghề nghiệp viên chức trước ngày 30 tháng 6 năm 2022 thì không phải tham gia các chương trình bồi dưỡng tương ứng theo quy định của Nghị định này.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -187,5 +192,17 @@
       "id": "congbao-24577"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "171/2025/NĐ-CP",
+      "id": "congbao-45362"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "259/2026/NĐ-CP",
+      "id": "congbao-469993"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

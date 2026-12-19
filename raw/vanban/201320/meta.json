@@ -1,0 +1,91 @@
+{
+  "source": "vanban",
+  "id": "201320",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=201320&classid=1",
+  "fetched_at": "2026-12-19T18:14:53.829719396Z",
+  "page_sha256": "388026260150a0979a1257a52a009b6ee51cc0de16ee7f8721bb08de849e5671",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2020",
+    "Ngày hiệu lực": "01/11/2020",
+    "Người ký": "Phùng Xuân Nhạ",
+    "Số, ký hiệu": "34/2020/TT-BGDĐT",
+    "Trích yếu": "Ban hành Chương trình giáo dục phổ thông môn học Tiếng Bahnar, Tiếng Chăm, Tiếng Êđê, Tiếng Jrai, Tiếng Khmer, Tiếng Mông, Tiếng Mnông, Tiếng Thái"
+  },
+  "files": [
+    {
+      "name": "34_2020_tt_bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/34_2020_tt_bgddt.pdf",
+      "path": "raw/vanban/201320/34_2020_tt_bgddt.pdf",
+      "sha256": "555f935071afa3eca76bb2814cf92a9d94463a342302c2db0fefa30efb5b75d1",
+      "bytes": 1173428,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ct-tieng-bahnar.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/ct-tieng-bahnar.pdf",
+      "path": "raw/vanban/201320/ct-tieng-bahnar.pdf",
+      "sha256": "169ad0b4f5e8ab3888f201786fdb0466b6d3da0c3fac91d398a987bbe2cc9c09",
+      "bytes": 2099543,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ct-tieng-cham.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/ct-tieng-cham.pdf",
+      "path": "raw/vanban/201320/ct-tieng-cham.pdf",
+      "sha256": "0c3d0258ef852b81daf7dfe8bcaf98d36e9820dd48aa9c5703b2815bad81f4bb",
+      "bytes": 1681462,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ct-tieng-e-de-1-.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/ct-tieng-e-de-1-.pdf",
+      "path": "raw/vanban/201320/ct-tieng-e-de-1-.pdf",
+      "sha256": "915bc0b86fb0c3331c58f071004a4c5986e2558b29fc947953c7ba1d234528b4",
+      "bytes": 1333335,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ct-tieng-jrai.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/ct-tieng-jrai.pdf",
+      "path": "raw/vanban/201320/ct-tieng-jrai.pdf",
+      "sha256": "730ed82d1572db191284288d8de9ac7741ae371da22f4a6a676703b379ff478f",
+      "bytes": 1404885,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ct-tieng-khmer.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/ct-tieng-khmer.pdf",
+      "path": "raw/vanban/201320/ct-tieng-khmer.pdf",
+      "sha256": "035ef08f2fed225403f2827e27283f07dfcb9b475aeac21fca031c74d406bfc7",
+      "bytes": 1835967,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ct-tieng-mnong.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/ct-tieng-mnong.pdf",
+      "path": "raw/vanban/201320/ct-tieng-mnong.pdf",
+      "sha256": "9204af040b365e3e67e07d35fff1e6f9302abcf364833301b85f5e0eaabe8626",
+      "bytes": 1545573,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ct-tieng-mong.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/ct-tieng-mong.pdf",
+      "path": "raw/vanban/201320/ct-tieng-mong.pdf",
+      "sha256": "1ef9d2ad0b0359517718c75ec8f0b7c05da171aa076ca1164bb18476fb43ac18",
+      "bytes": 891666,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ct-tieng-thai.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/ct-tieng-thai.pdf",
+      "path": "raw/vanban/201320/ct-tieng-thai.pdf",
+      "sha256": "faca9f7b8437d47e2558a060e50fd43d1bd1153cb3b6997b9c0ee4542b4a687a",
+      "bytes": 1999910,
+      "content_type": "application/pdf"
+    }
+  ]
+}

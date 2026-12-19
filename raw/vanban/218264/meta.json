@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218264",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218264&classid=1",
+  "fetched_at": "2026-12-19T18:34:01.855621461Z",
+  "page_sha256": "cda906236271be75ba07886f24895a83b00ce63aa0c730f9d18c942ec50c3226",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/05/2026",
+    "Ngày hiệu lực": "25/05/2026",
+    "Người ký": "Lương Tam Quang",
+    "Số, ký hiệu": "72/2026/TT-BCA",
+    "Trích yếu": "Quy định chi tiết một số điều của Nghị định số 66/2017/NĐ-CP ngày 19 tháng 5 năm 2017 của Chính phủ quy định điều kiện kinh doanh thiết bị, phần mềm ngụy trang dùng để ghi âm, ghi hình, định vị"
+  },
+  "files": [
+    {
+      "name": "72-bca.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/72-bca.pdf",
+      "path": "raw/vanban/218264/72-bca.pdf",
+      "sha256": "2e95469fc84adb3d5eef70c934af960d8a4b16ab5ed3780112a3e78eb7d41379",
+      "bytes": 4316701,
+      "content_type": "application/pdf"
+    }
+  ]
+}

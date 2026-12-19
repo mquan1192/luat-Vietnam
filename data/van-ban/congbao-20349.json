@@ -227,13 +227,24 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Quyết định này có hiệu lực kể từ ngày ký. Ông (Bà) có tên tại Điều 1 nêu trên,.................. có trách nhiệm thi hành quyết định này.",
+        "Quyết định này có hiệu lực kể từ ngày ký. Ông (Bà) có tên tại Điều 1 nêu trên,.................. có trách nhiệm thi hành quyết định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Nơi nhận:",
         "- Tên người được cấp giấy phép;",
         "- Ngân hàng Nhà nước (Vụ Quản lý Ngoại hối) (để báo cáo);",
         "- Lưu.",
-        "GIÁM ĐỐC",
-        "Phụ lục 5 Bàn đổi ngoại tệ của..... (tên cá nhân) Số:......",
+        "GIÁM ĐỐC"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "5",
+      "tieu_de": "Bàn đổi ngoại tệ của..... (tên cá nhân) Số:......",
+      "noi_dung": [
         "Tỉnh:.........",
         "Điện thoại:",
         "Fax:",
@@ -242,8 +253,14 @@
         "Kính gửi: Ngân hàng Nhà nước Chi nhánh tỉnh..........",
         "Đơn vị: 1000 (Nhân dân tệ hoặc Kíp hoặc Riel) Đồng tiền Số dư đầu Quý Mua bán trong Quý Mua vào Bán ra Số dư cuối Quý Kiến nghị, đề xuất:",
         "....., ngày.... tháng.... năm....",
-        "Chủ Bàn đổi ngoại tệ",
-        "Phụ lục 6 Chi nhánh Ngân hàng..... (Ngân hàng được phép) tỉnh.....",
+        "Chủ Bàn đổi ngoại tệ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "6",
+      "tieu_de": "Chi nhánh Ngân hàng..... (Ngân hàng được phép) tỉnh.....",
+      "noi_dung": [
         "BÁO CÁO TÈNH HÈNH MUA, BÁN ĐỒNG VIỆT NAM VỚI TIỀN CỦA NƯỚC Cể CHUNG BIẤN GIỚI",
         "Quý..../năm....",
         "Kính gửi: Ngân hàng Nhà nước Chi nhánh tỉnh...........",
@@ -251,8 +268,14 @@
         "II. Kết quả mua, bán Đồng Việt Nam với tiền của nước có chung biên giới:",
         "Đơn vị: 1000 (Nhân dân tệ hoặc Kíp hoặc Riel) Đồng tiền Số dư đầu Quý Mua bán trong Quý Mua vào Bán ra Số dư cuối Quý III. Kiến nghị, đề xuất:",
         "....., ngày.... tháng.... năm....",
-        "Giám đốc",
-        "Phụ lục 7 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh:.......",
+        "Giám đốc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "7",
+      "tieu_de": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh:.......",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc .............., ngày...... tháng....... năm.......",
         "Số:..............",

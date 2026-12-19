@@ -290,7 +290,12 @@
         "3. Các nội dung công việc, nhiệm vụ đang được Ủy ban nhân dân cấp huyện, cơ quan chuyên môn thuộc Ủy ban nhân dân cấp huyện thụ lý, giải quyết được chuyển giao cho Ủy ban nhân dân cấp xã gắn với phạm vi địa bàn của người dân, doanh nghiệp tiếp tục thụ lý, giải quyết theo thẩm quyền, trách nhiệm quy định tại Nghị định này. Chủ tịch Ủy ban nhân dân cấp tỉnh chịu trách nhiệm hướng dẫn, điều phối nhiệm vụ này.",
         "4. Các hồ sơ, giấy tờ đã được cơ quan, người có thẩm quyền phân cấp ban hành trước ngày nghị định này có hiệu lực thi hành và chưa hết hiệu lực hoặc chưa hết thời hạn thì tiếp tục được áp dụng, sử dụng theo thời hạn ghi trên hồ sơ, giấy tờ đó cho đến khi hết thời hạn. Trường hợp tổ chức, cá nhân có nhu cầu được sửa đổi, cấp lại hồ sơ, giấy tờ thì có văn bản đề nghị cơ quan, tổ chức, đơn vị, cá nhân được phân cấp giải quyết.",
         "5. Một số nội dung thuộc thẩm quyền của cấp huyện nhưng không làm phát sinh thủ tục, thẩm quyền, trách nhiệm khi thực hiện chính quyền địa phương 02 cấp sẽ được cập nhật để phục vụ việc sửa đổi, bổ sung tại các văn bản quy phạm pháp luật cụ thể, có liên quan.",
-        "6. Các nội dung công việc, nhiệm vụ, thẩm quyền, thủ tục khác thuộc lĩnh vực quản lý nhà nước của Bộ Công Thương không quy định tại Nghị định này được tiếp tục thực hiện theo quy định của pháp luật có liên quan./.",
+        "6. Các nội dung công việc, nhiệm vụ, thẩm quyền, thủ tục khác thuộc lĩnh vực quản lý nhà nước của Bộ Công Thương không quy định tại Nghị định này được tiếp tục thực hiện theo quy định của pháp luật có liên quan./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -445,5 +450,12 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "303/2026/NĐ-CP",
+      "id": "congbao-470207"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

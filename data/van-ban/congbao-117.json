@@ -586,7 +586,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2012.",
-        "Nghị định này thay thế Nghị định số 55/1999/NĐ-CP ngày 10 tháng 7 năm 1999 quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh về người tàn tật, những quy định có liên quan đến người tàn tật và người tâm thần quy định tại Nghị định số 67/2007/NĐ-CP ngày 13 tháng 4 năm 2007 của Chính phủ về chính sách trợ giúp các đối tượng bảo trợ xã hội và Nghị định số 13/2010/NĐ-CP ngày 27 tháng 02 năm 2010 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 67/2007/NĐ-CP ngày 13 tháng 4 năm 2007 của Chính phủ về chính sách trợ giúp đối tượng bảo trợ xã hội./.",
+        "Nghị định này thay thế Nghị định số 55/1999/NĐ-CP ngày 10 tháng 7 năm 1999 quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh về người tàn tật, những quy định có liên quan đến người tàn tật và người tâm thần quy định tại Nghị định số 67/2007/NĐ-CP ngày 13 tháng 4 năm 2007 của Chính phủ về chính sách trợ giúp các đối tượng bảo trợ xã hội và Nghị định số 13/2010/NĐ-CP ngày 27 tháng 02 năm 2010 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 67/2007/NĐ-CP ngày 13 tháng 4 năm 2007 của Chính phủ về chính sách trợ giúp đối tượng bảo trợ xã hội./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -598,9 +603,21 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "67/2007/NĐ-CP"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "51/2010/QH12",
       "id": "congbao-3086"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "13/2010/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/1999/NĐ-CP"
     }
   ],
   "bi_tac_dong": [
@@ -608,6 +625,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "103/2017/NĐ-CP",
       "id": "congbao-24697"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2018/NĐ-CP",
+      "id": "congbao-27432"
     },
     {
       "loai": "bai_bo_mot_phan",

@@ -3376,7 +3376,12 @@
         "d) Hướng dẫn về phân nhóm thiết bị y tế theo tiêu chuẩn kỹ thuật, chất lượng.",
         "3. Các bộ ban hành quy định, chương trình, hoạt động thúc đẩy dán nhãn, xây dựng, hoàn thiện quy trình đối với nhãn năng lượng; nhãn bông sen xanh; nhãn nông nghiệp sinh thái, nông nghiệp xanh, nông nghiệp các-bon thấp; nhãn cho các loại vật liệu xây dựng, sản phẩm vật liệu xây dựng xanh, tiết kiệm năng lượng để thực hiện kế hoạch hành động quốc gia về tăng trưởng xanh giai đoạn 2021 - 2030 theo Quyết định của Thủ tướng Chính phủ, làm cơ sở áp dụng ưu đãi trong đấu thầu theo quy định tại Nghị định này.",
         "4. Định kỳ hằng năm, các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương, Ủy ban nhân dân cấp tỉnh, các doanh nghiệp nhà nước và các cơ quan, tổ chức khác thuộc đối tượng áp dụng theo quy định tại Điều 2 của Luật Đấu thầu báo cáo tình hình thực hiện công tác đấu thầu, gửi Bộ Tài chính để tổng hợp, báo cáo Thủ tướng Chính phủ.",
-        "5. Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "5. Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     }
@@ -3387,9 +3392,19 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "165/2017/NĐ-CP",
+      "id": "congbao-25630"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "22/2023/QH15",
       "id": "congbao-39855"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2024/NĐ-CP",
+      "id": "congbao-41437"
     }
   ],
   "tinh_trang": "con_hieu_luc"

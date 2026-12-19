@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4212",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-75-2013-qd-ttg-4212.htm",
+  "fetched_at": "2026-12-19T18:02:44.682854257Z",
+  "page_sha256": "3780293a690abe70f4c42a8f59f7da0714e7b099bf65ae81ebfe107c9efb0095",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/12/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "75/2013/QĐ-TTg",
+    "Trích yếu": "quy định về chế độ, chính sách và công tác bảo đảm đối với tổ chức, cá nhân làm nhiệm vụ tìm kiếm, quy tập hài cốt liệt sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-10687.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2013-12-20",
+  "files": [
+    {
+      "name": "2013_913 + 914-75_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGmyjo2DNw_sQWOxlWjE1dQ2evJq4Teral4hxoXPEzlRMofohx8Og_efHAEf05JYe&file_name=2013_913+%2b+914-75_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4212/2013_913---914-75_2013_QĐ-TTg.pdf",
+      "sha256": "8745f70ee16bc93bea7e90ad5603240efa9455a98b057204ec01285d97f3dae0",
+      "bytes": 425248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

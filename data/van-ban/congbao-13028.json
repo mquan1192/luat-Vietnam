@@ -72,7 +72,12 @@
       "tieu_de": "Trách nhiệm của các cơ quan",
       "noi_dung": [
         "1. Giao Bộ Tư pháp chủ trì, phối hợp với Bộ Ngoại giao và các Bộ, ngành liên quan nghiên cứu, rà soát các quy định pháp luật hiện hành về điều ước quốc tế làm cơ sở đề xuất việc sửa đổi, bổ sung các quy định của Hiến pháp năm 1992, Luật Tổ chức Chính phủ năm 2001 và Luật Ký kết, gia nhập và thực hiện điều ước quốc tế năm 2005 liên quan đến thẩm quyền của các cơ quan trong quy trình điều ước quốc tế, báo cáo Chính phủ.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ có trách nhiệm thực hiện Nghị quyết này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ có trách nhiệm thực hiện Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -83,5 +88,12 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/NQ-CP",
+      "id": "congbao-13029"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37226",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-15-2022-qd-ttg-37226.htm",
+  "fetched_at": "2026-12-19T17:38:35.993494858Z",
+  "page_sha256": "8de36ba224ce4e54695ff59cf369801979831f8e1060bab44263458086d954f9",
+  "attrs": {
+    "Công báo": "393 + 394",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/05/2022",
+    "Ngày hiệu lực": "27/05/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "15/2022/QĐ-TTg",
+    "Trích yếu": "quy định về thí điểm phân cấp thẩm quyền phê duyệt, trình tự, thủ tục phê duyệt điều chỉnh cục bộ quy hoạch chung xây dựng khu chức năng, điều chỉnh cục bộ quy hoạch chung đô thị thuộc thành phố Hải Phòng, thành phố Cần Thơ, tỉnh Nghệ An và tỉnh Thanh Hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/393-394-37225.htm",
+  "cong_bao_title": "Công báo số 393 + 394 ngày 2022-06-07",
+  "files": [
+    {
+      "name": "2022_393 + 394_15-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnNc9k1I-Y7kxkaC-QpMeQs_5SMZXzjtt2Mox9D4q2JgVpNHqDmdi_Tu7nHPrsGl1U1k7wDIQpz6M2xqcpw9jkA~~&file_name=2022_393+%2b+394_15-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_393 + 394_15-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnNc9k1I-Y7kxkaC-QpMeQk-l781dmZkP2OhP-nxGMYx6ZWTjbz4lq0cWZ1XSUClAbDdv9NOQ2abpt-SzaeKE1A~~&file_name=2022_393+%2b+394_15-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/37226/2022_393---394_15-2022-QĐ-TTg.doc",
+      "sha256": "05e27b3ab5f1cd0e83ca55bf679d39a19e5ea6b6e299e274b079e57585c71dfb",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33160",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2021-qd-ttg-33160.htm",
+  "fetched_at": "2026-12-19T17:41:39.923242723Z",
+  "page_sha256": "959209795338267d2ef3a71b13d08e81510f5b7e79f0a67fae71d5e1a44d831a",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/01/2021",
+    "Ngày hiệu lực": "15/03/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "04/2021/QĐ-TTg",
+    "Trích yếu": "ban hành Điều lệ tổ chức và hoạt động của Quỹ Đổi mới công nghệ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-33159.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2021-02-11",
+  "files": [
+    {
+      "name": "2021_293 + 294_04-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR58kcumM_rpnpGL32sbGBztgl7SuA4Vb6IVr_1oXB4uTbFgI75nPe7C3WsY5bqh-5NT9VGLVGG78Zir-u618dig~~&file_name=2021_293+%2b+294_04-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_293 + 294_04-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR58kcumM_rpnpGL32sbGBztUbRHqZRMLPCCgzshNtGcyUcokVuA2dojv4vBr2-XlUgbQOBOqOW5x9W513ygPKwQ~~&file_name=2021_293+%2b+294_04-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33160/2021_293---294_04-2021-QĐ-TTg.doc",
+      "sha256": "1f890e9424cfe79d01bacd52eb7f61f87e28e34761303c72d75e4af8ee320cf8",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

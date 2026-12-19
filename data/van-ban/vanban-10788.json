@@ -205,7 +205,12 @@
       "so": "14",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -228,7 +233,12 @@
         "| chính phủ _________ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
         "|  |  | ________________________________________________________________ | TH. |",
         "định mức hành lý được miễn thuế",
-        "của người nhập cảnh tại các cửa khẩu Việt Nam",
+        "của người nhập cảnh tại các cửa khẩu Việt Nam"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 66/2002/NĐ-CP",
         "ngày 01 tháng 7 năm 2002 của Chính phủ)",
         "____",
@@ -245,5 +255,24 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/CP",
+      "id": "vanban-112"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/1998/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2015/NĐ-CP",
+      "id": "congbao-5390"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

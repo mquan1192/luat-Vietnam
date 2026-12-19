@@ -76,7 +76,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Bộ trưởng các bộ, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Bộ trưởng các bộ, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -85,7 +90,13 @@
         "CÁC CHỦ ĐỀ: AN NINH QUỐC GIA; DÂN SỐ, TRẺ EM,",
         "GIA ĐÌNH, BÌNH ĐẲNG GIỚI; THUẾ, PHÍ, LỆ PHÍ VÀ",
         "CÁC KHOẢN THU KHÁC; TỔ CHỨC BỘ MÁY NHÀ NƯỚC;",
-        "TRẬT TỰ, AN TOÀN XÃ HỘI VÀ 08 ĐỀ MỤC",
+        "TRẬT TỰ, AN TOÀN XÃ HỘI VÀ 08 ĐỀ MỤC"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "I. CHỦ ĐỀ AN NINH QUỐC GIA",
+      "noi_dung": [
         "(Kèm theo Nghị quyết số 107/NQ-CP ngày 18 tháng 7 năm 2023 của Chính phủ)",
         "I. CHỦ ĐỀ AN NINH QUỐC GIA",
         "| STT | Tên đề mục |",

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33461",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-10-2021-qd-ttg-33461.htm",
+  "fetched_at": "2026-12-19T17:41:17.344143878Z",
+  "page_sha256": "b3889f7f3b362b2ad5a0db3f7e0a341d2e8a96de8ce25ffe5b4a524319843f12",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/03/2021",
+    "Ngày hiệu lực": "30/04/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "10/2021/QĐ-TTg",
+    "Trích yếu": "quy định tiêu chí xác định doanh nghiệp công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-33460.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2021-03-28",
+  "files": [
+    {
+      "name": "2021_479 + 480_10-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNOFI6GKQx2n7MMOl5Q0Xt9wYCgU23nC-cBfyhCdnJ1QRZhF8cnMmbnDlhxKT_xkU_tNj_t5OLh-6Em8kpuXTJg~~&file_name=2021_479+%2b+480_10-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_479 + 480_10-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNOFI6GKQx2n7MMOl5Q0Xt_3-D4wNnyM6aLHLmsXv_5zFn0azSkfbNReHCG04Y6tJteXuFp9KqNn8u7CLj-9CHA~~&file_name=2021_479+%2b+480_10-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33461/2021_479---480_10-2021-QĐ-TTg.doc",
+      "sha256": "ecb5d4326d9e6b47e78b3e109b5c6d4121005360b876d22b978dd9ab11d291b4",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

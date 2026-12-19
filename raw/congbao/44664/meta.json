@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44664",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2025-qd-ttg-44664.htm",
+  "fetched_at": "2026-12-19T17:30:44.573736497Z",
+  "page_sha256": "1c6adee0b4fd1b209a5467724e5b2b75fbbe01a3ab8bcca7208706d8d0146b20",
+  "attrs": {
+    "Công báo": "631 + 632",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/03/2025",
+    "Ngày hiệu lực": "31/03/2025",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "07/2025/QĐ-TTg",
+    "Trích yếu": "quy định về khung giá của mức giá bán lẻ điện bình quân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/631-632-44662.htm",
+  "cong_bao_title": "Công báo số 631 + 632 ngày 2025-04-14",
+  "files": [
+    {
+      "name": "2025_631 + 632_07-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyKR-VD-KQXBTBXqxJH6uYXGofdX9BIh3dUtvMt5pmPQRoXIG5timKY9BjMTgzNWxRZZ9UC4VveTouqq6Hb_Qxg~~&file_name=2025_631+%2b+632_07-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_631 + 632_07-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyKR-VD-KQXBTBXqxJH6uYb26uFXzcPEIpsL-Y0UIvlyVd3puVPy0I6de47ZbTfnOPBIhYJZnDGu2mj-TMmBfaQ~~&file_name=2025_631+%2b+632_07-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/44664/2025_631---632_07-2025-QĐ-TTg.doc",
+      "sha256": "27519013f14cca216636aa8fade2b2783ced6d79adf0f355d14cb2cf2a4638f0",
+      "bytes": 442368,
+      "content_type": "application/msword"
+    }
+  ]
+}

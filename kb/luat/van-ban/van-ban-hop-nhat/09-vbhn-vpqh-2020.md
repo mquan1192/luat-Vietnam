@@ -1858,5 +1858,7 @@ _09/VBHN-VPQH · Chương VIII_
 
 Các loại giấy phép, giấy xác nhận, giấy chứng nhận, chứng chỉ về vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ đã được cấp trước ngày Luật này có hiệu lực thi hành mà còn thời hạn thì được tiếp tục sử dụng cho đến hết thời hạn ghi trong giấy phép, giấy xác nhận, giấy chứng nhận, chứng chỉ đó./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 09/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

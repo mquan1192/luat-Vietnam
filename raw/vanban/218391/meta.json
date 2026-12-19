@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218391",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218391&classid=1",
+  "fetched_at": "2026-12-19T18:39:44.565986545Z",
+  "page_sha256": "7fa16fed96a8edb75a8e5f63bbbcdc65de18b6fb4161828e62c1feaa450539ea",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2026",
+    "Ngày hiệu lực": "04/06/2026",
+    "Người ký": "Y Vinh Tơr",
+    "Số, ký hiệu": "02/2026/TT-BDTTG",
+    "Trích yếu": "Hướng dẫn một số nội dung Hợp phần thứ hai Chương trình mục tiêu quốc gia xây dựng nông thôn mới, giảm nghèo bền vững và phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2026 - 2035, giai đoạn I: Từ năm 2026 đến năm 2030 thuộc thẩm quyền quản lý nhà nước của Bộ Dân tộc và Tôn giáo"
+  },
+  "files": [
+    {
+      "name": "02-bdttg.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/02-bdttg.pdf",
+      "path": "raw/vanban/218391/02-bdttg.pdf",
+      "sha256": "0f9b029603cfc9e710f316547330a5c82b6f0dc265a2487f05700a821b5c55c0",
+      "bytes": 8551552,
+      "content_type": "application/pdf"
+    }
+  ]
+}

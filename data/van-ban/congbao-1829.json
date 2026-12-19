@@ -881,10 +881,20 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Các Bộ: Tài chính, Lao động - Thương binh và Xã hội, Tài nguyên và Môi trường, Kế hoạch và Đầu tư; Ngân hàng Nhà nước Việt Nam; Bảo hiểm Xã hội Việt Nam; Kiểm toán Nhà nước và cơ quan liên quan khác trong phạm vi chức năng, nhiệm vụ có trách nhiệm hướng dẫn thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Hội đồng thành viên các Tập đoàn kinh tế, Tổng công ty do Thủ tướng Chính phủ quyết định thành lập chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Hội đồng thành viên các Tập đoàn kinh tế, Tổng công ty do Thủ tướng Chính phủ quyết định thành lập chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục QUY TRÌNH CHUYỂN DOANH NGHIỆP 100% VỐN NHÀ NƯỚC THÀNH CÔNG TY CỔ PHẦN (Ban hành kèm theo Nghị định số 59/2011/NĐ-CP ngày 18 tháng 7 năm 2011 của Chính phủ) Quy trình chuyển doanh nghiệp 100% vốn nhà nước thành công ty cổ phần bao gồm các bước công việc sau:",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "QUY TRÌNH CHUYỂN DOANH NGHIỆP 100% VỐN NHÀ NƯỚC THÀNH CÔNG TY CỔ PHẦN (Ban hành kèm theo Nghị định số 59/2011/NĐ-CP ngày 18 tháng 7 năm 2011 của Chính phủ) Quy trình chuyển doanh nghiệp 100% vốn nhà nước thành công ty cổ phần bao gồm các bước công việc sau:",
+      "noi_dung": [
         "Bước 1. Xây dựng Phương án cổ phần hóa",
         "1. Thành lập Ban Chỉ đạo cổ phần hóa doanh nghiệp và Tổ giúp việc.",
         "a) Căn cứ vào kế hoạch cổ phần hóa trong Đề án tổng thể sắp xếp doanh nghiệp 100% vốn nhà nước đã được Thủ tướng Chính phủ phê duyệt, cơ quan có thẩm quyền quyết định cổ phần hóa quyết định thành lập Ban Chỉ đạo cổ phần hóa doanh nghiệp và kế hoạch, lộ trình triển khai công tác cổ phần hóa.",
@@ -944,6 +954,12 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "109/2007/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
@@ -954,7 +970,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "189/2013/NĐ-CP",
       "id": "congbao-5103"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "126/2017/NĐ-CP",
+      "id": "congbao-25046"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

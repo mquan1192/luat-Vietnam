@@ -423,10 +423,21 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Y tế chủ trì, phối hợp với các Bộ, cơ quan liên quan xây dựng ban hành văn bản hướng dẫn và kiểm tra việc thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có cửa khẩu chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có cửa khẩu chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I QUY ĐỊNH CÁC MẪU GIẤY SỬ DỤNG TRONG HỆ THỐNG KIỂM DỊCH Y TẾ BIÊN GIỚI (Ban hành kèm theo Nghị định số 103/2010/NĐ-CP ngày 01 tháng 10 năm 2010 của Chính phủ) I. QUY ĐỊNH CHUNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "QUY ĐỊNH CÁC MẪU GIẤY SỬ DỤNG TRONG HỆ THỐNG KIỂM DỊCH Y TẾ BIÊN GIỚI (Ban hành kèm theo Nghị định số 103/2010/NĐ-CP ngày 01 tháng 10 năm 2010 của Chính phủ) I. QUY ĐỊNH CHUNG",
+      "noi_dung": [
         "1. Màu nền, kích cỡ các mẫu giấy: màu nền là màu vàng nhạt, in chìm biểu tượng kiểm dịch y tế biên giới; kích thước từng mẫu theo quy định cụ thể.",
         "2. Phông chữ, ngôn ngữ: phông chữ là Times New Roman, màu đen. Ngôn ngữ sử dụng hai thứ tiếng, tiếng Việt và tiếng Anh.",
         "3. Bố cục nội dung:",
@@ -679,8 +690,14 @@
         "...............................................................................................................................",
         "Căn cứ Nghị định số....../2010/NĐ-CP ngày... tháng... năm 2010 của Chính phủ quy định chi tiết thi hành một số điều của Luật Phòng, chống bệnh truyền nhiễm về kiểm dịch y tế biên giới và sau khi xem xét các giấy tờ liên quan theo quy định hiện hành, kết quả kiểm tra y tế, kết quả xử lý y tế, tổ chức kiểm dịch y tế biên giới cho phép chuyên chở qua biên giới vật phẩm với tên, số lượng và mục đích sử dụng nêu trên qua cửa khẩu.........",
         "Based on Decree No./2010/NĐ-CP of the Government of Viet Nam dated dd/mm/ 2010 on implementing the Law on Prevention and Control of Infectious Diseases and the related documents conformed to current regulations, results of the sanitary examination, results of the treatment, the Border Health Quarantine Unit issues a Certificate for import - export of this product through border gate of........................",
-        "Kiểm dịch viên y tế Health Quarantine Officer Giám đốc Director",
-        "Phụ lục II QUY ĐỊNH BIỂU TƯỢNG, PHÙ HIỆU, BIỂN HIỆU, THẺ KIỂM DỊCH VIÊN Y TẾ, CỜ, DẤU TIẾNG ANH VÀ TRANG PHỤC DÙNG TRONG HỆ THỐNG KIỂM DỊCH Y TẾ BIÊN GIỚI (Ban hành kèm theo Nghị định số 103/2010/NĐ-CP ngày 01 tháng 10 năm 2010 của Chính phủ)",
+        "Kiểm dịch viên y tế Health Quarantine Officer Giám đốc Director"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "QUY ĐỊNH BIỂU TƯỢNG, PHÙ HIỆU, BIỂN HIỆU, THẺ KIỂM DỊCH VIÊN Y TẾ, CỜ, DẤU TIẾNG ANH VÀ TRANG PHỤC DÙNG TRONG HỆ THỐNG KIỂM DỊCH Y TẾ BIÊN GIỚI (Ban hành kèm theo Nghị định số 103/2010/NĐ-CP ngày 01 tháng 10 năm 2010 của Chính phủ)",
+      "noi_dung": [
         "I. QUY ĐỊNH CHUNG",
         "1. Quy định này quy định về biểu tượng, phù hiệu, biển hiệu, thẻ kiểm dịch viên y tế, cờ, dấu tiếng Anh và trang phục dùng trong hệ thống kiểm dịch y tế biên giới nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
         "2. Áp dụng đối với tổ chức kiểm dịch y tế biên giới, viên chức, cán bộ hợp đồng dài hạn làm việc trong tổ chức kiểm dịch y tế biên giới.",
@@ -755,12 +772,16 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "41/1998/NĐ-CP"
+      "so_ky_hieu": "71/2006/NĐ-CP"
     },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "03/2007/QH12",
       "id": "vanban-51257"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/1998/NĐ-CP"
     }
   ],
   "bi_tac_dong": [

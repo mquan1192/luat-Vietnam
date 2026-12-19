@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7553",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-51-2013-qd-ttg-7553.htm",
+  "fetched_at": "2026-12-19T17:58:23.285116481Z",
+  "page_sha256": "64b97b51aa1034426c7d107b156ce56cfa225f6e89c4d38c270411ecd31fcfef",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "51/2013/QĐ-TTg",
+    "Trích yếu": "sửa đổi một số điểm của Quyết định số 04/2011/QĐ-TTg ngày 20 tháng 01 năm 2011 của Thủ tướng Chính phủ về quản lý tài chính đối với Bảo hiểm xã hội Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-7552.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2013-08-31",
+  "files": [
+    {
+      "name": "2013_515 + 516-51_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHVpCthj5nBbz_erBfOjkhoDHk1ZujB1WIm-d2A7ERmELKEMl_a8yidyRGPWm12x5&file_name=2013_515+%2b+516-51_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7553/2013_515---516-51_2013_QĐ-TTg.pdf",
+      "sha256": "1e8b44d9e1eba8fa9143cc3063ea9a165deeafe9f7ce1719d45aae3e55d1ca51",
+      "bytes": 322343,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

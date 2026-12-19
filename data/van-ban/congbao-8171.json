@@ -135,7 +135,12 @@
         "d) Bảo hiểm xã hội Việt Nam có trách nhiệm hướng dẫn về nghiệp vụ và chỉ đạo Bảo hiểm xã hội tỉnh, thành phố trực thuộc Trung ương thực hiện việc thu bảo hiểm xã hội, giải quyết chế độ bảo hiểm xã hội đối với các đối tượng theo đúng quy định của pháp luật về bảo hiểm xã hội theo quy định tại Nghị định này.",
         "2. Đối với cán bộ thuộc các cơ quan của Đảng Cộng sản Việt Nam và tổ chức chính trị - xã hội thực hiện chế độ, chính sách theo quy định tại Nghị định này và theo hướng dẫn của cơ quan có thẩm quyền của Đảng và các tổ chức chính trị xã hội.",
         "3. Bộ Quốc phòng, Bộ Công an sau khi thống nhất với Bộ Nội vụ, Bộ Tài chính hướng dẫn thực hiện chế độ, chính sách quy định tại Nghị định này đối với cán bộ thuộc phạm vi quản lý.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -145,5 +150,18 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2010/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "177/2024/NĐ-CP",
+      "id": "congbao-43745"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

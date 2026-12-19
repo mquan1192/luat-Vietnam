@@ -160,7 +160,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Những nội dung khác về thực hiện ngân sách nhà nước không quy định tại Nghị định này, thực hiện theo Luật Ngân sách Nhà nước và Nghị định số 60/2003/NĐ-CP ngày 06 tháng 6 năm 2003 của Chính phủ Quy định chi tiết và hướng dẫn thi hành Luật Ngân sách Nhà nước.",
-        "2. Nghị định này có hiệu lực sau 15 ngày kể từ ngày đăng Công báo./.",
+        "2. Nghị định này có hiệu lực sau 15 ngày kể từ ngày đăng Công báo./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. Chính phủ",
         "thủ tướng",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -190,14 +195,15 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "63/2017/NĐ-CP",
-      "id": "congbao-23871"
-    },
-    {
       "loai": "sua_doi",
       "so_ky_hieu": "112/2015/NĐ-CP",
       "id": "congbao-17950"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2017/NĐ-CP",
+      "id": "congbao-23871"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

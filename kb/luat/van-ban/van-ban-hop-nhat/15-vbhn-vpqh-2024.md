@@ -988,6 +988,8 @@ _15/VBHN-VPQH · Chương VII_
 
 Chính phủ, cơ quan nhà nước có thẩm quyền khác quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI | XÁC THỰC VĂN BẢN HỢP NHẤT |
 |---|---|
 | Số: 15/VBHN-VPQH | Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |

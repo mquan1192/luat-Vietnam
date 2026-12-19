@@ -601,7 +601,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 03 tháng 3 năm 2017.",
         "2. Các bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh có trách nhiệm hướng dẫn thi hành các điều, khoản được giao trong Nghị định này và rà soát các văn bản đã ban hành để sửa đổi, bổ sung hoặc thay thế cho phù hợp với quy định của Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -621,9 +626,24 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "10/2023/NĐ-CP",
+      "id": "congbao-39177"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "148/2020/NĐ-CP",
+      "id": "congbao-32748"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "88/2024/NĐ-CP",
       "id": "congbao-42343"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2024/NĐ-CP",
+      "id": "congbao-42434"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

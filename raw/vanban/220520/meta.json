@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220520",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220520&classid=1",
+  "fetched_at": "2026-12-19T16:46:08.792438344Z",
+  "page_sha256": "55339538d731e76d89eeb70504572ff6cd404919ebc47d9cde88595aeab3c6ef",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/2026",
+    "Ngày hiệu lực": "11/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "24/2026/UBTVQH16",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị quyết về nhiệm vụ, quyền hạn cụ thể và cơ cấu tổ chức của Hội đồng Dân tộc, các Ủy ban của Quốc hội"
+  },
+  "files": [
+    {
+      "name": "nq24.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nq24.signed.pdf",
+      "path": "raw/vanban/220520/nq24.signed.pdf",
+      "sha256": "6d3faa64e2f306127fc6e8f5c69d0443da639a1a2a9f42c69c2d07076300e83d",
+      "bytes": 6097994,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -460,7 +460,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài nguyên và Môi trường có trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG Nguyễn Tấn Dũng - Đã ký",
         "Nơi nhận:",
@@ -640,6 +645,16 @@
       "loai": "huong_dan",
       "so_ky_hieu": "52/2005/QH11",
       "id": "vanban-29403"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "143/2004/NĐ-CP",
+      "id": "vanban-14072"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "175/CP",
+      "id": "vanban-2296"
     }
   ]
 }

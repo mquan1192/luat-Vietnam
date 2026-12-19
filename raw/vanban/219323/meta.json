@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219323",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219323&classid=1",
+  "fetched_at": "2026-12-19T18:36:50.652274466Z",
+  "page_sha256": "84531a1c17bf51803ffdd04d39db1ca9ad8304562af34dfdb04f390582e9ca47",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "06/2026/UBTVQH16",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị quyết số 524/2012/UBTVQH13 về một số chế độ chi tiêu bảo đảm hoạt động của Quốc hội"
+  },
+  "files": [
+    {
+      "name": "nq06sdbs524.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq06sdbs524.signed.pdf",
+      "path": "raw/vanban/219323/nq06sdbs524.signed.pdf",
+      "sha256": "75ead441139d080e0a2a544aa38ba5b6f58dfd9bd94c121a54aee296f9ae0edd",
+      "bytes": 10406193,
+      "content_type": "application/pdf"
+    }
+  ]
+}

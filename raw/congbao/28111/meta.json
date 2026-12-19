@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28111",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2018-qd-ktnn-28111.htm",
+  "fetched_at": "2026-12-19T17:47:32.597145720Z",
+  "page_sha256": "48168d9682021b4411ec401a2b7b49a047da74355159f4154e1aa398bdad30e5",
+  "attrs": {
+    "Công báo": "77 + 78",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "11/02/2019",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "03/2018/QĐ-KTNN",
+    "Trích yếu": "ban hành Hướng dẫn về bằng chứng kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-78-28108.htm",
+  "cong_bao_title": "Công báo số 77 + 78 ngày 2019-01-22",
+  "files": [
+    {
+      "name": "2019_77 + 78_03-2018-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCPAiIwVMk7I63BqPNOw_VZpinac23Nr5sA2VJSgfmjRFxEtPhY48pWtyBkAp6pQ5g-htLWu7ysnbqwWCLeHg3A~~&file_name=2019_77+%2b+78_03-2018-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2019_77 + 78_03-2018-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCPAiIwVMk7I63BqPNOw_VfNEmLp2ThZgd0MogKm0EPd6tQV-XKpTo4wqdliQY0sxmowvrwuYKL76j7BWirNzLQ~~&file_name=2019_77+%2b+78_03-2018-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/28111/2019_77---78_03-2018-QĐ-KTNN.doc",
+      "sha256": "7c5308a4d37b14f7fd8439a3dff20b12da09ea831b9fae344bdaf557d9c6e002",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33450",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2021-qd-ttg-33450.htm",
+  "fetched_at": "2026-12-19T17:41:19.203799124Z",
+  "page_sha256": "c0441e3a15cf05bc7e026bff3096922f8a6ffcc661b35e6604d952e8bb62903c",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/03/2021",
+    "Ngày hiệu lực": "15/03/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "09/2021/QĐ-TTg",
+    "Trích yếu": "bãi bỏ Quyết định số 57/2015/QĐ-TTg ngày 16 tháng 11 năm 2015 của Thủ tướng Chính phủ về chính sách đối với hoạt động tình nguyện của thanh niên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-33449.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2021-03-26",
+  "files": [
+    {
+      "name": "2021_471 + 472_09-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUgu_O47uJIGoW2E3UYSopWMMRrVUb5UlP-IYcYyvZDOmaHrxaqoNPkXc7TvnYrGZIUPBIjtWS7DpTKJ2UZ5ivw~~&file_name=2021_471+%2b+472_09-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_471 + 472_09-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUgu_O47uJIGoW2E3UYSopb7-EKpQ4pZgsrDzARjWMoyJ14qMMemta-QvKJhvysU_VzOV_4Hg70J7K3Nfqll0ng~~&file_name=2021_471+%2b+472_09-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33450/2021_471---472_09-2021-QĐ-TTg.doc",
+      "sha256": "76a9d93d8643930fb0774514418d68c56c7a2d73194c9ab2654e1b4ff445cc4d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

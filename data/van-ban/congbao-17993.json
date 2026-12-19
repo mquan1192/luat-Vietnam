@@ -646,7 +646,12 @@
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 10 tháng 12 năm 2015.",
         "2. Trong giai đoạn 2015 - 2020, Ngân hàng Chính sách xã hội chưa thực hiện cho vay đối với các đối tượng quy định tại Khoản 1 Điều 15 của Nghị định này.",
         "3. Nghị định này thay thế Nghị định số 188/2013/NĐ-CP ngày 20 tháng 11 năm 2013 của Chính phủ về phát triển và quản lý nhà ở xã hội.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -656,12 +661,24 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "188/2013/NĐ-CP",
+      "id": "congbao-10236"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "49/2021/NĐ-CP",
       "id": "congbao-33572"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2024/NĐ-CP",
+      "id": "congbao-42431"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

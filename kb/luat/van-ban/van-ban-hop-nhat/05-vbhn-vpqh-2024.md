@@ -286,5 +286,7 @@ _05/VBHN-VPQH · Chương IV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành những nội dung cần thiết của Luật này để đáp ứng yêu cầu quản lý nhà nước./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 05/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

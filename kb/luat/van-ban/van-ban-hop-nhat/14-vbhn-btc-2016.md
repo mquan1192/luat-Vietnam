@@ -39,6 +39,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng", "Đất đai, xây dựng, giao t
   - Điều 3. Chứng từ thu phí
   - Điều 4. Quản lý, sử dụng tiền phí thu được
   - Điều 5. Tổ chức thực hiện4
+- **Phụ lục. BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TẠI KM1064+730 QUỐC LỘ 1, TỈNH QUẢNG NGÃI VÀ TRẠM THU PHÍ BẮC HẦM HẢI VÂN QUỐC LỘ 1, TỈNH THỪA THIÊN HUẾ5**
 
 ## Toàn văn
 
@@ -136,13 +137,15 @@ b) Được Bộ Giao thông vận tải ban hành Quyết định cho phép thu
 
 7. Trong quá trình thực hiện nếu phát sinh vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung./.
 
+### Phần cuối
+
 BỘ TÀI CHÍNH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Số: 14/VBHN-BTC Hà Nội, ngày 29 tháng 8 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai
 
-BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TẠI KM1064+730 QUỐC LỘ 1, TỈNH QUẢNG NGÃI VÀ TRẠM THU PHÍ BẮC HẦM HẢI VÂN QUỐC LỘ 1, TỈNH THỪA THIÊN HUẾ5
+### Phụ lục. BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TẠI KM1064+730 QUỐC LỘ 1, TỈNH QUẢNG NGÃI VÀ TRẠM THU PHÍ BẮC HẦM HẢI VÂN QUỐC LỘ 1, TỈNH THỪA THIÊN HUẾ5
 
 (Kèm theo Thông tư số 118/2016/TT-BTC ngày 08/7/2016 của Bộ Tài chính) Số tt Phương tiện chịu phí sử dụng đường bộ Mệnh giá (đồng/vé) Vé lượt Vé tháng Vé quý Xe dưới 12 ghế ngồi, xe tải có tải trọng dưới 2 tấn; các loại xe buýt vận tải khách công cộng
 

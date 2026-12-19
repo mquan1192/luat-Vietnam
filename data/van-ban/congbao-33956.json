@@ -340,7 +340,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính |"
       ]
     },
@@ -382,6 +387,10 @@
       "loai": "huong_dan",
       "so_ky_hieu": "68/2020/QH14",
       "id": "congbao-32684"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/2014/NĐ-CP"
     }
   ],
   "bi_tac_dong": [

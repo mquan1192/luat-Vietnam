@@ -101,5 +101,7 @@ Kéo dài thời hạn miễn thuế sử dụng đất nông nghiệp được 
 
 3. Chính phủ quy định chi tiết và hướng dẫn thi hành Nghị quyết này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 25/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

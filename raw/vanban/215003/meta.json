@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215003",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215003&classid=1",
+  "fetched_at": "2026-12-19T18:02:29.823278154Z",
+  "page_sha256": "ea71a808a341183814e1693190a8ace49d2104bf9b373171f0a0b19695f9762f",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/08/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "Phạm Quang Dũng",
+    "Số, ký hiệu": "22/2025/TT-NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 19/2023/TT-NHNN của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về giám sát tiêu hủy tiền của Ngân hàng Nhà nước Việt Nam"
+  },
+  "files": [
+    {
+      "name": "22-nhnn.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/22-nhnn.pdf",
+      "path": "raw/vanban/215003/22-nhnn.pdf",
+      "sha256": "1d9cb2f13b8d7c64de61e309379291ed359a8db44ab032481f97e430badf8cda",
+      "bytes": 1269816,
+      "content_type": "application/pdf"
+    }
+  ]
+}

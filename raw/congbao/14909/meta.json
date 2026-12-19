@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14909",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-66-2014-qd-ttg-14909.htm",
+  "fetched_at": "2026-12-19T18:00:38.860167317Z",
+  "page_sha256": "ceb675f4dea4ba653b4124bb2500a7820726b43ab9b95bd86ee621221da52b67",
+  "attrs": {
+    "Công báo": "1035+1036",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "66/2014/QĐ-TTg",
+    "Trích yếu": "về việc phê duyệt Danh mục công nghệ cao được ưu tiên đầu tư phát triển và Danh mục sản phẩm công nghệ cao được khuyến khích phát triển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10351036-14908.htm",
+  "cong_bao_title": "Công báo số 1035+1036 ngày 2014-12-08",
+  "files": [
+    {
+      "name": "2014_1035+1036-66_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9Cenl7OcKzrfkevttMxTjIgWu9W0aefww_8o9anwFNVZ5UIsr0p_Q9YFidXdb0saSgzenNYLW2TXCCrqdW1afg~~&file_name=2014_1035%2b1036-66_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/14909/2014_1035-1036-66_2014_QĐ-TTg.pdf",
+      "sha256": "d5bc765f061cc8daba3657a9150a430b4325a672fcba146bd84b150600d31227",
+      "bytes": 335749,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

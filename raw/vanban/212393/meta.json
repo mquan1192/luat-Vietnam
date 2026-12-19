@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212393",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212393&classid=1",
+  "fetched_at": "2026-12-19T18:05:38.924119412Z",
+  "page_sha256": "a216d9a4c07667ce217c2a80a8dafd106b98d90db4f42cff688e5aae52cae669",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "15/02/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "93/2024/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số Điều của Thông tư số 21/2023/TT-BTC ngày 14 tháng 04 năm 2023 của Bộ trưởng Bộ Tài chính quy định quản lý và sử dụng kinh phí sự nghiệp thực hiện Chương trình Phát triển lâm nghiệp bền vững giai đoạn 2021-2025"
+  },
+  "files": [
+    {
+      "name": "93-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/93-btc.pdf",
+      "path": "raw/vanban/212393/93-btc.pdf",
+      "sha256": "c829609ab34fddba7c507c16f495136a245c07f49e861cb868a9529f705ca11b",
+      "bytes": 1936777,
+      "content_type": "application/pdf"
+    }
+  ]
+}

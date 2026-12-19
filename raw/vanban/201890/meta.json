@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "201890",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=201890&classid=1",
+  "fetched_at": "2026-12-19T18:14:27.883601569Z",
+  "page_sha256": "daca66558f0f869531d3f8270fb49897af45a3858f573ac8d3b4e86051f082be",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2020",
+    "Ngày hiệu lực": "05/01/2021",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "142/2020/TT-BQP",
+    "Trích yếu": "Quy định nội dung và phương pháp tổ chức kiểm tra đánh giá nâng bậc trình độ kỹ năng nghề; cấp chứng chỉ kỹ năng nghề, điều kiện miễn kiểm tra đánh giá trình độ kỹ năng nghề đối với công nhân quốc phòng"
+  },
+  "files": [
+    {
+      "name": "142-bqp.rar",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/142-bqp.rar",
+      "path": "raw/vanban/201890/142-bqp.rar",
+      "sha256": "754a3d0920691e93fba3e4db7ec26632c87f81fcadfd622f6acd2b43a5756c33",
+      "bytes": 10393952,
+      "content_type": "application/x-rar-compressed"
+    }
+  ]
+}

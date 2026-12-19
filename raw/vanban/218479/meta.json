@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218479",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218479&classid=1",
+  "fetched_at": "2026-12-19T18:36:56.668167127Z",
+  "page_sha256": "a6619fed974328e66e08dadffd2fd79c2e2d960dd17213c978f9924453ea8ce7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/06/2026",
+    "Ngày hiệu lực": "27/07/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "65/2026/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 320/2016/TT-BTC của Bộ trưởng Bộ Tài chính quy định chế độ bồi dưỡng đối với người làm nhiệm vụ tiếp công dân, xử lý đơn khiếu nại, tố cáo, kiến nghị, phản ánh"
+  },
+  "files": [
+    {
+      "name": "65-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/65-btc.pdf",
+      "path": "raw/vanban/218479/65-btc.pdf",
+      "sha256": "0216ad3736d5bab047864306158ae038c45cc687941d88d5703b8c8cadaa5e37",
+      "bytes": 829953,
+      "content_type": "application/pdf"
+    }
+  ]
+}

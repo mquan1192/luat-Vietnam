@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40360",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-27-2023-qd-ttg-40360.htm",
+  "fetched_at": "2026-12-19T17:35:04.572253164Z",
+  "page_sha256": "62f8d8fa46feb058168169b9b34df7a90ac4ab3bfbdf2c78644fe5a4ec87d9f7",
+  "attrs": {
+    "Công báo": "1139 + 1140",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/11/2023",
+    "Ngày hiệu lực": "25/12/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "27/2023/QĐ-TTg",
+    "Trích yếu": "quy định tổ chức lễ động thổ, lễ khởi công và lễ khánh thành công trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1139-1140-40359.htm",
+  "cong_bao_title": "Công báo số 1139 + 1140 ngày 2023-11-19",
+  "files": [
+    {
+      "name": "2023_1139 + 1140_27-2023-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq0nzDr2ror8Wxhu7X71dV9f9I7jEJ1ZvYpjdAJe0EEIzpgyVKsgD0wAmqEGPefQVtNgo45nfTHrV4Kc9DS7k5Q~~&file_name=2023_1139+%2b+1140_27-2023-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2023_1139 + 1140_27-2023-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq0nzDr2ror8Wxhu7X71dV5X-Dx0b1Gt8gvGoiU9GEmSY96W9vgtYUpSX2dTJIvt93Ns9fanI1ls6EhTZnoNn0g~~&file_name=2023_1139+%2b+1140_27-2023-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/40360/2023_1139---1140_27-2023-QĐ-TTg.doc",
+      "sha256": "b0f31ed55e7fa6d9f71b828bdefb4559b90c3cca43b4155967f93faa89ba82f3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

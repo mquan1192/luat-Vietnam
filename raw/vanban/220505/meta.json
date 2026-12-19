@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220505",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220505&classid=1",
+  "fetched_at": "2026-12-19T16:41:23.737652040Z",
+  "page_sha256": "5d6cf655ca5d4a3ddf8692abdc2324365a9802e1b0359a5aa32022e574000c47",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Người ký": "Nguyễn Ngọc Cảnh",
+    "Số, ký hiệu": "58/2026/TT-NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 27/2025/TT-NHNN ngày 15 tháng 9 năm 2025 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn thực hiện một số điều của Luật Phòng, chống rửa tiền"
+  },
+  "files": [
+    {
+      "name": "58-nhnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/58-nhnn.signed.pdf",
+      "path": "raw/vanban/220505/58-nhnn.signed.pdf",
+      "sha256": "fe3b19adc58dca44bf7b1941493f2173dc2303f07572589544412e461af11c07",
+      "bytes": 963604,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "58-nhnn-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/58-nhnn-kem.pdf",
+      "path": "raw/vanban/220505/58-nhnn-kem.pdf",
+      "sha256": "caac54606ff7a6d5497bba6cfc4dc6b885c62e731deeeba2d26680e9baba77df",
+      "bytes": 1047803,
+      "content_type": "application/pdf"
+    }
+  ]
+}

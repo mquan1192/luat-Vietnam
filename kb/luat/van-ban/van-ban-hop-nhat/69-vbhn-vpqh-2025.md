@@ -195,5 +195,7 @@ b) Giám sát việc thực hiện Nghị quyết này theo quy định của ph
 
 6. Trường hợp có quy định khác nhau về cùng một vấn đề giữa Nghị quyết này với luật, nghị quyết khác của Quốc hội thì áp dụng quy định của Nghị quyết này. Trường hợp văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu đãi hoặc thuận lợi hơn Nghị quyết này thì việc áp dụng do Hội đồng nhân dân tỉnh Nghệ An quyết định./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 69/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

@@ -137,7 +137,12 @@
       "so": "4",
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
-        "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2001. Các quy định trước đây trái với Nghị định này đều bãi bỏ./.",
+        "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2001. Các quy định trước đây trái với Nghị định này đều bãi bỏ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -173,5 +178,13 @@
       "loai": "sua_doi",
       "so_ky_hieu": "4/2000/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "181/2004/NĐ-CP",
+      "id": "vanban-13535"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

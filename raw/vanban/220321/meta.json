@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220321",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220321&classid=1",
+  "fetched_at": "2026-12-19T16:45:53.362212039Z",
+  "page_sha256": "224e06d546ce23fe73b932817d50e4447a9206235aaa112a4e5d311948444112",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "17/2026/TT-BTP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 05/2025/TT-BTP ngày 15 tháng 5 năm 2025 của Bộ trưởng Bộ Tư pháp quy định chi tiết một số điều và biện pháp thi hành Luật Công chứng được sửa đổi, bổ sung bởi Thông tư số 11/2025/TT-BTP và Thông tư số 06/2025/TT-BTP ngày 15 tháng 5 năm 2025 của Bộ trưởng Bộ Tư pháp quy định về tập sự hành nghề công chứng"
+  },
+  "files": [
+    {
+      "name": "17-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/17-btp.signed.pdf",
+      "path": "raw/vanban/220321/17-btp.signed.pdf",
+      "sha256": "c43a796d486c7ce960872df100fd077145eb6c1137093da0861aaacdc834eff7",
+      "bytes": 447825,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "17-btp-kem.docx",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/17-btp-kem.docx",
+      "path": "raw/vanban/220321/17-btp-kem.docx",
+      "sha256": "4e000942bb0d2d9ca7f6e008514b820b26ad6901450683a8259e4d1a3fde1df8",
+      "bytes": 89300,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

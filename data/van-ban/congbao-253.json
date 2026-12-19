@@ -790,10 +790,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Công thương có trách nhiệm quy định cụ thể trình tự, thủ tục điều tra và xử phạt vi phạm trong lĩnh vực điện lực thuộc thẩm quyền của Cục trưởng Cục Điều tiết điện lực và Cục trưởng Cục Kỹ thuật an toàn và Môi trường công nghiệp.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục CÁC MẪU BIẤN BẢN VÀ QUYẾT ĐỊNH SỬ DỤNG TRONG XỬ PHẠT (Ban hành kốm theo Nghị định số 68/2010/NĐ-CP ngày 15 thỏng 6 năm 2010 của Chớnh phủ) Mẫu biờn bản số 01 Biờn bản xử phạt vi phạm phỏp luật trong lĩnh vực điện lực Mẫu Quyết định số 01 Quyết định xử phạt vi phạm phỏp luật trong lĩnh vực điện lực Mẫu Quyết định số 02 Quyết định xử phạt vi phạm phỏp luật trong lĩnh vực điện lực bằng hỡnh thức phạt tiền (theo thủ tục đơn giản) Mẫu Quyết định số 03 Quyết định tạm giữ tang vật, phương tiện vi phạm phỏp luật trong lĩnh vực điện lực Mẫu Quyết định số 04 Quyết định cưỡng chế thi hành quyết định xử phạt vi phạm phỏp luật trong lĩnh vực điện lực Mẫu biờn bản số 01 TẤN CƠ QUAN CHỦ QUẢN 1 TẤN CƠ QUAN LẬP BIẤN BẢN _________",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CÁC MẪU BIẤN BẢN VÀ QUYẾT ĐỊNH SỬ DỤNG TRONG XỬ PHẠT (Ban hành kốm theo Nghị định số 68/2010/NĐ-CP ngày 15 thỏng 6 năm 2010 của Chớnh phủ) Mẫu biờn bản số 01 Biờn bản xử phạt vi phạm phỏp luật trong lĩnh vực điện lực Mẫu Quyết định số 01 Quyết định xử phạt vi phạm phỏp luật trong lĩnh vực điện lực Mẫu Quyết định số 02 Quyết định xử phạt vi phạm phỏp luật trong lĩnh vực điện lực bằng hỡnh thức phạt tiền (theo thủ tục đơn giản) Mẫu Quyết định số 03 Quyết định tạm giữ tang vật, phương tiện vi phạm phỏp luật trong lĩnh vực điện lực Mẫu Quyết định số 04 Quyết định cưỡng chế thi hành quyết định xử phạt vi phạm phỏp luật trong lĩnh vực điện lực Mẫu biờn bản số 01 TẤN CƠ QUAN CHỦ QUẢN 1 TẤN CƠ QUAN LẬP BIẤN BẢN _________",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Số:...../BB-VPPL A 2......., ngày....... tháng........ năm........",
         "Độc lập - Tự do - Hạnh phúc ________________________",
@@ -1038,6 +1048,13 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "74/2003/NĐ-CP",
+      "id": "vanban-12004"
+    }
   ],
   "bi_tac_dong": [
     {

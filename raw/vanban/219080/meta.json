@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219080",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219080&classid=1",
+  "fetched_at": "2026-12-19T18:35:12.723514305Z",
+  "page_sha256": "2dc1a808d198c1f9cb33d099ae2829333f7604f88147ead4bb3d88646b864484",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/07/2026",
+    "Ngày hiệu lực": "01/08/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "13/2026/UBTVQH16",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành Luật Hoạt động giám sát của Quốc hội và Hội đồng nhân dân về phối hợp giám sát việc thực hiện điều ước quốc tế, thỏa thuận quốc tế"
+  },
+  "files": [
+    {
+      "name": "nq13phoihopgiamsatduqtttqt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/nq13phoihopgiamsatduqtttqt.signed.pdf",
+      "path": "raw/vanban/219080/nq13phoihopgiamsatduqtttqt.signed.pdf",
+      "sha256": "aceaba6236875d42aff7333213852eedb540c0ad4a6762528c2eae20638545d4",
+      "bytes": 8509287,
+      "content_type": "application/pdf"
+    }
+  ]
+}

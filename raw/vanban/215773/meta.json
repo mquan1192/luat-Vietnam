@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215773",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215773&classid=1",
+  "fetched_at": "2026-12-19T18:01:34.454270802Z",
+  "page_sha256": "e0c4e7b7d7823090fea40162adfce2199e310cdc25e797ade212fd01d97dabb0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/10/2025",
+    "Ngày hiệu lực": "09/12/2025",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "23/2025/TT-BGDĐT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy chế thi chọn học sinh giỏi cấp quốc gia ban hành kèm theo Thông tư số 17/2023/TT-BGDĐT ngày 10 tháng 10 năm 2023 của Bộ trưởng Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "23-bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/23-bgddt.pdf",
+      "path": "raw/vanban/215773/23-bgddt.pdf",
+      "sha256": "6b2f3a01181e9910698104b513d0f5d0a317099dc378e7335652801682dfe47c",
+      "bytes": 1639039,
+      "content_type": "application/pdf"
+    }
+  ]
+}

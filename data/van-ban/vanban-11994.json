@@ -294,7 +294,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Nghị quyết về dự toán thu ngân sách nhà nước trên địa bàn, chi ngân sách địa phương; phương án phân bổ ngân sách cấp mình.",
-        "2. Nghị quyết phê chuẩn quyết toán thu ngân sách nhà nước trên địa bàn, quyết toán chi ngân sách địa phương ./.",
+        "2. Nghị quyết phê chuẩn quyết toán thu ngân sách nhà nước trên địa bàn, quyết toán chi ngân sách địa phương ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. Chính phủ",
         "thủ tướng",
         "Phan Văn Khải - Đã ký"
@@ -307,9 +312,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "31/2017/NĐ-CP",
       "id": "congbao-22591"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

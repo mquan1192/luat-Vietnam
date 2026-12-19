@@ -93,10 +93,20 @@
       "so": "7",
       "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký.",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "PHƯƠNG ÁN ĐƠN GIẢN HÓA CÁC THỦ TỤC HÀNH CHÍNH THUỘC PHẠM VI CHỨC NĂNG QUẢN LÝ CỦA BỘ NỘI VỤ",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "PHƯƠNG ÁN ĐƠN GIẢN HÓA CÁC THỦ TỤC HÀNH CHÍNH THUỘC PHẠM VI CHỨC NĂNG QUẢN LÝ CỦA BỘ NỘI VỤ",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị quyết số 54/NQ-CP ngày 10 tháng 12 năm 2010 của Chính phủ)",
         "I. NỘI DUNG PHƯƠNG ÁN ĐƠN GIẢN HÓA",
         "1. Thủ tục Phục vụ độc giả tại phòng đọc (B-BNV-092248-TT)",
@@ -838,15 +848,5 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "42/2010/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "62/2006/QĐ-BVTTT"
-    }
-  ],
   "tinh_trang": "con_hieu_luc"
 }

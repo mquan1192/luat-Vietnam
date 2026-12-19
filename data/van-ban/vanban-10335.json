@@ -251,7 +251,12 @@
       "so": "15",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm triển khai thi hành Quy chế này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm triển khai thi hành Quy chế này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Phan Văn Khải - Đã ký"
@@ -264,6 +269,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "70/2013/NĐ-CP",
       "id": "congbao-6436"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "142/2024/NĐ-CP",
+      "id": "congbao-43071"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

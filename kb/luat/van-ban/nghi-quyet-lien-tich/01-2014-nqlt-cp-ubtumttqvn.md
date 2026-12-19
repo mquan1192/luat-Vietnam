@@ -56,6 +56,7 @@ tinh_trang: con_hieu_luc
 - **Chương IV. ĐIỀU KHOẢN THI HÀNH**
   - Điều 15. Hiệu lực thi hành
   - Điều 16. Tổ chức thực hiện
+- **Phụ lục. MẪU VĂN BẢN TRONG BẦU HỀA GIẢI VIẤN, BẦU TỔ TRƯỞNG TỔ HỀA GIẢI, THỄI LÀM HỀA GIẢI VIẤN (Ban hành kốm theo Nghị quyết liờn tịch số 01/2014/NQLT-CP-UBTƯMTTQVN ngày 18 thỏng 11 năm 2014 của Chớnh phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn phối hợp thực hiện một số quy định của phỏp luật về hũa giải ở cơ sở) Mẫu số 01 Biờn bản về kết quả biểu quyết bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 02 Biờn bản kiểm phiếu bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 03 Biờn bản kiểm phiếu bầu hũa giải viờn bằng hỡnh thức phỏt phiếu lấy ý kiến cỏc hộ gia đình Mẫu số 04 Biờn bản về kết quả biểu quyết bầu tổ trưởng tổ hũa giải Mẫu số 05 Biờn bản kiểm phiếu bầu tổ trưởng tổ hũa giải Mẫu số 06 Danh sỏch đề nghị cụng nhận hũa giải viờn Mẫu số 07 Giấy đề nghị cụng nhận tổ trưởng tổ hũa giải Mẫu số 08 Giấy đề nghị về việc thụi làm hũa giải viờn Mẫu số 09 Bỏo cỏo về việc thụi làm hũa giải viờn Mẫu số 01 Xó, phường, thị trấn:**
 
 ## Toàn văn
 
@@ -295,13 +296,15 @@ _01/2014/NQLT-CP-UBTƯMTTQVN · Chương IV_
 
 3. Kinh phí thực hiện các nhiệm vụ phối hợp theo quy định tại Nghị quyết liên tịch này do ngân sách nhà nước cấp trong dự toán kinh phí hàng năm của cơ quan, tổ chức và các nguồn kinh phí hợp pháp khác, được thực hiện theo quy định pháp luật hiện hành./.
 
+### Phần cuối
+
 TM. ỦY BAN TRUNG ƯƠNG MẶT TRẬN TỔ QUỐC VIỆT NAM CHỦ TỊCH
 
 TM. CHÍNH PHỦ THỦ TƯỚNG
 
 Nguyễn Thiện Nhân Nguyễn Tấn Dũng
 
-Phụ lục MẪU VĂN BẢN TRONG BẦU HỀA GIẢI VIẤN, BẦU TỔ TRƯỞNG TỔ HỀA GIẢI, THỄI LÀM HỀA GIẢI VIẤN (Ban hành kốm theo Nghị quyết liờn tịch số 01/2014/NQLT-CP-UBTƯMTTQVN ngày 18 thỏng 11 năm 2014 của Chớnh phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn phối hợp thực hiện một số quy định của phỏp luật về hũa giải ở cơ sở) Mẫu số 01 Biờn bản về kết quả biểu quyết bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 02 Biờn bản kiểm phiếu bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 03 Biờn bản kiểm phiếu bầu hũa giải viờn bằng hỡnh thức phỏt phiếu lấy ý kiến cỏc hộ gia đình Mẫu số 04 Biờn bản về kết quả biểu quyết bầu tổ trưởng tổ hũa giải Mẫu số 05 Biờn bản kiểm phiếu bầu tổ trưởng tổ hũa giải Mẫu số 06 Danh sỏch đề nghị cụng nhận hũa giải viờn Mẫu số 07 Giấy đề nghị cụng nhận tổ trưởng tổ hũa giải Mẫu số 08 Giấy đề nghị về việc thụi làm hũa giải viờn Mẫu số 09 Bỏo cỏo về việc thụi làm hũa giải viờn Mẫu số 01 Xó, phường, thị trấn:
+### Phụ lục. MẪU VĂN BẢN TRONG BẦU HỀA GIẢI VIẤN, BẦU TỔ TRƯỞNG TỔ HỀA GIẢI, THỄI LÀM HỀA GIẢI VIẤN (Ban hành kốm theo Nghị quyết liờn tịch số 01/2014/NQLT-CP-UBTƯMTTQVN ngày 18 thỏng 11 năm 2014 của Chớnh phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn phối hợp thực hiện một số quy định của phỏp luật về hũa giải ở cơ sở) Mẫu số 01 Biờn bản về kết quả biểu quyết bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 02 Biờn bản kiểm phiếu bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 03 Biờn bản kiểm phiếu bầu hũa giải viờn bằng hỡnh thức phỏt phiếu lấy ý kiến cỏc hộ gia đình Mẫu số 04 Biờn bản về kết quả biểu quyết bầu tổ trưởng tổ hũa giải Mẫu số 05 Biờn bản kiểm phiếu bầu tổ trưởng tổ hũa giải Mẫu số 06 Danh sỏch đề nghị cụng nhận hũa giải viờn Mẫu số 07 Giấy đề nghị cụng nhận tổ trưởng tổ hũa giải Mẫu số 08 Giấy đề nghị về việc thụi làm hũa giải viờn Mẫu số 09 Bỏo cỏo về việc thụi làm hũa giải viờn Mẫu số 01 Xó, phường, thị trấn:
 
 .................................
 

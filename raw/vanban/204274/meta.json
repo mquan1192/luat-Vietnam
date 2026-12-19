@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "204274",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=204274&classid=1",
+  "fetched_at": "2026-12-19T18:13:38.831530987Z",
+  "page_sha256": "fc84e4aaf1abcd6783585969e7b481c7a2d5656b5e05d43b5ee706c02e9f8c16",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/10/2021",
+    "Ngày hiệu lực": "20/11/2021",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "129/2021/TT-BQP",
+    "Trích yếu": "Ban hành Quy trình quản lý chất lượng trong điều tra, khảo sát và rà phá bom mìn vật nổ"
+  },
+  "files": [
+    {
+      "name": "129.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/10/129.signed.pdf",
+      "path": "raw/vanban/204274/129.signed.pdf",
+      "sha256": "b869733452e59bfdc598592fcd529c68bebdbaeade463b63b5c8667ce438888d",
+      "bytes": 5196056,
+      "content_type": "application/pdf"
+    }
+  ]
+}

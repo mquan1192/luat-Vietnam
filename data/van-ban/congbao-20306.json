@@ -257,10 +257,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục MẪU GIẤY TỜ SỬ DỤNG TRONG HOẠT ĐỘNG ĐÀO TẠO THUYỀN VIÊN, NGƯỜI LÁI PHƯƠNG TIỆN THỦY NỘI ĐỊA (Kèm theo Nghị định số 78/2016/NĐ-CP ngày 01 tháng 7 năm 2016) Mẫu số Tên mẫu giấy tờ Tờ khai đề nghị cấp Giấy chứng nhận cơ sở đủ điều kiện kinh Mẫu số 01 doanh dịch vụ đào tạo thuyền viên, người lái phương tiện thủy nội địa Biên bản kiểm tra, xét cấp Giấy chứng nhận cơ sở đủ điều kiện Mẫu số 02 kinh doanh dịch vụ đào tạo thuyền viên, người lái phương tiện thủy nội địa Tờ khai đề nghị cấp lại Giấy chứng nhận cơ sở đủ điều kiện kinh Mẫu số 03 doanh dịch vụ đào tạo thuyền viên, người lái phương tiện thủy nội địa Mẫu số 04 Giấy chứng nhận cơ sở đủ điều kiện kinh doanh dịch vụ đào tạo thuyền viên, người lái phương tiện thủy nội địa Mẫu số 01 CƠ QUAN CHỦ QUẢN CƠ SỞ ĐÀO TẠO",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU GIẤY TỜ SỬ DỤNG TRONG HOẠT ĐỘNG ĐÀO TẠO THUYỀN VIÊN, NGƯỜI LÁI PHƯƠNG TIỆN THỦY NỘI ĐỊA (Kèm theo Nghị định số 78/2016/NĐ-CP ngày 01 tháng 7 năm 2016) Mẫu số Tên mẫu giấy tờ Tờ khai đề nghị cấp Giấy chứng nhận cơ sở đủ điều kiện kinh Mẫu số 01 doanh dịch vụ đào tạo thuyền viên, người lái phương tiện thủy nội địa Biên bản kiểm tra, xét cấp Giấy chứng nhận cơ sở đủ điều kiện Mẫu số 02 kinh doanh dịch vụ đào tạo thuyền viên, người lái phương tiện thủy nội địa Tờ khai đề nghị cấp lại Giấy chứng nhận cơ sở đủ điều kiện kinh Mẫu số 03 doanh dịch vụ đào tạo thuyền viên, người lái phương tiện thủy nội địa Mẫu số 04 Giấy chứng nhận cơ sở đủ điều kiện kinh doanh dịch vụ đào tạo thuyền viên, người lái phương tiện thủy nội địa Mẫu số 01 CƠ QUAN CHỦ QUẢN CƠ SỞ ĐÀO TẠO",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "TỜ KHAI ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN CƠ SỞ ĐỦ ĐIỀU KIỆN KINH DOANH DỊCH VỤ ĐÀO TẠO THUYỀN VIÊN, NGƯỜI LÁI PHƯƠNG TIỆN THỦY NỘI ĐỊA I. GIỚI THIỆU CHUNG",
@@ -363,6 +373,11 @@
     "Đất đai, xây dựng, giao thông"
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "54/2022/NĐ-CP",
+      "id": "congbao-37725"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "54/2022/NĐ-CP",

@@ -135,7 +135,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG",
         "Nguyễn Hòa Bình"
       ]
@@ -153,7 +158,7 @@
       "id": "congbao-37872"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "66/2022/NĐ-CP",
       "id": "congbao-37915"
     }
@@ -163,7 +168,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "114/2025/NĐ-CP",
       "id": "congbao-44989"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "297/2026/NĐ-CP",
+      "id": "congbao-470178"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

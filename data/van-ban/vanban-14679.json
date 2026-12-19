@@ -878,7 +878,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "Tổng thanh tra chịu trách nhiệm hướng dẫn thi hành Nghị định này. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân cấp tỉnh, thành phố trực thuộc Trung ương có trách nhiệm tổ chức thực hiện Nghị định này.",
-        "Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an căn cứ vào các quy định của Nghị định này sau khi thống nhất với Tổng thanh tra hướng dẫn chi tiết việc giải quyết khiếu nại, tố cáo trong quân đội và công an./.",
+        "Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an căn cứ vào các quy định của Nghị định này sau khi thống nhất với Tổng thanh tra hướng dẫn chi tiết việc giải quyết khiếu nại, tố cáo trong quân đội và công an./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -911,6 +916,15 @@
       "loai": "sua_doi",
       "so_ky_hieu": "09/1998/QH10",
       "id": "vanban-80277"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "62/2002/NĐ-CP",
+      "id": "vanban-10722"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/1999/NĐ-CP"
     }
   ]
 }

@@ -297,7 +297,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ Nông nghiệp và Phát triển nông thôn chủ trì, phối hợp với Bộ Tài nguyên và Môi trường, Bộ Tài chính hướng dẫn thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chÝnh phñ",
         "Thñ tíng",
         "Nơi nhận: Phan Văn Khải - Đã ký",
@@ -329,9 +334,8 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "01/CP",
-      "id": "vanban-3121"
+      "loai": "thay_the",
+      "so_ky_hieu": "01/CP"
     }
   ],
   "bi_tac_dong": [

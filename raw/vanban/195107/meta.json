@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "195107",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195107&classid=1",
+  "fetched_at": "2026-12-19T18:20:52.438987172Z",
+  "page_sha256": "2028718eba6d4da81439f4a7a9916965305d35f56142b34816d833b5946c30ca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/08/2018",
+    "Ngày hiệu lực": "19/09/2018",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "68/2018/TT-BTC",
+    "Trích yếu": "Hướng dẫn xác định nhu cầu, nguồn và phương thức chi thực hiện điều chỉnh mức lương cơ sở theo Nghị định số 72/2018/NĐ-CP ngày 15 tháng 5 năm 2018 và điều chỉnh trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc theo Nghị định số 88/2018/NĐ-CP ngày 15 tháng 6 năm 2018 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "68-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/10/68-btc.signed.pdf",
+      "path": "raw/vanban/195107/68-btc.signed.pdf",
+      "sha256": "4b7781a7a35adccf2416cebcc2946c6a34052385f98a299fac2635434240988f",
+      "bytes": 1088409,
+      "content_type": "application/pdf"
+    }
+  ]
+}

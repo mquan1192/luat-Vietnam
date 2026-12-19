@@ -1869,6 +1869,8 @@ _03/VBHN-VPQH · Chương IX_
 
 Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi chức năng, nhiệm vụ của mình quy định chi tiết, hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

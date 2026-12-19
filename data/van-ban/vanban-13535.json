@@ -3161,7 +3161,12 @@
         "e) Điểm d và điểm đ khoản 1, điểm d và điểm đ khoản 2 Điều 8; khoản 4 và khoản 5 Điều 25 của Nghị định số 08/2000/NĐ-CP ngày 10 tháng 3 năm 2000 về đăng ký giao dịch bảo đảm;",
         "g) Quy định về việc giữ nguyên giá trị quyền sử dụng đất ghi trong giấy phép đầu tư khi cổ phần hoá doanh nghiệp liên doanh mà bên Việt Nam góp vốn bằng giá trị quyền sử dụng đất tại khoản 3 Điều 9 của Nghị định số 38/2003/NĐ-CP ngày 15 tháng 4 năm 2003 về việc chuyển đổi một số doanh nghiệp có vốn đầu tư nước ngoài sang hoạt động theo hình thức Công ty cổ phần.",
         "4. Các Bộ, cơ quan ngang Bộ, ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm rà soát các văn bản quy phạm pháp luật do mình ban hành trái với quy định của Luật Đất đai năm 2003, của Nghị định này và các Nghị định khác thi hành Luật Đất đai năm 2003 để sửa đổi, bổ sung hoặc huỷ bỏ.",
-        "Văn phòng Chính phủ có trách nhiệm chỉ đạo các cơ quan thuộc Chính phủ rà soát các văn bản quy phạm pháp luật do cơ quan thuộc Chính phủ đã ban hành trái với quy định của Luật Đất đai năm 2003, của Nghị định này và các Nghị định khác thi hành Luật Đất đai năm 2003 để Văn phòng Chính phủ sửa đổi, bổ sung hoặc hủy bỏ./.",
+        "Văn phòng Chính phủ có trách nhiệm chỉ đạo các cơ quan thuộc Chính phủ rà soát các văn bản quy phạm pháp luật do cơ quan thuộc Chính phủ đã ban hành trái với quy định của Luật Đất đai năm 2003, của Nghị định này và các Nghị định khác thi hành Luật Đất đai năm 2003 để Văn phòng Chính phủ sửa đổi, bổ sung hoặc hủy bỏ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -3191,11 +3196,113 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2000/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "14/1998/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "25/1999/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "38/2003/NĐ-CP",
+      "id": "vanban-11760"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "58/1998/NQ-UBTVQH10"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "60/CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "61/CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "73/1999/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2000/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/CP",
+      "id": "vanban-3131"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "11/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163/1999/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/1999/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2001/NĐ-CP",
+      "id": "vanban-9761"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2001/NĐ-CP",
+      "id": "vanban-9756"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2000/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/2001/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "85/1999/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "88/CP"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "45/2011/NĐ-CP",
+      "id": "congbao-3948"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "83/2010/NĐ-CP",
+      "id": "congbao-1416"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "38/2011/NĐ-CP",
       "id": "congbao-5670"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2014/NĐ-CP",
+      "id": "congbao-7959"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

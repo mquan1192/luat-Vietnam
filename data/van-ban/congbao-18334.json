@@ -240,7 +240,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Công an chủ trì, phối hợp với các Bộ, ngành có liên quan hướng dẫn, tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -250,5 +255,22 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "57/2009/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "70/2019/NĐ-CP",
+      "id": "congbao-29579"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

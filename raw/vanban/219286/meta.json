@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "219286",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219286&classid=1",
+  "fetched_at": "2026-12-19T18:39:38.204559598Z",
+  "page_sha256": "25b5251227e6cb11dee825ff7414dd5131f17d740a63c54942d972caf528b677",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/08/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Nguyễn Đình Khang",
+    "Số, ký hiệu": "05/2026/TT-BDTTG",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng số 06/2022/QH15, được sửa đổi, bổ sung bởi Luật số 06/2026/QH16 trong lĩnh vực công tác dân tộc, tín ngưỡng, tôn giáo"
+  },
+  "files": [
+    {
+      "name": "05-bdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/05-bdttg.signed.pdf",
+      "path": "raw/vanban/219286/05-bdttg.signed.pdf",
+      "sha256": "bfd2c15bfccfef7d24c56df9fc7f6547489b4cf7bb8c33828aee00a0cd21805f",
+      "bytes": 11572283,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "05-bdttg-pli.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/05-bdttg-pli.pdf",
+      "path": "raw/vanban/219286/05-bdttg-pli.pdf",
+      "sha256": "0501db4ce3037b6dc39068f547b26f45dfb71edebd4b385466f6487835da6537",
+      "bytes": 1925718,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "05-bdttg-plii.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/05-bdttg-plii.pdf",
+      "path": "raw/vanban/219286/05-bdttg-plii.pdf",
+      "sha256": "2ba4a6bea9fef53b65124ee8632fa46961b78079c750555b1d8aff8e6232b5b1",
+      "bytes": 1088138,
+      "content_type": "application/pdf"
+    }
+  ]
+}

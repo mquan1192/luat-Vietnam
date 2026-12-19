@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24480",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2017-qd-ktnn-24480.htm",
+  "fetched_at": "2026-12-19T17:52:07.680121214Z",
+  "page_sha256": "26e34d735fd725bbe63f8c06b557a05e80ba3e668ed463238837c1062b1010ed",
+  "attrs": {
+    "Công báo": "641 + 642",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/08/2017",
+    "Ngày hiệu lực": "29/09/2017",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "09/2017/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy chế ủy thác hoặc thuê doanh nghiệp kiểm toán thực hiện kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/641-642-24474.htm",
+  "cong_bao_title": "Công báo số 641 + 642 ngày 2017-08-29",
+  "files": [
+    {
+      "name": "2017_641 + 642_09-2017-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtMfSyJpTsApRvZUINi5VIli1vDXPRlWFzoJXI3qK70UDhrdnExFMSdx0wJ_pdSSd_rVNMCry84WJwIquUesNRA~~&file_name=2017_641+%2b+642_09-2017-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2017_641 + 642_09-2017-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtMfSyJpTsApRvZUINi5VIh9VWIjKV6Hap34FtM31gK6RSaEwcioA4lxyzmdBSpJDfNO48t_lIl8qcVdbewvKbQ~~&file_name=2017_641+%2b+642_09-2017-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/24480/2017_641---642_09-2017-QĐ-KTNN.doc",
+      "sha256": "08ab51a89af07031e1088a8868152f3d3aaebca29716f605d20bb56246bac253",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

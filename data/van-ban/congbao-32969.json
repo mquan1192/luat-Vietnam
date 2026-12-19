@@ -297,7 +297,12 @@
       "so": "3",
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
-        "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021./.",
+        "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -2410,7 +2415,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "59/2024/NĐ-CP",
       "id": "congbao-41974"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/2025/NĐ-CP",
+      "id": "congbao-44704"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "215010",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215010&classid=1",
+  "fetched_at": "2026-12-19T18:02:09.086021739Z",
+  "page_sha256": "46d09763d6dd23f48073a09052366af49ecd0025eeaf90a293df599bd7a11b3e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/08/2025",
+    "Ngày hiệu lực": "02/10/2025",
+    "Người ký": "Vũ Hải Sản",
+    "Số, ký hiệu": "90/2025/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện bảo hiểm xã hội bắt buộc đối với quân nhân và người làm công tác cơ yếu hưởng lương như đối với quân nhân"
+  },
+  "files": [
+    {
+      "name": "90-bqp1-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/90-bqp1-kem.pdf",
+      "path": "raw/vanban/215010/90-bqp1-kem.pdf",
+      "sha256": "4685a05f95a7dc757564c20ecba182950bfaba4a4b0fad39641bf2347999c240",
+      "bytes": 1952753,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "90-bqp1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/90-bqp1.pdf",
+      "path": "raw/vanban/215010/90-bqp1.pdf",
+      "sha256": "4f82445ece92487164d82c0f20b518d01ec69269bc25c51d25ca8b7f6da0e328",
+      "bytes": 14458407,
+      "content_type": "application/pdf"
+    }
+  ]
+}

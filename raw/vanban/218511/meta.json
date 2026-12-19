@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218511",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218511&classid=1",
+  "fetched_at": "2026-12-19T18:33:50.986532301Z",
+  "page_sha256": "c8d671106c271810c78807c91683bd9752ce1dee260a1d1449dc500f316b73f6",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/05/2026",
+    "Ngày hiệu lực": "15/07/2026",
+    "Người ký": "Nguyễn Văn Quảng",
+    "Số, ký hiệu": "11/2026/TT-TANDTC",
+    "Trích yếu": "Quy định về việc bảo vệ Tòa án nhân dân"
+  },
+  "files": [
+    {
+      "name": "11-tandtc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/11-tandtc.pdf",
+      "path": "raw/vanban/218511/11-tandtc.pdf",
+      "sha256": "bc877ee53ecfee7200607bd9a07b163acab104a644a214773335562d6ce7bafd",
+      "bytes": 4131094,
+      "content_type": "application/pdf"
+    }
+  ]
+}

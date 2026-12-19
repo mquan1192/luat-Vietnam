@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219738",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219738&classid=1",
+  "fetched_at": "2026-12-19T16:49:11.732385787Z",
+  "page_sha256": "f6b14246638beff07f885520b10efa2c3090bc6c1e24831a8ad17e4f4b1717ea",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "15/11/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "25/2026/TT-BVHTTDL",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của đơn vị sự nghiệp công lập được giao thực hiện nhiệm vụ trong lĩnh vực văn hóa, thể thao thuộc Ủy ban nhân dân xã, phường, đặc khu"
+  },
+  "files": [
+    {
+      "name": "25-bvhttdl.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/25-bvhttdl.signed.pdf",
+      "path": "raw/vanban/219738/25-bvhttdl.signed.pdf",
+      "sha256": "6715d986a8b59bad8403dbf29c9f730c77cd114896b26a06f3f79290760a3f39",
+      "bytes": 916393,
+      "content_type": "application/pdf"
+    }
+  ]
+}

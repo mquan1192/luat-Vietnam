@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25825",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2018-qd-ttg-25825.htm",
+  "fetched_at": "2026-12-19T17:50:44.659289851Z",
+  "page_sha256": "353629c1d0826ebed03d4e1d7382b1a6bafc658662b29827e1806b6435b06d80",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/01/2018",
+    "Ngày hiệu lực": "15/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "05/2018/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Học viện Hành chính Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-25823.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2018-02-08",
+  "files": [
+    {
+      "name": "2018_357 + 358_05-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCYsAivx5PGykF9NxCP-h8USLZgVojaqKtdaLdYFJWSpEH_XW7wuJiiRam3P2iRplm2C1GgUNX7wKKO4afmKW7w~~&file_name=2018_357+%2b+358_05-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_357 + 358_05-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCYsAivx5PGykF9NxCP-h8Xd5T4eo8GeWPR8UxOIGatc1gCAPVhJeT-KWmupMt7tAYcOoSM9zjAmTpZAWARME6w~~&file_name=2018_357+%2b+358_05-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/25825/2018_357---358_05-2018-QĐ-TTg.doc",
+      "sha256": "7c3d5e1b10b03098e300159d6dfe0d333b5fcd1e34005be1d1dad655d6ff79a1",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

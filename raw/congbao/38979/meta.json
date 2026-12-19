@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38979",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2023-qd-ttg-38979.htm",
+  "fetched_at": "2026-12-19T17:37:04.714924058Z",
+  "page_sha256": "e1a59129bec49297e3a29b5f7015b0afa8154a676b6520fc541f2da98778afe4",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/02/2023",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "03/2023/QĐ-TTg",
+    "Trích yếu": "ban hành Chương trình điều tra thống kê quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-38978.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2023-03-01",
+  "files": [
+    {
+      "name": "2023_563 + 564_03-2023-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcqO6TJdm0AFGG0lEPznvejlvC_d8Xt2V94T4tdn3k8g9-OV4PPrJIF_E1CIiq02ooJ3dcSAkDTW04VNNtWGAUA~~&file_name=2023_563+%2b+564_03-2023-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2023_563 + 564_03-2023-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcqO6TJdm0AFGG0lEPznvejt6kO9VPisY5vw1EwD4TU6tSagXcSnZzexeknmJB-O83-PXoufX2eVq7tSRT44hjg~~&file_name=2023_563+%2b+564_03-2023-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/38979/2023_563---564_03-2023-QĐ-TTg.doc",
+      "sha256": "a74936a4947390086a57cdedc8e974442faa3d4630463aa6da8771fe077712d8",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

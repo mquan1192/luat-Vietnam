@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21012",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2016-qd-ktnn-21012.htm",
+  "fetched_at": "2026-12-19T17:56:19.583887298Z",
+  "page_sha256": "d6f2abcfd6a1e252046113106a719ac79614bd5f812098ff2c5a01802bd8a975",
+  "attrs": {
+    "Công báo": "1073+1074",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/09/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "05/2016/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định về mẫu thẻ và việc quản lý, sử dụng thẻ Kiểm toán viên nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10731074-21010.htm",
+  "cong_bao_title": "Công báo số 1073+1074 ngày 2016-10-05",
+  "files": [
+    {
+      "name": "05_2016_QĐ-KTNN(15536).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtT0lQFvYXFRJx37TOvRqYvib3a-lrIRYwvMewL5gd4nGh-zXuwBQBQf8kiPUoY-Q&file_name=05_2016_Q%c4%90-KTNN(15536).pdf",
+      "path": "raw/congbao/21012/05_2016_QĐ-KTNN-15536-.pdf",
+      "sha256": "305d41d7fab6316ed164bce70ef96c570f0041ffb0528269d44198399537bf94",
+      "bytes": 1923873,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

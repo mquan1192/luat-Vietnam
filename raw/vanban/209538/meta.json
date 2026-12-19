@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209538",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209538&classid=1",
+  "fetched_at": "2026-12-19T18:08:16.000083835Z",
+  "page_sha256": "399565c5f25b2aff62b05661e45336c2ba7d557d16aa3feb0eb5e4cb01b86790",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/01/2024",
+    "Ngày hiệu lực": "02/03/2024",
+    "Người ký": "Vũ Hải Sản",
+    "Số, ký hiệu": "04/2024/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 155/2019/TT-BQP ngày 15 tháng 10 năm 2019 của Bộ trưởng Bộ Quốc phòng về hướng dẫn chuyển doanh nghiệp nhà nước và công ty trách nhiệm hữu hạn một thành viên do doanh nghiệp nhà nước đầu tư 100% vốn điều lệ thuộc Bộ Quốc phòng thành công ty cổ phần và Thông tư số 156/2019/TT-BQP ngày 15 tháng 10 năm 2019 của Bộ trưởng Bộ Quốc phòng hướng dẫn thực hiện chuyển nhượng phần vốn nhà nước đầu tư tại công ty cổ phần do Bộ Quốc phòng là cơ quan đại diện chủ sở hữu"
+  },
+  "files": [
+    {
+      "name": "04-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/04-bqp.signed.pdf",
+      "path": "raw/vanban/209538/04-bqp.signed.pdf",
+      "sha256": "c47bef98fdb80a2bc9d42e4013b221b8f3e5b784c93a4d608cb898d3da935db9",
+      "bytes": 374007,
+      "content_type": "application/pdf"
+    }
+  ]
+}

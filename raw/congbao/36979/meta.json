@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36979",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2022-qd-ttg-36979.htm",
+  "fetched_at": "2026-12-19T17:38:55.022570291Z",
+  "page_sha256": "635a33b7471275ae52328b508622c8fa28b1f55c72de4e8cb5a6b86062f650d4",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/04/2022",
+    "Ngày hiệu lực": "04/04/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "09/2022/QĐ-TTg",
+    "Trích yếu": "về tín dụng đối với học sinh, sinh viên có hoàn cảnh gia đình khó khăn để mua máy tính, thiết bị phục vụ học tập trực tuyến."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-36977.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2022-04-15",
+  "files": [
+    {
+      "name": "2022_297 + 298_09-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FKMEFWOMTIZgPcgn0YlY78OkOKjkftJRmgRWaBDSr_sPoydj_GS0kJSNpR9nA3_kUCYEREIVf8BDX_rTGVHng~~&file_name=2022_297+%2b+298_09-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_297 + 298_09-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FKMEFWOMTIZgPcgn0YlY_DFaMSYyyY6xU-c6_wD7aDU78mKtrYfqFUwkuJT9vN0QMJv5lwDWHAks5E_zhyfPA~~&file_name=2022_297+%2b+298_09-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/36979/2022_297---298_09-2022-QĐ-TTg.doc",
+      "sha256": "38ea51cb287736bd647b54bcfcd6cd8eccc6043e3f26dac191178b04d5a7730c",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

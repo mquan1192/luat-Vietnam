@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31084",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-13-2020-qd-ttg-31084.htm",
+  "fetched_at": "2026-12-19T17:43:56.319809556Z",
+  "page_sha256": "e9a7b81bf414d002b3b4bb9c0851ea014baebcc6ee03a9e413789ae943bcf147",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/04/2020",
+    "Ngày hiệu lực": "22/05/2020",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "13/2020/QĐ-TTg",
+    "Trích yếu": "về cơ chế khuyến khích phát triển điện mặt trời tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-31083.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2020-04-15",
+  "files": [
+    {
+      "name": "2020_363 + 364_13-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpH-UMV1Z0Lh59tU0IyFAvH50T6wlWtDMMGHjdB6TLbGjUeNQvNWlUT0BimDkIfvhutF2Eh0n8WDMb5ZybBoGwg~~&file_name=2020_363+%2b+364_13-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_363 + 364_13-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpH-UMV1Z0Lh59tU0IyFAvBFi9nlbZI8Md0_RDQmbUpPkFIKaMAWZcqKRuH-9-5-qvKPak4rqu9xOUrcuoWvbwA~~&file_name=2020_363+%2b+364_13-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31084/2020_363---364_13-2020-QĐ-TTg.doc",
+      "sha256": "ae39bc030f9f1ad97b3b6c3a95d731de93f628e39438d7921e60d35d02dff02f",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

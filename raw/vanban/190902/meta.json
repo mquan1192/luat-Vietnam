@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "190902",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=190902&classid=1",
+  "fetched_at": "2026-12-19T18:26:53.454991112Z",
+  "page_sha256": "0fad2a906ad744beebdc183371370c6e1fe9ed6c714dbf20314dee52074b3c99",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/06/2017",
+    "Ngày hiệu lực": "17/07/2017",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "57/2017/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 11/2014/TT-BTC ngày 17 tháng 01 năm 2014 hướng dẫn một số điều quy định tại Nghị định số 86/2013/NĐ-CP ngày 29 tháng 7 năm 2013 của Chính phủ về kinh doanh trò chơi điện tử có thưởng dành cho người nước ngoài"
+  },
+  "files": [
+    {
+      "name": "57-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/08/57-btc.signed.pdf",
+      "path": "raw/vanban/190902/57-btc.signed.pdf",
+      "sha256": "f359529f0875bd5e4283eb3aa26f94bb50d40d5b1c1326b6beb3dfcb3eed2f77",
+      "bytes": 501473,
+      "content_type": "application/pdf"
+    }
+  ]
+}

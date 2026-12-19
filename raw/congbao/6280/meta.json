@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6280",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-69-2011-qd-ttg-6280.htm",
+  "fetched_at": "2026-12-19T18:03:34.394401074Z",
+  "page_sha256": "18616f939a0301ae39399155b2f6d6c43796a9d3780ef00f6f0517fd6f771678",
+  "attrs": {
+    "Công báo": "647 + 648",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "69/2011/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế hoạt động của Khu kinh tế Đình Vũ - Cát Hải, thành phố Hải Phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/647-648-13722.htm",
+  "cong_bao_title": "Công báo số 647 + 648 ngày 2011-12-25",
+  "files": [
+    {
+      "name": "2011_647 + 648-69_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbmnUExPunK_tSOpTO51YN1gRUI2xq67uw1bd6ssqXSEAoyCX4MdGcttBwySPICoe&file_name=2011_647+%2b+648-69_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6280/2011_647---648-69_2011_QĐ-TTg.pdf",
+      "sha256": "939fb2bf591bcd7c5cf9963868400589e45930947e47d549a78ad873f501d729",
+      "bytes": 240647,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

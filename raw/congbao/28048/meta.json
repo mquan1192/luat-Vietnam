@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28048",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2019-qd-ttg-28048.htm",
+  "fetched_at": "2026-12-19T17:47:25.192335268Z",
+  "page_sha256": "51eddaa4571902e1040cc634215496cd0bdf858fc090b208f8e7d99dbef6f61d",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/01/2019",
+    "Ngày hiệu lực": "05/03/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "01/2019/QĐ-TTg",
+    "Trích yếu": "ban hành Bộ tiêu chí chất lượng thống kê nhà nước đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-28047.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2019-01-18",
+  "files": [
+    {
+      "name": "2019_63 + 64_01-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3VnrpD1N6wfxmA_GMFCGAvn01UF7hF4s1zn6jrf-cckcpi5rKjJ4Dl1RPtc7wpE21-4S9E5qxJSkcShhfCGBFA~~&file_name=2019_63+%2b+64_01-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_63 + 64_01-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3VnrpD1N6wfxmA_GMFCGArOHXMAWMsiivK1DLMpZqqT4MxS-SFmB3OE2V6l3OayE1P8VVZMB11nJj7KktflRPQ~~&file_name=2019_63+%2b+64_01-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/28048/2019_63---64_01-2019-QĐ-TTg.doc",
+      "sha256": "9ed01fb7525594f7a8057efb7a93202e2a7ad4c180a95755e45683e5c138504b",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

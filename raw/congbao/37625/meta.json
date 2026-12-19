@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37625",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-17-2022-qd-ttg-37625.htm",
+  "fetched_at": "2026-12-19T17:38:24.862846946Z",
+  "page_sha256": "bc540b311f23c7f9f0b1095171b378bf88bfd4cc332782cfe17bff1c4507748e",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/07/2022",
+    "Ngày hiệu lực": "28/07/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "17/2022/QĐ-TTg",
+    "Trích yếu": "phân cấp thực hiện các dự án, dự án thành phần đầu tư các đoạn tuyến đường bộ cao tốc theo hình thức đầu tư công thuộc Chương trình phục hồi và phát triển kinh tế - xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-37623.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2022-08-08",
+  "files": [
+    {
+      "name": "2022_655 + 656_17-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL0eoBTc_4T6CBMU3y35AIVUlGQCugcJ6MoMTn2eWIOIl95LrGjyDTnlPrez5z3F6XjAnCz73Nd55eRkEyl2KIQ~~&file_name=2022_655+%2b+656_17-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_655 + 656_17-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL0eoBTc_4T6CBMU3y35AIZLhyIaOajxHCshwFkQd_5W-rwvMgJgcopuqykPt7aw4AGss9zD5aWbnf3eAJ_xqWA~~&file_name=2022_655+%2b+656_17-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/37625/2022_655---656_17-2022-QĐ-TTg.doc",
+      "sha256": "96046b49184bbcec778923f7429f3e9d25228de90e8a33c0b2c8b8aa8dc89742",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216611",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216611&classid=1",
+  "fetched_at": "2026-12-19T18:40:52.454921847Z",
+  "page_sha256": "0dc75ce5b429827425b317089d090165b1bed5ae979ffb809ef40836f55179b8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "01/2026/TT-BYT",
+    "Trích yếu": "Ban hành danh mục mua sắm tập trung cấp quốc gia đối với thiết bị y tế, vật tư xét nghiệm"
+  },
+  "files": [
+    {
+      "name": "01-byt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/01-byt.pdf",
+      "path": "raw/vanban/216611/01-byt.pdf",
+      "sha256": "cdcefa159012aefef15f5098498838618223a6fa50c4869dba6948cb149ac10f",
+      "bytes": 746676,
+      "content_type": "application/pdf"
+    }
+  ]
+}

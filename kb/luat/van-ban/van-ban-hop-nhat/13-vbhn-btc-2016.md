@@ -122,13 +122,15 @@ Thông tư số 213/2015/TT-BTC ngày 31/12/2015 quy định mức thu, chế đ
 
 5. Trong quá trình thực hiện nếu phát sinh vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung./.
 
+### Phần cuối
+
 BỘ TÀI CHÍNH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Số: 13/VBHN-BTC Hà Nội, ngày 29 tháng 8 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai
 
-BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TẠI KM1148+1300 QUỐC LỘ 1, TỈNH BÌNH ĐỊNH5
+### Phụ lục. BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TẠI KM1148+1300 QUỐC LỘ 1, TỈNH BÌNH ĐỊNH5
 
 (Kèm theo Thông tư số 119/2016/TT-BTC ngày 12/7/2016 của Bộ Tài chính) Số tt Phương tiện chịu phí sử dụng đường bộ Mệnh giá (đồng/vé) Vé lượt Vé tháng Vé quý Xe dưới 12 ghế ngồi, xe tải có tải trọng dưới 2 tấn; các loại xe buýt vận tải khách công cộng
 

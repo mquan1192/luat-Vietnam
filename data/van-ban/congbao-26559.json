@@ -1258,7 +1258,12 @@
         "a) Nghị định số 187/2013/NĐ-CP ngày 20 tháng 11 năm 2013 của Chính phủ quy định chi tiết thi hành Luật Thương mại về hoạt động mua bán hàng hóa quốc tế và các hoạt động đại lý mua, bán, gia công và quá cảnh hàng hóa với nước ngoài;",
         "b) Các Điều 2, 3, 4, 5, 6, 7 Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương;",
         "c) Quyết định số 10/2010/QĐ-TTg ngày 10 tháng 02 năm 2010 của Thủ tướng Chính phủ quy định Giấy chứng nhận lưu hành tự do đối với sản phẩm, hàng hóa xuất khẩu và nhập khẩu.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -1896,7 +1901,28 @@
       "loai": "huong_dan",
       "so_ky_hieu": "05/2017/QH14",
       "id": "congbao-24234"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2010/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "187/2013/NĐ-CP",
+      "id": "congbao-2929"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "77/2016/NĐ-CP",
+      "id": "congbao-20305"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "292/2026/NĐ-CP",
+      "id": "congbao-470149"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -450,7 +450,12 @@
       "tieu_de": "Hiệu lực và trách nhiệm tổ chức thực hiện",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 10 năm 2015.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức thực hiện Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -468,5 +473,12 @@
       "id": "congbao-3794"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2020/NĐ-CP",
+      "id": "congbao-31702"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

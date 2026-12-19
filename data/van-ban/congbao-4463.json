@@ -66,10 +66,20 @@
       "tieu_de": "Hiệu lực và trách nhiệm thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2012.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục MẪU ĐƠN ĐỀ NGHỊ ĐĂNG Kí SỬA ĐỔI, BỔ SUNG HỢP ĐỒNG CHUYỂN GIAO CỄNG NGHỆ (Ban hành kốm theo Nghị định số 103/2011/NĐ-CP ngày 15 thỏng 11 năm 2011 của Chớnh phủ) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc Tỉnh (thành phố), ngày....... thỏng....... năm.......",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU ĐƠN ĐỀ NGHỊ ĐĂNG Kí SỬA ĐỔI, BỔ SUNG HỢP ĐỒNG CHUYỂN GIAO CỄNG NGHỆ (Ban hành kốm theo Nghị định số 103/2011/NĐ-CP ngày 15 thỏng 11 năm 2011 của Chớnh phủ) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc Tỉnh (thành phố), ngày....... thỏng....... năm.......",
+      "noi_dung": [
         "ĐƠN ĐỀ NGHỊ ĐĂNG KÝ SỬA ĐỔI, BỔ SUNG HỢP ĐỒNG CHUYỂN GIAO CÔNG NGHỆ",
         "Kính gửi: Bộ Khoa học và Công nghệ hoặc Sở Khoa học và Công nghệ tỉnh (thành phố)............",
         "I. CÁC BÊN THAM GIA HỢP ĐỒNG CHUYỂN GIAO CÔNG NGHỆ",
@@ -156,5 +166,12 @@
       "id": "vanban-55580"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "76/2018/NĐ-CP",
+      "id": "congbao-26567"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

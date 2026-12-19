@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6651",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2015-qd-ttg-6651.htm",
+  "fetched_at": "2026-12-19T18:00:00.596300601Z",
+  "page_sha256": "53f249e545fc7e91cbb4e45cbc40a466a26d0a0e5e4d129dd741688c8d95a891",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/02/2015",
+    "Ngày hiệu lực": "01/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2015/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Thi đua - Khen thưởng Trung ương trực thuộc Bộ Nội vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-6649.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2015-02-25",
+  "files": [
+    {
+      "name": "2015_275 + 276-05_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-bcATprIKYUB_lWF2zooEc-5YURl6v2UFL0_xEwI8kbyUFCBv2NwGJvmXOFzV0r3&file_name=2015_275+%2b+276-05_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6651/2015_275---276-05_2015_QĐ-TTg.pdf",
+      "sha256": "12b98cac4947d04a49d65d3f0ae2fdbad8a8ee1386a3f84e3987c58f82f0caf7",
+      "bytes": 293361,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

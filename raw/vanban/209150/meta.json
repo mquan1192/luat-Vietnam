@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209150",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209150&classid=1",
+  "fetched_at": "2026-12-19T18:10:36.845325631Z",
+  "page_sha256": "0b40812bec590c55251e5d6c99ba9df06ad51d29116b493ce5e6be91bdac0fa9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/11/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "70/2023/TT-BTC",
+    "Trích yếu": "Bãi bỏ các Quyết định số 42/2008/QĐ-BTC ngày 25 tháng 6 năm 2008 và Quyết định số 43/2008/QĐ-BTC ngày 25 tháng 6 năm 2008 của Bộ trưởng Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "70-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/70-btc.signed.pdf",
+      "path": "raw/vanban/209150/70-btc.signed.pdf",
+      "sha256": "8d74d032c2c4d49cd67174e4f86f2ce0e61ba1cb6d994d3db2d8046b0e72aae4",
+      "bytes": 175382,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -352,10 +352,20 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Ban Tổ chức Trung ương, Văn phòng Quốc hội, Văn phòng Chủ tịch nước, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Kiểm toán Nhà nước căn cứ vào các quy định tại Nghị định này hướng dẫn các cơ quan, tổ chức thuộc quyền quản lý thực hiện về vị trí việc làm và biên chế công chức.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, người đứng đầu tổ chức do Chính phủ, Thủ tướng Chính phủ thành lập mà không phải là đơn vị sự nghiệp công lập, Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, người đứng đầu tổ chức do Chính phủ, Thủ tướng Chính phủ thành lập mà không phải là đơn vị sự nghiệp công lập, Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |",
-        "Bộ, ngành……",
-        "Phụ lục IA",
+        "Bộ, ngành……"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IA",
+      "noi_dung": [
         "KẾ HOẠCH BIÊN CHẾ CÔNG CHỨC HẰNG NĂM TRONG CƠ QUAN, TỔ CHỨC HÀNH CHÍNH",
         "(Kèm theo Nghị định số 62/2020/NĐ-CP ngày 01 tháng 6 năm 2020 của Chính phủ)",
         "| TT | Loại hình tổ chức | Số lượng tổ chức | Biên chế được giao năm… | Có mặt đến 31/3/... | Kế hoạch biên chế năm... | Tăng, giảm giữa kế hoạch BC năm... so với BC được giao năm... |",
@@ -396,8 +406,13 @@
         "|  | Phòng |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "| ... | Tổ chức... |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "| NGƯỜI LẬP BIỂU (Ký tên) | NGƯỜI ĐỨNG ĐẦU CƠ QUAN TỔ CHỨC CÁN BỘ (Ký tên) | ....., ngày..... tháng...... năm...... NGƯỜI ĐỨNG ĐẦU BỘ, NGÀNH (Ký tên, đóng dấu) |",
-        "Tỉnh, thành phố trực thuộc Trung ương….",
-        "Phụ lục IB",
+        "Tỉnh, thành phố trực thuộc Trung ương…."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IB",
+      "noi_dung": [
         "KẾ HOẠCH BIÊN CHẾ CÔNG CHỨC HẰNG NĂM TRONG CƠ QUAN, TỔ CHỨC HÀNH CHÍNH",
         "(Kèm theo Nghị định số 62/2020/NĐ-CP ngày 01 tháng 6 năm 2020 của Chính phủ)",
         "| TT | Loại hình tổ chức | Số lượng tổ chức | Biên chế được giao năm... | Có mặt đến 31/3/... | Kế hoạch biên chế năm... | Tăng, giảm giữa kế hoạch BC năm... so với BC được giao năm... |",
@@ -427,8 +442,13 @@
         "| b | Tổ chức khác |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "| ... | Huyện... |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "| NGƯỜI LẬP BIỂU (Ký tên) | GIÁM ĐỐC SỞ NỘI VỤ (Ký tên, đóng dấu) | .... ngày...... tháng..... năm.... CHỦ TỊCH UBND TỈNH/THÀNH PHỐ.... (Ký tên, đóng dấu) |",
-        "Bộ, ngành….",
-        "Phụ lục IIA",
+        "Bộ, ngành…."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IIA",
+      "noi_dung": [
         "THỐNG Kấ, TỔNG HỢP VIỆC SỬ DỤNG BIẤN CHẾ CỄNG CHỨC TRONG CƠ QUAN,",
         "TỔ CHỨC HÀNH CHÍNH NĂM BÁO CÁO",
         "(Kèm theo Nghị định số 62/2020/NĐ-CP ngày 01 tháng 6 năm 2020 của Chính phủ)",
@@ -470,8 +490,13 @@
         "|  | Phòng |  |  |  |  |  |  |  |  |  |  |",
         "| ... | Tổ chức... |  |  |  |  |  |  |  |  |  |  |",
         "| NGƯỜI LẬP BIỂU (Ký tên) | NGƯỜI ĐỨNG ĐẦU CƠ QUAN TỔ CHỨC CÁN BỘ (Ký tên) | ..., ngày .... tháng .... năm... NGƯỜI ĐỨNG ĐẦU BỘ, NGÀNH (Ký tên, đóng dấu) |",
-        "Tỉnh, thành phố trực thuộc Trung ương…",
-        "Phụ lục IIB",
+        "Tỉnh, thành phố trực thuộc Trung ương…"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IIB",
+      "noi_dung": [
         "THỐNG Kấ, TỔNG HỢP VIỆC SỬ DỤNG BIẤN CHẾ CỄNG CHỨC TRONG CƠ QUAN,",
         "TỔ CHỨC HÀNH CHÍNH NĂM BÁO CÁO",
         "(Kèm theo Nghị định số 62/2020/NĐ-CP ngày 01 tháng 6 năm 2020 của Chính phủ)",
@@ -501,8 +526,13 @@
         "| b | Tổ chức khác |  |  |  |  |  |  |  |  |  |  |",
         "| ... | Huyện... |  |  |  |  |  |  |  |  |  |  |",
         "| NGƯỜI LẬP BIỂU (Ký tên) | GIÁM ĐỐC SỞ NỘI VỤ (Ký tên, đóng dấu) | …, ngày... tháng.... năm … CHỦ TỊCH UBND TỈNH/THÀNH PHỐ.... (Ký tên, đóng dấu) |",
-        "Bộ, ngành…",
-        "Phụ lục IIIA",
+        "Bộ, ngành…"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IIIA",
+      "noi_dung": [
         "TỔNG HỢP SỐ LƯỢNG VỊ TRÍ VIỆC LÀM ĐẾN 31 THÁNG 12 NĂM...",
         "(Kèm theo Nghị định số 62/2020/NĐ-CP ngày 01 tháng 6 năm 2020 của Chính phủ)",
         "| TT | Loại hình tổ chức | Số lượng vị trí việc làm |",
@@ -535,8 +565,13 @@
         "| 2 | Tổ chức B |  |  |  |  |  |  |",
         "| … | …. |  |  |  |  |  |  |",
         "| NGƯỜI LẬP BIỂU (Ký tên) | NGƯỜI ĐỨNG ĐẦU CƠ QUAN TỔ CHỨC CÁN BỘ (Ký tên) | ..., ngày..... tháng... năm... NGƯỜI ĐỨNG ĐẦU BỘ, NGÀNH (Ký tên, đóng dấu) |",
-        "Tỉnh, thành phố trực thuộc Trung ương…",
-        "Phụ lục IIIB",
+        "Tỉnh, thành phố trực thuộc Trung ương…"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IIIB",
+      "noi_dung": [
         "TỔNG HỢP SỐ LƯỢNG VỊ TRÍ VIỆC LÀM ĐẾN 31 THÁNG 12 NĂM...",
         "(Kèm theo Nghị định số 62/2020/NĐ-CP ngày 01 tháng 6 năm 2020 của Chính phủ)",
         "| TT | Loại hình tổ chức | Số lượng vị trí việc làm |",
@@ -570,9 +605,25 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Lao động, việc làm, an sinh xã hội"
   ],
-  "bi_tac_dong": [
+  "quan_he": [
     {
       "loai": "thay_the",
+      "so_ky_hieu": "110/2015/NĐ-CP",
+      "id": "congbao-17900"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/2010/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "36/2013/NĐ-CP",
+      "id": "congbao-4598"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "361/2025/NĐ-CP",
       "id": "congbao-468725"
     },

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28670",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2019-qd-ttg-28670.htm",
+  "fetched_at": "2026-12-19T17:46:36.451440598Z",
+  "page_sha256": "cf54868578622a9244a993409312474ca4574e1dadce64709f2e4feb5fb86b65",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/03/2019",
+    "Ngày hiệu lực": "01/05/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "14/2019/QĐ-TTg",
+    "Trích yếu": "về xây dựng, quản lý, khai thác Tủ sách pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-28669.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2019-03-22",
+  "files": [
+    {
+      "name": "2019_351 + 352_14-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-al7KCwiewSFX28gKM3whgM8UmIxP0_Ce91DlSpsLPvtlpwe8w_PvSSpzNmTWxIokm5lUuo7-yqb-o767cFPoQ~~&file_name=2019_351+%2b+352_14-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_351 + 352_14-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-al7KCwiewSFX28gKM3whsYzekbl2uzPQvfFAKK4YGbYekUEJ0Vx95ngOeCCgN_98qhIgrlxerRWCXZq-IP5wA~~&file_name=2019_351+%2b+352_14-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/28670/2019_351---352_14-2019-QĐ-TTg.doc",
+      "sha256": "d161d0d3a4a50147dbd3c1023edc3a8ce54d9e307043685ee522ac0570b6c046",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

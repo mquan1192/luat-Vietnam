@@ -474,7 +474,12 @@
       "tieu_de": "Trách nhiệm tổ chức thực hiện",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -488,7 +493,19 @@
       "loai": "huong_dan",
       "so_ky_hieu": "33/2013/QH13",
       "id": "congbao-6396"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2014/NĐ-CP",
+      "id": "congbao-11784"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2021/NĐ-CP",
+      "id": "congbao-34006"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

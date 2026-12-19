@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19791",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-23-2016-qd-ttg-19791.htm",
+  "fetched_at": "2026-12-19T17:57:24.724643441Z",
+  "page_sha256": "8ff53bc17f87f640a30b2a41899e3aaebea28c7c12acb6665c889966bda6b059",
+  "attrs": {
+    "Công báo": "385 + 386",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/06/2016",
+    "Ngày hiệu lực": "25/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "23/2016/QĐ-TTg",
+    "Trích yếu": "quy định việc đưa bảo vật quốc gia ra nước ngoài có thời hạn để trưng bày, triển lãm, nghiên cứu hoặc bảo quản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/385-386-19784.htm",
+  "cong_bao_title": "Công báo số 385 + 386 ngày 2016-06-15",
+  "files": [
+    {
+      "name": "23_2016_QĐ-TTg(14274).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_SH00MZr3f1_1i5JkDo1S_zG5x6M5ah304MrjcYy3xCMLJ_ApPwHZzosbeu5K98O&file_name=23_2016_Q%c4%90-TTg(14274).pdf",
+      "path": "raw/congbao/19791/23_2016_QĐ-TTg-14274-.pdf",
+      "sha256": "e9541ae3c2c61e08f893d1bc1ceb4d1c91a38972dc5870f75f5031844cfad3a4",
+      "bytes": 439994,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

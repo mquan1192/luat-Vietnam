@@ -407,7 +407,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ Tài chính chủ trì, phối hợp với các bộ, ngành hướng dẫn và tổ chức thi hành Nghị định này.",
-        "2. Các bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -432,7 +437,12 @@
         "- LƯU : KTTH (5B), VT.",
         "Danh mục hàng dự trữ quốc gia",
         "và phân công cơ quan quản lý",
-        "hàng dự trữ quốc gia",
+        "hàng dự trữ quốc gia"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 196/2004/ NĐ-CP",
         "ngày 02 tháng 12 năm 2004 của Chính phủ",
         "quy định chi tiết thi hành Pháp lệnh Dự trữ quốc gia)",
@@ -457,17 +467,12 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "10/CP",
       "id": "vanban-3135"
     }
   ],
   "bi_tac_dong": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "94/2013/NĐ-CP",
-      "id": "congbao-3560"
-    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "181/2012/TT-BTC",
@@ -477,6 +482,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "43/2012/NĐ-CP",
       "id": "congbao-1518"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2013/NĐ-CP",
+      "id": "congbao-3560"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

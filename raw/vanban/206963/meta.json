@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206963",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206963&classid=1",
+  "fetched_at": "2026-12-19T18:11:43.048075658Z",
+  "page_sha256": "7168afd6d41a57b15697ad7d5897a931ade3ffce06cefd649927025d5b6d40d7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2022",
+    "Ngày hiệu lực": "08/01/2023",
+    "Người ký": "Võ Minh Lương",
+    "Số, ký hiệu": "82/2022/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 96/2020/NĐ-CP ngày 24 tháng 8 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý, bảo vệ biên giới quốc gia và Nghị định số 37/2022/NĐ-CP ngày 06 tháng 6 năm 2022 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực quốc phòng, cơ yếu; quản lý, bảo vệ biên giới quốc gia; trên các vùng biển, đảo và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "82-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/12/82-bqp.signed.pdf",
+      "path": "raw/vanban/206963/82-bqp.signed.pdf",
+      "sha256": "0f6eae905e1f3eba5e848e90cd0fbe45efb2f5cb712e2950a642a560b6469c6b",
+      "bytes": 567444,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -153,10 +153,20 @@
       "so": "6",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT CỦA VIỆT NAM ĐỂ THỰC HIỆN HIỆP ĐỊNH THƯƠNG MẠI TỰ DO GIỮA MỘT BẤN LÀ NHÀ NƯỚC CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ BẤN KIA LÀ LIẤN MINH KINH TẾ Á - ÂU VÀ CÁC NƯỚC THÀNH VIẤN GIAI ĐOẠN 2016 - 2018",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT CỦA VIỆT NAM ĐỂ THỰC HIỆN HIỆP ĐỊNH THƯƠNG MẠI TỰ DO GIỮA MỘT BẤN LÀ NHÀ NƯỚC CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ BẤN KIA LÀ LIẤN MINH KINH TẾ Á - ÂU VÀ CÁC NƯỚC THÀNH VIẤN GIAI ĐOẠN 2016 - 2018",
+      "noi_dung": [
         "(Kèm theo Nghị định số 137/2016/NĐ-CP ngày 29 tháng 9 năm 2016 của Chính phủ) (Ghi chú: Chú giải về hàng hóa của Biểu thuế này tuân theo Chú giải tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam).",
         "Mã hàng Tên gọi, mô tả hàng hóa Thuế suất VN - EAEU FTA (%)"
       ]
@@ -20350,10 +20360,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "150/2017/NĐ-CP",
       "id": "congbao-25502"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

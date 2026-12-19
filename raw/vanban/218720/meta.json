@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218720",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218720&classid=1",
+  "fetched_at": "2026-12-19T18:36:30.600254943Z",
+  "page_sha256": "71b0e25e0adaa461e3a44e601502e5bd5429015eaa3d73beedaca739ac5ebec3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "76/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn mua bảo hiểm trách nhiệm nghề nghiệp cho kiểm toán viên hành nghề hoặc trích lập quỹ dự phòng rủi ro nghề nghiệp trong hoạt động kiểm toán độc lập"
+  },
+  "files": [
+    {
+      "name": "76-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/76-btc.signed.pdf",
+      "path": "raw/vanban/218720/76-btc.signed.pdf",
+      "sha256": "b965ad03d73601ab876f27797f7d8c267ad41701528f8bbaca2545a3ab6a4023",
+      "bytes": 1414998,
+      "content_type": "application/pdf"
+    }
+  ]
+}

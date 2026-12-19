@@ -248,7 +248,12 @@
         "2. Đối với Tổ chức đã được cấp Giấy công nhận tổ chức đủ điều kiện đào tạo, cấp chứng chỉ vô tuyến điện viên hàng hải trước ngày Nghị định này có hiệu lực thi hành:",
         "a) Được tiếp tục tổ chức đào tạo, huấn luyện để cấp Giấy chứng nhận vô tuyến điện viên hệ thống thông tin an toàn và cứu nạn hàng hải toàn cầu (GMDSS);",
         "b) Được tiếp tục thực hiện đào tạo, huấn luyện theo Chương trình đã được phê duyệt phù hợp với Chương trình mẫu của Tổ chức Hàng hải quốc tế đến hết ngày 28 tháng 02 năm 2027. Từ ngày 01 tháng 3 năm 2027, thực hiện theo Chương trình đào tạo, huấn luyện do Bộ trưởng Bộ Xây dựng ban hành.",
-        "3. Các hồ sơ đề nghị cấp Giấy chứng nhận, Giấy xác nhận đã được cơ quan có thẩm quyền tiếp nhận trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục thực hiện theo quy định của Nghị định số 29/2017/NĐ-CP (đã được sửa đổi bổ sung tại các Nghị định số 147/2018/NĐ-CP, Nghị định số 74/2023/NĐ-CP và Nghị định số 14/2026/NĐ-CP).",
+        "3. Các hồ sơ đề nghị cấp Giấy chứng nhận, Giấy xác nhận đã được cơ quan có thẩm quyền tiếp nhận trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục thực hiện theo quy định của Nghị định số 29/2017/NĐ-CP (đã được sửa đổi bổ sung tại các Nghị định số 147/2018/NĐ-CP, Nghị định số 74/2023/NĐ-CP và Nghị định số 14/2026/NĐ-CP)."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     },
@@ -428,6 +433,31 @@
     "Giáo dục, khoa học, thông tin"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "14/2026/NĐ-CP",
+      "id": "congbao-468762"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "147/2018/NĐ-CP",
+      "id": "congbao-27543"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "42/2009/QH12",
+      "id": "vanban-92521"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "63/2023/NĐ-CP",
+      "id": "congbao-40014"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "74/2023/NĐ-CP",
+      "id": "congbao-40194"
+    },
     {
       "loai": "thay_the",
       "so_ky_hieu": "29/2017/NĐ-CP",

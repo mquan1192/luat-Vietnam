@@ -550,7 +550,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Tài chính chịu trách nhiệm hướng dẫn và tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -562,18 +567,18 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "huong_dan",
+      "so_ky_hieu": "11/2012/QH13",
+      "id": "congbao-2179"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "170/2003/NĐ-CP",
       "id": "vanban-12477"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "75/2008/NĐ-CP"
-    },
-    {
-      "loai": "huong_dan",
-      "so_ky_hieu": "11/2012/QH13",
-      "id": "congbao-2179"
     }
   ],
   "bi_tac_dong": [

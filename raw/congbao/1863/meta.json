@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1863",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-11-2013-qd-ttg-1863.htm",
+  "fetched_at": "2026-12-19T18:04:23.567423576Z",
+  "page_sha256": "d663aaec66d85ae47aa0c443cd2f9c7398c4cd3eb838a556588b5fdfb09bfcb1",
+  "attrs": {
+    "Công báo": "87 + 88",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "11/2013/QĐ-TTg",
+    "Trích yếu": "cấm xuất khẩu, nhập khẩu, mua bán mẫu vật một số loài động vật hoang dã thuộc các Phụ lục của Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-1858.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2013-02-08",
+  "files": [
+    {
+      "name": "2013_87 + 88-11_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrCeZbQGLO0G3fp_TVshagw-KM7Xub8dyyiIhkYncZYlXKtBHoG92JE7H1g0ceV9G&file_name=2013_87+%2b+88-11_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1863/2013_87---88-11_2013_QĐ-TTg.pdf",
+      "sha256": "16fb19ff14c55691df9f948f0cf0b415692ee739d3c0c27c4d9fe3eb2f2e53d0",
+      "bytes": 215656,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

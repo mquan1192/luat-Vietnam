@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "211543",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211543&classid=1",
+  "fetched_at": "2026-12-19T18:07:06.251148002Z",
+  "page_sha256": "92e5d37bb3153a9a1f03af6b33c642faca5ce44f9cb9e9aeebe781978492dcc8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/10/2024",
+    "Ngày hiệu lực": "11/11/2024",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "87/2024/TT-BQP",
+    "Trích yếu": "Quy định Danh mục tiêu chuẩn kỹ thuật mật mã áp dụng bắt buộc cho mô-đun an toàn phần cứng trong hoạt động định danh và xác thực điện tử"
+  },
+  "files": [
+    {
+      "name": "87-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/10/87-bqp.signed.pdf",
+      "path": "raw/vanban/211543/87-bqp.signed.pdf",
+      "sha256": "ee9301416329a357a9c3f6bf0f0358757ac616881cc30caffdf8debc12c65498",
+      "bytes": 349531,
+      "content_type": "application/pdf"
+    }
+  ]
+}

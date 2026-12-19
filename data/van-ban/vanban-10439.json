@@ -237,7 +237,12 @@
       "so": "18",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -269,6 +274,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "120/2003/NĐ-CP",
       "id": "vanban-12285"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2011/NĐ-CP",
+      "id": "congbao-729"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

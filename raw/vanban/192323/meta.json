@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "192323",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192323&classid=1",
+  "fetched_at": "2026-12-19T18:23:55.529222381Z",
+  "page_sha256": "3a9b55f67749c73ab691b7c71fc6df2d79b159042b9fe80f3b7d3057445773ee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/10/2017",
+    "Ngày hiệu lực": "15/12/2017",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "279/2017/TT-BQP",
+    "Trích yếu": "Quy định việc thực hiện xuất ngũ đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ trong Quân đội nhân dân"
+  },
+  "files": [
+    {
+      "name": "279-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/279-bqp.signed.pdf",
+      "path": "raw/vanban/192323/279-bqp.signed.pdf",
+      "sha256": "84683b2b9dae237f62546af6fc1fa3b32e7577cd7f75021b92d4335490baf179",
+      "bytes": 309055,
+      "content_type": "application/pdf"
+    }
+  ]
+}

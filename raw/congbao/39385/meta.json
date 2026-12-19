@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39385",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2023-qd-ktnn-39385.htm",
+  "fetched_at": "2026-12-19T17:35:46.434211397Z",
+  "page_sha256": "da85f9e14b419e036b1333e2a0b8359db0e2a8beaaf324fec3d757327ef1a5ee",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/06/2023",
+    "Ngày hiệu lực": "02/06/2023",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "09/2023/QĐ-KTNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của một số văn bản quy phạm pháp luật do Tổng Kiểm toán nhà nước ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-39380.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2023-06-11",
+  "files": [
+    {
+      "name": "2023_731 + 732_09-2023-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz_jHO4dZ5ds-lVHtilKTCYO4z904wIjr-e7i1esrXPlKskIpUg7kBeEUNObrWCADzdqrjTA_U48XWxOzZtbjnA~~&file_name=2023_731+%2b+732_09-2023-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2023_731 + 732_09-2023-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz_jHO4dZ5ds-lVHtilKTCTj_7g3LFl_OUtMRzYZ1zhP5JGwR8b0ip4_JlPpPL7GwGnPVXCdguDN4c6RP41hgAA~~&file_name=2023_731+%2b+732_09-2023-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/39385/2023_731---732_09-2023-QĐ-KTNN.doc",
+      "sha256": "f5c96188b222b0aa23bc0570ea81e9f97333ccc040bd528980863a150c7b8ecc",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

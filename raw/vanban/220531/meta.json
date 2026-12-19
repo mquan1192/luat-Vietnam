@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220531",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220531&classid=1",
+  "fetched_at": "2026-12-19T16:40:07.121966769Z",
+  "page_sha256": "7744386b1996d32657ff8082e0a5ba09ba05d93c0536934f88a4349686fc87b2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Đặng Ngọc Điệp",
+    "Số, ký hiệu": "76/2026/TT-BNNMT",
+    "Trích yếu": "Quy định Kiến trúc dữ liệu, Khung quản trị, quản lý dữ liệu và Từ điển dữ liệu lĩnh vực tài nguyên, môi trường biển và hải đảo"
+  },
+  "files": [
+    {
+      "name": "76-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/76-bnnmt.signed.pdf",
+      "path": "raw/vanban/220531/76-bnnmt.signed.pdf",
+      "sha256": "4d444fd4dd3b1019e9bfabd13847a30768acb86d5f2320e31b2f3fb570052ac4",
+      "bytes": 14848856,
+      "content_type": "application/pdf"
+    }
+  ]
+}

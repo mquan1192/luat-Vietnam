@@ -1039,7 +1039,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương XI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Thành Long |"
       ]
     },
@@ -1809,12 +1814,47 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2025/NĐ-CP",
+      "id": "congbao-45098"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "146/2025/NĐ-CP",
+      "id": "congbao-45086"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "148/2025/NĐ-CP",
+      "id": "congbao-45158"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "155/2018/NĐ-CP",
+      "id": "congbao-27636"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "77/2016/NĐ-CP",
+      "id": "congbao-20305"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "55/2010/QH12",
       "id": "congbao-562"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2018/NĐ-CP",
+      "id": "congbao-25858"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2026/NQ-CP",
+      "id": "congbao-469344"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "09/2026/NQ-CP",

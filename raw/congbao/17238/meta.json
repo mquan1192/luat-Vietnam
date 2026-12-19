@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17238",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-42-2015-qd-ttg-17238.htm",
+  "fetched_at": "2026-12-19T17:59:01.796671873Z",
+  "page_sha256": "d017fa72560cec777dcf3199ef2762e6155bc91333740447d6da7f5a7b552043",
+  "attrs": {
+    "Công báo": "1007+1008",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/09/2015",
+    "Ngày hiệu lực": "05/11/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "42/2015/QĐ-TTg",
+    "Trích yếu": "về việc thành lập Khu kinh tế Đông Nam Quảng Trị, tỉnh Quảng Trị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10071008-17235.htm",
+  "cong_bao_title": "Công báo số 1007+1008 ngày 2015-09-27",
+  "files": [
+    {
+      "name": "2015_1007+1008-42_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrYwffc2fdUtE6FPpDui1fxpKqpT-FjpwoYsqJWBPG3SLrmKNlZd1JVQwYDXOYVy3dDauI2804rxy4-o2vciqxQ~~&file_name=2015_1007%2b1008-42_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/17238/2015_1007-1008-42_2015_QĐ-TTg.pdf",
+      "sha256": "694cb4f9956458b582c1dfa586d88333c57488c47a81d43979f40c45001bb0f3",
+      "bytes": 283560,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

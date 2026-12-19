@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219311",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219311&classid=1",
+  "fetched_at": "2026-12-19T18:32:20.716997174Z",
+  "page_sha256": "549bb28112c82f789a2512a1f4ee828ba286989e0fd770b072125f37452d8438",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/08/2026",
+    "Ngày hiệu lực": "27/08/2026",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "44/2026/TT-NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư 40/2025/TT-NHNN hướng dẫn về quản lý ngoại hối đối với đầu tư ra nước ngoài trong hoạt động dầu khí"
+  },
+  "files": [
+    {
+      "name": "44-nhnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/44-nhnn.signed.pdf",
+      "path": "raw/vanban/219311/44-nhnn.signed.pdf",
+      "sha256": "4f2a6d2b1fe3c53fbae78a6bcb0957f939866b397bf1894b7486717b67ae76be",
+      "bytes": 1960043,
+      "content_type": "application/pdf"
+    }
+  ]
+}

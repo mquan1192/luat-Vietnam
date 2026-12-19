@@ -64,10 +64,20 @@
       "so": "3",
       "tieu_de": "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương,",
       "noi_dung": [
-        "Chủ tịch Hội đồng thành viên, Tổng giám đốc Tập đoàn Dầu khí Việt Nam chịu trách nhiệm thi hành Nghị định này./.",
+        "Chủ tịch Hội đồng thành viên, Tổng giám đốc Tập đoàn Dầu khí Việt Nam chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "ĐIỀU LỆ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TẬP ĐOÀN DẦU KHÍ VIỆT NAM",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "ĐIỀU LỆ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TẬP ĐOÀN DẦU KHÍ VIỆT NAM",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 149/2013/NĐ-CP ngày 31 tháng 10 năm 2013 của Chính phủ)"
       ]
     },
@@ -949,5 +959,11 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "190/QĐ-TT"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -607,7 +607,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
-        "2. Trong quá trình thực hiện các nội dung của Nghị định này, nếu có khó khăn, vướng mắc, các cơ quan, tổ chức, cá nhân liên quan cần phản ánh kịp thời về Bộ Văn hóa, Thể thao và Du lịch để xem xét hướng dẫn hoặc tổng hợp, báo cáo cấp có thẩm quyền.",
+        "2. Trong quá trình thực hiện các nội dung của Nghị định này, nếu có khó khăn, vướng mắc, các cơ quan, tổ chức, cá nhân liên quan cần phản ánh kịp thời về Bộ Văn hóa, Thể thao và Du lịch để xem xét hướng dẫn hoặc tổng hợp, báo cáo cấp có thẩm quyền."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Mai Văn Chính |"
       ]
     },
@@ -843,11 +848,6 @@
     "Giáo dục, khoa học, thông tin"
   ],
   "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "116/2026/NĐ-CP",
-      "id": "congbao-469315"
-    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "17/2023/NĐ-CP",

@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "210966",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=210966&classid=1",
+  "fetched_at": "2026-12-19T18:08:01.859273326Z",
+  "page_sha256": "9593db1c6672812fd778c7aa860f832816e20c2aad337c538e81ffa63ec7dae9",
+  "attrs": {
+    "Cơ quan ban hành": "Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/08/2024",
+    "Ngày hiệu lực": "01/10/2024",
+    "Người ký": "Lê Minh Trí",
+    "Số, ký hiệu": "02/2024/TT-VKSTC",
+    "Trích yếu": "Quy định về công tác thi đua, khen thưởng trong ngành Kiểm sát nhân dân"
+  },
+  "files": [
+    {
+      "name": "02-vkstc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/02-vkstc.pdf",
+      "path": "raw/vanban/210966/02-vkstc.pdf",
+      "sha256": "a197f68ff40f21c24a7339b28755bb77fdf99bb49dd959d0e69bd074a2ecc0e8",
+      "bytes": 15973025,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "02-vkstc-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/02-vkstc-kem.pdf",
+      "path": "raw/vanban/210966/02-vkstc-kem.pdf",
+      "sha256": "8c286ca24499232b95b6f10b864d88e2c07042342685543b458987f0a8d9ce73",
+      "bytes": 7487677,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218044",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218044&classid=1",
+  "fetched_at": "2026-12-19T18:38:42.686759245Z",
+  "page_sha256": "bfe7e212183fecf18acbb3b5b69b34668f8b17e942bdb8c052061319380ae4ff",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/04/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "46/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số nội dung về giám định tư pháp trong lĩnh vực tài chính"
+  },
+  "files": [
+    {
+      "name": "46-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-btc.pdf",
+      "path": "raw/vanban/218044/46-btc.pdf",
+      "sha256": "4e4332f07ed24715007dc9f44ba89523b3e32d41f932a361d883960b2b03de5c",
+      "bytes": 7935653,
+      "content_type": "application/pdf"
+    }
+  ]
+}

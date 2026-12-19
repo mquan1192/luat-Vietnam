@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16323",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-35-2015-qd-ttg-16323.htm",
+  "fetched_at": "2026-12-19T17:59:10.462208645Z",
+  "page_sha256": "b0ab7bafa2514b17c3ccd3cc76b6944a37faa272499c1a326e612caaba6b8080",
+  "attrs": {
+    "Công báo": "959 + 960",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/08/2015",
+    "Ngày hiệu lực": "15/10/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "35/2015/QĐ-TTg",
+    "Trích yếu": "về việc sửa đổi, bổ sung Quyết định số 02/2012/QĐ-TTg ngày 13 tháng 01 năm 2012 của Thủ tướng Chính phủ về việc ban hành Danh mục hàng hóa, dịch vụ thiết yếu phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/959-960-16321.htm",
+  "cong_bao_title": "Công báo số 959 + 960 ngày 2015-08-31",
+  "files": [
+    {
+      "name": "2015_959 + 960-35_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_93D38TDDTa5G59keUCjz3Z4HbZhq-7mdp66gpAJ3ho0P0a1h0TWN3pM252FVjRCVDq8PzFFcDmDgBjimy91pA~~&file_name=2015_959+%2b+960-35_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/16323/2015_959---960-35_2015_QĐ-TTg.pdf",
+      "sha256": "f7543d41b188ec62e4a9605d8957b7c38931db56a2fac4c08b174d31cf26bb05",
+      "bytes": 296904,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

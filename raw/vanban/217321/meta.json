@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217321",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217321&classid=1",
+  "fetched_at": "2026-12-19T18:33:19.690804693Z",
+  "page_sha256": "0e0f4cd150257b71d73948a5553f6b32fa9262f3946dbd29959738387c5c8a2e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/03/2026",
+    "Ngày hiệu lực": "24/03/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "16/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về hướng nghiệp và phân luồng trong giáo dục"
+  },
+  "files": [
+    {
+      "name": "16-bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/16-bgddt.pdf",
+      "path": "raw/vanban/217321/16-bgddt.pdf",
+      "sha256": "0c8eaaf75be83a5d6e0ecef28b3c1eb890786e2d5575feffd2d8f8086bbbf2fd",
+      "bytes": 5465405,
+      "content_type": "application/pdf"
+    }
+  ]
+}

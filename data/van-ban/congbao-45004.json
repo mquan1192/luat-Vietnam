@@ -300,7 +300,12 @@
         "a) Nghị định số 02/2017/NĐ-CP ngày 09 tháng 01 năm 2017 của Chính phủ về cơ chế, chính sách hỗ trợ sản xuất nông nghiệp để khôi phục sản xuất vùng bị thiệt hại do thiên tai, dịch bệnh, trừ quy định tại Điều 14 Nghị định này.",
         "b) Quyết định số 719/QĐ-TTg ngày 05 tháng 6 năm 2008 của Thủ tướng Chính phủ về chính sách hỗ trợ phòng, chống dịch bệnh gia súc, gia cầm;",
         "c) Quyết định số 1442/QĐ-TTg ngày 23 tháng 8 năm 2011 của Thủ tướng Chính phủ về sửa đổi, bổ sung một số điều của Quyết định số 719/QĐ-TTg ngày 05 tháng 6 năm 2008 về chính sách hỗ trợ phòng, chống dịch bệnh gia súc, gia cầm.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -580,5 +585,20 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2017/NĐ-CP",
+      "id": "congbao-22037"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "1442/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "719/QĐ-TT"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

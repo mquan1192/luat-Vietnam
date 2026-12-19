@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196387",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196387&classid=1",
+  "fetched_at": "2026-12-19T18:18:15.939560573Z",
+  "page_sha256": "6ca01e1e6eca4f360acf66c699cb1e5d6f8a66f8dfed5e7176d7354928c12a9f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/02/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "15/2019/TT-BQP",
+    "Trích yếu": "Quy định quy trình tuần tra, kiểm tra, kiểm soát của Cảnh sát biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "15-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/03/15-bqp.signed.pdf",
+      "path": "raw/vanban/196387/15-bqp.signed.pdf",
+      "sha256": "ea6799b4ad03bec0c38fdcd73f87825e1f4926b982e7364fbd4eb92cc220741c",
+      "bytes": 1043536,
+      "content_type": "application/pdf"
+    }
+  ]
+}

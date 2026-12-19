@@ -483,9 +483,19 @@
       "tieu_de": "Trách nhiệm tổ chức thực hiện",
       "noi_dung": [
         "1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này.",
-        "2. Trong quá trình thực hiện các nội dung của Nghị định này, nếu có khó khăn, vướng mắc, các cơ quan, tổ chức, cá nhân cần phản ánh kịp thời về Bộ Thông tin và Truyền thông để xem xét hướng dẫn hoặc tổng hợp báo cáo cấp có thẩm quyền./.",
-        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |",
-        "Phụ lục IA",
+        "2. Trong quá trình thực hiện các nội dung của Nghị định này, nếu có khó khăn, vướng mắc, các cơ quan, tổ chức, cá nhân cần phản ánh kịp thời về Bộ Thông tin và Truyền thông để xem xét hướng dẫn hoặc tổng hợp báo cáo cấp có thẩm quyền./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IA",
+      "noi_dung": [
         "MẪU BÁO CÁO THẨM ĐỊNH THIẾT KẾ CƠ SỞ",
         "(Kèm theo Nghị định số 82/2024/NĐ-CP",
         "ngày 10 tháng 7 năm 2024 của Chính phủ)",
@@ -543,8 +553,13 @@
         "…",
         "Kết luận:…",
         "III. KẾT LUẬN VÀ KIẾN NGHỊ, ĐỀ XUẤT",
-        "…",
-        "Phụ lục IB",
+        "…"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IB",
+      "noi_dung": [
         "MẪU BÁO CÁO THẨM ĐỊNH THIẾT KẾ CHI TIẾT",
         "(ÁP DỤNG TRƯỜNG HỢP THIẾT KẾ 01 BƯỚC)",
         "(Kèm theo Nghị định số 82/2024/NĐ-CP",
@@ -733,5 +748,17 @@
       "id": "congbao-29646"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2025/NQ-CP",
+      "id": "congbao-45883"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2026/NĐ-CP",
+      "id": "congbao-468868"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

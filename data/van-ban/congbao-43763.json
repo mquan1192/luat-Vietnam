@@ -420,7 +420,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nổ công nghiệp, tiền chất thuốc nổ đã được cấp trước ngày Nghị định này có hiệu lực thi hành mà còn thời hạn thì được tiếp tục sử dụng cho đến hết thời hạn hiệu lực ghi trong giấy chứng nhận.",
-        "2. Hồ sơ đề nghị huấn luyện, kiểm tra, cấp, cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nổ công nghiệp, tiền chất thuốc nổ được tiếp nhận trước ngày 01 tháng 01 năm 2025 mà đến ngày Nghị định này có hiệu lực thi hành chưa giải quyết hoặc đang giải quyết thì tiếp tục được giải quyết theo quy định của Nghị định số 71/2018/NĐ-CP./.",
+        "2. Hồ sơ đề nghị huấn luyện, kiểm tra, cấp, cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nổ công nghiệp, tiền chất thuốc nổ được tiếp nhận trước ngày 01 tháng 01 năm 2025 mà đến ngày Nghị định này có hiệu lực thi hành chưa giải quyết hoặc đang giải quyết thì tiếp tục được giải quyết theo quy định của Nghị định số 71/2018/NĐ-CP./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính |"
       ]
     },
@@ -579,11 +584,6 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "71/2018/NĐ-CP",
-      "id": "congbao-26472"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "77/2016/NĐ-CP",
       "id": "congbao-20305"
     },
@@ -591,6 +591,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "42/2024/QH15",
       "id": "congbao-42587"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2018/NĐ-CP",
+      "id": "congbao-26472"
     }
   ],
   "tinh_trang": "con_hieu_luc"

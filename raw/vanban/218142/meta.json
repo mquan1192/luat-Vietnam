@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218142",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218142&classid=1",
+  "fetched_at": "2026-12-19T18:33:05.335930237Z",
+  "page_sha256": "c76b2372747443a267021b5b27a3683454197e358302350f0e7193f9c6a3db66",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "30/06/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "40/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về công tác sinh viên"
+  },
+  "files": [
+    {
+      "name": "40-bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/40-bgddt.pdf",
+      "path": "raw/vanban/218142/40-bgddt.pdf",
+      "sha256": "2f769581437b3bdeed8a3f3b2800cb76fd8b01311486f13b0f181253ce168ec8",
+      "bytes": 1373866,
+      "content_type": "application/pdf"
+    }
+  ]
+}

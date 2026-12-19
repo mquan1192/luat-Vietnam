@@ -1561,7 +1561,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ căn cứ chức năng, nhiệm vụ được giao có trách nhiệm triển khai thực hiện Nghị định này.",
-        "2. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chỉ đạo các cơ quan, đơn vị trên địa bàn phối hợp để triển khai thực hiện Nghị định này./.",
+        "2. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chỉ đạo các cơ quan, đơn vị trên địa bàn phối hợp để triển khai thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -4082,12 +4087,97 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "100/2016/NĐ-CP",
+      "id": "congbao-20531"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "12/2015/NĐ-CP",
+      "id": "congbao-6680"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "127/2013/NĐ-CP",
+      "id": "congbao-948"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "129/2013/NĐ-CP",
+      "id": "congbao-4160"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "139/2016/NĐ-CP",
+      "id": "congbao-21056"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "20/2019/NĐ-CP",
+      "id": "congbao-28530"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "22/2020/NĐ-CP",
+      "id": "congbao-30787"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "45/2014/NĐ-CP",
+      "id": "congbao-5393"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "45/2016/NĐ-CP",
+      "id": "congbao-19719"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "46/2014/NĐ-CP",
+      "id": "congbao-5394"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "53/2011/NĐ-CP",
+      "id": "congbao-11478"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "65/2013/NĐ-CP",
+      "id": "congbao-4403"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "67/2019/NĐ-CP",
+      "id": "congbao-29380"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "82/2017/NĐ-CP",
+      "id": "congbao-24293"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "91/2014/NĐ-CP",
+      "id": "congbao-6679"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "38/2019/QH14",
       "id": "congbao-29256"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "83/2013/NĐ-CP",
+      "id": "congbao-950"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "373/2025/NĐ-CP",
+      "id": "congbao-468791"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "373/2025/NĐ-CP",

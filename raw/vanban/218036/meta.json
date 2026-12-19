@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218036",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218036&classid=1",
+  "fetched_at": "2026-12-19T18:34:09.255658165Z",
+  "page_sha256": "e36b8d5406dd2a2eb1b472ab9737a627f3a8828a2c8cfddab898092a73bc2eb7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/05/2026",
+    "Ngày hiệu lực": "09/05/2026",
+    "Người ký": "Lê Thị Thu Hằng",
+    "Số, ký hiệu": "03/2026/TT-BNG",
+    "Trích yếu": "Quy định về phân cấp thẩm quyền chứng nhận lãnh sự, hợp pháp hóa lãnh sự cho Ủy ban nhân dân cấp tỉnh"
+  },
+  "files": [
+    {
+      "name": "03-bng.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/03-bng.pdf",
+      "path": "raw/vanban/218036/03-bng.pdf",
+      "sha256": "2a5614266c2384aa0d46803a4636b8bdb4aa15cfeb0ea1fbb66a86e2b8c7dd59",
+      "bytes": 697027,
+      "content_type": "application/pdf"
+    }
+  ]
+}

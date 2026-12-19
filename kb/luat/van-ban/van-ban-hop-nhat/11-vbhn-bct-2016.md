@@ -274,6 +274,8 @@ _11/VBHN-BCT · Chương III_
 
 2. Trong quá trình thực hiện, có vướng mắc, tổ chức, cá nhân có liên quan phản ánh kịp thời về Bộ Công Thương để xem xét, giải quyết./.
 
+### Phần cuối
+
 BỘ CÔNG THƯƠNG
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

@@ -1208,5 +1208,7 @@ _48/VBHN-VPQH · Chương VII_
 
 2. Luật tổ chức Quốc hội số 30/2001/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số 83/2007/QH11 hết hiệu lực kể từ ngày Luật này có hiệu lực./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 48/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 25 tháng 3 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

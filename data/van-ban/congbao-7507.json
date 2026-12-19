@@ -69,11 +69,21 @@
       "so": "3",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Thống đốc Ngân hàng Nhà nước Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Thống đốc Ngân hàng Nhà nước Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng",
-        "\u0018",
-        "DANH MỤC",
+        "\u0018"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC",
+      "noi_dung": [
         "Mức vốn pháp định của tổ chức tín dụng (Ban hành kèm theo Nghị định số 10/2011/NĐ-CP ngày 26 tháng 01 năm 2011 của Chính phủ)",
         "STT",
         "Loại hình tổ chức tín dụng Mức vốn pháp định áp dụng cho đến năm 2011",
@@ -94,5 +104,12 @@
       "so_ky_hieu": "141/2006/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "86/2019/NĐ-CP",
+      "id": "congbao-29979"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

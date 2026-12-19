@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218894",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218894&classid=1",
+  "fetched_at": "2026-12-19T18:37:50.504134881Z",
+  "page_sha256": "b00a149e08bfc6c91a448dcff6f0b72e73efdb2796b35fd6371da89e10749c77",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "94/2026/TT-BTC",
+    "Trích yếu": "Quy định về quản lý tuân thủ, quản lý rủi ro trong quản lý thuế"
+  },
+  "files": [
+    {
+      "name": "94-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/94-btc.pdf",
+      "path": "raw/vanban/218894/94-btc.pdf",
+      "sha256": "35e439dd17ce2afd5aeeeaf699ead5d45bc48aee5688dfd1a63e9de4bc59ac13",
+      "bytes": 12989178,
+      "content_type": "application/pdf"
+    }
+  ]
+}

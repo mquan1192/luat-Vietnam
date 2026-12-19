@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14501",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2012-qd-ttg-14501.htm",
+  "fetched_at": "2026-12-19T18:05:58.325156871Z",
+  "page_sha256": "57875def161f035e063e20d8f39b3da6c227177f2f9d83d2d40bebbad2780d0a",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/02/2012",
+    "Ngày hiệu lực": "15/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "09/2012/QĐ-TTg",
+    "Trích yếu": "sửa đổi một số điều của Quyết định số 204/2005/QĐ-TTg ngày 15 tháng 8 năm 2005 về việc điều chỉnh, bổ sung đối tượng và cơ chế vay vốn xây dựng nhà ở thuộc Chương trình xây dựng cụm, tuyến dân cư và nhà ở vùng thường xuyên ngập lũ đồng bằng sông Cửu Long."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-14495.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2012-02-19",
+  "files": [
+    {
+      "name": "2012_163 + 164-09_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-RsdNv61RXS0dqCkr0OVJAXzB_EgDCnoTyE1LynA5oZ9yfHhf2CA5A5o2KwA8Od7&file_name=2012_163+%2b+164-09_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/14501/2012_163---164-09_2012_QĐ-TTg.pdf",
+      "sha256": "3958564fb9aadd4b7cfff6768aad17c4f1a9d5e49cc302099ce84c811be640ba",
+      "bytes": 217409,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

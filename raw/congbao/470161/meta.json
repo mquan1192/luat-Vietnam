@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470161",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-39-2026-qd-ttg-470161.htm",
+  "fetched_at": "2026-12-19T16:25:27.999203641Z",
+  "page_sha256": "aae130bb2107342c2b52f29482edc45098b0220851eeef686ce3bd4daccaeb5c",
+  "attrs": {
+    "Công báo": "458",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/07/2026",
+    "Ngày hiệu lực": "07/09/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "39/2026/QĐ-TTg",
+    "Trích yếu": "Quy định về Khung trình độ quốc gia Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/458-47388.htm",
+  "cong_bao_title": "Công báo số 458 ngày 2026-08-04",
+  "files": [
+    {
+      "name": "2026_458_39/2026/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw5shtf5kPeC-yZdGlBNjD7kYQvoxzfu0rZukgl22IxhltRplKll3cTufGBhcK2SV4LyyNyODbEZLYdBLF74W4LQ~~&file_name=2026_458_39%2f2026%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470161/2026_458_39-2026-QĐ-TTg.docx",
+      "sha256": "1200cc05c6c7061096387c5cafe76dd8d39b5db4bea5df8c2537967278f68565",
+      "bytes": 62175,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_458_39/2026/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw5shtf5kPeC-yZdGlBNjD7q2oCjVYOPqxSA20MmQXcZ6sTHB8FdGyaG4nYUTOFwz25BKWaMdtRhZtrhpcEwvjlw~~&file_name=2026_458_39%2f2026%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

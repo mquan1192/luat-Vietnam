@@ -73,10 +73,21 @@
       "kind": "dieu",
       "so": "5",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng",
-        "HỢP ĐỒNG MẪU CỦA HỢP ĐỒNG CHIA SẢN PHẨM DẦU KHÍ",
+        "HỢP ĐỒNG MẪU CỦA HỢP ĐỒNG CHIA SẢN PHẨM DẦU KHÍ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "HỢP ĐỒNG CHIA SẢN PHẨM DẦU KHÍ GIỮA TẬP ĐOÀN DẦU KHÍ VIỆT NAM VỚI ................................",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 33/2013/NĐ-CP ngày 22 tháng 4 năm 2013 của Chính phủ)",
         "HỢP ĐỒNG CHIA SẢN PHẨM DẦU KHÍ GIỮA TẬP ĐOÀN DẦU KHÍ VIỆT NAM VỚI ................................",
         "VÀ ..........................",
@@ -801,5 +812,19 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "139/2005/NĐ-CP",
+      "id": "vanban-14996"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2023/NĐ-CP",
+      "id": "congbao-39725"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

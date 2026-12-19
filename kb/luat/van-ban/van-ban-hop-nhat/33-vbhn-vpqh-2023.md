@@ -2079,5 +2079,7 @@ _33/VBHN-VPQH · Chương V_
 
 2. Luật Hoạt động giám sát của Quốc hội số 05/2003/QH11 hết hiệu lực kể từ ngày Luật này có hiệu lực./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 33/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

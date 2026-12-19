@@ -231,10 +231,20 @@
         "4. Việc sáp nhập, hợp nhất, chia tách doanh nghiệp trực tiếp phục vụ quốc phòng, an ninh thực hiện theo quy định của pháp luật.",
         "5. Những nội dung khác về tổ chức, quản lý và hoạt động của doanh nghiệp trực tiếp phục vụ quốc phòng, an ninh không được quy định tại Nghị định này được thực hiện theo quy định tại Luật Doanh nghiệp và các văn bản hướng dẫn thi hành.",
         "6. Bộ Quốc phòng, Bộ Công an, Bộ Nội vụ tổ chức thực hiện đối với các doanh nghiệp trực thuộc. Bộ Kế hoạch và Đầu tư, Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội có trách nhiệm hướng dẫn thực hiện Nghị định này.",
-        "7. Các tổ chức, cá nhân liên quan đến tổ chức, quản lý và hoạt động của doanh nghiệp trực tiếp phục vụ quốc phòng, an ninh chịu trách nhiệm thi hành Nghị định này./.",
+        "7. Các tổ chức, cá nhân liên quan đến tổ chức, quản lý và hoạt động của doanh nghiệp trực tiếp phục vụ quốc phòng, an ninh chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC SẢN PHẨM, DỊCH VỤ VÀ NHIỆM VỤ TRỰC TIẾP PHỤC VỤ QUỐC PHÒNG, AN NINH (Ban hành kèm theo Nghị định số 104/2010/NĐ-CP ngày 11 tháng 10 năm 2010 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC SẢN PHẨM, DỊCH VỤ VÀ NHIỆM VỤ TRỰC TIẾP PHỤC VỤ QUỐC PHÒNG, AN NINH (Ban hành kèm theo Nghị định số 104/2010/NĐ-CP ngày 11 tháng 10 năm 2010 của Chính phủ)",
+      "noi_dung": [
         "1. Sản xuất, kinh doanh thuốc nổ, vật liệu nổ quân sự.",
         "2. Sản xuất hóa chất và vật tư hóa chất chuyên dụng phục vụ quốc phòng.",
         "3. Sản xuất chất phóng xạ.",
@@ -256,5 +266,12 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "93/2015/NĐ-CP",
+      "id": "congbao-17803"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

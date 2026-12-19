@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217323",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217323&classid=1",
+  "fetched_at": "2026-12-19T18:35:37.998395122Z",
+  "page_sha256": "4dc9b75f67120c6e200504c84199d75eed8351d40ede19ca8458ff1233b576e5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/03/2026",
+    "Ngày hiệu lực": "25/03/2026",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "26/2026/TT-BTC",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 73/2026/NĐ-CP ngày 10 tháng 3 năm 2026 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "26-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/26-btc.pdf",
+      "path": "raw/vanban/217323/26-btc.pdf",
+      "sha256": "d49377820c619d8d19aa08360bf68e83d88f29d0959ca9d4e931af1928c44578",
+      "bytes": 4778959,
+      "content_type": "application/pdf"
+    }
+  ]
+}

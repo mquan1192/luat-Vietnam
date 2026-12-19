@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198555&classid=1",
+  "fetched_at": "2026-12-19T18:16:33.041743886Z",
+  "page_sha256": "49b2352b11a19f5a416fabeb45e385fbbb4bdc00fab364d080ef453bbd853234",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2019",
+    "Ngày hiệu lực": "22/01/2020",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "184/2019/TT-BQP",
+    "Trích yếu": "Quy định đồ vật cấm và việc thu giữ, xử lý đồ vật cấm đưa vào nơi chấp hành án phạt tù"
+  },
+  "files": [
+    {
+      "name": "184-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/184-bqp.signed.pdf",
+      "path": "raw/vanban/198555/184-bqp.signed.pdf",
+      "sha256": "f14d3b646b9e7fc54f85837428f6500cf2ac7b2e46f11aa1471152685b9d061a",
+      "bytes": 351086,
+      "content_type": "application/pdf"
+    }
+  ]
+}

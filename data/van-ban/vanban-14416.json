@@ -347,9 +347,19 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
-        "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTTg Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương, - Văn phòng Quốc hội, - Hội đồng Dân tộc và các ủy ban của Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng Trung ương và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Tòa án nhân dân tối cao, - Cơ quan Trung ương của các đoàn thể, - Học viện Hành chính quốc gia, - Công báo, - VPCP : BTCN, TBNC, các PCN, BNC, BĐH 112, Người phát ngôn của Thủ tướng Chính phủ, các Vụ, Cục, các đơn vị trực thuộc, - Lưu : CN (5), Văn thư. | tm. chính phủ thủ tướng Phan Văn Khải - Đã ký |",
-        "Phụ lục số 1",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTTg Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương, - Văn phòng Quốc hội, - Hội đồng Dân tộc và các ủy ban của Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng Trung ương và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Tòa án nhân dân tối cao, - Cơ quan Trung ương của các đoàn thể, - Học viện Hành chính quốc gia, - Công báo, - VPCP : BTCN, TBNC, các PCN, BNC, BĐH 112, Người phát ngôn của Thủ tướng Chính phủ, các Vụ, Cục, các đơn vị trực thuộc, - Lưu : CN (5), Văn thư. | tm. chính phủ thủ tướng Phan Văn Khải - Đã ký |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "1",
+      "noi_dung": [
         "Danh mục hàng hóa nguy hiểm",
         "(Ban hành kèm theo Nghị định số 29/2005/NĐ-CP",
         "ngày 10 tháng 3 năm 2005 của Chính phủ)",
@@ -2164,8 +2174,13 @@
         "|  | Thuốc trừ sâu pyrethroid dạng lỏng, độc | 3352 | 6.1 | 60 |",
         "|  | Khí trừ sâu, dễ cháy | 3354 | 3 | 23 |",
         "|  | Khí trừ sâu, độc, dễ cháy | 3355 | 6.1+3 | 263 |",
-        "|  | Thuốc trừ sâu bipyridilium dạng lỏng, độc, dễ cháy | 3615 | 6.1+3 | 663 |",
-        "Phụ lục số 2",
+        "|  | Thuốc trừ sâu bipyridilium dạng lỏng, độc, dễ cháy | 3615 | 6.1+3 | 663 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "2",
+      "noi_dung": [
         "số hiệu nguy hiểm",
         "(Ban hành kèm theo Nghị định số 29/2005/NĐ-CP",
         "ngày 10 tháng 3 năm 2005 của Chính phủ)",
@@ -2407,5 +2422,13 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2020/NĐ-CP",
+      "id": "congbao-31105"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

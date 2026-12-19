@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220297",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220297&classid=1",
+  "fetched_at": "2026-12-19T16:46:00.953479221Z",
+  "page_sha256": "ff25ef607f881571d01e9ac96f6d1bebbd398344f20aa3b00c90741dea45aa57",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Đào Xuân Cơ",
+    "Số, ký hiệu": "46/2026/TT-BYT",
+    "Trích yếu": "Quy định tiêu chuẩn chất lượng cơ bản đối với cơ sở khám bệnh, chữa bệnh có hình thức tổ chức không phải là bệnh viện"
+  },
+  "files": [
+    {
+      "name": "46-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/46-byt.signed.pdf",
+      "path": "raw/vanban/220297/46-byt.signed.pdf",
+      "sha256": "71c088a8aacfe27d6e8637add67f4d72d750000b0eabaf02bc812e2618735977",
+      "bytes": 681322,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "46-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/46-byt-kem.pdf",
+      "path": "raw/vanban/220297/46-byt-kem.pdf",
+      "sha256": "46f4279ea3ef55cd3b63bc4924dda3ca39f898dd1d0186794b8a6623cc87d000",
+      "bytes": 256147,
+      "content_type": "application/pdf"
+    }
+  ]
+}

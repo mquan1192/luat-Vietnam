@@ -58,6 +58,12 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 17. Trách nhiệm thi hành
   - Điều 18. Khiếu nại, tố cáo và xử lý vi phạm
   - Điều 19. Hiệu lực thi hành4
+- **Phụ lục**
+- **Phụ lục 1. MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) Ảnh (3 x 4cm) 1 THỄNG TIN NGƯỜI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả Họ và Tờn:**
+- **Phụ lục 2. MẪU THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Số:............/TGĐV Họ và tờn:.....................................................................................................**
+- **Phụ lục 3. MẪU TỜ KHAI ĐĂNG KÝ KIỂM TRA NGHIỆP VỤ GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) Kính gửi: Cục Bản quyền tác giả Ảnh (3 x 4cm)**
+- **Phụ lục 445. MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả THỄNG TIN TỔ CHỨC YẤU CẦU CẤP GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH Tờn tổ chức:**
+- **Phụ lục 5. MẪU GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỤC BẢN QUYỀN TÁC GIẢ Số:**
 
 ## Toàn văn
 
@@ -425,9 +431,13 @@ _2640/VBHN-BVHTTDL · Chương V_
 
 2. Trong quá trình thực hiện nếu có khó khăn, vướng mắc, đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Văn hóa, Thể thao và Du lịch để xem xét, giải quyết./.
 
+### Phần cuối
+
 BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 2640/VBHN-BVHTTDL Hà Nội, ngày 08 tháng 7 năm 2016 BỘ TRƯỞNG Nguyễn Ngọc Thiện
 
@@ -447,7 +457,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục số 1 MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) Ảnh (3 x 4cm) 1 THỄNG TIN NGƯỜI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả Họ và Tờn:
+### Phụ lục 1. MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) Ảnh (3 x 4cm) 1 THỄNG TIN NGƯỜI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả Họ và Tờn:
 
 Năm sinh:
 
@@ -475,7 +485,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục số 2 MẪU THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Số:............/TGĐV Họ và tờn:.....................................................................................................
+### Phụ lục 2. MẪU THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Số:............/TGĐV Họ và tờn:.....................................................................................................
 
 Sinh ngày:....................................................................................................
 
@@ -509,7 +519,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục số 3 MẪU TỜ KHAI ĐĂNG KÝ KIỂM TRA NGHIỆP VỤ GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) Kính gửi: Cục Bản quyền tác giả Ảnh (3 x 4cm)
+### Phụ lục 3. MẪU TỜ KHAI ĐĂNG KÝ KIỂM TRA NGHIỆP VỤ GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) Kính gửi: Cục Bản quyền tác giả Ảnh (3 x 4cm)
 
 THÔNG TIN NGƯỜI ĐĂNG KÝ KIỂM TRA
 
@@ -539,7 +549,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục số 445 MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả THỄNG TIN TỔ CHỨC YẤU CẦU CẤP GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH Tờn tổ chức:
+### Phụ lục 445. MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả THỄNG TIN TỔ CHỨC YẤU CẦU CẤP GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH Tờn tổ chức:
 
 Quyết định thành lập/Giấy đăng ký hoạt động số:
 
@@ -605,7 +615,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục số 5 MẪU GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỤC BẢN QUYỀN TÁC GIẢ Số:
+### Phụ lục 5. MẪU GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỤC BẢN QUYỀN TÁC GIẢ Số:
 
 /GCNTCGĐ-BQTG
 

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34546",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-28-2021-qd-ttg-34546.htm",
+  "fetched_at": "2026-12-19T17:40:11.787890764Z",
+  "page_sha256": "917ae34b4e61f7769cf74f2bb9bfa7cd43e95a46ffb1b11a05ebe5f51a1c484a",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/10/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "28/2021/QĐ-TTg",
+    "Trích yếu": "quy định về việc thực hiện chính sách hỗ trợ người lao động và người sử dụng lao động bị ảnh hưởng bởi đại dịch COVID-19 từ Quỹ bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-34545.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2021-10-12",
+  "files": [
+    {
+      "name": "2021_849 + 850_28-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6zFY0jUN34_soegez13_jPVB4Hsh-I0zsgcnC3Bp03x6JIgTaRRukL7HIG31dkRY1_AXXuBYr2OTc0BfYauaQ~~&file_name=2021_849+%2b+850_28-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_849 + 850_28-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6zFY0jUN34_soegez13_tsERogZ2bOfkhLg1VIXIV4mwFuKJPNnsQpYgXg30yVhAkURNgxv5bas2CiyuDsHvg~~&file_name=2021_849+%2b+850_28-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34546/2021_849---850_28-2021-QĐ-TTg.doc",
+      "sha256": "41a6cf5f63d760b69efe5bc288657ec26930c1605166a6be4f45a661457a63a1",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

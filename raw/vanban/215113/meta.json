@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215113",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215113&classid=1",
+  "fetched_at": "2026-12-19T17:32:35.351317267Z",
+  "page_sha256": "fe1e8adb343c5cb710a7ebb79ad0c9a74c771faabecc8afdac2693f8c4669419",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/08/2025",
+    "Ngày hiệu lực": "12/08/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "93/2025/UBTVQH15",
+    "Trích yếu": "Quy định việc thực hiện dân chủ trong nội bộ Hội đồng Dân tộc, Ủy ban của Quốc hội, Thường trực Hội đồng nhân dân, Ban của Hội đồng nhân dân"
+  },
+  "files": [
+    {
+      "name": "93-qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/93-qh.signed.pdf",
+      "path": "raw/vanban/215113/93-qh.signed.pdf",
+      "sha256": "3429b5c72b4ca06240a10cdf0f36edb48d1650962e4fe1a4c7d4a4d67d5a41de",
+      "bytes": 1018209,
+      "content_type": "application/pdf"
+    }
+  ]
+}

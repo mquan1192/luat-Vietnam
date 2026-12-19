@@ -702,7 +702,12 @@
         "Trường hợp tổ chức, cá nhân có nhu cầu được sửa đổi, bổ sung, cấp lại, gia hạn văn bản, giấy phép, giấy chứng nhận sau ngày Nghị định này có hiệu lực thi hành thì thực hiện theo quy định tại Nghị định này.",
         "3. Trường hợp người được nhà nước giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất đã nộp hồ sơ thực hiện trình tự, thủ tục giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất mà phải xây dựng phương án sử dụng tầng đất mặt theo quy định nhưng chưa thực hiện việc bóc tách thì thực hiện theo quy định của Nghị định này.",
         "Điều 32. Trách nhiệm thi hành",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -1801,6 +1806,18 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "151/2025/NĐ-CP",
       "id": "congbao-45191"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "id": "congbao-469289"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "id": "congbao-469289"
     }
   ],
   "tinh_trang": "con_hieu_luc"

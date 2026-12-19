@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6908",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-43-2013-qd-ttg-6908.htm",
+  "fetched_at": "2026-12-19T18:03:21.114806813Z",
+  "page_sha256": "ff0c124ab4c3610ff3da3aa34bac09f3776acc8de403b3e6559a154d7e0af339",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/07/2013",
+    "Ngày hiệu lực": "10/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "43/2013/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Dạy nghề thuộc Bộ Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-6902.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2013-07-27",
+  "files": [
+    {
+      "name": "2013_437 + 438-43_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2egy6EoCd26uuTkMXpz5XoYxx_kQYy14-QI9a4DQIexcWad5GEz092h2y3Qj0hgl&file_name=2013_437+%2b+438-43_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6908/2013_437---438-43_2013_QĐ-TTg.pdf",
+      "sha256": "7ce9db8da842a26a182aec3b9818179882c4d4e46eacdb14366b0e1c7cc2eb3e",
+      "bytes": 358243,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

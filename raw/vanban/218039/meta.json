@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "218039",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218039&classid=1",
+  "fetched_at": "2026-12-19T18:37:39.045968352Z",
+  "page_sha256": "a22192281b57e6fb5315c029a1be141d54cb285aca4a0be77033e5d2895d9e82",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/04/2026",
+    "Ngày hiệu lực": "01/06/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "09/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định về phân cấp thủ tục hành chính thuộc thẩm quyền giải quyết của Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "09-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/09-bvhttdl.pdf",
+      "path": "raw/vanban/218039/09-bvhttdl.pdf",
+      "sha256": "18233eda4aaa3b1fe410e5cd83b82f383e7965d7aceac95b98f579924a6a65f5",
+      "bytes": 767782,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "09-bvhttdl-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/09-bvhttdl-kem.pdf",
+      "path": "raw/vanban/218039/09-bvhttdl-kem.pdf",
+      "sha256": "b46deca59d2228fa873b1dd347b3f941e5ac81bef86ef9b1001543b44a8d08da",
+      "bytes": 1020329,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -809,7 +809,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ Tài chính, các bộ quản lý ngành, lĩnh vực hướng dẫn, tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -879,5 +884,32 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2015/NĐ-CP",
+      "id": "congbao-5390"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "132/2008/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "27/2011/NĐ-CP",
+      "id": "congbao-6905"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2017/QĐ-TT"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "336/2026/NĐ-CP",
+      "id": "congbao-470341"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

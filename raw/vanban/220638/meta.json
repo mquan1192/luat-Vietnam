@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220638",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220638&classid=1",
+  "fetched_at": "2026-12-19T16:35:22.423547162Z",
+  "page_sha256": "2eec9b3e56b223c7c8c8f0a5c41a32e595d63492dc9b618a67b311e28535b077",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "26/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán"
+  },
+  "files": [
+    {
+      "name": "luat26chungkhoan_sdbs1sodieu_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat26chungkhoan_sdbs1sodieu_0001.signed.pdf",
+      "path": "raw/vanban/220638/luat26chungkhoan_sdbs1sodieu_0001.signed.pdf",
+      "sha256": "eea25713b1c1f9e42b0100b8d80879a0c82eb11de03bb08d90bffb5289fb4195",
+      "bytes": 7969359,
+      "content_type": "application/pdf"
+    }
+  ]
+}

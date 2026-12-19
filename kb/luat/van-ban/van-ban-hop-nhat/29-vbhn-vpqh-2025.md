@@ -3060,5 +3060,7 @@ _29/VBHN-VPQH · Chương XVII_
 
 2. Đối với các khoản tiền thuế nợ đến hết ngày 30 tháng 6 năm 2020 thì được xử lý theo quy định của Luật này, trừ trường hợp quy định tại khoản 1 Điều này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 29/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

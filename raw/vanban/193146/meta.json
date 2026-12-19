@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "193146",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=193146&classid=1",
+  "fetched_at": "2026-12-19T18:22:53.722189148Z",
+  "page_sha256": "ac8252e1f0cde17b9e9a7115d55276ea1dadbfcd43501dae642abdeb06631700",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "Trần Tuấn Anh",
+    "Số, ký hiệu": "34/2017/TT-BCT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 39/2013/TT-BCT ngày 30 tháng 12 năm 2013 của Bộ trưởng Bộ Công Thương quy định trình tự, thủ tục bổ sung, điều chỉnh quy hoạch và quản lý đầu tư đối với dự án đầu tư xây dựng công trình kho xăng dầu, kho khí hóa lỏng, kho khí thiên nhiên hóa lỏng"
+  },
+  "files": [
+    {
+      "name": "34-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/03/34-bct.signed.pdf",
+      "path": "raw/vanban/193146/34-bct.signed.pdf",
+      "sha256": "ef32985ee0a1fff21afd796e3d1a9c359fb8bb8815c197c04ca17089b14f533c",
+      "bytes": 329362,
+      "content_type": "application/pdf"
+    }
+  ]
+}

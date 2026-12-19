@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220470",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220470&classid=1",
+  "fetched_at": "2026-12-19T16:41:19.950493403Z",
+  "page_sha256": "d0fc4de55255598247b40155e96f237facabe92f8cbab5279735d25594459386",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "58/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn quản lý vệ sinh lao động và sức khỏe người lao động"
+  },
+  "files": [
+    {
+      "name": "58-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/58-byt.signed.pdf",
+      "path": "raw/vanban/220470/58-byt.signed.pdf",
+      "sha256": "810fba2c8546264362420da74496d3f2aca2345853fa5533d7521ddd65cac1df",
+      "bytes": 2784608,
+      "content_type": "application/pdf"
+    }
+  ]
+}

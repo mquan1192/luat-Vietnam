@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-03-31",
   "ngay_hieu_luc": "2026-04-01",
-  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 65/2023/NĐ-CР ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ được sửa đổi, bổ sung bởi Nghị định số 15/2026/NĐ-CР ngày 14 tháng 01 năm 2026 và Nghị định số 33/2026/NĐ-CР ngày 21 tháng 01 năm 2026 của Chính phủ",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ được sửa đổi, bổ sung bởi Nghị định số 15/2026/NĐ-CP ngày 14 tháng 01 năm 2026 và Nghị định số 33/2026/NĐ-CP ngày 21 tháng 01 năm 2026 của Chính phủ",
   "nguoi_ky": "NGUYỄN CHÍ DŨNG",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -1054,7 +1054,12 @@
       "so": "48",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Chí Dũng |"
       ]
     },
@@ -1937,12 +1942,19 @@
   ],
   "quan_he": [
     {
-      "loai": "sua_doi",
-      "so_ky_hieu": "15/2026/NĐ-C"
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "33/2026/NĐ-CP",
+      "id": "congbao-468837"
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "33/2026/NĐ-C"
+      "so_ky_hieu": "15/2026/NĐ-CP",
+      "id": "congbao-468763"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "33/2026/NĐ-CP",
+      "id": "congbao-468837"
     },
     {
       "loai": "sua_doi",
@@ -1951,7 +1963,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "65/2023/NĐ-C"
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "id": "congbao-40056"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -593,7 +593,12 @@
       "so": "35",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nơi nhận:",
@@ -627,8 +632,7 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "33/CP",
-      "id": "vanban-3142"
+      "so_ky_hieu": "33/CP"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -638,6 +642,11 @@
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "70/1998/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2002/NĐ-CP",
+      "id": "vanban-10224"
     }
   ],
   "bi_tac_dong": [
@@ -645,6 +654,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "41/2012/NĐ-CP",
       "id": "congbao-887"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2015/NĐ-CP",
+      "id": "congbao-6886"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

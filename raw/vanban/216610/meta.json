@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216610",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216610&classid=1",
+  "fetched_at": "2026-12-19T18:35:04.388145990Z",
+  "page_sha256": "2ad61304ee0bbd722f1c6c32fe969c01b071a43a927212ee324a396db7bb70c9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Trương Hải Long",
+    "Số, ký hiệu": "01/2026/TT-BNV",
+    "Trích yếu": "Hướng dẫn xếp lương đối với người được tuyển dụng vào công chức"
+  },
+  "files": [
+    {
+      "name": "01-bnv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/01-bnv.pdf",
+      "path": "raw/vanban/216610/01-bnv.pdf",
+      "sha256": "d705309fa8421381fa25d319b9605cd3e4bcf9725635685337aa7450c3d4f447",
+      "bytes": 695148,
+      "content_type": "application/pdf"
+    }
+  ]
+}

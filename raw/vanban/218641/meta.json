@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218641",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218641&classid=1",
+  "fetched_at": "2026-12-19T18:39:55.929797640Z",
+  "page_sha256": "b218d679fe1fec295295bd7eeb0fd3b9c67d19c2fefaf6441bea9395a1a772d1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Bùi Xuân Dũng",
+    "Số, ký hiệu": "39/2026/TT-BXD",
+    "Trích yếu": "Hướng dẫn một số nội dung chi tiết trong Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng"
+  },
+  "files": [
+    {
+      "name": "39-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/39-bxd.signed.pdf",
+      "path": "raw/vanban/218641/39-bxd.signed.pdf",
+      "sha256": "15fcc5382b9a50f8e7c98ed55832ebf569a34f23c2a3c26adf1d316ae9a849be",
+      "bytes": 2130415,
+      "content_type": "application/pdf"
+    }
+  ]
+}

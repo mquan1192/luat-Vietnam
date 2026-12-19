@@ -2909,6 +2909,8 @@ _02/VBHN-VPQH · Phần thứ SÁU_
 
 Chính phủ, Tòa án nhân dân tối cao quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

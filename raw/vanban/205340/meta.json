@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "205340",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205340&classid=1",
+  "fetched_at": "2026-12-19T18:13:31.577340384Z",
+  "page_sha256": "2aff31ea473268ef0c7e71ddb7e29f0cd8361e63d75fe896a10ba51774a16122",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/12/2021",
+    "Ngày hiệu lực": "24/01/2022",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "108/2021/TT-BTC",
+    "Trích yếu": "Quy định về quản lý, sử dụng các khoản thu từ hoạt động tư vấn, quản lý dự án của các chủ đầu tư, ban quản lý dự án sử dụng vốn đầu tư công"
+  },
+  "files": [
+    {
+      "name": "108-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/02/108-btc.signed.pdf",
+      "path": "raw/vanban/205340/108-btc.signed.pdf",
+      "sha256": "764434c9d555ddd26587a03d33368bdf50f8bb2b75279b84a7c1bd202d0443ce",
+      "bytes": 426671,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "12066.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/11/12066.signed.pdf",
+      "path": "raw/vanban/205340/12066.signed.pdf",
+      "sha256": "d511c61e45cf9753649e20e5f12e07e8e0a2243dc1d1adb5e34eb5f70b5004ff",
+      "bytes": 144553,
+      "content_type": "application/pdf"
+    }
+  ]
+}

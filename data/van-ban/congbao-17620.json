@@ -370,7 +370,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Giáo dục và Đào tạo, Bộ trưởng Bộ Lao động - Thương binh và Xã hội theo thẩm quyền chủ trì, phối hợp với các Bộ, ngành liên quan hướng dẫn chi tiết tổ chức thực hiện Nghị định này. Bộ trưởng Bộ Lao động - Thương binh và Xã hội chủ trì, phối hợp với Bộ trưởng Bộ Giáo dục và Đào tạo hướng dẫn việc xác định các ngành, nghề đào tạo của giáo dục nghề nghiệp tương ứng với khung học phí quy định tại Khoản 4, Điều 5 Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -405,7 +410,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "145/2018/NĐ-CP",
       "id": "congbao-27487"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "81/2021/NĐ-CP",
+      "id": "congbao-34258"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

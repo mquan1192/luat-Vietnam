@@ -439,6 +439,8 @@ _10/VBHN-BNNPTNT · Chương IV_
 
 Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch các Hội, Hiệp hội ngành hàng thủy sản trong phạm vi chức năng, nhiệm vụ của mình có trách nhiệm hướng dẫn, thi hành Nghị định này./.
 
+### Phần cuối
+
 BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

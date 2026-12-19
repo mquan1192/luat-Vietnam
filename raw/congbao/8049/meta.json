@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8049",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-23-2014-qd-ttg-8049.htm",
+  "fetched_at": "2026-12-19T18:01:52.088290289Z",
+  "page_sha256": "8a367d82a687a9baf8bbbdbf6edb37114ff6f486fba048469e6783c2c5131d2f",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/03/2014",
+    "Ngày hiệu lực": "02/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "23/2014/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Du lịch trực thuộc Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-8046.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2014-03-28",
+  "files": [
+    {
+      "name": "2014_403 + 404-23_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf1wPUQ33QF7BPvE1DagOF93Q2AV8xLZRO_Nzfo2oqnzrndRTVifnCpJqYIgMWjQy&file_name=2014_403+%2b+404-23_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8049/2014_403---404-23_2014_QĐ-TTg.pdf",
+      "sha256": "f6637d83b1ff0f1ca2605ab05961764aab9d6fdff4bfc4835e63b4f79a128d50",
+      "bytes": 301375,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

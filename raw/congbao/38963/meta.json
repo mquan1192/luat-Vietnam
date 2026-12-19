@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38963",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2023-qd-ktnn-38963.htm",
+  "fetched_at": "2026-12-19T17:37:07.518768621Z",
+  "page_sha256": "4b0546a11f0ff57b1d63904e252fa308cd5d288f4e34d8e777bea1c1615b59e3",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/02/2023",
+    "Ngày hiệu lực": "26/03/2023",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "02/2023/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định lập, thẩm định và ban hành kế hoạch kiểm toán năm, kế hoạch kiểm toán trung hạn của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-38960.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2023-02-24",
+  "files": [
+    {
+      "name": "2023_555 + 556_02-2023-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa9KX84nHXa0PQy46L8MfdVperA4EEoTMC55r8RoIDaDxUAbL7NGklPFbKHm9sBtsJdE1SDMqaZbSvnAjUHsJBQ~~&file_name=2023_555+%2b+556_02-2023-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2023_555 + 556_02-2023-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa9KX84nHXa0PQy46L8MfdfJy7dpbV8sYbPPqaAlrMuwYQNjmFyEFJIk5JN0QI-Pd_ZxvHOyNOj2mB6fTnBzqqQ~~&file_name=2023_555+%2b+556_02-2023-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/38963/2023_555---556_02-2023-QĐ-KTNN.doc",
+      "sha256": "9ee862b191e68b18f7ee8d2950c260dac0398a2872b4cafbc9a6957b0539762e",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1504,6 +1504,18 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2024/QH15",
+      "id": "congbao-42342"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2023/QH15",
+      "id": "congbao-39889"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "huong_dan",

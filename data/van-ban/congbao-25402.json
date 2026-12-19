@@ -74,8 +74,19 @@
       "so": "4",
       "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
-        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "A. NỘI DUNG PHƯƠNG ÁN ĐƠN GIẢN HÓA",
+      "noi_dung": [
         "| CHÍNH PHỦ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "PHƯƠNG ÁN",
         "Đơn giản hóa thủ tục hành chính, giấy tờ công dân",
@@ -227,37 +238,6 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
-  ],
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "03/2014/TT-BKHĐT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "118/2015/NĐ-CP",
-      "id": "congbao-18123"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "193/2013/NĐ-CP",
-      "id": "congbao-10385"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "67/2014/QH13",
-      "id": "congbao-6861"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "68/2014/QH13",
-      "id": "congbao-15631"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "78/2015/NĐ-CP",
-      "id": "congbao-17267"
-    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

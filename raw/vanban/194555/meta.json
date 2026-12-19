@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "194555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194555&classid=1",
+  "fetched_at": "2026-12-19T18:21:52.420955553Z",
+  "page_sha256": "aa73852af22d78630951aeaeb527ac47cb4d53e9f92aeb933eb95f9dbe0e59b5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/03/2018",
+    "Ngày hiệu lực": "15/05/2018",
+    "Người ký": "Nguyễn Văn Phúc",
+    "Số, ký hiệu": "10/2018/TT-BGDĐT",
+    "Trích yếu": "Quy định về đào tạo cấp bằng tốt nghiệp thứ 2 trình độ đại học, trình độ cao đẳng nhóm ngành đào tạo giáo viên"
+  },
+  "files": [
+    {
+      "name": "10-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/10-bgddt.signed.pdf",
+      "path": "raw/vanban/194555/10-bgddt.signed.pdf",
+      "sha256": "4253e5a6efbf6f2f5297040e60666ab5e17e3ff554256bb3bbe68754090bae23",
+      "bytes": 306487,
+      "content_type": "application/pdf"
+    }
+  ]
+}

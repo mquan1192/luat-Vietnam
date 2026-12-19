@@ -375,7 +375,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức, hộ gia đình, cá nhân sử dụng đất chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức, hộ gia đình, cá nhân sử dụng đất chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận:",
@@ -403,11 +408,33 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "71/2001/NĐ-CP",
+      "id": "vanban-9776"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "38/2000/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "120/2010/NĐ-CP",
+      "id": "congbao-3949"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "120/2010/NĐ-CP",
       "id": "congbao-3949"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2014/NĐ-CP",
+      "id": "congbao-5393"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

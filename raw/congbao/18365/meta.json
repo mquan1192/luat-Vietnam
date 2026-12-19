@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18365",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-65-2015-qd-ttg-18365.htm",
+  "fetched_at": "2026-12-19T17:58:15.134994279Z",
+  "page_sha256": "078aa36a922ef2e49405d66b210edef5319918f6d16c9938eceb8e7141ce3c92",
+  "attrs": {
+    "Công báo": "1231+1232",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/12/2015",
+    "Ngày hiệu lực": "05/02/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "65/2015/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Hải quan trực thuộc Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12311232-18356.htm",
+  "cong_bao_title": "Công báo số 1231+1232 ngày 2015-12-26",
+  "files": [
+    {
+      "name": "65_2015_QĐ-TTg(12935).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZoRX6qFpGfAcfBxERyTaY6VvPXGb47P6Sc6wN9h0MwJiNGqxUoXDerYSxUMTnRj6&file_name=65_2015_Q%c4%90-TTg(12935).pdf",
+      "path": "raw/congbao/18365/65_2015_QĐ-TTg-12935-.pdf",
+      "sha256": "ffd48e8abf0c2973e176ecccbf6d36a6e25303360ecbc1045320e5564a3a11ad",
+      "bytes": 303438,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

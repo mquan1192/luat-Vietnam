@@ -89,7 +89,12 @@
       "kind": "dieu",
       "so": "5",
       "noi_dung": [
-        "C¸c Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Tổng công ty Dầu khí Việt Nam chịu trách nhiệm thi hành Nghị định này./.",
+        "C¸c Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Tổng công ty Dầu khí Việt Nam chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tM. chÝnh phñ",
         "Thñ tíng",
         "N¬i nhËn:",
@@ -116,7 +121,13 @@
         "| chÝnh phñ _________ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phỳc |  |",
         "|  |  | ______________________________________________ |  |",
         "HỢP ĐỒNG MẪU",
-        "CỦA HỢP ĐỒNG CHIA SẢN PHẨM DẦU KHÍ",
+        "CỦA HỢP ĐỒNG CHIA SẢN PHẨM DẦU KHÍ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "HỢP ĐỒNG CHIA SẢN PHẨM DẦU KHÍ",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 139/2005/NĐ-CP",
         "ngày 11 tháng 11 năm 2005 của Chính phủ)",
         "HỢP ĐỒNG CHIA SẢN PHẨM DẦU KHÍ",
@@ -652,5 +663,13 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2013/NĐ-CP",
+      "id": "congbao-4575"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

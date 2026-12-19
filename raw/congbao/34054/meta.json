@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34054",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-25-2021-qd-ttg-34054.htm",
+  "fetched_at": "2026-12-19T17:40:24.673125747Z",
+  "page_sha256": "25fed2bdf1b8a9b9ee36798f4d7b223350799d78bd6ed0a6d05c7495cbee587f",
+  "attrs": {
+    "Công báo": "687 + 688",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/07/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "25/2021/QĐ-TTg",
+    "Trích yếu": "quy định về xã, phường, thị trấn đạt chuẩn tiếp cận pháp luật"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/687-688-34052.htm",
+  "cong_bao_title": "Công báo số 687 + 688 ngày 2021-08-02",
+  "files": [
+    {
+      "name": "2021_687 + 688_25-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbIKKxRFTEZHLeHKJt5EzvVMIlK_QAcPatxy8EjRj810u_bsyyawxqaVjCRv8r-x9u2ipVsWSx_QgWYI53DSeXA~~&file_name=2021_687+%2b+688_25-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_687 + 688_25-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbIKKxRFTEZHLeHKJt5EzvZUsgOf-7uRiJVVDM41LqsnermOqGCjKwpBNhm6xJ6hu-mBKnEUU0nZP5SYz-w0IBQ~~&file_name=2021_687+%2b+688_25-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34054/2021_687---688_25-2021-QĐ-TTg.doc",
+      "sha256": "807ce7bbc7aae86dd0821f4663e75f9a83dda49ecdff02584d8df6245beb3c57",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

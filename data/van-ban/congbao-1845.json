@@ -263,10 +263,21 @@
         "Điều 43. Trách nhiệm hướng dẫn thực hiện",
         "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam và các Bộ, ngành có liên quan căn cứ chức năng và thẩm quyền để hướng dẫn thực hiện Nghị định này.",
         "Điều 44. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc",
-        "Trung ương, Chủ tịch Hội đồng quản lý và Tổng Giám đốc Ngân hàng Phát triển Việt Nam chịu trách nhiệm thi hành Nghị định này./.",
+        "Trung ương, Chủ tịch Hội đồng quản lý và Tổng Giám đốc Ngân hàng Phát triển Việt Nam chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH MỤC CÁC DỰ ÁN VAY VỐN TÍN DỤNG ĐẦU TƯ (Ban hành kèm theo Nghị định số 75/2011/NĐ-CP ngày 30 tháng 8 năm 2011 của Chính phủ) _________",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC CÁC DỰ ÁN VAY VỐN TÍN DỤNG ĐẦU TƯ (Ban hành kèm theo Nghị định số 75/2011/NĐ-CP ngày 30 tháng 8 năm 2011 của Chính phủ) _________",
+      "noi_dung": [
         "STT",
         "I",
         "II III",
@@ -300,8 +311,14 @@
         "(không bao gồm dự án thuỷ điện, nhiệt điện, sản xuất xi măng, sắt thép; dự án đầu tư đường bộ, cầu đường bộ, đường sắt và cầu đường sắt).",
         "CÁC DỰ ÁN CHO VAY THEO HIỆP ĐỊNH CHÍNH PHỦ;",
         "CÁC DỰ ÁN ĐẦU TƯ RA NƯỚC NGOÀI THEO QUYẾT ĐỊNH CỦA THỦ TƯỚNG CHÍNH PHỦ; CÁC DỰ ÁN CHO VAY THEO CHƯƠNG TRÌNH MỤC TIÊU SỬ DỤNG VỐN NƯỚC NGOÀI.",
-        "Nhóm A,B",
-        "Phụ lục II DANH MỤC MẶT HÀNG VAY VỐN TÍN DỤNG XUẤT KHẨU (Ban hành kèm theo Nghị định số 75/2011/NĐ-CP ngày 30 tháng 8 năm 2011 của Chính phủ) ______",
+        "Nhóm A,B"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH MỤC MẶT HÀNG VAY VỐN TÍN DỤNG XUẤT KHẨU (Ban hành kèm theo Nghị định số 75/2011/NĐ-CP ngày 30 tháng 8 năm 2011 của Chính phủ) ______",
+      "noi_dung": [
         "STT DANH MỤC MẶT HÀNG I NHÓM HÀNG NÔNG, LÂM, THUỶ SẢN",
         "Chè Hạt tiêu Hạt điều đã qua chế biến Rau quả (hộp, tươi, khô, sơ chế, nước quả) Đường Thịt gia súc, gia cầm Cà phê Thủy sản",
         "II",
@@ -325,7 +342,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "133/2013/NĐ-CP",
       "id": "congbao-8821"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2017/NĐ-CP",
+      "id": "congbao-22628"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

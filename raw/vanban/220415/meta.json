@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220415",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220415&classid=1",
+  "fetched_at": "2026-12-19T16:41:52.889230177Z",
+  "page_sha256": "bf2219e39eed700451b83b502d1aa9e9837f35bcfe5bf99aa989d765388010bb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2026",
+    "Ngày hiệu lực": "18/01/2027",
+    "Người ký": "Phan Thị Thắng",
+    "Số, ký hiệu": "76/2026/TT-BCT",
+    "Trích yếu": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi đối với người lao động làm các công việc phải thường trực 24/24 giờ tại cửa hàng xăng dầu và kho xăng dầu"
+  },
+  "files": [
+    {
+      "name": "76-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/76-bct.signed.pdf",
+      "path": "raw/vanban/220415/76-bct.signed.pdf",
+      "sha256": "6d4795411b75a6e35ba43a3d20d7e4f75636c1ab44b2c83a3f971570e8cee552",
+      "bytes": 1143835,
+      "content_type": "application/pdf"
+    }
+  ]
+}

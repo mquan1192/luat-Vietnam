@@ -1000,5 +1000,7 @@ _23/VBHN-VPQH · Chương IX_
 
 Chính phủ, các bộ quy định chi tiết thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 23/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 12 năm 2019 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

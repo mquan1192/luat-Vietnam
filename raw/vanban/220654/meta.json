@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220654",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220654&classid=1",
+  "fetched_at": "2026-12-19T16:33:56.626512875Z",
+  "page_sha256": "eef8039a45fc8ec6215129136534ab62324180d18f26c114502a69bea5203418",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "41/2026/QH16",
+    "Trích yếu": "Luật Bảo vệ công trình quan trọng liên quan đến an ninh quốc gia"
+  },
+  "files": [
+    {
+      "name": "luat41bvectrinhqtronglquandenanninhquocgia.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat41bvectrinhqtronglquandenanninhquocgia.signed.pdf",
+      "path": "raw/vanban/220654/luat41bvectrinhqtronglquandenanninhquocgia.signed.pdf",
+      "sha256": "fd58a662e8219168bc7bfa87ca7c77708361361f7bdbd8c5101d452152885d7d",
+      "bytes": 10791146,
+      "content_type": "application/pdf"
+    }
+  ]
+}

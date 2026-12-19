@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219729",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219729&classid=1",
+  "fetched_at": "2026-12-19T16:48:24.172221607Z",
+  "page_sha256": "b3e672d431b701c7683a0cbec23be301a9537678a8c7fe6c397ae123f0f256bb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Cao Huy",
+    "Số, ký hiệu": "25/2026/TT-BNV",
+    "Trích yếu": "Quy định biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng và Nghị định số 368/2026/NĐ-CP ngày 25 tháng 9 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng"
+  },
+  "files": [
+    {
+      "name": "25-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/25-bnv.signed.pdf",
+      "path": "raw/vanban/219729/25-bnv.signed.pdf",
+      "sha256": "4113d3ae97efe1a29fa558d2343d19c0a5a698237cfcedcfce521f8cdb9e6c8f",
+      "bytes": 670817,
+      "content_type": "application/pdf"
+    }
+  ]
+}

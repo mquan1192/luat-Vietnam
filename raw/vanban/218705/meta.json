@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "218705",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218705&classid=1",
+  "fetched_at": "2026-12-19T18:40:05.981174156Z",
+  "page_sha256": "60f29e8ccf990d077d5a387a23bfe26df380d80e019bb4b5eb669bea0130ee80",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "26/2026/TT-BYT",
+    "Trích yếu": "Ban hành Danh mục dược liệu, thuốc cổ truyền có mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "26-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/26-byt.signed.pdf",
+      "path": "raw/vanban/218705/26-byt.signed.pdf",
+      "sha256": "2923bee055733a431642541949222821945eeedfeaab6adf21115a0028a838e5",
+      "bytes": 879910,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "26-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/26-byt-kem.pdf",
+      "path": "raw/vanban/218705/26-byt-kem.pdf",
+      "sha256": "9fb19f3ff4302bd76b28421ca083eb168854a1bc0efc4d12c467cca9a335c14e",
+      "bytes": 418527,
+      "content_type": "application/pdf"
+    }
+  ]
+}

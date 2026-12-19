@@ -1305,9 +1305,31 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Văn hóa, Thể thao và Du lịch chủ trì, phối hợp với các bộ, ngành có liên quan hướng dẫn, tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [daky] Mai Văn Chính |"
       ]
+    }
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "129/2021/NĐ-CP",
+      "id": "congbao-36432"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "131/2013/NĐ-CP",
+      "id": "congbao-8820"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "28/2017/NĐ-CP",
+      "id": "congbao-22516"
     }
   ],
   "tinh_trang": "con_hieu_luc"

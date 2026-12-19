@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22530",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2017-qd-ktnn-22530.htm",
+  "fetched_at": "2026-12-19T17:54:07.883650684Z",
+  "page_sha256": "787179ef8d91061cedf2482ff4c3174f6d9bc217dee6217d275d178b8c956803",
+  "attrs": {
+    "Công báo": "219 + 220",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/03/2017",
+    "Ngày hiệu lực": "05/05/2017",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "03/2017/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định lập, thẩm định và ban hành kế hoạch kiểm toán năm của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/219-220-22528.htm",
+  "cong_bao_title": "Công báo số 219 + 220 ngày 2017-03-31",
+  "files": [
+    {
+      "name": "03_2017_QĐ-KTNN(17047).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9eeFgly6oBqp-X2mREVbdGcSqSsKBycyk8yVlYM8iv0AKQ0DVJznZ80kKnruBXia&file_name=03_2017_Q%c4%90-KTNN(17047).pdf",
+      "path": "raw/congbao/22530/03_2017_QĐ-KTNN-17047-.pdf",
+      "sha256": "b1df551ddd9aae8110daefd6ce7737a9f7159a3682dba5cb313837a7700ab43e",
+      "bytes": 549065,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1155,7 +1155,12 @@
       "so": "6",
       "tieu_de": "Trưởng Công an(1)............................ và những người có tên tại Điều 1,",
       "noi_dung": [
-        "Điều 2 chịu trách nhiệm thi hành Quyết định này./.",
+        "Điều 2 chịu trách nhiệm thi hành Quyết định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Nơi nhận:",
         "- Như Điều 6;",
         "- Công chức tư pháp - hộ tịch;",
@@ -1173,7 +1178,12 @@
         "(3)",
         "Tên của tổ chức, cá nhân có trách nhiệm phối hợp giám sát việc quản lý và giáo dục người bị áp dụng biện pháp thay thế xử lý vi phạm hành chính quản lý tại gia đình.",
         "Mẫu quyết định số 03 UBND(1)...........................",
-        "Số:..../QĐ-UBND",
+        "Số:..../QĐ-UBND"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc (1) ............, ngày.... tháng.... năm......",
         "QUYẾT ĐỊNH",
@@ -1607,6 +1617,11 @@
     "Tài chính, thuế, ngân hàng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "111/2013/NĐ-CP",
+      "id": "congbao-3024"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "111/2013/NĐ-CP",

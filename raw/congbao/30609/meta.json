@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30609",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2020-qd-ttg-30609.htm",
+  "fetched_at": "2026-12-19T17:44:22.859382520Z",
+  "page_sha256": "088d55547f2fea3f047dbbfde4a1dec7ef16f0644eaa23db5672aa52ab95b531",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/01/2020",
+    "Ngày hiệu lực": "20/03/2020",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "05/2020/QĐ-TTg",
+    "Trích yếu": "quy định mực nước tương ứng với các cấp báo động lũ trên các sông thuộc phạm vi cả nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-30608.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2020-02-04",
+  "files": [
+    {
+      "name": "2020_179 + 180_05-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR35PY2NPIyWLyOsmbby5amnYudEgCYlyj6I6PkUBgiNihfRs9nBr493qxEP6XnfHjjlU7t_yTqy9OKQyuF98xsg~~&file_name=2020_179+%2b+180_05-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_179 + 180_05-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR35PY2NPIyWLyOsmbby5amkJ7t9jzotbx5YcnaYdDem5CaXxKDmwHyLjg-OCximaD7hrTx6GI9pP36dkM6o2bfw~~&file_name=2020_179+%2b+180_05-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30609/2020_179---180_05-2020-QĐ-TTg.doc",
+      "sha256": "43a17b59703bce2dd4dc36bc1e0d3a6185b6b1d175069b45b9424b800bcc9b56",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

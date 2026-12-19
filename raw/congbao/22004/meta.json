@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22004",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-59-2016-qd-ttg-22004.htm",
+  "fetched_at": "2026-12-19T17:55:21.826057946Z",
+  "page_sha256": "fdbad41a02975796aa9eeb3e8998a4be7d15ab161bff78a6dc6626cdcf0fe256",
+  "attrs": {
+    "Công báo": "81 + 82",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/2016/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục bí mật nhà nước độ Tối mật trong ngành giáo dục và đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/81-82-22000.htm",
+  "cong_bao_title": "Công báo số 81 + 82 ngày 2017-01-23",
+  "files": [
+    {
+      "name": "59_2016_QĐ-TTg(16530).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkUEr1mBBydH3m2d_I22pumZQi8DLict8oKUlv-cekRRCSaQ6dfi1AIiTDiDPjGCg&file_name=59_2016_Q%c4%90-TTg(16530).pdf",
+      "path": "raw/congbao/22004/59_2016_QĐ-TTg-16530-.pdf",
+      "sha256": "baaf3da442b2f1e639d372ebd1a018c643a8d110b47d78cddaf137185f17bb50",
+      "bytes": 268848,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

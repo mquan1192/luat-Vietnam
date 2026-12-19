@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "219896",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219896&classid=1",
+  "fetched_at": "2026-12-19T16:49:41.950036149Z",
+  "page_sha256": "fb8bb8e23f4ecf7d7d17463f99fdd745cf31dfb95955c4e0e09c10f71fbe0e90",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/09/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Nguyễn Thanh Tịnh",
+    "Số, ký hiệu": "12/2026/TT-BTP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng đối với ngành Tư pháp"
+  },
+  "files": [
+    {
+      "name": "12-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/12-btp.signed.pdf",
+      "path": "raw/vanban/219896/12-btp.signed.pdf",
+      "sha256": "280148b8f632244dec655164e6647cbc3d6c77215435329159c0b3f294693060",
+      "bytes": 935333,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "12-btp-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/12-btp-kem.pdf",
+      "path": "raw/vanban/219896/12-btp-kem.pdf",
+      "sha256": "153dfe47cb66d5abcfe507c95978c4d74fa0858523fc05fae8fd2c25245d9428",
+      "bytes": 851909,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -817,7 +817,12 @@
         "a) Bộ Công an báo cáo Chính phủ đề xuất và được Quốc hội quyết định kéo dài thời gian áp dụng Điều này;",
         "b) Luật có quy định về thẩm quyền quy định tại Điều 2 của Nghị định này được thông qua kể từ ngày 01 tháng 7 năm 2025 và có hiệu lực trước ngày 01 tháng 3 năm 2027 thì quy định tương ứng trong Nghị định này hết hiệu lực tại thời điểm Luật đó có hiệu lực.",
         "3. Trong thời gian các quy định của Nghị định này có hiệu lực, nếu quy định về thẩm quyền trong Nghị định này khác với các văn bản quy phạm pháp luật có liên quan thì thực hiện theo quy định tại Nghị định này.",
-        "4. Các bộ, cơ quan trung ương, Ủy ban nhân dân, Hội đồng nhân dân cấp tỉnh có trách nhiệm tổ chức triển khai Nghị định này./.",
+        "4. Các bộ, cơ quan trung ương, Ủy ban nhân dân, Hội đồng nhân dân cấp tỉnh có trách nhiệm tổ chức triển khai Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính |"
       ]
     },
@@ -1090,6 +1095,11 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "163/2026/NĐ-CP",
+      "id": "congbao-469635"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "203/2026/NĐ-CP",
       "id": "congbao-469744"
     },
@@ -1099,14 +1109,14 @@
       "id": "congbao-469956"
     },
     {
-      "loai": "sua_doi",
-      "so_ky_hieu": "236/2026/NĐ-CP",
-      "id": "congbao-469899"
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "61/2026/NĐ-CP",
+      "id": "congbao-468978"
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "236/2026/NĐ-CР",
-      "id": "vanban-218618"
+      "so_ky_hieu": "236/2026/NĐ-CP",
+      "id": "congbao-469899"
     },
     {
       "loai": "sua_doi",

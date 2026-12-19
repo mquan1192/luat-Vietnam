@@ -559,7 +559,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "Bộ Quốc phòng phối hợp với các Bộ : Kế hoạch và Đầu tư, Tài chính, Nội vụ, Lao động - Thương binh và Xã hội ban hành Thông tư liên tịch hướng dẫn chế độ, chính sách cho cán bộ, chiến sĩ dân quân tự vệ theo Pháp lệnh Dân quân tự vệ và quy định của Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -585,5 +590,15 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "35/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "46/2000/NĐ-CP"
+    }
+  ]
 }

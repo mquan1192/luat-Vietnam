@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216645",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216645&classid=1",
+  "fetched_at": "2026-12-19T18:38:22.621652200Z",
+  "page_sha256": "66762e711f3d88f30bea1fe70b62d86ab483b08546c08761056fa801924e6170",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/01/2026",
+    "Ngày hiệu lực": "13/01/2026",
+    "Người ký": "Phùng Đức Tiến",
+    "Số, ký hiệu": "03/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về kiểm dịch động vật, sản phẩm động vật thủy sản"
+  },
+  "files": [
+    {
+      "name": "03-bnnmt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/03-bnnmt.pdf",
+      "path": "raw/vanban/216645/03-bnnmt.pdf",
+      "sha256": "a3f184166bed2bfb489d422bde01c3b4c2b5976c6b59b0952ca5e331144d34e0",
+      "bytes": 2559155,
+      "content_type": "application/pdf"
+    }
+  ]
+}

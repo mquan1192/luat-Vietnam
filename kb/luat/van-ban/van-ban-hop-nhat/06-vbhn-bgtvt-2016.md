@@ -52,6 +52,13 @@ fetched_at: 2026-12-14T12:57:44.268475728+00:00
   - Điều 14. Phí và lệ phí
   - Điều 15. Hiệu lực thi hành3
   - Điều 16. Tổ chức thực hiện4
+- **Phụ lục I. Mẫu - BẢN ĐĂNG Kí THỄNG SỐ KỸ THUẬT XE ĐẠP ĐIỆN (Ban hành kốm theo Thụng tư số 41/2013/TT-BGTVT ngày 05 thỏng 11 năm 2013 của Bộ trưởng Bộ Giao thụng vận tải) BẢN ĐĂNG Kí THỄNG SỐ KỸ THUẬT XE ĐẠP ĐIỆN (Technical specifications of electric bicycles)**
+- **Phụ lục II. Mẫu - BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE ĐẠP ĐIỆN NHẬP KHẨU (Ban hành kốm theo Thụng tư số 41/2013/TT-BGTVT ngày 05 thỏng 11 năm 2013 của Bộ truởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE ĐẠP ĐIỆN NHẬP KHẨU (Request for quality inspection of imported electric bicycle) Kớnh gửi (To): Cục Đăng kiểm Việt Nam Tổ chức, cỏ nhõn nhập khẩu (Importer):**
+- **Phụ lục. IIIa Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT XE ĐẠP ĐIỆN SẢN XUẤT, LẮP RÁP (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
+- **Phụ lục. IIIb Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT XE ĐẠP ĐIỆN NHẬP KHẨU (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
+- **Phụ lục. IIIc Mẫu - THỄNG BÁO KHỄNG ĐẠT CHẤT LƯỢNG AN TOÀN KỸ THUẬT XE ĐẠP ĐIỆN NHẬP KHẨU (Ban hành kốm theo Thụng tư số 41/2013/TT-BGTVT ngày 05 thỏng 11 năm 2013 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
+- **Phụ lục IV. Mẫu - TEM HỢP QUY (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải)**
+- **Phụ lục. V5 MẪU BIÊN BẢN GHI NHẬN TÌNH TRẠNG XE ĐẠP ĐIỆN VI PHẠM QUY ĐỊNH TẠI NGHỊ ĐỊNH SỐ 187/2013/NĐ-CP**
 
 ## Toàn văn
 
@@ -419,13 +426,15 @@ TT-BGTVT ngày 15/10/2009 của Bộ trưởng Bộ Giao thông vận tải quy 
 
 2. Trong quá trình thực hiện, nếu có vướng mắc, các tổ chức, cá nhân có liên quan phản ánh kịp thời về Bộ Giao thông vận tải để xem xét, giải quyết./.” Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, Vụ trưởng các Vụ, Cục trưởng Cục Đăng kiểm Việt Nam, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.
 
+### Phần cuối
+
 BỘ GIAO THÔNG VẬN TẢI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Số: 06/VBHN-BGTVT Hà Nội, ngày 30 tháng 8 năm 2016 BỘ TRƯỞNG Trương Quang Nghĩa
 
-Phụ lục I Mẫu - BẢN ĐĂNG Kí THỄNG SỐ KỸ THUẬT XE ĐẠP ĐIỆN (Ban hành kốm theo Thụng tư số 41/2013/TT-BGTVT ngày 05 thỏng 11 năm 2013 của Bộ trưởng Bộ Giao thụng vận tải) BẢN ĐĂNG Kí THỄNG SỐ KỸ THUẬT XE ĐẠP ĐIỆN (Technical specifications of electric bicycles)
+### Phụ lục I. Mẫu - BẢN ĐĂNG Kí THỄNG SỐ KỸ THUẬT XE ĐẠP ĐIỆN (Ban hành kốm theo Thụng tư số 41/2013/TT-BGTVT ngày 05 thỏng 11 năm 2013 của Bộ trưởng Bộ Giao thụng vận tải) BẢN ĐĂNG Kí THỄNG SỐ KỸ THUẬT XE ĐẠP ĐIỆN (Technical specifications of electric bicycles)
 
 1.
 
@@ -539,7 +548,7 @@ Chúng tôi cam kết bản đăng ký thông số kỹ thuật này là chính 
 
 Người đứng đầu Cơ sở sản xuất, nhập khẩu (Ký tên, đóng dấu)
 
-Phụ lục II Mẫu - BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE ĐẠP ĐIỆN NHẬP KHẨU (Ban hành kốm theo Thụng tư số 41/2013/TT-BGTVT ngày 05 thỏng 11 năm 2013 của Bộ truởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE ĐẠP ĐIỆN NHẬP KHẨU (Request for quality inspection of imported electric bicycle) Kớnh gửi (To): Cục Đăng kiểm Việt Nam Tổ chức, cỏ nhõn nhập khẩu (Importer):
+### Phụ lục II. Mẫu - BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE ĐẠP ĐIỆN NHẬP KHẨU (Ban hành kốm theo Thụng tư số 41/2013/TT-BGTVT ngày 05 thỏng 11 năm 2013 của Bộ truởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE ĐẠP ĐIỆN NHẬP KHẨU (Request for quality inspection of imported electric bicycle) Kớnh gửi (To): Cục Đăng kiểm Việt Nam Tổ chức, cỏ nhõn nhập khẩu (Importer):
 
 Địa chỉ (Address):
 
@@ -613,7 +622,7 @@ Ghi chú (nếu có) (Remark (if any)):
 
 (Place and date), ngày tháng năm Đại diện Tổ chức, cá nhân nhập khẩu (Importer) (Chỉ sử dụng khi Tổ chức, cá nhân nhập khẩu thay đổi thời gian và địa điểm kiểm tra) (Apply only if Importer changes date and inspection site)
 
-Phụ lục IIIa Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT XE ĐẠP ĐIỆN SẢN XUẤT, LẮP RÁP (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
+### Phụ lục. IIIa Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT XE ĐẠP ĐIỆN SẢN XUẤT, LẮP RÁP (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -665,7 +674,7 @@ Kiểu loại Xe nói trên phù hợp với QCVN 68:2013/BGTVT The electric bic
 
 Hà Nội, ngày tháng năm (Date) CỤC TRƯỞNG CỤC ĐĂNG KIỂM VIỆT NAM Vietnam Register General Director
 
-Phụ lục IIIb Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT XE ĐẠP ĐIỆN NHẬP KHẨU (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
+### Phụ lục. IIIb Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT XE ĐẠP ĐIỆN NHẬP KHẨU (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -737,7 +746,7 @@ Hà Nội, ngày tháng năm (Date) CỤC ĐĂNG KIỂM VIỆT NAM (Vietnam Regi
 
 Note: This certificate will be expired if quality of the inspected electric bicycles are influenced by carrying, landing, storing.
 
-Phụ lục IIIc Mẫu - THỄNG BÁO KHỄNG ĐẠT CHẤT LƯỢNG AN TOÀN KỸ THUẬT XE ĐẠP ĐIỆN NHẬP KHẨU (Ban hành kốm theo Thụng tư số 41/2013/TT-BGTVT ngày 05 thỏng 11 năm 2013 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
+### Phụ lục. IIIc Mẫu - THỄNG BÁO KHỄNG ĐẠT CHẤT LƯỢNG AN TOÀN KỸ THUẬT XE ĐẠP ĐIỆN NHẬP KHẨU (Ban hành kốm theo Thụng tư số 41/2013/TT-BGTVT ngày 05 thỏng 11 năm 2013 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -777,9 +786,9 @@ Số báo cáo thử nghiệm (Test report No):
 
 Lô Xe nói trên không phù hợp với QCVN 68:2013/BGTVT The electric bicycles are non-conformity with QCVN 68:2013/BGTVT Lý do không đạt (Reason of non-conformity) Hà Nội, ngày tháng năm (Date) CỤC ĐĂNG KIỂM VIỆT NAM (Vietnam Register)
 
-Phụ lục IV Mẫu - TEM HỢP QUY (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải)
+### Phụ lục IV. Mẫu - TEM HỢP QUY (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải)
 
-PHỤ LỤC V5 MẪU BIÊN BẢN GHI NHẬN TÌNH TRẠNG XE ĐẠP ĐIỆN VI PHẠM QUY ĐỊNH TẠI NGHỊ ĐỊNH SỐ 187/2013/NĐ-CP
+### Phụ lục. V5 MẪU BIÊN BẢN GHI NHẬN TÌNH TRẠNG XE ĐẠP ĐIỆN VI PHẠM QUY ĐỊNH TẠI NGHỊ ĐỊNH SỐ 187/2013/NĐ-CP
 
 (Ban hành kèm theo Thông tư số 41/2013/TT-BGTVT ngày 05 tháng 11 năm 2013 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
 

@@ -475,7 +475,12 @@
         "Điều 5. Hiệu lực thi hành",
         "1. Nghị định này có hiệu lực thi hành từ ngày 20 tháng 5 năm 2017.",
         "2. Nghị định này thay thế Nghị định số 40/2015/NĐ-CP ngày 27 tháng 4 năm 2015 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 157/2013/NĐ-CP.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -485,7 +490,29 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "119/2013/NĐ-CP",
+      "id": "congbao-8678"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "40/2015/NĐ-CP",
+      "id": "congbao-11165"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2019/NĐ-CP",
+      "id": "congbao-28907"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "42/2019/NĐ-CP",
+      "id": "congbao-28993"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "90/2017/NĐ-CP",

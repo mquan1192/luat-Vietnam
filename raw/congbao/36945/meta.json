@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36945",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2022-qd-ttg-36945.htm",
+  "fetched_at": "2026-12-19T17:38:57.758975341Z",
+  "page_sha256": "a6adab6d6628c2ecb7bc5c1d1c116ca9e2f5af3e9e654331d87ab4deabfb42ca",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/03/2022",
+    "Ngày hiệu lực": "28/03/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "08/2022/QĐ-TTg",
+    "Trích yếu": "quy định về việc thực hiện chính sách hỗ trợ tiền thuê nhà cho người lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-36942.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2022-04-04",
+  "files": [
+    {
+      "name": "2022_285 + 286_08-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAM2tIi1cL68j9hXfEMJQ3QM9-cwPFwd1cfqLFyeBHXJMPLGRyz4BGauubltd1cnR2_np5aD-6__PiDyoP3pDlA~~&file_name=2022_285+%2b+286_08-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_285 + 286_08-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAM2tIi1cL68j9hXfEMJQ3XR5xpMLA1xiZo_WqBC6OSvZQlPIRMMY0oq7j4BrvKz7K6DoFpPMKlsaLWkdpu7ogA~~&file_name=2022_285+%2b+286_08-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/36945/2022_285---286_08-2022-QĐ-TTg.doc",
+      "sha256": "d9cdd8649c250c6b11981299eb44e4deaa6776fcb565252e891bacd9492d48a4",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

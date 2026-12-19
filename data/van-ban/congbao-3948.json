@@ -231,7 +231,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -241,12 +246,54 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "16/2001/NĐ-CP",
+      "id": "vanban-8909"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "181/2004/NĐ-CP",
+      "id": "vanban-13535"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "53/2006/NĐ-CP",
+      "id": "vanban-15252"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "69/2008/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "80/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "176/1999/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "245/2003/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2008/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "23/2013/NĐ-CP",
       "id": "congbao-3951"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "140/2016/NĐ-CP",
+      "id": "congbao-21150"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

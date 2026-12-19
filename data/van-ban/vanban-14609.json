@@ -497,7 +497,12 @@
         "2. Ban quản trị hợp tác xã xây dựng quy chế, nội quy về quản lý sử dụng tài sản của hợp tác xã; sử dụng lao động; khen thưởng; xử lý vi phạm trong hợp tác xã; chế độ làm việc của Ban quản trị, Trưởng Ban quản trị, Chủ nhiệm hợp tác xã và các chức danh khác trong hợp tác xã.",
         "3. Mọi sửa đổi, bổ sung Điều lệ hợp tác xã………..phải thông qua Đại hội xã viên.",
         "4. Tất cả các xã viên hợp tác xã …....... có trách nhiệm thi hành nghiêm chỉnh các quy định của Điều lệ hợp tác xã.",
-        "5. Điều lệ hợp tác xã ............. là văn bản pháp lý của hợp tác xã được gửi đến cơ quan đăng ký kinh doanh và toàn thể xã viên hợp tác xã ./.",
+        "5. Điều lệ hợp tác xã ............. là văn bản pháp lý của hợp tác xã được gửi đến cơ quan đăng ký kinh doanh và toàn thể xã viên hợp tác xã ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Ban quản trị Hợp tác xã"
       ]
     }
@@ -506,5 +511,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "193/2013/NĐ-CP",
+      "id": "congbao-10385"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

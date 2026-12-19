@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218199",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218199&classid=1",
+  "fetched_at": "2026-12-19T18:38:45.515667703Z",
+  "page_sha256": "7edfd7ee3edee55c2cce5ee6e4636adf45c1adbe9ae1f7a931352fb21db00e02",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/04/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Mai Lương Khôi",
+    "Số, ký hiệu": "04/2026/TT-BTP",
+    "Trích yếu": "Quy định về giám định tư pháp trong lĩnh vực tư pháp"
+  },
+  "files": [
+    {
+      "name": "04-btp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/04-btp.pdf",
+      "path": "raw/vanban/218199/04-btp.pdf",
+      "sha256": "b8e9107336c3ade94ae06d1b2694b08ba7344fc8c5debc9417ceb00ca3e7eff8",
+      "bytes": 1988624,
+      "content_type": "application/pdf"
+    }
+  ]
+}

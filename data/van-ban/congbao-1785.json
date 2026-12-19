@@ -1013,7 +1013,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 20 tháng 9 năm 2010 và thay thế Nghị định số 36/2007/NĐ-CP ngày 08 tháng 3 năm 2007 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán. Các hành vi vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán được phát hiện khi Nghị định này có hiệu lực thi hành sẽ áp dụng theo quy định tại Nghị định này. Mọi quy định trước đây trái với Nghị định này đều bị bãi bỏ.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1023,5 +1028,18 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "36/2007/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2013/NĐ-CP",
+      "id": "congbao-4113"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

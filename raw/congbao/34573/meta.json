@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34573",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-31-2021-qd-ttg-34573.htm",
+  "fetched_at": "2026-12-19T17:40:05.644650806Z",
+  "page_sha256": "bb0369dbf8450e584c80efa0270c69a9de027dbc934e19df09334825e516766b",
+  "attrs": {
+    "Công báo": "861 + 862",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/10/2021",
+    "Ngày hiệu lực": "09/12/2021",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "31/2021/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý, vận hành, khai thác Cổng Dịch vụ công quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/861-862-34572.htm",
+  "cong_bao_title": "Công báo số 861 + 862 ngày 2021-10-23",
+  "files": [
+    {
+      "name": "2021_861 + 862_31-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGDZRec9BSlWWwQE5HLbxnRPuzChNkIIlSCbLImM-wLuquwtVXzXjDDtLJrTXhPxNT60YMzUtt94TZtHwHYWHjw~~&file_name=2021_861+%2b+862_31-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_861 + 862_31-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGDZRec9BSlWWwQE5HLbxneuES5ObP1mmcU43c_Yr0OqSPyZk4ogCtclMxBnXTUJIrJ8_Jr3v6K2bVik4fGLw5A~~&file_name=2021_861+%2b+862_31-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34573/2021_861---862_31-2021-QĐ-TTg.doc",
+      "sha256": "08d1d25a33cf2a8366909c5cc3adc5f9edfc14a72554a2580bd1a873bc9830a9",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -579,7 +579,12 @@
       "so": "39",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Cơ quan Trung ương của các đoàn thể; - Học viện Hành chính quốc gia; - VPCP: BTCN, TBNC, các PCN, BNC, Website Chính phủ, Ban Điều hành 112, Người phát ngôn của Thủ tướng Chính phủ, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, VX (5b). Hoà (320b). | TM. CHÍNH PHỦ THỦ TƯỚNG Phan Văn Khải - Đã ký |"
       ]
     }
@@ -593,13 +598,42 @@
       "loai": "huong_dan",
       "so_ky_hieu": "02/2020/UBTVQH14",
       "id": "congbao-32840"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "120/2004/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "210/2004/NĐ-CP",
+      "id": "vanban-13643"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "28/CP",
+      "id": "vanban-3018"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "47/2000/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "59/2003/NĐ-CP",
+      "id": "vanban-11931"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2003/NĐ-CP",
+      "id": "vanban-11974"
     }
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "31/2013/NĐ-CP",
       "id": "congbao-2760"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

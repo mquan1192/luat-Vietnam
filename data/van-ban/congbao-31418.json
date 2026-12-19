@@ -74,11 +74,21 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Bộ trưởng các bộ, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Bộ trưởng các bộ, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "DANH MỤC",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC",
+      "noi_dung": [
         "CÁC CHỦ ĐỀ: BỔ TRỢ TƯ PHÁP; HÌNH SỰ;",
         "KẾ TOÁN, KIỂM TOÁN; THỐNG KÊ VÀ 24 ĐỀ MỤC",
         "(Kèm theo Nghị quyết số 81/NQ-CP",

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218436",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218436&classid=1",
+  "fetched_at": "2026-12-19T18:34:54.483428611Z",
+  "page_sha256": "f1be7b0621503cdffef06f80546064e7f8a613f846053ac1c14cceceef674c24",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "31/2026/TT-BKHCN",
+    "Trích yếu": "Quy định việc phân cấp thẩm quyền cấp, cấp đổi, sửa đổi, bổ sung, gia hạn, thu hồi giấy phép sử dụng tần số vô tuyến điện, xử lý đề nghị ngừng sử dụng tần số vô tuyến điện"
+  },
+  "files": [
+    {
+      "name": "31-bkhcn.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/31-bkhcn.pdf",
+      "path": "raw/vanban/218436/31-bkhcn.pdf",
+      "sha256": "abb40cd7bdca71879469f27ede60facbd2443fa53cd7de05e0e1272c4323047b",
+      "bytes": 2255989,
+      "content_type": "application/pdf"
+    }
+  ]
+}

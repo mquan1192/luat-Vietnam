@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218563",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218563&classid=1",
+  "fetched_at": "2026-12-19T18:39:12.067364848Z",
+  "page_sha256": "352e5f3ce1343fe411b42bf25e1b507ed80e9b36a12d4bd7ae613c4137d75671",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/06/2026",
+    "Ngày hiệu lực": "15/08/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "15/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định về định mức kinh tế - kỹ thuật dịch vụ xúc tiến, quảng bá du lịch ở trong nước và ngoài nước; phát triển thương hiệu du lịch quốc gia và địa phương; tổ chức, tham gia các sự kiện du lịch quy mô liên vùng, quốc gia"
+  },
+  "files": [
+    {
+      "name": "15-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/15-bvhttdl.pdf",
+      "path": "raw/vanban/218563/15-bvhttdl.pdf",
+      "sha256": "af22f2e32eeb90586174cfe6144811ef46c9a456cab85bdee14a5425bd9ad711",
+      "bytes": 1405120,
+      "content_type": "application/pdf"
+    }
+  ]
+}

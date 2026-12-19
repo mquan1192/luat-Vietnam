@@ -919,7 +919,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "Bộ trưởng Bộ Văn hoá - Thông tin chịu trách nhiệm hướng dẫn, kiểm tra việc thực hiện Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTT Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương, - Văn phòng Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng TW và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Toà án nhân dân tối cao, - Cơ quan Trung ương của các đoàn thể, - Công báo, - VPCP : BTCN, các PCN, các Cục, Vụ, các đơn vị trực thuộc, - Lưu : VX (5b), Văn thư. | TM. Chính phủ Thủ tướng Phan Văn Khải đã ký |"
       ]
     }
@@ -927,5 +932,13 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2010/NĐ-CP",
+      "id": "congbao-1251"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

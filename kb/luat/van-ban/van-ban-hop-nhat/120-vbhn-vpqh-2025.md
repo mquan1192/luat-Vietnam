@@ -1151,5 +1151,7 @@ _120/VBHN-VPQH · Chương VIII_
 
 Chính phủ quy định chi tiết các điều, khoản được giao và Chương V của Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 120/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

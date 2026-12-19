@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+  "fetched_at": "2026-12-19T16:37:03.896674935Z",
+  "page_sha256": "2a8e280483505253dc1c0704cdce4a70ba717bc4e3b212d6ec530db5376e8e1d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/12/2026",
+    "Ngày hiệu lực": "08/12/2026",
+    "Người ký": "Nguyễn Văn Gấu",
+    "Số, ký hiệu": "221/2026/TT-BQP",
+    "Trích yếu": "Quy định về số hóa hồ sơ, chia sẻ dữ liệu trong hoạt động thi hành tạm giữ, tạm giam, cấm đi khỏi nơi cư trú và thi hành án hình sự thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "221-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/221-bqp.signed.pdf",
+      "path": "raw/vanban/220555/221-bqp.signed.pdf",
+      "sha256": "44bce4638025599f5aca79af8bf94d8f07022e3145f33a09c09d41e8640608d6",
+      "bytes": 4873779,
+      "content_type": "application/pdf"
+    }
+  ]
+}

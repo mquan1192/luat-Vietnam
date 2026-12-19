@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214599",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214599&classid=1",
+  "fetched_at": "2026-12-19T17:33:43.651829581Z",
+  "page_sha256": "709f263beb753a508216acaeec15533754e4cd94d0d92d68dde891d3bce73b35",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "08/2025/UBTVQH15",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Pháp lệnh Thủ tục bắt giữ tàu biển, Pháp lệnh Thủ tục bắt giữ tàu bay, Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiên bắt buộc, Pháp lệnh Xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng, Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa ăn nhân dân và Pháp lệnh Chi phí tố tụng"
+  },
+  "files": [
+    {
+      "name": "08ubtvqh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/08ubtvqh.signed.pdf",
+      "path": "raw/vanban/214599/08ubtvqh.signed.pdf",
+      "sha256": "5651c14f6567fe1eddb2afebb49be5e691e58f634e526f892b340df56220f1e7",
+      "bytes": 859311,
+      "content_type": "application/pdf"
+    }
+  ]
+}

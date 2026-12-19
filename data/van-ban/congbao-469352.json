@@ -2604,7 +2604,12 @@
       "tieu_de": "Trách nhiệm tổ chức thực hiện",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố chịu trách nhiệm tổ chức thực hiện Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố chịu trách nhiệm tổ chức thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG daky] Hồ Quốc Dũng |"
       ]
     }
@@ -2612,6 +2617,13 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2020/NĐ-CP",
+      "id": "congbao-31702"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

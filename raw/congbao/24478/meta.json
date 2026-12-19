@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24478",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-37-2017-qd-ttg-24478.htm",
+  "fetched_at": "2026-12-19T17:52:05.679407168Z",
+  "page_sha256": "aaa1cb6a3c0b17c9c1d61ed0cde8a07ce74baf7ed3fbd36c13c0675ffb6c8d1a",
+  "attrs": {
+    "Công báo": "641 + 642",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/08/2017",
+    "Ngày hiệu lực": "05/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "37/2017/QĐ-TTg",
+    "Trích yếu": "về việc bãi bỏ Quyết định số 50/2006/QĐ-TTg ngày 07 tháng 3 năm 2006 của Thủ tướng Chính phủ về việc ban hành Danh mục sản phẩm, hàng hóa phải kiểm tra về chất lượng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/641-642-24474.htm",
+  "cong_bao_title": "Công báo số 641 + 642 ngày 2017-08-29",
+  "files": [
+    {
+      "name": "2017_641 + 642_37-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfH8FfDTmlHzBFFYTaN023UrjlCqI1Fjx1RkfhYtWW6-TWcMoj70MP-IRl_9UT36PGDRMuD60cpN61zdBCNwpLA~~&file_name=2017_641+%2b+642_37-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_641 + 642_37-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfH8FfDTmlHzBFFYTaN023ZrugzqIGHq3dZA294Dgap_l59dFVWJJ1g_qFR-uumQCclT1WjEUGMCVM2MdTH2BMQ~~&file_name=2017_641+%2b+642_37-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24478/2017_641---642_37-2017-QĐ-TTg.doc",
+      "sha256": "4eb0073b50aa079d4252b68a0844cae20a912f5074db96753db6a43fd4937a76",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18004",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-56-2015-qd-ttg-18004.htm",
+  "fetched_at": "2026-12-19T17:58:38.547493361Z",
+  "page_sha256": "22bb8685945dc229e02fb481021c735c865e524b3c82ab3869f9b19bb3b1bde1",
+  "attrs": {
+    "Công báo": "1135+1136",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "56/2015/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục bí mật Nhà nước độ Tuyệt mật và Tối mật của ngành Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11351136-17992.htm",
+  "cong_bao_title": "Công báo số 1135+1136 ngày 2015-11-22",
+  "files": [
+    {
+      "name": "56_2015_QĐ-TTg(12630).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr24zPwqxV4M_g8J_Ud7CjWtqvNp9JcQk8X_x4enjQabCk13bGvL2V53Sxkv1e-7Z&file_name=56_2015_Q%c4%90-TTg(12630).pdf",
+      "path": "raw/congbao/18004/56_2015_QĐ-TTg-12630-.pdf",
+      "sha256": "c6f6172195964398c92b66bc97f656c63ec31b7fa9aa4e161493f6129547552d",
+      "bytes": 278077,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

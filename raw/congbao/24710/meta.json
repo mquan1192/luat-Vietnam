@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24710",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-39-2017-qd-ttg-24710.htm",
+  "fetched_at": "2026-12-19T17:51:49.873376893Z",
+  "page_sha256": "9c32e4e0bc9708f75493eb009308b18bdfd1e7724fc681725d99ecfcfb08ecf2",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/09/2017",
+    "Ngày hiệu lực": "15/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "39/2017/QĐ-TTg",
+    "Trích yếu": "về việc áp dụng cơ chế tài chính đối với Cục Viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-24709.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2017-09-24",
+  "files": [
+    {
+      "name": "2017_701 + 702_39-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN59Gq6LlhB-vzB253kczYdG8DH3hbJ2qfDAKLHp2YVaZvOck9JiTq5d4L-buFaXLBh8rDAEXnChmYStaBavLMA~~&file_name=2017_701+%2b+702_39-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_701 + 702_39-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN59Gq6LlhB-vzB253kczYbiriiYovnSkQHX6LP8jCMRCq06qaDsLJsjOPx-jJWhGrXeVrYMSCCBvMJN2Na4m3A~~&file_name=2017_701+%2b+702_39-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24710/2017_701---702_39-2017-QĐ-TTg.doc",
+      "sha256": "d2a2348cc4690d746e862cf1b2184e27e4bb8c283eb6bea8fd354b513ae6de41",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

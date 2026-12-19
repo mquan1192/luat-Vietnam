@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198556",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198556&classid=1",
+  "fetched_at": "2026-12-19T18:16:27.360050942Z",
+  "page_sha256": "483762d4329186dc40c8150d34bdcbeee61596160281239e6f009cb11d2bef5e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2019",
+    "Ngày hiệu lực": "22/01/2020",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "183/2019/TT-BQP",
+    "Trích yếu": "Quy định về tổ chức bộ máy cơ quan quản lý thi hành án hình sự, cơ quan thi hành án hình sự trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "183-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/183-bqp.signed.pdf",
+      "path": "raw/vanban/198556/183-bqp.signed.pdf",
+      "sha256": "cc152eba735ac77e1fe374805dbf95f1a5f62547f11adc27b8e7c363f8dfb7ea",
+      "bytes": 374572,
+      "content_type": "application/pdf"
+    }
+  ]
+}

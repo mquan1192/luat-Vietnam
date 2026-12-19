@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218434",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218434&classid=1",
+  "fetched_at": "2026-12-19T18:33:57.638846950Z",
+  "page_sha256": "72e379aad3a242337f25ebdfb4eb17bf47ff2f3c46435ef980b78417bc88379e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao, Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/05/2026",
+    "Ngày hiệu lực": "01/06/2026",
+    "Người ký": "Lê Thị Thu Hằng, Nguyễn Văn Tiến",
+    "Số, ký hiệu": "01/2026/TTLT-TANDTC-BNG",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư liên tịch số 01/2019/TTLT-TANDTC-BNG ngày 05 tháng 12 năm 2019 của Chánh án Tòa án nhân dân tối cao và Bộ trưởng Bộ Ngoại giao quy định về trình tự, thủ tục phối hợp giữa Tòa án nhân dân và Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài để thực hiện một số hoạt động tố tụng dân sự và tố tụng hành chính ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "01-ttlt-tand.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/01-ttlt-tand.pdf",
+      "path": "raw/vanban/218434/01-ttlt-tand.pdf",
+      "sha256": "1d73a693f1f9cbec2aab527f1e58059b9ee663d9c9d91e23a7a15f175c3584d3",
+      "bytes": 17982678,
+      "content_type": "application/pdf"
+    }
+  ]
+}

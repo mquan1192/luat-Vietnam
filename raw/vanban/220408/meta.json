@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220408",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220408&classid=1",
+  "fetched_at": "2026-12-19T16:41:50.635504736Z",
+  "page_sha256": "382d77a8f1744d2c93fd830cc61d8abde34b236103c2c04ca0f13f1efa3cba8d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/11/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Vũ Chiến Thắng",
+    "Số, ký hiệu": "33/2026/TT-BNV",
+    "Trích yếu": "Quy định về phân cấp thẩm quyền kiểm tra chuyên ngành một số lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "33-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/33-bnv.signed.pdf",
+      "path": "raw/vanban/220408/33-bnv.signed.pdf",
+      "sha256": "ee1d0ff51fad5b7af15eb996b0b39a74c286489c7f0c67f9a77f2c47a3be2b1b",
+      "bytes": 723383,
+      "content_type": "application/pdf"
+    }
+  ]
+}

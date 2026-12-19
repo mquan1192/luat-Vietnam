@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191554",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191554&classid=1",
+  "fetched_at": "2026-12-19T18:25:14.415268112Z",
+  "page_sha256": "183700a1f2eac95ab32c1b2f0c84de8567500cdd59cbeff70b9cae50fbd15e35",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "202/2017/TT-BQP",
+    "Trích yếu": "Ban hành Quy trình kiểm định kỹ thuật an toàn Trạm sấy và làm lạnh YXHC φ55-70 MЭ sử dụng trong Bộ Quốc phòng (QTKĐ 06:2017/BQP)"
+  },
+  "files": [
+    {
+      "name": "202-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/202-bqp.signed.pdf",
+      "path": "raw/vanban/191554/202-bqp.signed.pdf",
+      "sha256": "73e271f323581d5aa4cc0f478fcba90eee6624088e120e5edc70eecfd32f7969",
+      "bytes": 730737,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198558",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198558&classid=1",
+  "fetched_at": "2026-12-19T18:16:56.162395450Z",
+  "page_sha256": "a2859e938e79059989719d4432c8f30a5239d56ed02d4d9a61debc515cd65b5d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2019",
+    "Ngày hiệu lực": "22/01/2020",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "181/2019/TT-BQP",
+    "Trích yếu": "Quy định về giải quyết trường hợp người được tha tù trước thời hạn có điều kiện, người được hoãn chấp hành án phạt tù, người được hưởng án treo, người chấp hành án phạt cải tạo không giam giữ do quân đội quản lý, thi hành thay đổi nơi cư trú, nơi làm việc"
+  },
+  "files": [
+    {
+      "name": "181-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/181-bqp.signed.pdf",
+      "path": "raw/vanban/198558/181-bqp.signed.pdf",
+      "sha256": "3d8968666999d4d360616e3794cfab61490f66050ef41f95afbcde42a11cf54b",
+      "bytes": 401442,
+      "content_type": "application/pdf"
+    }
+  ]
+}

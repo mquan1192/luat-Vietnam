@@ -709,7 +709,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Khoa học và Công nghệ có trách nhiệm hướng dẫn, tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -718,11 +723,28 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "id": "congbao-6158"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "93/2014/NĐ-CP",
+      "id": "congbao-14461"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "88/2025/NĐ-CP",
       "id": "congbao-44730"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "415/2026/NĐ-CP",
+      "id": "congbao-471975"
     }
   ],
   "tinh_trang": "con_hieu_luc"

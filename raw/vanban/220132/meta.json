@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220132",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220132&classid=1",
+  "fetched_at": "2026-12-19T16:47:19.894511125Z",
+  "page_sha256": "6d0bbb57cd1c51b7ccc63a670785418dbb0c97d7201390aea6c2e0c3cca9a109",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/10/2026",
+    "Ngày hiệu lực": "15/12/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "159/2026/TT-BTC",
+    "Trích yếu": "Quy định danh mục và thời hạn định kỳ chuyển đổi vị trí công tác đối với công chức, viên chức không giữ chức vụ lãnh đạo, quản lý trực tiếp tiếp xúc và giải quyết công việc thuộc lĩnh vực tài chính tại chính quyền địa phương"
+  },
+  "files": [
+    {
+      "name": "159-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-btc.signed.pdf",
+      "path": "raw/vanban/220132/159-btc.signed.pdf",
+      "sha256": "8b8bbf690d8c0169f3eb47d8eac9d8397173d46dd8962ab3a90b9ed0d03f0c5d",
+      "bytes": 465115,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29393",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-25-2019-qd-ttg-29393.htm",
+  "fetched_at": "2026-12-19T17:45:38.060895205Z",
+  "page_sha256": "ae2d2e4207102d05481b1d4cc83b285a2511a4cb6ed6e484812c193846189cea",
+  "attrs": {
+    "Công báo": "621 + 622",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/08/2019",
+    "Ngày hiệu lực": "01/10/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/2019/QĐ-TTg",
+    "Trích yếu": "sửa đổi Quyết định số 35/2015/QĐ-TTg ngày 20 tháng 8 năm 2015 về việc sửa đổi, bổ sung Quyết định số 02/2012/QĐ-TTg ngày 13 tháng 01 năm 2012 của Thủ tướng Chính phủ về việc ban hành danh mục hàng hóa, dịch vụ thiết yếu phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-29392.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2019-08-16",
+  "files": [
+    {
+      "name": "2019_621 + 622_25-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc4B-SjZPIINxA7HdhB8zyzITa1C0q1NaFdJi_ehjjZ-Jru0RkOQqHbcH9A1gPfF_SWcaujhrFdLsVRi1BWhryA~~&file_name=2019_621+%2b+622_25-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_621 + 622_25-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc4B-SjZPIINxA7HdhB8zyz4bo8Wrx-EszrjMmAsWydCcDTLnnRU9mYSB43amGY8wexSHM82leOzAUt-KtXvsuw~~&file_name=2019_621+%2b+622_25-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/29393/2019_621---622_25-2019-QĐ-TTg.doc",
+      "sha256": "3dd8e78888627a51f49a7c8c54cada2d8f98fb1b1a328210712dcd8bbb10d3bc",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -247,7 +247,12 @@
       "tieu_de": "Sửa đổi, bổ sung, thay thế",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Trong quá trình thực hiện, nếu có vấn đề phát sinh, chưa phù hợp hoặc cần sửa đổi, bổ sung, thay thế, Văn phòng Chính phủ và Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam phối hợp báo cáo, đề xuất Chính phủ và Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam thống nhất, quyết định./.",
+        "Trong quá trình thực hiện, nếu có vấn đề phát sinh, chưa phù hợp hoặc cần sửa đổi, bổ sung, thay thế, Văn phòng Chính phủ và Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam phối hợp báo cáo, đề xuất Chính phủ và Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam thống nhất, quyết định./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| TM. ĐOÀN CHỦ TỊCH ỦY BAN TRUNG ƯƠNG MẶT TRẬN TỔ QUỐC VIỆT NAM CHỦ TỊCH Đỗ Văn Chiến | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính |"
       ]
     }
@@ -255,6 +260,12 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "19/2008/NQLT-CP-UBTUMTTQVN"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

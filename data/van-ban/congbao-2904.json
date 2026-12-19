@@ -470,7 +470,12 @@
       "vi_tri": "Chương VIII",
       "noi_dung": [
         "1. Thống đốc Ngân hàng Nhà nước, Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Công an trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -480,16 +485,21 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "81/1998/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87/1998/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "432/2026/NĐ-CP",
       "id": "congbao-472059"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "432/2026/NĐ-CР",
-      "id": "vanban-220457"
     }
   ],
   "tinh_trang": "con_hieu_luc"

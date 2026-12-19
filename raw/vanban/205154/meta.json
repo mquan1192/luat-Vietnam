@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "205154",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205154&classid=1",
+  "fetched_at": "2026-12-19T18:13:07.776026842Z",
+  "page_sha256": "755f1dd36e1570da181d0ac8aa4cfc4cfc6ec5a9c611166ba0b9066e33533584",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2021",
+    "Ngày hiệu lực": "07/02/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "122/2021/TT-BTC",
+    "Trích yếu": "Quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2022"
+  },
+  "files": [
+    {
+      "name": "122-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/122-btc.signed.pdf",
+      "path": "raw/vanban/205154/122-btc.signed.pdf",
+      "sha256": "10f643a4150d3dd2963ba8a840acfbb32b5509aa741ebc9a53070afa1bd62aac",
+      "bytes": 1765662,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -658,5 +658,7 @@ _08/VBHN-VPQH · Chương V_
 
 Chính phủ quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 08/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 6 năm 2018 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

@@ -74,11 +74,28 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh Quảng Ninh, Chủ tịch Ủy ban nhân dân thành phố Hải Phòng và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh Quảng Ninh, Chủ tịch Ủy ban nhân dân thành phố Hải Phòng và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "112/NQ-CP",
+      "id": "congbao-30174"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "112/NQ-CP",
+      "id": "congbao-30174"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

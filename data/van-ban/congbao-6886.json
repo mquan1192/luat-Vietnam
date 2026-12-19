@@ -467,13 +467,25 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 06 tháng 4 năm 2015 và thay thế Nghị định số 43/2006/NĐ-CP ngày 25 tháng 4 năm 2006 của Chính phủ quy định quyền tự chủ, tự chịu trách nhiệm về thực hiện nhiệm vụ, tổ chức bộ máy, biên chế và tài chính đối với đơn vị sự nghiệp công lập; làm cơ sở để xây dựng Nghị định quy định cơ chế tự chủ của đơn vị sự nghiệp trong từng lĩnh vực.",
         "2. Trong khi chưa ban hành hoặc sửa đổi Nghị định quy định cơ chế tự chủ của đơn vị sự nghiệp công trong từng lĩnh vực cụ thể theo quy định tại Khoản 1 Điều này, các đơn vị sự nghiệp công theo từng lĩnh vực được tiếp tục thực hiện cơ chế tự chủ theo quy định tại Nghị định số 43/2006/NĐ-CP ngày 25 tháng 4 năm 2006 của Chính phủ quy định quyền tự chủ, tự chịu trách nhiệm về thực hiện nhiệm vụ, tổ chức bộ máy, biên chế và tài chính đối với đơn vị sự nghiệp công lập; Nghị định số 115/2005/NĐ-CP ngày 05 tháng 9 năm 2005 của Chính phủ quy định cơ chế tự chủ, tự chịu trách nhiệm của tổ chức khoa học và công nghệ công lập và Nghị định số 96/2010/NĐ-CP ngày 20 tháng 9 năm 2010 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 115/2005/NĐ-CP của Chính phủ; Nghị định số 85/2012/ NĐ-CP ngày 15 tháng 10 năm 2012 của Chính phủ về cơ chế hoạt động, cơ chế tài chính đối với các đơn vị sự nghiệp y tế công lập và giá dịch vụ khám bệnh, chữa bệnh của các cơ sở khám bệnh, chữa bệnh công lập.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2006/NĐ-CP",
+      "id": "vanban-15218"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
@@ -484,7 +496,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "120/2020/NĐ-CP",
       "id": "congbao-32220"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2021/NĐ-CP",
+      "id": "congbao-33931"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

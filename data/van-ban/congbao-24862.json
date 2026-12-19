@@ -72,8 +72,19 @@
       "so": "4",
       "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.",
       "noi_dung": [
-        "Bộ trưởng Bộ Xây dựng và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
-        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |",
+        "Bộ trưởng Bộ Xây dựng và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "A. NỘI DUNG PHƯƠNG ÁN ĐƠN GIẢN HÓA",
+      "noi_dung": [
         "| CHÍNH PHỦ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "PHƯƠNG ÁN",
         "Đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý",
@@ -170,55 +181,6 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
-  ],
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "09/2015/TT-BXD"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "11/2015/TT-BXD"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "14/2016/TT-BXD"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "15/2016/TT-BXD"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "17/2016/TT-BXD"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "19/2016/TT-BXD"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "28/2016/TT-BXD"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "62/2016/NĐ-CP",
-      "id": "congbao-20011"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "76/2015/NĐ-CP",
-      "id": "congbao-16962"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "99/2015/NĐ"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "99/2015/NĐ-CP",
-      "id": "congbao-17921"
-    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

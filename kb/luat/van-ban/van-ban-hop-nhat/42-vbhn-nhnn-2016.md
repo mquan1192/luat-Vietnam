@@ -56,6 +56,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 17. Điều khoản chuyển tiếp
   - Điều 18. Hiệu lực thi hành
   - Điều 19. Tổ chức thực hiện
+- **Phụ lục 12. (được bãi bỏ) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM**
 
 ## Toàn văn
 
@@ -357,7 +358,7 @@ Nam quy định về việc cấp tín dụng hợp vốn của các tổ chức
 
 Chánh Văn phòng, Vụ trưởng Vụ Tín dụng các ngành kinh tế và thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước; Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương; Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng Giám đốc (Giám đốc) các tổ chức tín dụng tham gia cấp tín dụng hợp vốn và khách hàng chịu trách nhiệm thi hành Thông tư này./.” và Tổng Giám đốc (Giám đốc) các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức tín dụng nước ngoài tham gia cấp tín dụng hợp vốn và khách hàng chịu trách nhiệm thi hành Thông tư này./.
 
-Phụ lục12 (được bãi bỏ) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
+### Phụ lục 12. (được bãi bỏ) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "205161",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205161&classid=1",
+  "fetched_at": "2026-12-19T18:12:35.486259079Z",
+  "page_sha256": "3736977247822a77e603d7e63ade4ee6074a399c63dc0c15272bd869236af57d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/01/2022",
+    "Ngày hiệu lực": "18/02/2022",
+    "Người ký": "Vũ Hải Sản",
+    "Số, ký hiệu": "01/2022/TT-BQP",
+    "Trích yếu": "Quy định về quản lý người giữ chức vụ, chức danh và người đại diện phần vốn nhà nước tại doanh nghiệp do Bộ Quốc phòng quản lý"
+  },
+  "files": [
+    {
+      "name": "01-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/01-bqp.signed.pdf",
+      "path": "raw/vanban/205161/01-bqp.signed.pdf",
+      "sha256": "960c96d85665a04ef05d95917199e4bf6ad7031983e39749dcc6db76aae83f4f",
+      "bytes": 736060,
+      "content_type": "application/pdf"
+    }
+  ]
+}

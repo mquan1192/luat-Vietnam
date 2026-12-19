@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "184259",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184259&classid=1",
+  "fetched_at": "2026-12-19T17:56:46.213347411Z",
+  "page_sha256": "64271045e3bc21eef80a9c8c1ecebc68e92ec210816a11cf56603bc1d24185cd",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2016",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "115/2016/QH13",
+    "Trích yếu": "Bầu Chủ tịch Quốc hội khóa XIII và Chủ tịch Hội đồng bầu cử Quốc gia"
+  },
+  "files": [
+    {
+      "name": "115.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/04/115.signed.pdf",
+      "path": "raw/vanban/184259/115.signed.pdf",
+      "sha256": "f9ac4b0bebe7990b00ae58ea1fef2bc69b5a02ab65614a0669868cd368b8d3bb",
+      "bytes": 171100,
+      "content_type": "application/pdf"
+    }
+  ]
+}

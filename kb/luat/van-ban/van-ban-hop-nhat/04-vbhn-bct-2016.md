@@ -406,6 +406,8 @@ d) Quyết định số 5041/QĐ-BCT ngày 12 tháng 10 năm 2009 của Bộ tr�
 
 3. Trong quá trình thực hiện, nếu có vướng mắc hoặc vấn đề phát sinh, các tổ chức, cá nhân kịp thời phản ánh về Bộ Công Thương để sửa đổi, bổ sung cho phù hợp./.
 
+### Phần cuối
+
 BỘ CÔNG THƯƠNG
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

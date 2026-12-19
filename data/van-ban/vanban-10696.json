@@ -362,7 +362,12 @@
         "Hàng hoá nhập khẩu trong Danh mục hàng hóa của Việt Nam để thực hiện Hiệp định về ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN được áp dụng trị giá tính theo quy định tại Nghị định này.",
         "2. Trường hợp, khi Hiệp định thực hiện Điều 7 Hiệp định chung về thuế quan và thương mại có sửa đổi, bổ sung mà các nội dung sửa đổi, bổ sung của Hiệp định không trái với những nguyên tắc cơ bản của pháp luật Việt Nam và điều ước quốc tế mà Việt Nam ký kết hoặc tham gia, thì áp dụng theo nội dung đã được sửa đổi, bổ sung của Hiệp định. Tổng cục Hải quan trình Chính phủ sửa đổi, bổ sung Nghị định này cho phù hợp với nội dung sửa đổi, bổ sung của Hiệp định.",
         "3. Tổng cục Hải quan nghiên cứu, soạn thảo văn bản hướng dẫn thực hiện Nghị định này để Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ ký ban hành theo quy định tại Quyết định số 40/2002/QĐ-TTg ngày 18 tháng 3 năm 2002 của Thủ tướng Chính phủ về thẩm quyền ký ban hành văn bản quy phạm pháp luật để thực hiện quản lý nhà nước đối với ngành, lĩnh vực do cơ quan thuộc Chính phủ quản lý.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này ./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -390,5 +395,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "155/2005/NĐ-CP",
+      "id": "vanban-15063"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -314,7 +314,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -331,6 +336,10 @@
       "loai": "huong_dan",
       "so_ky_hieu": "01/2016/QH14",
       "id": "congbao-21612"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/2010/NĐ-CP"
     }
   ],
   "bi_tac_dong": [
@@ -338,7 +347,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "47/2023/NĐ-CP",
       "id": "congbao-39713"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "172/2024/NĐ-CP",
+      "id": "congbao-43688"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

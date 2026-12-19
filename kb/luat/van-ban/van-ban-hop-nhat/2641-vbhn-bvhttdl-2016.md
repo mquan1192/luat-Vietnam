@@ -48,6 +48,7 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Bộ máy nhà nước
 - **Mục 3. ĐIỀU KHOẢN THI HÀNH**
   - Điều 10. Hiệu lực thi hành4
   - Điều 11. Trách nhiệm thi hành
+- **Phụ lục. BỘ/SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH**
 
 ## Toàn văn
 
@@ -187,9 +188,13 @@ _2641/VBHN-BVHTTDL · Mục 3_
 
 Chánh Văn phòng, Chánh Thanh tra Bộ Văn hóa, Thể thao và Du lịch, Giám đốc Sở Văn hóa, Thể thao và Du lịch các tỉnh, thành phố trực thuộc Trung ương và các cá nhân, tổ chức có liên quan chịu trách nhiệm thi hành Thông tư này./.
 
+### Phần cuối
+
 BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục. BỘ/SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH
 
 Số: 2641/VBHN-BVHTTDL Hà Nội, ngày 08 tháng 7 năm 2016 BỘ TRƯỞNG Nguyễn Ngọc Thiện
 

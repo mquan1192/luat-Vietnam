@@ -1451,7 +1451,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1466,7 +1471,18 @@
       "loai": "huong_dan",
       "so_ky_hieu": "56/2005/QH11",
       "id": "vanban-29935"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2006/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "99/2015/NĐ-CP",
+      "id": "congbao-17921"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

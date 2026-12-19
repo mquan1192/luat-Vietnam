@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219796",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219796&classid=1",
+  "fetched_at": "2026-12-19T16:49:13.824550893Z",
+  "page_sha256": "54f2e9c594b04a5fd8615e6227eb84068c1ffa62e48699f45fc72ec13ab37a1a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "10/10/2026",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "14/2026/TT-BTP",
+    "Trích yếu": "Hướng dẫn về thực hiện thủ tục hành chính trên môi trường điện tử"
+  },
+  "files": [
+    {
+      "name": "14-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/14-btp.signed.pdf",
+      "path": "raw/vanban/219796/14-btp.signed.pdf",
+      "sha256": "b0b895c7c8dc8828aa9fc3047b91ac466831bae029fb3da06d122f4540e4ff69",
+      "bytes": 1322424,
+      "content_type": "application/pdf"
+    }
+  ]
+}

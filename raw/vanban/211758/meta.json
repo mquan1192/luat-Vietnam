@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "211758",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211758&classid=1",
+  "fetched_at": "2026-12-19T18:06:46.521697427Z",
+  "page_sha256": "77683204f1bf5bb3abfec1702a3d1c21b8bacddd6ce9a7f1677f25fc8d1a57ec",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/11/2024",
+    "Ngày hiệu lực": "22/12/2024",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "93/2024/TT-BQP",
+    "Trích yếu": "Quy định và hướng dẫn công tác thi đua, khen thưởng về Dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "93-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/93-bqp.pdf",
+      "path": "raw/vanban/211758/93-bqp.pdf",
+      "sha256": "33729e63c4764e5fe87731e3b5ea6453cbb809146474b91ce3efd628c5be22d8",
+      "bytes": 6081669,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "93-bqp-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/93-bqp-kem.pdf",
+      "path": "raw/vanban/211758/93-bqp-kem.pdf",
+      "sha256": "acba7499f1aaf805a8ccc00ede2a71a80b33773c83c567afbab5502d175bc38d",
+      "bytes": 715220,
+      "content_type": "application/pdf"
+    }
+  ]
+}

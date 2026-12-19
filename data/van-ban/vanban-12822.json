@@ -591,7 +591,12 @@
       "so": "45",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản lý Quỹ hỗ trợ phát triển chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản lý Quỹ hỗ trợ phát triển chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -616,7 +621,12 @@
         "| chính phủ _________ |  | cộng hòa xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |  |",
         "|  |  | ________________________________________________________________ | TH.310 |",
         "danh mục",
-        "các dự án, chương trình vay vốn đầu tư",
+        "các dự án, chương trình vay vốn đầu tư"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 106/2004/NĐ-CP",
         "ngày 01 tháng 4 năm 2004 của Chính phủ)",
         "________",
@@ -649,7 +659,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "43/1999/NĐ-CP"
     }
   ]

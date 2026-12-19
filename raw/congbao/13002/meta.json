@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13002",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2014-qd-ktnn-13002.htm",
+  "fetched_at": "2026-12-19T17:57:14.194377903Z",
+  "page_sha256": "4624d3ce5a8c26feb8a23d8034828b550081769dc4d8ae8c08119c70517ecc77",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/09/2014",
+    "Ngày hiệu lực": "19/10/2014",
+    "Người ký": "NGUYỄN HỮU VẠN",
+    "Số, ký hiệu": "05/2014/QĐ-KTNN",
+    "Trích yếu": "về việc sửa đổi, bổ sung một số điều của Quy chế tổ chức và hoạt động của Đoàn Kiểm toán nhà nước ban hành kèm theo Quyết định số 07/2012/QĐ-KTNN ngày 20 tháng 6 năm 2012 của Tổng Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-12995.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2014-09-20",
+  "files": [
+    {
+      "name": "2014_863 + 864-05_2014_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlNzYWbl-nbPvqcmlZ3PRM68q31sm5aFwKe56gOliQNpeOU65DuBGU9mQFE4fWq3ppgnuBw2TBmGSNUEMNrMiQw~~&file_name=2014_863+%2b+864-05_2014_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/13002/2014_863---864-05_2014_QĐ-KTNN.pdf",
+      "sha256": "db14133ffd07aee795e200622fd48f9a63bc6ff8e5811f1a6558c78f11e364a3",
+      "bytes": 280616,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

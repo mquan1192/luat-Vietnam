@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18511",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-66-2015-qd-ttg-18511.htm",
+  "fetched_at": "2026-12-19T17:58:09.267398993Z",
+  "page_sha256": "1c986f785d8e09af18d16b137cb94ccc0dda2563f7592ca14cbabd7be9fbfbd7",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/12/2015",
+    "Ngày hiệu lực": "10/02/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "66/2015/QĐ-TTg",
+    "Trích yếu": "quy định tiêu chí, thẩm quyền, trình tự, thủ tục công nhận vùng nông nghiệp ứng dụng công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-18506.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2016-01-03",
+  "files": [
+    {
+      "name": "66_2015_QĐ-TTg(13131).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdToU0yGiyeONmH0W3du9AULFQZwI35bwx_gabjHF5YSLNJsHyzgfsgsinpL82Y6L&file_name=66_2015_Q%c4%90-TTg(13131).pdf",
+      "path": "raw/congbao/18511/66_2015_QĐ-TTg-13131-.pdf",
+      "sha256": "9681da88e1d0fda627477d21dbf552b292ac4b16f8f86ca5d8f8a17ef8290697",
+      "bytes": 297921,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "194108",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194108&classid=1",
+  "fetched_at": "2026-12-19T18:21:28.170588695Z",
+  "page_sha256": "1331d12270c153111e50e5a40da9c7509139d3fd47d0214b8e59293c5697d785",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/05/2018",
+    "Ngày hiệu lực": "15/07/2018",
+    "Người ký": "Trần Anh Tuấn",
+    "Số, ký hiệu": "06/2018/TT-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện mức lương cơ sở đối với các đối tượng hưởng lương, phụ cấp trong các cơ quan, tổ chức, đơn vị sự nghiệp công lập của Đảng, Nhà nước, tổ chức chính trị - xã hội và hội"
+  },
+  "files": [
+    {
+      "name": "06-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/07/06-bnv.signed.pdf",
+      "path": "raw/vanban/194108/06-bnv.signed.pdf",
+      "sha256": "b3711b4e36b82342765d5d1b03d78663dcefe340d03b00dd7e21d81137fd3052",
+      "bytes": 296847,
+      "content_type": "application/pdf"
+    }
+  ]
+}

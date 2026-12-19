@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "190912",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=190912&classid=1",
+  "fetched_at": "2026-12-19T18:26:40.364128173Z",
+  "page_sha256": "6a435508ae437c1a25634e1599feacd690641e8d7426b231f532e62cfe45ac01",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2017",
+    "Ngày hiệu lực": "10/08/2017",
+    "Người ký": "Nguyễn Thị Kim Tiến",
+    "Số, ký hiệu": "26/2017/TT-BYT",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Trung tâm Kiểm soát bệnh tật tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "26-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/08/26-byt.signed.pdf",
+      "path": "raw/vanban/190912/26-byt.signed.pdf",
+      "sha256": "e77c25066b9d8dc3429a29a706bc589be24c0f2bfd2092cd4d15a82ed4ac2355",
+      "bytes": 454414,
+      "content_type": "application/pdf"
+    }
+  ]
+}

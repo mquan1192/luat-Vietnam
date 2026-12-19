@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "219928",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219928&classid=1",
+  "fetched_at": "2026-12-19T16:47:56.345752910Z",
+  "page_sha256": "90ae295ed938f013c39a4870e4a35b866f29ab8a7899df78c4557d9dcdaaa7fd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/10/2026",
+    "Ngày hiệu lực": "09/04/2027",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "39/2026/TT-BYT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia - Giá trị giới hạn tiếp xúc cho phép một số vi sinh vật tại nơi làm việc"
+  },
+  "files": [
+    {
+      "name": "39-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/39-byt.signed.pdf",
+      "path": "raw/vanban/219928/39-byt.signed.pdf",
+      "sha256": "a39ef923955d4a902226d0f8683945bdf88ada0b16a25a2f9b8394a0e76e6e84",
+      "bytes": 861753,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "39-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/39-byt-kem.pdf",
+      "path": "raw/vanban/219928/39-byt-kem.pdf",
+      "sha256": "8ba0f66dce74a8ea3544bfb166d9d7c3894cbb7ad6681edc47b7600d2ad89d3f",
+      "bytes": 385517,
+      "content_type": "application/pdf"
+    }
+  ]
+}

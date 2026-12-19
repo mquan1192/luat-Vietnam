@@ -59,7 +59,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Chủ tịch Hội đồng nhân dân, Chủ tịch Uỷ ban nhân dân tỉnh Yên Bái, Bộ trưởng Bộ Nội vụ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này./.",
+        "Chủ tịch Hội đồng nhân dân, Chủ tịch Uỷ ban nhân dân tỉnh Yên Bái, Bộ trưởng Bộ Nội vụ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -91,5 +96,13 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "114/2004/NĐ-CP",
+      "id": "vanban-12863"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

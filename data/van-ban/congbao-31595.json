@@ -75,10 +75,20 @@
       "so": "3",
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
-        "Ủy ban Tài chính, Ngân sách, Hội đồng Dân tộc và các Ủy ban khác của Quốc hội, Đoàn đại biểu Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân các cấp và Kiểm toán nhà nước, trong phạm vi nhiệm vụ, quyền hạn, giám sát, kiểm toán việc thực hiện Nghị quyết này./.",
+        "Ủy ban Tài chính, Ngân sách, Hội đồng Dân tộc và các Ủy ban khác của Quốc hội, Đoàn đại biểu Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân các cấp và Kiểm toán nhà nước, trong phạm vi nhiệm vụ, quyền hạn, giám sát, kiểm toán việc thực hiện Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |",
         "Phụ lục tổng hợp thu hồi",
-        "ĐIỀU CHỈNH GIẢM VỐN TPCP",
+        "ĐIỀU CHỈNH GIẢM VỐN TPCP"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Kèm theo Nghị quyết số 966/NQ-UBTVQH14 ngày 24 tháng 6 năm 2020",
         "của Ủy ban Thường vụ Quốc hội)",
         "Đơn vị: Triệu đồng",
@@ -158,8 +168,14 @@
         "| 60 | Đồng Tháp | 1.297,78 | 2.407,93 | 1.110,15 |",
         "| 61 | Kiên Giang | 66.986,17 | 72.026,55 | 5.040,38 |",
         "| 62 | Bạc Liêu | 23.700,50 | 25.217,00 | 1.516,50 |",
-        "| 63 | Cà Mau | 21.855,62 | 62.253,50 | 40.397,88 |",
-        "Phụ lục số 01.TH",
+        "| 63 | Cà Mau | 21.855,62 | 62.253,50 | 40.397,88 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "01",
+      "tieu_de": "TH",
+      "noi_dung": [
         "THU HỒI VỐN TRÁI PHIẾU CHÍNH PHỦ",
         "CÁC DỰ ÁN GIAO THỄNG DO BỘ GIAO THỄNG VẬN TẢI QUẢN Lí",
         "(Kèm theo Nghị quyết số 966/NQ-UBTVQH14 ngày 24 tháng 6 năm 2020",
@@ -259,8 +275,14 @@
         "| 87 | Kênh Chợ Gạo (Phân kì giai đoạn I) | 46.355,00 | 134.602,00 | 88.247,00 |",
         "* Ghi chú:",
         "- Số dự án có thay đổi so với Nghị quyết 468: 62 dự án",
-        "- Số dự án không thay đổi so với Nghị quyết 468: 25 dự án",
-        "Phụ lục số 02.TH",
+        "- Số dự án không thay đổi so với Nghị quyết 468: 25 dự án"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "02",
+      "tieu_de": "TH",
+      "noi_dung": [
         "THU HỒI VỐN TRÁI PHIẾU CHÍNH PHỦ",
         "CÁC DỰ ÁN GIAO THÔNG DO BỘ QUỐC PHÒNG VÀ",
         "ĐỊA PHƯƠNG QUẢN LÝ",
@@ -632,8 +654,14 @@
         "| 14 | Xã Tam Giang Tây, huyện Ngọc Hiển | 0,86 | 1.000,00 | 999,14 |",
         "* Ghi chú:",
         "- Số dự án có thay đổi so với Nghị quyết 468: 76 dự án",
-        "- Số dự án không thay đổi so với Nghị quyết 468: 218 dự án",
-        "Phụ lục số 03.TH",
+        "- Số dự án không thay đổi so với Nghị quyết 468: 218 dự án"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "03",
+      "tieu_de": "TH",
+      "noi_dung": [
         "THU HỒI VỐN TRÁI PHIẾU CHÍNH PHỦ CÁC DỰ ÁN THỦY LỢI",
         "DO BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN QUẢN Lí",
         "(Kèm theo Nghị quyết số 966/NQ-UBTVQH14 ngày 24 tháng 6 năm 2020",
@@ -680,8 +708,14 @@
         "| 37 | Hồ Thủy Yên, Thủy Cam | 32.101,17 | 32.101,00 | -0,17 |",
         "* Ghi chú:",
         "- Số dự án có thay đổi so với Nghị quyết 468: 24 dự án",
-        "- Số dự án không thay đổi so với Nghị quyết 468: 13 dự án",
-        "Phụ lục số 04.TH",
+        "- Số dự án không thay đổi so với Nghị quyết 468: 13 dự án"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "04",
+      "tieu_de": "TH",
+      "noi_dung": [
         "THU HỒI VỐN TRÁI PHIẾU CHÍNH PHỦ",
         "CÁC DỰ ÁN THỦY LỢI DO ĐỊA PHƯƠNG QUẢN LÝ",
         "(Kèm theo Nghị quyết số 966/NQ-UBTVQH14 ngày 24 tháng 6 năm 2020",
@@ -1028,8 +1062,14 @@
         "| 2 | Hệ thống thủy lợi tiểu vùng III - Bắc Cà Mau | 0,70 | 1.275,00 | 1.274,30 |",
         "* Ghi chú:",
         "- Số dự án có thay đổi so với Nghị quyết 468: 49 dự án",
-        "- Số dự án không thay đổi so với Nghị quyết 468: 208 dự án",
-        "Phụ lục số 05.TH",
+        "- Số dự án không thay đổi so với Nghị quyết 468: 208 dự án"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "05",
+      "tieu_de": "TH",
+      "noi_dung": [
         "THU HỒI VỐN TRÁI PHIẾU CHÍNH PHỦ ĐỐI ỨNG ODA",
         "CÁC CHƯƠNG TRÈNH, DỰ ÁN ODA DO BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN QUẢN Lí",
         "(Kèm theo Nghị quyết số 966/NQ-UBTVQH14 ngày 24 tháng 6 năm 2020",
@@ -1060,8 +1100,14 @@
         "| 21 | Dự án Nguồn lợi ven biển vì sự Phát triển bền vững | 403,40 | 783,00 | 379,60 |",
         "* Ghi chú:",
         "- Số dự án có thay đổi so với Nghị quyết 468: 19 dự án",
-        "- Số dự án không thay đổi so với Nghị quyết 468: 02 dự án",
-        "Phụ lục số 06.TH",
+        "- Số dự án không thay đổi so với Nghị quyết 468: 02 dự án"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "06",
+      "tieu_de": "TH",
+      "noi_dung": [
         "THU HỒI VỐN TRÁI PHIẾU CHÍNH PHỦ",
         "CÁC DỰ ÁN Y TẾ DO BỘ Y TẾ VÀ ĐỊA PHƯƠNG QUẢN LÝ",
         "(Kèm theo Nghị quyết số 966/NQ-UBTVQH14 ngày 24 tháng 6 năm 2020",
@@ -1444,8 +1490,14 @@
         "| 8 | Bệnh viện Sản - Nhi tỉnh Cà Mau | 8,78 | 395,00 | 386,22 |",
         "* Ghi chú:",
         "- Số dự án có thay đổi so với Nghị quyết 468: 44 dự án",
-        "- Số dự án không thay đổi so với Nghị quyết 468: 200 dự án",
-        "Phụ lục số 07.TH",
+        "- Số dự án không thay đổi so với Nghị quyết 468: 200 dự án"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "07",
+      "tieu_de": "TH",
+      "noi_dung": [
         "THU HỒI VỐN TRÁI PHIẾU CHÍNH PHỦ",
         "CÁC DỰ ÁN KÝ TÚC XÁ SINH VIÊN",
         "(Kèm theo Nghị quyết số 966/NQ-UBTVQH14 ngày 24 tháng 6 năm 2020",
@@ -1497,8 +1549,14 @@
         "| 1 | Nhà ở sinh viên tập trung khu vực thành phố Cao Lãnh | 198,45 | 198,45 | 0,00 |",
         "* Ghi chú:",
         "- Số dự án có thay đổi so với Nghị quyết 468: 06 dự án",
-        "- Số dự án không thay đổi so với Nghị quyết 468: 16 dự án",
-        "Phụ lục số 08.TH",
+        "- Số dự án không thay đổi so với Nghị quyết 468: 16 dự án"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "08",
+      "tieu_de": "TH",
+      "noi_dung": [
         "THU HỒI VỐN TRÁI PHIẾU CHÍNH PHỦ CHƯƠNG TRÈNH KIẤN CỐ HỂA TRƯỜNG, LỚP HỌC VÀ NHÀ CỄNG VỤ CHO GIÁO VIẤN",
         "(Kèm theo Nghị quyết số 966/NQ-UBTVQH14 ngày 24 tháng 6 năm 2020",
         "của Ủy ban Thường vụ Quốc hội)",

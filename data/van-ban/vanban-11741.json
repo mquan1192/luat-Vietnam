@@ -861,7 +861,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "Bộ trưởng Bộ Công an, Bộ Tài chính, Bộ Xây dựng, Bộ Lao động - Thương binh và Xã hội trong phạm vi chức năng, nhiệm vụ của mình hướng dẫn thực hiện Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -1007,5 +1012,13 @@
       "so_ky_hieu": "27/2001/QH10",
       "id": "vanban-80179"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/2014/NĐ-CP",
+      "id": "congbao-5038"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

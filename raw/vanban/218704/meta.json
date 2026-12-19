@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "218704",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218704&classid=1",
+  "fetched_at": "2026-12-19T18:40:09.347831073Z",
+  "page_sha256": "22098fd08f53762e0cf14ee1bfe8b536beaed3727d10ca53b2a01fce14b6502c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "15/08/2026",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "25/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 01/2013/TT-BYT hướng dẫn thực hiện quản lý chất lượng xét nghiệm tại cơ sở khám bệnh, chữa bệnh, Thông tư số 32/2023/TT-BYT quy định chi tiết một số điều của Luật Khám bệnh, chữa bệnh, Thông tư số 23/2024/TT-BYT ban hành Danh mục kỹ thuật trong khám bệnh, chữa bệnh và Thông tư số 42/2025/TT-BYT quy định về tiêu chuẩn sức khỏe của người điều khiển phương tiện giao thông đường sắt"
+  },
+  "files": [
+    {
+      "name": "25-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/25-byt.signed.pdf",
+      "path": "raw/vanban/218704/25-byt.signed.pdf",
+      "sha256": "ff6751804dfa8709f44c31eeaaa9bd263516581c28fa21ff4bd6af0bcc7d10ce",
+      "bytes": 851444,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "25-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/25-byt-kem.pdf",
+      "path": "raw/vanban/218704/25-byt-kem.pdf",
+      "sha256": "275b8fe3148cf8afcb69d95243619f67ace1fc94ddfbc10b6ece55c10c77768d",
+      "bytes": 633881,
+      "content_type": "application/pdf"
+    }
+  ]
+}

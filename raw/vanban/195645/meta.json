@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "195645",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195645&classid=1",
+  "fetched_at": "2026-12-19T18:19:35.656289140Z",
+  "page_sha256": "e9afdfd074d6ef8cab3e4451d9838d4a1439a3a79525cd3b7f0ae1a90dc93ffb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/12/2018",
+    "Ngày hiệu lực": "28/01/2019",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "169/2018/TT-BQP",
+    "Trích yếu": "Ban hành Quy chuẩn QCVN 11:2018/BQP, Quy chuẩn kỹ thuật quốc gia về kho bảo quản vũ khí, vật liệu nổ và công cụ hỗ trợ tiếp nhận, thu gom thuộc phạm vi Bộ Quốc phòng quản lý"
+  },
+  "files": [
+    {
+      "name": "169-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/12/169-bqp.signed.pdf",
+      "path": "raw/vanban/195645/169-bqp.signed.pdf",
+      "sha256": "960d758cb50b95b8554fdbdd45210e485670fedaf1c64095f9975621c13468ac",
+      "bytes": 3603812,
+      "content_type": "application/pdf"
+    }
+  ]
+}

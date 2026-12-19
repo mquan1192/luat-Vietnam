@@ -168,7 +168,12 @@
         "2. Bãi bỏ điểm b khoản 2 Điều 12; điểm d khoản 6 Điều 18; điểm b khoản 2 Điều 30 về giấy chứng nhận đăng ký doanh nghiệp, giấy chứng nhận đầu tư.",
         "Điều 4. Trách nhiệm thi hành",
         "1. Bộ trưởng Bộ Thông tin và Truyền thông chịu trách nhiệm hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -187,5 +192,12 @@
       "id": "congbao-18864"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "242/2026/NĐ-CP",
+      "id": "congbao-469887"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

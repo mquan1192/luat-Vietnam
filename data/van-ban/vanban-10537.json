@@ -231,7 +231,12 @@
       "kind": "dieu",
       "so": "9",
       "noi_dung": [
-        "Bộ trưởng Bộ Quốc phòng chịu trách nhiệm thi hành Nghị định này ./.",
+        "Bộ trưởng Bộ Quốc phòng chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -261,16 +266,23 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "74/HĐBT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "78/HĐBT"
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "94/CP",
-      "id": "vanban-2103"
+      "so_ky_hieu": "94/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "74/HĐBT"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2016/NĐ-CP",
+      "id": "congbao-20311"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

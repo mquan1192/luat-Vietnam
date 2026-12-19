@@ -656,7 +656,12 @@
         "2. Bộ trưởng Bộ Tài chính có trách nhiệm đảm bảo ngân sách để thực hiện chế độ quy định tại Điều 27 của Nghị định này.",
         "3. Hàng năm, Bảo hiểm xã hội Việt Nam có trách nhiệm công bố mức lãi suất đầu tư quỹ bảo hiểm xã hội bình quân của năm trước liền kề.",
         "4. Hàng năm, Tổng cục Thống kê thuộc Bộ Kế hoạch và Đầu tư có trách nhiệm cung cấp kịp thời chỉ số giá tiêu dùng bình quân năm cho Bộ Lao động - Thương binh và Xã hội.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -671,14 +676,40 @@
       "loai": "huong_dan",
       "so_ky_hieu": "58/2014/QH13",
       "id": "congbao-15355"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "107/2007/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "122/2008/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "152/2006/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "83/2008/NĐ-CP"
     }
   ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "135/2020/NĐ-CP",
+      "id": "congbao-32525"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "89/2020/NĐ-CP",
       "id": "congbao-31825"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "158/2025/NĐ-CP",
+      "id": "congbao-45240"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

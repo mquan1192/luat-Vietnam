@@ -319,7 +319,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Chánh Văn phòng Trung ương Đảng, Trưởng Ban Đối ngoại Trung ương Đảng, Chủ nhiệm Văn phòng Chủ tịch nước, Tổng thư ký Quốc hội - Chủ nhiệm Văn phòng Quốc hội, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, đơn vị, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Chánh Văn phòng Trung ương Đảng, Trưởng Ban Đối ngoại Trung ương Đảng, Chủ nhiệm Văn phòng Chủ tịch nước, Tổng thư ký Quốc hội - Chủ nhiệm Văn phòng Quốc hội, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, đơn vị, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -328,12 +333,18 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2009/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "264/2026/NĐ-CP",
       "id": "congbao-469963"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

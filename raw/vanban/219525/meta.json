@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "219525",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219525&classid=1",
+  "fetched_at": "2026-12-19T16:50:41.112201725Z",
+  "page_sha256": "5d4d9c378d5c04727616b36dd01322a71a39bb0612b57d0d42897fd3b5d2b9d6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/09/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Vũ Chiến Thắng",
+    "Số, ký hiệu": "20/2026/TT-BNV",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng đối với ngành Nội vụ"
+  },
+  "files": [
+    {
+      "name": "20-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/20-bnv.signed.pdf",
+      "path": "raw/vanban/219525/20-bnv.signed.pdf",
+      "sha256": "5a0b5ab0c28ca2012038c2e6b6e1b8622282f08383cc9981634cb3a7cf40b5b3",
+      "bytes": 885043,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "20-bnv-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/20-bnv-kem.pdf",
+      "path": "raw/vanban/219525/20-bnv-kem.pdf",
+      "sha256": "5acd34cef262069978f6371f8bc327adb845f7cf3361e8ee85c23e9ac88ea65b",
+      "bytes": 1391301,
+      "content_type": "application/pdf"
+    }
+  ]
+}

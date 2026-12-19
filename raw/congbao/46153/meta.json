@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46153",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-32-2025-qd-ttg-46153.htm",
+  "fetched_at": "2026-12-19T17:29:17.535317462Z",
+  "page_sha256": "ea6a9cd909758daac3fb1481e85c8da0ab50a5c49c3b6c7b7a6b0c3caf675b3f",
+  "attrs": {
+    "Công báo": "1347 + 1348",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/09/2025",
+    "Ngày hiệu lực": "01/11/2025",
+    "Người ký": "Phạm Quốc Hưng - NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "32/2025/QĐ-TTg",
+    "Trích yếu": "về Mạng bưu chính phục vụ cơ quan Đảng, Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1347-1348-46151.htm",
+  "cong_bao_title": "Công báo số 1347 + 1348 ngày 2025-09-19",
+  "files": [
+    {
+      "name": "2025_1347 + 1348_32-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfEp10Sev0nZXFf_Kyd0ThrZeZkdxzED-t0aK-y9rCF6DreCj9dDwvzx9xB_0Yn4LEotS6WPk7Za6w4e5tb0eYQ~~&file_name=2025_1347+%2b+1348_32-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_1347 + 1348_32-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfEp10Sev0nZXFf_Kyd0ThqW_xcAE5_WtODg8NnIOtgInIGRcdme9Nfr8koX3d9VTpUA9YasXLEK4gWL9U5kw_Q~~&file_name=2025_1347+%2b+1348_32-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/46153/2025_1347---1348_32-2025-QĐ-TTg.doc",
+      "sha256": "5d58877d5ffdcf0b945b93e6673281eb31cccd23ca3484123946acd3b86c1233",
+      "bytes": 643584,
+      "content_type": "application/msword"
+    }
+  ]
+}

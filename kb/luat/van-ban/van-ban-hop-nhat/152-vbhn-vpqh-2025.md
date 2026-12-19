@@ -600,5 +600,7 @@ _152/VBHN-VPQH · Chương VII_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Pháp lệnh này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 152/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 05 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

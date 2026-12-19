@@ -236,7 +236,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 20 tháng 6 năm 2023.",
         "2. Trong thời hạn 12 tháng kể từ ngày Nghị định này có hiệu lực, các doanh nghiệp bán hàng đa cấp đã được cấp xác nhận đăng ký hoạt động bán hàng đa cấp tại địa phương có trách nhiệm đáp ứng điều kiện đăng ký hoạt động bán hàng đa cấp tại địa phương theo quy định của Nghị định này.",
-        "3. Doanh nghiệp bán hàng đa cấp đã được cấp giấy chứng nhận đăng ký hoạt động bán hàng đa cấp theo quy định của pháp luật được tiếp tục hoạt động cho đến hết thời hạn hiệu lực của giấy chứng nhận. Tại thời điểm thực hiện việc gia hạn giấy chứng nhận đăng ký hoạt động bán hàng đa cấp, doanh nghiệp bán hàng đa cấp có trách nhiệm đáp ứng các điều kiện đăng ký hoạt động bán hàng đa cấp quy định tại Điều 7 Nghị định này./.",
+        "3. Doanh nghiệp bán hàng đa cấp đã được cấp giấy chứng nhận đăng ký hoạt động bán hàng đa cấp theo quy định của pháp luật được tiếp tục hoạt động cho đến hết thời hạn hiệu lực của giấy chứng nhận. Tại thời điểm thực hiện việc gia hạn giấy chứng nhận đăng ký hoạt động bán hàng đa cấp, doanh nghiệp bán hàng đa cấp có trách nhiệm đáp ứng các điều kiện đăng ký hoạt động bán hàng đa cấp quy định tại Điều 7 Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     },
@@ -477,5 +482,12 @@
       "id": "congbao-26122"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "137/2026/NĐ-CP",
+      "id": "congbao-469361"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

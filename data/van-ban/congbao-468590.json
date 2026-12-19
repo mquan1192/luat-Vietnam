@@ -838,7 +838,12 @@
         "4. Đối với doanh nghiệp có cổ phần, vốn góp mà Nhà nước nắm giữ từ 35% vốn điều lệ trở xuống, căn cứ kế hoạch sản xuất kinh doanh hàng năm, cơ quan đại diện chủ sở hữu có trách nhiệm chỉ đạo người đại diện phần vốn nhà nước tại doanh nghiệp tham gia ý kiến, biểu quyết và quyết định tại Đại hội đồng cổ đông, cuộc họp Hội đồng thành viên phương án phân phối lợi nhuận sau thuế hàng năm cho phù hợp, trong đó phần lợi nhuận còn lại sau khi trích lập các quỹ theo Điều lệ công ty, Quy chế tài chính được chia hết cổ tức, lợi nhuận bằng tiền cho các cổ đông, thành viên góp vốn. Đối với khoản cổ tức, lợi nhuận được chia bằng tiền cho phần vốn nhà nước góp trong doanh nghiệp này thực hiện nộp vào ngân sách nhà nước theo quy định.",
         "5. Trường hợp các văn bản quy phạm pháp luật dẫn chiếu tại Nghị định này được sửa đổi, bổ sung hoặc thay thế thì áp dụng theo các văn bản sửa đổi, bổ sung hoặc thay thế đó.",
         "6. Trong quá trình tổ chức thực hiện Nghị định này, nếu có khó khăn vướng mắc, đề nghị phản ánh về Bộ Tài chính để hướng dẫn, giải quyết theo thẩm quyền hoặc báo cáo Chính phủ xem xét, quyết định.",
-        "7. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và các doanh nghiệp, người đại diện chủ sở hữu trực tiếp, người đại diện phần vốn nhà nước chịu trách nhiệm thi hành Nghị định này.",
+        "7. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và các doanh nghiệp, người đại diện chủ sở hữu trực tiếp, người đại diện phần vốn nhà nước chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [d Hồ Đức Phớc |"
       ]
     },
@@ -878,6 +883,58 @@
   ],
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "10/2019/NĐ-CP",
+      "id": "congbao-28351"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2020/NĐ-CP",
+      "id": "congbao-32601"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "219/2013/NĐ-CP",
+      "id": "congbao-1740"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2022/NĐ-CP",
+      "id": "congbao-36978"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "97/2024/NĐ-CP",
+      "id": "congbao-42421"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "121/2020/NĐ-CP",
+      "id": "congbao-32244"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "167/2024/NĐ-CP",
+      "id": "congbao-43710"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "206/2013/NĐ-CP",
+      "id": "congbao-4119"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2018/NĐ-CP",
+      "id": "congbao-26099"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "91/2015/NĐ-CP",
+      "id": "congbao-17747"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

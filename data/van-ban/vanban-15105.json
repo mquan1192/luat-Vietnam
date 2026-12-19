@@ -296,7 +296,12 @@
       "so": "23",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Thống đốc Ngân hàng Nhà nước, Bộ trưởng Bộ Tài chính, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Thống đốc Ngân hàng Nhà nước, Bộ trưởng Bộ Tài chính, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chÝnh phñ",
         "Thñ tíng",
         "N¬i nhËn:",
@@ -325,5 +330,11 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/1998/NĐ-CP"
+    }
   ]
 }

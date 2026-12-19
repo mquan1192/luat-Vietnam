@@ -355,7 +355,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo.",
-        "2. Tổng cục trưởng Tổng cục Thống kê, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "2. Tổng cục trưởng Tổng cục Thống kê, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -389,5 +394,13 @@
       "so_ky_hieu": "04/2003/QH11",
       "id": "vanban-93586"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2016/NĐ-CP",
+      "id": "congbao-20573"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -3060,5 +3060,7 @@ _03/VBHN-VPQH · Chương XIII_
 
 Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 03/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

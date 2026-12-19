@@ -1331,7 +1331,12 @@
         "2. Bộ trưởng các Bộ quản lý ngành:",
         "a) Rà soát các văn bản quy phạm pháp luật có nội dung về đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh thuộc phạm vi quản lý ngành, lĩnh vực, kịp thời sửa đổi, bổ sung, thay thế để bảo đảm không trái với quy định của Luật Đấu thầu số 22/2023/QH15 và Nghị định này;",
         "b) Tổ chức rà soát đánh giá việc áp dụng tiêu chuẩn, tiêu chí đánh giá về phương án đầu tư kinh doanh của nhà đầu tư, tiêu chuẩn, tiêu chí đánh giá về hiệu quả đầu tư phát triển ngành, lĩnh vực và việc triển khai hợp đồng dự án đầu tư kinh doanh để ban hành hoặc trình cấp có thẩm quyền ban hành văn bản quy định biện pháp thi hành phù hợp với điều kiện đặc thù của ngành, lĩnh vực thuộc phạm vi quản lý trong trường hợp cần thiết.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, quyền hạn của mình có trách nhiệm thi hành Nghị định này.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, quyền hạn của mình có trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -1458,5 +1463,12 @@
       "id": "congbao-39855"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "274/2026/NĐ-CP",
+      "id": "congbao-470040"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

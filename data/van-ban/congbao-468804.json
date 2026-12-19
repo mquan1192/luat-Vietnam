@@ -858,7 +858,12 @@
         "2. Quy định về Giấy chứng nhận đủ điều kiện hoạt động dịch vụ tồn trữ hóa chất tại Điều 19, Điều 20 Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
         "3. Nghị định số 113/2017/NĐ-CP ngày 09 tháng 10 năm 2017 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất và Nghị định số 82/2022/NĐ-CP ngày 18 tháng 10 năm 2022 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 113/2017/NĐ-CP ngày 09 tháng 10 năm 2017 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành.",
         "4. Bãi bỏ Điều 8, 9 của Nghị định số 17/2020/NĐ-CP ngày 05 tháng 02 năm 2020 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định liên quan đến điều kiện đầu tư kinh doanh thuộc lĩnh vực quản lý nhà nước của Bộ Công Thương; điểm a khoản 14 Điều 4 và các Điều 10, 11, 12, 13, 14, 15, 17, 18, 19, 20 của Nghị định số 33/2024/NĐ-CP ngày 27 tháng 3 năm 2024 của Chính phủ quy định việc thực hiện Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học; các Điều 6, 7, 8, 9 của Nghị định 146/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định về phân quyền, phân cấp trong lĩnh vực công nghiệp và thương mại.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Bùi Thanh Sơn |"
       ]
     }
@@ -868,26 +873,6 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "146/2025/NĐ-CP",
-      "id": "congbao-45086"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "17/2020/NĐ-CP",
-      "id": "congbao-30717"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "33/2024/NĐ-CP",
-      "id": "congbao-41584"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "82/2022/NĐ-CP",
-      "id": "congbao-38082"
-    },
-    {
       "loai": "huong_dan",
       "so_ky_hieu": "69/2025/QH15",
       "id": "vanban-214610"
@@ -896,6 +881,11 @@
       "loai": "thay_the",
       "so_ky_hieu": "113/2017/NĐ-CP",
       "id": "congbao-24884"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2022/NĐ-CP",
+      "id": "congbao-38082"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -204,5 +204,21 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "1278/NQ-UBTVQH13"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "571/NQ-UBTVQH14",
+      "id": "congbao-27519"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "572/NQ-UBTVQH14",
+      "id": "congbao-27520"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

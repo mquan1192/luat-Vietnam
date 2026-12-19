@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218202",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218202&classid=1",
+  "fetched_at": "2026-12-19T18:39:19.173073530Z",
+  "page_sha256": "3e72fed01442dbe90a8ec759b273fb142ff480855d625ce00c2f9bc739fb4f01",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/05/2026",
+    "Ngày hiệu lực": "06/07/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "11/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định định mức kinh tế - kỹ thuật hỗ trợ các hoạt động sáng tác của văn nghệ sĩ tại các trại sáng tác phục vụ nhiệm vụ chính trị"
+  },
+  "files": [
+    {
+      "name": "11-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/11-bvhttdl.pdf",
+      "path": "raw/vanban/218202/11-bvhttdl.pdf",
+      "sha256": "0df5540821cd1577726b549df15599ef1cd38b9f74d1ef1e1ec96634fdb3ba18",
+      "bytes": 1313431,
+      "content_type": "application/pdf"
+    }
+  ]
+}

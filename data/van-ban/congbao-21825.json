@@ -638,10 +638,20 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục MẪU TỜ KHAI, GIẤY CHỨNG NHẬN SỬ DỤNG TRONG CỄNG TÁC ĐĂNG Kí, XỂA ĐĂNG Kí TÀU BIỂN, TÀU BIỂN CỄNG VỤ, TÀU NGẦM, TÀU LẶN, KHO CHỨA NỔI, GIÀN DI ĐỘNG (Kốm theo Nghị định số 171/2016/NĐ-CP ngày 27 thỏng 12 năm 2016 của Chớnh phủ) Mẫu số Tờn mẫu giấy tờ, hồ sơ Mẫu số 01 Tờ khai đăng ký Mẫu số 02 Tờ khai đăng ký thay đổi Mẫu số 03 Tờ khai xúa đăng ký Mẫu số 04 Tờ khai cấp lại giấy chứng nhận đăng ký Mẫu số 05 Tờ khai chấp thuận đặt tờn Mẫu số 06 Giấy chứng nhận đăng ký Mẫu số 07 Giấy chứng nhận đăng ký cú thời hạn Mẫu số 08 Giấy chứng nhận đăng ký tạm thời Mẫu số 09 Giấy chứng nhận đăng ký phương tiện đang đóng Mẫu số 10 Giấy chứng nhận xúa đăng ký Mẫu số 11 Giấy phộp tạm thời mang cờ quốc tịch Việt Nam Mẫu số 01 CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc SOCIALIST REPUBLIC OF VIETNAM Independence - Freedom - Happiness",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU TỜ KHAI, GIẤY CHỨNG NHẬN SỬ DỤNG TRONG CỄNG TÁC ĐĂNG Kí, XỂA ĐĂNG Kí TÀU BIỂN, TÀU BIỂN CỄNG VỤ, TÀU NGẦM, TÀU LẶN, KHO CHỨA NỔI, GIÀN DI ĐỘNG (Kốm theo Nghị định số 171/2016/NĐ-CP ngày 27 thỏng 12 năm 2016 của Chớnh phủ) Mẫu số Tờn mẫu giấy tờ, hồ sơ Mẫu số 01 Tờ khai đăng ký Mẫu số 02 Tờ khai đăng ký thay đổi Mẫu số 03 Tờ khai xúa đăng ký Mẫu số 04 Tờ khai cấp lại giấy chứng nhận đăng ký Mẫu số 05 Tờ khai chấp thuận đặt tờn Mẫu số 06 Giấy chứng nhận đăng ký Mẫu số 07 Giấy chứng nhận đăng ký cú thời hạn Mẫu số 08 Giấy chứng nhận đăng ký tạm thời Mẫu số 09 Giấy chứng nhận đăng ký phương tiện đang đóng Mẫu số 10 Giấy chứng nhận xúa đăng ký Mẫu số 11 Giấy phộp tạm thời mang cờ quốc tịch Việt Nam Mẫu số 01 CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc SOCIALIST REPUBLIC OF VIETNAM Independence - Freedom - Happiness",
+      "noi_dung": [
         "TỜ KHAI ĐĂNG KÝ APPLICATION FOR REGISTRATION",
         "Kính gửi:.........(1)............",
         "Đề nghị đăng ký.........(2)......... với các thông số dưới đây:",
@@ -869,12 +879,17 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "161/2013/NĐ-CP",
       "id": "congbao-9584"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "247/2025/NĐ-CP",
+      "id": "congbao-46232"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "247/2025/NĐ-CP",

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13068",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-59-2011-qd-ttg-13068.htm",
+  "fetched_at": "2026-12-19T18:06:32.199830529Z",
+  "page_sha256": "d4bf27d3a560cfcdfcaad697921d6cdcc75f8a34b73384fe29baecb6e83448ec",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/10/2011",
+    "Ngày hiệu lực": "24/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "59/2011/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế làm việc của Hội đồng Tư vấn chính sách tài chính, tiền tệ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-13065.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2011-11-06",
+  "files": [
+    {
+      "name": "2011_573 + 574-59_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqRHeBk3Up4uUiCqJ7R3YoZGuxUP2WmyT00OEr3qNDGQq7s4Lg9RD_ErFMsUKL9XuKAhYfcnHX-b-Z2Y9n4pbEg~~&file_name=2011_573+%2b+574-59_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/13068/2011_573---574-59_2011_QĐ-TTg.pdf",
+      "sha256": "07c67b93f4916ec3aa62dcfd00c4ae38271a4e181136ae333cb868daf5ca9165",
+      "bytes": 251362,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

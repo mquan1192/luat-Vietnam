@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212448",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212448&classid=1",
+  "fetched_at": "2026-12-19T18:05:53.066835064Z",
+  "page_sha256": "8e843884fd2db92a446bedfa9a4bee40543db23e358290f161c3efe990746d23",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "15/02/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "95/2024/TT-BTC",
+    "Trích yếu": "Quy định về quản lý, sử dụng các khoản thu, chi liên quan trong quá trình lựa chọn nhà đầu tư thực hiện dự án đầu tư theo phương thức đối tác công tư"
+  },
+  "files": [
+    {
+      "name": "95-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/95-btc.pdf",
+      "path": "raw/vanban/212448/95-btc.pdf",
+      "sha256": "2fbdf17e0abfbc850e333c1652121f368dcd1fe12f49dd4f84c2a58e46a1e5e5",
+      "bytes": 2422639,
+      "content_type": "application/pdf"
+    }
+  ]
+}

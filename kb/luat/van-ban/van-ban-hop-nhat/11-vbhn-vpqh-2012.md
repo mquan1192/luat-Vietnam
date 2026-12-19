@@ -121,6 +121,7 @@ tinh_trang: con_hieu_luc
   - Điều 69
 - **Chương XI. ĐIỀU KHOẢN CUỐI CÙNG**
   - Điều 70. Luật này thay thế Luật Nghĩa vụ quân sự ngày 15 tháng 4 năm 1960 và các
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -1124,7 +1125,11 @@ Luật Sửa đổi và bổ sung Luật Nghĩa vụ quân sự ngày 26 tháng 
 
 Chính phủ92 quy định chi tiết thi hành Luật này./.
 
+### Phần cuối
+
 XÁC THỰC VĂN BẢN HỢP NHẤT CHỦ NHIỆM
+
+### Phụ lục
 
 Nguyễn Hạnh Phúc Các chữ “Điều 72” được sửa đổi thành các chữ “Điều 70” theo quy định tại điểm c
 

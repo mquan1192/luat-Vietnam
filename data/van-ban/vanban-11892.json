@@ -285,7 +285,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Những quy định trước đây của Chính phủ trái với Nghị định này đều bãi bỏ.",
-        "Bộ trưởng các Bộ, Thủ trưởng các cơ quan ngang Bộ, cơ quan thuộc Chính phủ có liên quan và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng các Bộ, Thủ trưởng các cơ quan ngang Bộ, cơ quan thuộc Chính phủ có liên quan và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -313,5 +318,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Y tế, dược, thực phẩm"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "105/2021/NĐ-CP",
+      "id": "congbao-34944"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1180,6 +1180,8 @@ _17/VBHN-VPQH · Chương IX_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 Số: 17/VBHN-VPQH

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220693",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220693&classid=1",
+  "fetched_at": "2026-12-19T16:35:45.154324287Z",
+  "page_sha256": "8c33e02ec405400a45f4a92b4f840d348e9d26e00b552b55e84368eaf629677a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/12/2026",
+    "Ngày hiệu lực": "16/12/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "49/2026/NQ-CP",
+    "Trích yếu": "Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào"
+  },
+  "files": [
+    {
+      "name": "49_2026_nq-cp_16122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/49_2026_nq-cp_16122026-signed.signed.pdf",
+      "path": "raw/vanban/220693/49_2026_nq-cp_16122026-signed.signed.pdf",
+      "sha256": "98bb746011c163055e65bc73e0345444173093564503393a1c02fcb89398b719",
+      "bytes": 3518612,
+      "content_type": "application/pdf"
+    }
+  ]
+}

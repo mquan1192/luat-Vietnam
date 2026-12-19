@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11970",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-42-2011-qd-ttg-11970.htm",
+  "fetched_at": "2026-12-19T18:06:48.264241314Z",
+  "page_sha256": "08aa3dc829e9a27ede0f2edcf4397b543f3204d20e4250b6f3dc1d3bf50583b0",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/08/2011",
+    "Ngày hiệu lực": "01/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "42/2011/QĐ-TTg",
+    "Trích yếu": "bảo lưu chế độ phụ cấp ưu đãi đối với nhà giáo được điều động làm công tác quản lý giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-11967.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2011-08-18",
+  "files": [
+    {
+      "name": "2011_457 + 458-42_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR90dw11BYj6CueW6XxwsW-TFc9DkID7CXA0Izlxy20ZpC15milfRJDZdtfMIrHwaP&file_name=2011_457+%2b+458-42_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11970/2011_457---458-42_2011_QĐ-TTg.pdf",
+      "sha256": "950ac1ae883c272ee6ea946a4ca81d1a3c0db188ebab48f1322f7342bef34a2d",
+      "bytes": 292445,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

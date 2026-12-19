@@ -720,7 +720,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, doanh nghiệp và các cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, doanh nghiệp và các cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -735,6 +740,15 @@
       "loai": "huong_dan",
       "so_ky_hieu": "38/2013/QH13",
       "id": "congbao-3071"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2012/NĐ-CP",
+      "id": "congbao-2813"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "127/2008/NĐ-CP"
     }
   ],
   "bi_tac_dong": [
@@ -744,10 +758,20 @@
       "id": "congbao-19554"
     },
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "61/2020/NĐ-CP",
+      "id": "congbao-31455"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "61/2020/NĐ-CP",
       "id": "congbao-31455"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "374/2025/NĐ-CP",
+      "id": "congbao-468724"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

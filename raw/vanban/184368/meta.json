@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "184368",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184368&classid=1",
+  "fetched_at": "2026-12-19T17:55:04.108256857Z",
+  "page_sha256": "80305c0cbd4818f2857a2f5f4032762f702cc7b4f338868d2dd35ed543c2477c",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/04/2016",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "130/2016/QH13",
+    "Trích yếu": "NGHỊ QUYẾT BẦU CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO"
+  },
+  "files": [
+    {
+      "name": "130.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/04/130.signed.pdf",
+      "path": "raw/vanban/184368/130.signed.pdf",
+      "sha256": "040b7bb0b1dd6962619dd55f60f647b7e829738c17a0517fb7848fb5feff80c9",
+      "bytes": 142116,
+      "content_type": "application/pdf"
+    }
+  ]
+}

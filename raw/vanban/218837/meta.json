@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "218837",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218837&classid=1",
+  "fetched_at": "2026-12-19T18:39:59.439676807Z",
+  "page_sha256": "d3b858e3eab4047aad7675c6303a7972957ea0fea596a2f76d478e89e70b5ce4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/07/2026",
+    "Ngày hiệu lực": "10/07/2026",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "30/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn nội dung, cách ghi thành phần dinh dưỡng, giá trị dinh dưỡng trên nhãn thực phẩm"
+  },
+  "files": [
+    {
+      "name": "30-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/30-byt.signed.pdf",
+      "path": "raw/vanban/218837/30-byt.signed.pdf",
+      "sha256": "4ce89290f2a187689a2a948be4ea8b0864a3abf7032e7f517413fe0e1ccda5c4",
+      "bytes": 761243,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "30-byt-pl-1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/30-byt-pl-1.pdf",
+      "path": "raw/vanban/218837/30-byt-pl-1.pdf",
+      "sha256": "131efeefa88ca0e0f072ec8a3da6b2c6f696f4273817bfcf04d0086b49751ccb",
+      "bytes": 214068,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "30-byt-2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/30-byt-2.pdf",
+      "path": "raw/vanban/218837/30-byt-2.pdf",
+      "sha256": "ea7e5e3467a2370af8420882aec90be1d00400e49a4686bb525d05d407e03595",
+      "bytes": 220061,
+      "content_type": "application/pdf"
+    }
+  ]
+}

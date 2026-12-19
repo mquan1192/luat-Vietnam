@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218477",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218477&classid=1",
+  "fetched_at": "2026-12-19T18:40:18.795344025Z",
+  "page_sha256": "7e40a1219b1a5e40b5c76e871be7bca32a7fa5484dfb2e942cd9487b9b0945c8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/06/2026",
+    "Ngày hiệu lực": "01/08/2026",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "20/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi một số điều của Thông tư số 17/2014/TT-BYT ngày 02 tháng 6 năm 2014 của Bộ trưởng Bộ Y tế quy định việc cấp giấy phép hoạt động đối với trạm, điểm sơ cấp cứu chữ thập đỏ và việc huấn luyện sơ cấp cứu chữ thập đỏ và Thông tư số 17/2013/TT-BYT ngày 06 tháng 6 năm 2013 của Bộ trưởng Bộ Y tế quy định tiêu chí và hướng dẫn kiểm tra, công nhận loại trừ bệnh phong ở quy mô cấp tỉnh và cấp huyện"
+  },
+  "files": [
+    {
+      "name": "20-byt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/20-byt.pdf",
+      "path": "raw/vanban/218477/20-byt.pdf",
+      "sha256": "2e105ae16ef4066e75ef3fd118e623fb8a32b57301c8ff902fd3d5ca5320f18b",
+      "bytes": 1029384,
+      "content_type": "application/pdf"
+    }
+  ]
+}

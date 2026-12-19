@@ -2213,7 +2213,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Bộ trưởng Bộ Giáo dục và Đào tạo, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Giáo dục và Đào tạo, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -2226,7 +2231,7 @@
   ],
   "quan_he": [
     {
-      "loai": "thay_the",
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "05/2013/QĐ-TT"
     },
     {
@@ -2239,7 +2244,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "135/2018/NĐ-CP",
       "id": "congbao-27406"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "125/2024/NĐ-CP",
+      "id": "congbao-42873"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -2336,5 +2336,7 @@ _153/VBHN-VPQH · Chương IX_
 
 6. Đối với dự án lưới điện có cấp điện áp từ 220 kV trở xuống đi qua địa giới hành chính từ 02 đơn vị hành chính cấp tỉnh trở lên đã được Thủ tướng Chính phủ chấp thuận chủ trương đầu tư trước ngày Luật này có hiệu lực thi hành nay thuộc thẩm quyền chấp thuận chủ trương đầu tư của Ủy ban nhân dân cấp tỉnh quy định tại điểm a khoản 2 Điều 13 của Luật này thì Ủy ban nhân dân cấp tỉnh là cơ quan có thẩm quyền chấp thuận điều chỉnh chủ trương đầu tư./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 153/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 09 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

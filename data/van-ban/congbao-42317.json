@@ -246,7 +246,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Các bộ, ngành có trách nhiệm kiểm tra việc tổ chức thực hiện các nội dung phân cấp cho chính quyền Thành phố liên quan đến chức năng, nhiệm vụ của các bộ, ngành được quy định tại Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Hội đồng nhân dân, Ủy ban nhân dân Thành phố Hồ Chí Minh và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Hội đồng nhân dân, Ủy ban nhân dân Thành phố Hồ Chí Minh và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |"
       ]
     }
@@ -254,7 +259,7 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "93/2001/NĐ-CP"
     }
   ],

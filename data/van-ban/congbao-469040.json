@@ -74,7 +74,12 @@
       "so": "3",
       "tieu_de": "Nghị quyết này có hiệu lực kể từ ngày ký ban hành.",
       "noi_dung": [
-        "Bộ trưởng các Bộ, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ; Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; thủ trưởng các cơ quan, tổ chức và cá nhân kinh doanh hàng hóa, dịch vụ; người tiêu dùng; tổ chức, cá nhân khác có liên quan đến hoạt động trong lĩnh vực giá, thẩm định giá trên lãnh thổ Việt Nam chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Bộ trưởng các Bộ, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ; Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; thủ trưởng các cơ quan, tổ chức và cá nhân kinh doanh hàng hóa, dịch vụ; người tiêu dùng; tổ chức, cá nhân khác có liên quan đến hoạt động trong lĩnh vực giá, thẩm định giá trên lãnh thổ Việt Nam chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [daky] Hồ Đức Phớc |"
       ]
     }
@@ -84,6 +89,11 @@
     "Tài chính, thuế, ngân hàng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "16/2023/QH15",
+      "id": "congbao-39825"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "16/2023/QH15",

@@ -445,7 +445,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "Bộ trưởng Bộ Tài chính hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, người được nhà nước cho thuê đất, thuê mặt nước chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, người được nhà nước cho thuê đất, thuê mặt nước chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "N¬i nhËn:",
@@ -474,6 +479,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "121/2010/NĐ-CP",
       "id": "congbao-137"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "46/2014/NĐ-CP",
+      "id": "congbao-5394"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

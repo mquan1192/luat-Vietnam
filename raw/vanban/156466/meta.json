@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "156466",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=156466&classid=1",
+  "fetched_at": "2026-12-19T18:29:40.792701158Z",
+  "page_sha256": "0e9dbbd221c68a98a12cde799f5e94e6ed899c462b782a8bfcb01d18fae3e66b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2011",
+    "Người ký": "Bùi Bá Bổng",
+    "Số, ký hiệu": "85/2011/TT-BNNPTNT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 89/2007/QĐ-BNN ngày 01 tháng 11 năm 2007 Quy định quản lý nhà nước về hoạt động xông hơi khử trùng vật thể thuộc diện kiểm dịch thực vật và Quyết định số 97/2008/QĐ- BNN ngày 6/10/2008 Quy định về việc cấp chứng chỉ hành nghề sản xuất, gia công, sang chai, đóng gói, buôn bán thuốc bảo vệ thực vật của Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "tt-85.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/03/tt-85.doc",
+      "path": "raw/vanban/156466/tt-85.doc",
+      "sha256": "05b048bd14a297765b2cc00dffde51124db036cdcf6877fb15c85ed0ef4e106f",
+      "bytes": 192512,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "tt-85-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/03/tt-85-kem.pdf",
+      "path": "raw/vanban/156466/tt-85-kem.pdf",
+      "sha256": "faac50ac2b981f1d183b61f874388d1752370ba6d6b97685664cdf9cfdd5d2de",
+      "bytes": 783223,
+      "content_type": "application/pdf"
+    }
+  ]
+}

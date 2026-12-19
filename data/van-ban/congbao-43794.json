@@ -99,7 +99,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Thông tư này có hiệu lực thi hành kể từ ngày 10 tháng 3 năm 2025.",
-        "2. Trong quá trình thực hiện, nếu có vướng mắc các cơ quan, tổ chức, cá nhân gửi ý kiến về Bộ Kế hoạch và Đầu tư (Tổng cục Thống kê) để kịp thời có hướng dẫn, nghiên cứu sửa đổi, bổ sung./.",
+        "2. Trong quá trình thực hiện, nếu có vướng mắc các cơ quan, tổ chức, cá nhân gửi ý kiến về Bộ Kế hoạch và Đầu tư (Tổng cục Thống kê) để kịp thời có hướng dẫn, nghiên cứu sửa đổi, bổ sung./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "BỘ TRƯỞNG",
         "Nguyễn Chí Dũng"
       ]
@@ -1004,10 +1009,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "365/2026/NĐ-CP",
       "id": "congbao-470561"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

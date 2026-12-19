@@ -77,7 +77,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -125,6 +130,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "95/2002/NĐ-CP",
       "id": "vanban-11197"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "158/2003/NĐ-CP",
+      "id": "vanban-12395"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

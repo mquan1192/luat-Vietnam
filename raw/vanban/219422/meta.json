@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219422",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219422&classid=1",
+  "fetched_at": "2026-12-19T16:50:55.936969511Z",
+  "page_sha256": "74356b882c7c3af2abd7c14261827a3756e306a2f872bc5ae316c6c06b9a16d5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/09/2026",
+    "Ngày hiệu lực": "08/09/2026",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "34/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn một số nội dung thực hiện Chương trình mục tiêu quốc gia về chăm sóc sức khỏe, dân số và phát triển giai đoạn 2026-2035, giai đoạn I: từ năm 2026 đến năm 2030 thuộc phạm vi quản lý nhà nước của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "34-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/34-byt.signed.pdf",
+      "path": "raw/vanban/219422/34-byt.signed.pdf",
+      "sha256": "7819ddc93ba4ac28922c3655c13daf094ac4ad78696ebe4701d58e268da67360",
+      "bytes": 2938509,
+      "content_type": "application/pdf"
+    }
+  ]
+}

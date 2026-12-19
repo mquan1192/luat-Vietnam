@@ -78,6 +78,7 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
   - Điều 36. Trách nhiệm của Cục Điều tiết điện lực, Sở Công Thương
   - Điều 37. Chế độ báo cáo
   - Điều 38. Trách nhiệm thi hành56
+- **Phụ lục. XÁC THỰC VĂN BẢN HỢP NHẤT**
 
 ## Toàn văn
 
@@ -962,6 +963,8 @@ Trong quá trình thực hiện, nếu có vướng mắc, tổ chức, cá nhâ
 2. Bãi bỏ các hướng dẫn, mẫu biểu liên quan đến các thủ tục đã được thay thế, bãi bỏ tại Thông tư này.
 
 Trong quá trình thực hiện, nếu có vướng mắc, tổ chức, cá nhân gửi ý kiến về Bộ Công Thương để xem xét, hướng dẫn giải quyết./.
+
+### Phụ lục. XÁC THỰC VĂN BẢN HỢP NHẤT
 
 hợp đồng mua bán điện, Quyết định số 12/2007/QĐ-BCN ngày 16 tháng 3 năm 2007 của Bộ trưởng Bộ Công nghiệp về việc sửa đổi, bổ sung một số điều của Quy định ban hành kèm theo Quyết định số 31/2006/QĐ-BCN, Thông tư số 11/2011/TT-BCT ngày 30 tháng 3 năm 2011 của Bộ Công Thương về việc sửa đổi, bổ sung Điều 10 của Quy định Kiểm tra hoạt động điện lực và sử dụng điện, giải quyết tranh chấp hợp đồng mua bán điện ban hành kèm theo Quyết định số 31/2006/QĐ-BCN ngày 06 tháng 9 năm 2006 hết hiệu lực thi hành từ ngày Thông tư này có hiệu lực.
 

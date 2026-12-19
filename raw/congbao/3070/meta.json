@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3070",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-55-2013-qd-ttg-3070.htm",
+  "fetched_at": "2026-12-19T18:00:21.421629409Z",
+  "page_sha256": "56cb1543679a6a3ae86a7ec7d402830b25b1e4472ce1891e9f514e331231ecf5",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "55/2013/QĐ-TTg",
+    "Trích yếu": "quy định mức hỗ trợ học nghề đối với người lao động đang hưởng trợ cấp thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-8537.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2013-10-18",
+  "files": [
+    {
+      "name": "2013_663 + 664-55_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjaeqiDfQLzJU_06nYGWdUO8RwIbW27q1cInpx1QALxHsTzbIkPrbIGiBvNJzPkw-&file_name=2013_663+%2b+664-55_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3070/2013_663---664-55_2013_QĐ-TTg.pdf",
+      "sha256": "b497ab8666bd5926cc380900bbc8cc4025489ca2d15b9fe8872ccd9554b273f5",
+      "bytes": 324214,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

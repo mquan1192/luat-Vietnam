@@ -433,7 +433,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2018.",
-        "2. Bãi bỏ Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp; Nghị định số 54/2012/NĐ-CP ngày 22 tháng 6 năm 2012 của Chính phủ sửa đổi, bổ sung một số điều Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp; các quy định về tiền chất thuốc nổ tại Nghị định số 76/2014/NĐ-CP ngày 29 tháng 7 năm 2014 của Chính phủ quy định chi tiết một số điều của Pháp lệnh sửa đổi, bổ sung một số điều Pháp lệnh Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ; Chương III Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương; Chương VII Nghị định số 08/2018/NĐ-CP ngày 15 tháng 01 năm 2018 của Chính phủ sửa đổi một số Nghị định liên quan đến điều kiện đầu tư kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Công Thương./.",
+        "2. Bãi bỏ Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp; Nghị định số 54/2012/NĐ-CP ngày 22 tháng 6 năm 2012 của Chính phủ sửa đổi, bổ sung một số điều Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp; các quy định về tiền chất thuốc nổ tại Nghị định số 76/2014/NĐ-CP ngày 29 tháng 7 năm 2014 của Chính phủ quy định chi tiết một số điều của Pháp lệnh sửa đổi, bổ sung một số điều Pháp lệnh Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ; Chương III Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương; Chương VII Nghị định số 08/2018/NĐ-CP ngày 15 tháng 01 năm 2018 của Chính phủ sửa đổi một số Nghị định liên quan đến điều kiện đầu tư kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Công Thương./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -568,10 +573,6 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "39/2009/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "54/2012/NĐ-CP",
       "id": "congbao-3978"
     },
@@ -589,14 +590,18 @@
       "loai": "huong_dan",
       "so_ky_hieu": "14/2017/QH14",
       "id": "congbao-24284"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "39/2009/NĐ-CP"
     }
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "181/2024/NĐ-CP",
       "id": "congbao-43763"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

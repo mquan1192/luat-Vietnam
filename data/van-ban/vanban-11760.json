@@ -259,7 +259,12 @@
         "Sau thời hạn 2 năm, kể từ ngày Nghị định này có hiệu lực, Bộ Kế hoạch và Đầu tư chủ trì cùng các Bộ, ngành liên quan tổng kết việc thực hiện Nghị định này và báo cáo kết quả với Chính phủ để trình ủy ban Thường vụ Quốc hội và Quốc hội.",
         "Điều 27. Tổ chức thực hiện",
         "1. Các Bộ : Kế hoạch và Đầu tư, Tài chính, Ngân hàng Nhà nước Việt Nam và các cơ quan liên quan khác có trách nhiệm hướng dẫn thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -286,5 +291,12 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "181/2004/NĐ-CP",
+      "id": "vanban-13535"
+    }
   ]
 }

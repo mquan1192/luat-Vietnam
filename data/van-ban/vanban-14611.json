@@ -258,7 +258,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưưởng Bộ Tài chính chịu trách nhiệm hưướng dẫn và tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "thủ tưướng",
         "Nơi nhận :",
@@ -295,5 +300,13 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "101/2001/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/2011/NĐ-CP",
+      "id": "congbao-7838"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

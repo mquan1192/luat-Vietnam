@@ -570,6 +570,8 @@ _02/VBHN-VPQH · Chương V_
 
 Chính phủ, các cơ quan liên quan của Chính phủ, Ủy ban Tài chính, Ngân sách của Quốc hội, Hội đồng Dân tộc, các Ủy ban khác của Quốc hội, Kiểm toán nhà nước chịu trách nhiệm thi hành Nghị quyết này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 02/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 06 tháng 8 năm 2021 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|
 

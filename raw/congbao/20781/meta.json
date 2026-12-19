@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20781",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2016-qd-ktnn-20781.htm",
+  "fetched_at": "2026-12-19T17:56:25.302736080Z",
+  "page_sha256": "d4be0dbb555573be02f90d9821917d97a922c452140a1b13c559ae6102806b19",
+  "attrs": {
+    "Công báo": "921 + 922",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/08/2016",
+    "Ngày hiệu lực": "13/10/2016",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "04/2016/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định về quy tắc ứng xử của Kiểm toán viên nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-20779.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2016-09-12",
+  "files": [
+    {
+      "name": "04_2016_QĐ-KTNN(15280).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYeItQrNk54Eg_u5iBaiT5XHPp0XGGPFoBlM_thdXjq5QUj_WMZ-zVJdAA9GsMESm&file_name=04_2016_Q%c4%90-KTNN(15280).pdf",
+      "path": "raw/congbao/20781/04_2016_QĐ-KTNN-15280-.pdf",
+      "sha256": "4f26223e333f0b64634aacf38ea4099693bf0b5b52ecb92402fbcff08c0c46c2",
+      "bytes": 341391,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

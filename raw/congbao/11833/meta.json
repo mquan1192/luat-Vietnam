@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11833",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2015-qd-ttg-11833.htm",
+  "fetched_at": "2026-12-19T17:59:41.945446165Z",
+  "page_sha256": "d57e7385e7f8f00da4256b1945bd5add7d8e435173f2690a01dfca2aedd86e25",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/05/2015",
+    "Ngày hiệu lực": "05/07/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/2015/QĐ-TTg",
+    "Trích yếu": "về chế độ phụ cấp ưu đãi nghề nghiệp và chế độ bồi dưỡng đối với người làm việc trong lĩnh vực nghệ thuật biểu diễn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-11829.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2015-05-31",
+  "files": [
+    {
+      "name": "2015_579 + 580-14_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBXRK3seye8m18uotnMVc6FObHmYKypl0qvUzrWyIsodbTyDOsBjfJkzyIFg-2yCx&file_name=2015_579+%2b+580-14_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11833/2015_579---580-14_2015_QĐ-TTg.pdf",
+      "sha256": "f7c38253c9754acbfba98b3dd5fa448e665f0e2e517e58a0a78a8dbaaa14f8ef",
+      "bytes": 297735,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

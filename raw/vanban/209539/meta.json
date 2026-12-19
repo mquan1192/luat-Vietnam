@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209539",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209539&classid=1",
+  "fetched_at": "2026-12-19T18:08:22.854737975Z",
+  "page_sha256": "d4b02d01449d956d91006d7292227c05b6b3149dceea9b75d635e75cc62c2480",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/01/2024",
+    "Ngày hiệu lực": "27/02/2024",
+    "Người ký": "Lê Huy Vịnh",
+    "Số, ký hiệu": "02/2024/TT-BQP",
+    "Trích yếu": "Về công tác đăng kiểm tàu quân sự"
+  },
+  "files": [
+    {
+      "name": "02-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/02-bqp.signed.pdf",
+      "path": "raw/vanban/209539/02-bqp.signed.pdf",
+      "sha256": "1bb2256e16bdef97d12c0c5ff9c9080f694c27e73c28a31eb2dd10ffd0fad1c8",
+      "bytes": 1038877,
+      "content_type": "application/pdf"
+    }
+  ]
+}

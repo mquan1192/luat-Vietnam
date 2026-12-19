@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "192748",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192748&classid=1",
+  "fetched_at": "2026-12-19T18:23:16.506035270Z",
+  "page_sha256": "b6f2563d969d5d3ed2e238b283dcc02aeec26c822f1c37bf08fdba12fe8decd3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "Bùi Phạm Khánh",
+    "Số, ký hiệu": "13/2017/TT-BXD",
+    "Trích yếu": "Quy định sử dụng vật liệu xây không nung trong các công trình xây dựng"
+  },
+  "files": [
+    {
+      "name": "13-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/01/13-bxd.signed.pdf",
+      "path": "raw/vanban/192748/13-bxd.signed.pdf",
+      "sha256": "a4088b4cf9d9ab28d518dfa60e5fbeb8c22b598ac577a78177cdd69498bfc840",
+      "bytes": 245242,
+      "content_type": "application/pdf"
+    }
+  ]
+}

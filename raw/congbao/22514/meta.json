@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22514",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2017-qd-ttg-22514.htm",
+  "fetched_at": "2026-12-19T17:54:18.991553676Z",
+  "page_sha256": "89ce78b7f27948795d546ffa5c02280a49ec97d3598a8365166eca6a1e04ff28",
+  "attrs": {
+    "Công báo": "215 + 216",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/03/2017",
+    "Ngày hiệu lực": "16/03/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "05/2017/QĐ-TTg",
+    "Trích yếu": "ban hành quy định về hệ thống phương án ứng cứu khẩn cấp bảo đảm an toàn thông tin mạng quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/215-216-22513.htm",
+  "cong_bao_title": "Công báo số 215 + 216 ngày 2017-03-30",
+  "files": [
+    {
+      "name": "05_2017_QĐ-TTg(17031).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnGNdj4TWZELT1HewKBBQXqv8gw72q69xGrz-HsTc28eGVjspXzoH5OIOEMFxrTiv&file_name=05_2017_Q%c4%90-TTg(17031).pdf",
+      "path": "raw/congbao/22514/05_2017_QĐ-TTg-17031-.pdf",
+      "sha256": "21f3e8b313abc26db630c5c592e92cf5a0c681b90a2626552beb154ee67ca95b",
+      "bytes": 2014680,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

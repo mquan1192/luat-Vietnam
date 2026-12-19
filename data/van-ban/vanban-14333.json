@@ -88,7 +88,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ trưởng Bộ Lao động - Thương binh và Xã hội chủ trì, phối hợp với Bộ trưởng Bộ Nội vụ, Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Công an và thỏa thuận với Ban Thường trực ủy ban Trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn và kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -120,6 +125,10 @@
     "Đất đai, xây dựng, giao thông"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "91/1998/NĐ-CP"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "91/1998/NĐ-CP"

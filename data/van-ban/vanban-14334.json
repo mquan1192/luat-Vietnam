@@ -1002,7 +1002,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo và thay thế Nghị định 91/CP ngày 17 tháng 8 năm 1994 của Chính phủ ban hành Điều lệ quản lý quy hoạch đô thị./.",
+        "Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo và thay thế Nghị định 91/CP ngày 17 tháng 8 năm 1994 của Chính phủ ban hành Điều lệ quản lý quy hoạch đô thị./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "thủ tướng",
         "Nơi nhận: Phan Văn Khải - Đã ký",
@@ -1030,5 +1035,19 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "91/CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2015/NĐ-CP",
+      "id": "congbao-11404"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

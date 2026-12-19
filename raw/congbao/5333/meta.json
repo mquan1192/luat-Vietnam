@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5333",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2015-qd-ttg-5333.htm",
+  "fetched_at": "2026-12-19T18:00:04.642085766Z",
+  "page_sha256": "a7d78e33d0d448fdf64ba97b039e0053c014cb759e427eea364adeddbb76be77",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/01/2015",
+    "Ngày hiệu lực": "16/03/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/2015/QĐ-TTg",
+    "Trích yếu": "quy định về quản lý an toàn trong hoạt động dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-5332.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2015-02-04",
+  "files": [
+    {
+      "name": "2015_183 + 184-04_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP18nFBex2INGdE5VGZW8Ca21vgQg_CsGc_L2UL-OcbYNC2UbKIlH52_63YPO7yji&file_name=2015_183+%2b+184-04_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5333/2015_183---184-04_2015_QĐ-TTg.pdf",
+      "sha256": "4ee3e055f226dd2e2b90a84e98b29eb651031182a204a8fff5ff6dd7d59a94b0",
+      "bytes": 458106,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

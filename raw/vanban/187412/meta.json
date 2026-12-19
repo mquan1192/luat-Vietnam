@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "187412",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=187412&classid=1",
+  "fetched_at": "2026-12-19T18:28:19.431232334Z",
+  "page_sha256": "c2777ddf0401a736890df19760a8fc0815f835ac76535496f8615eea169e3229",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động, Thương binh và Xã hội, Bộ Quốc phòng, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "16/08/2016",
+    "Người ký": "Phạm Minh Huân, Lê Chiêm, Nguyễn Văn Thành",
+    "Số, ký hiệu": "105/2016/TTLT-BQP-BCA-BLĐTBXH",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thực hiện một số điều của Luật Bảo hiểm xã hội và Nghị định số 33/2016/NĐ-CP ngày 10 tháng 5 năm 2016 của Chính phủ về bảo hiểm xã hội bắt buộc đối với quân nhân, công an nhân dân và người làm công tác cơ yếu hưởng lương như đối với quân nhân"
+  },
+  "files": [
+    {
+      "name": "105-ttlt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/12/105-ttlt.signed.pdf",
+      "path": "raw/vanban/187412/105-ttlt.signed.pdf",
+      "sha256": "02c8f2723ae57a55e8248f5b9adb32c64f607c1325982a2d91645293ec11e3a0",
+      "bytes": 2774723,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1091,5 +1091,7 @@ _73/VBHN-VPQH · Chương IX_
 
 Chính phủ và các cơ quan khác có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 73/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

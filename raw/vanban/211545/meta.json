@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "211545",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211545&classid=1",
+  "fetched_at": "2026-12-19T18:07:26.308714428Z",
+  "page_sha256": "a83388104dca2ea01d011f98f6f6db085903573244045130f585cde4872eed71",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/10/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Lê Huy Vịnh",
+    "Số, ký hiệu": "70/2024/TT-BQP",
+    "Trích yếu": "Quy định về cải tạo xe cơ giới, xe máy chuyên dùng thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "70-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/10/70-bqp.signed.pdf",
+      "path": "raw/vanban/211545/70-bqp.signed.pdf",
+      "sha256": "944ef17e823d4886b0e73c1828c29cc122f79f992e758c0e2d26a3efcc42eccf",
+      "bytes": 944442,
+      "content_type": "application/pdf"
+    }
+  ]
+}

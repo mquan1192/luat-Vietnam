@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "218356",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218356&classid=1",
+  "fetched_at": "2026-12-19T18:39:16.074338209Z",
+  "page_sha256": "b19a77bbc817ac3c656b051c05c01e1e048bbd511772e14006c165476e04a5fb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/06/2026",
+    "Ngày hiệu lực": "20/07/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "14/2026/TT-BVHTTDL",
+    "Trích yếu": "Ban hành Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm trong sản phẩm hàng hóa cần công bố thông tin thuộc lĩnh vực quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "14-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/14-bvhttdl.pdf",
+      "path": "raw/vanban/218356/14-bvhttdl.pdf",
+      "sha256": "e70db35824eb9e8e0532a00edb56541761f27f1e0142ef596766df58f54b1500",
+      "bytes": 620092,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "14-bvhttdl-1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/14-bvhttdl-1.pdf",
+      "path": "raw/vanban/218356/14-bvhttdl-1.pdf",
+      "sha256": "647db8acaf7e57e493393511b7a99ae081e3874d1c077cf0b922143874d6feae",
+      "bytes": 447428,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "14-bvhttdl-2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/14-bvhttdl-2.pdf",
+      "path": "raw/vanban/218356/14-bvhttdl-2.pdf",
+      "sha256": "d42e00e04231dc8ed6b89f00023ea0b09e37f4d54c4aa25e9fd028a80249644d",
+      "bytes": 465769,
+      "content_type": "application/pdf"
+    }
+  ]
+}

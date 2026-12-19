@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220146",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220146&classid=1",
+  "fetched_at": "2026-12-19T16:46:41.015476630Z",
+  "page_sha256": "8fa7e7526e06ad0d572fddbb290cd619c1bca5e70200221813533dd762403cc6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/10/2026",
+    "Ngày hiệu lực": "01/11/2026",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "42/2026/TT-BYT",
+    "Trích yếu": "Quy định tiếp nhận thông tin và quy trình cấp cứu ngoại viện"
+  },
+  "files": [
+    {
+      "name": "42-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/42-byt.signed.pdf",
+      "path": "raw/vanban/220146/42-byt.signed.pdf",
+      "sha256": "08b2ab4adc5d1142a626475c7896f85fca59f5c8dfbb50d4e8131d64d0fb0c3b",
+      "bytes": 777040,
+      "content_type": "application/pdf"
+    }
+  ]
+}

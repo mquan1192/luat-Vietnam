@@ -262,7 +262,12 @@
       "so": "17",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Cỏc Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch ủy ban nhõn dõn cỏc tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng cỏc cơ quan cú liờn quan chịu trỏch nhiệm thi hành Nghị định này./.",
+        "Cỏc Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch ủy ban nhõn dõn cỏc tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng cỏc cơ quan cú liờn quan chịu trỏch nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận:",
@@ -292,5 +297,13 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "151/2017/NĐ-CP",
+      "id": "congbao-25442"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

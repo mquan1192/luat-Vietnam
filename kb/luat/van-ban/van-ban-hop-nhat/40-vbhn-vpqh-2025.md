@@ -550,5 +550,7 @@ _40/VBHN-VPQH · Chương V_
 
 2. Pháp lệnh Công an xã số 06/2008/PL-UBTVQH12 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 40/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

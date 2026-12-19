@@ -245,7 +245,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Hội đồng Dân tộc, các Ủy ban của Quốc hội, các cơ quan thuộc Ủy ban Thường vụ Quốc hội, Văn phòng Quốc hội và Đoàn đại biểu Quốc hội tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Quy định này./.",
+        "Hội đồng Dân tộc, các Ủy ban của Quốc hội, các cơ quan thuộc Ủy ban Thường vụ Quốc hội, Văn phòng Quốc hội và Đoàn đại biểu Quốc hội tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Quy định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |"
       ]
     }
@@ -253,6 +258,12 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "752/2005/NQ-UBTVQH11"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

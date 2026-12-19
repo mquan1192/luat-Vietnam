@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217727",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217727&classid=1",
+  "fetched_at": "2026-12-19T18:33:12.242733124Z",
+  "page_sha256": "3f59ae39c0b4cc634f27cebbb8c10d875c3dc04b365e66a0bd9411df45c9137e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/04/2026",
+    "Ngày hiệu lực": "09/04/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "23/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định mã số, chuẩn nghề nghiệp, bổ nhiệm chức danh và xếp lương đối với giáo viên cơ sở giáo dục thường xuyên"
+  },
+  "files": [
+    {
+      "name": "23-bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/23-bgddt.pdf",
+      "path": "raw/vanban/217727/23-bgddt.pdf",
+      "sha256": "54e6d4feaaeb4a4b14a58e65e9b8c001342e49d0cbe91af025689c6225070d5a",
+      "bytes": 6943104,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -662,6 +662,8 @@ _15/VBHN-VPQH · Chương IV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 Số: 15/VBHN-VPQH

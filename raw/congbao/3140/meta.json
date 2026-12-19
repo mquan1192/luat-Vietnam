@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3140",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-57-2010-qd-ttg-3140.htm",
+  "fetched_at": "2026-12-19T18:06:18.574469491Z",
+  "page_sha256": "6e9655bdbfa81e218bc4cfcd53e5b42286ea6a6f4c0bb92b2a7c14c70f2d5320",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/09/2010",
+    "Ngày hiệu lực": "10/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "57/2010/QĐ-TTg",
+    "Trích yếu": "về miễn tiền thuê đất đối với các dự án xây dựng kho dự trữ 4 triệu tấn lúa, ngô, kho lạnh bảo quản thủy sản, rau quả và kho tạm trữ cà phê theo quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-3138.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2010-10-01",
+  "files": [
+    {
+      "name": "2010_573 + 574-57_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROGkL41tYwyOzYJgwxfR3fFluJF8UlkqohQpVJuqR658XOfLLQKztqEcmYlyalitz&file_name=2010_573+%2b+574-57_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3140/2010_573---574-57_2010_QĐ-TTg.pdf",
+      "sha256": "1de120ef532347848e3bdf0930064bcf521364711b059494f3d0aaa867437716",
+      "bytes": 248262,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

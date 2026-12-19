@@ -583,10 +583,21 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài nguyên và Môi trường có trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I MẪU ĐĂNG Kí KINH DOANH CHẾ PHẨM SINH HỌC TRONG XỬ Lí CHẤT THẢI (Kốm theo Nghị định số 60/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) TẤN TỔ CHỨC/CƠ SỞ",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "MẪU ĐĂNG Kí KINH DOANH CHẾ PHẨM SINH HỌC TRONG XỬ Lí CHẤT THẢI (Kốm theo Nghị định số 60/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) TẤN TỔ CHỨC/CƠ SỞ",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:.........",
         "........., ngày....... tháng....... năm 20......",
@@ -607,8 +618,14 @@
         "Đề nghị............. xem xét cấp Giấy chứng nhận đăng ký lưu hành chế phẩm sinh học./.",
         "Tài liệu gửi kèm theo:...........",
         "ĐẠI DIỆN TỔ CHỨC, CƠ SỞ CÁ NHÂN ĐĂNG KÝ",
-        "(Ký, ghi rõ họ tên và đóng dấu (nếu có))",
-        "Phụ lục II MẪU GIỚI THIỆU CHẾ PHẨM SINH HỌC TRONG XỬ LÝ CHẤT THẢI TẠI VIỆT NAM (Kèm theo Nghị định số 60/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) TÊN TỔ CHỨC/CƠ SỞ",
+        "(Ký, ghi rõ họ tên và đóng dấu (nếu có))"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "MẪU GIỚI THIỆU CHẾ PHẨM SINH HỌC TRONG XỬ LÝ CHẤT THẢI TẠI VIỆT NAM (Kèm theo Nghị định số 60/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) TÊN TỔ CHỨC/CƠ SỞ",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:.........",
         "........., ngày....... tháng....... năm 20......",
@@ -628,8 +645,14 @@
         "g) Xuất xứ chủng gốc vi sinh vật đối với chế phẩm vi sinh vật:",
         "5. Những lưu ý khác:",
         "ĐẠI DIỆN TỔ CHỨC/CƠ SỞ CÁ NHÂN ĐĂNG KÝ",
-        "(Ký, ghi rõ họ tên và đóng dấu (nếu có))",
-        "Phụ lục III DANH MỤC HÀNG NGUY HIỂM LÀ CÁC CHẤT ĐỘC HẠI, CHẤT LÂY NHIỄM (Kèm theo Nghị định số 60/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ)",
+        "(Ký, ghi rõ họ tên và đóng dấu (nếu có))"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "DANH MỤC HÀNG NGUY HIỂM LÀ CÁC CHẤT ĐỘC HẠI, CHẤT LÂY NHIỄM (Kèm theo Nghị định số 60/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ)",
+      "noi_dung": [
         "STT",
         "Tên hàng Số UN",
         "(1) (2) (3)",
@@ -882,8 +905,14 @@
         "1 tấn/chuyến 1 tấn/chuyến 1 tấn/chuyến 1 tấn/chuyến 0,1 tấn/chuyến 0,1 tấn/chuyến 0,1 tấn/chuyến 0,1 tấn/chuyến 0,1 tấn/chuyến 0,1 tấn/chuyến 1 tấn/chuyến Ghi chú: Cột (5) - Số hiệu nguy hiểm là mã số gồm hai hoặc ba chữ số và thể hiện bản chất vật lý hoặc hóa học của loại hàng nguy hiểm được vận chuyển (26: khí độc, 60: chất độc, 66: chất có độc tính cao, 606: chất lây nhiễm) theo hướng dẫn chung của Liên hợp quốc về vận chuyển hàng nguy hiểm, trong đó:",
         "- Chữ số đầu tiên là số 6 thể hiện là chất độc hoặc có rủi ro lây nhiễm; chữ số đầu tiên là số 2 thể hiện là phát thải khí khi chịu áp suất hoặc có phản ứng hóa học;",
         "- Chữ số thứ hai lặp lại chữ số thứ nhất thể hiện sự gia tăng tính nguy hiểm;",
-        "chữ số thứ hai là số 0 thể hiện sự miêu tả chính xác đặc tính nguy hiểm của hàng vận chuyển.",
-        "Phụ lục IV KẾ HOẠCH PHỀNG NGỪA VÀ ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG TRONG VẬN CHUYỂN HÀNG NGUY HIỂM (Kốm theo Nghị định số 60/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) I. THỄNG TIN VỀ LOẠI HÀNG NGUY HIỂM CẦN VẬN CHUYỂN",
+        "chữ số thứ hai là số 0 thể hiện sự miêu tả chính xác đặc tính nguy hiểm của hàng vận chuyển."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "KẾ HOẠCH PHỀNG NGỪA VÀ ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG TRONG VẬN CHUYỂN HÀNG NGUY HIỂM (Kốm theo Nghị định số 60/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) I. THỄNG TIN VỀ LOẠI HÀNG NGUY HIỂM CẦN VẬN CHUYỂN",
+      "noi_dung": [
         "1. Tên hàng nguy hiểm, loại, nhóm hàng, số UN, mã số CAS, số hiệu nguy hiểm.",
         "2. Khối lượng hàng nguy hiểm cần vận chuyển.",
         "3. Lịch trình vận chuyển (thời gian vận chuyển, địa điểm (nơi đi, điểm trung chuyển, nơi đến)).",
@@ -910,8 +939,14 @@
         "- Số điện thoại liên lạc của cơ quan quản lý nhà nước có thẩm quyền cấp giấy phép vận chuyển hàng nguy hiểm; cơ quan quản lý môi trường, cơ quan cảnh sát phòng cháy và chữa cháy, cơ quan cảnh sát môi trường và các cơ quan có liên quan khác tại các địa phương theo lịch trình vận chuyển.",
         "- Mô tả kế hoạch phối hợp giữa các cơ quan có liên quan.",
         "......, ngày...... tháng...... năm..........",
-        "Chủ phương tiện vận chuyển hàng nguy hiểm/ Chủ hàng nguy hiểm (Ký tên, đóng dấu)",
-        "Phụ lục V YẤU CẦU KỸ THUẬT, QUY TRÈNH QUẢN Lí ĐỐI VỚI CHỦ XỬ Lí CHẤT THẢI NGUY HẠI (Kốm theo Nghị định số 60/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) I. BAO Bè CHẤT THẢI NGUY HẠI (sau đây gọi tắt là CTNH)",
+        "Chủ phương tiện vận chuyển hàng nguy hiểm/ Chủ hàng nguy hiểm (Ký tên, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "V",
+      "tieu_de": "YẤU CẦU KỸ THUẬT, QUY TRÈNH QUẢN Lí ĐỐI VỚI CHỦ XỬ Lí CHẤT THẢI NGUY HẠI (Kốm theo Nghị định số 60/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) I. BAO Bè CHẤT THẢI NGUY HẠI (sau đây gọi tắt là CTNH)",
+      "noi_dung": [
         "1. Bao bì CTNH (vỏ cứng hoặc vỏ mềm) phải đáp ứng các yêu cầu chung như sau:",
         "a) Toàn bộ vỏ bao bì có khả năng chống được sự ăn mòn, không bị gỉ, không phản ứng hóa học với CTNH chứa bên trong, có khả năng chống thấm hoặc thẩm thấu, rò rỉ, đặc biệt tại điểm tiếp nối và vị trí nạp, xả chất thải; bao bì mềm có ít nhất 02 lớp vỏ.",
         "b) Chịu được va chạm, không bị hư hỏng, rách vỡ vỏ bởi trọng lượng chất thải trong quá trình sử dụng thông thường;",
@@ -1008,6 +1043,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "54/2024/NĐ-CP",
+      "id": "congbao-41928"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

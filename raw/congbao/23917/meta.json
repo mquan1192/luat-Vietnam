@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23917",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-17-2017-qd-ttg-23917.htm",
+  "fetched_at": "2026-12-19T17:53:27.862572487Z",
+  "page_sha256": "a84cea36049c0d2423302be7f6f8a57972433f8a595c4d608f319ad06a5f2c3e",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/05/2017",
+    "Ngày hiệu lực": "15/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "17/2017/QĐ-TTg",
+    "Trích yếu": "về tổ chức và hoạt động của Viện Khoa học An toàn và Vệ sinh lao động thuộc Tổng Liên đoàn Lao động Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-23916.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2017-06-09",
+  "files": [
+    {
+      "name": "2017_425 + 426_17-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRJCBfeGVMmPQimFuUYRtKmgSmJ87RPZ2JxcJnuUqgn0VaoenW4Kp_931NBQ_dq-__D1y_Ry7F2ej7HXQTR7QZA~~&file_name=2017_425+%2b+426_17-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_425 + 426_17-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRJCBfeGVMmPQimFuUYRtKjbH9_8yhMCJj3w8JNIRh7Xu6vfqMoIofGmdX32SBsmLdqSCfBjtRvQIz1JZobd0mA~~&file_name=2017_425+%2b+426_17-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/23917/2017_425---426_17-2017-QĐ-TTg.doc",
+      "sha256": "e22c1f542b841caa2e730ddcc84f4095dd159de03f225ca4ed361041c5bf8d59",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

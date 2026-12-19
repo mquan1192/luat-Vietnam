@@ -512,10 +512,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục MẪU PHIẾU ĐÁNH GIÁ VÀ PHÂN LOẠI CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC (Ban hành kèm theo Nghị định số 56/2015/NĐ-CP ngày 09 tháng 6 năm 2015 của Chính phủ về đánh giá và phân loại cán bộ, công chức, viên chức)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU PHIẾU ĐÁNH GIÁ VÀ PHÂN LOẠI CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC (Ban hành kèm theo Nghị định số 56/2015/NĐ-CP ngày 09 tháng 6 năm 2015 của Chính phủ về đánh giá và phân loại cán bộ, công chức, viên chức)",
+      "noi_dung": [
         "1. Phiếu đánh giá và phân loại cán bộ (Mẫu số 01).",
         "2. Phiếu đánh giá và phân loại công chức (Mẫu số 02).",
         "3. Phiếu đánh giá và phân loại viên chức (Mẫu số 03).",
@@ -690,7 +700,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "88/2017/NĐ-CP",
       "id": "congbao-24379"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2020/NĐ-CP",
+      "id": "congbao-31896"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -690,7 +690,12 @@
         "a) Tổ chức xác định số lượng xe ô tô được sử dụng của các cơ quan, tổ chức đơn vị, doanh nghiệp nhà nước thuộc phạm vi quản lý theo đúng tiêu chuẩn, định mức theo quy định tại Nghị định này, thông báo cho các cơ quan, tổ chức, đơn vị, doanh nghiệp nhà nước thuộc phạm vi quản lý và Bộ Tài chính được biết. Các đơn vị thuộc, trực thuộc bộ là đơn vị dự toán cấp I cũng phải thực hiện theo quy định này.",
         "b) Chỉ đạo cơ quan, tổ chức, đơn vị, doanh nghiệp nhà nước thuộc phạm vi quản lý thực hiện việc quản lý, sử dụng xe ô tô theo đúng tiêu chuẩn, định mức và xử lý xe ô tô dôi dư, thanh lý xe ô tô khi đủ điều kiện theo quy định tại Nghị định này; bố trí, sắp xếp đội ngũ lái xe khi xử lý xe ô tô dôi dư theo quy định của pháp luật về lao động; hạch toán và công khai chi phí sử dụng xe ô tô, chi phí khoán kinh phí sử dụng xe ô tô, thuê dịch vụ xe ô tô phục vụ công tác theo quy định của pháp luật; cập nhật dữ liệu về xe ô tô vào Cơ sở dữ liệu quốc gia về tài sản công theo quy định.",
         "4. Bộ Ngoại giao ban hành Quy chế quản lý, sử dụng xe ô tô lễ tân nhà nước sau khi có ý kiến của các cơ quan có liên quan.",
-        "5. Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng thành viên, Chủ tịch Hội đồng quản trị các tập đoàn kinh tế, Thủ trưởng các cơ quan, tổ chức, đơn vị, doanh nghiệp có liên quan và cán bộ, công chức, viên chức, người lao động làm việc tại các cơ quan, tổ chức, đơn vị, doanh nghiệp nhà nước chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng thành viên, Chủ tịch Hội đồng quản trị các tập đoàn kinh tế, Thủ trưởng các cơ quan, tổ chức, đơn vị, doanh nghiệp có liên quan và cán bộ, công chức, viên chức, người lao động làm việc tại các cơ quan, tổ chức, đơn vị, doanh nghiệp nhà nước chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     }
@@ -699,12 +704,24 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2019/NĐ-CP",
+      "id": "congbao-28145"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "153/2025/NĐ-CP",
       "id": "congbao-45103"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "379/2026/NĐ-CP",
+      "id": "congbao-470688"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

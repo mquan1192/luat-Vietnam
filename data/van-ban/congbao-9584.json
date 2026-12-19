@@ -718,10 +718,21 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I MẪU TỜ KHAI, ĐƠN ĐỀ NGHỊ (Ban hành kèm theo Nghị định số 161/2013/NĐ-CP ngày 12 tháng 11 năm 2013 của Chính phủ) Mẫu số 1: Tờ khai đề nghị đăng ký thay đổi.",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "MẪU TỜ KHAI, ĐƠN ĐỀ NGHỊ (Ban hành kèm theo Nghị định số 161/2013/NĐ-CP ngày 12 tháng 11 năm 2013 của Chính phủ) Mẫu số 1: Tờ khai đề nghị đăng ký thay đổi.",
+      "noi_dung": [
         "Mẫu số 2: Tờ khai đăng ký tàu biển.",
         "Mẫu số 3: Tờ khai xóa đăng ký tàu biển.",
         "Mẫu số 4: Đơn đề nghị cấp lại giấy chứng nhận đăng ký tàu biển.",
@@ -795,8 +806,14 @@
         "Dead weight Ngày đặt ky: .........................................",
         "Date of the keel laid Nơi đóng:..............................................",
         "Place of building ................., ngày....... tháng......... năm........",
-        "place Date month year CHỦ TÀU Shipowner (Ký, ghi rõ họ tên, đóng dấu) (sign, full name and stamp)",
-        "Phụ lục II MẪU GIẤY CHỨNG NHẬN (Ban hành kèm theo Nghị định số 161/2013/NĐ-CP ngày 12 tháng 11 năm 2013 của Chính phủ) Mẫu số 1: Giấy chứng nhận đăng ký có thời hạn tàu biển Việt Nam.",
+        "place Date month year CHỦ TÀU Shipowner (Ký, ghi rõ họ tên, đóng dấu) (sign, full name and stamp)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "MẪU GIẤY CHỨNG NHẬN (Ban hành kèm theo Nghị định số 161/2013/NĐ-CP ngày 12 tháng 11 năm 2013 của Chính phủ) Mẫu số 1: Giấy chứng nhận đăng ký có thời hạn tàu biển Việt Nam.",
+      "noi_dung": [
         "Mẫu số 2: Giấy chứng nhận đăng ký tạm thời tàu biển Việt Nam.",
         "Mẫu số 3: Giấy chứng nhận đăng ký tàu biển Việt Nam đang đóng.",
         "Mẫu số 4: Giấy chứng nhận đăng ký tàu biển Việt Nam.",
@@ -921,8 +938,14 @@
         "Shipowner (name, address, ratio of ownership).",
         "Cấp tại................., ngày..... tháng..... năm.......",
         "Issued at............……, on........................",
-        "Số giấy phép:……………… Tên, chữ ký người có thẩm quyền Number of permission Full name, signature of duly authorized official",
-        "Phụ lục III MẪU SỔ ĐĂNG KÝ TÀU BIỂN QUỐC GIA (Ban hành kèm theo Nghị định số 161/2013/NĐ-CP ngày 12 tháng 11 năm 2013 của Chính phủ) ĐĂNG KÝ TÀU BIỂN Số:.........................",
+        "Số giấy phép:……………… Tên, chữ ký người có thẩm quyền Number of permission Full name, signature of duly authorized official"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "MẪU SỔ ĐĂNG KÝ TÀU BIỂN QUỐC GIA (Ban hành kèm theo Nghị định số 161/2013/NĐ-CP ngày 12 tháng 11 năm 2013 của Chính phủ) ĐĂNG KÝ TÀU BIỂN Số:.........................",
+      "noi_dung": [
         "I. SỞ HỮU TÀU",
         "Tên tàu:............. Hô hiệu................ Số IMO.............. Mã nhận dạng MMSI:............",
         "Chủ tàu (tên; địa chỉ; điện thoại; fax, tỷ lệ sở hữu tàu):",
@@ -969,20 +992,20 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "29/2009/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "77/2011/NĐ-CP",
       "id": "congbao-9583"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2009/NĐ-CP"
     }
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "171/2016/NĐ-CP",
       "id": "congbao-21825"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

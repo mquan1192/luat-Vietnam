@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26376",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-22-2018-qd-ttg-26376.htm",
+  "fetched_at": "2026-12-19T17:49:45.336857640Z",
+  "page_sha256": "16428f32b6e5daa0e42f10f932dab8a095ffb94bfd44a534ec447f610c6f4456",
+  "attrs": {
+    "Công báo": "587 + 588",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "22/2018/QĐ-TTg",
+    "Trích yếu": "về xây dựng, thực hiện hương ước, quy ước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/587-588-26374.htm",
+  "cong_bao_title": "Công báo số 587 + 588 ngày 2018-05-18",
+  "files": [
+    {
+      "name": "2018_587 + 588_22-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoMCyi3MUGufXQi_ZWPPidF0NwzQuhzj1WvfU6QIyO1CHaVj4g6nSZMqSCxh1f5skv4gwOj64w8fc9l09mHUL2A~~&file_name=2018_587+%2b+588_22-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_587 + 588_22-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoMCyi3MUGufXQi_ZWPPidKOxkl-ZKfFVzEoDzRVfe7lfTlh5ewigEUza7ppOhBYzMbUU5OvrdYYc05x7rraMmw~~&file_name=2018_587+%2b+588_22-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26376/2018_587---588_22-2018-QĐ-TTg.doc",
+      "sha256": "bb13e7973015f9db8f4bc846221b8a311241201b10164c1810a9906b8ba9817c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

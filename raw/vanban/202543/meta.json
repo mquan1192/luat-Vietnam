@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "202543",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=202543&classid=1",
+  "fetched_at": "2026-12-19T18:14:00.022446807Z",
+  "page_sha256": "84ed75940ca254dc9d53193011056df7f567b5960ce942f1abbe9519d298a726",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Quốc phòng, Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/01/2021",
+    "Ngày hiệu lực": "09/03/2021",
+    "Người ký": "Nguyễn Huy Tiến, Lê Quý Vương, Lê Chiêm",
+    "Số, ký hiệu": "08/2021/TTLT-BQP-BCA-VKSNDTC",
+    "Trích yếu": "Quy định về phối hợp trong việc bắt, tạm giữ và kiểm sát việc bắt, tạm giữ của cơ quan, người được giao nhiệm vụ tiến hành một số hoạt động điều tra của Bộ đội Biên phòng, lực lượng Cảnh sát biển"
+  },
+  "files": [
+    {
+      "name": "08-ttlt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/01/08-ttlt.signed.pdf",
+      "path": "raw/vanban/202543/08-ttlt.signed.pdf",
+      "sha256": "5deda78032574d0f890ca9ab753c6a90cdc0ab6c29d2973f564893528b97ab34",
+      "bytes": 843332,
+      "content_type": "application/pdf"
+    }
+  ]
+}

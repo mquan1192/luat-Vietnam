@@ -1210,7 +1210,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ Quốc phòng, Bộ Công an vận dụng các quy định về thông tin, thống kê, đánh giá khoa học, công nghệ và đổi mới sáng tạo tại Nghị định này, xây dựng và ban hành các quy định thuộc phạm vi quản lý.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Chí Dũng |"
       ]
     },
@@ -2077,11 +2082,6 @@
       "id": "congbao-2428"
     },
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "29/2013/QH13",
-      "id": "congbao-2426"
-    },
-    {
       "loai": "huong_dan",
       "so_ky_hieu": "93/2025/QH15",
       "id": "congbao-45589"
@@ -2090,6 +2090,11 @@
       "loai": "thay_the",
       "so_ky_hieu": "11/2014/NĐ-CP",
       "id": "congbao-5832"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2013/QH13",
+      "id": "congbao-2426"
     }
   ],
   "tinh_trang": "con_hieu_luc"

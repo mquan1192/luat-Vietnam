@@ -980,7 +980,10 @@
     {
       "kind": "dieu",
       "so": "3",
-      "tieu_de": "Giấy phép này có giá trị đến hết ngày... tháng... năm...",
+      "tieu_de": "Giấy phép này có giá trị đến hết ngày... tháng... năm..."
+    },
+    {
+      "kind": "cuoi",
       "noi_dung": [
         "| Nơi nhận: - Như Điều 2; - Cục Cảnh sát điều tra tội phạm về ma túy; - Tổng cục Hải quan; - Chi cục Hải quan cửa khẩu; - Lưu: VT, ...(5) . | CỤC TRƯỞNG (Ký tên và đóng dấu) |",
         "Ghi chú:",
@@ -1264,10 +1267,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "26/2026/NĐ-CP",
       "id": "congbao-468804"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

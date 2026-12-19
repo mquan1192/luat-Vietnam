@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28981",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-2019-qd-ttg-28981.htm",
+  "fetched_at": "2026-12-19T17:46:13.021489817Z",
+  "page_sha256": "d4d8fe0178757d4f8d24381033449180fb1ca17e2a558a34c1fa87c79a80d6d0",
+  "attrs": {
+    "Công báo": "453 + 454",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/05/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "19/2019/QĐ-TTg",
+    "Trích yếu": "về việc giữ lại con dấu hết giá trị sử dụng của một số cơ quan, tổ chức, chức danh nhà nước để lưu trữ, phục vụ nghiên cứu lịch sử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-28979.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2019-05-24",
+  "files": [
+    {
+      "name": "2019_453 + 454_19-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6G6SK5djKLUCMVZt4NtzmM8m_M9uvDmsFY3Ct9FdRF_G3u6hRu4-EZ88QNdy6O5pCztkid9fAVW_GhonJ5es_w~~&file_name=2019_453+%2b+454_19-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_453 + 454_19-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6G6SK5djKLUCMVZt4NtzmJAQoV_Mp_ifG69idJEXmZxAgmDOCHjS-_QnRQRnJcI2lT1rdZoIHyhniphLW-gEKw~~&file_name=2019_453+%2b+454_19-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/28981/2019_453---454_19-2019-QĐ-TTg.doc",
+      "sha256": "9d3e7832cab2e4346e3c265fd865ec940a64077ec1d62581c500cc30c9709566",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

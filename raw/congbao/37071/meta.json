@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37071",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-11-2022-qd-ttg-37071.htm",
+  "fetched_at": "2026-12-19T17:38:43.981439520Z",
+  "page_sha256": "2225a017e92307c37fcfe781a456707f744ac2bd544536085a7362d4af1fef8e",
+  "attrs": {
+    "Công báo": "339 + 340",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/04/2022",
+    "Ngày hiệu lực": "27/04/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "11/2022/QĐ-TTg",
+    "Trích yếu": "về tín dụng đối với cơ sở giáo dục mầm non, tiểu học ngoài công lập bị ảnh hưởng bởi đại dịch COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-37070.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2022-05-09",
+  "files": [
+    {
+      "name": "2022_339 + 340_11-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0QZzigbNbo7bDz7AXEyTHxBx3CcYzWFsPgfkIGTgW_Kb3lOP7ZTirDHmlJjjjUZSiaBV4AIxtTk4ynMfYhhzDA~~&file_name=2022_339+%2b+340_11-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_339 + 340_11-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0QZzigbNbo7bDz7AXEyTH2OO_DqmkiPoO1I-lAgNI7tAmy2PEyLQMvMuCtDIIjMnUX3d1bRuCY-LB_wnkzLtdA~~&file_name=2022_339+%2b+340_11-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/37071/2022_339---340_11-2022-QĐ-TTg.doc",
+      "sha256": "93ff1a77b77e2408fe83a9a35a2e77bd91dfa52c434321b6ab0d21b4947f0220",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

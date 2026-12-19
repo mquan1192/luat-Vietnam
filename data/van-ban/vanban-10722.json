@@ -110,7 +110,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Nghị định này có hiệu lực sau 15 ngày, kể từ ngày ký. Các quy định trước đây trái Nghị định này đều bãi bỏ ./.",
+        "Nghị định này có hiệu lực sau 15 ngày, kể từ ngày ký. Các quy định trước đây trái Nghị định này đều bãi bỏ ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -145,5 +150,13 @@
       "loai": "sua_doi",
       "so_ky_hieu": "67/1999/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "53/2005/NĐ-CP",
+      "id": "vanban-14679"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -382,7 +382,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưưởng Bộ Tài chính chủ trì, phối hợp với các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ có liên quan hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưưởng, Thủ trưưởng cơ quan ngang Bộ, Thủ trưưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưưởng, Thủ trưưởng cơ quan ngang Bộ, Thủ trưưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận:",
@@ -412,5 +417,23 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/2000/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "174/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2012/NĐ-CP",
+      "id": "congbao-2802"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

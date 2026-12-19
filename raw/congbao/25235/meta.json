@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25235",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-48-2017-qd-ttg-25235.htm",
+  "fetched_at": "2026-12-19T17:51:08.525099845Z",
+  "page_sha256": "684301b4f6cf77e96c9e2e1f2e3651ebd26bbeed2814f2598976654b4d54337d",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "48/2017/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Địa chất và Khoáng sản Việt Nam trực thuộc Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-25225.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2017-12-17",
+  "files": [
+    {
+      "name": "2017_941 + 942_48-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS05BjgMyHWZ2II-3h4OpsTh6nrbpuy2y8nWlbnyyh0riWN8ymGsDL4BUVfsq5TEYa49JmZI3uJQtuE5bI0AEVw~~&file_name=2017_941+%2b+942_48-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_941 + 942_48-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS05BjgMyHWZ2II-3h4OpseKl7HODt_sMDpVt8-1A4pCktbQiaxnSXnsGNyYmFUpijA7D4nFvN1CzIN_xdB9lyA~~&file_name=2017_941+%2b+942_48-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/25235/2017_941---942_48-2017-QĐ-TTg.doc",
+      "sha256": "7381eaeeac708ad5b79fb593efeff072d789ccd45382d18faf14aeceb6da5733",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

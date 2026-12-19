@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22660",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-10-2017-qd-ttg-22660.htm",
+  "fetched_at": "2026-12-19T17:53:50.100513809Z",
+  "page_sha256": "566c563674ab10975eb6c069a552ff7a2374b6b94ecea328b47bb9afa608c65b",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/04/2017",
+    "Ngày hiệu lực": "25/05/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "10/2017/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý và thực hiện Chương trình phát triển công nghiệp hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-22658.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2017-04-18",
+  "files": [
+    {
+      "name": "10_2017_QĐ-TTg(17250).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRayusxYQvHzH6sEeejF1siMYPhORWsJPpVRO5CrCxdpxGP8JzdTldYk-9RTRowrrz&file_name=10_2017_Q%c4%90-TTg(17250).pdf",
+      "path": "raw/congbao/22660/10_2017_QĐ-TTg-17250-.pdf",
+      "sha256": "579e0625317e4a1c2f447ceafb3f4e5b6b3edbf339cc8e796bdd03504e05667b",
+      "bytes": 351380,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7414",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2011-qd-ttg-7414.htm",
+  "fetched_at": "2026-12-19T18:07:36.058982502Z",
+  "page_sha256": "dcc8793a098bbd447934d24e51952ef84c01a66c3833b3e21844dd7d36593af3",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2011/QĐ-TTg",
+    "Trích yếu": "tăng cường cán bộ cho các xã thuộc huyện nghèo để thực hiện Nghị quyết số 30a/2008/NQ-CP ngày 27 tháng 12 năm 2008 của Chính phủ về Chương trình hỗ trợ giảm nghèo nhanh và bền vững đối với 61 huyện nghèo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-7411.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2011-02-02",
+  "files": [
+    {
+      "name": "2011_83 + 84-08_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-kOqGd1TsrlLiHUneQPipl-gIOh3ta7zBPUmpTFUNvP54zuNs5xbeQfFhwoPN23K&file_name=2011_83+%2b+84-08_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7414/2011_83---84-08_2011_QĐ-TTg.pdf",
+      "sha256": "eec682a0d0ccaec6643d3f8288f3a3c58d8e051fab6f1a898dc4007f366f38fe",
+      "bytes": 302016,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

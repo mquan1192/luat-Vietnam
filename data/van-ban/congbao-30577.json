@@ -637,7 +637,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 16 tháng 3 năm 2020 và bãi bỏ các quy định về thủ tục hành chính trong lĩnh vực thu và hoàn trả các khoản thu ngân sách nhà nước qua Kho bạc Nhà nước; lĩnh vực kiểm soát chi ngân sách nhà nước qua Kho bạc Nhà nước; lĩnh vực đăng ký và sử dụng tài khoản tại Kho bạc Nhà nước tại các văn bản quy phạm pháp luật hiện hành.",
         "2. Trường hợp các văn bản quy phạm pháp luật được viện dẫn tại Nghị định này được sửa đổi, bổ sung, thay thế bằng văn bản quy phạm pháp luật khác, thì áp dụng theo văn bản sửa đổi, bổ sung, thay thế đó.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -2200,5 +2205,17 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "99/2021/NĐ-CP",
+      "id": "congbao-34819"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "347/2025/NĐ-CP",
+      "id": "congbao-468311"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

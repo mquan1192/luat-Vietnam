@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27533",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-42-2018-qd-ttg-27533.htm",
+  "fetched_at": "2026-12-19T17:48:23.507389288Z",
+  "page_sha256": "e7ec43b5cf5babd534a9ce5af89cea3b7f48b04d4ec9c7073ff31ea7dc5438cb",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/10/2018",
+    "Ngày hiệu lực": "10/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "42/2018/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Nghiên cứu quản lý kinh tế Trung ương thuộc Bộ Kế hoạch và Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-27532.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2018-11-03",
+  "files": [
+    {
+      "name": "2018_1021 + 1022_42-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJp6bsYm4vQXv8FN1WSvBf7DC3ydwFe-jtWkDkpB8sFHuqk8YWU1lxzuLfMAYDZQwrrR00g9G4R4ZmZi6uefFOw~~&file_name=2018_1021+%2b+1022_42-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_1021 + 1022_42-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJp6bsYm4vQXv8FN1WSvBf6pYrIh2pZD-dsqe6GzhA1gddwTMrRQq2VXorYFfQIuCTYeU53sZWnPUv0_F0uecFQ~~&file_name=2018_1021+%2b+1022_42-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27533/2018_1021---1022_42-2018-QĐ-TTg.doc",
+      "sha256": "563fc844868be2932018fd0b71f5a784b8e75be6aae3ec2e82cc923a3bc33372",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

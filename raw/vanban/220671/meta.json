@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220671",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220671&classid=1",
+  "fetched_at": "2026-12-19T16:32:07.484552780Z",
+  "page_sha256": "2d68dfa66263d9076fa4abfd12b3365274d98f02f9410654b10538cf5f1c5760",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "57/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động"
+  },
+  "files": [
+    {
+      "name": "57luatsdbsluatatvsld_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/57luatsdbsluatatvsld_0001.signed.pdf",
+      "path": "raw/vanban/220671/57luatsdbsluatatvsld_0001.signed.pdf",
+      "sha256": "7c641be25e99f59864d3f8f00d8241f8b63301ae643cbddd28943e485b65403f",
+      "bytes": 5530214,
+      "content_type": "application/pdf"
+    }
+  ]
+}

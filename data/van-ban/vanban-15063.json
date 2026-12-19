@@ -418,7 +418,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo, thay thế Nghị định số 60/2002/NĐ-CP ngày 06 tháng 6 năm 2002 của Chính phủ quy định về việc xác định trị giá tính thuế đối với hàng hoá nhập khẩu theo nguyên tắc của Hiệp định thực hiện Điều 7 Hiệp định chung về thuế quan và thương mại. Các quy định trước đây trái với Nghị định này đều bị bãi bỏ.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "Thủ tướng",
         "Nơi nhận:",
@@ -448,5 +453,12 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2002/NĐ-CP",
+      "id": "vanban-10696"
+    }
   ]
 }

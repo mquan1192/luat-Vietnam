@@ -41,6 +41,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng", "Hình sự, an ninh, quốc phò
   - Điều 5. Đồng tiền trả nợ
   - Điều 6. Trách nhiệm của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài
   - Điều 7. Tổ chức thực hiện3
+- **Phụ lục. BÁO CÁO DƯ NỢ CHO VAY BẰNG NGOẠI TỆ**
 
 ## Toàn văn
 
@@ -161,6 +162,8 @@ Trường hợp khi đến hạn trả nợ vay bằng ngoại tệ, do nguyên 
 3. Đối với các khoản cho vay áp dụng các phương thức cho vay từng lần, cho vay theo dự án đầu tư, cho vay hợp vốn theo hợp đồng tín dụng được ký kết trước ngày Thông tư này có hiệu lực thi hành, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và khách hàng vay thực hiện các nội dung trong hợp đồng tín dụng đã ký kết phù hợp với quy định của pháp luật có hiệu lực thi hành tại thời điểm ký kết hợp đồng tín dụng đó hoặc thỏa thuận sửa đổi, bổ sung hợp đồng tín dụng phù hợp với quy định tại Thông tư này. Đối với các khoản cho vay áp dụng phương thức cho vay theo hạn mức tín dụng theo hợp đồng tín dụng được ký kết trước ngày Thông tư này có hiệu lực thi hành được giải ngân kể từ ngày Thông tư này có hiệu lực thi hành, thì tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và khách hàng vay thực hiện theo quy định tại Thông tư này.
 
 4. Chánh Văn phòng, Vụ trưởng Vụ Chính sách tiền tệ và Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước Việt Nam, Giám đốc Ngân hàng Nhà nước Việt Nam chi nhánh các tỉnh, thành phố trực thuộc Trung ương; Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thi hành Thông tư này./.
+
+### Phụ lục. BÁO CÁO DƯ NỢ CHO VAY BẰNG NGOẠI TỆ
 
 Điều 3 của Thông tư số 31/2016/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 24/2015/TT-NHNN ngày 08 tháng 12 năm 2015 của Thống đốc Ngân hàng Nhà nước quy định cho vay bằng ngoại tệ của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay là người cư trú, có hiệu lực kể từ ngày 01 tháng 01 năm 2017 quy định như sau:
 

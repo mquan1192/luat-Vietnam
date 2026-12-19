@@ -335,7 +335,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày ký ban hành.",
         "2. Tổ chức, cá nhân đã nộp hồ sơ cho cơ quan quản lý nhà nước có thẩm quyền để được cấp Giấy chứng nhận đủ điều kiện kinh doanh trong lĩnh vực kế toán, kiểm toán, thẩm định giá, xổ số, trò chơi điện tử có thưởng dành cho người nước ngoài, casino, đặt cược, dịch vụ xếp hạng tín nhiệm, dịch vụ quản lý quỹ hưu trí tự nguyện; Giấy phép thành lập và hoạt động trong lĩnh vực kinh doanh bảo hiểm, kinh doanh chứng khoán; Giấy chứng nhận đăng ký hoạt động văn phòng đại diện tổ chức kinh doanh chứng khoán của tổ chức kinh doanh chứng khoán nước ngoài; chấp thuận công ty chứng khoán được thực hiện giao dịch ký quỹ, giao dịch trong ngày; chấp thuận cho doanh nghiệp kiểm toán được kiểm toán cho đơn vị có lợi ích công chúng trước ngày Nghị định này có hiệu lực thi hành mà chưa được cơ quan quản lý nhà nước cấp giấy hoặc chấp thuận thì được áp dụng các điều kiện đầu tư, kinh doanh quy định tại Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -345,7 +350,44 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "06/2017/NĐ-CP",
+      "id": "congbao-22195"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "73/2016/NĐ-CP",
+      "id": "congbao-20252"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "86/2016/NĐ-CP",
+      "id": "congbao-20273"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "88/2016/NĐ-CP",
+      "id": "congbao-20315"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "121/2021/NĐ-CP",
+      "id": "congbao-36397"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "428/2026/NĐ-CP",
+      "id": "congbao-472057"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "46/2023/NĐ-CP",
+      "id": "congbao-39715"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "78/2024/NĐ-CP",

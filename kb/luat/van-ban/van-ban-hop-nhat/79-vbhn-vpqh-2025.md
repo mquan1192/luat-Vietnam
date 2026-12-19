@@ -1026,5 +1026,7 @@ _79/VBHN-VPQH · Chương VII_
 
 2. Quy định tại khoản 1 Điều 29, điểm c khoản 2 Điều 31 và Điều 32 có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 79/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 20 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

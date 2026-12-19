@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "184346",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184346&classid=1",
+  "fetched_at": "2026-12-19T17:55:30.561660404Z",
+  "page_sha256": "3e59bd8c49e74987fc0eea52aa94718f6564adc119bc5c64f21fb97adfdb41ac",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/04/2016",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "126/2016/QH13",
+    "Trích yếu": "NGHỊ QUYẾT MIỄN NHIỆM CHỨC VỤ PHÓ CHỦ TỊCH NƯỚC"
+  },
+  "files": [
+    {
+      "name": "126.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/04/126.signed.pdf",
+      "path": "raw/vanban/184346/126.signed.pdf",
+      "sha256": "8bf44593dd9c1bfd75d9fc9456bff7ee21999b636a59fdb509022645884c9717",
+      "bytes": 141218,
+      "content_type": "application/pdf"
+    }
+  ]
+}

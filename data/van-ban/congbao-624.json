@@ -831,7 +831,12 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn, kiểm tra, giám sát việc thi hành Nghị định này. Trường hợp hướng dẫn cơ chế tài chính đặc thù đối với doanh nghiệp hoạt động trong lĩnh vực xổ sổ, Sở giao dịch chứng khoán, Trung tâm lưu ký chứng khoán thì phải được Thủ tướng Chính phủ chấp thuận bằng văn bản.",
         "2. Tổ chức chính trị, tổ chức chính trị - xã hội có thể áp dụng Nghị định này để tổ chức thực hiện việc đầu tư, quản lý vốn, tài sản tại các doanh nghiệp do mình làm chủ sở hữu.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Chủ tịch Hội đồng thành viên, Chủ tịch công ty, Tổng giám đốc, Giám đốc doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ và Người đại diện đối với phần vốn nhà nước đầu tư vào doanh nghiệp khác chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Chủ tịch Hội đồng thành viên, Chủ tịch công ty, Tổng giám đốc, Giám đốc doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ và Người đại diện đối với phần vốn nhà nước đầu tư vào doanh nghiệp khác chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -842,5 +847,12 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "91/2015/NĐ-CP",
+      "id": "congbao-17747"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

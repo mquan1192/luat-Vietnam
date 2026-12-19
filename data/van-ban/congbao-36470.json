@@ -3205,9 +3205,19 @@
         "Nơi thường trú:",
         "Số điện thoại:",
         "Mối quan hệ với người hoạt động cách mạng:",
-        "Người hoạt động cách mạng đã chết ngày... tháng... năm..../.",
+        "Người hoạt động cách mạng đã chết ngày... tháng... năm..../."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| ...., ngày... tháng... năm... Xác nhận của UBND cấp xã Ông (bà).......................... hiện thường trú tại............ và có chữ ký trên bản khai là đúng. QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ (Chữ ký, dấu) Họ và tên | .... ngày... tháng... năm... Người khai (Ký, ghi rõ họ và tên) |",
-        "Mẫu số 02",
+        "Mẫu số 02"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "BẢN KHAI",
@@ -3330,9 +3340,14 @@
         "CHÍNH PHỦ",
         "Nghị định số 131/2021/NĐ-CP ngày 30 tháng 12 năm 2021",
         "quy định chi tiết và biện pháp thi hành Pháp lệnh",
-        "Ưu đãi người có công với cách mạng",
-        "Phụ lục I",
-        "MẪU BẢN KHAI, ĐƠN VÀ CÁC VĂN BẢN, GIẤY TỜ",
+        "Ưu đãi người có công với cách mạng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "MẪU BẢN KHAI, ĐƠN VÀ CÁC VĂN BẢN, GIẤY TỜ",
+      "noi_dung": [
         "TRONG QUÁ TRÌNH CÔNG NHẬN, THỰC HIỆN CHẾ ĐỘ",
         "ƯU ĐÃI ĐỐI VỚI NGƯỜI CÓ CÔNG, THÂN NHÂN",
         "NGƯỜI Cể CỄNG VÀ NGƯỜI Cể LIẤN QUAN",
@@ -5290,9 +5305,14 @@
         "DANH SÁCH CẤP SỔ THEO DÕI PHƯƠNG TIỆN TRỢ GIÚP,",
         "DỤNG CỤ CHỈNH HÌNH, PHƯƠNG TIỆN, THIẾT BỊ CHỈNH HÌNH PHỤC HỒI CHỨC NĂNG",
         "| TT | Họ và tên | Nơi đăng ký thường trú/ Cơ quan, đơn vị công tác | Số hồ sơ NCC | Loại phương tiện trợ giúp và dụng cụ chỉnh hình, vật phẩm phụ được hưởng | Niên hạn sử dụng | Số tiền |",
-        "| NGƯỜI LẬP (Ký, ghi rõ họ và tên) | ....., ngày... tháng... năm... THỦ TRƯỞNG CƠ QUAN, ĐƠN VỊ (Ký, ghi rõ họ và tên, đóng dấu) |",
-        "Phụ lục I",
-        "MẪU BẢN KHAI, ĐƠN VÀ CÁC VĂN BẢN, GIẤY TỜ",
+        "| NGƯỜI LẬP (Ký, ghi rõ họ và tên) | ....., ngày... tháng... năm... THỦ TRƯỞNG CƠ QUAN, ĐƠN VỊ (Ký, ghi rõ họ và tên, đóng dấu) |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "MẪU BẢN KHAI, ĐƠN VÀ CÁC VĂN BẢN, GIẤY TỜ",
+      "noi_dung": [
         "TRONG QUÁ TRÌNH CÔNG NHẬN, THỰC HIỆN CHẾ ĐỘ",
         "ƯU ĐÃI ĐỐI VỚI NGƯỜI CÓ CÔNG, THÂN NHÂN",
         "NGƯỜI Cể CỄNG VÀ NGƯỜI Cể LIẤN QUAN",
@@ -5675,9 +5695,14 @@
         "QĐ số:…. Hà Nội, ngày….tháng…năm…",
         "Ngày…. tháng…. năm…. THỦ TƯỚNG",
         "Bằng số:…..",
-        "Ghi chú: Bằng “Tổ quốc ghi công” được in bằng chất liệu giấy cứng, kích thước là 43,5 cm x 35 cm. Chính giữa phía trên là Quốc huy nước Cộng hòa xã hội chủ nghĩa Việt Nam, hai bên có các khối hoa văn chuyển tiếp giữa Quốc huy và đường diềm trang trí. Nội dung, bố cục, phông chữ, cỡ chữ, màu sắc do cơ quan có thẩm quyền in bằng thiết kế đảm bảo đẹp, trang trọng, đầy đủ nội dung theo quy định.",
-        "Phụ lục II",
-        "DANH MỤC NGÀY KHỞI NGHĨA TẠI CÁC ĐỊA PHƯƠNG TRONG CÁCH MẠNG THÁNG TÁM NĂM 1945",
+        "Ghi chú: Bằng “Tổ quốc ghi công” được in bằng chất liệu giấy cứng, kích thước là 43,5 cm x 35 cm. Chính giữa phía trên là Quốc huy nước Cộng hòa xã hội chủ nghĩa Việt Nam, hai bên có các khối hoa văn chuyển tiếp giữa Quốc huy và đường diềm trang trí. Nội dung, bố cục, phông chữ, cỡ chữ, màu sắc do cơ quan có thẩm quyền in bằng thiết kế đảm bảo đẹp, trang trọng, đầy đủ nội dung theo quy định."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH MỤC NGÀY KHỞI NGHĨA TẠI CÁC ĐỊA PHƯƠNG TRONG CÁCH MẠNG THÁNG TÁM NĂM 1945",
+      "noi_dung": [
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
         "| Ngày khởi nghĩa | Tên địa phương |",
@@ -5694,9 +5719,14 @@
         "| 27/8/1945 | Rạch Giá |",
         "| 28/8/1945 | Đồng Nai Thượng, Hà Tiên |",
         "| 31/8/1945 | Vĩnh Yên |",
-        "Các tỉnh và địa phương còn lại thống nhất lấy ngày 19 tháng 8 năm 1945 để làm căn cứ./.",
-        "Phụ lục III",
-        "DANH MỤC ĐỊA BÀN ĐỊCH CHIẾM ĐÓNG, ĐỊA BÀN",
+        "Các tỉnh và địa phương còn lại thống nhất lấy ngày 19 tháng 8 năm 1945 để làm căn cứ./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "DANH MỤC ĐỊA BÀN ĐỊCH CHIẾM ĐÓNG, ĐỊA BÀN",
+      "noi_dung": [
         "CÓ CHIẾN SỰ, ĐỊA BÀN TIẾP GIÁP VÙNG ĐỊCH CHIẾM ĐÓNG",
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
@@ -5866,9 +5896,14 @@
         "| TỈNH ĐỒNG NAI |",
         "|  |  | 1 | Huyện Tân Phú: Xã Phú An, Phú Sơn, Phú Trung. | 1977 - 12/1980 |",
         "| TỈNH PHÚ YÊN |",
-        "|  |  | 1 | Huyện Sông Hinh: Xã Ea Lâm, Ea Ly, Sông Hinh. | 5/1975-12/1992 |",
-        "Phụ lục IV",
-        "DANH MỤC ĐỊA BÀN BIÊN GIỚI, TRÊN BIỂN,",
+        "|  |  | 1 | Huyện Sông Hinh: Xã Ea Lâm, Ea Ly, Sông Hinh. | 5/1975-12/1992 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "DANH MỤC ĐỊA BÀN BIÊN GIỚI, TRÊN BIỂN,",
+      "noi_dung": [
         "HẢI ĐẢO ĐẶC BIỆT KHÓ KHĂN",
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
@@ -5944,9 +5979,14 @@
         "| 23 | Khánh Hòa | 01 huyện đảo |  |",
         "|  |  | Huyện Đảo Trường Sa |  |",
         "| 24 | Bà Rịa - Vũng Tàu và Cà Mau | Khu vực Nhà giàn DK1 (14 Nhà giàn DK1 ở vùng biển Bà Rịa - Vũng Tàu và 01 Nhà giàn DK1 ở vùng biển Cà Mau) |  |",
-        "Tổng số 128 địa bàn, gồm: 120 xã biên giới đất liền, 04 huyện đảo, 01 khu vực Nhà giàn DK1, 01 xã đảo và 02 đảo.",
-        "Phụ lục V",
-        "DANH MỤC BỆNH, DỊ DẠNG, DỊ TẬT CÓ LIÊN QUAN",
+        "Tổng số 128 địa bàn, gồm: 120 xã biên giới đất liền, 04 huyện đảo, 01 khu vực Nhà giàn DK1, 01 xã đảo và 02 đảo."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "V",
+      "tieu_de": "DANH MỤC BỆNH, DỊ DẠNG, DỊ TẬT CÓ LIÊN QUAN",
+      "noi_dung": [
         "ĐẾN PHƠI NHIỄM VỚI CHẤT ĐỘC HÓA HỌC",
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
@@ -6021,8 +6061,13 @@
         "E. Các dị dạng, dị tật bẩm sinh về bất thường nhiễm sắc thể",
         "1. Hội chứng Down (Down syndrome) (Tam bội thể 21)",
         "2. Hội chứng Edwards và hội chứng Patau (Tam bội thể 18) (Edwards syndrome and Patau syndrome)",
-        "G. Tật song thai dính nhau: Sinh đôi dính nhau (conjoined twins).",
-        "Phụ lục VI",
+        "G. Tật song thai dính nhau: Sinh đôi dính nhau (conjoined twins)."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VI",
+      "noi_dung": [
         "Kí HIỆU HỒ SƠ NGƯỜI Cể CỄNG",
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
@@ -6102,9 +6147,14 @@
         "|  | Quân khu 4 | K4 |",
         "|  | Quân khu 5 | K5 |",
         "|  | Quân khu 7 | K7 |",
-        "|  | Quân khu 9 | K9 |",
-        "Phụ lục VII",
-        "MÃ HIỆU HỌC SINH, SINH VIÊN",
+        "|  | Quân khu 9 | K9 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VII",
+      "tieu_de": "MÃ HIỆU HỌC SINH, SINH VIÊN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",
         "| TT | Học sinh, sinh viên thuộc diện ưu đãi | Mã hiệu |",
@@ -6128,15 +6178,25 @@
         "|  | Con của người hoạt động kháng chiến bị nhiễm chất độc hóa học | xx/CNHH |",
         "| 14 | Con của người hoạt động kháng chiến bị nhiễm chất độc hóa học có tỷ lệ tổn thương cơ thể từ 21% đến 60% | xx/CNHH-14 |",
         "| 15 | Con của người hoạt động kháng chiến bị nhiễm chất độc hóa học có tỷ lệ tổn thương cơ thể từ 61% trở lên | xx/CNHH-15 |",
-        "Ghi chú: \"xx\" là ký hiệu của các tỉnh, thành phố trực thuộc Trung ương quy định tại Phụ lục số VI Nghị định này.",
-        "Phụ lục VIII",
-        "KÝ HIỆU MẪU HÀI CỐT LIỆT SĨ",
+        "Ghi chú: \"xx\" là ký hiệu của các tỉnh, thành phố trực thuộc Trung ương quy định tại Phụ lục số VI Nghị định này."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VIII",
+      "tieu_de": "KÝ HIỆU MẪU HÀI CỐT LIỆT SĨ",
+      "noi_dung": [
         "(Kèm theo Nghị định số 131/2021/NĐ-CP ngày 30 tháng 12 năm 2021",
         "của Chính phủ)",
         "Ký hiệu mẫu hài cốt liệt sĩ được viết bằng chữ in hoa bao gồm: Ký hiệu địa phương nơi quản lý mộ (sử dụng ký hiệu các tỉnh, thành phố Trung ương quy định Phụ lục VI Nghị định này); gạch chéo rồi ghi tên nghĩa trang liệt sĩ nơi lấy mẫu, khu, lô, hàng, mộ (giữa các ký tự hoặc số cách nhau bằng dấu gạch ngang); gạch chéo rồi ghi ngày, tháng, năm lấy mẫu (giữa các số cách nhau bằng dấu gạch ngang)",
-        "Ví dụ: Mẫu hài cốt liệt sĩ được lấy tại tỉnh Quảng Trị, nghĩa trang liệt sĩ Trường Sơn, khu B, lô II, hàng 6, mộ 49, lấy mẫu ngày 01 tháng 3 năm 2021 thì ghi ký hiệu như sau: QTI/Trường Sơn-B-II-6-49/01-3-2021./.",
-        "Phụ lục IX",
-        "MẪU BIỂU LIÊN QUAN ĐẾN HỖ TRỢ CẢI THIỆN NHÀ Ở",
+        "Ví dụ: Mẫu hài cốt liệt sĩ được lấy tại tỉnh Quảng Trị, nghĩa trang liệt sĩ Trường Sơn, khu B, lô II, hàng 6, mộ 49, lấy mẫu ngày 01 tháng 3 năm 2021 thì ghi ký hiệu như sau: QTI/Trường Sơn-B-II-6-49/01-3-2021./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IX",
+      "tieu_de": "MẪU BIỂU LIÊN QUAN ĐẾN HỖ TRỢ CẢI THIỆN NHÀ Ở",
+      "noi_dung": [
         "CHO NGƯỜI CÓ CÔNG VÀ THÂN NHÂN",
         "(Kèm theo Nghị định số 131/2021/NĐ-CP",
         "ngày 30 tháng 12 năm 2021 của Chính phủ)",

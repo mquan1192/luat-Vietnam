@@ -864,7 +864,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưởng các Bộ: Khoa học và Công nghệ, Kế hoạch và Đầu tư, Tài chính, Giáo dục và Đào tạo, Nội vụ theo chức năng, nhiệm vụ, quyền hạn của mình có trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan có trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -894,7 +899,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "262/2025/NĐ-CP",
       "id": "congbao-46405"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "267/2025/NĐ-CP",
+      "id": "congbao-46422"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

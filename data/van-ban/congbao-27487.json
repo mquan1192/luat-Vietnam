@@ -67,7 +67,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2018. Chính sách miễn học phí cho trẻ em học lớp mẫu giáo 5 tuổi quy định tại Nghị định này được thực hiện từ năm học 2018 - 2019 (từ ngày 01 tháng 9 năm 2018).",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -135,5 +140,12 @@
       "id": "congbao-17620"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "81/2021/NĐ-CP",
+      "id": "congbao-34258"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

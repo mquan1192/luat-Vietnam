@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220411",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220411&classid=1",
+  "fetched_at": "2026-12-19T16:41:45.769794075Z",
+  "page_sha256": "acb73ee8e478fe5ff07989da43b1cd4eb954ea20fe534e4410c064e53c3ff243",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "52/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định số 162/2025/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống mua bán người"
+  },
+  "files": [
+    {
+      "name": "52-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/52-byt.signed.pdf",
+      "path": "raw/vanban/220411/52-byt.signed.pdf",
+      "sha256": "f0d4ac083ddbaf930031ad326e2163164b8951b4fae3d4259c11e9165c85fe4f",
+      "bytes": 1139038,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "52-byt-pl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/52-byt-pl.pdf",
+      "path": "raw/vanban/220411/52-byt-pl.pdf",
+      "sha256": "21436ba489da527df1a32b3e525056b6a56623e595ced7c2d1b0a198c15ab529",
+      "bytes": 763334,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218719",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218719&classid=1",
+  "fetched_at": "2026-12-19T18:35:30.534678826Z",
+  "page_sha256": "9fc536ebf837e7d3013ff4188ccd3beffc34415dfa6609eef274d2d2233825bb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/06/2026",
+    "Ngày hiệu lực": "25/06/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "75/2026/TT-BTC",
+    "Trích yếu": "Quy định quản lý, sử dụng và quyết toán kinh phí chi thường xuyên ngân sách nhà nước thực hiện Chương trình mục tiêu quốc gia về phát triển văn hóa giai đoạn 2025 - 2035, giai đoạn I: từ năm 2025 đến năm 2030"
+  },
+  "files": [
+    {
+      "name": "75-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/75-btc.signed.pdf",
+      "path": "raw/vanban/218719/75-btc.signed.pdf",
+      "sha256": "ba7d9c1e5687b36c56a8c65846b7925efd7cd0762134515c3693dba60ed53c70",
+      "bytes": 20524504,
+      "content_type": "application/pdf"
+    }
+  ]
+}

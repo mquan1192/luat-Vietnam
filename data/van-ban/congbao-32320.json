@@ -600,7 +600,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 10 tháng 12 năm 2020 và bãi bỏ các nội dung quy định về chức năng, nhiệm vụ, cơ chế hoạt động của DATC tại Quyết định số 109/2003/QĐ-TTg ngày 05 tháng 6 năm 2003 của Thủ tướng Chính phủ về việc thành lập Công ty Mua bán nợ và tài sản tồn đọng của doanh nghiệp.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Hội đồng thành viên DATC chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Hội đồng thành viên DATC chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -620,9 +625,14 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "44/2025/NĐ-CP",
+      "id": "congbao-44512"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "358/2026/NĐ-CP",
       "id": "congbao-470494"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -894,10 +894,20 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức, đơn vị, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức, đơn vị, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục (Ban hành kèm theo Nghị định số 83/2014/NĐ-CP ngày 03 tháng 9 năm 2014 của Chính phủ) Mẫu số 1 Mẫu số 2 Mẫu số 3 Mẫu số 4 Mẫu số 5 Mẫu số 6 Mẫu số 7 Mẫu số 8 Mẫu số 9 Mẫu số 10 Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy chứng nhận cửa hàng đủ điều kiện bán lẻ xăng dầu Giấy chứng nhận cửa hàng đủ điều kiện bán lẻ xăng dầu Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy xác nhận đủ điều kiện làm thương nhân phân phối xăng dầu Giấy xác nhận đủ điều kiện làm thương nhân phân phối xăng dầu Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy xác nhận đủ điều kiện làm tổng đại lý kinh doanh xăng dầu Giấy xác nhận đủ điều kiện làm tổng đại lý kinh doanh xăng dầu Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy xác nhận đủ điều kiện làm đại lý bán lẻ xăng dầu Giấy xác nhận đủ điều kiện làm đại lý bán lẻ xăng dầu Mẫu số 1 TÊN DOANH NGHIỆP Số:",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 83/2014/NĐ-CP ngày 03 tháng 9 năm 2014 của Chính phủ) Mẫu số 1 Mẫu số 2 Mẫu số 3 Mẫu số 4 Mẫu số 5 Mẫu số 6 Mẫu số 7 Mẫu số 8 Mẫu số 9 Mẫu số 10 Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy chứng nhận cửa hàng đủ điều kiện bán lẻ xăng dầu Giấy chứng nhận cửa hàng đủ điều kiện bán lẻ xăng dầu Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy xác nhận đủ điều kiện làm thương nhân phân phối xăng dầu Giấy xác nhận đủ điều kiện làm thương nhân phân phối xăng dầu Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy xác nhận đủ điều kiện làm tổng đại lý kinh doanh xăng dầu Giấy xác nhận đủ điều kiện làm tổng đại lý kinh doanh xăng dầu Đơn đề nghị cấp/cấp bổ sung, sửa đổi/cấp lại Giấy xác nhận đủ điều kiện làm đại lý bán lẻ xăng dầu Giấy xác nhận đủ điều kiện làm đại lý bán lẻ xăng dầu Mẫu số 1 TÊN DOANH NGHIỆP Số:",
+      "noi_dung": [
         "/",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ........ , ngày ..... tháng ..... năm...",
@@ -1289,6 +1299,11 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "80/2023/NĐ-CP",
+      "id": "congbao-40452"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "95/2021/NĐ-CP",
       "id": "congbao-34743"
     },
@@ -1301,12 +1316,7 @@
       "loai": "sua_doi",
       "so_ky_hieu": "95/2021/NĐ-CP",
       "id": "congbao-34743"
-    },
-    {
-      "loai": "thay_the",
-      "so_ky_hieu": "80/2023/NĐ-CP",
-      "id": "congbao-40452"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "con_hieu_luc"
 }

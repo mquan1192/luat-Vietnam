@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219593",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219593&classid=1",
+  "fetched_at": "2026-12-19T16:50:34.522539619Z",
+  "page_sha256": "55929f0ca093844e4149ea76060ee16d796f18dc78e0f436664c43983e6beb4b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/09/2026",
+    "Ngày hiệu lực": "05/11/2026",
+    "Người ký": "Nguyễn Văn Hiền",
+    "Số, ký hiệu": "137/2026/TT-BQP",
+    "Trích yếu": "Quy định trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới nhập khẩu, sản xuất, lắp ráp thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "137-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/137-bqp.signed.pdf",
+      "path": "raw/vanban/219593/137-bqp.signed.pdf",
+      "sha256": "cfbe976225307258e6463a31f893b8c513eba39bf72eeb956652500e7b0cd937",
+      "bytes": 2134638,
+      "content_type": "application/pdf"
+    }
+  ]
+}

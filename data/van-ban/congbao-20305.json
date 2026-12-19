@@ -1132,7 +1132,12 @@
         "2. Nghị định này bãi bỏ các điều, khoản, điểm tại các văn bản sau:",
         "a) Khoản 4 Điều 15 Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ về quản lý hóa chất thuộc diện kiểm soát của Công ước Cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học;",
         "b) Điểm đ khoản 2, khoản 4 Điều 8, khoản 7 Điều 15 Nghị định số 202/2013/NĐ-CP ngày 27 tháng 11 năm 2013 của Chính phủ về quản lý phân bón.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -1141,6 +1146,17 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "202/2013/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "38/2014/NĐ-CP",
+      "id": "congbao-4240"
+    }
   ],
   "bi_tac_dong": [
     {
@@ -1160,9 +1176,24 @@
     },
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "33/2024/NĐ-CP",
+      "id": "congbao-41584"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "46/2026/NĐ-CP",
+      "id": "congbao-468886"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "71/2018/NĐ-CP",
       "id": "congbao-26472"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2018/NĐ-CP",
+      "id": "congbao-26559"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

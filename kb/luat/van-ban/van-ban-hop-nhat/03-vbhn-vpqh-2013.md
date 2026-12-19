@@ -671,6 +671,8 @@ Chính phủ quy định chi tiết và hướng dẫn thi hành khoản 2 Đi�
 
 Điều 8, Điều 12, khoản 1 Điều 20 của Luật này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

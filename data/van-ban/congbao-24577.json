@@ -761,7 +761,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, người đứng đầu các tổ chức chính trị - xã hội ở trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng cơ quan quản lý, đơn vị sử dụng cán bộ, công chức, viên chức chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, người đứng đầu các tổ chức chính trị - xã hội ở trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng cơ quan quản lý, đơn vị sử dụng cán bộ, công chức, viên chức chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -776,14 +781,28 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "29/2012/NĐ-CP",
       "id": "congbao-49"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "18/2010/NĐ-CP"
     }
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "171/2025/NĐ-CP",
+      "id": "congbao-45362"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "89/2021/NĐ-CP",
       "id": "congbao-34696"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "259/2026/NĐ-CP",
+      "id": "congbao-469993"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

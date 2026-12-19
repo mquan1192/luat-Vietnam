@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26375",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-21-2018-qd-ttg-26375.htm",
+  "fetched_at": "2026-12-19T17:49:47.206224434Z",
+  "page_sha256": "da1b5edefbc390ca7ea93de7306efb6ef958413b107d16c7647ed454b4a2c1ba",
+  "attrs": {
+    "Công báo": "587 + 588",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/05/2018",
+    "Ngày hiệu lực": "07/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "21/2018/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Thể dục thể thao thuộc Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/587-588-26374.htm",
+  "cong_bao_title": "Công báo số 587 + 588 ngày 2018-05-18",
+  "files": [
+    {
+      "name": "2018_587 + 588_21-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIjo6am-Ly1Vgd8wyJljLDD-thc1jmwD0cjBjF9nu_gB1YH7XBKIFbiPfaU6HDYTb-tXJAscfoVFztDRLeQsYzg~~&file_name=2018_587+%2b+588_21-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_587 + 588_21-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIjo6am-Ly1Vgd8wyJljLDOUEwY8hQXxPufdsxksw5ozPcX1BGO2EzF1-ThbxCfCTN_chMAWuG3DlDON9F7zzQw~~&file_name=2018_587+%2b+588_21-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26375/2018_587---588_21-2018-QĐ-TTg.doc",
+      "sha256": "471925f0b1bb12b6304b191c5d7d19069091dd71a20181381c4cd0b2ce7da570",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

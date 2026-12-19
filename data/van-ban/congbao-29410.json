@@ -674,7 +674,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2019.",
-        "2. Nghị định số 32/2015/NĐ-CP ngày 25 tháng 3 năm 2015 của Chính phủ về quản lý chi phí đầu tư xây dựng công trình hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành./.",
+        "2. Nghị định số 32/2015/NĐ-CP ngày 25 tháng 3 năm 2015 của Chính phủ về quản lý chi phí đầu tư xây dựng công trình hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -691,5 +696,12 @@
       "id": "congbao-9700"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2021/NĐ-CP",
+      "id": "congbao-33243"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

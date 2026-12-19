@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "219954",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219954&classid=1",
+  "fetched_at": "2026-12-19T16:47:49.182917312Z",
+  "page_sha256": "d5241ebdd1a45e201d594c585246d7a0dfc0112c1511e8d64ac44ee71bc73a61",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/10/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "41/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn tổ chức diễn đàn trẻ em"
+  },
+  "files": [
+    {
+      "name": "41-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/41-byt.signed.pdf",
+      "path": "raw/vanban/219954/41-byt.signed.pdf",
+      "sha256": "710fb685312d254d2011e67e7802de50f7852117213f57e1422987b99e8e174a",
+      "bytes": 1181036,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "41-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/41-byt-kem.pdf",
+      "path": "raw/vanban/219954/41-byt-kem.pdf",
+      "sha256": "c03b10df2629067b69235a0a4ac2d6e7c62a060e6d2fedf2a2c265571187d64a",
+      "bytes": 647698,
+      "content_type": "application/pdf"
+    }
+  ]
+}

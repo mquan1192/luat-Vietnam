@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219690",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219690&classid=1",
+  "fetched_at": "2026-12-19T16:50:18.482227666Z",
+  "page_sha256": "82529e077bfa1065d82b9b394fa384cce8115ee2d7d82fba08ae298fe9b4e57b",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/09/2026",
+    "Ngày hiệu lực": "21/09/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "20/2026/UBTVQH16",
+    "Trích yếu": "Chương trình lập pháp năm 2027"
+  },
+  "files": [
+    {
+      "name": "nq_so_20_ve_chuong_trinh_lap_phap_2027.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq_so_20_ve_chuong_trinh_lap_phap_2027.signed.pdf",
+      "path": "raw/vanban/219690/nq_so_20_ve_chuong_trinh_lap_phap_2027.signed.pdf",
+      "sha256": "48b470c6f7ad8f4f1213884c7877eb005c61cf754c6d9ca35a1c4b7096cb4cb2",
+      "bytes": 1794580,
+      "content_type": "application/pdf"
+    }
+  ]
+}

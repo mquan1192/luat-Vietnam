@@ -1296,7 +1296,12 @@
       "vi_tri": "Chương VIII",
       "noi_dung": [
         "1. Bộ Dân tộc và Tôn giáo chủ trì, phối hợp với các bộ, ngành liên quan hướng dẫn, đôn đốc và tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [d Hồ Quốc Dũng |"
       ]
     },
@@ -4046,14 +4051,14 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "124/2025/NĐ-CP",
+      "id": "vanban-213896"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "07/2026/QH16",
       "id": "congbao-469534"
-    },
-    {
-      "loai": "thay_the",
-      "so_ky_hieu": "124/2025/NĐ-CP",
-      "id": "vanban-213896"
     },
     {
       "loai": "thay_the",

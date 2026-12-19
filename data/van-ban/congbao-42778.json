@@ -78,13 +78,23 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Bộ trưởng các bộ, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Bộ trưởng các bộ, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
         "daky]",
-        "Lê Thành Long",
-        "DANH MỤC",
+        "Lê Thành Long"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC",
+      "noi_dung": [
         "CÁC CHỦ ĐỀ: CHÍNH SÁCH XÃ HỘI; CÔNG NGHIỆP;",
         "DOANH NGHIỆP, HỢP TÁC XÃ; LAO ĐỘNG; NGOẠI GIAO,",
         "ĐIỀU ƯỚC QUỐC TẾ; NỄNG NGHIỆP, NỄNG THỄN;",

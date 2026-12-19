@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212106",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212106&classid=1",
+  "fetched_at": "2026-12-19T18:06:26.974450244Z",
+  "page_sha256": "acbb88a0d652d22303d31a0a767994894bc5e439322d759537aa3f4586031793",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/11/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Phạm Hoài Nam",
+    "Số, ký hiệu": "98/2024/TT-BQP",
+    "Trích yếu": "Quy định về quản lý hoạt động vật liệu nổ công nghiệp, tiền chất thuốc nổ thuộc thẩm quyền quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "98-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/98-bqp.pdf",
+      "path": "raw/vanban/212106/98-bqp.pdf",
+      "sha256": "aff8ad0a42e045b7ff7abedd2c3241d33a2d0454bf6ac612e1fcc24f76dc063a",
+      "bytes": 18417693,
+      "content_type": "application/pdf"
+    }
+  ]
+}

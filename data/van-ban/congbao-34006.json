@@ -712,7 +712,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Văn Thành |"
       ]
     },
@@ -892,14 +897,6 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "01/2016/QĐ-TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "37/2019/QĐ-TT"
-    },
-    {
       "loai": "sua_doi",
       "so_ky_hieu": "33/2013/QH13",
       "id": "congbao-6396"
@@ -908,6 +905,19 @@
       "loai": "sua_doi",
       "so_ky_hieu": "79/2006/QH11",
       "id": "vanban-29595"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "01/2016/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "160/2018/NĐ-CP",
+      "id": "congbao-27726"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2019/QĐ-TT"
     }
   ],
   "tinh_trang": "con_hieu_luc"

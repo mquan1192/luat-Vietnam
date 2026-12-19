@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218983",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218983&classid=1",
+  "fetched_at": "2026-12-19T18:00:04.271081864Z",
+  "page_sha256": "383725071372067e19c2b703e691eff14063cd84307280e3cf513e49bd5d13b4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/06/2026",
+    "Ngày hiệu lực": "22/06/2026",
+    "Người ký": "Nguyễn Văn Gấu",
+    "Số, ký hiệu": "87/2026/TT-BQP",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Quốc phòng ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "87-ttbqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/87-ttbqp.signed.pdf",
+      "path": "raw/vanban/218983/87-ttbqp.signed.pdf",
+      "sha256": "e979b05bb1cab275a0eb3ddd265e05b662b21820c146fb1b7a6b89dd883b06b5",
+      "bytes": 162453,
+      "content_type": "application/pdf"
+    }
+  ]
+}

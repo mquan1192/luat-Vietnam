@@ -155,7 +155,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
         "1. Những nội dung khác về đầu tư, tài chính, ngân sách và phân cấp quản lý không quy định tại Nghị định này, thực hiện theo quy định hiện hành.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân và Chủ tịch Ủy ban nhân dân thành phố chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân và Chủ tịch Ủy ban nhân dân thành phố chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -217,7 +222,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "42/2006/QĐ-TT"
     }
   ],

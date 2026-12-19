@@ -239,9 +239,19 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.",
-        "2. Nghị định này thay thế Nghị định số 18/HĐBT ngày 17 tháng 01 năm 1992 của Hội đồng Bộ trưởng quy định Danh mục thực vật rừng, động vật rừng quý, hiếm và chế độ quản lý, bảo vệ và Nghị định số 48/2002/NĐ-CP ngày 22 tháng 4 năm 2002 của Chính phủ sửa đổi, bổ sung Danh mục thực vật, động vật hoang dã quý, hiếm ban hành kèm theo Nghị định số 18/HĐBT ngày 17 tháng 01 năm 1992 của Hội đồng Bộ trưởng quy định Danh mục thực vật rừng, động vật rừng quý, hiếm và chế độ quản lý, bảo vệ./.",
-        "| Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Toà án nhân dân tối cao; - Viện Kiểm sát nhân dân tối cao; - Cơ quan Trung ương của các đoàn thể; - Học viện Hành chính quốc gia; - VPCP: BTCN, TBNC, các PCN, BNC, Website Chính phủ, Ban Điều hành 112, Người phát ngôn của Thủ tướng Chính phủ, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, NN (5b). A. | TM. CHÍNH PHỦ THỦ TƯỚNG (đã ký) Phan Văn Khải |",
-        "DANH MỤC",
+        "2. Nghị định này thay thế Nghị định số 18/HĐBT ngày 17 tháng 01 năm 1992 của Hội đồng Bộ trưởng quy định Danh mục thực vật rừng, động vật rừng quý, hiếm và chế độ quản lý, bảo vệ và Nghị định số 48/2002/NĐ-CP ngày 22 tháng 4 năm 2002 của Chính phủ sửa đổi, bổ sung Danh mục thực vật, động vật hoang dã quý, hiếm ban hành kèm theo Nghị định số 18/HĐBT ngày 17 tháng 01 năm 1992 của Hội đồng Bộ trưởng quy định Danh mục thực vật rừng, động vật rừng quý, hiếm và chế độ quản lý, bảo vệ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Toà án nhân dân tối cao; - Viện Kiểm sát nhân dân tối cao; - Cơ quan Trung ương của các đoàn thể; - Học viện Hành chính quốc gia; - VPCP: BTCN, TBNC, các PCN, BNC, Website Chính phủ, Ban Điều hành 112, Người phát ngôn của Thủ tướng Chính phủ, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, NN (5b). A. | TM. CHÍNH PHỦ THỦ TƯỚNG (đã ký) Phan Văn Khải |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC",
+      "noi_dung": [
         "THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG NGUY CẤP, QUÝ, HIẾM",
         "(Ban hành kèm theo Nghị định số 32/2006/NĐ-CP",
         "ngày 30 tháng 3 năm 2006 của Chính phủ)",
@@ -520,5 +530,24 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "18/HĐBT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2002/NĐ-CP",
+      "id": "vanban-10541"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2019/NĐ-CP",
+      "id": "congbao-28311"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

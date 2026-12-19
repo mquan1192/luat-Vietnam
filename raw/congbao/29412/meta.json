@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29412",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-26-2019-qd-ttg-29412.htm",
+  "fetched_at": "2026-12-19T17:45:35.216186374Z",
+  "page_sha256": "e3366e4e4260757bd74bef98e8f4f0b1a3de91392d5d4a5900a67180207822ee",
+  "attrs": {
+    "Công báo": "623 + 624",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/08/2019",
+    "Ngày hiệu lực": "15/08/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "26/2019/QĐ-TTg",
+    "Trích yếu": "về việc phê duyệt Danh mục doanh nghiệp thực hiện cổ phần hóa đến hết năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/623-624-29409.htm",
+  "cong_bao_title": "Công báo số 623 + 624 ngày 2019-08-18",
+  "files": [
+    {
+      "name": "2019_623 + 624_26-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCLrA7fjq2kRZhHPMvqcqGTeMGUn8WEh5m__A5GAh6PPJg_-wCk0KzZK6HA2QbIDG3c1gg7dJDT-V3dgKh43wgg~~&file_name=2019_623+%2b+624_26-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_623 + 624_26-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCLrA7fjq2kRZhHPMvqcqGQwDZZYj-bhnSwaTCf-0jZLKcFU3mIEqttITToiif8iK1j7v2LdlrBP-VbH3GaYHjw~~&file_name=2019_623+%2b+624_26-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/29412/2019_623---624_26-2019-QĐ-TTg.doc",
+      "sha256": "959550da7fbadcf857280790bf7cecc52af9966b5cad46aedded3a92602feeb2",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

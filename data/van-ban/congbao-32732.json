@@ -2044,7 +2044,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương XI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, doanh nghiệp, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, doanh nghiệp, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -2709,6 +2714,71 @@
       "loai": "huong_dan",
       "so_ky_hieu": "45/2019/QH14",
       "id": "congbao-30232"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2014/NĐ-CP",
+      "id": "congbao-4086"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2015/NĐ-CP",
+      "id": "congbao-5199"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "121/2018/NĐ-CP",
+      "id": "congbao-27301"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "148/2018/NĐ-CP",
+      "id": "congbao-27544"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "149/2018/NĐ-CP",
+      "id": "congbao-27594"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2014/NĐ-CP",
+      "id": "congbao-9143"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2019/NĐ-CP",
+      "id": "congbao-28751"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2013/NĐ-CP",
+      "id": "congbao-4777"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2013/NĐ-CP",
+      "id": "congbao-4902"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2013/NĐ-CP",
+      "id": "congbao-3796"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "46/2013/NĐ-CP",
+      "id": "congbao-4850"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "49/2013/NĐ-CP",
+      "id": "congbao-4721"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "85/2015/NĐ-CP",
+      "id": "congbao-17615"
     }
   ],
   "tinh_trang": "con_hieu_luc"

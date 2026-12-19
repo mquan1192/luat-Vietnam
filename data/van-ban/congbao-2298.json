@@ -144,7 +144,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, cơ quan, tổ chức, cá nhân có quyền và nghĩa vụ liên quan chịu trách nhiệm thi hành Nghị định này.",
-        "2. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch chịu trách nhiệm hướng dẫn thi hành và tổ chức thực hiện Nghị định này./.",
+        "2. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch chịu trách nhiệm hướng dẫn thi hành và tổ chức thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -165,5 +170,12 @@
       "id": "vanban-14754"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "22/2018/NĐ-CP",
+      "id": "congbao-25976"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

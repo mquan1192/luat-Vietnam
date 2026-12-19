@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32865",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-38-2020-qd-ttg-32865.htm",
+  "fetched_at": "2026-12-19T17:41:53.809589553Z",
+  "page_sha256": "458acf67f6d78b2610cadb0747df1a765fd2570573a674534c09283699f19db1",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "38/2020/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục công nghệ cao được ưu tiên đầu tư phát triển và Danh mục sản phẩm công nghệ cao được khuyến khích phát triển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-32863.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2021-01-11",
+  "files": [
+    {
+      "name": "2021_37 + 38_38-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_N7yIySisDO19IaxanIC1w7BNTQm8JH14P-KcDhEBhKT9tUrliAVJb-I__1OwRE0rA6rqOtj_Z3-4MYD3ixeEw~~&file_name=2021_37+%2b+38_38-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_37 + 38_38-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_N7yIySisDO19IaxanIC11K5cv7lEkmk6uDj9xE-JdnUy0sDQhSG-nCF1p0V6p24_uJ-RL_PSJtBLQ1u75vgjw~~&file_name=2021_37+%2b+38_38-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/32865/2021_37---38_38-2020-QĐ-TTg.doc",
+      "sha256": "f864df60521e42ed88356327b868d39f334c1c95b3fe645774e7398618ddd4d8",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -52,6 +52,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 16. Phân công nhiệm vụ và cơ chế phối hợp
   - Điều 17. Điều khoản thi hành17
   - Điều 18. Tổ chức thực hiện
+- **Phụ lục 01. TÊN TỔ CHỨC TÍN DỤNG**
 - **Phần NHẤT:. THỄNG TIN VỀ CÁC BẤN LIẤN QUAN**
 - **Phần HAI:. THÔNG TIN VỀ KHOẢN CHO VAY**
 - **Phần BA:. CAM KẾT**
@@ -333,6 +334,8 @@ _30/VBHN-NHNN · Chương III_
 
 Chánh Văn phòng, Vụ trưởng Vụ Quản lý ngoại hối, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc chi nhánh Ngân hàng Nhà nước tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Tổng Giám đốc (Giám đốc) tổ chức tín dụng chịu trách nhiệm thi hành Thông tư này./.
 
+### Phần cuối
+
 Điều 3 của Thông tư số 13/2016/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 45/2011/TT-NHNN ngày 30 tháng 12 năm 2011 của Thống đốc Ngân hàng Nhà nước quy định về quản lý ngoại hối đối với việc cho vay, thu hồi nợ nước ngoài của tổ chức tín dụng, có hiệu lực kể từ ngày 30 tháng 6 năm 2016 quy định như sau:
 
 “Điều 3. Điều khoản thi hành
@@ -343,7 +346,7 @@ Chánh Văn phòng, Vụ trưởng Vụ Quản lý ngoại hối, Chánh Thanh t
 
 3. Chánh Văn phòng, Vụ trưởng Vụ Quản lý ngoại hối, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc chi nhánh Ngân hàng Nhà nước tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng Giám đốc (Giám đốc) tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thi hành Thông tư này.”
 
-Phụ lục số 01 TÊN TỔ CHỨC TÍN DỤNG
+### Phụ lục 01. TÊN TỔ CHỨC TÍN DỤNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

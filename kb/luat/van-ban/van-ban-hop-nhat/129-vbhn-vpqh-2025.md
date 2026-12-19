@@ -336,6 +336,8 @@ _129/VBHN-VPQH · Chương V_
 
 Nghị quyết này có hiệu lực thi hành từ ngày 15 tháng 3 năm 2023./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 129/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 28 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|
 

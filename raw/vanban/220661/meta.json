@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220661",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220661&classid=1",
+  "fetched_at": "2026-12-19T16:32:34.923579016Z",
+  "page_sha256": "3921dd76c3bd19af883816266d7f963d0d0e8065c5f67d3158cf5e580b030e84",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "48/2026/QH16",
+    "Trích yếu": "Luật Kinh doanh bất động sản"
+  },
+  "files": [
+    {
+      "name": "luat48kinhdoanhbatdongsanso48.2026.qh16.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat48kinhdoanhbatdongsanso48.2026.qh16.signed.pdf",
+      "path": "raw/vanban/220661/luat48kinhdoanhbatdongsanso48.2026.qh16.signed.pdf",
+      "sha256": "df77165836614dcbddbc06b42b397beabb350f06caea9a59c4a698c49b2241e9",
+      "bytes": 9269750,
+      "content_type": "application/pdf"
+    }
+  ]
+}

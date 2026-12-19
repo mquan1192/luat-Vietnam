@@ -223,7 +223,12 @@
         "5. Trước khi phê duyệt hoặc trình cơ quan, người có thẩm quyền phê duyệt thiết kế đầu tư xây dựng mới, nâng cấp, cải tạo hoặc mua sắm trụ sở làm việc, cơ sở hoạt động sự nghiệp:",
         "a) Bộ, cơ quan trung ương lấy ý kiến bằng văn bản của Bộ Tài chính về tiêu chuẩn, định mức sử dụng trụ sở làm việc, cơ sở hoạt động sự nghiệp của cơ quan, tổ chức, đơn vị thuộc trung ương quản lý;",
         "b) Ủy ban nhân dân cấp tỉnh giao Sở Tài chính có ý kiến bằng văn bản về tiêu chuẩn, định mức trụ sở làm việc, cơ sở hoạt động sự nghiệp của cơ quan, tổ chức, đơn vị thuộc địa phương quản lý.",
-        "6. Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh, Thủ trưởng cơ quan, tổ chức, đơn vị và các chức danh làm việc tại cơ quan, tổ chức, đơn vị chịu trách nhiệm thi hành Nghị định này./.",
+        "6. Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh, Thủ trưởng cơ quan, tổ chức, đơn vị và các chức danh làm việc tại cơ quan, tổ chức, đơn vị chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -304,5 +309,31 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2012/QĐ-TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "260/2006/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "147/1999/QĐ-TT"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "114/2024/NĐ-CP",
+      "id": "congbao-42755"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "155/2025/NĐ-CP",
+      "id": "congbao-45104"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

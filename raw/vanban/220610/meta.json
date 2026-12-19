@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220610",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220610&classid=1",
+  "fetched_at": "2026-12-19T16:39:39.926790647Z",
+  "page_sha256": "7cccee7198294b7bdcb3ff05e126e602d18196c36905bf3e88e7e3e312a3fb91",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Phạm Quang Hưng",
+    "Số, ký hiệu": "103/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về tiếp công dân, giải quyết khiếu nại, tố cáo, kiến nghị, phản ánh của Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "103-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/103-bgddt.signed.pdf",
+      "path": "raw/vanban/220610/103-bgddt.signed.pdf",
+      "sha256": "d76d900641a56997bd9cf95ebaa199edee0ba95dc59d7468bb50593e14b94025",
+      "bytes": 5945473,
+      "content_type": "application/pdf"
+    }
+  ]
+}

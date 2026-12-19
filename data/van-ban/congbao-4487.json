@@ -378,8 +378,18 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
-        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ THỦ TƯỚNG"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "Nguyễn Tấn Dũng Danh mục số 01 TIÊU CHUẨN TRANG PHỤC (Ban hành kèm theo Nghị định số 32/2013/NĐ-CP ngày 16 tháng 4 năm 2013 của Chính phủ) STT Tên trang phục Đơn vị tính Số lượng Niên hạn",
         "I",
         "Trang phục thường xuyên Trang phục đông hoặc hè xuất 1 năm Áo xuân thu cái 1 năm Áo lót cái 1 năm Quần lót cái 1 năm Bít tất đôi 1 năm Khăn mặt cái 1 năm Giầy da đôi 1 năm Dép nhựa đôi 1 năm Chiếu cá nhân cái 1 năm",
@@ -587,10 +597,6 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "211/2004/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "41/2011/NĐ-CP",
       "id": "congbao-4485"
     },
@@ -598,6 +604,10 @@
       "loai": "huong_dan",
       "so_ky_hieu": "05/2011/QH13",
       "id": "congbao-4486"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "211/2004/NĐ-CP"
     }
   ],
   "bi_tac_dong": [

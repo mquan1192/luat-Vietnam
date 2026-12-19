@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43736",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2024-qd-ktnn-43736.htm",
+  "fetched_at": "2026-12-19T17:32:11.123196523Z",
+  "page_sha256": "b44515e45d020a11ac5cf4459b266762b3cd3be1208904cdfd379ae6331441cc",
+  "attrs": {
+    "Công báo": "77 + 78",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/12/2024",
+    "Ngày hiệu lực": "10/02/2025",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "09/2024/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định danh mục hồ sơ kiểm toán; chế độ nộp lưu, bảo quản, khai thác và hủy hồ sơ kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-78-43734.htm",
+  "cong_bao_title": "Công báo số 77 + 78 ngày 2025-01-16",
+  "files": [
+    {
+      "name": "2025_77 + 78_09-2024-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVnpc8WIYqXojHrB2OZmqw0cMVs5GuWkoLIOO4vG67p6LB1eEZ0mmBniWh2YB3Cv8GpmojqVMSv3vq5iF_bMp-Q~~&file_name=2025_77+%2b+78_09-2024-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2025_77 + 78_09-2024-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVnpc8WIYqXojHrB2OZmqwyjcee2dYB351mvRd9i2mndAzNtLxC-6QcDZMRzAsVz7yb5DozraM_IKP8G6mgCc5w~~&file_name=2025_77+%2b+78_09-2024-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/43736/2025_77---78_09-2024-QĐ-KTNN.doc",
+      "sha256": "41d695d78b1c09e76daa7c51afeebc4a868ff8ddff5a1db3de9ea8a26a8e9f28",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26740",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-25-2018-qd-ttg-26740.htm",
+  "fetched_at": "2026-12-19T17:49:27.217477120Z",
+  "page_sha256": "f277e455867106d02a90b800d897cba716ee0ff977abc12ffda45e965d527c36",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/06/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/2018/QĐ-TTg",
+    "Trích yếu": "bãi bỏ Quyết định số 102/2009/QĐ-TTg ngày 07 tháng 8 năm 2009 của Thủ tướng Chính phủ về chính sách hỗ trợ trực tiếp cho người dân thuộc hộ nghèo ở vùng khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-26739.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2018-06-23",
+  "files": [
+    {
+      "name": "2018_733 + 734_25-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYGIl_oXjpwpMC9x8rBUDqQuyL3QjVszcpTWm1qqEQM_tjmdtdy1bvE-8bdHoFr8mewNnyh8ELXXIt9Y3dVBcCA~~&file_name=2018_733+%2b+734_25-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_733 + 734_25-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYGIl_oXjpwpMC9x8rBUDqXbDaXozZQ_5q1fi8WzXne-ESpEA3BXKsgffceNlHp2w5d63Vqwi-81Ws63lZQ519g~~&file_name=2018_733+%2b+734_25-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26740/2018_733---734_25-2018-QĐ-TTg.doc",
+      "sha256": "dcef0ad0702f46b4c4682a893a262f1f4f6b0857832ef721461fee0e3cd81fe6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

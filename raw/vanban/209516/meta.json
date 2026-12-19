@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209516",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209516&classid=1",
+  "fetched_at": "2026-12-19T18:09:14.874467463Z",
+  "page_sha256": "03eca1023edd2c162226103c842fd462560a633e65f4e70a76772452f1c1ec55",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2023",
+    "Ngày hiệu lực": "05/02/2024",
+    "Người ký": "Võ Minh Lương",
+    "Số, ký hiệu": "119/2023/TT-BQP",
+    "Trích yếu": "Ban hành Quy trình xác định danh tính hài cốt liệt sĩ còn thiếu thông tin"
+  },
+  "files": [
+    {
+      "name": "119-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/119-bqp.pdf",
+      "path": "raw/vanban/209516/119-bqp.pdf",
+      "sha256": "4d61cb782ce4c1a5b5f2fa80b43c3d5b40d3fea5d5eae354dacc16d4d8cc2e9d",
+      "bytes": 25360978,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469333",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2026-qd-ttg-469333.htm",
+  "fetched_at": "2026-12-19T17:26:59.573443121Z",
+  "page_sha256": "c9e792f396841ca5a10e6d61c3165e7ac16f35dfafabe8a941d8cffd5dbb4f24",
+  "attrs": {
+    "Công báo": "238",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/04/2026",
+    "Ngày hiệu lực": "20/05/2026",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "14/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Chương trình điều tra thống kê quốc gia"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/238-47156.htm",
+  "cong_bao_title": "Công báo số 238 ngày 2026-04-21",
+  "files": [
+    {
+      "name": "2026_238_14/2026/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2-9ULHvmCvtoYpFrd4EGCrMtpWv9EWGFQCfmHbTyCsCn9rBdsrYq8msnc2auxyxUFkdM5QGqP3hrMAmSaeZ1JQ~~&file_name=2026_238_14%2f2026%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/469333/2026_238_14-2026-QĐ-TTg.docx",
+      "sha256": "defd642def36b1a103b7191336ab4ac8d6524e76d6486c39246754f9d5f2251a",
+      "bytes": 118588,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_238_14/2026/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2-9ULHvmCvtoYpFrd4EGCqzfwRZAbWY3-ZQxL8TNcJA-YUet5i4sKNim1W8rGCdoNgvZu-J1nqyGufvszPsL9Q~~&file_name=2026_238_14%2f2026%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

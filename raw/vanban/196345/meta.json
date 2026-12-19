@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196345",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196345&classid=1",
+  "fetched_at": "2026-12-19T18:18:45.046856594Z",
+  "page_sha256": "af7dc449a229ef5384e9bc09c6864e8ac430201814523faf0d2e801ec3e02f5c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/01/2019",
+    "Ngày hiệu lực": "10/03/2019",
+    "Người ký": "Nguyễn Duy Thăng",
+    "Số, ký hiệu": "01/2019/TT-BNV",
+    "Trích yếu": "Quy định quy trình trao đổi, lưu trữ, xử lý tài liệu điện tử trong công tác văn thư, các chức năng cơ bản của Hệ thống quản lý tài liệu điện tử trong quá trình xử lý công việc của các cơ quan, tổ chức"
+  },
+  "files": [
+    {
+      "name": "01-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/03/01-bnv.signed.pdf",
+      "path": "raw/vanban/196345/01-bnv.signed.pdf",
+      "sha256": "62ac12f36c91b6aa0516ed29071d9b8955f772e3e07d65ccd8a96328c2a18407",
+      "bytes": 1118318,
+      "content_type": "application/pdf"
+    }
+  ]
+}

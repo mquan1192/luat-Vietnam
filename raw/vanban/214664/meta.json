@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214664",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214664&classid=1",
+  "fetched_at": "2026-12-19T17:33:20.165603385Z",
+  "page_sha256": "83b9805eb53cd504213036b67e7c9cd96077d3e1174d6efaea1f139cea5c64a8",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/2025",
+    "Ngày hiệu lực": "15/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "90/2025/UBTVQH15",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy chế làm việc của Ủy ban Thường vụ Quốc hội ban hành kèm theo Nghị quyết số 29/2022/UBTVQH15 ngày 12 tháng 12 năm 2022 của Ủy ban Thường vụ Quốc hội"
+  },
+  "files": [
+    {
+      "name": "90-qh15.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/90-qh15.signed.pdf",
+      "path": "raw/vanban/214664/90-qh15.signed.pdf",
+      "sha256": "d5a985971a791dfca593a8f3d27b6e2375a41f0a01ddf0ac8d004f4c67c581ac",
+      "bytes": 1375566,
+      "content_type": "application/pdf"
+    }
+  ]
+}

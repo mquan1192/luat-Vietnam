@@ -165,7 +165,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
-        "2. Bộ trưởng Bộ Thương mại có trách nhiệm theo dõi, giám sát việc thực hiện Nghị định này./.",
+        "2. Bộ trưởng Bộ Thương mại có trách nhiệm theo dõi, giám sát việc thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nơi nhận:",
@@ -365,6 +370,14 @@
       "loai": "huong_dan",
       "so_ky_hieu": "36/2005/QH11",
       "id": "vanban-14765"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "11/1999/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "73/2002/NĐ-CP"
     }
   ]
 }

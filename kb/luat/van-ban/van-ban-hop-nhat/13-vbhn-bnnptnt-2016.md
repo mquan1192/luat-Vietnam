@@ -98,11 +98,15 @@ Thay thế Thông tư số 28/2012/TT-BNNPTNT ngày 28/6/2012 của Bộ Nông n
 
 3. Trong quá trình thực hiện nếu phát sinh vướng mắc, các tổ chức, cá nhân cần phản ánh về Bộ Nông nghiệp và Phát triển nông thôn để được hướng dẫn, giải quyết./.
 
+### Phần cuối
+
 BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Số: 13/VBHN-BNNPTNT Hà Nội, ngày 21 tháng 10 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Trần Thanh Nam
+
+### Phụ lục
 
 Điều 2 của Thông tư số 02/2016/TT-BNNPTNT ngày 22 tháng 02 năm 2016 của Bộ Nông nghiệp và Phát triển nông thôn sửa đổi, bổ sung Danh mục chủng loại máy, thiết bị được hưởng chính sách hỗ trợ nhằm giảm tổn thất trong nông nghiệp ban hành kèm theo Thông tư số 08/2014/TT-BNNPTNT ngày 20/3/2014 của Bộ Nông nghiệp và Phát triển nông thôn, có hiệu lực thi hành kể từ ngày 22 tháng 4 năm 2016 quy định như sau:
 

@@ -514,10 +514,20 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục (Ban hành kèm theo Nghị định số 30/2013/NĐ-CP ngày 08 tháng 4 năm 2013 của Chính phủ) Mẫu số 01 Giấy phép kinh doanh vận chuyển hàng không/Giấy chứng nhận đầu tư hãng hàng không có vốn đầu tư nước ngoài Mẫu số 02 Giấy phép kinh doanh hàng không chung vì mục đích thương mại/Giấy chứng nhận đầu tư hãng hàng không có vốn đầu tư nước ngoài Mẫu số 03 Giấy chứng nhận đăng ký hoạt động hàng không chung Mẫu số 04 Đơn đề nghị cấp giấy phép kinh doanh vận chuyển hàng không/Giấy phép kinh doanh hàng không chung vì mục đích thương mại/Giấy chứng nhận đầu tư hãng hàng không có vốn đầu tư nước ngoài Mẫu số 05 Đơn đề nghị cấp lại giấy phép kinh doanh vận chuyển hàng không/Giấy phép kinh doanh hàng không chung vì mục đích thương mại/Giấy chứng nhận đầu tư hãng hàng không có vốn đầu tư nước ngoài Mẫu số 06 Đơn đề nghị cấp giấy chứng nhận đăng ký hoạt động hàng không chung Mẫu số 07 Đơn đề nghị chấp thuận chuyển nhượng cổ phần cho nhà đầu tư nước ngoài Mẫu số 08 Đơn đề nghị đăng ký sử dụng thương hiệu Mẫu số 09 Giấy chứng nhận đăng ký thương hiệu Mẫu số 10 Đơn đề nghị cấp lại giấy chứng nhận đăng ký hoạt động hàng không chung Mẫu số 01 BỘ GIAO THÔNG VẬN TẢI",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 30/2013/NĐ-CP ngày 08 tháng 4 năm 2013 của Chính phủ) Mẫu số 01 Giấy phép kinh doanh vận chuyển hàng không/Giấy chứng nhận đầu tư hãng hàng không có vốn đầu tư nước ngoài Mẫu số 02 Giấy phép kinh doanh hàng không chung vì mục đích thương mại/Giấy chứng nhận đầu tư hãng hàng không có vốn đầu tư nước ngoài Mẫu số 03 Giấy chứng nhận đăng ký hoạt động hàng không chung Mẫu số 04 Đơn đề nghị cấp giấy phép kinh doanh vận chuyển hàng không/Giấy phép kinh doanh hàng không chung vì mục đích thương mại/Giấy chứng nhận đầu tư hãng hàng không có vốn đầu tư nước ngoài Mẫu số 05 Đơn đề nghị cấp lại giấy phép kinh doanh vận chuyển hàng không/Giấy phép kinh doanh hàng không chung vì mục đích thương mại/Giấy chứng nhận đầu tư hãng hàng không có vốn đầu tư nước ngoài Mẫu số 06 Đơn đề nghị cấp giấy chứng nhận đăng ký hoạt động hàng không chung Mẫu số 07 Đơn đề nghị chấp thuận chuyển nhượng cổ phần cho nhà đầu tư nước ngoài Mẫu số 08 Đơn đề nghị đăng ký sử dụng thương hiệu Mẫu số 09 Giấy chứng nhận đăng ký thương hiệu Mẫu số 10 Đơn đề nghị cấp lại giấy chứng nhận đăng ký hoạt động hàng không chung Mẫu số 01 BỘ GIAO THÔNG VẬN TẢI",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "GIẤY PHẪP KINH DOANH VẬN CHUYỂN HÀNG KHỄNG/ GIẤY CHỨNG NHẬN ĐẦU TƯ HÃNG HÀNG KHỄNG Cể VỐN ĐẦU TƯ NƯỚC NGOÀI",
@@ -815,11 +825,22 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "76/2007/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "89/2019/NĐ-CP",
       "id": "congbao-29993"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "92/2016/NĐ-CP",
+      "id": "congbao-20503"
     },
     {
       "loai": "sua_doi",
@@ -830,7 +851,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "89/2019/NĐ-CP",
       "id": "congbao-29993"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "208/2026/NĐ-CP",
+      "id": "congbao-469770"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

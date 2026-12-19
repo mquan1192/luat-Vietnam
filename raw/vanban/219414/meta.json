@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219414",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219414&classid=1",
+  "fetched_at": "2026-12-19T16:50:58.261371117Z",
+  "page_sha256": "a310d62c3a1577dc541d5308ad94ddc9cbeddadc3ffe28c97f134cb7816b7f95",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/09/2026",
+    "Ngày hiệu lực": "19/10/2026",
+    "Người ký": "Nguyễn Quang Ngọc",
+    "Số, ký hiệu": "128/2026/TT-BQP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn một số nội dung về quy hoạch tổng mặt bằng doanh trại trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "128-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/128-bqp.signed.pdf",
+      "path": "raw/vanban/219414/128-bqp.signed.pdf",
+      "sha256": "26adfd69110af75ba7af65af9d6f9542dab3b04adff8010cbe7f63cf9fb0ed4e",
+      "bytes": 581423,
+      "content_type": "application/pdf"
+    }
+  ]
+}

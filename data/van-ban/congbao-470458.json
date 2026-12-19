@@ -244,6 +244,16 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "143/2025/QH15",
+      "id": "congbao-468703"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2024/QH15",
+      "id": "congbao-42568"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "143/2025/QH15",
       "id": "congbao-468703"
@@ -256,15 +266,10 @@
       "id": "congbao-470544"
     },
     {
-      "loai": "huong_dan",
-      "so_ky_hieu": "364/2026/NĐ-CР",
-      "id": "vanban-219587"
-    },
-    {
       "loai": "thay_the",
       "so_ky_hieu": "364/2026/NĐ-CP",
       "id": "congbao-470544"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "chua_co_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19605",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-2016-qd-ttg-19605.htm",
+  "fetched_at": "2026-12-19T17:53:22.856804395Z",
+  "page_sha256": "326fcc23b6d9550211794571204908c4146b07b09f93eb475f077f5459b533b3",
+  "attrs": {
+    "Công báo": "337 + 338",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/05/2016",
+    "Ngày hiệu lực": "21/06/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "19/2016/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế về trách nhiệm và quan hệ phối hợp hoạt động giữa các cơ quan quản lý nhà nước trong công tác đấu tranh phòng, chống buôn lậu, gian lận thương mại và hàng giả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/337-338-19601.htm",
+  "cong_bao_title": "Công báo số 337 + 338 ngày 2016-05-17",
+  "files": [
+    {
+      "name": "19_2016_QĐ-TTg(14113).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRc5lORiHp29Z7YOsUAywSL-slZIv5WVJpqYjfxdp4CkomYjTRkkt8ZNncnQ-jVrz&file_name=19_2016_Q%c4%90-TTg(14113).pdf",
+      "path": "raw/congbao/19605/19_2016_QĐ-TTg-14113-.pdf",
+      "sha256": "69f451efddacdbde00a06dd438a36f6a38971e2557e3c17749d551a9400049eb",
+      "bytes": 410172,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

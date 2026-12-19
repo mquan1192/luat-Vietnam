@@ -77,7 +77,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TUỚNG",
@@ -85,7 +90,13 @@
         "Danh mục",
         "CÁC CHỦ ĐỀ: BƯU CHÍNH, VIỄN THÔNG; DÂN SỰ;",
         "GIÁO DỤC, ĐÀO TẠO; TÀI CHÍNH; TÀI NGUYÊN;",
-        "VĂN HÓA, THỂ THAO, DU LỊCH; Y TẾ, DƯỢC VÀ 20 ĐỀ MỤC",
+        "VĂN HÓA, THỂ THAO, DU LỊCH; Y TẾ, DƯỢC VÀ 20 ĐỀ MỤC"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "I. CHỦ ĐỀ BƯU CHÍNH, VIỄN THÔNG",
+      "noi_dung": [
         "(Kèm theo Nghị quyết số 163/NQ-CP ngày 29 tháng 12 năm 2021 của Chính phủ)",
         "______________________",
         "I. CHỦ ĐỀ BƯU CHÍNH, VIỄN THÔNG",

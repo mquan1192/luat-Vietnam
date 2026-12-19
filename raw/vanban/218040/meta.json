@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "218040",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218040&classid=1",
+  "fetched_at": "2026-12-19T18:39:21.906218838Z",
+  "page_sha256": "3e9ff5dd5f1eaa0652da269f67188f0a56df54278ea19cf0b0b17663bcc96e43",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/05/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "10/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định định mức kinh tế - kỹ thuật dịch vụ kiểm kê di tích, lập hồ sơ khoa học đề nghị xếp hạng di tích lịch sử - văn hóa, danh lam thắng cảnh"
+  },
+  "files": [
+    {
+      "name": "10-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/10-bvhttdl.pdf",
+      "path": "raw/vanban/218040/10-bvhttdl.pdf",
+      "sha256": "0301f139d80bc10d847a05430619055aa399adbe6f6f301e039327aa84bf8b37",
+      "bytes": 642076,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "10-bvhttdl-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/10-bvhttdl-kem.pdf",
+      "path": "raw/vanban/218040/10-bvhttdl-kem.pdf",
+      "sha256": "3a13afcd84e13b7ff048fb7bf79341bdb89cedf35703500a67fdde2807270627",
+      "bytes": 480973,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28474",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2019-qd-ttg-28474.htm",
+  "fetched_at": "2026-12-19T17:46:54.931890689Z",
+  "page_sha256": "84df26d2e4e73969d57c1b5722e38d54ac56c764aa37812026ad7d184fec645b",
+  "attrs": {
+    "Công báo": "237 + 238",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/02/2019",
+    "Ngày hiệu lực": "01/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "07/2019/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Học viện Ngoại giao trực thuộc Bộ Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/237-238-28472.htm",
+  "cong_bao_title": "Công báo số 237 + 238 ngày 2019-02-28",
+  "files": [
+    {
+      "name": "2019_237 + 238_07-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROMP151YXuLHPNdMi9bzTPKd5c9249vgYutY8C6Ux7m3HrZ2NCD471dzVB1QrIdni7fX-L9zXndnnfyBVkBUd3Q~~&file_name=2019_237+%2b+238_07-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_237 + 238_07-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROMP151YXuLHPNdMi9bzTPDsujKyPNO_ZdV8mpymPCkcpW4aXXxp93CFuqWhDjWXoggC1cY6loRRSBp-SsENoJA~~&file_name=2019_237+%2b+238_07-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/28474/2019_237---238_07-2019-QĐ-TTg.doc",
+      "sha256": "4865ecbafbce032b069835e5b42a53201527a59db3402ff185a0b5dc6c3565fd",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

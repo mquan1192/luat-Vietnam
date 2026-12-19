@@ -323,7 +323,12 @@
       "noi_dung": [
         "1. Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm tổ chức, quản lý hoạt động của cơ quan Công báo ở Trung ương; hướng dẫn, kiểm tra hoạt động của cơ quan Công báo cấp tỉnh theo quy định tại Nghị định này.",
         "Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức, quản lý hoạt động của cơ quan Công báo ở địa phương mình.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -350,5 +355,13 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2010/NĐ-CP",
+      "id": "congbao-738"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

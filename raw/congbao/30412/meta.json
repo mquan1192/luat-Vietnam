@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30412",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2019-qd-ktnn-30412.htm",
+  "fetched_at": "2026-12-19T17:44:43.532196118Z",
+  "page_sha256": "34e3133f1a36e699fe58b8ee8c448864a156f5358809f28e5b9b202064d9372c",
+  "attrs": {
+    "Công báo": "45 + 46",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "31/12/2019",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "04/2019/QĐ-KTNN",
+    "Trích yếu": "ban hành Hướng dẫn phương pháp tiếp cận kiểm toán dựa trên đánh giá rủi ro và xác định trọng yếu trong lĩnh vực kiểm toán báo cáo tài chính, báo cáo quyết toán ngân sách địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/45-46-30411.htm",
+  "cong_bao_title": "Công báo số 45 + 46 ngày 2020-01-17",
+  "files": [
+    {
+      "name": "2020_45 + 46_04-2019-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYtVJ5AV0TLqKfKk2ZI8hTQZLZtvEBAKtnAiLJpXIbNePMKWSvtWj8FOCmVTlVYdDTVpYOi9UyQS64c9izEALQw~~&file_name=2020_45+%2b+46_04-2019-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2020_45 + 46_04-2019-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYtVJ5AV0TLqKfKk2ZI8hTa5nYUOUdJtEtlHKwe2r7CAEo6cmjSQjeVkvw0cZQw3aItbn0bVcKyZgHilO2Pxt1Q~~&file_name=2020_45+%2b+46_04-2019-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/30412/2020_45---46_04-2019-QĐ-KTNN.doc",
+      "sha256": "5b76e52e3807566d9b0faf7016651d30c5b7b5c35a49b0f0d21f77782b4c69ae",
+      "bytes": 1589248,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34864",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-35-2021-qd-ttg-34864.htm",
+  "fetched_at": "2026-12-19T17:39:49.087727680Z",
+  "page_sha256": "a7b0b71ab7957b5c8e7f827f38c74170ed2670cea0f250764e04f58db696152a",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/11/2021",
+    "Ngày hiệu lực": "01/12/2021",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "35/2021/QĐ-TTg",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-34861.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2021-12-06",
+  "files": [
+    {
+      "name": "2021_1021 + 1022_35-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2qsOH0x_0LSVIolXm59LZVjOp0MsBi_3y5QkTst3ubMFy6zaxTe-3cyC0tL--maSZ6OlYbXon37cbuwvuruxHQ~~&file_name=2021_1021+%2b+1022_35-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_1021 + 1022_35-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2qsOH0x_0LSVIolXm59LZTpTv4SSoe9_XXwEiln6yE1EhIIyV2ZMN1QuZL_n1c2vxAMefusHEJX1-W5yu-1zAw~~&file_name=2021_1021+%2b+1022_35-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34864/2021_1021---1022_35-2021-QĐ-TTg.doc",
+      "sha256": "9cb201236875ed31eab5108ce41c49f0bd52e1d0493ea9518f0d89ba4fcdb7ae",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

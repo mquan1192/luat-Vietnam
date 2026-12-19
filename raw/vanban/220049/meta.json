@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220049",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220049&classid=1",
+  "fetched_at": "2026-12-19T16:47:29.791430497Z",
+  "page_sha256": "538d17d688c8cb9b5f5c1f40d40e4b2c3c76a973128b6835e4cf2d6a4ef293cd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/10/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "27/2026/TT-BNV",
+    "Trích yếu": "Ban hành Danh mục công việc có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động"
+  },
+  "files": [
+    {
+      "name": "27-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/27-bnv.signed.pdf",
+      "path": "raw/vanban/220049/27-bnv.signed.pdf",
+      "sha256": "0dcf958b2da50f42159bba62b23c97dbf73df7abc1e9271dd13285b7b9b0cc4d",
+      "bytes": 1021473,
+      "content_type": "application/pdf"
+    }
+  ]
+}

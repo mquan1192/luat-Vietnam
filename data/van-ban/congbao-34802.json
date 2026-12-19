@@ -119,7 +119,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực từ ngày 23 tháng 12 năm 2021.",
         "2. Các hợp đồng bảo hiểm cháy, nổ bắt buộc đã giao kết trước ngày Nghị định này có hiệu lực được tiếp tục thực hiện theo quy định pháp luật tại thời điểm giao kết hợp đồng bảo hiểm. Trường hợp sửa đổi, bổ sung hợp đồng bảo hiểm cháy, nổ bắt buộc có nội dung sửa đổi, bổ sung được quy định tại Nghị định này thì thực hiện theo quy định tại Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     },
@@ -381,5 +386,12 @@
       "id": "congbao-25977"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2023/NĐ-CP",
+      "id": "congbao-40096"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

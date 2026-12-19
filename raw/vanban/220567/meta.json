@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220567",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220567&classid=1",
+  "fetched_at": "2026-12-19T16:36:58.444584317Z",
+  "page_sha256": "5942182aacf9edf4e9822b27abfe70cf414fb68a401c602e5646aee1f8f0df1c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "88/2026/TT-BXD",
+    "Trích yếu": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng"
+  },
+  "files": [
+    {
+      "name": "88-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/88-bxd.signed.pdf",
+      "path": "raw/vanban/220567/88-bxd.signed.pdf",
+      "sha256": "59d575a32fb246dcae2f6926e7b59683f74d5569883aaa7d1a23f5d81332daf7",
+      "bytes": 954486,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216846",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216846&classid=1",
+  "fetched_at": "2026-12-19T18:34:27.867939912Z",
+  "page_sha256": "3ca271d3fbd27d22f247a74be6803dbb977f6be12f1dde27b62b2aac8ac9e661",
+  "attrs": {
+    "Cơ quan ban hành": "Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/01/2026",
+    "Ngày hiệu lực": "28/01/2026",
+    "Người ký": "Nguyễn Huy Tiến",
+    "Số, ký hiệu": "02/2026/TT-VKSTC",
+    "Trích yếu": "Quy định việc thi tuyển, xét chọn, bổ nhiệm Kiểm sát viên của Viện kiểm sát nhân dân"
+  },
+  "files": [
+    {
+      "name": "02-vkstc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/02-vkstc.pdf",
+      "path": "raw/vanban/216846/02-vkstc.pdf",
+      "sha256": "16a46d33bb42857bd877b3bf56136678bbf8b4204e8144bed8eff075f43bb711",
+      "bytes": 1857237,
+      "content_type": "application/pdf"
+    }
+  ]
+}

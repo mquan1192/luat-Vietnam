@@ -310,7 +310,12 @@
       "tieu_de": "Xử lý vi phạm trong bảo vệ công trình hàng hải",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Cơ quan, tổ chức, cá nhân có hành vi vi phạm pháp luật về bảo vệ công trình hàng hải sẽ bị xử lý, nếu gây thiệt hại phải bồi thường thiệt hại theo quy định của pháp luật./.",
+        "Cơ quan, tổ chức, cá nhân có hành vi vi phạm pháp luật về bảo vệ công trình hàng hải sẽ bị xử lý, nếu gây thiệt hại phải bồi thường thiệt hại theo quy định của pháp luật./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -321,5 +326,12 @@
     "Đất đai, xây dựng, giao thông",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "143/2017/NĐ-CP",
+      "id": "congbao-25299"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

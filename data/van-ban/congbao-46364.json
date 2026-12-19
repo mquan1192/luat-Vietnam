@@ -907,7 +907,12 @@
         "c) Trường hợp tổ chức, cá nhân nộp đơn đề nghị chặt hạ, dịch chuyển cây xanh trước ngày Nghị định này có hiệu thi hành thì việc cấp phép chặt hạ, dịch chuyển cây xanh tiếp tục thực hiện theo quy định của Nghị định số 64/2010/NĐ-CP ngày 11 tháng 6 năm 2010 của Chính phủ về quản lý cây xanh đô thị;",
         "d) Các hợp đồng khai thác tài sản kết cấu hạ tầng công viên đã được cơ quan có thẩm quyền ký kết theo đúng quy định của pháp luật trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục thực hiện theo quy định tại hợp đồng khai thác tài sản đã ký;",
         "đ) Đối với tài sản kết cấu hạ tầng công viên, cây xanh đã được cơ quan có thẩm quyền quyết định xử lý trước ngày Nghị định này có hiệu lực thi hành mà chưa thực hiện xong thì tiếp tục thực hiện theo quyết định của cơ quan có thẩm quyền; các công việc chưa thực hiện để tổ chức xử lý tài sản đến ngày Nghị định này có hiệu lực thi hành thì thực hiện theo quy định tại Nghị định này.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -963,5 +968,16 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2025/NĐ-CP",
+      "id": "congbao-45089"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/2010/NĐ-CP"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -551,10 +551,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục (Ban hành kốm theo Nghị định số 38/2012/NĐ-CP ngày 25 thỏng 4 năm 2012 của Chớnh phủ) Mẫu số 01a Mẫu Giấy Tiếp nhận cụng bố hợp quy Mẫu số 01b Mẫu Giấy Xỏc nhận cụng bố phự hợp quy định an toàn thực phẩm Mẫu số 02 Mẫu bản cụng bố hợp quy hoặc cụng bố phự hợp quy định an toàn thực phẩm Mẫu số 03a Mẫu bản thụng tin chi tiết về sản phẩm Mẫu số 03b Mẫu bản thụng tin chi tiết về sản phẩm đối với thực phẩm chức năng, thực phẩm tăng cường vi chất Mẫu số 03c Mẫu bản thụng tin chi tiết về sản phẩm đối với dụng cụ, vật liệu bao gúi, chứa đựng thực phẩm Mẫu số 04 Mẫu kế hoạch kiểm soỏt chất lượng Mẫu số 05 Mẫu đơn đề nghị cấp lại Giấy Tiếp nhận bản cụng bố hợp quy hoặc Giấy Xỏc nhận cụng bố phự hợp quy định an toàn thực phẩm Mẫu số 06 Mẫu danh sỏch cơ sở sản xuất, kinh doanh thực phẩm đăng ký xuất khẩu vào Việt Nam Mẫu số 07 Thụng tin về hệ thống quản lý và năng lực kiểm soỏt an toàn thực phẩm của cơ quan thẩm quyền nước xuất khẩu Mẫu số 08 Bản túm lược thụng tin về điều kiện bảo đảm an toàn thực phẩm của cơ sở sản xuất, kinh doanh Mẫu số 01a TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN TIẾP NHẬN BẢN CỄNG BỐ HỢP QUY",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Ban hành kốm theo Nghị định số 38/2012/NĐ-CP ngày 25 thỏng 4 năm 2012 của Chớnh phủ) Mẫu số 01a Mẫu Giấy Tiếp nhận cụng bố hợp quy Mẫu số 01b Mẫu Giấy Xỏc nhận cụng bố phự hợp quy định an toàn thực phẩm Mẫu số 02 Mẫu bản cụng bố hợp quy hoặc cụng bố phự hợp quy định an toàn thực phẩm Mẫu số 03a Mẫu bản thụng tin chi tiết về sản phẩm Mẫu số 03b Mẫu bản thụng tin chi tiết về sản phẩm đối với thực phẩm chức năng, thực phẩm tăng cường vi chất Mẫu số 03c Mẫu bản thụng tin chi tiết về sản phẩm đối với dụng cụ, vật liệu bao gúi, chứa đựng thực phẩm Mẫu số 04 Mẫu kế hoạch kiểm soỏt chất lượng Mẫu số 05 Mẫu đơn đề nghị cấp lại Giấy Tiếp nhận bản cụng bố hợp quy hoặc Giấy Xỏc nhận cụng bố phự hợp quy định an toàn thực phẩm Mẫu số 06 Mẫu danh sỏch cơ sở sản xuất, kinh doanh thực phẩm đăng ký xuất khẩu vào Việt Nam Mẫu số 07 Thụng tin về hệ thống quản lý và năng lực kiểm soỏt an toàn thực phẩm của cơ quan thẩm quyền nước xuất khẩu Mẫu số 08 Bản túm lược thụng tin về điều kiện bảo đảm an toàn thực phẩm của cơ sở sản xuất, kinh doanh Mẫu số 01a TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN TIẾP NHẬN BẢN CỄNG BỐ HỢP QUY",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số: ........... /ký hiệu của cơ quan-TNCB ................, ngày ..... tháng ...... năm .........",
         "GIẤY TIẾP NHẬN BẢN CÔNG BỐ HỢP QUY",
@@ -785,10 +795,10 @@
       "id": "congbao-18989"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "15/2018/NĐ-CP",
       "id": "congbao-25858"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

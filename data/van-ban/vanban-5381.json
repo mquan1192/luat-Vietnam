@@ -396,6 +396,19 @@
       "loai": "huong_dan",
       "so_ky_hieu": "05/1998/QH10",
       "id": "vanban-5176"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/CP",
+      "id": "vanban-2741"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "149/2003/NĐ-CP",
+      "id": "vanban-12400"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

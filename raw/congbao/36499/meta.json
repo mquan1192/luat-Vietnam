@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36499",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-40-2021-qd-ttg-36499.htm",
+  "fetched_at": "2026-12-19T17:39:28.834398507Z",
+  "page_sha256": "aee13a46fb17172f839487e0ca9c4f2d5170b6b13af5febfd67103f29924051d",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "31/12/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "40/2021/QĐ-TTg",
+    "Trích yếu": "về Quỹ Hỗ trợ việc làm ngoài nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-36498.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2022-01-19",
+  "files": [
+    {
+      "name": "2022_97 + 98_40-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoJbvnh47MMf7GXmy_p0dApQzaoyL0w6BgqyN7m--bWgzviCb47cqocJML17WHiCzk6tSFhKEHfqheJcLwvdtjA~~&file_name=2022_97+%2b+98_40-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_97 + 98_40-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoJbvnh47MMf7GXmy_p0dAlzA6PEARijNmvMPeXs2BSp38BrdRFtDhqtPyaEMR_TkNtfWRC5hVOyQIc8xrZSNLg~~&file_name=2022_97+%2b+98_40-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/36499/2022_97---98_40-2021-QĐ-TTg.doc",
+      "sha256": "5a45d2f05c3343936af5d4a1db9103fca2198cdd8ce7c48418cc996ba4bccaa8",
+      "bytes": 3489792,
+      "content_type": "application/msword"
+    }
+  ]
+}

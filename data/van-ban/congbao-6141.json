@@ -85,10 +85,20 @@
       "so": "6",
       "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "PHƯƠNG ÁN ĐƠN GIẢN HÓA THỦ TỤC THUỘC THẨM QUYỀN GIẢI QUYẾT CỦA BẢO HIỂM XÃ HỘI VIỆT NAM",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "PHƯƠNG ÁN ĐƠN GIẢN HÓA THỦ TỤC THUỘC THẨM QUYỀN GIẢI QUYẾT CỦA BẢO HIỂM XÃ HỘI VIỆT NAM",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị quyết số 49/NQ-CP ngày 09 tháng 12 năm 2010 của Chính phủ) MỘT SỐ TỪ VIẾT TẮT",
         "- BHXH VN: Bảo hiểm xã hội Việt Nam",
         "- BHXH: bảo hiểm xã hội",
@@ -1586,20 +1596,6 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
-  ],
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "4388/BHXH-CĐCS"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "4427/BHXHVN"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "4730/BHXH-CĐCS"
-    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

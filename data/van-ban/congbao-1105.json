@@ -60,7 +60,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 3 năm 2013./.",
+        "Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 3 năm 2013./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -87,5 +92,12 @@
       "so_ky_hieu": "5/2006/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "84/2020/NĐ-CP",
+      "id": "congbao-31714"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

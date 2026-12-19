@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6737",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-40-2013-qd-ttg-6737.htm",
+  "fetched_at": "2026-12-19T18:03:27.201848903Z",
+  "page_sha256": "ac50ad990e9a45eeb91fa784219d64179905de93ae9c3b191bb93adf38bbf76c",
+  "attrs": {
+    "Công báo": "433 + 434",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "40/2013/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Chương trình quốc gia xúc tiến vận động viện trợ phi chính phủ nước ngoài giai đoạn 2013 -2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/433-434-6736.htm",
+  "cong_bao_title": "Công báo số 433 + 434 ngày 2013-07-23",
+  "files": [
+    {
+      "name": "2013_433 + 434-40_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnYC7rM9k40vsvZHIjPHHSYoKuduDf6RObjNl3UOgbUDb0qsLasj3b3VzV_c9aWzU&file_name=2013_433+%2b+434-40_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6737/2013_433---434-40_2013_QĐ-TTg.pdf",
+      "sha256": "c33edd5ed3cd0a60374a26ae81d36361fc0728542dc0d7061a3a951d52deb7c8",
+      "bytes": 382483,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

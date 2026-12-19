@@ -245,5 +245,7 @@ b) Tổ chức chủ trì thực hiện nhiệm vụ khoa học và công nghệ
 
 2. Gói thầu thuộc nhiệm vụ, dự án, hoạt động thuê dịch vụ công nghệ thông tin, chuyển đổi số quy định tại khoản 2 Điều 10 của Nghị quyết này đã có kế hoạch lựa chọn nhà thầu nhưng đến thời điểm Nghị quyết này có hiệu lực vẫn chưa tổ chức lựa chọn nhà thầu thì Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh được quyền áp dụng hình thức chỉ định thầu theo quy định tại khoản 2 Điều 10 của Nghị quyết này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 76/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

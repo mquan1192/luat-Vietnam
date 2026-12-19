@@ -337,7 +337,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an chủ trì, phối hợp với Bộ trưởng các Bộ: Quốc phòng, Nội vụ, Tài chính, Lao động - Thương binh và Xã hội, Giáo dục và Đào tạo chịu trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -352,7 +357,18 @@
       "loai": "huong_dan",
       "so_ky_hieu": "73/2014/QH13",
       "id": "congbao-8237"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2007/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "49/2019/NĐ-CP",
+      "id": "congbao-29080"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

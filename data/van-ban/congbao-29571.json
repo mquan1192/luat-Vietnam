@@ -73,7 +73,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành từ ngày ký.",
-        "2. Nghị quyết này được áp dụng cùng với Luật Quy hoạch số 21/2017/QH14.",
+        "2. Nghị quyết này được áp dụng cùng với Luật Quy hoạch số 21/2017/QH14."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
         "CHỦ TỊCH",
         "Nguyễn Thị Kim Ngân"
@@ -84,5 +89,12 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "61/2022/QH15",
+      "id": "congbao-37461"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

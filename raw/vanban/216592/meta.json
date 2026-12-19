@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216592",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216592&classid=1",
+  "fetched_at": "2026-12-19T18:35:52.113328148Z",
+  "page_sha256": "9710115c50a1ac4fa8d1a997e9c5bd1407427843bc1db8bfab378193de4a0919",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/2026",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Phùng Đức Tiến",
+    "Số, ký hiệu": "01/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn"
+  },
+  "files": [
+    {
+      "name": "01-bnnmt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/01-bnnmt.pdf",
+      "path": "raw/vanban/216592/01-bnnmt.pdf",
+      "sha256": "832a983a825a26ef5414b1b320a65753c7877719f0c2d51d8ea0de0d7ec81818",
+      "bytes": 3484404,
+      "content_type": "application/pdf"
+    }
+  ]
+}

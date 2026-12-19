@@ -58,6 +58,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 21. Trách nhiệm của các đơn vị có liên quan
 - **Chương V. ĐIỀU KHOẢN THI HÀNH4**
   - Điều 22. Hiệu lực thi hành
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -483,6 +484,8 @@ _35/VBHN-NHNN · Chương V_
 
 3. Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng Giám đốc (Giám đốc) tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chịu trách nhiệm thi hành Thông tư này./.
 
+### Phần cuối
+
 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
 
 Số: 35/VBHN-NHNN
@@ -492,6 +495,8 @@ XÁC THỰC VĂN BẢN HỢP NHẤT
 Hà Nội, ngày 08 tháng 7 năm 2016 KT.THỐNG ĐỐC PHÓ THỐNG ĐỐC Nguyễn Đồng Tiến
 
 Điều 3 và Điều 4 của Thông tư số 14/2016/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 30/2014/TT-NHNN ngày 06/11/2014 của Thống đốc Ngân hàng Nhà nước quy định về ủy thác và nhận ủy thác của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và bãi bỏ một số điều của
+
+### Phụ lục
 
 Quy chế hoạt động bao thanh toán của các tổ chức tín dụng ban hành kèm theo Quyết định số 1096/2004/QĐ-NHNN ngày 06/9/2004 của Thống đốc Ngân hàng Nhà nước, có hiệu lực kể từ ngày 01 tháng 7 năm 2016 quy định như sau:
 

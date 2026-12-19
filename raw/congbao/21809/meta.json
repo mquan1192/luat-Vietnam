@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21809",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-10-2016-qd-ktnn-21809.htm",
+  "fetched_at": "2026-12-19T17:55:29.545276378Z",
+  "page_sha256": "e7c4e266c6219fda83d5ba7f7f2a668b963f276059c524f72c2111f70063e74f",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/12/2016",
+    "Ngày hiệu lực": "11/02/2017",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "10/2016/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định danh mục hồ sơ kiểm toán; chế độ nộp lưu, bảo quản, khai thác và hủy hồ sơ kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-21808.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2017-01-11",
+  "files": [
+    {
+      "name": "10_2016_QĐ-KTNN(16296).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNE_Yed3M-wivEmk1yALOUl0HIrZGZZEhX4pbhGrQ-PmXDbp5mOIRNF5nIeMO3tMv&file_name=10_2016_Q%c4%90-KTNN(16296).pdf",
+      "path": "raw/congbao/21809/10_2016_QĐ-KTNN-16296-.pdf",
+      "sha256": "ccfec380dfa9520fcb8987a3ab57d567598bc471bbb9fae426ab15325d83a712",
+      "bytes": 386687,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

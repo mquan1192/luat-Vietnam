@@ -222,7 +222,12 @@
         "a) Bãi bỏ Điều 35 Nghị định số 162/2018/NĐ-CP;",
         "b) Bãi bỏ khoản 20, 21, 22, 23, 24 Điều 3 Nghị định số 123/2021/NĐ-CP ngày 28 tháng 12 năm 2021 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực hàng hải; giao thông đường bộ, đường sắt; hàng không dân dụng;",
         "c) Bãi bỏ Điều 67 Nghị định số 282/2025/NĐ-CP ngày 30 tháng 10 năm 2025 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng, chống bạo lực gia đình.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     }
@@ -232,6 +237,21 @@
     "Hình sự, an ninh, quốc phòng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "123/2021/NĐ-CP",
+      "id": "congbao-36413"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "162/2018/NĐ-CP",
+      "id": "congbao-27730"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "282/2025/NĐ-CP",
+      "id": "congbao-46543"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "123/2021/NĐ-CP",

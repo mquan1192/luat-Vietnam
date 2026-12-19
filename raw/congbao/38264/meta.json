@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38264",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-24-2022-qd-ttg-38264.htm",
+  "fetched_at": "2026-12-19T17:37:43.074945057Z",
+  "page_sha256": "874a1647d4157f563b59c45528b1378f930c4d59d7b81ead360f4a3acafa0835",
+  "attrs": {
+    "Công báo": "893 + 894",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/11/2022",
+    "Ngày hiệu lực": "29/11/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "24/2022/QĐ-TTg",
+    "Trích yếu": "quy định về việc thực hiện chính sách hỗ trợ cán bộ quản lý, giáo viên, nhân viên trong các cơ sở giáo dục mầm non, giáo dục tiểu học ngoài công lập gặp khó khăn do đại dịch COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/893-894-38262.htm",
+  "cong_bao_title": "Công báo số 893 + 894 ngày 2022-12-10",
+  "files": [
+    {
+      "name": "2022_893 + 894_24-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWXaANl3Kjait36nNIt1H74SFJ-4058A--dwcYdXXtM10xiBJqzl0UkmbKK7wBoQDgyWKJfrvFBoxiC82__WhlQ~~&file_name=2022_893+%2b+894_24-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_893 + 894_24-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWXaANl3Kjait36nNIt1H70WJlzDw1Q4Vu5zL1f8_VWOqJVtVDEKlgCw-ut0_CNibSFcLJEN22nSz3cj3mIvTqQ~~&file_name=2022_893+%2b+894_24-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/38264/2022_893---894_24-2022-QĐ-TTg.doc",
+      "sha256": "bb39c8b0a37bd60a0d5cffa3aa35956a0860bb2f61e239ad5217e04f3bd7b176",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

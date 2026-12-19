@@ -352,10 +352,20 @@
       "tieu_de": "Quy định chi tiết",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Chính phủ quy định chi tiết các điều, khoản được giao trong Luật./.",
-        "| VĂN PHÒNG QUỐC HỘI Số: 38/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 12 năm 2023 CHỦ NHIỆM Bùi Văn Cường |",
-        "PHỤ LỤC SỐ 01",
-        "DANH MỤC PHÍ, LỆ PHÍ",
+        "Chính phủ quy định chi tiết các điều, khoản được giao trong Luật./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| VĂN PHÒNG QUỐC HỘI Số: 38/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 12 năm 2023 CHỦ NHIỆM Bùi Văn Cường |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "01",
+      "tieu_de": "DANH MỤC PHÍ, LỆ PHÍ",
+      "noi_dung": [
         "(Ban hành kèm theo Luật Phí và lệ phí số 97/2015/QH13)",
         "A. DANH MỤC PHÍ",
         "| STT | TÊN PHÍ | CƠ QUAN QUY ĐỊNH |",
@@ -747,9 +757,13 @@
         "| 6 | Lệ phí cấp chứng nhận kiểm dịch động vật, sản phẩm động vật trên cạn; thủy sản nhập khẩu, quá cảnh, tạm nhập tái xuất, chuyển cửa khẩu | Bộ Tài chính |",
         "| 7 | Lệ phí cấp giấy phép khai thác, hoạt động thủy sản | Bộ Tài chính |",
         "| 8 | Lệ phí công nhận chất lượng vật tư nông nghiệp được phép lưu hành tại Việt Nam | Bộ Tài chính |",
-        "| 9 | Lệ phí cấp giấy phép xuất khẩu, nhập khẩu giống, nguồn gen cây trồng nông nghiệp | Bộ Tài chính |",
-        "PHỤ LỤC SỐ 02 (được bãi bỏ)"
+        "| 9 | Lệ phí cấp giấy phép xuất khẩu, nhập khẩu giống, nguồn gen cây trồng nông nghiệp | Bộ Tài chính |"
       ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "02",
+      "tieu_de": "(được bãi bỏ)"
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",

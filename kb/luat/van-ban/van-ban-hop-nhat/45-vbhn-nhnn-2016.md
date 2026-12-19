@@ -80,6 +80,11 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 - **Chương V. ĐIỀU KHOẢN THI HÀNH42**
   - Điều 37. Hiệu lực thi hành
   - Điều 38. Tổ chức thi hành
+- **Phụ lục 143. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) TÊN TCTD, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
+- **Phụ lục 244. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) TÊN TCTD, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
+- **Phụ lục 345. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) Nội dung yêu cầu về mô tả hệ thống công nghệ thông tin STT Hạ tầng công nghệ thông tin Nội dung trình bày Hệ thống phần mềm ứng - Hệ thống thực hiện giao dịch và hạch toán dụng nghiệp vụ giao dịch ngoại hối.**
+- **Phụ lục 446. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng chi nhánh ngân hàng nước ngoài) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM**
+- **Phụ lục 547. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM**
 
 ## Toàn văn
 
@@ -1079,6 +1084,8 @@ _45/VBHN-NHNN · Chương V_
 
 Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước Việt Nam, Giám đốc Ngân hàng Nhà nước chi nhánh các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng Giám đốc (Giám đốc) các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thi hành Thông tư này./.
 
+### Phần cuối
+
 Điều 3 và Điều 4 Thông tư số 28/2016/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14 tháng 8 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, có hiệu lực kể từ ngày 18 tháng 11 năm 2016 quy định như sau:
 
 “Điều 3. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 18 tháng 11 năm 2016.
@@ -1087,7 +1094,7 @@ Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng c�
 
 Chánh Văn phòng, Vụ trưởng Vụ Quản lý ngoại hối, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước Việt Nam, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng giám đốc (Giám đốc) ngân hàng thương mại, Tổng giám đốc (Giám đốc) của chi nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thực hiện Thông tư này.”
 
-Phụ lục 143 (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) TÊN TCTD, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
+### Phụ lục 143. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) TÊN TCTD, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1147,7 +1154,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP CỦA TCTD, CHI NHÁNH NGÂN HÀNG NƯỚC NG
 
 (Ký tên, đóng dấu) Ghi chú: Đề nghị nêu rõ tên văn bản hoặc số văn bản đã cho phép thực hiện có thời hạn đối với các hoạt động ngoại hối khác trên thị trường trong nước và thị trường quốc tế đề nghị gia hạn.
 
-Phụ lục 244 (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) TÊN TCTD, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
+### Phụ lục 244. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) TÊN TCTD, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1207,7 +1214,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP CỦA TCTD, CHI NHÁNH NGÂN HÀNG NƯỚC NG
 
 (Ký tên, đóng dấu)
 
-Phụ lục 345 (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) Nội dung yêu cầu về mô tả hệ thống công nghệ thông tin STT Hạ tầng công nghệ thông tin Nội dung trình bày Hệ thống phần mềm ứng - Hệ thống thực hiện giao dịch và hạch toán dụng nghiệp vụ giao dịch ngoại hối.
+### Phụ lục 345. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) Nội dung yêu cầu về mô tả hệ thống công nghệ thông tin STT Hạ tầng công nghệ thông tin Nội dung trình bày Hệ thống phần mềm ứng - Hệ thống thực hiện giao dịch và hạch toán dụng nghiệp vụ giao dịch ngoại hối.
 
 - Hệ thống thanh toán trong nước và quốc tế.
 
@@ -1273,7 +1280,7 @@ Các hệ thống khác Nội dung trình bày
 
 - Hệ thống theo dõi giám sát và kiểm soát vào/ra tại bộ phận thực hiện hoạt động ngoại hối (nếu có).
 
-Phụ lục 446 (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng chi nhánh ngân hàng nước ngoài) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
+### Phụ lục 446. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng chi nhánh ngân hàng nước ngoài) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1329,7 +1336,7 @@ THỐNG ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 547 (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
+### Phụ lục 547. (Ban hành kèm theo Thông tư số 28/2016/TT-NHNN ngày 05/10/2016 sửa đổi, bổ sung một số điều của Thông tư số 21/2014/TT-NHNN ngày 14/8/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

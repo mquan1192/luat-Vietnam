@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "194439",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194439&classid=1",
+  "fetched_at": "2026-12-19T18:21:14.475127819Z",
+  "page_sha256": "3b4432e28b2b855c5373045d1190eb470bced30ddeaf1468cc2a9094fd4203f2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/06/2018",
+    "Ngày hiệu lực": "15/08/2018",
+    "Người ký": "Trần Anh Tuấn",
+    "Số, ký hiệu": "08/2018/TT-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện điều chỉnh mức trợ cấp hàng tháng từ ngày 01 tháng 7 năm 2018 đối với cán bộ xã đã nghỉ việc theo Quyết định số 130-CP ngày 20 tháng 6 năm 1975 của Hội đồng Chính phủ và Quyết định số 111-HĐBT ngày 13 tháng 10 năm 1981 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "08-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/08-bnv.signed.pdf",
+      "path": "raw/vanban/194439/08-bnv.signed.pdf",
+      "sha256": "aadd2a832df3b51a29111a98d3c3773ff94e2265b062766477a919b3bd095ef5",
+      "bytes": 212872,
+      "content_type": "application/pdf"
+    }
+  ]
+}

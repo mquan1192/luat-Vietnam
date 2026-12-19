@@ -346,11 +346,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Quốc phòng chịu trách nhiệm tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài có liên quan chịu trách nhiệm thi hành Nghị định này./.",
-        "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I PHÂN CẤP VÀ QUY ĐỊNH CÁC BỀ MẶT GIỚI HẠN ĐỘ CAO CHƯỚNG NGẠI VẬT HÀNG KHÔNG ĐỐI VỚI SÂN BAY QUÂN SỰ (Ban hành kèm theo Nghị định số 32/2016/NĐ-CP ngày 06 tháng 5 năm 2016 của Chính phủ)"
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài có liên quan chịu trách nhiệm thi hành Nghị định này./."
       ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "PHÂN CẤP VÀ QUY ĐỊNH CÁC BỀ MẶT GIỚI HẠN ĐỘ CAO CHƯỚNG NGẠI VẬT HÀNG KHÔNG ĐỐI VỚI SÂN BAY QUÂN SỰ (Ban hành kèm theo Nghị định số 32/2016/NĐ-CP ngày 06 tháng 5 năm 2016 của Chính phủ)"
     },
     {
       "kind": "muc",
@@ -973,7 +982,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "101/2025/NĐ-CP",
       "id": "congbao-44858"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "222/2026/NĐ-CP",
+      "id": "congbao-469846"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

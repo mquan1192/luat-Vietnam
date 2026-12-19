@@ -259,7 +259,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an có trách nhiệm hướng dẫn chi tiết thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -269,16 +274,23 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "73/2001/NĐ-CP",
+      "id": "vanban-9784"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "111/2022/NĐ-CP",
+      "id": "congbao-38434"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "290/2026/NĐ-CP",
       "id": "congbao-470145"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "290/2026/NĐ-CР",
-      "id": "vanban-218961"
     }
   ],
   "tinh_trang": "con_hieu_luc"

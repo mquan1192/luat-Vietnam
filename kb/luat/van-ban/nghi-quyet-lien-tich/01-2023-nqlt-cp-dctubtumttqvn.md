@@ -25,6 +25,12 @@ tinh_trang: con_hieu_luc
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Làm hết hiệu lực: 19/2008/NQLT-CP-UBTUMTTQVN (kho chưa có)
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-01-2023-nqlt-cp-dctubtumttqvn-40411.htm> (tải lúc 14/12/2026 07:15 (giờ VN))
@@ -249,6 +255,8 @@ Nghị quyết liên tịch này có hiệu lực thi hành từ ngày 10 tháng
 _01/2023/NQLT-CP-ĐCTUBTƯMTTQVN · Chương III_
 
 Trong quá trình thực hiện, nếu có vấn đề phát sinh, chưa phù hợp hoặc cần sửa đổi, bổ sung, thay thế, Văn phòng Chính phủ và Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam phối hợp báo cáo, đề xuất Chính phủ và Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam thống nhất, quyết định./.
+
+### Phần cuối
 
 | TM. ĐOÀN CHỦ TỊCH ỦY BAN TRUNG ƯƠNG MẶT TRẬN TỔ QUỐC VIỆT NAM CHỦ TỊCH Đỗ Văn Chiến | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính |
 |---|---|

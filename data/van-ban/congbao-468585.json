@@ -255,7 +255,12 @@
         "d) Chỉ đạo các tổ chức thu phí quy định tại khoản 1 Điều 3 Nghị định này tiếp nhận, theo dõi việc tự xác định và nộp phí của người nộp phí.",
         "đ) Tổng hợp số liệu về phí bảo vệ môi trường đối với nước thải tại địa phương, báo cáo Bộ Nông nghiệp và Môi trường trước ngày 31 tháng 5 năm sau.",
         "3. Cơ quan thuế có trách nhiệm kiểm tra việc khai, nộp và quyết toán phí bảo vệ môi trường đối với nước thải của tổ chức thu phí trên địa bàn.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     }
@@ -263,6 +268,13 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "53/2020/NĐ-CP",
+      "id": "congbao-31306"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

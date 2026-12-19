@@ -270,7 +270,12 @@
       "noi_dung": [
         "1. Các cơ quan chuyển giao quyền đại diện chủ sở hữu vốn nhà nước tại các doanh nghiệp quy định tại khoản 2 Điều 9 Nghị định này cho Ủy ban và làm các thủ tục bàn giao hồ sơ quản lý doanh nghiệp cho Ủy ban trong thời gian không quá 45 ngày kể từ ngày Nghị định này và các Quyết định chuyển giao các doanh nghiệp khác của Thủ tướng Chính phủ có hiệu lực thi hành.",
         "Trình tự, thủ tục chuyển giao hồ sơ quyền đại diện chủ sở hữu vốn nhà nước tại các doanh nghiệp về Ủy ban thực hiện theo Quyết định của Thủ tướng Chính phủ.",
-        "2. Chủ tịch Ủy ban Quản lý vốn nhà nước tại doanh nghiệp, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Chủ tịch Ủy ban Quản lý vốn nhà nước tại doanh nghiệp, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -280,5 +285,12 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/NQ-CP",
+      "id": "congbao-44611"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

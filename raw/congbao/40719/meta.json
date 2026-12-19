@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40719",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-29-2023-qd-ttg-40719.htm",
+  "fetched_at": "2026-12-19T17:34:46.032986836Z",
+  "page_sha256": "ac2308f5d925f035ce10d231a4be5942a549c0d8dce569ad7c097ab53103a9e8",
+  "attrs": {
+    "Công báo": "1343 + 1344",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "29/2023/QĐ-TTg",
+    "Trích yếu": "quy định hồ sơ, trình tự, thủ tục xác định dự án đầu tư sử dụng công nghệ lạc hậu, tiềm ẩn nguy cơ gây ô nhiễm môi trường, thâm dụng tài nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1343-1344-40717.htm",
+  "cong_bao_title": "Công báo số 1343 + 1344 ngày 2023-12-28",
+  "files": [
+    {
+      "name": "2023_1343 + 1344_29-2023-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIvZJgv9isnGKrqpt0dfRkatOSG3qx0FD8mKV_Wb2VjLEMIhqVtbAx1AmAUCUYbtW_baVkbpMUEGGv4kiUVEuvA~~&file_name=2023_1343+%2b+1344_29-2023-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2023_1343 + 1344_29-2023-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIvZJgv9isnGKrqpt0dfRkRLjs2WSrwPcX9BhTnpfI4x2N6yqhgrt-CCCzICf2qBmj7g7MLgKkKYX3vT6Q6V7ZQ~~&file_name=2023_1343+%2b+1344_29-2023-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/40719/2023_1343---1344_29-2023-QĐ-TTg.doc",
+      "sha256": "62ae66039bddf3dcf67e3a84df0623017927b9c16e68000c25d6695c38081430",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

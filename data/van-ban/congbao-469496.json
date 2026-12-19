@@ -259,7 +259,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [daky] Nguyễn Văn Thắng |"
       ]
     }
@@ -269,12 +274,12 @@
   ],
   "quan_he": [
     {
-      "loai": "huong_dan",
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "29/2026/QH16",
       "id": "vanban-218062"
     },
     {
-      "loai": "thay_the",
+      "loai": "huong_dan",
       "so_ky_hieu": "29/2026/QH16",
       "id": "vanban-218062"
     }

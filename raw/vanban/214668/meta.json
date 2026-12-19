@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214668",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214668&classid=1",
+  "fetched_at": "2026-12-19T17:33:03.488952640Z",
+  "page_sha256": "deb11b846e7eeb18f78251968475773b1a2ca8d9abc0d12415e66378975a9c3e",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/2025",
+    "Ngày hiệu lực": "10/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "87/2025/UBTVQH15",
+    "Trích yếu": "Điều chỉnh Chương trình lập pháp năm 2025"
+  },
+  "files": [
+    {
+      "name": "87-qh15.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/87-qh15.signed.pdf",
+      "path": "raw/vanban/214668/87-qh15.signed.pdf",
+      "sha256": "00956d34c7d9a6f7b1ebabef70c80222d29990786fa6ce191b79fd64707a3cfe",
+      "bytes": 171522,
+      "content_type": "application/pdf"
+    }
+  ]
+}

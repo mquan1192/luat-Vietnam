@@ -352,7 +352,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Nghị định này có hiệu lực sau 15 ngày, kể từ ngày ký.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "thủ tướng",
         "Nơi nhận :",
@@ -380,5 +385,12 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "198/2004/NĐ-CP",
+      "id": "vanban-13574"
+    }
   ]
 }

@@ -1252,7 +1252,12 @@
         "đ) Quy định thủ tục thu hồi thuốc thú y, chế phẩm sinh học, vi sinh vật, hoá chất dùng trong thú y không đủ tiêu chuẩn chất lượng đã đăng ký;",
         "e) Quy định trình tự, thủ tục thu hồi, cấp lại chứng chỉ hành nghề thú y.",
         "2. Bộ Nông nghiệp và Phát triển nông thôn, Bộ Thủy sản chịu trách nhiệm hướng dẫn và tổ chức thi hành Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -1283,5 +1288,18 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2013/NĐ-CP",
+      "id": "congbao-1184"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "35/2016/NĐ-CP",
+      "id": "congbao-19781"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

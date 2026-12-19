@@ -758,7 +758,12 @@
       "so": "39",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "Thủ tướng",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -789,5 +794,17 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/2002/NĐ-CP",
+      "id": "vanban-10322"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "77/CP",
+      "id": "vanban-3236"
+    }
   ]
 }

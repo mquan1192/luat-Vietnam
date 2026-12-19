@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219321",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219321&classid=1",
+  "fetched_at": "2026-12-19T18:35:56.477508336Z",
+  "page_sha256": "bee629a86fecdd40126650766b4065df55398d70c49f060f00912703568f7128",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/08/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "126/2026/TT-BTC",
+    "Trích yếu": "Quy định chi tiết chi phí thực tế để in, sao, chụp và gửi thông tin theo quy định tại khoản 2 Điều 25 Luật Tiếp cận thông tin số 01/2026/QH16"
+  },
+  "files": [
+    {
+      "name": "126-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/126-btc.signed.pdf",
+      "path": "raw/vanban/219321/126-btc.signed.pdf",
+      "sha256": "cf3b7efb7617779eac03b5137911cd863aa8c6efaa5b141bb1190b3db21a78c6",
+      "bytes": 565555,
+      "content_type": "application/pdf"
+    }
+  ]
+}

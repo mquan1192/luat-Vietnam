@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "205588",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205588&classid=1",
+  "fetched_at": "2026-12-19T18:12:25.659479848Z",
+  "page_sha256": "fcbdbcedcd44f7fe522a9a4e882aff84c3bdeadbe224037119129cc179467469",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2022",
+    "Ngày hiệu lực": "16/05/2022",
+    "Người ký": "Võ Minh Lương",
+    "Số, ký hiệu": "22/2022/TT-BQP",
+    "Trích yếu": "Quy định về điều chỉnh trợ cấp hằng tháng đối với quân nhân, người làm công tác cơ yếu hưởng lương như đối với quân nhân đã phục viên, xuất ngũ thôi việc"
+  },
+  "files": [
+    {
+      "name": "22-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/03/22-bqp.signed.pdf",
+      "path": "raw/vanban/205588/22-bqp.signed.pdf",
+      "sha256": "6d18f1a5367a3069b382729386a7505b038ee1a7633a233819f973d1be518d90",
+      "bytes": 245912,
+      "content_type": "application/pdf"
+    }
+  ]
+}

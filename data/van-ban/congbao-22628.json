@@ -442,10 +442,20 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Tài chính, Ngân hàng Nhà nước Việt Nam và các bộ, ngành có liên quan căn cứ chức năng và thẩm quyền để hướng dẫn thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị và Tổng Giám đốc Ngân hàng Phát triển Việt Nam chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị và Tổng Giám đốc Ngân hàng Phát triển Việt Nam chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục DANH MỤC CÁC DỰ ÁN VAY VỐN TÍN DỤNG ĐẦU TƯ (Kèm theo Nghị định số 32/2017/NĐ-CP ngày 31 tháng 3 năm 2017 của Chính phủ) STT I II III",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC CÁC DỰ ÁN VAY VỐN TÍN DỤNG ĐẦU TƯ (Kèm theo Nghị định số 32/2017/NĐ-CP ngày 31 tháng 3 năm 2017 của Chính phủ) STT I II III",
+      "noi_dung": [
         "NGÀNH NGHỀ, LĨNH VỰC",
         "GIỚI HẠN QUY MÔ",
         "KẾT CẤU HẠ TẦNG KINH TẾ - XÃ HỘI",
@@ -478,6 +488,23 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "133/2013/NĐ-CP",
+      "id": "congbao-8821"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2013/NĐ-CP",
+      "id": "congbao-5464"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "75/2011/NĐ-CP",
+      "id": "congbao-1845"
+    }
   ],
   "bi_tac_dong": [
     {

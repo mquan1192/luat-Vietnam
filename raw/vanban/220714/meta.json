@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220714",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220714&classid=1",
+  "fetched_at": "2026-12-19T16:37:06.226375481Z",
+  "page_sha256": "ecf0b9547c5e86dcdb0a56f2d7c1ed5b5fde1834d6fd8ec7b6b958d587f7c7a3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Hoàng Hiệp",
+    "Số, ký hiệu": "80/2026/TT-BNNMT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực nông nghiệp và môi trường"
+  },
+  "files": [
+    {
+      "name": "80-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/80-bnnmt.signed.pdf",
+      "path": "raw/vanban/220714/80-bnnmt.signed.pdf",
+      "sha256": "0842bc7d4c267c8e4d9220a36ca9df21c5d103d8a9c819436e81811e36c56a6c",
+      "bytes": 1918773,
+      "content_type": "application/pdf"
+    }
+  ]
+}

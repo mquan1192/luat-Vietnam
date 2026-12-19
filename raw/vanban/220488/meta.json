@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220488",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220488&classid=1",
+  "fetched_at": "2026-12-19T16:41:04.253657175Z",
+  "page_sha256": "da89c36a18b04f09de8f2ae2056c62be1b05afc9714a3f17f917b162448d628d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "72/2026/TT-BKHCN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 03/2024/TT-BTTTT ngày 30 tháng 4 năm 2024 của Bộ trưởng Bộ Thông tin và Truyền thông quy hoạch băng tần 1710-1785 MHz và 1805-1880 MHz cho hệ thống thông tin di động mặt đất công cộng IMT của Việt Nam"
+  },
+  "files": [
+    {
+      "name": "72-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/72-bkhcn.signed.pdf",
+      "path": "raw/vanban/220488/72-bkhcn.signed.pdf",
+      "sha256": "9f39bfe15d83f2ce5920f6696de7460a937af07e94a40d4185854c98242021dc",
+      "bytes": 2318263,
+      "content_type": "application/pdf"
+    }
+  ]
+}

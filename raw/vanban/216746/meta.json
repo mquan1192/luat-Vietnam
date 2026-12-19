@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216746",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216746&classid=1",
+  "fetched_at": "2026-12-19T18:32:04.098283185Z",
+  "page_sha256": "b93e7520c76700994840448e0f3dfb1905d13347b18f8a123d91f1a2b1866380",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/01/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "117/2026/UBTVQH15",
+    "Trích yếu": "Quy định chế độ cấp phát và sử dụng trang phục, phù hiệu, cấp hiệu của lãnh đạo Viện kiểm sát nhân dân các cấp, Kiểm sát viên, Điều tra viên, Cán bộ điều tra và Giấy chứng minh Kiểm sát viên"
+  },
+  "files": [
+    {
+      "name": "nq117trangphucksv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/nq117trangphucksv.pdf",
+      "path": "raw/vanban/216746/nq117trangphucksv.pdf",
+      "sha256": "732b9cbfcd19760367f5c14fdf511bca6bd82a83b776de8766c3ff6f7aa6e3ad",
+      "bytes": 1760869,
+      "content_type": "application/pdf"
+    }
+  ]
+}

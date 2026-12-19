@@ -803,13 +803,13 @@
       "tieu_de": "Quy định chi tiết và hướng dẫn thi hành",
       "vi_tri": "Chương X",
       "noi_dung": [
-        "Chính phủ quy định chi tiết và hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./.",
-        "__________________"
+        "Chính phủ quy định chi tiết và hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./."
       ]
     },
     {
       "kind": "cuoi",
       "noi_dung": [
+        "__________________",
         "Luật này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XII, kỳ họp thứ 7 thông qua ngày 17 tháng 6 năm 2010.",
         "CHỦ TỊCH QUỐC HỘI",
         "Nguyễn Phú Trọng"
@@ -825,6 +825,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "28/2012/NĐ-CP",
       "id": "congbao-117"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2026/QH16",
+      "id": "vanban-220667"
     }
   ],
   "tinh_trang": "con_hieu_luc"

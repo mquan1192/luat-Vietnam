@@ -52,6 +52,7 @@ linh_vuc: ["Đất đai, xây dựng, giao thông"]
 - **Chương IV. ĐIỀU KHOẢN THI HÀNH**
   - Điều 13. Hiệu lực thi hành7
   - Điều 14. Tổ chức thực hiện8
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -257,9 +258,13 @@ _03/VBHN-BGTVT · Chương IV_
 
 Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.
 
+### Phần cuối
+
 BỘ GIAO THÔNG VẬN TẢI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 03/VBHN-BGTVT Hà Nội, ngày 17 tháng 6 năm 2016 BỘ TRƯỞNG Trương Quang Nghĩa
 

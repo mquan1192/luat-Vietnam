@@ -1334,7 +1334,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1344,17 +1349,28 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "bi_tac_dong": [
+  "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "136/NQ-CP",
-      "id": "congbao-25402"
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2013/NĐ-CP",
+      "id": "congbao-1058"
     },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2010/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "108/2018/NĐ-CP",
       "id": "congbao-27193"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "01/2021/NĐ-CP",
+      "id": "congbao-32981"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

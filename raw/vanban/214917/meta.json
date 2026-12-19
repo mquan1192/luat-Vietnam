@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214917",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214917&classid=1",
+  "fetched_at": "2026-12-19T18:02:16.732868822Z",
+  "page_sha256": "867c31dcb4deb86ad91d546cb93de983e0f481feff1f93fe53c6ddd7ccfbe92e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/08/2025",
+    "Ngày hiệu lực": "07/08/2025",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "83/2025/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều các Thông tư của Bộ trưởng Bộ Quốc phòng về phân định thẩm quyền trong lĩnh vực công tác quốc phòng, Dân quân tự vệ, giáo dục quốc phòng và an ninh khi tổ chức chính quyền địa phương 02 cấp"
+  },
+  "files": [
+    {
+      "name": "83-ttbqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/83-ttbqp.signed.pdf",
+      "path": "raw/vanban/214917/83-ttbqp.signed.pdf",
+      "sha256": "943b24f09f442b9877293788962282f4038975175aa000f9bb30b3286cc35120",
+      "bytes": 712018,
+      "content_type": "application/pdf"
+    }
+  ]
+}

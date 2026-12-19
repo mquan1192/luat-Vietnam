@@ -281,5 +281,7 @@ _16/VBHN-VPQH · Chương V_
 
 Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Pháp lệnh./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 16/VBHN-VPQH XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 12 tháng 02 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |  |
 |---|---|

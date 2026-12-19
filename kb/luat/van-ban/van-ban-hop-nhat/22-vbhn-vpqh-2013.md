@@ -575,6 +575,8 @@ _22/VBHN-VPQH · Chương V_
 
 Việt Nam trong phạm vi chức năng, nhiệm vụ của mình có trách nhiệm hướng dẫn, phối hợp hướng dẫn thi hành Pháp lệnh này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

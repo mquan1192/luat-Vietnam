@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8210",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-26-2014-qd-ttg-8210.htm",
+  "fetched_at": "2026-12-19T17:54:03.166298843Z",
+  "page_sha256": "00f1ffea52dbd29929e68d741d0ae5076a7faaaebe5fd893b0340e6eaa9afdd0",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/03/2014",
+    "Ngày hiệu lực": "20/05/2014",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "26/2014/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của Đại học quốc gia và các cơ sở giáo dục đại học thành viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-8206.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2014-04-06",
+  "files": [
+    {
+      "name": "2014_417 + 418-26_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX9RKGeFhcxxpLLDBFN_JUG8WDgQVoAI8Zld0jgZG4fT5UnZPM0KhWcogxJcBHAqC&file_name=2014_417+%2b+418-26_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8210/2014_417---418-26_2014_QĐ-TTg.pdf",
+      "sha256": "469ca344abd41f0e77fa2d5a3c4f6a3608aab6ff46869a0418d4f711e71dd18f",
+      "bytes": 534093,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -941,7 +941,12 @@
         "1. Bộ trưởng Bộ Tài chính quy định chi tiết các Điều, khoản được giao tại Nghị định và hướng dẫn thực hiện Nghị định này theo chức năng, nhiệm vụ, đảm bảo yêu cầu quản lý.",
         "2. Bộ trưởng Bộ Khoa học và Công nghệ: Xây dựng văn bản quy phạm pháp luật trình cấp có thẩm quyền hoặc ban hành theo thẩm quyền để làm căn cứ thực hiện các chính sách về miễn thuế, ưu đãi thuế quy định tại khoản 4 Điều 4 của Nghị định này và các nội dung có liên quan theo chức năng, nhiệm vụ.",
         "3. Bộ trưởng Bộ Công Thương: Xây dựng văn bản quy phạm pháp luật trình cấp có thẩm quyền hoặc ban hành theo thẩm quyền văn bản hướng dẫn về sản phẩm công nghiệp hỗ trợ quy định tại điểm c khoản 2 Điều 18 của Nghị định này.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     }
@@ -963,6 +968,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "141/2026/NĐ-CP",
       "id": "congbao-469455"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "441/2026/NĐ-CP",
+      "id": "vanban-220682"
     }
   ],
   "tinh_trang": "con_hieu_luc"

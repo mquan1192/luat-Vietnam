@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198560",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198560&classid=1",
+  "fetched_at": "2026-12-19T18:17:01.685656341Z",
+  "page_sha256": "885f7f95d10c827db316d1d8c29d827a9e378123fab2f1b82de726ec4a539e92",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/2019",
+    "Ngày hiệu lực": "15/01/2020",
+    "Người ký": "Trần Đơn",
+    "Số, ký hiệu": "178/2019/TT-BQP",
+    "Trích yếu": "Quy định tiêu chuẩn, điều kiện bổ nhiệm, bổ nhiệm lại, thôi giữ chức, miễn nhiệm, điều động, luân chuyển đối với các chức danh quản lý tại doanh nghiệp là công ty trách nhiệm hữu hạn một thành viên mà Nhà nước nắm giữ 100% vốn điều lệ do Bộ Quốc phòng quản lý; cử, cử lại, miễn nhiệm đối với Người đại diện phần vốn nhà nước, giữ các chức danh quản lý tại doanh nghiệp mà Nhà nước nắm giữ trên 50% vốn điều lệ do Bộ Quốc phòng làm chủ sở hữu"
+  },
+  "files": [
+    {
+      "name": "178-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/178-bqp.signed.pdf",
+      "path": "raw/vanban/198560/178-bqp.signed.pdf",
+      "sha256": "b2f786c558e0a2fc9cbac10ba3af035fbf2b330831899144e75e689d7dd2f467",
+      "bytes": 589255,
+      "content_type": "application/pdf"
+    }
+  ]
+}

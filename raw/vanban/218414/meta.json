@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218414",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218414&classid=1",
+  "fetched_at": "2026-12-19T18:38:14.733866834Z",
+  "page_sha256": "0ef97248a21ab3e91081779f857881b3e3c53f4e332c79654df61b07b8a38261",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/06/2026",
+    "Ngày hiệu lực": "28/07/2026",
+    "Người ký": "Nguyễn Hoàng Long",
+    "Số, ký hiệu": "30/2026/TT-BCT",
+    "Trích yếu": "Quy định phương pháp xác định giá dịch vụ phát điện nhà máy điện đầu tư theo hình thức xây dựng - kinh doanh - chuyển giao"
+  },
+  "files": [
+    {
+      "name": "30-bct.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/30-bct.pdf",
+      "path": "raw/vanban/218414/30-bct.pdf",
+      "sha256": "bb9c955e5e0ac80cc1628ecef7fa19e7807c57f13a8515ec3b178edd271da9cf",
+      "bytes": 5310669,
+      "content_type": "application/pdf"
+    }
+  ]
+}

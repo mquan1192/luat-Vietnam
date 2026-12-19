@@ -60,6 +60,10 @@ fetched_at: 2026-12-14T09:34:46.026627349+00:00
   - Điều 21. Hiệu lực thi hành
   - Điều 22. Điều khoản chuyển tiếp
   - Điều 23. Trách nhiệm thi hành
+- **Phụ lục**
+- **Phụ lục 01. (Ban hành kèm theo Thông tư số.../2014/TT-NHNN ngày… tháng… năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam) TÊN TỔ CHỨC XIN CẤP GIẤY PHÉP**
+- **Phụ lục 02. (Ban hành kèm theo Thông tư số...../2014/TT-NHNN ngày.... tháng…. năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam) TÊN TỔ CHỨC CUNG ỨNG DỊCH VỤ TRUNG GIAN THANH TOÁN ......., ngày... tháng... năm...**
+- **Phụ lục 03. (Ban hành kèm theo Thông tư số....../2014/TT-NHNN ngày..... tháng..... năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:**
 
 ## Toàn văn
 
@@ -501,6 +505,8 @@ _49/VBHN-NHNN · Chương VII_
 
 Chánh Văn phòng, Vụ trưởng Vụ Thanh toán và Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước; Giám đốc Ngân hàng Nhà nước Chi nhánh các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị (Hội đồng thành viên), Tổng Giám đốc (Giám đốc) các tổ chức cung ứng dịch vụ thanh toán, các tổ chức cung ứng dịch vụ trung gian thanh toán chịu trách nhiệm tổ chức thi hành Thông tư này./.
 
+### Phụ lục
+
 trực thuộc Trung ương, Cục trưởng Cục Thanh tra, giám sát ngân hàng thành phố Hà Nội, Cục trưởng Cục Thanh tra, giám sát ngân hàng thành phố Hồ Chí Minh và Tổng giám đốc (Giám đốc) các tổ chức cung ứng dịch vụ thanh toán chịu trách nhiệm tổ chức thực hiện Thông tư này./.”
 
 Điều 5, 6 và Điều 7 của Thông tư số 30/2016/TT-NHNN sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán, có hiệu lực kể từ ngày 28 tháng 11 năm 2016 quy định như sau:
@@ -515,7 +521,7 @@ trực thuộc Trung ương, Cục trưởng Cục Thanh tra, giám sát ngân h
 
 Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị (Hội đồng thành viên), Tổng Giám đốc (Giám đốc) các tổ chức cung ứng dịch vụ thanh toán, các tổ chức cung ứng dịch vụ trung gian thanh toán, các tổ chức, cá nhân khác có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này./.”
 
-Phụ lục số 01 (Ban hành kèm theo Thông tư số.../2014/TT-NHNN ngày… tháng… năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam) TÊN TỔ CHỨC XIN CẤP GIẤY PHÉP
+### Phụ lục 01. (Ban hành kèm theo Thông tư số.../2014/TT-NHNN ngày… tháng… năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam) TÊN TỔ CHỨC XIN CẤP GIẤY PHÉP
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -569,7 +575,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký, ghi rõ họ tên, đóng dấu)
 
-Phụ lục số 02 (Ban hành kèm theo Thông tư số...../2014/TT-NHNN ngày.... tháng…. năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam) TÊN TỔ CHỨC CUNG ỨNG DỊCH VỤ TRUNG GIAN THANH TOÁN ......., ngày... tháng... năm...
+### Phụ lục 02. (Ban hành kèm theo Thông tư số...../2014/TT-NHNN ngày.... tháng…. năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam) TÊN TỔ CHỨC CUNG ỨNG DỊCH VỤ TRUNG GIAN THANH TOÁN ......., ngày... tháng... năm...
 
 BÁO CÁO VỀ HOẠT ĐỘNG CUNG ỨNG DỊCH VỤ TRUNG GIAN THANH TOÁN
 
@@ -599,7 +605,7 @@ Trong đó: Giá trị giao dịch không thành công1:
 
 II. Đánh giá kết quả thực hiện, những thuận lợi, khó khăn trong quá trình thực hiện dịch vụ III. Những kiến nghị, đề xuất với Ngân hàng Nhà nước (nếu có) NGƯỜI ĐẠI DIỆN HỢP PHÁP (Ký, ghi rõ họ tên, đóng dấu) ______________ Được hiểu là giao dịch do khách hàng yêu cầu thực hiện nhưng không thực hiện được do lỗi đường truyền, sự cố kỹ thuật, mất điện, lỗi phần mềm...
 
-Phụ lục số 03 (Ban hành kèm theo Thông tư số....../2014/TT-NHNN ngày..... tháng..... năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
+### Phụ lục 03. (Ban hành kèm theo Thông tư số....../2014/TT-NHNN ngày..... tháng..... năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

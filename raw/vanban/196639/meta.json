@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196639",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196639&classid=1",
+  "fetched_at": "2026-12-19T18:17:59.670284580Z",
+  "page_sha256": "10de4d04bab7ef2863f21d2b562aead14f947b474aa64471086a6007657ba508",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/03/2019",
+    "Ngày hiệu lực": "10/05/2019",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "25/2019/TT-BQP",
+    "Trích yếu": "Quy định chế độ bồi dưỡng đối với các đối tượng trong Quân đội làm nhiệm vụ tiếp công dân, xử lý đơn khiếu nại, tố cáo, kiến nghị, phản ánh"
+  },
+  "files": [
+    {
+      "name": "25-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/04/25-bqp.signed.pdf",
+      "path": "raw/vanban/196639/25-bqp.signed.pdf",
+      "sha256": "7e08cb4e320956f368992791ddabe04c5ffb79b55544ee26baf1a09dc152a2e3",
+      "bytes": 709063,
+      "content_type": "application/pdf"
+    }
+  ]
+}

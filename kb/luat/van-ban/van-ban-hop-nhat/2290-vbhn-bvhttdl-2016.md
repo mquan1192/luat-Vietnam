@@ -71,6 +71,7 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Văn hóa, thể thao,
 - **Chương V. ĐIỀU KHOẢN THI HÀNH24**
   - Điều 30. Hiệu lực thi hành
   - Điều 31. Trách nhiệm thi hành
+- **Phụ lục. DANH MỤC MỘT SỐ BIỂU MẪU TRONG LĨNH VỰC BIỂU DIỄN NGHỆ THUẬT, TRÌNH DIỄN THỜI TRANG; THI NGƯỜI ĐẸP VÀ NGƯỜI MẪU;**
 
 ## Toàn văn
 
@@ -776,13 +777,15 @@ _2290/VBHN-BVHTTDL · Chương V_
 
 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.
 
+### Phần cuối
+
 BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Số: 2290/VBHN-BVHTTDL Hà Nội, ngày 17 tháng 6 năm 2016 BỘ TRƯỞNG Nguyễn Ngọc Thiện
 
-PHỤ LỤC DANH MỤC MỘT SỐ BIỂU MẪU TRONG LĨNH VỰC BIỂU DIỄN NGHỆ THUẬT, TRÌNH DIỄN THỜI TRANG; THI NGƯỜI ĐẸP VÀ NGƯỜI MẪU;
+### Phụ lục. DANH MỤC MỘT SỐ BIỂU MẪU TRONG LĨNH VỰC BIỂU DIỄN NGHỆ THUẬT, TRÌNH DIỄN THỜI TRANG; THI NGƯỜI ĐẸP VÀ NGƯỜI MẪU;
 
 LƯU HÀNH, KINH DOANH BẢN GHI ÂM, GHI HÌNH CA MÚA NHẠC, SÂN KHẤU
 

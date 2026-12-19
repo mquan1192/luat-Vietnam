@@ -87,6 +87,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 - **Chương 6. ĐIỀU KHOẢN THI HÀNH37**
   - Điều 45. Hiệu lực thi hành
   - Điều 46. Tổ chức thực hiện
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -1384,9 +1385,13 @@ _11/VBHN-BTC · Chương 6_
 
 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.
 
+### Phần cuối
+
 BỘ TÀI CHÍNH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 11/VBHN-BTC Hà Nội, ngày 20 tháng 7 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Đỗ Hoàng Anh Tuấn
 

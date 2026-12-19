@@ -182,7 +182,12 @@
       "tieu_de": "Điều khoản chuyển tiếp",
       "noi_dung": [
         "1. Đối với hành vi vi phạm hành chính trong lĩnh vực thống kê xảy ra và kết thúc trước thời điểm Nghị định này có hiệu lực và đang được xem xét, giải quyết tại thời điểm Nghị định này đã có hiệu lực thì áp dụng Nghị định số 95/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực thống kê được sửa đổi, bổ sung bởi Nghị định số 100/2021/NĐ-CP ngày 15 tháng 11 năm 2021 của Chính phủ để xử lý.",
-        "2. Đối với hành vi vi phạm hành chính trong lĩnh vực thống kê xảy ra trước thời điểm Nghị định này có hiệu lực thi hành nhưng vẫn đang diễn ra khi Nghị định này đã có hiệu lực thì áp dụng quy định của Nghị định này để xử lý.",
+        "2. Đối với hành vi vi phạm hành chính trong lĩnh vực thống kê xảy ra trước thời điểm Nghị định này có hiệu lực thi hành nhưng vẫn đang diễn ra khi Nghị định này đã có hiệu lực thì áp dụng quy định của Nghị định này để xử lý."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     }
@@ -191,6 +196,11 @@
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "95/2016/NĐ-CP",
+      "id": "congbao-20594"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "100/2021/NĐ-CP",

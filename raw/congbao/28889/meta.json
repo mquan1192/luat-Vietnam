@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28889",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2019-qd-ttg-28889.htm",
+  "fetched_at": "2026-12-19T17:46:21.435150917Z",
+  "page_sha256": "6d764ea7a152bca802c31b265123c4721a9676040ad650d2e9cf17b147497fe2",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/04/2019",
+    "Ngày hiệu lực": "15/06/2019",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "18/2019/QĐ-TTg",
+    "Trích yếu": "quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-28888.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2019-04-30",
+  "files": [
+    {
+      "name": "2019_409 + 410_18-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-SK9R738Ct-OERsD8vpai-9NK6jlSPvKm0QF8tLnzhUvDRWVT5Dw6me6XfmlFvlFPgc1RSQJAN0NfVClhNSxTA~~&file_name=2019_409+%2b+410_18-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_409 + 410_18-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-SK9R738Ct-OERsD8vpai0GmOMV-v4RuFdXkB7SKGP4JZKFYwew5Fj3kytipWfuPjJOYxhpOH98LS4OZ4v3NFg~~&file_name=2019_409+%2b+410_18-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/28889/2019_409---410_18-2019-QĐ-TTg.doc",
+      "sha256": "bf63159c837a6ed40c229fcbc2c0af2baffd9ba69a7a7bfa64d8ec0a1a21e85e",
+      "bytes": 647680,
+      "content_type": "application/msword"
+    }
+  ]
+}

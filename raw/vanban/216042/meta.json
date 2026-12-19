@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216042",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216042&classid=1",
+  "fetched_at": "2026-12-19T18:01:15.866956975Z",
+  "page_sha256": "2eda21e68076815638ea635bac1d8433e857db286fcf414dcfcdbf9569e047ce",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/11/2025",
+    "Ngày hiệu lực": "26/11/2025",
+    "Người ký": "Lê Huy Vịnh",
+    "Số, ký hiệu": "130/2025/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 67/2024/TT-BQP ngày 14 tháng 10 năm 2024 của Bộ trưởng Bộ Quốc phòng quy định trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới nhập khẩu, sản xuất, lắp ráp thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "130-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/130-bqp.signed.pdf",
+      "path": "raw/vanban/216042/130-bqp.signed.pdf",
+      "sha256": "ef5f87980ae6eb6086fcf1913c74783c93ecc386af8d81307c1d6c7b3e670aa2",
+      "bytes": 174601,
+      "content_type": "application/pdf"
+    }
+  ]
+}

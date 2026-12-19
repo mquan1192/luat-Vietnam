@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209290",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209290&classid=1",
+  "fetched_at": "2026-12-19T18:09:30.946227305Z",
+  "page_sha256": "07d8db2fad3a9cb973fafb3d26077720addb01fd018dd913d285b3d2b7b4f4c5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Nguyễn Hoàng Hiệp",
+    "Số, ký hiệu": "25/2023/TT-BNNPTNT",
+    "Trích yếu": "Hướng dẫn quy trình duy tu, bảo dưỡng đê điều và xử lý khẩn cấp (cấp bách) sự cố đê điều"
+  },
+  "files": [
+    {
+      "name": "25-bnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/25-bnn.signed.pdf",
+      "path": "raw/vanban/209290/25-bnn.signed.pdf",
+      "sha256": "db0d854825d16d8b6d6ed7080c1e5d6bba073dbe42f5f8633bbbf1f4f4792673",
+      "bytes": 350210,
+      "content_type": "application/pdf"
+    }
+  ]
+}

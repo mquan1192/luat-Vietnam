@@ -1,0 +1,91 @@
+{
+  "source": "vanban",
+  "id": "220486",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220486&classid=1",
+  "fetched_at": "2026-12-19T16:42:16.029895325Z",
+  "page_sha256": "46dffff64173f59098c0bbbdf33aff9c7522d17972e5b3b0f4ee0e6db99838ef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "67/2026/TT-BNNMT",
+    "Trích yếu": "Quy định một số định mức kinh tế - kỹ thuật trong lĩnh vực lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "67-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/67-bnnmt.signed.pdf",
+      "path": "raw/vanban/220486/67-bnnmt.signed.pdf",
+      "sha256": "c5565f6af87f98d96045fed786aba6cabbaf3d299d4f6d45079a1c5f18b9a125",
+      "bytes": 1186222,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.phulucidmktkt_261126160652_01122026154902_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.phulucidmktkt_261126160652_01122026154902_signed.pdf",
+      "path": "raw/vanban/220486/2.phulucidmktkt_261126160652_01122026154902_signed.pdf",
+      "sha256": "131172fc8b64f3c63422a33a56d102c59197e91a44adcd3ab4088a478bab0bce",
+      "bytes": 1588824,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.phuluciidmktkt_261126160615_01122026154838_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.phuluciidmktkt_261126160615_01122026154838_signed.pdf",
+      "path": "raw/vanban/220486/2.phuluciidmktkt_261126160615_01122026154838_signed.pdf",
+      "sha256": "7d90cf0ce390c3e3c2972c7e62849feead0466ee595b985bb83c3025c3be4901",
+      "bytes": 1976587,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.phuluciiidmktkt_261126160525_01122026154816_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.phuluciiidmktkt_261126160525_01122026154816_signed.pdf",
+      "path": "raw/vanban/220486/2.phuluciiidmktkt_261126160525_01122026154816_signed.pdf",
+      "sha256": "7d9cff86fa2d449da0f43e298a7061b33071fd111465203fde4a81021b579f31",
+      "bytes": 961191,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.phulucivdmktkt_261126160505_01122026154756_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.phulucivdmktkt_261126160505_01122026154756_signed.pdf",
+      "path": "raw/vanban/220486/2.phulucivdmktkt_261126160505_01122026154756_signed.pdf",
+      "sha256": "354b2bb32e60dc0bdcc3bb66cddceec2ebd0ee62eeddc44bdd9d470461a0c64c",
+      "bytes": 930057,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.phulucvdmktkt_261126160445_01122026154735_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.phulucvdmktkt_261126160445_01122026154735_signed.pdf",
+      "path": "raw/vanban/220486/2.phulucvdmktkt_261126160445_01122026154735_signed.pdf",
+      "sha256": "1543964169d9dd98beb49ea2cfdb13f6cacaeebbd223cafe1d2d69d9c0f6c057",
+      "bytes": 1221591,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.phulucvidmktkt_261126160421_01122026154716_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.phulucvidmktkt_261126160421_01122026154716_signed.pdf",
+      "path": "raw/vanban/220486/2.phulucvidmktkt_261126160421_01122026154716_signed.pdf",
+      "sha256": "abfdb0a3eb0e39bc63cf9356d17d4198893e56723c453be933c9873265938351",
+      "bytes": 1100364,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.phulucviidmktkt_261126160230_01122026154633_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.phulucviidmktkt_261126160230_01122026154633_signed.pdf",
+      "path": "raw/vanban/220486/2.phulucviidmktkt_261126160230_01122026154633_signed.pdf",
+      "sha256": "00f8e4c4664e03c9d27f23b01de174c31ebcdc847fe42ca9d4e8934f565b9bb3",
+      "bytes": 934126,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.phulucviiidmktkt_261126160352_01122026154657_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.phulucviiidmktkt_261126160352_01122026154657_signed.pdf",
+      "path": "raw/vanban/220486/2.phulucviiidmktkt_261126160352_01122026154657_signed.pdf",
+      "sha256": "ac3bd29d1bf300efaf4e50956349960447607063692443c92e494969e1288e78",
+      "bytes": 1136204,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219289",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219289&classid=1",
+  "fetched_at": "2026-12-19T18:32:06.124216500Z",
+  "page_sha256": "06d76b7fbf68fc8aa55d02882fff68a5efc7cfe78995ff6bd70424d14962e22c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2026",
+    "Ngày hiệu lực": "06/10/2026",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "125/2026/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 83/2024/TT-BTC ngày 26 tháng 11 năm 2024 của Bộ trưởng Bộ Tài chính hướng dẫn cơ chế, chính sách về giá dịch vụ trong lĩnh vực chứng khoán do Nhà nước định giá áp dụng tại Sở Giao dịch Chứng khoán Việt Nam và các công ty con, Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam và Thông tư số 34/2026/TT-BTC ngày 30 tháng 3 năm 2026 của Bộ trưởng Bộ Tài chính quy định đặc điểm kinh tế - kỹ thuật của dịch vụ trong lĩnh vực chứng khoán của Sở Giao dịch Chứng khoán Việt Nam và công ty con, Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam và công ty con do Nhà nước định giá"
+  },
+  "files": [
+    {
+      "name": "125-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/125-btc.signed.pdf",
+      "path": "raw/vanban/219289/125-btc.signed.pdf",
+      "sha256": "5111cbbf4afeac161121c11b30afd7e63769d333f89abf47d2e76aa0f2ac5b3e",
+      "bytes": 579963,
+      "content_type": "application/pdf"
+    }
+  ]
+}

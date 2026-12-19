@@ -288,10 +288,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Giao thông vận tải chịu trách nhiệm chủ trì, phối hợp với các bộ, ngành và cơ quan liên quan tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục MẪU CÁC VĂN BẢN ĐỀ NGHỊ CẤP/CẤP LẠI GIẤY XÁC NHẬN PHÙ HỢP VỀ TUYỂN DỤNG VÀ CUNG ỨNG THUYỀN VIÊN (Kèm theo Nghị định số 29/2017/NĐ-CP ngày 20 tháng 3 năm 2017 của Chính phủ) Mẫu số Tên mẫu văn bản Mẫu số 01 Tờ khai cấp Giấy chứng nhận cơ sở đủ điều kiện đào tạo, huấn luyện thuyền viên hàng hải Mẫu số 02 Báo cáo thuyết minh các điều kiện bảo đảm hoạt động đào tạo, huấn luyện thuyền viên hàng hải Mẫu số 03 Giấy chứng nhận cơ sở đủ điều kiện đào tạo, huấn luyện thuyền viên hàng hải Mẫu số 04 Tờ khai cấp Giấy xác nhận phù hợp về tuyển dụng và cung ứng thuyền viên hàng hải Mẫu số 05 Giấy xác nhận phù hợp về tuyển dụng, cung ứng thuyền viên hàng hải Mẫu số 01 CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM CƠ SỞ ĐÀO TẠO, HUẤN LUYỆN Độc lập - Tự do - Hạnh phúc Số:............",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU CÁC VĂN BẢN ĐỀ NGHỊ CẤP/CẤP LẠI GIẤY XÁC NHẬN PHÙ HỢP VỀ TUYỂN DỤNG VÀ CUNG ỨNG THUYỀN VIÊN (Kèm theo Nghị định số 29/2017/NĐ-CP ngày 20 tháng 3 năm 2017 của Chính phủ) Mẫu số Tên mẫu văn bản Mẫu số 01 Tờ khai cấp Giấy chứng nhận cơ sở đủ điều kiện đào tạo, huấn luyện thuyền viên hàng hải Mẫu số 02 Báo cáo thuyết minh các điều kiện bảo đảm hoạt động đào tạo, huấn luyện thuyền viên hàng hải Mẫu số 03 Giấy chứng nhận cơ sở đủ điều kiện đào tạo, huấn luyện thuyền viên hàng hải Mẫu số 04 Tờ khai cấp Giấy xác nhận phù hợp về tuyển dụng và cung ứng thuyền viên hàng hải Mẫu số 05 Giấy xác nhận phù hợp về tuyển dụng, cung ứng thuyền viên hàng hải Mẫu số 01 CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM CƠ SỞ ĐÀO TẠO, HUẤN LUYỆN Độc lập - Tự do - Hạnh phúc Số:............",
+      "noi_dung": [
         "......., ngày tháng năm 20...",
         "TỜ KHAI CẤP GIẤY CHỨNG NHẬN CƠ SỞ ĐỦ ĐIỀU KIỆN ĐÀO TẠO, HUẤN LUYỆN THUYỀN VIÊN HÀNG HẢI",
         "Kính gửi: Bộ Giao thông vận tải.",
@@ -434,6 +444,11 @@
     "Giáo dục, khoa học, thông tin"
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "74/2023/NĐ-CP",
+      "id": "congbao-40194"
+    },
     {
       "loai": "thay_the",
       "so_ky_hieu": "348/2026/NĐ-CP",

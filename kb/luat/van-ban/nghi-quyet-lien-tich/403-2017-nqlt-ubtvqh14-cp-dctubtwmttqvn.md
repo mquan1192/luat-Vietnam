@@ -472,5 +472,7 @@ _403/2017/NQLT-UBTVQH14-CP-ĐCTUBTWMTTQVN · Chương IV_
 
 Nghị quyết này có hiệu lực thi hành kể từ ngày ký./.
 
+### Phần cuối
+
 | TM. ĐOÀN CHỦ TỊCH ỦY BAN TRUNG ƯƠNG MẶT TRẬN TỔ QUỐC VIỆT NAM CHỦ TỊCH Nguyễn Thiện Nhân | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |
 |---|---|---|

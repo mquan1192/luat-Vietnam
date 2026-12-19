@@ -310,7 +310,12 @@
         "3. Điều khoản chuyển tiếp",
         "Đối với các cơ quan đã được cấp có thẩm quyền giao dự toán kinh phí quản lý hành chính giao thực hiện chế độ tự chủ năm 2025 (bao gồm cả các cơ quan sau sắp xếp tổ chức bộ máy) thì được tiếp tục thực hiện chế độ tự chủ, tự chịu trách nhiệm về quản lý, sử dụng kinh phí quản lý hành chính theo quy định tại Nghị định số 130/2005/NĐ-CP ngày 17 tháng 10 năm 2005 của Chính phủ quy định chế độ tự chủ, tự chịu trách nhiệm về sử dụng biên chế và kinh phí quản lý hành chính đối với các cơ quan nhà nước, được sửa đổi, bổ sung bởi Nghị định số 117/2013/NĐ-CP ngày 07 tháng 10 năm 2013.",
         "4. Trong trường hợp văn bản quy phạm pháp luật viện dẫn tại Nghị định này được sửa đổi, bổ sung hoặc thay thế thì áp dụng theo quy định của văn bản sửa đổi, bổ sung, thay thế đó.",
-        "5. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG dak Hồ Đức Phớc |"
       ]
     },
@@ -486,6 +491,18 @@
   ],
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "117/2013/NĐ-CP",
+      "id": "congbao-5144"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "130/2005/NĐ-CP",
+      "id": "vanban-14927"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

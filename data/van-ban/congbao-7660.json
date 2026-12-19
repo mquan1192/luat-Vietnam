@@ -249,7 +249,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Giao thông vận tải chịu trách nhiệm chủ trì, phối hợp với các Bộ, ngành và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có liên quan tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -264,6 +269,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "23/2004/QH11",
       "id": "vanban-29696"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/2005/NĐ-CP",
+      "id": "vanban-14379"
     }
   ],
   "bi_tac_dong": [
@@ -271,7 +281,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "08/2021/NĐ-CP",
       "id": "congbao-33174"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "123/2026/NĐ-CP",
+      "id": "congbao-469299"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

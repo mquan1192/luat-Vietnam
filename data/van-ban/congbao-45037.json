@@ -803,12 +803,29 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Văn phòng Chính phủ hướng dẫn, theo dõi, đôn đốc, kiểm tra việc thực hiện Nghị định này; định kỳ hàng năm hoặc đột xuất báo cáo Chính phủ, Thủ tướng Chính phủ.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "107/2021/NĐ-CP",
+      "id": "congbao-34938"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "61/2018/NĐ-CP",
+      "id": "congbao-26333"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31730",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-20-2020-qd-ttg-31730.htm",
+  "fetched_at": "2026-12-19T17:42:58.990454851Z",
+  "page_sha256": "e5c993c6db70f576520475f24134a35d945113833c98fcffc56fc42caadb0201",
+  "attrs": {
+    "Công báo": "737 + 738",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/07/2020",
+    "Ngày hiệu lực": "15/09/2020",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "20/2020/QĐ-TTg",
+    "Trích yếu": "về mã định danh điện tử của các cơ quan, tổ chức phục vụ kết nối, chia sẻ dữ liệu với các bộ, ngành, địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-31729.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2020-08-05",
+  "files": [
+    {
+      "name": "2020_737 + 738_20-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnu443tlM8bxyl0OLEIT71ZY6y75_tcxYnoW2BKdvuoQACMwjMMh81ASUI7VMm48asIJ05jUnoTZBHPeJxieaAA~~&file_name=2020_737+%2b+738_20-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_737 + 738_20-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnu443tlM8bxyl0OLEIT71XAcH7prdCeocHyz06HV7hvuEepnljRurZqb9YYjG_sOHGokOyDmjv_fEGFUGQQmZw~~&file_name=2020_737+%2b+738_20-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31730/2020_737---738_20-2020-QĐ-TTg.doc",
+      "sha256": "d821e8b2e497608039903a2f03a2a453b14f7071656034c63a27e7d320e4f2c7",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

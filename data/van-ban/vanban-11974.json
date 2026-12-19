@@ -99,7 +99,12 @@
       "kind": "dieu",
       "so": "5",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm.chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -128,8 +133,21 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "28/CP",
+      "id": "vanban-3018"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "01/2002/PL-UBTVQH"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2006/NĐ-CP",
+      "id": "vanban-15258"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

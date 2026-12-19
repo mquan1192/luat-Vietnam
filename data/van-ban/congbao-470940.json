@@ -70,8 +70,19 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố, các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này.",
-        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố, các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
+      "noi_dung": [
         "| CHÍNH PHỦ _________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _______________________________________ |",
         "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
         "Thực hiện Nghị quyết số 27-NQ/TW ngày 28 tháng 8 năm 2026",
@@ -247,6 +258,38 @@
   ],
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/NQ-CP",
+      "id": "congbao-38951"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "152/NQ-CP",
+      "id": "congbao-38216"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "154/NQ-CP",
+      "id": "congbao-38234"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "168/NQ-CP",
+      "id": "congbao-38427"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/NQ-CP",
+      "id": "congbao-37396"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/NQ-CP",
+      "id": "congbao-37637"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

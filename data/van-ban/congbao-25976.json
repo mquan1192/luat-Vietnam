@@ -682,7 +682,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch có trách nhiệm hướng dẫn thi hành và tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, cơ quan, tổ chức, cá nhân có quyền và nghĩa vụ liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, cơ quan, tổ chức, cá nhân có quyền và nghĩa vụ liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -696,6 +701,15 @@
       "loai": "sua_doi",
       "so_ky_hieu": "50/2005/QH11",
       "id": "vanban-30015"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2006/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "85/2011/NĐ-CP",
+      "id": "congbao-2298"
     }
   ],
   "bi_tac_dong": [

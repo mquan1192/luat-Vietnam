@@ -440,7 +440,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "Bộ trưởng Bộ Khoa học và Công nghệ chịu trách nhiệm tổ chức thực hiện, hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -453,7 +458,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "117/2005/QĐ-TT"
     }
   ],
@@ -462,7 +467,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "13/2019/NĐ-CP",
       "id": "congbao-28418"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "265/2025/NĐ-CP",
+      "id": "congbao-46407"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

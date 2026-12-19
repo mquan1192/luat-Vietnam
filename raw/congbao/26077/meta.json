@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26077",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-12-2018-qd-ttg-26077.htm",
+  "fetched_at": "2026-12-19T17:50:23.103571887Z",
+  "page_sha256": "0a4121cb3b5eef4b958f17b9a6459d566587004af4ad5c7a6332b809bf500f73",
+  "attrs": {
+    "Công báo": "453 + 454",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/03/2018",
+    "Ngày hiệu lực": "24/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "12/2018/QĐ-TTg",
+    "Trích yếu": "về tiêu chí lựa chọn, công nhận người có uy tín và chính sách đối với người có uy tín trong đồng bào dân tộc thiểu số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-26076.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2018-03-19",
+  "files": [
+    {
+      "name": "2018_453 + 454_12-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjnQpK5_PV9chMLJPsqI0_wHN4auIdf_j6--ejKNxrZss_2YNU0yeLsqTVfiCDqdwJOhZznFcbDO2H-sDSX03rA~~&file_name=2018_453+%2b+454_12-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_453 + 454_12-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjnQpK5_PV9chMLJPsqI0__2PK3sYI3W4Armgh2ew3_D4J6fhKJit1xNicKOO6iIFsHXZwTsWTpzM6g0vzHpAAw~~&file_name=2018_453+%2b+454_12-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26077/2018_453---454_12-2018-QĐ-TTg.doc",
+      "sha256": "320bf5db4b17378868c0f7e813bd0e11ccd9284ce4f5a8aea71b7082ea53ead7",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

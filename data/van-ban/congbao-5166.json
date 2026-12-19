@@ -78,7 +78,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ Tài chính chịu trách nhiệm hướng dẫn thực hiện trích lập và sử dụng nguồn kinh phí 5% số tiền do Kiểm toán Nhà nước phát hiện và kiến nghị.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Tổng Kiểm toán Nhà nước chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Tổng Kiểm toán Nhà nước chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -91,13 +96,13 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "32/2011/NĐ-CP",
-      "id": "congbao-5163"
-    },
-    {
       "loai": "sua_doi",
       "so_ky_hieu": "162/2006/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2011/NĐ-CP",
+      "id": "congbao-5163"
     }
   ],
   "bi_tac_dong": [

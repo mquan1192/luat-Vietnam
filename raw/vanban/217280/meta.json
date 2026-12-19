@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "217280",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217280&classid=1",
+  "fetched_at": "2026-12-19T18:39:27.156013977Z",
+  "page_sha256": "3da3faf1af50a31c0261b1da25f345cf11a481f9d82a8228934856bdc4223a58",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/03/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "02/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định về định mức kinh tế - kỹ thuật dịch vụ tổ chức các chương trình văn hóa nghệ thuật; ngày hội giao lưu, liên hoan văn hóa, thể thao và du lịch phục vụ đồng bào đang sinh sống tại vùng có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn, tại xã đảo, đặc khu"
+  },
+  "files": [
+    {
+      "name": "02-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/02-bvhttdl.pdf",
+      "path": "raw/vanban/217280/02-bvhttdl.pdf",
+      "sha256": "406605395e41753a8b87230f55492f6c5fc660723762b4d8d98cb3e8c3e5e814",
+      "bytes": 957055,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "02-bvhttdl-pl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/02-bvhttdl-pl.pdf",
+      "path": "raw/vanban/217280/02-bvhttdl-pl.pdf",
+      "sha256": "b0c5745ecb35a708688787b59acb882134188c658d35fc50a21da1b08dbae261",
+      "bytes": 901805,
+      "content_type": "application/pdf"
+    }
+  ]
+}

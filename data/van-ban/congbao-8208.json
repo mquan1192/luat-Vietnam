@@ -135,7 +135,12 @@
       "tieu_de": "Hiệu lực thi hành và trách nhiệm thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2014 và thay thế Nghị định số 07/2001/NĐ-CP ngày 01 tháng 02 năm 2001 của Chính phủ về Đại học quốc gia.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Giám đốc Đại học quốc gia chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Giám đốc Đại học quốc gia chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -145,5 +150,18 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2001/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "201/2025/NĐ-CP",
+      "id": "congbao-45482"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

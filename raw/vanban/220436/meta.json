@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220436",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220436&classid=1",
+  "fetched_at": "2026-12-19T16:41:58.896568536Z",
+  "page_sha256": "0ee18f7d63d29bb6c77c2861ded0dee9f73e374736d851a0a785a5ccda598baf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Võ Văn Hưng",
+    "Số, ký hiệu": "70/2026/TT-BNNMT",
+    "Trích yếu": "Quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản"
+  },
+  "files": [
+    {
+      "name": "70-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/70-bnnmt.signed.pdf",
+      "path": "raw/vanban/220436/70-bnnmt.signed.pdf",
+      "sha256": "c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a",
+      "bytes": 1709050,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28766",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-15-2019-qd-ttg-28766.htm",
+  "fetched_at": "2026-12-19T17:46:33.451608830Z",
+  "page_sha256": "b8dc5385e7019ec726271b2f8aa1bbcedac11ad2ba4faab73b60f22ee2dbcb6c",
+  "attrs": {
+    "Công báo": "375 + 376",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/03/2019",
+    "Ngày hiệu lực": "01/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "15/2019/QĐ-TTg",
+    "Trích yếu": "về việc thực hiện thủ tục biên phòng điện tử tại các cửa khẩu do Bộ Quốc phòng quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-28764.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2019-04-05",
+  "files": [
+    {
+      "name": "2019_375 + 376_15-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-_cRrghA2Gs_IocO7zkDWksJQr1614vz7V2X45LkHNnp261TnWppC5EiI9RcbhSeZWtUGP8hBgyJAHvCFgO1VQ~~&file_name=2019_375+%2b+376_15-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_375 + 376_15-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-_cRrghA2Gs_IocO7zkDWpr-Gz8oWTjlbHFKQpmSGiWDDF9LCYjvhu519rYrxxRn_V_PSROAgtkedsZBFp-ibw~~&file_name=2019_375+%2b+376_15-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/28766/2019_375---376_15-2019-QĐ-TTg.doc",
+      "sha256": "d0b5917dba72a6405b23601cfcdb870dec7b2297ab251a4c467de806d8d3344c",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -544,7 +544,12 @@
         "4. Các quy định liên quan đến hoạt động hàng hải tại cảng biển và khu vực hàng hải quy định tại các văn bản pháp luật khác trái với quy định của Nghị định này đều bị bãi bỏ.",
         "Điều 57. Tổ chức thực hiện",
         "1. Bộ trưởng Bộ Giao thông vận tải chịu trách nhiệm chủ trì, phối hợp với các Bộ, ngành và ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có liên quan tổ chức, hướng dẫn thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -564,8 +569,13 @@
         "- Công báo,",
         "- VPCP : BTCN, các PCN, các Vụ, Cục, Phan Văn Khải đã ký",
         "các đơn vị trực thuộc,",
-        "- Lưu : CN (5), Văn thư.",
-        "Phụ lục 1",
+        "- Lưu : CN (5), Văn thư."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "1",
+      "noi_dung": [
         "Bản khai chung",
         "General declaration",
         "Đến Rời Quá cảnh",
@@ -579,8 +589,13 @@
         "| Số lượng và loại hàng hoá nguy hiểm Quantity and kind of dangerours goods | Ghi chú: Remarks |",
         "| Số thuyền viên Number of crew (incl. master) | Số hành khách Number of passsengers |  |",
         "| Vị trí tàu tại cảng Position of ship in port | Mớn nước mũi/lái F/A Draft | ............., ngày ...... tháng ...... năm ....... Date Thuyền trưởng (đại lý hoặc sỹ quan) Master (authorized agent or officer) |",
-        "| Nhiên liệu còn khi đến/rời Remain on board(R.O.B) F.O M/Tons D.O M/Tons L.O M/Tons F.W | Đồ vật cấm dùng Equipment's prohibited in use Có/không……………… Yes/No |  |",
-        "Phụ lục 2",
+        "| Nhiên liệu còn khi đến/rời Remain on board(R.O.B) F.O M/Tons D.O M/Tons L.O M/Tons F.W | Đồ vật cấm dùng Equipment's prohibited in use Có/không……………… Yes/No |  |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "2",
+      "noi_dung": [
         "Danh sách thuyền viên",
         "crew list",
         "| Đến Rời Arrival Departure | Trang: Page No |",
@@ -589,8 +604,13 @@
         "| SỐ TT NO | Họ và tên Family name, given name | Chức danh Rank or rating | Quốc tịch Nationality | Ngày và nơi sinh Date and place of birth | identity document (seaman’s passport) |",
         "..........., ngày ........ tháng .......... năm........ Date",
         "Thuyền trưởng (Đại lý hoặc sỹ quan)",
-        "Master (Authorized agent or officer)",
-        "Phụ lục 3",
+        "Master (Authorized agent or officer)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "3",
+      "noi_dung": [
         "danh sách hành khách",
         "Passenger list",
         "Đến Rời Trang số: ...........",
@@ -601,8 +621,13 @@
         ".................. ngày ...... tháng ...... năm .......",
         "Date",
         "Thuyền trưởng (Đại lý hoặc sỹ quan )",
-        "Master (Authorized agent or officer)",
-        "Phụ lục 4",
+        "Master (Authorized agent or officer)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "4",
+      "noi_dung": [
         "Bản khai hàng hóa",
         "cargo declaration",
         "| Vận đơn số *: Đến Rời B/L No Arrival Departure | Trang số: Page No |",
@@ -615,8 +640,13 @@
         "................., ngày ....... tháng ....... năm ....",
         "Date",
         "Thuyền trưởng (Đại lý hoặc sỹ quan)",
-        "Master (Authorized agent or officer)",
-        "Phụ lục 5",
+        "Master (Authorized agent or officer)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "5",
+      "noi_dung": [
         "Bản khai dự trữ của tàu",
         "ship‘s stores declaration",
         "| Đến Rời Arrival Departure | Trang số Page No |",
@@ -627,8 +657,13 @@
         ".................ngày ............ tháng .......... năm ...",
         "Date",
         "Thuyền trưởng (Đại lý hoặc sỹ quan)",
-        "Master (Authorized agent or officer)",
-        "Phụ lục 6",
+        "Master (Authorized agent or officer)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "6",
+      "noi_dung": [
         "Bản khai hành lý thuyền viên",
         "Crew’s Effects Declaration",
         "|  | Trang số: Page No |",
@@ -640,8 +675,13 @@
         "................., ngày ....... tháng .... năm ....",
         "Date",
         "Thuyền trưởng (Đại lý hoặc sỹ quan)",
-        "Master (Authorized agent or officer)",
-        "Phụ lục 7",
+        "Master (Authorized agent or officer)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "7",
+      "noi_dung": [
         "Bản khai kiểm dịch y tế",
         "Health Quarantine Declaration",
         "| Tên tàu:.................................................................................... Name of the vessel | Quốc tịch: ................................................... Nationality |",
@@ -666,8 +706,13 @@
         ".................,ngày..............tháng............ năm ...",
         "Date",
         "Thuyền trưởng (Đại lý hoặc sỹ quan)",
-        "Master (Authorized agent or officer )",
-        "Phụ lục 8",
+        "Master (Authorized agent or officer )"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "8",
+      "noi_dung": [
         "Bản khai kiểm dịch thực vật",
         "Declaration for plant quarantine",
         "| Tên tàu: ............................................................................. Name of the Ship | Quốc tịch: ............................................................. Nationality |",
@@ -696,8 +741,13 @@
         ".........................,ngày.....tháng..... năm ...",
         "Date",
         "Thuyền trưởng (Đại lý hoặc sỹ quan)",
-        "Master (Authorized agent or officer )",
-        "Phụ lục 9",
+        "Master (Authorized agent or officer )"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "9",
+      "noi_dung": [
         "Bản khai kiểm dịch động vật",
         "Declaration for Animal quarantine",
         "| Tên tàu: ................................................................. Name of the Ship | Quốc tịch: .......................................................... Nationality |",

@@ -66,6 +66,8 @@ Ban hành kèm theo Thông tư Danh mục bổ sung giống vật nuôi được
 
 Thú y, Vụ trưởng Vụ Khoa học Công nghệ và Môi trường, Giám đốc Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các đơn vị có liên quan chịu trách nhiệm thi hành Thông tư này./.
 
+### Phần cuối
+
 KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Diệp Kỉnh Tần

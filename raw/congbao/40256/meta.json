@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40256",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-26-2023-qd-ttg-40256.htm",
+  "fetched_at": "2026-12-19T17:35:08.572298023Z",
+  "page_sha256": "03e484df76ee617cc9771f693d0db9b503ccbf903ea540471402d1bb8f03f622",
+  "attrs": {
+    "Công báo": "1075 + 1076",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/10/2023",
+    "Ngày hiệu lực": "20/10/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "26/2023/QĐ-TTg",
+    "Trích yếu": "sửa đổi Phụ lục quy định thời gian ủ bệnh trung bình và thời gian không phát hiện thêm trường hợp mắc bệnh truyền nhiễm làm căn cứ để công bố hết dịch bệnh truyền nhiễm ban hành kèm theo Quyết định số 02/2016/QĐ-TTg ngày 28 tháng 01 năm 2016 quy định điều kiện công bố dịch, công bố hết dịch bệnh truyền nhiễm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1075-1076-40255.htm",
+  "cong_bao_title": "Công báo số 1075 + 1076 ngày 2023-10-29",
+  "files": [
+    {
+      "name": "2023_1075 + 1076_26-2023-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkN2qAMhBgTZuUzyMyDoHXRYYKZdLE0GbKt5htIxHiSAP3BpMwy1qTd0gJd_30iRzqTHmOJ702rVirXVY3OM2GQ~~&file_name=2023_1075+%2b+1076_26-2023-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2023_1075 + 1076_26-2023-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkN2qAMhBgTZuUzyMyDoHXTW97Uoqcuc7Va4114rM1f9EZ6IXZVUJzJotvh3YxxoZecZa9s-ljJZMmpa_xkWxQw~~&file_name=2023_1075+%2b+1076_26-2023-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/40256/2023_1075---1076_26-2023-QĐ-TTg.doc",
+      "sha256": "a0e1b19a2f559cb23a3b1614fcd81047eaa39d6c609fa8fd795387e6cc2aeff3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

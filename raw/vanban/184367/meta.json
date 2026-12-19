@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "184367",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184367&classid=1",
+  "fetched_at": "2026-12-19T17:55:10.427018842Z",
+  "page_sha256": "77fa0680b475cdd7fe80fdb6254c45917e2aaecc93ac06f40f6dffaf35a6e58a",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/04/2016",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "131/2016/QH13",
+    "Trích yếu": "NGHỊ QUYẾT BẦU VIỆN TRƯỞNG VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO"
+  },
+  "files": [
+    {
+      "name": "131.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/04/131.signed.pdf",
+      "path": "raw/vanban/184367/131.signed.pdf",
+      "sha256": "22f7a47feae9d2de4035979a1933320aa928c217a5971e8b143fb25f551deab2",
+      "bytes": 143695,
+      "content_type": "application/pdf"
+    }
+  ]
+}

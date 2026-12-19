@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218812",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218812&classid=1",
+  "fetched_at": "2026-12-19T17:59:45.633262124Z",
+  "page_sha256": "cdc8e91aa71a67f34853140dbd4ad565523a48fa7cbb785ca3c10a21f20f9d35",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh tra Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Văn Cường",
+    "Số, ký hiệu": "02/2026/TT-TTCP",
+    "Trích yếu": "Quy định Khung tiêu chí đánh giá hiệu quả thực hiện trách nhiệm giải trình trong thực hiện nhiệm vụ, công vụ"
+  },
+  "files": [
+    {
+      "name": "02-ttcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/02-ttcp.signed.pdf",
+      "path": "raw/vanban/218812/02-ttcp.signed.pdf",
+      "sha256": "572cd28a7cf1c0ac2b2b1ed88963c6f9911237d2f60c71c45b2d076c99267b53",
+      "bytes": 1788990,
+      "content_type": "application/pdf"
+    }
+  ]
+}

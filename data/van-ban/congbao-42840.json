@@ -894,7 +894,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng có trách nhiệm phối hợp, hướng dẫn, chỉ đạo, tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm hướng dẫn thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm hướng dẫn thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -1005,6 +1010,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "41/2019/QH14",
       "id": "congbao-29273"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "133/2020/NĐ-CP",
+      "id": "congbao-32442"
     }
   ],
   "bi_tac_dong": [

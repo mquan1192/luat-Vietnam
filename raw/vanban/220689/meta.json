@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220689",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220689&classid=1",
+  "fetched_at": "2026-12-19T16:36:28.265608362Z",
+  "page_sha256": "ad153f031b1c053e7aceebd1cc39e309d9579f41852a6b7fe6619f24f08c6876",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Nguyễn Văn Sinh",
+    "Số, ký hiệu": "89/2026/TT-BXD",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng"
+  },
+  "files": [
+    {
+      "name": "89-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/89-bxd.signed.pdf",
+      "path": "raw/vanban/220689/89-bxd.signed.pdf",
+      "sha256": "520b56b81ba8dfd8fd9418e5df9ffe5986cbc77797fcd9ca24c5088005111528",
+      "bytes": 554043,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "89-bxd-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/89-bxd-kem.pdf",
+      "path": "raw/vanban/220689/89-bxd-kem.pdf",
+      "sha256": "0bbadf2c4a8f41f16985cebab47aec0dff9a8cc708c51afb52c9c87eee7b5809",
+      "bytes": 722765,
+      "content_type": "application/pdf"
+    }
+  ]
+}

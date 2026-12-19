@@ -4177,5 +4177,7 @@ g) Trường hợp chủ đầu tư dự án đầu tư xây dựng nhà ở xã
 
 7. Hộ gia đình đã sở hữu nhà ở trước ngày Luật này có hiệu lực thi hành thì kể từ ngày Luật này có hiệu lực thi hành, việc tham gia quan hệ pháp luật về nhà ở được thực hiện với tư cách cá nhân là thành viên hộ gia đình sở hữu nhà ở; có quyền và nghĩa vụ của cá nhân là chủ sở hữu nhà ở theo quy định của Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 132/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

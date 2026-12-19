@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25593",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2018-qd-ttg-25593.htm",
+  "fetched_at": "2026-12-19T17:50:57.524953320Z",
+  "page_sha256": "e5a558d814b5f65e5cabd009ae172041dec9bf4fe640404a35165d1970184d13",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/01/2018",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "01/2018/QĐ-TTg",
+    "Trích yếu": "về việc bãi bỏ Quyết định số 72/2013/QĐ-TTg ngày 26 tháng 11 năm 2013 của Thủ tướng Chính phủ quy định cơ chế, chính sách tài chính đối với khu kinh tế cửa khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-25592.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_205 + 206_01-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Y-tipyLaAqkYTLVIrC3xG1XqIh3lHK5MBRiu8tbx71JD4v5-MtQtpmtYu4OZHXYG9fASXOeVzcg91y2Wk7XdA~~&file_name=2018_205+%2b+206_01-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_205 + 206_01-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Y-tipyLaAqkYTLVIrC3xGzVyNCommZm5Gd9VfvCbcrUyFsbxyQ6Cp3wC2NBU4gxK7gQaGKxsEDUU61oYtQyQg~~&file_name=2018_205+%2b+206_01-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/25593/2018_205---206_01-2018-QĐ-TTg.doc",
+      "sha256": "9db4f4a71406d78b86f0c013a04b126f467a11f4911a3b82d4d2df89c9d18c5f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

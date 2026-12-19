@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "192326",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192326&classid=1",
+  "fetched_at": "2026-12-19T18:24:24.301388525Z",
+  "page_sha256": "9156f9c34bfed24e728415185465bc0e9e12444cb7ace439e15adfc95f54f3fc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/09/2017",
+    "Ngày hiệu lực": "10/11/2017",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "92/2017/TT-BTC",
+    "Trích yếu": "Quy định về lập dự toán, phân bổ và quyết toán kinh phí để thực hiện sửa chữa, bảo trì, cải tạo, nâng cấp, mở rộng cơ sở vật chất"
+  },
+  "files": [
+    {
+      "name": "92-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/92-btc.signed.pdf",
+      "path": "raw/vanban/192326/92-btc.signed.pdf",
+      "sha256": "c3342e44634678d50a4bce903719037c72f4872c614b5779be23402384436b79",
+      "bytes": 298786,
+      "content_type": "application/pdf"
+    }
+  ]
+}

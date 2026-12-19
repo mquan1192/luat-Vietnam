@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218313",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218313&classid=1",
+  "fetched_at": "2026-12-19T18:31:58.619908710Z",
+  "page_sha256": "36742d08d34405f250b2b1d7e414c11ca9a38fde2923893f46b5d5fb07a014bf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/05/2026",
+    "Ngày hiệu lực": "01/06/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "11/2026/TT-BNV",
+    "Trích yếu": "Hướng dẫn một số nội dung tại Nghị định số 289/2025/NĐ-CP ngày 06 tháng 11 năm 2025 của Chính phủ hướng dẫn thi hành Nghị quyết số 197/2025/QH15 ngày 17 tháng 5 năm 2025 của Quốc hội về một số cơ chế, chính sách đặc biệt tạo đột phá trong xây dựng và tổ chức thi hành pháp luật thuộc thẩm quyền của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "11-bnv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/11-bnv.pdf",
+      "path": "raw/vanban/218313/11-bnv.pdf",
+      "sha256": "9628621860771c08413bf4af26f17567123fde834d529ddf5699e6d5f8f3a0f5",
+      "bytes": 964646,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38361",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-26-2022-qd-ttg-38361.htm",
+  "fetched_at": "2026-12-19T17:37:39.602969473Z",
+  "page_sha256": "a7374a3f1aa4c204afc249021cd272a2969225c1802f0376c716819eec7aea16",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/12/2022",
+    "Ngày hiệu lực": "16/12/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "26/2022/QĐ-TTg",
+    "Trích yếu": "thành lập, tổ chức và hoạt động của Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-38358.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2022-12-25",
+  "files": [
+    {
+      "name": "2022_949 + 950_26-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIrYd4F1gs42DrRWpMsMVD5JU-xgZ8-3wQUwCJ1SHPi21xQk08uwkvUbB-LwIoA8b-LGKr9TIZhQQMYAhI9hgdg~~&file_name=2022_949+%2b+950_26-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_949 + 950_26-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIrYd4F1gs42DrRWpMsMVD9rRkxl2FKprtXEY5AApnMBhoJzpR5kM2Jn7bN6cE2p_5D8ui7Fu8774stnz3haG1w~~&file_name=2022_949+%2b+950_26-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/38361/2022_949---950_26-2022-QĐ-TTg.doc",
+      "sha256": "3426055c2901f1a77313082166ab1d834c5ca8cfeaf63805bafa9d1c6f8f4522",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

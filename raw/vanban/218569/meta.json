@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218569",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218569&classid=1",
+  "fetched_at": "2026-12-19T18:36:35.867406128Z",
+  "page_sha256": "57a3aed86a058a0996d4048c1c72c336c16663f1ba00e685433f5377367c613f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/06/2026",
+    "Ngày hiệu lực": "23/06/2026",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "70/2026/TT-BTC",
+    "Trích yếu": "Quy định chế độ quản lý, tính hao mòn tài sản kết cấu hạ tầng đường bộ và hướng dẫn việc kê khai, báo cáo về tài sản kết cấu hạ tầng đường bộ"
+  },
+  "files": [
+    {
+      "name": "70-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/70-btc.pdf",
+      "path": "raw/vanban/218569/70-btc.pdf",
+      "sha256": "2309393b6decffe81cd55ae5e08b5f2c243880acdf5498be32f58e9a2b87897a",
+      "bytes": 11568244,
+      "content_type": "application/pdf"
+    }
+  ]
+}

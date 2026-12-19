@@ -85,6 +85,19 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 - **Chương VIII. ĐIỀU KHOẢN THI HÀNH27**
   - Điều 42. Hiệu lực thi hành
   - Điều 43. Tổ chức thực hiện
+- **Phụ lục 01. MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG**
+- **Phụ lục 02. MẪU SƠ YẾU LÝ LỊCH TỰ KHAI**
+- **Phụ lục 03. DANH SÁCH CÁC CỔ ĐÔNG (THÀNH VIẤN) GỂP VỐN THÀNH LẬP TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG**
+- **Phụ lục 04A. MẪU ĐƠN MUA CỔ PHẦN ĐỐI VỚI CÁ NHÂN**
+- **Phụ lục 04B. MẪU ĐƠN MUA CỔ PHẦN ĐỐI VỚI TỔ CHỨC**
+- **Phụ lục 05. BẢNG Kấ KHAI NGƯỜI Cể LIẤN QUAN**
+- **Phụ lục 06. BẢNG Kấ KHAI THỄNG TIN VỀ LỊCH SỬ QUAN HỆ TÍN DỤNG CỦA CÁ NHÂN GỂP VỐN THÀNH LẬP TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG**
+- **Phụ lục 07. BẢNG Kấ KHAI THỄNG TIN VỀ LỊCH SỬ QUAN HỆ TÍN DỤNG CỦA TỔ CHỨC GỂP VỐN THÀNH LẬP TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG**
+- **Phụ lục 08. BÁO CÁO KHẢ NĂNG TÀI CHÍNH THAM GIA GÓP VỐN TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG CỦA TỔ CHỨC KHÔNG PHẢI LÀ NGÂN HÀNG THƯƠNG MẠI**
+- **Phụ lục 09A. MẪU GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG CÔNG TY TÀI CHÍNH TỔNG HỢP**
+- **Phụ lục 09B. MẪU GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG CÔNG TY TÀI CHÍNH BAO THANH TOÁN**
+- **Phụ lục 09C. MẪU GIẤY PHẪP THÀNH LẬP VÀ HOẠT ĐỘNG CỄNG TY TÀI CHÍNH TÍN DỤNG TIẤU DÙNG**
+- **Phụ lục 09D. MẪU GIẤY PHẪP THÀNH LẬP VÀ HOẠT ĐỘNG CỄNG TY CHO THUẤ TÀI CHÍNH**
 
 ## Toàn văn
 
@@ -1356,7 +1369,7 @@ _36/VBHN-NHNN · Chương VIII_
 
 Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố, Chủ tịch và các thành viên Hội đồng quản trị, Hội đồng thành viên, Trưởng Ban và các thành viên Ban kiểm soát, Tổng giám đốc (Giám đốc) tổ chức tín dụng phi ngân hàng chịu trách nhiệm tổ chức thi hành Thông tư này./.
 
-PHỤ LỤC SỐ 01 MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG
+### Phụ lục 01. MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm...
 
@@ -1412,7 +1425,7 @@ Chúng tôi xin cam kết:
 
 Các cổ đông sáng lập, thành viên sáng lập, chủ sở hữu Công ty...(*) (Cổ đông sáng lập là cá nhân ký và ghi đầy đủ họ và tên, cổ đông sáng lập, thành viên sáng lập, chủ sở hữu là tổ chức do người đại diện hợp pháp ký, đóng dấu và ghi đầy đủ họ tên) (*) Tên tổ chức tín dụng phi ngân hàng đề nghị thành lập
 
-PHỤ LỤC SỐ 02 MẪU SƠ YẾU LÝ LỊCH TỰ KHAI
+### Phụ lục 02. MẪU SƠ YẾU LÝ LỊCH TỰ KHAI
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) Ảnh màu (4 x 6) đóng dấu giáp lai của cơ quan xác nhận lý lịch
 
@@ -1476,13 +1489,13 @@ Xác nhận của cơ quan nơi làm việc hoặc Ủy ban nhân dân nơi đă
 
 Người khai (Ký và ghi rõ họ và tên)
 
-PHỤ LỤC SỐ 03 DANH SÁCH CÁC CỔ ĐÔNG (THÀNH VIẤN) GỂP VỐN THÀNH LẬP TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG
+### Phụ lục 03. DANH SÁCH CÁC CỔ ĐÔNG (THÀNH VIẤN) GỂP VỐN THÀNH LẬP TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG
 
 (Ban hành kốm theo Thụng tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngõn hàng Nhà nước Việt Nam) DANH SÁCH CỔ ĐÔNG (THÀNH VIẤN) GỂP VỐN THÀNH LẬP CỄNG TY...(*) Số Giấy phộp thành lập hoặc Giấy chứng Giỏ Tờn cổ đông, nhận đăng ký doanh Loại Tỷ lệ Địa trị Số cổ thành viờn vốn cổ STT nghiệp hoặc văn bản chỉ vốn phần tương đương, hoặc số gúp vốn phần gúp (1) gúp (3) (6) chứng minh nhõn dõn, (2) (8) (7) (5) số hộ chiếu (4) I. Cổ đông (thành viờn) sỏng lập:
 
 Tổ chức 1 Công ty A Cá nhân 3 Nguyễn Văn A II. Cổ đông (thành viên) góp vốn khác Tổ chức 5 Công ty B Cá nhân 7 Nguyễn Văn B Trưởng Ban trù bị (Ký và ghi rõ họ tên) (*) Tên tổ chức tín dụng phi ngân hàng đề nghị thành lập
 
-PHỤ LỤC SỐ 04A MẪU ĐƠN MUA CỔ PHẦN ĐỐI VỚI CÁ NHÂN
+### Phụ lục 04A. MẪU ĐƠN MUA CỔ PHẦN ĐỐI VỚI CÁ NHÂN
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ...., ngày... tháng... năm...
 
@@ -1538,7 +1551,7 @@ d) Hoàn toàn chịu trách nhiệm về tính trung thực, đầy đủ, chí
 
 Người mua cổ phần (Ký và ghi rõ họ tên) (*) Tên tổ chức tín dụng phi ngân hàng đề nghị thành lập
 
-PHỤ LỤC SỐ 04B MẪU ĐƠN MUA CỔ PHẦN ĐỐI VỚI TỔ CHỨC
+### Phụ lục 04B. MẪU ĐƠN MUA CỔ PHẦN ĐỐI VỚI TỔ CHỨC
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm...
 
@@ -1626,7 +1639,7 @@ d) Hoàn toàn chịu trách nhiệm về tính trung thực, đầy đủ, chí
 
 Người đại diện hợp pháp của tổ chức (Ký, ghi rõ họ tên, chức vụ và đóng dấu) (*) Tên tổ chức tín dụng phi ngân hàng đề nghị thành lập
 
-PHỤ LỤC SỐ 05 BẢNG Kấ KHAI NGƯỜI Cể LIẤN QUAN
+### Phụ lục 05. BẢNG Kấ KHAI NGƯỜI Cể LIẤN QUAN
 
 (Ban hành kốm theo Thụng tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngõn hàng Nhà nước Việt Nam) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢNG Kấ KHAI NGƯỜI Cể LIẤN QUAN
 
@@ -1686,7 +1699,7 @@ b) Đối với tổ chức, kê khai các nội dung sau đây:
 
 (*) Tên tổ chức tín dụng phi ngân hàng dự kiến góp vốn tham gia thành lập
 
-PHỤ LỤC SỐ 06 BẢNG Kấ KHAI THỄNG TIN VỀ LỊCH SỬ QUAN HỆ TÍN DỤNG CỦA CÁ NHÂN GỂP VỐN THÀNH LẬP TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG
+### Phụ lục 06. BẢNG Kấ KHAI THỄNG TIN VỀ LỊCH SỬ QUAN HỆ TÍN DỤNG CỦA CÁ NHÂN GỂP VỐN THÀNH LẬP TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) BẢNG KÊ KHAI THÔNG TIN VỀ LỊCH SỬ QUAN HỆTÍN DỤNG CỦA CÁ NHÂN
 
@@ -1724,7 +1737,7 @@ PHỤ LỤC SỐ 06 BẢNG Kấ KHAI THỄNG TIN VỀ LỊCH SỬ QUAN HỆ TÍN
 
 Người khai (Ký, ghi rõ họ tên)
 
-PHỤ LỤC SỐ 07 BẢNG Kấ KHAI THỄNG TIN VỀ LỊCH SỬ QUAN HỆ TÍN DỤNG CỦA TỔ CHỨC GỂP VỐN THÀNH LẬP TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG
+### Phụ lục 07. BẢNG Kấ KHAI THỄNG TIN VỀ LỊCH SỬ QUAN HỆ TÍN DỤNG CỦA TỔ CHỨC GỂP VỐN THÀNH LẬP TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) BẢNG KÊ KHAI THÔNG TIN VỀ LỊCH SỬ QUAN HỆ TÍN DỤNG CỦA TỔ CHỨC
 
@@ -1758,7 +1771,7 @@ PHỤ LỤC SỐ 07 BẢNG Kấ KHAI THỄNG TIN VỀ LỊCH SỬ QUAN HỆ TÍN
 
 Người đại diện hợp pháp của tổ chức (Ký, ghi rõ họ tên, chức vụ và đóng dấu)
 
-PHỤ LỤC SỐ 08 BÁO CÁO KHẢ NĂNG TÀI CHÍNH THAM GIA GÓP VỐN TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG CỦA TỔ CHỨC KHÔNG PHẢI LÀ NGÂN HÀNG THƯƠNG MẠI
+### Phụ lục 08. BÁO CÁO KHẢ NĂNG TÀI CHÍNH THAM GIA GÓP VỐN TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG CỦA TỔ CHỨC KHÔNG PHẢI LÀ NGÂN HÀNG THƯƠNG MẠI
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Kính gửi: (1)...................................................
 
@@ -1790,7 +1803,7 @@ PHỤ LỤC SỐ 08 BÁO CÁO KHẢ NĂNG TÀI CHÍNH THAM GIA GÓP VỐN TỔ C
 
 Người đại diện hợp pháp của tổ chức (Ký, ghi rõ họ tên, chức vụ và đóng dấu) (*) Tên tổ chức tín dụng phi ngân hàng đề nghị thành lập
 
-PHỤ LỤC SỐ 09A MẪU GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG CÔNG TY TÀI CHÍNH TỔNG HỢP
+### Phụ lục 09A. MẪU GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG CÔNG TY TÀI CHÍNH TỔNG HỢP
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 
@@ -1922,7 +1935,7 @@ THỐNG ĐỐC
 
 (*) Tên công ty tài chính đề nghị thành lập/cấp đổi Giấy phép
 
-PHỤ LỤC SỐ 09B MẪU GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG CÔNG TY TÀI CHÍNH BAO THANH TOÁN
+### Phụ lục 09B. MẪU GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG CÔNG TY TÀI CHÍNH BAO THANH TOÁN
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 
@@ -2036,7 +2049,7 @@ THỐNG ĐỐC
 
 (*) Tên công ty tài chính đề nghị thành lập/cấp đổi Giấy phép
 
-PHỤ LỤC SỐ 09C MẪU GIẤY PHẪP THÀNH LẬP VÀ HOẠT ĐỘNG CỄNG TY TÀI CHÍNH TÍN DỤNG TIẤU DÙNG
+### Phụ lục 09C. MẪU GIẤY PHẪP THÀNH LẬP VÀ HOẠT ĐỘNG CỄNG TY TÀI CHÍNH TÍN DỤNG TIẤU DÙNG
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 
@@ -2154,7 +2167,7 @@ THỐNG ĐỐC
 
 (*) Tên công ty tài chính đề nghị thành lập/cấp đổi Giấy phép
 
-PHỤ LỤC SỐ 09D MẪU GIẤY PHẪP THÀNH LẬP VÀ HOẠT ĐỘNG CỄNG TY CHO THUẤ TÀI CHÍNH
+### Phụ lục 09D. MẪU GIẤY PHẪP THÀNH LẬP VÀ HOẠT ĐỘNG CỄNG TY CHO THUẤ TÀI CHÍNH
 
 (Ban hành kèm theo Thông tư số 30/2015/TT-NHNN ngày 25/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam) NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 

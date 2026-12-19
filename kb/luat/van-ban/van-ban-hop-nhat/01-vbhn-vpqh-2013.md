@@ -955,6 +955,8 @@ _01/VBHN-VPQH · Chương VII_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Hà Nội, ngày 20 tháng 3 năm 2013 CHỦ NHIỆM Nguyễn Hạnh Phúc

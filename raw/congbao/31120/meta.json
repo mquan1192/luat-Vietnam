@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31120",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2020-qd-ttg-31120.htm",
+  "fetched_at": "2026-12-19T17:43:50.272257938Z",
+  "page_sha256": "563f3738e1442697ce409e3aaf74261864470cf45ccba90a72338b9e70242355",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/04/2020",
+    "Ngày hiệu lực": "01/06/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "14/2020/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế phối hợp giải quyết tranh chấp đầu tư quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-31119.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2020-04-21",
+  "files": [
+    {
+      "name": "2020_389 + 390_14-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdMYSvZFUyyJXH5GIW2-1hY67LHCeJDG6HTQfCPv1smTIQBpD6FqceybinI1_7xiPwkrfhQFBWG63_hRwBBgIFg~~&file_name=2020_389+%2b+390_14-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_389 + 390_14-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdMYSvZFUyyJXH5GIW2-1hXY401lxQVkithniNHs4Zj57EkbRipibtUDN5_CQhsl5puHOuhnzg5TwvIVrDPfPLA~~&file_name=2020_389+%2b+390_14-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31120/2020_389---390_14-2020-QĐ-TTg.doc",
+      "sha256": "9890d0794a5cbdebab46a16ba84dae494b9659c789331455b61894909124d31b",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

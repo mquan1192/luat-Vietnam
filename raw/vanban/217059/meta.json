@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217059",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217059&classid=1",
+  "fetched_at": "2026-12-19T18:00:40.921514742Z",
+  "page_sha256": "0d67f133a906c3e519b4454293c26080c91193f4021f32c1270e448a40a30d71",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/02/2026",
+    "Ngày hiệu lực": "12/02/2026",
+    "Người ký": "Nguyễn Trường Thắng",
+    "Số, ký hiệu": "15/2026/TT-BQP",
+    "Trích yếu": "Quy định về trình tự, thủ tục cấp phép cho tàu quân sự nước ngoài đến Việt Nam và tàu quân sự Việt Nam đi nước ngoài; thủ tục nhập cảnh, xuất cảnh, chuyển cảng đối với tàu quân sự nước ngoài đến Việt Nam; nội dung và phạm vi bảo vệ của doanh nghiệp bảo vệ được thuê bảo vệ tàu quân sự nước ngoài đến Việt Nam để sửa chữa"
+  },
+  "files": [
+    {
+      "name": "15-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/15-bqp.signed.pdf",
+      "path": "raw/vanban/217059/15-bqp.signed.pdf",
+      "sha256": "81a33f59113bf4cff719e9ac9bed427b18ed24cbd7a70e6b2bfb3871ef51fc1e",
+      "bytes": 677259,
+      "content_type": "application/pdf"
+    }
+  ]
+}

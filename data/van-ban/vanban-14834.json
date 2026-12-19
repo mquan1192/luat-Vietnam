@@ -241,7 +241,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công nghiệp chịu trách nhiệm theo dõi, kiểm tra và hướng dẫn việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "Thñ tíng",
         "N¬i nhËn:",
@@ -276,6 +281,23 @@
       "loai": "huong_dan",
       "so_ky_hieu": "28/2004/QH11",
       "id": "vanban-13657"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "118/2004/NĐ-CP",
+      "id": "vanban-12935"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/1999/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/2014/NĐ-CP",
+      "id": "congbao-6339"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

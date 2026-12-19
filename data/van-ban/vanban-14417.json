@@ -389,7 +389,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
         "Bộ trưưởng Bộ Tài nguyên và Môi trường trong phạm vi chức năng, nhiệm vụ của mình, có trách nhiệm hưướng dẫn và tổ chức thực hiện Nghị định này.",
-        "Các Bộ trưưởng, Thủ trưưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưưởng, Thủ trưưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. Chính phủ",
         "thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -417,5 +422,13 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "173/2013/NĐ-CP",
+      "id": "congbao-9910"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

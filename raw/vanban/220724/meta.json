@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220724",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220724&classid=1",
+  "fetched_at": "2026-12-19T16:36:20.207951019Z",
+  "page_sha256": "8e791f278af5851cd1b9834c1153aaa8398b550a587d9a4568d2cde8ee29dae9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/12/2026",
+    "Ngày hiệu lực": "17/12/2026",
+    "Người ký": "Nguyễn Thị Loan",
+    "Số, ký hiệu": "82/2026/TT-BNNMT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 26/2026/TT-BNNMT ngày 29 tháng 5 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường hướng dẫn một số nội dung tại Nghị định số 289/2025/NĐ-CP ngày 06 tháng 11 năm 2025 của Chính phủ hướng dẫn thi hành Nghị quyết số 197/2025/QH15 ngày 17 tháng 5 năm 2025 của Quốc hội về một số cơ chế, chính sách đặc biệt tạo đột phá trong xây dựng và tổ chức thi hành pháp luật"
+  },
+  "files": [
+    {
+      "name": "82-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/82-bnnmt.signed.pdf",
+      "path": "raw/vanban/220724/82-bnnmt.signed.pdf",
+      "sha256": "fd9ec12dab20315adb86ab05e9d0b67fc59dde5a9a0b3f75f194d403550b2e55",
+      "bytes": 1433058,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "192752",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192752&classid=1",
+  "fetched_at": "2026-12-19T18:23:32.988476973Z",
+  "page_sha256": "0b71c85caef6d2a798cb672529a61c095f51ba3b37438d2a84d870a4c812e506",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "Nguyễn Linh Ngọc",
+    "Số, ký hiệu": "51/2017/TT-BTNMT",
+    "Trích yếu": "Bổ sung một số điều của Thông tư số 45/2016/TT-BTNMT ngày 26/12/2016 của Bộ Tài nguyên và Môi trường quy định về đề án thăm dò khoáng sản, đóng cửa mỏ khoáng sản và mẫu báo cáo kết quả hoạt động khoáng sản, mẫu văn bản trong hồ sơ cấp phép hoạt động khoáng sản, hồ sơ phê duyệt trữ lượng khoáng sản; trình tự, thủ tục đóng cửa mỏ khoáng sản"
+  },
+  "files": [
+    {
+      "name": "51-btnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/01/51-btnmt.signed.pdf",
+      "path": "raw/vanban/192752/51-btnmt.signed.pdf",
+      "sha256": "c569f0cfc825ebcaa175b1d40cbff643877cfd5fbc6e797c4c1af0b3945d61f4",
+      "bytes": 261882,
+      "content_type": "application/pdf"
+    }
+  ]
+}

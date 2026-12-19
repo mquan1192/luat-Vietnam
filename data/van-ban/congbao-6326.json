@@ -555,6 +555,11 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "32/2013/QH13",
+      "id": "congbao-6394"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "111/2025/QH15",
       "id": "congbao-468673"

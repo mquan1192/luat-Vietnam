@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220070",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220070&classid=1",
+  "fetched_at": "2026-12-19T16:47:32.996223542Z",
+  "page_sha256": "96c0267dd258c586ba71db38eef7326d65727ed38736388630af1db69d11a299",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/10/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "89/2026/TT-BGDĐT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy định đánh giá học sinh tiểu học ban hành kèm theo Thông tư số 27/2020/TT-BGDĐT ngày 04 tháng 9 năm 2020 và Quy định về đánh giá học sinh trung học cơ sở và học sinh trung học phổ thông ban hành kèm theo Thông tư số 22/2021/TT-BGDĐT ngày 20 tháng 7 năm 2021 của Bộ trưởng Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "89-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/89-bgddt.signed.pdf",
+      "path": "raw/vanban/220070/89-bgddt.signed.pdf",
+      "sha256": "ca45c95b80d4e7ac98793859a09f848a92061d46f0fe9485f1166f391241822f",
+      "bytes": 5246571,
+      "content_type": "application/pdf"
+    }
+  ]
+}

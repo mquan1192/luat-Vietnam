@@ -78,7 +78,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
         "Bộ trưởng Bộ Tài nguyên và Môi trường có trách nhiệm hướng dẫn cụ thể việc lập, thẩm định báo cáo đánh giá tác động môi trường đối với các dự án thuộc thẩm quyền của ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các dự án ủy nhiệm cho Bộ, ngành lập, thẩm định.",
-        "Các Bộ trưưởng, Thủ trưưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưưởng, Thủ trưưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -112,13 +117,20 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "175/CP",
-      "id": "vanban-2296"
+      "so_ky_hieu": "175/CP"
     },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "29/L/CTN",
       "id": "vanban-2035"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/NĐ-CP",
+      "id": "vanban-15380"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

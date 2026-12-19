@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "192218",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192218&classid=1",
+  "fetched_at": "2026-12-19T17:53:12.673701664Z",
+  "page_sha256": "b245e611bdb1ec9d7ab249fc36aa28dae69f0a56598212098c60a118c509a54a",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2017",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "50/2017/QH14",
+    "Trích yếu": "Về phân bổ ngân sách trung ương năm 2018"
+  },
+  "files": [
+    {
+      "name": "50.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/50.signed.pdf",
+      "path": "raw/vanban/192218/50.signed.pdf",
+      "sha256": "f88db335ecb8f08aba62c2653c2bb5b05c6160e43148de9676eb39981b7d2b5f",
+      "bytes": 237672,
+      "content_type": "application/pdf"
+    }
+  ]
+}

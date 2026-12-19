@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214031",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214031&classid=1",
+  "fetched_at": "2026-12-19T18:04:06.211469311Z",
+  "page_sha256": "3177d0085d7afdaf568361270ba0b0eb956f7b08aaf605708d7277f6b72e4534",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/06/2025",
+    "Ngày hiệu lực": "21/07/2025",
+    "Người ký": "Lê Huy Vịnh",
+    "Số, ký hiệu": "39/2025/TT-BQP",
+    "Trích yếu": "Ban hành Danh mục tiêu chuẩn, quy chuẩn kỹ thuật đối với tàu bay không người lái, phương tiện bay khác"
+  },
+  "files": [
+    {
+      "name": "39-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/39-bqp.signed.pdf",
+      "path": "raw/vanban/214031/39-bqp.signed.pdf",
+      "sha256": "aaa2fd1b95e4a32751c4080ceba65e4647ff481809659ca3c5cd1a5844aeab32",
+      "bytes": 582924,
+      "content_type": "application/pdf"
+    }
+  ]
+}

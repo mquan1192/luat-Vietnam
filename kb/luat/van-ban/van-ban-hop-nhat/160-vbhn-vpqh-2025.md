@@ -238,5 +238,7 @@ c) Thẩm phán sơ cấp được xếp vào Thẩm phán Tòa án nhân dân b
 
 4. Chánh án Tòa án nhân dân tối cao, Bộ trưởng Bộ Quốc phòng và các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 160/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 09 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

@@ -4845,5 +4845,7 @@ _101/VBHN-VPQH · Chương XX_
 
 Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Bộ luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 101/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

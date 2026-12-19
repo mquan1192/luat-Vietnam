@@ -274,6 +274,7 @@ tinh_trang: con_hieu_luc
   - Điều 201. Bảo hiểm bắt buộc trách nhiệm bồi thường thiệt hại
 - **Chương X. ĐIỀU KHOẢN THI HÀNH81 Khoản này được bổ sung theo quy định tại khoản 38 Điều 1 của Luật số 61/2014/QH13 sửa đổi, bổ sung một số điều của Luật Hàng không dân dụng Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.**
   - Điều 202. Hiệu lực thi hành
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -3447,9 +3448,13 @@ _03/VBHN-VPQH · Chương X_
 
 2. Luật này thay thế Luật Hàng không dân dụng Việt Nam ngày 26 tháng 12 năm 1991 và Luật sửa đổi, bổ sung một số điều của Luật Hàng không dân dụng Việt Nam ngày 20 tháng 4 năm 1995./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 03/VBHN-VPQH Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường
 

@@ -167,7 +167,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Những nội dung khác về thực hiện ngân sách nhà nước không quy định tại Nghị định này, thực hiện theo Luật Ngân sách Nhà nước và Nghị định số 60/2003/NĐ-CP ngày 06 tháng 6 năm 2003 của Chính phủ Quy định chi tiết và hướng dẫn thi hành Luật Ngân sách Nhà nước.",
-        "2. Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo; Bãi bỏ các Điều 17, 18 và 19 của Nghị định số 93/2001/NĐ-CP ngày 12 tháng 12 năm 2001 của Chính phủ về phân cấp quản lý một số lĩnh vực cho thành phố Hồ Chí Minh./.",
+        "2. Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo; Bãi bỏ các Điều 17, 18 và 19 của Nghị định số 93/2001/NĐ-CP ngày 12 tháng 12 năm 2001 của Chính phủ về phân cấp quản lý một số lĩnh vực cho thành phố Hồ Chí Minh./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm.chính phủ",
         "Thủ tướng",
         "Nơi nhận: Phan Văn Khải - Đã ký",
@@ -198,14 +203,15 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "48/2017/NĐ-CP",
-      "id": "congbao-23638"
-    },
-    {
       "loai": "sua_doi",
       "so_ky_hieu": "61/2014/NĐ-CP",
       "id": "congbao-11368"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2017/NĐ-CP",
+      "id": "congbao-23638"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

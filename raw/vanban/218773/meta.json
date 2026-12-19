@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218773",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218773&classid=1",
+  "fetched_at": "2026-12-19T18:35:42.849057750Z",
+  "page_sha256": "0d460e5ff2bdf487838294dab5332a834963b6565a0421f7b1a5512f24626b86",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Lê Anh Tuấn",
+    "Số, ký hiệu": "6/2026/TT-BNG",
+    "Trích yếu": "Quy định về trình tự, thủ tục ký kết, thực hiện và quản lý việc ký kết, thực hiện văn bản hợp tác của cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài với đối tác nước ngoài"
+  },
+  "files": [
+    {
+      "name": "06-bng.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/06-bng.signed.pdf",
+      "path": "raw/vanban/218773/06-bng.signed.pdf",
+      "sha256": "32ba8fea789f413e743264b381e9bde5a5713fcc2ce2f43e9bd4d191b016b525",
+      "bytes": 880085,
+      "content_type": "application/pdf"
+    }
+  ]
+}

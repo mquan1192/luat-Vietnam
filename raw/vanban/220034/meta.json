@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220034",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220034&classid=1",
+  "fetched_at": "2026-12-19T16:48:08.921520152Z",
+  "page_sha256": "e9f1d8c683914ec1a6f37ca54ba1107740dbc193bcd7aeff248fbc747e1e63a8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/10/2026",
+    "Ngày hiệu lực": "08/10/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "87/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định khung chương trình bồi dưỡng năng lực thực hành nghề cho giảng viên, giáo viên giáo dục nghề nghiệp dạy thực hành"
+  },
+  "files": [
+    {
+      "name": "87-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/87-bgddt.signed.pdf",
+      "path": "raw/vanban/220034/87-bgddt.signed.pdf",
+      "sha256": "604d26ad29ae07e28da173bf1d5ff99dfaa1767d9a9f261f89bef15d0dc2c721",
+      "bytes": 7749652,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "193395",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=193395&classid=1",
+  "fetched_at": "2026-12-19T18:22:39.474101775Z",
+  "page_sha256": "d7b240cd25c19d045becf7fb4ab02e0ef460aa68a76be2b3d07f90e704f47316",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/02/2018",
+    "Ngày hiệu lực": "26/03/2018",
+    "Người ký": "Tô Lâm",
+    "Số, ký hiệu": "05/2018/TT-BCA",
+    "Trích yếu": "Quy định việc thu thập tài liệu, lập hồ sơ đề nghị áp dụng biện pháp xử lý hành chính đưa vào cơ sở cai nghiện bắt buộc"
+  },
+  "files": [
+    {
+      "name": "05-bca.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/04/05-bca.signed.pdf",
+      "path": "raw/vanban/193395/05-bca.signed.pdf",
+      "sha256": "0436f5bbd384ddfd627a07cdb9620806b8f8f450773ca89a1d4b2fb425eea7b6",
+      "bytes": 671987,
+      "content_type": "application/pdf"
+    }
+  ]
+}

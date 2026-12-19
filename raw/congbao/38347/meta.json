@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38347",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-25-2022-qd-ttg-38347.htm",
+  "fetched_at": "2026-12-19T17:37:40.965018526Z",
+  "page_sha256": "14e858ef12b4e45c61b6c3b5c137f41ff9cda48fddd4b272cdba01e8536433b7",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/12/2022",
+    "Ngày hiệu lực": "12/12/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "25/2022/QĐ-TTg",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-38346.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2022-12-23",
+  "files": [
+    {
+      "name": "2022_943 + 944_25-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDFEu1RxZEnQTFsxquFZ2Id_1CeMhzQXRP4MJeHaA8zuqdqiUOnPG6xC_EnUPx1YMO6SlgKQm6mQT-NGZAhab1A~~&file_name=2022_943+%2b+944_25-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_943 + 944_25-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDFEu1RxZEnQTFsxquFZ2IckT2UwIUS8UePe0IDbwEyMJKRMnw18vTHyMJ_q3lZayoU-xfXKv49TgC6W5TuMLkQ~~&file_name=2022_943+%2b+944_25-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/38347/2022_943---944_25-2022-QĐ-TTg.doc",
+      "sha256": "cf7865f95121abd5fa857aba1865e512a8f8d0b16b9df89d7b90d38a4c703163",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

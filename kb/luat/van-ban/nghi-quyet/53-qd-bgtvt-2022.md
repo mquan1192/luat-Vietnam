@@ -72,6 +72,8 @@ Công bố kèm theo Quyết định này Danh mục văn bản quy phạm pháp
 
 Thủ trưởng các cơ quan, đơn vị thuộc Bộ, các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.
 
+### Phần cuối
+
 BỘ TRƯỞNG
 
 Nguyễn Văn Thể

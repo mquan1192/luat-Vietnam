@@ -521,7 +521,12 @@
         "3. Đối với các nhiệm vụ mua sắm tài sản, trang thiết bị; nhiệm vụ sửa chữa, cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng; nhiệm vụ thuê hàng, hóa dịch vụ theo quy định của pháp luật về quản lý, sử dụng tài sản công, pháp luật về xây dựng hoặc các nhiệm vụ trong lĩnh vực công nghệ thông tin, khoa học, công nghệ và đổi mới sáng tạo, chuyển đổi số, bảo vệ môi trường và lĩnh vực khác quy định tại khoản 3 Điều 1 Nghị định này đã được cấp có thẩm quyền phê duyệt sử dụng chi thường xuyên trước thời điểm Nghị định này có hiệu lực thi hành và đang thực hiện dở dang: Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các cấp và các cơ quan, đơn vị sử dụng ngân sách tiếp tục thực hiện theo phê duyệt của cấp có thẩm quyền, chịu trách nhiệm rà soát, xác định và ban hành Quyết định phê duyệt dự toán kinh phí còn thiếu của nhiệm vụ gửi cơ quan tài chính cùng cấp để tổng hợp, báo cáo cấp có thẩm quyền xem xét, tiếp tục bố trí kinh phí thực hiện theo quy định. Các cơ quan, đơn vị sử dụng ngân sách chịu trách nhiệm toàn diện về việc quản lý sử dụng nguồn kinh phí được giao bảo đảm đúng quy định, tiết kiệm, hiệu quả.",
         "4. Đối với các nhiệm vụ đã được cấp có thẩm quyền phê duyệt, bố trí vốn trước thời điểm Nghị định này có hiệu lực thì tiếp tục thực hiện theo các quy định của pháp luật liên quan đến quản lý sử dụng nguồn kinh phí ở thời điểm phê duyệt dự toán cho đến khi quyết toán nhiệm vụ.",
         "5. Trường hợp các văn bản dẫn chiếu tại Nghị định này được sửa đổi, bổ sung, thay thế thì thực hiện theo các văn bản sửa đổi, bổ sung hoặc thay thế đó.",
-        "6. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "6. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG ky] Hồ Đức Phớc |"
       ]
     },
@@ -615,6 +620,13 @@
   ],
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2025/NĐ-CP",
+      "id": "congbao-44833"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

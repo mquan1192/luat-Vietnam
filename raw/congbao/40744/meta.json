@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40744",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-32-2023-qd-ttg-40744.htm",
+  "fetched_at": "2026-12-19T17:34:38.352925593Z",
+  "page_sha256": "7bdfccaa0e886a61c8865b9ead609513108cdfaee3b24e6d902a7a429e897d76",
+  "attrs": {
+    "Công báo": "1357 + 1358",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/12/2023",
+    "Ngày hiệu lực": "21/12/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "32/2023/QĐ-TTg",
+    "Trích yếu": "bãi bỏ toàn bộ hoặc một phần một số văn bản quy phạm pháp luật của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1357-1358-40742.htm",
+  "cong_bao_title": "Công báo số 1357 + 1358 ngày 2023-12-30",
+  "files": [
+    {
+      "name": "2023_1357 + 1358_32-2023-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Ey1ERcgo2ae8sM7LpcdW-2alhUFj83cubLdzr728Wj7-bCA4jwjsxlZjrb9h7cFRAty7wWaclWViWNKH1Nosg~~&file_name=2023_1357+%2b+1358_32-2023-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2023_1357 + 1358_32-2023-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Ey1ERcgo2ae8sM7LpcdWwYecl9An7ssC9sNrCOPpcm37wK9-NMpKTz4Zf6ZfENDGZ0cnMwhEA9IX_NAmBBQcQ~~&file_name=2023_1357+%2b+1358_32-2023-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/40744/2023_1357---1358_32-2023-QĐ-TTg.doc",
+      "sha256": "1e33609c279f121068f2ffe4a5556603169e82f7f68a904edacc0d40b416f80f",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

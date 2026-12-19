@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30362",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-37-2019-qd-ttg-30362.htm",
+  "fetched_at": "2026-12-19T17:44:48.570713794Z",
+  "page_sha256": "fc7db10580f30c2b3624e8c035cdf16b01df7cd69d3a093c8c2a73af06d6d987",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "37/2019/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 01/2016/QĐ-TTg ngày 19 tháng 01 năm 2016 của Thủ tướng Chính phủ về cơ chế, quy trình hỗ trợ kinh phí cho các địa phương để khắc phục hậu quả thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-30360.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2020-01-10",
+  "files": [
+    {
+      "name": "2020_27 + 28_37-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREj3-3jcCYyxZia0-_0gttuTy842eXqymuhIF1mECsLVn_drBLfCdKPS9vvK1ZuuF4D0G4xI4RLhbHeEhxSswkw~~&file_name=2020_27+%2b+28_37-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_27 + 28_37-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREj3-3jcCYyxZia0-_0gttpVqWzHAef-9QJyh5hf6XYPMZQ6ptzQUI6NOvUN-bwoVkdPfeuXtHuIaY0N5sC51cA~~&file_name=2020_27+%2b+28_37-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30362/2020_27---28_37-2019-QĐ-TTg.doc",
+      "sha256": "2a4c45d3ccdc7bd064b819081322200a90c692ce93fd2c621a25bfb7d6e8c755",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

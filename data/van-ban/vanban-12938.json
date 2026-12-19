@@ -334,7 +334,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ Quốc phòng chủ trì, phối hợp với các bộ, ngành và cơ quan liên quan hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng các tổ chức, cơ quan ban, ngành, đoàn thể Trung ương có liên quan và Chủ tịch ủy ban nhân dân các cấp chịu trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng các tổ chức, cơ quan ban, ngành, đoàn thể Trung ương có liên quan và Chủ tịch ủy ban nhân dân các cấp chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -366,6 +371,12 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "19/CP"
+    }
   ],
   "bi_tac_dong": [
     {

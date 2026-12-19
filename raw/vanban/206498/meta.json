@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206498",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206498&classid=1",
+  "fetched_at": "2026-12-19T18:12:00.690756778Z",
+  "page_sha256": "07ed314e1fb34c58c4c2f9aca3e01ca204ecc689b452c7d94885458763356312",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/08/2022",
+    "Ngày hiệu lực": "15/10/2022",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "59/2022/TT-BQP",
+    "Trích yếu": "Ban hành Quy chuẩn QCVN 01:2022/BQP, Quy chuẩn kỹ thuật quốc gia về rà phá bom mìn vật nổ"
+  },
+  "files": [
+    {
+      "name": "59-tt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/09/59-tt.signed.pdf",
+      "path": "raw/vanban/206498/59-tt.signed.pdf",
+      "sha256": "fce9d3e07b94a82d34c971d6e4cbe69611f31d299133c265bade97a890ddfc13",
+      "bytes": 3004314,
+      "content_type": "application/pdf"
+    }
+  ]
+}

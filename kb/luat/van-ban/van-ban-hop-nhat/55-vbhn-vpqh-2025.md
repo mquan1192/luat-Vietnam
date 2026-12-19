@@ -1366,5 +1366,7 @@ _55/VBHN-VPQH · Chương IX_
 
 4. Quy chuẩn kỹ thuật, định mức kinh tế - kỹ thuật về đo đạc và bản đồ được ban hành trước ngày Luật này có hiệu lực thi hành mà không trái với quy định của Luật này thì tiếp tục được áp dụng cho đến khi bị bãi bỏ hoặc thay thế./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 55/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

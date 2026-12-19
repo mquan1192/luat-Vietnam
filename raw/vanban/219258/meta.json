@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219258",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219258&classid=1",
+  "fetched_at": "2026-12-19T18:40:59.559667267Z",
+  "page_sha256": "03bf613d3912bda3be9caf3fca8e522b7f90102819e9b3b8f380c388c679828a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/08/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Trịnh Việt Hùng",
+    "Số, ký hiệu": "34/2026/TT-BNNMT",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng trong ngành Nông nghiệp và Môi trường"
+  },
+  "files": [
+    {
+      "name": "34-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/34-bnnmt.signed.pdf",
+      "path": "raw/vanban/219258/34-bnnmt.signed.pdf",
+      "sha256": "21c9255eb4fcfd0d53137fc7d9a5a2a95df0e0e17399200a338e92979cf2fe5b",
+      "bytes": 19998393,
+      "content_type": "application/pdf"
+    }
+  ]
+}

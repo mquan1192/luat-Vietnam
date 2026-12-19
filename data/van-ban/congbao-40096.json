@@ -1360,7 +1360,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     },
@@ -3782,6 +3787,40 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2021/NĐ-CP",
+      "id": "congbao-33026"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "119/2015/NĐ-CP",
+      "id": "congbao-18258"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2022/NĐ-CP",
+      "id": "congbao-36906"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2018/NĐ-CP",
+      "id": "congbao-25977"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2021/NĐ-CP",
+      "id": "congbao-34802"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "220/2026/NĐ-CP",
+      "id": "congbao-469840"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

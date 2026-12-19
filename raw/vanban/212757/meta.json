@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212757",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212757&classid=1",
+  "fetched_at": "2026-12-19T17:45:40.380434786Z",
+  "page_sha256": "9ee1d2e5c8d03a661c640e254d9ff58460ce0b493d2dd510e4724121e50fd59e",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2024",
+    "Ngày hiệu lực": "01/04/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "170/2024/QH15",
+    "Trích yếu": "Cơ chế, chính sách đặc thù để tháo gỡ khó khăn, vướng mắc đối với các dự án, đất đai trong kết luận thanh tra, kiểm tra, bản án tại Thành phố Hồ Chí Minh, thành phố Đà Nẵng và tỉnh Khánh Hòa"
+  },
+  "files": [
+    {
+      "name": "170-qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/170-qh.signed.pdf",
+      "path": "raw/vanban/212757/170-qh.signed.pdf",
+      "sha256": "84ba15661b6c73f0089aa9daa67e2f191518a620a4423893cab86141566c0ae9",
+      "bytes": 782919,
+      "content_type": "application/pdf"
+    }
+  ]
+}

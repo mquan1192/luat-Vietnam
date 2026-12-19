@@ -318,10 +318,20 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 75/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp mới Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 02 Đơn đề nghị cấp lại Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 03 Đơn đề nghị điều chỉnh Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 04 Bản kê khai nhân sự xét nghiệm HIV của cơ sở xét nghiệm Mẫu số 05 Bản kê khai trang thiết bị xét nghiệm HIV của cơ sở xét nghiệm Mẫu số 06 Phiếu tiếp nhận hồ sơ đề nghị cấp mới, cấp lại, điều chỉnh Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 07 Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 01 ......1......",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 75/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp mới Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 02 Đơn đề nghị cấp lại Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 03 Đơn đề nghị điều chỉnh Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 04 Bản kê khai nhân sự xét nghiệm HIV của cơ sở xét nghiệm Mẫu số 05 Bản kê khai trang thiết bị xét nghiệm HIV của cơ sở xét nghiệm Mẫu số 06 Phiếu tiếp nhận hồ sơ đề nghị cấp mới, cấp lại, điều chỉnh Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 07 Giấy chứng nhận đủ điều kiện xét nghiệm khẳng định các trường hợp HIV dương tính Mẫu số 01 ......1......",
+      "noi_dung": [
         "Số:",
         "/...2...",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
@@ -466,5 +476,12 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "141/2024/NĐ-CP",
+      "id": "congbao-43066"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

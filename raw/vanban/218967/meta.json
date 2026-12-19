@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218967",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218967&classid=1",
+  "fetched_at": "2026-12-19T18:32:26.166185097Z",
+  "page_sha256": "dc5e167275e826424dfed7b029de4ed6659429063789922c4d28e1dd339b368d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/07/2026",
+    "Ngày hiệu lực": "17/07/2026",
+    "Người ký": "Nguyễn Đức Tâm",
+    "Số, ký hiệu": "102/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số nội dung về giám sát, kiểm tra, đánh giá, xếp loại, báo cáo và công khai thông tin trong quản lý và đầu tư vốn nhà nước tại doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "102-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/102-btc.signed.pdf",
+      "path": "raw/vanban/218967/102-btc.signed.pdf",
+      "sha256": "b3d616775868ae651b51b4a527258784ed610bd5b76748aaa51006f7935fc09c",
+      "bytes": 16577267,
+      "content_type": "application/pdf"
+    }
+  ]
+}

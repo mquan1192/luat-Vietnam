@@ -583,7 +583,12 @@
         "2. Bãi bỏ các Điều 31, 32, 33, 34, 35, 36, 37, 38, 39 và 40 và Điểm c, Khoản 4,",
         "Điều 58 của Nghị định số 71/2010/NĐ-CP ngày 23 tháng 6 năm 2010 của Chính phủ quy định chi tiết và hướng dẫn thi hành Luật nhà ở; các nội dung quy định tại mục II và III phần II của Nghị quyết số 18/NQ-CP ngày 20 tháng 4 năm 2009 của",
         "Chính phủ và các Quyết định số 66/2009/QĐ-TTg ngày 24 tháng 4 năm 2009 của Thủ tướng Chính phủ ban hành một số cơ chế, chính sách phát triển nhà ở cho công nhân lao động tại các khu công nghiệp thuê, Quyết định số 67/2009/QĐ-TTg ngày 24 tháng 4 năm 2009 của Thủ tướng Chính phủ ban hành một số cơ chế, chính sách phát triển nhà ở cho người có thu nhập thấp tại khu vực đô thị.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -593,5 +598,12 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2015/NĐ-CP",
+      "id": "congbao-17993"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

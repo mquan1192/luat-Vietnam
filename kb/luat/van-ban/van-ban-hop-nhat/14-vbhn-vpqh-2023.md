@@ -1491,5 +1491,7 @@ d) Hợp đồng cung ứng lao động, hợp đồng nhận lao động thực
 
 2. Chính phủ quy định về hồ sơ, thủ tục đổi Giấy phép quy định tại điểm b khoản 1 Điều này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 14/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

@@ -226,7 +226,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các cấp và các cơ quan, đơn vị sử dụng ngân sách chịu trách nhiệm toàn diện về hồ sơ, trình tự, thủ tục và thẩm quyền phê duyệt nhiệm vụ, về lập dự toán, phân bổ dự toán, quản lý, sử dụng và quyết toán kinh phí chi để thực hiện các nội dung quy định tại Nghị định này, đảm bảo đúng quy định của pháp luật; xử lý nghiêm các trường hợp vi phạm; kiểm điểm, làm rõ trách nhiệm người đứng đầu, các tổ chức, cá nhân để xảy ra vi phạm về quản lý, sử dụng ngân sách nhà nước theo quy định tại Nghị định này và pháp luật khác có liên quan.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -250,5 +255,12 @@
       "id": "congbao-15368"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "73/2026/NĐ-CP",
+      "id": "congbao-469083"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

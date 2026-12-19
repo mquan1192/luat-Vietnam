@@ -1416,5 +1416,7 @@ _03/VBHN-VPQH · Chương X_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 03/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 6 năm 2018 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

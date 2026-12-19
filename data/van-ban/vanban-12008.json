@@ -566,7 +566,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "Bộ trưởng Bộ Thuỷ sản có trách nhiệm hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "Bộ trưởng các Bộ, Thủ trưởng các cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng các Bộ, Thủ trưởng các cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Nơi nhận: TM. Chính Phủ",
         "- Ban Bí thư TW Đảng, thủ tướng",
         "- Thủ tướng ,các Phó Thủ tướng Chính phủ;",
@@ -588,5 +593,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/CP",
+      "id": "vanban-3155"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "128/2005/NĐ-CP",
+      "id": "vanban-14925"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

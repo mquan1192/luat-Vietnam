@@ -2588,7 +2588,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh và tổ chức, cá nhân có liên quan chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh và tổ chức, cá nhân có liên quan chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     },
@@ -5771,9 +5776,32 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "03/2025/TTLT-BCA-VKSNDTC-TANDTC"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "184/2025/NĐ-CP",
+      "id": "congbao-45448"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "120/2025/QH15",
       "id": "congbao-468574"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "105/2021/NĐ-CP",
+      "id": "congbao-34944"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2021/NĐ-CP",
+      "id": "congbao-36404"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2025/TT-BCA"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -376,7 +376,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn chịu trách nhiệm tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "aky]",
@@ -1405,9 +1410,27 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2015/NĐ-CP",
+      "id": "congbao-10519"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "62/2019/NĐ-CP",
+      "id": "congbao-29296"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "31/2018/QH14",
       "id": "congbao-27793"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "18/2012/TT-BNNPTNT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "95/2007/QĐ-BNN"
     }
   ],
   "bi_tac_dong": [

@@ -68,7 +68,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chÝnh phñ",
         "thñ tíng",
         "Nơi nhận: Phan Văn Khải - Đã ký",
@@ -93,8 +98,13 @@
         "các Vụ, Cục, đơn vị trực thuộc,",
         "- Lưu: QHQT (5b), Văn thư.",
         "| CHÍNH PHỦ _________ |  | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "|  |  | ________________________________________________________________ | TH. |",
-        "DANH MỤC",
+        "|  |  | ________________________________________________________________ | TH. |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC",
+      "noi_dung": [
         "19 MẶT HÀNG BỔ SUNG VÀO DANH MỤC HÀNG HOÁ",
         "VÀ THUẾ SUẤT THUẾ NHẬP KHẨU CỦA VIỆT NAM",
         "ĐỂ THỰC HIỆN HIỆP ĐỊNH ƯU ĐÃI THUẾ QUAN",

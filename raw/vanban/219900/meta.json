@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219900",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219900&classid=1",
+  "fetched_at": "2026-12-19T16:48:50.984443385Z",
+  "page_sha256": "7d308370fe54a502362686b430baaafd14e3becf87ac8f99da73606b3df13066",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "30/09/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "84/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy chế Cuộc thi nghiên cứu khoa học, kỹ thuật cấp quốc gia dành cho học sinh trung học cơ sở và trung học phổ thông"
+  },
+  "files": [
+    {
+      "name": "84-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/84-bgddt.signed.pdf",
+      "path": "raw/vanban/219900/84-bgddt.signed.pdf",
+      "sha256": "6d0f0e26ca281f152ae3b659ca26b5d9498d315c53b521d472c8e65ce80509c8",
+      "bytes": 13105205,
+      "content_type": "application/pdf"
+    }
+  ]
+}

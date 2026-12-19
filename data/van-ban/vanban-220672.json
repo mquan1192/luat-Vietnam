@@ -1,0 +1,775 @@
+{
+  "id": "vanban-220672",
+  "so_ky_hieu": "58/2026/QH16",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-21",
+  "ngay_hieu_luc": "2028-01-01",
+  "trich_yeu": "Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220672&classid=1",
+    "fetched_at": "2026-12-19T16:31:58.482068633Z",
+    "page_sha256": "eb18d7d6f13c45fa58ad2224afe723f8fc017a59f090761db386d001a613b5ca",
+    "files": [
+      {
+        "name": "luatso58hien_lay_ghepmo_bophancothenguoivahien_layxac_0001.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso58hien_lay_ghepmo_bophancothenguoivahien_layxac_0001.signed.pdf",
+        "path": "raw/vanban/220672/luatso58hien_lay_ghepmo_bophancothenguoivahien_layxac_0001.signed.pdf",
+        "sha256": "d47c35f2a335e442a447583f5b8bb0493f4178e8b2a78d892bbe7bb2385d7868",
+        "bytes": 13225131,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/58-2026-qh16.md",
+  "so_dieu": 39,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "„Bũ # QUỂC HỘI CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM , Độc lập - Tự do - Hạnh phỳc Luật sụ: 58/2026/QH16 LUẬT - HIEN, LAY, GHEP Mễ, BỘ PHẬN CƠ THẺ NGƯỜI VÀ HIEN, LAY XÁC Căn cứ Hiến phỏp nước Cộng hũa xó hội chủ nghĩa Việt Nam đã được sửa đổi, bồ sung một số điều theo Nghị quyết số 203/2025/QH15;",
+        "Quốc hội ban hành Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "NHỮNG QUY ĐỊNH CHUNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Luật này quy định về đăng ký hiến; hiến, lấy, ghép mô; hiến, lấy, ghép bộ phận cơ thê người; hiên, lây xác và điêu kiện bảo đảm cho hoạt động hiên, lây, ghép mô, bộ phận cơ thê người và hiên, lây xác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Luật này áp dụng đối với tô chức, cá nhân là người Việt Nam, người Việt Nam định cư ở nước ngoài, tô chức, cá nhân nước ngoài có liên quan đến việc đăng ký hiên, hiên, lây, ghép mô, bộ phận cơ thê người và hiên, lây xác tại Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Giải thích từ ngữ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong Luật này, các từ ngữ dưới đây được hiểu như sau:",
+        "1. Mô là tập hợp các tế bào biệt hóa cùng một loại hoặc nhiều loại khác nhau và thành phân bên ngoài tê bào đề thực hiện một hoặc một sô chức năng nhất định của cơ thê người. Mô không phải là bộ phận cơ thê người. Mô bao gồm mô tái sinh và mô không tái sinh.",
+        "2. Tế bào là đơn vị cấu trúc và chức năng cơ bản của cơ thể sông, là thành phần tạo nên mô.",
+        "3. Máu là mô lỏng của cơ thê người được tạo thành từ các thành phần máu, bao gôm hông câu, bạch câu, tiêu câu và huyệt tương.",
+        "4. Mô tái sinh là mô sau khi lẫy ra khỏi cơ thể người thì cơ thể vẫn tiếp tục sản sinh hoặc phát triên thay thê mô đã lây.",
+        "5. Mô không tái sinh là mô sau khi lấy ra khỏi cơ thể người thì cơ thể không tiệp tục sản sinh hoặc phát triên thay thê mô đã lây.",
+        "2 % -",
+        "6. Tỉnh trùng là tế bào sinh dục nam.",
+        "7. Noãn là tế bào sinh dục nữ.",
+        "8. Phôi là tập hợp các tế bào đang trong giai đoạn phân chia để phát triển thành cơ thê người, giai đoạn phôi được tính từ đợt phân chia đâu tiên của hợp tử cho đền khi các hệ thông cơ quan cơ bản của cơ thê người được hình thành.",
+        "9, Sản phẩm từ mô, sản phẩm từ tế bào là sản phẩm từ quá trình sản xuất, phân lập, nuôi cây, tăng sinh, biệt hóa mô và tê bào đê sử dụng trong nghiên cứu khoa học, phòng bệnh, chữa bệnh.",
+        "10. Bộ phận cơ thể người là một phần của cơ thê được hình thành từ nhiều loại mô khác nhau đê thực hiện các chức năng sinh lý nhât định, sau khi lây ra khỏi cơ thê người thì cơ thê không thê sản sinh hoặc phát triên thay thê bộ phận đã lây.",
+        "11. Chết não là tình trạng mất hoàn toàn và không thể phục hổi toàn bộ chức năng của não bộ, bao gôm cả bán câu đại não, thân não; được xác định theo quy định của Luật này; người chêt não không thê sông lại được.",
+        "12. Chết tuân hoàn là tình trạng mắt chức năng tuần hoàn, hô hấp và không thế phục hôi; được xác định theo quy định của Luật này; người chêt tuân hoàn không thê sông lại được.",
+        "Liệu Hiến mô, bộ phán cơ thể người là việc cá nhân tự nguyện hiến mô, bộ phận cơ thê khi còn sông hoặc sau khi chêt não, chêt tuân hoàn.",
+        "14. Lấy mô, bộ phận cơ thể người là việc tách mô, bộ phận từ cơ thể người hiên khi còn sông hoặc sau khi chêt não, chêt tuân hoàn.",
+        "15. Ghép mồ, bộ phận cơ thể người là việc ghép mô, bộ phận tương ứng của cơ thê người hiên vào cơ thê của người được ghép.",
+        "16. Thành viên gia đình là vợ, chồng, cha đẻ, mẹ đẻ, con đẻ, anh ruột, chị ruột, em ruột (bao gôm anh, chị, em cùng cha mẹ; anh, chị, em cùng cha khác mẹ; anh, chị, em cùng mẹ khác cha), ông nội, bà nội, ông ngoại, bà ngoại.",
+        "17. Ngân hàng mô là cơ sở hoạt động theo quy định của pháp luật về khám bệnh, chữa bệnh thực hiện một, một sô hoặc toàn bộ chức năng sau đây: lây, tiêp nhận, sản xuât, phân lập, nuôi cây, tăng sinh, biệt hóa, bảo quản, lưu giữ, vận chuyên, cung ứng mô, tê bào, sản phâm từ mô, sản phâm từ tê bào đê sử dụng trong nghiên cứu khoa học, phòng bệnh, chữa bệnh.",
+        "18. Người đại diện cua người hiến đôi với trường hợp người từ đủ 18 tuổi trở lên bao gôm một trong các trường hợp theo thứ tự sau đây:",
+        "a) Cha đẻ, mẹ đẻ, vợ, chồng, con đẻ từ đủ 18 tuổi trở lên của người hiến;",
+        "b) Anh ruột, chị ruột, em ruột từ đủ 18 tuổi trở lên của người hiến trong trường hợp không có người quy định tại điêm a khoản này;",
+        "xi 3",
+        "e) Ông nội, bà nội, ông ngoại, bà ngoại của người hiến trong trường hợp không có người quy định tại điêm a và điêm b khoản này.",
+        "19. Đăng ký hiển mô, bộ phận cơ thể người và hiến xác là việc cá nhân thê hiện ý chí, nguyện vọng hiên mô, bộ phận cơ thê và hiên xác của mình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Các nguyên tắc trong việc hiến, lấy, ghép mô, bộ phận cơ thể người và hiên, lây xác",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Tự nguyện và bảo đảm không bị dụ dỗ, lừa dối, đe dọa, ép buộc đối với người hiên và người được ghép.",
+        "2. Việc đăng ký hiễn không đồng nghĩa với việc người đăng ký đương nhiên đáp ứng các điêu kiện hiên mô, bộ phận cơ thê người và hiên xác.",
+        "3. Người đã đăng ký hiến hoặc người đại diện của người hiến hoặc cha đẻ, mẹ đẻ của người hiên có quyên từ chôi hiên tại bât kỳ thời điêm nào theo quy định của Luật này.",
+        "4. Việc lấy mô, bộ phận cơ thể người và lấy xác chỉ được thực hiện khi người hiên đáp ứng đây đủ các điêu kiện theo quy định của Luật này.",
+        "5. Không được thực hiện việc hiến, lấy mô, bộ phận cơ thể người khi người hiên hoặc người đại diện của người hiên hoặc cha đẻ, mẹ đẻ từ chôi hiên hoặc có biêu hiện không đông thuận, thái độ không hợp tác theo quy định của Luật này.",
+        "6. Vì mục đích nhân đạo, chữa bệnh, giảng dạy hoặc nghiên cứu khoa học.",
+        "7. Không nhăm mục đích thương mại.",
+        "8. Bảo đảm lợi ích đối với người dưới 18 tuổi, đặc biệt là trẻ em và người không có năng lực hành vi dân sự đây đủ.",
+        "9. Giữ bí mật về các thông tin có liên quan đến người đăng ký hiến, người hiến, người được ghép, trừ trường hợp pháp luật có quy định khác.",
+        "10. Bảo đảm công băng, bình đăng, minh bạch và không phân biệt đối xử."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Chính sách của Nhà nước về hiến, lấy, ghép mô, bộ phận cơ thể người và hiên, lầy xác",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Hiến mô, bộ phận cơ thể người và hiến xác là nghĩa cử cao đẹp, nhân đạo.",
+        "Nhà nước tôn vinh và bảo đảm quyên, lợi ích hợp pháp của người hiên theo quy định của pháp luật.",
+        "2. Hỗ trợ việc thông tin, truyền thông về hiến, lấy, ghép mô, bộ phận cơ thể người và hiên, lây xác.",
+        "3. Ưu tiên đầu tư, bảo đảm nguồn lực cho hoạt động hiến mô, bộ phận cơ thê người, hiên xác vì mục đích nhân đạo và xây dựng, quản lý, vận hành cơ sở dữ liệu vê quản lý mô, bộ phận cơ thê người.",
+        "4 Ty",
+        "4. Hỗ trợ việc nghiên cứu, ứng dụng khoa học, công nghệ; đào tạo, phát triển nguôn nhân lực, phát triên công nghệ, chuyên giao công nghệ trong việc lây, ghép, bảo quản mô, bộ phận cơ thê người.",
+        "5. Chăm sóc sức khỏe cho người đã tự nguyện hiến mô, bộ phận cơ thể người theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Các hành vi bị nghiêm cấm",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Chiếm đoạt mô, bộ phận cơ thê người; chiếm đoạt xác.",
+        "2. Dụ dỗ, lừa dối, đe dọa, ép buộc người khác hiến mô, bộ phận cơ thê người.",
+        "3. Lợi dụng nuôi con nuôi, chăm sóc thay thế, quan hệ giám hộ hoặc quan hệ lệ thuộc khác đê thực hiện việc hiên, lây mô, bộ phận cơ thê người.",
+        "4. Mua bán mô, bộ phận cơ thể người; mua bán xác.",
+        "5. Sử dụng mô, bộ phận cơ thể người, xác của người hiến không đúng mục đích hiên.",
+        "6. Lấy, ghép, sử dụng, lưu giữ mô, bộ phận cơ thể người vì mục đích thương mại.",
+        "7. Hiến, lây mô không thuộc danh mục mô được hiến khi còn sống.",
+        "8. Lấy bộ phận cơ thê của người dưới 18 tuổi.",
+        "9, Lấy mô của người khi còn sống dưới 18 tuôi, trừ trường hợp quy định tại khoản 2 Điều 11, khoản 3 Điêu 12 của Luật này.",
+        "10. Lấy bộ phận cơ thê của người khi còn sống từ đủ 18 tuôi đến dưới 25 tuôi đê ghép cho người không phải là thành viên gia đình.",
+        "11. Lấy, ghép bộ phận cơ thể của người khi còn sống từ đủ 25 tuổi trở lên trong trường hợp người hiên nêu đích danh, chỉ định hoặc lựa chọn người được ghép, trừ trường hợp người bệnh chờ ghép là thành viên gia đình của người hiên.",
+        "12. Ghép mô, bộ phận cơ thê của người hiến bị nhiễm bệnh, mắc bệnh thuộc danh mục do Bộ trưởng Bộ Y tê quy định.",
+        "13. Thụ tỉnh bằng tinh trùng, noãn giữa những người cùng dòng máu về trực hệ; giữa những người có họ trong phạm vi ba đời; giữa cha nuôi, mẹ nuôi với con nuôi; giữa người đã từng là cha nuôi, mẹ nuôi với con nuôi; giữa cha chỗng với con dâu, mẹ vợ với con rê, cha dượng với con riêng của vợ, mẹ kê với con riêng của chông.",
+        "14. Cố ý làm sai lệch kết quả xác định chết não, chết tuần hoản.",
+        "15. Quảng cáo, môi giới việc hiến, nhận mô, bộ phận cơ thê người vì mục đích thương mại.",
+        "16. Tiết lộ thông tin, bí mật về người đăng ký hiến, người hiến và người được ghép trái quy định của pháp luật.",
+        "đi 5",
+        "17. Cô ý thay đổi, cập nhật không đúng thông tin về tiêu chí xác định mức độ ưu tiên quy định tại khoản 3 Điều 28 của Luật này.",
+        "18. Can thiệp trái phép vào cơ sở dữ liệu về quản lý mô, bộ phận cơ thể người.",
+        "19. Thực hiện hoạt động ghép mô thuộc danh mục mô phải được điều phối và ghép bộ phận cơ thê người nhưng không được điêu phôi bởi cơ quan có chức năng điêu phôi quôc gia vê ghép mô, bộ phận cơ thê người, trừ trường hợp người hiên và người bệnh chờ ghép là thành viên gia đình.",
+        "20. Lợi dụng hoạt động điều phối mô, bộ phận cơ thể người đề trục lợi hoặc ưu tiên cho người được ghép trái quy định của pháp luật.",
+        "21. Tạo phôi nhằm mục đích lấy tế bào.",
+        "22. Lấy mô, bộ phận cơ thể người từ bào thai.",
+        "23. Đưa, tổ chức hoặc tạo điều kiện cho người Việt Nam ra nước ngoài để mua bán mô, bộ phận cơ thê người.",
+        "24. Đưa, tổ chức hoặc tạo điều kiện cho người nước ngoài vào Việt Nam đê ghép bộ phận cơ thê người, trừ trường hợp quy định tại khoản 1 Điều 27 của Luật này.",
+        "25. Sử dụng mô, tế bào, sản phẩm từ mô, sản phẩm từ tế bào vượt quá phạm vi đông ý của người hiên.",
+        "26. Tiến hành nghiên cứu, thử nghiệm lâm sàng về mô, tế bào và sản phẩm từ mô, sản phâm từ tê bào khi chưa được cơ quan có thâm quyên phê duyệt theo quy định của pháp luật.",
+        "27. Người hành nghề khám bệnh, chữa bệnh tham gia vào hoạt động lấy, ghép mô, bộ phận cơ thê người trái quy định của Luật này.",
+        "28. Cơ sở khám bệnh, chữa bệnh thực hiện lấy, ghép mô, bộ phận cơ thể người trái quy định của Luật này.",
+        "29. Lấy mô, bộ phận cơ thể người trong trường hợp chưa rõ nguyên nhân tử vong hoặc nghi ngờ có dâu hiệu vi phạm pháp luật, dâu hiệu bât thường."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Các hoạt động được tính chỉ phí dịch vụ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Việc sản xuất, bảo quản và cung ứng tế bào (bao gồm tế bào gốc, tế bào miên dịch trị liệu, các loại tê bào khác và sản phâm từ tê bào), huyệt tương đề chữa bệnh và nghiên cứu khoa học.",
+        "2. Bảo quản tỉnh trùng, noãn, phôi, mô tinh hoàn, mô buồng trứng để bảo tồn khả năng sinh sản.",
+        "3. Chính phủ quy định chi tiết về các hoạt động được tính chỉ phí dịch vụ tại Điều này.",
+        "6 ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Trường hợp phạm nhân có nguyện vọng hiến mô, bộ phận cơ thê người",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Việc phạm nhân tự nguyện hiến mô, bộ phận cơ thể người khi còn sống cho người thân thích của phạm nhân phải thực hiện theo quy định của Luật Thi hành án hình sự và đáp ứng các điêu kiện quy định tại khoản 1 Điêu 11, Điêu 15, các khoản 3, 4 và 6 Điêu 22, các khoản 2, 3, 4, 5, 6, 7 và § Điêu 23, Điêu 25 và các quy định khác của Luật này về chuyên môn y tê liên quan đên việc lây, ghép mô, bộ phận cơ thê. Không thực hiện lây mô của phạm nhân dưới l8 tuôi.",
+        "2. Trình tự, thủ tục giải quyết trường hợp phạm nhân có nguyện vọng hiến mô, bộ phận cơ thê thực hiện theo quy định của pháp luật vê thi hành án hình sự.",
+        "ChươnglI ĐĂNG Kí HIẤN Mễ, BỘ PHẬN CƠ THẺ NGƯỜI VÀ HIẾN XÁC"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Điều kiện đăng ký hiến mô, bộ phận cơ thể người và hiến xác",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Người từ đủ 18 tuổi trở lên có quyền bày tỏ nguyện vọng và đăng ký hiến mô, bộ phận cơ thê, hiên xác của mình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Đăng ký, thay đối, hủy đăng ký hiến mô, bộ phận cơ thể người và hiên xác",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Việc đăng ký hiến được thực hiện tại cơ sở đủ điều kiện tiếp nhận đăng ký hiến mô, bộ phận cơ thê người và hiễn xác.",
+        "2. Nội dung đăng ký hiến phải thể hiện rõ nguyện vọng hiến một, một số loại mô, bộ phận cơ thê của mình khi còn sông, sau khi chêt não, chết tuần hoàn;",
+        "hiên xác.",
+        "3. Người đã đăng ký hiến có quyền thay đôi đăng ký, hủy đăng ký hoặc đăng ký lại sau khi đã hủy đăng ký hiên.",
+        "4. Thời điểm có hiệu lực của việc đăng ký, thay đối, hủy đăng ký hoặc đăng ký lại được xác định là thời điêm người đăng ký đã hoàn thành việc đăng ký, thay đôi, hủy đăng ký hoặc đăng ký lại.",
+        "5. Chính phủ quy định chỉ tiết Điều này.",
+        "Chương IH HIEN, LAY, GHEP MO"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Điều kiện đối với người hiến mô",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Đối với người từ đủ 18 tuôi trở lên hiển mô tái sinh thuộc danh mục mô được hiên khi còn sông phải đáp ứng các điêu kiện sau đây:",
+        "\" 7",
+        "a) Có đăng ký hiến hoặc có văn bản đồng ý hiến mô tái sinh;",
+        "b) Có đủ sức khỏe để hiến mô tái sinh;",
+        "c) Được tư vấn độc lập về pháp luật, sức khỏe và được đánh giá về tâm lý, xã hội theo quy định tại điêm c khoản 4 Điêu 13 của Luật này, bảo đảm người hiền được cung câp đây đủ thông tin, tự nguyện và không bị cưỡng ép hiên mô tái sinh.",
+        "Trường hợp hiên máu, thành phân máu thì chỉ thực hiện tư vân về sức khỏe.",
+        "2. Đối với người dưới 18 tuổi hiến mô tái sinh thuộc danh mục mô được hiên khi còn sông phải đáp ứng các điêu kiện sau đây:",
+        "a) Đồng ý hiến mô tái sinh;",
+        "b) Có đủ sức khỏe để hiến mô tái sinh;",
+        "c) Chỉ được hiến cho anh ruột, chị ruột, em ruột khi không có người hiến trưởng thành phù hợp;",
+        "d) Được tư vấn độc lập về pháp luật, sức khỏe và được đánh giá về tâm lý, xã hội phù hợp với độ tuôi của người hiên theo quy định tại điêm c khoản 4 Điêu 13 của Luật này, bảo đảm người hiên được cung câp đây đủ thông tin, tự nguyện và không bị cưỡng ép hiên mô tái sinh;",
+        "đ) Có văn bản đồng ý của cả cha đẻ và mẹ đẻ hoặc người còn lại trong trường hợp một trong hai người đã chêt. Cha đẻ, mẹ đẻ hoặc người còn lại phải được tư vân độc lập vê pháp luật, sức khỏe và được đánh giá về tâm lý, xã hội theo quy định tại điêm c khoản 4 Điêu 13 của Luật này, bảo đảm được cung câp đây đủ thông tin, tự nguyện và không bị cưỡng ép khi đông ý cho hiên mô tái sinh.",
+        "3. Đối với người từ đủ 18 tuổi trở lên hiến mô sau khi chết não, chết tuần hoàn phải đáp ứng các điêu kiện sau đây:",
+        "a) Phải được Hội đồng xác định chết não, Hội đồng xác định chết tuần hoàn quy định tại Điêu 19 của Luật này xác định chêt não, chêt tuân hoàn;",
+        "b) Đã có đăng ký hiến hoặc khi còn sống đã có văn bản đồng ý hiến mô sau khi chêt não, chêt tuân hoàn;",
+        "c) Người đại diện của người hiến bày tỏ nguyện vọng hiến bằng văn bản, bảo đảm sự đông thuận của những người khác cùng thứ tự đại diện quy định tại khoản I8 Điêu 3 của Luật này và bảo đảm được cung câp đây đủ thông tin, tự nguyện, không bị cưỡng ép.",
+        "4. Trường hợp người từ đủ 18 tuổi trở lên không có đăng ký hiến và không có văn bản đông ý hiên, sau khi người này được xác định chêt não, chêt tuân hoàn mà người đại diện có nguyện vọng hiên thì phải đáp ứng các điêu kiện sau đây:",
+        "a) Phải được Hội đồng xác định chết não, Hội đồng xác định chết tuần hoàn quy định tại Điêu 19 của Luật này xác định chêt não, chêt tuân hoàn;",
+        "8 ÁN",
+        "b) Không có căn cứ, thông tin về việc người hiến trước khi chết não, chêt tuân hoàn đã không đông ý hiên mô;",
+        "c) Người đại diện của người hiến bày tỏ nguyện vọng hiến bằng văn bản, bảo đảm sự đông thuận của những người khác cùng thứ tự đại diện quy định tại khoản 18§ Điêu 3 của Luật này và bảo đảm được cung câp đây đủ thông tin, tự nguyện, không bị cưỡng ép.",
+        "5. Không được thực hiện việc hiến mô khi người hiến hoặc người đại diện hoặc cha đẻ, mẹ đẻ của người đó từ chôi hiên hoặc có biêu hiện không đông thuận, thái độ không hợp tác tại bât kỳ thời điêm nào.",
+        "6. Chính phủ quy định danh mục mô được hiến khi còn sống: việc xác định không có căn cứ, thông tin về việc người trước khi chêt não, chêt tuân hoàn đã không đồng ý hiên mô; việc ghi nhận sự đông ý hiên mô tái sinh khi còn sông của người dưới l8 tuôi.",
+        "7. Bộ trưởng Bộ Y tế quy định việc kiểm tra sức khỏe người hiến; quy trình xác định việc không có người hiên trưởng thành phù hợp tại điêm c khoản 2 Điêu này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Điều kiện hiến, lấy, nhận tỉnh trùng, noãn, phôi",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Nguyên tắc hiến, nhận tỉnh trùng, noãn, phôi:",
+        "a) Việc hiến tỉnh trùng, hiến noãn, hiến phôi trong kỹ thuật hỗ trợ sinh sản phải tuân theo nguyên tắc chỉ được thực hiện tại một cơ sở được cơ quan có thâm quyên cho phép lưu giữ tỉnh trùng, lưu giữ noãn, lưu giữ phôi theo quy định của pháp luật vê khám bệnh, chữa bệnh;",
+        "b) Tỉnh trùng, noãn, phôi hiến chỉ được sử dụng cho một phụ nữ hoặc một cặp vợ chông đê sinh con;",
+        "c) Việc hiến và nhận tỉnh trùng, hiến và nhận phôi được thực hiện trên nguyên tắc vô danh giữa người hiên và người nhận, trừ trường hợp quy định tại điềm d và điêm đ khoản 4 Điêu này.",
+        "2. Ngoài việc đáp ứng các nguyên tắc quy định tại khoản I Điều này, người hiên tinh trùng, noãn, phôi phải đủ sức khỏe, được sàng lọc bệnh di truyên, bệnh truyên nhiễm thuộc danh mục do Bộ trưởng Bộ Y tê quy định, được tư vân độc lập và đáp ứng điêu kiện sau đây:",
+        "a) Nam từ đủ 20 tuổi trở lên;",
+        "b) Nữ từ đủ 1§ tuổi trở lên;",
+        "c) Cặp vợ chồng có dư phôi nhưng không có nhu cầu sử dụng được hiến số phôi này.",
+        "3. Việc lấy tinh trùng, noãn, mô tỉnh hoàn, mô buông trứng để bảo tồn khả năng sinh sản của người dưới 18 tuổi thực hiện theo quy định của Bộ trưởng Bộ Y tế.",
+        "ve 9",
+        "4. Ngoài việc đáp ứng các nguyên tắc quy định tại khoản 1 Điều này, người nhận tính trùng, noãn, phôi phải đủ sức khỏe, được tư vân độc lập và đáp ứng điêu kiện sau đây:",
+        "a) Người vợ trong cặp vợ chồng đang điều trị vô sinh hoặc phụ nữ độc thân từ đủ 18 tuôi trở lên được nhận tỉnh trùng;",
+        "b) Người vợ trong cặp vợ chồng đang điều trị vô sinh được nhận noãn;",
+        "c) Người vợ trong cặp vợ chồng đang điều trị vô sinh hoặc phụ nữ độc thân từ đủ 18 tuôi trở lên được nhận phôi;",
+        "d) Người vợ được nhận tinh trùng của người chồng hoặc nhận phôi của chính hai vợ chông đang được lưu giữ đê sinh con băng kỹ thuật hỗ trợ sinh sản nêu người vợ có nguyện vọng trong trường hợp người chông đã chết;",
+        "đ) Người vợ được nhận tỉnh trùng của người chồng để thực hiện thụ tỉnh trong ông nghiệm cho người vợ nêu người vợ có nguyện vọng trong trường hợp người chông đã được xác định chêt não, chêt tuân hoàn.",
+        "5. Chính phủ quy định chỉ tiết các khoản 1, 2 và 4 Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Điều kiện lấy và trách nhiệm của cơ sở lấy mô",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Đáp ứng điều kiện quy định tại Điều 11, Điều 12 của Luật này.",
+        "2. Việc lấy mô chỉ được thực hiện bởi cơ sở khám bệnh, chữa bệnh, ngân hàng mô được cơ quan có thâm quyên cho phép thực hiện kỹ thuật lây mô theo quy định của pháp luật về khám bệnh, chữa bệnh.",
+        "3. Việc lây mô của người hiến dưới 18 tuổi khi còn sống chỉ được tiến hành sau khi được người đứng đâu cơ sở khám bệnh, chữa bệnh hoặc người được ủy quyên có văn bản đông ý trên cơ sở ý kiên đông ý băng văn bản của Hội đông tư vân lây, ghép mô.",
+        "4. Cơ sở khám bệnh, chữa bệnh, ngân hàng mô trước khi tiền hành lấy mô của người hiên khi còn sông có trách nhiệm sau đây:",
+        "a) Đánh giá việc đáp ứng điều kiện quy định tại khoản 1, khoản 2 Điều 11;",
+        "khoản 2, khoản 3 và điêm a, b, c khoản 4 Điêu 12 của Luật này;",
+        "b) Bảo đảm người hành nghề khám bệnh, chữa bệnh xác định việc người hiến có đủ điêu kiện lây mô không phải là người thực hiện việc chân đoán, chỉ định thực hiện kỹ thuật ghép mô đôi với người bệnh; không phải là người trực tiêp tư vân cho người hiên, trừ người thực hiện tư vân về hiên máu, thành phân máu;",
+        "c) Thực hiện tư vấn độc lập về pháp luật, sức khỏe và đánh giá về tâm lý, xã hội phù hợp với độ tuôi của người hiên, bảo đảm người hiên được cung câp đây đủ thông tin, tự nguyện và không bị cưỡng ép hiên mô, trừ hiên máu và thành phân máu.",
+        "10 Cu Trường hợp người hiến dưới 18 tuổi thì còn phải thực hiện tư vấn độc lập về pháp luật, sức khỏe và đánh giá về tâm lý, xã hội cho cha đẻ, mẹ đẻ của người hiên để bảo đảm cha đẻ, mẹ đẻ được cung câp đây đủ thông tin, tự nguyện và không bị cưỡng ép về việc đông ý cho hiên mô;",
+        "d) Kiểm tra các thông số y học của người hiến;",
+        "đ) Thông báo cho cơ quan công an có thâm quyên khi phát hiện dấu hiệu nghi giả mạo giây tờ, ép buộc hoặc mua bán mô;",
+        "e) Không được thực hiện lấy mô của người khi còn sống khi người đó từ chối hiển mô hoặc có biêu hiện không đông thuận, thái độ không hợp tác tại bât kỳ thời điêm nào.",
+        "5. Cơ sở khám bệnh, chữa bệnh, ngân hàng mô có trách nhiệm thành lập Hội đông tư vân lây, ghép mô đôi với người dưới I8 tuôi hiên mô tái sinh, bao gôm các chuyên gia về y tê, pháp luật, tâm lý và phải có đại diện của cơ quan quản lý nhà nước vê trẻ em hoặc tô chức đại diện cho tiêng nói, nguyện vọng của trẻ em hoặc tô chức bảo vệ quyên trẻ em. Thành viên của Hội đông tư vân lây, ghép mô không được tham gia lây, ghép mô của trường hợp đó.",
+        "6. Cơ quan công an, Ủy ban nhân dân và cơ quan, tổ chức có liên quan có trách nhiệm phôi hợp, cung câp thông tin, xác minh quan hệ nhân thân, nơi cư trú của người hiên, người được ghép theo đê nghị của cơ sở khám bệnh, chữa bệnh, ngân hàng mô.",
+        "7. Cơ sở khám bệnh, chữa bệnh, ngân hàng mô tiến hành lẫy mô của người sau khi chêt não, chêt tuân hoàn có trách nhiệm sau đây:",
+        "a) Đánh giá việc đáp ứng các điều kiện quy định tại khoản 3, khoản 4 Điều 11;",
+        "điểm d, điêm đ khoản 4 Điêu 12 của Luật này trước khi tiên hành lây mô;",
+        "b) Thực hiện xử lý mô khi không sử dụng;",
+        "c) Cập nhật thông tin đối với mô thuộc danh mục mô phải được điều phối trên cơ sở dữ liệu về quản lý mô, bộ phận cơ thê người.",
+        "8. Bộ trưởng Bộ Y tế quy định chỉ tiết Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Quyền lợi của người đã hiến mô",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Người đã hiến mô được hưởng một, một số hoặc toàn bộ các quyền lợi sau đây, trừ trường hợp quy định tại khoản 2 Điêu này:",
+        "a) Chăm sóc sức khỏe miễn phí ngay sau khi thực hiện việc hiến mô;",
+        "b) Chứng nhận đã hiến mô;",
+        "e) Hỗ trợ một số chỉ phí hợp lý hoặc quà tặng đối với việc hiến mô;",
+        "đ) Ưu tiên ghép mô khi có chỉ định của cơ sở khám bệnh, chữa bệnh.",
+        "ví PẺ 1",
+        "2. Phạm nhân đã hiến mô tái sinh được hưởng các quyền lợi sau đây:",
+        "a) Chăm sóc sức khỏe ngay sau khi thực hiện việc hiến mô; chỉ phí thực hiện theo quy định của pháp luật vê thi hành án hình sự;",
+        "b) Chứng nhận đã hiến mô.",
+        "3. Bộ trưởng Bộ Y tế quy định chi tiết khoản 1 Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Điều kiện của người được ghép mô",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Người được ghép mô phải đáp ứng các điều kiện sau đây:",
+        "Ö_ 1,Có chỉ định ghép mô của cơ sở khám bệnh, chữa bệnh được cơ quan có thâm quyên cho phép thực hiện kỹ thuật ghép mô theo quy định của pháp luật vê khám bệnh, chữa bệnh;",
+        "2. Có tên trong danh sách người bệnh chờ ghép trên cơ sở dữ liệu về quản lý mô, bộ phận cơ thê người đôi với trường hợp ghép mô không tái sinh;",
+        "3. Bảo đảm sức khỏe để thực hiện ghép."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Điều kiện đối với cơ sở ghép mô",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "-_1, Cơ sở khám bệnh, chữa bệnh thực hiện việc ghép mô phải được cơ quan có thâm quyên cho phép thực hiện kỹ thuật ghép mô theo quy định của pháp luật vê khám bệnh, chữa bệnh.",
+        "2. Cơ sở khám bệnh, chữa bệnh thực hiện việc ghép mô thuộc danh mục mô phải được điêu phôi thì phải được điêu phôi bởi cơ quan có chức năng điêu phôi quôc gia vê ghép mô, bộ phận cơ thê người, trừ trường hợp người nhận là thành viên gia đình.",
+        "3. Bộ trưởng Bộ Y tế quy định danh mục mô phải được điều phối quy định tại khoản 2 Điêu này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Quản lý, sử dụng mô, tế bào và sản phẩm từ mô, sản phẩm từ tê bào",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Ö 1, Việc điều phối mô thuộc danh mục mô phải được điều phối được thực hiện thông nhât trên phạm vi toàn quốc bởi cơ quan có chức năng điêu phôi quốc gia về ghép mô, bộ phận cơ thê người.",
+        "2. Máu, thành phần máu và chế phẩm máu được quản lý thống nhất trên phạm vi toàn quôc, trừ trường hợp hiên máu đê phục vụ câp cứu.",
+        "3. Bảo đảm chất lượng mô, tế bào và sản phẩm từ mô, sản phẩm từ tế bào được quy định như sau:",
+        "a) Việc lấy, tiếp nhận, xử lý, sản xuất, nuôi cấy, phân lập, tăng sinh, biệt hóa, bảo quản, vận chuyên, cung ứng mô, tê bào và sản phâm từ mô, sản phâm từ tê bào phải đạt các tiêu chuân quôc gia, quy chuân kỹ thuật quôc gia hoặc hướng dân chuyên môn của Bộ trưởng Bộ Y tê;",
+        "b) Mô, tế bào và sản phẩm từ mô, sản phẩm từ tế bào khi lưu hành phải được ghi nhãn và truy xuât nguôn gôc.",
+        "12 Mạ",
+        "4. Nghiên cứu, thử nghiệm lâm sàng về mô, tế bào và sản phẩm từ mô, sản phâm từ tê bào được quy định như sau:",
+        "a) Nghiên cứu liên quan đến mô, tế bào và sản phẩm từ mô, sản phâm từ tê bào phải được cơ quan có thâm quyên phê duyệt trước khi thực hiện;",
+        "b) Việc thực hiện thử nghiệm lâm sàng về mô, tế bào và sản phẩm từ mô, sản phâm từ tê bào phải được Hội đông đạo đức trong nghiên cứu y sinh học quôc gia đánh giá và được Bộ Y tê phê duyệt trước khi thực hiện.",
+        "5. Việc sử dụng mô, tế bào và sản phẩm từ mô, sản phẩm từ tế bào trong điêu trị được thực hiện theo quy định của Luật này và quy định khác của pháp luật có liên quan; phải được giám sát và xử lý các nguy cơ, phản ứng bât lợi liên quan đên sử dụng mô, tê bào và sản phâm tử mô, sản phâm từ tê bào theo quy định của Bộ trưởng Bộ Y tê.",
+        "6. Chính phủ quy định chỉ tiết khoản 4 Điều này.",
+        "7. Bộ trưởng Bộ Y tế quy định chỉ tiết khoản 1 và khoản 3 Điều này; quy định việc đăng ký lưu hành và danh mục sản phâm từ mô, sản phâm từ tê bào phải đăng ký lưu hành."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "HIẾN, LÁY, GHÉP BỘ PHẬN CƠ THÊ NGƯỜI"
+    },
+    {
+      "kind": "muc",
+      "so": "1",
+      "tieu_de": "HIẾN, LÁY BỘ PHẬN CƠ THẺ CỦA NGƯỜI SAU KHI CHẾT NÃO, CHẾT TUẦN HOÀN",
+      "vi_tri": "Chương IV"
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Điều kiện đối với người hiến bộ phận cơ thể sau khi chết não, chết tuần hoàn",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
+        "1. Việc hiến bộ phận cơ thể của người từ đủ 18 tuôi trở lên sau khi chết não, chêt tuân hoàn phải đáp ứng các điêu kiện sau đây:",
+        "a) Phải được Hội đồng xác định chết não, Hội đồng xác định chết tuần hoàn quy định tại Điêu 19 của Luật này xác định chêt não, chêt tuân hoàn;",
+        "b) Đã có đăng ký hiến hoặc khi còn sống đã có văn bản đồng ý hiến bộ phận cơ thê của mình sau khi chêt não, chêt tuân hoàn;",
+        "c) Người đại diện của người hiến bày tỏ nguyện vọng hiến bằng văn bản, bảo đảm sự đông thuận của những người khác cùng thứ tự đại diện quy định tại khoản 18 Điêu 3 của Luật này và bảo đảm tự nguyện, không bị cưỡng ép.",
+        "2. Trường hợp người từ đủ 18 tuổi trở lên không có đăng ký hiến và không có văn bản đông ý hiên, sau khi người này được xác định chêt não, chêt tuân hoàn mà người đại diện có nguyện vọng hiên thì phải đáp ứng các điêu kiện sau đây:",
+        "a) Phải được Hội đồng xác định chết não, Hội đồng xác định chết tuần hoàn quy định tại Điêu 19 của Luật này xác định chêt não, chêt tuân hoàn;",
+        "ga 13",
+        "b) Không có căn cứ, thông tin về việc người hiến trước khi chết não, chêt tuân hoàn đã không đông ý hiên bộ phận cơ thê;",
+        "c) Người đại diện của người hiến bày tỏ nguyện vọng hiến bằng văn bản, bảo đảm sự đông thuận của những người khác cùng thứ tự đại diện quy định tại khoản 18 Điêu 3 của Luật này và bảo đảm tự nguyện, không bị cưỡng ép.",
+        "3. Chính phủ quy định việc xác định không có căn cứ, thông tin về việc người trước khi chêt não, chêt tuân hoàn đã không đông ý hiên bộ phận cơ thê."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Điều kiện, thẫm quyền xác định chết não, chết tuần hoàn",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
+        "1. Điều kiện xác định chết não được quy định như sau:",
+        "a) Có đủ tiêu chuẩn về chết não;",
+        "b) Được người đứng đầu cơ sở khám bệnh, chữa bệnh hoặc người được ủy quyên công bô kêt luận chêt não băng văn bản sau khi có kết luận xác định chêt não băng văn bản của Hội đông xác định chết não.",
+        "2. Điều kiện xác định chết tuần hoàn được quy định như sau:",
+        "a) Có đủ tiêu chuẩn về chết tuần hoàn;",
+        "b) Được người đứng đầu cơ sở khám bệnh, chữa bệnh hoặc người được ủy quyên công bô kêt luận chêt tuân hoàn băng văn bản sau khi có kết luận xác định chêt tuân hoàn băng văn bản của Hội đồng xác định chết tuân hoàn.",
+        "3. Hội đồng xác định chết não, Hội đồng xác định chết tuần hoàn:",
+        "a) Hội đồng xác định chết não, Hội đồng xác định chết tuần hoàn hoạt động theo nguyên tặc đánh giá độc lập. Một người chỉ được xác định là chêt não khi tât cả các thành viên của Hội đông xác định chêt não kết luận là chêt não. Một người chỉ được xác định là chêt tuân hoàn khi tât cả các thành viên của Hội đông xác định chết tuân hoàn kết luận là chêt tuân hoàn;",
+        "b) Hội đồng xác định chết não bao gồm các bác sĩ chuyên khoa về hồi sức câp cứu, nội thân kinh, ngoại thân kinh, chân đoán hình ảnh trực tiêp khám và kết luận là chêt não. Hội đông xác định chêt tuân hoàn bao gôm các bác sĩ chuyên khoa về hôi sức câp cứu, nội thân kinh, ngoại thân kinh, tim mạch, chân đoán hình ảnh trực tiêp khám và kêt luận là chêt tuân hoàn;",
+        "c) Các thành viên của Hội đồng xác định chết não, Hội đồng xác định chết tuân hoàn có trách nhiệm đánh giá theo các tiêu chuân thuộc phạm vi chuyên môn của mình, đưa ra kêt luận xác định là chêt não, chêt tuân hoàn và phải chịu trách nhiệm trước pháp luật vê tính khoa học, chính xác trong kết luận là chêt não, chêt tuân hoàn của mình;",
+        "d) Thành viên Hội đồng xác định chết não, Hội đồng xác định chết tuần hoàn không phải là người trực tiếp điều trị, tham gia tư vấn hiến, tham gia kíp thực hiện lây, ghép mô, bộ phận cơ thể của người hiến đó.",
+        "14 VP \"",
+        "4. Bộ trưởng Bộ Y tế quy định tiêu chuẩn chết não, chết tuần hoàn tại điểm a khoản 1, điêm a khoản 2 Điêu này gôm các tiêu chuân vê lâm sàng, cận lâm sàng và tiêu chuân thời gian xác định chêt não, chêt tuân hoàn; quy trình xác định chêt não, chêt tuân hoàn; quy định tô chức, hoạt động của Hội đông xác định chêt não, Hội đông xác định chêt tuân hoàn tại khoản 3 Điêu này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Điều kiện lấy và trách nhiệm của cơ sở lấy bộ phận cơ thể của",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
+        "`«* . LỆ ~ LỆ À",
+        "người sau khi chêt não, chêt tuần hoàn",
+        "1. Đáp ứng điều kiện quy định tại Điều 18 của Luật này.",
+        "2. Việc lấy bộ phận cơ thê người phải thực hiện tại cơ sở khám bệnh, chữa bệnh được cơ quan có thâm quyên cho phép thực hiện kỹ thuật lây bộ phận cơ thê người theo quy định của pháp luật vê khám bệnh, chữa bệnh.",
+        "3. Cơ sở khám bệnh, chữa bệnh trước khi tiến hành lấy bộ phận cơ thể của người sau khi chêt não, chết tuân hoàn có trách nhiệm sau đây:",
+        "a) Tư vấn, cung cấp đầy đủ thông tin để bảo đảm nguyện vọng quy định tại Điêu 18 của Luật này của người đại diện là tự nguyện và không bị cưỡng ép;",
+        "b) Đánh giá việc đáp ứng các điều kiện quy định tại Điều 18 của Luật này;",
+        "c) Thông báo cho cơ quan có chức năng điều phối quốc gia về ghép mô, bộ phận cơ thê người theo quy định trước khi thực hiện lây bộ phận cơ thê người;",
+        "d) Thông báo cho cơ quan công an có thâm quyền khi phát hiện dấu hiệu nghi giả mạo giây tờ, ép buộc hoặc mua bán bộ phận cơ thê người.",
+        "4. Không được thực hiện lấy bộ phận cơ thể của người đã được xác định chêt não, chết tuân hoàn khi người đại diện của người đó từ chôi hiên hoặc có biêu hiện không đông thuận, thái độ không hợp tác tại bât kỳ thời điêm nào.",
+        "5. Cơ sở khám bệnh, chữa bệnh lấy bộ phận cơ thể của người sau khi chết não, chêt tuân hoàn có trách nhiệm sau đây:",
+        "a) Phối hợp với cơ sở có người hiến, gia đình người hiến đề tô chức lễ truy điệu;",
+        "b) Khôi phục về mặt thâm mỹ cơ thê người hiến sau khi lấy bộ phận cơ thể người;",
+        "c) Thực hiện xử lý bộ phận cơ thê người khi không sử dụng.",
+        "6. Bộ trưởng Bộ Y tế quy định chỉ tiết điểm a khoản 3 và điểm c khoản 5 Điêu này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Quyền lợi của người đã hiến bộ phận cơ thể sau khi chết não, chêt tuần hoàn",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
+        "1. Được thực hiện chế độ tổ chức tang lễ, mai táng.",
+        "2. Được chứng nhận đã hiến bộ phận cơ thê.",
+        "m ? 15",
+        "3. Cha đẻ, mẹ đẻ, vợ, chồng, con đẻ, anh ruột, chị ruột, em ruột của người hiến được ưu tiên ghép bộ phận cơ thê người khi có tên trong danh sách người bệnh chờ ghép.",
+        "— 4. Chính phủ quy định chế độ tổ chức tang lễ, mai táng quy định tại khoản I Điêu này.",
+        "5. Bộ trưởng Bộ Y tế quy định việc chứng nhận đã hiến bộ phận cơ thể quy định tại khoản 2 Điêu này."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "2",
+      "tieu_de": "HIẾN, LÂY BỘ PHẬN CƠ THẺ CỦA NGƯỜI KHI CÒN SÓNG",
+      "vi_tri": "Chương IV"
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Điều kiện đối với người hiến bộ phận cơ thể người khi còn sống",
+      "vi_tri": "Chương IV > Mục 2",
+      "noi_dung": [
+        "Người hiến bộ phận cơ thể người khi còn sống phải đáp ứng các điều kiện sau đây:",
+        "1. Từ đủ 18 tuổi trở lên;",
+        "2. Có đăng ký hiến;",
+        "3. Có đủ sức khỏe đề hiến;",
+        "4. Được tư vấn độc lập về pháp luật, sức khỏe và được đánh giá về tâm lý, xã hội theo quy định tại điêm c khoản 4 Điêu 23 của Luật này, bảo đảm người hiên được cung cấp đầy đủ thông tin, tự nguyện và không bị cưỡng ép;",
+        "5. Người từ đủ 18 tuổi trở lên được hiến bộ phận cơ thê khi còn sống cho người bệnh là thành viên gia đình. Người từ đủ 25 tuôi trở lên được hiên bộ phận cơ thê khi còn sông cho người bệnh là thành viên gia đình hoặc người bệnh không phải là thành viên gia đình;",
+        "6. Đối với trường hợp người hiến và người nhận là vợ, chồng thì phải bảo đảm thời gian kết hôn tối thiêu theo quy định của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Điều kiện lấy và trách nhiệm của cơ sở lấy bộ phận cơ thể của người hiên khi còn sông",
+      "vi_tri": "Chương IV > Mục 2",
+      "noi_dung": [
+        "1. Đáp ứng điều kiện quy định tại Điều 22 của Luật này.",
+        "2. Việc lấy bộ phận cơ thể phải thực hiện tại cơ sở khám bệnh, chữa bệnh được cơ quan có thâm quyên cho phép thực hiện kỹ thuật lây bộ phận cơ thê người theo quy định của pháp luật vê khám bệnh, chữa bệnh.",
+        "3. Việc lấy bộ phận cơ thể chỉ được tiến hành sau khi được người đứng đầu cơ sở khám bệnh, chữa bệnh hoặc người được ủy quyên có văn bản đồng ý trên cơ sở ý kiên đông ý băng văn bản của Hội đông tư vân lây, ghép bộ phận cơ thê người.",
+        "4. Cơ sở khám bệnh, chữa bệnh trước khi tiến hành lấy bộ phận cơ thê của người khi còn sống có trách nhiệm sau đây:",
+        "16 Mày",
+        "a) Đánh giá việc đáp ứng các điều kiện quy định tại Điều 22 của Luật này thông qua Hội đông tư vân lây, ghép bộ phận cơ thê người;",
+        "b) Bảo đảm người hành nghề khám bệnh, chữa bệnh xác định việc người hiến có đủ điêu kiện lây bộ phận cơ thê không phải là người thực hiện việc chân đoán, chỉ định thực hiện kỹ thuật ghép bộ phận cơ thê đôi với người bệnh; không phải là người trực tiêp tư vân cho người hiên;",
+        "c) Thực hiện tư vấn độc lập về pháp luật, sức khỏe và đánh giá về tâm lý, xã hội thông qua Hội đông tư vân lây, ghép bộ phận cơ thê người, bảo đảm người hiên được cung câp đây đủ thông tin, tự nguyện và không bị cưỡng ép;",
+        "d) Kiểm tra các thông số y học của người hiến;",
+        "đ) Thông báo cho cơ quan có chức năng điều phối quốc gia về ghép mô, bộ phận cơ thể người theo quy định trước khi thực hiện lây, ghép bộ phận cơ thê người;",
+        "e) Thông báo cho cơ quan công an có thầm quyền khi phát hiện dấu hiệu nghi giả mạo giây tờ, ép buộc hoặc mua bán bộ phận cơ thê người;",
+        "ø) Không được thực hiện lấy bộ phận cơ thể của người khi còn sống khi người đó từ chôi hiên bộ phận cơ thê người hoặc có biêu hiện không đông thuận, thái độ không hợp tác tại bât kỳ thời điêm nào.",
+        "5. Cơ sở khám bệnh, chữa bệnh có trách nhiệm thành lập Hội đồng tư vấn lây, ghép bộ phận cơ thê người bao gôm các chuyên gia về y tê, pháp luật và tâm lý.",
+        "Thành viên của Hội đông tư vân lây, ghép bộ phận cơ thê người không phải là người thực hiện việc chân đoán, chỉ định thực hiện kỹ thuật ghép bộ phận cơ thê người và không được tham gia lây, ghép bộ phận cơ thê người của trường hợp đó.",
+        "6. Cơ quan công an, Ủy ban nhân dân và cơ quan, tố chức có liên quan có trách nhiệm phôi hợp, cung câp thông tin, xác minh quan hệ nhân thân, nơi cư trú của người hiên, người được ghép theo đê nghị của cơ sở khám bệnh, chữa bệnh.",
+        "7. Cơ sở lấy bộ phận cơ thê người có trách nhiệm chăm sóc sức khỏe cho người hiên ngay sau khi lây bộ phận cơ thê người.",
+        "__8.Bộ trưởng Bộ Y tế quy định chi tiết về tổ chức và hoạt động của Hội đồng tư vân lây, ghép bộ phận cơ thê người; điêm c khoản 4 và khoản 7 Điêu này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "vi_tri": "Chương IV > Mục 2",
+      "noi_dung": [
+        "Quyền lợi của người đã hiến bộ phận cơ thể khi còn sống ca sIẾ Được miễn phí chăm sóc, phục hồi sức khỏe ngay sau khi thực hiện việc hiên bộ phận cơ thê người và khám sức khỏe định kỳ tại cơ sở khám bệnh, chữa bệnh, phù hợp với việc hiên bộ phận cơ thê, trừ trường hợp quy định tại khoản Š Điêu này.",
+        "2. Được cấp thẻ bảo hiểm y tế theo quy định của pháp luật về bảo hiểm y tế.",
+        "3. Được ưu tiên ghép bộ phận cơ thể người khi có tên trong danh sách người bệnh chờ ghép.",
+        "4. Được chứng nhận đã hiến bộ phận cơ thê.",
+        ". 17",
+        "5. Phạm nhân hiến bộ phận cơ thể người có quyên lợi quy định tại các khoản 2,3 và 4 Điều này, được chăm sóc, phục hồi sức khỏe ngay sau khi thực hiện việc hiến bộ phận cơ thể người tại cơ sở khám bệnh, chữa bệnh. Chi phí thực hiện hiên, chăm sóc sức khỏe sau khi hiến bộ phận cơ thể người thực hiện theo quy định của pháp luật về thi hành án hình sự.",
+        "6. Bộ trưởng Bộ Y tế quy định chỉ tiết khoản 1 Điều này; quy định việc chứng nhận đã hiến bộ phận cơ thê quy định tại khoản 4 Điều này."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "3",
+      "tieu_de": "GHÉP BỘ PHẬN CƠ THẺ NGƯỜI",
+      "vi_tri": "Chương IV"
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Điều kiện đối với người được ghép bộ phận cơ thể người",
+      "vi_tri": "Chương IV > Mục 3",
+      "noi_dung": [
+        "1. Có chỉ định ghép bộ phận cơ thê người của cơ sở khám bệnh, chữa bệnh được cơ quan có thâm quyên cho phép thực hiện kỹ thuật ghép bộ phận cơ thê người theo quy định của pháp luật vê khám bệnh, chữa bệnh.",
+        "2. Có tên trong danh sách người bệnh chờ ghép trên cơ sở dữ liệu về quản lý mô, bộ phận cơ thê người.",
+        "3. Bảo đảm sức khỏe để thực hiện ghép.",
+        "__4. Trường hợp ghép bộ phận cơ thể của người hiến khi còn sống thì phải được tư vân và đông ý băng văn bản của Hội đông tư vân lây, ghép bộ phận cơ thê người quy định tại khoản 5 Điêu 23 của Luật này.",
+        "5. Bộ trưởng Bộ Y tế quy định chỉ tiết Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Điều kiện đối với cơ sở ghép bộ phận cơ thể người",
+      "vi_tri": "Chương IV > Mục 3",
+      "noi_dung": [
+        "1. Cơ sở khám bệnh, chữa bệnh thực hiện việc ghép bộ phận cơ thể người phải được cơ quan có thâm quyên cho phép thực hiện kỹ thuật ghép bộ phận cơ thê người theo quy định của pháp luật vê khám bệnh, chữa bệnh.",
+        "2. Cơ sở khám bệnh, chữa bệnh thực hiện việc ghép bộ phận cơ thể người phải được điêu phôi bởi cơ quan có chức năng điêu phôi quôc gia vê ghép mô, bộ phận cơ thê người theo quy định của Luật này.",
+        "3. Cơ sở khám bệnh, chữa bệnh thực hiện VIỆC ghép bộ phận cơ thể người phải thành lập Hội đông tư vân lây, ghép bộ phận cơ thê người theo quy định tại khoản Š Điêu 23 của Luật này đê thực hiện quy định tại khoản 4 Điêu 25 của Luật này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "tieu_de": "Ghép bộ phận cơ thể người có liên quan đến người nước ngoài",
+      "vi_tri": "Chương IV > Mục 3",
+      "noi_dung": [
+        "1. Người nước ngoài, người Việt Nam định cư ở nước ngoài được ghép bộ phận cơ thê của người Việt Nam tại Việt Nam trong trường hợp là cha đẻ, mẹ đẻ, con đẻ, anh ruột, chị ruột, em ruột, ông nội, bà nội, ông ngoại, bà ngoại của người hiên.",
+        "Việc ghép bộ phận cơ thê thực hiện theo quy định của Luật này và quy định khác của pháp luật có liên quan.",
+        "18 Thếy,",
+        "2. Việc lấy bộ phận cơ thể của người nước ngoài được xác định chết não, chêt tuân hoàn tại Việt Nam đê ghép được thực hiện theo quy định vê chuyên môn y tê của Luật này và điêu ước quôc tê có liên quan mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "4",
+      "tieu_de": "QUẢN LÝ, SỬ DỤNG BỘ PHẬN CƠ THÊ NGƯỜI",
+      "vi_tri": "Chương IV"
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "tieu_de": "Điều phối hoạt động hiến, ghép bộ phận cơ thể người",
+      "vi_tri": "Chương IV > Mục 4",
+      "noi_dung": [
+        "1. Hoạt động hiến, ghép bộ phận cơ thể người phải được điều phối và thực hiện thông nhât trên phạm vi toàn quôc bởi cơ quan có chức năng điêu phôi quôc gia vê ghép mô, bộ phận cơ thê người thông qua cơ sở dữ liệu vê quản lý mô, bộ phận cơ thê người, trừ trường hợp khác quy định tại Luật này.",
+        "2. Các nguyên tắc điều phối:",
+        "a) Hòa hợp giữa người hiến và người bệnh chờ ghép;",
+        "b) Công bằng giữa những người bệnh chờ ghép, không phân biệt điều kiện kinh tê, dân tộc, tín ngưỡng, tôn giáo, giới tính, nơi cư trú; bảo đảm minh bạch, khách quan; tuân thủ danh sách người bệnh chờ ghép, hoạt động điêu phôi quôc gia và theo mức độ ưu tiên được xác định dựa trên các tiêu chí quy định tại khoản 3 Điêu này.",
+        "3. Tiêu chí xác định mức độ ưu tiên bao gồm:",
+        "a) Nhóm tiêu chí về chuyên môn bao gồm mức độ cấp thiết y khoa, hiệu quả sau ghép và các tiêu chí chuyên môn khác;",
+        "b) Nhóm tiêu chí về người bệnh chờ ghép, trong đó ưu tiên trẻ em; người đã hiên bộ phận cơ thê người; cha đẻ, mẹ đẻ, vợ, chông, con đẻ, anh ruột, chị ruột, em ruột của người chêt não, chêt tuân hoàn hiên bộ phận cơ thê người;",
+        "e) Nhóm tiêu chí về thời gian chờ ghép.",
+        "4. Trường hợp người chết não, chết tuần hoàn hiến bộ phận cơ thê người thì cha đẻ, mẹ đẻ, vợ, chông, con đẻ, anh ruột, chị ruột, em ruột đang trong danh sách người bệnh chờ ghép được ưu tiên ghép bộ phận cơ thể tại thời điểm người chêt não, chêt tuân hoàn đó hiên mà không phải áp dụng quy định tại khoản 3 Điêu này; bộ phận cơ thê khác được hiên mà không sử dụng đê ghép cho cha đẻ, mẹ đẻ, vợ, chông, con đẻ, anh ruột, chị ruột, em ruột của người hiên thì phải thực hiện điêu phôi theo quy định của Luật này.",
+        "5. Trường hợp người bệnh có mức độ ưu tiên tương đương, việc điêu phôi được xem xét trên cơ sở các tiêu chí ưu tiên bô sung.",
+        "6. Mọi trường hợp hiến, ghép bộ phận cơ thể người phải được cập nhật đây đủ, kịp thời lên cơ sở dữ liệu vê quản lý mô, bộ phận cơ thê người.",
+        "4 19",
+        "7. Việc tiếp nhận, bảo quản, vận chuyển bộ phận cơ thể người thực hiện theo hướng dẫn chuyên môn của Bộ Y tế.",
+        "8. Bộ trưởng Bộ Y tế quy định chỉ tiết các khoản 1, 2, 3, 4, 5 và 6 Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "tieu_de": "Nhiệm vụ của cơ quan có chức năng điều phối quốc gia về ghép mô, bộ phận cơ thể người",
+      "vi_tri": "Chương IV > Mục 4",
+      "noi_dung": [
+        "1. Quản lý danh sách người bệnh chờ ghép mô không tái sinh, bộ phận cơ thê người trên phạm vi toàn quốc.",
+        "2. Quản lý việc đăng ký hiến mô không tái sinh sau khi chết não, chết tuần hoàn và hiên bộ phận cơ thê của người hiên khi còn sông, hiên sau khi chết não, chết tuần hoàn.",
+        "3. Điều phối việc lấy, ghép, bảo quản, lưu giữ, vận chuyển mô thuộc danh mục mô phải được điều phối, bộ phận cơ thể người trên phạm vi toàn quôc, trừ trường hợp hiến mô, bộ phận cơ thể người cho người là thành viên gia đình.",
+        "4. Tổ chức đào tạo, thông tin, truyền thông, tư vấn về hiến mô, bộ phận cơ thê người.",
+        "5. Quản lý và vận hành cơ sở dữ liệu về quản lý mô, bộ phận cơ thể người.",
+        "6. Bộ trưởng Bộ Y tế quy định chỉ tiết Điều này; quy định tổ chức, hoạt động của cơ quan có chức năng điều phối quốc gia về ghép mô, bộ phận cơ thể người."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "HIEN, LAY XÁC"
+    },
+    {
+      "kind": "dieu",
+      "so": "30",
+      "tieu_de": "Điều kiện hiến, lấy xác",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Việc hiến, lấy xác phải đáp ứng các điều kiện sau đây:",
+        "„",
+        "1. Người chêt từ đủ 18 tuôi trở lên.",
+        "2. Có đăng ký hiến xác hoặc có văn bản đồng ý hiến xác của mình.",
+        "3. Có văn bản đồng ý của người đại diện của người hiến xác, bảo đảm sự đông thuận của những người khác cùng thứ tự đại diện quy định tại khoản 18",
+        "Điều 3 của Luật này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "31",
+      "tieu_de": "Cơ sở tiếp nhận, bảo quản, sử dụng xác được hiến",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Cơ sở được tiếp nhận, bảo quản, sử dụng xác được hiến bao gồm:",
+        "a) Cơ sở giáo dục có đào tạo về khối ngành sức khỏe có đào tạo về giải phẫu, đào tạo thực hành kỹ thuật chuyên môn khám bệnh, chữa bệnh;",
+        "b) Bệnh viện.",
+        "20 LỆ '",
+        ": 2. Cơ sở tiếp nhận, bảo quản, sử dụng xác được hiến phải có đủ điều kiện vê cơ sở vật chât, thiệt bị, nhân lực và có phòng tưởng niệm.",
+        "3. Cơ sở tiếp nhận, bảo quản, sử dụng xác được hiến có trách nhiệm sau đây:",
+        "a) Đến nơi có xác được hiến để lấy xác;",
+        "b) Phối hợp với gia đình đề tổ chức lễ truy điệu;",
+        "c) Chuyển xác được hiến cho các cơ sở tiếp nhận khác nhưng phải thông báo và được sự đồng ý bằng văn bản của người đại diện của người hiến quy định tại khoản 18 Điều 3 của Luật này;",
+        "d) Tổ chức mai táng hoặc bàn giao thi thể, tro cốt theo nguyện vọng của gia đình. Trước khi tổ chức tang lễ thì khôi phục về mặt thâm mỹ thi thể người hiến xác.",
+        "4. Chính phủ quy định chỉ tiết khoản 2 Điều này."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "TRÁCH NHIỆM QUẢN Lí NHÀ NƯỚC VÀ ĐIÊU KIỆN BẢO ĐẢM CHO HOẠT ĐỘNG HIẾN, LÁY, GHẪP Mễ, BỘ PHẬN CƠ THẤ NGƯỜI VÀ HIẾN, LÂY XÁC"
+    },
+    {
+      "kind": "dieu",
+      "so": "32",
+      "tieu_de": "Trách nhiệm quản lý nhà nước về hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Chính phủ thống nhất quản lý nhà nước về hiến, lấy, ghép mô, bộ phận cơ thê người và hiến, lấy xác.",
+        "2. Bộ Y tế là cơ quan đầu mối giúp Chính phủ thực hiện quản lý nhà nước về hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác.",
+        "3. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Y tế thực hiện quản lý nhà nước về hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác.",
+        "4. Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, thực hiện quản lý nhà nước về hiến, lấy, ghép mô, bộ phận cơ thê người và hiến, lấy xác trên địa bàn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "33",
+      "tieu_de": "Thông tin, truyền thông về hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Nội dung thông tin, truyền thông chủ yếu:",
+        "a) Tính nhân đạo và giá trị của việc hiến mô, bộ phận cơ thê người sau khi chết não, chết tuần hoàn và hiến xác;",
+        "sếu VÃI",
+        "b) Quy định của pháp luật về hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác;",
+        "c) Quyền lợi của người hiến, gia đình người hiến; cách thức đăng ký, thay đồi, hủy đăng ký hiến;",
+        "d) Thành tựu khoa học, công nghệ trong hiến, lấy, shép mô, bộ phận cơ thê người;",
+        "tính khoa học, công khai, minh bạch của quy trình xác định chết não, chết tuân hoàn và hoạt động điêu phôi hiền, lây, ghép mô, bộ phận cơ thê người;",
+        "đ) Nghĩa cử cao đẹp trong hoạt động hiến mô, bộ phận cơ thể người và hiến xác.",
+        "2. Hình thức thông tin, truyền thông bao gồm truyền thông trực tiếp, gián tiếp thông qua phương tiện thông tin đại chúng, mạng xã hội, nên tảng số và các hình thức khác.",
+        "3. Tổ chức tri ân người hiến sau khi chết não, chết tuần hoàn, người hiến xác và gia đình người hiên.",
+        "4. Tổ chức Ngày Tri ân người hiến mô, bộ phận cơ thể vào ngày 20 tháng 5 hăng năm nhăm tri ân người hiên, gia đình người hiên và nâng cao nhận thức toàn xã hội.",
+        "5. Trách nhiệm thông tin, truyền thông được quy định như sau:",
+        "a) Ủy ban nhân dân các câp tô chức thực hiện thông tin, truyền thông về hiên mô, bộ phận cơ thê người và hiên xác trên địa bàn;",
+        "b) Mặt trận Tổ quốc Việt Nam, Hội Chữ thập đỏ Việt Nam và các tổ chức thành viên khác của Mặt trận, trong phạm vi nhiệm vụ, quyên hạn của mình, tham gia thông tin, truyền thông; khuyên khích tô chức tôn giáo, chức sắc, chức việc, nhà tu hành và người có uy tín tham gia;",
+        "c) Cơ quan quản lý nhà nước về y tế cung cấp thông tin chính thống:",
+        "phôi hợp với cơ quan có thâm quyên phát hiện, xử lý thông tin sai sự thật, xuyên tạc vê hiên, lây, ghép mô, bộ phận cơ thê người và hiên, lây xác theo quy định của pháp luật;",
+        "d) Cơ quan thông tin đại chúng ưu tiên về thời điểm, thời lượng, dung lượng và vị trí đăng, phát nội dung thông tin, truyền thông. Việc thông tin, truyền thông không thu phí, trừ trường hợp thực hiện theo hợp đông hoặc do tô chức, cá nhân trong nước, nước ngoài tài trợ.",
+        "6. Chính phủ quy định chỉ tiết Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "34",
+      "tieu_de": "Cơ sở dữ liệu về quản lý mô, bộ phận cơ thể người",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Cơ sở dữ liệu về quản lý mô, bộ phận cơ thê người thuộc Cơ sở dữ liệu quôc gia về y tê bao gôm:",
+        "53 Là",
+        "a) Thông tin về quản lý việc đăng ký hiến mô, bộ phận cơ thể của người hiên khi còn sông, hiên sau khi chêt và hiên xác;",
+        "b) Thông tin về quản lý danh sách người bệnh chờ ghép mô không tái sinh, bộ phận cơ thê người;",
+        "c) Thông tin về quản lý, điều phối mô thuộc danh mục mô phải được điều phối, bộ phận cơ thê người và xác của người hiên;",
+        "d) Thông tin về quản lý, điều phối máu, chế phẩm máu;",
+        "đ) Thông tin về quản lý hoạt động hỗ trợ sinh sản liên quan đến hiến, nhận tinh trùng, noãn, phôi;",
+        "e) Thông tin về quản lý các hoạt động liên quan đến mô tái sinh.",
+        "2. Mọi thông tin về người đăng ký hiến, người hiến, người được ghép mô thuộc danh mục mô phải được điêu phôi, bộ phận cơ thê người phải được mã hóa thông tin và bảo mật. Trường hợp công bô thông tin liên quan đên người hiên và người được ghép thì phải bảo đảm tính ân danh đê không xác định được người hiên và người được ghép, trừ trường hợp pháp luật có quy định khác.",
+        "3. Cơ sở dữ liệu về quản lý mô, bộ phận cơ thê người phải đáp ứng các điều kiện bảo đảm an toàn, bảo mật thông tin theo quy định của pháp luật và bảo đảm liên thông với Cơ sở dữ liệu quốc gia về dân cư và hệ thông định danh, xác thực điện tử.",
+        "4. Bộ trưởng Bộ Y tế quy định việc mã hóa thông tin, chuẩn dữ liệu, việc cập nhật, kết nôi, chia sẻ dữ liệu và việc xây dựng, quản lý, vận hành cơ sở dữ liệu về quản lý mô, bộ phận cơ thê người. Cơ sở dữ liệu vê quản lý mô, bộ phận cơ thê người phải hoàn thành, vận hành trước ngày 3l tháng 12 năm 2028."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "35",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Nội dung chỉ do ngân sách nhà nước bảo đảm _1. Ngân sách nhà nước chỉ cho các hoạt động hiến, lấy, ghép mô, bộ phận cơ thê người và hiên, lây xác sau đây:",
+        "a) Thông tin, truyền thông về hiến, lấy, ghép mô, bộ phận cơ thể người và hiên, lây xác;",
+        "b) Xây dựng, quản lý và vận hành cơ sở dữ liệu về quản lý mô, bộ phận cơ thê người;",
+        "c) Đánh giá, xác định người có khả năng hiến mô không tái sinh và hiến bộ phận cơ thê người;",
+        "d) Điều phối hiến, lấy, ghép mô, bộ phận cơ thể người;",
+        "đ) Bảo quản, vận chuyền mô không tái sinh, bộ phận cơ thê người và xác hiến;",
+        "e) Vệ sinh, khôi phục về mặt thầm mỹ thi thể; vận chuyên; tô chức tang lễ;",
+        "mai táng cho người hiên bộ phận cơ thê sau khi chêt não, chêt tuân hoàn và người hiến xác;",
+        "J 23",
+        "__.. 8) Chăm sóc, phục hồi sức khỏe cho người hiến ngay sau khi thực hiện việc hiên mô tại cơ sở khám bệnh, chữa bệnh, trừ trường hợp quy định tại điểm a khoản 2 Điêu 14 của Luật này;",
+        "h) Chăm sóc, phục hồi sức khỏe cho người hiến ngay sau khi thực hiện việc hiên bộ phận cơ thê người và khám sức khỏe định kỳ tại cơ sở khám bệnh, chữa bệnh, phù hợp với việc hiên bộ phận cơ thê, trừ trường hợp quy định tại khoản 5 Điêu 24 của Luật này;",
+        "¡) Đóng bảo hiểm y tế cho người đã hiến bộ phận cơ thể người;",
+        "k) Cấp chứng nhận hiến mô và bộ phận cơ thể người cho người đã hiến.",
+        "2. Chính phủ quy định chỉ tiết Điều này; quy định nội dung chi khác từ ngân sách nhà nước cho các hoạt động hiên, lây, ghép mô, bộ phận cơ thê người và hiên, lây xác phù hợp với tình hình phát triên kinh tê - xã hội từng thời kỳ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "36",
+      "tieu_de": "Chỉ phí khám bệnh, chữa bệnh đối với người được ghép mô, bộ phận cơ thê người",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Người được ghép mô, bộ phận cơ thể người có thẻ bảo hiểm y tế được quỹ bảo hiệm y tê thanh toán chi phí khám bệnh, chữa bệnh bảo hiêm y tê liên quan đên ghép mô, bộ phận cơ thê người theo quy định của pháp luật về bảo hiểm y tê.",
+        "2. Người được ghép mô, bộ phận cơ thê người không có thẻ bảo hiểm y tế phải thanh toán chi phí khám bệnh, chữa bệnh theo quy định của pháp luật vê khám bệnh, chữa bệnh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "37",
+      "tieu_de": "Các điều kiện bảo đảm khác cho hoạt động hiến, lẫy, ghép mô, bộ phận cơ thể người và hiến, lẫy xác",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Cơ quan có chức năng điều phối quốc gia về chép mô, bộ phận cơ thể người Và các cơ sở khám bệnh, chữa bệnh được phép thành lập quỹ hiên tạng hoạt động theo quy định của pháp luật vê quỹ xã hội, quỹ từ thiện đê vận động nguôn kinh phí cho việc hô trợ phân ch¡ phí mà ngân sách nhà nước và quỹ bảo hiêm y tê chưa chi trả đủ các chi phí hiên, lây, ghép mô, bộ phận cơ thê người.",
+        "2. Cơ quan, tô chức, doanh nghiệp, đơn vị vận tải hàng không, đường bộ, đường thủy nội địa, hàng hải và đường sắt, trong phạm vi chức năng, nhiệm vụ, quyên hạn của mình, có trách nhiệm:",
+        "D8) Ưu tiên trong việc bố trí đi lại cho nhân viên y tế, việc kiểm tra phương tiện, thiệt bị bảo quản mô không tái sinh và bộ phận cơ thê người trong quá trình vận chuyên khi có đê nghị của cơ quan có chức năng điêu phôi quốc gia về ghép mô, bộ phận cơ thê người hoặc người đứng đâu cơ sở khám bệnh, chữa bệnh lây, ghép mô, bộ phận cơ thê người;",
+        "b) Bồ trí lực lượng cảnh sát giao thông hỗ trợ dẫn đường trong quá trình vận chuyên trên đường bộ, đường thủy nội địa.",
+        "3. Chính phủ quy định chi tiết Điều này.",
+        "24 \"có"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "ĐIỀU KHOẢN THỊ HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "38",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2028.",
+        "2. Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác số 75/2006/QHII hêt hiệu lực kê từ ngày Luật này có hiệu lực thi hành, trừ quy định tại Điều 39 của Luật này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "39",
+      "tieu_de": "Điều khoản chuyển tiếp",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Cơ sở đã được cơ quan có thâm quyền cho phép thực hiện kỹ thuật lấy, ghép mô, bộ phận cơ thê người trước ngày Luật này có hiệu lực thi hành được tiệp tục hoạt động và phải kết nôi với cơ sở dữ liệu về quản lý mô, bộ phận cơ thê người theo lộ trình quy định tại khoản 4 Điêu 34 của Luật này.",
+        "2. Hồ sơ đề nghị cấp phép hoạt động ngân hàng mô, cơ sở lấy, ghép mô, bộ phận cơ thê người đã được tiêp nhận trước ngày 01 tháng 01 năm 2028 thì tiêp tục giải quyết theo quy định của văn bản quy phạm pháp luật tại thời điêm tiêp nhận hồ sơ cho đến khi kết thúc thủ tục hành chính.",
+        "3. Việc đăng ký hiến, thẻ đăng ký hiến và danh sách chờ ghép đã được thực hiện theo Luật Hiên, lây, ghép mô, bộ phận cơ thê người và hiên, lây xác sỐ 75/2006/QHII tiếp tục có giá trị và được cập nhật lên cơ sở dữ liệu vê quản lý mô, bộ phận cơ thê người.",
+        "4. Việc điều phối mô, bộ phận cơ thể người tiếp tục thực hiện theo quy định tại Luật Hiên, lây, ghép mô, bộ phận cơ thê người và hiên, lây xác số 75/2006/QHII cho đên khi hoàn thành, vận hành cơ sở dữ liệu vê quản lý mô, bộ phận cơ thê người quy định tại Luật này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XI, Kỳ họp thứ 2 thông qua ngày 21 tháng 11 năm 2026._\"—— z",
+        "ZZ7\"CHÍ TỊCH QUỐC HỘI",
+        "⁄ đt —... ` dẫu ñ 1 ` M Ẳ h / | tà `,\" A2 JẾ:",
+        "N -",
+        "e%_<#fnn Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

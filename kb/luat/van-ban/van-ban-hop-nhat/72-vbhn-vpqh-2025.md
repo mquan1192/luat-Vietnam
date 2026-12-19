@@ -2145,5 +2145,7 @@ _72/VBHN-VPQH · Chương X_
 
 8. Tổ chức, cá nhân thuộc trường hợp quy định tại điểm e và điểm g khoản 5 Điều 52 của Luật này có hồ, ao, kênh, mương, rạch để tạo không gian thu, trữ nước, dẫn nước, tạo cảnh quan và sử dụng mặt nước sông, suối, kênh, mương, rạch, hồ chứa để nuôi trồng thủy sản, kinh doanh, dịch vụ trước ngày Luật này có hiệu lực thi hành thì phải hoàn thành thủ tục đăng ký sử dụng tài nguyên nước theo quy định của Luật này chậm nhất là ngày 30 tháng 6 năm 2026./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 72/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

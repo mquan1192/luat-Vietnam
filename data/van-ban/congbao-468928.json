@@ -67,7 +67,12 @@
       "tieu_de": "Hiệu lực thi hành và trách nhiệm tổ chức thực hiện",
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày 04 tháng 02 năm 2026.",
-        "2. Trước ngày 16 tháng 4 năm 2026, các Bộ: Y tế, Nông nghiệp và Môi trường, Công Thương, Tài chính, các bộ, cơ quan liên quan, Ủy ban nhân dân các cấp chịu trách nhiệm bảo đảm đầy đủ các điều kiện cần thiết thực hiện Nghị định số 46/2026/NĐ-CP ngày 26 tháng 01 năm 2026 của Chính phủ quy định chi tiết thi hành một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật An toàn thực phẩm và Nghị quyết số 66.13/2026/NQ-CP ngày 27 tháng 01 năm 2026 của Chính phủ về công bố, đăng ký sản phẩm thực phẩm.",
+        "2. Trước ngày 16 tháng 4 năm 2026, các Bộ: Y tế, Nông nghiệp và Môi trường, Công Thương, Tài chính, các bộ, cơ quan liên quan, Ủy ban nhân dân các cấp chịu trách nhiệm bảo đảm đầy đủ các điều kiện cần thiết thực hiện Nghị định số 46/2026/NĐ-CP ngày 26 tháng 01 năm 2026 của Chính phủ quy định chi tiết thi hành một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật An toàn thực phẩm và Nghị quyết số 66.13/2026/NQ-CP ngày 27 tháng 01 năm 2026 của Chính phủ về công bố, đăng ký sản phẩm thực phẩm."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Thành Long |"
       ]
     }
@@ -92,5 +97,12 @@
       "id": "congbao-562"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2026/NQ-CP",
+      "id": "congbao-469344"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

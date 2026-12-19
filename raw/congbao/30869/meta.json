@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30869",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2020-qd-ttg-30869.htm",
+  "fetched_at": "2026-12-19T17:44:07.788120727Z",
+  "page_sha256": "eb8e8b5f4b957fce93afe3538b746cca2757e0419b3d86e32f194d0b674d7a12",
+  "attrs": {
+    "Công báo": "289 + 290",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/03/2020",
+    "Ngày hiệu lực": "25/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "08/2020/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 24/2014/QĐ-TTg ngày 24 tháng 3 năm 2014 của Thủ tướng Chính phủ về cơ chế hỗ trợ phát triển các dự án điện sinh khối tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/289-290-30868.htm",
+  "cong_bao_title": "Công báo số 289 + 290 ngày 2020-03-20",
+  "files": [
+    {
+      "name": "2020_289 + 290_08-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA06X6EwMbeiO4KQAqoZGZQVPjs9RXHo1fms72px5rTE3MeSHIqxni3H-yyQegTw3s2pG6QSz9n8EAnyd39iw6w~~&file_name=2020_289+%2b+290_08-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_289 + 290_08-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA06X6EwMbeiO4KQAqoZGZUMa7Q9BJsFVBC6tTaBNunYa9-bbQYqsfYnIB62OpdJnzdRlRfH_onTd69EE_G-7RA~~&file_name=2020_289+%2b+290_08-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30869/2020_289---290_08-2020-QĐ-TTg.doc",
+      "sha256": "685e0bbce2ef12526944893a10bf56486230e2cef920e803cefaa791a0492e9e",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

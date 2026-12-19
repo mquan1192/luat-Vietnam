@@ -749,7 +749,12 @@
         "1. Thông tư này có hiệu lực kể từ ngày 15 tháng 02 năm 2021.",
         "2. Thông tư này thay thế Thông tư số 210/2012/TT-BTC ngày 30 tháng 11 năm 2012 của Bộ trưởng Bộ Tài chính hướng dẫn về thành lập và hoạt động công ty chứng khoán và Thông tư số 07/2016/TT-BTC ngày 18 tháng 01 năm 2016 của Bộ trưởng Bộ Tài chính sửa đổi, bổ sung một số điều của Thông tư số 210/2012/TT-BTC ngày 30 tháng 11 năm 2012 của Bộ trưởng Bộ Tài chính hướng dẫn về thành lập và hoạt động công ty chứng khoán.",
         "3. Kể từ ngày Thông tư này có hiệu lực, công ty chứng khoán có trách nhiệm thông qua Điều lệ công ty tại Đại hội đồng cổ đông gần nhất theo quy định tại Luật Chứng khoán ngày 26 tháng 11 năm 2019, Luật Doanh nghiệp ngày 17 tháng 6 năm 2020, Thông tư này và các quy định pháp luật có liên quan.",
-        "4. Quá trình thực hiện, nếu có vướng mắc đề nghị các tổ chức, cá nhân có liên quan phản ánh về Bộ Tài chính để nghiên cứu, hướng dẫn, giải quyết./.",
+        "4. Quá trình thực hiện, nếu có vướng mắc đề nghị các tổ chức, cá nhân có liên quan phản ánh về Bộ Tài chính để nghiên cứu, hướng dẫn, giải quyết./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | KT. BỘ TRƯỞNG THỨ TRƯỞNG Huỳnh Quang Hải |"
       ]
     },
@@ -8601,7 +8606,22 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2016/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "210/2012/TT-BTC"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "245/2025/NĐ-CP",
+      "id": "congbao-46247"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "245/2025/NĐ-CP",

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219421",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219421&classid=1",
+  "fetched_at": "2026-12-19T18:32:15.462111278Z",
+  "page_sha256": "82786cb3b4199688960d1a0ffe6ad9f1ee8347f6014d9c8c5b0b127cd40a6dbc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2026",
+    "Ngày hiệu lực": "15/09/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "22/2026/TT-BVHTTDL",
+    "Trích yếu": "Về phân cấp quản lý tổ chức cán bộ của Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "22-bvhttdl.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/22-bvhttdl.signed.pdf",
+      "path": "raw/vanban/219421/22-bvhttdl.signed.pdf",
+      "sha256": "7b5de9a5d4b687d32391f00ef97131930052d4c954aeb4536b80fb5ee2334c61",
+      "bytes": 1148459,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -2204,5 +2204,7 @@ _05/VBHN-VPQH · Chương XIII_
 
 Chính phủ quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 05/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 25 tháng 01 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

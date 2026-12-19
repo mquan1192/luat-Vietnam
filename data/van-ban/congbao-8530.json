@@ -291,7 +291,12 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an quy định chi tiết thi hành Nghị định này.",
         "2. Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm xây dựng hoặc cấp đất, kinh phí bảo đảm cho công tác quản lý tang vật, phương tiện bị tạm giữ, tịch thu tại địa phương mình, chỉ đạo các cơ quan hữu quan ở địa phương phối hợp bảo đảm an ninh, trật tự, an toàn tại nơi tạm giữ.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -304,16 +309,26 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "70/2006/NĐ-CP"
     }
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "31/2020/NĐ-CP",
+      "id": "congbao-30850"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "31/2020/NĐ-CP",
       "id": "congbao-30850"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "138/2021/NĐ-CP",
+      "id": "congbao-36438"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

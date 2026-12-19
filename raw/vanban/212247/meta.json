@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "212247",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212247&classid=1",
+  "fetched_at": "2026-12-19T18:06:08.607109371Z",
+  "page_sha256": "c3cbc974d7e9df9c700600bfb48a7df667b7de6e14a3d3987e44c7cd5cf0d4bb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2024",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "89/2024/TT-BTC",
+    "Trích yếu": "Bãi bỏ một phần, toàn bộ một số Thông tư trong lĩnh vực tài chính đất đai do Bộ trưởng Bộ Tài chính ban hành trước ngày Luật Đất đai năm 2024, Luật Nhà ở năm 2023 có hiệu lực thi hành"
+  },
+  "files": [
+    {
+      "name": "89-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/89-btc.pdf",
+      "path": "raw/vanban/212247/89-btc.pdf",
+      "sha256": "c7324782119bdabdc03c853570149c5682f0df90c383b3d84a1a52a6c85d7771",
+      "bytes": 1344111,
+      "content_type": "application/pdf"
+    }
+  ]
+}

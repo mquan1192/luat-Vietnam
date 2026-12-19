@@ -3149,5 +3149,7 @@ _102/VBHN-VPQH · Chương X_
 
 2. Luật này thay thế Luật Hàng không dân dụng Việt Nam ngày 26 tháng 12 năm 1991 và Luật sửa đổi, bổ sung một số điều của Luật Hàng không dân dụng Việt Nam ngày 20 tháng 4 năm 1995./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 102/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

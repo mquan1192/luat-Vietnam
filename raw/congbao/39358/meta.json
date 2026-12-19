@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39358",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2023-qd-ttg-39358.htm",
+  "fetched_at": "2026-12-19T17:35:57.768321336Z",
+  "page_sha256": "8c3de3f250b434efceb143945cd6359029cdb4bca0cf0c1dafc7d62aa3669acd",
+  "attrs": {
+    "Công báo": "727 + 728",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/05/2023",
+    "Ngày hiệu lực": "15/07/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "14/2023/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục và lộ trình phương tiện, thiết bị sử dụng năng lượng phải loại bỏ và các tổ máy phát điện hiệu suất thấp không được xây dựng mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-39357.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2023-06-06",
+  "files": [
+    {
+      "name": "2023_727 + 728_14-2023-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1hMuYoyPJWXBKipjAGOeBkWaZ6v8ITAwuPmW-SAq75R_a9yWRo7XrhEMLsc2Js-MMYAVeXx0Rtl41LMFLL23Ow~~&file_name=2023_727+%2b+728_14-2023-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2023_727 + 728_14-2023-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1hMuYoyPJWXBKipjAGOeBqYqe9aShsCUdPljD4N9gGtpIomDmJl9Yu5n2wx954mogEuvx6dt3AA49IIQhmu4vQ~~&file_name=2023_727+%2b+728_14-2023-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/39358/2023_727---728_14-2023-QĐ-TTg.doc",
+      "sha256": "07b63f003ff70b494dd06912eac5f101162355d18be881f7d16cebc574add91c",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

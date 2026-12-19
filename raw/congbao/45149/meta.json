@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45149",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-15-2025-qd-ttg-45149.htm",
+  "fetched_at": "2026-12-19T17:30:11.411430883Z",
+  "page_sha256": "108da92403f62f6e30a77f8871ae0a95a8e29f62b8104a824e3f38c72f4af8ae",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "15/2025/QĐ-TTg",
+    "Trích yếu": "quy định tiêu chuẩn, định mức sử dụng máy móc, thiết bị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-45144.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_807 + 808_15-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr_lY5T8eOKBUgAtn21b77sm-e_4YY9TTSCBIjBzRuaM-moihFCgCfaMexEKFpxgiCXDP-aqzwi9vORvdWKMv1A~~&file_name=2025_807+%2b+808_15-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_807 + 808_15-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr_lY5T8eOKBUgAtn21b77pL3ZjQc5onj8E8cF8Qi5WDgoDt4fFlOjJyYJ2S30FZItu4bXZdPGeUKfYnhjIBYmg~~&file_name=2025_807+%2b+808_15-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/45149/2025_807---808_15-2025-QĐ-TTg.doc",
+      "sha256": "df858573c4b163968db73fa6f323199d6e082eb09026d20a615273e5dd541271",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

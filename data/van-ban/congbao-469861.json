@@ -779,12 +779,34 @@
       "vi_tri": "Chương VIII",
       "noi_dung": [
         "1. Bộ trưởng Bộ Khoa học và Công nghệ chịu trách nhiệm tổ chức thực hiện, hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và Thủ trưởng các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và Thủ trưởng các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     }
   ],
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "265/2025/NĐ-CP",
+      "id": "congbao-46407"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "19/2021/NĐ-CP",
+      "id": "congbao-33441"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2014/NĐ-CP",
+      "id": "congbao-9097"
+    }
   ]
 }

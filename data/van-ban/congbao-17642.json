@@ -878,7 +878,12 @@
         "2. Bộ Lao động - Thương binh và Xã hội chủ trì, phối hợp các cơ quan liên quan thực hiện giám sát, đánh giá tình hình thực hiện chính sách đối với người lao động trong doanh nghiệp.",
         "3. Công ty mẹ các tập đoàn, tổng công ty, công ty hoạt động theo mô hình công ty mẹ - công ty con căn cứ vào Nghị định này để xây dựng và thực hiện quy chế giám sát và đánh giá hiệu quả hoạt động của công ty con và công ty liên kết.",
         "4. Tổ chức chính trị - xã hội căn cứ vào cơ chế giám sát tài chính doanh nghiệp quy định tại Nghị định này để tổ chức thực hiện giám sát các doanh nghiệp thuộc lĩnh vực mình quản lý.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan đại diện chủ sở hữu, Chủ tịch Hội đồng thành viên hoặc Chủ tịch công ty, Tổng Giám đốc, Giám đốc doanh nghiệp chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan đại diện chủ sở hữu, Chủ tịch Hội đồng thành viên hoặc Chủ tịch công ty, Tổng Giám đốc, Giám đốc doanh nghiệp chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -888,6 +893,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "61/2013/NĐ-CP",
+      "id": "congbao-625"
+    }
   ],
   "bi_tac_dong": [
     {

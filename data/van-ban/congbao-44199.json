@@ -254,5 +254,12 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "120/2026/UBTVQH15",
+      "id": "vanban-216985"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

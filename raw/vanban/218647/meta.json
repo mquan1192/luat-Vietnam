@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "218647",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218647&classid=1",
+  "fetched_at": "2026-12-19T18:40:14.733627110Z",
+  "page_sha256": "3f49e3c4d08e9fd74ba5c7a71c7567015e534da30aca8f6d5a8c8f974fb63949",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "23/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn về thiết kế Trạm Y tế xã, phường, đặc khu"
+  },
+  "files": [
+    {
+      "name": "23-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/23-byt.signed.pdf",
+      "path": "raw/vanban/218647/23-byt.signed.pdf",
+      "sha256": "ffbbc5663b320dda5e955af817bb9e89ed96675db3c0ba48e71dc9a489cad0b4",
+      "bytes": 712151,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "23-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/23-byt-kem.pdf",
+      "path": "raw/vanban/218647/23-byt-kem.pdf",
+      "sha256": "c862964ffb846e3b93e6e6bbc25f319dc29a0e9e34028cfc929b060885282d37",
+      "bytes": 2242203,
+      "content_type": "application/pdf"
+    }
+  ]
+}

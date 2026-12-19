@@ -613,7 +613,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ trưởng Bộ Quốc phòng chủ trì, phối hợp với Bộ trưởng Bộ Công an, Bộ trưởng Bộ Lao động - Thương binh và Xã hội hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -629,7 +634,27 @@
       "loai": "huong_dan",
       "so_ky_hieu": "58/2014/QH13",
       "id": "congbao-15355"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "153/2013/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2007/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "135/2020/NĐ-CP",
+      "id": "congbao-32525"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "157/2025/NĐ-CP",
+      "id": "congbao-45230"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

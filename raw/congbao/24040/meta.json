@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24040",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-22-2017-qd-ttg-24040.htm",
+  "fetched_at": "2026-12-19T17:52:59.844236366Z",
+  "page_sha256": "af711ebbe9efb310a952f532c5d1d9cb94a20ffe63dcddc5f6fc4983a2b33b35",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/06/2017",
+    "Ngày hiệu lực": "10/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "22/2017/QĐ-TTg",
+    "Trích yếu": "về tổ chức và hoạt động của Ủy ban An toàn giao thông Quốc gia và Ban An toàn giao thông các tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-24038.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2017-06-30",
+  "files": [
+    {
+      "name": "2017_471 + 472_22-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyWbndHYe9FvIJqGCjckw619JTE9yiBiofozrs7qkHeEI2WXjB5cayDy-Nq5eFksoFszexBUBJ5_HQg9bZtv86w~~&file_name=2017_471+%2b+472_22-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_471 + 472_22-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyWbndHYe9FvIJqGCjckw6yhoRjo1OkKVKzyEMKepHI8OiJaVl2ee7iiP80GknChlxF2hERSISwYmA9NGO8xGHw~~&file_name=2017_471+%2b+472_22-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24040/2017_471---472_22-2017-QĐ-TTg.doc",
+      "sha256": "6a1b25ffac0e57ef466ce700eeaa2867133b919e118e67087dac2b6df7fe94dd",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219022",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219022&classid=1",
+  "fetched_at": "2026-12-19T18:33:32.305793031Z",
+  "page_sha256": "da37d59348c938374d7f4728e628746ece5052b0b5a1d1f789710f462c550a56",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/07/2026",
+    "Ngày hiệu lực": "05/09/2026",
+    "Người ký": "Ngô Lê Văn",
+    "Số, ký hiệu": "11/2026/TT-BNG",
+    "Trích yếu": "Hướng dẫn việc sử dụng biểu tượng quốc gia và nghi thức Nhà nước trong tổ chức một số hoạt động đối ngoại tại cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "11-bng.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/11-bng.signed.pdf",
+      "path": "raw/vanban/219022/11-bng.signed.pdf",
+      "sha256": "8b5faf90fa24b91fcd63c3041d3b7d8e0cf7e06d551be557722b63915bdb484f",
+      "bytes": 1648955,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191512",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191512&classid=1",
+  "fetched_at": "2026-12-19T18:25:01.856306444Z",
+  "page_sha256": "7dd039983c52b4838f46a565dc61b98d87007890f02dc2409e3aa2a083f6be97",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "200/2017/TT-BQP",
+    "Trích yếu": "Ban hành Quy trình kiểm định kỹ thuật an toàn Thiết bị MC-35004 sử dụng trong Bộ Quốc phòng (QTKĐ 04:2017/BQP)"
+  },
+  "files": [
+    {
+      "name": "200-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/200-bqp.signed.pdf",
+      "path": "raw/vanban/191512/200-bqp.signed.pdf",
+      "sha256": "dcb072f675019c3e121f5e6022dbe2c5936cfa516e3b2914b9c7d05ba5690cd6",
+      "bytes": 534230,
+      "content_type": "application/pdf"
+    }
+  ]
+}

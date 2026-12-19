@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30383",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-38-2019-qd-ttg-30383.htm",
+  "fetched_at": "2026-12-19T17:44:46.530393014Z",
+  "page_sha256": "d02453fd46fe7b2e585337e13b1e377fdae3f97498b2c2387b19134e1591c379",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "20/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "38/2019/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 60/2015/QĐ-TTg ngày 27 tháng 11 năm 2015 của Thủ tướng Chính phủ về cơ chế quản lý tài chính về bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và chi phí quản lý bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-30378.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2020-01-14",
+  "files": [
+    {
+      "name": "2020_35 + 36_38-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHVUO5aN99LkK4rYAf0bK7l0xqCO_cOr7wxtw3JqjDuwDZ4XN94gcls6UwyLaO1sqe2G603MWmayH1bCswtMhVQ~~&file_name=2020_35+%2b+36_38-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_35 + 36_38-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHVUO5aN99LkK4rYAf0bK7rGQsbU2tNjvOxiYZhElspCoCUq21VF6v6wbu-4KrBatgK5wIrhcInWdtK6QCR91ew~~&file_name=2020_35+%2b+36_38-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30383/2020_35---36_38-2019-QĐ-TTg.doc",
+      "sha256": "b0486578ee5c9d0b51d491ca62b10c92fabddcb8bc87a77633abd7c165bc8e73",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

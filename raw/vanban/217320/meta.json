@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217320",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217320&classid=1",
+  "fetched_at": "2026-12-19T18:35:02.251999494Z",
+  "page_sha256": "f898e5508a72b1727c07d3724ccc4be69507f58a4c2648f29df52e21f43ad6d5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/03/2026",
+    "Ngày hiệu lực": "15/05/2026",
+    "Người ký": "Đỗ Thanh Bình",
+    "Số, ký hiệu": "04/2026/TT-BNV",
+    "Trích yếu": "Quy định đặc điểm kinh tế - kỹ thuật đối với dịch vụ đưa người lao động đi làm việc ở nước ngoài, dịch vụ môi giới theo hợp đồng môi giới đưa người lao động đi làm việc ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "04-bnv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/04-bnv.pdf",
+      "path": "raw/vanban/217320/04-bnv.pdf",
+      "sha256": "ccd1f30048666348791c6f96b58766dd73a93e758e384af37cc5e772b22ed368",
+      "bytes": 1214982,
+      "content_type": "application/pdf"
+    }
+  ]
+}

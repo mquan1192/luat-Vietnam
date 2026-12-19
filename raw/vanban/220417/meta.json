@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220417",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220417&classid=1",
+  "fetched_at": "2026-12-19T16:44:33.318009176Z",
+  "page_sha256": "69471896a1876ee17ac4ac5a3863be1ebd519d892a4eb6d25dbd32939592dd6b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/11/2026",
+    "Ngày hiệu lực": "10/01/2027",
+    "Người ký": "Nguyễn Văn Gấu",
+    "Số, ký hiệu": "208/2026/TT-BQP",
+    "Trích yếu": "Quy định chế độ báo cáo, công tác kiểm tra và quản lý, sử dụng biểu mẫu nghiệp vụ về thi hành án dân sự trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "208-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/208-bqp.signed.pdf",
+      "path": "raw/vanban/220417/208-bqp.signed.pdf",
+      "sha256": "5ce371cf104fb4645301f4ed7b72a9152a2297e2ec679c7add2353b5a93015c7",
+      "bytes": 524724,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "189739",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=189739&classid=1",
+  "fetched_at": "2026-12-19T18:27:29.529792369Z",
+  "page_sha256": "7934b872c1ec933c23764b86b9342d353d4c8a70009c1b1572f938d518da705f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/04/2017",
+    "Ngày hiệu lực": "12/06/2017",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "96/2017/TT-BQP",
+    "Trích yếu": "Quy định về định mức giờ chuẩn giảng dạy và nghiên cứu khoa học đối với nhà giáo trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "96-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/05/96-bqp.signed.pdf",
+      "path": "raw/vanban/189739/96-bqp.signed.pdf",
+      "sha256": "9a7248437c346ac5b0e2f8eb04a985d5054a469fe61a98632e929fe989eaeae9",
+      "bytes": 447692,
+      "content_type": "application/pdf"
+    }
+  ]
+}

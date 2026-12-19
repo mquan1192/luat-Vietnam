@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22637",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2017-qd-ktnn-22637.htm",
+  "fetched_at": "2026-12-19T17:53:57.133071490Z",
+  "page_sha256": "5fa0a83d5fc6ac0d8671db839f0ffdcad64c94b38fadbabe6a8ca509e199ae31",
+  "attrs": {
+    "Công báo": "265 + 266",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/03/2017",
+    "Ngày hiệu lực": "15/05/2017",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "04/2017/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán ngân sách trung ương (bộ, ngành) của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/265-266-22636.htm",
+  "cong_bao_title": "Công báo số 265 + 266 ngày 2017-04-16",
+  "files": [
+    {
+      "name": "04_2017_QĐ-KTNN(17234).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR59i2SQE2sB_GNRo1PTbzq7C7fUiiqGEvEKUam0cl1VW_xdCTqwNIHpd8fEkHQ0GQ&file_name=04_2017_Q%c4%90-KTNN(17234).pdf",
+      "path": "raw/congbao/22637/04_2017_QĐ-KTNN-17234-.pdf",
+      "sha256": "fda8b0fb7a2983f2618e23fb3180ececc731bbaae43e360fa4eef9f930af0fff",
+      "bytes": 459338,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

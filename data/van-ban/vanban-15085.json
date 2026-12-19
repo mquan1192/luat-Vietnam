@@ -645,7 +645,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân cấp tỉnh chịu trách nhiệm thi hành Nghị định này.",
-        "2. Đối với dự án, dự thảo văn bản quy phạm pháp luật thuộc thẩm quyền của các cơ quan nhà nước ở trung ương ban hành mà ủy ban nhân dân cấp tỉnh là cơ quan được giao chủ trì soạn thảo thì trình tự, thủ tục soạn thảo, ban hành văn bản được áp dụng theo các quy định của Nghị định này./.",
+        "2. Đối với dự án, dự thảo văn bản quy phạm pháp luật thuộc thẩm quyền của các cơ quan nhà nước ở trung ương ban hành mà ủy ban nhân dân cấp tỉnh là cơ quan được giao chủ trì soạn thảo thì trình tự, thủ tục soạn thảo, ban hành văn bản được áp dụng theo các quy định của Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tM. chính phủ",
         "Thủ tướng",
         "Nơi nhận:",
@@ -676,13 +681,13 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "101/CP"
-    },
-    {
       "loai": "sua_doi",
       "so_ky_hieu": "52/CTN",
       "id": "vanban-3261"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/CP"
     }
   ]
 }

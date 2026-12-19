@@ -625,7 +625,12 @@
         "a) Quản lý, hướng dẫn người sử dụng lao động tại địa phương thực hiện các quy định của pháp luật về người lao động nước ngoài làm việc tại Việt Nam. Xác định lĩnh vực ưu tiên phát triển kinh tế - xã hội tại địa phương;",
         "b) Tuyên truyền, phổ biến pháp luật; kiểm tra, thanh tra và xử lý vi phạm theo quy định của pháp luật về việc tuyển dụng, quản lý người lao động nước ngoài trên địa bàn;",
         "c) Định kỳ trước ngày 15 tháng 12 hằng năm hoặc đột xuất báo cáo Bộ Nội vụ về tình hình người lao động nước ngoài làm việc tại địa phương.",
-        "9. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "9. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     },
@@ -849,7 +854,12 @@
   ],
   "quan_he": [
     {
-      "loai": "thay_the",
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "128/2025/NĐ-CP",
+      "id": "congbao-45067"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "152/2020/NĐ-CP",
       "id": "congbao-32864"
     }

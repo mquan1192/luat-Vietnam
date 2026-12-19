@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-08-05",
   "ngay_hieu_luc": "2026-08-05",
-  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 118/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại Bộ phận Một cửa và Cổng Dịch vụ công quốc gia, được sửa đổi, bổ sung bởi Nghị định số 367/2025/NĐ-СР",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 118/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại Bộ phận Một cửa và Cổng Dịch vụ công quốc gia, được sửa đổi, bổ sung bởi Nghị định số 367/2025/NĐ-CP",
   "nguoi_ky": "Phạm Thị Thanh Trà",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -217,7 +217,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 05 tháng 8 năm 2026.",
         "2. Đối với những hồ sơ thủ tục hành chính đã được tiếp nhận trên Cổng Dịch vụ công quốc gia do Văn phòng Chính phủ triển khai được dịch chuyển sang Cổng Dịch vụ công quốc gia tại Trung tâm dữ liệu quốc gia do Bộ Công an xây dựng để cơ quan có thẩm quyền tiếp tục giải quyết theo quy định của pháp luật.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     }
@@ -233,7 +238,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "367/2025/NĐ"
+      "so_ky_hieu": "367/2025/NĐ-CP",
+      "id": "congbao-468591"
     }
   ],
   "tinh_trang": "con_hieu_luc"

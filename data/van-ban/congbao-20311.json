@@ -373,7 +373,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Quốc phòng quy định chi tiết các điều, khoản được giao và hướng dẫn thực hiện Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -387,6 +392,11 @@
     {
       "loai": "thay_the",
       "so_ky_hieu": "109/2009/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2002/NĐ-CP",
+      "id": "vanban-10537"
     }
   ],
   "bi_tac_dong": [

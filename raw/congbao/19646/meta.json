@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19646",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2016-qd-ttg-19646.htm",
+  "fetched_at": "2026-12-19T17:57:30.518021872Z",
+  "page_sha256": "5aaf64621a7f8d9f46eafb81ad6b085afea9fc48f1fbd31c2f3cd3d69c55b10d",
+  "attrs": {
+    "Công báo": "347 + 348",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "18/2016/QĐ-TTg",
+    "Trích yếu": "quy định các trường hợp cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/347-348-19642.htm",
+  "cong_bao_title": "Công báo số 347 + 348 ngày 2016-05-23",
+  "files": [
+    {
+      "name": "18_2016_QĐ-TTg(14151).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyqTVMmX0ZlXgExwA2IiAvAZ08a9KIm-DEGLkWE80RsyqpAy3thdwTGxXV8xaUQvh&file_name=18_2016_Q%c4%90-TTg(14151).pdf",
+      "path": "raw/congbao/19646/18_2016_QĐ-TTg-14151-.pdf",
+      "sha256": "4c66895a492c1b014d3d893bab9b042b0ae46c0ec44879dce27c011b030f792a",
+      "bytes": 333083,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

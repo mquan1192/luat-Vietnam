@@ -399,10 +399,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các doanh nghiệp, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các doanh nghiệp, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I PHÍ CHO VAY LẠI (Ban hành kèm theo Nghị định số 78/2010/NĐ-CP ngày 14 tháng 7 năm 2010 của Chính phủ) Loại hình cho vay lại",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "PHÍ CHO VAY LẠI (Ban hành kèm theo Nghị định số 78/2010/NĐ-CP ngày 14 tháng 7 năm 2010 của Chính phủ) Loại hình cho vay lại",
+      "noi_dung": [
         "I. CHO VAY LẠI VỐN VAY ODA",
         "1. Bộ Tài chính cho vay lại trực tiếp",
         "2. Bộ Tài chính ủy quyền cho vay lại",
@@ -433,8 +444,14 @@
         "0,25",
         "Người vay lại Tổ chức tài 0,05 chính - tín dụng Tổ chức tài 0,05 chính - tín dụng",
         "0,15",
-        "0,20",
-        "Phụ lục II MẪU HỢP ĐỒNG ỦY QUYỀN CHO VAY LẠI (Ban hành kèm theo Nghị định số 78/2010/NĐ-CP ngày 14 tháng 7 năm 2010 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________ HỢP ĐỒNG ỦY QUYỀN CHO VAY LẠI VỐN (Tên nguồn vốn) Cho dự án/Chương trình (Tên dự án/Chương trình) Số:....../....../UQ/BTC-QLN Căn cứ Bộ luật Dân sự ngày 27 tháng 6 năm 2005;",
+        "0,20"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "MẪU HỢP ĐỒNG ỦY QUYỀN CHO VAY LẠI (Ban hành kèm theo Nghị định số 78/2010/NĐ-CP ngày 14 tháng 7 năm 2010 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________ HỢP ĐỒNG ỦY QUYỀN CHO VAY LẠI VỐN (Tên nguồn vốn) Cho dự án/Chương trình (Tên dự án/Chương trình) Số:....../....../UQ/BTC-QLN Căn cứ Bộ luật Dân sự ngày 27 tháng 6 năm 2005;",
+      "noi_dung": [
         "Căn cứ Quyết định phê duyệt Dự án/Chương trình;",
         "Căn cứ Hiệp định vay/tín dụng ký ngày.... giữa....(tên bên cho vay nước ngoài) và.... (tên Bên nhận tài trợ)... cho Dự án/Chương trình (Tên Dự án/Chương trình);",
         "Căn cứ Nghị định số.../2010/NĐ-CP ngày.... của Chính phủ hướng dẫn về cho vay lại nguồn vốn vay nước ngoài của Chính phủ (Nghị định);",
@@ -483,7 +500,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "181/2007/QĐ-TT"
     }
   ],
@@ -492,7 +509,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "52/2017/NĐ-CP",
       "id": "congbao-23517"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2018/NĐ-CP",
+      "id": "congbao-26930"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1696,6 +1696,16 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2004/PL-UBTVQH11"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2002/PL-UBTVQH10"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
@@ -1751,6 +1761,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "230/2026/NĐ-CP",
       "id": "congbao-469857"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2026/QH16",
+      "id": "vanban-220639"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -450,7 +450,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày ký.",
         "2. Nghị định số 30/2016/NĐ-CP ngày 28 tháng 4 năm 2016 của Chính phủ quy định chi tiết hoạt động đầu tư từ quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực thi hành. Đối với quy định tại điểm đ khoản 1, khoản 2 Điều 4 và Điều 11 Nghị định số 30/2016/NĐ-CP tiếp tục thực hiện cho đến khi Luật Việc làm số 38/2013/QH13 ngày 16 tháng 11 năm 2013 hết hiệu lực thi hành.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Hội đồng quản lý Bảo hiểm xã hội chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Hội đồng quản lý Bảo hiểm xã hội chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     },
@@ -607,18 +612,13 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "30/2016/NĐ-CP",
-      "id": "congbao-19554"
-    },
-    {
-      "loai": "thay_the",
-      "so_ky_hieu": "30/2016/NĐ-CP",
-      "id": "congbao-19554"
-    },
-    {
-      "loai": "thay_the",
       "so_ky_hieu": "38/2013/QH13",
       "id": "congbao-3071"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/2016/NĐ-CP",
+      "id": "congbao-19554"
     }
   ],
   "tinh_trang": "con_hieu_luc"

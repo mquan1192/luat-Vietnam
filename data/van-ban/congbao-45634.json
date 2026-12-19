@@ -323,7 +323,12 @@
         "a) Kiểm tra, chỉ đạo, đôn đốc, sơ kết, tổng kết việc tổ chức triển khai thực hiện Nghị định này;",
         "b) Xây dựng cơ sở dữ liệu dùng chung về hỗ trợ sinh sản và quy định việc chia sẻ thông tin về hiến, nhận, lưu giữ tinh trùng, noãn, phôi và mang thai hộ vì mục đích nhân đạo giữa các cơ sở thực hiện kỹ thuật thụ tinh trong ống nghiệm với cơ sở dữ liệu này, bảo đảm việc hiến, nhận, lưu giữ tinh trùng, noãn, phôi được thực hiện theo quy định của pháp luật;",
         "c) Ban hành quy trình chuyên môn kỹ thuật trong hỗ trợ sinh sản; hướng dẫn việc giao, nhận tinh trùng, noãn, phôi giữa các cơ sở lưu giữ tinh trùng, noãn, phôi; tiêu chuẩn sức khỏe của người nhận tinh trùng, noãn, phôi; danh mục tối thiểu các kỹ thuật trong khám bệnh, chữa bệnh mà cơ sở thực hiện kỹ thuật thụ tinh trong ống nghiệm phải thực hiện; quy định việc thống kê, quản lý số liệu về hỗ trợ sinh sản.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Thành Long |"
       ]
     },
@@ -430,5 +435,27 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "155/2018/NĐ-CP",
+      "id": "congbao-27636"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "96/2023/NĐ-CP",
+      "id": "congbao-41078"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2015/NĐ-CP",
+      "id": "congbao-6128"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2016/NĐ-CP",
+      "id": "congbao-20574"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

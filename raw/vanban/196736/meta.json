@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196736",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196736&classid=1",
+  "fetched_at": "2026-12-19T18:17:52.472463698Z",
+  "page_sha256": "fdd0f2f7ce0031e85dc54b10dabb827dabf175be1eb188d5aff65d4bcb14cd88",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2019",
+    "Ngày hiệu lực": "15/05/2019",
+    "Người ký": "Ngô Xuân Lịch",
+    "Số, ký hiệu": "26/2019/TT-BQP",
+    "Trích yếu": "Quy định chế độ công khai tài sản công tại các đơn vị thuộc Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "26-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/04/26-bqp.signed.pdf",
+      "path": "raw/vanban/196736/26-bqp.signed.pdf",
+      "sha256": "da3256d775518de17236eaf10a44d517fcf5516655034f16a71b055804595c32",
+      "bytes": 1923754,
+      "content_type": "application/pdf"
+    }
+  ]
+}

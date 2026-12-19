@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220612",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220612&classid=1",
+  "fetched_at": "2026-12-19T16:39:29.030192893Z",
+  "page_sha256": "74bae5b25f295c394ed354b1da13b5b1182a31e69999fdd63a038ab37ba99d84",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "105/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy chế tổ chức và hoạt động của trung tâm học tập cộng đồng"
+  },
+  "files": [
+    {
+      "name": "105-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/105-bgddt.signed.pdf",
+      "path": "raw/vanban/220612/105-bgddt.signed.pdf",
+      "sha256": "5c41494a74f553d9330c3b5ca44e115d59c5eff1da01361aae7dd8d642b3f54a",
+      "bytes": 7540625,
+      "content_type": "application/pdf"
+    }
+  ]
+}

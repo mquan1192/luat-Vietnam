@@ -515,13 +515,23 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 6 năm 2025.",
         "2. Bộ trưởng Bộ Tài chính hướng dẫn thi hành các khoản 3, khoản 6, khoản 7, khoản 11, khoản 18, khoản 37 và khoản 38 Điều 1 Nghị định này và các trường hợp khác theo yêu cầu quản lý.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
         "]",
-        "Hồ Đức Phớc",
-        "Phụ lục IA",
+        "Hồ Đức Phớc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IA",
+      "noi_dung": [
         "DANH SÁCH CÁC BIỂU, MẪU SỬA ĐỔI - NGƯỜI NỘP THUẾ",
         "(Kèm theo Nghị định số 70/2025/NĐ-CP",
         "ngày 20 tháng 3 năm 2025 của Chính phủ",
@@ -761,8 +771,13 @@
         "| STT | Tên loại biên lai | Ký hiệu mẫu biên lai | Ký hiệu biên lai | Số biên lai sử dụng trong kỳ | Tổng tiền thuế, phí, lệ phí trong kỳ |",
         "| (1) | (2) | (3) | (4) | (5) | (6) |",
         "Cam kết báo cáo tình hình sử dụng biên lai trên đây là đúng sự thật, nếu sai, đơn vị chịu hoàn toàn trách nhiệm trước pháp luật.",
-        "|  | Ngày........ tháng........ năm........ TỔ CHỨC THU THUẾ, PHÍ, LỆ PHÍ (Chữ ký số của người nộp thuế) |",
-        "Phụ lục IB",
+        "|  | Ngày........ tháng........ năm........ TỔ CHỨC THU THUẾ, PHÍ, LỆ PHÍ (Chữ ký số của người nộp thuế) |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IB",
+      "noi_dung": [
         "DANH SÁCH CÁC BIỂU, MẪU SỬA ĐỔI - THÔNG BÁO",
         "CỦA CƠ QUAN QUẢN LÝ THUẾ",
         "(Kèm theo Nghị định số 70/2025/NĐ-CP",
@@ -967,5 +982,12 @@
       "id": "congbao-32290"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "254/2026/NĐ-CP",
+      "id": "congbao-469957"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

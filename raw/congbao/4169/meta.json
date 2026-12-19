@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4169",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2014-qd-ttg-4169.htm",
+  "fetched_at": "2026-12-19T18:02:16.836857552Z",
+  "page_sha256": "54ba07297ef3701ddcad55f44e6212ba59cc4c23f6466dc6718cb292df98af41",
+  "attrs": {
+    "Công báo": "169 + 170",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/01/2014",
+    "Ngày hiệu lực": "10/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "09/2014/QĐ-TTg",
+    "Trích yếu": "nghĩa vụ tài chính của Tổ chức có nhà máy điện hạt nhân, phương thức quản lý nguồn tài chính đảm bảo chấm dứt hoạt động và tháo dỡ nhà máy điện hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-170-4168.htm",
+  "cong_bao_title": "Công báo số 169 + 170 ngày 2014-02-05",
+  "files": [
+    {
+      "name": "2014_169 + 170-09_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtKn_RrbTvsiwP2k9GpnDc4Q_sYgEIcxQTqdvfdgOK1dEzXST3JYmNffj0733gBtN&file_name=2014_169+%2b+170-09_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4169/2014_169---170-09_2014_QĐ-TTg.pdf",
+      "sha256": "51dd54f9f6e6134e06f5065fa02b5e739c5130f7c8f013205b48fa9c085ed8c8",
+      "bytes": 305751,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

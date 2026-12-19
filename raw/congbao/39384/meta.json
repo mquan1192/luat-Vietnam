@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39384",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2023-qd-ktnn-39384.htm",
+  "fetched_at": "2026-12-19T17:35:55.251367910Z",
+  "page_sha256": "f098c4a5f9acf3672539e3957325ffed5bc8743ce523a2361e1d119cab330ec6",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/05/2023",
+    "Ngày hiệu lực": "13/07/2023",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "08/2023/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-39380.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2023-06-11",
+  "files": [
+    {
+      "name": "2023_731 + 732_08-2023-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfKWHSgzV96Iv1Be3fg9iNhit2ZpyhCZ4JpdFVy5_Epv0WqxSuZDvuUip20f-kAbXfwBU9T7iLbo-V01008dxZw~~&file_name=2023_731+%2b+732_08-2023-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2023_731 + 732_08-2023-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfKWHSgzV96Iv1Be3fg9iNmHGbDnImtySyaXDDTFBxmQn_dBSOW-DB4p4n5lTbXJ1iygeYzg7joSs6JNMaNE0Og~~&file_name=2023_731+%2b+732_08-2023-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/39384/2023_731---732_08-2023-QĐ-KTNN.doc",
+      "sha256": "47f86391d82b3727d9f35ebd8a4081aa4404bace40e4ac26ccc9cb6af914ceb0",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

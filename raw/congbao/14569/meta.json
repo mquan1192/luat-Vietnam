@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14569",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2012-qd-ttg-14569.htm",
+  "fetched_at": "2026-12-19T18:06:01.329082299Z",
+  "page_sha256": "290cb5649d63dc578f29cefb8ad6262de7b051961ff992fea6850b441ac5ec7b",
+  "attrs": {
+    "Công báo": "167 + 168",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/02/2012",
+    "Ngày hiệu lực": "26/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2012/QĐ-TTg",
+    "Trích yếu": "về việc quy định tiêu chuẩn, định mức và chế độ quản lý, sử dụng trụ sở làm việc, cơ sở hoạt động sự nghiệp, nhà ở của Cơ quan Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-14567.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2012-02-23",
+  "files": [
+    {
+      "name": "2012_167 + 168-08_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReJfI3vytjWVDMQ7b_UWVGLLr7U0xHG4lf-zvPdnZhR20eFVkgQW8znTEcKxkNqPW&file_name=2012_167+%2b+168-08_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/14569/2012_167---168-08_2012_QĐ-TTg.pdf",
+      "sha256": "165fa76811bc9808c35e487863181711e35655e111f470517e29f0f95f53f73c",
+      "bytes": 284304,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

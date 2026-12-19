@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "211674",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211674&classid=1",
+  "fetched_at": "2026-12-19T18:07:00.282566081Z",
+  "page_sha256": "4da52075c9d9a3f586f3cce3d630d496fc4adaeed9350cd3fb48c7808bf29308",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/10/2024",
+    "Ngày hiệu lực": "16/12/2024",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "75/2024/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 55/2023/TT-BTC ngày 15 tháng 8 năm 2023 của Bộ Tài chính quy định quản lý, sử dụng và quyết toán kinh phí sự nghiệp từ nguồn ngân sách nhà nước thực hiện các chương trình mục tiêu quốc gia giai đoạn 2021-2025"
+  },
+  "files": [
+    {
+      "name": "75-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/75-btc.pdf",
+      "path": "raw/vanban/211674/75-btc.pdf",
+      "sha256": "da5d19a5a98748ad7d04d0e5d44ac621f7ce691731eab5e45336a3f0807c747a",
+      "bytes": 2864732,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -734,7 +734,12 @@
       "tieu_de": "Bộ Tài chính hướng dẫn thi hành Nghị định này.",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -1301,9 +1306,44 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "19/2000/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "24/2000/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "27/2003/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2002/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "51/1999/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "81/2002/NĐ-CP",
+      "id": "vanban-11137"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "09/2003/QH11",
       "id": "vanban-93624"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2001/NĐ-CP",
+      "id": "vanban-9086"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/1998/NĐ-CP",
+      "id": "vanban-5264"
     }
   ],
   "bi_tac_dong": [

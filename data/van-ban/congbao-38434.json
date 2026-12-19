@@ -302,7 +302,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -311,12 +316,32 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
-  "bi_tac_dong": [
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "06/2013/NĐ-CP",
+      "id": "congbao-1061"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "161/2018/NĐ-CP",
+      "id": "congbao-27727"
+    },
     {
       "loai": "thay_the",
+      "so_ky_hieu": "102/NQ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2000/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "235/2026/NĐ-CP",
       "id": "congbao-469906"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "con_hieu_luc"
 }

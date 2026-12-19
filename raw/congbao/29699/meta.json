@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29699",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2019-qd-ktnn-29699.htm",
+  "fetched_at": "2026-12-19T17:45:25.066006206Z",
+  "page_sha256": "2658b430100ae68ca72f58c1b4916d7285ab9ff23b7f4b827250ff9925032ad1",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/09/2019",
+    "Ngày hiệu lực": "31/10/2019",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "03/2019/QĐ-KTNN",
+    "Trích yếu": "quy định trách nhiệm gửi báo cáo tài chính, báo cáo quyết toán ngân sách, dự toán kinh phí của các đơn vị được kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-29695.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2019-09-28",
+  "files": [
+    {
+      "name": "2019_781 + 782_03-2019-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy03vVdUC-sUGlnDDAJeJSqqF-Jt6dj9bDMF85bxXEXcTJyUa0LLZ6BfCPDz5taEfos7Cs81aEa4szXWRqcms3Q~~&file_name=2019_781+%2b+782_03-2019-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2019_781 + 782_03-2019-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy03vVdUC-sUGlnDDAJeJSuxHxoH6rQy9tyvk9faEHwFU_dK8N2dB1nPcazJgX2br9lG9NyfuTpQQvBQxziLTfQ~~&file_name=2019_781+%2b+782_03-2019-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/29699/2019_781---782_03-2019-QĐ-KTNN.doc",
+      "sha256": "43dd62dab9e676ece405505b67c528ddee7193bbd5678a06eb829db425ff6bbc",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

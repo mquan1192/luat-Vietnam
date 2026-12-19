@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218143",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218143&classid=1",
+  "fetched_at": "2026-12-19T18:32:09.710688326Z",
+  "page_sha256": "5419528493d513a231ac2c74644ec6c20b7490ffde8da44e9795ff881b3a9660",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/05/2026",
+    "Ngày hiệu lực": "12/05/2026",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "48/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn giám sát giao dịch hạn ngạch phát thải khí nhà kính, tín chỉ các-bon trên sàn giao dịch các-bon trong nước và chế độ báo cáo của Sở giao dịch chứng khoán, Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam với Ủy ban Chứng khoán Nhà nước về hoạt động sàn giao dịch các-bon trong nước"
+  },
+  "files": [
+    {
+      "name": "48-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/48-btc.pdf",
+      "path": "raw/vanban/218143/48-btc.pdf",
+      "sha256": "c752aa9066f179b372dfcf81398fc7e62022de0ea4dc883ea720bd11bf4aa1a1",
+      "bytes": 6955495,
+      "content_type": "application/pdf"
+    }
+  ]
+}

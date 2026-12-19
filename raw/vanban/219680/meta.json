@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219680",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219680&classid=1",
+  "fetched_at": "2026-12-19T16:49:32.104260382Z",
+  "page_sha256": "2bf4b27cad7b96506b782f40b548ede91352536b52b1eaf4d6c5212b82d2bf08",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/09/2026",
+    "Ngày hiệu lực": "29/09/2026",
+    "Người ký": "Trương Hải Long",
+    "Số, ký hiệu": "23/2026/TT-BNV",
+    "Trích yếu": "Hướng dẫn xây dựng, quản lý, khai thác học liệu số và khóa học trực tuyến trong bồi dưỡng cán bộ, công chức, viên chức"
+  },
+  "files": [
+    {
+      "name": "23-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/23-bnv.signed.pdf",
+      "path": "raw/vanban/219680/23-bnv.signed.pdf",
+      "sha256": "532aaa38f241dfa4552df22e9229109571e4aa0c219a1b09c294587da8748b90",
+      "bytes": 866534,
+      "content_type": "application/pdf"
+    }
+  ]
+}

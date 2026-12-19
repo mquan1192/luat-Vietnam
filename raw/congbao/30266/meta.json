@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30266",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-35-2019-qd-ttg-30266.htm",
+  "fetched_at": "2026-12-19T17:44:55.365901411Z",
+  "page_sha256": "9fe9add0dfa47a50c0d823f692f891e054c989bc26cf72a0ec6a1af98eb323ea",
+  "attrs": {
+    "Công báo": "1005 + 1006",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "35/2019/QĐ-TTg",
+    "Trích yếu": "quy chế phối hợp liên ngành quản lý hoạt động nhập khẩu phế liệu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1005-1006-30265.htm",
+  "cong_bao_title": "Công báo số 1005 + 1006 ngày 2019-12-30",
+  "files": [
+    {
+      "name": "2019_1005 + 1006_35-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcdn3jt2ugy0MH0s4YZYBA3Jz9Nio84C07KI12TlqKzJ30M1ao9TrhyB084u5zOuU62Zt_1WQQL6Z_3rNNkjYjg~~&file_name=2019_1005+%2b+1006_35-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_1005 + 1006_35-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcdn3jt2ugy0MH0s4YZYBA1fuMcN-Wf8fTQxz3Bw9B_qrQvqkbKHBLNZw1jPOllvh0IynwNj4Wg4r3Wl46YMjiw~~&file_name=2019_1005+%2b+1006_35-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30266/2019_1005---1006_35-2019-QĐ-TTg.doc",
+      "sha256": "6590c4b3e31854b69591b13d240557bc18f4dc909faf48a91f4929760fdf7ddd",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

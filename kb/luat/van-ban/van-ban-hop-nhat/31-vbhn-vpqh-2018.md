@@ -1155,5 +1155,7 @@ _31/VBHN-VPQH · Chương VII_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 31/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 10 tháng 12 năm 2018 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

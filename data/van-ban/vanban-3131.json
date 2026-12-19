@@ -296,5 +296,13 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "181/2004/NĐ-CP",
+      "id": "vanban-13535"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

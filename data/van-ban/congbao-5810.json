@@ -1439,10 +1439,21 @@
       "noi_dung": [
         "1. Trường hợp có những quy định của pháp luật có liên quan đến hoạt động của Tổng công ty chưa quy định tại Điều lệ này hoặc các quy định mới của pháp luật mâu thuẫn với những quy định tại Điều lệ này thì phải thực hiện theo quy định của pháp luật hiện hành.",
         "2. Chủ sở hữu, Tổng công ty, các tổ chức và cá nhân có liên quan có trách nhiệm tuân thủ các quy định của Điều lệ này.",
-        "3. Các Quy chế nội bộ của Tổng công ty do Hội đồng thành viên, Tổng giám đốc ban hành phải tuân thủ nguyên tắc, nội dung của Điều lệ này./.",
+        "3. Các Quy chế nội bộ của Tổng công ty do Hội đồng thành viên, Tổng giám đốc ban hành phải tuân thủ nguyên tắc, nội dung của Điều lệ này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH SÁCH CÁC ĐƠN VỊ HẠCH TOÁN PHỤ THUỘC TỔNG CÔNG TY (Ban hành kèm theo Điều lệ Tổ chức và hoạt động của Tổng công ty Lương thực miền Nam tại Nghị định số 10/2014/NĐ-CP ngày 13 tháng 02 năm 2014 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH SÁCH CÁC ĐƠN VỊ HẠCH TOÁN PHỤ THUỘC TỔNG CÔNG TY (Ban hành kèm theo Điều lệ Tổ chức và hoạt động của Tổng công ty Lương thực miền Nam tại Nghị định số 10/2014/NĐ-CP ngày 13 tháng 02 năm 2014 của Chính phủ)",
+      "noi_dung": [
         "1. Cơ quan Văn phòng Tổng công ty Lương thực miền Nam.",
         "2. Công ty Bột mì Bình Đông.",
         "3. Công ty Lương thực Long An.",
@@ -1457,8 +1468,14 @@
         "12. Công ty Lương thực thực phẩm An Giang.",
         "13. Công ty Nông sản thực phẩm Tiền Giang.",
         "14. Công ty Nông sản thực phẩm Trà Vinh.",
-        "15. Công ty Lương thực Thốt Nốt.",
-        "Phụ lục II DANH SÁCH CÁC CỄNG TY CON THUỘC TỔNG CỄNG TY (Ban hành kốm theo Điều lệ Tổ chức và hoạt động của Tổng cụng ty Lương thực miền Nam tại Nghị định số 10/2014/NĐ-CP ngày 13 thỏng 02 năm 2014 của Chớnh phủ) I. CỄNG TY TNHH MỘT THÀNH VIẤN",
+        "15. Công ty Lương thực Thốt Nốt."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH SÁCH CÁC CỄNG TY CON THUỘC TỔNG CỄNG TY (Ban hành kốm theo Điều lệ Tổ chức và hoạt động của Tổng cụng ty Lương thực miền Nam tại Nghị định số 10/2014/NĐ-CP ngày 13 thỏng 02 năm 2014 của Chớnh phủ) I. CỄNG TY TNHH MỘT THÀNH VIẤN",
+      "noi_dung": [
         "1. Công ty TNHH một thành viên Xuất nhập khẩu Kiên Giang.",
         "2. Công ty TNHH một thành viên Lương thực thành phố Hồ Chí Minh.",
         "3. Công ty TNHH Lương thực Sài Gòn (Saigon Food Pte. Ltd.).",
@@ -1475,8 +1492,14 @@
         "8. Công ty CP Xây lắp cơ khí và Lương thực thực phẩm.",
         "9. Công ty CP Lương thực Hậu Giang.",
         "10. Công ty CP Thực phẩm Biển Xanh.",
-        "11. Công ty CP Lương thực Quảng Ngãi.",
-        "Phụ lục III DANH SÁCH CÁC CỄNG TY LIẤN KẾT CỦA TỔNG CỄNG TY (Ban hành kốm theo Điều lệ Tổ chức và hoạt động của Tổng cụng ty Lương thực miền Nam tại Nghị định số 10/2014/NĐ-CP ngày 13 thỏng 02 năm 2014 của Chớnh phủ)",
+        "11. Công ty CP Lương thực Quảng Ngãi."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "DANH SÁCH CÁC CỄNG TY LIẤN KẾT CỦA TỔNG CỄNG TY (Ban hành kốm theo Điều lệ Tổ chức và hoạt động của Tổng cụng ty Lương thực miền Nam tại Nghị định số 10/2014/NĐ-CP ngày 13 thỏng 02 năm 2014 của Chớnh phủ)",
+      "noi_dung": [
         "1. Công ty CP Bánh Lubico.",
         "2. Công ty CP Chế biến Kinh doanh nông sản thực phẩm Nosafood.",
         "3. Công ty CP Bao bì Bình Tây.",
@@ -1495,5 +1518,11 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "339/QĐ-TT"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

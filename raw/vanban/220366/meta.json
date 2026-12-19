@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220366",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220366&classid=1",
+  "fetched_at": "2026-12-19T16:45:49.763229954Z",
+  "page_sha256": "9b80d9f6611fce9f71e123380ff437af4f83846cfc224a58d10b18a5a764d67e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "18/2026/TT-BTP",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Trợ giúp pháp lý, hướng dẫn một số nội dung nghiệp vụ trợ giúp pháp lý và quy định tiêu chí, tiêu chuẩn chất lượng dịch vụ sự nghiệp công sử dụng ngân sách nhà nước trong lĩnh vực trợ giúp pháp lý"
+  },
+  "files": [
+    {
+      "name": "18-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/18-btp.signed.pdf",
+      "path": "raw/vanban/220366/18-btp.signed.pdf",
+      "sha256": "96be410e3f0c652fefb1eb2c2282a546150bbdeb782589e9cc2a106cdfda32df",
+      "bytes": 5669958,
+      "content_type": "application/pdf"
+    }
+  ]
+}

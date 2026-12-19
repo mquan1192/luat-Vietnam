@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220616",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220616&classid=1",
+  "fetched_at": "2026-12-19T16:36:39.132145550Z",
+  "page_sha256": "c459a20646b591de6cb2c6a879aad2787f9b394a761cc8af6a68b92a53ed2fac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "177/2026/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của một số Thông tư và bãi bỏ một số Thông tư của Bộ trưởng Bộ Tài chính quy định về phí, lệ phí"
+  },
+  "files": [
+    {
+      "name": "177-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/177-btc.signed.pdf",
+      "path": "raw/vanban/220616/177-btc.signed.pdf",
+      "sha256": "cf859d621b51d3f5226c0e0b20863b4908811ec9e88922377fa100b9e5c9aee3",
+      "bytes": 3315143,
+      "content_type": "application/pdf"
+    }
+  ]
+}

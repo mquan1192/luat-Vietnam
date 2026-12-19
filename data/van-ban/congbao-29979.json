@@ -100,7 +100,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Thống đốc Ngân hàng Nhà nước Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Thống đốc Ngân hàng Nhà nước Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -116,6 +121,15 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "28/2005/NĐ-CP",
       "id": "vanban-14404"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2011/NĐ-CP",
+      "id": "congbao-7507"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "141/2006/NĐ-CP"
     }
   ],
   "tinh_trang": "con_hieu_luc"

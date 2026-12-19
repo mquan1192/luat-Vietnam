@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38404",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2022-qd-ktnn-38404.htm",
+  "fetched_at": "2026-12-19T17:37:26.863403157Z",
+  "page_sha256": "ca13a7dc643586a8fb1097febc86eca3464aa7d04e9de8c983aa9c19e0556afc",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/12/2022",
+    "Ngày hiệu lực": "22/12/2022",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "03/2022/QĐ-KTNN",
+    "Trích yếu": "bãi bỏ Quyết định số 876/2006/QĐ-KTNN ngày 22/11/2006 của Tổng Kiểm toán nhà nước về việc ban hành Quy chế bảo vệ bí mật nhà nước của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-38397.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2023-01-03",
+  "files": [
+    {
+      "name": "2023_01 + 02_03-2022-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK6EZTslNBrv19a3Ij7IMxo4uNvs13lepvz2VtFokQ36p-1eGaATSkEvVQ-Wk50SmhRrnQIQh3CYLQ7n0hguQLg~~&file_name=2023_01+%2b+02_03-2022-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2023_01 + 02_03-2022-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK6EZTslNBrv19a3Ij7IMxlyJLnAF0sd46fb3xg_4983A6L7bXi7WaPEslvxmJ_E4M1dtM5WBRi_3fHprezBMCA~~&file_name=2023_01+%2b+02_03-2022-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/38404/2023_01---02_03-2022-QĐ-KTNN.doc",
+      "sha256": "9559f91872579bcdca2faae886d01911123ee7b683ab2b4e7f0d6f319b68bc32",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

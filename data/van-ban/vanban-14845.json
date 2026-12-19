@@ -367,7 +367,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
-        "2. Bộ trưởng Bộ Văn hoá - Thông tin hướng dẫn thi hành Nghị định này./.",
+        "2. Bộ trưởng Bộ Văn hoá - Thông tin hướng dẫn thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận:",
@@ -391,7 +396,12 @@
         "các Vụ, Cục, đơn vị trực thuộc, Công báo;",
         "- Lưu: Văn thư, VX (5b). HL. 310",
         "Mẫu số 1",
-        "|  | Tờn cơ quan chủ quản.... |  | cộng hoà xã hội chủ nghĩa việt Nam |  |",
+        "|  | Tờn cơ quan chủ quản.... |  | cộng hoà xã hội chủ nghĩa việt Nam |  |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "|  | Tờn nhà xuất bản...... ________ |  | Độc lập - Tự do - Hạnh phỳc ____________________________________ |  |",
         "| Số : .................. | .............ngày........tháng........năm........ |",
         "| Giấy đăng ký kế hoạch xuất bản |",
@@ -468,6 +478,10 @@
       "loai": "huong_dan",
       "so_ky_hieu": "30/2004/QH11",
       "id": "vanban-13659"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/CP"
     }
   ],
   "bi_tac_dong": [
@@ -480,6 +494,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "72/2011/NĐ-CP",
       "id": "congbao-5545"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "195/2013/NĐ-CP",
+      "id": "congbao-4253"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

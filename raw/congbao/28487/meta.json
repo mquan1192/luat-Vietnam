@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28487",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-10-2019-qd-ttg-28487.htm",
+  "fetched_at": "2026-12-19T17:46:46.453567501Z",
+  "page_sha256": "6e17f97011b4475ffc59355d6cbb41a3ba17be31effdcedcdc2175abef3fd876",
+  "attrs": {
+    "Công báo": "245 + 246",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/02/2019",
+    "Ngày hiệu lực": "05/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "10/2019/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ủy ban Biên giới quốc gia trực thuộc Bộ Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/245-246-28484.htm",
+  "cong_bao_title": "Công báo số 245 + 246 ngày 2019-03-02",
+  "files": [
+    {
+      "name": "2019_245 + 246_10-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0EoKOkqU0fYDeSJ1dNz6eDtjjOQcvV_g_L-Ov_zy4Pzyb06fyOksVec_kZbrPhS8RNB8nJAS97YNsSldRHtWrg~~&file_name=2019_245+%2b+246_10-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_245 + 246_10-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0EoKOkqU0fYDeSJ1dNz6eH9mgRqzKMcZAX41x9JeFb7hzjzrbXOsbw6tK6NGy4kMN27Bgs0zlD1tjjeyIszPdg~~&file_name=2019_245+%2b+246_10-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/28487/2019_245---246_10-2019-QĐ-TTg.doc",
+      "sha256": "892dc79499306df970969abe3b11cbfa747919aa6dcd3fc18a3ab6ff5f2e2479",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2402",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-81-2013-qd-ttg-2402.htm",
+  "fetched_at": "2026-12-19T18:02:35.919565155Z",
+  "page_sha256": "8c831fe0b98e345a0fb57abb51dfebb31912d01e472b60edbc33b9b728772b99",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/12/2013",
+    "Ngày hiệu lực": "15/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "81/2013/QĐ-TTg",
+    "Trích yếu": "về Danh mục bí mật nhà nước độ Tuyệt mật, Tối mật của Ban Chỉ đạo Trung ương về phòng, chống tham nhũng và Ban Nội chính Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-2391.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2014-01-14",
+  "files": [
+    {
+      "name": "2014_105 + 106-81_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4NnJTUOsAhFJMytN7qgSz-dC-rb3p0tjNdGD9Z8mMX0jDu6ynnnqPyVTAakfMYa1&file_name=2014_105+%2b+106-81_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2402/2014_105---106-81_2013_QĐ-TTg.pdf",
+      "sha256": "5c62a37f51b2cc31604589d1910d51859330095de3e020c1af8516da6fcd9d29",
+      "bytes": 281645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

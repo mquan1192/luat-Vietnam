@@ -264,7 +264,12 @@
       "noi_dung": [
         "1. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
         "2. Các Bộ, cơ quan nhà nước liên quan có trách nhiệm phối hợp chuẩn hóa, cung cấp và trao đổi thông tin liên quan đến hàng hóa xuất khẩu, nhập khẩu với cơ quan Hải quan để thực hiện thủ tục hải quan điện tử quy định tại Nghị định này, thực hiện cơ chế một cửa ASEAN và cơ chế hải quan một cửa quốc gia.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -282,5 +287,12 @@
       "id": "vanban-9623"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2015/NĐ-CP",
+      "id": "congbao-5390"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216997",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216997&classid=1",
+  "fetched_at": "2026-12-19T18:38:11.424194024Z",
+  "page_sha256": "ea093f2ba08fdf0690b2f14835a50629ec96f100f5de1689312993ef18719d1b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/02/2026",
+    "Ngày hiệu lực": "10/02/2026",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "12/2026/TT-BTC",
+    "Trích yếu": "Quy định trình tự, thủ tục giám định chi phí khám bệnh, chữa bệnh bảo hiểm y tế, biểu mẫu tổng hợp thanh toán, quyết toán và biện pháp thi hành Nghị định số 188/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế"
+  },
+  "files": [
+    {
+      "name": "12-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/12-btc.pdf",
+      "path": "raw/vanban/216997/12-btc.pdf",
+      "sha256": "dad1a233db46991c254aae4a3af622aa5c4b064c47672a16c7a3869f9c0931db",
+      "bytes": 1890541,
+      "content_type": "application/pdf"
+    }
+  ]
+}

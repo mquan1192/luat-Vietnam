@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38383",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-27-2022-qd-ttg-38383.htm",
+  "fetched_at": "2026-12-19T17:37:32.782983336Z",
+  "page_sha256": "c59578d48a01f0d3bf43d06c465fcafe74ea61983232f93dfdffb36579a4befc",
+  "attrs": {
+    "Công báo": "961 + 962",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/12/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "27/2022/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Học viện Hành chính Quốc gia trực thuộc Bộ Nội vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/961-962-38382.htm",
+  "cong_bao_title": "Công báo số 961 + 962 ngày 2022-12-30",
+  "files": [
+    {
+      "name": "2022_961 + 962_27-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6dZi4YWJxhhC2VicrIIcOE3ATc8Rsl3OHu9LOsDCSlZdNDNsALsLw_xmxtS_5uD7uC900LK3cGSydHBqcGqBeQ~~&file_name=2022_961+%2b+962_27-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_961 + 962_27-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6dZi4YWJxhhC2VicrIIcOHuvlNFrChjlg1oek1gqewPS7MqrNlkNQJsG0uVzXxcDfB90W_u22IoTQhFZFBKHcQ~~&file_name=2022_961+%2b+962_27-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/38383/2022_961---962_27-2022-QĐ-TTg.doc",
+      "sha256": "418c70dfa45f1d4cdb2dbb86b61cddf49290c37e41d34202e712f47811e115fe",
+      "bytes": 8241152,
+      "content_type": "application/msword"
+    }
+  ]
+}

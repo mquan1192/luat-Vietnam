@@ -103,5 +103,13 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "77/2003/NĐ-CP",
+      "id": "vanban-12007"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

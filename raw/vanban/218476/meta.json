@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218476",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218476&classid=1",
+  "fetched_at": "2026-12-19T18:33:43.548387707Z",
+  "page_sha256": "901d80285c21c1101fe3f116e826e5373aa263f248387bac6373171da629a4b7",
+  "attrs": {
+    "Cơ quan ban hành": "Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/06/2026",
+    "Ngày hiệu lực": "16/06/2026",
+    "Người ký": "Nguyễn Duy Giảng",
+    "Số, ký hiệu": "11/2026/TT-VKSTC",
+    "Trích yếu": "Quy định mức khoán chi cho nhiệm vụ, hoạt động xây dựng thông tư thuộc thẩm quyền xây dựng, ban hành của Viện trưởng Viện kiểm sát nhân dân tối cao, thông tư liên tịch do Viện kiểm sát nhân dân tối cao chủ trì xây dựng"
+  },
+  "files": [
+    {
+      "name": "11-vkstc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/11-vkstc.pdf",
+      "path": "raw/vanban/218476/11-vkstc.pdf",
+      "sha256": "713e92cb73fd98b0a1712df61a6adf15792aa09262bae620bcad8f50ef676174",
+      "bytes": 3032409,
+      "content_type": "application/pdf"
+    }
+  ]
+}

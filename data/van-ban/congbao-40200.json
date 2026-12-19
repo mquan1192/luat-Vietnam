@@ -65,7 +65,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Bộ trưởng các Bộ: Khoa học và Công nghệ, Nội vụ, Tư pháp, Kế hoạch và Đầu tư, Tài chính, Chủ tịch Ủy ban nhân dân thành phố Hà Nội và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Bộ trưởng các Bộ: Khoa học và Công nghệ, Nội vụ, Tư pháp, Kế hoạch và Đầu tư, Tài chính, Chủ tịch Ủy ban nhân dân thành phố Hà Nội và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |"
       ]
     }
@@ -79,7 +84,7 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "119/NQ-CP",
-      "id": "congbao-42514"
+      "id": "congbao-39940"
     }
   ],
   "tinh_trang": "con_hieu_luc"

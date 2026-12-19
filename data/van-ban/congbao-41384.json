@@ -122,7 +122,12 @@
         "3. Đối với các Sở giao dịch chứng khoán, Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam, khi có yếu tố khách quan quy định tại điểm b khoản 2 Điều 1 Nghị định này; điểm b và điểm c khoản 2 Điều 6 Nghị định số 59/2021/NĐ-CP ngày 18 tháng 6 năm 2021 của Chính phủ quy định một số nội dung đặc thù về cơ chế quản lý tài chính, đánh giá hiệu quả hoạt động đối với Sở Giao dịch chứng khoán Việt Nam, Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam, làm biến động doanh thu tăng trên 7% hoặc giảm trên 3% thì phải loại trừ phần doanh thu tăng trên 7% (đối với trường hợp doanh thu tăng trên 7%) hoặc được tính phần doanh thu giảm trên 3% (đối với trường hợp doanh thu giảm trên 3%) vào chỉ tiêu doanh thu làm căn cứ xác định năng suất lao động, lợi nhuận gắn với tiền lương của người lao động, người quản lý và Kiểm soát viên.",
         "4. Đối với các tổ chức quy định tại khoản 6 Điều 10 Nghị định số 51/2016/NĐ-CP, khoản 6 Điều 10 Nghị định số 52/2016/NĐ-CP và Ngân hàng Chính sách xã hội, Bộ Lao động - Thương binh và Xã hội hướng dẫn quản lý lao động, tiền lương, thù lao, tiền thưởng theo cơ chế tiền lương do Chính phủ quy định tại Nghị định số 51/2016/NĐ-CP, Nghị định số 52/2016/NĐ-CP và Nghị định này, gắn với năng suất lao động, hiệu quả hoạt động và phù hợp với tính chất đặc thù của các tổ chức này, trong đó giao Bộ Lao động - Thương binh và Xã hội hằng năm tiếp nhận, rà soát, kiểm tra, giám sát báo cáo về kế hoạch lao động, quỹ tiền lương của người lao động; tiếp nhận, xem xét, phê duyệt quỹ tiền lương, thù lao, tiền thưởng của người quản lý, Kiểm soát viên Ngân hàng Chính sách xã hội, sau khi trao đổi với Bộ Tài chính và Ngân hàng Nhà nước Việt Nam.",
         "5. Giao Bộ Lao động - Thương binh và Xã hội căn cứ quy định tại khoản 9 Điều 2 Nghị định số 60/2022/NĐ-CP ngày 08 tháng 9 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam và quy định pháp luật có liên quan, hướng dẫn quản lý tiền lương đối với Đài Truyền hình Việt Nam theo cơ chế tiền lương quy định tại Nghị định số 51/2016/NĐ-CP và Nghị định này, gắn với năng suất lao động và hiệu quả hoạt động, phù hợp với tính chất đặc thù của Đài.",
-        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     },
@@ -158,5 +163,12 @@
       "id": "congbao-19839"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2025/NĐ-CP",
+      "id": "congbao-44512"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

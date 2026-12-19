@@ -264,5 +264,7 @@ Văn bản của chính quyền địa phương ở quận, phường được b
 
 4. Việc sử dụng, quản lý và chế độ, chính sách đối với cán bộ cấp xã quy định tại các điểm a, d, đ, e, g và h khoản 2 Điều 61 của Luật Cán bộ, công chức công tác ở các phường tại Thành phố vẫn thực hiện theo quy định của Luật Cán bộ, công chức và các văn bản pháp luật khác có liên quan./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 35/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

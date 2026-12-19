@@ -72,8 +72,19 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và Chủ tịch, Tổng giám đốc các Tập đoàn, Tổng công ty, doanh nghiệp nhà nước, cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
-        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Lê Minh Hưng |",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và Chủ tịch, Tổng giám đốc các Tập đoàn, Tổng công ty, doanh nghiệp nhà nước, cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Lê Minh Hưng |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
+      "noi_dung": [
         "| CHÍNH PHỦ _________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ |",
         "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
         "Thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng",
@@ -185,9 +196,14 @@
         "3. Căn cứ Nghị quyết Đại hội XIV và Kết luận số 18-KL/TW, Bộ Tài chính chủ trì, phối hợp với các bộ, cơ quan, địa phương xây dựng, hoàn thiện dự thảo Kế hoạch phát triển kinh tế - xã hội 5 năm 2026 - 2030, trình Quốc hội xem xét, quyết định.",
         "Sau khi được Quốc hội thông qua, tham mưu Chính phủ, Thủ tướng Chính phủ tổ chức thực hiện; trường hợp cần thiết báo cáo Thủ tướng Chính phủ cho phép sửa đổi, bổ sung một số đề án, nhiệm vụ, công việc trong Phụ lục ban hành kèm theo Chương trình hành động này.",
         "4. Chính phủ trân trọng đề nghị các cơ quan của Đảng, Quốc hội và các cơ quan của Quốc hội, Hội đồng nhân dân các cấp, các cơ quan tư pháp, Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên, các tổ chức chính trị - xã hội, đoàn thể nhân dân tăng cường giám sát, phối hợp chặt chẽ với các cơ quan trong hệ thống hành chính nhà nước từ trung ương đến địa phương trong tổ chức triển khai thực hiện Chương trình hành động này của Chính phủ và Chương trình hành động của các bộ, cơ quan, địa phương, tập đoàn kinh tế, tổng công ty.",
-        "5. Bộ Văn hóa, Thể thao và Du lịch chủ trì, phối hợp với Bộ Tài chính, Ban Tuyên giáo và Dân vận của Đảng ủy Chính phủ, Ban Tuyên giáo và Dân vận Trung ương, Đài Truyền hình Việt Nam, Đài Tiếng nói Việt Nam, Thông tấn xã Việt Nam, các cơ quan của Đảng, Quốc hội, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và các bộ, cơ quan, địa phương làm tốt công tác thông tin, tuyên truyền, tạo đồng thuận xã hội, phát huy tinh thần nỗ lực của các ngành, các cấp, cộng đồng doanh nghiệp và Nhân dân để phấn đấu thực hiện thắng lợi các mục tiêu, nhiệm vụ phát triển đất nước đã đề ra trong Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng và Kết luận số 18-KL/TW của trung ương.",
-        "Phụ lục I",
-        "CÁC CHỈ TIÊU KINH TẾ - XÃ HỘI CHỦ YẾU",
+        "5. Bộ Văn hóa, Thể thao và Du lịch chủ trì, phối hợp với Bộ Tài chính, Ban Tuyên giáo và Dân vận của Đảng ủy Chính phủ, Ban Tuyên giáo và Dân vận Trung ương, Đài Truyền hình Việt Nam, Đài Tiếng nói Việt Nam, Thông tấn xã Việt Nam, các cơ quan của Đảng, Quốc hội, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và các bộ, cơ quan, địa phương làm tốt công tác thông tin, tuyên truyền, tạo đồng thuận xã hội, phát huy tinh thần nỗ lực của các ngành, các cấp, cộng đồng doanh nghiệp và Nhân dân để phấn đấu thực hiện thắng lợi các mục tiêu, nhiệm vụ phát triển đất nước đã đề ra trong Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng và Kết luận số 18-KL/TW của trung ương."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "CÁC CHỈ TIÊU KINH TẾ - XÃ HỘI CHỦ YẾU",
+      "noi_dung": [
         "GIAI ĐOẠN 2026 - 2030 GẮN VỚI THỰC HIỆN MỤC TIÊU",
         "PHẤN ĐẤU TĂNG TRƯỞNG “2 CON SỐ”",
         "(Kèm theo Nghị quyết số 109/NQ-CP",
@@ -271,9 +287,14 @@
         "| 66 | Trần nợ công so với GDP (%) | Không quá 60 | Bộ Tài chính, các địa phương | Các bộ, cơ quan, đơn vị có liên quan. |",
         "| 67 | Ngưỡng an toàn nợ công so với GDP (%) | Không quá 50 | Bộ Tài chính, các địa phương | Các bộ, cơ quan, đơn vị có liên quan. |",
         "| 68 | Trần nợ Chính phủ so với GDP (%) | Không quá 50 | Bộ Tài chính | Các bộ, cơ quan, đơn vị có liên quan. |",
-        "| 69 | Trần nợ nước ngoài quốc gia so với GDP (%) | Không quá 50 | Bộ Tài chính, Ngân hàng Nhà nước Việt Nam | Các bộ, cơ quan, đơn vị có liên quan. |",
-        "Phụ lục II",
-        "MỤC TIÊU TĂNG TRƯỞNG GDP, GRDP GIAI ĐOẠN 2026 - 2030",
+        "| 69 | Trần nợ nước ngoài quốc gia so với GDP (%) | Không quá 50 | Bộ Tài chính, Ngân hàng Nhà nước Việt Nam | Các bộ, cơ quan, đơn vị có liên quan. |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "MỤC TIÊU TĂNG TRƯỞNG GDP, GRDP GIAI ĐOẠN 2026 - 2030",
+      "noi_dung": [
         "(Kèm theo Nghị quyết số 109/NQ-CP",
         "ngày 16 tháng 4 năm 2026 của Chính phủ)",
         "____________",
@@ -328,9 +349,14 @@
         "| 32 | Vĩnh Long | 10,0 - 10,5 |  |  |",
         "| 33 | An Giang | 9,5 - 10,0 |  |  |",
         "| 34 | Cà Mau | 10,0 - 10,5 |  |  |",
-        "Ghi chú: (*) Tốc độ tăng trưởng GRDP Thành phố Hồ Chí Minh không kể dầu khí khoảng 10,5 - 11,0%/năm.",
-        "Phụ lục III",
-        "PHÂN CÔNG TRIỂN KHAI CÁC NHIỆM VỤ TRỌNG TÂM NĂM 2026",
+        "Ghi chú: (*) Tốc độ tăng trưởng GRDP Thành phố Hồ Chí Minh không kể dầu khí khoảng 10,5 - 11,0%/năm."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "PHÂN CÔNG TRIỂN KHAI CÁC NHIỆM VỤ TRỌNG TÂM NĂM 2026",
+      "noi_dung": [
         "(Kèm theo Nghị quyết số 109/NQ-CP ngày 16 tháng 04 năm 2026 của Chính phủ)",
         "_____________",
         "| TT | NHIỆM VỤ | THỜI HẠN HOÀN THÀNH | CƠ QUAN CHỦ TRÌ | CƠ QUAN PHỐI HỢP |",
@@ -480,9 +506,14 @@
         "|  | Đề án tổng thể về Năm APEC 2027 | Quý II/2026 | Bộ Ngoại giao | Các bộ, cơ quan, địa phương, đơn vị có liên quan |",
         "| XII | Nhóm nhiệm vụ, giải pháp về tài chính quốc gia, đầu tư công trung hạn |",
         "|  | Triệt để tiết kiệm chi thường xuyên, đặc biệt là chi hội nghị, hội thảo, đi công tác trong và ngoài nước để tiết kiệm 10% và phấn đấu tiết kiệm thêm trên 5% chi thường xuyên, dành nguồn lực cho các nhiệm vụ an sinh xã hội, các dự án hạ tầng trọng điểm | 2026 | 1. Bộ Tài chính trình Chính phủ ban hành Nghị quyết hướng dẫn thực hiện 2. Các bộ, cơ quan, địa phương triển khai thực hiện | Các đơn vị có liên quan |",
-        "|  | Các bộ, cơ quan, địa phương theo chức năng quản lý nhà nước ngành, lĩnh vực, địa bàn được giao hoàn thành hướng dẫn thực hiện phân bổ vốn cho các dự án theo kết quả đầu ra, gắn với hạch toán kinh tế - xã hội, đánh giá hiệu quả đầu tư theo quy định | Tháng 4/2026 | 1. Bộ Tài chính trình Thủ tướng ban hành Chỉ thị 2. Các bộ, cơ quan, địa phương triển khai thực hiện | Các đơn vị có liên quan |",
-        "Phụ lục IV",
-        "PHÂN CÔNG THỰC HIỆN NHIỆM VỤ, ĐỀ ÁN GIAI ĐOẠN",
+        "|  | Các bộ, cơ quan, địa phương theo chức năng quản lý nhà nước ngành, lĩnh vực, địa bàn được giao hoàn thành hướng dẫn thực hiện phân bổ vốn cho các dự án theo kết quả đầu ra, gắn với hạch toán kinh tế - xã hội, đánh giá hiệu quả đầu tư theo quy định | Tháng 4/2026 | 1. Bộ Tài chính trình Thủ tướng ban hành Chỉ thị 2. Các bộ, cơ quan, địa phương triển khai thực hiện | Các đơn vị có liên quan |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "PHÂN CÔNG THỰC HIỆN NHIỆM VỤ, ĐỀ ÁN GIAI ĐOẠN",
+      "noi_dung": [
         "2026 - 2030",
         "(Kèm theo Nghị quyết số 109/NQ-CP ngày 16 tháng 4 năm 2026 của Chính phủ)",
         "____________",
@@ -595,6 +626,13 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/NQ-CP",
+      "id": "congbao-469088"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

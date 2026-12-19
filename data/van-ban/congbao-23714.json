@@ -3062,7 +3062,12 @@
         "1. Bộ trưởng Bộ Y tế chịu trách nhiệm hướng dẫn, tổ chức thi hành Nghị định này.",
         "2. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương giao Sở Y tế các tỉnh, thành phố tổ chức việc tiếp nhận, rà soát hồ sơ kê khai lại giá thuốc sản xuất trong nước của các cơ sở có trụ sở sản xuất thuốc tại địa bàn tỉnh, thành phố.",
         "3. Việc công bố, đăng ký, đề nghị cấp phép trực tuyến thực hiện theo lộ trình do Bộ trưởng Bộ Y tế quy định.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -5860,9 +5865,28 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "181/2013/NĐ-CP",
+      "id": "congbao-9928"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "105/2016/QH13",
       "id": "congbao-19626"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2016/NĐ-CP",
+      "id": "congbao-20601"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/2006/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/2012/NĐ-CP",
+      "id": "congbao-2643"
     }
   ],
   "bi_tac_dong": [
@@ -5870,7 +5894,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "88/2023/NĐ-CP",
       "id": "congbao-40616"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163/2025/NĐ-CP",
+      "id": "congbao-45343"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

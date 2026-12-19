@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "187958",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=187958&classid=1",
+  "fetched_at": "2026-12-19T18:28:03.055029558Z",
+  "page_sha256": "5f2120677af2286394a8db8ae8c7df3bbf64e82daf7588147d5148ab09f6b80d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2016",
+    "Ngày hiệu lực": "01/02/2017",
+    "Người ký": "Nguyễn Viết Tiến",
+    "Số, ký hiệu": "44/2016/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung Khoản 1 Điều 9 của Thông tư liên tịch số 56/2015/TTLT-BYT-BNV ngày 29/12/2015 của Bộ trưởng Bộ Y tế - Bộ trưởng Bộ Nội vụ quy định về tiêu chuẩn, điều kiện, nội dung, hình thức thi thăng hạng chức danh nghề nghiệp viên chức chuyên ngành y tế"
+  },
+  "files": [
+    {
+      "name": "44-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/01/44-byt.signed.pdf",
+      "path": "raw/vanban/187958/44-byt.signed.pdf",
+      "sha256": "c6f6f747d7b843c158ac1ef382deb81dccd29ccb4f708d4fa9bef1036fe2048b",
+      "bytes": 187228,
+      "content_type": "application/pdf"
+    }
+  ]
+}

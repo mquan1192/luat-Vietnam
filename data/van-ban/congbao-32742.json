@@ -894,7 +894,12 @@
         "b) Hoạt động cho vay, đầu tư, ủy thác và nhận ủy thác của HFIC thực hiện theo quy định tại Nghị định này và các văn bản hướng dẫn.",
         "c) Đối với các hoạt động khác, HFIC thực hiện theo quy định của pháp luật đối với doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ và pháp luật có liên quan.",
         "d) HFIC thực hiện chế độ tài chính, kế toán, kiểm toán, báo cáo, giám sát, đánh giá hiệu quả hoạt động theo quy định của pháp luật đối với doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ và quy định tại điểm a, điểm b, điểm c khoản này; Bộ Tài chính hướng dẫn quy định tại điểm này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -902,6 +907,17 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "138/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2013/NĐ-CP",
+      "id": "congbao-4600"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

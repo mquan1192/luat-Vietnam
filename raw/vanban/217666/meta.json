@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217666",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217666&classid=1",
+  "fetched_at": "2026-12-19T18:32:00.908518182Z",
+  "page_sha256": "467218196a46ac6fb006121296dae3284341325cef8ae0aa65dce40a0b9eb6bc",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/03/2026",
+    "Ngày hiệu lực": "30/03/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "121/2026/UBTVQH15",
+    "Trích yếu": "Về bổ sung, điều chỉnh một số cơ chế, chính sách đặc biệt đầu tư xây dựng Dự án điện hạt nhân Ninh Thuận của Nghị quyết số 189/2025/QH15"
+  },
+  "files": [
+    {
+      "name": "nq121.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/nq121.pdf",
+      "path": "raw/vanban/217666/nq121.pdf",
+      "sha256": "301ee6efd2687d924e7c6ba335b7ef1fc20d6dc239512af728ce652f8ae81470",
+      "bytes": 1706683,
+      "content_type": "application/pdf"
+    }
+  ]
+}

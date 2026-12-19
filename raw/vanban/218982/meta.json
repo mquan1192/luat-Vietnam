@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218982",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218982&classid=1",
+  "fetched_at": "2026-12-19T17:59:38.799048202Z",
+  "page_sha256": "a92f853f4c9d1dfdcb37c314f5815ab24fdbd903b64739a1b6c77fcdaa70e7e0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/07/2026",
+    "Ngày hiệu lực": "31/08/2026",
+    "Người ký": "Nguyễn Văn Gấu",
+    "Số, ký hiệu": "104/2026/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 111/2021/TT-BQP ngày 24 tháng 8 năm 2021 của Bộ trưởng Bộ Quốc phòng quy định quản lý công tác thi hành pháp luật về xử lý vi phạm hành chính của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "104-tt-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/104-tt-bqp.signed.pdf",
+      "path": "raw/vanban/218982/104-tt-bqp.signed.pdf",
+      "sha256": "fef9526df3f657025bc418ea82e49af0698bd1480f4e7d4b52a3ebea5ae92134",
+      "bytes": 337077,
+      "content_type": "application/pdf"
+    }
+  ]
+}

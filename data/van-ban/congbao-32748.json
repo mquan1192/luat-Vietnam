@@ -465,7 +465,12 @@
       "tieu_de": "Trách nhiệm thực hiện",
       "noi_dung": [
         "1. Các bộ, Ủy ban nhân dân cấp tỉnh có trách nhiệm hướng dẫn thi hành các điều, khoản được giao trong Nghị định này và rà soát các văn bản đã ban hành để sửa đổi, bổ sung hoặc thay thế cho phù hợp với quy định của Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -707,6 +712,16 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/2017/NĐ-CP",
+      "id": "congbao-22024"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "43/2014/NĐ-CP",
+      "id": "congbao-7959"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "45/2013/QH13",
       "id": "congbao-5391"
@@ -715,9 +730,19 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "10/2023/NĐ-CP",
+      "id": "congbao-39177"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "88/2024/NĐ-CP",
       "id": "congbao-42343"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2024/NĐ-CP",
+      "id": "congbao-42434"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

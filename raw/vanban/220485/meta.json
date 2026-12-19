@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220485",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220485&classid=1",
+  "fetched_at": "2026-12-19T16:42:35.702303381Z",
+  "page_sha256": "4d63709cdb6fd96f67d526a80baf275c00e773601a58f39f930f2e8ec4ee145f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "64/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh"
+  },
+  "files": [
+    {
+      "name": "64-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/64-bnnmt.signed.pdf",
+      "path": "raw/vanban/220485/64-bnnmt.signed.pdf",
+      "sha256": "3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192",
+      "bytes": 1683408,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "64-bnnmt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/64-bnnmt-kem.pdf",
+      "path": "raw/vanban/220485/64-bnnmt-kem.pdf",
+      "sha256": "27a342187600d4aca1898bd33476653f517e58bc4bd061c3416f46745eacc285",
+      "bytes": 6775949,
+      "content_type": "application/pdf"
+    }
+  ]
+}

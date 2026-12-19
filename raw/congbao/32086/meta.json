@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32086",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-27-2020-qd-ttg-32086.htm",
+  "fetched_at": "2026-12-19T17:42:41.788203079Z",
+  "page_sha256": "65b8653d14a5665910b32ffdc300a3610b9b11de9dd2a20d3cd9a9f07ef301e3",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/09/2020",
+    "Ngày hiệu lực": "15/11/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "27/2020/QĐ-TTg",
+    "Trích yếu": "quy định về danh mục hàng hóa nhập khẩu không được gửi kho ngoại quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-32084.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2020-09-29",
+  "files": [
+    {
+      "name": "2020_901 + 902_27-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRUNNzaoNzE2yCJ8qEcXkKVz-2Jzs0p-arS56bEHQUk1XIOXOvx2mecIAPdGeAiKadsYXzibt3oLqWklS1WS_tw~~&file_name=2020_901+%2b+902_27-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_901 + 902_27-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRUNNzaoNzE2yCJ8qEcXkKQGGF7Zpb3WvwTTuMMMaknwIu9i5-I-Mi2vbBMZWAc-8sdn3pPuuDNXcrrk752625w~~&file_name=2020_901+%2b+902_27-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/32086/2020_901---902_27-2020-QĐ-TTg.doc",
+      "sha256": "c3365ea2bbb012c9d12ee8999b9fec4cee11c8b931129f6fbcaabeee52be68b6",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

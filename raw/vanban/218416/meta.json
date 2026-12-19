@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218416",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218416&classid=1",
+  "fetched_at": "2026-12-19T18:36:59.632690899Z",
+  "page_sha256": "5cd633fe481bd9b5850d14a37c454f568d5c1c231d217e5eb2b6012c1e728da3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/06/2026",
+    "Ngày hiệu lực": "05/06/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "63/2026/TT-BTC",
+    "Trích yếu": "Quy định nội dung và mức chi hoạt động thi kỹ năng nghề"
+  },
+  "files": [
+    {
+      "name": "63-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/63-btc.pdf",
+      "path": "raw/vanban/218416/63-btc.pdf",
+      "sha256": "5c1c6f9d0e2448832be88d2cfcf1ef61b4fc77de1af7449c37367619e00261be",
+      "bytes": 1933064,
+      "content_type": "application/pdf"
+    }
+  ]
+}

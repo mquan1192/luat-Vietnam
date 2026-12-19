@@ -607,6 +607,8 @@ _14/VBHN-VPQH · Chương VII_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Pháp lệnh này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 Số: 14/VBHN-VPQH

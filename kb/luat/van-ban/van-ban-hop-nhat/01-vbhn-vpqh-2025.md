@@ -819,5 +819,7 @@ Khi công dân thực hiện các thủ tục đăng ký cư trú dẫn đến t
 
 4. Chính phủ, Bộ, cơ quan ngang Bộ và cơ quan khác có liên quan rà soát các văn bản quy phạm pháp luật thuộc thẩm quyền ban hành có nội dung quy định liên quan đến Sổ hộ khẩu, Sổ tạm trú hoặc có yêu cầu xuất trình giấy tờ, tài liệu xác nhận về cư trú để sửa đổi, bổ sung cho phù hợp với quy định của Luật này, hạn chế việc sử dụng thông tin về nơi cư trú là điều kiện để thực hiện các thủ tục hành chính./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 01/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 21 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

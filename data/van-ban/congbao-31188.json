@@ -881,7 +881,12 @@
         "b) Chủ trì, phối hợp với các bộ, ngành liên quan xây dựng, hướng dẫn, ban hành cụ thể về các yêu cầu kỹ thuật, phát triển, triển khai, quản lý, vận hành hệ thống công nghệ thông tin cho hoạt động quá cảnh ACTS.",
         "2. Bộ Giao thông vận tải quy định cụ thể tuyến đường được vận chuyển hàng hóa quá cảnh Hải quan ASEAN.",
         "3. Bộ Công Thương chủ trì, phối hợp với các bộ liên quan cung cấp Danh mục hàng hóa cấm quá cảnh, hạn chế quá cảnh, hàng hóa quá cảnh phải có giấy phép quá cảnh cho Bộ Tài chính để Bộ Tài chính (Tổng cục Hải quan) gửi Ban Thư ký ASEAN ngay sau khi Nghị định này có hiệu lực. Trường hợp Danh mục hàng hóa cấm quá cảnh, hạn chế quá cảnh và hàng hóa quá cảnh phải có giấy phép quá cảnh được sửa đổi, bổ sung thì việc cung cấp Danh mục sửa đổi, bổ sung cho Ban Thư ký ASEAN thực hiện ngay sau khi cơ quan có thẩm quyền ban hành Danh mục.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -890,6 +895,13 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "437/2026/NĐ-CP",
+      "id": "vanban-220551"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

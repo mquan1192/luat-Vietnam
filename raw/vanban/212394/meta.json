@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212394",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212394&classid=1",
+  "fetched_at": "2026-12-19T18:05:45.252485781Z",
+  "page_sha256": "b5e250f6587709b3124df658053f5966883d4356baeeb34dab08e4474772c283",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "15/02/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "94/2024/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 02/2017/TT-BTC ngày 06 tháng 1 năm 2017 của Bộ trưởng Bộ Tài chính hướng dẫn quản lý kinh phí sự nghiệp bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "94-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/94-btc.pdf",
+      "path": "raw/vanban/212394/94-btc.pdf",
+      "sha256": "33e4c32d2687aa6bd4a5b3e1955c2edf5cf6b37c7241bd8ad72568cc3225a5ff",
+      "bytes": 642517,
+      "content_type": "application/pdf"
+    }
+  ]
+}

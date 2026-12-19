@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220091",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220091&classid=1",
+  "fetched_at": "2026-12-19T16:47:27.761034017Z",
+  "page_sha256": "5f88375bf1483e34215ffe75369b98b08f9fc61c00ca122fb7ba5b3f5a5f2634",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/10/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Thị Hà",
+    "Số, ký hiệu": "28/2026/TT-BNV",
+    "Trích yếu": "Hướng dẫn xác định, lập danh sách đối tượng tham gia bảo hiểm y tế thuộc phạm vi quản lý nhà nước của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "28-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/28-bnv.signed.pdf",
+      "path": "raw/vanban/220091/28-bnv.signed.pdf",
+      "sha256": "0b284eee18c8d292d10a1616064492d7bc17e98b81dc196f9c45aa0af1c5a076",
+      "bytes": 2004703,
+      "content_type": "application/pdf"
+    }
+  ]
+}

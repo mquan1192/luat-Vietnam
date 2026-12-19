@@ -1273,9 +1273,19 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài chính có trách nhiệm chủ trì, phối hợp với Ủy ban nhân dân các tỉnh thành phố thực hiện triển khai việc kết nối thông tin từ máy tính tiền để quản lý doanh thu bán lẻ của các hộ, cá nhân kinh doanh theo quy định tại Nghị định này.",
         "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, căn cứ chức năng, nhiệm vụ được giao có trách nhiệm triển khai thực hiện Nghị định này.",
-        "3. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chỉ đạo các cơ quan, đơn vị trên địa bàn phối hợp để triển khai thực hiện Nghị định này./.",
-        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |",
-        "Phụ lục IA",
+        "3. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chỉ đạo các cơ quan, đơn vị trên địa bàn phối hợp để triển khai thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IA",
+      "noi_dung": [
         "HỒ SƠ HÓA ĐƠN, CHỨNG TỪ - NGƯỜI NỘP THUẾ",
         "(Kèm theo Nghị định số 123/2020/NĐ-CP",
         "ngày 19 tháng 10 năm 2020 của Chính phủ)",
@@ -1335,8 +1345,13 @@
         "| STT | Tên loại hóa đơn ủy nhiệm | Ký hiệu mẫu hóa đơn | Ký hiệu hóa đơn ủy nhiệm | Tên tổ chức được ủy nhiệm | Mục đích ủy nhiệm | Thời hạn ủy nhiệm | Phương thức thanh toán hóa đơn ủy nhiệm |",
         "| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |",
         "Chúng tôi cam kết hoàn toàn chịu trách nhiệm trước pháp luật về tính chính xác, trung thực của nội dung nêu trên và thực hiện theo đúng quy định của pháp luật./.",
-        "|  | ……, ngày…….. tháng….. năm….. NGƯỜI NỘP THUẾ (Chữ ký số người nộp thuế) |",
-        "Phụ lục IA",
+        "|  | ……, ngày…….. tháng….. năm….. NGƯỜI NỘP THUẾ (Chữ ký số người nộp thuế) |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IA",
+      "noi_dung": [
         "HỒ SƠ HÓA ĐƠN, CHỨNG TỪ - NGƯỜI NỘP THUẾ",
         "(Kèm theo Nghị định số 123/2020/NĐ-CP",
         "ngày 19 tháng 10 năm 2020 của Chính phủ)",
@@ -1686,8 +1701,13 @@
         "| STT | Tên loại biên lai | Mẫu số | Ký hiệu biên lai | Từ số | đến số | Số lượng | Liên biên lai | Ghi chú |",
         "| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |",
         "Lý do mất, cháy, hỏng biên lai:............................................................................",
-        "|  | Ngày……… tháng……… năm…… THỦ TRƯỞNG ĐƠN VỊ (Ký, đóng dấu và ghi rõ họ tên) |",
-        "Phụ lục IB",
+        "|  | Ngày……… tháng……… năm…… THỦ TRƯỞNG ĐƠN VỊ (Ký, đóng dấu và ghi rõ họ tên) |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IB",
+      "noi_dung": [
         "DANH MỤC THÔNG BÁO CỦA CƠ QUAN QUẢN LÝ THUẾ",
         "(Kèm theo Nghị định số 123/2020/NĐ-CP",
         "ngày 19 tháng 10 năm 2020 của Chính phủ)",
@@ -2148,6 +2168,11 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "114/2024/NĐ-CP",
+      "id": "congbao-42755"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "41/2022/NĐ-CP",
       "id": "congbao-37387"
@@ -2156,7 +2181,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "70/2025/NĐ-CP",
       "id": "congbao-44623"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "254/2026/NĐ-CP",
+      "id": "congbao-469957"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

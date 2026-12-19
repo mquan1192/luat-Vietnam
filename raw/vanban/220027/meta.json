@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220027",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220027&classid=1",
+  "fetched_at": "2026-12-19T16:47:45.675710201Z",
+  "page_sha256": "a6138e7939f003c2886624a797e43d92ada519182deddc9d1e86b729238ff51c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/10/2026",
+    "Ngày hiệu lực": "29/11/2026",
+    "Người ký": "Nguyễn Thị Hà",
+    "Số, ký hiệu": "26/2026/TT-BNV",
+    "Trích yếu": "Quy định về tạo lập dữ liệu và quản lý, sử dụng cơ sở dữ liệu về người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "26-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/26-bnv.signed.pdf",
+      "path": "raw/vanban/220027/26-bnv.signed.pdf",
+      "sha256": "17c44c6186514d7438faef5aeda4f7d20bb4747ffd07344c63c473927fd2585b",
+      "bytes": 5492722,
+      "content_type": "application/pdf"
+    }
+  ]
+}

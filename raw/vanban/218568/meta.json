@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218568",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218568&classid=1",
+  "fetched_at": "2026-12-19T18:36:54.759186136Z",
+  "page_sha256": "2db7dc9f9cd8f4309de71048137a2bc13f873cd0d4fc7ef36e064a96f1a6ecff",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/06/2026",
+    "Ngày hiệu lực": "06/08/2026",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "69/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số nội dung chi, mức chi đặc thù trong nội dung chi ngân sách cho hoạt động phòng thủ dân sự quy định tại Điều 41 Nghị định số 200/2025/NĐ-CP ngày 09 tháng 7 năm 2025 của Chính phủ quy định chi tiết một số điều của Luật Phòng thủ dân sự"
+  },
+  "files": [
+    {
+      "name": "69-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/69-btc.pdf",
+      "path": "raw/vanban/218568/69-btc.pdf",
+      "sha256": "04d71a2baab9db6e82d6a056013bd2dcb475b0e012a3ae4e8349ac9c642ff672",
+      "bytes": 4551792,
+      "content_type": "application/pdf"
+    }
+  ]
+}

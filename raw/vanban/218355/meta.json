@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "218355",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218355&classid=1",
+  "fetched_at": "2026-12-19T18:33:48.083644699Z",
+  "page_sha256": "98163a73dda1d3c0d568f1dbd16ba694d612fe2a102aa7202fda5e6296cd7eb0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "13/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định về điều kiện, hoạt động, hồ sơ thông báo thành lập cơ quan thường trú, văn phòng đại diện, cử phóng viên thường trú và mẫu giấy giới thiệu khi hoạt động nghiệp vụ báo chí"
+  },
+  "files": [
+    {
+      "name": "13-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/13-bvhttdl.pdf",
+      "path": "raw/vanban/218355/13-bvhttdl.pdf",
+      "sha256": "bcdc0090e39c4375fc4eb3b4708155d4e968f33bf3220e77f1df6180ebdaac15",
+      "bytes": 545001,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "13-bvhttdl-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/13-bvhttdl-kem.pdf",
+      "path": "raw/vanban/218355/13-bvhttdl-kem.pdf",
+      "sha256": "a1aa19717f6fa9172a95165bcf57473240782b32bcced322b0e6dbacfc5d6361",
+      "bytes": 369248,
+      "content_type": "application/pdf"
+    }
+  ]
+}

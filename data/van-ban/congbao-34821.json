@@ -132,7 +132,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực từ ngày 30 tháng 12 năm 2021. Mức thuế suất thuế xuất khẩu đối với mặt hàng đá thuộc Chương 25 và Chương 68; mặt hàng clanhke thuộc nhóm 25.23 được thực hiện theo lộ trình quy định tại Phụ lục I ban hành kèm theo Nghị định này. Mức thuế suất thuế nhập khẩu ưu đãi đối với mặt hàng thịt lợn được thực hiện theo lộ trình quy định tại Phụ lục II ban hành kèm theo Nghị định này.",
         "2. Thuế suất thuế nhập khẩu ưu đãi đối với linh kiện ô tô nhập khẩu thuộc nhóm 98.49 quy định tại Điều 7a Nghị định số 57/2020/NĐ-CP được sửa đổi, bổ sung tại Nghị định này được áp dụng đến ngày 31 tháng 12 năm 2027. Doanh nghiệp đã đăng ký tham gia Chương trình ưu đãi thuế quy định trước thời điểm Nghị định này có hiệu lực thi hành không phải đăng ký lại Chương trình ưu đãi thuế và được hưởng ưu đãi theo quy định tại Nghị định này. Trường hợp thay đổi, bổ sung nhóm xe, mẫu xe, số lượng mẫu xe đã đăng ký tham gia Chương trình ưu đãi thuế, doanh nghiệp phải thực hiện đăng ký lại với cơ quan hải quan.",
-        "3. Bãi bỏ khoản 3 Điều 4 Nghị định số 122/2016/NĐ-CP.",
+        "3. Bãi bỏ khoản 3 Điều 4 Nghị định số 122/2016/NĐ-CP."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     },
@@ -655,5 +660,12 @@
       "id": "congbao-31434"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2023/NĐ-CP",
+      "id": "congbao-39522"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -145,7 +145,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 22 tháng 02 năm 2013; bãi bỏ Nghị định số 53/2008/NĐ-CP ngày 22 tháng 4 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Khoa học xã hội Việt Nam.",
         "2. Bãi bỏ các quy định trước đây trái với Nghị định này.",
-        "3. Chủ tịch Viện Hàn lâm Khoa học xã hội Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Chủ tịch Viện Hàn lâm Khoa học xã hội Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -158,7 +163,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "53/2008/NĐ-CP"
     }
   ],
@@ -167,7 +172,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "217/2013/NĐ-CP",
       "id": "congbao-1720"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "99/2017/NĐ-CP",
+      "id": "congbao-24483"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

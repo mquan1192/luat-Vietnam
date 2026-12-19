@@ -121,7 +121,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "Nghị quyết này có hiệu lực kể từ ngày ký ban hành và thay thế Nghị quyết số 626/NQ-UBTVQH15 ngày 14 tháng 10 năm 2022 của Ủy ban Thường vụ Quốc hội về việc thành lập Ban Chỉ đạo xây dựng và thực hiện Đề án Quốc hội điện tử, hướng đến Quốc hội số giai đoạn 2023-2026, định hướng đến năm 2030.",
-        "Các Thành viên Ban Chỉ đạo, Văn phòng Quốc hội và các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Thành viên Ban Chỉ đạo, Văn phòng Quốc hội và các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |"
       ]
     }
@@ -130,6 +135,12 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "626/NQ-UBTVQH15"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

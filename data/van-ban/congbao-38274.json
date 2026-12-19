@@ -1133,7 +1133,12 @@
         "b) Thực hiện việc khai thác, sử dụng thông tin trong Cơ sở dữ liệu quốc gia về dân cư, hệ thống định danh và xác thực điện tử trong hoạt động đăng ký, cung cấp thông tin về biện pháp bảo đảm theo quy định của pháp luật về quản lý, kết nối, chia sẻ dữ liệu.",
         "2. Bộ Tư pháp phối hợp với Bộ Công an thực hiện việc kết nối, chia sẻ dữ liệu số về đăng ký biện pháp bảo đảm bằng phương tiện giao thông cơ giới đường bộ theo quy định của pháp luật về quản lý, kết nối, chia sẻ dữ liệu, hoàn thành trước ngày 31 tháng 12 năm 2023; có trách nhiệm hoàn thiện phần mềm đăng ký trực tuyến để thực hiện việc đăng ký quy định tại khoản 4 Điều 47 Nghị định này, để thực hiện việc cấp tài khoản đăng ký trực tuyến quy định tại Điều 23 Nghị định này và để thực hiện việc cấp mã số sử dụng cơ sở dữ liệu quy định tại điểm b khoản 2 Điều 50 Nghị định này, hoàn thành trước ngày 31 tháng 12 năm 2023.",
         "Trường hợp cần đảm bảo sự thống nhất trong thực hiện thủ tục đăng ký theo quy định tại Nghị định này liên quan đến thông tin thể hiện trên mẫu kèm theo Phụ lục, Bộ trưởng Bộ Tư pháp có trách nhiệm chủ trì, phối hợp với các bộ, cơ quan liên quan hướng dẫn theo thẩm quyền.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -2625,5 +2630,12 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2017/NĐ-CP",
+      "id": "congbao-24582"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

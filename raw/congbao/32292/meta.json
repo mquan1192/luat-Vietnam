@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32292",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-32-2020-qd-ttg-32292.htm",
+  "fetched_at": "2026-12-19T17:42:22.930214171Z",
+  "page_sha256": "ee4aeb158da495531f704db354b9948f29e84957eb8ea690d24dc559dd020111",
+  "attrs": {
+    "Công báo": "1013 + 1014",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/10/2020",
+    "Ngày hiệu lực": "19/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "32/2020/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều Quyết định số 15/2020/QĐ-TTg ngày 24 tháng 4 năm 2020 của Thủ tướng Chính phủ quy định về việc thực hiện các chính sách hỗ trợ người dân gặp khó khăn do đại dịch Covid-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1013-1014-32291.htm",
+  "cong_bao_title": "Công báo số 1013 + 1014 ngày 2020-11-01",
+  "files": [
+    {
+      "name": "2020_1013 + 1014_32-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvIEk0iDElB7nrpXRlNw4kUwwNzzXNz4FlTeQzL_UEJ8O4P3CPsR8jHSv6uGKzDYYwMrFLmzPRGfXbNRgdz1A4A~~&file_name=2020_1013+%2b+1014_32-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_1013 + 1014_32-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvIEk0iDElB7nrpXRlNw4kczYzJZPmLbkkb1709AFTQ4jquJPY7LEQMO_v3FGmoYsADcqioutuJ_bMG594eQ3qw~~&file_name=2020_1013+%2b+1014_32-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/32292/2020_1013---1014_32-2020-QĐ-TTg.doc",
+      "sha256": "abc4f02f009dcdb3ab345d2c84e5dc06b42dca98cd5e5ea56785165d19819359",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

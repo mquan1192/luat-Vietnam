@@ -204,14 +204,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "196/2004/NĐ-CP",
       "id": "vanban-13572"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "78/2019/NĐ-CP",
-      "id": "congbao-29814"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

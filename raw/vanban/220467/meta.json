@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220467",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220467&classid=1",
+  "fetched_at": "2026-12-19T16:46:22.685654473Z",
+  "page_sha256": "d5655c2f65545b2acc7443c2bd6dbdd7fd3e719e742d9bd6c944bb4886875765",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/11/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Nguyễn Thị Loan",
+    "Số, ký hiệu": "50/2026/TT-BNNMT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám"
+  },
+  "files": [
+    {
+      "name": "50-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/50-bnnmt.signed.pdf",
+      "path": "raw/vanban/220467/50-bnnmt.signed.pdf",
+      "sha256": "926222be35adb00b5bff27ccdc3643ee4e3c513a21b92f00f51b275c4b80e695",
+      "bytes": 1407159,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "50-bnnmt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/50-bnnmt-kem.pdf",
+      "path": "raw/vanban/220467/50-bnnmt-kem.pdf",
+      "sha256": "509cb141b74c59fdd9d3704be01dcafdd16af9f89901a4cf894aad4af20f85a2",
+      "bytes": 1543720,
+      "content_type": "application/pdf"
+    }
+  ]
+}

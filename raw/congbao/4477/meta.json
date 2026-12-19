@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4477",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2013-qd-ktnn-4477.htm",
+  "fetched_at": "2026-12-19T17:54:25.373547817Z",
+  "page_sha256": "e87e94401affc218790cf1e49f93ed65af698808b38473914616a7709c8f8e4e",
+  "attrs": {
+    "Công báo": "219 + 220",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/04/2013",
+    "Ngày hiệu lực": "20/05/2013",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "04/2013/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán Dự án đầu tư xây dựng công trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/219-220-4475.htm",
+  "cong_bao_title": "Công báo số 219 + 220 ngày 2013-04-25",
+  "files": [
+    {
+      "name": "2013_219 + 220-04_2013_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6kV83FqDDk3892cg2vmnTgppWXCbWDbSNFPScsk_rvqbTyVg1rM3SXuIH3OtJMUs&file_name=2013_219+%2b+220-04_2013_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/4477/2013_219---220-04_2013_QĐ-KTNN.pdf",
+      "sha256": "7f045f941990e017d4941a7c219dcdb02d732ed2608ec2dec6dd9741f13bf1ba",
+      "bytes": 467012,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

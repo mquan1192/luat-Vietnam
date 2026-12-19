@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216587",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216587&classid=1",
+  "fetched_at": "2026-12-19T18:01:07.856635644Z",
+  "page_sha256": "56258b1e8e6718f82fbf1cbde39fa1101fd8290b8576b8905138a82e38674d91",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2025",
+    "Ngày hiệu lực": "25/12/2025",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "146/2025/TT-BQP",
+    "Trích yếu": "Quy định nội dung, chương trình cơ bản đào tạo về kiến thức hàng không, thực hành điều khiển tàu bay không người lái và phương tiện bay khác; phân cấp giải quyết thủ tục hành chính và thực hiện một số nội dung trong lĩnh vực quản lý tàu bay không người lái và phương tiện bay khác"
+  },
+  "files": [
+    {
+      "name": "146-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/146-bqp.pdf",
+      "path": "raw/vanban/216587/146-bqp.pdf",
+      "sha256": "6c16f3ad5db3253ba92e009e0e29f9acdb456b8c47c3b4dc7613ffd239baac4c",
+      "bytes": 5929076,
+      "content_type": "application/pdf"
+    }
+  ]
+}

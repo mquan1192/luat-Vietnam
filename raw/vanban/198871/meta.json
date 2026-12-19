@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198871",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198871&classid=1",
+  "fetched_at": "2026-12-19T18:16:14.165330418Z",
+  "page_sha256": "25bfeb981e67a5b1f5fd4122d2dd3339b568b98f9a26d6dea0cf9cf874bde7a7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "01/02/2020",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "11/2019/TT-BKHĐT",
+    "Trích yếu": "Quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu, lộ trình áp dụng lựa chọn nhà thầu qua mạng và quản lý, sử dụng giá trị bảo đảm dự thầu, bảo đảm thực hiện hợp đồng không được hoàn trả"
+  },
+  "files": [
+    {
+      "name": "11-bkhdt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/01/11-bkhdt.signed.pdf",
+      "path": "raw/vanban/198871/11-bkhdt.signed.pdf",
+      "sha256": "72d83c997118cacd6817f81cb0d878b5bd6b876f52a531444ee1efd433c5b389",
+      "bytes": 1432783,
+      "content_type": "application/pdf"
+    }
+  ]
+}

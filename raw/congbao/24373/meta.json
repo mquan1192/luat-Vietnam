@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24373",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-35-2017-qd-ttg-24373.htm",
+  "fetched_at": "2026-12-19T17:52:25.196494517Z",
+  "page_sha256": "cfe8ba6ca2506fe3fd9aa836d0398d20acfebc64164b875531427ada75314ffb",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/07/2017",
+    "Ngày hiệu lực": "10/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "35/2017/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 75/2013/QĐ-TTg ngày 06 tháng 12 năm 2013 của Thủ tướng Chính phủ quy định về chế độ, chính sách và công tác bảo đảm đối với tổ chức, cá nhân làm nhiệm vụ tìm kiếm, quy tập hài cốt liệt sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-24371.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2017-08-07",
+  "files": [
+    {
+      "name": "2017_573 + 574_35-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0SmFqefdCHVui_5BOPwBJHLfJTr9qIW2nfigA0C42qU6wdUrbeaERbsSJdVot0si7Ns3oCJKr04u6iAWWi2AKw~~&file_name=2017_573+%2b+574_35-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_573 + 574_35-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0SmFqefdCHVui_5BOPwBJLmfhUkHs0ZBnjxYUwrA29VSJGC44FD7QAxPvus7iO3HAB3zTUqvfEXHcbLQ5BDtuA~~&file_name=2017_573+%2b+574_35-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24373/2017_573---574_35-2017-QĐ-TTg.doc",
+      "sha256": "e27ab76863a8b6d3ad9a9cd1aa9814f6e93a6b3f40e896703d6833a17b29cd52",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

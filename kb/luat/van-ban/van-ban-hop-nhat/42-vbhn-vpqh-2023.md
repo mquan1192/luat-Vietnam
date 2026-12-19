@@ -1376,6 +1376,8 @@ d) Các quy hoạch về đầu tư phát triển hàng hóa, dịch vụ, sản
 
 5. Chính phủ rà soát, trình Quốc hội sửa đổi, bổ sung các quy định liên quan đến quy hoạch trong các bộ luật, luật thuộc danh mục quy định tại Phụ lục 3 của Luật này và các văn bản quy phạm pháp luật khác bảo đảm phù hợp với Luật Quy hoạch và có hiệu lực thi hành chậm nhất là ngày 01 tháng 01 năm 2019./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 42/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 12 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|
 

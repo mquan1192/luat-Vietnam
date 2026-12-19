@@ -950,7 +950,12 @@
       "vi_tri": "Chương VIII",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài chính hướng dẫn và tổ chức thực hiện Nghị định này.",
-        "2. Bộ trưởng các bộ, Thủ trưởng các cơ quan trung ương và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố chịu trách nhiệm thi hành Nghị định này.",
+        "2. Bộ trưởng các bộ, Thủ trưởng các cơ quan trung ương và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     }
@@ -963,6 +968,21 @@
       "loai": "huong_dan",
       "so_ky_hieu": "89/2025/QH15",
       "id": "congbao-45572"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "149/2025/NĐ-CP",
+      "id": "congbao-45078"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163/2016/NĐ-CP",
+      "id": "congbao-21682"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2017/NĐ-CP",
+      "id": "congbao-22784"
     }
   ]
 }

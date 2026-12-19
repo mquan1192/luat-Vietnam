@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217123",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217123&classid=1",
+  "fetched_at": "2026-12-19T18:37:19.170527125Z",
+  "page_sha256": "4c426b0aa08b649ee834583ab64113d7ff4523b45cfeda146751664b7287a7e6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/03/2026",
+    "Ngày hiệu lực": "04/03/2026",
+    "Người ký": "Nguyễn Đức Tâm",
+    "Số, ký hiệu": "15/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn nguyên tắc kế toán đối với các tổ chức tham gia thị trường tài sản mã hóa tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "15-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/15-btc.pdf",
+      "path": "raw/vanban/217123/15-btc.pdf",
+      "sha256": "b94da8bfa8e7e233e34f035c3bb41782caed1b84856bf22988276cfa5c2a6c83",
+      "bytes": 1537814,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1864,7 +1864,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 20 tháng 4 năm 2020.",
-        "2. Nghị định này thay thế Nghị định số 30/2015/NĐ-CP ngày 17 tháng 3 năm 2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đấu thầu về lựa chọn nhà đầu tư./.",
+        "2. Nghị định này thay thế Nghị định số 30/2015/NĐ-CP ngày 17 tháng 3 năm 2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đấu thầu về lựa chọn nhà đầu tư./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -1929,6 +1934,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "43/2013/QH13",
       "id": "congbao-3699"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/2015/NĐ-CP",
+      "id": "congbao-8744"
     }
   ],
   "bi_tac_dong": [
@@ -1936,7 +1946,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "23/2024/NĐ-CP",
       "id": "congbao-41429"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "115/2024/NĐ-CP",
+      "id": "congbao-42763"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

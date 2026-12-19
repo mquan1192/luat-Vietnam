@@ -51,6 +51,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Lao động, vi�
   - Điều 11. Trách nhiệm hướng dẫn thi hành và tổ chức thực hiện
   - Điều 12. Hiệu lực thi hành10
   - Điều 13. Trách nhiệm thi hành
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -562,9 +563,13 @@ _01/VBHN-BNV · Chương IV_
 
 Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.
 
+### Phần cuối
+
 BỘ NỘI VỤ
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 01/VBHN-BNV Hà Nội, ngày 17 tháng 10 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Trần Anh Tuấn Bảng 1 BẢNG LƯƠNG CHUYÊN GIA CAO CẤP (Ban hành kèm theo Nghị định số 204/2004/NĐ-CP ngày 14/12/2004 của Chính phủ) Đơn vị tính: 1.000 đồng Bậc 1 Bậc 2 Bậc 3 Hệ số lương
 

@@ -536,9 +536,18 @@
         "1. Tổ chức, cá nhân đã được cơ quan nhà nước, người có thẩm quyền tiếp nhận hồ sơ để giải quyết thủ tục hành chính trước ngày Nghị định này có hiệu lực mà chưa có kết quả giải quyết thủ tục hành chính thì tiếp tục được giải quyết theo quy định của pháp luật tại thời điểm tiếp nhận; trừ trường hợp tổ chức, cá nhân đề nghị thực hiện theo quy định của Nghị định này.",
         "2. Tổ chức, cá nhân đã được cơ quan nhà nước có thẩm quyền cấp phép nghiên cứu khoa học, cấp Giấy phép nhận chìm ở biển, giao khu vực biển có nhu cầu gia hạn, sửa đổi, bổ sung, trả lại quyết định cấp phép nghiên cứu khoa học, Giấy phép nhận chìm ở biển, Quyết định giao khu vực biển sau ngày Nghị định này có hiệu lực thi hành thì thẩm quyền, trình tự, thủ tục giải quyết thực hiện theo quy định tại Nghị định này.",
         "3. Đối với khu vực biển đã được Thủ tướng Chính phủ, Bộ Nông nghiệp và Môi trường và trước đây là Bộ Tài nguyên và Môi trường giao cho tổ chức, cá nhân trước ngày Nghị định này có hiệu lực thi hành, trường hợp phạm vi diện tích đã giao (một phần hoặc toàn bộ) nay thuộc thẩm quyền giao của Chủ tịch Ủy ban nhân dân cấp tỉnh theo quy định tại Nghị định này thì kể từ kỳ nộp tiền sử dụng khu vực biển kế tiếp, mức thu tiền đối với phần phạm vi diện tích này áp dụng theo mức thu tiền sử dụng khu vực biển cụ thể do Ủy ban nhân dân cấp tỉnh nơi có khu vực biển đó ban hành tại thời điểm xác định tiền sử dụng khu vực biển.",
-        "4. Tổ chức, cá nhân đã được cơ quan có thẩm quyền cấp, gia hạn giấy phép nuôi trồng thuỷ sản trên biển theo quy định của pháp luật thuỷ sản trước ngày Nghị định này có hiệu lực và nộp hồ sơ đề nghị giao khu vực biển để nuôi trồng thuỷ sản sau khi Nghị định này có hiệu lực thì tổ chức, cá nhân không phải nộp phương án hoặc dự án nuôi trồng thủy sản trên biển và cơ quan thẩm định hồ sơ hoặc cơ quan có thẩm quyền cấp, gia hạn Quyết định giao khu vực biển không phải thực hiện việc lấy ý kiến cơ quan quản lý nhà nước về thuỷ sản về phương án nuôi hoặc dự án nuôi trồng thuỷ sản.",
-        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |",
-        "Phụ lục",
+        "4. Tổ chức, cá nhân đã được cơ quan có thẩm quyền cấp, gia hạn giấy phép nuôi trồng thuỷ sản trên biển theo quy định của pháp luật thuỷ sản trước ngày Nghị định này có hiệu lực và nộp hồ sơ đề nghị giao khu vực biển để nuôi trồng thuỷ sản sau khi Nghị định này có hiệu lực thì tổ chức, cá nhân không phải nộp phương án hoặc dự án nuôi trồng thủy sản trên biển và cơ quan thẩm định hồ sơ hoặc cơ quan có thẩm quyền cấp, gia hạn Quyết định giao khu vực biển không phải thực hiện việc lấy ý kiến cơ quan quản lý nhà nước về thuỷ sản về phương án nuôi hoặc dự án nuôi trồng thuỷ sản."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "CÁC BIẤ̉U MẪU SỬA ĐỔI, Bễ̉ SUNG",
         "(Kèm theo Nghị định số 44/2026/NĐ-CP",
         "ngày 26 tháng 01 năm 2026 của Chính phủ)",
@@ -1383,6 +1392,13 @@
   ],
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "40/2016/NĐ-CP",
+      "id": "congbao-19929"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

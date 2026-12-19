@@ -579,12 +579,23 @@
       "tieu_de": "Trách nhiệm thực hiện",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận: - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTT Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương, - Hội đồng Dân tộc và các UB của Quốc hội, - Văn phòng Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng Trung ương và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Tòa án nhân dân tối cao, - Cơ quan Trung ương của các đoàn thể, - Học viện Hành chính quốc gia, - Cục Văn thư và Lưu trữ nhà nước (2), - Công báo, - VPCP: BTCN, TBNC, các PCN, BNC, các Vụ, Cục, các đơn vị trực thuộc, - Lưu: HC (5), Văn thư. | TM. Chính phủ Thủ tướng Phan Văn Khải đã ký |"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "142/CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "thay_the",

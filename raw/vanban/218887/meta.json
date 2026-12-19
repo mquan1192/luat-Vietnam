@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218887",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218887&classid=1",
+  "fetched_at": "2026-12-19T18:34:52.465155668Z",
+  "page_sha256": "42bbc89457b51e77bd57b4339a94476e2f7c1aea266d6454a549b5ea7d59f441",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "37/2026/TT-BKHCN",
+    "Trích yếu": "Quy định về chứng chỉ vô tuyến điện nghiệp dư; tiêu chuẩn áp dụng đối với tổ chức thực hiện việc thi, cấp chứng chỉ; điều kiện, trình tự, thủ tục thi, cấp chứng chỉ; thu hồi chứng chỉ vố tuyến điện nghiệp dư"
+  },
+  "files": [
+    {
+      "name": "37-bkhcn.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/37-bkhcn.pdf",
+      "path": "raw/vanban/218887/37-bkhcn.pdf",
+      "sha256": "f53a94b63e2d412bb3b00e6a0aa8804e14867cce59dcb7aa83df3277b72df2ac",
+      "bytes": 3857115,
+      "content_type": "application/pdf"
+    }
+  ]
+}

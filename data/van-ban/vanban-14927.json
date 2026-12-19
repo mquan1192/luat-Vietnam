@@ -270,7 +270,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
-        "2. Căn cứ các quy định tại Nghị định này, cơ quan có thẩm quyền của Đảng Cộng sản Việt Nam và các tổ chức chính trị - xã hội hướng dẫn thực hiện đối với các tổ chức trực thuộc./.",
+        "2. Căn cứ các quy định tại Nghị định này, cơ quan có thẩm quyền của Đảng Cộng sản Việt Nam và các tổ chức chính trị - xã hội hướng dẫn thực hiện đối với các tổ chức trực thuộc./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chÝnh phñ",
         "Thñ tíng",
         "Phan V¨n Kh¶i",
@@ -304,7 +309,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "192/2001/QĐ-TT"
     }
   ],
@@ -313,6 +318,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "117/2013/NĐ-CP",
       "id": "congbao-5144"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "75/2026/NĐ-CP",
+      "id": "congbao-469101"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

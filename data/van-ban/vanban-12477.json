@@ -410,7 +410,12 @@
       "tieu_de": "Trách nhiệm thi hành Nghị định",
       "noi_dung": [
         "1. Bộ Tài chính chịu trách nhiệm hướng dẫn và tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -439,7 +444,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "137/HĐBT"
     }
   ],
@@ -450,9 +455,10 @@
       "id": "vanban-14797"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "177/2013/NĐ-CP",
       "id": "congbao-2816"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

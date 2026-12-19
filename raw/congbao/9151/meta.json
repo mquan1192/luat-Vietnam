@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9151",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-61-2013-qd-ttg-9151.htm",
+  "fetched_at": "2026-12-19T18:02:57.235685997Z",
+  "page_sha256": "3c1c1e4418800a178a34fc7a724276d088d3ac0aee4dc3b798fa1a96024b15b8",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "61/2013/QĐ-TTg",
+    "Trích yếu": "việc cung cấp thông tin và phối hợp thực hiện công tác xếp hạng tín nhiệm quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-9146.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2013-11-10",
+  "files": [
+    {
+      "name": "2013_775 + 776-61_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXZ7w0URiQnesguFxzKp_nJbjaob7oAL6FBQ3fFTr4YZxQjadqn9uitmv0BjSnbo4&file_name=2013_775+%2b+776-61_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9151/2013_775---776-61_2013_QĐ-TTg.pdf",
+      "sha256": "daafdf424d6db8d6a0203014b1bc2c878287db1aa108191f7fa2bba66a3da15c",
+      "bytes": 448944,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

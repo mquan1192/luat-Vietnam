@@ -494,7 +494,12 @@
         "4. Bộ, cơ quan trung ương, Ban thường vụ Tỉnh ủy, Ủy ban nhân dân cấp tỉnh, Tập đoàn kinh tế có trách nhiệm:",
         "a) Tổ chức xác định số lượng xe ô tô được sử dụng của các cơ quan, tổ chức đơn vị, doanh nghiệp nhà nước thuộc phạm vi quản lý theo đúng tiêu chuẩn, định mức và xử lý xe ô tô dôi dư theo quy định tại Nghị định này;",
         "b) Chỉ đạo cơ quan, tổ chức, đơn vị, doanh nghiệp nhà nước thuộc phạm vi quản lý thực hiện việc quản lý, sử dụng xe ô tô theo đúng tiêu chuẩn, định mức quy định tại Nghị định này; bố trí, sắp xếp đội ngũ lái xe khi xử lý xe ô tô dôi dư theo quy định của pháp luật về lao động; hạch toán và công khai chi phí sử dụng xe ô tô, chi phí khoán kinh phí sử dụng xe ô tô, thuê dịch vụ xe ô tô phục vụ công tác theo quy định của pháp luật; cập nhật dữ liệu về xe ô tô vào Cơ sở dữ liệu quốc gia về tài sản công theo quy định.",
-        "5. Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng thành viên các tập đoàn kinh tế, Thủ trưởng các cơ quan, tổ chức, đơn vị có liên quan và các cán bộ, công chức, viên chức làm việc tại các cơ quan, tổ chức, đơn vị, doanh nghiệp nhà nước chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng thành viên các tập đoàn kinh tế, Thủ trưởng các cơ quan, tổ chức, đơn vị có liên quan và các cán bộ, công chức, viên chức làm việc tại các cơ quan, tổ chức, đơn vị, doanh nghiệp nhà nước chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -503,5 +508,22 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "54/2007/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2015/QĐ-TT"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "72/2023/NĐ-CP",
+      "id": "congbao-40163"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

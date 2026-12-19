@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "11595",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2011-qd-ktnn-11595.htm",
+  "fetched_at": "2026-12-19T18:05:46.403117432Z",
+  "page_sha256": "7e664f39fd6318808ca233977143b5bc3ece0dc3f295506874717d2d12975a83",
+  "attrs": {
+    "Công báo": "419 + 420 , 421 + 422",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/06/2011",
+    "Ngày hiệu lực": "05/08/2011",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "01/2011/QĐ-KTNN",
+    "Trích yếu": "về việc sửa đổi, bổ sung Hệ thống mẫu biểu hồ sơ kiểm toán ban hành kèm theo Quyết định số 02/2007/QĐ-KTNN ngày 26/6/2007 của Tổng Kiểm toán Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-11590.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2011-07-25",
+  "files": [
+    {
+      "name": "2011_419 + 420-01_2011_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8jMElffCpBprWTCVw-Y6_3gniwilLByPwVyxVDw6XD1n5pcrgM_iY853mswrelcQXW4D_9indsh1-VHg085XeA~~&file_name=2011_419+%2b+420-01_2011_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/11595/2011_419---420-01_2011_QĐ-KTNN.pdf",
+      "sha256": "4326775daf43d5e528313a3b64b71469f9aa0247197734609adc0679a5db59a0",
+      "bytes": 928180,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_421 + 422-01_2011_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrd5MQmjEEmedzvWoq6kzG6GbAP7FPx0Dy31ZxF1BC1zo3GvEKEpczl3bmQ_w86GPveb-yhU6Nkadqav2KCl4Ag~~&file_name=2011_421+%2b+422-01_2011_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/11595/2011_421---422-01_2011_QĐ-KTNN.pdf",
+      "sha256": "a437473453c69551c2f15fd416f4e4a91311b82291ed0996c194a7dd9ba49cdf",
+      "bytes": 1037500,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

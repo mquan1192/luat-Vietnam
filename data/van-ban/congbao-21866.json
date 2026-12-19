@@ -243,10 +243,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 168/2016/NĐ-CP ngày 27 tháng 12 năm 2016 của Chính phủ) Mẫu số 01 Mẫu hợp đồng khoán Mẫu số 02 Đơn đề nghị nhận khoán Mẫu số 03 Đề nghị nhận khoán Mẫu số 04 Hợp đồng khoán Mẫu số 05 Biên bản giao, nhận khoán Mẫu số 06 Biên bản nghiệm thu, thanh lý hợp đồng khoán Mẫu số 01 TÊN TỔ CHỨC",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 168/2016/NĐ-CP ngày 27 tháng 12 năm 2016 của Chính phủ) Mẫu số 01 Mẫu hợp đồng khoán Mẫu số 02 Đơn đề nghị nhận khoán Mẫu số 03 Đề nghị nhận khoán Mẫu số 04 Hợp đồng khoán Mẫu số 05 Biên bản giao, nhận khoán Mẫu số 06 Biên bản nghiệm thu, thanh lý hợp đồng khoán Mẫu số 01 TÊN TỔ CHỨC",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨAVIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ................, ngày........ tháng......... năm......",
         "HỢP ĐỒNG KHOÁN",
@@ -569,8 +579,7 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "01/CP",
-      "id": "vanban-3121"
+      "so_ky_hieu": "01/CP"
     },
     {
       "loai": "thay_the",

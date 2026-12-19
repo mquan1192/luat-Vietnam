@@ -1015,7 +1015,12 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết điểm đ khoản 2 Điều 29, khoản 2 Điều 31, điểm đ khoản 1 Điều 32 Nghị định này.",
         "2. Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định chi tiết điểm đ khoản 2 Điều 36, điểm đ khoản 2 Điều 38 Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Trưởng ban Ban quản lý khu công nghệ cao và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Trưởng ban Ban quản lý khu công nghệ cao và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Lưu Quang |"
       ]
     }
@@ -1024,16 +1029,28 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
-  "bi_tac_dong": [
+  "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "263/2026/NĐ-CP",
-      "id": "congbao-470004"
+      "so_ky_hieu": "31/2021/NĐ-CP",
+      "id": "congbao-33579"
     },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "99/2003/NĐ-CP",
+      "id": "vanban-12198"
+    }
+  ],
+  "bi_tac_dong": [
     {
       "loai": "thay_the",
       "so_ky_hieu": "260/2026/NĐ-CP",
       "id": "congbao-469961"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "263/2026/NĐ-CP",
+      "id": "congbao-470004"
     }
   ],
   "tinh_trang": "het_hieu_luc"

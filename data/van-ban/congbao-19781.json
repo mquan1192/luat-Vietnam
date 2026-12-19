@@ -470,12 +470,28 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc",
-        "CHỨNG CHỈ HÀNH NGHỀ THÚ Y",
-        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
-        "Phụ lục I MẪU CHỨNG CHỈ HÀNH NGHỀ THÚ Y (Kèm theo Nghị định số 35/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ)",
+        "CHỨNG CHỈ HÀNH NGHỀ THÚ Y"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "MẪU CHỨNG CHỈ HÀNH NGHỀ THÚ Y (Kèm theo Nghị định số 35/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ)",
+      "noi_dung": [
         "………………………………………………………...",
         "Chứng chỉ có giá trị đến ………………………………",
         "SỐ ĐĂNG KÝ………/TY-CCHN",
@@ -500,8 +516,14 @@
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "CHỨNG CHỈ HÀNH NGHỀ THÚ Y",
-        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
-        "Phụ lục II MẪU CHỨNG CHỈ HÀNH NGHỀ THÚ Y (Kèm theo Nghị định số 35/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ)",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "MẪU CHỨNG CHỈ HÀNH NGHỀ THÚ Y (Kèm theo Nghị định số 35/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ)",
+      "noi_dung": [
         "........................................................................................",
         "...., ngày..... tháng......... năm 201...",
         "CHI CỤC TRƯỞNG",
@@ -524,8 +546,14 @@
         "SỐ ĐĂNG KÝ………/TY-CCHN",
         "4x6 Ảnh",
         "CHI CỤC THÚ Y",
-        "SỞ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN",
-        "Phụ lục III MẪU ĐƠN ĐĂNG Kí CẤP CHỨNG CHỈ HÀNH NGHỀ THÚ Y (Kốm theo Nghị định số 35/2016/NĐ-CP ngày 15 thỏng 5 năm 2016 của Chớnh phủ) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐĂNG Kí CẤP CHỨNG CHỈ HÀNH NGHỀ THÚ Y Kớnh gửi: Cục Thỳ y Tờn tụi là: ..............................................................................................................",
+        "SỞ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "MẪU ĐƠN ĐĂNG Kí CẤP CHỨNG CHỈ HÀNH NGHỀ THÚ Y (Kốm theo Nghị định số 35/2016/NĐ-CP ngày 15 thỏng 5 năm 2016 của Chớnh phủ) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐĂNG Kí CẤP CHỨNG CHỈ HÀNH NGHỀ THÚ Y Kớnh gửi: Cục Thỳ y Tờn tụi là: ..............................................................................................................",
+      "noi_dung": [
         "Ngày tháng năm sinh:... ........................................................................................",
         "Địa chỉ thường trú:.... ............................................................................................",
         "Bằng cấp chuyên môn:..........................................................................................",
@@ -614,9 +642,23 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "98/2011/NĐ-CP",
+      "id": "congbao-1573"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "79/2015/QH13",
       "id": "congbao-15261"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "119/2008/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2005/NĐ-CP",
+      "id": "vanban-14654"
     }
   ],
   "bi_tac_dong": [

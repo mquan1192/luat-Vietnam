@@ -724,10 +724,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Tài chính hướng dẫn thi hành các điều, khoản được giao tại Nghị định.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục MẪU QUẢN LÝ HẢI QUAN ĐỐI VỚI HOẠT ĐỘNG KINH DOANH HÀNG MIỄN THUẾ, KHO BÃI, ĐỊA ĐIỂM LÀM THỦ TỤC HẢI QUAN, TẬP KẾT, KIỂM TRA, GIÁM SÁT HẢI QUAN (Kèm theo Nghị định số 68/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp giấy chứng nhận đủ điều kiện kinh doanh hàng miễn thuế; công nhận, xác nhận kho bãi, địa điểm làm thủ tục hải quan, tập kết, kiểm tra, giám sát hải quan Mẫu số 02 Thông báo hoạt động trở lại cửa hàng miễn thuế, kho bãi, địa điểm làm thủ tục hải quan, tập kết, kiểm tra, giám sát hải quan Mẫu số 01 TÊN DOANH NGHIỆP",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU QUẢN LÝ HẢI QUAN ĐỐI VỚI HOẠT ĐỘNG KINH DOANH HÀNG MIỄN THUẾ, KHO BÃI, ĐỊA ĐIỂM LÀM THỦ TỤC HẢI QUAN, TẬP KẾT, KIỂM TRA, GIÁM SÁT HẢI QUAN (Kèm theo Nghị định số 68/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp giấy chứng nhận đủ điều kiện kinh doanh hàng miễn thuế; công nhận, xác nhận kho bãi, địa điểm làm thủ tục hải quan, tập kết, kiểm tra, giám sát hải quan Mẫu số 02 Thông báo hoạt động trở lại cửa hàng miễn thuế, kho bãi, địa điểm làm thủ tục hải quan, tập kết, kiểm tra, giám sát hải quan Mẫu số 01 TÊN DOANH NGHIỆP",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ........, ngày... tháng... năm....",
         "ĐƠN ĐỀ NGHỊ.................. (1)",
@@ -809,6 +819,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "67/2020/NĐ-CP",
       "id": "congbao-31512"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "439/2026/NĐ-CP",
+      "id": "vanban-220580"
     }
   ],
   "tinh_trang": "con_hieu_luc"

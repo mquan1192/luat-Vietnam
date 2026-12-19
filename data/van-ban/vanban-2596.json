@@ -306,16 +306,30 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "370/HĐBT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "119/HĐBT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/CP"
+    }
+  ],
   "bi_tac_dong": [
     {
-      "loai": "sua_doi",
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "09/2001/NĐ-CP",
       "id": "vanban-8590"
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "30/CP",
-      "id": "vanban-3834"
+      "so_ky_hieu": "09/2001/NĐ-CP",
+      "id": "vanban-8590"
     }
   ]
 }

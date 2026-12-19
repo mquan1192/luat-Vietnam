@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-11-20",
   "ngay_hieu_luc": "2027-01-05",
-  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 143/2024/NĐ-CР ngày 01 tháng 11 năm 2024 của Chính phủ quy định về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 143/2024/NĐ-CP ngày 01 tháng 11 năm 2024 của Chính phủ quy định về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động",
   "nguoi_ky": "Phạm Thị Thanh Trà",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -169,7 +169,12 @@
         "b) Mẫu số 04 và Mẫu số 05 tại Phụ lục II ban hành kèm theo Nghị định số 129/2025/NĐ-CP.",
         "3. Đối với các vụ tai nạn lao động của người lao động làm việc không theo hợp đồng lao động xảy ra trước ngày Nghị định này có hiệu lực thi hành mà chưa được khai báo hoặc đã được khai báo nhưng chưa tiến hành điều tra tai nạn lao động thì việc khai báo, điều tra tai nạn lao động thực hiện theo quy định tại Nghị định này.",
         "4. Trường hợp các văn bản quy phạm pháp luật viện dẫn tại Nghị định số 143/2024/NĐ-CP và Nghị định này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo quy định tương ứng tại văn bản sửa đổi, bổ sung hoặc thay thế đó.",
-        "5. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "5. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     },
@@ -339,8 +344,14 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "129/2025/NĐ-CP",
+      "id": "congbao-45076"
+    },
+    {
       "loai": "sua_doi",
-      "so_ky_hieu": "143/2024/NĐ-C"
+      "so_ky_hieu": "143/2024/NĐ-CP",
+      "id": "congbao-43119"
     }
   ],
   "tinh_trang": "chua_co_hieu_luc"

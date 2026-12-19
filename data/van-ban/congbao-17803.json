@@ -245,10 +245,20 @@
         "c) Quá thời hạn phải thực hiện công nhận, công nhận lại doanh nghiệp quốc phòng, an ninh 06 tháng theo quy định tại Nghị định này mà không được Bộ Quốc phòng, Bộ Công an hoàn thiện Hồ sơ đề nghị công nhận, công nhận lại doanh nghiệp quốc phòng, an ninh để gửi Bộ Kế hoạch và Đầu tư thẩm định.",
         "2. Bộ Tài chính chủ trì, phối hợp với Bộ Lao động - Thương binh và Xã hội, Bộ Quốc phòng, Bộ Công an hướng dẫn thực hiện quy định tại Điều 6 Nghị định này.",
         "3. Căn cứ vào quy định của pháp luật, Bộ Quốc phòng, Bộ Công an hướng dẫn thực hiện chế độ báo cáo, công bố thông tin đối với doanh nghiệp quốc phòng, an ninh; tiêu chuẩn, điều kiện, quy trình bổ nhiệm, miễn nhiệm, cách chức, khen thưởng, kỷ luật đối với các chức danh quản lý của doanh nghiệp quốc phòng, an ninh do mình quản lý.",
-        "4. Các tổ chức, cá nhân liên quan đến tổ chức quản lý và hoạt động của doanh nghiệp quốc phòng, an ninh chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các tổ chức, cá nhân liên quan đến tổ chức quản lý và hoạt động của doanh nghiệp quốc phòng, an ninh chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC NGÀNH, LĨNH VỰC HOẶC ĐỊA BÀN TRỰC TIẾP PHỤC VỤ QUỐC PHÒNG, AN NINH DO DOANH NGHIỆP QUỐC PHÒNG, AN NINH THỰC HIỆN (Ban hành kèm theo Nghị định số 93/2015/NĐ-CP ngày 15 tháng 10 năm 2015 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC NGÀNH, LĨNH VỰC HOẶC ĐỊA BÀN TRỰC TIẾP PHỤC VỤ QUỐC PHÒNG, AN NINH DO DOANH NGHIỆP QUỐC PHÒNG, AN NINH THỰC HIỆN (Ban hành kèm theo Nghị định số 93/2015/NĐ-CP ngày 15 tháng 10 năm 2015 của Chính phủ)",
+      "noi_dung": [
         "1. Sản xuất thuốc nổ, vật liệu nổ phục vụ quốc phòng, an ninh.",
         "2. Sản xuất hóa chất và vật tư hóa chất chuyên dụng phục vụ quốc phòng, an ninh.",
         "3. Nghiên cứu, sản xuất, sửa chữa, cải tiến vũ khí, khí tài, công cụ hỗ trợ phục vụ quốc phòng, an ninh; phương tiện, thiết bị, tài liệu kỹ thuật mật mã; phương tiện, thiết bị kỹ thuật nghiệp vụ chuyên dùng cơ yếu phục vụ quốc phòng, an ninh.",
@@ -268,5 +278,19 @@
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "104/2010/NĐ-CP",
+      "id": "congbao-1800"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "47/2021/NĐ-CP",
+      "id": "congbao-33620"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

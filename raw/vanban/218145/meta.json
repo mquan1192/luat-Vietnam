@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "218145",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218145&classid=1",
+  "fetched_at": "2026-12-19T18:33:03.256283201Z",
+  "page_sha256": "a5e7de762332d2a1bc37525a5e6020b8b12205eddf47b41af812b37c77794a00",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/05/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "1169/QĐ-BGDĐT",
+    "Trích yếu": "Ban hành Chuẩn chương trình đào tạo Khối ngành Kiến trúc - Xây dựng trình độ đại học"
+  },
+  "files": [
+    {
+      "name": "1169-bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/1169-bgddt.pdf",
+      "path": "raw/vanban/218145/1169-bgddt.pdf",
+      "sha256": "f51920414c96a0079689667c81534736b2146419354e675a530fbdcfa84ced61",
+      "bytes": 1174161,
+      "content_type": "application/pdf"
+    }
+  ]
+}

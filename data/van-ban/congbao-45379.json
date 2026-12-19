@@ -808,7 +808,12 @@
       "noi_dung": [
         "1. Bộ Tài chính quy định chi tiết các điều, khoản được giao tại Nghị định và hướng dẫn thực hiện Nghị định này theo chức năng, nhiệm vụ đảm bảo yêu cầu quản lý.",
         "2. Bộ Tài chính quy định cụ thể đối với hàng hóa, dịch vụ không thuộc phạm vi điều chỉnh của Nghị định này và Luật Thuế giá trị gia tăng.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNGy] Hồ Đức Phớc |"
       ]
     },
@@ -1570,6 +1575,26 @@
     "Tài chính, thuế, ngân hàng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "100/2016/NĐ-CP",
+      "id": "congbao-20531"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "12/2015/NĐ-CP",
+      "id": "congbao-6680"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "146/2017/NĐ-CP",
+      "id": "congbao-25301"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "91/2014/NĐ-CP",
+      "id": "congbao-6679"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "48/2024/QH15",

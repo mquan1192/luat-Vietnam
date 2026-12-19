@@ -275,7 +275,12 @@
       "so": "5",
       "tieu_de": "Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng công báo.",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị các doanh nghiệp nhà nước và các tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị các doanh nghiệp nhà nước và các tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận : - Ban Bí thư Trung ương Đảng (để báo cáo), - ủy ban Thường vụ Quốc hội, - Thủ tướng, các PTT Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc TW, - Văn phòng Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng TW và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Toà án nhân dân tối cao, - Các Tổng công ty nhà nước, - Cơ quan Trung ương của các đoàn thể, - Công báo, - VPCP : BTCN, các PCN, các Vụ, Cục, các đơn vị trực thuộc, - Lưu : CN ( 5b), VT. | TM. Chính phủ Thủ tướng Phan Văn Khải - Đã ký |"
       ]
     }
@@ -286,6 +291,14 @@
     "Doanh nghiệp, đầu tư, thương mại"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "12/CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "52/CP"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "12/2000/NĐ-CP"

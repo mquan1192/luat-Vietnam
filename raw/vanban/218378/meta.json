@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218378",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218378&classid=1",
+  "fetched_at": "2026-12-19T18:35:34.687509564Z",
+  "page_sha256": "207561328f40bb936e8e9770a7e599417a726c0be7268eb11d225853f507a064",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/05/2026",
+    "Ngày hiệu lực": "31/05/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "60/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý, sử dụng và quyết toán kinh phí chi thường xuyên ngân sách nhà nước thực hiện Chương trình mục tiêu quốc gia về xây dựng nông thôn mới, giảm nghèo bền vững và phát triển kinh tế xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2026 - 2035, giai đoạn I: từ năm 2026 đến năm 2030"
+  },
+  "files": [
+    {
+      "name": "60-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/60-btc.pdf",
+      "path": "raw/vanban/218378/60-btc.pdf",
+      "sha256": "e950340b5b21ee95d8c57ca036746dc6dd98b55fab03a291ab5426ae1e4da564",
+      "bytes": 7889411,
+      "content_type": "application/pdf"
+    }
+  ]
+}

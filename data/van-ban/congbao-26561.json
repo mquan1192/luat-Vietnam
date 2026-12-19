@@ -79,14 +79,24 @@
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
         "2. Bộ Nông nghiệp và Phát triển nông thôn có trách nhiệm quản lý các thuốc thú y có chứa chất ma túy và tiền chất theo quy định tại Nghị định số 58/2003/NĐ-CP ngày 29 tháng 5 năm 2003 của Chính phủ quy định về kiểm soát nhập khẩu, xuất khẩu, vận chuyển quá cảnh lãnh thổ Việt Nam chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần và Nghị định số 80/2001/NĐ-CP ngày 05 tháng 11 năm 2001 của Chính phủ hướng dẫn việc kiểm soát các hoạt động hợp pháp liên quan đến ma túy ở trong nước.",
-        "3. Khi phát hiện chất mới chưa có trong các danh mục chất ma túy và tiền chất ban hành kèm theo Nghị định này liên quan đến việc sản xuất, điều chế, sử dụng chất ma túy hoặc theo quy định tại 03 Công ước của Liên hợp quốc về phòng, chống ma túy thì Bộ Công an có trách nhiệm chủ trì, phối hợp với Bộ Y tế, Bộ Công Thương, Bộ Khoa học và Công nghệ, Bộ Nông nghiệp và Phát triển nông thôn và các cơ quan có liên quan xem xét, trình Chính phủ sửa đổi, bổ sung và công bố các danh mục đó./.",
+        "3. Khi phát hiện chất mới chưa có trong các danh mục chất ma túy và tiền chất ban hành kèm theo Nghị định này liên quan đến việc sản xuất, điều chế, sử dụng chất ma túy hoặc theo quy định tại 03 Công ước của Liên hợp quốc về phòng, chống ma túy thì Bộ Công an có trách nhiệm chủ trì, phối hợp với Bộ Y tế, Bộ Công Thương, Bộ Khoa học và Công nghệ, Bộ Nông nghiệp và Phát triển nông thôn và các cơ quan có liên quan xem xét, trình Chính phủ sửa đổi, bổ sung và công bố các danh mục đó./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |",
         "Danh mục I",
         "CÁC CHẤT MA TÚY TUYỆT ĐỐI CẤM SỬ DỤNG TRONG Y HỌC",
         "VÀ ĐỜI SỐNG XÃ HỘI; VIỆC SỬ DỤNG CÁC CHẤT NÀY",
         "TRONG PHÂN TÍCH, KIỂM NGHIỆM, NGHIÊN CỨU KHOA HỌC,",
         "ĐIỀU TRA TỘI PHẠM THEO QUY ĐỊNH ĐẶC BIỆT",
-        "CỦA CƠ QUAN CÓ THẨM QUYỀN",
+        "CỦA CƠ QUAN CÓ THẨM QUYỀN"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 73/2018/NĐ-CP",
         "ngày 15 tháng 5 năm 2018 của Chính phủ)",
         "IA. Các chất và muối, đồng phân, ester, ether và muối của các đồng phân, ester, ether có thể tồn tại của các chất này",
@@ -698,7 +708,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "126/2015/NĐ-CP",
       "id": "congbao-18293"
     },

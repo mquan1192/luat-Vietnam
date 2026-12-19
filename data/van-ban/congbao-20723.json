@@ -513,10 +513,20 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh chịu trách nhiệm thi hành Nghị định này.",
-        "2. Bộ trưởng Bộ Y tế trong phạm vi nhiệm vụ, quyền hạn của mình phối hợp với các Bộ, ngành có liên quan quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Nghị định này để đáp ứng yêu cầu quản lý nhà nước về hoạt động tiêm chủng./.",
+        "2. Bộ trưởng Bộ Y tế trong phạm vi nhiệm vụ, quyền hạn của mình phối hợp với các Bộ, ngành có liên quan quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Nghị định này để đáp ứng yêu cầu quản lý nhà nước về hoạt động tiêm chủng./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục MẪU THÔNG BÁO CƠ SỞ ĐỦ ĐIỀU KIỆN TIÊM CHỦNG (Kèm theo Nghị định số 104/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) .......1.......",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU THÔNG BÁO CƠ SỞ ĐỦ ĐIỀU KIỆN TIÊM CHỦNG (Kèm theo Nghị định số 104/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) .......1.......",
+      "noi_dung": [
         ".......2.......",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:....../...3...",
@@ -538,7 +548,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "13/2024/NĐ-CP",
       "id": "congbao-41280"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "165/2026/NĐ-CP",
+      "id": "congbao-469583"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

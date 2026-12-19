@@ -1344,7 +1344,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương XI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -1503,6 +1508,46 @@
       "loai": "huong_dan",
       "so_ky_hieu": "36/2018/QH14",
       "id": "congbao-27808"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "107/2006/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "150/2013/NĐ-CP",
+      "id": "congbao-9397"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "158/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "211/2013/NĐ-CP",
+      "id": "congbao-641"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "47/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "59/2013/NĐ-CP",
+      "id": "congbao-7056"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/2007/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2013/NĐ-CP",
+      "id": "congbao-7430"
     }
   ],
   "bi_tac_dong": [
@@ -1515,11 +1560,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "184/2026/NĐ-CP",
       "id": "congbao-469659"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "184/2026/NĐ-CР",
-      "id": "vanban-218255"
     }
   ],
   "tinh_trang": "con_hieu_luc"

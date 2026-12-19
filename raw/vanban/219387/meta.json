@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219387",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219387&classid=1",
+  "fetched_at": "2026-12-19T18:32:36.537890238Z",
+  "page_sha256": "50504b53f0ae3e819a65702788660abd24fedcf017b00161683daa52d8148f25",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/08/2026",
+    "Ngày hiệu lực": "27/08/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "71/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về hội đồng trường của cơ sở giáo dục đại học tư thục và cơ sở giáo dục nghề nghiệp tư thục"
+  },
+  "files": [
+    {
+      "name": "71-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/71-bgddt.signed.pdf",
+      "path": "raw/vanban/219387/71-bgddt.signed.pdf",
+      "sha256": "1ac33778af6824d4b3b17765da76a715f771766c5db6b5fb95f23c0080e7b45e",
+      "bytes": 5790701,
+      "content_type": "application/pdf"
+    }
+  ]
+}

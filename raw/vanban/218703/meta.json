@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218703",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218703&classid=1",
+  "fetched_at": "2026-12-19T18:40:11.119535599Z",
+  "page_sha256": "1fc5d8d75df823f955801156e38375bec87ce639f97eb5902ab4dc8397bae307",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "24/2026/TT-BYT",
+    "Trích yếu": "Quy định về xác định mức độ rủi ro, biện pháp quản lý đối với sản phẩm, hàng hóa là thiết bị y tế và sửa đổi, bổ sung một số điều của Thông tư số 05/2022/TT-BYT quy định chi tiết thi hành một số điều của Nghị định số 98/2021/NĐ-CP về quản lý thiết bị y tế"
+  },
+  "files": [
+    {
+      "name": "24-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/24-byt.signed.pdf",
+      "path": "raw/vanban/218703/24-byt.signed.pdf",
+      "sha256": "279f776ea2f988963a0750b31d9d4e9b00b6e4ed4718ea2fc740d79624d30452",
+      "bytes": 823700,
+      "content_type": "application/pdf"
+    }
+  ]
+}
