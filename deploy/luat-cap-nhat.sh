@@ -22,7 +22,7 @@ CB_LOAI="${LUAT_CB_LOAI:-luat,phap-lenh,nghi-quyet,nghi-quyet-lien-tich,nghi-din
 # 30 ngày trước để không sót văn bản cuối tháng 12.
 TU_NAM="$(TZ=Asia/Ho_Chi_Minh date -d '30 days ago' +%Y)"
 "$LUAT_BIN" vanban --co-quan quoc-hoi,ubtvqh,chinh-phu,thu-tuong,moi-co-quan \
-  --tu-nam "$TU_NAM" --tat-ca --no-build || rc=$?
+  --tu-nam "$TU_NAM" --tat-ca --moi-nhat --no-build || rc=$?
 # Chuyển .doc/.rtf và nhận dạng chữ PDF scan nếu máy có công cụ; thiếu thì văn bản vẫn vào kho,
 # kèm ghi chú "chưa chuyển đổi" / "chưa nhận dạng chữ" (bù sau bằng `luat tai-goc`).
 if command -v soffice >/dev/null 2>&1 || command -v libreoffice >/dev/null 2>&1; then

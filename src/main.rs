@@ -43,6 +43,12 @@ enum Cmd {
         /// Chỉ lấy văn bản có đường dẫn chứa chuỗi này (vd. vbhn-vpqh = luật, pháp lệnh hợp nhất).
         #[arg(long)]
         chi_gom: Option<String>,
+        /// Chỉ lấy văn bản quy phạm (số hiệu có năm, vd. 37/2026/QĐ-TTg), bỏ quyết định cá biệt.
+        #[arg(long)]
+        chi_qppl: bool,
+        /// Bắt đầu đọc danh sách từ trang này (chạy bù theo từng đoạn cùng --max-pages).
+        #[arg(long, default_value_t = 1)]
+        tu_trang: u32,
         /// Không dựng lại KB sau khi thu thập.
         #[arg(long)]
         no_build: bool,
@@ -64,6 +70,10 @@ enum Cmd {
         /// Lấy cả nghị quyết, văn bản khác (mặc định chỉ Hiến pháp, Bộ luật, Luật).
         #[arg(long)]
         tat_ca: bool,
+        /// Chỉ đọc 500 văn bản mới nhất mỗi cơ quan, năm (trang nguồn giới hạn 500 kết quả một lần
+        /// tìm; mặc định lệnh tìm lại theo từng lĩnh vực để lấy đủ cả năm).
+        #[arg(long)]
+        moi_nhat: bool,
         #[arg(long)]
         limit: Option<usize>,
         #[arg(long, default_value_t = 1000)]
@@ -73,6 +83,17 @@ enum Cmd {
         ocr: bool,
         #[arg(long)]
         no_build: bool,
+    },
+    /// Bù theo số hiệu: tra trên vanban.chinhphu.vn các văn bản đã có trong kho nhưng file nguồn không có toàn văn (không dựng KB).
+    VanbanBu {
+        /// Chỉ tra tối đa N số hiệu.
+        #[arg(long)]
+        limit: Option<usize>,
+        /// Chỉ xét văn bản ban hành năm này.
+        #[arg(long)]
+        nam: Option<i32>,
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
     },
     /// Nhận dạng chữ (OCR) cho PDF scan chưa có lớp chữ, rồi dựng lại KB.
     Ocr {
@@ -158,6 +179,8 @@ fn main() -> Result<()> {
             pdf,
             delay_ms,
             chi_gom,
+            chi_qppl,
+            tu_trang,
             no_build,
         } => {
             if delay_ms < 1000 {
@@ -179,6 +202,8 @@ fn main() -> Result<()> {
                 with_pdf: pdf,
                 limit,
                 url_filter: chi_gom,
+                chi_qppl,
+                tu_trang,
             };
             let st = congbao::crawl(&mut f, &store, &mut manifest, &opts)?;
             eprintln!(
@@ -233,6 +258,7 @@ fn main() -> Result<()> {
             tu_nam,
             den_nam,
             tat_ca,
+            moi_nhat,
             limit,
             delay_ms,
             ocr,
@@ -265,6 +291,7 @@ fn main() -> Result<()> {
                     .map(|(k, _)| *k)
                     .ok_or_else(|| anyhow::anyhow!("không biết loại '{loai}'"))?,
                 limit,
+                moi_nhat,
             };
             let st = luat::vanban::crawl(&mut f, &store, &mut manifest, &o)?;
             eprintln!(
@@ -284,6 +311,30 @@ fn main() -> Result<()> {
             if !no_build {
                 run_build(&store)?;
             }
+            if !st.errors.is_empty() {
+                std::process::exit(2);
+            }
+        }
+        Cmd::VanbanBu {
+            limit,
+            nam,
+            delay_ms,
+        } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên (tôn trọng máy chủ nguồn)");
+            }
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let st =
+                luat::vanban::bu_theo_so(&mut f, &store, &luat::vanban::BuOpts { limit, nam })?;
+            eprintln!(
+                "Bù theo số hiệu: đã tra {}, tải mới {}, đã có {}, không thấy {}, {} lỗi, {} yêu cầu HTTP. Chạy `luat build` để dựng lại KB.",
+                st.xet,
+                st.bu_duoc,
+                st.da_co,
+                st.khong_thay,
+                st.errors.len(),
+                f.requests
+            );
             if !st.errors.is_empty() {
                 std::process::exit(2);
             }

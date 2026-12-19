@@ -186,6 +186,9 @@ pub struct VanbanOpts {
     /// Khóa trong `LOAI` (mặc định "luat").
     pub loai: &'static str,
     pub limit: Option<usize>,
+    /// Chỉ đọc 500 văn bản mới nhất của mỗi cơ quan, năm (không tìm lại theo từng lĩnh vực khi
+    /// danh sách chạm trần). Đủ cho lần cập nhật hằng ngày.
+    pub moi_nhat: bool,
 }
 
 pub struct Stats {
@@ -206,23 +209,33 @@ fn la_luat(trich_yeu: &str) -> bool {
     la_loai("luat", trich_yeu)
 }
 
-fn search_form(
-    hidden: &[(String, String)],
-    org: &str,
-    year: i32,
-    page: Option<u32>,
-) -> Vec<(String, String)> {
+/// Số kết quả tối đa mà trang trả cho một lần tìm. Ô "số dòng mỗi trang" thực chất là giới hạn
+/// tổng số kết quả (lưới luôn hiện 50 dòng một trang, trang báo tổng "1 - 50 | 500"), nên một
+/// lần tìm không bao giờ lấy được quá 500 dòng dù năm đó có nhiều hơn.
+const TRAN_KET_QUA: usize = 500;
+
+/// Một lần tìm trên form: cơ quan, năm, lĩnh vực ("0" = tất cả), từ khóa, giới hạn kết quả.
+#[derive(Debug, Clone)]
+pub struct Tim<'a> {
+    pub org: &'a str,
+    pub year: i32,
+    pub cat: &'a str,
+    pub keyword: &'a str,
+    pub gioi_han: usize,
+}
+
+fn search_form(hidden: &[(String, String)], q: &Tim, page: Option<u32>) -> Vec<(String, String)> {
     let mut f: Vec<(String, String)> = hidden
         .iter()
         .filter(|(k, _)| k != "__EVENTTARGET" && k != "__EVENTARGUMENT")
         .cloned()
         .collect();
     let c = |s: &str| format!("{CTRL}${s}");
-    f.push((c("drdDocCategory"), "0".into()));
-    f.push((c("drdDocOrg"), org.into()));
-    f.push((c("drdDocYear"), year.to_string()));
-    f.push((c("txtSearchKeyword"), String::new()));
-    f.push((c("drdRecordPerPage"), "500".into()));
+    f.push((c("drdDocCategory"), q.cat.into()));
+    f.push((c("drdDocOrg"), q.org.into()));
+    f.push((c("drdDocYear"), q.year.to_string()));
+    f.push((c("txtSearchKeyword"), q.keyword.into()));
+    f.push((c("drdRecordPerPage"), q.gioi_han.to_string()));
     match page {
         None => {
             f.push(("__EVENTTARGET".into(), String::new()));
@@ -237,18 +250,39 @@ fn search_form(
     f
 }
 
-/// Danh sách văn bản của một cơ quan trong một năm (đi hết các trang).
-fn list_year(f: &mut Fetcher, org: &str, year: i32) -> Result<Vec<Row>> {
-    let first = f.get_text(LIST)?;
-    let mut html = String::from_utf8(
-        f.post_form(LIST, &search_form(&hidden_fields(&first), org, year, None))?
-            .body,
-    )
-    .context("trang danh sách không phải UTF-8")?;
+/// Tổng số kết quả trang báo ("1 - 50 | 500"); không có kết quả thì không có số.
+pub fn parse_total(html: &str) -> Option<usize> {
+    let doc = Html::parse_document(html);
+    let t = text(doc.select(&sel("#document_page_info")).next()?);
+    t.rsplit('|').next()?.trim().parse().ok()
+}
+
+/// Các giá trị (trừ "0" = tất cả) của một ô chọn trong form.
+pub fn select_values(html: &str, name: &str) -> Vec<String> {
+    let doc = Html::parse_document(html);
+    let Some(s) = doc.select(&sel(&format!("#{CTRL}_{name}"))).next() else {
+        return vec![];
+    };
+    s.select(&sel("option"))
+        .filter_map(|o| o.value().attr("value"))
+        .filter(|v| !v.is_empty() && *v != "0")
+        .map(String::from)
+        .collect()
+}
+
+/// Một lần tìm, đi hết các trang của kết quả. Trả về (các dòng, tổng số trang báo).
+fn tim_het_trang(
+    f: &mut Fetcher,
+    hidden: &[(String, String)],
+    q: &Tim,
+) -> Result<(Vec<Row>, usize)> {
+    let mut html = String::from_utf8(f.post_form(LIST, &search_form(hidden, q, None))?.body)
+        .context("trang danh sách không phải UTF-8")?;
+    let total = parse_total(&html).unwrap_or(0);
     let mut rows = parse_rows(&html);
     let mut page = 2;
     while has_page(&html, page) && page < 100 {
-        let form = search_form(&hidden_fields(&html), org, year, Some(page));
+        let form = search_form(&hidden_fields(&html), q, Some(page));
         html = String::from_utf8(f.post_form(LIST, &form)?.body)?;
         let more = parse_rows(&html);
         if more.is_empty() {
@@ -257,8 +291,63 @@ fn list_year(f: &mut Fetcher, org: &str, year: i32) -> Result<Vec<Row>> {
         rows.extend(more);
         page += 1;
     }
+    Ok((rows, total))
+}
+
+fn bo_trung(rows: &mut Vec<Row>) {
     let mut seen = HashSet::new();
     rows.retain(|r| seen.insert(r.docid.clone()));
+}
+
+/// Danh sách văn bản của một cơ quan trong một năm (đi hết các trang). Một lần tìm chỉ trả tối đa
+/// 500 dòng; năm nào chạm trần đó thì tìm lại theo từng lĩnh vực rồi gộp, lĩnh vực nào còn chạm
+/// trần thì báo để biết danh sách có thể chưa đủ.
+fn list_year(f: &mut Fetcher, org: &str, year: i32, moi_nhat: bool) -> Result<Vec<Row>> {
+    let first = f.get_text(LIST)?;
+    let hidden = hidden_fields(&first);
+    let q = Tim {
+        org,
+        year,
+        cat: "0",
+        keyword: "",
+        gioi_han: TRAN_KET_QUA,
+    };
+    let (mut rows, total) = tim_het_trang(f, &hidden, &q)?;
+    if total >= TRAN_KET_QUA && !moi_nhat {
+        eprintln!("  năm {year}: chạm trần {TRAN_KET_QUA} kết quả, tìm lại theo từng lĩnh vực");
+        for cat in select_values(&first, "drdDocCategory") {
+            let (more, t) = tim_het_trang(
+                f,
+                &hidden,
+                &Tim {
+                    cat: &cat,
+                    ..q.clone()
+                },
+            )?;
+            if t >= TRAN_KET_QUA {
+                eprintln!(
+                    "  ! năm {year}, lĩnh vực {cat} vẫn chạm trần {TRAN_KET_QUA}, có thể thiếu"
+                );
+            }
+            rows.extend(more);
+        }
+    }
+    bo_trung(&mut rows);
+    Ok(rows)
+}
+
+/// Tra một số hiệu bằng ô từ khóa, mọi cơ quan, mọi năm.
+pub fn tra_so(f: &mut Fetcher, so: &str) -> Result<Vec<Row>> {
+    let first = f.get_text(LIST)?;
+    let q = Tim {
+        org: "0",
+        year: 0,
+        cat: "0",
+        keyword: so,
+        gioi_han: 50,
+    };
+    let (mut rows, _) = tim_het_trang(f, &hidden_fields(&first), &q)?;
+    bo_trung(&mut rows);
     Ok(rows)
 }
 
@@ -395,7 +484,7 @@ pub fn crawl(
         let started = Utc::now();
         let mut ok = true;
         'years: for year in (o.tu_nam..=o.den_nam).rev() {
-            let rows = match list_year(f, org, year) {
+            let rows = match list_year(f, org, year, o.moi_nhat) {
                 Ok(r) => r,
                 Err(e) => {
                     ok = false;
@@ -471,6 +560,117 @@ pub fn crawl(
     Ok(st)
 }
 
+pub struct BuOpts {
+    pub limit: Option<usize>,
+    /// Chỉ xét văn bản ban hành năm này.
+    pub nam: Option<i32>,
+}
+
+#[derive(Debug, Default)]
+pub struct BuStats {
+    pub xet: usize,
+    pub bu_duoc: usize,
+    pub da_co: usize,
+    pub khong_thay: usize,
+    pub errors: Vec<String>,
+}
+
+/// Văn bản trong catalog chưa có điều nào, nguồn không phải vanban, file gốc không chứa toàn văn:
+/// (số hiệu, cơ quan ban hành).
+fn can_bu(store: &Store, nam: Option<i32>) -> Result<Vec<(String, String)>> {
+    let mut out = Vec::new();
+    let mut seen = HashSet::new();
+    let goi = store.root.join(crate::build::GOI_DIR);
+    for base in [store.root.clone(), goi] {
+        let cat = base.join("data/catalog.json");
+        if !cat.exists() {
+            continue;
+        }
+        let v: serde_json::Value = serde_json::from_slice(&std::fs::read(&cat)?)?;
+        for d in v["van_ban"].as_array().into_iter().flatten() {
+            let (Some(id), Some(so)) = (d["id"].as_str(), d["so_ky_hieu"].as_str()) else {
+                continue;
+            };
+            if d["so_dieu"].as_u64().unwrap_or(0) > 0 || id.starts_with(&format!("{SOURCE}-")) {
+                continue;
+            }
+            if let Some(n) = nam {
+                if !d["ngay_ban_hanh"]
+                    .as_str()
+                    .is_some_and(|x| x.starts_with(&format!("{n}-")))
+                {
+                    continue;
+                }
+            }
+            let jp = base.join("data/van-ban").join(format!("{id}.json"));
+            let Ok(raw) = std::fs::read(&jp) else {
+                continue;
+            };
+            let j: serde_json::Value = serde_json::from_slice(&raw)?;
+            let note = j["ghi_chu"].as_str().unwrap_or("");
+            if !(note.starts_with("File của nguồn không chứa toàn văn")
+                || note.starts_with("Chưa có file gốc"))
+            {
+                continue;
+            }
+            if seen.insert(crate::thieu::norm(so)) {
+                out.push((
+                    so.to_string(),
+                    d["co_quan"].as_str().unwrap_or("").to_string(),
+                ));
+            }
+        }
+    }
+    Ok(out)
+}
+
+/// Bù theo số hiệu: tra từng số hiệu còn thiếu toàn văn trên vanban.chinhphu.vn bằng ô từ khóa,
+/// thấy đúng số hiệu thì tải về (không dựng KB).
+pub fn bu_theo_so(f: &mut Fetcher, store: &Store, o: &BuOpts) -> Result<BuStats> {
+    let mut st = BuStats::default();
+    let ds = can_bu(store, o.nam)?;
+    eprintln!(
+        "{} số hiệu cần tra (nguồn khác vanban, file gốc không có toàn văn).",
+        ds.len()
+    );
+    for (so, co_quan) in ds {
+        if o.limit.is_some_and(|l| st.xet >= l) {
+            break;
+        }
+        st.xet += 1;
+        let want = crate::thieu::norm(&so);
+        let rows = match tra_so(f, &so) {
+            Ok(r) => r,
+            Err(e) => {
+                eprintln!("  x {so}: lỗi tra cứu: {e:#}");
+                st.errors.push(format!("{so}: {e:#}"));
+                continue;
+            }
+        };
+        let Some(row) = rows.iter().find(|r| crate::thieu::norm(&r.so) == want) else {
+            eprintln!("  - {so}: không thấy trên vanban.chinhphu.vn");
+            st.khong_thay += 1;
+            continue;
+        };
+        if store.has_raw(SOURCE, &row.docid) {
+            eprintln!("  = {so}: đã có raw/vanban/{}", row.docid);
+            st.da_co += 1;
+            continue;
+        }
+        match fetch_doc(f, store, row, &co_quan) {
+            Ok(()) => {
+                eprintln!("  + {so}: đã tải docid {}", row.docid);
+                st.bu_duoc += 1;
+            }
+            Err(e) => {
+                eprintln!("  x {so} (docid {}): {e:#}", row.docid);
+                st.errors.push(format!("{so} (docid {}): {e:#}", row.docid));
+            }
+        }
+    }
+    Ok(st)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -481,7 +681,12 @@ mod tests {
 <td><span class="issued-date">20/11/2018</span></td>
 <td><a href='/?pageid=27160&docid=206103&classid=1'><span class="substract">Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch</span></a>
 <div class="bl-doc-files"><div class="bl-doc-file"><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/35.2018.qh14.pdf">Tài liệu đính kèm</a></div></div></td></tr>
-</table><a href="javascript:__doPostBack(&#39;ctrl_191017_163$grvDocument&#39;,&#39;Page$2&#39;)">2</a></form>"#;
+</table><a href="javascript:__doPostBack(&#39;ctrl_191017_163$grvDocument&#39;,&#39;Page$2&#39;)">2</a>
+<div class="document-page-info" id="document_page_info">
+            1 - 50 | 500
+        </div>
+<select name="ctrl_191017_163$drdDocCategory" id="ctrl_191017_163_drdDocCategory"><option value="0">Tất cả</option><option value="2">An ninh</option><option value="851">Báo chí</option></select>
+</form>"#;
 
     const DETAIL_HTML: &str = r#"<div id="ctrl_190596_91_Content" class="Content"><table>
 <tr><td class="col1">Số ký hiệu</td><td> 35/2018/QH14</td></tr>
@@ -510,6 +715,30 @@ mod tests {
         assert!(has_page(LIST_HTML, 2));
         assert!(!has_page(LIST_HTML, 3));
         assert_eq!(hidden_fields(LIST_HTML)[0].1, "abc");
+        // Trang báo tổng theo giới hạn đã chọn: 500 nghĩa là chạm trần, phải tách theo lĩnh vực.
+        assert_eq!(parse_total(LIST_HTML), Some(500));
+        assert_eq!(parse_total("<html></html>"), None);
+        assert_eq!(select_values(LIST_HTML, "drdDocCategory"), ["2", "851"]);
+        let q = Tim {
+            org: "0",
+            year: 2026,
+            cat: "851",
+            keyword: "12/2026/NĐ-CP",
+            gioi_han: 500,
+        };
+        let f = search_form(&hidden_fields(LIST_HTML), &q, None);
+        let get = |k: &str| {
+            f.iter()
+                .find(|(n, _)| n.ends_with(k))
+                .map(|(_, v)| v.as_str())
+        };
+        assert_eq!(get("drdDocCategory"), Some("851"));
+        assert_eq!(get("txtSearchKeyword"), Some("12/2026/NĐ-CP"));
+        assert_eq!(get("drdRecordPerPage"), Some("500"));
+        let f2 = search_form(&hidden_fields(LIST_HTML), &q, Some(3));
+        assert!(f2
+            .iter()
+            .any(|(k, v)| k == "__EVENTARGUMENT" && v == "Page$3"));
         let d = parse_detail(DETAIL_HTML);
         assert_eq!(d.attrs["Ngày ban hành"], "20/11/2018");
         assert_eq!(d.attrs["Ngày hiệu lực"], "01/01/2019");

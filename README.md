@@ -99,6 +99,11 @@ cargo build --release
 # Luật, pháp lệnh hợp nhất của Văn phòng Quốc hội
 ./target/release/luat crawl --loai van-ban-hop-nhat --chi-gom vbhn-vpqh
 
+# Chỉ lấy văn bản quy phạm (số hiệu có năm, vd. 37/2026/QĐ-TTg), bỏ quyết định cá biệt (1273/QĐ-TTg)
+./target/release/luat crawl --loai quyet-dinh --chi-qppl --full
+# Chạy bù theo từng đoạn: đọc 50 trang danh sách bắt đầu từ trang 101 (không ghi mốc "đã thu đủ")
+./target/release/luat crawl --loai quyet-dinh --chi-qppl --tu-trang 101 --max-pages 50
+
 # Thêm loại khác: xem danh sách
 ./target/release/luat loai
 ./target/release/luat crawl --loai nghi-dinh,thong-tu
@@ -118,6 +123,7 @@ Nguồn chính thống thứ hai, Hệ thống văn bản Chính phủ (vanban.c
 ./target/release/luat vanban --co-quan ubtvqh --tat-ca   # thêm pháp lệnh, nghị quyết của UBTVQH
 ./target/release/luat vanban --co-quan chinh-phu --loai nghi-dinh   # Nghị định cũ của Chính phủ (cả hoi-dong-chinh-phu)
 ./target/release/luat vanban --co-quan moi-co-quan --tu-nam 2026 --tat-ca   # mọi cơ quan trung ương (cả bộ, ngành), bỏ văn bản UBND, HĐND
+./target/release/luat vanban-bu --limit 20   # tra theo số hiệu các văn bản thiếu toàn văn (--nam 2026 để lọc năm), chỉ tải raw, không dựng KB
 ./target/release/luat ocr                    # nhận dạng chữ cho PDF scan (cần tesseract-ocr, tesseract-ocr-vie)
 ```
 
