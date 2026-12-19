@@ -311,7 +311,13 @@ fn cum_hoi_tai(gp: &[String], ban: &[bool], i: usize) -> usize {
         return 2;
     }
     if i == 0 && n >= 2 && gp[0] == "cach" && !SAU_CACH.contains(&gp[1].as_str()) {
-        return 1;
+        // "cách tính lương hưu": văn bản viết "Mức lương hưu hằng tháng ... được tính như sau", nên
+        // "tính" cũng thôi bắt buộc (xem `phan_tich`, phần từ chỉ ý hỏi).
+        return if n >= 3 && gp[1] == "tinh" && ranh(2) {
+            2
+        } else {
+            1
+        };
     }
     0
 }
@@ -394,10 +400,15 @@ pub fn phan_tich(q: &str) -> PhanTich {
     };
     let con_bat_buoc = (0..n).any(|i| !bo[i] && !la_y[i]);
     // 4. Dựng các phần theo thứ tự gõ.
+    let cach_tinh = da_bo.iter().any(|c| gap(c) == "cach tinh");
     let mut pt = PhanTich {
         da_bo,
         ..PhanTich::default()
     };
+    // Hỏi "cách tính X": điều trả lời thường mang tên "Mức X" và có chữ "tính" trong nội dung.
+    if cach_tinh {
+        pt.tuy.extend(["mức".to_string(), "tính".to_string()]);
+    }
     let mut i = 0;
     while i < n {
         if let Some((len, k)) = khop[i] {
@@ -493,8 +504,10 @@ mod tests {
     #[test]
     fn bo_cum_hoi() {
         let p = phan_tich("cách tính lương hưu");
-        assert_eq!(p.tu, ["tính", "lương", "hưu"]);
-        assert_eq!(p.da_bo, ["cách"]);
+        assert_eq!(p.tu, ["lương", "hưu"]);
+        assert_eq!(p.da_bo, ["cách tính"]);
+        assert_eq!(p.tuy, ["mức", "tính"]);
+        assert_eq!(phan_tich("cách xin giấy phép xây dựng").da_bo, ["cách"]);
         // "cách" trong từ ghép hoặc không đứng đầu câu thì giữ.
         assert!(phan_tich("cách ly y tế").da_bo.is_empty());
         assert!(phan_tich("cải cách tiền lương").da_bo.is_empty());

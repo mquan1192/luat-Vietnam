@@ -647,6 +647,18 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .many{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:0 0 12px;padding:14px 16px;border-radius:12px;background:var(--wash);border:1px solid color-mix(in srgb,var(--pri) 30%,var(--line))}
 .many b{font:800 30px/1 var(--serif);color:var(--pri)}
 .many a{color:var(--pri)}
+.ddau{margin:0 0 16px;padding:18px 20px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));border-left:4px solid var(--goldf);border-radius:12px;background:var(--paper)}
+.ddau-k{margin:0 0 6px;font:600 12.5px/1.4 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--gold)}
+.ddau h2{margin:0 0 4px;font:700 21px/1.35 var(--sans)}
+.ddau h2 a{color:var(--ink);text-decoration:none}
+.ddau h2 a:hover,.ddau h2 a:focus-visible{color:var(--pri);text-decoration:underline}
+.ddau-vb{margin:0 0 12px;color:var(--mute);font-size:14.5px;line-height:1.5}
+.ddau blockquote{margin:0 0 12px;padding:0 0 0 14px;border-left:2px solid var(--line);max-width:74ch;font:17px/1.7 var(--serif);overflow-wrap:anywhere}
+.ddau blockquote p{margin:0 0 8px}
+.ddau blockquote p:last-child{margin:0}
+.ddau-ft{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin:0;font-size:13.5px;line-height:1.5;color:var(--mute)}
+.ddau-ft a{color:var(--pri);font-weight:600;white-space:nowrap}
+@media (max-width:760px){.ddau{padding:14px 14px}.ddau h2{font-size:19px}.ddau blockquote{font-size:16px}}
 .morong{margin:0 0 12px;padding:10px 14px;border-left:3px solid var(--gold,var(--pri));border-radius:8px;background:var(--wash);font-size:.92rem;line-height:1.6}
 .morong b{color:var(--ink,inherit)}
 .morong a{color:var(--pri);white-space:nowrap}

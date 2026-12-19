@@ -13,7 +13,7 @@ use std::fs;
 use std::path::{Path, PathBuf};
 use tantivy::collector::{Collector, SegmentCollector};
 use tantivy::columnar::Column;
-use tantivy::query::{BooleanQuery, BoostQuery, Occur, Query, QueryParser};
+use tantivy::query::{BooleanQuery, BoostQuery, ConstScoreQuery, Occur, Query, QueryParser};
 use tantivy::schema::{
     Field, IndexRecordOption, Schema, TextFieldIndexing, TextOptions, Value, FAST, STORED, STRING,
 };
@@ -28,7 +28,7 @@ use tantivy::{
 use unicode_normalization::UnicodeNormalization;
 
 /// Đổi số này khi đổi schema để chỉ mục tự dựng lại.
-const SCHEMA_VERSION: &str = "4";
+const SCHEMA_VERSION: &str = "6";
 
 /// File cạnh chỉ mục, ghi khi dựng chỉ mục vì lúc đó mới đọc từng văn bản (theo thứ tự danh mục).
 const FILE_TAC_DONG: &str = "tac-dong.json";
@@ -235,6 +235,28 @@ pub struct Filt<'a> {
 
 pub const TINH_TRANG: [&str; 3] = ["con_hieu_luc", "het_hieu_luc", "chua_co_hieu_luc"];
 
+/// Điều khớp nhất của một câu hỏi, trích nguyên văn để hiện ngay đầu trang kết quả.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct DieuDau {
+    pub id: String,
+    pub anchor: String,
+    /// "Điều 66. Mức lương hưu hằng tháng".
+    pub heading: String,
+    /// Các dòng đầu của điều, đúng như trong văn bản.
+    pub dong: Vec<String>,
+    /// true = điều còn nội dung sau phần trích.
+    pub con_nua: bool,
+}
+
+/// Điểm cộng cho mỗi từ của câu tìm, khi tên điều cùng tên chương, mục chứa nó có đủ mọi từ.
+const PHU_TEN: f32 = 15.0;
+
+/// Hệ số cộng điểm khi từ chỉ ý hỏi của câu tìm nằm trong tên điều.
+const Y_HOI_TEN: f32 = 4.0;
+
+/// Phần trích của `dieu_dau` dừng khi đã đủ chừng này ký tự.
+const TRICH_DIEU: usize = 900;
+
 pub struct Results {
     /// Số văn bản khớp (sau lọc).
     pub total: usize,
@@ -264,6 +286,71 @@ pub struct Results {
     pub da_bo: Vec<String>,
     /// true = ít văn bản khớp đủ mọi từ, kết quả gồm cả mục thiếu một từ của câu hỏi.
     pub noi: bool,
+    /// true = câu tìm là một câu hỏi (có cụm hỏi đã bỏ hoặc từ chỉ ý hỏi như "điều kiện", "mức").
+    pub hoi: bool,
+    /// Điều khớp nhất, trích nguyên văn (trang tìm điền bằng `dieu_dau` khi `hoi`).
+    pub dieu_dau: Option<DieuDau>,
+}
+
+/// Điều đứng đầu kết quả gom theo văn bản, kèm phần đầu nguyên văn của điều. Trong họ văn bản đứng
+/// đầu, lấy bản còn hiệu lực trước (luật mới chưa có hiệu lực thì người hỏi vẫn đang theo luật cũ);
+/// không có bản nào còn hiệu lực thì lấy bản đứng đầu. Không có khi mục khớp nhất không phải một
+/// điều (khớp tên văn bản, khớp phụ lục) hoặc điều trống. `tinh_trang`: mã văn bản → tình trạng.
+pub fn dieu_dau<'a>(
+    data_root: &Path,
+    r: &Results,
+    tinh_trang: impl Fn(&str) -> Option<&'a str>,
+) -> Option<DieuDau> {
+    let g = r.nhom.first()?;
+    let la_dieu = |v: &&VbHit| v.anchor.starts_with("dieu-");
+    let v = std::iter::once(&g.dau)
+        .chain(&g.ban_khac)
+        .filter(la_dieu)
+        .find(|v| tinh_trang(&v.id) == Some("con_hieu_luc"))
+        .or_else(|| Some(&g.dau).filter(la_dieu))?;
+    // Bản đứng đầu: điều khớp nhất phải là mục khớp nhất của văn bản (không phải tên văn bản).
+    if std::ptr::eq(v, &g.dau) && v.hits.first().is_none_or(|h| h.kind != "dieu") {
+        return None;
+    }
+    let ten = v.hits.first().map(|h| h.heading.as_str()).unwrap_or("");
+    let d = load_doc(data_root, &v.id).ok()?;
+    let cung_neo = |n: &&crate::structure::Node| {
+        n.kind == crate::structure::Kind::Dieu && anchor_of(&n.so) == v.anchor
+    };
+    // Văn bản kèm quy chế có thể lặp số điều: ưu tiên điều trùng cả tên.
+    let n = d
+        .cau_truc
+        .iter()
+        .filter(cung_neo)
+        .find(|n| !n.tieu_de.is_empty() && ten.contains(n.tieu_de.as_str()))
+        .or_else(|| d.cau_truc.iter().find(cung_neo))?;
+    let mut dong = Vec::new();
+    let mut dai = 0;
+    for l in &n.noi_dung {
+        // Bảng không trích vào thẻ; người đọc mở điều để xem.
+        if dai >= TRICH_DIEU || l.trim_start().starts_with('|') {
+            break;
+        }
+        let k = l.chars().count();
+        if k > TRICH_DIEU + 300 {
+            let cat: String = l.chars().take(TRICH_DIEU).collect();
+            dong.push(format!("{} …", cat.trim_end()));
+            break;
+        }
+        dong.push(l.clone());
+        dai += k;
+    }
+    if dong.is_empty() {
+        return None;
+    }
+    let con_nua = dong.len() < n.noi_dung.len() || dong.last().is_some_and(|l| l.ends_with(" …"));
+    Some(DieuDau {
+        id: v.id.clone(),
+        anchor: v.anchor.clone(),
+        heading: n.heading(),
+        dong,
+        con_nua,
+    })
 }
 
 /// Bộ thu mọi mục khớp kèm điểm: (giá trị `vbn`, điểm, địa chỉ).
@@ -657,12 +744,37 @@ impl Search {
                 f.vb => vb.clone(), f.vb_kd => vb.clone(),
                 f.vbn => vbn + MA_VB,
             ))?;
-            for n in d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu) {
+            // Tên chương, mục chứa điều đi cùng tên điều: Điều 38 "Điều kiện hưởng" nằm trong mục
+            // "Trợ cấp thất nghiệp" thì tìm "điều kiện hưởng trợ cấp thất nghiệp" phải ra điều đó.
+            let (mut chuong, mut muc) = (String::new(), String::new());
+            for n in &d.cau_truc {
+                match n.kind {
+                    Kind::Phan | Kind::Chuong => {
+                        chuong = la_tinh(&n.tieu_de).into_owned();
+                        muc.clear();
+                    }
+                    Kind::Muc => muc = la_tinh(&n.tieu_de).into_owned(),
+                    Kind::PhuLuc => {
+                        chuong.clear();
+                        muc.clear();
+                    }
+                    _ => {}
+                }
+                if n.kind != Kind::Dieu {
+                    continue;
+                }
                 let body = la_tinh(&n.noi_dung.join("\n")).into_owned();
                 let heading = la_tinh(&n.heading()).into_owned();
+                // Ngữ cảnh nằm ở trường tên điều không dấu (không lưu, không hiện): tìm có dấu hay
+                // không dấu đều khớp, và không lẫn vào tên văn bản.
+                let ten_kd = if chuong.is_empty() && muc.is_empty() {
+                    heading.clone()
+                } else {
+                    format!("{heading} {chuong} {muc}")
+                };
                 w.add_document(doc!(
                     f.id => d.id.clone(), f.kind => "dieu", f.anchor => anchor_of(&n.so), f.title => title.clone(),
-                    f.heading => heading.clone(), f.heading_kd => heading,
+                    f.heading => heading, f.heading_kd => ten_kd,
                     f.body => body.clone(), f.body_kd => body,
                     f.vb => vb.clone(), f.vb_kd => vb.clone(),
                     f.vbn => vbn + MA_DIEU,
@@ -756,6 +868,7 @@ impl Search {
             pt.phan.join(" ")
         };
         // Từ chỉ ý hỏi ("thủ tục", "điều kiện"): không bắt buộc, có thì cộng điểm.
+        let qp_ten = QueryParser::for_index(&self.index, vec![f.heading, f.heading_kd]);
         let them_y = |bat_buoc: Box<dyn Query>| -> Box<dyn Query> {
             if pt.tuy.is_empty() {
                 return bat_buoc;
@@ -763,6 +876,10 @@ impl Search {
             let mut sub: Vec<(Occur, Box<dyn Query>)> = vec![(Occur::Must, bat_buoc)];
             for t in &pt.tuy {
                 sub.push((Occur::Should, qp.parse_query_lenient(t).0));
+                // Từ ý hỏi nằm ngay trong tên điều ("Điều kiện hưởng", "Mức lương hưu hằng tháng")
+                // là dấu hiệu mạnh rằng điều đó trả lời câu hỏi.
+                let (ten, _) = qp_ten.parse_query_lenient(&format!("\"{t}\""));
+                sub.push((Occur::Should, Box::new(BoostQuery::new(ten, Y_HOI_TEN))));
             }
             Box::new(BooleanQuery::new(sub))
         };
@@ -772,6 +889,8 @@ impl Search {
         // Từng cặp từ liền nhau cũng được cộng điểm: từ tiếng Việt phần lớn ghép từ hai âm tiết, cặp
         // đứng liền ("lương hưu", "thử việc") cho biết đúng từ, không phải hai âm tiết rải rác.
         let tron = pt.tu.len() > 1 && pt.tu.len() <= 8 && thuong;
+        let mut qp_phu = QueryParser::for_index(&self.index, vec![f.heading, f.heading_kd]);
+        qp_phu.set_conjunction_by_default();
         let cham = |main: &dyn Query| -> Box<dyn Query> {
             if !tron {
                 return main.box_clone();
@@ -787,6 +906,13 @@ impl Search {
                     sub.push((Occur::Should, Box::new(BoostQuery::new(cap, 0.6))));
                 }
             }
+            // Mọi từ của câu hỏi (kể cả từ ý hỏi) nằm trong tên điều cùng tên chương, mục chứa nó:
+            // điều đó nói đúng chủ đề được hỏi, dù nội dung điều khác nhắc các từ này nhiều hơn.
+            let (phu, _) = qp_phu.parse_query_lenient(&pt.tu.join(" "));
+            // Điểm cộng cố định: tên điều lặp một từ hai lần không được hơn tên điều nói gọn.
+            // Tính theo số từ của câu, vì điểm khớp của các mục cũng lớn dần theo số từ.
+            let phu = ConstScoreQuery::new(phu, PHU_TEN * pt.tu.len() as f32);
+            sub.push((Occur::Should, Box::new(phu)));
             Box::new(BooleanQuery::new(sub))
         };
         let searcher = self.reader.searcher();
@@ -834,6 +960,7 @@ impl Search {
             }
         }
         let (mo_rong, da_bo) = (pt.mo_rong.clone(), pt.da_bo.clone());
+        let hoi = !pt.da_bo.is_empty() || !pt.tuy.is_empty();
 
         // Điểm từng mục sau khi cộng ưu tiên (luật trước, văn bản mới).
         let n_vb = self.meta.len();
@@ -1059,6 +1186,8 @@ impl Search {
                 mo_rong,
                 da_bo,
                 noi,
+                hoi,
+                dieu_dau: None,
             });
         }
 
@@ -1158,6 +1287,8 @@ impl Search {
             mo_rong,
             da_bo,
             noi,
+            hoi,
+            dieu_dau: None,
         })
     }
 }

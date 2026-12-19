@@ -1186,3 +1186,88 @@ fn nhat_ky_cau_tim_khong_ra() {
     assert!(!s.contains("203.0.113.9") && cot[0].len() == 10, "{s}");
     let _ = fs::remove_dir_all(&root);
 }
+
+#[test]
+fn the_dieu_khop_nhat() {
+    use luat::web::search::{dieu_dau, Xem};
+    let root = fixture("dieu-dau");
+    let _ = fs::remove_file(root.join("data/van-ban/congbao-1.json"));
+    let dai = "Người lao động đang đóng bảo hiểm thất nghiệp được hưởng trợ cấp thất nghiệp khi đủ điều kiện. ".repeat(6);
+    let doc = serde_json::json!({
+        "id": "vl", "so_ky_hieu": "74/2025/QH15", "loai": "Luật", "co_quan": "QUỐC HỘI",
+        "ngay_ban_hanh": "2025-06-16", "trich_yeu": "Luật Việc làm",
+        "nguon": {"ten": "Công báo", "url": "https://congbao.chinhphu.vn/van-ban/x.htm",
+                  "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []},
+        "kb_path": "kb/vl.md", "so_dieu": 3,
+        "cau_truc": [
+            {"kind": "chuong", "so": "VII", "tieu_de": "BẢO HIỂM THẤT NGHIỆP"},
+            {"kind": "muc", "so": "4", "tieu_de": "TRỢ CẤP THẤT NGHIỆP"},
+            {"kind": "dieu", "so": "38", "tieu_de": "Điều kiện hưởng", "noi_dung": [
+                "Người lao động được hưởng khi có đủ các điều kiện sau đây:",
+                "1. Chấm dứt hợp đồng lao động theo quy định của pháp luật;",
+                dai, dai,
+                "| Thời gian đóng | Số tháng hưởng |"]},
+            {"kind": "dieu", "so": "41", "tieu_de": "Chuyển nơi hưởng, tạm dừng, chấm dứt hưởng trợ cấp thất nghiệp", "noi_dung": [
+                "Người đang hưởng trợ cấp thất nghiệp được chuyển nơi hưởng trợ cấp thất nghiệp."]},
+            {"kind": "muc", "so": "5", "tieu_de": "QUỸ BẢO HIỂM THẤT NGHIỆP"},
+            {"kind": "dieu", "so": "42", "tieu_de": "Nguồn hình thành", "noi_dung": ["Quỹ hình thành từ các khoản đóng."]}
+        ]
+    });
+    fs::write(root.join("data/van-ban/vl.json"), doc.to_string()).unwrap();
+    let cat = serde_json::json!({"tong_hop_den": null, "so_van_ban": 1, "van_ban": [{
+        "id": "vl", "so_ky_hieu": "74/2025/QH15", "loai": "Luật", "co_quan": "QUỐC HỘI",
+        "ngay_ban_hanh": "2025-06-16", "ngay_hieu_luc": null, "trich_yeu": "Luật Việc làm", "so_dieu": 3,
+        "tinh_trang": "con_hieu_luc",
+        "kb_path": "kb/vl.md", "nguon": "https://congbao.chinhphu.vn/van-ban/x.htm"}]});
+    fs::write(root.join("data/catalog.json"), cat.to_string()).unwrap();
+    let app = load_app(&root);
+    let tim = |q: &str| {
+        app.search
+            .search_ex(q, Default::default(), 0, 10, false, Xem::VanBan)
+            .unwrap()
+    };
+    let tt = |_: &str| Some("con_hieu_luc");
+
+    // Tên điều chỉ ghi "Điều kiện hưởng"; chủ đề nằm ở tên mục. Điều 41 nhắc "trợ cấp thất nghiệp"
+    // ngay trong tên nhưng không phải điều được hỏi.
+    let q = "điều kiện hưởng trợ cấp thất nghiệp";
+    let mut r = tim(q);
+    assert!(r.hoi);
+    assert_eq!(r.nhom[0].dau.anchor, "dieu-38");
+    let d = dieu_dau(&root, &r, tt).unwrap();
+    assert_eq!(
+        (d.anchor.as_str(), d.heading.as_str()),
+        ("dieu-38", "Điều 38. Điều kiện hưởng")
+    );
+    // Trích nguyên văn từ đầu điều, dừng khi đủ dài và trước bảng.
+    assert_eq!(
+        d.dong[0],
+        "Người lao động được hưởng khi có đủ các điều kiện sau đây:"
+    );
+    assert!(d.con_nua && d.dong.len() == 4, "{:?}", d.dong.len());
+    r.dieu_dau = Some(d);
+    let page = html::results_ex(&app, q, Default::default(), "", 0, &r, 20);
+    assert!(page.contains("Điều khớp nhất với câu hỏi"), "{page}");
+    assert!(
+        page.contains("1. Chấm dứt hợp đồng lao động theo quy định của pháp luật;"),
+        "{page}"
+    );
+    assert!(page.contains("Đọc tiếp cả điều"), "{page}");
+
+    // Tên mục chỉ đi với điều nằm trong mục đó.
+    let r = tim("quỹ bảo hiểm thất nghiệp nguồn hình thành");
+    assert_eq!(r.nhom[0].dau.anchor, "dieu-42");
+    // Câu tìm không phải câu hỏi: không đánh dấu, trang không có thẻ.
+    let r = tim("trợ cấp thất nghiệp");
+    assert!(!r.hoi);
+    let page = html::results_ex(
+        &app,
+        "trợ cấp thất nghiệp",
+        Default::default(),
+        "",
+        0,
+        &r,
+        20,
+    );
+    assert!(!page.contains("Điều khớp nhất"), "{page}");
+}

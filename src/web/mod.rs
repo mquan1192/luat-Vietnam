@@ -501,8 +501,18 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
             td,
             sx,
         };
-        app2.search
-            .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat, che_do)
+        let mut r = app2
+            .search
+            .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat, che_do)?;
+        // Câu hỏi, trang đầu, xếp theo độ khớp và khớp đủ mọi từ: trích điều đứng đầu.
+        if page == 0 && r.hoi && !r.noi && che_do == search::Xem::VanBan && !td && sx.is_empty() {
+            r.dieu_dau = search::dieu_dau(&app2.data_root, &r, |id| {
+                app2.by_id
+                    .get(id)
+                    .map(|&i| app2.catalog[i].tinh_trang.as_str())
+            });
+        }
+        anyhow::Ok(r)
     })
     .await;
     // Câu hỏi kho chưa đáp được: ghi lại để bổ sung từ điển, văn bản. Chỉ tính trang đầu và khi

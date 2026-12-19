@@ -1957,6 +1957,45 @@ fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Resul
     )
 }
 
+/// Thẻ "Điều khớp nhất": trích nguyên văn phần đầu của điều đứng đầu kết quả, cho câu hỏi. Không
+/// hiện khi văn bản đã hết hiệu lực (đọc nhầm quy định cũ tệ hơn là không có thẻ).
+fn dieu_dau_card(app: &App, q: &str, r: &super::search::Results) -> String {
+    let Some(d) = &r.dieu_dau else {
+        return String::new();
+    };
+    let Some(c) = app.by_id.get(&d.id).map(|&i| &app.catalog[i]) else {
+        return String::new();
+    };
+    if c.tinh_trang == "het_hieu_luc" {
+        return String::new();
+    }
+    let link = esc(&voi_hl(app, &d.id, &d.anchor, q));
+    let mut ten = loai_so(c);
+    let ty = ten_gon(c);
+    if !ty.is_empty() {
+        let _ = write!(ten, ": {ty}");
+    }
+    let mut s = format!(
+        r#"<section class="ddau" aria-label="Điều khớp nhất"><p class="ddau-k">Điều khớp nhất với câu hỏi</p><h2><a href="{link}">{}</a></h2><p class="ddau-vb num">{}{}</p><blockquote>"#,
+        esc(&d.heading),
+        esc(&ten),
+        tt_badge(&c.tinh_trang)
+    );
+    for l in &d.dong {
+        let _ = write!(s, "<p>{}</p>", esc(l));
+    }
+    let _ = write!(
+        s,
+        r#"</blockquote><p class="ddau-ft"><a href="{link}">{}</a><span>Trích nguyên văn. Máy chọn điều theo từ khóa của câu hỏi, cần đọc cả điều và đối chiếu hiệu lực trước khi áp dụng.</span></p></section>"#,
+        if d.con_nua {
+            "Đọc tiếp cả điều"
+        } else {
+            "Mở điều này trong văn bản"
+        }
+    );
+    s
+}
+
 #[allow(clippy::too_many_arguments)]
 pub fn results(
     app: &App,
@@ -2046,6 +2085,7 @@ pub fn results_ex(
         }
     );
     s.push_str(&mo_rong_line(app, q, f, xem, r));
+    s.push_str(&dieu_dau_card(app, q, r));
     if r.so_muc > 200 {
         let mut cach = vec![r##"thu hẹp bằng <a href="#loc">bộ lọc</a>"##.to_string()];
         // Nhiều từ mà chưa có ngoặc kép: gợi ý tìm đúng cụm (khớp liền nhau, ít kết quả lạc hơn).
