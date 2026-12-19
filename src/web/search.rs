@@ -11,9 +11,11 @@ use anyhow::{Context, Result};
 use std::collections::HashMap;
 use std::fs;
 use std::path::{Path, PathBuf};
-use tantivy::collector::{Collector, SegmentCollector};
+use tantivy::collector::{Collector, DocSetCollector, SegmentCollector};
 use tantivy::columnar::Column;
-use tantivy::query::{BooleanQuery, BoostQuery, ConstScoreQuery, Occur, Query, QueryParser};
+use tantivy::query::{
+    BooleanQuery, BoostQuery, ConstScoreQuery, Occur, Query, QueryParser, TermQuery,
+};
 use tantivy::schema::{
     Field, IndexRecordOption, Schema, TextFieldIndexing, TextOptions, Value, FAST, STORED, STRING,
 };
@@ -23,12 +25,12 @@ use tantivy::tokenizer::{
 };
 use tantivy::{
     doc, DocAddress, DocId, Index, IndexReader, ReloadPolicy, Score, SegmentOrdinal, SegmentReader,
-    TantivyDocument,
+    TantivyDocument, Term,
 };
 use unicode_normalization::UnicodeNormalization;
 
 /// Đổi số này khi đổi schema để chỉ mục tự dựng lại.
-const SCHEMA_VERSION: &str = "6";
+const SCHEMA_VERSION: &str = "7";
 
 /// File cạnh chỉ mục, ghi khi dựng chỉ mục vì lúc đó mới đọc từng văn bản (theo thứ tự danh mục).
 const FILE_TAC_DONG: &str = "tac-dong.json";
@@ -170,6 +172,72 @@ pub struct Search {
     goc: Vec<f32>,
     /// Cơ quan ban hành đã chuẩn hóa tên (văn bản liên tịch có nhiều cơ quan).
     cq: Vec<Vec<&'static str>>,
+    /// Tìm theo nghĩa (kho vectơ + mô hình); không có thì chỉ tìm theo từ.
+    nghia: Option<Nghia>,
+}
+
+/// Số dòng gần nghĩa nhất lấy từ kho vectơ cho mỗi câu hỏi.
+const NGHIA_DONG: usize = 300;
+/// Chỉ trộn chừng này họ văn bản gần nghĩa nhất vào kết quả.
+const NGHIA_HO: usize = 20;
+/// Hằng số của phép trộn hạng (RRF): điểm = 1 / (K + hạng).
+const NGHIA_K: f32 = 10.0;
+/// Trọng số của hạng theo nghĩa so với hạng theo từ.
+const NGHIA_TRONG_SO: f32 = 2.0;
+/// Độ giống nghĩa (cosin, 0 đến 1) trừ đi chừng này với điều của văn bản đã hết hiệu lực.
+const NGHIA_PHAT_HET: f32 = 0.03;
+/// Độ giống nghĩa trừ tối đa chừng này theo tuổi văn bản (đủ mức với văn bản trước năm 2000).
+const NGHIA_PHAT_CU: f32 = 0.06;
+/// Chỉ lấy điều có độ giống nghĩa kém điều gần nhất không quá chừng này.
+const NGHIA_KHOANG: f32 = 0.08;
+/// Họ văn bản đứng trong chừng này hạng đầu theo từ thì giữ thứ tự điều theo từ.
+const NGHIA_TU_DAN: usize = 3;
+/// Số vectơ câu hỏi giữ lại (sang trang, đổi bộ lọc không phải tính lại).
+const NGHIA_DEM: usize = 128;
+
+/// Hàm đổi câu hỏi thành vectơ đơn vị `nghia::CHIEU` chiều (mô hình thật, hoặc hàm giả khi kiểm thử).
+pub type NhungCauHoi = Box<dyn Fn(&str) -> Result<Vec<f32>> + Send + Sync>;
+
+/// Phần tìm theo nghĩa của máy tìm.
+struct Nghia {
+    kho: crate::nghia::Kho,
+    nhung: NhungCauHoi,
+    /// Số thứ tự văn bản (trong `meta`) của từng dòng kho; `u32::MAX` = văn bản không còn trong danh mục.
+    vb: Vec<u32>,
+    dem: std::sync::Mutex<std::collections::VecDeque<(String, std::sync::Arc<Vec<f32>>)>>,
+    da_bao_loi: std::sync::atomic::AtomicBool,
+}
+
+impl Nghia {
+    /// Vectơ của câu hỏi (có bộ đệm). Lỗi mô hình: báo một lần ra stderr, trả None.
+    fn vec_cau_hoi(&self, q: &str) -> Option<std::sync::Arc<Vec<f32>>> {
+        if let Ok(dem) = self.dem.lock() {
+            if let Some(x) = dem.iter().find(|x| x.0 == q) {
+                return Some(x.1.clone());
+            }
+        }
+        match (self.nhung)(q) {
+            Ok(v) => {
+                let v = std::sync::Arc::new(v);
+                if let Ok(mut dem) = self.dem.lock() {
+                    if dem.len() >= NGHIA_DEM {
+                        dem.pop_front();
+                    }
+                    dem.push_back((q.to_string(), v.clone()));
+                }
+                Some(v)
+            }
+            Err(e) => {
+                if !self
+                    .da_bao_loi
+                    .swap(true, std::sync::atomic::Ordering::Relaxed)
+                {
+                    eprintln!("Tìm theo nghĩa lỗi, tạm chỉ tìm theo từ: {e:#}");
+                }
+                None
+            }
+        }
+    }
 }
 
 /// Loại văn bản được đẩy lên khi chọn "Ưu tiên luật trước".
@@ -206,6 +274,10 @@ pub struct VbHit {
     pub so_doan: usize,
     /// Neo của điều khớp nhất (rỗng nếu chỉ khớp tên văn bản).
     pub anchor: String,
+    /// true = văn bản không khớp từ đã gõ, có mặt vì điều của nó gần nghĩa câu hỏi.
+    pub nghia: bool,
+    /// true = điều đứng đầu (`anchor`) được chọn theo nghĩa, không phải điều khớp từ nhất.
+    pub dieu_nghia: bool,
 }
 
 /// Một kết quả khi gom theo văn bản: văn bản đứng đầu (mới nhất trong họ) và các bản khác
@@ -246,6 +318,8 @@ pub struct DieuDau {
     pub dong: Vec<String>,
     /// true = điều còn nội dung sau phần trích.
     pub con_nua: bool,
+    /// true = điều được chọn vì gần nghĩa câu hỏi, không phải vì khớp từ nhất.
+    pub nghia: bool,
 }
 
 /// Điểm cộng cho mỗi từ của câu tìm, khi tên điều cùng tên chương, mục chứa nó có đủ mọi từ.
@@ -290,6 +364,8 @@ pub struct Results {
     pub hoi: bool,
     /// Điều khớp nhất, trích nguyên văn (trang tìm điền bằng `dieu_dau` khi `hoi`).
     pub dieu_dau: Option<DieuDau>,
+    /// Số văn bản (trong `total`) không khớp từ đã gõ, có mặt nhờ tìm theo nghĩa.
+    pub gan_nghia: usize,
 }
 
 /// Điều đứng đầu kết quả gom theo văn bản, kèm phần đầu nguyên văn của điều. Trong họ văn bản đứng
@@ -350,6 +426,7 @@ pub fn dieu_dau<'a>(
         heading: n.heading(),
         dong,
         con_nua,
+        nghia: v.dieu_nghia,
     })
 }
 
@@ -545,7 +622,8 @@ fn schema() -> (Schema, Fields) {
     let f = Fields {
         id: b.add_text_field("id", STRING | STORED),
         kind: b.add_text_field("kind", STRING | STORED),
-        anchor: b.add_text_field("anchor", STORED),
+        // Có chỉ mục (nguyên chuỗi) để tra thẳng một điều theo mã văn bản + neo (tìm theo nghĩa).
+        anchor: b.add_text_field("anchor", STRING | STORED),
         title: b.add_text_field("title", STORED),
         heading: b.add_text_field("heading", text("vi", true)),
         heading_kd: b.add_text_field("heading_kd", text("vi_kd", false)),
@@ -608,7 +686,10 @@ fn clear_dir(dir: &Path, fp_path: &Path) -> Result<()> {
     for entry in fs::read_dir(dir).with_context(|| format!("đọc {}", dir.display()))? {
         let entry = entry?;
         // Nhật ký câu tìm không thuộc chỉ mục: giữ qua các lần dựng lại.
-        if entry.file_name() == super::nhat_ky::THU_MUC {
+        // Kho vectơ tìm theo nghĩa tự theo dõi thay đổi bằng băm từng điều (`luat nhung`).
+        if entry.file_name() == super::nhat_ky::THU_MUC
+            || entry.file_name() == crate::nghia::THU_MUC
+        {
             continue;
         }
         let path = entry.path();
@@ -682,7 +763,38 @@ impl Search {
             ho,
             goc,
             cq,
+            nghia: None,
         })
+    }
+
+    /// Bật tìm theo nghĩa với kho vectơ đã nạp và hàm nhúng câu hỏi. Trả số điều của kho thuộc
+    /// văn bản đang có trong danh mục.
+    pub fn bat_nghia(&mut self, kho: crate::nghia::Kho, nhung: NhungCauHoi) -> usize {
+        let theo_id: HashMap<&str, u32> = self
+            .meta
+            .iter()
+            .enumerate()
+            .map(|(i, m)| (m.id.as_str(), i as u32))
+            .collect();
+        let vb: Vec<u32> = kho
+            .muc
+            .iter()
+            .map(|m| theo_id.get(m.id.as_str()).copied().unwrap_or(u32::MAX))
+            .collect();
+        let n = vb.iter().filter(|&&v| v != u32::MAX).count();
+        self.nghia = Some(Nghia {
+            kho,
+            nhung,
+            vb,
+            dem: Default::default(),
+            da_bao_loi: Default::default(),
+        });
+        n
+    }
+
+    /// Có tìm theo nghĩa không, và kho có bao nhiêu điều.
+    pub fn so_dieu_nghia(&self) -> Option<usize> {
+        self.nghia.as_ref().map(|n| n.kho.len())
     }
 
     /// Nạp mọi văn bản vào chỉ mục. Trả số văn bản tác động tới từng văn bản (thứ tự danh mục).
@@ -978,6 +1090,7 @@ impl Search {
             s
         };
 
+        let by_diem = |a: f32, b: f32| b.partial_cmp(&a).unwrap_or(std::cmp::Ordering::Equal);
         // Gom theo văn bản: điểm cao nhất, số điều khớp, các mục khớp nhất.
         struct Acc {
             best: f32,
@@ -1004,6 +1117,75 @@ impl Search {
             a.so_dieu += (ma == MA_DIEU) as usize;
             a.so_doan += (ma == MA_DOAN) as usize;
             a.muc.push((d, addr, ma));
+        }
+
+        // Tìm theo nghĩa: câu hỏi thường, nhiều từ, xem gom theo văn bản, xếp theo độ khớp. Các
+        // điều gần nghĩa nhất đưa thêm văn bản của chúng vào kết quả (dù không chứa từ đã gõ) và
+        // góp hạng khi xếp. `nghia_vb`: văn bản → (hạng dòng, dòng kho), gần nhất trước.
+        let mut nghia_vb: HashMap<usize, Vec<(usize, usize)>> = HashMap::new();
+        let nghia = self.nghia.as_ref().filter(|_| {
+            xem == Xem::VanBan
+                && thuong
+                && !fl.dung
+                && !fl.td
+                && fl.sx.is_empty()
+                && q.split_whitespace().count() >= 2
+        });
+        if let Some(ng) = nghia {
+            if let Some(v) = ng.vec_cau_hoi(q.trim()) {
+                // Điều của văn bản đã hết hiệu lực hoặc ban hành lâu lùi xuống: độ giống nghĩa không
+                // biết văn bản nào đang áp dụng, và nghị định cũ viết gần giống nghị định thay thế nó
+                // (kho cũng chưa ghi nhận hết văn bản nào đã bị thay thế).
+                let gan_nhat = ng.kho.gan(&v, NGHIA_DONG);
+                // Điều kém điều gần nhất quá xa thì không coi là gần nghĩa (kho nhỏ, câu hỏi lạ).
+                let san = gan_nhat.first().map_or(0.0, |x| x.1) - NGHIA_KHOANG;
+                let mut gan: Vec<(f32, usize, usize)> = gan_nhat
+                    .into_iter()
+                    .filter(|x| x.1 >= san)
+                    .filter_map(|(dong, giong)| {
+                        let vb = ng.vb[dong] as usize;
+                        (vb < n_vb).then(|| {
+                            let m = &self.meta[vb];
+                            let het = m.tinh_trang == "het_hieu_luc";
+                            // Cùng thang với `he_so_moi`: 0 cho năm 2026 trở đi, 1 cho trước 2000.
+                            // Luật, bộ luật dùng lâu dài (Bộ luật Dân sự 2015 vẫn là bản hiện hành);
+                            // nghị định cũ phần lớn đã có nghị định khác thay, văn bản hợp nhất cũ
+                            // đã có bản hợp nhất mới hơn.
+                            let lau_dai = matches!(
+                                m.loai.as_str(),
+                                "Luật" | "Bộ luật" | "Hiến pháp" | "Pháp lệnh"
+                            );
+                            let cu = if lau_dai {
+                                0.0
+                            } else {
+                                NGHIA_PHAT_CU * (1.3 - he_so_moi(m.ngay_ban_hanh)) / 0.3
+                            };
+                            let tru = if het { NGHIA_PHAT_HET } else { 0.0 } + cu;
+                            (giong - tru, dong, vb)
+                        })
+                    })
+                    .collect();
+                gan.sort_by(|a, b| by_diem(a.0, b.0).then(a.1.cmp(&b.1)));
+                let mut ho_thay: Vec<u32> = Vec::new();
+                for (hang, (_, dong, vb)) in gan.into_iter().enumerate() {
+                    let h = self.ho[vb];
+                    if !ho_thay.contains(&h) {
+                        if ho_thay.len() >= NGHIA_HO {
+                            continue;
+                        }
+                        ho_thay.push(h);
+                    }
+                    nghia_vb.entry(vb).or_default().push((hang, dong));
+                }
+                for &vb in nghia_vb.keys() {
+                    by_vb.entry(vb).or_insert(Acc {
+                        best: f32::MIN,
+                        so_dieu: 0,
+                        so_doan: 0,
+                        muc: Vec::new(),
+                    });
+                }
+            }
         }
 
         // Cột lọc: mỗi nhóm đếm văn bản theo từng giá trị, áp bộ lọc của các nhóm khác.
@@ -1095,8 +1277,10 @@ impl Search {
 
         let keep = |vb: usize| qua(vb).iter().all(|&x| x);
         by_vb.retain(|&vb, _| keep(vb));
+        nghia_vb.retain(|vb, _| by_vb.contains_key(vb));
         let total = by_vb.len();
         let total_dieu: usize = by_vb.values().map(|a| a.so_dieu).sum();
+        let gan_nghia = by_vb.values().filter(|a| a.muc.is_empty()).count();
 
         let nhieu_tu = pt.tu.len() > 1;
         let mut snip = SnippetGenerator::create(&searcher, &*main, f.body)?;
@@ -1188,6 +1372,7 @@ impl Search {
                 noi,
                 hoi,
                 dieu_dau: None,
+                gan_nghia,
             });
         }
 
@@ -1230,29 +1415,124 @@ impl Search {
                 .then(by_score(a.0, b.0))
                 .then(a.1[0].cmp(&b.1[0]))
         });
+        // Trộn hạng theo từ với hạng theo nghĩa (RRF): họ văn bản đứng cao ở cả hai danh sách lên
+        // đầu; họ chỉ có ở một danh sách vẫn có mặt, xếp theo hạng của nó.
+        // Văn bản của các họ mà tìm theo từ không đưa vào nhóm đầu: trong các văn bản này điều gần
+        // nghĩa nhất đứng trước điều khớp từ. Họ đã đứng đầu theo từ thì giữ thứ tự điều theo từ
+        // (bộ xếp theo từ đã hiểu câu hỏi), điều gần nghĩa chỉ lên đầu khi cũng khớp từ.
+        let mut nghia_dan: std::collections::HashSet<usize> = std::collections::HashSet::new();
+        if nghia.is_some() && !nghia_vb.is_empty() {
+            // `ho_list` đang xếp theo điểm khớp từ; họ chỉ gần nghĩa (điểm f32::MIN) nằm cuối.
+            for (i, h) in ho_list.iter().enumerate() {
+                if i >= NGHIA_TU_DAN || h.0 == f32::MIN {
+                    nghia_dan.extend(h.1.iter().copied());
+                }
+            }
+            let hang_dong = |h: &(f32, Vec<usize>)| {
+                h.1.iter()
+                    .filter_map(|vb| nghia_vb.get(vb).map(|d| d[0].0))
+                    .min()
+            };
+            let mut theo_nghia: Vec<(usize, usize)> = ho_list
+                .iter()
+                .enumerate()
+                .filter_map(|(i, h)| hang_dong(h).map(|r| (r, i)))
+                .collect();
+            theo_nghia.sort_unstable();
+            let mut tron: Vec<f32> = ho_list
+                .iter()
+                .enumerate()
+                .map(|(i, h)| {
+                    if h.0 > f32::MIN {
+                        1.0 / (NGHIA_K + i as f32 + 1.0)
+                    } else {
+                        0.0
+                    }
+                })
+                .collect();
+            for (r, &(_, i)) in theo_nghia.iter().enumerate() {
+                tron[i] += NGHIA_TRONG_SO / (NGHIA_K + r as f32 + 1.0);
+            }
+            for (h, t) in ho_list.iter_mut().zip(tron) {
+                h.0 = t;
+            }
+            ho_list.sort_by(|a, b| by_score(a.0, b.0).then(a.1[0].cmp(&b.1[0])));
+        }
         let so_muc = ho_list.len();
+        // Địa chỉ trong chỉ mục của một dòng kho vectơ (tra theo mã văn bản + neo của điều).
+        let tra_dong = |ng: &Nghia, dong: usize| -> Result<Option<DocAddress>> {
+            let m = &ng.kho.muc[dong];
+            let tq = |fd: Field, v: &str| -> Box<dyn Query> {
+                Box::new(TermQuery::new(
+                    Term::from_field_text(fd, v),
+                    IndexRecordOption::Basic,
+                ))
+            };
+            let bq = BooleanQuery::new(vec![
+                (Occur::Must, tq(f.id, &m.id)),
+                (Occur::Must, tq(f.anchor, &m.anchor)),
+            ]);
+            Ok(searcher.search(&bq, &DocSetCollector)?.into_iter().min())
+        };
         let vb_hit = |vb: usize, n_snip: usize| -> Result<VbHit> {
             let a = &by_vb[&vb];
+            let gan = nghia.zip(nghia_vb.get(&vb));
             let mut muc: Vec<&(f32, DocAddress, u64)> = a.muc.iter().collect();
             // Điều và đoạn ngoài điều xếp theo điểm; mục "cả văn bản" chỉ dùng khi không có mục nào khác.
-            if a.so_dieu + a.so_doan > 0 {
+            if a.so_dieu + a.so_doan > 0 || gan.is_some() {
                 muc.retain(|m| m.2 != MA_VB);
             }
             muc.sort_by(|x, y| by_score(x.0, y.0).then(x.1.cmp(&y.1)));
-            let hits = muc
+            let mut xep: Vec<DocAddress> = muc.iter().map(|m| m.1).collect();
+            let dau_tu = xep.first().copied();
+            let mut anchor_nghia = "";
+            if let Some((ng, dn)) = gan {
+                if n_snip == 0 {
+                    // Bản cũ trong họ: chỉ cần neo, không tra chỉ mục.
+                    if xep.is_empty() {
+                        anchor_nghia = ng.kho.muc[dn[0].1].anchor.as_str();
+                    }
+                } else {
+                    // Trong một văn bản cũng trộn hạng: điều vừa khớp từ vừa gần nghĩa lên đầu.
+                    let mut tron: Vec<(f32, DocAddress)> = xep
+                        .iter()
+                        .enumerate()
+                        .map(|(i, &addr)| (1.0 / (NGHIA_K + i as f32 + 1.0), addr))
+                        .collect();
+                    let nang = if nghia_dan.contains(&vb) {
+                        NGHIA_TRONG_SO
+                    } else {
+                        1.0
+                    };
+                    for (j, &(_, dong)) in dn.iter().take(n_snip).enumerate() {
+                        let Some(addr) = tra_dong(ng, dong)? else {
+                            continue;
+                        };
+                        let s = nang / (NGHIA_K + j as f32 + 1.0);
+                        match tron.iter_mut().find(|x| x.1 == addr) {
+                            Some(x) => x.0 += s,
+                            None => tron.push((s, addr)),
+                        }
+                    }
+                    tron.sort_by(|x, y| by_score(x.0, y.0));
+                    xep = tron.into_iter().map(|x| x.1).collect();
+                }
+            }
+            let hits = xep
                 .iter()
                 .take(n_snip)
-                .map(|m| make_hit(m.1))
+                .map(|&addr| make_hit(addr))
                 .collect::<Result<Vec<_>>>()?;
-            let anchor = match hits.first() {
-                Some(h) => h.anchor.clone(),
-                None => {
-                    let d: TantivyDocument = searcher.doc(muc[0].1)?;
+            let anchor = match (hits.first(), xep.first()) {
+                (Some(h), _) => h.anchor.clone(),
+                (None, Some(&addr)) => {
+                    let d: TantivyDocument = searcher.doc(addr)?;
                     d.get_first(f.anchor)
                         .and_then(|v| v.as_str())
                         .unwrap_or("")
                         .to_string()
                 }
+                (None, None) => anchor_nghia.to_string(),
             };
             Ok(VbHit {
                 id: self.meta[vb].id.clone(),
@@ -1260,6 +1540,8 @@ impl Search {
                 so_dieu: a.so_dieu,
                 so_doan: a.so_doan,
                 anchor,
+                nghia: a.muc.is_empty(),
+                dieu_nghia: gan.is_some() && (xep.is_empty() || xep.first().copied() != dau_tu),
             })
         };
         let mut nhom = Vec::new();
@@ -1289,6 +1571,7 @@ impl Search {
             noi,
             hoi,
             dieu_dau: None,
+            gan_nghia,
         })
     }
 }

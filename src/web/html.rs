@@ -1820,6 +1820,7 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
             let _ = write!(name, " ({y})");
         }
         let dem = match (d.so_dieu, d.so_doan) {
+            _ if d.nghia => "gần nghĩa câu hỏi, không chứa đủ từ đã gõ".to_string(),
             (0, 0) => "khớp tên văn bản".to_string(),
             (0, n) => format!("{} đoạn khớp ngoài các điều", fmt_num(n)),
             (n, 0) => format!("{} điều khớp", fmt_num(n)),
@@ -1829,7 +1830,9 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
             s,
             r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong class="num">{name}</strong>{tt}<em class="ty" title="{ty}">{ty}</em><small class="num">{dem}</small></span></summary><ol class="gli">"#,
             open = if n < 3 { " open" } else { "" },
-            k = if d.so_dieu == 0 {
+            k = if d.nghia {
+                "≈".to_string()
+            } else if d.so_dieu == 0 {
                 "VB".to_string()
             } else {
                 fmt_num(d.so_dieu)
@@ -1905,7 +1908,9 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
 fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Results) -> String {
     if f.dung {
         let pt = super::tu_dien::phan_tich(q);
-        if pt.mo_rong.is_empty() && pt.da_bo.is_empty() {
+        // Có tìm theo nghĩa thì câu nhiều từ nào cũng có lối quay lại tìm rộng.
+        let co_nghia = app.search.so_dieu_nghia().is_some() && q.split_whitespace().count() >= 2;
+        if pt.mo_rong.is_empty() && pt.da_bo.is_empty() && !co_nghia {
             return String::new();
         }
         return format!(
@@ -1947,6 +1952,9 @@ fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Resul
             "Ít điều khớp đủ mọi từ, nên kết quả gồm cả điều thiếu một từ của câu hỏi.".into(),
         );
     }
+    if r.gan_nghia > 0 {
+        cau.push("Kết quả gồm cả văn bản gần nghĩa câu hỏi dù không chứa đủ từ đã gõ.".into());
+    }
     if cau.is_empty() {
         return String::new();
     }
@@ -1976,7 +1984,12 @@ fn dieu_dau_card(app: &App, q: &str, r: &super::search::Results) -> String {
         let _ = write!(ten, ": {ty}");
     }
     let mut s = format!(
-        r#"<section class="ddau" aria-label="Điều khớp nhất"><p class="ddau-k">Điều khớp nhất với câu hỏi</p><h2><a href="{link}">{}</a></h2><p class="ddau-vb num">{}{}</p><blockquote>"#,
+        r#"<section class="ddau" aria-label="Điều khớp nhất"><p class="ddau-k">{}</p><h2><a href="{link}">{}</a></h2><p class="ddau-vb num">{}{}</p><blockquote>"#,
+        if d.nghia {
+            "Điều gần nghĩa câu hỏi nhất"
+        } else {
+            "Điều khớp nhất với câu hỏi"
+        },
         esc(&d.heading),
         esc(&ten),
         tt_badge(&c.tinh_trang)
@@ -1986,12 +1999,13 @@ fn dieu_dau_card(app: &App, q: &str, r: &super::search::Results) -> String {
     }
     let _ = write!(
         s,
-        r#"</blockquote><p class="ddau-ft"><a href="{link}">{}</a><span>Trích nguyên văn. Máy chọn điều theo từ khóa của câu hỏi, cần đọc cả điều và đối chiếu hiệu lực trước khi áp dụng.</span></p></section>"#,
+        r#"</blockquote><p class="ddau-ft"><a href="{link}">{}</a><span>Trích nguyên văn. Máy chọn điều theo {} của câu hỏi, cần đọc cả điều và đối chiếu hiệu lực trước khi áp dụng.</span></p></section>"#,
         if d.con_nua {
             "Đọc tiếp cả điều"
         } else {
             "Mở điều này trong văn bản"
-        }
+        },
+        if d.nghia { "nghĩa" } else { "từ khóa" }
     );
     s
 }
@@ -2057,6 +2071,18 @@ pub fn results_ex(
                 format!(
                     r#"<p class="lede num">{} văn bản có tên khớp{gop}.</p>"#,
                     fmt_num(r.total)
+                )
+            } else if r.gan_nghia == r.total {
+                format!(
+                    r#"<p class="lede num">Không văn bản nào chứa đủ các từ đã gõ. Dưới đây là {} văn bản có điều gần nghĩa câu hỏi{gop}.</p>"#,
+                    fmt_num(r.total)
+                )
+            } else if r.gan_nghia > 0 {
+                format!(
+                    r#"<p class="lede num">{} văn bản, {} điều khớp; thêm {} văn bản gần nghĩa câu hỏi{gop}.</p>"#,
+                    fmt_num(r.total - r.gan_nghia),
+                    fmt_num(r.total_dieu),
+                    fmt_num(r.gan_nghia)
                 )
             } else {
                 format!(
@@ -2959,6 +2985,9 @@ pub fn huong_dan(app: &App) -> String {
         "Gõ từ khóa, số hiệu hoặc tên văn bản vào ô tìm, có dấu hay không dấu đều được. Gõ đúng số hiệu (ví dụ 31/2024/QH15) sẽ mở thẳng văn bản. Mặc định mỗi văn bản là một kết quả, kèm tối đa ba điều khớp nhất; từ khóa khớp được tô sáng trong đoạn trích. Văn bản cùng chủ đề ban hành lại qua nhiều năm (ví dụ nghị định lương cơ sở, các lần hợp nhất một luật) gộp vào bản mới nhất, các bản trước ghi gọn bên dưới. Các từ đứng liền nhau đúng thứ tự được xếp trên; đặt cụm từ trong ngoặc kép để chỉ tìm đúng cụm. Cách nói đời thường và viết tắt được tìm thêm theo cách viết trong văn bản (ví dụ \"đăng kiểm bán tải\" tìm cả \"kiểm định\", \"ô tô tải\", \"pickup\"; \"tncn\" là \"thu nhập cá nhân\"), dòng \"Đã tìm thêm\" cho biết đã hiểu thế nào và có lối tìm đúng từ đã gõ. Gõ \"Điều 100 Luật Đất đai\" hay \"điều 5 nghị định 168/2024\" để mở thẳng điều đó; thêm \"còn hiệu lực\" vào câu để chỉ lấy văn bản còn hiệu lực. Văn bản đã hết hiệu lực xếp sau văn bản đang áp dụng. Hỏi cả câu cũng được (ví dụ \"cách tính lương hưu\", \"nghỉ thai sản được bao nhiêu tháng\"): các từ để hỏi như \"cách\", \"bao nhiêu\", \"như thế nào\" không bắt buộc phải có trong điều luật, và luật, nghị định gốc của vấn đề xếp trên văn bản hướng dẫn riêng cho một ngành. Phụ lục, phần mở đầu và văn bản không chia điều (kế hoạch, danh mục kèm theo quyết định) cũng tìm được: kết quả loại này ghi \"đoạn khớp ngoài các điều\" và xếp dưới điều khớp ngang nhau.",
         r#"<div class="hd-demo"><span class="hd-q">thoi han su dung dat</span><span>tìm ra cả <mark>thời hạn sử dụng đất</mark></span></div>"#,
     );
+    if app.search.so_dieu_nghia().is_some() {
+        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Hỏi bằng lời thường</h2><div><p>Câu hỏi từ hai từ trở lên còn được so theo nghĩa với từng điều của luật, pháp lệnh, nghị định, nghị quyết và văn bản hợp nhất. Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") vẫn ra điều luật viết bằng chữ khác. Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa. Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều. Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem từng điều hoặc sắp theo ngày thì chỉ còn kết quả khớp từ.</p></div></section>"#);
+    }
     sec(
         &mut s,
         2,

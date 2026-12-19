@@ -189,6 +189,8 @@ pub struct Config {
     pub site_url: Option<String>,
     /// Ghi nhật ký câu tìm không ra kết quả vào thư mục chỉ mục.
     pub nhat_ky: bool,
+    /// Thư mục mô hình tìm theo nghĩa (xem `crate::nghia`); None = không dùng.
+    pub mo_hinh_dir: Option<PathBuf>,
 }
 
 impl App {
@@ -258,12 +260,40 @@ impl App {
                 tinh_trang: c.tinh_trang.clone(),
             })
             .collect();
-        let search = search::Search::open_or_build(&cfg.data_root, &cfg.index_dir, meta)?;
+        let mut search = search::Search::open_or_build(&cfg.data_root, &cfg.index_dir, meta)?;
         eprintln!(
             "Chỉ mục sẵn sàng sau {:.1}s ({} văn bản).",
             t.elapsed().as_secs_f32(),
             id_list.len()
         );
+        // Tìm theo nghĩa là phần thêm: thiếu mô hình, thiếu kho vectơ hay nạp lỗi thì máy chủ
+        // vẫn chạy, chỉ tìm theo từ.
+        if let Some(dir) = &cfg.mo_hinh_dir {
+            let kho_dir = cfg.index_dir.join(crate::nghia::THU_MUC);
+            if !crate::nghia::co_mo_hinh(dir) {
+                eprintln!("Tìm theo nghĩa: tắt (chưa có mô hình ở {}).", dir.display());
+            } else {
+                let t = std::time::Instant::now();
+                match crate::nghia::Kho::doc(&kho_dir) {
+                    Ok(kho) if kho.is_empty() => eprintln!(
+                        "Tìm theo nghĩa: tắt (chưa có kho vectơ ở {}; chạy `luat nhung`).",
+                        kho_dir.display()
+                    ),
+                    Ok(kho) => match crate::nghia::MoHinh::mo(dir, 1) {
+                        Ok(mh) => {
+                            let tong = kho.len();
+                            let n = search.bat_nghia(kho, Box::new(move |q| mh.nhung_cau_hoi(q)));
+                            eprintln!(
+                                "Tìm theo nghĩa: bật, {n} điều ({tong} trong kho), nạp {:.1}s.",
+                                t.elapsed().as_secs_f32()
+                            );
+                        }
+                        Err(e) => eprintln!("Tìm theo nghĩa: tắt (không nạp được mô hình: {e:#})."),
+                    },
+                    Err(e) => eprintln!("Tìm theo nghĩa: tắt (kho vectơ lỗi: {e:#})."),
+                }
+            }
+        }
         let base = cfg.base.trim_end_matches('/').to_string();
         let nhat_ky = if cfg.nhat_ky {
             nhat_ky::NhatKy::mo(&cfg.index_dir)
@@ -615,7 +645,8 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
             .iter()
             .any(|v| !v.is_empty());
         if page == 0 && !co_loc && !td && !dung {
-            if res.total == 0 {
+            // Kết quả chỉ nhờ tìm theo nghĩa vẫn tính là "không văn bản nào chứa từ đã gõ".
+            if res.total == res.gan_nghia {
                 app.nhat_ky.ghi(nhat_ky::Loai::Khong, &query);
             } else if res.noi {
                 app.nhat_ky.ghi(nhat_ky::Loai::Noi, &query);

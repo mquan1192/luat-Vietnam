@@ -38,6 +38,21 @@ struct Cli {
     /// không ghi địa chỉ IP). Đặt 0 hoặc false để tắt.
     #[arg(long, default_value = "1", env = "LUAT_NHAT_KY")]
     nhat_ky: String,
+    /// Thư mục mô hình tìm theo nghĩa (model_quantized.onnx, tokenizer.json, libonnxruntime.so;
+    /// tải bằng deploy/tai-mo-hinh.sh). Mặc định <data>/mo-hinh. Thiếu mô hình hoặc chưa chạy
+    /// `luat nhung` thì chỉ tìm theo từ.
+    #[arg(long, env = "LUAT_MO_HINH")]
+    mo_hinh: Option<PathBuf>,
+    /// Đặt 0 hoặc false để tắt tìm theo nghĩa dù có mô hình.
+    #[arg(long, default_value = "1", env = "LUAT_NGHIA")]
+    nghia: String,
+}
+
+fn tat(v: &str) -> bool {
+    matches!(
+        v.trim().to_lowercase().as_str(),
+        "0" | "false" | "no" | "off" | "tat"
+    )
 }
 
 fn main() -> Result<()> {
@@ -52,10 +67,12 @@ fn main() -> Result<()> {
         base: cli.base.clone(),
         goc_base: cli.goc_base.clone().filter(|s| !s.is_empty()),
         site_url: cli.site_url.clone().filter(|s| !s.is_empty()),
-        nhat_ky: !matches!(
-            cli.nhat_ky.trim().to_lowercase().as_str(),
-            "0" | "false" | "no" | "off" | "tat"
-        ),
+        nhat_ky: !tat(&cli.nhat_ky),
+        mo_hinh_dir: (!tat(&cli.nghia)).then(|| {
+            cli.mo_hinh
+                .clone()
+                .unwrap_or_else(|| cli.data.join(luat::nghia::THU_MUC_MO_HINH))
+        }),
     })?);
     let rt = tokio::runtime::Builder::new_multi_thread()
         .worker_threads(cli.threads.max(1))

@@ -6,7 +6,8 @@
 #   sudo deploy/luat-keo-du-lieu.sh
 #
 # Biến: LUAT_HOME (mặc định /opt/luat), LUAT_DATA (repo dữ liệu, mặc định $LUAT_HOME/repo),
-# LUAT_GITHUB (mquan1192/luat-Vietnam), LUAT_THE_GOI (du-lieu), LUAT_SERVICE (luat-web.service).
+# LUAT_GITHUB (mquan1192/luat-Vietnam), LUAT_THE_GOI (du-lieu), LUAT_SERVICE (luat-web.service),
+# LUAT_MO_HINH ($LUAT_HOME/mo-hinh), LUAT_INDEX ($LUAT_HOME/index), LUAT_BIN ($LUAT_HOME/current/luat).
 set -euo pipefail
 REPO_SLUG="${LUAT_GITHUB:-mquan1192/luat-Vietnam}"
 HOME_DIR="${LUAT_HOME:-/opt/luat}"
@@ -60,6 +61,26 @@ if curl -fsSL --retry 3 -o "$TMP/$GOI_ASSET.tar.gz.sha256" "$BASE/$GOI_ASSET.tar
   fi
 else
   echo "Chưa có bản phát hành du-lieu (workflow cap-nhat chưa chạy lần nào); giữ gói hiện có."
+fi
+
+# Tìm theo nghĩa: máy đã có mô hình (deploy/tai-mo-hinh.sh) thì tính vectơ cho các điều mới hoặc
+# đổi nội dung. Lần đầu tính cả kho, khoảng một giờ với 2 luồng; các lần sau vài phút. Lỗi ở bước
+# này không chặn việc cập nhật dữ liệu: web vẫn chạy, tìm theo từ như trước.
+MO_HINH="${LUAT_MO_HINH:-$HOME_DIR/mo-hinh}"
+INDEX="${LUAT_INDEX:-$HOME_DIR/index}"
+LUAT_BIN="${LUAT_BIN:-$HOME_DIR/current/luat}"
+KHO="$INDEX/nghia/kho.json"
+if [ -f "$MO_HINH/model_quantized.onnx" ] && [ -x "$LUAT_BIN" ] && [ -d "$INDEX" ] \
+  && { [ "$doi" = 1 ] || [ ! -f "$KHO" ]; }; then
+  CHU_INDEX="$(stat -c %U "$INDEX")"
+  truoc="$(stat -c %Y "$KHO" 2>/dev/null || echo 0)"
+  nhung=("$LUAT_BIN" --root "$DATA_REPO" nhung --mo-hinh "$MO_HINH" --index "$INDEX")
+  if [ "$(id -un)" != "$CHU_INDEX" ]; then nhung=(runuser -u "$CHU_INDEX" -- "${nhung[@]}"); fi
+  if nice -n 10 "${nhung[@]}"; then
+    [ "$(stat -c %Y "$KHO" 2>/dev/null || echo 0)" = "$truoc" ] || doi=1
+  else
+    echo "Không cập nhật được kho vectơ tìm theo nghĩa; giữ kho hiện có" >&2
+  fi
 fi
 
 if [ "$doi" = 1 ] && command -v systemctl >/dev/null && systemctl list-unit-files "$SERVICE" >/dev/null 2>&1; then

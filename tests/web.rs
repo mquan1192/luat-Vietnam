@@ -40,6 +40,7 @@ fn search_and_render() {
         goc_base: Some("https://goc.example.com".into()),
         site_url: None,
         nhat_ky: false,
+        mo_hinh_dir: None,
     })
     .unwrap();
 
@@ -201,6 +202,7 @@ fn search_and_render() {
         goc_base: None,
         site_url: None,
         nhat_ky: false,
+        mo_hinh_dir: None,
     })
     .unwrap();
     assert_eq!(
@@ -242,6 +244,7 @@ fn rebuild_keeps_index_dir() {
         goc_base: None,
         site_url: None,
         nhat_ky: false,
+        mo_hinh_dir: None,
     })
     .unwrap();
     let r = app
@@ -298,6 +301,7 @@ fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking
             goc_base: None,
             site_url: site_url.map(Into::into),
             nhat_ky: false,
+            mo_hinh_dir: None,
         })
         .unwrap(),
     );
@@ -543,6 +547,7 @@ fn ngay_khong_ro_va_cap_tieu_de() {
         goc_base: None,
         site_url: None,
         nhat_ky: false,
+        mo_hinh_dir: None,
     })
     .unwrap();
     let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
@@ -578,6 +583,7 @@ fn bu_loai_trong() {
         goc_base: None,
         site_url: None,
         nhat_ky: false,
+        mo_hinh_dir: None,
     })
     .unwrap();
     assert_eq!(app.loai_counts, vec![("Nghị định".to_string(), 1)]);
@@ -662,6 +668,7 @@ fn load_app(root: &std::path::Path) -> App {
         goc_base: None,
         site_url: None,
         nhat_ky: false,
+        mo_hinh_dir: None,
     })
     .unwrap()
 }
@@ -1145,6 +1152,7 @@ fn nhat_ky_cau_tim_khong_ra() {
             goc_base: None,
             site_url: None,
             nhat_ky: true,
+            mo_hinh_dir: None,
         })
         .unwrap(),
     );
@@ -1347,4 +1355,222 @@ fn chi_dao_dieu_hanh() {
     let app = load_app(&root);
     assert!(html::dieu_hanh(&app, "", "", "", 0).contains("chưa thu nhóm"));
     assert!(!html::tong_hop(&app).contains("/luat/dieu-hanh"));
+}
+
+/// Tìm theo nghĩa: điều gần nghĩa câu hỏi đưa văn bản không chứa từ đã gõ vào kết quả và lên đầu;
+/// tắt khi tìm đúng từ, khi xem từng điều; mô hình lỗi thì chỉ tìm theo từ.
+#[test]
+fn tim_theo_nghia() {
+    use luat::nghia::{luong_tu, Kho, Muc, CHIEU, THU_MUC};
+    use luat::web::search::{dieu_dau, Filt, Xem};
+    let root = fixture("nghia");
+    let _ = fs::remove_file(root.join("data/van-ban/congbao-1.json"));
+    let nguon = serde_json::json!({"ten": "Công báo", "url": "https://congbao.chinhphu.vn/van-ban/x.htm",
+        "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []});
+    let vb = [
+        (
+            "ld",
+            "45/2019/QH14",
+            "Bộ luật",
+            "Bộ luật Lao động",
+            "2019-11-20",
+            serde_json::json!([
+            {"kind": "dieu", "so": "1", "tieu_de": "Phạm vi điều chỉnh", "noi_dung": ["Bộ luật này quy định tiêu chuẩn lao động."]},
+            {"kind": "dieu", "so": "41", "tieu_de": "Nghĩa vụ của người sử dụng lao động khi đơn phương chấm dứt hợp đồng lao động trái pháp luật",
+             "noi_dung": ["Phải nhận người lao động trở lại làm việc và trả tiền lương cho những ngày không được làm việc."]}]),
+        ),
+        (
+            "kd",
+            "10/2020/NĐ-CP",
+            "Nghị định",
+            "Nghị định về kinh doanh vận tải",
+            "2020-01-17",
+            serde_json::json!([
+            {"kind": "dieu", "so": "5", "tieu_de": "Lái xe", "noi_dung": ["Lái xe bị công ty đuổi việc phải nộp lại phù hiệu."]}]),
+        ),
+        (
+            "bv",
+            "72/2020/QH14",
+            "Luật",
+            "Luật Bảo vệ môi trường",
+            "2020-11-17",
+            serde_json::json!([
+            {"kind": "dieu", "so": "1", "tieu_de": "Phạm vi điều chỉnh", "noi_dung": ["Luật này quy định về hoạt động bảo vệ môi trường."]}]),
+        ),
+    ];
+    let mut cat = Vec::new();
+    for (id, so, loai, ten, ngay, ct) in &vb {
+        let doc = serde_json::json!({"id": id, "so_ky_hieu": so, "loai": loai, "co_quan": "QUỐC HỘI",
+            "ngay_ban_hanh": ngay, "trich_yeu": ten, "nguon": nguon, "kb_path": "kb/x.md",
+            "so_dieu": ct.as_array().unwrap().len(), "cau_truc": ct});
+        fs::write(
+            root.join(format!("data/van-ban/{id}.json")),
+            doc.to_string(),
+        )
+        .unwrap();
+        cat.push(serde_json::json!({"id": id, "so_ky_hieu": so, "loai": loai, "co_quan": "QUỐC HỘI",
+            "ngay_ban_hanh": ngay, "ngay_hieu_luc": null, "trich_yeu": ten, "tinh_trang": "con_hieu_luc",
+            "so_dieu": ct.as_array().unwrap().len(), "kb_path": "kb/x.md",
+            "nguon": "https://congbao.chinhphu.vn/van-ban/x.htm"}));
+    }
+    fs::write(
+        root.join("data/catalog.json"),
+        serde_json::json!({"tong_hop_den": null, "so_van_ban": 3, "van_ban": cat}).to_string(),
+    )
+    .unwrap();
+
+    // Kho vectơ giả: mỗi điều một hướng riêng. Kho nằm trong thư mục chỉ mục và phải còn nguyên
+    // sau khi chỉ mục dựng lại.
+    let huong = |i: usize| {
+        let mut v = vec![0f32; CHIEU];
+        v[i] = 1.0;
+        v
+    };
+    let mut kho = Kho::default();
+    for (i, (id, anchor)) in [
+        ("ld", "dieu-41"),
+        ("ld", "dieu-1"),
+        ("bv", "dieu-1"),
+        ("khong-con", "dieu-9"),
+    ]
+    .into_iter()
+    .enumerate()
+    {
+        kho.muc.push(Muc {
+            id: id.into(),
+            anchor: anchor.into(),
+            bam: i as u64,
+        });
+        kho.vec.extend(luong_tu(&huong(i)));
+    }
+    let kho_dir = root.join(".index").join(THU_MUC);
+    kho.ghi(&kho_dir).unwrap();
+    let mut app = load_app(&root);
+    assert!(
+        kho_dir.join("kho.json").is_file(),
+        "dựng chỉ mục không được xóa kho vectơ"
+    );
+    assert_eq!(app.search.so_dieu_nghia(), None);
+
+    let khong = Filt::default();
+    let tim = |app: &App, q: &str, fl: Filt, xem: Xem| {
+        app.search.search_ex(q, fl, 0, 10, false, xem).unwrap()
+    };
+    // Chưa bật: chỉ nghị định chứa đúng các từ đã gõ.
+    let q = "bị công ty đuổi việc";
+    let r = tim(&app, q, khong, Xem::VanBan);
+    assert_eq!((r.total, r.gan_nghia), (1, 0));
+    assert_eq!(r.nhom[0].dau.id, "kd");
+
+    // Hàm nhúng giả: câu nói về đuổi việc gần Điều 41 Bộ luật Lao động; câu có chữ "hỏng" thì lỗi.
+    let kho = Kho::doc(&kho_dir).unwrap();
+    let n = app.search.bat_nghia(
+        kho,
+        Box::new(move |q: &str| {
+            if q.contains("hỏng") {
+                anyhow::bail!("mô hình hỏng");
+            }
+            let mut v = vec![0f32; CHIEU];
+            if q.contains("đuổi việc") {
+                v[0] = 0.995;
+                v[1] = 0.1;
+            } else {
+                v[3] = 1.0;
+            }
+            Ok(v)
+        }),
+    );
+    // Dòng của văn bản không còn trong danh mục không tính.
+    assert_eq!((n, app.search.so_dieu_nghia()), (3, Some(4)));
+
+    let r = tim(&app, q, khong, Xem::VanBan);
+    // Bộ luật Lao động không chứa "công ty", "đuổi việc" nhưng gần nghĩa: có mặt và đứng đầu. Luật
+    // Bảo vệ môi trường không liên quan (độ giống 0) thì không được kéo vào.
+    assert_eq!((r.total, r.gan_nghia, r.total_dieu), (2, 1, 1));
+    let d = &r.nhom[0].dau;
+    assert_eq!((d.id.as_str(), d.nghia, d.dieu_nghia), ("ld", true, true));
+    assert_eq!(d.anchor, "dieu-41");
+    assert_eq!(d.hits[0].anchor, "dieu-41");
+    assert!(d.hits[0]
+        .heading
+        .contains("đơn phương chấm dứt hợp đồng lao động trái pháp luật"));
+    // Điều 1 của bộ luật kém Điều 41 quá xa: không tính là gần nghĩa.
+    assert_eq!(d.hits.len(), 1);
+    let k = &r.nhom[1].dau;
+    assert_eq!((k.id.as_str(), k.nghia, k.dieu_nghia), ("kd", false, false));
+    // Cột lọc đếm cả văn bản gần nghĩa.
+    assert!(r.loai.contains(&("Bộ luật".to_string(), 1)), "{:?}", r.loai);
+    let page = html::results_ex(&app, q, khong, "", 0, &r, 20);
+    assert!(
+        page.contains("1 văn bản, 1 điều khớp; thêm 1 văn bản gần nghĩa câu hỏi"),
+        "{page}"
+    );
+    assert!(
+        page.contains("gần nghĩa câu hỏi, không chứa đủ từ đã gõ"),
+        "{page}"
+    );
+    // Có lối bỏ kết quả gần nghĩa, và lối quay lại khi đang tìm đúng từ.
+    assert!(page.contains("Tìm đúng từ đã gõ"), "{page}");
+    let fd = Filt {
+        dung: true,
+        ..khong
+    };
+    let rd = tim(&app, q, fd, Xem::VanBan);
+    let pd = html::results_ex(&app, q, fd, "", 0, &rd, 20);
+    assert!(pd.contains("Đang tìm đúng từ đã gõ"), "{pd}");
+    assert!(html::huong_dan(&app).contains("Hỏi bằng lời thường"));
+    // Thẻ trích điều nói rõ điều được chọn theo nghĩa.
+    let mut r = r;
+    let dd = dieu_dau(&root, &r, |_| Some("con_hieu_luc")).unwrap();
+    assert!(dd.nghia && dd.anchor == "dieu-41");
+    r.dieu_dau = Some(dd);
+    let page = html::results_ex(&app, q, khong, "", 0, &r, 20);
+    assert!(page.contains("Điều gần nghĩa câu hỏi nhất"), "{page}");
+    assert!(
+        page.contains("Máy chọn điều theo nghĩa của câu hỏi"),
+        "{page}"
+    );
+
+    // Lọc loại văn bản áp cho cả kết quả gần nghĩa.
+    let r = tim(
+        &app,
+        q,
+        Filt {
+            loai: "Nghị định",
+            ..khong
+        },
+        Xem::VanBan,
+    );
+    assert_eq!((r.total, r.gan_nghia), (1, 0));
+    // Không văn bản nào chứa đủ từ: chỉ còn kết quả gần nghĩa, trang nói rõ.
+    let q0 = "sếp đuổi việc tôi";
+    let r = tim(&app, q0, khong, Xem::VanBan);
+    assert_eq!((r.total, r.gan_nghia), (1, 1));
+    let page = html::results_ex(&app, q0, khong, "", 0, &r, 20);
+    assert!(
+        page.contains("Không văn bản nào chứa đủ các từ đã gõ"),
+        "{page}"
+    );
+    // Tìm đúng từ đã gõ, xem từng điều, sắp theo ngày, một từ: không dùng nghĩa.
+    for (fl, xem, q) in [
+        (
+            Filt {
+                dung: true,
+                ..khong
+            },
+            Xem::VanBan,
+            q,
+        ),
+        (khong, Xem::Dieu, q),
+        (Filt { sx: "moi", ..khong }, Xem::VanBan, q),
+        (Filt { td: true, ..khong }, Xem::VanBan, q),
+    ] {
+        let r = tim(&app, q, fl, xem);
+        assert_eq!(r.gan_nghia, 0);
+        assert!(r.total <= 1);
+    }
+    assert_eq!(tim(&app, "\"đuổi việc\"", khong, Xem::VanBan).gan_nghia, 0);
+    // Mô hình lỗi: vẫn trả kết quả theo từ.
+    let r = tim(&app, "đuổi việc hỏng", khong, Xem::VanBan);
+    assert_eq!((r.total, r.gan_nghia), (0, 0));
 }

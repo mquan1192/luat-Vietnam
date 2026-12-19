@@ -6,6 +6,7 @@ pub mod dieu_hanh;
 pub mod docx;
 pub mod http;
 pub mod kiem;
+pub mod nghia;
 pub mod nhap;
 pub mod ocr;
 pub mod quan_he;

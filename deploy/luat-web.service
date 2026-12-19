@@ -21,10 +21,15 @@ Environment=LUAT_THREADS=2
 #Environment=LUAT_GOC_BASE=https://vanban-luat.qhome.cloud
 # Địa chỉ công khai (gồm /luat) cho canonical, Open Graph và sitemap.xml; thay bằng tên miền thật.
 #Environment=LUAT_SITE_URL=https://<tên miền>/luat
+# Tìm theo nghĩa: bật khi có mô hình ở thư mục này (deploy/tai-mo-hinh.sh) và kho vectơ ở
+# /opt/luat/index/nghia (luat nhung; deploy/luat-keo-du-lieu.sh tự chạy). Thêm khoảng 0,4 GB RAM.
+# Thiếu một trong hai thì chỉ tìm theo từ. Đặt LUAT_NGHIA=0 để tắt hẳn.
+Environment=LUAT_MO_HINH=/opt/luat/mo-hinh
+#Environment=LUAT_NGHIA=0
 ExecStart=/opt/luat/current/luat-web
 Restart=on-failure
 RestartSec=3
-MemoryMax=1G
+MemoryMax=1536M
 NoNewPrivileges=true
 ProtectSystem=strict
 ProtectHome=true
