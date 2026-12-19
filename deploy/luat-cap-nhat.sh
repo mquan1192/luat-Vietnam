@@ -27,6 +27,9 @@ CB_LOAI="${LUAT_CB_LOAI:-luat,phap-lenh,nghi-quyet,nghi-quyet-lien-tich,nghi-din
 TU_NAM="$(TZ=Asia/Ho_Chi_Minh date -d '30 days ago' +%Y)"
 "$LUAT_BIN" vanban --co-quan quoc-hoi,ubtvqh,chinh-phu,thu-tuong,moi-co-quan \
   --tu-nam "$TU_NAM" --tat-ca --moi-nhat --no-build || rc=$?
+# Văn bản chỉ đạo điều hành (công điện, thông báo, quyết định cá biệt): chỉ ghi số hiệu, ngày,
+# trích yếu và liên kết nguồn vào data/dieu-hanh/, không tải file.
+"$LUAT_BIN" dieu-hanh --tu-nam "$TU_NAM" --moi-nhat || rc=$?
 # Chuyển .doc/.rtf và nhận dạng chữ PDF scan nếu máy có công cụ; thiếu thì văn bản vẫn vào kho,
 # kèm ghi chú "chưa chuyển đổi" / "chưa nhận dạng chữ" (bù sau bằng `luat tai-goc`).
 if command -v soffice >/dev/null 2>&1 || command -v libreoffice >/dev/null 2>&1; then

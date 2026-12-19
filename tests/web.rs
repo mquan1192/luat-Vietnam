@@ -1271,3 +1271,80 @@ fn the_dieu_khop_nhat() {
     );
     assert!(!page.contains("Điều khớp nhất"), "{page}");
 }
+
+#[test]
+fn chi_dao_dieu_hanh() {
+    let root = fixture("dieu-hanh");
+    fs::create_dir_all(root.join("data/dieu-hanh")).unwrap();
+    fs::write(
+        root.join("data/dieu-hanh/2026.json"),
+        r#"[
+{"docid":"220718","so":"636/TB-VPCP","ngay":"2026-12-18","trich_yeu":"Kết luận của Phó Thủ tướng về tạm hoãn xuất cảnh","file":"https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/636.pdf"},
+{"docid":"220001","so":"79/CĐ-TTg","ngay":"2026-10-02","trich_yeu":"Về việc ứng phó bão số 9 trên đất liền"}
+]"#,
+    )
+    .unwrap();
+    fs::write(
+        root.join("data/dieu-hanh/2025.json"),
+        r#"[{"docid":"210000","so":"2844/QĐ-TTg","ngay":"2025-12-30","trich_yeu":"Phê duyệt quy hoạch sử dụng đất quốc gia"}]"#,
+    )
+    .unwrap();
+    let app = load_app(&root);
+    // Mới trước, gộp các năm.
+    let so: Vec<&str> = app.dieu_hanh.iter().map(|d| d.m.so.as_str()).collect();
+    assert_eq!(so, ["636/TB-VPCP", "79/CĐ-TTg", "2844/QĐ-TTg"]);
+    // Lọc không phân biệt dấu, theo năm và loại suy từ ký hiệu.
+    assert_eq!(app.loc_dieu_hanh("ung pho bao", "", "").len(), 1);
+    assert_eq!(app.loc_dieu_hanh("", "2026", "").len(), 2);
+    assert_eq!(app.loc_dieu_hanh("", "", "Quyết định").len(), 1);
+    assert_eq!(app.loc_dieu_hanh("636/tb-vpcp", "", "").len(), 1);
+    // Gõ có dấu thì so đúng dấu và theo cả từ; tên loại cũng là từ khóa.
+    assert_eq!(app.loc_dieu_hanh("bảo", "", "").len(), 0);
+    assert_eq!(app.loc_dieu_hanh("xuat", "", "").len(), 1);
+    assert_eq!(app.loc_dieu_hanh("xu", "", "").len(), 0);
+    assert_eq!(app.loc_dieu_hanh("công điện bão", "", "").len(), 1);
+
+    let page = html::dieu_hanh(&app, "bão", "", "", 0);
+    assert!(
+        page.contains("79/CĐ-TTg") && !page.contains("636/TB-VPCP"),
+        "{page}"
+    );
+    assert!(
+        page.contains("https://vanban.chinhphu.vn/?pageid=27160&amp;docid=220001&amp;classid=2"),
+        "{page}"
+    );
+    assert!(page.contains("02/10/2026"), "{page}");
+    assert!(page.contains("noindex"), "{page}");
+    let page = html::dieu_hanh(&app, "", "", "", 0);
+    assert!(
+        page.contains("3 quyết định cá biệt") && page.contains(">PDF</a>"),
+        "{page}"
+    );
+    assert!(page.contains("ban hành đến 18/12/2026"), "{page}");
+    assert!(!page.contains("noindex"), "{page}");
+
+    // Trang tìm báo số văn bản điều hành có tên khớp; trang Tổng hợp có lối vào.
+    let r = app
+        .search
+        .search_ex(
+            "đất",
+            Default::default(),
+            0,
+            10,
+            false,
+            luat::web::search::Xem::VanBan,
+        )
+        .unwrap();
+    let page = html::results_ex(&app, "đất", Default::default(), "", 0, &r, 20);
+    assert!(
+        page.contains("/luat/dieu-hanh?q=%C4%91%E1%BA%A5t")
+            && page.contains("2 văn bản có số hiệu"),
+        "{page}"
+    );
+    assert!(html::tong_hop(&app).contains("/luat/dieu-hanh"));
+    // Kho chưa thu nhóm này: trang vẫn dựng được, trang tìm không có dòng báo.
+    let root = fixture("dieu-hanh-trong");
+    let app = load_app(&root);
+    assert!(html::dieu_hanh(&app, "", "", "", 0).contains("chưa thu nhóm"));
+    assert!(!html::tong_hop(&app).contains("/luat/dieu-hanh"));
+}

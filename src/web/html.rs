@@ -2184,6 +2184,19 @@ pub fn results_ex(
         .collect();
         s.push_str(&pager(app, "tim", &pp, page, r.so_muc.min(1000), per));
     }
+    // Nhóm chỉ đạo điều hành nằm ngoài kho văn bản quy phạm: chỉ báo số văn bản có tên khớp.
+    if page == 0 && !q.contains('"') {
+        let n = app.loc_dieu_hanh(q, "", "").len();
+        if n > 0 {
+            let _ = write!(
+                s,
+                r#"<p class="dhl num">Ngoài văn bản quy phạm, nhóm chỉ đạo điều hành (công điện, thông báo, quyết định cá biệt) có <a href="{}/dieu-hanh?q={}">{} văn bản có số hiệu hoặc trích yếu khớp</a>.</p>"#,
+                app.base,
+                qs(q),
+                fmt_num(n)
+            );
+        }
+    }
     s.push_str("</div></div>");
     layout(
         app,
@@ -2979,7 +2992,7 @@ pub fn huong_dan(app: &App) -> String {
         6,
         "Danh mục và Tổng hợp",
         &format!(
-            "<a href=\"{b}/danh-muc\">Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại, năm, lĩnh vực và tình trạng hiệu lực (hai mục sau do máy tự phân loại, nên đối chiếu văn bản gốc), tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng. Trang chủ có mục \"Theo lĩnh vực\" để vào thẳng từng nhóm. <a href=\"{b}/tong-hop\">Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào."
+            "<a href=\"{b}/danh-muc\">Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại, năm, lĩnh vực và tình trạng hiệu lực (hai mục sau do máy tự phân loại, nên đối chiếu văn bản gốc), tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng. Trang chủ có mục \"Theo lĩnh vực\" để vào thẳng từng nhóm. <a href=\"{b}/tong-hop\">Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào. Công điện, thông báo, quyết định cá biệt của Chính phủ, Thủ tướng Chính phủ và Văn phòng Chính phủ nằm ở trang riêng <a href=\"{b}/dieu-hanh\">Văn bản chỉ đạo điều hành</a>: kho chỉ giữ số hiệu, ngày và trích yếu, nội dung đọc tại nguồn."
         ),
         "",
     );
@@ -2999,6 +3012,148 @@ pub fn huong_dan(app: &App) -> String {
             canon: Some("/huong-dan".into()),
         },
     )
+}
+
+/// Số dòng mỗi trang của danh sách chỉ đạo điều hành.
+const DH_PER: usize = 50;
+
+/// Trang văn bản chỉ đạo điều hành: danh sách có lọc theo từ khóa, năm, loại. Mỗi dòng trỏ về
+/// trang của văn bản trên vanban.chinhphu.vn; kho không giữ nội dung các văn bản này.
+pub fn dieu_hanh(app: &App, q: &str, nam: &str, loai: &str, page: usize) -> String {
+    let b = &app.base;
+    let mut s = String::from("<h1>Văn bản chỉ đạo điều hành</h1>");
+    if app.dieu_hanh.is_empty() {
+        s.push_str(r#"<p class="lede">Kho chưa thu nhóm văn bản này.</p>"#);
+    } else {
+        let _ = write!(
+            s,
+            r#"<p class="lede num">{} quyết định cá biệt, thông báo, công điện, công văn của Chính phủ, Thủ tướng Chính phủ, Văn phòng Chính phủ, ban hành đến {}. Đây không phải văn bản quy phạm pháp luật: kho chỉ giữ số hiệu, ngày và trích yếu, nội dung đọc tại nguồn vanban.chinhphu.vn.</p>"#,
+            fmt_num(app.dieu_hanh.len()),
+            app.dieu_hanh
+                .first()
+                .map(|d| ngay_dh(&d.m.ngay))
+                .unwrap_or_default()
+        );
+    }
+    let url = |q: &str, nam: &str, loai: &str| {
+        let mut u = format!("{b}/dieu-hanh");
+        let mut dau = '?';
+        for (k, v) in [("q", q), ("nam", nam), ("loai", loai)] {
+            if !v.is_empty() {
+                let _ = write!(u, "{dau}{k}={}", qs(v));
+                dau = '&';
+            }
+        }
+        esc(&u)
+    };
+    let _ = write!(
+        s,
+        r#"<form class="filters dm" action="{b}/dieu-hanh" method="get"><label class="fq"><span class="vh">Tìm theo số hiệu hoặc trích yếu</span>{ICON_TIM}<input type="search" name="q" value="{}" placeholder="Số hiệu hoặc trích yếu, ví dụ: công điện bão, 2488/QĐ-TTg"></label>"#,
+        esc(q)
+    );
+    for (k, v) in [("nam", nam), ("loai", loai)] {
+        if !v.is_empty() {
+            let _ = write!(s, r#"<input type="hidden" name="{k}" value="{}">"#, esc(v));
+        }
+    }
+    s.push_str("<button>Lọc</button></form>");
+    // Năm và loại: số đếm theo từ khóa đang gõ và bộ lọc còn lại.
+    let dem = |ds: &[&super::DhMuc], khoa: &dyn Fn(&super::DhMuc) -> String| {
+        let mut m: std::collections::BTreeMap<String, usize> = Default::default();
+        for d in ds {
+            *m.entry(khoa(d)).or_default() += 1;
+        }
+        m
+    };
+    let theo_nam = dem(&app.loc_dieu_hanh(q, "", loai), &|d| {
+        d.m.ngay.get(..4).unwrap_or("").to_string()
+    });
+    let theo_loai = dem(&app.loc_dieu_hanh(q, nam, ""), &|d| d.m.loai().to_string());
+    let chip = |nhan: &str, n: usize, href: String, on: bool| {
+        format!(
+            r#"<a class="chip" href="{href}"{}>{}<small>{}</small></a>"#,
+            if on { r#" aria-current="true""# } else { "" },
+            esc(nhan),
+            fmt_num(n)
+        )
+    };
+    s.push_str(r#"<div class="chips facet" aria-label="Năm ban hành">"#);
+    for (y, n) in theo_nam.iter().rev().filter(|(y, _)| !y.is_empty()) {
+        let on = nam == y;
+        s.push_str(&chip(y, *n, url(q, if on { "" } else { y }, loai), on));
+    }
+    s.push_str(r#"</div><div class="chips facet" aria-label="Loại văn bản">"#);
+    for l in crate::dieu_hanh::LOAI {
+        if let Some(n) = theo_loai.get(l) {
+            let on = loai == l;
+            s.push_str(&chip(l, *n, url(q, nam, if on { "" } else { l }), on));
+        }
+    }
+    s.push_str("</div>");
+    let ds = app.loc_dieu_hanh(q, nam, loai);
+    let _ = write!(
+        s,
+        r#"<p class="lede num" style="margin:0 0 8px">{} văn bản{}.</p>"#,
+        fmt_num(ds.len()),
+        if q.is_empty() && nam.is_empty() && loai.is_empty() {
+            ""
+        } else {
+            " khớp bộ lọc"
+        }
+    );
+    if !ds.is_empty() {
+        s.push_str(r#"<div class="tblw"><table class="tbl dh"><thead><tr><th>Ban hành</th><th>Số hiệu</th><th>Trích yếu</th><th>Nguồn</th></tr></thead><tbody>"#);
+        for d in ds.iter().skip(page * DH_PER).take(DH_PER) {
+            let m = &d.m;
+            let _ = write!(
+                s,
+                r#"<tr><td class="num">{}</td><td><b>{}</b></td><td>{}</td><td><a href="{}" rel="noopener nofollow">Trang nguồn</a>{}</td></tr>"#,
+                ngay_dh(&m.ngay),
+                esc(&m.so),
+                esc(&m.trich_yeu),
+                esc(&m.url()),
+                if m.file.starts_with("https://") {
+                    format!(
+                        r#" · <a href="{}" rel="noopener nofollow">PDF</a>"#,
+                        esc(&m.file)
+                    )
+                } else {
+                    String::new()
+                }
+            );
+        }
+        s.push_str("</tbody></table></div>");
+        s.push_str(&pager(
+            app,
+            "dieu-hanh",
+            &[("q", q), ("nam", nam), ("loai", loai)],
+            page,
+            ds.len(),
+            DH_PER,
+        ));
+    }
+    layout(
+        app,
+        Page {
+            title: "Văn bản chỉ đạo điều hành",
+            q: "",
+            cur: "dieu-hanh",
+            hero: None,
+            body: s,
+            desc: "Quyết định cá biệt, thông báo, công điện, công văn của Chính phủ, Thủ tướng Chính phủ, Văn phòng Chính phủ: số hiệu, ngày, trích yếu và liên kết về nguồn.".into(),
+            canon: (q.is_empty() && nam.is_empty() && loai.is_empty() && page == 0)
+                .then(|| "/dieu-hanh".into()),
+        },
+    )
+}
+
+/// "2026-12-18" → "18/12/2026"; chuỗi khác giữ nguyên.
+fn ngay_dh(iso: &str) -> String {
+    let p: Vec<&str> = iso.split('-').collect();
+    match p[..] {
+        [y, m, d] => format!("{d}/{m}/{y}"),
+        _ => iso.to_string(),
+    }
 }
 
 pub fn tong_hop(app: &App) -> String {
@@ -3040,6 +3195,14 @@ pub fn tong_hop(app: &App) -> String {
         );
     }
     s.push_str("</div>");
+    if !app.dieu_hanh.is_empty() {
+        let _ = write!(
+            s,
+            r#"<h2 class="sec">{ICON_SO}Văn bản chỉ đạo điều hành</h2><p class="lede num">Ngoài văn bản quy phạm, kho có danh sách <a href="{}/dieu-hanh">{} văn bản chỉ đạo điều hành</a> (quyết định cá biệt, thông báo, công điện, công văn) với số hiệu, ngày, trích yếu và liên kết về nguồn.</p>"#,
+            app.base,
+            fmt_num(app.dieu_hanh.len())
+        );
+    }
     layout(
         app,
         Page {

@@ -95,6 +95,20 @@ enum Cmd {
         #[arg(long, default_value_t = 1000)]
         delay_ms: u64,
     },
+    /// Thu danh sách văn bản chỉ đạo điều hành (quyết định cá biệt, thông báo, công điện, công văn)
+    /// từ vanban.chinhphu.vn vào data/dieu-hanh/<năm>.json. Chỉ lấy số hiệu, ngày, trích yếu, liên kết.
+    DieuHanh {
+        #[arg(long, default_value_t = 2025)]
+        tu_nam: i32,
+        /// Mặc định là năm hiện tại.
+        #[arg(long)]
+        den_nam: Option<i32>,
+        /// Chỉ đọc 500 văn bản mới nhất của mỗi năm (cho lần cập nhật hằng ngày).
+        #[arg(long)]
+        moi_nhat: bool,
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+    },
     /// Nhận dạng chữ (OCR) cho PDF scan chưa có lớp chữ, rồi dựng lại KB.
     Ocr {
         /// Độ phân giải ảnh trang (300 cho bản scan thường).
@@ -337,6 +351,37 @@ fn main() -> Result<()> {
             );
             if !st.errors.is_empty() {
                 std::process::exit(2);
+            }
+        }
+        Cmd::DieuHanh {
+            tu_nam,
+            den_nam,
+            moi_nhat,
+            delay_ms,
+        } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên (tôn trọng máy chủ nguồn)");
+            }
+            let den_nam = den_nam.unwrap_or_else(|| {
+                use chrono::Datelike;
+                chrono::Utc::now().year()
+            });
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let st = luat::dieu_hanh::thu(
+                &mut f,
+                &store,
+                &luat::dieu_hanh::Opts {
+                    tu_nam,
+                    den_nam,
+                    moi_nhat,
+                },
+            )?;
+            eprintln!(
+                "Chỉ đạo điều hành: {} văn bản trong các năm đã đọc, {} mới, {} yêu cầu HTTP.",
+                st.tong, st.moi, f.requests
+            );
+            for c in &st.cham_tran {
+                eprintln!("  ! vẫn chạm trần 500 kết quả: {c} (có thể thiếu)");
             }
         }
         Cmd::Ocr {

@@ -19,6 +19,7 @@ use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::PathBuf;
 use std::sync::Arc;
 use tower_http::set_header::SetResponseHeaderLayer;
+use unicode_normalization::UnicodeNormalization;
 
 #[derive(Debug, Clone, Deserialize)]
 pub struct CatItem {
@@ -107,6 +108,77 @@ pub struct App {
     pub so_map: HashMap<String, String>,
     /// Nhật ký câu tìm không ra kết quả (không ghi thông tin người gõ).
     pub nhat_ky: nhat_ky::NhatKy,
+    /// Văn bản chỉ đạo điều hành (chỉ có số hiệu, ngày, trích yếu, liên kết nguồn), mới trước.
+    pub dieu_hanh: Vec<DhMuc>,
+}
+
+/// Một văn bản chỉ đạo điều hành kèm các từ đã tách sẵn để lọc theo từ khóa.
+pub struct DhMuc {
+    pub m: crate::dieu_hanh::Muc,
+    /// Từ có dấu (chữ thường, NFC) của tên loại và trích yếu.
+    tu: Vec<String>,
+    /// Như `tu` nhưng đã bỏ dấu.
+    kd: Vec<String>,
+    /// Số hiệu chữ thường, có dấu và không dấu.
+    so: String,
+    so_kd: String,
+}
+
+fn tach_tu(s: &str) -> Vec<String> {
+    s.split(|c: char| !c.is_alphanumeric())
+        .filter(|w| !w.is_empty())
+        .map(str::to_string)
+        .collect()
+}
+
+impl DhMuc {
+    pub fn moi(m: crate::dieu_hanh::Muc) -> Self {
+        let chu: String = format!("{} {}", m.loai(), m.trich_yeu)
+            .nfc()
+            .collect::<String>()
+            .to_lowercase();
+        let so: String = m.so.nfc().collect::<String>().to_lowercase();
+        DhMuc {
+            tu: tach_tu(&chu),
+            kd: tach_tu(&tu_dien::gap(&chu)),
+            so_kd: tu_dien::gap(&so),
+            so,
+            m,
+        }
+    }
+
+    /// Một từ của câu lọc khớp khi nó là một từ của tên loại hoặc trích yếu, hoặc nằm trong số
+    /// hiệu. Từ gõ có dấu thì so đúng dấu ("bão" không khớp "bảo đảm"); gõ không dấu thì so
+    /// không dấu.
+    fn khop(&self, w: &str) -> bool {
+        let wk = tu_dien::gap(w);
+        if self.so.contains(w) || self.so_kd.contains(wk.as_str()) {
+            return true;
+        }
+        let co_dau = wk != w;
+        tach_tu(w).iter().zip(tach_tu(&wk)).all(|(a, k)| {
+            if co_dau {
+                self.tu.contains(a)
+            } else {
+                self.kd.contains(&k)
+            }
+        })
+    }
+}
+
+impl App {
+    /// Văn bản chỉ đạo điều hành có số hiệu, tên loại hoặc trích yếu chứa mọi từ của `q`, lọc
+    /// thêm theo năm và loại; chuỗi rỗng = không lọc.
+    pub fn loc_dieu_hanh(&self, q: &str, nam: &str, loai: &str) -> Vec<&DhMuc> {
+        let q: String = q.nfc().collect::<String>().to_lowercase();
+        let tu: Vec<&str> = q.split_whitespace().collect();
+        self.dieu_hanh
+            .iter()
+            .filter(|d| nam.is_empty() || d.m.ngay.starts_with(nam))
+            .filter(|d| loai.is_empty() || d.m.loai() == loai)
+            .filter(|d| tu.iter().all(|t| d.khop(t)))
+            .collect()
+    }
 }
 
 pub struct Config {
@@ -198,8 +270,13 @@ impl App {
         } else {
             nhat_ky::NhatKy::tat()
         };
+        let dieu_hanh = crate::dieu_hanh::doc(&cfg.data_root)
+            .into_iter()
+            .map(DhMuc::moi)
+            .collect();
         Ok(App {
             nhat_ky,
+            dieu_hanh,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -310,6 +387,22 @@ async fn danh_muc(State(app): St, Query(q): Query<ListQ>) -> Html<String> {
 
 async fn tong_hop(State(app): St) -> Html<String> {
     Html(html::tong_hop(&app))
+}
+
+#[derive(serde::Deserialize)]
+struct DhQ {
+    #[serde(default)]
+    q: String,
+    #[serde(default)]
+    nam: String,
+    #[serde(default)]
+    loai: String,
+    trang: Option<usize>,
+}
+
+async fn dieu_hanh(State(app): St, Query(q): Query<DhQ>) -> Html<String> {
+    let page = q.trang.unwrap_or(1).max(1) - 1;
+    Html(html::dieu_hanh(&app, q.q.trim(), &q.nam, &q.loai, page))
 }
 
 /// Tìm theo đúng số hiệu (vd. 45/2013/QH13) thì mở thẳng văn bản.
@@ -945,6 +1038,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/tim", get(tim))
         .route("/danh-muc", get(danh_muc))
         .route("/tong-hop", get(tong_hop))
+        .route("/dieu-hanh", get(dieu_hanh))
         .route("/huong-dan", get(huong_dan))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))

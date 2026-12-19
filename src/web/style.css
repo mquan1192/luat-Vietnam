@@ -659,6 +659,10 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .ddau-ft{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin:0;font-size:13.5px;line-height:1.5;color:var(--mute)}
 .ddau-ft a{color:var(--pri);font-weight:600;white-space:nowrap}
 @media (max-width:760px){.ddau{padding:14px 14px}.ddau h2{font-size:19px}.ddau blockquote{font-size:16px}}
+.dhl{margin:18px 0 0;padding:12px 14px;border:1px dashed var(--edge);border-radius:10px;color:var(--mute);font-size:14.5px;line-height:1.55}
+.dhl a{color:var(--pri);font-weight:600}
+.tbl.dh{min-width:640px}
+.tbl.dh td:first-child{white-space:nowrap}
 .morong{margin:0 0 12px;padding:10px 14px;border-left:3px solid var(--gold,var(--pri));border-radius:8px;background:var(--wash);font-size:.92rem;line-height:1.6}
 .morong b{color:var(--ink,inherit)}
 .morong a{color:var(--pri);white-space:nowrap}

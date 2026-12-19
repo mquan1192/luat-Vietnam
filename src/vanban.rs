@@ -11,7 +11,7 @@ use std::collections::{BTreeMap, HashSet};
 
 pub const SOURCE: &str = "vanban";
 pub const TEN_NGUON: &str = "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)";
-const BASE: &str = "https://vanban.chinhphu.vn";
+pub const BASE: &str = "https://vanban.chinhphu.vn";
 const LIST: &str = "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1";
 const CTRL: &str = "ctrl_191017_163";
 
@@ -212,7 +212,7 @@ fn la_luat(trich_yeu: &str) -> bool {
 /// Số kết quả tối đa mà trang trả cho một lần tìm. Ô "số dòng mỗi trang" thực chất là giới hạn
 /// tổng số kết quả (lưới luôn hiện 50 dòng một trang, trang báo tổng "1 - 50 | 500"), nên một
 /// lần tìm không bao giờ lấy được quá 500 dòng dù năm đó có nhiều hơn.
-const TRAN_KET_QUA: usize = 500;
+pub const TRAN_KET_QUA: usize = 500;
 
 /// Một lần tìm trên form: cơ quan, năm, lĩnh vực ("0" = tất cả), từ khóa, giới hạn kết quả.
 #[derive(Debug, Clone)]
@@ -276,14 +276,24 @@ fn tim_het_trang(
     hidden: &[(String, String)],
     q: &Tim,
 ) -> Result<(Vec<Row>, usize)> {
-    let mut html = String::from_utf8(f.post_form(LIST, &search_form(hidden, q, None))?.body)
+    tim_het_trang_o(f, LIST, hidden, q)
+}
+
+/// Như `tim_het_trang`, trên một trang danh sách khác (vd. nhóm chỉ đạo điều hành).
+pub fn tim_het_trang_o(
+    f: &mut Fetcher,
+    list: &str,
+    hidden: &[(String, String)],
+    q: &Tim,
+) -> Result<(Vec<Row>, usize)> {
+    let mut html = String::from_utf8(f.post_form(list, &search_form(hidden, q, None))?.body)
         .context("trang danh sách không phải UTF-8")?;
     let total = parse_total(&html).unwrap_or(0);
     let mut rows = parse_rows(&html);
     let mut page = 2;
     while has_page(&html, page) && page < 100 {
         let form = search_form(&hidden_fields(&html), q, Some(page));
-        html = String::from_utf8(f.post_form(LIST, &form)?.body)?;
+        html = String::from_utf8(f.post_form(list, &form)?.body)?;
         let more = parse_rows(&html);
         if more.is_empty() {
             break;
@@ -294,7 +304,7 @@ fn tim_het_trang(
     Ok((rows, total))
 }
 
-fn bo_trung(rows: &mut Vec<Row>) {
+pub fn bo_trung(rows: &mut Vec<Row>) {
     let mut seen = HashSet::new();
     rows.retain(|r| seen.insert(r.docid.clone()));
 }
