@@ -52,14 +52,21 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
                 }
                 None => src.clone(),
             };
-            let out = Command::new(soffice)
-                .args(["--headless", "--convert-to", "docx", "--outdir"])
-                .arg(&tmp)
-                .arg(&input)
-                .output()
-                .context("chạy LibreOffice")?;
+            let st = chay_co_han(
+                Command::new(soffice)
+                    .args(["--headless", "--convert-to", "docx", "--outdir"])
+                    .arg(&tmp)
+                    .arg(&input),
+                HAN_CHUYEN_DOC,
+            )
+            .context("chạy LibreOffice")?;
             let produced = tmp.join(src.with_extension("docx").file_name().unwrap());
-            if !out.status.success() || !produced.exists() {
+            let Some(st) = st else {
+                eprintln!("  x quá {} giây, bỏ qua {p}", HAN_CHUYEN_DOC.as_secs());
+                let _ = fs::remove_file(&produced);
+                continue;
+            };
+            if !st.success() || !produced.exists() {
                 eprintln!("  x không chuyển được {p}");
                 continue;
             }
@@ -71,6 +78,45 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
     }
     let _ = fs::remove_dir_all(&tmp);
     Ok(n)
+}
+
+/// Thời hạn cho một lần LibreOffice chuyển file: có file .doc hỏng làm LibreOffice treo vô hạn.
+const HAN_CHUYEN_DOC: std::time::Duration = std::time::Duration::from_secs(180);
+
+/// Chạy lệnh với thời hạn. Quá hạn thì dừng cả nhóm tiến trình (LibreOffice chạy qua tiến trình
+/// con) và trả về None.
+fn chay_co_han(
+    cmd: &mut std::process::Command,
+    han: std::time::Duration,
+) -> Result<Option<std::process::ExitStatus>> {
+    #[cfg(unix)]
+    {
+        use std::os::unix::process::CommandExt;
+        cmd.process_group(0);
+    }
+    let mut con = cmd
+        .stdin(std::process::Stdio::null())
+        .stdout(std::process::Stdio::null())
+        .stderr(std::process::Stdio::null())
+        .spawn()?;
+    let t0 = std::time::Instant::now();
+    loop {
+        if let Some(st) = con.try_wait()? {
+            return Ok(Some(st));
+        }
+        if t0.elapsed() >= han {
+            #[cfg(unix)]
+            {
+                let _ = std::process::Command::new("kill")
+                    .args(["-KILL", "--", &format!("-{}", con.id())])
+                    .status();
+            }
+            let _ = con.kill();
+            let _ = con.wait();
+            return Ok(None);
+        }
+        std::thread::sleep(std::time::Duration::from_millis(200));
+    }
 }
 
 /// RTF thiếu ngoặc đóng: trả về nội dung đã thêm đủ "}" (None nếu không cần sửa).
@@ -1399,6 +1445,26 @@ pub fn fmt_num(n: usize) -> String {
 
 #[cfg(test)]
 mod tests {
+    #[cfg(unix)]
+    #[test]
+    fn lenh_qua_han_bi_dung() {
+        use std::time::Duration;
+        let t0 = std::time::Instant::now();
+        let st = super::chay_co_han(
+            std::process::Command::new("sh").args(["-c", "sleep 30 & wait"]),
+            Duration::from_millis(400),
+        )
+        .unwrap();
+        assert!(st.is_none());
+        assert!(t0.elapsed() < Duration::from_secs(5));
+        let st = super::chay_co_han(
+            std::process::Command::new("sh").args(["-c", "exit 0"]),
+            Duration::from_secs(5),
+        )
+        .unwrap();
+        assert!(st.is_some_and(|s| s.success()));
+    }
+
     #[test]
     fn loai_tu_so_ky_hieu() {
         assert_eq!(super::loai_theo_so("127/2013/NĐ-CP"), Some("Nghị định"));
