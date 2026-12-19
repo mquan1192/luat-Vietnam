@@ -6,7 +6,7 @@
 
 use crate::build::VanBan;
 use crate::structure::Kind;
-use chrono::NaiveDate;
+use chrono::{Datelike, NaiveDate};
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 use std::sync::OnceLock;
@@ -406,27 +406,345 @@ impl TenLuat {
     }
 }
 
+/// Bậc của loại văn bản trong hệ thống (nhỏ = cao hơn); loại không rõ xếp thấp nhất.
+fn bac(d: &VanBan) -> u8 {
+    let so = d.so_ky_hieu.to_uppercase();
+    match d.loai.as_str() {
+        "Hiến pháp" => 0,
+        "Bộ luật" | "Luật" => 1,
+        // Nghị quyết: của Quốc hội, của Ủy ban Thường vụ Quốc hội, rồi tới Chính phủ và cơ quan khác.
+        "Nghị quyết" if so.contains("UBTVQH") => 2,
+        "Nghị quyết" if so.contains("QH") => 1,
+        "Pháp lệnh" | "Lệnh" => 2,
+        "Nghị quyết" | "Nghị định" => 3,
+        "Quyết định" | "Chỉ thị" => 4,
+        _ => 5,
+    }
+}
+
+/// Điều nào được đọc để tìm văn bản bị thay thế, bãi bỏ. `tu_cuoi`: vị trí tính từ điều cuối (0 =
+/// điều cuối). Tên có "hiệu lực" thì luôn đọc; các tên khác (điều khoản thi hành, tổ chức thực
+/// hiện, điều không tên) chỉ đọc khi nằm ở cuối văn bản.
+fn la_dieu_hieu_luc(tieu_de: &str, tu_cuoi: usize) -> bool {
+    let t = tieu_de.trim().to_lowercase();
+    if t.contains("hiệu lực") {
+        return true;
+    }
+    tu_cuoi < 8
+        && (t.is_empty()
+            || t == "thi hành"
+            || [
+                "điều khoản thi hành",
+                "tổ chức thực hiện",
+                "tổ chức thi hành",
+                "trách nhiệm thi hành",
+                "điều khoản cuối cùng",
+            ]
+            .iter()
+            .any(|k| t.contains(k)))
+}
+
+fn re_thay_the() -> &'static regex::Regex {
+    static R: OnceLock<regex::Regex> = OnceLock::new();
+    R.get_or_init(|| {
+        regex::Regex::new(
+            r"(?:này thay thế(?: cho)?(?: các)?|thay thế(?: cho)?(?: các)?) (?:bộ luật|luật|pháp lệnh|nghị định|nghị quyết|quyết định|thông tư liên tịch|thông tư|chỉ thị|văn bản)",
+        )
+        .unwrap()
+    })
+}
+
+fn re_muc_liet_ke() -> &'static regex::Regex {
+    static R: OnceLock<regex::Regex> = OnceLock::new();
+    R.get_or_init(|| regex::Regex::new(r"^(?:[a-zđ]{1,2}\)|[-+–]|\d+\.\d+\.?\s)").unwrap())
+}
+
+fn re_tu_het() -> &'static regex::Regex {
+    static R: OnceLock<regex::Regex> = OnceLock::new();
+    R.get_or_init(|| {
+        regex::Regex::new(
+            r"(?:^|[.;:] )(?:\d+\. )?(?:bộ luật|luật|pháp lệnh|nghị định|nghị quyết|quyết định|thông tư liên tịch|thông tư) này (?:có hiệu lực(?: thi hành)?(?: kể)? từ ngày [^.;,]{3,40}? (?:và được thực hiện )?đến (?:hết )?ngày (\d{1,2})(?: tháng |[/-])(\d{1,2})(?: năm |[/-])(\d{4})|hết hiệu lực(?: thi hành)?(?: kể)? từ ngày (\d{1,2})(?: tháng |[/-])(\d{1,2})(?: năm |[/-])(\d{4}))",
+        )
+        .unwrap()
+    })
+}
+
+/// Một quan hệ đọc từ điều hiệu lực: (loại, số hiệu, năm ban hành ghi ngay sau số hiệu nếu có).
+type HieuLuc = (&'static str, String, Option<i32>);
+
+/// Số hiệu có năm ở giữa ("43/2014/NĐ-CP") thì đủ để xác định văn bản.
+fn re_co_nam() -> &'static regex::Regex {
+    static R: OnceLock<regex::Regex> = OnceLock::new();
+    R.get_or_init(|| regex::Regex::new(r"/(?:19|20)\d{2}/").unwrap())
+}
+
+/// Năm ban hành ghi ngay sau số hiệu: "... ngày 05 tháng 7 năm 1994", "... ngày 5/7/1994".
+fn nam_sau(sau: &str) -> Option<i32> {
+    static R: OnceLock<regex::Regex> = OnceLock::new();
+    let r = R.get_or_init(|| {
+        regex::Regex::new(
+            r"^\s*,?\s*ngày \d{1,2}(?: tháng \d{1,2} năm |[/-]\d{1,2}[/-])((?:19|20)\d{2})",
+        )
+        .unwrap()
+    });
+    r.captures(&sau.to_lowercase())
+        .and_then(|c| c[1].parse().ok())
+}
+
+/// Dấu hiệu chỉ một phần văn bản bị tác động, tìm trong cụm dẫn ngay trước số hiệu.
+const DAU_MOT_PHAN: [&str; 7] = [
+    "quy định về",
+    "nội dung",
+    "cụm từ",
+    "mẫu số",
+    "biểu mẫu",
+    "một số",
+    "phụ lục",
+];
+
+const LOAI_VB: &str = r"(?:bộ luật|luật|pháp lệnh|nghị định|nghị quyết|quyết định|thông tư liên tịch|thông tư|chỉ thị)";
+
+/// Cách cụm dẫn nhắc tới văn bản mang số hiệu đứng sau nó.
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum Dan {
+    /// Nhắc cả văn bản: "Nghị định số ...", "Các quy định tại Thông tư số ...".
+    Dau,
+    /// Nhắc một phần: "Điều 5 Thông tư số ...", "... quy định tại Nghị định số ...".
+    MotPhan,
+    /// Số hiệu nằm trong tên của văn bản khác: "... hướng dẫn thi hành Nghị định số ...".
+    Nhung,
+}
+
+/// Cụm dẫn chỉ gồm tên loại văn bản: "nghị định số", "b) thông tư liên tịch số".
+fn re_dan_thuan() -> &'static regex::Regex {
+    static R: OnceLock<regex::Regex> = OnceLock::new();
+    R.get_or_init(|| {
+        regex::Regex::new(&format!(
+            r"^(?:\d+\.\s*|[a-zđ]{{1,2}}\)\s*|[-+–]\s*)?(?:các\s+)?{LOAI_VB}(?:\s+số)?$"
+        ))
+        .unwrap()
+    })
+}
+
+/// Số hiệu vừa đọc trong cùng dòng: vế chứa nó, vị trí kết thúc, đã hiểu là một phần hay không,
+/// và có phải vì chữ "tại" (cách hiểu đó lan sang số hiệu nối liền sau).
+#[derive(Clone, Copy)]
+struct SoTruoc {
+    ve_dau: usize,
+    het: usize,
+    mot_phan: bool,
+    tai: bool,
+}
+
+/// Trả về cách nhắc và cờ "một phần vì chữ tại".
+fn phan_loai_dan(dan: &str) -> (Dan, bool) {
+    static TAI: OnceLock<regex::Regex> = OnceLock::new();
+    static CA: OnceLock<regex::Regex> = OnceLock::new();
+    static NHUNG: OnceLock<regex::Regex> = OnceLock::new();
+    let tai = TAI.get_or_init(|| {
+        regex::Regex::new(&format!(r"(?:tại|trong)\s+(?:các\s+)?{LOAI_VB}(?:\s+số)?$")).unwrap()
+    });
+    // "Các quy định tại Nghị định số A hết hiệu lực": cả văn bản.
+    let ca = CA.get_or_init(|| {
+        regex::Regex::new(&format!(
+            r"^(?:\d+\.\s*|[a-zđ]{{1,2}}\)\s*|[-+–]\s*)?(?:toàn bộ\s+)?(?:các\s+)?(?:quy định|nội dung)\s+(?:tại|của)\s+{LOAI_VB}(?:\s+số)?$"
+        ))
+        .unwrap()
+    });
+    let nhung = NHUNG.get_or_init(|| {
+        regex::Regex::new(&format!(
+            r"(?:của|thi hành|hướng dẫn|thực hiện|chi tiết|căn cứ)\s+(?:các\s+)?{LOAI_VB}(?:\s+số)?$"
+        ))
+        .unwrap()
+    });
+    if ca.is_match(dan) {
+        return (Dan::Dau, false);
+    }
+    if tai.is_match(dan) {
+        return (Dan::MotPhan, true);
+    }
+    if re_mot_phan().is_match(dan) || DAU_MOT_PHAN.iter().any(|k| dan.contains(k)) {
+        return (Dan::MotPhan, false);
+    }
+    if nhung.is_match(dan) {
+        return (Dan::Nhung, false);
+    }
+    (Dan::Dau, false)
+}
+
+/// Đọc các dòng của một điều hiệu lực. Trả về quan hệ (loại, số hiệu) và ngày văn bản tự hết
+/// hiệu lực nếu điều ghi rõ. Chỉ coi là "thay_the" (làm văn bản kia hết hiệu lực toàn bộ) khi câu
+/// nói rõ; nhắc điều, khoản, "quy định tại", "nội dung"... thì ghi "bai_bo_mot_phan". Vế "trừ
+/// trường hợp quy định tại điều chuyển tiếp" đi kèm hầu hết các câu thay thế nên không tính là
+/// một phần.
+fn doc_hieu_luc(dong: &[String]) -> (Vec<HieuLuc>, Option<NaiveDate>) {
+    #[derive(Clone, Copy, PartialEq)]
+    enum Ke {
+        Khong,
+        ToanBo,
+        MotPhan,
+    }
+    let mut out: Vec<HieuLuc> = Vec::new();
+    let mut tu_het = None;
+    let mut ke = Ke::Khong;
+    for line in dong {
+        let l = line.to_lowercase();
+        if let Some(c) = re_tu_het().captures(l.trim()) {
+            let g = |a: usize, b: usize| {
+                c.get(a)
+                    .or_else(|| c.get(b))
+                    .and_then(|m| m.as_str().parse::<u32>().ok())
+            };
+            if let (Some(ng), Some(th), Some(nam)) = (g(1, 4), g(2, 5), g(3, 6)) {
+                // "đến hết ngày 31/12": còn hiệu lực trong ngày đó; "hết hiệu lực từ ngày": hết từ hôm trước.
+                let n = NaiveDate::from_ymd_opt(nam as i32, th, ng);
+                tu_het = if c.get(4).is_some() {
+                    n.and_then(|x| x.pred_opt())
+                } else {
+                    n
+                };
+            }
+        }
+        let het = l.contains("hết hiệu lực");
+        let bai = l.contains("bãi bỏ");
+        let thay = re_thay_the().find(&l).filter(|_| !l.contains("cụm từ"));
+        let muc = re_muc_liet_ke().is_match(l.trim_start());
+        let co_dau = het || bai || thay.is_some();
+        if !co_dau && !(muc && ke != Ke::Khong) {
+            ke = Ke::Khong;
+            continue;
+        }
+        // Chỉ có "thay thế": số hiệu đứng trước cụm đó là văn bản đang nói, không phải văn bản bị thay.
+        // Vị trí tính trên chuỗi chữ thường; chữ hoa tiếng Việt cùng độ dài byte với chữ thường.
+        let tu = match thay {
+            Some(m) if !het && !bai && l.len() == line.len() => m.start(),
+            _ => 0,
+        };
+        // Số hiệu đứng trước trong cùng vế: (đầu vế, đã coi là một phần). Số hiệu nối tiếp bằng
+        // "và", "," thừa hưởng cách hiểu của số đứng trước.
+        let mut truoc_so: Option<SoTruoc> = None;
+        for m in re_so().find_iter(line) {
+            if m.start() < tu {
+                continue;
+            }
+            // Vế câu chứa số hiệu (tách theo dấu ";").
+            let ve_dau = line[..m.start()].rfind(';').map(|i| i + 1).unwrap_or(0);
+            let ve = &line[ve_dau..m.start()];
+            let ve_l = ve.to_lowercase();
+            // "Luật X số A đã được sửa đổi, bổ sung theo Luật số B, C..." : B, C là luật sửa
+            // đổi được liệt kê kèm, không phải văn bản bị làm hết hiệu lực.
+            // "theo Nghị định số X" là căn cứ của điều đang nói ("giấy phép cấp theo ..."), trừ "ban
+            // hành kèm theo" (phụ lục, quy chế của chính văn bản đó).
+            if ve_l.contains("sửa đổi")
+                || ve_l.contains("bổ sung")
+                || ve_l.replace("kèm theo ", "").contains(" theo ")
+            {
+                continue;
+            }
+            // Cụm dẫn ngay trước số hiệu: phần sau dấu nối gần nhất. Tên của văn bản đứng trước
+            // (thường có "quy định về", "một số điều") nằm ngoài cụm này nên không gây nhầm.
+            let dan_dau = [", ", " và ", ": ", ") ", ". "]
+                .iter()
+                .filter_map(|k| ve_l.rfind(k).map(|i| i + k.len()))
+                .max()
+                .unwrap_or(0);
+            let dan = ve_l[dan_dau..].trim();
+            let cung_ve = truoc_so.filter(|t| t.ve_dau == ve_dau);
+            // Số hiệu đứng sát số trước ("... tại Nghị định số A và Nghị định số B"): cùng cách hiểu.
+            let sat = cung_ve.filter(|t| line[t.het..m.start()].chars().count() <= 30);
+            let (mut cach, mut tai) = if dan.is_empty() || dan == "số" {
+                (Dan::Dau, false)
+            } else {
+                phan_loai_dan(dan)
+            };
+            if cach == Dan::Dau && (dan.is_empty() || dan == "số" || re_dan_thuan().is_match(dan))
+            {
+                if let Some(t) = sat.filter(|t| t.mot_phan && t.tai) {
+                    cach = Dan::MotPhan;
+                    tai = t.tai;
+                }
+            }
+            if cach == Dan::Nhung {
+                continue;
+            }
+            // Trong dòng có dấu hiệu: "bãi bỏ" mà không nói "hết hiệu lực" chỉ là toàn bộ khi ngay
+            // sau đó là tên loại văn bản ("Bãi bỏ Thông tư số ..."), hoặc số hiệu nối tiếp một số
+            // đã hiểu là toàn bộ. Dòng liệt kê thì theo câu dẫn.
+            let bai_toan_bo = ve_l
+                .rfind("bãi bỏ")
+                .map(|i| ve_l[i + "bãi bỏ".len()..].chars().count() <= 40)
+                .unwrap_or(false)
+                || cung_ve.is_some_and(|t| !t.mot_phan);
+            let nen_toan_bo = if co_dau {
+                het || thay.is_some() || (bai && bai_toan_bo)
+            } else {
+                ke == Ke::ToanBo
+            };
+            let mot_phan = !nen_toan_bo || cach == Dan::MotPhan;
+            truoc_so = Some(SoTruoc {
+                ve_dau,
+                het: m.end(),
+                mot_phan,
+                tai: tai && cach == Dan::MotPhan,
+            });
+            let loai = if mot_phan {
+                "bai_bo_mot_phan"
+            } else {
+                "thay_the"
+            };
+            let so = m.as_str().to_string();
+            if !out.iter().any(|x| x.1 == so) {
+                out.push((loai, so, nam_sau(&line[m.end()..])));
+            }
+        }
+        // Câu dẫn kết thúc bằng ":" thì các dòng liệt kê sau đó thuộc về nó.
+        if co_dau {
+            ke = if !l.trim_end().ends_with(':') {
+                Ke::Khong
+            } else if l.contains("cụm từ") || l.contains("nội dung sau") {
+                Ke::MotPhan
+            } else {
+                Ke::ToanBo
+            };
+        }
+    }
+    (out, tu_het)
+}
+
 /// Điền linh_vuc, quan_he, bi_tac_dong, tinh_trang cho `docs`.
 /// `ngoai`: văn bản ở tập khác (vd. phần trong git khi dựng gói) để nhận ra đích của quan hệ;
 /// quan hệ ngược (bi_tac_dong) chỉ tính trong `docs` để kết quả không phụ thuộc tập kia.
 pub fn dien(docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
-    let mut so_map: HashMap<String, String> = HashMap::new();
+    // Số hiệu → các văn bản mang số đó (kèm năm ban hành). Số hiệu kiểu cũ không có năm ("61/CP")
+    // lặp lại mỗi năm, nên phải có năm trong câu viện dẫn mới biết là văn bản nào.
+    let mut so_map: HashMap<String, Vec<(String, Option<i32>)>> = HashMap::new();
     for d in ngoai.iter().chain(docs.iter()) {
         if !d.so_ky_hieu.is_empty() {
             so_map
                 .entry(crate::thieu::norm(&d.so_ky_hieu))
-                .or_insert_with(|| d.id.clone());
+                .or_default()
+                .push((d.id.clone(), d.ngay_ban_hanh.map(|n| n.year())));
         }
     }
     let ten = {
         let all: Vec<&VanBan> = ngoai.iter().chain(docs.iter()).collect();
         TenLuat::new(&all)
     };
-    let tra_so = |so: &str| so_map.get(&crate::thieu::norm(so)).cloned();
+    let tra_so = |so: &str, nam: Option<i32>| -> Option<String> {
+        let ds = so_map.get(&crate::thieu::norm(so))?;
+        if re_co_nam().is_match(so) {
+            return ds.first().map(|x| x.0.clone());
+        }
+        let nam = nam?;
+        ds.iter().find(|x| x.1 == Some(nam)).map(|x| x.0.clone())
+    };
 
+    let mut tu_het_ds: Vec<Option<NaiveDate>> = Vec::with_capacity(docs.len());
     for d in docs.iter_mut() {
         d.linh_vuc = linh_vuc(&d.trich_yeu);
         let mut qh: Vec<QuanHe> = Vec::new();
+        // Ngày văn bản tự hết hiệu lực, nếu điều hiệu lực ghi rõ ("đến hết ngày ...").
+        let mut tu_het: Option<NaiveDate> = None;
         let rieng = crate::thieu::norm(&d.so_ky_hieu);
         let them = |loai: &str, so: String, id: Option<String>, qh: &mut Vec<QuanHe>| {
             if (!so.is_empty() && crate::thieu::norm(&so) == rieng)
@@ -456,58 +774,35 @@ pub fn dien(docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
             if let Some(l) = loai_ty {
                 for m in re_so().find_iter(&d.trich_yeu) {
                     let so = m.as_str().to_string();
-                    let id = tra_so(&so);
+                    let id = tra_so(&so, nam_sau(&d.trich_yeu[m.end()..]));
                     them(l, so, id, &mut qh);
                 }
                 for (id, so) in ten.tim(&d.trich_yeu, d.ngay_ban_hanh, &d.id) {
                     them(l, so, Some(id), &mut qh);
                 }
             }
-            // Điều "Hiệu lực thi hành": câu có "hết hiệu lực" / "bãi bỏ".
-            for n in d
-                .cau_truc
-                .iter()
-                .filter(|n| n.kind == Kind::Dieu && n.tieu_de.to_lowercase().contains("hiệu lực"))
-            {
-                for line in &n.noi_dung {
-                    let l = line.to_lowercase();
-                    let het = l.contains("hết hiệu lực");
-                    let bai = l.contains("bãi bỏ");
-                    if !het && !bai {
-                        continue;
-                    }
-                    for m in re_so().find_iter(line) {
-                        // Vế câu chứa số hiệu (tách theo dấu ";").
-                        let ve_dau = line[..m.start()].rfind(';').map(|i| i + 1).unwrap_or(0);
-                        let ve = &line[ve_dau..m.start()];
-                        let ve_l = ve.to_lowercase();
-                        // "Luật X số A đã được sửa đổi, bổ sung theo Luật số B, C..." : B, C là luật sửa
-                        // đổi được liệt kê kèm, không phải văn bản bị làm hết hiệu lực.
-                        if ve_l.contains("sửa đổi")
-                            || ve_l.contains("bổ sung")
-                            || ve_l.contains(" theo ")
-                        {
-                            continue;
-                        }
-                        let truoc_start =
-                            ve.char_indices().rev().nth(60).map(|(i, _)| i).unwrap_or(0);
-                        let truoc = &ve[truoc_start..];
-                        let mot_phan = re_mot_phan().is_match(truoc) || (bai && !het);
-                        let loai = if mot_phan {
-                            "bai_bo_mot_phan"
-                        } else {
-                            "thay_the"
-                        };
-                        let so = m.as_str().to_string();
-                        let id = tra_so(&so);
-                        them(loai, so, id, &mut qh);
-                    }
+            // Điều hiệu lực, điều khoản thi hành: văn bản bị thay thế, bãi bỏ; ngày tự hết hiệu lực.
+            let so_dieu = d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count();
+            let mut thu = 0;
+            for n in d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu) {
+                thu += 1;
+                if !la_dieu_hieu_luc(&n.tieu_de, so_dieu - thu) {
+                    continue;
+                }
+                let (ds, het) = doc_hieu_luc(&n.noi_dung);
+                for (loai, so, nam) in ds {
+                    let id = tra_so(&so, nam);
+                    them(loai, so, id, &mut qh);
+                }
+                if het.is_some() {
+                    tu_het = het;
                 }
             }
         }
         qh.sort();
         d.quan_he = qh;
         d.bi_tac_dong.clear();
+        tu_het_ds.push(tu_het);
     }
 
     // Quan hệ ngược trong cùng tập.
@@ -533,8 +828,25 @@ pub fn dien(docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
         }
     }
     let mut het: HashMap<usize, bool> = HashMap::new();
+    // Văn bản tự ghi ngày hết hiệu lực và ngày đó đã qua.
+    for (i, h) in tu_het_ds.iter().enumerate() {
+        if let (Some(h), Some(m)) = (h, moc) {
+            if *h < m {
+                het.insert(i, true);
+            }
+        }
+    }
     for (j, q, hl) in nguoc {
-        if q.loai == "thay_the" && (moc.is_none() || hl.is_none() || hl <= moc) {
+        // Văn bản cấp dưới không làm hết hiệu lực văn bản cấp trên; văn bản ban hành trước không
+        // thay thế văn bản ban hành sau. Gặp thì coi là nhận nhầm, không đổi tình trạng.
+        let hop_le = q.id.as_ref().and_then(|id| idx.get(id)).is_none_or(|&i| {
+            bac(&docs[i]) <= bac(&docs[j])
+                && match (docs[i].ngay_ban_hanh, docs[j].ngay_ban_hanh) {
+                    (Some(a), Some(b)) => a >= b,
+                    _ => true,
+                }
+        });
+        if q.loai == "thay_the" && hop_le && (moc.is_none() || hl.is_none() || hl <= moc) {
             het.insert(j, true);
         }
         let v = &mut docs[j].bi_tac_dong;
@@ -586,6 +898,139 @@ mod tests {
         assert!(linh_vuc("Nghị định quy định về thuế giá trị gia tăng")
             .contains(&"Tài chính, thuế, ngân hàng".to_string()));
         assert!(linh_vuc("về việc phê chuẩn kết quả").is_empty());
+    }
+
+    fn hl(dong: &[&str]) -> Vec<(&'static str, String)> {
+        let v: Vec<String> = dong.iter().map(|x| x.to_string()).collect();
+        doc_hieu_luc(&v)
+            .0
+            .into_iter()
+            .map(|(l, s, _)| (l, s))
+            .collect()
+    }
+
+    #[test]
+    fn doc_dieu_hieu_luc() {
+        let tt = |s: &str| ("thay_the", s.to_string());
+        let mp = |s: &str| ("bai_bo_mot_phan", s.to_string());
+        // "hết hiệu lực", kèm vế "trừ trường hợp chuyển tiếp": vẫn là thay thế.
+        assert_eq!(
+            hl(&["2. Luật Thanh tra số 11/2022/QH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ quy định tại khoản 1 và khoản 3 Điều 64 của Luật này."]),
+            [tt("11/2022/QH15")]
+        );
+        // "thay thế" không kèm "hết hiệu lực".
+        assert_eq!(
+            hl(&["2. Nghị định này thay thế Nghị định số 103/2012/NĐ-CP ngày 04 tháng 12 năm 2012 của Chính phủ quy định mức lương tối thiểu vùng."]),
+            [tt("103/2012/NĐ-CP")]
+        );
+        // "Thay thế cụm từ ... của Luật số ...": không phải thay thế văn bản.
+        assert!(hl(&["3. Thay thế cụm từ “doanh nghiệp nhà nước” bằng cụm từ “doanh nghiệp” tại điểm m khoản 1 Điều 35 của Luật Ngân sách nhà nước số 83/2015/QH13."]).is_empty());
+        // Luật sửa đổi được liệt kê kèm không bị coi là hết hiệu lực.
+        assert_eq!(
+            hl(&["2. Luật Đầu tư công số 39/2019/QH14 đã được sửa đổi, bổ sung theo Luật số 64/2020/QH14, Luật số 72/2020/QH14 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành."]),
+            [tt("39/2019/QH14")]
+        );
+        // Chỉ một phần: nhắc điều, khoản; "nội dung ... quy định tại"; "các quy định về ... tại A và B".
+        assert_eq!(
+            hl(&["3. Điều 8 và Mục 2 Phụ lục II ban hành kèm theo Nghị định số 128/2025/NĐ-CP ngày 11 tháng 6 năm 2025 của Chính phủ hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực."]),
+            [mp("128/2025/NĐ-CP")]
+        );
+        assert_eq!(
+            hl(&["2. Nội dung về lao động nước ngoài làm việc tại Việt Nam quy định tại Nghị định số 152/2020/NĐ-CP ngày 30 tháng 12 năm 2020 của Chính phủ hết hiệu lực."]),
+            [mp("152/2020/NĐ-CP")]
+        );
+        assert_eq!(
+            hl(&["b) Trừ trường hợp quy định tại điểm a khoản 2 Điều 2 Nghị định này, các quy định về tổng đại lý tại Nghị định số 95/2021/NĐ-CP và Nghị định số 83/2014/NĐ-CP hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực."]),
+            [mp("95/2021/NĐ-CP"), mp("83/2014/NĐ-CP")]
+        );
+        // "Các quy định tại Nghị định số A ... hết hiệu lực": cả văn bản; số nhắc kèm điều, khoản thì một phần.
+        assert_eq!(
+            hl(&["2. Các quy định tại Nghị định số 44/2017/NĐ-CP ngày 14 tháng 4 năm 2017 của Chính phủ quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp và điểm b khoản 1 Điều 13 Nghị định số 143/2018/NĐ-CP ngày 15 tháng 10 năm 2018 của Chính phủ hết hiệu lực."]),
+            [tt("44/2017/NĐ-CP"), mp("143/2018/NĐ-CP")]
+        );
+        // Tên của văn bản đứng trước ("quy định về đường ngang") không làm văn bản sau thành một phần.
+        assert_eq!(
+            hl(&["2. Thông tư số 62/2015/TT-BGTVT ngày 04 tháng 11 năm 2015 của Bộ trưởng Bộ Giao thông vận tải quy định về đường ngang và Thông tư số 80/2015/TT-BGTVT ngày 11 tháng 12 năm 2015 của Bộ trưởng Bộ Giao thông vận tải quy định về việc cấp giấy phép hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành."]),
+            [tt("62/2015/TT-BGTVT"), tt("80/2015/TT-BGTVT")]
+        );
+        // Danh sách điều của văn bản đầu không lan sang các văn bản liệt kê sau.
+        assert_eq!(
+            hl(&["2. Các Điều 14, 15, 16 Chương 3 Nghị định số 178/2004/NĐ-CP ngày 15 tháng 10 năm 2004 quy định chi tiết thi hành một số điều của Pháp lệnh phòng, chống mại dâm, Nghị định số 110/2009/NĐ-CP ngày 10 tháng 12 năm 2009 quy định xử phạt vi phạm hành chính trong lĩnh vực phòng, chống bạo lực gia đình, Nghị định số 73/2010/NĐ-CP ngày 12 tháng 7 năm 2010 hết hiệu lực kể từ ngày Nghị định này có hiệu lực."]),
+            [mp("178/2004/NĐ-CP"), tt("110/2009/NĐ-CP"), tt("73/2010/NĐ-CP")]
+        );
+        // Số hiệu nằm trong tên văn bản khác ("hướng dẫn một số điều của Nghị định số ...") bị bỏ qua;
+        // câu dẫn có ":" áp cho các dòng liệt kê sau, dòng thường thì thôi.
+        assert_eq!(
+            hl(&[
+                "2. Các quy định sau hết hiệu lực kể từ ngày 01 tháng 7 năm 2024:",
+                "a) Thông tư số 38/2014/TT-BTC ngày 28/3/2014 của Bộ trưởng Bộ Tài chính hướng dẫn thi hành Nghị định số 89/2013/NĐ-CP ngày 06 tháng 8 năm 2013 của Chính phủ;",
+                "b) Điều 2 của Thông tư số 76/2020/TT-BTC ngày 14/8/2020 của Bộ trưởng Bộ Tài chính;",
+                "c) Thông tư số 323/2016/TT-BTC ngày 16/12/2016 của Bộ trưởng Bộ Tài chính quy định về kiểm tra, giám sát.",
+                "3. Trường hợp văn bản dẫn chiếu tại Thông tư số 01/2020/TT-BTC được thay thế thì thực hiện theo văn bản mới.",
+            ]),
+            [
+                tt("38/2014/TT-BTC"),
+                mp("76/2020/TT-BTC"),
+                tt("323/2016/TT-BTC")
+            ]
+        );
+        // "Bãi bỏ Thông tư số ...": cả văn bản; "Bãi bỏ Điều 5 Thông tư số ...": một phần.
+        assert_eq!(
+            hl(&["2. Bãi bỏ Thông tư số 12/2010/TT-BYT ngày 29 tháng 4 năm 2010 và Thông tư số 04/2011/TT-BYT; bãi bỏ Điều 5 Thông tư số 30/2012/TT-BYT."]),
+            [
+                tt("12/2010/TT-BYT"),
+                tt("04/2011/TT-BYT"),
+                mp("30/2012/TT-BYT")
+            ]
+        );
+    }
+
+    #[test]
+    fn van_ban_tu_het_hieu_luc() {
+        let ngay = |s: &str| doc_hieu_luc(&[s.to_string()]).1;
+        let d = |y, m, dd| NaiveDate::from_ymd_opt(y, m, dd);
+        assert_eq!(
+            ngay("1. Nghị quyết này có hiệu lực thi hành kể từ ngày 01 tháng 5 năm 2026 đến hết ngày 30 tháng 6 năm 2026. Từ ngày 01 tháng 7 năm 2026, mức thuế trở lại như cũ."),
+            d(2026, 6, 30)
+        );
+        assert_eq!(
+            ngay("Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2023 đến ngày 31 tháng 12 năm 2023."),
+            d(2023, 12, 31)
+        );
+        assert_eq!(
+            ngay("1. Nghị quyết này có hiệu lực thi hành từ ngày 28 tháng 11 năm 2023 và được thực hiện đến hết ngày 30 tháng 6 năm 2025."),
+            d(2025, 6, 30)
+        );
+        // Chỉ một điều, một quy định có thời hạn: không phải cả văn bản.
+        assert_eq!(
+            ngay("3. Điều 56 của Luật này có hiệu lực thi hành từ ngày Luật này được thông qua đến hết ngày 28 tháng 02 năm 2026."),
+            None
+        );
+        assert_eq!(
+            ngay("2. Quy định tại Điều 2 Thông tư này hết hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2026."),
+            None
+        );
+    }
+
+    #[test]
+    fn dieu_nao_duoc_doc() {
+        assert!(la_dieu_hieu_luc("Hiệu lực thi hành", 40));
+        assert!(la_dieu_hieu_luc("Điều khoản thi hành", 0));
+        assert!(la_dieu_hieu_luc("", 2));
+        // Điều giữa văn bản có chữ "thi hành" không phải điều hiệu lực.
+        assert!(!la_dieu_hieu_luc("Điều khoản thi hành", 30));
+        assert!(!la_dieu_hieu_luc("Thi hành quyết định xử phạt", 1));
+    }
+
+    #[test]
+    fn nam_cua_so_hieu_cu() {
+        assert_eq!(
+            nam_sau(" ngày 09 tháng 5 năm 1996 của Chính phủ"),
+            Some(1996)
+        );
+        assert_eq!(nam_sau(" ngày 20/1/1995"), Some(1995));
+        assert_eq!(nam_sau(" của Chính phủ ngày 20/1/1995"), None);
+        assert!(re_co_nam().is_match("43/2014/NĐ-CP") && !re_co_nam().is_match("30/CP"));
     }
 
     #[test]

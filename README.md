@@ -64,7 +64,7 @@ Kho này thu thập văn bản pháp luật từ nguồn chính thống của Nh
 | Nguồn CSDL quốc gia về pháp luật (vbpl.vn) | Chưa dùng được: trang có lớp kiểm tra chống bot, chặn truy cập tự động. Hướng xử lý ở [docs/NGUON.md](docs/NGUON.md). |
 | Nguồn Bộ pháp điển (phapdien.moj.gov.vn) | Chưa dùng được: máy chủ ngắt kết nối từ môi trường thu thập. |
 | Bộ KB | `kb/luat/van-ban/`, một trang cho mỗi văn bản, tách Phần / Chương / Mục / Điều. Thông tư, Thông tư liên tịch, Quyết định nằm trong gói `goi/` (xem dưới). |
-| Trường suy ra | `linh_vuc` (12 nhóm gom từ chủ đề Bộ pháp điển, theo từ khóa trích yếu), `quan_he` / `bi_tac_dong` (sửa đổi, hướng dẫn, làm hết hiệu lực, bãi bỏ một phần; nhận từ trích yếu và điều "Hiệu lực thi hành"), `tinh_trang` (còn / chưa có / hết hiệu lực theo dữ liệu trong kho, tính tới mốc tổng hợp). Đều là phân loại tự động, phải đối chiếu văn bản gốc. |
+| Trường suy ra | `linh_vuc` (12 nhóm gom từ chủ đề Bộ pháp điển, theo từ khóa trích yếu), `quan_he` / `bi_tac_dong` (sửa đổi, hướng dẫn, làm hết hiệu lực, bãi bỏ một phần; nhận từ trích yếu, điều "Hiệu lực thi hành" và điều khoản thi hành ở cuối văn bản), `tinh_trang` (còn / chưa có / hết hiệu lực theo dữ liệu trong kho, tính tới mốc tổng hợp; văn bản ghi rõ thời hạn áp dụng thì hết hiệu lực khi qua ngày đó; văn bản cấp dưới không làm văn bản cấp trên hết hiệu lực). Đều là phân loại tự động, phải đối chiếu văn bản gốc. |
 | Web tra cứu | `luat-web` (Rust, axum + Tantivy): tìm tới từng điều, gõ có dấu hoặc không dấu, lọc theo loại / năm, trang văn bản có mục lục, khoản / điểm tách dòng và nguồn. Xem mục "Web tra cứu". |
 
 ## Cấu trúc thư mục

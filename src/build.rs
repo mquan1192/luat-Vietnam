@@ -37,7 +37,8 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
             }
             let src = store.root.join(p);
             let dst = store.root.join(format!("{p}{CONVERTED_SUFFIX}"));
-            if dst.exists() {
+            // File gốc không có trên máy này (kho chỉ commit meta.json): bỏ qua, không gọi LibreOffice.
+            if dst.exists() || !src.exists() {
                 continue;
             }
             fs::create_dir_all(&tmp)?;
@@ -236,7 +237,8 @@ fn has_local_original(store: &Store, m: &RawMeta) -> bool {
 const NOTE_THIN: &str =
     "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.";
 
-fn finish(nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<String>) {
+fn finish(mut nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<String>) {
+    structure::tach_cuoi(&mut nodes);
     // Trang bìa / lệnh công bố chỉ vài trăm chữ. Đếm chữ thay vì đếm đoạn: Chỉ thị, Nghị quyết
     // cá biệt không chia điều, chỉ có ít đoạn dài nhưng vẫn là toàn văn.
     let words: usize = nodes
@@ -763,6 +765,8 @@ fn build_set(
             .join(format!("{}-{}.json", m.source, m.id));
         if !has_local_original(store, &m) && cached.exists() {
             let mut d: VanBan = serde_json::from_slice(&fs::read(&cached)?)?;
+            // Bản trích trước khi tách chữ ký, phụ lục khỏi điều cuối: tách ngay (đã tách thì không đổi).
+            structure::tach_cuoi(&mut d.cau_truc);
             // Bản trích trước khi đổi chữ Kirin trong số hiệu, trích yếu: đổi ngay, đặt lại tên file KB.
             if let std::borrow::Cow::Owned(so) = la_tinh(&d.so_ky_hieu) {
                 d.so_ky_hieu = so;
