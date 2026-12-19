@@ -5,8 +5,12 @@ set -euo pipefail
 REPO="${LUAT_REPO:-/opt/luat/repo}"
 BRANCH="${LUAT_BRANCH:-du-lieu/cap-nhat}"
 cd "$REPO"
-git fetch origin main
-git checkout -B "$BRANCH" origin/main
+# LUAT_KHONG_GIT=1: chỉ thu thập và dựng, không đổi nhánh, không commit (workflow cap-nhat của
+# GitHub Actions tự lo phần git).
+if [ -z "${LUAT_KHONG_GIT:-}" ]; then
+  git fetch origin main
+  git checkout -B "$BRANCH" origin/main
+fi
 # Ưu tiên file chạy build sẵn (deploy/cai-ban-phat-hanh.sh); không có thì build tại chỗ bằng cargo.
 LUAT_BIN="${LUAT_BIN:-/opt/luat/current/luat}"
 if [ ! -x "$LUAT_BIN" ]; then
@@ -32,8 +36,8 @@ if command -v tesseract >/dev/null 2>&1 && tesseract --list-langs 2>/dev/null | 
   "$LUAT_BIN" ocr --no-build || rc=$?
 fi
 "$LUAT_BIN" build || rc=$?
-if git status --porcelain raw data kb | grep -q .; then
-  git add raw data kb
+if [ -z "${LUAT_KHONG_GIT:-}" ] && git status --porcelain raw data kb docs/KIEM_TRA.md | grep -q .; then
+  git add raw data kb docs/KIEM_TRA.md
   git commit -m "Cập nhật dữ liệu $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
   git push -u origin "$BRANCH"
 fi

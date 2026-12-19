@@ -1,0 +1,11 @@
+[Unit]
+Description=Kéo dữ liệu văn bản mới từ GitHub (workflow cap-nhat) về máy nhà
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+# Chạy bằng root để khởi động lại luat-web; lệnh git chạy bằng chủ của repo dữ liệu.
+Environment=LUAT_HOME=/opt/luat
+ExecStart=/opt/luat/repo/deploy/luat-keo-du-lieu.sh
+Nice=10

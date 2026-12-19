@@ -135,7 +135,10 @@ Máy mới clone không có file gốc, nên văn bản còn ghi chú "chưa nh�
 ./target/release/luat ocr                    # OCR xong thì dựng lại KB
 ```
 
-`deploy/luat-cap-nhat.sh` (chạy hằng ngày trên máy nhà) làm đủ chuỗi: Công báo mọi loại, vanban.chinhphu.vn năm hiện tại, chuyển .doc, OCR, rồi dựng KB một lần.
+`deploy/luat-cap-nhat.sh` làm đủ chuỗi: Công báo mọi loại, vanban.chinhphu.vn năm hiện tại, chuyển .doc, OCR, rồi dựng KB một lần. Có hai cách chạy hằng ngày, chọn một:
+
+- GitHub Actions (workflow `cap-nhat`, 02:30 giờ Việt Nam hoặc bấm "Run workflow"): chạy script trên máy của GitHub, đẩy lên nhánh `du-lieu/cap-nhat-<ngày>` và mở một PR dữ liệu; PR còn mở thì các ngày sau cộng dồn vào PR đó. Gói Thông tư, Quyết định đưa lên bản phát hành `du-lieu`. Máy nhà chỉ cần `deploy/luat-keo-du-lieu.timer` (05:30) để kéo `main` và gói về rồi khởi động lại `luat-web`. Để workflow tự mở PR, bật "Allow GitHub Actions to create and approve pull requests" trong Settings, Actions, General; chưa bật thì nhánh vẫn được đẩy và mở PR bằng tay. CI không tự chạy trên PR do Actions mở, nên workflow tự chạy `luat build` và `luat kiem-tra` trước khi đẩy.
+- Máy nhà (`deploy/luat-cap-nhat.timer`): thu thập và OCR tại chỗ, cần tesseract, LibreOffice và quyền push.
 
 File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, nhập tay.
 
@@ -215,7 +218,7 @@ File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải 
 - Dữ liệu (`data/`, `kb/`) vẫn lấy bằng `git pull` trong `/opt/luat/repo`; script cài tự kéo `main` (tắt bằng `LUAT_KHONG_KEO_DU_LIEU=1`).
 - Gói Thông tư, Quyết định (`goi/`, ~2 GB giải nén) không nằm trong git: máy thu thập chạy `deploy/dong-goi-du-lieu.sh <tag>` để đưa `luat-du-lieu-goi.tar.gz` lên bản phát hành; script cài tải gói của bản đó (nếu có) vào `/opt/luat/repo/goi` (tắt bằng `LUAT_KHONG_TAI_GOI=1`). Web tự gộp danh mục gói; chỉ mục tìm kiếm cho ~18.500 văn bản (điều, cùng phụ lục và nội dung ngoài điều) cần ~1,3 GB đĩa, dựng lần đầu khoảng 2 đến 3 phút, RAM đỉnh khoảng 550 MB (`MemoryMax=1G`).
 - Yêu cầu máy nhà: Linux x86_64, glibc từ 2.35 (Ubuntu 22.04, Debian 12 trở lên). Máy khác thì build tại chỗ bằng `cargo build --release`.
-- Tiết kiệm phút Actions: `release` chỉ chạy theo tag, `ci` chỉ chạy khi có pull request. Repo public nên Actions hiện không tính phút; nếu sau này chuyển private và hết phút free thì build ở máy nhà như cũ, `deploy/luat-cap-nhat.sh` tự dùng `cargo` khi không thấy `/opt/luat/current/luat`.
+- Tiết kiệm phút Actions: `release` chỉ chạy theo tag, `ci` chỉ chạy khi có pull request, `cap-nhat` mỗi ngày một lần. Repo public nên Actions hiện không tính phút; nếu sau này chuyển private và hết phút free thì build ở máy nhà như cũ, `deploy/luat-cap-nhat.sh` tự dùng `cargo` khi không thấy `/opt/luat/current/luat`.
 
 ## Tra cứu KB
 
