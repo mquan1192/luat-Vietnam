@@ -34,6 +34,10 @@ struct Cli {
     /// Số luồng xử lý (mặc định 2: đủ cho máy nhà, RAM thấp).
     #[arg(long, default_value_t = 2, env = "LUAT_THREADS")]
     threads: usize,
+    /// Ghi câu tìm không ra kết quả vào <index>/nhat-ky/tim-khong-ra.tsv (chỉ ngày và câu tìm,
+    /// không ghi địa chỉ IP). Đặt 0 hoặc false để tắt.
+    #[arg(long, default_value = "1", env = "LUAT_NHAT_KY")]
+    nhat_ky: String,
 }
 
 fn main() -> Result<()> {
@@ -48,6 +52,10 @@ fn main() -> Result<()> {
         base: cli.base.clone(),
         goc_base: cli.goc_base.clone().filter(|s| !s.is_empty()),
         site_url: cli.site_url.clone().filter(|s| !s.is_empty()),
+        nhat_ky: !matches!(
+            cli.nhat_ky.trim().to_lowercase().as_str(),
+            "0" | "false" | "no" | "off" | "tat"
+        ),
     })?);
     let rt = tokio::runtime::Builder::new_multi_thread()
         .worker_threads(cli.threads.max(1))

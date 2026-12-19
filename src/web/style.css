@@ -651,6 +651,11 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .morong b{color:var(--ink,inherit)}
 .morong a{color:var(--pri);white-space:nowrap}
 .views{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.sxep{align-items:center;gap:6px 8px}
+.sxep span{font:500 13px var(--sans);color:var(--mute)}
+.sxep span:not(:first-child){margin-left:10px}
+.sxep .pill{min-height:34px;padding:0 12px;font-size:13px}
+@media (max-width:760px){.sxep .pill{min-height:40px}.sxep span:not(:first-child){margin-left:0;flex-basis:100%}}
 .pill{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--edge);border-radius:999px;background:var(--paper);color:var(--ink);font:500 14px var(--sans);text-decoration:none;cursor:pointer}
 .pill:hover{border-color:var(--pri);color:var(--pri)}
 .pill[aria-current],.pill[aria-pressed=true],.hd-demo .pill.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}

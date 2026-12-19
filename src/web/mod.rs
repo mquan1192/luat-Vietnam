@@ -1,6 +1,8 @@
 //! Web tra cứu: axum + Tantivy, HTML dựng ở máy chủ.
 
+pub mod co_quan;
 pub mod html;
+pub mod nhat_ky;
 pub mod search;
 pub mod tu_dien;
 
@@ -103,6 +105,8 @@ pub struct App {
     pub search: search::Search,
     /// Số ký hiệu (chuẩn hóa bằng `thieu::norm`) → mã văn bản, để nối các số hiệu nhắc trong nội dung.
     pub so_map: HashMap<String, String>,
+    /// Nhật ký câu tìm không ra kết quả (không ghi thông tin người gõ).
+    pub nhat_ky: nhat_ky::NhatKy,
 }
 
 pub struct Config {
@@ -111,6 +115,8 @@ pub struct Config {
     pub base: String,
     pub goc_base: Option<String>,
     pub site_url: Option<String>,
+    /// Ghi nhật ký câu tìm không ra kết quả vào thư mục chỉ mục.
+    pub nhat_ky: bool,
 }
 
 impl App {
@@ -187,7 +193,13 @@ impl App {
             id_list.len()
         );
         let base = cfg.base.trim_end_matches('/').to_string();
+        let nhat_ky = if cfg.nhat_ky {
+            nhat_ky::NhatKy::mo(&cfg.index_dir)
+        } else {
+            nhat_ky::NhatKy::tat()
+        };
         Ok(App {
+            nhat_ky,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -243,9 +255,15 @@ struct ListQ {
     /// Tình trạng hiệu lực: het_hieu_luc | chua_co_hieu_luc | con_hieu_luc.
     #[serde(default)]
     tt: String,
-    /// Thứ tự trong danh mục: "" mới trước, "cu", "ten".
+    /// Thứ tự trong danh mục: "" mới trước, "cu", "ten". Trang tìm: "" khớp nhất, "moi", "cu".
     #[serde(default)]
     sx: String,
+    /// Trang tìm: cơ quan ban hành (tên đã chuẩn hóa; "-" = chưa nhận ra).
+    #[serde(default)]
+    cq: String,
+    /// Trang tìm: "1" = chỉ tìm trong tên văn bản.
+    #[serde(default)]
+    td: String,
     /// Cách xem kết quả tìm: "" gom theo văn bản, "dieu" từng điều, "luat" ưu tiên luật trước.
     #[serde(default)]
     xem: String,
@@ -437,6 +455,9 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
                 ("loai", &q.loai),
                 ("nam", &q.nam),
                 ("lv", &q.lv),
+                ("cq", &q.cq),
+                ("sx", &q.sx),
+                ("td", &q.td),
                 ("xem", &q.xem),
             ] {
                 if !v.is_empty() {
@@ -449,6 +470,13 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     let page = q.trang.unwrap_or(1).clamp(1, 50) - 1;
     let app2 = app.clone();
     let (loai, nam, lv, tt) = (q.loai.clone(), q.nam.clone(), q.lv.clone(), q.tt.clone());
+    let cq = q.cq.clone();
+    let sx: &'static str = match q.sx.as_str() {
+        "moi" => "moi",
+        "cu" => "cu",
+        _ => "",
+    };
+    let td = q.td == "1";
     let qq = query.clone();
     let xem = match q.xem.as_str() {
         x @ ("dieu" | "luat") => x,
@@ -469,11 +497,28 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
             lv: &lv,
             tt: &tt,
             dung,
+            cq: &cq,
+            td,
+            sx,
         };
         app2.search
             .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat, che_do)
     })
     .await;
+    // Câu hỏi kho chưa đáp được: ghi lại để bổ sung từ điển, văn bản. Chỉ tính trang đầu và khi
+    // không có bộ lọc nào, để lỗi là ở câu tìm chứ không phải ở bộ lọc.
+    if let Ok(Ok(res)) = &r {
+        let co_loc = [&q.loai, &q.nam, &q.lv, &q.tt, &q.cq]
+            .iter()
+            .any(|v| !v.is_empty());
+        if page == 0 && !co_loc && !td && !dung {
+            if res.total == 0 {
+                app.nhat_ky.ghi(nhat_ky::Loai::Khong, &query);
+            } else if res.noi {
+                app.nhat_ky.ghi(nhat_ky::Loai::Noi, &query);
+            }
+        }
+    }
     match r {
         Ok(Ok(res)) => Html(html::results_ex(
             &app,
@@ -484,6 +529,9 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
                 lv: &q.lv,
                 tt: &q.tt,
                 dung,
+                cq: &q.cq,
+                td,
+                sx,
             },
             xem,
             page,

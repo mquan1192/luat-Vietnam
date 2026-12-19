@@ -518,10 +518,14 @@ fn khong_co(app: &App, q: &str, f: Filt, xem: &str) -> String {
         ),
         "<div><p><b>Không tìm thấy điều nào khớp.</b> Anh chị có thể thử:</p><ul>"
     ));
-    let co_loc = !(f.loai.is_empty() && f.nam.is_empty() && f.lv.is_empty() && f.tt.is_empty());
+    let co_loc = [f.loai, f.nam, f.lv, f.tt, f.cq]
+        .iter()
+        .any(|v| !v.is_empty())
+        || f.td;
     if co_loc {
         let bo = Filt {
             dung: f.dung,
+            sx: f.sx,
             ..Filt::default()
         };
         let _ = write!(
@@ -1523,11 +1527,16 @@ fn tim_url(app: &App, q: &str, f: Filt, xem: &str, page: usize) -> String {
         ("nam", f.nam),
         ("lv", f.lv),
         ("tt", f.tt),
+        ("cq", f.cq),
+        ("sx", f.sx),
         ("xem", xem),
     ] {
         if !v.is_empty() {
             let _ = write!(u, "&amp;{k}={}", qs(v));
         }
+    }
+    if f.td {
+        u.push_str("&amp;td=1");
     }
     if f.dung {
         u.push_str("&amp;dung=1");
@@ -1550,7 +1559,7 @@ fn lv_ten(v: &str) -> &str {
 /// Cột lọc bên trái: mỗi dòng là một liên kết thường (không cần JavaScript), bấm lần nữa để bỏ lọc.
 fn facets(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Results) -> String {
     let mut s = String::from(r#"<aside class="fac" id="loc" aria-label="Lọc kết quả">"#);
-    // `kind`: loai | nam | lv | tt. Bấm một dòng đang bật thì bỏ lọc đó.
+    // `kind`: loai | nam | lv | tt | cq. Bấm một dòng đang bật thì bỏ lọc đó.
     let block = |s: &mut String, h: &str, note: &str, rows: &[(String, usize)], kind: &str| {
         let rows: Vec<&(String, usize)> =
             rows.iter().filter(|(l, _)| !l.trim().is_empty()).collect();
@@ -1561,6 +1570,7 @@ fn facets(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Results) ->
             "loai" => f.loai,
             "nam" => f.nam,
             "lv" => f.lv,
+            "cq" => f.cq,
             _ => f.tt,
         };
         let max = rows.iter().map(|r| r.1).max().unwrap_or(1).max(1);
@@ -1576,10 +1586,12 @@ fn facets(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Results) ->
                 "loai" => Filt { loai: v, ..f },
                 "nam" => Filt { nam: v, ..f },
                 "lv" => Filt { lv: v, ..f },
+                "cq" => Filt { cq: v, ..f },
                 _ => Filt { tt: v, ..f },
             };
             let label = match kind {
                 "lv" => lv_ten(l).to_string(),
+                "cq" if l == "-" => "Cơ quan khác".to_string(),
                 "tt" => crate::quan_he::nhan_tinh_trang(l).to_string(),
                 _ => l.clone(),
             };
@@ -1622,11 +1634,30 @@ fn facets(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Results) ->
     block(&mut s, "Lĩnh vực", LV_NOTE, &lv_rows, "lv");
     let tt_rows: Vec<(String, usize)> = r.tt.clone();
     block(&mut s, "Tình trạng", LV_NOTE, &tt_rows, "tt");
-    if !f.loai.is_empty() || !f.nam.is_empty() || !f.lv.is_empty() || !f.tt.is_empty() {
+    // Cơ quan ban hành: 12 cơ quan có nhiều kết quả nhất, và cơ quan đang chọn nếu nằm ngoài số đó.
+    let cq_rows: Vec<(String, usize)> =
+        r.cq.iter()
+            .enumerate()
+            .filter(|(i, (l, _))| *i < 12 || l == f.cq)
+            .map(|(_, x)| x.clone())
+            .collect();
+    block(&mut s, "Cơ quan ban hành", "", &cq_rows, "cq");
+    if [f.loai, f.nam, f.lv, f.tt, f.cq]
+        .iter()
+        .any(|v| !v.is_empty())
+    {
+        let bo = Filt {
+            loai: "",
+            nam: "",
+            lv: "",
+            tt: "",
+            cq: "",
+            ..f
+        };
         let _ = write!(
             s,
             r#"<a class="fclr" href="{}">Bỏ mọi bộ lọc</a>"#,
-            tim_url(app, q, Filt::default(), xem, 0)
+            tim_url(app, q, bo, xem, 0)
         );
     }
     s.push_str("</aside>");
@@ -1716,6 +1747,20 @@ fn hit_li(app: &App, h: &super::search::Hit, q: &str, in_group: bool) -> String 
                 so.to_string(),
             )
         }
+        // Đoạn ngoài điều: phụ lục, phần mở đầu, nội dung dưới chương, mục.
+        None if h.kind == "doan" => {
+            let nhan = ["Phụ lục", "Chương", "Mục", "Phần mở đầu", "Phần"]
+                .into_iter()
+                .find(|p| h.heading.starts_with(p))
+                .map_or("Nội dung", |p| {
+                    if p == "Phần mở đầu" {
+                        "Mở đầu"
+                    } else {
+                        p
+                    }
+                });
+            (nhan.to_string(), h.heading.clone(), String::new())
+        }
         None => {
             let t = if ty.is_empty() { h.title.as_str() } else { ty };
             ("Văn bản".to_string(), t.to_string(), String::new())
@@ -1774,10 +1819,11 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
         {
             let _ = write!(name, " ({y})");
         }
-        let dem = if d.so_dieu == 0 {
-            "khớp tên văn bản".to_string()
-        } else {
-            format!("{} điều khớp", fmt_num(d.so_dieu))
+        let dem = match (d.so_dieu, d.so_doan) {
+            (0, 0) => "khớp tên văn bản".to_string(),
+            (0, n) => format!("{} đoạn khớp ngoài các điều", fmt_num(n)),
+            (n, 0) => format!("{} điều khớp", fmt_num(n)),
+            (n, m) => format!("{} điều khớp, {} đoạn ngoài điều", fmt_num(n), fmt_num(m)),
         };
         let _ = write!(
             s,
@@ -1952,7 +1998,15 @@ pub fn results_ex(
             String::new()
         } else {
             // Cách xem gom theo văn bản: các văn bản cùng họ gộp lại, nên số kết quả nhỏ hơn số văn bản.
-            let gop = if xem != "dieu" && r.so_muc < r.total {
+            let gop = if r.bo_yeu > 0 {
+                // Sắp theo ngày: chỉ xếp các mục khớp tốt, nói rõ để người dùng không tưởng mất kết quả.
+                format!(
+                    "; đang sắp theo ngày trong {} {} khớp nhất, {} mục khớp yếu hơn không hiện (chọn “Khớp nhất” để xem đủ)",
+                    fmt_num(r.so_muc),
+                    if xem == "dieu" { "điều" } else { "kết quả" },
+                    fmt_num(r.bo_yeu)
+                )
+            } else if xem != "dieu" && r.so_muc < r.total {
                 format!(
                     "; gộp văn bản cùng chủ đề còn {} kết quả",
                     fmt_num(r.so_muc)
@@ -1960,18 +2014,25 @@ pub fn results_ex(
             } else {
                 String::new()
             };
-            format!(
-                r#"<p class="lede num">{} văn bản, {} điều khớp{gop}.</p>"#,
-                fmt_num(r.total),
-                fmt_num(r.total_dieu)
-            )
+            if f.td {
+                format!(
+                    r#"<p class="lede num">{} văn bản có tên khớp{gop}.</p>"#,
+                    fmt_num(r.total)
+                )
+            } else {
+                format!(
+                    r#"<p class="lede num">{} văn bản, {} điều khớp{gop}.</p>"#,
+                    fmt_num(r.total),
+                    fmt_num(r.total_dieu)
+                )
+            }
         }
     );
     s.push_str(r#"<div class="srch">"#);
     s.push_str(&facets(app, q, f, xem, r));
     s.push_str(r#"<div class="srr">"#);
     // Màn hẹp: cột lọc nằm sau kết quả, nút này nhảy tới đó (không cần JavaScript).
-    let bat = [f.loai, f.nam, f.lv, f.tt]
+    let bat = [f.loai, f.nam, f.lv, f.tt, f.cq]
         .iter()
         .filter(|v| !v.is_empty())
         .count();
@@ -2037,6 +2098,23 @@ pub fn results_ex(
         pill("dieu", "Từng điều"),
         pill("luat", "Ưu tiên luật trước")
     );
+    // Hàng thứ hai: thứ tự và phạm vi tìm. Liên kết thường, không cần JavaScript.
+    let chon = |g: Filt, on: bool, label: &str| {
+        format!(
+            r#"<a class="pill" href="{}"{}>{label}</a>"#,
+            tim_url(app, q, g, xem, 0),
+            if on { r#" aria-current="true""# } else { "" }
+        )
+    };
+    let _ = write!(
+        s,
+        r#"<nav class="views sxep" aria-label="Thứ tự và phạm vi tìm"><span>Sắp theo</span>{}{}{}<span>Tìm trong</span>{}{}</nav>"#,
+        chon(Filt { sx: "", ..f }, f.sx.is_empty(), "Khớp nhất"),
+        chon(Filt { sx: "moi", ..f }, f.sx == "moi", "Mới nhất"),
+        chon(Filt { sx: "cu", ..f }, f.sx == "cu", "Cũ nhất"),
+        chon(Filt { td: false, ..f }, !f.td, "Toàn văn"),
+        chon(Filt { td: true, ..f }, f.td, "Tên văn bản"),
+    );
     if r.so_muc == 0 {
         s.push_str(&khong_co(app, q, f, xem));
     } else {
@@ -2055,6 +2133,9 @@ pub fn results_ex(
             ("nam", f.nam),
             ("lv", f.lv),
             ("tt", f.tt),
+            ("cq", f.cq),
+            ("sx", f.sx),
+            ("td", if f.td { "1" } else { "" }),
             ("xem", xem),
             ("dung", if f.dung { "1" } else { "" }),
         ]
@@ -2589,7 +2670,12 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
                 esc(&n.heading())
             );
         } else {
-            let _ = write!(body, "<{tag}{lvl}>{}</{tag}>", esc(&n.heading()));
+            // Có id để kết quả tìm ở phần mở đầu dẫn tới đúng chỗ.
+            let _ = write!(
+                body,
+                r#"<{tag} id="m{i}"{lvl}>{}</{tag}>"#,
+                esc(&n.heading())
+            );
         }
         ngu.art = if n.kind == Kind::Dieu {
             super::search::anchor_of(&n.so)
@@ -2817,14 +2903,14 @@ pub fn huong_dan(app: &App) -> String {
         &mut s,
         1,
         "Tìm điều luật",
-        "Gõ từ khóa, số hiệu hoặc tên văn bản vào ô tìm, có dấu hay không dấu đều được. Gõ đúng số hiệu (ví dụ 31/2024/QH15) sẽ mở thẳng văn bản. Mặc định mỗi văn bản là một kết quả, kèm tối đa ba điều khớp nhất; từ khóa khớp được tô sáng trong đoạn trích. Văn bản cùng chủ đề ban hành lại qua nhiều năm (ví dụ nghị định lương cơ sở, các lần hợp nhất một luật) gộp vào bản mới nhất, các bản trước ghi gọn bên dưới. Các từ đứng liền nhau đúng thứ tự được xếp trên; đặt cụm từ trong ngoặc kép để chỉ tìm đúng cụm. Cách nói đời thường và viết tắt được tìm thêm theo cách viết trong văn bản (ví dụ \"đăng kiểm bán tải\" tìm cả \"kiểm định\", \"ô tô tải\", \"pickup\"; \"tncn\" là \"thu nhập cá nhân\"), dòng \"Đã tìm thêm\" cho biết đã hiểu thế nào và có lối tìm đúng từ đã gõ. Gõ \"Điều 100 Luật Đất đai\" hay \"điều 5 nghị định 168/2024\" để mở thẳng điều đó; thêm \"còn hiệu lực\" vào câu để chỉ lấy văn bản còn hiệu lực. Văn bản đã hết hiệu lực xếp sau văn bản đang áp dụng. Hỏi cả câu cũng được (ví dụ \"cách tính lương hưu\", \"nghỉ thai sản được bao nhiêu tháng\"): các từ để hỏi như \"cách\", \"bao nhiêu\", \"như thế nào\" không bắt buộc phải có trong điều luật, và luật, nghị định gốc của vấn đề xếp trên văn bản hướng dẫn riêng cho một ngành.",
+        "Gõ từ khóa, số hiệu hoặc tên văn bản vào ô tìm, có dấu hay không dấu đều được. Gõ đúng số hiệu (ví dụ 31/2024/QH15) sẽ mở thẳng văn bản. Mặc định mỗi văn bản là một kết quả, kèm tối đa ba điều khớp nhất; từ khóa khớp được tô sáng trong đoạn trích. Văn bản cùng chủ đề ban hành lại qua nhiều năm (ví dụ nghị định lương cơ sở, các lần hợp nhất một luật) gộp vào bản mới nhất, các bản trước ghi gọn bên dưới. Các từ đứng liền nhau đúng thứ tự được xếp trên; đặt cụm từ trong ngoặc kép để chỉ tìm đúng cụm. Cách nói đời thường và viết tắt được tìm thêm theo cách viết trong văn bản (ví dụ \"đăng kiểm bán tải\" tìm cả \"kiểm định\", \"ô tô tải\", \"pickup\"; \"tncn\" là \"thu nhập cá nhân\"), dòng \"Đã tìm thêm\" cho biết đã hiểu thế nào và có lối tìm đúng từ đã gõ. Gõ \"Điều 100 Luật Đất đai\" hay \"điều 5 nghị định 168/2024\" để mở thẳng điều đó; thêm \"còn hiệu lực\" vào câu để chỉ lấy văn bản còn hiệu lực. Văn bản đã hết hiệu lực xếp sau văn bản đang áp dụng. Hỏi cả câu cũng được (ví dụ \"cách tính lương hưu\", \"nghỉ thai sản được bao nhiêu tháng\"): các từ để hỏi như \"cách\", \"bao nhiêu\", \"như thế nào\" không bắt buộc phải có trong điều luật, và luật, nghị định gốc của vấn đề xếp trên văn bản hướng dẫn riêng cho một ngành. Phụ lục, phần mở đầu và văn bản không chia điều (kế hoạch, danh mục kèm theo quyết định) cũng tìm được: kết quả loại này ghi \"đoạn khớp ngoài các điều\" và xếp dưới điều khớp ngang nhau.",
         r#"<div class="hd-demo"><span class="hd-q">thoi han su dung dat</span><span>tìm ra cả <mark>thời hạn sử dụng đất</mark></span></div>"#,
     );
     sec(
         &mut s,
         2,
         "Thu hẹp kết quả",
-        "Cột bên trái liệt kê loại văn bản, năm ban hành, lĩnh vực và tình trạng hiệu lực kèm số văn bản khớp với chính truy vấn đang xem; dòng \"Chỉ văn bản còn hiệu lực\" ở đầu cột lọc nhanh theo tình trạng. Bấm một dòng để lọc, bấm lại để bỏ lọc. Lĩnh vực và tình trạng do máy tự phân loại, nên đối chiếu văn bản gốc. Phía trên danh sách có ba cách xem: gom theo văn bản, từng điều, và ưu tiên luật trước (Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất được đẩy lên đầu khi mức khớp ngang nhau).",
+        "Cột bên trái liệt kê loại văn bản, năm ban hành, lĩnh vực, tình trạng hiệu lực và cơ quan ban hành kèm số văn bản khớp với chính truy vấn đang xem; dòng \"Chỉ văn bản còn hiệu lực\" ở đầu cột lọc nhanh theo tình trạng. Bấm một dòng để lọc, bấm lại để bỏ lọc. Lĩnh vực và tình trạng do máy tự phân loại, nên đối chiếu văn bản gốc. Phía trên danh sách có ba cách xem: gom theo văn bản, từng điều, và ưu tiên luật trước (Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất được đẩy lên đầu khi mức khớp ngang nhau). Dòng \"Sắp theo\" đổi thứ tự: khớp nhất, mới nhất hoặc cũ nhất theo ngày ban hành; khi sắp theo ngày, trang chỉ xếp các kết quả khớp tốt và ghi rõ số mục khớp yếu hơn không hiện. Dòng \"Tìm trong\" chọn tìm toàn văn hoặc chỉ trong tên văn bản.",
         r#"<div class="hd-demo"><span class="pill on">Gom theo văn bản</span><span class="pill">Từng điều</span><span class="pill">Ưu tiên luật trước</span></div>"#,
     );
     sec(
@@ -2858,6 +2944,9 @@ pub fn huong_dan(app: &App) -> String {
         "",
     );
     s.push_str(r#"</div><p class="legal">Đây là trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung được trích tự động; khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trong Phiếu nguồn.</p>"#);
+    if app.nhat_ky.duong().is_some() {
+        s.push_str(r#"<p class="legal">Trang không cần tài khoản và không theo dõi người dùng. Câu tìm không có kết quả được ghi lại để bổ sung từ điển và văn bản còn thiếu: chỉ ghi ngày và câu tìm, không ghi địa chỉ IP hay thông tin về người gõ; câu có thư điện tử hoặc dãy số dài thì không ghi.</p>"#);
+    }
     layout(
         app,
         Page {

@@ -33,6 +33,7 @@ fn kho_that() -> Option<&'static App> {
                 base: String::new(),
                 goc_base: None,
                 site_url: None,
+                nhat_ky: false,
             })
             .unwrap(),
         )

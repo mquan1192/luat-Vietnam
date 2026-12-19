@@ -39,6 +39,7 @@ fn search_and_render() {
         base: "/luat".into(),
         goc_base: Some("https://goc.example.com".into()),
         site_url: None,
+        nhat_ky: false,
     })
     .unwrap();
 
@@ -199,6 +200,7 @@ fn search_and_render() {
         base: String::new(),
         goc_base: None,
         site_url: None,
+        nhat_ky: false,
     })
     .unwrap();
     assert_eq!(
@@ -225,6 +227,9 @@ fn rebuild_keeps_index_dir() {
     fs::write(index_dir.join("file-cu.bin"), b"rac").unwrap();
     fs::write(index_dir.join("thu-muc-cu/con.bin"), b"rac").unwrap();
     fs::write(index_dir.join("fingerprint"), "sai").unwrap();
+    // Nhật ký câu tìm nằm trong thư mục chỉ mục nhưng không thuộc chỉ mục: phải còn sau khi dựng lại.
+    fs::create_dir_all(index_dir.join("nhat-ky")).unwrap();
+    fs::write(index_dir.join("nhat-ky/tim-khong-ra.tsv"), "cu\n").unwrap();
     // Giữ một tham chiếu mở tới thư mục: nếu code xóa rồi tạo lại, hệ thống tệp không thể
     // cấp lại đúng inode cũ cho thư mục mới (inode cũ vẫn đang được giữ).
     let giu = fs::File::open(&index_dir).unwrap();
@@ -236,6 +241,7 @@ fn rebuild_keeps_index_dir() {
         base: String::new(),
         goc_base: None,
         site_url: None,
+        nhat_ky: false,
     })
     .unwrap();
     let r = app
@@ -254,6 +260,11 @@ fn rebuild_keeps_index_dir() {
     assert_ne!(
         fs::read_to_string(index_dir.join("fingerprint")).unwrap(),
         "sai"
+    );
+    assert_eq!(
+        fs::read_to_string(index_dir.join("nhat-ky/tim-khong-ra.tsv")).unwrap(),
+        "cu\n",
+        "nhật ký câu tìm phải được giữ"
     );
     assert_eq!(
         fs::metadata(&index_dir).unwrap().ino(),
@@ -286,6 +297,7 @@ fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking
             base: base.into(),
             goc_base: None,
             site_url: site_url.map(Into::into),
+            nhat_ky: false,
         })
         .unwrap(),
     );
@@ -530,6 +542,7 @@ fn ngay_khong_ro_va_cap_tieu_de() {
         base: String::new(),
         goc_base: None,
         site_url: None,
+        nhat_ky: false,
     })
     .unwrap();
     let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
@@ -564,6 +577,7 @@ fn bu_loai_trong() {
         base: String::new(),
         goc_base: None,
         site_url: None,
+        nhat_ky: false,
     })
     .unwrap();
     assert_eq!(app.loai_counts, vec![("Nghị định".to_string(), 1)]);
@@ -647,6 +661,7 @@ fn load_app(root: &std::path::Path) -> App {
         base: "/luat".into(),
         goc_base: None,
         site_url: None,
+        nhat_ky: false,
     })
     .unwrap()
 }
@@ -951,5 +966,223 @@ fn khoan_diem_va_lien_ket() {
     // Chính văn bản này, hoặc số hiệu không có trong kho: không nối.
     assert!(!page.contains(r#"class="xr" href="/luat/van-ban/congbao-1""#));
     assert!(page.contains("Nghị định 99/2099/NĐ-CP"));
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// Ba văn bản để thử phần ngoài điều, cơ quan ban hành, tìm theo tên và sắp theo ngày.
+fn fixture_ngoai_dieu(ten: &str) -> std::path::PathBuf {
+    let root = fixture(ten);
+    let _ = fs::remove_file(root.join("data/van-ban/congbao-1.json"));
+    let nguon = serde_json::json!({"ten": "Công báo", "url": "https://congbao.chinhphu.vn/van-ban/x.htm",
+        "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []});
+    let docs = [
+        serde_json::json!({
+        "id": "a", "so_ky_hieu": "15/2016/TT-BYT", "loai": "Thông tư", "co_quan": "BỘ Y TẾ",
+        "ngay_ban_hanh": "2016-05-15", "trich_yeu": "Quy định về bệnh nghề nghiệp được hưởng bảo hiểm xã hội",
+        "nguon": nguon, "kb_path": "kb/a.md", "so_dieu": 1,
+        "cau_truc": [
+            {"kind": "dieu", "so": "1", "tieu_de": "Danh mục", "noi_dung": ["Danh mục bệnh nghề nghiệp quy định tại Phụ lục."]},
+            {"kind": "cuoi", "noi_dung": ["Nơi nhận: Văn phòng Chính phủ; lưu trữ bụi phổi silic."]},
+            {"kind": "phu_luc", "so": "1", "tieu_de": "HƯỚNG DẪN CHẨN ĐOÁN", "noi_dung": [
+                "Căn cứ Luật an toàn vệ sinh lao động về amiăng;",
+                "Bệnh bụi phổi silic là bệnh xơ hóa phổi do hít phải bụi chứa silic tự do.",
+                "| Thời gian tiếp xúc | 5 năm |"]}
+        ]}),
+        serde_json::json!({
+        "id": "b", "so_ky_hieu": "88/2020/NĐ-CP", "loai": "Nghị định", "co_quan": "CHÍNH PHỦ",
+        "ngay_ban_hanh": "2020-07-28", "trich_yeu": "Quy định chi tiết về bảo hiểm tai nạn lao động",
+        "nguon": nguon, "kb_path": "kb/b.md", "so_dieu": 1,
+        "cau_truc": [
+            {"kind": "dieu", "so": "1", "tieu_de": "Chế độ", "noi_dung": ["Người mắc bệnh nghề nghiệp được hưởng chế độ theo quy định."]}
+        ]}),
+        serde_json::json!({
+        "id": "c", "so_ky_hieu": "2360/QĐ-TTg", "loai": "Quyết định", "co_quan": "THỦ TƯỚNG CHÍNH PHỦ",
+        "ngay_ban_hanh": "2026-10-20", "trich_yeu": "Phê duyệt Kế hoạch phát triển hạ tầng",
+        "nguon": nguon, "kb_path": "kb/c.md", "so_dieu": 0,
+        "cau_truc": [
+            {"kind": "mo_dau", "noi_dung": ["THỦ TƯỚNG CHÍNH PHỦ", "Số: 2360/QĐ-TTg", "QUYẾT ĐỊNH", "Phê duyệt Kế hoạch", "Căn cứ Luật Tổ chức Chính phủ;", "Theo đề nghị của Bộ trưởng;",
+                "QUYẾT ĐỊNH:", "Xây dựng trung tâm đào tạo nhân lực lò phản ứng nước nhẹ tại Ninh Thuận."]}
+        ]}),
+    ];
+    let mut cat = vec![];
+    for d in &docs {
+        let id = d["id"].as_str().unwrap();
+        fs::write(root.join(format!("data/van-ban/{id}.json")), d.to_string()).unwrap();
+        cat.push(serde_json::json!({
+            "id": id, "so_ky_hieu": d["so_ky_hieu"], "loai": d["loai"], "co_quan": d["co_quan"],
+            "ngay_ban_hanh": d["ngay_ban_hanh"], "ngay_hieu_luc": null, "trich_yeu": d["trich_yeu"],
+            "so_dieu": d["so_dieu"], "kb_path": d["kb_path"], "nguon": "https://congbao.chinhphu.vn/van-ban/x.htm"}));
+    }
+    let cat = serde_json::json!({"tong_hop_den": null, "so_van_ban": 3, "van_ban": cat});
+    fs::write(root.join("data/catalog.json"), cat.to_string()).unwrap();
+    root
+}
+
+#[test]
+fn tim_ngoai_dieu_co_quan_ten_va_ngay() {
+    use luat::web::search::{Filt, Xem};
+    let root = fixture_ngoai_dieu("ngoai-dieu");
+    let app = load_app(&root);
+    let tim = |q: &str, f: Filt| {
+        app.search
+            .search_ex(q, f, 0, 10, false, Xem::VanBan)
+            .unwrap()
+    };
+
+    // Nội dung chỉ có trong phụ lục: tìm ra, trỏ đúng neo của phụ lục; phần "Nơi nhận" không nạp.
+    let r = tim("bụi phổi silic", Default::default());
+    assert_eq!(r.total, 1);
+    let dau = &r.nhom[0].dau;
+    assert_eq!((dau.id.as_str(), dau.so_dieu, dau.so_doan), ("a", 0, 1));
+    assert_eq!(
+        (dau.hits[0].kind.as_str(), dau.hits[0].anchor.as_str()),
+        ("doan", "m2")
+    );
+    let page = html::results_ex(&app, "bụi phổi silic", Default::default(), "", 0, &r, 20);
+    assert!(
+        page.contains("1 đoạn khớp ngoài các điều") && page.contains("Phụ lục"),
+        "{page}"
+    );
+    assert!(page.contains("/luat/van-ban/a#m2"), "{page}");
+    // Dòng căn cứ ban hành không phải nội dung quy định: không nạp.
+    assert_eq!(tim("amiăng", Default::default()).total, 0);
+    // Văn bản không chia điều: nội dung sau 6 đoạn mở đầu vẫn tìm được.
+    let r = tim("lò phản ứng nước nhẹ", Default::default());
+    assert_eq!(r.nhom[0].dau.id, "c");
+    assert_eq!(r.nhom[0].dau.hits[0].anchor, "m0");
+    // Điều khớp xếp trên đoạn ngoài điều khớp ngang nhau.
+    let r = app
+        .search
+        .search_ex(
+            "bệnh nghề nghiệp",
+            Default::default(),
+            0,
+            10,
+            false,
+            Xem::Dieu,
+        )
+        .unwrap();
+    assert_eq!(r.hits[0].kind, "dieu");
+
+    // Cơ quan ban hành: đếm theo tên chuẩn và lọc được.
+    let r = tim("bệnh nghề nghiệp", Default::default());
+    assert_eq!(r.total, 2);
+    assert!(r.cq.contains(&("Bộ Y tế".to_string(), 1)), "{:?}", r.cq);
+    assert!(r.cq.contains(&("Chính phủ".to_string(), 1)), "{:?}", r.cq);
+    let f = Filt {
+        cq: "Chính phủ",
+        ..Default::default()
+    };
+    let r = tim("bệnh nghề nghiệp", f);
+    assert_eq!((r.total, r.nhom[0].dau.id.as_str()), (1, "b"));
+    let page = html::results_ex(&app, "bệnh nghề nghiệp", f, "", 0, &r, 20);
+    assert!(
+        page.contains("Cơ quan ban hành") && page.contains("cq=Ch%C3%ADnh+ph%E1%BB%A7"),
+        "{page}"
+    );
+
+    // Chỉ tìm trong tên văn bản.
+    let f = Filt {
+        td: true,
+        ..Default::default()
+    };
+    let r = tim("bệnh nghề nghiệp", f);
+    assert_eq!((r.total, r.nhom[0].dau.id.as_str()), (1, "a"));
+    let page = html::results_ex(&app, "bệnh nghề nghiệp", f, "", 0, &r, 20);
+    assert!(
+        page.contains("1 văn bản có tên khớp") && page.contains("td=1"),
+        "{page}"
+    );
+    assert_eq!(tim("chế độ", f).total, 0);
+
+    // Sắp theo ngày ban hành, trong các văn bản khớp tốt.
+    let sx = |q: &str, sx: &'static str| {
+        tim(
+            q,
+            Filt {
+                sx,
+                ..Default::default()
+            },
+        )
+    };
+    let (moi, cu) = (sx("quy định", "moi"), sx("quy định", "cu"));
+    assert_eq!(
+        (moi.nhom[0].dau.id.as_str(), cu.nhom[0].dau.id.as_str()),
+        ("b", "a")
+    );
+    // Văn bản chỉ nhắc thoáng qua (điểm dưới nửa văn bản khớp nhất) không chen lên đầu vì mới hơn.
+    let moi = sx("bệnh nghề nghiệp", "moi");
+    assert_eq!((moi.nhom[0].dau.id.as_str(), moi.bo_yeu), ("a", 1));
+    let page = html::results_ex(
+        &app,
+        "bệnh nghề nghiệp",
+        Filt {
+            sx: "moi",
+            ..Default::default()
+        },
+        "",
+        0,
+        &moi,
+        20,
+    );
+    assert!(page.contains("1 mục khớp yếu hơn không hiện"), "{page}");
+
+    // Trang văn bản có neo cho phần ngoài điều.
+    let doc = html::van_ban(&app, &luat::web::search::load_doc(&root, "a").unwrap());
+    assert!(doc.contains(r#"id="m2""#), "thiếu neo phụ lục");
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn nhat_ky_cau_tim_khong_ra() {
+    let root = fixture("nhat-ky");
+    let index_dir = root.join(".index");
+    let app = std::sync::Arc::new(
+        App::load(Config {
+            data_root: root.clone(),
+            index_dir: index_dir.clone(),
+            base: String::new(),
+            goc_base: None,
+            site_url: None,
+            nhat_ky: true,
+        })
+        .unwrap(),
+    );
+    let std_listener = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+    std_listener.set_nonblocking(true).unwrap();
+    let addr = std_listener.local_addr().unwrap();
+    std::thread::spawn(move || {
+        tokio::runtime::Builder::new_current_thread()
+            .enable_all()
+            .build()
+            .unwrap()
+            .block_on(async move {
+                let l = tokio::net::TcpListener::from_std(std_listener).unwrap();
+                axum::serve(l, luat::web::router(app)).await.unwrap();
+            });
+    });
+    let c = reqwest::blocking::Client::builder()
+        .no_proxy()
+        .build()
+        .unwrap();
+    let goi = |q: &str| {
+        c.get(format!("http://{addr}/tim"))
+            .query(&[("q", q)])
+            .header("x-forwarded-for", "203.0.113.9")
+            .send()
+            .unwrap()
+            .status()
+    };
+    assert_eq!(goi("Hợp đồng   tương lai"), 200); // không có kết quả: ghi
+    assert_eq!(goi("đất đai"), 200); // có kết quả: không ghi
+    assert_eq!(goi("ai đó a@example.com"), 200); // có vẻ thông tin cá nhân: không ghi
+    let s = fs::read_to_string(index_dir.join("nhat-ky/tim-khong-ra.tsv")).unwrap();
+    let dong: Vec<&str> = s.lines().collect();
+    assert_eq!(dong.len(), 1, "{s}");
+    let cot: Vec<&str> = dong[0].split('\t').collect();
+    assert_eq!(cot.len(), 3);
+    assert_eq!((cot[1], cot[2]), ("khong", "hợp đồng tương lai"));
+    // Không có địa chỉ IP hay giờ phút trong nhật ký.
+    assert!(!s.contains("203.0.113.9") && cot[0].len() == 10, "{s}");
     let _ = fs::remove_dir_all(&root);
 }

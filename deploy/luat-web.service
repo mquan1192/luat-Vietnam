@@ -15,6 +15,8 @@ Environment=LUAT_INDEX=/opt/luat/index
 Environment=LUAT_LISTEN=0.0.0.0:8092
 Environment=LUAT_BASE=/luat
 Environment=LUAT_THREADS=2
+# Ghi câu tìm không có kết quả vào /opt/luat/index/nhat-ky (chỉ ngày và câu tìm, không ghi IP). Đặt 0 để tắt.
+#Environment=LUAT_NHAT_KY=0
 # Bật khi đã có kho bản gốc trên R2 (tên miền riêng), xem deploy/r2-dong-bo.sh
 #Environment=LUAT_GOC_BASE=https://vanban-luat.qhome.cloud
 # Địa chỉ công khai (gồm /luat) cho canonical, Open Graph và sitemap.xml; thay bằng tên miền thật.
@@ -22,7 +24,7 @@ Environment=LUAT_THREADS=2
 ExecStart=/opt/luat/current/luat-web
 Restart=on-failure
 RestartSec=3
-MemoryMax=768M
+MemoryMax=1G
 NoNewPrivileges=true
 ProtectSystem=strict
 ProtectHome=true

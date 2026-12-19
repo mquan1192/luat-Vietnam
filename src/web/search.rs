@@ -28,7 +28,7 @@ use tantivy::{
 use unicode_normalization::UnicodeNormalization;
 
 /// Đổi số này khi đổi schema để chỉ mục tự dựng lại.
-const SCHEMA_VERSION: &str = "3";
+const SCHEMA_VERSION: &str = "4";
 
 /// File cạnh chỉ mục, ghi khi dựng chỉ mục vì lúc đó mới đọc từng văn bản (theo thứ tự danh mục).
 const FILE_TAC_DONG: &str = "tac-dong.json";
@@ -45,6 +45,80 @@ struct TacDong {
 /// Dưới ngưỡng này (số văn bản khớp đủ mọi từ) thì câu dài được tìm lại, cho thiếu một từ.
 const NGUONG_NOI: usize = 30;
 
+/// Mã loại mục trong `vbn`: cả văn bản (tên, đoạn đầu), một Điều, một đoạn ngoài điều.
+const MA_VB: u64 = 0;
+const MA_DIEU: u64 = 1;
+const MA_DOAN: u64 = 2;
+/// Cỡ một đoạn ngoài điều (phụ lục, phần mở đầu, nội dung dưới chương, mục) khi nạp chỉ mục, tính
+/// bằng ký tự.
+const DOAN_KY_TU: usize = 1500;
+/// Giới hạn mỗi nút: văn xuôi và dòng bảng. Biểu, danh mục dài chỉ nạp phần đầu.
+const NUT_VAN_XUOI: usize = 200_000;
+const NUT_BANG: usize = 12_000;
+/// Đoạn ngoài điều xếp dưới điều khớp ngang nhau.
+const HE_SO_DOAN: f32 = 0.6;
+/// Sắp theo ngày chỉ có nghĩa giữa các mục khớp tốt: mục có điểm dưới tỷ lệ này so với mục khớp
+/// nhất thì để ra ngoài (nếu không, văn bản mới chỉ nhắc thoáng qua sẽ đứng đầu).
+const NGUONG_SAP_NGAY: f32 = 0.5;
+
+/// Cắt một dòng quá dài thành các khúc không quá `max` ký tự, tại khoảng trắng.
+fn cat_dong(l: &str, max: usize) -> Vec<&str> {
+    let mut out = Vec::new();
+    let mut rest = l;
+    while rest.chars().count() > max {
+        let gioi = rest.char_indices().nth(max).map_or(rest.len(), |x| x.0);
+        let cat = rest[..gioi].rfind(char::is_whitespace).unwrap_or(gioi);
+        let cat = if cat == 0 { gioi } else { cat };
+        out.push(rest[..cat].trim_end());
+        rest = rest[cat..].trim_start();
+    }
+    if !rest.is_empty() {
+        out.push(rest);
+    }
+    out
+}
+
+/// Gom các dòng của một nút ngoài điều thành những đoạn cỡ `DOAN_KY_TU` để nạp chỉ mục. Bỏ dòng
+/// căn cứ ban hành ("Căn cứ Luật ...": văn bản nào cũng viện dẫn, không phải nội dung quy định).
+fn doan_cua_nut(dong: &[String]) -> Vec<String> {
+    let mut out = Vec::new();
+    let mut cur = String::new();
+    let (mut dai, mut van, mut bang) = (0usize, 0usize, 0usize);
+    for l in dong {
+        let l = l.trim();
+        if l.is_empty() || l.starts_with("Căn cứ ") || l.starts_with("Theo đề nghị ") {
+            continue;
+        }
+        let n = l.chars().count();
+        if l.starts_with('|') {
+            if bang >= NUT_BANG {
+                continue;
+            }
+            bang += n;
+        } else {
+            if van >= NUT_VAN_XUOI {
+                continue;
+            }
+            van += n;
+        }
+        for khuc in cat_dong(l, DOAN_KY_TU * 2) {
+            if !cur.is_empty() {
+                cur.push('\n');
+            }
+            cur.push_str(khuc);
+            dai += khuc.chars().count();
+            if dai >= DOAN_KY_TU {
+                out.push(std::mem::take(&mut cur));
+                dai = 0;
+            }
+        }
+    }
+    if !cur.trim().is_empty() {
+        out.push(cur);
+    }
+    out
+}
+
 #[derive(Clone, Copy)]
 pub struct Fields {
     id: Field,
@@ -57,7 +131,7 @@ pub struct Fields {
     body_kd: Field,
     vb: Field,
     vb_kd: Field,
-    /// Số thứ tự văn bản trong danh mục × 2, cộng 1 nếu mục là một Điều (FAST, để gom nhanh).
+    /// Số thứ tự văn bản trong danh mục × 4, cộng mã loại mục `MA_*` (FAST, để gom nhanh).
     vbn: Field,
 }
 
@@ -94,6 +168,8 @@ pub struct Search {
     ho: Vec<u32>,
     /// Hệ số ưu tiên văn bản gốc của mỗi văn bản (xem `he_so_goc`).
     goc: Vec<f32>,
+    /// Cơ quan ban hành đã chuẩn hóa tên (văn bản liên tịch có nhiều cơ quan).
+    cq: Vec<Vec<&'static str>>,
 }
 
 /// Loại văn bản được đẩy lên khi chọn "Ưu tiên luật trước".
@@ -126,6 +202,8 @@ pub struct VbHit {
     pub hits: Vec<Hit>,
     /// Số điều khớp trong văn bản (không tính mục "cả văn bản").
     pub so_dieu: usize,
+    /// Số đoạn ngoài điều khớp (phụ lục, phần mở đầu, nội dung dưới chương, mục).
+    pub so_doan: usize,
     /// Neo của điều khớp nhất (rỗng nếu chỉ khớp tên văn bản).
     pub anchor: String,
 }
@@ -147,6 +225,12 @@ pub struct Filt<'a> {
     pub tt: &'a str,
     /// true = tìm đúng từ đã gõ, không mở rộng theo từ điển đồng nghĩa.
     pub dung: bool,
+    /// Cơ quan ban hành (tên đã chuẩn hóa; "-" = chưa nhận ra).
+    pub cq: &'a str,
+    /// true = chỉ tìm trong tên văn bản (loại, số hiệu, trích yếu, cơ quan).
+    pub td: bool,
+    /// Thứ tự kết quả: "" khớp nhất, "moi" ban hành mới trước, "cu" cũ trước.
+    pub sx: &'a str,
 }
 
 pub const TINH_TRANG: [&str; 3] = ["con_hieu_luc", "het_hieu_luc", "chua_co_hieu_luc"];
@@ -158,6 +242,8 @@ pub struct Results {
     pub total_dieu: usize,
     /// Số mục để phân trang theo cách xem: số họ văn bản, hoặc số điều.
     pub so_muc: usize,
+    /// Khi sắp theo ngày: số mục khớp yếu đã để ra ngoài danh sách (xem `NGUONG_SAP_NGAY`).
+    pub bo_yeu: usize,
     /// Kết quả từng điều của trang (cách xem `Dieu`).
     pub hits: Vec<Hit>,
     /// Kết quả gom của trang (cách xem `VanBan`).
@@ -170,6 +256,8 @@ pub struct Results {
     pub lv: Vec<(String, usize)>,
     /// Số văn bản theo tình trạng hiệu lực (đã áp các bộ lọc khác), theo thứ tự `TINH_TRANG`.
     pub tt: Vec<(String, usize)>,
+    /// Số văn bản theo cơ quan ban hành (đã áp các bộ lọc khác); "-" = chưa nhận ra, xếp cuối.
+    pub cq: Vec<(String, usize)>,
     /// Các cụm đã được mở rộng theo từ điển (trống nếu tìm đúng từ đã gõ).
     pub mo_rong: Vec<super::tu_dien::MoRong>,
     /// Cụm hỏi, từ đệm đã bỏ khi tìm ("cách", "bao nhiêu"), đúng như gõ.
@@ -432,6 +520,10 @@ fn clear_dir(dir: &Path, fp_path: &Path) -> Result<()> {
     }
     for entry in fs::read_dir(dir).with_context(|| format!("đọc {}", dir.display()))? {
         let entry = entry?;
+        // Nhật ký câu tìm không thuộc chỉ mục: giữ qua các lần dựng lại.
+        if entry.file_name() == super::nhat_ky::THU_MUC {
+            continue;
+        }
         let path = entry.path();
         // file_type() không đi theo symlink: symlink tới thư mục chỉ gỡ link, không xóa đích.
         let r = if entry.file_type()?.is_dir() {
@@ -490,6 +582,10 @@ impl Search {
             .enumerate()
             .map(|(i, m)| he_so_goc(m, tac_dong.get(i).copied().unwrap_or_default()))
             .collect();
+        let cq = meta
+            .iter()
+            .map(|m| super::co_quan::chuan(&m.co_quan))
+            .collect();
         Ok(Search {
             index,
             reader,
@@ -498,6 +594,7 @@ impl Search {
             nam_of,
             ho,
             goc,
+            cq,
         })
     }
 
@@ -525,7 +622,7 @@ impl Search {
                         .all(|q| q.id.as_deref().is_some_and(|id| het.contains(id))),
             });
             let so = la_tinh(&d.so_ky_hieu);
-            let vbn = (i as u64) * 2;
+            let vbn = (i as u64) * 4;
             // Loại và trích yếu lấy từ danh mục (đã bù khi nguồn để trống).
             let ty = if m.trich_yeu.is_empty() {
                 &d.trich_yeu
@@ -558,7 +655,7 @@ impl Search {
                 f.heading => title.clone(), f.heading_kd => title.clone(),
                 f.body => intro.clone(), f.body_kd => intro,
                 f.vb => vb.clone(), f.vb_kd => vb.clone(),
-                f.vbn => vbn,
+                f.vbn => vbn + MA_VB,
             ))?;
             for n in d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu) {
                 let body = la_tinh(&n.noi_dung.join("\n")).into_owned();
@@ -568,8 +665,29 @@ impl Search {
                     f.heading => heading.clone(), f.heading_kd => heading,
                     f.body => body.clone(), f.body_kd => body,
                     f.vb => vb.clone(), f.vb_kd => vb.clone(),
-                    f.vbn => vbn + 1,
+                    f.vbn => vbn + MA_DIEU,
                 ))?;
+            }
+            // Nội dung ngoài các Điều: phụ lục, phần mở đầu (trừ 6 đoạn đã nạp ở mục "cả văn bản"),
+            // nội dung nằm ngay dưới phần, chương, mục. Văn bản không chia điều tìm được nhờ phần này.
+            let dau = d.cau_truc.iter().position(|n| n.kind != Kind::Dieu);
+            for (j, n) in d.cau_truc.iter().enumerate() {
+                if matches!(n.kind, Kind::Dieu | Kind::Cuoi) {
+                    continue;
+                }
+                let bo = if Some(j) == dau { 6 } else { 0 };
+                let dong = n.noi_dung.get(bo..).unwrap_or(&[]);
+                let heading = la_tinh(&n.heading()).into_owned();
+                for body in doan_cua_nut(dong) {
+                    let body = la_tinh(&body).into_owned();
+                    w.add_document(doc!(
+                        f.id => d.id.clone(), f.kind => "doan", f.anchor => format!("m{j}"), f.title => title.clone(),
+                        f.heading => heading.clone(), f.heading_kd => heading.clone(),
+                        f.body => body.clone(), f.body_kd => body,
+                        f.vb => vb.clone(), f.vb_kd => vb.clone(),
+                        f.vbn => vbn + MA_DOAN,
+                    ))?;
+                }
             }
         }
         w.commit()?;
@@ -609,7 +727,11 @@ impl Search {
         let q: String = super::tu_dien::la_tinh(&q.nfc().collect::<String>()).into_owned();
         let mut qp = QueryParser::for_index(
             &self.index,
-            vec![f.heading, f.body, f.vb, f.heading_kd, f.body_kd, f.vb_kd],
+            if fl.td {
+                vec![f.vb, f.vb_kd]
+            } else {
+                vec![f.heading, f.body, f.vb, f.heading_kd, f.body_kd, f.vb_kd]
+            },
         );
         qp.set_conjunction_by_default();
         qp.set_field_boost(f.heading, 3.0);
@@ -671,13 +793,21 @@ impl Search {
         let thu = MoiMuc {
             field: "vbn".into(),
         };
-        let mut all = searcher.search(&*cham(&*main), &thu)?;
+        // Chỉ tìm trong tên văn bản: mỗi văn bản một mục "cả văn bản".
+        let tim = |q: &dyn Query| -> Result<Vec<(u64, Score, DocAddress)>> {
+            let mut all = searcher.search(q, &thu)?;
+            if fl.td {
+                all.retain(|x| x.0 % 4 == MA_VB);
+            }
+            Ok(all)
+        };
+        let mut all = tim(&*cham(&*main))?;
         // Câu dài mà ít văn bản khớp đủ mọi từ: tìm lại, cho thiếu một phần (hai phần khi câu từ 7
         // phần). Văn bản viết "không quá 180 ngày", người hỏi gõ "tối đa": bắt đủ từ sẽ loại điều
         // đúng. Mục khớp đủ vẫn có điểm cao hơn nên đứng trên.
         let so_vb = |all: &[(u64, Score, DocAddress)]| {
             all.iter()
-                .map(|x| x.0 / 2)
+                .map(|x| x.0 / 4)
                 .collect::<std::collections::HashSet<_>>()
                 .len()
         };
@@ -695,7 +825,7 @@ impl Search {
                 let long = them_y(Box::new(BooleanQuery::with_minimum_required_clauses(
                     sub, can,
                 )));
-                let all2 = searcher.search(&*cham(&*long), &thu)?;
+                let all2 = tim(&*cham(&*long))?;
                 if so_vb(&all2) > du {
                     all = all2;
                     main = long;
@@ -725,24 +855,28 @@ impl Search {
         struct Acc {
             best: f32,
             so_dieu: usize,
-            muc: Vec<(f32, DocAddress, bool)>,
+            so_doan: usize,
+            /// (điểm, địa chỉ, mã loại mục)
+            muc: Vec<(f32, DocAddress, u64)>,
         }
         let mut by_vb: HashMap<usize, Acc> = HashMap::new();
         for &(v, s, addr) in &all {
-            let vb = (v / 2) as usize;
+            let vb = (v / 4) as usize;
             if vb >= n_vb {
                 continue;
             }
-            let la_dieu = v % 2 == 1;
-            let d = diem(vb, s);
+            let ma = v % 4;
+            let d = diem(vb, s) * if ma == MA_DOAN { HE_SO_DOAN } else { 1.0 };
             let a = by_vb.entry(vb).or_insert(Acc {
                 best: f32::MIN,
                 so_dieu: 0,
+                so_doan: 0,
                 muc: Vec::new(),
             });
             a.best = a.best.max(d);
-            a.so_dieu += la_dieu as usize;
-            a.muc.push((d, addr, la_dieu));
+            a.so_dieu += (ma == MA_DIEU) as usize;
+            a.so_doan += (ma == MA_DOAN) as usize;
+            a.muc.push((d, addr, ma));
         }
 
         // Cột lọc: mỗi nhóm đếm văn bản theo từng giá trị, áp bộ lọc của các nhóm khác.
@@ -762,17 +896,26 @@ impl Search {
                 t
             }
         };
-        // [loai, nam, lv, tt]: văn bản qua bộ lọc nhóm i không?
-        let qua = |vb: usize| -> [bool; 4] {
+        let cq_of = |vb: usize| -> Vec<&str> {
+            let c = &self.cq[vb];
+            if c.is_empty() {
+                vec!["-"]
+            } else {
+                c.to_vec()
+            }
+        };
+        // [loai, nam, lv, tt, cq]: văn bản qua bộ lọc nhóm i không?
+        let qua = |vb: usize| -> [bool; 5] {
             [
                 fl.loai.is_empty() || fl.loai == self.meta[vb].loai,
                 fl.nam.is_empty() || fl.nam == self.nam_of[vb],
                 fl.lv.is_empty() || lv_of(vb).contains(&fl.lv),
                 fl.tt.is_empty() || fl.tt == tt_of(vb),
+                fl.cq.is_empty() || cq_of(vb).contains(&fl.cq),
             ]
         };
-        let tru = |q: [bool; 4], i: usize| q.iter().enumerate().all(|(j, &x)| j == i || x);
-        let mut dem: [HashMap<&str, usize>; 4] = Default::default();
+        let tru = |q: [bool; 5], i: usize| q.iter().enumerate().all(|(j, &x)| j == i || x);
+        let mut dem: [HashMap<&str, usize>; 5] = Default::default();
         for &vb in by_vb.keys() {
             let q = qua(vb);
             let l = self.meta[vb].loai.as_str();
@@ -790,6 +933,11 @@ impl Search {
             }
             if tru(q, 3) {
                 *dem[3].entry(tt_of(vb)).or_default() += 1;
+            }
+            if tru(q, 4) {
+                for v in cq_of(vb) {
+                    *dem[4].entry(v).or_default() += 1;
+                }
             }
         }
         let vec_of = |m: &HashMap<&str, usize>| -> Vec<(String, usize)> {
@@ -810,6 +958,13 @@ impl Search {
             .iter()
             .filter_map(|t| dem[3].get(t).map(|n| (t.to_string(), *n)))
             .collect();
+        let mut cq_v = vec_of(&dem[4]);
+        cq_v.sort_by(|a, b| {
+            (a.0 == "-")
+                .cmp(&(b.0 == "-"))
+                .then(b.1.cmp(&a.1))
+                .then(a.0.cmp(&b.0))
+        });
 
         let keep = |vb: usize| qua(vb).iter().all(|&x| x);
         by_vb.retain(|&vb, _| keep(vb));
@@ -847,20 +1002,41 @@ impl Search {
             })
         };
         let by_score = |a: f32, b: f32| b.partial_cmp(&a).unwrap_or(std::cmp::Ordering::Equal);
+        // Sắp theo ngày ban hành khi người dùng chọn; mặc định (khớp nhất) coi mọi văn bản ngang nhau.
+        let theo_ngay = |a: usize, b: usize| {
+            let (x, y) = (self.meta[a].ngay_ban_hanh, self.meta[b].ngay_ban_hanh);
+            match fl.sx {
+                "moi" => y.cmp(&x),
+                "cu" => x.is_none().cmp(&y.is_none()).then(x.cmp(&y)),
+                _ => std::cmp::Ordering::Equal,
+            }
+        };
 
         if xem == Xem::Dieu {
             // Từng điều; mục "cả văn bản" chỉ giữ khi văn bản không có điều nào khớp.
-            let mut flat: Vec<(f32, DocAddress)> = by_vb
-                .values()
-                .flat_map(|a| {
-                    let co_dieu = a.so_dieu > 0;
+            let mut flat: Vec<(f32, DocAddress, usize)> = by_vb
+                .iter()
+                .flat_map(|(&vb, a)| {
+                    let co_muc = a.so_dieu + a.so_doan > 0;
                     a.muc
                         .iter()
-                        .filter(move |m| m.2 || !co_dieu)
-                        .map(|m| (m.0, m.1))
+                        .filter(move |m| m.2 != MA_VB || !co_muc)
+                        .map(move |m| (m.0, m.1, vb))
                 })
                 .collect();
-            flat.sort_by(|a, b| by_score(a.0, b.0).then(a.1.cmp(&b.1)));
+            let bo_yeu = if fl.sx.is_empty() {
+                0
+            } else {
+                let dinh = flat.iter().map(|m| m.0).fold(f32::MIN, f32::max);
+                let n = flat.len();
+                flat.retain(|m| m.0 >= dinh * NGUONG_SAP_NGAY);
+                n - flat.len()
+            };
+            flat.sort_by(|a, b| {
+                theo_ngay(a.2, b.2)
+                    .then(by_score(a.0, b.0))
+                    .then(a.1.cmp(&b.1))
+            });
             let so_muc = flat.len();
             let hits = flat
                 .iter()
@@ -872,12 +1048,14 @@ impl Search {
                 total,
                 total_dieu,
                 so_muc,
+                bo_yeu,
                 hits,
                 nhom: Vec::new(),
                 loai: loai_v,
                 nam: nam_v,
                 lv: lv_v,
                 tt: tt_v,
+                cq: cq_v,
                 mo_rong,
                 da_bo,
                 noi,
@@ -904,16 +1082,34 @@ impl Search {
                 (best, v)
             })
             .collect();
-        ho_list.sort_by(|a, b| by_score(a.0, b.0).then(a.1[0].cmp(&b.1[0])));
+        let bo_yeu = if fl.sx.is_empty() {
+            0
+        } else {
+            let dinh = ho_list.iter().map(|h| h.0).fold(f32::MIN, f32::max);
+            let n = ho_list.len();
+            ho_list.retain(|h| h.0 >= dinh * NGUONG_SAP_NGAY);
+            n - ho_list.len()
+        };
+        // Mỗi họ đã xếp mới trước: "mới nhất" so bản đầu, "cũ nhất" so bản cuối.
+        ho_list.sort_by(|a, b| {
+            let (x, y) = if fl.sx == "cu" {
+                (a.1[a.1.len() - 1], b.1[b.1.len() - 1])
+            } else {
+                (a.1[0], b.1[0])
+            };
+            theo_ngay(x, y)
+                .then(by_score(a.0, b.0))
+                .then(a.1[0].cmp(&b.1[0]))
+        });
         let so_muc = ho_list.len();
         let vb_hit = |vb: usize, n_snip: usize| -> Result<VbHit> {
             let a = &by_vb[&vb];
-            let mut muc: Vec<&(f32, DocAddress, bool)> = a.muc.iter().collect();
-            // Ưu tiên điều; mục "cả văn bản" chỉ dùng khi không có điều nào khớp.
-            muc.sort_by(|x, y| y.2.cmp(&x.2).then(by_score(x.0, y.0)).then(x.1.cmp(&y.1)));
-            if a.so_dieu > 0 {
-                muc.retain(|m| m.2);
+            let mut muc: Vec<&(f32, DocAddress, u64)> = a.muc.iter().collect();
+            // Điều và đoạn ngoài điều xếp theo điểm; mục "cả văn bản" chỉ dùng khi không có mục nào khác.
+            if a.so_dieu + a.so_doan > 0 {
+                muc.retain(|m| m.2 != MA_VB);
             }
+            muc.sort_by(|x, y| by_score(x.0, y.0).then(x.1.cmp(&y.1)));
             let hits = muc
                 .iter()
                 .take(n_snip)
@@ -933,6 +1129,7 @@ impl Search {
                 id: self.meta[vb].id.clone(),
                 hits,
                 so_dieu: a.so_dieu,
+                so_doan: a.so_doan,
                 anchor,
             })
         };
@@ -950,12 +1147,14 @@ impl Search {
             total,
             total_dieu,
             so_muc,
+            bo_yeu,
             hits: Vec::new(),
             nhom,
             loai: loai_v,
             nam: nam_v,
             lv: lv_v,
             tt: tt_v,
+            cq: cq_v,
             mo_rong,
             da_bo,
             noi,
