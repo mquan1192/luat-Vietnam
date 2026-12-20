@@ -88,7 +88,7 @@ fi
 
 # Hai file dữ liệu không nằm trong git (gói Thông tư, Quyết định và kho vectơ) lấy từ cùng bản
 # phát hành. Bản phát hành không kèm thì lấy ở địa chỉ dự phòng: LUAT_DU_LIEU_BASE, hoặc dòng "url"
-# của deploy/goi-nen.txt trong repo dữ liệu (kho R2); khi đó so thêm SHA-256 ghi trong goi-nen.txt.
+# của deploy/goi-nen.txt trong repo dữ liệu (nếu có); khi đó so thêm SHA-256 ghi trong goi-nen.txt.
 KE="$DATA_REPO/deploy/goi-nen.txt"
 tai_du_lieu() { # <tên file>: tải vào $TMP/<tên file>, đã kiểm SHA-256; 1 nếu không nơi nào có
   local ten="$1" goc sha

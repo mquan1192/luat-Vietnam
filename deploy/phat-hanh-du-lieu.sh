@@ -7,14 +7,16 @@
 #
 #   deploy/phat-hanh-du-lieu.sh v0.3.0
 #
-# Với mỗi file: bản phát hành đã có thì thôi. Chưa có thì lấy theo thứ tự:
-#   1. Địa chỉ công khai ở dòng "url" của deploy/goi-nen.txt (kho R2): tải <url>/<tên file> rồi
-#      so SHA-256 ghi trong goi-nen.txt. Đây là đường đưa file lớn lên từ nơi không tải thẳng
-#      lên Releases được.
-#   2. Nhánh dữ liệu ở dòng "nhanh" của goi-nen.txt (nếu có và nhánh còn): file cắt thành các
-#      phần <tên>.phan-NN dưới 50 MB, ghép lại rồi so SHA-256.
-#   3. Bản phát hành "du-lieu" (workflow cap-nhat), rồi các bản phát hành khác, mới trước.
-# Không nguồn nào có thì báo và bỏ qua file đó (không coi là lỗi): máy cài sẽ giữ dữ liệu đang có.
+# Hai trường hợp, theo deploy/goi-nen.txt:
+#   a. Dòng "ban" của goi-nen.txt đúng bằng <tag>: file của bản này được ghim bằng SHA-256 ghi ở
+#      đó. Bản phát hành đã có file đúng mã thì thôi. Chưa có (hoặc đang có file khác mã) thì lấy
+#      từ kho R2 (thư mục ở dòng "r2", cần lệnh aws và bốn biến R2_ACCOUNT_ID, R2_ACCESS_KEY_ID,
+#      R2_SECRET_ACCESS_KEY, R2_BUCKET), hoặc từ địa chỉ công khai ở dòng "url". Không lấy file
+#      của bản phát hành khác thay vào.
+#   b. Tag khác: bản phát hành đã có file thì thôi; chưa có thì chép từ bản phát hành "du-lieu"
+#      (workflow cap-nhat), rồi các bản phát hành khác, mới trước.
+# Không nguồn nào có thì báo và bỏ qua file đó: máy cài sẽ giữ dữ liệu đang có. Riêng khi đã có
+# khóa R2 mà vẫn không lấy được file ghim thì thoát 1.
 set -euo pipefail
 TAG="${1:?Cách dùng: $0 <tag>}"
 ROOT="${LUAT_REPO:-$(cd "$(dirname "$0")/.." && pwd)}"
@@ -24,53 +26,62 @@ KE="$ROOT/deploy/goi-nen.txt"
 TMP="$(mktemp -d)"
 trap 'rm -rf -- "$TMP"' EXIT
 
+ke() { # <khóa>: giá trị của dòng "<khóa> <giá trị>" trong goi-nen.txt, rỗng nếu không có
+  [ -f "$KE" ] || return 0
+  awk -v k="$1" '$1==k{print $2; exit}' "$KE"
+}
+
 co_tren() { # <tag> <tên file>: bản phát hành <tag> có file này không
   gh release view "$1" --json assets --jq '.assets[].name' 2>/dev/null | grep -qxF "$2"
 }
 
-tu_url() { # <tên file>: tải từ địa chỉ công khai trong goi-nen.txt vào $TMP/<tên file>; 0 nếu được
-  local ten="$1" url sha
-  [ -f "$KE" ] || return 1
-  url="$(awk '$1=="url"{print $2; exit}' "$KE")"
-  sha="$(awk -v t="$ten" '$1==t{print $2; exit}' "$KE")"
-  [ -n "$url" ] && [ -n "$sha" ] || return 1
+ma_tren() { # <tag> <tên file>: SHA-256 ghi trong <tên file>.sha256 của bản phát hành, rỗng nếu không có
+  co_tren "$1" "$2" && co_tren "$1" "$2.sha256" || return 0
+  rm -rf "$TMP/ma"
+  mkdir -p "$TMP/ma"
+  gh release download "$1" -p "$2.sha256" -D "$TMP/ma" 2>/dev/null || return 0
+  cut -d' ' -f1 "$TMP/ma/$2.sha256"
+}
+
+dung_ma() { # <tên file> <mã>: $TMP/<tên file> có đúng SHA-256 không
+  echo "$2  $TMP/$1" | sha256sum -c --status
+}
+
+co_khoa_r2() {
+  [ -n "${R2_ACCOUNT_ID:-}" ] && [ -n "${R2_ACCESS_KEY_ID:-}" ] && [ -n "${R2_SECRET_ACCESS_KEY:-}" ] && [ -n "${R2_BUCKET:-}" ]
+}
+
+tu_r2() { # <tên file> <mã>: tải từ kho R2 vào $TMP/<tên file>; 0 nếu được và đúng mã
+  local ten="$1" ma="$2" thu_muc
+  thu_muc="$(ke r2)"
+  [ -n "$thu_muc" ] || return 1
+  co_khoa_r2 || { echo "Chưa có khóa R2 trong môi trường; không lấy $ten từ R2." >&2; return 1; }
+  command -v aws >/dev/null || { echo "Thiếu lệnh aws; không lấy $ten từ R2." >&2; return 1; }
+  if ! AWS_ACCESS_KEY_ID="$R2_ACCESS_KEY_ID" AWS_SECRET_ACCESS_KEY="$R2_SECRET_ACCESS_KEY" \
+    AWS_DEFAULT_REGION=auto AWS_EC2_METADATA_DISABLED=true AWS_PAGER="" \
+    AWS_REQUEST_CHECKSUM_CALCULATION=when_required AWS_RESPONSE_CHECKSUM_VALIDATION=when_required \
+    aws --endpoint-url "https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com" s3 cp --only-show-errors \
+    "s3://$R2_BUCKET/${thu_muc%/}/$ten" "$TMP/$ten" </dev/null; then
+    echo "Không tải được ${thu_muc%/}/$ten từ R2." >&2
+    rm -f "$TMP/$ten"
+    return 1
+  fi
+  dung_ma "$ten" "$ma" || { echo "File ${thu_muc%/}/$ten trên R2 sai SHA-256." >&2; rm -f "$TMP/$ten"; return 1; }
+  echo "Lấy $ten từ R2 (${thu_muc%/}/)"
+}
+
+tu_url() { # <tên file> <mã>: tải từ địa chỉ công khai trong goi-nen.txt; 0 nếu được và đúng mã
+  local ten="$1" ma="$2" url
+  url="$(ke url)"
+  [ -n "$url" ] || return 1
   url="${url%/}/$ten"
   if ! curl -fsSL --retry 3 -o "$TMP/$ten" "$url"; then
     echo "Không tải được $url" >&2
     rm -f "$TMP/$ten"
     return 1
   fi
-  if ! echo "$sha  $TMP/$ten" | sha256sum -c --status; then
-    echo "File $url sai SHA-256." >&2
-    rm -f "$TMP/$ten"
-    return 1
-  fi
+  dung_ma "$ten" "$ma" || { echo "File $url sai SHA-256." >&2; rm -f "$TMP/$ten"; return 1; }
   echo "Lấy $ten từ $url"
-}
-
-tu_nhanh() { # <tên file>: ghép từ nhánh dữ liệu vào $TMP/<tên file>; 0 nếu được
-  local ten="$1" nhanh sha
-  [ -f "$KE" ] || return 1
-  nhanh="$(awk '$1=="nhanh"{print $2; exit}' "$KE")"
-  sha="$(awk -v t="$ten" '$1==t{print $2; exit}' "$KE")"
-  [ -n "$nhanh" ] && [ -n "$sha" ] || return 1
-  if [ ! -d "$TMP/nhanh" ]; then
-    # GIT_XAC_THUC: header xác thực cho repo riêng tư (workflow truyền vào); repo công khai không cần.
-    if ! git -C "$ROOT" ${GIT_XAC_THUC:+-c "http.extraheader=$GIT_XAC_THUC"} fetch -q --depth=1 origin "$nhanh" 2>/dev/null; then
-      echo "Không lấy được nhánh dữ liệu $nhanh (có thể đã xóa)." >&2
-      return 1
-    fi
-    mkdir -p "$TMP/nhanh"
-    git -C "$ROOT" archive FETCH_HEAD | tar -x -C "$TMP/nhanh"
-  fi
-  ls "$TMP/nhanh/$ten".phan-* >/dev/null 2>&1 || return 1
-  cat "$TMP/nhanh/$ten".phan-* > "$TMP/$ten"
-  if ! echo "$sha  $TMP/$ten" | sha256sum -c --status; then
-    echo "File $ten ghép từ nhánh $nhanh sai SHA-256." >&2
-    rm -f "$TMP/$ten"
-    return 1
-  fi
-  echo "Lấy $ten từ nhánh $nhanh"
 }
 
 tu_ban_khac() { # <tên file>: tải từ bản phát hành khác vào $TMP/<tên file>; 0 nếu được
@@ -90,17 +101,37 @@ tu_ban_khac() { # <tên file>: tải từ bản phát hành khác vào $TMP/<tê
   return 1
 }
 
+dua_len() { # <tên file>: đưa $TMP/<tên file> kèm file .sha256 lên bản phát hành
+  local ten="$1"
+  (cd "$TMP" && sha256sum "$ten" > "$ten.sha256")
+  gh release upload "$TAG" "$TMP/$ten" "$TMP/$ten.sha256" --clobber
+  echo "Đã đưa $ten lên bản $TAG"
+  rm -f "$TMP/$ten" "$TMP/$ten.sha256"
+}
+
+GHIM=""
+THIEU=""
+[ "$(ke ban)" = "$TAG" ] && GHIM=1
+
 for ten in luat-du-lieu-goi.tar.gz luat-kho-vecto.tar; do
-  if co_tren "$TAG" "$ten" && co_tren "$TAG" "$ten.sha256"; then
+  ma=""
+  [ -z "$GHIM" ] || ma="$(ke "$ten")"
+  if [ -n "$ma" ]; then
+    if [ "$(ma_tren "$TAG" "$ten")" = "$ma" ]; then
+      echo "Bản $TAG đã có $ten (đúng mã ghim)"
+    elif tu_r2 "$ten" "$ma" || tu_url "$ten" "$ma"; then
+      dua_len "$ten"
+    else
+      echo "Chưa lấy được $ten đúng mã ghim cho bản $TAG; bản phát hành chưa kèm file này." >&2
+      THIEU=1
+    fi
+  elif co_tren "$TAG" "$ten" && co_tren "$TAG" "$ten.sha256"; then
     echo "Bản $TAG đã có $ten"
-    continue
-  fi
-  if tu_url "$ten" || tu_nhanh "$ten" || tu_ban_khac "$ten"; then
-    (cd "$TMP" && sha256sum "$ten" > "$ten.sha256")
-    gh release upload "$TAG" "$TMP/$ten" "$TMP/$ten.sha256" --clobber
-    echo "Đã đưa $ten lên bản $TAG"
-    rm -f "$TMP/$ten" "$TMP/$ten.sha256"
+  elif tu_ban_khac "$ten"; then
+    dua_len "$ten"
   else
     echo "Không có nguồn cho $ten; bản $TAG không kèm file này." >&2
   fi
 done
+# Có khóa R2 mà vẫn thiếu file ghim: coi là lỗi, để job lấy từ R2 đỏ thay vì im lặng.
+if [ -n "$THIEU" ] && co_khoa_r2; then exit 1; fi
