@@ -624,5 +624,13 @@
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội",
     "Y tế, dược, thực phẩm"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "62/2009/NĐ-CP",
+      "id": "vanban-89474"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

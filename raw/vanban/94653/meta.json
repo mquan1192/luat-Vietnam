@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94653",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94653&classid=1",
+  "fetched_at": "2026-12-19T23:58:14.201098016Z",
+  "page_sha256": "e251023e74faa5eb7107b4a08f27b6dde59fbe9ad7d86b4fecd84bcffdd683b5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "49/2010/NĐ-CP",
+    "Trích yếu": "Quy định về miễn, giảm học phí, hỗ trợ chi phí học tập và cơ chế thu, sử dụng học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân từ năm học 2010-2011 đến năm học 2014-2015"
+  },
+  "files": [
+    {
+      "name": "99710_nd49cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/99710_nd49cp.doc",
+      "path": "raw/vanban/94653/99710_nd49cp.doc",
+      "sha256": "717ed28895cd2bcfe5a19a4fa47ff8d127064b2fe54e8784e82532db23381428",
+      "bytes": 159232,
+      "content_type": "application/msword"
+    }
+  ]
+}

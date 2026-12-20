@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22396",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22396&classid=1",
+  "fetched_at": "2026-12-20T00:17:52.417782154Z",
+  "page_sha256": "9cb80d40044172bbe61b37b1ba5222f11ea4ec2bdca750946696d180ce50731f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "65/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính thị xã Cam Ranh và huyện Diên Khánh để thành lập huyện Cam Lâm; điều chỉnh địa giới hành chính để thành lập xã, thị trấn thuộc các huyện: Cam Lâm, Trường Sa và mở rộng phường Cam Nghĩa thuộc thị xã Cam Ranh, tỉnh Khánh Hòa"
+  },
+  "files": [
+    {
+      "name": "23035_nd65cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/23035_nd65cp.doc",
+      "path": "raw/vanban/22396/23035_nd65cp.doc",
+      "sha256": "b73b6b0b84b6a2f1ca18bcd54a1bf12ec0a0b758b686f2a5346d20d42aed3ecc",
+      "bytes": 55296,
+      "content_type": "application/msword"
+    }
+  ]
+}

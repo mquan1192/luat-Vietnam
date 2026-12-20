@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16495",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16495&classid=1",
+  "fetched_at": "2026-12-20T00:23:23.240432921Z",
+  "page_sha256": "7b37ff9a68d4cd3501ea3abead5917c1f07d934774e4eac63ca9c8f02168637d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "104/2006/NĐ-CP",
+    "Trích yếu": "Về việc quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng"
+  },
+  "files": [
+    {
+      "name": "16954_nd104cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/16954_nd104cp.doc",
+      "path": "raw/vanban/16495/16954_nd104cp.doc",
+      "sha256": "222dc0bed8fc065217e9f2ff299b23aea1f19c62df64f2e6f107a2e1ea8a24a8",
+      "bytes": 173568,
+      "content_type": "application/msword"
+    }
+  ]
+}

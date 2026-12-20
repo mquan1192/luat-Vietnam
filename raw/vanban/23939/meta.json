@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "23939",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=23939&classid=1",
+  "fetched_at": "2026-12-20T00:17:30.942526983Z",
+  "page_sha256": "cd370a3d059ff0abd22b9a0ed43a8043227862fb3a447b2056350150613359a2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "72/2007/NĐ-CP",
+    "Trích yếu": "Về quản lý an toàn đập"
+  },
+  "files": [
+    {
+      "name": "24639_nd72cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/24639_nd72cp.doc",
+      "path": "raw/vanban/23939/24639_nd72cp.doc",
+      "sha256": "e0aa7df86bc388cec80bca56958923aca737d2cb580d617d9a60dc5d615a81d3",
+      "bytes": 206336,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16436",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16436&classid=1",
+  "fetched_at": "2026-12-20T00:23:10.873260591Z",
+  "page_sha256": "0ae14d9d28637693e8355f0090beb9664749f9d7deb6bf3d4ae9e5ce1f1ea854",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "110/2006/NĐ-CP",
+    "Trích yếu": "Về điều kiện kinh doanh vận tải bằng ô tô"
+  },
+  "files": [
+    {
+      "name": "16895_nd110cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/16895_nd110cp.doc",
+      "path": "raw/vanban/16436/16895_nd110cp.doc",
+      "sha256": "22e157904d4335b0983cc6d2ff2d44bad964f11100234236d1f6d6e7aabc3667",
+      "bytes": 117760,
+      "content_type": "application/msword"
+    }
+  ]
+}

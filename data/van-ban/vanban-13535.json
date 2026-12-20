@@ -3285,6 +3285,11 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "17/2010/NĐ-CP",
+      "id": "vanban-93654"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "45/2011/NĐ-CP",
       "id": "congbao-3948"
     },
@@ -3292,6 +3297,16 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "83/2010/NĐ-CP",
       "id": "congbao-1416"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "84/2007/NĐ-CP",
+      "id": "vanban-25764"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "88/2009/NĐ-CP",
+      "id": "vanban-91106"
     },
     {
       "loai": "sua_doi",
@@ -3302,6 +3317,11 @@
       "loai": "thay_the",
       "so_ky_hieu": "43/2014/NĐ-CP",
       "id": "congbao-7959"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2009/NĐ-CP",
+      "id": "vanban-90119"
     }
   ],
   "tinh_trang": "het_hieu_luc"

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "27555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=27555&classid=1",
+  "fetched_at": "2026-12-20T00:16:14.662609765Z",
+  "page_sha256": "0ed0baad3b604f6c9097fbe1ffd3c5c3fed65e6707bc1c5f235164780f81d67c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "98/2007/NĐ-CP",
+    "Trích yếu": "Quy định về xử lý vi phạm pháp luật về thuế và cưỡng chế thi hành quyết định hành chính thuế"
+  },
+  "files": [
+    {
+      "name": "28474_nd98cp.htm",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/28474_nd98cp.htm",
+      "path": "raw/vanban/27555/28474_nd98cp.htm",
+      "sha256": "afbeea1aa0fafad5b559fc314c172b0f580accfe1bc08341641f621762ada5fc",
+      "bytes": 205765,
+      "content_type": "text/html"
+    }
+  ]
+}

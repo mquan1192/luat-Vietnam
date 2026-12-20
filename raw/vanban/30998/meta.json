@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30998",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30998&classid=1",
+  "fetched_at": "2026-12-20T00:14:52.231506918Z",
+  "page_sha256": "c497d1e71c19ffd17c2320658d2045331e223807dc74b8cedc8ecb315f40fcfc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "115/2007/NĐ-CP",
+    "Trích yếu": "Về điều kiện kinh doanh dịch vụ vận tải biển"
+  },
+  "files": [
+    {
+      "name": "32217_nd115cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/32217_nd115cp.doc",
+      "path": "raw/vanban/30998/32217_nd115cp.doc",
+      "sha256": "e2cf9cc30fab45dfbfd4c33e1a7a505d08ee35e9b86d0b8fab24c50693ff6e0b",
+      "bytes": 52736,
+      "content_type": "application/msword"
+    }
+  ]
+}

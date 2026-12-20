@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15917",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15917&classid=1",
+  "fetched_at": "2026-12-20T00:23:35.131628514Z",
+  "page_sha256": "aaf07ac3d6516737ae13335d2cf3fd9388979a3a3bbf1ef65732338ad698c68e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "97/2006/NĐ-CP",
+    "Trích yếu": "Quy định việc áp dụng hình thức xử phạt trục xuất theo thủ tục hành chính"
+  },
+  "files": [
+    {
+      "name": "16416_nd97cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16416_nd97cp.doc",
+      "path": "raw/vanban/15917/16416_nd97cp.doc",
+      "sha256": "0dc14a582e7fc2727f6826d214d0b6b12aa5dfba3bbfec49f57b658ca5382834",
+      "bytes": 57856,
+      "content_type": "application/msword"
+    }
+  ]
+}

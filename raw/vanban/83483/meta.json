@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83483",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83483&classid=1",
+  "fetched_at": "2026-12-20T00:03:43.575866628Z",
+  "page_sha256": "d4869c03eb273e8f510ff7403d43e29dd6170ce8ed07900cf271a33869e7eb43",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "17/2009/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều của Nghị định số 21/2007/NĐ-CP ngày 25 tháng 7 năm 2007 quy định về đầu tư trực tiếp ra nước ngoài trong hoạt động dầu khí"
+  },
+  "files": [
+    {
+      "name": "86181_nd17cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86181_nd17cp.doc",
+      "path": "raw/vanban/83483/86181_nd17cp.doc",
+      "sha256": "02ac92f04dddae9d8296491dd89e1e35f9a7d3adcbee30ef3a766c049d5223b5",
+      "bytes": 109056,
+      "content_type": "application/msword"
+    }
+  ]
+}

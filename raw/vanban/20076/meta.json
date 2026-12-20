@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20076",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20076&classid=1",
+  "fetched_at": "2026-12-20T00:20:13.737450055Z",
+  "page_sha256": "575edcae38637023f4e41bb76ddb3279efe64f26702e427b96189ec3b026fb9f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2007/NĐ-CP",
+    "Trích yếu": "Quy định về tìm kiếm, quy tập hài cốt liệt sĩ, quản lý mộ, nghĩa trang, đài tưởng niệm, bia ghi tên liệt sĩ"
+  },
+  "files": [
+    {
+      "name": "20695_nd16cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20695_nd16cp.doc",
+      "path": "raw/vanban/20076/20695_nd16cp.doc",
+      "sha256": "d150101b42e4746ec0599e40e59f551733c3be4efd58b5be9974ad72d89950dc",
+      "bytes": 76800,
+      "content_type": "application/msword"
+    }
+  ]
+}

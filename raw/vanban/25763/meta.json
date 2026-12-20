@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "25763",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25763&classid=1",
+  "fetched_at": "2026-12-20T00:16:33.622045301Z",
+  "page_sha256": "468020bb06fc369a97c838ea2a2a14125a8ed6fa330b26a6dc57fc2f86c928d3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "89/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Hà Tĩnh thuộc tỉnh Hà Tĩnh"
+  },
+  "files": [
+    {
+      "name": "26542_nd89cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/26542_nd89cp.doc",
+      "path": "raw/vanban/25763/26542_nd89cp.doc",
+      "sha256": "e07ae0df9ecdd66383db162a671fd9d7fec30e0379f62c0b742b5b229a11127d",
+      "bytes": 38400,
+      "content_type": "application/msword"
+    }
+  ]
+}

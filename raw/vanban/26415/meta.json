@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "26415",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=26415&classid=1",
+  "fetched_at": "2026-12-20T00:16:25.651402256Z",
+  "page_sha256": "c4d64b38e91c01b6ace76126e88ee902d4089f9de350d954a2d3d3127908a297",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "93/2007/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chứccủa Tổng cục Thống kê thuộc Bộ Kế hoạch và Đầu tư"
+  },
+  "files": [
+    {
+      "name": "27254_nd93cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/27254_nd93cp.doc",
+      "path": "raw/vanban/26415/27254_nd93cp.doc",
+      "sha256": "898b6397b98d258c8f343adc835da96931515349f6db5f4b43e62817823f9c2e",
+      "bytes": 67584,
+      "content_type": "application/msword"
+    }
+  ]
+}

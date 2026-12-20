@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94013",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94013&classid=1",
+  "fetched_at": "2026-12-19T23:58:54.940135381Z",
+  "page_sha256": "17bd21596d0f93084ae38bacf5c32f099768ea53bdc7255f7938e8ecde13d016",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ, viện kiểm sát nhân dân tối cao, tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng, Trương Hòa Bình, Trần Quốc Vượng",
+    "Số, ký hiệu": "15/NQLT/CP-TANDTC-VKSNDTC",
+    "Trích yếu": "Ban hành Quy chế phối hợp công tác giữa Chính phủ với Tòa án nhân dân tối cao, Viện Kiểm sát nhân dân tối cao"
+  },
+  "files": [
+    {
+      "name": "98326_nqlt15tandtc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/98326_nqlt15tandtc.pdf",
+      "path": "raw/vanban/94013/98326_nqlt15tandtc.pdf",
+      "sha256": "9b087b9218e963c214e0b94b3e19b98aa1a93b01ca4229af8fc5f54c672722fc",
+      "bytes": 537665,
+      "content_type": "application/pdf"
+    }
+  ]
+}

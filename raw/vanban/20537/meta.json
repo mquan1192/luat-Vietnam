@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20537",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20537&classid=1",
+  "fetched_at": "2026-12-20T00:19:35.893178325Z",
+  "page_sha256": "a41db48d3dca5614b3bb38fe7aa55922df84bd847c491d583942dbd2f4071f18",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "26/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành Luật Giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số"
+  },
+  "files": [
+    {
+      "name": "21156_nd26cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21156_nd26cp.doc",
+      "path": "raw/vanban/20537/21156_nd26cp.doc",
+      "sha256": "b4b29f31adf43c7d5056f3666fa950e9d11d0ee35570bb8e7065b9496adc405e",
+      "bytes": 293888,
+      "content_type": "application/msword"
+    }
+  ]
+}

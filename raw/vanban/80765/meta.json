@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80765",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80765&classid=1",
+  "fetched_at": "2026-12-20T00:05:35.579552536Z",
+  "page_sha256": "02d911f8a3911ef7ddd129f38251451461d0fad03fb10fb344c29add4cab9c8e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "116/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Kế hoạch và Đầu tư"
+  },
+  "files": [
+    {
+      "name": "83183_nd116cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/83183_nd116cp.doc",
+      "path": "raw/vanban/80765/83183_nd116cp.doc",
+      "sha256": "38fa3acc95b22c446edd107e3b9190b7c52a2bf6f366bc81b6f5632ed6e161e3",
+      "bytes": 91648,
+      "content_type": "application/msword"
+    }
+  ]
+}

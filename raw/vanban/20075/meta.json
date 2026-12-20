@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20075",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20075&classid=1",
+  "fetched_at": "2026-12-20T00:20:16.633793572Z",
+  "page_sha256": "1792975a0df160e5a520853cb393c97287cad3bb1323b5186f5b42d3448b6e41",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "15/2007/NĐ-CP",
+    "Trích yếu": "Về phân loại đơn vị hành chính cấp tỉnh và cấp huyện"
+  },
+  "files": [
+    {
+      "name": "20694_nd15cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20694_nd15cp.doc",
+      "path": "raw/vanban/20075/20694_nd15cp.doc",
+      "sha256": "9d660d6ac96d8d7c52e0eee210ae0333aec398b1f57c3486035d7f1270e9c932",
+      "bytes": 122368,
+      "content_type": "application/msword"
+    }
+  ]
+}

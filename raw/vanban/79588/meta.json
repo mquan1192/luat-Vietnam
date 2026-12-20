@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "79588",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=79588&classid=1",
+  "fetched_at": "2026-12-20T00:05:51.027851254Z",
+  "page_sha256": "1fef16e6fd8b3472b897115d78746ebe4a1092433e41cdc9247f19b49fb33b6b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/10/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "112/2008/NĐ-CP",
+    "Trích yếu": "Về quản lý, bảo vệ, khai thác tổng hợp tài nguyên và môi trường các hồ chứa thuỷ điện, thuỷ lợi"
+  },
+  "files": [
+    {
+      "name": "81876_nd112cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/10/81876_nd112cp.doc",
+      "path": "raw/vanban/79588/81876_nd112cp.doc",
+      "sha256": "63b180fbe641afe19ebac02c36339a1908dab807a5f6e667852b86008f426534",
+      "bytes": 116224,
+      "content_type": "application/msword"
+    }
+  ]
+}

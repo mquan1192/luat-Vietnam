@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "62780",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=62780&classid=1",
+  "fetched_at": "2026-12-20T00:09:13.061434352Z",
+  "page_sha256": "0af55a2f117626fa951e4f3cbf02de6e0df533d6257635cdf195fb838b76af2b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "38/2008/NĐ-CP",
+    "Trích yếu": "Về việc giải thể các xã Xuân Mỹ, Xuân Liên và Xuân Khao(vùng lòng hồ chứa nước Cửa Đặt) thuộc huyện Thường Xuân, tỉnh Thanh Hoá và điều chỉnh địa giới hành chính các xã giải thể"
+  },
+  "files": [
+    {
+      "name": "64839_nd38cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/64839_nd38cp.doc",
+      "path": "raw/vanban/62780/64839_nd38cp.doc",
+      "sha256": "9879b7288b4d01b2eb515fd2dc371b363d57aea199a53dfef04a303888f7fe47",
+      "bytes": 40448,
+      "content_type": "application/msword"
+    }
+  ]
+}

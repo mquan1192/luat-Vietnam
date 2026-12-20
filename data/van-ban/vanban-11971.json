@@ -265,5 +265,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "04/2007/NĐ-CP",
+      "id": "vanban-19595"
+    }
   ]
 }

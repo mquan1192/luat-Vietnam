@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93324",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93324&classid=1",
+  "fetched_at": "2026-12-19T23:59:36.377994348Z",
+  "page_sha256": "07705dd98022e574f3b31eb4916718462dca9318b794e91728e1277620e0aeb6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/02/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "10/2010/NĐ-CP",
+    "Trích yếu": "Về hoạt động thông tin tín dụng"
+  },
+  "files": [
+    {
+      "name": "97523_nd10cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/02/97523_nd10cp.doc",
+      "path": "raw/vanban/93324/97523_nd10cp.doc",
+      "sha256": "3d342b40f066830cc1c1d0689d66e6ea8473c0f773b2bcda52e8e5eda3207dc8",
+      "bytes": 112640,
+      "content_type": "application/msword"
+    }
+  ]
+}

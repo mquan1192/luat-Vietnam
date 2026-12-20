@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93894",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93894&classid=1",
+  "fetched_at": "2026-12-19T23:59:02.203502172Z",
+  "page_sha256": "4a72424d2b67e0fcc5667496c939360264fba51863bea621f3b4490b61a0158c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "29/2010/NĐ-CP",
+    "Trích yếu": "Điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc"
+  },
+  "files": [
+    {
+      "name": "99036_nd29cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/99036_nd29cp.doc",
+      "path": "raw/vanban/93894/99036_nd29cp.doc",
+      "sha256": "39394642144d3436f7c4fad95860c95c5c725774bad6f27b83956a197e3989e8",
+      "bytes": 47104,
+      "content_type": "application/msword"
+    }
+  ]
+}

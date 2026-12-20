@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "71722",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=71722&classid=1",
+  "fetched_at": "2026-12-20T00:07:48.091057532Z",
+  "page_sha256": "456713b5f53f63372e67398e23c00b1577375541b6c8ac77b894e2dd5d3124a7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "76/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Đặc xá"
+  },
+  "files": [
+    {
+      "name": "73781_nd76cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/73781_nd76cp.doc",
+      "path": "raw/vanban/71722/73781_nd76cp.doc",
+      "sha256": "d3761a7d863ae930e41f01132c85e6a75b83e9656e83696497c8b55beb6349ef",
+      "bytes": 62976,
+      "content_type": "application/msword"
+    }
+  ]
+}

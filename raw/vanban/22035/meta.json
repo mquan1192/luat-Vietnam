@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22035",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22035&classid=1",
+  "fetched_at": "2026-12-20T00:18:05.222812092Z",
+  "page_sha256": "14684cee05b81607710af2bfde7021476b91c0c4bd380f8abf766516cb2d0929",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "59/2007/NĐ-CP",
+    "Trích yếu": "Về quản lý chất thải rắn"
+  },
+  "files": [
+    {
+      "name": "22654_nd59cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22654_nd59cp.doc",
+      "path": "raw/vanban/22035/22654_nd59cp.doc",
+      "sha256": "7bdcd5b1d2c64bfd4d4ef7276d74a3e58ddeb40ec546126242cb65ce4838f5f3",
+      "bytes": 724480,
+      "content_type": "application/msword"
+    }
+  ]
+}

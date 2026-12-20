@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "82936",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=82936&classid=1",
+  "fetched_at": "2026-12-20T00:04:05.126808065Z",
+  "page_sha256": "51e042d616ab8f4578b12d2fe7e3c04650ddfe9c497b56893bc80da618dbc8b4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "09/2009/NĐ-CP",
+    "Trích yếu": "Ban hành Quy chế quản lý tài chính của công ty nhà nước và quản lý vốn nhà nước đầu tư vào doanh nghiệp khác"
+  },
+  "files": [
+    {
+      "name": "85642_nd9cp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/85642_nd9cp.pdf",
+      "path": "raw/vanban/82936/85642_nd9cp.pdf",
+      "sha256": "c009715b767cc23e8afef9352c9bc36b485ab7d8cdc04a6da9dc4a439d28d282",
+      "bytes": 2496514,
+      "content_type": "application/pdf"
+    }
+  ]
+}

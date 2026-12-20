@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81267",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81267&classid=1",
+  "fetched_at": "2026-12-20T00:05:17.023441722Z",
+  "page_sha256": "c265af67846f653d589262ececedad608647fecbd1a4d7c1d25e0376534a8e44",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "122/2008/NĐ-CP",
+    "Trích yếu": "Về việc thực hiện phụ cấp khu vực đối với người hưởng lương hưu, bảo hiểm xã hội một lần, trợ cấp mất sức lao động và trợ cấp tai nạn lao động, bệnh nghề nghiệp hàng tháng"
+  },
+  "files": [
+    {
+      "name": "83701_nd122cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83701_nd122cp.doc",
+      "path": "raw/vanban/81267/83701_nd122cp.doc",
+      "sha256": "f47de54dee1e9f275c995d519b4192367e51e6ec5b8ff7f061bca865ac3062aa",
+      "bytes": 55808,
+      "content_type": "application/msword"
+    }
+  ]
+}

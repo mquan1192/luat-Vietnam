@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20035",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20035&classid=1",
+  "fetched_at": "2026-12-20T00:20:30.597717834Z",
+  "page_sha256": "1a6308a5c519c19b67dd714a356789f692a61382b04c3255a914ee52bb11636f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "10/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Cao Lãnh thuộc tỉnh Đồng Tháp"
+  },
+  "files": [
+    {
+      "name": "20654_nd10cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20654_nd10cp.doc",
+      "path": "raw/vanban/20035/20654_nd10cp.doc",
+      "sha256": "4ff8ddc7025ed9f61fa0d5f013123f162e84a9b1737a076b117b919bfb108290",
+      "bytes": 36352,
+      "content_type": "application/msword"
+    }
+  ]
+}

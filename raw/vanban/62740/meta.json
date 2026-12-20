@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "62740",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=62740&classid=1",
+  "fetched_at": "2026-12-20T00:09:09.098308490Z",
+  "page_sha256": "2883e633b4e3959be3500779524cf311d0a659b799479c4b20370fb25746787f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "42/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc huyện Quế Sơn, huyện Phước Sơn; điều chỉnh địa giới hành chính huyện Quế Sơn để thành lập huyện Nông Sơn, tỉnh Quảng Nam"
+  },
+  "files": [
+    {
+      "name": "64799_nd42cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/64799_nd42cp.doc",
+      "path": "raw/vanban/62740/64799_nd42cp.doc",
+      "sha256": "b84e80a43f5c4d2dde29d1e6971b34cb47506abe492e604894b4cf1154057a7c",
+      "bytes": 47616,
+      "content_type": "application/msword"
+    }
+  ]
+}

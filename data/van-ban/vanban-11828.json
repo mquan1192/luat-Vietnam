@@ -116,5 +116,18 @@
       "loai": "sua_doi",
       "so_ky_hieu": "176/1999/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "80/2008/NĐ-CP",
+      "id": "vanban-72697"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2008/NĐ-CP",
+      "id": "vanban-72697"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

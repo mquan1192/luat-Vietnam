@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20155",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20155&classid=1",
+  "fetched_at": "2026-12-20T00:20:18.585159767Z",
+  "page_sha256": "ccc433d409972783c20eff92937d0250b67645e5da79316220a285f8bc00a30a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "05/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bình Phước"
+  },
+  "files": [
+    {
+      "name": "20774_nq5cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20774_nq5cp.doc",
+      "path": "raw/vanban/20155/20774_nq5cp.doc",
+      "sha256": "0773eef428d800f43205c77c47b778abaa5dd2deeffec7f63e33c89322dc812d",
+      "bytes": 135168,
+      "content_type": "application/msword"
+    }
+  ]
+}

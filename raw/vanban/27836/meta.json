@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "27836",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=27836&classid=1",
+  "fetched_at": "2026-12-20T00:17:26.983665175Z",
+  "page_sha256": "dde658093a90809b07696e507a78fbd1b14a70dff4bdcb090fc39990c7d7080f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "76/2007/NĐ-CP",
+    "Trích yếu": "Về kinh doanh vận chuyển hàng không và hoạt động hàng không chung"
+  },
+  "files": [
+    {
+      "name": "28775_nd76cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/28775_nd76cp.doc",
+      "path": "raw/vanban/27836/28775_nd76cp.doc",
+      "sha256": "a3448b9d5d9f8d5f86e188c7d4aa017450940b954e0517d0f528627ae03fe401",
+      "bytes": 126464,
+      "content_type": "application/msword"
+    }
+  ]
+}

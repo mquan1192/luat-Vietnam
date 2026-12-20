@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "45136",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=45136&classid=1",
+  "fetched_at": "2026-12-20T00:12:45.015056068Z",
+  "page_sha256": "fdf3b570fa13bb9f57b51373a194d0e3164c78ea6013e440316fc5227a9b355e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "160/2007/NĐ-CP",
+    "Trích yếu": "Quy định Cờ truyền thống, Công an hiệu, cấp hiệu, phù hiệu và trang phục của lực lượng Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "46795_nd160cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/46795_nd160cp.doc",
+      "path": "raw/vanban/45136/46795_nd160cp.doc",
+      "sha256": "86814dbc577be689cb70d25d20c7a0506129efde4a6fd5ce9a8e620323d8745b",
+      "bytes": 94720,
+      "content_type": "application/msword"
+    }
+  ]
+}

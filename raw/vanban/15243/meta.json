@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15243",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15243&classid=1",
+  "fetched_at": "2026-12-20T00:24:12.529832748Z",
+  "page_sha256": "0f3f6e6ac2fa68d7c5cc33e5f67e33253fcf4998b896c33594133c2962dfc78a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "52/2006/NĐ-CP",
+    "Trích yếu": "Nghị đinh về phát hành trái phiếu doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "15756_nd52cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15756_nd52cp.rtf",
+      "path": "raw/vanban/15243/15756_nd52cp.rtf",
+      "sha256": "96f8d7d12e5970f9a490dff78d97911d945e9d9f964b674812fb5fd5ca8ae048",
+      "bytes": 167936,
+      "content_type": "text/rtf"
+    }
+  ]
+}

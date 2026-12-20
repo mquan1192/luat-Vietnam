@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22120",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22120&classid=1",
+  "fetched_at": "2026-12-20T00:18:19.334388593Z",
+  "page_sha256": "d2d74a6a02368ae7dbb214078445991ff5c91d8ec51ea57e68e80218c357409c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "52/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã; thành lập xã, mở rộng thị trấn thuộc các huyện Đô Lương, Tương Dương, Yên Thành, Nghi Lộc, tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "22741_nd52cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22741_nd52cp.doc",
+      "path": "raw/vanban/22120/22741_nd52cp.doc",
+      "sha256": "094e1b7de86d780f3d2d31d44f1c2d65bfd07adc5e591bfb20019b55dd0b7287",
+      "bytes": 71680,
+      "content_type": "application/msword"
+    }
+  ]
+}

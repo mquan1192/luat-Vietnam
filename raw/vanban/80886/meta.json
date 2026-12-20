@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80886",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80886&classid=1",
+  "fetched_at": "2026-12-20T00:06:19.418622067Z",
+  "page_sha256": "27abf3e33eb8b886f02879c87f49e4d96dd92e3f8f7edc834bb1d61676839703",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/10/2008",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "1411/QĐ-TTG",
+    "Trích yếu": "Về việc tặng thưởng Bằng khen của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "83285_qd1411cp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83285_qd1411cp.pdf",
+      "path": "raw/vanban/80886/83285_qd1411cp.pdf",
+      "sha256": "cb3c2f02c839d5574ce93347db434bf635c976c95f6db0b853db2df17575c3b4",
+      "bytes": 56426,
+      "content_type": "application/pdf"
+    }
+  ]
+}

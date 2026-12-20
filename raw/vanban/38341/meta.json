@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "38341",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=38341&classid=1",
+  "fetched_at": "2026-12-20T00:13:29.461022963Z",
+  "page_sha256": "a8c50c9c1222f3e0bc2bbe68d7a5263a6515fe0500ee54e51a83b3a78fe45dab",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "140/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết Luật Thương mại về điều kiện kinh doanh dịch vụ lô-gi-stíc và giới hạn trách nhiệm đối với thương nhân kinh doanh dịch vụ lô-gi-stíc"
+  },
+  "files": [
+    {
+      "name": "39880_nd140cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/39880_nd140cp.doc",
+      "path": "raw/vanban/38341/39880_nd140cp.doc",
+      "sha256": "f1bb537a215fb0c059d4d067a0f33ad1188f2283d9daf9364545f3be38359d54",
+      "bytes": 69120,
+      "content_type": "application/msword"
+    }
+  ]
+}

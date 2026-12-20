@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15112",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15112&classid=1",
+  "fetched_at": "2026-12-20T00:24:24.267505972Z",
+  "page_sha256": "375d6940dbbf4c21ca9e181848abbe686996418927477807f39bae47e6f030b9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "01/2006/NQ-CP",
+    "Trích yếu": "Nghị quyết về những giải pháp chủ yếu chỉ đạo điều hành thực hiện kế hoạch kinh tế - xã hội và ngân sách nhà nước năm 2006"
+  },
+  "files": [
+    {
+      "name": "15625_nq1cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15625_nq1cp.rtf",
+      "path": "raw/vanban/15112/15625_nq1cp.rtf",
+      "sha256": "932e65bb6a41b28b074235b24f0c4a59ebf2b24e5480800bda8eada067cbe730",
+      "bytes": 82128,
+      "content_type": "text/rtf"
+    }
+  ]
+}

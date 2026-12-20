@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83282",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83282&classid=1",
+  "fetched_at": "2026-12-20T00:04:24.991108230Z",
+  "page_sha256": "e1d7f5b63ee317a7c1733bc4a103d7fcc051ab3edf2fdeb90f86d98512cb8cd7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/2009/NĐ-CP",
+    "Trích yếu": "Về ưu đãi, hỗ trợ hoạt động bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "85980_nd4cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/85980_nd4cp.doc",
+      "path": "raw/vanban/83282/85980_nd4cp.doc",
+      "sha256": "c9f579e0c8455cc7aa6a67e026a3fb7d85e55d68a9c1288c031ae808560bd0bf",
+      "bytes": 181760,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16135",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16135&classid=1",
+  "fetched_at": "2026-12-20T00:23:15.250992801Z",
+  "page_sha256": "6bf5022a5a84ad5d7a07d5e84bde47b887682ef2574e90f4ce2ed089e5690e47",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "108/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư"
+  },
+  "files": [
+    {
+      "name": "16574_nd108cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16574_nd108cp.doc",
+      "path": "raw/vanban/16135/16574_nd108cp.doc",
+      "sha256": "0b89087107567b53218e2c06596e4f41e0e1fca5077a7f8f9ab315b3242d8028",
+      "bytes": 921088,
+      "content_type": "application/msword"
+    }
+  ]
+}

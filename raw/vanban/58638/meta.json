@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "58638",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=58638&classid=1",
+  "fetched_at": "2026-12-20T00:10:00.564111665Z",
+  "page_sha256": "e5243b1f283a2207dd1da1001eb1c03d83d7687983a5b4db2ef546589049d9a4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "19/2008/NĐ-CP",
+    "Trích yếu": "Quy định chế độ phụ cấp trách nhiệm trong hoạt động phòng, chống tham nhũng"
+  },
+  "files": [
+    {
+      "name": "60657_nd19cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/60657_nd19cp.doc",
+      "path": "raw/vanban/58638/60657_nd19cp.doc",
+      "sha256": "22e2adec748b1959e825f803138795b1f3f87a6fb391d0d98ada12ebdbfce291",
+      "bytes": 65536,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "75219",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=75219&classid=1",
+  "fetched_at": "2026-12-20T00:06:56.326429559Z",
+  "page_sha256": "88040925b1db849f37484d717f032c072cfd7646c60444e70800e8a114bab28a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "97/2008/NĐ-CP",
+    "Trích yếu": "Về quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin điện tử trên Internet"
+  },
+  "files": [
+    {
+      "name": "77398_nd97cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77398_nd97cp.doc",
+      "path": "raw/vanban/75219/77398_nd97cp.doc",
+      "sha256": "ca586ad4a95da534e5195a6b3ae6d2caf053d21c5599de3f8057e40e802a570a",
+      "bytes": 178176,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22141",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22141&classid=1",
+  "fetched_at": "2026-12-20T00:18:00.418170966Z",
+  "page_sha256": "cc4bf120995f5b2c9258be02c480a205f60fb7684d1c59a0daf6ee1d0b936016",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "61/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Thanh Sơn để thành lập huyện Tân Sơn, tỉnh Phú Thọ"
+  },
+  "files": [
+    {
+      "name": "22760_nd61cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22760_nd61cp.doc",
+      "path": "raw/vanban/22141/22760_nd61cp.doc",
+      "sha256": "7f7bdb4c1cc0daab60c12c6aac080d507bbc02d0e860de9c3e62dd0a06d01c13",
+      "bytes": 44032,
+      "content_type": "application/msword"
+    }
+  ]
+}

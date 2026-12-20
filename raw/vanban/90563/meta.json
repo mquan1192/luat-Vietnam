@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90563",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90563&classid=1",
+  "fetched_at": "2026-12-20T00:01:43.274171211Z",
+  "page_sha256": "a2b1a70687fd670b870c1622e60825658f38427ad3ceae6380595bac8d4b7242",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/09/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "75/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi Điều 3 Nghị định số 01/2008/NĐ-CP ngày 03 tháng 01 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "94082_nd75cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/09/94082_nd75cp.doc",
+      "path": "raw/vanban/90563/94082_nd75cp.doc",
+      "sha256": "d9a0d671a1f19dee4dcb6ef9e6544273105bf44678e5b96fe025e8f375057e6c",
+      "bytes": 54272,
+      "content_type": "application/msword"
+    }
+  ]
+}

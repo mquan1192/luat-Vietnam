@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51176",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51176&classid=1",
+  "fetched_at": "2026-12-20T00:11:22.767515796Z",
+  "page_sha256": "06dc302cf8156eb6756e06d3e0b51b7c5b437b9c82097f5fc1c7a206904de6fe",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "184/2007/NĐ-CP",
+    "Trích yếu": "Điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hằng tháng đối với cán bộ xã đã nghỉ việc"
+  },
+  "files": [
+    {
+      "name": "52855_nd184cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52855_nd184cp.doc",
+      "path": "raw/vanban/51176/52855_nd184cp.doc",
+      "sha256": "797396bcd46f54bf1b7a5a283cda7ce6ee245100291c6eb128b0b6c3e9cf9fda",
+      "bytes": 37888,
+      "content_type": "application/msword"
+    }
+  ]
+}

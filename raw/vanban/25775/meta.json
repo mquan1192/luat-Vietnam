@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "25775",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25775&classid=1",
+  "fetched_at": "2026-12-20T00:17:03.575584325Z",
+  "page_sha256": "dbf247f5519a84e5ea09a90b4f19a5ccb50c6910a472e06facf666febe21f61b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "83/2007/NĐ-CP",
+    "Trích yếu": "Về quản lý, khai thác cảng hàng không, sân bay"
+  },
+  "files": [
+    {
+      "name": "26554_nd83cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/26554_nd83cp.doc",
+      "path": "raw/vanban/25775/26554_nd83cp.doc",
+      "sha256": "ea70400f6200ed9c2f78bb9a2564084885c94e0bca52af4c93d126f51e60b502",
+      "bytes": 120832,
+      "content_type": "application/msword"
+    }
+  ]
+}

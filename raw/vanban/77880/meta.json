@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "77880",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=77880&classid=1",
+  "fetched_at": "2026-12-20T00:06:23.444475340Z",
+  "page_sha256": "6aafd8d7c240348a7ea41c12482a31abadb5fe9a4257dfcc8f21aa828a8e3e6a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/09/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "22/2008/NQ-CP",
+    "Trích yếu": "Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết Hội nghị lần thứ sáu Ban Chấp hành Trung ương Đảng khóa X về tiếp tục hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa"
+  },
+  "files": [
+    {
+      "name": "80120_nq22cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/10/80120_nq22cp.doc",
+      "path": "raw/vanban/77880/80120_nq22cp.doc",
+      "sha256": "6c1c680766245f76882778140f30f082493ab114ff9c77e851c73f514afeaaa9",
+      "bytes": 118784,
+      "content_type": "application/msword"
+    }
+  ]
+}

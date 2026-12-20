@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "25762",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25762&classid=1",
+  "fetched_at": "2026-12-20T00:17:12.706586438Z",
+  "page_sha256": "7a1e903aff005d73f1ae5347309d4cd1d8beb2962d94efacfdc84716ffac172b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "80/2007/NĐ-CP",
+    "Trích yếu": "Về doanh nghiệp khoa học và công nghệ"
+  },
+  "files": [
+    {
+      "name": "26541_nd80cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/26541_nd80cp.doc",
+      "path": "raw/vanban/25762/26541_nd80cp.doc",
+      "sha256": "8c49fcfb210ba0c9c934733c49a0cfb96dabc5e37ea2279500af26dae31a2eda",
+      "bytes": 83968,
+      "content_type": "application/msword"
+    }
+  ]
+}

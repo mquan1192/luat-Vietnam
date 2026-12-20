@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17495",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17495&classid=1",
+  "fetched_at": "2026-12-20T00:22:29.699710719Z",
+  "page_sha256": "54760b1cef70758b950ac306fba283f7d7d3490496270d870b42cf56a821511a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "130/2006/NĐ-CP",
+    "Trích yếu": "Quy định chế độ bảo hiểm cháy, nổ bắt buộc"
+  },
+  "files": [
+    {
+      "name": "18014_nd130cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18014_nd130cp.doc",
+      "path": "raw/vanban/17495/18014_nd130cp.doc",
+      "sha256": "d9db39f0f86b2438921115cdb8c4c0d45af14be8ff5e616d8bab1b949a5dfcd1",
+      "bytes": 101376,
+      "content_type": "application/msword"
+    }
+  ]
+}

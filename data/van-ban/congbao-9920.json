@@ -2447,11 +2447,13 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "26/2007/NĐ-CP"
+      "so_ky_hieu": "26/2007/NĐ-CP",
+      "id": "vanban-20537"
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "28/2009/NĐ-CP"
+      "so_ky_hieu": "28/2009/NĐ-CP",
+      "id": "vanban-84602"
     },
     {
       "loai": "thay_the",
@@ -2465,7 +2467,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "63/2007/NĐ-CP"
+      "so_ky_hieu": "63/2007/NĐ-CP",
+      "id": "vanban-22375"
     },
     {
       "loai": "thay_the",
@@ -2474,7 +2477,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "90/2008/NĐ-CP"
+      "so_ky_hieu": "90/2008/NĐ-CP",
+      "id": "vanban-74443"
     }
   ],
   "bi_tac_dong": [

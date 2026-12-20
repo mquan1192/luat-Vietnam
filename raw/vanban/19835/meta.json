@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19835",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19835&classid=1",
+  "fetched_at": "2026-12-20T00:20:36.767424947Z",
+  "page_sha256": "0ec3371a7ceb352e3b3446307ecddf46d0c2d06e3d50823d1cab6a763320dc08",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "07/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trợ giúp pháp lý"
+  },
+  "files": [
+    {
+      "name": "20414_nd7cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20414_nd7cp.doc",
+      "path": "raw/vanban/19835/20414_nd7cp.doc",
+      "sha256": "30272bb0613ae9dd1ea07bac760e94f332a082ef494e3622fff78dd982f990fe",
+      "bytes": 162816,
+      "content_type": "application/msword"
+    }
+  ]
+}

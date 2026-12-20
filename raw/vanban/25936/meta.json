@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "25936",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25936&classid=1",
+  "fetched_at": "2026-12-20T00:17:14.702556395Z",
+  "page_sha256": "a0c6d608abcde755935b927bdae09fae153cb1b56e1b55dc153dbf7cb030b421",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "79/2007/NĐ-CP",
+    "Trích yếu": "Về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký"
+  },
+  "files": [
+    {
+      "name": "26735_nd79cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/26735_nd79cp.doc",
+      "path": "raw/vanban/25936/26735_nd79cp.doc",
+      "sha256": "5a051d099046c320d5498322528218d6fde2a89538d95edc55d44863286a1e05",
+      "bytes": 119296,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "72698",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=72698&classid=1",
+  "fetched_at": "2026-12-20T00:07:35.355030331Z",
+  "page_sha256": "76bd79ff1e7697dd423eb6be3ee2e88b7b9bb3a821933633ab0a30c457108691",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "81/2008/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 79/2002/NĐ-CP ngày 04 tháng 10 năm 2002 của Chính phủ về tổ chức và hoạt động của Công ty Tài chính"
+  },
+  "files": [
+    {
+      "name": "74757_nd81cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/74757_nd81cp.doc",
+      "path": "raw/vanban/72698/74757_nd81cp.doc",
+      "sha256": "1c677527af6f69c83a723337bba6bf5b281d2123cb5d4562db94c40ac68f303f",
+      "bytes": 84992,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91353",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91353&classid=1",
+  "fetched_at": "2026-12-20T00:01:01.463904629Z",
+  "page_sha256": "2fdea90ea227c95cf5d14561fdd906ad6daace908bbbd5a0bf331afc18ba50ae",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "96/2009/NĐ-CP",
+    "Trích yếu": "V/v xử lý tài sản bị chôn giấu, bị chìm đắm được phát hiện hoặc tìm thấy thuộc đất liền, các hải đảo và vùng biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "94917_nd96cp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/94917_nd96cp.pdf",
+      "path": "raw/vanban/91353/94917_nd96cp.pdf",
+      "sha256": "901616c214d559f789bc1de9d8beb45e3c1527b903f773add4c54bf4b9091bc8",
+      "bytes": 1023877,
+      "content_type": "application/pdf"
+    }
+  ]
+}

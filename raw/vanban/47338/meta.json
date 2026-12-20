@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "47338",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=47338&classid=1",
+  "fetched_at": "2026-12-20T00:12:13.541194662Z",
+  "page_sha256": "34ebe4fcd5ef916edc9543888b156cddd2060ab6a6c97a6c4ba8d20434339a21",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "167/2007/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các tổ chức khác của Việt Nam có thuê mướn lao động"
+  },
+  "files": [
+    {
+      "name": "49057_nd167cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/49057_nd167cp.doc",
+      "path": "raw/vanban/47338/49057_nd167cp.doc",
+      "sha256": "db713a079cca89cfd6ee54c85097c677f871789a294bb837bb3410563c5424ad",
+      "bytes": 51712,
+      "content_type": "application/msword"
+    }
+  ]
+}

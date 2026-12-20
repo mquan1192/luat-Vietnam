@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "56558",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=56558&classid=1",
+  "fetched_at": "2026-12-20T00:10:33.973259027Z",
+  "page_sha256": "62012d196f59605711eb6617ed2d2c02ebcbd6e404eea75a6286da28b6714638",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/2008/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 92/2006/NĐ-CP ngày 07 tháng 9 năm 2006 của Chính phủ về lập, phê duyệt và quản lý quy hoạch tổng thể phát triển kinh tế - xã hội"
+  },
+  "files": [
+    {
+      "name": "58477_nd4cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/58477_nd4cp.doc",
+      "path": "raw/vanban/56558/58477_nd4cp.doc",
+      "sha256": "d7d64a36a19b6fa7ebb67b82b6de018aef513e35c6ea067055bf9a87bd4f9f89",
+      "bytes": 141312,
+      "content_type": "application/msword"
+    }
+  ]
+}

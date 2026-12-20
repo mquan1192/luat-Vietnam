@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "75681",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=75681&classid=1",
+  "fetched_at": "2026-12-20T00:06:51.338051588Z",
+  "page_sha256": "73ba9060efa0d77754de6b149d175460d530d4e8412c5a65706db19e746d6630",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/09/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "98/2008/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Sơn La thuộc tỉnh Sơn La"
+  },
+  "files": [
+    {
+      "name": "77860_nd98cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77860_nd98cp.doc",
+      "path": "raw/vanban/75681/77860_nd98cp.doc",
+      "sha256": "cc6c433b618f3d958e0a9187457ea7f569fe855435e7f3c98aaf74373ad51ad0",
+      "bytes": 35840,
+      "content_type": "application/msword"
+    }
+  ]
+}

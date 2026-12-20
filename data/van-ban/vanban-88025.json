@@ -1,0 +1,57 @@
+{
+  "id": "vanban-88025",
+  "so_ky_hieu": "26/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-03-16",
+  "trich_yeu": "Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88025&classid=1",
+    "fetched_at": "2026-12-20T00:03:25.255867288Z",
+    "page_sha256": "6562b318b9654607ba4806285ab3fb85756def508a3f13621cefdfd1b57b65b4",
+    "files": [
+      {
+        "name": "91005_nd26cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91005_nd26cp.doc",
+        "path": "raw/vanban/88025/91005_nd26cp.doc",
+        "sha256": "a9557bdb0aaebc4a8ab57787b726ccd3afbae7e8c0e2ed660fcfcf96679ff6a7",
+        "bytes": 46484,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/26-2009-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "27/2008/QH12",
+      "id": "vanban-81144"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "12/2015/NĐ-CP",
+      "id": "congbao-6680"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "113/2011/NĐ-CP",
+      "id": "congbao-5791"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2015/NĐ-CP",
+      "id": "congbao-17899"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

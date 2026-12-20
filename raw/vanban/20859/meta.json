@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20859",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20859&classid=1",
+  "fetched_at": "2026-12-20T00:19:10.721671723Z",
+  "page_sha256": "9d2a0e122babe96a290fe892fa88bd80bd2a2134f57e059d01223d2b009e431a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "32/2007/NĐ-CP",
+    "Trích yếu": "Quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "21479_nd32cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21479_nd32cp.doc",
+      "path": "raw/vanban/20859/21479_nd32cp.doc",
+      "sha256": "504b5e432a2885171570697b927941bb9abfdb6d4193a664ea05b53037d87baf",
+      "bytes": 286208,
+      "content_type": "application/msword"
+    }
+  ]
+}

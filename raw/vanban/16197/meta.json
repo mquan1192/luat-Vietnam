@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16197",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16197&classid=1",
+  "fetched_at": "2026-12-20T00:23:33.152407689Z",
+  "page_sha256": "1c395aa083faf6d1c3075896df85fb22972647b9914ac4245133bb40ddd31f7d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "98/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã; thành lập phường, xã thuộc thành phố Pleiku,huyện Ayun Pa và huyện Mang Yang, tỉnh Gia Lai"
+  },
+  "files": [
+    {
+      "name": "16637_nd98cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16637_nd98cp.doc",
+      "path": "raw/vanban/16197/16637_nd98cp.doc",
+      "sha256": "27b08a0468ad4270b1346168941637c5b2d3da236c69caffa61179ec37d6a8f1",
+      "bytes": 117248,
+      "content_type": "application/msword"
+    }
+  ]
+}

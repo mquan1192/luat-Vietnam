@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17537",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17537&classid=1",
+  "fetched_at": "2026-12-20T00:22:18.612735606Z",
+  "page_sha256": "5b6cb9f18b6445bed77bec4b8b567be07d6f2060cb441192a9ed9c8b25946432",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "132/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã để mở rộng thị trấn Nam Sách, huyện Nam Sách, tỉnh Hải Dương"
+  },
+  "files": [
+    {
+      "name": "18057_nd132cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18057_nd132cp.doc",
+      "path": "raw/vanban/17537/18057_nd132cp.doc",
+      "sha256": "66d387c6952d5ae7c5c71913d8f659b003bbc38cea6f5649c9db9e784ce9ec9b",
+      "bytes": 38400,
+      "content_type": "application/msword"
+    }
+  ]
+}

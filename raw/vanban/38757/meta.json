@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "38757",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=38757&classid=1",
+  "fetched_at": "2026-12-20T00:13:19.194183882Z",
+  "page_sha256": "cbc9548942e01f11e9dcb321f562cbdbcc7bf3551c44d446b10b866f9f19c3f7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "145/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Kiến Thụy để thành lập quận Dương Kinh; thành lập quận Đồ Sơn; thành lập phường thuộc các quận Dương Kinh, Đồ Sơn, thành phố Hải Phòng"
+  },
+  "files": [
+    {
+      "name": "40316_nd145cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/40316_nd145cp.doc",
+      "path": "raw/vanban/38757/40316_nd145cp.doc",
+      "sha256": "8b800df074347f94836c21232f36f7f3a58d70ba9b8775c58ccf8ca838523bf8",
+      "bytes": 50176,
+      "content_type": "application/msword"
+    }
+  ]
+}

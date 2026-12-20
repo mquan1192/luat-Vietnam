@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15935",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15935&classid=1",
+  "fetched_at": "2026-12-20T00:23:31.151752149Z",
+  "page_sha256": "5ae4db9cbc9c24f6817cb6d7d8609315dcb093f290b6441c537e710e93592c52",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "99/2006/NĐ-CP",
+    "Trích yếu": "Về công tác kiểm tra việc thực hiện chính sách,chiến lược, quy hoạch, kế hoạch"
+  },
+  "files": [
+    {
+      "name": "16434_nd99cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16434_nd99cp.doc",
+      "path": "raw/vanban/15935/16434_nd99cp.doc",
+      "sha256": "067e8ad3b09083b060766a4ea76bb482170f9055e6306fe8419de226a6ac924f",
+      "bytes": 119808,
+      "content_type": "application/msword"
+    }
+  ]
+}

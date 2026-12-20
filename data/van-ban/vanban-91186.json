@@ -1,0 +1,374 @@
+{
+  "id": "vanban-91186",
+  "so_ky_hieu": "89/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-10-19",
+  "trich_yeu": "Về hoạt động đối ngoại biên phòng",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91186&classid=1",
+    "fetched_at": "2026-12-20T00:01:15.101044222Z",
+    "page_sha256": "3213b96a739032cce1198bf98df47f05df798f817d1a8b69b05233c4f920eec3",
+    "files": [
+      {
+        "name": "94866_nd89cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94866_nd89cp.doc",
+        "path": "raw/vanban/91186/94866_nd89cp.doc",
+        "sha256": "27067d250690c1d6f457059a05943d1a1867f7173bc7b7f49f0cba5e3b33e20e",
+        "bytes": 95744,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/89-2009-nd-cp.md",
+  "so_dieu": 21,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ______ Số: 89/2009/NĐ-CP |  | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _______________________________________ Hà Nội, ngày 19 tháng 10 năm 2009 |",
+        "NGHỊ ĐỊNH",
+        "Về hoạt động đối ngoại biên phòng",
+        "__________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Biên giới quốc gia ngày 17 tháng 6 năm 2003;",
+        "Căn cứ Pháp lệnh Bộ đội Biên phòng ngày 28 tháng 3 năm 1997;",
+        "Căn cứ Hiệp định về Quy chế biên giới Việt Nam đã ký kết với các nước láng giềng;",
+        "Xét đề nghị của Bộ trưởng Bộ Quốc phòng,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "NHỮNG QUY ĐỊNH CHUNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Nghị định này quy định về nội dung, hình thức, biện pháp, trách nhiệm quản lý nhà nước, bảo đảm ngân sách hoạt động đối ngoại biên phòng.",
+        "2. Hoạt động đối ngoại quân sự không thuộc phạm vi điều chỉnh của Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ.",
+        "2. Ủy ban nhân dân các cấp có đường biên giới trên đất liền.",
+        "3. Bộ đội Biên phòng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nguyên tắc hoạt động đối ngoại biên phòng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Giữ vững độc lập chủ quyền, toàn vẹn lãnh thổ quốc gia; bình đẳng, hữu nghị và cùng có lợi.",
+        "2. Phù hợp với chủ trương, đường lối của Đảng, pháp luật của Nhà nước; các Điều ước quốc tế mà Cộng hoà xã hội chủ nghĩa Việt Nam là thành viên và tập quán quốc tế.",
+        "3. Phù hợp với chức năng, nhiệm vụ, thẩm quyền và hoạt động theo phương châm vừa hợp tác vừa đấu tranh góp phần xây dựng biên giới hòa bình, hữu nghị, ổn định chính trị, bảo đảm quốc phòng và an ninh.",
+        "4. Trong quan hệ đối ngoại phải bảo đảm an toàn nội bộ, giữ nghiêm kỷ luật, thận trọng, chặt chẽ theo đúng nội dung, chương trình kế hoạch đã được phê duyệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Nội dung hoạt động đối ngoại biên phòng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Thực hiện và tham gia đàm phán, trao đổi, hội đàm định kỳ hoặc đột xuất với các cơ quan hữu quan tương ứng của nước láng giềng về tình hình thực hiện Hiệp định về Quy chế biên giới, các Thoả thuận về công tác biên phòng; hoạt động quản lý, bảo vệ biên giới, tình hình an ninh, trật tự; phòng chống thiên tai, dịch bệnh... ở khu vực biên giới, cửa khẩu và giải quyết các vụ việc liên quan đến hai bên biên giới thuộc thẩm quyền theo quy định của pháp luật và tập quán quốc tế.",
+        "2. Phối hợp với lực lượng bảo vệ biờn giới nước lỏng giềng trong quản lý, bảo vệ biờn giới và hệ thống mốc quốc giới, giữ gỡn an ninh, trật tự khu vực biờn giới, cửa khẩu; kịp thời phỏt hiện, giải quyết cú hiệu quả hoạt động xõm canh, xõm cư, vượt biờn trỏi phộp, ngăn chặn, đấu tranh chống buụn lậu, mua bỏn, vận chuyển trỏi phộp hàng cấm, chất ma tuý, cướp, buụn bỏn người qua biờn giới, hoạt động rửa tiền, khủng bố, cỏc tội phạm khỏc và cỏc hoạt động tuyờn truyền kớch động gõy rối an ninh, chia rẽ quan hệ hữu nghị, đoàn kết giữa chớnh quyền và nhõn dõn hai bờn biờn giới.",
+        "3. Trao trả, tiếp nhận người, tang vật, phương tiện vi phạm Hiệp định về Quy chế biên giới.",
+        "4. Tiếp xúc, gặp gỡ nhân viên, cán bộ của lực lượng bảo vệ biên giới nước láng giềng hoặc thăm viếng xã giao theo quy định.",
+        "5. Thực hiện các hoạt động đối ngoại biên phòng khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Chế độ bảo mật trong hoạt động đối ngoại biên phòng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Tuyệt đối giữ bớ mật nhà nước, bớ mật quốc phũng, an ninh khi thực hiện hoạt động đối ngoại biờn phũng. Nghiờm cấm mọi quan hệ trỏi phộp, phỏt ngụn làm lộ bớ mật nhà nước, làm phương hại đến quốc phũng, an ninh và quan hệ hữu nghị, hợp tỏc với cỏc nước lỏng giềng.",
+        "2. Việc sử dụng tài liệu, tư liệu, mẫu vật thuộc bí mật quân sự, bí mật nhà nước phục vụ cho việc trao đổi, làm việc phải chấp hành đúng quy định của pháp luật về bảo vệ bí mật nhà nước.",
+        "3. Không được lợi dụng quan hệ đối ngoại để buôn bán, trao đổi, tặng, biếu và nhận quà nhằm mục đích trục lợi."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Hoạt động lễ tân trong đối ngoại biên phòng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Nguyên tắc lễ tân",
+        "a) Hữu nghị, chu đáo, lịch sự, an toàn;",
+        "b) Tôn trọng, bình đẳng không phân biệt đối xử;",
+        "c) Có đi có lại;",
+        "d) Kết hợp pháp luật quốc tế với pháp luật quốc gia và truyền thống dân tộc.",
+        "2. Nội dung hoạt động lễ tân",
+        "a) Đón khách;",
+        "b) Bố trí xe đưa, đón; nơi ăn, nghỉ;",
+        "c) Trang trí nơi làm việc;",
+        "d) Vị trí ngồi làm việc, dự tiệc chiêu đãi;",
+        "đ) Trang phục khi làm việc;",
+        "e) Thủ tục ký kết văn bản;",
+        "g) Trao tặng phẩm;",
+        "h) Chụp ảnh;",
+        "i) Tham quan;",
+        "k) Tiễn khách."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "HÌNH THỨC, BIỆN PHÁP HOẠT ĐỘNG ĐỐI NGOẠI BIÊN PHÒNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Hình thức hoạt động đối ngoại biên phòng",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Quan hệ tiếp xúc trực tiếp thông qua hội đàm",
+        "a) Gặp gỡ, đàm phán được thực hiện trong các trường hợp sau:",
+        "- Đàm phán việc thực hiện Điều ước quốc tế về biên giới quốc gia;",
+        "- Trao đổi, hội đàm định kỳ, đột xuất để phối hợp giải quyết các vụ việc xảy ra trên biên giới hoặc các vụ việc liên quan đến công tác quản lý, bảo vệ biên giới, giữ gìn an ninh, trật tự ở khu vực biên giới, cửa khẩu.",
+        "b) Gặp gỡ làm việc trên đường biên giới hoặc tại một địa điểm thích hợp để trao đổi tình hình thường xuyên hoặc đột xuất; phối hợp thực hiện những nội dung được quy định trong Hiệp định về Quy chế biên giới hoặc giải quyết vụ việc xảy ra ở khu vực biên giới, cửa khẩu;",
+        "c) Phối hợp thực hiện tuần tra song phương kiểm tra đường biờn giới, mốc quốc giới theo kế hoạch hoặc đột xuất. Trao trả, tiếp nhận người, tang vật, phương tiện vi phạm Hiệp định về Quy chế biờn giới;",
+        "Việc trao trả và tiếp nhận người vi phạm được thực hiện tại cửa khẩu biờn giới hoặc địa điểm khỏc trờn đường biờn giới do hai bờn thoả thuận;",
+        "d) Thư mời được thực hiện trong cỏc trường hợp sau:",
+        "- Mời Bạn hoặc Bạn mời sang làm việc nhằm trao đổi tình hình, giải quyết các vụ việc liên quan đến công tác quản lý, bảo vệ biên giới, giữ gìn an ninh, trật tự ở khu vực biên giới, cửa khẩu theo phân cấp hoặc chỉ đạo của Thủ tướng Chính phủ;",
+        "- Mời Bạn hoặc Bạn mời sang thăm xã giao chúc mừng nhân dịp ngày lễ, ngày tết, ngày truyền thống và các hoạt động khác.",
+        "2. Quan hệ tiếp xúc gián tiếp",
+        "a) Thư thụng bỏo, trao đổi được thực hiện trong cỏc trường hợp sau:",
+        "- Tỡnh hỡnh liờn quan đến cụng tỏc quản lý, bảo vệ biờn giới quốc gia; thực trạng đường biờn giới, mốc quốc giới, việc thực hiện Hiệp định về Quy chế biờn giới và cỏc Điều ước quốc tế về biờn giới liờn quan; nội dung làm việc, hội đàm của cỏc ngành chuyờn mụn ở địa phương theo kế hoạch thoả thuận;",
+        "- Thụng bỏo cho nước lỏng giềng biết cỏc vụ tai nạn, ỏn mạng mà nạn nhõn là người bờn nước Bạn; thụng bỏo trao trả những người vượt biờn giới trỏi phộp, những đối tượng bị ta bắt giữ xột thấy cần trao trả hoặc thụng bỏo đối tượng bờn ta đang truy tỡm để phối hợp truy tỡm, bắt giữ;",
+        "- Tình hình thiên tai, dịch bệnh xảy ra ở khu vực biên giới;",
+        "- Thông báo các nội dung khác theo chỉ đạo của cơ quan cấp trên trực tiếp;",
+        "- Thư thông báo được thực hiện theo định kỳ hoặc đột xuất thông qua phương tiện thông tin hoặc sĩ quan liên lạc và tuỳ theo tính chất, mức độ của vụ việc để thực hiện cho phù hợp.",
+        "b) Thư phản khỏng được thực hiện khi nước lỏng giềng cú cỏc hoạt động sau:",
+        "- Vi phạm chủ quyền lónh thổ, an ninh biờn giới trờn đất liền, trờn biển, trờn khụng và lũng đất; xờ dịch, phỏ hoại mốc quốc giới, làm sai lệch, chệch hướng đi của đường biờn giới quốc gia; làm thay đổi dũng chảy tự nhiờn của sụng, suối biờn giới; xõm canh, xõm cư ở khu vực biờn giới, xõy dựng cỏc cụng trỡnh làm ảnh hưởng đến vị trớ phỏp lý đường biờn giới và trỏi với Hiệp định về Quy chế biờn giới;",
+        "- Che giấu, tiếp tay cho tội phạm, buôn bán vận chuyển trái phép vũ khí, chất nổ, chất độc hại, ma tuý, buôn lậu, buôn bán người qua biên giới, rửa tiền, hoạt động khủng bố, đẩy người qua biên giới;",
+        "- Tuyên truyền xuyên tạc đường lối, chính sách của Đảng, pháp luật của Nhà nước Việt Nam; kích động chia rẽ quan hệ hữu nghị với Việt Nam; phá hoại hoà bình, ổn định ở khu vực biên giới với Việt Nam;",
+        "- Các hoạt động khác vi phạm Hiệp định về Quy chế biên giới.",
+        "3. Quan hệ tiếp xúc xã giao",
+        "Tổ chức đoàn sang thăm xã giao hoặc tiếp đón lực lượng chức năng nước láng giềng sang thăm nhân dịp ngày lễ, ngày tết, ngày truyền thống của hai bên; thăm hỏi, chia buồn khi có quốc tang, thiên tai, hoả hoạn hoặc tham gia các hoạt động khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Biện pháp hoạt động đối ngoại biên phòng",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Khi thực hiện đối ngoại biên phòng phải chuẩn bị chu đáo về mọi mặt và tuân thủ các nguyên tắc về lễ tân ngoại giao, tổ chức đón, tiếp, làm việc và tiễn khách.",
+        "2. Trong quan hệ tiếp xỳc, làm việc phải thực hiện đúng nội dung, kế hoạch, chương trỡnh đã được phờ duyệt; trường hợp cú thay đổi so với chương trỡnh, kế hoạch phải bỏo cỏo cấp cú thẩm quyền theo quy định; mọi hoạt động làm việc, tiếp xỳc phải thực hiện thụng qua phiờn dịch.",
+        "3. Nội dung trao đổi, làm việc giữa hai bên phải được ghi đầy đủ, chi tiết vào biên bản. Biên bản phải lập bằng hai thứ tiếng, tiếng Việt Nam và tiếng nước láng giềng; trong trường hợp cần thiết có thể lập thành ba thứ tiếng (Việt Nam, tiếng nước láng giềng và tiếng Anh hoặc tiếng Pháp) có chữ ký của hai Trưởng đoàn.",
+        "Trường hợp cú nội dung mới phỏt sinh hoặc vượt quỏ phạm vi thẩm quyền thỡ ghi nhận, bỏo cỏo cấp trờn xin ý kiến chỉ đạo; nếu bạn từ chối hoặc phủ nhận nội dung ta nờu ra thỡ ghi vào biờn bản để bảo lưu ý kiến;",
+        "Sau khi làm việc phải có văn bản báo cáo cấp có thẩm quyền theo quy định.",
+        "4. Căn cứ Hiệp định về Quy chế biên giới và thoả thuận của hai bên để xác định cấp quan hệ, thành phần gặp gỡ, trao đổi, hội đàm và giải quyết những vấn đề có liên quan đến hai bên biên giới cho phù hợp."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "TRÁCH NHIỆM QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG ĐỐI NGOẠI BIÊN PHÒNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Trách nhiệm của Chính phủ",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Thống nhất quản lý nhà nước về hoạt động đối ngoại biên phòng.",
+        "2. Chỉ đạo các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh thực hiện hoạt động đối ngoại biên phòng theo phân cấp và quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Trách nhiệm của các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Trong phạm vi nhiệm vụ, quyền hạn của mình, các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ có trách nhiệm tổ chức thực hiện hoạt động đối ngoại biên phòng theo quy định của pháp luật, hướng dẫn của Bộ Quốc phòng, Bộ Ngoại giao."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Trách nhiệm của Bộ Quốc phòng",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Chủ trì, phối hợp với Bộ Ngoại giao và các Bộ, ngành liên quan chỉ đạo, hướng dẫn Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương thực hiện quản lý nhà nước về biên giới quốc gia. Phối hợp với Bộ Ngoại giao đề xuất chủ trương, chính sách về hoạt động đối ngoại biên phòng và tham gia các đoàn đàm phán giải quyết các vấn đề về biên giới lãnh thổ; xây dựng văn bản quy phạm pháp luật về quản lý, bảo vệ biên giới quốc gia và tổ chức quản lý, bảo vệ biên giới quốc gia thuộc thẩm quyền.",
+        "2. Chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về hoạt động đối ngoại biên phòng và phối hợp với Bộ Ngoại giao chỉ đạo, hướng dẫn các cơ quan liên quan về nghiệp vụ hoạt động đối ngoại biên phòng.",
+        "3. Ký kết thoả thuận hợp tác biên phòng với Bộ Quốc phòng (Bộ, ngành liên quan) nước láng giềng về những vấn đề liên quan đến công tác quản lý, bảo vệ biên giới quốc gia, giữ gìn an ninh, trật tự ở khu vực biên giới, cửa khẩu của hai nước theo quy định của pháp luật.",
+        "4. Hợp tác quốc tế về công tác biên phòng và tiến hành hoạt động đối ngoại biên phòng để phối hợp quản lý, bảo vệ biên giới quốc gia, xây dựng biên giới hoà bình, hữu nghị với các nước láng giềng.",
+        "5. Chỉ đạo, hướng dẫn Bộ đội Biên phòng thực hiện nhiệm vụ đối ngoại biên phòng và giải quyết công việc liên quan đến hai bên biên giới theo thẩm quyền. Định kỳ tổ chức sơ, tổng kết thực hiện công tác đối ngoại biên phòng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Trách nhiệm của Bộ Ngoại giao",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Cung cấp thụng tin liờn quan đến đối ngoại biờn phũng (chủ trương, chớnh sỏch của nhà nước về đối ngoại, giải quyết cỏc vấn đề biờn giới, lónh thổ với cỏc nước lỏng giềng; tỡnh hỡnh quan hệ giữa ta và cỏc nước bạn, thực trạng cỏc vấn đề biờn giới và lónh thổ...) nhằm tạo điều kiện cho việc hoạch định cỏc hoạt động đối ngoại biờn phũng.",
+        "2. Phối hợp với Bộ Quốc phòng trong việc chỉ đạo, hướng dẫn các Bộ, ngành liên quan, Ủy ban nhân dân cấp tỉnh và Bộ đội Biên phòng trong thực hiện hoạt động đối ngoại biên phòng.",
+        "3. Đào tạo, bồi dưỡng kiến thức phỏp luật, Điều ước quốc tế về biờn giới, nghiệp vụ cụng tỏc đối ngoại biờn phũng cho cỏn bộ cỏc Bộ, ngành liờn quan, Ủy ban nhõn dõn cấp tỉnh, Bộ đội Biờn phũng để thực hiện cụng tỏc đối ngoại và xử lý những vụ việc liờn quan đến hai bờn biờn giới và người nước ngoài ở địa bàn khu vực biờn giới, cửa khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Trách nhiệm của Ủy ban nhân dân các cấp",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Ủy ban nhân cấp tỉnh có trách nhiệm:",
+        "a) Ký kết các thoả thuận, biên bản ghi nhớ với chính quyền địa phương nước láng giềng về những vấn đề liên quan đến hai bên biên giới thuộc thẩm quyền theo quy định của pháp luật và phân cấp của Chính phủ;",
+        "b) Thực hiện cụng tỏc đối ngoại biờn phũng với chớnh quyền địa phương nước lỏng giềng theo quy định của phỏp luật và Điều ước quốc tế về biờn giới mà Cộng hoà xó hội chủ nghĩa Việt Nam là thành viờn; chỉ đạo, hướng dẫn cỏc Ban, ngành liờn quan, chớnh quyền cấp dưới phối hợp với Bộ đội Biờn phũng thực hiện hoạt động đối ngoại biờn phũng theo chương trỡnh, kế hoạch;",
+        "c) Nghiên cứu, tổng hợp, đánh giá tình hình công tác quản lý biên giới, công tác đối ngoại biên phòng và phối hợp với Bộ Ngoại giao và các Bộ, ngành liên quan trong thực hiện chức năng quản lý nhà nước về biên giới quốc gia và các hoạt động liên quan đến công tác đối ngoại biên phòng theo quy định của pháp luật về quản lý, bảo vệ biên giới quốc gia;",
+        "d) Tham gia các đoàn đàm phán của Chính phủ, Bộ, ngành liên quan theo kế hoạch, chỉ đạo của trên;",
+        "đ) Mời hoặc thăm xã giao theo lời mời; tổ chức đón tiếp các đoàn của chính quyền địa phương, lực lượng bảo vệ biên giới nước láng giềng đến làm việc, thăm xã giao chúc mừng nhân dịp ngày lễ, tết hoặc chia buồn khi có quốc tang, thiên tai, hoả hoạn và các hoạt động khác theo kế hoạch, chỉ đạo của trên.",
+        "2. Ủy ban nhân dân cấp huyện có trách nhiệm",
+        "a) Liên hệ nghiệp vụ với chính quyền cấp huyện nước láng giềng để trao đổi tình hình, giải quyết những vấn đề liên quan đến dân sự, an ninh, trật tự xảy ra ở khu vực biên giới, cửa khẩu theo kế hoạch đã được Ủy ban nhân dân cấp tỉnh phê duyệt;",
+        "b) Trao đổi, thống nhất với chính quyền cấp huyện nước láng giềng khi xây dựng những công trình thuỷ lợi nhỏ trên sông, suối, kênh, rạch biên giới phục vụ cho sinh hoạt và sản xuất của nhân dân trong khu vực biên giới;",
+        "c) Tham gia các đoàn đàm phán theo kế hoạch, chỉ đạo của Ủy ban nhân dân cấp tỉnh;",
+        "d) Mời hoặc thăm xã giao theo lời mời; tổ chức đón tiếp các đoàn của chính quyền địa phương, lực lượng bảo vệ biên giới nước láng giềng đến làm việc, thăm xã giao chúc mừng nhân dịp ngày lễ, tết hoặc chia buồn khi có quốc tang, thiên tai, hoả hoạn và các hoạt động khác theo kế hoạch, chỉ đạo của trên.",
+        "3. Ủy ban nhân dân cấp xã có trách nhiệm",
+        "a) Tham gia cùng các đoàn của Đồn Biên phòng theo kế hoạch, chỉ đạo của Ủy ban nhân dân cấp huyện;",
+        "b) Tham gia các hoạt động đối ngoại biên phòng khác theo chỉ đạo của trên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Trách nhiệm của Bộ đội Biên phòng",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Tham mưu cho Bộ Quốc phũng thực hiện quản lý nhà nước về biờn giới quốc gia, cỏc chủ trương, chớnh sỏch về hoạt động đối ngoại biờn phũng và tổ chức thực hiện đối ngoại biờn phũng theo chỉ đạo của Bộ trưởng Bộ Quốc phũng, hướng dẫn của Bộ Ngoại giao để quản lý, bảo vệ chủ quyền an ninh biờn giới quốc gia, xõy dựng biờn giới hoà bỡnh, hữu nghị.",
+        "2. Tham gia các đoàn của Nhà nước, các Bộ, ngành Trung ương, Ủy ban nhân dân theo chỉ đạo của Bộ trưởng Bộ Quốc phòng, kế hoạch của Ủy ban nhân dân cấp tỉnh để đàm phán, trao đổi giải quyết các vấn đề liên quan đến thực hiện Hiệp ước, Hiệp định về biên giới, Thoả thuận hợp tác biên phòng theo thẩm quyền để bảo vệ chủ quyền quốc gia, giữ gìn an ninh, trật tự, an toàn xã hội ở khu vực biên giới, cửa khẩu theo quy định của pháp luật.",
+        "3. Phối hợp với lực lượng bảo vệ biờn giới nước lỏng giềng thực hiện tuần tra, kiểm soỏt, quản lý, bảo vệ đường biờn giới, mốc quốc giới; phối hợp đấu tranh chống tội phạm, ngăn chặn cỏc hoạt động khủng bố, vượt biờn, buụn bỏn vận chuyển cỏc chất ma tuý, buụn lậu, buụn bỏn người qua biờn giới, rửa tiền, truy bắt tội phạm, cứu hộ, cứu nạn và tuyờn truyền đối ngoại xõy dựng biờn giới hoà bỡnh, hữu nghị.",
+        "4. Thực hiện trao đổi tình hình liên quan định kỳ hoặc đột xuất với lực lượng bảo vệ biên giới nước láng giềng để:",
+        "a) Thông báo, trao đổi tình hình thực hiện Hiệp định về Quy chế biên giới, Thoả thuận hợp tác biên phòng; tình hình vi phạm chủ quyền lãnh thổ; công tác phối hợp đấu tranh, ngăn chặn các hành vi vi phạm các quy định về quản lý, bảo vệ biên giới, giữ gìn an ninh, trật tự, an toàn xã hội ở khu vực biên giới, cửa khẩu liên quan đến hai bên biên giới;",
+        "b) Tiếp nhận và trao trả người, tang vật, phương tiện vi phạm Hiệp định về Quy chế biên giới;",
+        "c) Gửi thư phản kháng các hành vi vi phạm Hiệp định về Quy chế biên giới và các Thoả thuận đã ký kết;",
+        "d) Thông báo việc hạn chế hoặc tạm dừng qua lại biên giới theo quy định của pháp luật.",
+        "5. Mời hoặc thăm xã giao theo lời mời; tổ chức đón tiếp lực lượng bảo vệ biên giới nước láng giềng đến làm việc, thăm xã giao chúc mừng nhân dịp ngày lễ, tết hoặc chia buồn khi có quốc tang, thiên tai, hoả hoạn và các hoạt động khác theo kế hoạch, chỉ đạo của trên.",
+        "6. Tổ chức sơ, tổng kết thực hiện công tác đối ngoại biên phòng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Trách nhiệm của các cơ quan, tổ chức, cá nhân thực hiện hoạt động đối ngoại biên phòng",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Cơ quan, tổ chức, cá nhân thuộc các Bộ, ngành và Ủy ban nhân dân các cấp; Bộ đội Biên phòng trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thực hiện các quy định tại Nghị định này và các quy định khác của pháp luật liên quan đến hoạt động đối ngoại biên phòng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Trách nhiệm phối hợp thực hiện",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Các cơ quan thực hiện hoạt động đối ngoại biên phòng căn cứ kế hoạch công tác đối ngoại biên phòng hàng năm hoặc kế hoạch đột xuất đã được cấp có thẩm quyền phê duyệt, quy định của Nghị định này và các quy định của pháp luật liên quan đến hoạt động đối ngoại biên phòng để phối hợp, thống nhất về nội dung, phương pháp tổ chức thực hiện.",
+        "2. Trưởng đoàn có trách nhiệm tổ chức triển khai thực hiện kế hoạch hoạt động đối ngoại đã được phê duyệt. Các thành viên trong đoàn có trách nhiệm tham mưu cho Trưởng đoàn về những nội dung liên quan đến từng lĩnh vực chuyên ngành để thống nhất nội dung, phương pháp làm việc, tránh sơ hở trong tiếp xúc đối ngoại.",
+        "3. Trong quan hệ tiếp xúc Trưởng đoàn có trách nhiệm:",
+        "a) Quản lý, điều hành mọi hoạt động của đoàn trong tiếp xúc đối ngoại về phát ngôn, lễ tiết tác phong, công tác bảo vệ nội bộ, bảo mật và thực hiện nghiêm chế độ báo cáo theo quy định;",
+        "b) Là người phát ngôn trong quá trình hội đàm; ý kiến tham gia của thành viên trong đoàn phải tập trung thống nhất qua Trưởng đoàn; thành viên chỉ được phát biểu để làm rõ thêm vấn đề đang trao đổi sau khi được sự đồng ý của Trưởng đoàn;",
+        "c) Trong quá trình làm việc có vấn đề phát sinh ngoài phạm vi nội dung đã thông báo cho Bạn hoặc vượt quá thẩm quyền thì Trưởng đoàn ghi nhận, báo cáo cấp có thẩm quyền xin ý kiến chỉ đạo;",
+        "d) Kết thúc tiếp xúc đối ngoại, Trưởng đoàn phải báo cáo cấp có thẩm quyền về kết quả hội đàm, trao đổi với Bạn, những nội dung cần kiến nghị, đề xuất và hoàn chỉnh hồ sơ lưu giữ theo quy định."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "ĐẢM BẢO NGÂN SÁCH"
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Nguồn ngân sách bảo đảm",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Ngân sách nhà nước bảo đảm cho hoạt động đối ngoại biên phòng.",
+        "2. Ngân sách khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Cơ chế bảo đảm ngân sách",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Ngân sách bảo đảm cho hoạt động đối ngoại biên phòng của các Bộ, ngành được bố trí trong dự toán ngân sách hàng năm.",
+        "2. Ngân sách bảo đảm cho hoạt động đối ngoại biên phòng của các địa phương được bố trí trong dự toán ngân sách hàng năm.",
+        "3. Ngân sách bảo đảm cho hoạt động đối ngoại biên phòng của Bộ đội Biên phòng giao Bộ Quốc phòng bố trí trong dự toán ngân sách hàng năm.",
+        "4. Hàng năm các Bộ, ngành, địa phương lập dự toán ngân sách bảo đảm cho hoạt động đối ngoại biên phòng, tổng hợp vào dự toán ngân sách chung, trình cấp có thẩm quyền phê duyệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Nội dung chi hoạt động đối ngoại biên phòng",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Nội dung chi:",
+        "a) Chi tiếp đoàn ra, đoàn vào làm việc theo kế hoạch đối ngoại biên phòng;",
+        "b) Đầu tư xây dựng, sửa chữa, nâng cấp cơ sở vật chất, mua sắm trang thiết bị kỹ thuật, phương tiện phục vụ hoạt động đối ngoại biên phòng;",
+        "c) Tổ chức hội nghị, hội thảo;",
+        "d) Tặng phẩm;",
+        "đ) Đào tạo, tập huấn bồi dưỡng nghiệp vụ chuyên ngành;",
+        "e) Công tác xây dựng hồ sơ lưu trữ;",
+        "g) Các hoạt động đối ngoại liên quan khác.",
+        "2. Mức chi cụ thể thực hiện theo quy định của pháp luật.",
+        "3. Việc lập dự toán, quản lý, sử dụng ngân sách theo quy định hiện hành của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày 02 tháng 12 năm 2009."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Trách nhiệm hướng dẫn thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Bộ Quốc phòng phối hợp với Bộ Ngoại giao chịu trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này.",
+        "2. Bộ Tài chính phối hợp với Bộ Quốc phòng quy định cụ thể về kinh phí đầu tư xây dựng, chế độ, tiêu chuẩn đảm bảo cho hoạt động đối ngoại biên phòng đối với Bộ đội Biên phòng.",
+        "3. Cỏc Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch Ủy ban nhõn dõn tỉnh, thành phố trực thuộc Trung ương chịu trỏch nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc CP; - Văn phòng BCĐTW về phòng, chống tham nhũng; - HĐND, UBND các tỉnh, thành phố trực thuộc TW; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Toà án nhân dân tối cao; - Viện Kiểm sát nhân dân tối cao; - Kiểm toán Nhà nước; - UB Giám sát tài chính Quốc gia; - Ngân hàng Chính sách Xã hội; - Ngân hàng Phát triển Việt Nam; - UBTW Mặt trận Tổ quốc Việt Nam; - Cơ quan Trung ương của các đoàn thể; - VPCP: BTCN, các PCN, Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, NC (5b). A. | TM. CHÍNH PHỦ THỦ TƯỚNG (Đã ký) Nguyễn Tấn Dũng |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Đối ngoại, hội nhập"
+  ]
+}

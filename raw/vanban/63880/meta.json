@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "63880",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=63880&classid=1",
+  "fetched_at": "2026-12-20T00:08:42.530748486Z",
+  "page_sha256": "e4f4652456c8c238e6c8db3ee235ddec97b161ef2e487d90e2c2250fb87dddeb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "52/2008/NĐ-CP",
+    "Trích yếu": "Về quản lý kinh doanh dịch vụ bảo vệ"
+  },
+  "files": [
+    {
+      "name": "65939_nd52cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/65939_nd52cp.doc",
+      "path": "raw/vanban/63880/65939_nd52cp.doc",
+      "sha256": "825f060371e0970a820df37bf94d15f22c88b7175c3b53e2f82fda40c707a5d9",
+      "bytes": 87552,
+      "content_type": "application/msword"
+    }
+  ]
+}

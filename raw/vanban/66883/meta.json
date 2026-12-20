@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "66883",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=66883&classid=1",
+  "fetched_at": "2026-12-20T00:08:21.894495619Z",
+  "page_sha256": "ac95ae3f77d3ddbf40860d8c7d1e349d64faf9757f4e2522114f42935b2d069c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "61/2008/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong lĩnh vực khí tượng thủy văn"
+  },
+  "files": [
+    {
+      "name": "69044_nd61cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/69044_nd61cp.doc",
+      "path": "raw/vanban/66883/69044_nd61cp.doc",
+      "sha256": "d6e2c5af4afa6c99f1d3c25599e5609d29f51673a2b9bb2c46e65f65569ed5e5",
+      "bytes": 92160,
+      "content_type": "application/msword"
+    }
+  ]
+}

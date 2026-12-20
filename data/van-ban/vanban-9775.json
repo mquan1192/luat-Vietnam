@@ -345,5 +345,13 @@
       "loai": "thay_the",
       "so_ky_hieu": "132/HĐBT"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2009/NĐ-CP",
+      "id": "vanban-86490"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

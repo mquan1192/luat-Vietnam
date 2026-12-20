@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21462",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21462&classid=1",
+  "fetched_at": "2026-12-20T00:18:31.823540830Z",
+  "page_sha256": "a916d2f1eebf23248a9fddeb565eaec9fde6598498c67c9997cd0dc394c83914",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "45/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm"
+  },
+  "files": [
+    {
+      "name": "22081_nd45cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/22081_nd45cp.doc",
+      "path": "raw/vanban/21462/22081_nd45cp.doc",
+      "sha256": "f0aaf2f677cc0a75515ecda9bd407e9abe89b4954e978fb8522fab5b878f506b",
+      "bytes": 223232,
+      "content_type": "application/msword"
+    }
+  ]
+}

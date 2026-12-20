@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81269",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81269&classid=1",
+  "fetched_at": "2026-12-20T00:05:19.276392739Z",
+  "page_sha256": "66ead8b2a7fe6adafc2f2b94990487cc47250f6be3e3c11584772ece0c861117",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "28/2008/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt kế hoạch sử dụng đất 5 năm (2006 - 2010) của thành phố Hà Nội"
+  },
+  "files": [
+    {
+      "name": "83703_nq28cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83703_nq28cp.doc",
+      "path": "raw/vanban/81269/83703_nq28cp.doc",
+      "sha256": "9ac3e03fe8b021638a273c51944509c801ad81e1373506420cb1575ae1714ad4",
+      "bytes": 246272,
+      "content_type": "application/msword"
+    }
+  ]
+}

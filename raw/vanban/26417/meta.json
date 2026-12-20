@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "26417",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=26417&classid=1",
+  "fetched_at": "2026-12-20T00:16:20.606921461Z",
+  "page_sha256": "9db24f31e9c02da5a478a205a716bcc183d563d40b05684c9897e7991643dbdb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "95/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 126/2005/NĐ-CPngày 10 tháng 10 năm 2005 quy định về xử phạt vi phạm hành chính trong lĩnh vực đo lường và chất lượng sản phẩm, hàng hoá"
+  },
+  "files": [
+    {
+      "name": "27256_nd95cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/27256_nd95cp.doc",
+      "path": "raw/vanban/26417/27256_nd95cp.doc",
+      "sha256": "0f5b4602e4ef9a9ff55e300f78d4d3c6d63c191c7b9545a98e9d2f6efe7da171",
+      "bytes": 58368,
+      "content_type": "application/msword"
+    }
+  ]
+}

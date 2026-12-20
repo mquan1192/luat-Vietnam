@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19098",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19098&classid=1",
+  "fetched_at": "2026-12-20T00:21:02.521974097Z",
+  "page_sha256": "233524ba08d92063ffdbac8d12edd7352c883885d00f1d48f42d121772ddb22a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "160/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành Pháp lệnh Ngoại hối"
+  },
+  "files": [
+    {
+      "name": "19617_nd160cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19617_nd160cp.doc",
+      "path": "raw/vanban/19098/19617_nd160cp.doc",
+      "sha256": "4be19b6c63cac69d4cc46fdfbbd2d329b577c86c03fa6ad0491d6e5bea257121",
+      "bytes": 340992,
+      "content_type": "application/msword"
+    }
+  ]
+}

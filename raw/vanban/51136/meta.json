@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51136",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51136&classid=1",
+  "fetched_at": "2026-12-20T00:11:28.846182280Z",
+  "page_sha256": "8bbea801922f1c27c3db70f6c16bd0b4c6fe4b636958530f9e7352f5a3c6c8d2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "181/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Đông Hưng, huyện Kiến Xương, huyện Vũ Thư để mở rộng thành phố Thái Bình; điều chỉnh địa giới hành chính phường, xã; thành lập phường thuộc thành phố Thái Bình, tỉnh Thái Bình"
+  },
+  "files": [
+    {
+      "name": "52815_nd181cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52815_nd181cp.doc",
+      "path": "raw/vanban/51136/52815_nd181cp.doc",
+      "sha256": "fc8a4b43486603593af51904a7f0a196dcf9a2ce2affd4bb12fa1108311a1737",
+      "bytes": 57856,
+      "content_type": "application/msword"
+    }
+  ]
+}

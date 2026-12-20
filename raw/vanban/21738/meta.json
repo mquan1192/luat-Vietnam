@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21738",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21738&classid=1",
+  "fetched_at": "2026-12-20T00:18:27.662495986Z",
+  "page_sha256": "35c3df22117369f5d3c2b03df6d67844832a3a5d56b3448610c1f8694a9cbe0a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "48/2007/NĐ-CP",
+    "Trích yếu": "Về nguyên tắc và phương pháp xác định giá các loại rừng"
+  },
+  "files": [
+    {
+      "name": "22357_nd48cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22357_nd48cp.doc",
+      "path": "raw/vanban/21738/22357_nd48cp.doc",
+      "sha256": "aaf32ded042b57f591a5c86c8a50c586db657e87a89bd1be83a9a505b5d8b7cf",
+      "bytes": 96768,
+      "content_type": "application/msword"
+    }
+  ]
+}

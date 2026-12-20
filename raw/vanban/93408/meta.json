@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93408",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93408&classid=1",
+  "fetched_at": "2026-12-19T23:59:28.384796974Z",
+  "page_sha256": "7e20ee4073948dfd5055f50eded5aaabd2cc114de21713b8ec0c99daa7392731",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "15/2010/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong hoạt động sản xuất, kinh doanh phân bón"
+  },
+  "files": [
+    {
+      "name": "98147_nd15cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98147_nd15cp.doc",
+      "path": "raw/vanban/93408/98147_nd15cp.doc",
+      "sha256": "28ee797cd78a8143b8ed818e6cda0257927d573981dbe04e237b1c502e0f840e",
+      "bytes": 151552,
+      "content_type": "application/msword"
+    }
+  ]
+}

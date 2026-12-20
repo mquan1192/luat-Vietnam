@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81317",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81317&classid=1",
+  "fetched_at": "2026-12-20T00:04:59.639064477Z",
+  "page_sha256": "7193d2028af2c3c1ae0ff6b456ea4eaf7a63cc91456e459041752a3f382be83a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "126/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Bảo vệ công trình quan trọng liên quan đến an ninh quốc gia"
+  },
+  "files": [
+    {
+      "name": "83778_nd126cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83778_nd126cp.doc",
+      "path": "raw/vanban/81317/83778_nd126cp.doc",
+      "sha256": "eb0e2283d31d13a46ffd49b33641a89cf56b21d199c8c09697cca56f0827643d",
+      "bytes": 121856,
+      "content_type": "application/msword"
+    }
+  ]
+}

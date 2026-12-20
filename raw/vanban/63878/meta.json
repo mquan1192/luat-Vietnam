@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "63878",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=63878&classid=1",
+  "fetched_at": "2026-12-20T00:08:46.598969070Z",
+  "page_sha256": "d43b36fbeeaa401654f8d3f48273e9600e5122c572e6b0a4d0c6a812a5840a96",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "50/2008/NĐ-CP",
+    "Trích yếu": "Về quản lý, bảo vệ an ninh, trật tự tại cửa khẩu cảng biển"
+  },
+  "files": [
+    {
+      "name": "65937_nd50cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/65937_nd50cp.doc",
+      "path": "raw/vanban/63878/65937_nd50cp.doc",
+      "sha256": "4075718d80c97e3e9432281b13b72105da97e0fa35c72924b46d4f771ac98722",
+      "bytes": 77824,
+      "content_type": "application/msword"
+    }
+  ]
+}

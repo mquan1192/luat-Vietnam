@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "91461",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91461&classid=1",
+  "fetched_at": "2026-12-20T00:00:43.420841653Z",
+  "page_sha256": "c65dd5bc6362829121c00014c03a82758806d4ba3e51d56e5b10468e5941967d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "103/2009/NĐ-CP",
+    "Trích yếu": "Ban hành Quy chế hoạt động văn hóa và kinh doanh dịch vụ văn hóa công cộng"
+  },
+  "files": [
+    {
+      "name": "95206_nd103cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95206_nd103cp1.doc",
+      "path": "raw/vanban/91461/95206_nd103cp1.doc",
+      "sha256": "51ad3076fb5ed7c7ef4a1a3752d8015d16a35795da41658e2e8bbdad71236149",
+      "bytes": 42496,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "95207_nd103cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95207_nd103cp2.doc",
+      "path": "raw/vanban/91461/95207_nd103cp2.doc",
+      "sha256": "2f933d9e4b38cc4864550025488cc196c5844974bffc9db3bc1d3e5aa9cadd60",
+      "bytes": 229888,
+      "content_type": "application/msword"
+    }
+  ]
+}

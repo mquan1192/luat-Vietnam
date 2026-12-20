@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73485",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73485&classid=1",
+  "fetched_at": "2026-12-20T00:07:33.186476303Z",
+  "page_sha256": "90fb8ef8b7d66e869dfeac27271cd690b0d1377139451c6b9033aa606813bb42",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "82/2008/NĐ-CP",
+    "Trích yếu": "Sửa đổi bổ sung một số điều của Nghị định số 107/2004/NĐ-CP ngày 01 tháng 4 năm 2004 của Chính phủ quy định Phó Chủ tịch và cơ cấu thành viên Ủy ban nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "75564_nd82cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75564_nd82cp.doc",
+      "path": "raw/vanban/73485/75564_nd82cp.doc",
+      "sha256": "c4dde1bb347a2a43bef734db141ea35b9a597aa86ea7746b08f61e4538d9c947",
+      "bytes": 36352,
+      "content_type": "application/msword"
+    }
+  ]
+}

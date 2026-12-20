@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "94320",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94320&classid=1",
+  "fetched_at": "2026-12-19T23:58:50.086928901Z",
+  "page_sha256": "fdf0665bdfcf746d318f650958a54b869e05570fe7521b5808fdc5045f4d9b10",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "34/2010/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "98679_nd34cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/98679_nd34cp1.doc",
+      "path": "raw/vanban/94320/98679_nd34cp1.doc",
+      "sha256": "c1f19f7b3375b4ff3d5157d57db2b49e6004015d617f9469c71adab4ba142f8b",
+      "bytes": 395264,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "98680_nd34cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/98680_nd34cp2.doc",
+      "path": "raw/vanban/94320/98680_nd34cp2.doc",
+      "sha256": "6b133afb8668b69c0ce2f951e051bd6cea159ad9ec4d4b12240e203d6e6d9add",
+      "bytes": 309248,
+      "content_type": "application/msword"
+    }
+  ]
+}

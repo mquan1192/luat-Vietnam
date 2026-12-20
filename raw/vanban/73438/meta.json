@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73438",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73438&classid=1",
+  "fetched_at": "2026-12-20T00:07:22.419531911Z",
+  "page_sha256": "515dbd6d1c9bec4d2476c194630de740721cea2a45ea4df437688e958e73cc93",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "86/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã thị trấn thuộc huyện Trà Cú, tỉnh Trà Vinh"
+  },
+  "files": [
+    {
+      "name": "75497_nd86cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75497_nd86cp.doc",
+      "path": "raw/vanban/73438/75497_nd86cp.doc",
+      "sha256": "9ec390a2a72c4320f5fb798068d7e41ff2032185af220faa3e43e174b1e405aa",
+      "bytes": 34304,
+      "content_type": "application/msword"
+    }
+  ]
+}

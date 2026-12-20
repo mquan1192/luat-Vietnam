@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "71917",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=71917&classid=1",
+  "fetched_at": "2026-12-20T00:07:39.144590672Z",
+  "page_sha256": "5db9ce31fe6e10faa48f0c78b1bb732a70557ca0b7fa2ee972d22653488f4fad",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "79/2008/NĐ-CP",
+    "Trích yếu": "Quy định hệ thống tổ chức quản lý, thanh tra và kiểm nghiệm về vệ sinh an toàn thực phẩm"
+  },
+  "files": [
+    {
+      "name": "73976_nd79cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/73976_nd79cp.doc",
+      "path": "raw/vanban/71917/73976_nd79cp.doc",
+      "sha256": "7597f2b7aea979492083bb84d111d3788288aff48dcfcbf17491051a1bf89e08",
+      "bytes": 123904,
+      "content_type": "application/msword"
+    }
+  ]
+}

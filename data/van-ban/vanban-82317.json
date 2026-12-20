@@ -1,0 +1,37 @@
+{
+  "id": "vanban-82317",
+  "so_ky_hieu": "03/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-01-09",
+  "trich_yeu": "Về công tác bảo đảm chuyến bay chuyên cơ",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=82317&classid=1",
+    "fetched_at": "2026-12-20T00:04:28.378963273Z",
+    "page_sha256": "deabea894fa2b2de883e6754f6ca4dbfa3fb87acac6a2f4b3e7d3cb1f05d5246",
+    "files": [
+      {
+        "name": "84976_nd3cp.tif",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/01/84976_nd3cp.tif",
+        "path": "raw/vanban/82317/84976_nd3cp.tif",
+        "sha256": "f69d4f184e0af846c38f88c31b10099835c35c89b20eeb576cf214670c200c33",
+        "bytes": 7721758,
+        "content_type": "image/tiff"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/03-2009-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2021/NĐ-CP",
+      "id": "congbao-34744"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

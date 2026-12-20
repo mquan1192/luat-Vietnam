@@ -1,0 +1,73 @@
+{
+  "id": "vanban-92599",
+  "so_ky_hieu": "01/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2010-01-07",
+  "trich_yeu": "V/v thành lập phường Chiềng Cơi thuộc thành phố Sơn La, tỉnh Sơn La",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92599&classid=1",
+    "fetched_at": "2026-12-19T23:59:59.529961352Z",
+    "page_sha256": "0ae686e8e79354fc423eaf26ed328141bf6363f11f9f17c752e42f6679bcf0f9",
+    "files": [
+      {
+        "name": "96917_nq1cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/96917_nq1cp.doc",
+        "path": "raw/vanban/92599/96917_nq1cp.doc",
+        "sha256": "523b9f0472a8834b8671ec0ddbe1c3dc1bb491aeba7d6eaf088ac730e0a82a62",
+        "bytes": 29184,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/01-nq-cp-2010.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ______ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc _______ |",
+        "| Số: 01/NQ-CP | Hà Nội, ngày 07 tháng 01 năm 2010 |",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập phường Chiềng Cơi",
+        "thuộc thành phố Sơn La, tỉnh Sơn La",
+        "______",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Sơn La,",
+        "QUYẾT NGHỊ"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập phường Chiềng Cơi thuộc thành phố Sơn La, tỉnh Sơn La trên cơ sở toàn bộ 1.121,3 ha diện tích tự nhiên và 4.951 nhân khẩu của xã Chiềng Cơi.",
+        "Phường Chiềng Cơi có 1.121,3 ha diện tích tự nhiên và 4.951 nhân khẩu.",
+        "Địa giới hành chính phường Chiềng Cơi: Đông giáp phường Quyết Thắng và phường Quyết Tâm; Tây giáp xã Chiềng Cọ; Nam giáp xã Hua La; Bắc giáp phường Tô Hiệu và phường Chiềng An, thành phố Sơn La.",
+        "Sau khi thành lập phường Chiềng Cơi, thành phố Sơn La có 32.493 ha diện tích tự nhiên và 107.282 nhân khẩu, có 12 đơn vị hành chính trực thuộc, bao gồm các phường: Tô Hiệu, Quyết Thắng, Chiềng Lề, Quyết Tâm, Chiềng Sinh, Chiềng An, Chiềng Cơi và các xã: Chiềng Xôm, Chiềng Cọ, Chiềng Đen, Chiềng Ngần, Hua La."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Sơn La và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận: - Thủ tướng, các Phó Thủ tướng Chính phủ; - Hội đồng Dân tộc của Quốc hội; - Ủy ban Pháp luật của Quốc hội; - HĐND, UBND tỉnh Sơn La; - Ban Tổ chức Trung ương; - Các Bộ: Nội vụ, Công an, Quốc phòng, Tài nguyên và Môi trường, Tài chính, Giao thông vận tải, Kế hoạch và Đầu tư; - Cục Văn thư và Lưu trữ Nhà nước; - Tổng cục Thống kê (Bộ Kế hoạch và Đầu tư); - VPCP: BTCN, các PCN, Cổng TTĐT, các Vụ: ĐP, TTCB, TH, TCCV, KTN, PL, Công báo; - Lưu: Văn thư, NC (5b). | TM. CHÍNH PHỦ THỦ TƯỚNG (đã ký) Nguyễn Tấn Dũng |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

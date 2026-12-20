@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83722",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83722&classid=1",
+  "fetched_at": "2026-12-20T00:03:38.123104414Z",
+  "page_sha256": "d2d6fdde25792f7e1b1d88f1809b5d95966fc87af971b84dc814d693b64b8956",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "21/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam về chế độ, chính sách đối với sĩ quan thôi phục vụ tại ngũ; sĩ quan tại ngũ hy sinh, từ trần; sĩ quan tại ngũ chuyển sang quân nhân chuyên nghiệp hoặc công chức quốc phòng"
+  },
+  "files": [
+    {
+      "name": "86420_nd21cp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86420_nd21cp.pdf",
+      "path": "raw/vanban/83722/86420_nd21cp.pdf",
+      "sha256": "e99c2b11d222f20916c50405c18178a66cff4f1f9e347fa8e474f1b3d73baefe",
+      "bytes": 500503,
+      "content_type": "application/pdf"
+    }
+  ]
+}

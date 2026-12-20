@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "89710",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=89710&classid=1",
+  "fetched_at": "2026-12-20T00:02:03.855802952Z",
+  "page_sha256": "c7c1ef8866677f1475c445742fcc66859b75d75ce397eadf9f0c9d142fbcf2f8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "65/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 123/2003/NĐ-CP ngày 22 tháng 10 năm 2003 quy định về tiêu chuẩn vật chất hậu cần đối với quân nhân tại ngũ"
+  },
+  "files": [
+    {
+      "name": "93384_nd65cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/08/93384_nd65cp.doc",
+      "path": "raw/vanban/89710/93384_nd65cp.doc",
+      "sha256": "f354d0a3b27ca965a63a29197e3fcd332df0ab14e3e9a6120e2a2bb73ddf54c4",
+      "bytes": 678912,
+      "content_type": "application/msword"
+    }
+  ]
+}

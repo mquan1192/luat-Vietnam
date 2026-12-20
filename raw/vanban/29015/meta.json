@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29015&classid=1",
+  "fetched_at": "2026-12-20T00:15:21.016561719Z",
+  "page_sha256": "0afe0035ad2b431d189e1e4aa36f06ddce89d2218d73a5e8b787502f10b156da",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "31/2007/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Hưng Yên"
+  },
+  "files": [
+    {
+      "name": "30014_nq31cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/30014_nq31cp.doc",
+      "path": "raw/vanban/29015/30014_nq31cp.doc",
+      "sha256": "78362a395c65eb93a31c33249a6819ec4e7081e37a12476dd560dca305ba2f4c",
+      "bytes": 356864,
+      "content_type": "application/msword"
+    }
+  ]
+}

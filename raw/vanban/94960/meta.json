@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94960",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94960&classid=1",
+  "fetched_at": "2026-12-19T23:57:51.450919292Z",
+  "page_sha256": "1b59477f70451841e786a28a90524d029e25f2cce1e7e122f6ea5a0279275261",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/06/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "59/2010/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều về chế độ, chính sách đối với sĩ quan, hạ sĩ quan Công an nhân dân nghỉ hưu, hy sinh, từ trần quy định tại Nghị định số 43/2007/NĐ-CP ngày 26 tháng 3 năm 2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "99911_nd59cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/06/99911_nd59cp.doc",
+      "path": "raw/vanban/94960/99911_nd59cp.doc",
+      "sha256": "5aa210ef215e95efdf8f840c21ffec56a6a21356734abe5fbfbb4165285377b7",
+      "bytes": 59904,
+      "content_type": "application/msword"
+    }
+  ]
+}

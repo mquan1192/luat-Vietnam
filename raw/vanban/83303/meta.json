@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83303",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83303&classid=1",
+  "fetched_at": "2026-12-20T00:04:08.506645944Z",
+  "page_sha256": "84be787077fe4f722d4a44e704ab4a2c8e7ef111ce7203d2dce616d6cb7a76cd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "07/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 160/2005/NĐ-CP ngày 27 tháng 12 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành Luật Khoáng sản và Luật sửa đổi, bổ sung một số điều của Luật Khoáng sản"
+  },
+  "files": [
+    {
+      "name": "86001_nd7cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86001_nd7cp.doc",
+      "path": "raw/vanban/83303/86001_nd7cp.doc",
+      "sha256": "c8e7d77f6c5cec199a0d0481accae8fc16808ebf9e94645383dcc61ec42a26fc",
+      "bytes": 86016,
+      "content_type": "application/msword"
+    }
+  ]
+}

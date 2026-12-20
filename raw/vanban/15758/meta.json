@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15758",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15758&classid=1",
+  "fetched_at": "2026-12-20T00:23:47.494234714Z",
+  "page_sha256": "5873c3f96496aafa43f317b889cd0051abef28448448eca82b0275ad81ee8fc7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "23/2006/NQ-CP",
+    "Trích yếu": "Về một số giải pháp nhằm đẩy nhanh tiến độ bán nhà ở thuộc sở hữu nhà nước cho người đang thuê theo quy định tại Nghị định số 61/CP ngày 05 tháng 7 năm 1994 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "16258_nq23cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16258_nq23cp.doc",
+      "path": "raw/vanban/15758/16258_nq23cp.doc",
+      "sha256": "f91ed8eb1b4c4b6f9c5bde777dfd009e8f43ab33a8d2bd10f3d8126fa2ccbbf7",
+      "bytes": 147456,
+      "content_type": "application/msword"
+    }
+  ]
+}

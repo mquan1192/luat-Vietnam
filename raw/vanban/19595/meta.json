@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19595",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19595&classid=1",
+  "fetched_at": "2026-12-20T00:20:42.743724474Z",
+  "page_sha256": "ea96b3cdda8410b21ace1aca486ad1e6c35da0865e435434d3490daec8aecc4e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 67/2003/NĐ-CPngày 13 tháng 6 năm 2003 của Chính phủ về phí bảo vệ môi trường đối với nước thải"
+  },
+  "files": [
+    {
+      "name": "20134_nd4cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20134_nd4cp.doc",
+      "path": "raw/vanban/19595/20134_nd4cp.doc",
+      "sha256": "453ca60ac9ae8b321b8c28812070d3162657028936ec3f0aad49b49dc3a8c458",
+      "bytes": 44544,
+      "content_type": "application/msword"
+    }
+  ]
+}

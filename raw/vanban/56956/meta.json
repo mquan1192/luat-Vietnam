@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "56956",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=56956&classid=1",
+  "fetched_at": "2026-12-20T00:10:01.880584573Z",
+  "page_sha256": "80b678d96a6d4a05cc6bd88299a7907900ac6487a579b0763cdc97819e6acee4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "18/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam"
+  },
+  "files": [
+    {
+      "name": "58915_nd18cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/58915_nd18cp.doc",
+      "path": "raw/vanban/56956/58915_nd18cp.doc",
+      "sha256": "c0d7486fa59b7ba33f97a14e3d3be6b6b3ae4667ae2fcd0dbc7ebbb84a2bb514",
+      "bytes": 54784,
+      "content_type": "application/msword"
+    }
+  ]
+}

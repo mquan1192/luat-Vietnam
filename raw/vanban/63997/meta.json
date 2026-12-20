@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "63997",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=63997&classid=1",
+  "fetched_at": "2026-12-20T00:08:56.816879228Z",
+  "page_sha256": "65fe00f4b1edcb4d7970ba55148100dda4b5aeab1872a558ac0c0302c42ffafc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "45/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính các huyện: Hưng Nguyên, Nghi Lộc để mở rộng địa giới hành chính thành phố Vinh; thành lập phường Vinh Tân thuộc thành phố Vinh, tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "66096_nd45cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/66096_nd45cp.doc",
+      "path": "raw/vanban/63997/66096_nd45cp.doc",
+      "sha256": "1146448105d3b7ff67aef01c0c2067bce0b05aef5792775210808a82af75eb06",
+      "bytes": 62976,
+      "content_type": "application/msword"
+    }
+  ]
+}

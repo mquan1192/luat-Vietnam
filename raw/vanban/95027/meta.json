@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "95027",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=95027&classid=1",
+  "fetched_at": "2026-12-19T23:58:35.407460491Z",
+  "page_sha256": "41635180777301a42de3aeadeae30ee43b2a83016c1e49449a52e3c919b4214a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "41/2010/NĐ-CP",
+    "Trích yếu": "Về chính sách tín dụng phục vụ phát triển nông nghiệp, nông thôn"
+  },
+  "files": [
+    {
+      "name": "99520_nd41cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/06/99520_nd41cp.doc",
+      "path": "raw/vanban/95027/99520_nd41cp.doc",
+      "sha256": "d4050706c8b87e71200ed7433f63fbb29e6a2f7b4ed14bbc170f62c6253d858d",
+      "bytes": 105984,
+      "content_type": "application/msword"
+    }
+  ]
+}

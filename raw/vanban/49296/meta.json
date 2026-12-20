@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "49296",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=49296&classid=1",
+  "fetched_at": "2026-12-20T00:11:35.341040551Z",
+  "page_sha256": "180042d45a77ec083b47e2cffbd18f5f67dd13c9ef74ee14817416da06fc6445",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "179/2007/NĐ-CP",
+    "Trích yếu": "Ban hành Quy chế làm việc của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "50995_nd179cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/50995_nd179cp.doc",
+      "path": "raw/vanban/49296/50995_nd179cp.doc",
+      "sha256": "cd8a896432ab6eb174fe8b17ccbf5f8a0e99329d7a89df2cda96b6c890ff13da",
+      "bytes": 243200,
+      "content_type": "application/msword"
+    }
+  ]
+}

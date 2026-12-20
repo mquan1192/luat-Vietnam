@@ -1,0 +1,32 @@
+{
+  "id": "vanban-42658",
+  "so_ky_hieu": "51/2007/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-10-09",
+  "trich_yeu": "Phiên họp Chính phủ thường kỳ tháng 9 năm 2007",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=42658&classid=1",
+    "fetched_at": "2026-12-20T00:13:05.925246615Z",
+    "page_sha256": "a14a3027cbde1742e5154a19d8c5bab1c13b60a889a9ea437467eae527f084e8",
+    "files": [
+      {
+        "name": "44297_nq51cp.htm",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/44297_nq51cp.htm",
+        "path": "raw/vanban/42658/44297_nq51cp.htm",
+        "sha256": "4b93bd390cb37c0b4b54c305178080e4543f325ec14825fca2948638082a5588",
+        "bytes": 33516,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/51-2007-nq-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ]
+}

@@ -497,11 +497,13 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "06/2008/NĐ-CP"
+      "so_ky_hieu": "06/2008/NĐ-CP",
+      "id": "vanban-55735"
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "06/2009/NĐ-CP"
+      "so_ky_hieu": "06/2009/NĐ-CP",
+      "id": "vanban-83302"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -510,7 +512,8 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "15/2010/NĐ-CP"
+      "so_ky_hieu": "15/2010/NĐ-CP",
+      "id": "vanban-93408"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -533,7 +536,8 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "97/2007/NĐ-CP"
+      "so_ky_hieu": "97/2007/NĐ-CP",
+      "id": "vanban-27058"
     }
   ],
   "tinh_trang": "con_hieu_luc"

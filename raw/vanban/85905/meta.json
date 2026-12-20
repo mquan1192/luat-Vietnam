@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "85905",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=85905&classid=1",
+  "fetched_at": "2026-12-20T00:02:58.608186559Z",
+  "page_sha256": "b45a6528648d4eaff812a9c7598ea4c6c4f1cb71b97963f9ca9cfb86bf3a9a1b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/04/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "38/2009/NĐ-CP",
+    "Trích yếu": "Quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "88763_nd38cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/05/88763_nd38cp.doc",
+      "path": "raw/vanban/85905/88763_nd38cp.doc",
+      "sha256": "e001be6de0319cae9b69d9f149143b9021587e30208c888000f81a636d051693",
+      "bytes": 271872,
+      "content_type": "application/msword"
+    }
+  ]
+}

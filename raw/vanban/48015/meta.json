@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "48015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=48015&classid=1",
+  "fetched_at": "2026-12-20T00:12:01.623959648Z",
+  "page_sha256": "3cc3f4a55508894b6bf8a99c96dc7e815bd0326da815c9d3fdddcf24605471d2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "56/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Phú Thọ"
+  },
+  "files": [
+    {
+      "name": "49674_nq56cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/49674_nq56cp.doc",
+      "path": "raw/vanban/48015/49674_nq56cp.doc",
+      "sha256": "aa9e56d4be4628195b84cc658637181587a0144d3f0a13b3b11993595ec0073a",
+      "bytes": 364032,
+      "content_type": "application/msword"
+    }
+  ]
+}

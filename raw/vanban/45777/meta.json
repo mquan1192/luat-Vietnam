@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "45777",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=45777&classid=1",
+  "fetched_at": "2026-12-20T00:12:38.340674733Z",
+  "page_sha256": "2f5cb39ec3dd521803d5b334aacdd96e95802a68bf4049e897e0a2ff30c9fa11",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "162/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường; thành lập xã, phường thuộc quận Bình Thuỷ, quận Ô Môn, huyện Thốt Nốt và huyện Vĩnh Thạnh, thành phố Cần Thơ"
+  },
+  "files": [
+    {
+      "name": "47417_nd162cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/47417_nd162cp.doc",
+      "path": "raw/vanban/45777/47417_nd162cp.doc",
+      "sha256": "02ff34363b690d801d6ca21e4e81ef9f3e7c27cfaff998d78f4cc1edd426b9b5",
+      "bytes": 59904,
+      "content_type": "application/msword"
+    }
+  ]
+}

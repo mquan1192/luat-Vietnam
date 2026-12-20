@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18416",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18416&classid=1",
+  "fetched_at": "2026-12-20T00:21:27.190362525Z",
+  "page_sha256": "ccdd2560f85b09f5ce46abe17341757e5dbce8576199c7f00b5ea2266fce1304",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "149/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã Phước Long Thọ; thành lập thị trấn Đất Đỏ và thị trấn Phước Hải thuộc huyện Đất Đỏ, tỉnh Bà Rịa - Vũng Tàu"
+  },
+  "files": [
+    {
+      "name": "18935_nd149ttg.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/18935_nd149ttg.doc",
+      "path": "raw/vanban/18416/18935_nd149ttg.doc",
+      "sha256": "0a1f2511f4fe150b2cbf35b5ffdf7edff8368b1e08f26bd4888d43f4dd569ff4",
+      "bytes": 39424,
+      "content_type": "application/msword"
+    }
+  ]
+}

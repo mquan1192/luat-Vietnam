@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35475",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35475&classid=1",
+  "fetched_at": "2026-12-20T00:14:32.309549839Z",
+  "page_sha256": "91e6834557fa39b026ab97c6bdae977abdfbd40df3cae3bd9145dd59dc1e2b33",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "38/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 vàkế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Trà Vinh"
+  },
+  "files": [
+    {
+      "name": "36934_nq38cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/36934_nq38cp.doc",
+      "path": "raw/vanban/35475/36934_nq38cp.doc",
+      "sha256": "a54579995bce3d19a23dd2f22d767d6c7ac135e508f8206aafea843179c3eb33",
+      "bytes": 385024,
+      "content_type": "application/msword"
+    }
+  ]
+}

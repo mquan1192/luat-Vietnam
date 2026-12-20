@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "77777",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=77777&classid=1",
+  "fetched_at": "2026-12-20T00:06:25.330736169Z",
+  "page_sha256": "07637c43ec210ee31f1693dac65fffc14527a059f267f9c5c1cfc3f1ac21d06f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "107/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt hành chính các hành vi đầu cơ, găm hàng, tăng giá quá mức, đưa tin thất thiệt, buôn lậu và gian lận thương mại"
+  },
+  "files": [
+    {
+      "name": "80016_nd107cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/10/80016_nd107cp.doc",
+      "path": "raw/vanban/77777/80016_nd107cp.doc",
+      "sha256": "8abf18030fc38630cea33d92dc1bc034e51e89a6f3e8b84a062085d3122c767d",
+      "bytes": 136192,
+      "content_type": "application/msword"
+    }
+  ]
+}

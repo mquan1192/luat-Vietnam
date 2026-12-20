@@ -835,11 +835,13 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "101/2009/NĐ-CP"
+      "so_ky_hieu": "101/2009/NĐ-CP",
+      "id": "vanban-91427"
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "111/2007/NĐ-CP"
+      "so_ky_hieu": "111/2007/NĐ-CP",
+      "id": "vanban-30155"
     }
   ],
   "bi_tac_dong": [

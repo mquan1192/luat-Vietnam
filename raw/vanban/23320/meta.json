@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "23320",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=23320&classid=1",
+  "fetched_at": "2026-12-20T00:17:38.576922897Z",
+  "page_sha256": "639c1246bbaa403fffe3e32dd244fc2e8bd09f0c5cb960a3079e4e72718801c9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "69/2007/NĐ-CP",
+    "Trích yếu": "Về việc nhà đầu tư nước ngoài mua cổ phần của ngân hàng thương mại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "24019_nd69cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/24019_nd69cp.doc",
+      "path": "raw/vanban/23320/24019_nd69cp.doc",
+      "sha256": "0a825c26d0a41658df8814497fd8c4ddabb0016fd6fbde710869deff62a652dd",
+      "bytes": 105472,
+      "content_type": "application/msword"
+    }
+  ]
+}

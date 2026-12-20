@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93211",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93211&classid=1",
+  "fetched_at": "2026-12-19T23:59:40.376969664Z",
+  "page_sha256": "a2cfa4eb4a02d4c06e9c3ddfa770df3f2d3dc2b18e68265bf05eaa13319d131e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/02/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "08/2010/NĐ-CP",
+    "Trích yếu": "Về quản lý thức ăn chăn nuôi"
+  },
+  "files": [
+    {
+      "name": "97524_nd8cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/02/97524_nd8cp.doc",
+      "path": "raw/vanban/93211/97524_nd8cp.doc",
+      "sha256": "07bcea8454af215dc5c65c38cd37386867785120cda810c3d1a2d24ec1d7ccc3",
+      "bytes": 95232,
+      "content_type": "application/msword"
+    }
+  ]
+}

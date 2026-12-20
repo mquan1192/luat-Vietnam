@@ -199,5 +199,13 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp",
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2008/NĐ-CP",
+      "id": "vanban-66884"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

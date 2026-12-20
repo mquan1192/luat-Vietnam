@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17099",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17099&classid=1",
+  "fetched_at": "2026-12-20T00:22:38.505768174Z",
+  "page_sha256": "97125ac4bcc370fe74f1a2b152044394c44c2e565532da53771e9346b0cc6423",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "126/2006/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Hoà Bình thuộc tỉnh Hoà Bình"
+  },
+  "files": [
+    {
+      "name": "17598_126cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/17598_126cp.doc",
+      "path": "raw/vanban/17099/17598_126cp.doc",
+      "sha256": "e4f937ed469640d852e9e385f1c122f13ed20e49f41ca682ecd312c7ef944035",
+      "bytes": 39424,
+      "content_type": "application/msword"
+    }
+  ]
+}

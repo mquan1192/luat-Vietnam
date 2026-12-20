@@ -1,0 +1,40 @@
+{
+  "id": "vanban-88023",
+  "so_ky_hieu": "30/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-03-30",
+  "trich_yeu": "Về việc sửa đổi, bổ sung một số điều của Nghị định số 105/2004/NĐ-CP ngày 30 tháng 3 năm 2004 của Chính phủ về kiểm toán độc lập",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88023&classid=1",
+    "fetched_at": "2026-12-20T00:03:14.235893284Z",
+    "page_sha256": "4ef00fc8d97732b2ad4477cdde7b34a9097367cc8991a9d45bdb0290ab46c9b1",
+    "files": [
+      {
+        "name": "91003_qd30cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91003_qd30cp.doc",
+        "path": "raw/vanban/88023/91003_qd30cp.doc",
+        "sha256": "a77b4d0e7ec1263af3bb4e5264cb6445d31dff38dc600ed726fdc971aa7ce7f8",
+        "bytes": 14330,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/30-2009-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "105/2004/NĐ-CP",
+      "id": "vanban-12762"
+    }
+  ]
+}

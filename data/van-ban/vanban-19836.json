@@ -1,0 +1,47 @@
+{
+  "id": "vanban-19836",
+  "so_ky_hieu": "08/2007/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-01-15",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 115/2003/NĐ-CP ngày 10 tháng 10 năm 2003 của Chính phủ về chế độ công chức dự bị",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19836&classid=1",
+    "fetched_at": "2026-12-20T00:20:34.653081969Z",
+    "page_sha256": "3a82980b51416fc30a9940cb7f287ab18d6406962d4ad8528d192915d893bce0",
+    "files": [
+      {
+        "name": "20415_nd8cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20415_nd8cp.doc",
+        "path": "raw/vanban/19836/20415_nd8cp.doc",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/08-2007-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "115/2003/NĐ-CP",
+      "id": "vanban-12271"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2010/NĐ-CP",
+      "id": "vanban-93783"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

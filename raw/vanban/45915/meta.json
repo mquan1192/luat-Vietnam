@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "45915",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=45915&classid=1",
+  "fetched_at": "2026-12-20T00:12:36.367351097Z",
+  "page_sha256": "609b53d8c2327877db6a12c897f90be3f8d4f8798f94f13587b7303261164899",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "53/2007/NQ-CP",
+    "Trích yếu": "Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết Hội nghị lần thứ năm Ban chấp hành Trung ương Đảng khóa Xvề đẩy mạnh cải cách hành chính, nâng cao hiệu lực,hiệu quả quản lý của Bộ máy nhà nước"
+  },
+  "files": [
+    {
+      "name": "47734_nq53cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/47734_nq53cp1.doc",
+      "path": "raw/vanban/45915/47734_nq53cp1.doc",
+      "sha256": "105be9b07452f212f47388a84291fd72499465298382ada19da49a6cabb59397",
+      "bytes": 72704,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "47735_nq53cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/47735_nq53cp2.doc",
+      "path": "raw/vanban/45915/47735_nq53cp2.doc",
+      "sha256": "299e7663b62ddf52edc748f6b3591cf8371390be8f713b75a8e9cf5b4439f462",
+      "bytes": 162816,
+      "content_type": "application/msword"
+    }
+  ]
+}

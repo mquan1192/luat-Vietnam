@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17675",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17675&classid=1",
+  "fetched_at": "2026-12-20T00:22:14.808351540Z",
+  "page_sha256": "b18a4f7b2c0639978cb85a0961ac22fd894551b1d8e60523802f1bba3da333c3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "30/2006/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Đắk Nông"
+  },
+  "files": [
+    {
+      "name": "18194_nq30cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18194_nq30cp.doc",
+      "path": "raw/vanban/17675/18194_nq30cp.doc",
+      "sha256": "a46cbf7ee6d2acbca956525e6f2c804540645093cb6b551e25617bd9a678db85",
+      "bytes": 312832,
+      "content_type": "application/msword"
+    }
+  ]
+}

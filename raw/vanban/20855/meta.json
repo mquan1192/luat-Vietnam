@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "20855",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20855&classid=1",
+  "fetched_at": "2026-12-20T00:19:19.005486378Z",
+  "page_sha256": "a6ca22247ae573540a7e33b19492cc3a4678a07bfd6aa501ebaf0ab20808a37a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2007/NQ-CP",
+    "Trích yếu": "Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết Hội nghị lần thứ 4 Ban Chấp hành Trung ương Đảng khoá X về một số chủ trương, chính sách lớn để nền kinh tế phát triển nhanh và bền vững khi Việt Nam là thành viên của Tổ chức Thương mại thế giới"
+  },
+  "files": [
+    {
+      "name": "21474_nq16cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21474_nq16cp1.doc",
+      "path": "raw/vanban/20855/21474_nq16cp1.doc",
+      "sha256": "e0555f24cf26522616f7419cfb4aee2ae23a0d08bd0103dbe2f7eefb137d841c",
+      "bytes": 436224,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "21475_nq16cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21475_nq16cp2.doc",
+      "path": "raw/vanban/20855/21475_nq16cp2.doc",
+      "sha256": "c10bbae636caafae82db32b5f95dbae3e475d3009af6a399d87af5d45d38d8c5",
+      "bytes": 37888,
+      "content_type": "application/msword"
+    }
+  ]
+}

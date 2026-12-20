@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20395",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20395&classid=1",
+  "fetched_at": "2026-12-20T00:19:57.926257955Z",
+  "page_sha256": "eabc29233ab484995df9cc32ace11c4a8932e045977d8047e9cf8ce39cd63ccd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "09/2007/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh An Giang"
+  },
+  "files": [
+    {
+      "name": "21014_nq9cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21014_nq9cp.doc",
+      "path": "raw/vanban/20395/21014_nq9cp.doc",
+      "sha256": "36d64447f95d63d2e880c7dab9e794fd73c545fbf2429170dfe538ef9ad5f906",
+      "bytes": 472064,
+      "content_type": "application/msword"
+    }
+  ]
+}

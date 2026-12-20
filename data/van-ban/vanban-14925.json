@@ -701,5 +701,18 @@
       "so_ky_hieu": "70/2003/NĐ-CP",
       "id": "vanban-12008"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "154/2006/NĐ-CP",
+      "id": "vanban-18955"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/2010/NĐ-CP",
+      "id": "vanban-93963"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

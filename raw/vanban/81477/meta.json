@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81477",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81477&classid=1",
+  "fetched_at": "2026-12-20T00:04:57.569440089Z",
+  "page_sha256": "0fac58bdcdebcb76ccc9b62604b9c9cf7a90058ab632b4f88daac7e2404ac0b1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "127/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm xã hội về bảo hiểm thất nghiệp"
+  },
+  "files": [
+    {
+      "name": "83966_nd127cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83966_nd127cp.doc",
+      "path": "raw/vanban/81477/83966_nd127cp.doc",
+      "sha256": "ca9e8f4fc07b903bef7a5af0d8abafa9b37a9ac5ade24c60a4e94e091c555071",
+      "bytes": 147456,
+      "content_type": "application/msword"
+    }
+  ]
+}

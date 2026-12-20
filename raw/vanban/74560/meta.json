@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74560",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74560&classid=1",
+  "fetched_at": "2026-12-20T00:07:06.445100942Z",
+  "page_sha256": "9080d1bf1ff81ff9653199fddb64e9fa7c3c6b7af06effe48c1f6cddce46ce06",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "91/2008/NĐ-CP",
+    "Trích yếu": "Về công khai kết quả kiểm toán và kết quả thực hiện kết luận, kiến nghị kiểm toán của Kiểm toán Nhà nước"
+  },
+  "files": [
+    {
+      "name": "76699_nd91cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/76699_nd91cp.doc",
+      "path": "raw/vanban/74560/76699_nd91cp.doc",
+      "sha256": "5cdf55d107f2bd857c172d6333c3a8bcd996dc5eb786258d78141effd7173e5d",
+      "bytes": 73216,
+      "content_type": "application/msword"
+    }
+  ]
+}

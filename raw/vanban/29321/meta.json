@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29321",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29321&classid=1",
+  "fetched_at": "2026-12-20T00:15:02.118924572Z",
+  "page_sha256": "414bc7cb2caeb417c699f022c929f3844c00ffadf60e421b14fa236bc4b66660",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "113/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều"
+  },
+  "files": [
+    {
+      "name": "30320_nd113cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/30320_nd113cp.doc",
+      "path": "raw/vanban/29321/30320_nd113cp.doc",
+      "sha256": "61e4abeaae2473a463778d751c9770951fc20915c6c2fc90dd5b90b4194f3783",
+      "bytes": 168448,
+      "content_type": "application/msword"
+    }
+  ]
+}

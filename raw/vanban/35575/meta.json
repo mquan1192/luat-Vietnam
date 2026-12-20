@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35575",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35575&classid=1",
+  "fetched_at": "2026-12-20T00:14:30.497938728Z",
+  "page_sha256": "77138c04dd771669e2f2c0303a7edbfed59346b290f0751daf094c4fdaf02956",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "39/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Ninh Thuận."
+  },
+  "files": [
+    {
+      "name": "37014_nd39cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37014_nd39cp.doc",
+      "path": "raw/vanban/35575/37014_nd39cp.doc",
+      "sha256": "9f388a02a51aaedecd755fc37c3b188d9f4aae32bf12bbfa3de4397f40282495",
+      "bytes": 444416,
+      "content_type": "application/msword"
+    }
+  ]
+}

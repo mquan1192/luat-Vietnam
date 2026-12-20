@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "39417",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=39417&classid=1",
+  "fetched_at": "2026-12-20T00:13:17.437565799Z",
+  "page_sha256": "359d26760459a6e65f0e9badc0ab7c764668c01873ecd95574235084151221a2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "50/2007/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh Quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "40977_nq50cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/40977_nq50cp.doc",
+      "path": "raw/vanban/39417/40977_nq50cp.doc",
+      "sha256": "19f1ed951a420c523f82664b56ec4bde12553c78c5ae6bfeda0ef3f905b050ed",
+      "bytes": 336384,
+      "content_type": "application/msword"
+    }
+  ]
+}

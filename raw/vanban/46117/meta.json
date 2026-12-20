@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "46117",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=46117&classid=1",
+  "fetched_at": "2026-12-20T00:12:33.295552892Z",
+  "page_sha256": "993a7e53d606343e971568e9ef641fc2597570f6f0b9b1a6621b1def999f8273",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "54/2007/NQ-CP",
+    "Trích yếu": "Về việc kỳ hạn trái phiếu quốc tế của Chính phủ Cộng hoà xã hôi chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "47836_nq54cp.htm",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/47836_nq54cp.htm",
+      "path": "raw/vanban/46117/47836_nq54cp.htm",
+      "sha256": "696fae7440b8030c2bea4a4801b5f5cd91df414866ccbb2cf41b5aac50bf62b1",
+      "bytes": 10999,
+      "content_type": "text/html"
+    }
+  ]
+}

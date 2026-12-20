@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18015&classid=1",
+  "fetched_at": "2026-12-20T00:21:48.626645034Z",
+  "page_sha256": "b176c25f1b8b068c59cc5caab586d3992b66ef40394ee9b6b1e96d276a547ef3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Công văn",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "155/TTR-CP",
+    "Trích yếu": "Về kết quả đàm phán gia nhập Tổ chức Thương mại thế giới và phê chuẩn Nghị định thư gia nhập Hiệp định thành lập Tổ chức Thương mại thế giới"
+  },
+  "files": [
+    {
+      "name": "18534_cv155cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18534_cv155cp.doc",
+      "path": "raw/vanban/18015/18534_cv155cp.doc",
+      "sha256": "c8f8065b10a853bdf2132ebe668b418c4fa1eb095f3e2fd9c404b0803a4c14f3",
+      "bytes": 472576,
+      "content_type": "application/msword"
+    }
+  ]
+}

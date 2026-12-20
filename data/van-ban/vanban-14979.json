@@ -471,5 +471,13 @@
       "loai": "thay_the",
       "so_ky_hieu": "345/TT"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2009/NĐ-CP",
+      "id": "vanban-90351"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

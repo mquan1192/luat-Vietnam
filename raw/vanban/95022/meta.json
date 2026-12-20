@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "95022",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=95022&classid=1",
+  "fetched_at": "2026-12-19T23:57:46.607107045Z",
+  "page_sha256": "c0bdf22852abc85f6f67057951d872360016b81bffe4325a6e33e8b84e87954f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "61/2010/NĐ-CP",
+    "Trích yếu": "Chính sách khuyến khích doanh nghiệp đầu tư vào nông nghiệp, nông thôn"
+  },
+  "files": [
+    {
+      "name": "99918_nd61cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/06/99918_nd61cp.doc",
+      "path": "raw/vanban/95022/99918_nd61cp.doc",
+      "sha256": "ab0cb243b7a07da6d9724d5f6a8976f1304a86d39ad7a00b325e0b3112adf84c",
+      "bytes": 85504,
+      "content_type": "application/msword"
+    }
+  ]
+}

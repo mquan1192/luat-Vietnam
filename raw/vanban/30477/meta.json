@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30477",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30477&classid=1",
+  "fetched_at": "2026-12-20T00:14:56.182870877Z",
+  "page_sha256": "dcd16475173a8ea1ed49a758c38f8b7ea030bc4cd04cf534262c88ce163e37bf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "34/2007/NQ-CP",
+    "Trích yếu": "Về một số giải pháp để thực hiện việc cải tạo, xây dựng lại các chung cư cũ bị hư hỏng, xuống cấp"
+  },
+  "files": [
+    {
+      "name": "31676_nq34cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31676_nq34cp.doc",
+      "path": "raw/vanban/30477/31676_nq34cp.doc",
+      "sha256": "0bb828ad0b44d7fd201f8d3f2436257f7d1f6aa0e55f737336400ddd4144c37e",
+      "bytes": 135168,
+      "content_type": "application/msword"
+    }
+  ]
+}

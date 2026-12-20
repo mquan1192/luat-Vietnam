@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "28096",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=28096&classid=1",
+  "fetched_at": "2026-12-20T00:16:01.956610667Z",
+  "page_sha256": "e698bac3feddbad615bb36beacd772702083b541d51edc2cd3376d97a48135ac",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "104/2007/NĐ-CP",
+    "Trích yếu": "Về kinh doanh dịch vụ đòi nợ"
+  },
+  "files": [
+    {
+      "name": "29035_nd104cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/29035_nd104cp.doc",
+      "path": "raw/vanban/28096/29035_nd104cp.doc",
+      "sha256": "adef482f2b79f8df44692ded1ec1d4aa80c24e51f71897fdc665097fa9457623",
+      "bytes": 142336,
+      "content_type": "application/msword"
+    }
+  ]
+}

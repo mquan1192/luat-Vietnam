@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "56556",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=56556&classid=1",
+  "fetched_at": "2026-12-20T00:10:23.939290797Z",
+  "page_sha256": "58ef5c4ee1c566e79a750cc0bae269069da0fbbae6a42ab59ee6e77320d2a785",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "08/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường, thành lập phường thuộc thành phố Phan Rang - Tháp Chàm, tỉnh Ninh Thuận"
+  },
+  "files": [
+    {
+      "name": "58475_nd8cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/58475_nd8cp.doc",
+      "path": "raw/vanban/56556/58475_nd8cp.doc",
+      "sha256": "081a5511b6a6325cc70ff889c0af11dc16a1d63141569b449de6266da88b10bb",
+      "bytes": 44544,
+      "content_type": "application/msword"
+    }
+  ]
+}

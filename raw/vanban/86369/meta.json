@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "86369",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=86369&classid=1",
+  "fetched_at": "2026-12-20T00:02:45.478541832Z",
+  "page_sha256": "1da3bf35e9281a709333fd4b0f8ae04932de730b2553ae97d7e265779ccd2505",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/05/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "46/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Công nghiệp quốc phòng"
+  },
+  "files": [
+    {
+      "name": "89283_nd46cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/05/89283_nd46cp.doc",
+      "path": "raw/vanban/86369/89283_nd46cp.doc",
+      "sha256": "59f5e504834f9988de1bafbf2f11390a88d5f6b09c9870e69e045c831fb8280e",
+      "bytes": 146432,
+      "content_type": "application/msword"
+    }
+  ]
+}

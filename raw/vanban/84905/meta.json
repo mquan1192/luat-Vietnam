@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84905",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84905&classid=1",
+  "fetched_at": "2026-12-20T00:03:10.309689798Z",
+  "page_sha256": "3b07bea9bd20dae02c96f073393beb7e040c12342ce5605908376989e4119113",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/04/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "31/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 58/2001/NĐ-CPngày 24 tháng 8 năm 2001 về quản lý và sử dụng con dấu"
+  },
+  "files": [
+    {
+      "name": "87684_nd31cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/04/87684_nd31cp.doc",
+      "path": "raw/vanban/84905/87684_nd31cp.doc",
+      "sha256": "756443bc161dc81c45ca9f1bd8595b960fab50991cd94d75a9c39dcbcacf50dc",
+      "bytes": 82944,
+      "content_type": "application/msword"
+    }
+  ]
+}

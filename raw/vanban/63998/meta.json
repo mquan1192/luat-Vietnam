@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "63998",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=63998&classid=1",
+  "fetched_at": "2026-12-20T00:08:54.807879600Z",
+  "page_sha256": "d403513677da2ed9245ea5e4481c75112d7039672e219e3dad8ae7011ce67a04",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "46/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường,thành lập xã, phường, thị trấn thuộc thành phố Pleiku và các huyện Chư Prông, Chư Sê, tỉnh Gia Lai"
+  },
+  "files": [
+    {
+      "name": "66097_nd46cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/66097_nd46cp.doc",
+      "path": "raw/vanban/63998/66097_nd46cp.doc",
+      "sha256": "3bdf10dfb8cbbea37c1d4e13ca657daf838c63a8c64027f7460693394ab8aac4",
+      "bytes": 44544,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "26298",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=26298&classid=1",
+  "fetched_at": "2026-12-20T00:17:42.697971477Z",
+  "page_sha256": "7f852b5c63015b836cb1defdd8bc7253e8abe97c317ffc077ddb541e2a679d4d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "23/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Cà Mau"
+  },
+  "files": [
+    {
+      "name": "27117_nq23cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/27117_nq23cp.doc",
+      "path": "raw/vanban/26298/27117_nq23cp.doc",
+      "sha256": "cb470ae72ff200d0a48b4d40d1ee51b775c34c2ef6a1d3dbd1b3d0f4edbe0189",
+      "bytes": 348672,
+      "content_type": "application/msword"
+    }
+  ]
+}

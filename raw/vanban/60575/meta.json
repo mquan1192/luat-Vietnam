@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "60575",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=60575&classid=1",
+  "fetched_at": "2026-12-20T00:09:40.434809465Z",
+  "page_sha256": "65d55aa897d932661501cd02bcf44282633c76f74cd48362a36c83a913388708",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "28/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "62594_nd28cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/62594_nd28cp.doc",
+      "path": "raw/vanban/60575/62594_nd28cp.doc",
+      "sha256": "97f1d68874ae7ffbfacce2d428f8001e8c7d4bf4f59cab984fa87642cdd84b50",
+      "bytes": 76800,
+      "content_type": "application/msword"
+    }
+  ]
+}

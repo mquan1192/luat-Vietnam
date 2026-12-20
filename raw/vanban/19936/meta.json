@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19936",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19936&classid=1",
+  "fetched_at": "2026-12-20T00:20:22.739573842Z",
+  "page_sha256": "3007aec71d0ec0c2790fc8dafb1d6d9b93843924022169628b933491790a1ba5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "14/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Chứng khoán"
+  },
+  "files": [
+    {
+      "name": "20515_nd14cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20515_nd14cp.doc",
+      "path": "raw/vanban/19936/20515_nd14cp.doc",
+      "sha256": "10ca5323c0e2dbecab113ba2c45b582c77cefa01636a0f91b10955f0ce31f09e",
+      "bytes": 227840,
+      "content_type": "application/msword"
+    }
+  ]
+}

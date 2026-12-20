@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80362",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80362&classid=1",
+  "fetched_at": "2026-12-20T00:05:43.392532814Z",
+  "page_sha256": "6eef2004090203b416613eefd2e5a30f8bbba01616b0eed94c3fe82e859c57fd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/11/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "114/2008/NĐ-CP",
+    "Trích yếu": "Hướng dẫn chi tiết thi hành một số điều của Luật Phá sản đối với doanh nghiệp hoạt động kinh doanh trong lĩnh vực bảo hiểm, chứng khoán và tài chính khác"
+  },
+  "files": [
+    {
+      "name": "82702_nd114cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82702_nd114cp.doc",
+      "path": "raw/vanban/80362/82702_nd114cp.doc",
+      "sha256": "8101f35e9bff662d1357c6fac7dee1f11b064b206d204a6c68200048b05e531e",
+      "bytes": 148992,
+      "content_type": "application/msword"
+    }
+  ]
+}

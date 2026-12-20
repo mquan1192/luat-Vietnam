@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94798",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94798&classid=1",
+  "fetched_at": "2026-12-19T23:58:02.165121175Z",
+  "page_sha256": "4680e42b1c9ba486d30491e4010a91ae8d5b416b0b87849823280f9a82e10a22",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "55/2010/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 142/2004/NĐ-CP ngày 08 tháng 7 năm 2004 của Chính phủ quy định xử phạt vi phạm hành chính về bưu chính, viễn thông và tần số vô tuyến điện"
+  },
+  "files": [
+    {
+      "name": "99708_nd55cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/99708_nd55cp.doc",
+      "path": "raw/vanban/94798/99708_nd55cp.doc",
+      "sha256": "4663c81ab666c94923b5f8fe79fca41dec3478ed5c74adee31cdba5882ee01d7",
+      "bytes": 95744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15257",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15257&classid=1",
+  "fetched_at": "2026-12-20T00:24:04.447347631Z",
+  "page_sha256": "b031cfae8cbbd7af8a2403bfeeddef3e607ae4cd27b23088348cb0693bc36ef0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "10/2006/NQ-CP",
+    "Trích yếu": "Nghị quyết về việc quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Điện Biên"
+  },
+  "files": [
+    {
+      "name": "15770_nq10cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15770_nq10cp.rtf",
+      "path": "raw/vanban/15257/15770_nq10cp.rtf",
+      "sha256": "f36d67ee607af2eb0efb28ccad43a5cc5edfb43dba8a0f1d00dfa87029d81c9b",
+      "bytes": 314368,
+      "content_type": "text/rtf"
+    }
+  ]
+}

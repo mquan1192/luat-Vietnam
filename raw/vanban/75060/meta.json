@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "75060",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=75060&classid=1",
+  "fetched_at": "2026-12-20T00:20:26.614371342Z",
+  "page_sha256": "821186483935668100897bd514e6515444b06c37e6c928453f1b7cd070aca03c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "12/2007/NĐ-CP",
+    "Trích yếu": "Quy định về công dân phục vụ có thời hạn trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "77219_nd12cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77219_nd12cp.doc",
+      "path": "raw/vanban/75060/77219_nd12cp.doc",
+      "sha256": "e4d7da7595adca8376eb4d2c21bc4d61e80ad1b981726f7fdbc7ac8623b7a426",
+      "bytes": 118272,
+      "content_type": "application/msword"
+    }
+  ]
+}

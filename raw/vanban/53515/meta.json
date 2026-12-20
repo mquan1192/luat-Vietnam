@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "53515",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=53515&classid=1",
+  "fetched_at": "2026-12-20T00:11:08.497305833Z",
+  "page_sha256": "6a6073c3b8f0da76c72a7f7eee66a3ff356967f52f93c0fc584aff46721028db",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "190/2007/NĐ-CP",
+    "Trích yếu": "Hướng dẫn một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội tự nguyện"
+  },
+  "files": [
+    {
+      "name": "55294_nd190cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/55294_nd190cp.doc",
+      "path": "raw/vanban/53515/55294_nd190cp.doc",
+      "sha256": "43ad2772480ef0a86972ef88052fb380c81e3b68658e6663b944372557c0f04e",
+      "bytes": 274432,
+      "content_type": "application/msword"
+    }
+  ]
+}

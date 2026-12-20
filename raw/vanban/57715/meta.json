@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "57715",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=57715&classid=1",
+  "fetched_at": "2026-12-20T00:10:07.887041443Z",
+  "page_sha256": "486048cf5ae53d5bbbb8825438c54b108f216a9dc88b6f8e84eec6c531d07050",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "15/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "59654_nd15cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/59654_nd15cp.doc",
+      "path": "raw/vanban/57715/59654_nd15cp.doc",
+      "sha256": "b030fd09f2cedc1168db7a5c2be4ee252546d468f9cae3bb91420b513381cd0f",
+      "bytes": 84992,
+      "content_type": "application/msword"
+    }
+  ]
+}

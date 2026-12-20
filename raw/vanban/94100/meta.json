@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94100",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94100&classid=1",
+  "fetched_at": "2026-12-19T23:58:41.403436527Z",
+  "page_sha256": "741fd3b5c0c2435e2558550a8e13cd679c83bc2e088aa54c40a560deec85339e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "38/2010/NĐ-CP",
+    "Trích yếu": "Về quản lý không gian, kiến trúc, cảnh quan đô thị"
+  },
+  "files": [
+    {
+      "name": "98699_nd38cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/98699_nd38cp.doc",
+      "path": "raw/vanban/94100/98699_nd38cp.doc",
+      "sha256": "0b4e0cfe70aba5d992745d52301ccaca9b5c77a3b06f201b8807e54fdffce03e",
+      "bytes": 136192,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90972",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90972&classid=1",
+  "fetched_at": "2026-12-20T00:01:32.422024630Z",
+  "page_sha256": "8d7fb5dc0792793555ddf08c16d1a9b93ddb2229f97814104f4bd2e88a2bc0d4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "81/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 106/2005/NĐ-CP ngày 17 tháng 8 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện lực về bảo vệ an toàn công trình lưới điện cao áp"
+  },
+  "files": [
+    {
+      "name": "94736_nd81cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94736_nd81cp.doc",
+      "path": "raw/vanban/90972/94736_nd81cp.doc",
+      "sha256": "ea5c3704a60184792ef0a030d6cd4bd4f9dca3be4ad76d28ba6f5fa9c6b5efe9",
+      "bytes": 45194,
+      "content_type": "application/msword"
+    }
+  ]
+}

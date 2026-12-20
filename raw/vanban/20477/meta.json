@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20477",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20477&classid=1",
+  "fetched_at": "2026-12-20T00:19:51.661015372Z",
+  "page_sha256": "8ac86b8226ed941a06bafb0f433182d5722be3844d9aff0b1bb23fa224626b09",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Chưa được phân loại",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "21/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Phan Rang - Tháp Chàm thuộc tỉnh Ninh Thuận"
+  },
+  "files": [
+    {
+      "name": "21096_21cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21096_21cp.doc",
+      "path": "raw/vanban/20477/21096_21cp.doc",
+      "sha256": "c5e1a2beffe08e9480dd40b6217b41ddef2beae7806841d142fba28b761b75ce",
+      "bytes": 44032,
+      "content_type": "application/msword"
+    }
+  ]
+}

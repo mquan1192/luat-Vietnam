@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "61197",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=61197&classid=1",
+  "fetched_at": "2026-12-20T00:09:27.125773613Z",
+  "page_sha256": "02e69d981efff2073fac09323f16db9015a4a4f50be059313b6a76918e4b0b8b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "34/2008/NĐ-CP",
+    "Trích yếu": "Quy định về tuyển dụng và quản lý người nước ngoài làm việc tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "63216_nd34cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/63216_nd34cp.doc",
+      "path": "raw/vanban/61197/63216_nd34cp.doc",
+      "sha256": "b71dfb8876767df82f3709fea9c8be25e533a84e9267b79d5c809cd23700fde2",
+      "bytes": 126976,
+      "content_type": "application/msword"
+    }
+  ]
+}

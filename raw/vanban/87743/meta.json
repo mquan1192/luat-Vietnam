@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "87743",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=87743&classid=1",
+  "fetched_at": "2026-12-20T00:02:29.453141704Z",
+  "page_sha256": "fbe0314f710d27494acac9736c3513b0fb465500f2d44da68e47a1737b0cc3a5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "54/2009/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa"
+  },
+  "files": [
+    {
+      "name": "91131_nd54cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91131_nd54cp.doc",
+      "path": "raw/vanban/87743/91131_nd54cp.doc",
+      "sha256": "03bb336f561241ccb4540fb09ccf5d2a50c5a5b7d39a055b5c961acde20dba12",
+      "bytes": 186880,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "88612",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88612&classid=1",
+  "fetched_at": "2026-12-20T00:02:25.240334153Z",
+  "page_sha256": "f9f249072cf396cbf9719c0687d8a4ef9833d04521f040eb6abd89c3c8fbdc7b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "56/2009/NĐ-CP",
+    "Trích yếu": "Về trợ giúp phát triển doanh nghiệp nhỏ và vừa"
+  },
+  "files": [
+    {
+      "name": "91865_nd56cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/07/91865_nd56cp.doc",
+      "path": "raw/vanban/88612/91865_nd56cp.doc",
+      "sha256": "eee7f17375d72419526a0a8b18929be235aad27db32e6115c352d1ba93098b31",
+      "bytes": 65296,
+      "content_type": "application/msword"
+    }
+  ]
+}

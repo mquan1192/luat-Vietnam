@@ -1,0 +1,152 @@
+{
+  "id": "vanban-73139",
+  "so_ky_hieu": "83/2008/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2008-07-31",
+  "trich_yeu": "Điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hộiđối với người lao động thực hiện chế độ tiền lương do người sử dụng lao động quyết định",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73139&classid=1",
+    "fetched_at": "2026-12-20T00:07:29.188849058Z",
+    "page_sha256": "3ebeba45c0e3ba545df25326bca263facb947f0d60ebb3cd2535e2cd36f36e9b",
+    "files": [
+      {
+        "name": "75198_nd83cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75198_nd83cp.doc",
+        "path": "raw/vanban/73139/75198_nd83cp.doc",
+        "sha256": "dd08991c3f19b793b112ef3282712dbe8ac4efe81d8ce3219899552a743ab830",
+        "bytes": 48128,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/83-2008-nd-cp.md",
+  "so_dieu": 7,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ _______ Số: 83/2008/NĐ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________________________ Hà Nội, ngày 31 tháng 7 năm 2008 |",
+        "NGHỊ ĐỊNH",
+        "Điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội",
+        "đối với người lao động thực hiện chế độ tiền lương",
+        "do người sử dụng lao động quyết định",
+        "_____________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Bộ luật Lao động ngày 23 tháng 6 năm 1994; Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động ngày 02 tháng 4 năm 2002; Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động ngày 29 tháng 11 năm 2006;",
+        "Căn cứ Luật Bảo hiểm xã hội ngày 29 tháng 6 năm 2006;",
+        "Xét đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội để làm căn cứ tính mức bình quân tiền lương, tiền công tháng đóng bảo hiểm xã hội đối với người lao động có thời gian đóng bảo hiểm xã hội theo chế độ tiền lương do người sử dụng lao động quyết định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Đối tượng áp dụng là người lao động đang tham gia bảo hiểm xã hội hoặc đang bảo lưu thời gian tham gia bảo hiểm xã hội có thời gian đóng bảo hiểm xã hội theo chế độ tiền lương do người sử dụng lao động quyết định, từ ngày 01 tháng 01 năm 2007 trở đi hưởng lương hưu, trợ cấp một lần khi nghỉ hưu, bảo hiểm xã hội một lần hoặc bị chết mà thân nhân được hưởng trợ cấp tuất một lần."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Mức điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội áp dụng đối với đối tượng quy định tại Điều 2 Nghị định này được quy định như sau:",
+        "1. Mức điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội được tính trên cơ sở chỉ số giá tiêu dùng bình quân năm do Tổng cục Thống kê, Bộ Kế hoạch và Đầu tư công bố hàng năm và được xác định bằng biểu thức sau:",
+        "Mức điều chỉnh tiền lương, tiền công đã đóng BHXH của năm t",
+        "=",
+        "Chỉ số giá tiêu dùng bình quân năm của năm liền kề trước năm người lao động hưởng BHXH tính theo gốc so sánh bình quân của năm 1994 bằng 100%",
+        "Chỉ số giá tiêu dùng bình quân năm của năm t tính theo gốc so sánh bình quân của năm 1994 bằng 100%",
+        "Mức điều chỉnh tiền lương, tiền công đã đóng BHXH của năm t",
+        "=",
+        "Chỉ số giá tiêu dùng bình quân năm của năm liền kề trước năm người lao động hưởng BHXH tính theo gốc so sánh bình quân của năm 1994 bằng 100%",
+        "Chỉ số giá tiêu dùng bình quân năm của năm t tính theo gốc so sánh bình quân của năm 1994 bằng 100%",
+        "Trong đó:",
+        "- t là năm bất kỳ trong giai đoạn điều chỉnh;",
+        "- Mức điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội của năm t được lấy tròn hai số lẻ và mức thấp nhất bằng một.",
+        "2. Mức điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội của các năm trước năm 1995 có mức điều chỉnh chung và bằng mức điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội của năm 1994."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Kinh phí thực hiện điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội để làm căn cứ tính mức bình quân tiền lương, tiền công tháng đóng bảo hiểm xã hội đối với người lao động quy định tại Điều 2 Nghị định này do quỹ bảo hiểm xã hội bảo đảm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "1. Bộ Lao động - Thương binh và Xã hội hướng dẫn thi hành Nghị định này.",
+        "2. Hằng năm, Bộ Lao động - Thương binh và Xã hội quy định cụ thể mức điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội đối với người lao động thực hiện chế độ tiền lương do người sử dụng lao động quyết định sau khi có ý kiến thống nhất của Bộ Tài chính về mức điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội được tính trên cơ sở quy định tại Điều 3 Nghị định này.",
+        "3. Bảo hiểm xã hội Việt Nam tổ chức thực hiện các quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "1. Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.",
+        "2. Các quy định tại Nghị định này được thực hiện từ ngày 01 tháng 01 năm 2007."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "Nơi nhận:",
+        "- Ban Bí thư Trung ương Đảng;",
+        "- Thủ tướng, các Phó Thủ tướng Chính phủ;",
+        "- Các Bộ, cơ quan ngang Bộ, cơ quan thuộc CP; Đã ký",
+        "- Văn phòng BCĐTW về phòng, chống tham nhũng;",
+        "- HĐND, UBND các tỉnh,",
+        "thành phố trực thuộc Trung ương;",
+        "- Văn phòng Trung ương và các Ban của Đảng;",
+        "- Văn phòng Chủ tịch nước;",
+        "- Hội đồng Dân tộc và các Ủy ban của Quốc hội;",
+        "- Văn phòng Quốc hội; Nguyễn Tấn Dũng",
+        "- Toà án nhân dân tối cao;",
+        "- Viện Kiểm sát nhân dân tối cao;",
+        "- Kiểm toán Nhà nước;",
+        "- BQL KKTCKQT Bờ Y;",
+        "- Ngân hàng Chính sách Xã hội;",
+        "- Ngân hàng Phát triển Việt Nam;",
+        "- UBTW Mặt trận Tổ quốc Việt Nam;",
+        "- Cơ quan Trung ương của các đoàn thể;",
+        "- VPCP: BTCN, các PCN,",
+        "các Vụ, Cục, đơn vị trực thuộc, Công báo;",
+        "- Lưu: Văn thư, KGVX (5b). A."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "115/2015/NĐ-CP",
+      "id": "congbao-18101"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

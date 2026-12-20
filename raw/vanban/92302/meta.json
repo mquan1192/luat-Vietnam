@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92302",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92302&classid=1",
+  "fetched_at": "2026-12-20T00:00:18.207162262Z",
+  "page_sha256": "73a2d9f300f4f7a9db4895f8e4a499182f4c92565c718a68d9b1dfcf4dda9dfc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2009",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "113/2009/NĐ-CP",
+    "Trích yếu": "Về giám sát và đánh giá đầu tư"
+  },
+  "files": [
+    {
+      "name": "96679_nd113cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96679_nd113cp.doc",
+      "path": "raw/vanban/92302/96679_nd113cp.doc",
+      "sha256": "0824757fb30cc224802fa5a4d227efb0cace2cf0fdb94b8f4d04768d6a0cdb8e",
+      "bytes": 282624,
+      "content_type": "application/msword"
+    }
+  ]
+}

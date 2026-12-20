@@ -474,6 +474,11 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "bi_tac_dong": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "120/2007/NĐ-CP",
+      "id": "vanban-33695"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "78/2017/NĐ-CP",
       "id": "congbao-24147"

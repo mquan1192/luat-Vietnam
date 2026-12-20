@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "85857",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=85857&classid=1",
+  "fetched_at": "2026-12-20T00:02:54.476491953Z",
+  "page_sha256": "1d08c38ee3d2807e23cc2f4c274d9467345e78f7910dda102f39b7fd595f74cb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/04/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "40/2009/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực thú y"
+  },
+  "files": [
+    {
+      "name": "88715_nd40cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/05/88715_nd40cp1.doc",
+      "path": "raw/vanban/85857/88715_nd40cp1.doc",
+      "sha256": "4498c0e80b7309ee52a5305d645de3f1748599d92fbb0eaf1cada32a6a0a820d",
+      "bytes": 212992,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "88716_nd40cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/05/88716_nd40cp2.doc",
+      "path": "raw/vanban/85857/88716_nd40cp2.doc",
+      "sha256": "e1483197d7a8df83864d7ab3535d3ca8b7c625d6c209f4dffcedebf8b68cc823",
+      "bytes": 160768,
+      "content_type": "application/msword"
+    }
+  ]
+}

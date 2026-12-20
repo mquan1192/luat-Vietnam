@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84687",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84687&classid=1",
+  "fetched_at": "2026-12-20T00:03:21.253900806Z",
+  "page_sha256": "9e8d69d13647f256dc506593eff0e6fc7220a5114a9416e17bd62e275bb8625e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/03/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "27/2008/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung Nghị định số 107/2004/NĐ-CP ngày 01 tháng 4 năm 2004 của Chính phủ quy định số lượng Phó Chủ tịch và cơ cấu thành viên Ủy ban nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "87465_nd27cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/03/87465_nd27cp.doc",
+      "path": "raw/vanban/84687/87465_nd27cp.doc",
+      "sha256": "035d276654de43a1eeaea70baa573d3722c0f6652e9b8bdf18c065fc87dfb8b0",
+      "bytes": 50176,
+      "content_type": "application/msword"
+    }
+  ]
+}

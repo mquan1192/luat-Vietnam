@@ -1680,5 +1680,18 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "112/2006/NĐ-CP",
+      "id": "vanban-16355"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2009/NĐ-CP",
+      "id": "vanban-83485"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

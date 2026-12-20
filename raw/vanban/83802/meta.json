@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83802",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83802&classid=1",
+  "fetched_at": "2026-12-20T00:03:41.628548001Z",
+  "page_sha256": "21a9960f9b5a0ed0cf91634dc498478d209ff00d171682722d0d0221970bb174",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "18/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều Nghị định số 97/2007/NĐ-CP ngày 07 tháng 6 năm 2007 của Chính phủ quy định việc xử lý vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan"
+  },
+  "files": [
+    {
+      "name": "86500_nd18cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86500_nd18cp.doc",
+      "path": "raw/vanban/83802/86500_nd18cp.doc",
+      "sha256": "770376f1861f32a36e308eeac7241f3009bf42829465478b29288a26275b0159",
+      "bytes": 157696,
+      "content_type": "application/msword"
+    }
+  ]
+}

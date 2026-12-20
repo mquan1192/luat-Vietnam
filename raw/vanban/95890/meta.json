@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "95890",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=95890&classid=1",
+  "fetched_at": "2026-12-20T00:01:26.304399814Z",
+  "page_sha256": "3ae9a0f60a284e246591c80850f0a9a8d1845b62b797ad17cb6df653aca91798",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "85/2009/NĐ-CP",
+    "Trích yếu": "Hướng dẫn thi hành Luật Đấu thầu và lựa chọn nhà thầu xây dựng theo Luật Xây dựng"
+  },
+  "files": [
+    {
+      "name": "100529_nd85cp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/07/100529_nd85cp.pdf",
+      "path": "raw/vanban/95890/100529_nd85cp.pdf",
+      "sha256": "6e27ae38f90470daf8c8d8a39c2f0da8e4b87d1d6acdb51f16b01374fe240f36",
+      "bytes": 4799485,
+      "content_type": "application/pdf"
+    }
+  ]
+}

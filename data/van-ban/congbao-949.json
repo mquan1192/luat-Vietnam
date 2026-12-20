@@ -1893,11 +1893,13 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "23/2009/NĐ-CP"
+      "so_ky_hieu": "23/2009/NĐ-CP",
+      "id": "vanban-84068"
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "34/2010/NĐ-CP"
+      "so_ky_hieu": "34/2010/NĐ-CP",
+      "id": "vanban-94320"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -1931,7 +1933,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "128/2008/NĐ-CP"
+      "so_ky_hieu": "128/2008/NĐ-CP",
+      "id": "vanban-81598"
     }
   ],
   "bi_tac_dong": [

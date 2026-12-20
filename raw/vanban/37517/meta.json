@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "37517",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=37517&classid=1",
+  "fetched_at": "2026-12-20T00:13:35.319535212Z",
+  "page_sha256": "793d18ab8a8f352722d75e0559cc14ad791aab7b38c2a43a7b35e9afa24548a9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "48/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh một số nội dung chính sách bán nhà ở thuộc sở hữu nhà nước cho người đang thuê theo Nghị định số 61/CP ngày 05 tháng 7 năm 1994 của Chính phủ và giá cho thuê nhà ở thuộc sở hữu nhà nước chưa được cải tạo, xây dựng lại."
+  },
+  "files": [
+    {
+      "name": "38996_nq48cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/38996_nq48cp.doc",
+      "path": "raw/vanban/37517/38996_nq48cp.doc",
+      "sha256": "7ff0f7a2bb30e0099ff622607265a77642261a44b54e7088ba99c7e07fa2d5b3",
+      "bytes": 64000,
+      "content_type": "application/msword"
+    }
+  ]
+}

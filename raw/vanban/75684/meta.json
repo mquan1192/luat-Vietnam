@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "75684",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=75684&classid=1",
+  "fetched_at": "2026-12-20T00:07:04.303170576Z",
+  "page_sha256": "e35b4faba5261acb6d319c5aa94e593fe9b9bff5b130753d340c1bd00941d1fd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nạm",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng, Huỳnh Đảm",
+    "Số, ký hiệu": "19/2008/NQLT/CP-UBTUMTTQVN",
+    "Trích yếu": "Về việc ban hành Quy chế phối hợp công tác của Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam"
+  },
+  "files": [
+    {
+      "name": "77864_nq19cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77864_nq19cp.doc",
+      "path": "raw/vanban/75684/77864_nq19cp.doc",
+      "sha256": "112840de4a9e862e72d54e460356c1d5b2f8ef9ea97884e61d283b3c0e2aec78",
+      "bytes": 95744,
+      "content_type": "application/msword"
+    }
+  ]
+}

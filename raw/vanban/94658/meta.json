@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94658",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94658&classid=1",
+  "fetched_at": "2026-12-19T23:58:12.021828790Z",
+  "page_sha256": "445b078a0d68708ad6b0cac63b69dc2b1cfee512c181a5cd67a16f7564a399d5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "50/2010/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế tài nguyên"
+  },
+  "files": [
+    {
+      "name": "100516_nd50cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/100516_nd50cp.doc",
+      "path": "raw/vanban/94658/100516_nd50cp.doc",
+      "sha256": "15ebf41fa6e116161ba0589ee3bb94521b803972d9112dceca1d9b8137dcbd41",
+      "bytes": 71680,
+      "content_type": "application/msword"
+    }
+  ]
+}

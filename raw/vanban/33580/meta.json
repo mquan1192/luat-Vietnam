@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "33580",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=33580&classid=1",
+  "fetched_at": "2026-12-20T00:14:50.181290261Z",
+  "page_sha256": "f10f50e00c5e76c520b992438bd656562a7aabae11e4bfaf73b78e06df9ebe16",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "116/2007/NĐ-CP",
+    "Trích yếu": "Giáo dục quốc phòng - an ninh"
+  },
+  "files": [
+    {
+      "name": "34959_nd116cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/34959_nd116cp.doc",
+      "path": "raw/vanban/33580/34959_nd116cp.doc",
+      "sha256": "3a82d73d27e2568813b1a75eb43f59d3d70cc2a85477ab9d593174d46279ca2e",
+      "bytes": 146432,
+      "content_type": "application/msword"
+    }
+  ]
+}

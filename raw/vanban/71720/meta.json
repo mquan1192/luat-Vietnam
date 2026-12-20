@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "71720",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=71720&classid=1",
+  "fetched_at": "2026-12-20T00:07:43.205082935Z",
+  "page_sha256": "40127fed8feb9a4f97fb651be48a11128315ed67ac53ba83f8b26d4d4c233583",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "77/2008/NĐ-CP",
+    "Trích yếu": "Về tư vấn pháp luật"
+  },
+  "files": [
+    {
+      "name": "73779_77cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/73779_77cp.doc",
+      "path": "raw/vanban/71720/73779_77cp.doc",
+      "sha256": "ae353cc764687c4a174533a1246e60eb7fe04ffcb5663ce9eee0cbcc1d2767cc",
+      "bytes": 99840,
+      "content_type": "application/msword"
+    }
+  ]
+}

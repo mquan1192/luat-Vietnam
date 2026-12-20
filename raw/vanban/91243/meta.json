@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91243",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91243&classid=1",
+  "fetched_at": "2026-12-20T00:01:07.478782004Z",
+  "page_sha256": "c8c637dde8b0fd64e56210fa4c2792013e7622399ac5d5007891e4dd1c3a34a6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "93/2009/NĐ-CP",
+    "Trích yếu": "Ban hành Quy chế quản lý và sử dụng viện trợ phi Chính phủ nước ngoài"
+  },
+  "files": [
+    {
+      "name": "95161_nd93cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/95161_nd93cp.doc",
+      "path": "raw/vanban/91243/95161_nd93cp.doc",
+      "sha256": "cb1c337926ee3243a85ba06ff1808b7c95a35a9274988e5f42f999f28fc2319f",
+      "bytes": 457216,
+      "content_type": "application/msword"
+    }
+  ]
+}

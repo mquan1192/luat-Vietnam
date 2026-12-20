@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21464",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21464&classid=1",
+  "fetched_at": "2026-12-20T00:18:33.648542650Z",
+  "page_sha256": "5ddc55718333d4fa99debda195c6291127c0bf081078f9ead6c08aced731697a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "44/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã Hương Sơ và xã Thủy An để thành lập các phường An Hòa, Hương Sơ, An Đông và An Tây thuộc thành phố Huế, tỉnh Thừa Thiên Huế"
+  },
+  "files": [
+    {
+      "name": "22083_nd44cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/22083_nd44cp.doc",
+      "path": "raw/vanban/21464/22083_nd44cp.doc",
+      "sha256": "591d847df3145f62b5a55b882d7a4fa8c59369894815d186e2bc6fc446bbf1d9",
+      "bytes": 47104,
+      "content_type": "application/msword"
+    }
+  ]
+}

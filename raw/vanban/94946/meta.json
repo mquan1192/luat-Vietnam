@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94946",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94946&classid=1",
+  "fetched_at": "2026-12-19T23:57:53.860447098Z",
+  "page_sha256": "7382c8c2c64a8e2a104cb85e7bc2872cd688cfcc6103d0f5bfc34ecbf633f53b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/06/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "58/2010/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "100158_nd58cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/06/100158_nd58cp.doc",
+      "path": "raw/vanban/94946/100158_nd58cp.doc",
+      "sha256": "d6494cbf984f05d09625158a501677046451516d447b116561e5aa7a5ceae5e6",
+      "bytes": 209408,
+      "content_type": "application/msword"
+    }
+  ]
+}

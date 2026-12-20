@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18455",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18455&classid=1",
+  "fetched_at": "2026-12-20T00:21:33.406162390Z",
+  "page_sha256": "805960b546a1cdbf5823f26c14ebfe9e1ffa819e0b1d21ee766ab0e8ad379c1c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "33/2006/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Quảng Bình"
+  },
+  "files": [
+    {
+      "name": "18974_nq33cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/18974_nq33cp.doc",
+      "path": "raw/vanban/18455/18974_nq33cp.doc",
+      "sha256": "969d5d3085f0c4548fe107dea8262fbace10cbf20b042003aaf5b76de5e7f1de",
+      "bytes": 397824,
+      "content_type": "application/msword"
+    }
+  ]
+}

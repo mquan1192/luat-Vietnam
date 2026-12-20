@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20475",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20475&classid=1",
+  "fetched_at": "2026-12-20T00:19:47.760807241Z",
+  "page_sha256": "03b36489eabf303d59a8731fafbb8923642e0a7836c6666440aed699990ed2c9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "23/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết Luật Thương mại về hoạt động mua bán hàng hoá và các hoạt động liên quan trực tiếp đến mua bán hàng hoá của doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "21094_nd23cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21094_nd23cp.doc",
+      "path": "raw/vanban/20475/21094_nd23cp.doc",
+      "sha256": "7cb2862fbe6bcb15f921de5901af24b9314dbba0db359a83267d511dce843758",
+      "bytes": 158720,
+      "content_type": "application/msword"
+    }
+  ]
+}

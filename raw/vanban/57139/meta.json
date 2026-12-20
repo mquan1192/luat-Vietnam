@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "57139",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=57139&classid=1",
+  "fetched_at": "2026-12-20T00:10:15.997308202Z",
+  "page_sha256": "b58eda069d04301ef65918d71d1465e9285f217f3821cc8b5169a2a085702481",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "12/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành Điều 176 của Bộ luật Lao động về hoãn hoặc ngừng đình công và giải quyết quyền lợi của tập thể lao động"
+  },
+  "files": [
+    {
+      "name": "59098_nd12cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/59098_nd12cp.doc",
+      "path": "raw/vanban/57139/59098_nd12cp.doc",
+      "sha256": "6542577dcf2bcc63b3b5ea4773425ce543d2b739caab43c2ae4280bd7625e633",
+      "bytes": 124928,
+      "content_type": "application/msword"
+    }
+  ]
+}

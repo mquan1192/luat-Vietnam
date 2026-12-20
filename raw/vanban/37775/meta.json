@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "37775",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=37775&classid=1",
+  "fetched_at": "2026-12-20T00:13:37.398766826Z",
+  "page_sha256": "09358942f29f242671ed52a372285febfae1f94fb65ebe493b1322b98bc0e907",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "138/2007/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của Quỹ đầu tư phát triển địa phương."
+  },
+  "files": [
+    {
+      "name": "39274_nd138cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/39274_nd138cp.doc",
+      "path": "raw/vanban/37775/39274_nd138cp.doc",
+      "sha256": "09fe7205c31f76be5d66817a32153f2e8c469d681381f5ff053bc6cb36886542",
+      "bytes": 122880,
+      "content_type": "application/msword"
+    }
+  ]
+}

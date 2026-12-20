@@ -115,5 +115,13 @@
       "so_ky_hieu": "158/2003/NĐ-CP",
       "id": "vanban-12395"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "123/2008/NĐ-CP",
+      "id": "vanban-81217"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

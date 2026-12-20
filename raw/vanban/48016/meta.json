@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "48016",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=48016&classid=1",
+  "fetched_at": "2026-12-20T00:12:03.145781483Z",
+  "page_sha256": "20b1aa8f59204094e06e2ae015c6cf8882bb4f0996d3f3be5f9e364a952c2196",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "171/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn Quỹ Nhất thuộc huyện Nghĩa Hưng, tỉnh Nam Định"
+  },
+  "files": [
+    {
+      "name": "49676_nd171cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/49676_nd171cp.doc",
+      "path": "raw/vanban/48016/49676_nd171cp.doc",
+      "sha256": "53e4fbcb52b72569527dac9f99d5a0dd014c0fec04b334645ec6c5d2ed4f89ba",
+      "bytes": 36864,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93655",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93655&classid=1",
+  "fetched_at": "2026-12-19T23:59:20.292456137Z",
+  "page_sha256": "6da7510f1c241cea28ddc1eb1ba0d3a3598e34edad508054b9c2beec269d23f8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "19/2010/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung các điểm c, d, g, h và i khoản 5 Điều 2 Nghị định số 25/2008/NĐ-CP ngày 04 tháng 3 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài nguyên và Môi trường"
+  },
+  "files": [
+    {
+      "name": "98072_nd19cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98072_nd19cp.doc",
+      "path": "raw/vanban/93655/98072_nd19cp.doc",
+      "sha256": "d49dc03a59c21669c6d64233ca6cf5715a2d69a0ff9126979052479537959d0f",
+      "bytes": 46592,
+      "content_type": "application/msword"
+    }
+  ]
+}

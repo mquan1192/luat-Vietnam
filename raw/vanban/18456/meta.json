@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18456",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18456&classid=1",
+  "fetched_at": "2026-12-20T00:21:29.442280992Z",
+  "page_sha256": "57c827c22cb168761eb13f6675f1b330051160f24ec2f96891511e037b769878",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "35/2006/NQ-CP",
+    "Trích yếu": "Về việc quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Đắk Lắk"
+  },
+  "files": [
+    {
+      "name": "18975_nq35cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/18975_nq35cp.doc",
+      "path": "raw/vanban/18456/18975_nq35cp.doc",
+      "sha256": "94f6697e4a2620cbb6b7de509f4b8f408ca01797c03f1edae2227eba0c3a3fd5",
+      "bytes": 294912,
+      "content_type": "application/msword"
+    }
+  ]
+}

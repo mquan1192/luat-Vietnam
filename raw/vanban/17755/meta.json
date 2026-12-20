@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17755",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17755&classid=1",
+  "fetched_at": "2026-12-20T00:22:04.731848566Z",
+  "page_sha256": "f2b94ac69efb57d8fb313ddab87ec31955666d48368c3145275e43fb1314c980",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "138/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành các quy định của Bộ luật dân sự về quan hệ dân sự có yếu tố nước ngoài"
+  },
+  "files": [
+    {
+      "name": "18274_nd138cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18274_nd138cp.doc",
+      "path": "raw/vanban/17755/18274_nd138cp.doc",
+      "sha256": "498a2088938f35747199b34cf8d16bcb3c62e75e8a004a69d40b09f792dc2079",
+      "bytes": 82432,
+      "content_type": "application/msword"
+    }
+  ]
+}

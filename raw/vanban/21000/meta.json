@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21000",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21000&classid=1",
+  "fetched_at": "2026-12-20T00:18:57.312429040Z",
+  "page_sha256": "c2c22d26e6570f4ffc35e94d0dc8c6b3290eb97a4defac5b5924a3d05785dc9c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "35/2007/NĐ-CP",
+    "Trích yếu": "Về giao dịch điện tử trong hoạt động ngân hàng"
+  },
+  "files": [
+    {
+      "name": "21623_nd35cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21623_nd35cp.doc",
+      "path": "raw/vanban/21000/21623_nd35cp.doc",
+      "sha256": "3de71901a18937dfbb16bc12d34584836b25e58c83f7ccefd90c9ceac3efadf3",
+      "bytes": 120832,
+      "content_type": "application/msword"
+    }
+  ]
+}

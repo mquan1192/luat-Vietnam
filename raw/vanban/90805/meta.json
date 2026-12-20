@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90805",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90805&classid=1",
+  "fetched_at": "2026-12-20T00:14:05.877280460Z",
+  "page_sha256": "bfad5bc5536994291c202c8c7273f63ea78c6c23e019f81fd8b640ec1521ebc4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "128/2007/NĐ-CP",
+    "Trích yếu": "Về dịch vụ chuyển phát"
+  },
+  "files": [
+    {
+      "name": "94217_nd128cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/09/94217_nd128cp.doc",
+      "path": "raw/vanban/90805/94217_nd128cp.doc",
+      "sha256": "71884f05c1c2769ad066e7fab3990323bf11f08175d0a9b1223fb691da9127f8",
+      "bytes": 95232,
+      "content_type": "application/msword"
+    }
+  ]
+}

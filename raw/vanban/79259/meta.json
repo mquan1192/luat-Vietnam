@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "79259",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=79259&classid=1",
+  "fetched_at": "2026-12-20T00:05:52.918638126Z",
+  "page_sha256": "91899a5341bbcba63a604268bd3058f188d101bf1d583f7da41894b46ccea8ce",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "111/2008/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu vùng đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "81519_nd111cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/10/81519_nd111cp.doc",
+      "path": "raw/vanban/79259/81519_nd111cp.doc",
+      "sha256": "f2d1dcc5304141e9e82616f8ee6d384e70d6fd468708bf61dc37455ee14726b4",
+      "bytes": 64512,
+      "content_type": "application/msword"
+    }
+  ]
+}

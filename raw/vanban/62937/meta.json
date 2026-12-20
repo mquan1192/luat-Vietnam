@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "62937",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=62937&classid=1",
+  "fetched_at": "2026-12-20T00:09:21.107504820Z",
+  "page_sha256": "dcfb4641f9e10726c43bcd4aa22abb2fa88ee67c47aeac1d72185096cb10c280",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "36/2008/NĐ-CP",
+    "Trích yếu": "Về quản lý tàu bay không người lái và các phương tiện bay siêu nhẹ"
+  },
+  "files": [
+    {
+      "name": "64996_nd36cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/64996_nd36cp.doc",
+      "path": "raw/vanban/62937/64996_nd36cp.doc",
+      "sha256": "704c009e9d12e64559d84e54672609993e7e906010ea9f55336f5d8b72223cbf",
+      "bytes": 75776,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "69339",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=69339&classid=1",
+  "fetched_at": "2026-12-20T00:08:01.455173145Z",
+  "page_sha256": "39f6ad7c553413e41506d962fc433b237c0fddfebd603bdb92c9a8bc77fcf3ed",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/06/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "71/2008/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 19/2005/NĐ-CP ngày 28 tháng 02 năm 2005 của Chính phủ quy định điều kiện, thủ tục thành lập và hoạt động của tổ chức giới thiệu việc làm"
+  },
+  "files": [
+    {
+      "name": "71458_nd71cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/06/71458_nd71cp.doc",
+      "path": "raw/vanban/69339/71458_nd71cp.doc",
+      "sha256": "c7a9a02752697ef3c9cbb758ca501829a4a1433b807a0589d43e64a2fd5d569c",
+      "bytes": 120320,
+      "content_type": "application/msword"
+    }
+  ]
+}

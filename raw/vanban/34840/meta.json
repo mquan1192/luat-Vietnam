@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "34840",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=34840&classid=1",
+  "fetched_at": "2026-12-20T00:14:01.859038972Z",
+  "page_sha256": "defddc88035b3acd206173635d7fb2bd043d585e036f73e8e2076de76098c91f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "130/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Sơn Tây thuộc tỉnh Hà Tây"
+  },
+  "files": [
+    {
+      "name": "36279_nd130cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/36279_nd130cp.doc",
+      "path": "raw/vanban/34840/36279_nd130cp.doc",
+      "sha256": "f8b01bba4ad40f37a90aef1e0bb438e5a8e3e6631667305c9fadc4b15d69cba4",
+      "bytes": 45568,
+      "content_type": "application/msword"
+    }
+  ]
+}

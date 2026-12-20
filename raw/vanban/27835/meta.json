@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "27835",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=27835&classid=1",
+  "fetched_at": "2026-12-20T00:17:16.862112991Z",
+  "page_sha256": "d72c8e3b64995c0ca346e9b7b79c9c6127d725299811ec4aae7517802e08cf79",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "78/2007/NĐ-CP",
+    "Trích yếu": "Về đầu tư theo hình thức Hợp đồng Xây dựng-Kinh doanh-Chuyển giao, Hợp đồng Xây dựng-Chuyển giao-Kinh doanh, Hợp đồng Xây dựng-Chuyển giao"
+  },
+  "files": [
+    {
+      "name": "28774_nd78cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/28774_nd78cp.doc",
+      "path": "raw/vanban/27835/28774_nd78cp.doc",
+      "sha256": "dc35d7ecd22a3b3249c7b5466faa32714b9b105892e0b37385c404cf57cf1af1",
+      "bytes": 183808,
+      "content_type": "application/msword"
+    }
+  ]
+}

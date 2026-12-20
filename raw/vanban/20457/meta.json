@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20457",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20457&classid=1",
+  "fetched_at": "2026-12-20T00:19:53.749534849Z",
+  "page_sha256": "64937d58a57d61a418d7e5c59a0b352ea5c0dd7c58efa7ea6b14899d5c3b9e9b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "20/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường, huyện; thành lập các phường thuộc thị xã Hà Tĩnh; thành lập huyện Lộc Hà, tỉnh Hà Tĩnh"
+  },
+  "files": [
+    {
+      "name": "21076_nd20cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21076_nd20cp.doc",
+      "path": "raw/vanban/20457/21076_nd20cp.doc",
+      "sha256": "f110726d8670616808c348ef00bd7e194c086a6e5d7a796b193cac9e4105a6f4",
+      "bytes": 58880,
+      "content_type": "application/msword"
+    }
+  ]
+}

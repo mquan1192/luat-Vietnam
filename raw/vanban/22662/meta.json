@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22662",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22662&classid=1",
+  "fetched_at": "2026-12-20T00:17:48.487703912Z",
+  "page_sha256": "38a6fd35929a21440a9c313237229dfeee3561d40fa1bfb95aec0a332aa3f83a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "67/2007/NĐ-CP",
+    "Trích yếu": "Về chính sách trợ giúp các đối tượng bảo trợ xã hội"
+  },
+  "files": [
+    {
+      "name": "23301_nd67cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/23301_nd67cp.doc",
+      "path": "raw/vanban/22662/23301_nd67cp.doc",
+      "sha256": "072546b376234447cf63c4aeaef69fd9728f31170bc8008c5d485ffee64dfe58",
+      "bytes": 132608,
+      "content_type": "application/msword"
+    }
+  ]
+}

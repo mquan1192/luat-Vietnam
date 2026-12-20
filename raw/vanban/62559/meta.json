@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "62559",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=62559&classid=1",
+  "fetched_at": "2026-12-20T00:09:01.436158253Z",
+  "page_sha256": "900c481925b621fb80869a180f9437e67f42021fdd3785a3a2283c4cd2256de5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "44/2008/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều của Nghị định số 198/2004/NĐ-CP ngày 03 tháng 12 năm 2004 của Chính phủ về thu tiền sử dụng đất"
+  },
+  "files": [
+    {
+      "name": "64620_nd44cp.tif",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/64620_nd44cp.tif",
+      "path": "raw/vanban/62559/64620_nd44cp.tif",
+      "sha256": "609567dbe76f9e87ee406cc4c4904cd26b30de3c90952551b300960356187d7c",
+      "bytes": 2067434,
+      "content_type": "image/tiff"
+    }
+  ]
+}

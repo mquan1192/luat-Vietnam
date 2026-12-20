@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22139",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22139&classid=1",
+  "fetched_at": "2026-12-20T00:18:08.801309994Z",
+  "page_sha256": "42284f20b7a32185c34f4e3046240d1bfd7470ec49752f184cbffd5cb5f9bef6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "57/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn Châu Hưng thuộc huyện Vĩnh Lợi,"
+  },
+  "files": [
+    {
+      "name": "22758_nd57cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22758_nd57cp.doc",
+      "path": "raw/vanban/22139/22758_nd57cp.doc",
+      "sha256": "0d389d1f05fbe9946347c80bfab3a5aaa0cde14f00d2095f0fb00ab9e41f6a0e",
+      "bytes": 50688,
+      "content_type": "application/msword"
+    }
+  ]
+}

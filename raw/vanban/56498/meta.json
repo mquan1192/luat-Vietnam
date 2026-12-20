@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "56498",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=56498&classid=1",
+  "fetched_at": "2026-12-20T00:10:28.323268529Z",
+  "page_sha256": "f0800911792d8474de8209c635f0a853056bf2b7c82ba407d28f2260eae61e48",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/2008/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Sóc Trăng"
+  },
+  "files": [
+    {
+      "name": "58594_nq4cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/58594_nq4cp.doc",
+      "path": "raw/vanban/56498/58594_nq4cp.doc",
+      "sha256": "e6ef9a981915e445b43a4de9d2fceadfe83701dc1f1f60049221d7cc08cc8761",
+      "bytes": 387072,
+      "content_type": "application/msword"
+    }
+  ]
+}

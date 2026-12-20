@@ -2,18 +2,18 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 7.538 văn bản: **0 lỗi**, 332 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 8.214 văn bản: **0 lỗi**, 366 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
 | Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 1 |
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
-| Số điều nhảy cóc | Cảnh báo | 64 |
-| Không bắt đầu từ Điều 1 | Cảnh báo | 40 |
+| Số điều nhảy cóc | Cảnh báo | 70 |
+| Không bắt đầu từ Điều 1 | Cảnh báo | 41 |
 | Không thấy câu kết "... thông qua" | Cảnh báo | 23 |
-| File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 190 |
-| Chưa có toàn văn | Cảnh báo | 14 |
+| File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 192 |
+| Chưa có toàn văn | Cảnh báo | 39 |
 
 ## Thiếu phần file nguồn (văn bản chia nhiều số Công báo)
 
@@ -78,12 +78,18 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [56/CP](../kb/luat/van-ban/nghi-dinh/56-cp-1996.md) (vanban-3258): thiếu Điều 7
 - [07/1997/QHX](../kb/luat/van-ban/luat/07-1997-qhx.md) (vanban-3327): thiếu Điều 10, thiếu Điều 106
 - [07/1997/QH](../kb/luat/van-ban/luat/07-1997-qh.md) (vanban-3342): thiếu Điều 106
+- [126/2007/NĐ-CP](../kb/luat/van-ban/nghi-dinh/126-2007-nd-cp.md) (vanban-34839): thiếu Điều 16
+- [56/2007/NQ-CP](../kb/luat/van-ban/nghi-quyet/56-2007-nq-cp.md) (vanban-48015): thiếu Điều 2
 - [08/1998/QH](../kb/luat/van-ban/luat/08-1998-qh.md) (vanban-5604): thiếu Điều 48
+- [34/2008/NĐ-CP](../kb/luat/van-ban/nghi-dinh/34-2008-nd-cp.md) (vanban-61197): thiếu Điều 10
+- [50/2008/NĐ-CP](../kb/luat/van-ban/nghi-dinh/50-2008-nd-cp.md) (vanban-63878): thiếu Điều 15
+- [11/2008/NQ-CP](../kb/luat/van-ban/nghi-quyet/11-2008-nq-cp.md) (vanban-64961): thiếu Điều 2
 - [12/CP](../kb/luat/van-ban/nghi-dinh/12-cp-1997.md) (vanban-6666): thiếu Điều 20
 - [55/CP](../kb/luat/van-ban/nghi-dinh/55-cp-1996.md) (vanban-6875): thiếu Điều 3
 - [51/CP](../kb/luat/van-ban/nghi-dinh/51-cp-1997.md) (vanban-6889): thiếu Điều 17
 - [16/1999/QH10](../kb/luat/van-ban/luat/16-1999-qh10.md) (vanban-7231): thiếu Điều 15, thiếu Điều 47
 - [40/2009/QH12](../kb/luat/van-ban/luat/40-2009-qh12.md) (vanban-92348): thiếu Điều 36
+- [05/2010/NĐ-CP](../kb/luat/van-ban/nghi-dinh/05-2010-nd-cp.md) (vanban-92824): thiếu Điều 5
 - [64/2001/NĐ-CP](../kb/luat/van-ban/nghi-dinh/64-2001-nd-cp.md) (vanban-9738): thiếu Điều 17
 
 ## Không bắt đầu từ Điều 1
@@ -121,6 +127,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [30/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/30-2003-nd-cp.md) (vanban-11744): điều đầu tiên là Điều 2
 - [100/2004/NĐ-CP](../kb/luat/van-ban/nghi-dinh/100-2004-nd-cp.md) (vanban-12674): điều đầu tiên là Điều 2
 - [88/NĐ-CP](../kb/luat/van-ban/nghi-dinh/88-nd-cp-2006.md) (vanban-15698): điều đầu tiên là Điều 2
+- [99/2006/NĐ-CP](../kb/luat/van-ban/nghi-dinh/99-2006-nd-cp.md) (vanban-15935): điều đầu tiên là Điều 2
 - [564/2018/UBTVQH14](../kb/luat/van-ban/nghi-quyet/564-2018-ubtvqh14.md) (vanban-194794): điều đầu tiên là Điều 2
 - [255/2025/QH15](../kb/luat/van-ban/nghi-quyet/255-2025-qh15.md) (vanban-216740): điều đầu tiên là Điều 2
 - [256/2025/QH15](../kb/luat/van-ban/nghi-quyet/256-2025-qh15.md) (vanban-216741): điều đầu tiên là Điều 2
@@ -347,6 +354,8 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [4126/BTC-CST](../kb/luat/van-ban/cong-van/4126-btc-cst-2014.md) (congbao-9069): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [2103/BNN-VP](../kb/luat/van-ban/cong-van/2103-bnn-vp-2011.md) (congbao-9529): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [532/TTg](../kb/luat/van-ban/nghi-dinh/532-ttg-1955.md) (vanban-1114): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [05/2007/NĐ-CP](../kb/luat/van-ban/nghi-dinh/05-2007-nd-cp.md) (vanban-19635): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [08/2007/NĐ-CP](../kb/luat/van-ban/nghi-dinh/08-2007-nd-cp.md) (vanban-19836): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 
 ## Chưa có toàn văn
 
@@ -364,3 +373,28 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [21/2002/NĐ-CP](../kb/luat/van-ban/nghi-dinh/21-2002-nd-cp.md) (vanban-10387): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
 - [205/2004/NĐ-CP](../kb/luat/van-ban/nghi-dinh/205-2004-nd-cp.md) (vanban-13649): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
 - [204/2004/NĐ-CP](../kb/luat/van-ban/nghi-dinh/204-2004-nd-cp.md) (vanban-13651): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [92/2007/NĐ-CP](../kb/luat/van-ban/nghi-dinh/92-2007-nd-cp.md) (vanban-26935): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [85/NĐ-CP](../kb/luat/van-ban/nghi-dinh/85-nd-cp-2007.md) (vanban-27495): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [98/2007/NĐ-CP](../kb/luat/van-ban/nghi-dinh/98-2007-nd-cp.md) (vanban-27555): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [119/2007/NĐ-CP](../kb/luat/van-ban/nghi-dinh/119-2007-nd-cp.md) (vanban-33075): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [118/2007/NĐ-CP](../kb/luat/van-ban/nghi-dinh/118-2007-nd-cp.md) (vanban-33316): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [09/NĐ-CP](../kb/luat/van-ban/nghi-dinh/09-nd-cp-2007.md) (vanban-35155): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [141/2007/NĐ-CP](../kb/luat/van-ban/nghi-dinh/141-2007-nd-cp.md) (vanban-38115): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [51/2007/NQ-CP](../kb/luat/van-ban/nghi-quyet/51-2007-nq-cp.md) (vanban-42658): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [54/2007/NQ-CP](../kb/luat/van-ban/nghi-quyet/54-2007-nq-cp.md) (vanban-46117): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [44/2008/NĐ-CP](../kb/luat/van-ban/nghi-dinh/44-2008-nd-cp.md) (vanban-62559): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [88/2007/NĐ-CP](../kb/luat/van-ban/nghi-dinh/88-2007-nd-cp.md) (vanban-75457): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [03/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/03-2009-nd-cp.md) (vanban-82317): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [05/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/05-2009-nd-cp.md) (vanban-82599): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [30/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/30-2009-nd-cp.md) (vanban-88023): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [26/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/26-2009-nd-cp.md) (vanban-88025): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [04/NĐ-CP](../kb/luat/van-ban/nghi-dinh/04-nd-cp-2009.md) (vanban-88122): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [02/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/02-2009-nd-cp.md) (vanban-88124): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [56/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/56-2009-nd-cp.md) (vanban-88612): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [68/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/68-2009-nd-cp.md) (vanban-89903): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [73/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/73-2009-nd-cp.md) (vanban-90497): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [79/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/79-2009-nd-cp.md) (vanban-90807): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
+- [81/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/81-2009-nd-cp.md) (vanban-90972): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [82/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/82-2009-nd-cp.md) (vanban-90982): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [95/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/95-2009-nd-cp.md) (vanban-91306): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+- [97/2009/NĐ-CP](../kb/luat/van-ban/nghi-dinh/97-2009-nd-cp.md) (vanban-91335): Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).

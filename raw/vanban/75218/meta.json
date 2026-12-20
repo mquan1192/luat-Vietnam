@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "75218",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=75218&classid=1",
+  "fetched_at": "2026-12-20T00:06:58.184893233Z",
+  "page_sha256": "9cb8ac3c60ee28fbc24e362cbfec2236e1b0ab0fe1bf078f9058e146bf3a7cb2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "96/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ngân hàng Nhà nước Việt Nam"
+  },
+  "files": [
+    {
+      "name": "77397_nd96cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77397_nd96cp.doc",
+      "path": "raw/vanban/75218/77397_nd96cp.doc",
+      "sha256": "19b6b7804d2a552643520e7c233de82b0e9ab2c88f8646121d8ad5573de2166d",
+      "bytes": 74240,
+      "content_type": "application/msword"
+    }
+  ]
+}

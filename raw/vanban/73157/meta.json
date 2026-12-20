@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73157",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73157&classid=1",
+  "fetched_at": "2026-12-20T00:08:05.396268649Z",
+  "page_sha256": "8cbde0815cc515958115969391c12a17291ef292403abb2180476ef4ccef9377",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "69/2008/NĐ-CP",
+    "Trích yếu": "Về chính sách khuyến khích xã hội hóa đối với các hoạt động trong lĩnh vực giáo dục, dạy nghề, y tế, văn hóa, thể thao, môi trường"
+  },
+  "files": [
+    {
+      "name": "75216_nd69cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75216_nd69cp.doc",
+      "path": "raw/vanban/73157/75216_nd69cp.doc",
+      "sha256": "c2d05924af04352be02e0e67abbfc2633a2404cdbdfc64adc0cc186a607cd755",
+      "bytes": 102400,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -218,5 +218,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "115/2007/NĐ-CP",
+      "id": "vanban-30998"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

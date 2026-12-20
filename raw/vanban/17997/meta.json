@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17997",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17997&classid=1",
+  "fetched_at": "2026-12-20T00:21:46.209469756Z",
+  "page_sha256": "ae4e8b4ab8674a05a047ece7cda76172cf2ddb92feeb666b78a93ab612a24f71",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "143/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính phường, quận; thành lập phường thuộc quận Gò Vấp, quận 12 và quận Tân Bình, thành phố Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "18516_nd143cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18516_nd143cp.doc",
+      "path": "raw/vanban/17997/18516_nd143cp.doc",
+      "sha256": "f65f3944fa29280873d1d314d711562b9a457db6b987563865c94c027f00153f",
+      "bytes": 47104,
+      "content_type": "application/msword"
+    }
+  ]
+}

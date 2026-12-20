@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "57075",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=57075&classid=1",
+  "fetched_at": "2026-12-20T00:10:10.374413128Z",
+  "page_sha256": "451222d0360a171327019470a0eee274aec85d8f9ce59b19e0e89910df30e821",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "14/2008/NĐ-CP",
+    "Trích yếu": "Quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh"
+  },
+  "files": [
+    {
+      "name": "59034_nd14cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/59034_nd14cp.doc",
+      "path": "raw/vanban/57075/59034_nd14cp.doc",
+      "sha256": "3397a11b78bb27206303549b8bc85a5c418749e5fed334753f60f2b3a7b30642",
+      "bytes": 79872,
+      "content_type": "application/msword"
+    }
+  ]
+}

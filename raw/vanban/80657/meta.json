@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80657",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80657&classid=1",
+  "fetched_at": "2026-12-20T00:05:37.443527720Z",
+  "page_sha256": "e22d015519be0d8c856ae7b0dbb6c8508bc79a64295f364435e4184a0a9b9427",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "115/2008/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 143/2003/NĐ-CP ngày 28 tháng 11 năm 2003 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Khai thác và Bảo vệ công trình thuỷ lợi"
+  },
+  "files": [
+    {
+      "name": "83056_nd115cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/83056_nd115cp.doc",
+      "path": "raw/vanban/80657/83056_nd115cp.doc",
+      "sha256": "1070062c9b9952db18a48dbbcc4a49c6619404b22282caea0f9c227acf7351b4",
+      "bytes": 134144,
+      "content_type": "application/msword"
+    }
+  ]
+}

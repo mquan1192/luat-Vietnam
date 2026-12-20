@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20915",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20915&classid=1",
+  "fetched_at": "2026-12-20T00:24:02.224211272Z",
+  "page_sha256": "4efd916839d61146f8e077fc46d0d747bd7ec3061d3812d2cd5bc115715fd29f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/08/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "84/2006/NĐ-CP",
+    "Trích yếu": "Quy định về bồi thường thiệt hại, xử lý kỷ luật, xử phạt vi phạm hành chính trong thực hành tiết kiệm, chống lãng phí"
+  },
+  "files": [
+    {
+      "name": "21534_nd84cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21534_nd84cp.doc",
+      "path": "raw/vanban/20915/21534_nd84cp.doc",
+      "sha256": "8ecf004ca9f71db69a2886a7cd6294cc0a54fdb45bf382a586a5b18d75e4dc13",
+      "bytes": 134144,
+      "content_type": "application/msword"
+    }
+  ]
+}

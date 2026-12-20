@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81236",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81236&classid=1",
+  "fetched_at": "2026-12-20T00:05:21.431737200Z",
+  "page_sha256": "84347f3ef8978384a0ebdab8082b64ed8c9429ee363687bc1611f4f51745e51b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "121/2008/NĐ-CP",
+    "Trích yếu": "Về hoạt động đầu tư trong lĩnh vực bưu chính, viễn thông"
+  },
+  "files": [
+    {
+      "name": "83655_nd121cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83655_nd121cp.doc",
+      "path": "raw/vanban/81236/83655_nd121cp.doc",
+      "sha256": "c8ec2c6def615c8dc8fd10f0302829494b28af1338ea0c1b4579fb9c38168bc6",
+      "bytes": 84480,
+      "content_type": "application/msword"
+    }
+  ]
+}

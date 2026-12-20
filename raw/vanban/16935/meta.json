@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16935",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16935&classid=1",
+  "fetched_at": "2026-12-20T00:22:50.559429047Z",
+  "page_sha256": "ab83b97695654ea823aed644c230ce0896334001c5d999f3c9cc172d231765bc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "121/2006/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 116/2003/NĐ-CP ngày 10 tháng 10 năm 2003 của Chính phủ về việc tuyển dụng, sử dụng và quản lý cán bộ, công chức trong các đơn vị sự nghiệp của Nhà nước"
+  },
+  "files": [
+    {
+      "name": "17414_nd121cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/17414_nd121cp.doc",
+      "path": "raw/vanban/16935/17414_nd121cp.doc",
+      "sha256": "f9c1f42961d7c4d0d18935dee85cb3b7ccc89b76b49777a9afa87fb81b9405ac",
+      "bytes": 63488,
+      "content_type": "application/msword"
+    }
+  ]
+}

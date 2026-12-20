@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73497",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73497&classid=1",
+  "fetched_at": "2026-12-20T00:09:36.271460533Z",
+  "page_sha256": "359a0bd368a14020cb5e12ba5c96cbddae64d720674d9fca26f1483451a1bd2e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "31/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Hải Lăng, huyện Triệu Phong để mở rộng địa giới hành chính thị xã Quảng Trị; điều chỉnh địa giới hành chính xã, phường để thành lập phường thuộc thị xã Quảng Trị tỉnh Quảng Trị"
+  },
+  "files": [
+    {
+      "name": "75576_nd31cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75576_nd31cp.doc",
+      "path": "raw/vanban/73497/75576_nd31cp.doc",
+      "sha256": "90a6c8b3df8d01d0c3046c611c48324d37dcc157738f844065aa91dafe2425ce",
+      "bytes": 39424,
+      "content_type": "application/msword"
+    }
+  ]
+}

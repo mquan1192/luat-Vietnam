@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93220",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93220&classid=1",
+  "fetched_at": "2026-12-19T23:59:38.262340382Z",
+  "page_sha256": "2f6bd50ece09364208d42f3e5580271876e7e32344a515fd1cc6544e24c561bf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/02/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "09/2010/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 110/2004/NĐ-CP ngày 08 tháng 4 năm 2004 của Chính phủ về công tác văn thư"
+  },
+  "files": [
+    {
+      "name": "97507_nd9cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/02/97507_nd9cp.doc",
+      "path": "raw/vanban/93220/97507_nd9cp.doc",
+      "sha256": "f9c2e2e62572d7874eb7a8ff6766a86f0702c7c65e37a6e0d6a84ed0321a73d6",
+      "bytes": 66048,
+      "content_type": "application/msword"
+    }
+  ]
+}

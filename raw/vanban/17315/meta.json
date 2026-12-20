@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17315",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17315&classid=1",
+  "fetched_at": "2026-12-20T00:22:34.660320749Z",
+  "page_sha256": "d88067289d75a1350b2109fa25ac3c4b118c503a400048559bff3124c6d7aca0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "27/2006/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Thanh Hóa"
+  },
+  "files": [
+    {
+      "name": "17834_nq27cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/17834_nq27cp.doc",
+      "path": "raw/vanban/17315/17834_nq27cp.doc",
+      "sha256": "bc3877f4a188fc73d1ad7ca7378079abecbc4acc3c4e5820ec2b2331af946b47",
+      "bytes": 435712,
+      "content_type": "application/msword"
+    }
+  ]
+}

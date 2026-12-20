@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "61617",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=61617&classid=1",
+  "fetched_at": "2026-12-20T00:09:29.313054694Z",
+  "page_sha256": "e04f3a19ef10b26aff441d7f660c01bb5faa6af25638aca59a1cd8b5e1f9f049",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "07//2008/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Kiên Giang"
+  },
+  "files": [
+    {
+      "name": "63676_nq7cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/63676_nq7cp.doc",
+      "path": "raw/vanban/61617/63676_nq7cp.doc",
+      "sha256": "8a440174969bc917d305b00c0014b72bfd1932c2125b74a6872d0fa5d2e3d01e",
+      "bytes": 416256,
+      "content_type": "application/msword"
+    }
+  ]
+}

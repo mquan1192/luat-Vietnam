@@ -1,0 +1,29 @@
+{
+  "id": "vanban-88122",
+  "so_ky_hieu": "04/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-01-19",
+  "trich_yeu": "Về việc thành lập thành phố Hưng Yên thuộc tỉnh Hưng Yên",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88122&classid=1",
+    "fetched_at": "2026-12-20T00:04:18.913095020Z",
+    "page_sha256": "2c65c480001774a6f7fd6174d0ea32355c17361d5899c86c33de56f36e20232f",
+    "files": [
+      {
+        "name": "91120_nd4cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91120_nd4cp.doc",
+        "path": "raw/vanban/88122/91120_nd4cp.doc",
+        "sha256": "6f1086ac5b6dd2581d42580e587d1f22f910ca01cc75da4ee95dd8ecc894c7dd",
+        "bytes": 10114,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/04-nd-cp-2009.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+}

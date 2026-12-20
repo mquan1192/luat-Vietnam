@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "87846",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=87846&classid=1",
+  "fetched_at": "2026-12-20T00:02:35.518999389Z",
+  "page_sha256": "7b0baa86522998d64f6d6d1241838a0ce7c769708be7b99de2410bb8301c1eca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "52/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Quản lý, sử dụng tài sản nhà nước"
+  },
+  "files": [
+    {
+      "name": "91132_nd52cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91132_nd52cp.doc",
+      "path": "raw/vanban/87846/91132_nd52cp.doc",
+      "sha256": "7f5db1c889a80193d99f4d0bcabd48912174485c589904585033fefee7c3c63d",
+      "bytes": 270336,
+      "content_type": "application/msword"
+    }
+  ]
+}

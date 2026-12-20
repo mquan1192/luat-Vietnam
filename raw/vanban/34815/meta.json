@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "34815",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=34815&classid=1",
+  "fetched_at": "2026-12-20T00:14:16.517502700Z",
+  "page_sha256": "1e00ee0a9b3a44e980c63a9d3b1d2ebf9b84c1d6bfb713ee17c007a5943cc5d0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "44/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh Quy hoạch sử dụng đất đến năm 2010và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Sơn La"
+  },
+  "files": [
+    {
+      "name": "36254_nq44cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/36254_nq44cp.doc",
+      "path": "raw/vanban/34815/36254_nq44cp.doc",
+      "sha256": "d8434d7e356264614056aadea2ee47bcfc4034131efb739050c370890a42adbc",
+      "bytes": 429056,
+      "content_type": "application/msword"
+    }
+  ]
+}

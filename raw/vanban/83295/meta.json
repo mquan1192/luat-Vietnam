@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83295",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83295&classid=1",
+  "fetched_at": "2026-12-20T00:04:21.003445295Z",
+  "page_sha256": "be50d5ddd0039f4812ecf712df9b69f4ecc659a94906ccb30bbc4578f4014aea",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "03/NĐ-CP",
+    "Trích yếu": "Về việc thành lập phường thuộc thị xã Hồng Lĩnh; điều chỉnh địa giới hành chính xã để mở rộng thị trấn Hương Khêthuộc huyện Hương Khê, tỉnh Hà Tĩnh"
+  },
+  "files": [
+    {
+      "name": "85996_nd3cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/85996_nd3cp.doc",
+      "path": "raw/vanban/83295/85996_nd3cp.doc",
+      "sha256": "9d08957683932f9c9e2f59aeaaebc6734e6b7b0ead2f70d127133bd961acf64a",
+      "bytes": 50688,
+      "content_type": "application/msword"
+    }
+  ]
+}

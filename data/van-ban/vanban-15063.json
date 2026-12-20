@@ -460,5 +460,13 @@
       "so_ky_hieu": "60/2002/NĐ-CP",
       "id": "vanban-10696"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "40/2007/NĐ-CP",
+      "id": "vanban-21175"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

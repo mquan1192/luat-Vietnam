@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92556",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92556&classid=1",
+  "fetched_at": "2026-12-20T00:00:12.218437941Z",
+  "page_sha256": "c9f1e5197baf2d36fff447064ac2bbf4172c62d7b9a2d772a2d90893766dc4e8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "116/2009/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực dạy nghề"
+  },
+  "files": [
+    {
+      "name": "96587_nd116cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/96587_nd116cp.doc",
+      "path": "raw/vanban/92556/96587_nd116cp.doc",
+      "sha256": "e353a34992dd95ae3485e6cae10658cbf3042698d84bcd5ff77e78c7372001b3",
+      "bytes": 292864,
+      "content_type": "application/msword"
+    }
+  ]
+}

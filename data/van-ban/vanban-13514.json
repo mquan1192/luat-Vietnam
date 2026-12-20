@@ -600,5 +600,18 @@
       "loai": "thay_the",
       "so_ky_hieu": "46/2000/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "92/2009/NĐ-CP",
+      "id": "vanban-91233"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2010/NĐ-CP",
+      "id": "vanban-94946"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -522,11 +522,13 @@
   "quan_he": [
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "107/2007/NĐ-CP"
+      "so_ky_hieu": "107/2007/NĐ-CP",
+      "id": "vanban-28836"
     },
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "56/2010/NĐ-CP"
+      "so_ky_hieu": "56/2010/NĐ-CP",
+      "id": "vanban-94837"
     },
     {
       "loai": "huong_dan",
@@ -539,7 +541,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "107/2007/NĐ-CP"
+      "so_ky_hieu": "107/2007/NĐ-CP",
+      "id": "vanban-28836"
     }
   ]
 }

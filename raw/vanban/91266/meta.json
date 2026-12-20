@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91266",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91266&classid=1",
+  "fetched_at": "2026-12-20T00:01:05.269663466Z",
+  "page_sha256": "d3fa08dfd2e0651d19c9a98c5ba595d3960bfe9c828e85adcd10bc5864fb484e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "94/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống ma túy về quản lý sau cai nghiện ma túy"
+  },
+  "files": [
+    {
+      "name": "95162_nd94cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/95162_nd94cp.doc",
+      "path": "raw/vanban/91266/95162_nd94cp.doc",
+      "sha256": "ab8572cff6c484c093a27dab7c20e652a643d468d912f72c75c9003e578eba58",
+      "bytes": 207360,
+      "content_type": "application/msword"
+    }
+  ]
+}

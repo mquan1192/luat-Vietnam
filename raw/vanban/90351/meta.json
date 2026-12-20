@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90351",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90351&classid=1",
+  "fetched_at": "2026-12-20T00:01:51.436054984Z",
+  "page_sha256": "c9caac585160cbbca51dd842c5cfeeb20f7a824b5847bd2cecc090686d5fdaab",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/08/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "71/2009/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của Thanh tra Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "93906_nd71cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/08/93906_nd71cp.doc",
+      "path": "raw/vanban/90351/93906_nd71cp.doc",
+      "sha256": "fe6b7acd527e4c34a507d0ff07f0a8455bfec9cbc615884678fa5486c7b94bc2",
+      "bytes": 105984,
+      "content_type": "application/msword"
+    }
+  ]
+}

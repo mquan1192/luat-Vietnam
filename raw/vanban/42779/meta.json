@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "42779",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=42779&classid=1",
+  "fetched_at": "2026-12-20T00:13:33.258592963Z",
+  "page_sha256": "217d824cd77d29f2d7a0815c71f0bfc484bda03c1166e1fd735b298bd5a35f72",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "49/2007/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 8 năm 2007"
+  },
+  "files": [
+    {
+      "name": "44438_nq49cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/44438_nq49cp.doc",
+      "path": "raw/vanban/42779/44438_nq49cp.doc",
+      "sha256": "1dfa7a54304771be4c68b1942f424a546a5bf2c8db0efa18d514ff664aa37cec",
+      "bytes": 67072,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30145",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30145&classid=1",
+  "fetched_at": "2026-12-20T00:15:04.294326387Z",
+  "page_sha256": "fbc89770719f37669f58e477c4877dff4fd5fa1797d08db6a50b08c3e9860c42",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "112/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật thể dục, thể thao"
+  },
+  "files": [
+    {
+      "name": "31265_nd112cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31265_nd112cp.doc",
+      "path": "raw/vanban/30145/31265_nd112cp.doc",
+      "sha256": "e0840ff61627d73279a1c806f150cf9c77dc450bbc161cb97657cbed3f489391",
+      "bytes": 102400,
+      "content_type": "application/msword"
+    }
+  ]
+}

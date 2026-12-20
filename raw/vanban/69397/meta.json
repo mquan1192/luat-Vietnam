@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "69397",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=69397&classid=1",
+  "fetched_at": "2026-12-20T00:07:51.398283944Z",
+  "page_sha256": "530aa859f606599cfd8bdcf763a75b8b14ca1dc960d10ccf5529d27b1489db07",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "75/2008/NĐ-CP",
+    "Trích yếu": "Về việc sửa đổi, bổ sung một số điều của Nghị định số 170/2003/NĐ-CP ngày 25 tháng 12 năm 2003 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Giá"
+  },
+  "files": [
+    {
+      "name": "71516_nd75cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/06/71516_nd75cp.doc",
+      "path": "raw/vanban/69397/71516_nd75cp.doc",
+      "sha256": "a2325dd662d3a23b5e12c6b106b8ce5e8ab3172bc0b6553ca5e89fa6e3bb64fe",
+      "bytes": 121344,
+      "content_type": "application/msword"
+    }
+  ]
+}

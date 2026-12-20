@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17918",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17918&classid=1",
+  "fetched_at": "2026-12-20T00:21:58.624434352Z",
+  "page_sha256": "5e65901bd2d9af9f779e034e1c816107067dc50d664b0a9be5e7755cfa747f56",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "32/2006/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Vĩnh Long"
+  },
+  "files": [
+    {
+      "name": "18437_nq32cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18437_nq32cp.doc",
+      "path": "raw/vanban/17918/18437_nq32cp.doc",
+      "sha256": "4a68703a57059164ea694bfb4064d5ffd6c2629fddb622f2860e9d96e80da667",
+      "bytes": 295424,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20755",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20755&classid=1",
+  "fetched_at": "2026-12-20T00:19:31.656942518Z",
+  "page_sha256": "1ddf800f5074c46ddd61968c0d3850c5333a5d14a923b1e65a48de29a08516a4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "28/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Luật sư"
+  },
+  "files": [
+    {
+      "name": "21374_nd28cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21374_nd28cp.doc",
+      "path": "raw/vanban/20755/21374_nd28cp.doc",
+      "sha256": "a7e3054ce2689460603512643f2278d3ea0f6f7380d8373bc408f4b74e19515a",
+      "bytes": 81408,
+      "content_type": "application/msword"
+    }
+  ]
+}

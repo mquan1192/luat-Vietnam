@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92597",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92597&classid=1",
+  "fetched_at": "2026-12-19T23:59:57.508989175Z",
+  "page_sha256": "ed4fe06f2e4f0179d326a0452af28a3606c1e10fadf269410ad806e703af3005",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "25/QĐ-TTG",
+    "Trích yếu": "Sửa đổi Quyết định số 622/QĐ-TTg ngày 17 tháng 5 năm 2009 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "103369_qd25cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/103369_qd25cp.doc",
+      "path": "raw/vanban/92597/103369_qd25cp.doc",
+      "sha256": "ccb0d34416f41935b72392bb223878701f898b78009a4395d2fe77f95e535e01",
+      "bytes": 31744,
+      "content_type": "application/msword"
+    }
+  ]
+}

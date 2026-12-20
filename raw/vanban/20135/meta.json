@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20135",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20135&classid=1",
+  "fetched_at": "2026-12-20T00:20:20.823433171Z",
+  "page_sha256": "4ab3fd2180190206171fc2daf8948aa2f61756610a93cbf61fc119f9c4f644da",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "20754_nq4cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20754_nq4cp.doc",
+      "path": "raw/vanban/20135/20754_nq4cp.doc",
+      "sha256": "b6f4dff6e5d48dcb168b3e1437c58fdadeeb4d61c32c9046467c701e90eb6464",
+      "bytes": 433664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "63999",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=63999&classid=1",
+  "fetched_at": "2026-12-20T00:08:52.820880504Z",
+  "page_sha256": "65d7c4dd4ecc37680fb27bfded66cd2b82c51f865c9981eb3de0a064fcd8a9a2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "47/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập các huyện Mai Sơn, Bắc Yên, tỉnh Sơn La"
+  },
+  "files": [
+    {
+      "name": "66098_nd47cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/66098_nd47cp.doc",
+      "path": "raw/vanban/63999/66098_nd47cp.doc",
+      "sha256": "02f2a425238a88a0b6a3aa741fc9b94a5fcd44f57c4d47e461c80cd402111bbd",
+      "bytes": 62464,
+      "content_type": "application/msword"
+    }
+  ]
+}

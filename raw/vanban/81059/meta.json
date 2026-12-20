@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81059",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81059&classid=1",
+  "fetched_at": "2026-12-20T00:05:25.427020713Z",
+  "page_sha256": "f34f67626c7162583b83d1495df51e23057cbfa4f9bd38c4d359844fcbeed0d1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "119/2008/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 33/2005/NĐ-CPngày 15 tháng 3 năm 2005 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Thú y"
+  },
+  "files": [
+    {
+      "name": "83478_nd119cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83478_nd119cp.doc",
+      "path": "raw/vanban/81059/83478_nd119cp.doc",
+      "sha256": "9b1f2f261cb966611051ee1911ab2a49f0261ebdd0385faf0b31fdb242aa11ba",
+      "bytes": 71168,
+      "content_type": "application/msword"
+    }
+  ]
+}

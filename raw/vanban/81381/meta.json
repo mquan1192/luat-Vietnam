@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81381",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81381&classid=1",
+  "fetched_at": "2026-12-20T00:04:53.638243230Z",
+  "page_sha256": "b23013601549d0d85bce5c5c70066530ceb1da541ab7d9d9e7ac9de13f2aad76",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "129/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Học viện Chính trị - Hành chính quốc gia Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "83841_nd129cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83841_nd129cp.doc",
+      "path": "raw/vanban/81381/83841_nd129cp.doc",
+      "sha256": "c3c3996168c123a27eae77127a77e04ab49561cc4ba17c1e4724ea2bc4e736a6",
+      "bytes": 90624,
+      "content_type": "application/msword"
+    }
+  ]
+}

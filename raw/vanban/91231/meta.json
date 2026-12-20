@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91231",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91231&classid=1",
+  "fetched_at": "2026-12-20T00:01:11.456750314Z",
+  "page_sha256": "c716d8f375d02ae7cbf7f6ee70c84e000bc80433eacc4c761a10a94097d6e941",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "91/2009/NĐ-CP",
+    "Trích yếu": "Về kinh doanh và điều kiện kinh doanh vận tải bằng xe ô tô"
+  },
+  "files": [
+    {
+      "name": "94865_nd91cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94865_nd91cp.doc",
+      "path": "raw/vanban/91231/94865_nd91cp.doc",
+      "sha256": "67cc1775772b9a91c3810f91b81ffd5f733b7f3b6a46ccd36ed5ebd270da718e",
+      "bytes": 120832,
+      "content_type": "application/msword"
+    }
+  ]
+}

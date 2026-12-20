@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93783",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93783&classid=1",
+  "fetched_at": "2026-12-19T23:59:10.595578900Z",
+  "page_sha256": "3e1debf30e710968f2fbcf90a73cea4ce1bbfd3a034b589071451b9327149bee",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "24/2010/NĐ-CP",
+    "Trích yếu": "Quy định về tuyển dụng, sử dụng và quản lý công chức"
+  },
+  "files": [
+    {
+      "name": "98407_nd24cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98407_nd24cp.doc",
+      "path": "raw/vanban/93783/98407_nd24cp.doc",
+      "sha256": "7c9c9d7418c234d369240a223fb17cfb64391935679d3e05df79e38fe9f31cc5",
+      "bytes": 363008,
+      "content_type": "application/msword"
+    }
+  ]
+}

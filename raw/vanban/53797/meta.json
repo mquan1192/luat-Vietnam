@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "53797",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=53797&classid=1",
+  "fetched_at": "2026-12-20T00:11:20.390966942Z",
+  "page_sha256": "3243d8a497f322dc057f2e077acc2ba50b3f71034fb5c28d7368d07d7eec0178",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "185/2007/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hoá, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "55596_nd185cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/55596_nd185cp.doc",
+      "path": "raw/vanban/53797/55596_nd185cp.doc",
+      "sha256": "1fb5ebf4d1dfdc614c1d392cd623e924bcede40cd688aa71d7cd86af7f25675c",
+      "bytes": 103936,
+      "content_type": "application/msword"
+    }
+  ]
+}

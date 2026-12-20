@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15780",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15780&classid=1",
+  "fetched_at": "2026-12-20T00:23:39.160173505Z",
+  "page_sha256": "1a3558e987a710916678e5a3c69eca80a296cd1991a654b08ace017847553a76",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "95/2006/NĐ-CP",
+    "Trích yếu": "Về chuyển đổi công ty nhà nước thành công ty trách nhiệm hữu hạn một thành viên"
+  },
+  "files": [
+    {
+      "name": "16279_nd95cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16279_nd95cp.doc",
+      "path": "raw/vanban/15780/16279_nd95cp.doc",
+      "sha256": "5e5b3ae112488e6dd23faa523c890e7390e64518819466e3c65d65e6c8abefa7",
+      "bytes": 114688,
+      "content_type": "application/msword"
+    }
+  ]
+}

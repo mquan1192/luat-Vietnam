@@ -228,8 +228,18 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "88/2009/NĐ-CP",
+      "id": "vanban-91106"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "99/2015/NĐ-CP",
       "id": "congbao-17921"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "51/2009/NĐ-CP",
+      "id": "vanban-87622"
     }
   ]
 }

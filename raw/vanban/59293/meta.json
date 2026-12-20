@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "59293",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=59293&classid=1",
+  "fetched_at": "2026-12-20T00:09:51.466316487Z",
+  "page_sha256": "281a0bdb587971623d1d3d9805460c65556256e5667340c9676648dc2b5f821e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "22/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã để thành lập xã thuộc các huyện Lộc Ninh, Phước Long và Bù Đăng, tỉnh Bình Phước"
+  },
+  "files": [
+    {
+      "name": "61354_nd22cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/61354_nd22cp.doc",
+      "path": "raw/vanban/59293/61354_nd22cp.doc",
+      "sha256": "dc1a957724f78c63335d3c39cb807e45cfa4785be64bcadfc92d9dbd3aed1158",
+      "bytes": 44032,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91124",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91124&classid=1",
+  "fetched_at": "2026-12-20T00:01:21.101750554Z",
+  "page_sha256": "8556dbb917e310a3dfaf77a5ca21d9b6e25b765919857af227fbb0af60f74252",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "86/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh lực lượng Cảnh sát biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "94760_nd86cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94760_nd86cp.doc",
+      "path": "raw/vanban/91124/94760_nd86cp.doc",
+      "sha256": "33887af4d5be5a51888a92fb97e03da63e78582e90bbd5c1adf9f2a9f7603c4d",
+      "bytes": 78848,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -761,5 +761,13 @@
       "loai": "thay_the",
       "so_ky_hieu": "58/2000/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2007/NĐ-CP",
+      "id": "vanban-27058"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93889",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93889&classid=1",
+  "fetched_at": "2026-12-19T23:59:06.417414566Z",
+  "page_sha256": "a0ae13180a080a03de2da070c2fa984480e5053484d5862a640bcfc4743c27ef",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "27/2010/NĐ-CP",
+    "Trích yếu": "Quy định việc huy động các lực lượng Cảnh sát khác và Công an xã phối hợp với Cảnh sát giao thông đường bộ tham gia tuần tra, kiểm soát trật tự, an toàn giao thông đường bộ trong trường hợp cần thiết"
+  },
+  "files": [
+    {
+      "name": "98390_nd27cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98390_nd27cp.doc",
+      "path": "raw/vanban/93889/98390_nd27cp.doc",
+      "sha256": "f502af044c5819149412fda7a3cc9b6d9a0e6b92842111d3415ba1164eee5253",
+      "bytes": 93184,
+      "content_type": "application/msword"
+    }
+  ]
+}

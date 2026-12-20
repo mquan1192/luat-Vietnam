@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "34842",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=34842&classid=1",
+  "fetched_at": "2026-12-20T00:14:08.108554800Z",
+  "page_sha256": "fa274e26f82012f7c12d58d11d8d6c04de40d7da62a71c4b7bbf8d0ba2bb68b3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "127/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật"
+  },
+  "files": [
+    {
+      "name": "36281_nd127cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/36281_nd127cp.doc",
+      "path": "raw/vanban/34842/36281_nd127cp.doc",
+      "sha256": "113ec9567ed2267c297e2bdae9cee410e4bb2b887ffe2ccd9f2658f1e95f67b5",
+      "bytes": 417280,
+      "content_type": "application/msword"
+    }
+  ]
+}

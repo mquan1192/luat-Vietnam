@@ -512,15 +512,18 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "12/2009/NĐ-CP"
+      "so_ky_hieu": "12/2009/NĐ-CP",
+      "id": "vanban-83485"
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "39/2010/NĐ-CP"
+      "so_ky_hieu": "39/2010/NĐ-CP",
+      "id": "vanban-94112"
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "83/2009/NĐ-CP"
+      "so_ky_hieu": "83/2009/NĐ-CP",
+      "id": "vanban-91083"
     }
   ],
   "bi_tac_dong": [

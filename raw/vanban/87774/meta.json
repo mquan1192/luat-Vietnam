@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "87774",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=87774&classid=1",
+  "fetched_at": "2026-12-20T00:02:31.611391092Z",
+  "page_sha256": "37720dedd440568ae0caa49e14d0656ffd4d6df17c31d2a8dfb7f0814e13eb54",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "53/2009/NĐ-CP",
+    "Trích yếu": "Về phát hành trái phiếu quốc tế"
+  },
+  "files": [
+    {
+      "name": "90734_nd53cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/90734_nd53cp.doc",
+      "path": "raw/vanban/87774/90734_nd53cp.doc",
+      "sha256": "0cf136a4ecf10aac8ce6351634b837ee8fcf70f397ea72fe351c2bc546f46263",
+      "bytes": 127488,
+      "content_type": "application/msword"
+    }
+  ]
+}

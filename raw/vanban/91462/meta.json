@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91462",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91462&classid=1",
+  "fetched_at": "2026-12-20T00:00:45.581734001Z",
+  "page_sha256": "48bebab7836bbe716d727b721293d77097a35b050eaf80000326ab72bf2f27fe",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "102/2009/NĐ-CP",
+    "Trích yếu": "Về quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "95203_nd102cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95203_nd102cp.doc",
+      "path": "raw/vanban/91462/95203_nd102cp.doc",
+      "sha256": "a6ce5053a7a2fb258905fd581c3326dfffaf6a111af427891a00a2b2f9d321d1",
+      "bytes": 432640,
+      "content_type": "application/msword"
+    }
+  ]
+}

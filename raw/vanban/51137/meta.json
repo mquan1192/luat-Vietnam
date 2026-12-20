@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51137",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51137&classid=1",
+  "fetched_at": "2026-12-20T00:11:24.411702982Z",
+  "page_sha256": "cc6f0ae9703404db5e3d55aa66b1dc86aa1d43e5b4fce8607e44e593c86edcb5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "183/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã, thị trấn thuộc các huyện: Bảo Lạc, Thông Nông, Trùng Khánh, Phục Hòa, tỉnh Cao Bằng"
+  },
+  "files": [
+    {
+      "name": "52816_nd183cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52816_nd183cp.doc",
+      "path": "raw/vanban/51137/52816_nd183cp.doc",
+      "sha256": "97351d604160a95f83feb7b5c36a8355c05d56352d650b9f8d64308cbffaaa14",
+      "bytes": 46080,
+      "content_type": "application/msword"
+    }
+  ]
+}

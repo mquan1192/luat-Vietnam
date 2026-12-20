@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84903",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84903&classid=1",
+  "fetched_at": "2026-12-20T00:03:12.333996411Z",
+  "page_sha256": "b59afaee97defc78b18dc5f4fcf5194f42dce3807a809183016575688b723f5f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "11/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã; thành lập thị trấn huyện lỵ tại các huyện Đồng Văn, Bắc Mê và Xín Mần thuộc tỉnh Hà Giang"
+  },
+  "files": [
+    {
+      "name": "87681_nd11cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/04/87681_nd11cp.doc",
+      "path": "raw/vanban/84903/87681_nd11cp.doc",
+      "sha256": "51184591e097c864786cc243a7b139ab1592077c3ebd24b332acc8ec846f0583",
+      "bytes": 70144,
+      "content_type": "application/msword"
+    }
+  ]
+}

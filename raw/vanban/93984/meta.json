@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "93984",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93984&classid=1",
+  "fetched_at": "2026-12-19T23:58:57.698032877Z",
+  "page_sha256": "84993c3ae605cfffc28265e8df72852bd089265b4e83e36cfbfb1f907b97c31a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "32/2010/NĐ-CP",
+    "Trích yếu": "Về quản lý hoạt động thủy sản của tàu cá nước ngoài trong vùng biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "99038_nd32cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99038_nd32cp1.doc",
+      "path": "raw/vanban/93984/99038_nd32cp1.doc",
+      "sha256": "ba773ab3ccad58ecbed6440afbdfbc62ab1d28690c1cb1f2350d4a16d0c34c13",
+      "bytes": 126976,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "99039_nd32cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99039_nd32cp2.doc",
+      "path": "raw/vanban/93984/99039_nd32cp2.doc",
+      "sha256": "ba3583fd08be465a22f5194dbdaa8992ca947929457abd6d14e95094009e5ae6",
+      "bytes": 144896,
+      "content_type": "application/msword"
+    }
+  ]
+}

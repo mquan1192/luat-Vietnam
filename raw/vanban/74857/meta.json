@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74857",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74857&classid=1",
+  "fetched_at": "2026-12-20T00:20:48.773214655Z",
+  "page_sha256": "8bbadc5d9470c14d775d054416daa9069837c0afb8e99d8d49172132948b75a8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/2007/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 12 năm 2006"
+  },
+  "files": [
+    {
+      "name": "77016_nq1cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/77016_nq1cp.doc",
+      "path": "raw/vanban/74857/77016_nq1cp.doc",
+      "sha256": "b06edd91624cc64bbbcb172b328b6393ebd9e0f0914c122fb472d825a26a8a52",
+      "bytes": 52736,
+      "content_type": "application/msword"
+    }
+  ]
+}

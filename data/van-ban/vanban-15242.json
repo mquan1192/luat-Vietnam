@@ -684,5 +684,13 @@
       "so_ky_hieu": "19/2001/NĐ-CP",
       "id": "vanban-8940"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "111/2009/NĐ-CP",
+      "id": "vanban-92175"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

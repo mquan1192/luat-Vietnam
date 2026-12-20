@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20861",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20861&classid=1",
+  "fetched_at": "2026-12-20T00:19:14.089707312Z",
+  "page_sha256": "055f3281daece523d69b8e84811786c2bfe8cc8a3c3562156f62bbac5bd9fd6c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "30/2007/NĐ-CP",
+    "Trích yếu": "Về kinh doanh xổ số"
+  },
+  "files": [
+    {
+      "name": "21481_nd30cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21481_nd30cp.doc",
+      "path": "raw/vanban/20861/21481_nd30cp.doc",
+      "sha256": "36de7abf88c2ec428552628b5c46b0c9708c3a4aab38d5dc10a14c99d5b6e40a",
+      "bytes": 153088,
+      "content_type": "application/msword"
+    }
+  ]
+}

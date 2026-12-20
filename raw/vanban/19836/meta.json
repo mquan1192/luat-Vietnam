@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19836",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19836&classid=1",
+  "fetched_at": "2026-12-20T00:20:34.653081969Z",
+  "page_sha256": "3a82980b51416fc30a9940cb7f287ab18d6406962d4ad8528d192915d893bce0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "08/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 115/2003/NĐ-CP ngày 10 tháng 10 năm 2003 của Chính phủ về chế độ công chức dự bị"
+  },
+  "files": [
+    {
+      "name": "20415_nd8cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20415_nd8cp.doc",
+      "path": "raw/vanban/19836/20415_nd8cp.doc",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "content_type": "application/msword"
+    }
+  ]
+}

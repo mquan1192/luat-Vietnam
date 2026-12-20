@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "60195",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=60195&classid=1",
+  "fetched_at": "2026-12-20T00:09:53.474828609Z",
+  "page_sha256": "912408618687326aaecc93648a6f0f91e35c95b2a37179a36a21c9fd983cb1ff",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "21/2008/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều của Nghị định số 80/2006/NĐ-CP ngày 09 tháng 8 năm 2006 của Chính phủ về việc quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "62254_nd21cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/62254_nd21cp.doc",
+      "path": "raw/vanban/60195/62254_nd21cp.doc",
+      "sha256": "cfeac5d92db0ad859dbe549560ff91f6c895711445408189f4fbbd205d450090",
+      "bytes": 293888,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "85468",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=85468&classid=1",
+  "fetched_at": "2026-12-20T00:03:00.249820945Z",
+  "page_sha256": "c5a4d2d615812277376dd15a09804332a148d77e817000ac70bb07670f22b882",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/04/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "17/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường để thành lập xã thuộc huyện Mường Nhé và thành phố Điện Biên Phủ, tỉnh Điện Biên"
+  },
+  "files": [
+    {
+      "name": "88266_nd17cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/04/88266_nd17cp.doc",
+      "path": "raw/vanban/85468/88266_nd17cp.doc",
+      "sha256": "71ba5a6f0851f470aae766dfdc9762ec3430733a0f5357f1c646e18a4192aaa7",
+      "bytes": 60416,
+      "content_type": "application/msword"
+    }
+  ]
+}

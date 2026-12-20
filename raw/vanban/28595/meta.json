@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "28595",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=28595&classid=1",
+  "fetched_at": "2026-12-20T00:15:26.199316941Z",
+  "page_sha256": "76c0eb078ce9ed26d266bba6de9fc0ebc3b54286fbea8e59af6b8611aa4f4911",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "29/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Đồng Nai"
+  },
+  "files": [
+    {
+      "name": "29594_nq29cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/29594_nq29cp.doc",
+      "path": "raw/vanban/28595/29594_nq29cp.doc",
+      "sha256": "8bde4d310881c29fa95eb60dd31ce80f95a0f0f6768a315748513585831ef4b1",
+      "bytes": 482304,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80764",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80764&classid=1",
+  "fetched_at": "2026-12-20T00:05:31.475855535Z",
+  "page_sha256": "4f1b98c31a6f3638f73bcd91b8f8e8eb45373cc8957d19ab735c957311bd02dc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/11/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "26/2008/NQ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số quy định của Nghị quyết số 53/2007/NQ-CP ngày 07 tháng 11 năm 2007 của Chính phủ ban hành Chương trình hành động của Chính phủthực hiện Nghị quyết Hội nghị lần thứ năm Ban Chấp hành Trung ương Đảng khóa X về đẩy mạnh cải cách hành chính, nâng cao hiệu lực, hiệu quả quản lý của bộ máy nhà nước"
+  },
+  "files": [
+    {
+      "name": "83182_nq26cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/83182_nq26cp.doc",
+      "path": "raw/vanban/80764/83182_nq26cp.doc",
+      "sha256": "2cdaba1ef6ac4e015cf7ed6f9ed7a14359fde8da60e66a7300176243d254eba3",
+      "bytes": 78336,
+      "content_type": "application/msword"
+    }
+  ]
+}

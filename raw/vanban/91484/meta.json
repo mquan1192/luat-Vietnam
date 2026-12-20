@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91484",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91484&classid=1",
+  "fetched_at": "2026-12-20T00:00:35.119404848Z",
+  "page_sha256": "037f61162650f0d2e97b5daddff798b8045ea74a7739114a969b0800a0774058",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "105/2009/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong lĩnh vực đất đai"
+  },
+  "files": [
+    {
+      "name": "95431_nd105cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95431_nd105cp.doc",
+      "path": "raw/vanban/91484/95431_nd105cp.doc",
+      "sha256": "dd70413993790b76b3c7c4fc57276669efaf627a64f007b4d8f0dd3795171bfc",
+      "bytes": 175104,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93833",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93833&classid=1",
+  "fetched_at": "2026-12-19T23:59:08.565000828Z",
+  "page_sha256": "916e46fb66799407a1cb686c759ba3ab4151a80345e3c6463557d13f4f7e467f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "25/2010/NĐ-CP",
+    "Trích yếu": "Về chuyển đổi công ty nhà nước thành công ty trách nhiệm hữu hạn một thành viên và tổ chức quản lý công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu"
+  },
+  "files": [
+    {
+      "name": "98389_nd25cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98389_nd25cp.doc",
+      "path": "raw/vanban/93833/98389_nd25cp.doc",
+      "sha256": "62c04d4a7a105dce1199242d4099a7b247c36f83720e954bc72661d11b9d9d10",
+      "bytes": 249344,
+      "content_type": "application/msword"
+    }
+  ]
+}

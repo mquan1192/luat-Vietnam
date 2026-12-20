@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "24575",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=24575&classid=1",
+  "fetched_at": "2026-12-20T00:17:28.640787925Z",
+  "page_sha256": "7d58b6ea0c3179e4696dd696e8ec50c0d90bd339a3b975e2253eab89b71e55c8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "73/2007/NĐ-CP",
+    "Trích yếu": "Về hoạt động nghiên cứu, sản xuất, kinh doanh và sử dụng mật mã để bảo vệ thông tin không thuộc phạm vi bí mật nhà nước"
+  },
+  "files": [
+    {
+      "name": "25314_nd73cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/25314_nd73cp.doc",
+      "path": "raw/vanban/24575/25314_nd73cp.doc",
+      "sha256": "038cd8cf8d6c48f9bb6b47eec576315d7dd0999f1be330a69e0514ae3167e5ae",
+      "bytes": 191488,
+      "content_type": "application/msword"
+    }
+  ]
+}

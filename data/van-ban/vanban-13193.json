@@ -706,6 +706,11 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "128/2007/NĐ-CP",
+      "id": "vanban-90805"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "47/2011/NĐ-CP",
       "id": "congbao-226"

@@ -158,11 +158,13 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "36/2008/NĐ-CP"
+      "so_ky_hieu": "36/2008/NĐ-CP",
+      "id": "vanban-62937"
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "36/2008/NĐ-CP"
+      "so_ky_hieu": "36/2008/NĐ-CP",
+      "id": "vanban-62937"
     },
     {
       "loai": "sua_doi",
@@ -171,7 +173,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "58/2010/NĐ-CP"
+      "so_ky_hieu": "58/2010/NĐ-CP",
+      "id": "vanban-94946"
     }
   ],
   "bi_tac_dong": [

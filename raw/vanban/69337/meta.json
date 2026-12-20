@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "69337",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=69337&classid=1",
+  "fetched_at": "2026-12-20T00:08:03.394403734Z",
+  "page_sha256": "1bb99b0952759e5188395d9e130f388d00750083dca9eef19f37a0b9e536a7ec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "70/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Bình đẳng giới"
+  },
+  "files": [
+    {
+      "name": "71456_nd70cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/06/71456_nd70cp.doc",
+      "path": "raw/vanban/69337/71456_nd70cp.doc",
+      "sha256": "97d6fc64d45e3b545382dcc0692ce01f767f7eff22d81df01ad414885cfbee9d",
+      "bytes": 112640,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "60555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=60555&classid=1",
+  "fetched_at": "2026-12-20T00:09:34.278312026Z",
+  "page_sha256": "b004572a15490fe331f12b800a838b1cc34c3b0c6af7884b1bcbe074ffd85058",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "32/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "62574_nd32cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/62574_nd32cp.doc",
+      "path": "raw/vanban/60555/62574_nd32cp.doc",
+      "sha256": "f884b4b2b89f6c6d2b4327d9f450b41fe80fbecf5e5f8fe3fa3d59700d4e5d0f",
+      "bytes": 86528,
+      "content_type": "application/msword"
+    }
+  ]
+}

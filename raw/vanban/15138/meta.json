@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15138",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15138&classid=1",
+  "fetched_at": "2026-12-20T00:24:20.363887959Z",
+  "page_sha256": "38c37f050885fb75869e459bf5f0130950f7c54e7c90770dbe0222e96e2d375c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/2006/NQ-CP",
+    "Trích yếu": "Nghị quyết phiên họp Chính phủ thường kỳ tháng 1 năm 2006"
+  },
+  "files": [
+    {
+      "name": "15651_nq2cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15651_nq2cp.rtf",
+      "path": "raw/vanban/15138/15651_nq2cp.rtf",
+      "sha256": "6ce0fa4f277532825efe505565816e10564919145d368acf87051ca6374acada",
+      "bytes": 43028,
+      "content_type": "text/rtf"
+    }
+  ]
+}

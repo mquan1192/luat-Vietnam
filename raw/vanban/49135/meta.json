@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "49135",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=49135&classid=1",
+  "fetched_at": "2026-12-20T00:11:37.181546349Z",
+  "page_sha256": "6a6005642c77dce24c41b688a4e8d94f829d0333fa9dca9ff94a7ded9c5b7fec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "178/2007/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ, cơ quan ngang Bộ"
+  },
+  "files": [
+    {
+      "name": "50934_nd178cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/50934_nd178cp.doc",
+      "path": "raw/vanban/49135/50934_nd178cp.doc",
+      "sha256": "fc5f4bb59b86ed89eea328819fc910f6f25620198b736e1337811f67386a47be",
+      "bytes": 136192,
+      "content_type": "application/msword"
+    }
+  ]
+}

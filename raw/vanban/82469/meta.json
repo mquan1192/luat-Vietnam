@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "82469",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=82469&classid=1",
+  "fetched_at": "2026-12-20T00:04:39.564677954Z",
+  "page_sha256": "3b41749f4fd0f2aeff29f42cf06afdd26816842cedbd5939b454b315e5bea125",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "134/2008/NĐ-CP",
+    "Trích yếu": "Điều chỉnh thu nhập tháng đã đóng bảo hiểm xã hội đối với người lao động tham gia bảo hiểm xã hội tự nguyện"
+  },
+  "files": [
+    {
+      "name": "85128_nd134cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/01/85128_nd134cp.doc",
+      "path": "raw/vanban/82469/85128_nd134cp.doc",
+      "sha256": "34a5f705729aeb50fa0cc3c1fbb32d1d820e603b66ac196635ef209188169271",
+      "bytes": 61440,
+      "content_type": "application/msword"
+    }
+  ]
+}

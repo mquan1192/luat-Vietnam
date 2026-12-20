@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "56955",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=56955&classid=1",
+  "fetched_at": "2026-12-20T00:10:05.943181213Z",
+  "page_sha256": "16e6be18bd9b5b6e837b102646599cf0b2d0cbe413c066ca684ef4aecbfa0797",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Tiếng nói Việt Nam"
+  },
+  "files": [
+    {
+      "name": "58914_nd16cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/58914_nd16cp.doc",
+      "path": "raw/vanban/56955/58914_nd16cp.doc",
+      "sha256": "7305785b27c4537a4b4e8740ada362df950e85b1349f45127b30d82f426111f5",
+      "bytes": 55808,
+      "content_type": "application/msword"
+    }
+  ]
+}

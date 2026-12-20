@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16115",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16115&classid=1",
+  "fetched_at": "2026-12-20T00:23:19.093802307Z",
+  "page_sha256": "6bcf5e0f1ca39f6880e780ef445accd9ab716f7af02cc5a2a7aacdb3dea9e6e6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "106/2006/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính về sở hữu công nghiệp"
+  },
+  "files": [
+    {
+      "name": "16554_nd106cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16554_nd106cp.doc",
+      "path": "raw/vanban/16115/16554_nd106cp.doc",
+      "sha256": "4349f6ff5df6441684645eae63bde8334fd7f2e1f7171c24ff07f24f3b3e4f8b",
+      "bytes": 180736,
+      "content_type": "application/msword"
+    }
+  ]
+}

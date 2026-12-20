@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "89827",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=89827&classid=1",
+  "fetched_at": "2026-12-20T00:01:59.367535900Z",
+  "page_sha256": "e3f709b0ef3428b466721c36f6fdd594ffa19a6aaab5f0be589a032f9fa90da0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/08/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "67/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi một số điều của Nghị định số 127/2007/NĐ-CP ngày 01 tháng 8 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật và Nghị định số 132/2008/NĐ-CP ngày 31 tháng 12 năm 2008 của Chính phủ quy định chi tiết thi hành một số điều của Luật Chất lượng sản phẩm, hàng hóa"
+  },
+  "files": [
+    {
+      "name": "93393_nd67cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/08/93393_nd67cp.doc",
+      "path": "raw/vanban/89827/93393_nd67cp.doc",
+      "sha256": "2cadd87f914bc15bb4ab552244d34494c5be1b8319f6fea43fc242b63b9eebf2",
+      "bytes": 47616,
+      "content_type": "application/msword"
+    }
+  ]
+}

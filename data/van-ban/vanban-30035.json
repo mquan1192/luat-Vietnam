@@ -1014,8 +1014,18 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "127/2007/NĐ-CP",
+      "id": "vanban-34842"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "22/2026/NĐ-CP",
       "id": "congbao-468794"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "67/2009/NĐ-CP",
+      "id": "vanban-89827"
     },
     {
       "loai": "sua_doi",

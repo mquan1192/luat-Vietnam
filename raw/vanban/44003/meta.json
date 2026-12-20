@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "44003",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=44003&classid=1",
+  "fetched_at": "2026-12-20T00:12:54.440279808Z",
+  "page_sha256": "c0f3146107efb6e478532f385bc4e192efceb999a74dcc703b31fb213461641f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "156/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 09/2005/NĐ-CP ngày 27 tháng 01 năm 2005 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường thủy nội địa và Nghị định số 44/2006/NĐ-CP ngày 25 tháng 4 năm 2006 của Chính phủ về việc xử phạt vi phạm hành chính trong lĩnh vực giao thông vận tải đường sắt"
+  },
+  "files": [
+    {
+      "name": "45682_nd156cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/45682_nd156cp.doc",
+      "path": "raw/vanban/44003/45682_nd156cp.doc",
+      "sha256": "b066464eafe04c56b92c9174f1f908821aab2833e28eb45a4535e80029273db0",
+      "bytes": 80384,
+      "content_type": "application/msword"
+    }
+  ]
+}

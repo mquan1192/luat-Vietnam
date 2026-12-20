@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "49716",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=49716&classid=1",
+  "fetched_at": "2026-12-20T00:11:39.144860976Z",
+  "page_sha256": "88a3b627c6985532933752e462089765d5dbeb4fc3dd0df4b506857aa1a2cb51",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "177/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập phường Ninh Sơn thuộc thành phố Ninh Bình, tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "51435_nd177cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/51435_nd177cp.doc",
+      "path": "raw/vanban/49716/51435_nd177cp.doc",
+      "sha256": "99da80a152f1e5a52ae2d7a8320c1d36870ba750228040c7754d3e24f81124a8",
+      "bytes": 38400,
+      "content_type": "application/msword"
+    }
+  ]
+}

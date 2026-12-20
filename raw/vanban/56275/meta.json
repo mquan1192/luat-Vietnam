@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "56275",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=56275&classid=1",
+  "fetched_at": "2026-12-20T00:10:26.105037467Z",
+  "page_sha256": "23ff0c4d9817f4c284f19c73aaa272b86462a2f7efc8d598f0b96eb6b2e0f342",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "07/2008/NĐ-CP",
+    "Trích yếu": "Quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "58154_nd7ttg.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/58154_nd7ttg.doc",
+      "path": "raw/vanban/56275/58154_nd7ttg.doc",
+      "sha256": "9b6d631b22f5c3028f53d59643175b49aa7ecaf6c21c2db26891e59f1a488108",
+      "bytes": 258560,
+      "content_type": "application/msword"
+    }
+  ]
+}

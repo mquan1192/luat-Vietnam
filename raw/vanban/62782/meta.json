@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "62782",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=62782&classid=1",
+  "fetched_at": "2026-12-20T00:09:11.110583008Z",
+  "page_sha256": "7d1231015355c4ca99d0f23a58a495dcf8a9136de4cc1553d43bc2b20f4d98f8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "39/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường, thành lập thị trấn, phường thuộc huyện Mê Linh, huyện Lập Thạch, thị xã Phúc Yên, tỉnh Vĩnh Phúc"
+  },
+  "files": [
+    {
+      "name": "64841_nd39cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/64841_nd39cp.doc",
+      "path": "raw/vanban/62782/64841_nd39cp.doc",
+      "sha256": "a5d768dc918bb02aea3332632981b0c03e4a4ef4939aa35fd5d1678e4a9d302c",
+      "bytes": 49664,
+      "content_type": "application/msword"
+    }
+  ]
+}

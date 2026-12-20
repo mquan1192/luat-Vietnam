@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "25764",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25764&classid=1",
+  "fetched_at": "2026-12-20T00:17:00.567052259Z",
+  "page_sha256": "167b470bd6ac47da8122227606bcd308199188fab4c880e4ef9512f29b0bb0f3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "84/2007/NĐ-CP",
+    "Trích yếu": "Quy định bổ sung về việc cấp Giấy chứng nhận quyền sử dụng đất, thu hồi đất, thực hiện quyền sử dụng đất, trình tự, thủ tục bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất và giải quyết khiếu nại về đất đai"
+  },
+  "files": [
+    {
+      "name": "26543_nd84cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/26543_nd84cp.doc",
+      "path": "raw/vanban/25764/26543_nd84cp.doc",
+      "sha256": "89019599347c3c27dd60a2452fdea931882a154e7241d7c446d0b3e8acd083d0",
+      "bytes": 323072,
+      "content_type": "application/msword"
+    }
+  ]
+}

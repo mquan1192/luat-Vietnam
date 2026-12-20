@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "79077",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=79077&classid=1",
+  "fetched_at": "2026-12-20T00:06:04.405147012Z",
+  "page_sha256": "a85b8248a50fec19088a372f17fb12087bda0d053fe72d633f2ad30266a1eb67",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/10/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "108/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất"
+  },
+  "files": [
+    {
+      "name": "81336_nd108cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/10/81336_nd108cp.doc",
+      "path": "raw/vanban/79077/81336_nd108cp.doc",
+      "sha256": "d8a2a497c59e0e9769358440999c90dd7cab1e2923ed786976e6233d4dd6f47c",
+      "bytes": 580096,
+      "content_type": "application/msword"
+    }
+  ]
+}

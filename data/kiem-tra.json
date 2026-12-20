@@ -1,7 +1,7 @@
 {
-  "so_van_ban": 7538,
+  "so_van_ban": 8214,
   "so_loi": 0,
-  "so_canh_bao": 332,
+  "so_canh_bao": 366,
   "van_de": [
     {
       "id": "congbao-19024",
@@ -111,6 +111,206 @@
       "id": "vanban-13651",
       "so_ky_hieu": "204/2004/NĐ-CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/204-2004-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-26935",
+      "so_ky_hieu": "92/2007/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/92-2007-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-27495",
+      "so_ky_hieu": "85/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/85-nd-cp-2007.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-27555",
+      "so_ky_hieu": "98/2007/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/98-2007-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-33075",
+      "so_ky_hieu": "119/2007/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/119-2007-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-33316",
+      "so_ky_hieu": "118/2007/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/118-2007-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-35155",
+      "so_ky_hieu": "09/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/09-nd-cp-2007.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-38115",
+      "so_ky_hieu": "141/2007/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/141-2007-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-42658",
+      "so_ky_hieu": "51/2007/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/51-2007-nq-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-46117",
+      "so_ky_hieu": "54/2007/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/54-2007-nq-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-62559",
+      "so_ky_hieu": "44/2008/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/44-2008-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-75457",
+      "so_ky_hieu": "88/2007/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/88-2007-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-82317",
+      "so_ky_hieu": "03/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/03-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-82599",
+      "so_ky_hieu": "05/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/05-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-88023",
+      "so_ky_hieu": "30/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/30-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-88025",
+      "so_ky_hieu": "26/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/26-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-88122",
+      "so_ky_hieu": "04/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/04-nd-cp-2009.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-88124",
+      "so_ky_hieu": "02/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/02-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-88612",
+      "so_ky_hieu": "56/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/56-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-89903",
+      "so_ky_hieu": "68/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/68-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-90497",
+      "so_ky_hieu": "73/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/73-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-90807",
+      "so_ky_hieu": "79/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/79-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "vanban-90972",
+      "so_ky_hieu": "81/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/81-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-90982",
+      "so_ky_hieu": "82/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/82-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-91306",
+      "so_ky_hieu": "95/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/95-2009-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "vanban-91335",
+      "so_ky_hieu": "97/2009/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/97-2009-nd-cp.md",
       "muc": "chua_co_toan_van",
       "loi": false,
       "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
@@ -375,6 +575,14 @@
       "id": "vanban-15698",
       "so_ky_hieu": "88/NĐ-CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/88-nd-cp-2006.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
+      "id": "vanban-15935",
+      "so_ky_hieu": "99/2006/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/99-2006-nd-cp.md",
       "muc": "khong_bat_dau_dieu_1",
       "loi": false,
       "chi_tiet": "điều đầu tiên là Điều 2"
@@ -1956,6 +2164,22 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
+      "id": "vanban-19635",
+      "so_ky_hieu": "05/2007/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/05-2007-nd-cp.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "vanban-19836",
+      "so_ky_hieu": "08/2007/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/08-2007-nd-cp.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
       "id": "congbao-1032",
       "so_ky_hieu": "16/VBHN-VPQH",
       "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/16-vbhn-vpqh-2013.md",
@@ -2412,12 +2636,52 @@
       "chi_tiet": "thiếu Điều 106"
     },
     {
+      "id": "vanban-34839",
+      "so_ky_hieu": "126/2007/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/126-2007-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 16"
+    },
+    {
+      "id": "vanban-48015",
+      "so_ky_hieu": "56/2007/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/56-2007-nq-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 2"
+    },
+    {
       "id": "vanban-5604",
       "so_ky_hieu": "08/1998/QH",
       "kb_path": "kb/luat/van-ban/luat/08-1998-qh.md",
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 48"
+    },
+    {
+      "id": "vanban-61197",
+      "so_ky_hieu": "34/2008/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/34-2008-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 10"
+    },
+    {
+      "id": "vanban-63878",
+      "so_ky_hieu": "50/2008/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/50-2008-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 15"
+    },
+    {
+      "id": "vanban-64961",
+      "so_ky_hieu": "11/2008/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/11-2008-nq-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 2"
     },
     {
       "id": "vanban-6666",
@@ -2458,6 +2722,14 @@
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 36"
+    },
+    {
+      "id": "vanban-92824",
+      "so_ky_hieu": "05/2010/NĐ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/05-2010-nd-cp.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 5"
     },
     {
       "id": "vanban-9738",

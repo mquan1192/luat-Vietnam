@@ -1,0 +1,45 @@
+{
+  "id": "vanban-89903",
+  "so_ky_hieu": "68/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-08-06",
+  "trich_yeu": "Sửa đổi, bổ sung khoản 7 Điều 4 nghị định số 37/2006/NĐ-CP ngày 04 tháng 4 năm 2006 của Chính phủ quy định chi tiết Luật Thương mại về hoạt động xúc tiến thương mại",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=89903&classid=1",
+    "fetched_at": "2026-12-20T00:01:57.281966456Z",
+    "page_sha256": "8ff4a30bc9999d0e23a472c32eb420f025f637013ea1870272f9160da7772424",
+    "files": [
+      {
+        "name": "93397_nd68cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/08/93397_nd68cp.doc",
+        "path": "raw/vanban/89903/93397_nd68cp.doc",
+        "sha256": "1c2444bc7f800529f495958955eb340e3de1473f041d5d24a949d9fb108f77c9",
+        "bytes": 11795,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/68-2009-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2005/QH11",
+      "id": "vanban-14765"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "37/2006/NĐ-CP",
+      "id": "vanban-80081"
+    }
+  ]
+}

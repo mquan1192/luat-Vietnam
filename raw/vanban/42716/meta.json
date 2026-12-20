@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "42716",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=42716&classid=1",
+  "fetched_at": "2026-12-20T00:13:09.267962718Z",
+  "page_sha256": "ad48f0f1f808c97b21c08854680ff32f5b334b2579a2d03f99534834da7bf696",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "149/2007/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong lĩnh vực du lịch"
+  },
+  "files": [
+    {
+      "name": "44394_nd149cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/44394_nd149cp.doc",
+      "path": "raw/vanban/42716/44394_nd149cp.doc",
+      "sha256": "175938a209ca52aabc048ed2715e783e156acd9e8670ac6035ae1c63df6b637d",
+      "bytes": 150016,
+      "content_type": "application/msword"
+    }
+  ]
+}

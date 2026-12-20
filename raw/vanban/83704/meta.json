@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83704",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83704&classid=1",
+  "fetched_at": "2026-12-20T00:04:16.910973236Z",
+  "page_sha256": "6f2ac4707688a83bc476d063b832445e33373d38da261134d3ba365b53eaec45",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "05/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc huyện Phù Ninh, huyện Thanh Ba; xác định địa giới hành chính xã Tân Đức thuộc thành phố Việt Trì, tỉnh Phú Thọ"
+  },
+  "files": [
+    {
+      "name": "86402_nd5cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86402_nd5cp.doc",
+      "path": "raw/vanban/83704/86402_nd5cp.doc",
+      "sha256": "53e7badfce42fe4a2c82ff5b263e83851d0accc25fa557da8350bdbde382ccb0",
+      "bytes": 52736,
+      "content_type": "application/msword"
+    }
+  ]
+}

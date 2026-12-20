@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74444",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74444&classid=1",
+  "fetched_at": "2026-12-20T00:07:14.501407995Z",
+  "page_sha256": "a95da745602322e889c5a50fd483ace6b06a0cdbe35528c5bfc49546b74fbee2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "18/2008/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 tỉnh Bắc Ninh"
+  },
+  "files": [
+    {
+      "name": "76563_nq18cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/76563_nq18cp.doc",
+      "path": "raw/vanban/74444/76563_nq18cp.doc",
+      "sha256": "199d2c8bcabc726cb49a38275eba302c8e93f70b8c2ca8d5761bd485fb45fe50",
+      "bytes": 361984,
+      "content_type": "application/msword"
+    }
+  ]
+}

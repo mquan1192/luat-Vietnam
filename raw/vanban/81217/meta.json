@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81217",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81217&classid=1",
+  "fetched_at": "2026-12-20T00:05:15.156652327Z",
+  "page_sha256": "1f235192aa9f18ef7587f9ab5fea94927418d7f1a2507563c83ed1731dad41de",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "123/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế giá trị gia tăng"
+  },
+  "files": [
+    {
+      "name": "83636_nd123cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83636_nd123cp.doc",
+      "path": "raw/vanban/81217/83636_nd123cp.doc",
+      "sha256": "8b8543664ef7bde00da9984585de808cb65176510f2fb5258c611c28e9cbf3b2",
+      "bytes": 174080,
+      "content_type": "application/msword"
+    }
+  ]
+}

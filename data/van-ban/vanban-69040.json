@@ -1,0 +1,87 @@
+{
+  "id": "vanban-69040",
+  "so_ky_hieu": "72/2008/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2008-06-09",
+  "trich_yeu": "Về việc thành lập thành phố Phủ Lý thuộc tỉnh Hà Nam",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=69040&classid=1",
+    "fetched_at": "2026-12-20T00:07:57.418564840Z",
+    "page_sha256": "ccc7d6eb10532d058c99f181e44037eb5bc611e283ae19fd2895e45d56e292d6",
+    "files": [
+      {
+        "name": "71159_nd72cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/06/71159_nd72cp.doc",
+        "path": "raw/vanban/69040/71159_nd72cp.doc",
+        "sha256": "654e85ade5f336466a41472208ce24f635a6ab6485d50a2fd3170b9e16b9454d",
+        "bytes": 36864,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/72-2008-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ _______ Số: 72/2008/NĐ-CP |  | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _______________________________________ Hà Nội, ngày 09 tháng 6 năm 2008 |",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thành phố Phủ Lý thuộc tỉnh Hà Nam",
+        "__________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Hà Nam,",
+        "NGHỊ ĐỊNH :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thành phố Phủ Lý thuộc tỉnh Hà Nam trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã Phủ Lý.",
+        "Thành phố Phủ Lý có diện tích tự nhiên 3.426,77 ha và 121.350 nhân khẩu, có 12 đơn vị hành chính, gồm các phường: Minh Khai, Hai Bà Trưng, Lương Khánh Thiện, Trần Hưng Đạo, Quang Trung, Lê Hồng Phong và các xã: Thanh Châu, Liêm Chính, Lam Hạ, Phù Vân, Liêm Chung, Châu Sơn.",
+        "Địa giới hành chính thành phố Phủ Lý: Đông và Nam giáp huyện Thanh Liêm; Tây giáp huyện Thanh Liêm và huyện Kim Bảng; Bắc giáp huyện Kim Bảng và huyện Duy Tiên, tỉnh Hà Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Ủy ban nhân dân tỉnh Hà Nam, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "Nơi nhận:",
+        "- Ban Bí thư Trung ương Đảng;",
+        "- Thủ tướng, các Phó Thủ tướng Chính phủ;",
+        "- Hội đồng Dân tộc của Quốc hội;",
+        "- Ủy ban Pháp luật của Quốc hội; (Đã ký)",
+        "- Ban Tổ chức Trung ương;",
+        "- Các Bộ: Nội vụ, Công an, Quốc phòng,",
+        "Xây dựng, Tài nguyên và Môi trường, Tài chính,",
+        "Giao thông vận tải, Kế hoạch và Đầu tư;",
+        "- HĐND, UBND tỉnh Hà Nam;",
+        "- Tổng cục Thống kê;",
+        "- Cục Văn thư và Lưu trữ Nhà nước;",
+        "- VPCP: BTCN, các PCN, TTĐT, Nguyễn Tấn Dũng",
+        "Người phát ngôn của Thủ tướng Chính phủ,",
+        "các Vụ: ĐP, TH, KTN,TCCB, TCCV, PL, Công báo;",
+        "- Lưu: Văn thư, NC (5b). A."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

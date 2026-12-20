@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83305",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83305&classid=1",
+  "fetched_at": "2026-12-20T00:04:06.552447385Z",
+  "page_sha256": "71d6e8e09c5d25b6ca7092e0c7b2b251c27d99a88d2116d6cd06b4b8db5d568b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "08/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng, chống bạo lực gia đình"
+  },
+  "files": [
+    {
+      "name": "86003_nd8cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86003_nd8cp.doc",
+      "path": "raw/vanban/83305/86003_nd8cp.doc",
+      "sha256": "74b90b9c8fa0d3d3d72b08db0b9faba6358f69d2606e44671efea2c5b49fbdaa",
+      "bytes": 117248,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94115",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94115&classid=1",
+  "fetched_at": "2026-12-19T23:58:44.075691900Z",
+  "page_sha256": "1b74c7a50a7a58646c41a2a6993d5d2381654dc961aec7a3e243351bc123638c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "37/2010/NĐ-CP",
+    "Trích yếu": "Về lập, thẩm định, phê duyệt và quản lý quy hoạch đô thị"
+  },
+  "files": [
+    {
+      "name": "98692_nd37cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/98692_nd37cp.doc",
+      "path": "raw/vanban/94115/98692_nd37cp.doc",
+      "sha256": "99d593ebe2ea88694b62d16c54fe99c8abe8ce2b04acf82eaee92c5fe542da20",
+      "bytes": 264704,
+      "content_type": "application/msword"
+    }
+  ]
+}

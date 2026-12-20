@@ -144,5 +144,13 @@
       "loai": "sua_doi",
       "so_ky_hieu": "178/1999/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163/2006/NĐ-CP",
+      "id": "vanban-19275"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

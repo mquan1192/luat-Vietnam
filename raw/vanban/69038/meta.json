@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "69038",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=69038&classid=1",
+  "fetched_at": "2026-12-20T00:07:49.715144043Z",
+  "page_sha256": "5b1b87c7ea7cc77d62cadd8cfa0050df0f4acab2a524789f0a1b09aad8726371",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/06/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "14/2008/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Hà Tĩnh"
+  },
+  "files": [
+    {
+      "name": "71157_nq14cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/06/71157_nq14cp.doc",
+      "path": "raw/vanban/69038/71157_nq14cp.doc",
+      "sha256": "5ff79432d3b27143a4e9c1447437d04af5d499c313f47f9a93d988d253b9e445",
+      "bytes": 455168,
+      "content_type": "application/msword"
+    }
+  ]
+}

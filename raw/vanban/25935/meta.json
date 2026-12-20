@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "25935",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25935&classid=1",
+  "fetched_at": "2026-12-20T00:17:21.114782126Z",
+  "page_sha256": "c2fd432b516ae48040603ba8be59e19a308826cfc002af33784e5b5ba1eb1be1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "77/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 150/2004/NĐ-CPngày 29 tháng 7 năm 2004 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực khoáng sản"
+  },
+  "files": [
+    {
+      "name": "26734_nd77cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/26734_nd77cp.doc",
+      "path": "raw/vanban/25935/26734_nd77cp.doc",
+      "sha256": "618086b037c9c6543af3b53d11653672a9a5167d4e5139f5d40b293bf09578f9",
+      "bytes": 80384,
+      "content_type": "application/msword"
+    }
+  ]
+}

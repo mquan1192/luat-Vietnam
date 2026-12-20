@@ -131,5 +131,17 @@
       "so_ky_hieu": "13/2008/QH12",
       "id": "vanban-70797"
     }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "123/2008/NĐ-CP",
+      "id": "vanban-81217"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "26/2008/NĐ-CP",
+      "id": "vanban-84587"
+    }
   ]
 }

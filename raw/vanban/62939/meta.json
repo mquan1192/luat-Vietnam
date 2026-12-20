@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "62939",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=62939&classid=1",
+  "fetched_at": "2026-12-20T00:09:04.965083894Z",
+  "page_sha256": "1be51f007cf0f5f27f5d11c8f77d531c577c40597744cf1e6e895ed7cb5f13f4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "41/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã, thị trấn thuộc huyện Than Uyên, huyện Tam Đường, huyện Mường Tè, tỉnh Lai Châu"
+  },
+  "files": [
+    {
+      "name": "64998_nd41cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/64998_nd41cp.doc",
+      "path": "raw/vanban/62939/64998_nd41cp.doc",
+      "sha256": "4d43dea1e2ae1f95cd08718b463a18ec8f70bda2fd0ae9cb8972aa5a382abd7a",
+      "bytes": 72192,
+      "content_type": "application/msword"
+    }
+  ]
+}

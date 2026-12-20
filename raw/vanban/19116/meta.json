@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19116",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19116&classid=1",
+  "fetched_at": "2026-12-20T00:21:08.169164313Z",
+  "page_sha256": "84e5f8616a96258fdf9ee96601a614cf429323dc2a61ae60429a5123354ce53c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "36/2006/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của thành phố Hải Phòng"
+  },
+  "files": [
+    {
+      "name": "19635_nq36cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19635_nq36cp.doc",
+      "path": "raw/vanban/19116/19635_nq36cp.doc",
+      "sha256": "7e6b0432782241d2c0f60d60513ea7ab99aa9af0848eaf8eb18c7eea8ac30da3",
+      "bytes": 404480,
+      "content_type": "application/msword"
+    }
+  ]
+}

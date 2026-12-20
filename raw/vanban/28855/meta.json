@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "28855",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=28855&classid=1",
+  "fetched_at": "2026-12-20T00:16:12.841610906Z",
+  "page_sha256": "3662c9c6ada3ed82cab9e6c79d638df3565a76209cce05d783a0537ebfb2c271",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "99/2007/NĐ-CP",
+    "Trích yếu": "Về quản lý chi phí đầu tư xây dựng công trình"
+  },
+  "files": [
+    {
+      "name": "29854_nd99cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/29854_nd99cp.doc",
+      "path": "raw/vanban/28855/29854_nd99cp.doc",
+      "sha256": "c5ddd38635d3ab257daa533137c4fa9d2211c113cea4ce116ee0bf247f04554c",
+      "bytes": 320000,
+      "content_type": "application/msword"
+    }
+  ]
+}

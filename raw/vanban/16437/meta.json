@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16437",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16437&classid=1",
+  "fetched_at": "2026-12-20T00:23:03.851926323Z",
+  "page_sha256": "daad43facdb11c0c61918ce8f85f46713ec28801bd1edbc8807707533a5fee89",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "113/2006/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Tam Kỳ thuộc tỉnh Quảng Nam"
+  },
+  "files": [
+    {
+      "name": "16896_nd113cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/16896_nd113cp.doc",
+      "path": "raw/vanban/16437/16896_nd113cp.doc",
+      "sha256": "b18375ede25926808d9f2125f420e3581748da76890119536e97687de7329ad2",
+      "bytes": 44544,
+      "content_type": "application/msword"
+    }
+  ]
+}

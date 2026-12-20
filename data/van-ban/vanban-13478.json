@@ -1092,5 +1092,13 @@
       "so_ky_hieu": "01/CP",
       "id": "vanban-3121"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2008/NĐ-CP",
+      "id": "vanban-55735"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

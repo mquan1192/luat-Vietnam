@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16917",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16917&classid=1",
+  "fetched_at": "2026-12-20T00:22:52.682085692Z",
+  "page_sha256": "72c3466c26eb222170dbf042a45a8a48f7342f5a3dcbd576ebe0d87ba1c95657",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "120/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng, chống tham nhũng"
+  },
+  "files": [
+    {
+      "name": "17397_nd120cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/17397_nd120cp.doc",
+      "path": "raw/vanban/16917/17397_nd120cp.doc",
+      "sha256": "6f198b5560c6f5d588ca810b492345cde5b97f4d953614b2fac3c7619fd056b2",
+      "bytes": 174080,
+      "content_type": "application/msword"
+    }
+  ]
+}

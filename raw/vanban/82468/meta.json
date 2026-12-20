@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "82468",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=82468&classid=1",
+  "fetched_at": "2026-12-20T00:04:43.593846931Z",
+  "page_sha256": "5d88d500e77a75758b3de6a8aebbeb5434a58e29ba90bcbca58e5f926bd33da7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "131/2008/NĐ-CP",
+    "Trích yếu": "Hướng dẫn thi hành các quy định của Luật Luật sư về tổ chức xã hội - nghề nghiệp của luật sư"
+  },
+  "files": [
+    {
+      "name": "85127_nd131cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/01/85127_nd131cp.doc",
+      "path": "raw/vanban/82468/85127_nd131cp.doc",
+      "sha256": "e464bba8d5d6ce516fc48c6336636dbb7187a22dcbe9564354d167176d544311",
+      "bytes": 143360,
+      "content_type": "application/msword"
+    }
+  ]
+}

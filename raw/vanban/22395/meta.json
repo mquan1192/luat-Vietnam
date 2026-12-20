@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22395",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22395&classid=1",
+  "fetched_at": "2026-12-20T00:17:54.592639161Z",
+  "page_sha256": "18340dc54f21a8a60e822411d46968db7e4ca5f57be17a377340ab84f061a4ac",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "64/2007/NĐ-CP",
+    "Trích yếu": "Ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước"
+  },
+  "files": [
+    {
+      "name": "23034_nd64cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/23034_nd64cp.doc",
+      "path": "raw/vanban/22395/23034_nd64cp.doc",
+      "sha256": "c3a03d355c6120c5c5302898789a6c799b5374a620104a391f0380040688e1e6",
+      "bytes": 223744,
+      "content_type": "application/msword"
+    }
+  ]
+}

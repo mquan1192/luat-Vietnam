@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83020",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83020&classid=1",
+  "fetched_at": "2026-12-20T00:04:51.622286744Z",
+  "page_sha256": "c918b43b970c5fa11a05fddc2451ac1858849ff8f2cd5ad46547a2d7d4c769b3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "30/A/2008/NQ-CP",
+    "Trích yếu": "Về Chương trình hỗ trợ giảm nghèo nhanh và bền vững đối với 61 huyện nghèo"
+  },
+  "files": [
+    {
+      "name": "85718_nq30cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/85718_nq30cp.doc",
+      "path": "raw/vanban/83020/85718_nq30cp.doc",
+      "sha256": "662228efeb42b0ac299195a8eec43a9d1d0e3afbdb57a45b52aeda0e6b346f29",
+      "bytes": 145920,
+      "content_type": "application/msword"
+    }
+  ]
+}

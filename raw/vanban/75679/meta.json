@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "75679",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=75679&classid=1",
+  "fetched_at": "2026-12-20T00:06:49.085635528Z",
+  "page_sha256": "e40e470c90cb0316268bd32c82b2ffbd6939f5d0ebe86b44b47bf83b3d9a1bf4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/09/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "99/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Yên Sơn để mở rộng thị xã Tuyên Quang và thành lập một số phường thuộc thị xã Tuyên Quang, tỉnh Tuyên Quang"
+  },
+  "files": [
+    {
+      "name": "77858_nd99cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77858_nd99cp.doc",
+      "path": "raw/vanban/75679/77858_nd99cp.doc",
+      "sha256": "74e890e10df27a1e3a0fb3a836c4caaa811379d7f579140fb94dd106b70fcccf",
+      "bytes": 52736,
+      "content_type": "application/msword"
+    }
+  ]
+}

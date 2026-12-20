@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "79265",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=79265&classid=1",
+  "fetched_at": "2026-12-20T00:05:58.042158796Z",
+  "page_sha256": "9303b2c108d0a057c1fae0d8fcf5a8153d0f6f2af38f2533220b0afa68ffb9d4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "109/2008/NĐ-CP",
+    "Trích yếu": "Về bán, giao doanh nghiệp 100% vốn nhà nước"
+  },
+  "files": [
+    {
+      "name": "81525_nd109cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/10/81525_nd109cp.doc",
+      "path": "raw/vanban/79265/81525_nd109cp.doc",
+      "sha256": "5966f844d7c6342d76dea8c67ef5c864703d2989d0fbc7beb0180c786ec806dd",
+      "bytes": 218112,
+      "content_type": "application/msword"
+    }
+  ]
+}

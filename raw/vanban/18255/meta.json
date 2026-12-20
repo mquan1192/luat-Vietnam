@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18255",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18255&classid=1",
+  "fetched_at": "2026-12-20T00:21:39.466121439Z",
+  "page_sha256": "0d6063be275395056a869da7d415267bd8f076659bc015c6e1bc8a051cf37b41",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "145/2006/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực dầu khí"
+  },
+  "files": [
+    {
+      "name": "18774_nd145cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/18774_nd145cp.doc",
+      "path": "raw/vanban/18255/18774_nd145cp.doc",
+      "sha256": "dca6fee49ec9eaec592f55212708f650ce14fa55d4624c6bca7cf85e592a1198",
+      "bytes": 192000,
+      "content_type": "application/msword"
+    }
+  ]
+}

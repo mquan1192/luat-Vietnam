@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "91900",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91900&classid=1",
+  "fetched_at": "2026-12-20T00:00:31.007539006Z",
+  "page_sha256": "a38f13adcfe762cc62984438878f09b6d4e69eee18e1a83e68f04a44e26355f5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "107/2009/NĐ-CP",
+    "Trích yếu": "Về kinh doanh khí dầu mỏ hóa lỏng"
+  },
+  "files": [
+    {
+      "name": "95944_nd107cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/95944_nd107cp1.doc",
+      "path": "raw/vanban/91900/95944_nd107cp1.doc",
+      "sha256": "9f56e58efaea000f14ff4db6648341b7573a6fe68a075e0bb6f570f5e45fbbb3",
+      "bytes": 329216,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "95945_nd107cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/95945_nd107cp2.doc",
+      "path": "raw/vanban/91900/95945_nd107cp2.doc",
+      "sha256": "d643c2d5817e74166cb7363ea4be9015f9a2afd1a8702a3260ddcd0536f0fcb6",
+      "bytes": 171008,
+      "content_type": "application/msword"
+    }
+  ]
+}

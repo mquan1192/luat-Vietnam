@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "55735",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=55735&classid=1",
+  "fetched_at": "2026-12-20T00:10:30.147116502Z",
+  "page_sha256": "66cce0572adce59b265942cdb297d6ed3c71b64de379cc723329cdb8a5052531",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "06/2008/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong hoạt động thương mại"
+  },
+  "files": [
+    {
+      "name": "57940_nd6cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/57940_nd6cp.doc",
+      "path": "raw/vanban/55735/57940_nd6cp.doc",
+      "sha256": "a92c012f01295913c140f1bb1cfcf8001b609598e7e178e4ffcf07db5be524a4",
+      "bytes": 393728,
+      "content_type": "application/msword"
+    }
+  ]
+}

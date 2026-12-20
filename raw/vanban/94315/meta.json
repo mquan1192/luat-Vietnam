@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94315",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94315&classid=1",
+  "fetched_at": "2026-12-19T23:58:28.541142551Z",
+  "page_sha256": "8f73d97115ff024f13b66ef32c23e0accc6fc64f85beb51c762bfe328793880f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "44/2010/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều về Quy chế quản lý tài chính của Công ty mẹ - Tập đoàn Dầu khí Việt Nam ban hành kèm theo Nghị định số 142/2007/NĐ-CP ngày 05 tháng 9 năm 2007 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "99321_nd44cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99321_nd44cp.doc",
+      "path": "raw/vanban/94315/99321_nd44cp.doc",
+      "sha256": "f4b9dc09703ae606ab593398fd259d8ac3b1530da33d5e61c984cfae453649e7",
+      "bytes": 59392,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vanban-75457",
+  "so_ky_hieu": "88/2007/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-05-28",
+  "trich_yeu": "Về thoát nước đô thị và khu công nghiệp",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=75457&classid=1",
+    "fetched_at": "2026-12-20T00:16:42.049333573Z",
+    "page_sha256": "187295354d2869b8d3ad4970139a87113c5268bd33da14614b12b9a8e0558fff",
+    "files": [
+      {
+        "name": "77636_nd88cp.tif",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77636_nd88cp.tif",
+        "path": "raw/vanban/75457/77636_nd88cp.tif",
+        "sha256": "800f9209a1a3236eb588e5341df76b2a79bc5da444028c18b25d7ee4c565106a",
+        "bytes": 31227996,
+        "content_type": "image/tiff"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/88-2007-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2014/NĐ-CP",
+      "id": "congbao-10732"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

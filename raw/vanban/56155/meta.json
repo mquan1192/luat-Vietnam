@@ -1,0 +1,42 @@
+{
+  "source": "vanban",
+  "id": "56155",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=56155&classid=1",
+  "fetched_at": "2026-12-20T00:10:38.245500083Z",
+  "page_sha256": "712612399cafc23e71d276b87a78db5a8730a44d4c4899ef5ca7de146cf8ea63",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Qui phạm pháp luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "03/2008/NQ-CP",
+    "Trích yếu": "Chương trình hành động của Chính phủ nhiệm kỳ 2007 - 2011"
+  },
+  "files": [
+    {
+      "name": "58034_qppl3cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/58034_qppl3cp1.doc",
+      "path": "raw/vanban/56155/58034_qppl3cp1.doc",
+      "sha256": "87977417acbfb7467be087d6f719d97339233666a96024b17ae407918f7fecf8",
+      "bytes": 35840,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "58035_qppl3cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/58035_qppl3cp2.doc",
+      "path": "raw/vanban/56155/58035_qppl3cp2.doc",
+      "sha256": "d99963b07f94ddb93e7e3fb63ddcb06d225d916c90d019b85e833474570aa3dc",
+      "bytes": 140800,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "58036_qppl3cp3.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/58036_qppl3cp3.doc",
+      "path": "raw/vanban/56155/58036_qppl3cp3.doc",
+      "sha256": "d095a6168022e2d89d9faa4da3eeba7bce04b94d5b584b50121e420c29df98ec",
+      "bytes": 262144,
+      "content_type": "application/msword"
+    }
+  ]
+}

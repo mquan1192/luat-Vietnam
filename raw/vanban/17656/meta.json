@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17656",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17656&classid=1",
+  "fetched_at": "2026-12-20T00:22:12.571249145Z",
+  "page_sha256": "4f807cc657814a329a69950530afd0bf51ae5736b7f0984195a10b3fe0a748f9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "134/2006/NĐ-CP",
+    "Trích yếu": "Quy định chế độ cử tuyển vào các cơ sở giáo dục trình độ đại học, cao đẳng, trung cấp thuộc hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "18175_nd134cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18175_nd134cp.doc",
+      "path": "raw/vanban/17656/18175_nd134cp.doc",
+      "sha256": "0e4ff133c755e0957b28706fc29c6d134463d41b2da9bd5d44abe680bcc45169",
+      "bytes": 111104,
+      "content_type": "application/msword"
+    }
+  ]
+}

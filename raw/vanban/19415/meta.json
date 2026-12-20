@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19415",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19415&classid=1",
+  "fetched_at": "2026-12-20T00:20:44.724758641Z",
+  "page_sha256": "d0201e1863b4368bf254ffdbe67c121d868375cd5358b2d0c7ea91db3160b28a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "03/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã; thành lập xã, thị trấn thuộc các huyện Mường La, Thuận Châu và Mộc Châu, tỉnh Sơn La"
+  },
+  "files": [
+    {
+      "name": "19954_nd3cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19954_nd3cp.doc",
+      "path": "raw/vanban/19415/19954_nd3cp.doc",
+      "sha256": "2b359ae649ae5a6e55a21d0db430b53a976d3ba873635332f0684d43543a0a92",
+      "bytes": 40960,
+      "content_type": "application/msword"
+    }
+  ]
+}

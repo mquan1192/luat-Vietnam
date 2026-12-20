@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "26075",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=26075&classid=1",
+  "fetched_at": "2026-12-20T00:17:32.671393266Z",
+  "page_sha256": "c797c910f1e9aa9454546433882b061c93dc948de2773db5dc4d7dcfe17be010",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "25/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Phú Yên"
+  },
+  "files": [
+    {
+      "name": "26874_nq25cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/26874_nq25cp.doc",
+      "path": "raw/vanban/26075/26874_nq25cp.doc",
+      "sha256": "c5ba14cc5892383e85c7d8df3c4d1106aa6ff8883c6d6a758044b94c72a5603f",
+      "bytes": 433664,
+      "content_type": "application/msword"
+    }
+  ]
+}

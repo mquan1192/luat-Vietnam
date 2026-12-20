@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "25915",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25915&classid=1",
+  "fetched_at": "2026-12-20T00:17:25.056186516Z",
+  "page_sha256": "3c156f3fc333b3f879b2ccd690a783ed59dcfa0bd4bccefc2e48e7831126b8d1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "75/2007/NĐ-CP",
+    "Trích yếu": "Về điều tra sự cố, tai nạn tàu bay dân dụng"
+  },
+  "files": [
+    {
+      "name": "26714_nd75cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/26714_nd75cp1.doc",
+      "path": "raw/vanban/25915/26714_nd75cp1.doc",
+      "sha256": "04c8bd43b0b9b720d8434f544e91cf9aa7a47edaf1fa2d475948d5e0acc9ac54",
+      "bytes": 245760,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "26715_nd75cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/26715_nd75cp2.doc",
+      "path": "raw/vanban/25915/26715_nd75cp2.doc",
+      "sha256": "84ea1dff927e4bcac5daacf406a0709f8f39583fe5ce72c674c98068f1491e17",
+      "bytes": 141312,
+      "content_type": "application/msword"
+    }
+  ]
+}

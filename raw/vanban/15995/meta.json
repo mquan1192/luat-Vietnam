@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15995",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15995&classid=1",
+  "fetched_at": "2026-12-20T00:23:27.095454475Z",
+  "page_sha256": "d8e1bbbe06d0f82895bed76743eb3c46a29db595bc0d21a6f0b279c74d3a563a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "101/2006/NĐ-CP",
+    "Trích yếu": "Quy định việc đăng ký lại, chuyển đổi và đăng ký đổi Giấy chứng nhận đầu tư của các doanh nghiệp có vốn đầu tư nước ngoài theo quy định của Luật Doanh nghiệp và Luật Đầu tư"
+  },
+  "files": [
+    {
+      "name": "16495_nd101cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16495_nd101cp.doc",
+      "path": "raw/vanban/15995/16495_nd101cp.doc",
+      "sha256": "97d801044521fe46f507d1018c4008e50cc8b662def4bba5e6464118229b115d",
+      "bytes": 154112,
+      "content_type": "application/msword"
+    }
+  ]
+}

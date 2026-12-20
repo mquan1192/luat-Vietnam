@@ -1,0 +1,41 @@
+{
+  "id": "vanban-82599",
+  "so_ky_hieu": "05/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-01-19",
+  "trich_yeu": "Quy định chi tiết thi hành Pháp lệnh Thuế tài nguyên và Pháp lệnh sửa đổi, bổ sung Điều 6 Pháp lệnh Thuế tài nguyên",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=82599&classid=1",
+    "fetched_at": "2026-12-20T00:04:14.740797139Z",
+    "page_sha256": "a7228a4ebce6d3ce953ceb9949dbbdbab693659b11d0da3c973615f4925645aa",
+    "files": [
+      {
+        "name": "85297_nd5cp.tif",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/01/85297_nd5cp.tif",
+        "path": "raw/vanban/82599/85297_nd5cp.tif",
+        "sha256": "00d47a9a59cc88d5dc94a046f257a4dd985c387903f329d7009835cacd04fe7c",
+        "bytes": 11205799,
+        "content_type": "image/tiff"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/05-2009-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "50/2010/NĐ-CP",
+      "id": "vanban-94658"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

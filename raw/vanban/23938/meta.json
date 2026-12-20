@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "23938",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=23938&classid=1",
+  "fetched_at": "2026-12-20T00:17:34.640486474Z",
+  "page_sha256": "da9e3e2e664e8ec79cc163d36f85bed326043a6a67229d616a09e8098cf04804",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "71/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thực hiện một số điều của Luật Công nghệ thông tin về công nghiệp công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "24638_nd71cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/24638_nd71cp.doc",
+      "path": "raw/vanban/23938/24638_nd71cp.doc",
+      "sha256": "a70ac4a7111a1f6fd6d99266b3099b30c9b1387efdbe7e9d66cb0a90d54d0bdf",
+      "bytes": 181248,
+      "content_type": "application/msword"
+    }
+  ]
+}

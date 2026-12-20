@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17935",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17935&classid=1",
+  "fetched_at": "2026-12-20T00:21:54.307344298Z",
+  "page_sha256": "bb096029a23144e00e5ba23d9067743525092fe09113eb5087dffe497520b3bb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "140/2006/NĐ-CP",
+    "Trích yếu": "Quy định việc bảo vệ môi trường trong các khâu lập, thẩm định, phê duyệt và tổ chức thực hiện các chiến lược, quy hoạch, kế hoạch, chương trình và dự án phát triển"
+  },
+  "files": [
+    {
+      "name": "18454_nd140cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18454_nd140cp.doc",
+      "path": "raw/vanban/17935/18454_nd140cp.doc",
+      "sha256": "70f096d6c81a317856007f6ea733599747532c9b6b9bb4a2a2d072bda895ef39",
+      "bytes": 76800,
+      "content_type": "application/msword"
+    }
+  ]
+}

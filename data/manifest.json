@@ -66,13 +66,13 @@
     "vanban": {
       "chinh-phu": {
         "ten": "Chính phủ",
-        "last_run": "2026-12-19T23:35:02.221036881Z",
+        "last_run": "2026-12-19T23:57:29.584122619Z",
         "complete": false
       },
       "chinh-phu#nghi-dinh": {
         "ten": "Chính phủ",
         "checked_at": "2026-12-19T23:35:16.236990841Z",
-        "last_run": "2026-12-19T18:29:41.053682604Z",
+        "last_run": "2026-12-19T23:57:11.960928087Z",
         "complete": true
       },
       "hoi-dong-chinh-phu#nghi-dinh": {

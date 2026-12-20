@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "72697",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=72697&classid=1",
+  "fetched_at": "2026-12-20T00:07:37.178529770Z",
+  "page_sha256": "d44fab3da230e1c6237e8b1766ddb5623209b876377277243f7aeab0179abb5a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "80/2008/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 176/1999/NĐ-CP ngày 21 tháng 12 năm 1999 và Nghị định số 47/2003/NĐ-CP ngày 12 tháng 5 năm 2003 của Chính phủ về lệ phí trước bạ"
+  },
+  "files": [
+    {
+      "name": "74756_nd80cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/74756_nd80cp.doc",
+      "path": "raw/vanban/72697/74756_nd80cp.doc",
+      "sha256": "a9876c461cd219518fdc1aaae304a161999c2ee06e54bd165c0c68b41ec6e79f",
+      "bytes": 59904,
+      "content_type": "application/msword"
+    }
+  ]
+}

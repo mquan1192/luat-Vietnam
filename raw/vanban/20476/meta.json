@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20476",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20476&classid=1",
+  "fetched_at": "2026-12-20T00:19:49.712963311Z",
+  "page_sha256": "ad8279b955ec232d87b3767addefd01fb8a569d7890b73a3f5c5bf64a3b3b3e7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "22/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Sóc Trăng thuộc tỉnh Sóc Trăng"
+  },
+  "files": [
+    {
+      "name": "21095_nd22cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21095_nd22cp.doc",
+      "path": "raw/vanban/20476/21095_nd22cp.doc",
+      "sha256": "1c1cede7dd4aaec6576c21b63c17fda651411b45b2558c135bbaa36907ddf479",
+      "bytes": 43008,
+      "content_type": "application/msword"
+    }
+  ]
+}

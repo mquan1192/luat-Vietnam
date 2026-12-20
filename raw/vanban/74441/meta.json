@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74441",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74441&classid=1",
+  "fetched_at": "2026-12-20T00:07:10.389942200Z",
+  "page_sha256": "5535e9da4475b8c7fcfab290beb583e4851787bbd3e2d22d96fb2000741c2b71",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "89/2008/NĐ-CP",
+    "Trích yếu": "Hướng dẫn thi hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh ưu đãi người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "76560_nd89cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/76560_nd89cp.doc",
+      "path": "raw/vanban/74441/76560_nd89cp.doc",
+      "sha256": "ae50633d2692c10d5d546be88c1c53012b8d83d38d490878d6a696ef582974f9",
+      "bytes": 64000,
+      "content_type": "application/msword"
+    }
+  ]
+}

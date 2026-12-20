@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35816",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35816&classid=1",
+  "fetched_at": "2026-12-20T00:13:48.072485005Z",
+  "page_sha256": "cadfcf40f4ce397f42f61dc648b9c3d3737b5799df45c32e8acb7456afa34297",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "134/2007/NĐ-CP",
+    "Trích yếu": "Quy định về đơn vị đo lường chính thức"
+  },
+  "files": [
+    {
+      "name": "37255_nd134cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37255_nd134cp.doc",
+      "path": "raw/vanban/35816/37255_nd134cp.doc",
+      "sha256": "ad5e9fd7a2c6301ab8487959cd7a1f7dbb39ce41c9f87c24939c79ddd22b61e2",
+      "bytes": 438272,
+      "content_type": "application/msword"
+    }
+  ]
+}

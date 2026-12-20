@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "47343",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=47343&classid=1",
+  "fetched_at": "2026-12-20T00:12:07.775136183Z",
+  "page_sha256": "b1c4947f06c982234c3fef70cdae37acd0fed8ac4e67b431c4ce7e59ee1d716d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "169/2007/NĐ-CP",
+    "Trích yếu": "Về huy động tiềm lực khoa học và công nghệ phục vụ công tác công an"
+  },
+  "files": [
+    {
+      "name": "49062_nd169cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/49062_nd169cp.doc",
+      "path": "raw/vanban/47343/49062_nd169cp.doc",
+      "sha256": "19579445b7c9c431289bfa38ca1087df95400ef65fe4cfe99f9783cc9be3d84a",
+      "bytes": 138240,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "48517",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=48517&classid=1",
+  "fetched_at": "2026-12-20T00:11:55.063535573Z",
+  "page_sha256": "d42e08642237554fa283b177ea5e8b8e42911d2f446e136875a5eb82ab03a53a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "173/2007/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của hoa tiêu hàng hải"
+  },
+  "files": [
+    {
+      "name": "50176_nd173cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/50176_nd173cp.doc",
+      "path": "raw/vanban/48517/50176_nd173cp.doc",
+      "sha256": "1ca5936a8daf82b0e36ad7d0accf4bfc95468c1a8938a4215659ed31c0da7bca",
+      "bytes": 68608,
+      "content_type": "application/msword"
+    }
+  ]
+}

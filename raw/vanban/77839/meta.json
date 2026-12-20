@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "77839",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=77839&classid=1",
+  "fetched_at": "2026-12-20T00:06:21.402498198Z",
+  "page_sha256": "fb27868edf4029fda914cffbe29ee125387373a0ae9661981cd716c0aff15fc8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/09/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị xã Từ Sơn, thành lập các phường thuộc thị xã Từ Sơn, tỉnh Bắc Ninh"
+  },
+  "files": [
+    {
+      "name": "80078_nd1cp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/10/80078_nd1cp.pdf",
+      "path": "raw/vanban/77839/80078_nd1cp.pdf",
+      "sha256": "e19574ddd4aea37611add7d2d7bec233bb1fb76e8a5742a17bb6899c38743ff6",
+      "bytes": 155527,
+      "content_type": "application/pdf"
+    }
+  ]
+}

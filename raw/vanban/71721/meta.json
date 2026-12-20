@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "71721",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=71721&classid=1",
+  "fetched_at": "2026-12-20T00:07:41.205520018Z",
+  "page_sha256": "e77b5dd914cf64cb6f95024c5ec9611406e14a75372beaa6d3ac9e2df2c4d2b7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "78/2008/NĐ-CP",
+    "Trích yếu": "Về quản lý hợp tác với nước ngoài về pháp luật"
+  },
+  "files": [
+    {
+      "name": "73780_nd78cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/73780_nd78cp.doc",
+      "path": "raw/vanban/71721/73780_nd78cp.doc",
+      "sha256": "ebc4e471a86e80d184a02afaf302a950106cb4c5601d52312a7fde61b9563568",
+      "bytes": 163328,
+      "content_type": "application/msword"
+    }
+  ]
+}

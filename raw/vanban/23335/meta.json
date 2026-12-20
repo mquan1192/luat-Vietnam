@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "23335",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=23335&classid=1",
+  "fetched_at": "2026-12-20T00:17:40.581637291Z",
+  "page_sha256": "e0579ab701c5af7eff2c061a24ff619e9e2f5ba9e2f998884bf33888de948a33",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "68/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc đối với quân nhân, công an nhân dân và người làm công tác cơ yếu hưởng lương như đối với quân nhân, công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "24035_nd68cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/24035_nd68cp.doc",
+      "path": "raw/vanban/23335/24035_nd68cp.doc",
+      "sha256": "f7bcdc413c3d043ef4c786f13c5698daf6b00efb2e1db2e402ea0cc81792c4c0",
+      "bytes": 278016,
+      "content_type": "application/msword"
+    }
+  ]
+}

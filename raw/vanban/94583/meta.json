@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "94583",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94583&classid=1",
+  "fetched_at": "2026-12-19T23:58:22.972879017Z",
+  "page_sha256": "f8643fa8a76c7ab434f7ab6b6a8417d9f304a47168ce961997df7f1dabf649e1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "47/2010/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt hành chính về hành vi vi phạm pháp luật lao động"
+  },
+  "files": [
+    {
+      "name": "101063_nd47cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/101063_nd47cp2.doc",
+      "path": "raw/vanban/94583/101063_nd47cp2.doc",
+      "sha256": "ae7680420949cc733157c338a8740e746fc5ac97b5040b52b76a0386f6a118b0",
+      "bytes": 111616,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "101062_nd47cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/101062_nd47cp1.doc",
+      "path": "raw/vanban/94583/101062_nd47cp1.doc",
+      "sha256": "34cb4df12483ccc629600e8c9277d1bea3eb2cac140f04876f2b53a9c65ae0aa",
+      "bytes": 343552,
+      "content_type": "application/msword"
+    }
+  ]
+}

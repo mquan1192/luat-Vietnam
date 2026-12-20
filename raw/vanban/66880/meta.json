@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "66880",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=66880&classid=1",
+  "fetched_at": "2026-12-20T00:08:25.823248920Z",
+  "page_sha256": "e42167a5269772469690c9651b6cf8e6f17d1efe9165d58d411982c58d554867",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "59/2008/NĐ-CP",
+    "Trích yếu": "Về Giấy chứng minh Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "69041_nd59cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/69041_nd59cp.doc",
+      "path": "raw/vanban/66880/69041_nd59cp.doc",
+      "sha256": "10419f976f3e636aa64b94b9be3e747c545bbebb79500d47ed36be1f075b96f8",
+      "bytes": 58880,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "36015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=36015&classid=1",
+  "fetched_at": "2026-12-20T00:13:50.298354177Z",
+  "page_sha256": "b4f556983b4c1f36208504a452ae24842284557a7306ff8cbdc8d3a38c03f121",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "46/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh Quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Khánh Hoà"
+  },
+  "files": [
+    {
+      "name": "37454_nq46cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37454_nq46cp.doc",
+      "path": "raw/vanban/36015/37454_nq46cp.doc",
+      "sha256": "2754a2e83507c9ddf3687c6f53c7255547cb25cdd430fef99cc9a8acfa0c718d",
+      "bytes": 483840,
+      "content_type": "application/msword"
+    }
+  ]
+}

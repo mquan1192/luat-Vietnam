@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "53537",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=53537&classid=1",
+  "fetched_at": "2026-12-20T00:11:06.156044137Z",
+  "page_sha256": "6dff23ecda6b68bc1c8da51aaf0dda06d6efabdff1b6d52f721ebee9504d1e40",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "191/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 113/2003/NĐ-CP ngày 07 tháng 10 năm 2003 của Chính phủ về việc quản lý sản xuất, kinh doanh phân bón"
+  },
+  "files": [
+    {
+      "name": "55316_nd191cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/55316_nd191cp.doc",
+      "path": "raw/vanban/53537/55316_nd191cp.doc",
+      "sha256": "c53262f58b21ba5f414565905858ca214b6f73eea1c5c279823717dbe95aa153",
+      "bytes": 81920,
+      "content_type": "application/msword"
+    }
+  ]
+}

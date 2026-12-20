@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "89209",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=89209&classid=1",
+  "fetched_at": "2026-12-20T00:02:19.412652051Z",
+  "page_sha256": "9eb4bb16c01805f5ad4ac024487a5799b483fb807867065c0207a83042d48856",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/07/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "59/2009/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của ngân hàng thương mại"
+  },
+  "files": [
+    {
+      "name": "92632_nd59cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/07/92632_nd59cp.doc",
+      "path": "raw/vanban/89209/92632_nd59cp.doc",
+      "sha256": "5a60e8d82ff90500f08b6094ea10502d6a92525b172298d22f117f12da59b9e1",
+      "bytes": 291840,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "36820",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=36820&classid=1",
+  "fetched_at": "2026-12-20T00:13:42.447150070Z",
+  "page_sha256": "cb2793565612eb8c912ac10dc0acd75503d958df0293a5c3c277e650cb329df6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "47/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Đồng Tháp"
+  },
+  "files": [
+    {
+      "name": "38279_nq47cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/38279_nq47cp.doc",
+      "path": "raw/vanban/36820/38279_nq47cp.doc",
+      "sha256": "0944adc730c9f6df3f2fe77d93f7c1e6779fac72ad924428ecb13277ad8047f8",
+      "bytes": 397312,
+      "content_type": "application/msword"
+    }
+  ]
+}

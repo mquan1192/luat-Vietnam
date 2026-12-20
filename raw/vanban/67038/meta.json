@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "67038",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=67038&classid=1",
+  "fetched_at": "2026-12-20T00:08:13.429184185Z",
+  "page_sha256": "7832471215eab6108078b66b9640b3180cd05658a2495641518f1ae1d6f3a175",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "65/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạnvà cơ cấu tổ chức của Thanh tra Chính phủ"
+  },
+  "files": [
+    {
+      "name": "69197_nd65cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/69197_nd65cp.doc",
+      "path": "raw/vanban/67038/69197_nd65cp.doc",
+      "sha256": "4b84ad68b53021fb952f8b7fdc363b350e9daea45b30e43bb9f90ed6fbce642b",
+      "bytes": 82944,
+      "content_type": "application/msword"
+    }
+  ]
+}

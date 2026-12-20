@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16435",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16435&classid=1",
+  "fetched_at": "2026-12-20T00:23:12.888673417Z",
+  "page_sha256": "36b6fe4c16f61e7cbc2510d5d0384292211b78839c7dee10e2c870d812c965a5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "109/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đường sắt"
+  },
+  "files": [
+    {
+      "name": "16894_nd109cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/16894_nd109cp.doc",
+      "path": "raw/vanban/16435/16894_nd109cp.doc",
+      "sha256": "aacdb3822d944762804a4df29097a01175fe470ff0d207f78639348e447ccd71",
+      "bytes": 155136,
+      "content_type": "application/msword"
+    }
+  ]
+}

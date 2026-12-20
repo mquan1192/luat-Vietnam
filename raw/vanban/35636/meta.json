@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35636",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35636&classid=1",
+  "fetched_at": "2026-12-20T00:14:24.983785868Z",
+  "page_sha256": "8f564030595657094eefe7365ff0e0b9c3b5c3d421e0e4531d5098724fa74141",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "41/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của thành phố Đà Nẵng."
+  },
+  "files": [
+    {
+      "name": "37075_nd41cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37075_nd41cp.doc",
+      "path": "raw/vanban/35636/37075_nd41cp.doc",
+      "sha256": "5d4b207535be27913e4c9f5a8270d3652be27c6d20333a2643ccf4dcf90f1c9a",
+      "bytes": 509440,
+      "content_type": "application/msword"
+    }
+  ]
+}

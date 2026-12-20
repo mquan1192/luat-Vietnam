@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "45375",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=45375&classid=1",
+  "fetched_at": "2026-12-20T00:12:40.321738796Z",
+  "page_sha256": "183fee8c571d086c64491106a09ec33eadd05179840f1486e48b6df8aeb11faf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "161/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung Điều 48 Nghị định số 41/2005/NĐ-CP ngày 25 tháng 3 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thanh tra"
+  },
+  "files": [
+    {
+      "name": "47014_nd161cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/47014_nd161cp.doc",
+      "path": "raw/vanban/45375/47014_nd161cp.doc",
+      "sha256": "ae7a26a15de7de2b2fa42abd4950a1c079dbbaf310926c2c5cb75a46becd2f96",
+      "bytes": 39936,
+      "content_type": "application/msword"
+    }
+  ]
+}

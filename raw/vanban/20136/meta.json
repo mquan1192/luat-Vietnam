@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20136",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20136&classid=1",
+  "fetched_at": "2026-12-20T00:20:07.742901953Z",
+  "page_sha256": "3f6d97ab49da06ec9a50efbb254e9a5a8f715ab0f46f61554b90ca3c5b8d0180",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "06/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bà Rịa - Vũng Tàu"
+  },
+  "files": [
+    {
+      "name": "20755_nq6cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20755_nq6cp.doc",
+      "path": "raw/vanban/20136/20755_nq6cp.doc",
+      "sha256": "eadfedc117109fc46463629e2ccad61d98ca3a16dead0a339f65da3cf8e12dd6",
+      "bytes": 161280,
+      "content_type": "application/msword"
+    }
+  ]
+}

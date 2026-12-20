@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "58106",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=58106&classid=1",
+  "fetched_at": "2026-12-20T00:09:55.259335115Z",
+  "page_sha256": "db14976a40f29136df4ad57f8cdf676b2e65346bdeabf264a88df4147d5a900b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "29/2008/QĐ-TTG",
+    "Trích yếu": "Về việc thành lập và quy định vị trí, chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của Trung tâm Văn hoá Việt Nam tại Pháp"
+  },
+  "files": [
+    {
+      "name": "60105_qd29cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/60105_qd29cp.doc",
+      "path": "raw/vanban/58106/60105_qd29cp.doc",
+      "sha256": "64a153936c904a569624c7ec1ff083d9b691527ae70c81e352c889c0f170149a",
+      "bytes": 51712,
+      "content_type": "application/msword"
+    }
+  ]
+}

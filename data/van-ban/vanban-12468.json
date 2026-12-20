@@ -1348,9 +1348,20 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "108/2006/NĐ-CP",
+      "id": "vanban-16135"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "152/2004/NĐ-CP",
       "id": "vanban-13168"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2007/NĐ-CP",
+      "id": "vanban-20535"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

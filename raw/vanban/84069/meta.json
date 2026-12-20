@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84069",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84069&classid=1",
+  "fetched_at": "2026-12-20T00:03:49.412742666Z",
+  "page_sha256": "5e82204822545afb095b89ccab8e02f9ab2c41d2c20b382f2910ab1bd7017b22",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "14/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định 59/2005/NĐ-CPngày 04/05/2005 về điều kiện sản xuất, kinh doanh một số ngành nghề thủy sản"
+  },
+  "files": [
+    {
+      "name": "86808_nd14cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/03/86808_nd14cp.doc",
+      "path": "raw/vanban/84069/86808_nd14cp.doc",
+      "sha256": "02a26ce9e5b1c1334df28c8836deb94abb136789638f28449ee8f8df8ee2ecac",
+      "bytes": 62976,
+      "content_type": "application/msword"
+    }
+  ]
+}

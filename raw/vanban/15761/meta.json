@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15761",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15761&classid=1",
+  "fetched_at": "2026-12-20T00:23:49.679274841Z",
+  "page_sha256": "55dc44b382c7be93b2430fc3381aa6f9a868d69da1c609b534acbd232c9865e2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "91//2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân"
+  },
+  "files": [
+    {
+      "name": "16261_nd91cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16261_nd91cp.doc",
+      "path": "raw/vanban/15761/16261_nd91cp.doc",
+      "sha256": "16a0ccdc47247a5ba2392770445b04bbaa8c5eb6df22b744da212a19f1213576",
+      "bytes": 261632,
+      "content_type": "application/msword"
+    }
+  ]
+}

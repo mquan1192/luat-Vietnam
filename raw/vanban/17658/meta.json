@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17658",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17658&classid=1",
+  "fetched_at": "2026-12-20T00:22:06.646081977Z",
+  "page_sha256": "8b36a7a579aeebb1010a1e0c3fdaaaed2191720be422aa5cc2bcb915a84c435d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "137/2006/NĐ-CP",
+    "Trích yếu": "Quy định việc phân cấp quản lý nhà nước đối với tài sản nhà nước tại cơ quan hành chính, đơn vị sự nghiệp công lập, tài sản được xác lập quyền sở hữu của Nhà nước"
+  },
+  "files": [
+    {
+      "name": "18177_nd137cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18177_nd137cp.doc",
+      "path": "raw/vanban/17658/18177_nd137cp.doc",
+      "sha256": "ea7bf4777732bb787a13d4d7b50b36e8c9405f78cfcf8fe187410ce0abad5abe",
+      "bytes": 97792,
+      "content_type": "application/msword"
+    }
+  ]
+}

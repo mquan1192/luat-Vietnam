@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20860",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20860&classid=1",
+  "fetched_at": "2026-12-20T00:19:12.257259054Z",
+  "page_sha256": "b1d972f318e0a45c35618193873e473bbf2f6e3ddb6315f35e1b5ed2fe1b5819",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "31/2007/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong lĩnh vực quản lý hoá chất nguy hiểm"
+  },
+  "files": [
+    {
+      "name": "21480_nd31cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21480_nd31cp.doc",
+      "path": "raw/vanban/20860/21480_nd31cp.doc",
+      "sha256": "dfa55a1cb18c4cc037caa91588eada9b2a4cf11a2381feeeb510817e3062681d",
+      "bytes": 186880,
+      "content_type": "application/msword"
+    }
+  ]
+}
