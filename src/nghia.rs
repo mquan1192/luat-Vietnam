@@ -22,6 +22,14 @@ pub const CHIEU: usize = 384;
 pub const THU_MUC: &str = "nghia";
 /// Tên mô hình ghi vào kho: đổi mô hình thì kho cũ không dùng lại.
 pub const MO_HINH: &str = "multilingual-e5-small-q8";
+/// Revision của bản ONNX (Xenova/multilingual-e5-small) mà `deploy/tai-mo-hinh.sh` tải. Bộ ba
+/// mô hình, revision, pooling phải trùng với dịch vụ qai-embed (`crate::nghia_xa`); đổi một trong
+/// ba là phải tính lại cả kho.
+pub const REVISION: &str = "761b726dd34fb83930e26aab4e9ac3899aa1fa78";
+/// Cách gộp vectơ token thành vectơ đoạn.
+pub const POOLING: &str = "mean";
+/// Mô hình đọc tối đa chừng này token của mỗi đoạn (kể cả hai token đầu, cuối).
+pub const TOKEN_TOI_DA: usize = 192;
 pub const FILE_MO_HINH: &str = "model_quantized.onnx";
 pub const FILE_TACH_TU: &str = "tokenizer.json";
 pub const FILE_THU_VIEN: &str = "libonnxruntime.so";
@@ -139,6 +147,11 @@ impl Kho {
         if dau["mo_hinh"] != MO_HINH || dau["chieu"] != CHIEU as u64 {
             return Ok(Kho::default());
         }
+        // Kho ghi trước bản 0.1.8 không có hai khóa này: tên mô hình đã đủ xác định chúng.
+        let lech = |k: &str, v: &str| !dau[k].is_null() && dau[k] != v;
+        if lech("revision", REVISION) || lech("pooling", POOLING) {
+            return Ok(Kho::default());
+        }
         let ds = fs::read_to_string(dir.join("muc.tsv")).context("đọc muc.tsv của kho vectơ")?;
         let mut muc = Vec::new();
         for l in ds.lines() {
@@ -185,6 +198,8 @@ impl Kho {
         ghi("muc.tsv", ds.as_bytes())?;
         let dau = serde_json::json!({
             "mo_hinh": MO_HINH,
+            "revision": REVISION,
+            "pooling": POOLING,
             "chieu": CHIEU,
             "so_muc": self.muc.len(),
         });
@@ -237,8 +252,6 @@ mod chay {
     use ort::value::Tensor;
     use std::sync::{Mutex, OnceLock};
 
-    /// Mô hình đọc tối đa chừng này token của mỗi đoạn (kể cả hai token đầu, cuối).
-    const TOKEN_TOI_DA: usize = 192;
     /// Mã token kết câu `</s>` của XLM-RoBERTa.
     const KET: i64 = 2;
 
@@ -623,6 +636,23 @@ mod tests {
         let lai = Kho::doc(&dir).unwrap();
         assert_eq!(lai.muc, kho.muc);
         assert_eq!(lai.vec, kho.vec);
+        // Kho ghi bộ ba mô hình, revision, pooling; kho cũ thiếu hai khóa sau vẫn đọc được, kho
+        // của revision khác thì bỏ.
+        let dau_file = dir.join("kho.json");
+        let mut dau: serde_json::Value =
+            serde_json::from_str(&fs::read_to_string(&dau_file).unwrap()).unwrap();
+        assert_eq!(dau["revision"], REVISION);
+        assert_eq!(dau["pooling"], POOLING);
+        let goc = dau.clone();
+        dau.as_object_mut().unwrap().remove("revision");
+        dau.as_object_mut().unwrap().remove("pooling");
+        fs::write(&dau_file, dau.to_string()).unwrap();
+        assert_eq!(Kho::doc(&dir).unwrap().len(), kho.len());
+        dau["revision"] = "khac".into();
+        fs::write(&dau_file, dau.to_string()).unwrap();
+        assert!(Kho::doc(&dir).unwrap().is_empty());
+        fs::write(&dau_file, goc.to_string()).unwrap();
+        assert_eq!(Kho::doc(&dir).unwrap().len(), kho.len());
         // File lệch nhau thì coi như chưa có kho.
         fs::write(dir.join("vec.i8"), [0u8; 10]).unwrap();
         assert!(Kho::doc(&dir).unwrap().is_empty());

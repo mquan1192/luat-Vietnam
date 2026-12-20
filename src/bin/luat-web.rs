@@ -57,6 +57,14 @@ struct Cli {
     /// Đặt 0 hoặc false để tắt tìm theo nghĩa dù có mô hình.
     #[arg(long, default_value = "1", env = "LUAT_NGHIA")]
     nghia: String,
+    /// Gốc API của dịch vụ embedding dùng chung (qai-embed), vd. http://ai.lan:8100/embed/v1.
+    /// Không đặt thì lấy QHOME_AI_EMBED_URL. Chỉ gọi dịch vụ khi có token trong QHOME_AI_TOKEN;
+    /// khi đó câu hỏi nhúng ở dịch vụ, mô hình tại chỗ chỉ nạp làm dự phòng lúc dịch vụ lỗi.
+    #[arg(long, env = "LUAT_NHUNG_URL")]
+    nhung_url: Option<String>,
+    /// Đặt 0 hoặc false để không gọi dịch vụ embedding dùng chung dù đã cấu hình.
+    #[arg(long, default_value = "1", env = "LUAT_NHUNG_XA")]
+    nhung_xa: String,
     /// Không chạy máy chủ: dựng hoặc cập nhật kho vectơ tìm theo nghĩa (<index>/nghia) rồi thoát,
     /// như `luat nhung`. Có ở đây để máy chủ chỉ cần file chạy này (bản `luat` dựng tĩnh không
     /// nạp được ONNX Runtime).
@@ -104,6 +112,18 @@ fn main() -> Result<()> {
                 .clone()
                 .unwrap_or_else(|| cli.data.join(luat::nghia::THU_MUC_MO_HINH))
         }),
+        nhung_xa: if tat(&cli.nhung_xa) {
+            None
+        } else {
+            let co = |s: &String| !s.trim().is_empty();
+            luat::nghia_xa::CauHinh::tu(
+                cli.nhung_url
+                    .clone()
+                    .filter(co)
+                    .or(std::env::var(luat::nghia_xa::BIEN_URL).ok()),
+                std::env::var(luat::nghia_xa::BIEN_TOKEN).ok(),
+            )
+        },
     })?);
     let rt = tokio::runtime::Builder::new_multi_thread()
         .worker_threads(cli.threads.max(1))

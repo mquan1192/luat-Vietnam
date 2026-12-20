@@ -41,6 +41,7 @@ fn search_and_render() {
         site_url: None,
         nhat_ky: false,
         mo_hinh_dir: None,
+        nhung_xa: None,
     })
     .unwrap();
 
@@ -203,6 +204,7 @@ fn search_and_render() {
         site_url: None,
         nhat_ky: false,
         mo_hinh_dir: None,
+        nhung_xa: None,
     })
     .unwrap();
     assert_eq!(
@@ -245,6 +247,7 @@ fn rebuild_keeps_index_dir() {
         site_url: None,
         nhat_ky: false,
         mo_hinh_dir: None,
+        nhung_xa: None,
     })
     .unwrap();
     let r = app
@@ -302,6 +305,7 @@ fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking
             site_url: site_url.map(Into::into),
             nhat_ky: false,
             mo_hinh_dir: None,
+            nhung_xa: None,
         })
         .unwrap(),
     );
@@ -548,6 +552,7 @@ fn ngay_khong_ro_va_cap_tieu_de() {
         site_url: None,
         nhat_ky: false,
         mo_hinh_dir: None,
+        nhung_xa: None,
     })
     .unwrap();
     let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
@@ -584,6 +589,7 @@ fn bu_loai_trong() {
         site_url: None,
         nhat_ky: false,
         mo_hinh_dir: None,
+        nhung_xa: None,
     })
     .unwrap();
     assert_eq!(app.loai_counts, vec![("Nghị định".to_string(), 1)]);
@@ -669,6 +675,7 @@ fn load_app(root: &std::path::Path) -> App {
         site_url: None,
         nhat_ky: false,
         mo_hinh_dir: None,
+        nhung_xa: None,
     })
     .unwrap()
 }
@@ -1153,6 +1160,7 @@ fn nhat_ky_cau_tim_khong_ra() {
             site_url: None,
             nhat_ky: true,
             mo_hinh_dir: None,
+            nhung_xa: None,
         })
         .unwrap(),
     );

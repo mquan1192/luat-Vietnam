@@ -189,8 +189,51 @@ pub struct Config {
     pub site_url: Option<String>,
     /// Ghi nhật ký câu tìm không ra kết quả vào thư mục chỉ mục.
     pub nhat_ky: bool,
-    /// Thư mục mô hình tìm theo nghĩa (xem `crate::nghia`); None = không dùng.
+    /// Thư mục mô hình tìm theo nghĩa (xem `crate::nghia`); None = tắt tìm theo nghĩa.
     pub mo_hinh_dir: Option<PathBuf>,
+    /// Dịch vụ embedding dùng chung (xem `crate::nghia_xa`); None = nhúng câu hỏi tại chỗ.
+    pub nhung_xa: Option<crate::nghia_xa::CauHinh>,
+}
+
+/// Hàm nhúng câu hỏi qua dịch vụ dùng chung, có đường lui. Dịch vụ lỗi (quá hạn chờ, đang nghỉ sau
+/// ngắt mạch, lệch mô hình) thì lượt đó trả lỗi để máy tìm chỉ tìm theo từ; nếu máy có mô hình
+/// tại chỗ thì nạp nó ở luồng nền (một lần) và các lượt lỗi sau dùng mô hình tại chỗ. Bình thường
+/// mô hình tại chỗ không nằm trong bộ nhớ.
+fn nhung_co_duong_lui(
+    xa: crate::nghia_xa::NhungXa,
+    tai_cho: Option<PathBuf>,
+) -> search::NhungCauHoi {
+    use std::sync::atomic::{AtomicBool, Ordering};
+    use std::sync::{Arc, OnceLock};
+    let du_phong: Arc<OnceLock<Option<crate::nghia::MoHinh>>> = Arc::new(OnceLock::new());
+    let dang_nap = AtomicBool::new(false);
+    Box::new(move |q| {
+        let loi = match xa.nhung_cau_hoi(q) {
+            Ok(v) => return Ok(v),
+            Err(e) => e,
+        };
+        if let Some(Some(mh)) = du_phong.get() {
+            return mh.nhung_cau_hoi(q);
+        }
+        if let Some(dir) = &tai_cho {
+            if !dang_nap.swap(true, Ordering::Relaxed) {
+                let (dir, o) = (dir.clone(), du_phong.clone());
+                std::thread::spawn(move || {
+                    let mh = crate::nghia::MoHinh::mo(&dir, 1);
+                    match &mh {
+                        Ok(_) => eprintln!(
+                            "Tìm theo nghĩa: qai-embed chưa dùng được, đã nạp mô hình tại chỗ làm dự phòng."
+                        ),
+                        Err(e) => eprintln!(
+                            "Tìm theo nghĩa: không nạp được mô hình dự phòng tại chỗ ({e:#})."
+                        ),
+                    }
+                    let _ = o.set(mh.ok());
+                });
+            }
+        }
+        Err(loi)
+    })
 }
 
 impl App {
@@ -269,27 +312,69 @@ impl App {
         // Tìm theo nghĩa là phần thêm: thiếu mô hình, thiếu kho vectơ hay nạp lỗi thì máy chủ
         // vẫn chạy, chỉ tìm theo từ.
         if let Some(dir) = &cfg.mo_hinh_dir {
+            use crate::nghia_xa::{Khop, NhungXa, HAN_CHO_KIEM};
             let kho_dir = cfg.index_dir.join(crate::nghia::THU_MUC);
-            if !crate::nghia::co_mo_hinh(dir) {
+            let tai_cho = crate::nghia::co_mo_hinh(dir);
+            let t = std::time::Instant::now();
+            // Dịch vụ dùng chung (qai-embed) được ưu tiên khi đã cấu hình: mô hình khỏi nằm trong
+            // bộ nhớ của trang. Lệch mô hình với kho thì bỏ dịch vụ, dùng mô hình tại chỗ nếu có.
+            let xa = cfg
+                .nhung_xa
+                .clone()
+                .and_then(|c| match NhungXa::mo(c) {
+                    Ok(x) => Some(x),
+                    Err(e) => {
+                        eprintln!("qai-embed: không tạo được máy khách ({e:#}).");
+                        None
+                    }
+                })
+                .filter(|x| x.kiem(HAN_CHO_KIEM) != Khop::Lech);
+            if xa.is_none() && !tai_cho {
                 eprintln!("Tìm theo nghĩa: tắt (chưa có mô hình ở {}).", dir.display());
             } else {
-                let t = std::time::Instant::now();
                 match crate::nghia::Kho::doc(&kho_dir) {
                     Ok(kho) if kho.is_empty() => eprintln!(
                         "Tìm theo nghĩa: tắt (chưa có kho vectơ ở {}; chạy `luat nhung`).",
                         kho_dir.display()
                     ),
-                    Ok(kho) => match crate::nghia::MoHinh::mo(dir, 1) {
-                        Ok(mh) => {
-                            let tong = kho.len();
-                            let n = search.bat_nghia(kho, Box::new(move |q| mh.nhung_cau_hoi(q)));
-                            eprintln!(
-                                "Tìm theo nghĩa: bật, {n} điều ({tong} trong kho), nạp {:.1}s.",
-                                t.elapsed().as_secs_f32()
-                            );
+                    Ok(kho) => {
+                        let tong = kho.len();
+                        let nhung: Result<(search::NhungCauHoi, String)> = match xa {
+                            Some(xa) => {
+                                let mo_ta = format!(
+                                    "câu hỏi nhúng qua qai-embed ({}{}), dự phòng: {}",
+                                    xa.url(),
+                                    if xa.khop() == Khop::Khop {
+                                        ""
+                                    } else {
+                                        ", chưa trả lời"
+                                    },
+                                    if tai_cho {
+                                        "mô hình tại chỗ"
+                                    } else {
+                                        "tìm theo từ"
+                                    }
+                                );
+                                Ok((nhung_co_duong_lui(xa, tai_cho.then(|| dir.clone())), mo_ta))
+                            }
+                            None => crate::nghia::MoHinh::mo(dir, 1).map(|mh| {
+                                let f: search::NhungCauHoi = Box::new(move |q| mh.nhung_cau_hoi(q));
+                                (f, "mô hình tại chỗ".to_string())
+                            }),
+                        };
+                        match nhung {
+                            Ok((f, mo_ta)) => {
+                                let n = search.bat_nghia(kho, f);
+                                eprintln!(
+                                    "Tìm theo nghĩa: bật, {n} điều ({tong} trong kho), {mo_ta}, nạp {:.1}s.",
+                                    t.elapsed().as_secs_f32()
+                                );
+                            }
+                            Err(e) => {
+                                eprintln!("Tìm theo nghĩa: tắt (không nạp được mô hình: {e:#}).")
+                            }
                         }
-                        Err(e) => eprintln!("Tìm theo nghĩa: tắt (không nạp được mô hình: {e:#})."),
-                    },
+                    }
                     Err(e) => eprintln!("Tìm theo nghĩa: tắt (kho vectơ lỗi: {e:#})."),
                 }
             }

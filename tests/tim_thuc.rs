@@ -35,6 +35,7 @@ fn kho_that() -> Option<&'static App> {
                 site_url: None,
                 nhat_ky: false,
                 mo_hinh_dir: None,
+                nhung_xa: None,
             })
             .unwrap(),
         )
