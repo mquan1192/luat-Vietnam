@@ -64,7 +64,7 @@ else
 fi
 
 # Tìm theo nghĩa: máy đã có mô hình (deploy/tai-mo-hinh.sh) thì tính vectơ cho các điều mới hoặc
-# đổi nội dung. Lần đầu tính cả kho, khoảng một giờ với 2 luồng; các lần sau vài phút. Lỗi ở bước
+# đổi nội dung. Lần đầu tính cả kho, khoảng hai giờ với 2 luồng; các lần sau vài phút. Lỗi ở bước
 # này không chặn việc cập nhật dữ liệu: web vẫn chạy, tìm theo từ như trước.
 MO_HINH="${LUAT_MO_HINH:-$HOME_DIR/mo-hinh}"
 INDEX="${LUAT_INDEX:-$HOME_DIR/index}"

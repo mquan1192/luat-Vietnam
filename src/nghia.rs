@@ -28,8 +28,8 @@ pub const FILE_THU_VIEN: &str = "libonnxruntime.so";
 /// Thư mục mô hình mặc định, tính từ thư mục dữ liệu.
 pub const THU_MUC_MO_HINH: &str = "mo-hinh";
 
-/// Loại văn bản được nhúng mặc định: văn bản gốc của một vấn đề. Thông tư, quyết định vẫn tìm
-/// được theo từ; đo trên 87 câu hỏi mẫu, thêm chúng vào kho vectơ không làm kết quả tốt hơn.
+/// Loại văn bản gốc của một vấn đề. Mặc định kho vectơ chứa mọi văn bản; `luat nhung --chi-goc`
+/// chỉ nhúng các loại này (kho nhỏ hơn, thông tư và quyết định khi đó chỉ tìm được theo từ).
 pub const LOAI_GOC: [&str; 7] = [
     "Luật",
     "Bộ luật",
@@ -393,8 +393,8 @@ struct DongDanhMuc {
     trich_yeu: String,
 }
 
-/// Mọi điều cần có vectơ: (mục, đoạn văn). `tat_ca` = cả thông tư, quyết định.
-pub fn liet_ke(data_root: &Path, tat_ca: bool) -> Result<Vec<(Muc, String)>> {
+/// Mọi điều cần có vectơ: (mục, đoạn văn). `chi_goc` = chỉ các loại trong `LOAI_GOC`.
+pub fn liet_ke(data_root: &Path, chi_goc: bool) -> Result<Vec<(Muc, String)>> {
     let mut ds: Vec<DongDanhMuc> = Vec::new();
     let chinh = data_root.join("data/catalog.json");
     let dm: DanhMuc = serde_json::from_slice(
@@ -411,7 +411,7 @@ pub fn liet_ke(data_root: &Path, tat_ca: bool) -> Result<Vec<(Muc, String)>> {
     }
     let mut out = Vec::new();
     for c in ds {
-        if !tat_ca && !LOAI_GOC.contains(&c.loai.as_str()) {
+        if chi_goc && !LOAI_GOC.contains(&c.loai.as_str()) {
             continue;
         }
         let d = crate::web::search::load_doc(data_root, &c.id)?;
@@ -435,10 +435,10 @@ pub fn dung(
     data_root: &Path,
     mo_hinh_dir: &Path,
     kho_dir: &Path,
-    tat_ca: bool,
+    chi_goc: bool,
     luong: usize,
 ) -> Result<ThongKe> {
-    let can = liet_ke(data_root, tat_ca)?;
+    let can = liet_ke(data_root, chi_goc)?;
     let cu = Kho::doc(kho_dir)?;
     let cu_theo_bam: HashMap<u64, usize> =
         cu.muc.iter().enumerate().map(|(i, m)| (m.bam, i)).collect();

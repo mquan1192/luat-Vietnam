@@ -184,10 +184,10 @@ enum Cmd {
         /// Thư mục chỉ mục của luat-web (kho vectơ nằm trong <chỉ mục>/nghia). Mặc định <root>/.index.
         #[arg(long, env = "LUAT_INDEX")]
         index: Option<PathBuf>,
-        /// Tính cả thông tư, quyết định (mặc định chỉ luật, pháp lệnh, nghị định, nghị quyết,
-        /// văn bản hợp nhất).
+        /// Chỉ tính luật, pháp lệnh, nghị định, nghị quyết, văn bản hợp nhất (kho vectơ nhỏ hơn;
+        /// thông tư, quyết định khi đó chỉ tìm được theo từ). Mặc định tính mọi văn bản.
         #[arg(long)]
-        tat_ca: bool,
+        chi_goc: bool,
         /// Số luồng tính (mỗi luồng giữ một bản mô hình, khoảng 0,5 GB RAM).
         #[arg(long, default_value_t = 2, env = "LUAT_NHUNG_LUONG")]
         luong: usize,
@@ -459,7 +459,7 @@ fn main() -> Result<()> {
         Cmd::Nhung {
             mo_hinh,
             index,
-            tat_ca,
+            chi_goc,
             luong,
         } => {
             let mo_hinh = mo_hinh.unwrap_or_else(|| store.root.join(luat::nghia::THU_MUC_MO_HINH));
@@ -475,7 +475,7 @@ fn main() -> Result<()> {
                 .unwrap_or_else(|| luat::web::search::default_index_dir(&store.root))
                 .join(luat::nghia::THU_MUC);
             let t = std::time::Instant::now();
-            let tk = luat::nghia::dung(&store.root, &mo_hinh, &kho, tat_ca, luong)?;
+            let tk = luat::nghia::dung(&store.root, &mo_hinh, &kho, chi_goc, luong)?;
             eprintln!(
                 "Kho vectơ {}: {} điều (tính mới {}, giữ {}, lỗi {}) sau {:.0} giây.",
                 kho.display(),
