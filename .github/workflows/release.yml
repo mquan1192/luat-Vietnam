@@ -1,14 +1,21 @@
 name: release
-# Chỉ chạy khi gắn tag phát hành (vd. v0.3.0), để tiết kiệm phút Actions.
-# Kết quả: file chạy luat và luat-web cho Linux x86_64 trên GitHub Releases;
-# máy nhà tải về bằng deploy/cai-ban-phat-hanh.sh, không cần cài Rust.
+# Chỉ chạy khi gắn tag phát hành (vd. v0.3.0), hoặc khi bấm "Run workflow" và gõ tên tag (workflow
+# tự tạo tag ở đầu nhánh main), để tiết kiệm phút Actions.
+# Kết quả trên GitHub Releases: file chạy luat và luat-web cho Linux x86_64, gói Thông tư, Quyết
+# định và kho vectơ tìm theo nghĩa (deploy/phat-hanh-du-lieu.sh). Máy nhà tải về bằng
+# deploy/cai-ban-phat-hanh.sh, không cần cài Rust.
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tên tag của bản phát hành, vd. v0.3.0 (tạo ở đầu nhánh main nếu chưa có)"
+        required: true
 permissions:
   contents: write
 concurrency:
-  group: release-${{ github.ref }}
+  group: release-${{ inputs.tag || github.ref }}
   cancel-in-progress: false
 jobs:
   build:
@@ -17,7 +24,14 @@ jobs:
     timeout-minutes: 30
     env:
       ASSET: luat-x86_64-linux
+      TAG: ${{ inputs.tag || github.ref_name }}
     steps:
+      - name: Kiểm tên tag
+        run: |
+          case "$TAG" in
+            v[0-9]*.[0-9]*.[0-9]*) ;;
+            *) echo "Tên tag không hợp lệ: $TAG (cần dạng v0.3.0)" >&2; exit 1 ;;
+          esac
       # Repo dùng định dạng đối tượng SHA-256; actions/checkout tạo repo SHA-1 nên không fetch được.
       - name: Checkout (SHA-256)
         env:
@@ -35,8 +49,6 @@ jobs:
       - name: Build
         run: cargo build --release --locked --bins
       - name: Đóng gói
-        env:
-          TAG: ${{ github.ref_name }}
         run: |
           mkdir -p "dist/$ASSET"
           cp target/release/luat target/release/luat-web "dist/$ASSET/"
@@ -47,13 +59,26 @@ jobs:
       - name: Đưa lên GitHub Releases
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
         run: |
           files=("dist/$ASSET.tar.gz" "dist/$ASSET.tar.gz.sha256")
           # Bản phát hành có thể đã được tạo tay trên trang Releases: khi đó chỉ đưa file lên (ghi đè).
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release upload "$TAG" "${files[@]}" --repo "$GITHUB_REPOSITORY" --clobber
+          elif [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            # Bấm tay: tạo tag ở đúng commit vừa build (đầu nhánh đã chọn khi bấm).
+            # Repo dùng mã SHA-256; nếu API không nhận mã commit làm đích thì lấy tên nhánh.
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+              --generate-notes --title "$TAG" "${files[@]}" ||
+              gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_REF_NAME" \
+                --generate-notes --title "$TAG" "${files[@]}"
           else
             gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes \
               --title "$TAG" "${files[@]}"
           fi
+      - name: Gói dữ liệu và kho vectơ
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TOKEN: ${{ github.token }}
+        run: |
+          GIT_XAC_THUC="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" \
+            deploy/phat-hanh-du-lieu.sh "$TAG"

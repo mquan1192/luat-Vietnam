@@ -3,6 +3,9 @@
 # contracts/site.md). Chạy một lần bằng root; chạy lại không hỏng gì, việc nào xong rồi thì bỏ qua.
 #
 #   sudo deploy/cai-lan-dau.sh
+#   hoặc, trên máy chưa có gì (thay <tag> bằng bản cần cài):
+#   curl -fsSL -o cai-lan-dau.sh https://raw.githubusercontent.com/mquan1192/luat-Vietnam/<tag>/deploy/cai-lan-dau.sh
+#   sudo bash cai-lan-dau.sh
 #
 # Việc làm:
 #   1. Tạo user hệ thống `luat` (không đăng nhập được).
@@ -23,7 +26,6 @@ HOME_DIR="${LUAT_HOME:-/opt/qlaw}"
 VAR_DIR="${LUAT_VAR:-/var/lib/qlaw}"
 NGUOI="${LUAT_USER:-luat}"
 UNIT="luat-web.service"
-[ -f "$DIR/$UNIT" ] || { echo "Không thấy $DIR/$UNIT" >&2; exit 1; }
 
 if id "$NGUOI" >/dev/null 2>&1; then
   echo "Đã có user $NGUOI"
@@ -47,8 +49,12 @@ else
   echo "Dữ liệu: $(git -C "$VAR_DIR/repo" log -1 --format='%h %cd' --date=short)"
 fi
 
+# Unit lấy cạnh script này; chạy script tải rời (không kèm unit) thì lấy trong repo vừa clone.
+UNIT_SRC="$DIR/$UNIT"
+[ -f "$UNIT_SRC" ] || UNIT_SRC="$VAR_DIR/repo/deploy/$UNIT"
 if [ -d /run/systemd/system ]; then
-  install -m 644 "$DIR/$UNIT" "/etc/systemd/system/$UNIT"
+  [ -f "$UNIT_SRC" ] || { echo "Không thấy $UNIT cạnh script và trong $VAR_DIR/repo/deploy" >&2; exit 1; }
+  install -m 644 "$UNIT_SRC" "/etc/systemd/system/$UNIT"
   systemctl daemon-reload
   systemctl enable "$UNIT" >/dev/null 2>&1 || true
   echo "Đã cài /etc/systemd/system/$UNIT (chưa chạy)"

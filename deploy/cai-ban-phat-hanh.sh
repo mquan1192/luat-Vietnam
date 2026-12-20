@@ -107,4 +107,26 @@ if [ -z "${LUAT_KHONG_TAI_GOI:-}" ] && [ -d "$DATA_REPO" ]; then
     echo "Bản phát hành không có $GOI_ASSET.tar.gz; giữ gói dữ liệu hiện có (nếu có)."
   fi
 fi
+# Kho vectơ tìm theo nghĩa tính sẵn (luat-kho-vecto.tar, không nằm trong git): máy chưa có kho thì
+# lấy từ cùng bản phát hành, để không phải tính lại cả kho (khoảng hai giờ). Máy đã có kho thì giữ
+# nguyên: điều mới do deploy/luat-keo-du-lieu.sh tính thêm. LUAT_KHONG_TAI_KHO=1 để tắt.
+VT_ASSET="luat-kho-vecto"
+INDEX="${LUAT_INDEX:-$VAR_DIR/index}"
+if [ -z "${LUAT_KHONG_TAI_KHO:-}" ] && [ -d "$INDEX" ] && [ ! -f "$INDEX/nghia/kho.json" ]; then
+  if curl -fsSL --retry 3 -o "$TMP/$VT_ASSET.tar.sha256" "$BASE/$VT_ASSET.tar.sha256" 2>/dev/null; then
+    echo "Tải $BASE/$VT_ASSET.tar"
+    curl -fsSL --retry 3 -o "$TMP/$VT_ASSET.tar" "$BASE/$VT_ASSET.tar"
+    (cd "$TMP" && sha256sum -c "$VT_ASSET.tar.sha256")
+    rm -rf "$INDEX/nghia.moi"
+    mkdir -p "$INDEX/nghia.moi"
+    tar -C "$INDEX/nghia.moi" --strip-components=1 -xf "$TMP/$VT_ASSET.tar"
+    [ -f "$INDEX/nghia.moi/kho.json" ] || { echo "Gói $VT_ASSET.tar không có kho.json" >&2; exit 1; }
+    chown -R --reference="$INDEX" "$INDEX/nghia.moi"
+    rm -rf "$INDEX/nghia"
+    mv -T "$INDEX/nghia.moi" "$INDEX/nghia"
+    echo "Kho vectơ: đã đặt vào $INDEX/nghia"
+  else
+    echo "Bản phát hành không có $VT_ASSET.tar; kho vectơ sẽ do deploy/luat-keo-du-lieu.sh tính (cần mô hình)."
+  fi
+fi
 doi_ban "$VER"
