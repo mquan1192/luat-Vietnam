@@ -8,10 +8,12 @@
 #   deploy/phat-hanh-du-lieu.sh v0.3.0
 #
 # Với mỗi file: bản phát hành đã có thì thôi. Chưa có thì lấy theo thứ tự:
-#   1. Nhánh dữ liệu ghi trong deploy/goi-nen.txt (nếu có file đó và nhánh còn): file được cắt
-#      thành các phần <tên>.phan-NN dưới 50 MB, ghép lại rồi so SHA-256 ghi trong goi-nen.txt.
-#      Đây là đường đưa file lớn lên từ nơi không tải thẳng lên Releases được.
-#   2. Bản phát hành "du-lieu" (workflow cap-nhat), rồi các bản phát hành khác, mới trước.
+#   1. Địa chỉ công khai ở dòng "url" của deploy/goi-nen.txt (kho R2): tải <url>/<tên file> rồi
+#      so SHA-256 ghi trong goi-nen.txt. Đây là đường đưa file lớn lên từ nơi không tải thẳng
+#      lên Releases được.
+#   2. Nhánh dữ liệu ở dòng "nhanh" của goi-nen.txt (nếu có và nhánh còn): file cắt thành các
+#      phần <tên>.phan-NN dưới 50 MB, ghép lại rồi so SHA-256.
+#   3. Bản phát hành "du-lieu" (workflow cap-nhat), rồi các bản phát hành khác, mới trước.
 # Không nguồn nào có thì báo và bỏ qua file đó (không coi là lỗi): máy cài sẽ giữ dữ liệu đang có.
 set -euo pipefail
 TAG="${1:?Cách dùng: $0 <tag>}"
@@ -24,6 +26,26 @@ trap 'rm -rf -- "$TMP"' EXIT
 
 co_tren() { # <tag> <tên file>: bản phát hành <tag> có file này không
   gh release view "$1" --json assets --jq '.assets[].name' 2>/dev/null | grep -qxF "$2"
+}
+
+tu_url() { # <tên file>: tải từ địa chỉ công khai trong goi-nen.txt vào $TMP/<tên file>; 0 nếu được
+  local ten="$1" url sha
+  [ -f "$KE" ] || return 1
+  url="$(awk '$1=="url"{print $2; exit}' "$KE")"
+  sha="$(awk -v t="$ten" '$1==t{print $2; exit}' "$KE")"
+  [ -n "$url" ] && [ -n "$sha" ] || return 1
+  url="${url%/}/$ten"
+  if ! curl -fsSL --retry 3 -o "$TMP/$ten" "$url"; then
+    echo "Không tải được $url" >&2
+    rm -f "$TMP/$ten"
+    return 1
+  fi
+  if ! echo "$sha  $TMP/$ten" | sha256sum -c --status; then
+    echo "File $url sai SHA-256." >&2
+    rm -f "$TMP/$ten"
+    return 1
+  fi
+  echo "Lấy $ten từ $url"
 }
 
 tu_nhanh() { # <tên file>: ghép từ nhánh dữ liệu vào $TMP/<tên file>; 0 nếu được
@@ -73,7 +95,7 @@ for ten in luat-du-lieu-goi.tar.gz luat-kho-vecto.tar; do
     echo "Bản $TAG đã có $ten"
     continue
   fi
-  if tu_nhanh "$ten" || tu_ban_khac "$ten"; then
+  if tu_url "$ten" || tu_nhanh "$ten" || tu_ban_khac "$ten"; then
     (cd "$TMP" && sha256sum "$ten" > "$ten.sha256")
     gh release upload "$TAG" "$TMP/$ten" "$TMP/$ten.sha256" --clobber
     echo "Đã đưa $ten lên bản $TAG"

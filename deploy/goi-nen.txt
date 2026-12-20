@@ -1,7 +1,9 @@
-# Nguồn của hai file dữ liệu lớn cho deploy/phat-hanh-du-lieu.sh (workflow release), dùng khi bản
-# phát hành chưa có chúng: nhánh tạm chứa file cắt thành các phần <tên>.phan-NN, và SHA-256 của
-# file sau khi ghép. Bản phát hành đã có đủ file thì xóa nhánh; file này để lại không sao (không
-# thấy nhánh thì script lấy từ bản phát hành trước).
-nhanh claude/goi-nen-v0-1-8
+# Nguồn của hai file dữ liệu lớn không nằm trong git, dùng khi bản phát hành chưa kèm chúng:
+# deploy/phat-hanh-du-lieu.sh (workflow release) tải về để gắn vào bản phát hành, và
+# deploy/cai-ban-phat-hanh.sh tải thẳng khi bản phát hành không có.
+#   url <địa chỉ>      thư mục công khai chứa <tên file> và <tên file>.sha256 (kho R2)
+#   <tên file> <mã>    SHA-256 của file
+# Đổi file thì đổi cả địa chỉ (thư mục theo phiên bản) và mã.
+url https://vanban-luat.qhome.cloud/phat-hanh/v0.1.8
 luat-du-lieu-goi.tar.gz 6c3c2a362c69694791da9c7957f5d3eeb66d399dddac814145493914f0a941b1
 luat-kho-vecto.tar 8250020fc37db8372bc8930d09bba507308b03a0f463453b737004bb5f200ac8

@@ -86,14 +86,37 @@ if [ -z "${LUAT_KHONG_KEO_DU_LIEU:-}" ] && [ -d "$DATA_REPO/.git" ]; then
   fi
 fi
 
-# Gói Thông tư, Quyết định (không nằm trong git): tải từ cùng bản phát hành nếu có, giải nén vào
-# $DATA_REPO/goi. Bản phát hành không có gói thì giữ gói cũ. LUAT_KHONG_TAI_GOI=1 để tắt.
+# Hai file dữ liệu không nằm trong git (gói Thông tư, Quyết định và kho vectơ) lấy từ cùng bản
+# phát hành. Bản phát hành không kèm thì lấy ở địa chỉ dự phòng: LUAT_DU_LIEU_BASE, hoặc dòng "url"
+# của deploy/goi-nen.txt trong repo dữ liệu (kho R2); khi đó so thêm SHA-256 ghi trong goi-nen.txt.
+KE="$DATA_REPO/deploy/goi-nen.txt"
+tai_du_lieu() { # <tên file>: tải vào $TMP/<tên file>, đã kiểm SHA-256; 1 nếu không nơi nào có
+  local ten="$1" goc sha
+  goc="$BASE"
+  if ! curl -fsSL --retry 3 -o "$TMP/$ten.sha256" "$goc/$ten.sha256" 2>/dev/null; then
+    goc="${LUAT_DU_LIEU_BASE:-}"
+    if [ -z "$goc" ] && [ -f "$KE" ]; then goc="$(awk '$1=="url"{print $2; exit}' "$KE")"; fi
+    [ -n "$goc" ] || return 1
+    goc="${goc%/}"
+    curl -fsSL --retry 3 -o "$TMP/$ten.sha256" "$goc/$ten.sha256" 2>/dev/null || return 1
+    if [ -z "${LUAT_DU_LIEU_BASE:-}" ]; then
+      sha="$(awk -v t="$ten" '$1==t{print $2; exit}' "$KE")"
+      if [ -z "$sha" ] || [ "$sha" != "$(cut -d' ' -f1 "$TMP/$ten.sha256")" ]; then
+        echo "Mã SHA-256 của $goc/$ten không khớp deploy/goi-nen.txt" >&2
+        exit 1
+      fi
+    fi
+  fi
+  echo "Tải $goc/$ten"
+  curl -fsSL --retry 3 -o "$TMP/$ten" "$goc/$ten" || { echo "Không tải được $goc/$ten" >&2; exit 1; }
+  (cd "$TMP" && sha256sum -c "$ten.sha256") || { echo "File $ten sai SHA-256" >&2; exit 1; }
+}
+
+# Gói Thông tư, Quyết định: giải nén vào $DATA_REPO/goi. Không nơi nào có gói thì giữ gói cũ.
+# LUAT_KHONG_TAI_GOI=1 để tắt.
 GOI_ASSET="luat-du-lieu-goi"
 if [ -z "${LUAT_KHONG_TAI_GOI:-}" ] && [ -d "$DATA_REPO" ]; then
-  if curl -fsSL --retry 3 -o "$TMP/$GOI_ASSET.tar.gz.sha256" "$BASE/$GOI_ASSET.tar.gz.sha256" 2>/dev/null; then
-    echo "Tải $BASE/$GOI_ASSET.tar.gz"
-    curl -fsSL --retry 3 -o "$TMP/$GOI_ASSET.tar.gz" "$BASE/$GOI_ASSET.tar.gz"
-    (cd "$TMP" && sha256sum -c "$GOI_ASSET.tar.gz.sha256")
+  if tai_du_lieu "$GOI_ASSET.tar.gz"; then
     rm -rf "$DATA_REPO/goi.moi"
     mkdir -p "$DATA_REPO/goi.moi"
     tar -C "$DATA_REPO/goi.moi" -xzf "$TMP/$GOI_ASSET.tar.gz"
@@ -104,19 +127,16 @@ if [ -z "${LUAT_KHONG_TAI_GOI:-}" ] && [ -d "$DATA_REPO" ]; then
     rm -rf "$DATA_REPO/goi.cu"
     echo "Gói dữ liệu: $(cut -c1-12 "$DATA_REPO/goi/NGUON")"
   else
-    echo "Bản phát hành không có $GOI_ASSET.tar.gz; giữ gói dữ liệu hiện có (nếu có)."
+    echo "Không có $GOI_ASSET.tar.gz ở bản phát hành và địa chỉ dự phòng; giữ gói dữ liệu hiện có (nếu có)."
   fi
 fi
 # Kho vectơ tìm theo nghĩa tính sẵn (luat-kho-vecto.tar, không nằm trong git): máy chưa có kho thì
-# lấy từ cùng bản phát hành, để không phải tính lại cả kho (khoảng hai giờ). Máy đã có kho thì giữ
+# lấy về (cùng cách với gói ở trên), để không phải tính lại cả kho (khoảng hai giờ). Máy đã có kho thì giữ
 # nguyên: điều mới do deploy/luat-keo-du-lieu.sh tính thêm. LUAT_KHONG_TAI_KHO=1 để tắt.
 VT_ASSET="luat-kho-vecto"
 INDEX="${LUAT_INDEX:-$VAR_DIR/index}"
 if [ -z "${LUAT_KHONG_TAI_KHO:-}" ] && [ -d "$INDEX" ] && [ ! -f "$INDEX/nghia/kho.json" ]; then
-  if curl -fsSL --retry 3 -o "$TMP/$VT_ASSET.tar.sha256" "$BASE/$VT_ASSET.tar.sha256" 2>/dev/null; then
-    echo "Tải $BASE/$VT_ASSET.tar"
-    curl -fsSL --retry 3 -o "$TMP/$VT_ASSET.tar" "$BASE/$VT_ASSET.tar"
-    (cd "$TMP" && sha256sum -c "$VT_ASSET.tar.sha256")
+  if tai_du_lieu "$VT_ASSET.tar"; then
     rm -rf "$INDEX/nghia.moi"
     mkdir -p "$INDEX/nghia.moi"
     tar -C "$INDEX/nghia.moi" --strip-components=1 -xf "$TMP/$VT_ASSET.tar"
@@ -126,7 +146,7 @@ if [ -z "${LUAT_KHONG_TAI_KHO:-}" ] && [ -d "$INDEX" ] && [ ! -f "$INDEX/nghia/k
     mv -T "$INDEX/nghia.moi" "$INDEX/nghia"
     echo "Kho vectơ: đã đặt vào $INDEX/nghia"
   else
-    echo "Bản phát hành không có $VT_ASSET.tar; kho vectơ sẽ do deploy/luat-keo-du-lieu.sh tính (cần mô hình)."
+    echo "Không có $VT_ASSET.tar ở bản phát hành và địa chỉ dự phòng; kho vectơ sẽ do deploy/luat-keo-du-lieu.sh tính (cần mô hình)."
   fi
 fi
 doi_ban "$VER"
