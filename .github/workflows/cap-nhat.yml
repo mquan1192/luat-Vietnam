@@ -19,6 +19,9 @@ env:
   NHANH_DAU: du-lieu/cap-nhat
   THE_GOI: du-lieu
   GOI_ASSET: luat-du-lieu-goi
+  # Số văn bản ít nhất mà gói nền phải có (gói của bản 0.1.7). Gói nền cũ hơn thì các Thông tư,
+  # Quyết định thu sau đó mất nội dung khi dựng lại, nên workflow dừng thay vì đưa gói thiếu lên.
+  GOI_TOI_THIEU: "11891"
 jobs:
   cap-nhat:
     runs-on: ubuntu-22.04
@@ -85,6 +88,12 @@ jobs:
           mkdir -p goi
           tar -C goi -xzf "$RUNNER_TEMP/goi.tar.gz"
           rm -f "$RUNNER_TEMP/goi.tar.gz"
+          co=$(jq -r '.so_van_ban // 0' goi/data/catalog.json 2>/dev/null || echo 0)
+          if [ "$co" -lt "$GOI_TOI_THIEU" ]; then
+            echo "::error::Gói nền chỉ có $co văn bản, cần ít nhất $GOI_TOI_THIEU. Đưa ${GOI_ASSET}.tar.gz của bản phát hành mới nhất lên trang Releases rồi chạy lại."
+            exit 1
+          fi
+          echo "Gói nền: $co văn bản"
       - name: Thu thập, nhận dạng chữ, dựng kho
         env:
           LUAT_KHONG_GIT: "1"
