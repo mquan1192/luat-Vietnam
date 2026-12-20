@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470283",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1555-qd-ttg-470283.htm",
+  "fetched_at": "2026-12-19T16:24:19.171386389Z",
+  "page_sha256": "8b403c967236eea887011461e3ad776970e958dd9ae49e04205968ae6ceb8abe",
+  "attrs": {
+    "Công báo": "479",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/08/2026",
+    "Ngày hiệu lực": "13/08/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "1555/QĐ-TTg",
+    "Trích yếu": "Ban hành Khung chương trình đào tạo, bồi dưỡng về quản trị dữ liệu"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-47417.htm",
+  "cong_bao_title": "Công báo số 479 ngày 2026-08-25",
+  "files": [
+    {
+      "name": "2026_479_1555/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw37S5GyqIfn69plcZ0y_W5JNTvotKOU06xcI9yaU2dLegxdhLH_j28JWw4cfCXkZXuoSq3HJyCNLCBVdrLTj24w~~&file_name=2026_479_1555%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470283/2026_479_1555-QĐ-TTg.docx",
+      "sha256": "7bc5d0ebe91a266f6e767bd192437ec466e33fd905237d55dd3023d489741940",
+      "bytes": 70469,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_479_1555/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw37S5GyqIfn69plcZ0y_W5IA9BEq-PjgIhih2J89q8b6Bo_1WEOy3PjPC0zVXBxDj6I3cEX6T8LhRaGqN_FOEQA~~&file_name=2026_479_1555%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

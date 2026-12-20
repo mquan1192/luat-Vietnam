@@ -305,17 +305,34 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I TIẤU CHUẨN TRANG PHỤC CỦA HẠ SĨ QUAN, CHIẾN SĨ, HỌC VIẤN CỄNG AN (Ban hành kốm theo Nghị định số 18/2013/NĐ-CP ngày 21 thỏng 02 năm 2013 của Chớnh phủ) Tờn trang phục",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "TIẤU CHUẨN TRANG PHỤC CỦA HẠ SĨ QUAN, CHIẾN SĨ, HỌC VIẤN CỄNG AN (Ban hành kốm theo Nghị định số 18/2013/NĐ-CP ngày 21 thỏng 02 năm 2013 của Chớnh phủ) Tờn trang phục",
+      "noi_dung": [
         "STT",
         "Đơn vị tính Số lượng Niên hạn (năm) Mũ kê pi Cái Mũ cứng Cái Mũ mềm Cái Quần áo chiến sĩ Bộ Trong thời gian huấn luyện Quần áo thu đông Bộ Quần áo xuân hè Bộ Áo mặc giao mùa Cái Áo sơ mi trắng Cái Ca ra vát Cái Kẹp ca ra vát Cái Quần áo lót Bộ Khăn mặt Cái Dây lưng nhỏ Cái Dây lưng chéo Cái Giầy da Đôi Giầy vải Đôi Giầy ghệt cổ bạt Đôi Bít tất Đôi Cấp hiệu đồng bộ, phù hiệu kết hợp Bộ Công an hiệu 36 mm Cái Số hiệu Công an nhân dân Cái Áo ấm Cái Áo mưa Cái",
         "STT",
         "Tên trang phục Đơn vị tính Số lượng Niên hạn (năm) Màn cá nhân Cái Chăn các loại Cái Chiếu cá nhân Cái Ba lô 3 túi Cái Dép nhựa Đôi Gối cá nhân Cái Quần áo đông xuân Bộ Quần áo vũ thuật Bộ (theo khóa học) Đệm nằm Cái Mũ bông Cái Công an hiệu 27mm Cái Ghi chú:",
         "1. Khi ra quân chỉ cấp 1 bộ quần áo thường phục.",
-        "2. Đệm nằm và Mũ bông: Cấp cho địa bàn từ Thừa Thiên Huế trở ra Bắc và các tỉnh Tây Nguyên.",
-        "Phụ lục II TIÊU CHUẨN TRANG PHỤC CỦA SĨ QUAN CÔNG AN (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ)",
+        "2. Đệm nằm và Mũ bông: Cấp cho địa bàn từ Thừa Thiên Huế trở ra Bắc và các tỉnh Tây Nguyên."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "TIÊU CHUẨN TRANG PHỤC CỦA SĨ QUAN CÔNG AN (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ)",
+      "noi_dung": [
         "STT",
         "Tên trang phục Đơn vị tính Số lượng Niên hạn (năm) Mũ kê pi Cái Mũ mềm Cái Quần áo thu đông Bộ Quần áo xuân hè Bộ Áo khoác Cái Áo ấm Cái Áo mặc giao mùa Cái Áo ji lê Cái Áo sơ mi trắng Cái Ca ra vát Cái Kẹp ca ra vát Cái Quần áo lót Bộ Khăn mặt Cái Dây lưng chéo Cái Dây lưng nhỏ Cái Giầy da Đôi Bít tất Đôi Cấp hiệu đồng bộ, phù hiệu kết hợp Bộ Công an hiệu 36mm Cái Số hiệu Công an nhân dân Cái Cành tùng đơn Đôi Quần áo mưa Bộ Màn Cái Chăn các loại Cái Chiếu Cái",
         "STT",
@@ -326,8 +343,14 @@
         "4. Đệm nằm, áo ji lê: Cấp cho địa bàn từ Thừa Thiên Huế trở ra Bắc và các tỉnh Tây Nguyên.",
         "5. Chăn các loại gồm: Mền bông + vỏ hoặc mền bông trần vải, tùy theo vùng miền cấp 1 trong 2 loại.",
         "6. Quần áo lễ phục hè đối với nữ sĩ quan gồm: 01 áo lễ phục, 01 váy lễ phục, 01 quần tất.",
-        "7. Mũ cứng cấp cho các lực lượng Cảnh sát giao thông, Cảnh sát cơ động, Cảnh sát bảo vệ và hỗ trợ tư pháp 1 cái/3 năm.",
-        "Phụ lục III TIẤU CHUẨN THUỐC, BỄNG BĂNG, HỂA CHẤT SỬ DỤNG TRONG Y TẾ CỄNG AN (Ban hành kốm theo Nghị định số 18/2013/NĐ-CP ngày 21 thỏng 02 năm 2013 của Chớnh phủ) Loại tiờu chuẩn và đối tượng bảo đảm Đơn vị tớnh Tiờu chuẩn, định mức",
+        "7. Mũ cứng cấp cho các lực lượng Cảnh sát giao thông, Cảnh sát cơ động, Cảnh sát bảo vệ và hỗ trợ tư pháp 1 cái/3 năm."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "TIẤU CHUẨN THUỐC, BỄNG BĂNG, HỂA CHẤT SỬ DỤNG TRONG Y TẾ CỄNG AN (Ban hành kốm theo Nghị định số 18/2013/NĐ-CP ngày 21 thỏng 02 năm 2013 của Chớnh phủ) Loại tiờu chuẩn và đối tượng bảo đảm Đơn vị tớnh Tiờu chuẩn, định mức",
+      "noi_dung": [
         "1. Thuốc, bông băng dùng tại đơn vị",
         "- Cán bộ cao cấp đồng/người/năm",
         "600.000",
@@ -393,8 +416,14 @@
         "đồng/người/năm",
         "120.000",
         "đồng/người/lần",
-        "600.000",
-        "Phụ lục IV TIÊU CHUẨN TRANG BỊ CHO CÁC BỆNH VIỆN, CƠ SỞ Y TẾ CÔNG AN VÀ TRANG PHỤC NGHIỆP VỤ Y TẾ (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) Đơn vị tính Tiêu chuẩn, định mức đồng/đơn vị/năm",
+        "600.000"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "TIÊU CHUẨN TRANG BỊ CHO CÁC BỆNH VIỆN, CƠ SỞ Y TẾ CÔNG AN VÀ TRANG PHỤC NGHIỆP VỤ Y TẾ (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) Đơn vị tính Tiêu chuẩn, định mức đồng/đơn vị/năm",
+      "noi_dung": [
         "650.000.000",
         "- Y tế quận, huyện, thị xã, thành phố thuộc Công an tỉnh, thành phố trực thuộc Trung đồng/đơn vị/năm ương; y tế vụ, cục",
         "55.000.000",
@@ -469,8 +498,14 @@
         "- Bệnh viện hạng II, III 1 xe/50 giường",
         "- Bệnh xá 1 xe/đơn vị Ghi chú:",
         "1. Bệnh viện, bệnh xá Công an tỉnh, thành phố trực thuộc Trung ương có trách nhiệm cấp trang bị y tế cho các tiểu đoàn, đại đội trực thuộc có trụ sở độc lập.",
-        "2. Y tế trung đoàn có trách nhiệm trang bị y tế cho các tiểu đoàn, đại đội trực thuộc.",
-        "Phụ lục V TIÊU CHUẨN TẠP CHI VỆ SINH (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) Đơn vị tính Tiêu chuẩn, định mức",
+        "2. Y tế trung đoàn có trách nhiệm trang bị y tế cho các tiểu đoàn, đại đội trực thuộc."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "V",
+      "tieu_de": "TIÊU CHUẨN TẠP CHI VỆ SINH (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) Đơn vị tính Tiêu chuẩn, định mức",
+      "noi_dung": [
         "1. Các tỉnh đồng bằng đồng/người/năm",
         "60.000",
         "2. Vùng sâu, vùng xa, biên giới, hải đảo đồng/người/năm",
@@ -503,8 +538,14 @@
         "360.000",
         "5. Nhà nghỉ dưỡng, điều dưỡng",
         "850.000",
-        "II. Xử lý chất thải, rác thải đồng/giường/năm",
-        "Phụ lục VI TIẤU CHUẨN DIỆN TÍCH LÀM VIỆC, NHÀ Ở TẬP THỂ DOANH TRẠI, NHÀ Ở CỄNG VỤ, NHÀ KHÁCH, NHÀ NGHỈ DƯỠNG, ĐIỀU DƯỠNG, SINH HOẠT CỄNG CỘNG VÀ MỘT SỐ CỄNG TRÈNH PHỤ TRỢ KHÁC TRONG DOANH TRẠI (Ban hành kốm theo Nghị định số 18/2013/NĐ-CP ngày 21 thỏng 02 năm 2013 của Chớnh phủ) Bảng 1. Tiờu chuẩn diện tớch làm việc Chức danh",
+        "II. Xử lý chất thải, rác thải đồng/giường/năm"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VI",
+      "tieu_de": "TIẤU CHUẨN DIỆN TÍCH LÀM VIỆC, NHÀ Ở TẬP THỂ DOANH TRẠI, NHÀ Ở CỄNG VỤ, NHÀ KHÁCH, NHÀ NGHỈ DƯỠNG, ĐIỀU DƯỠNG, SINH HOẠT CỄNG CỘNG VÀ MỘT SỐ CỄNG TRÈNH PHỤ TRỢ KHÁC TRONG DOANH TRẠI (Ban hành kốm theo Nghị định số 18/2013/NĐ-CP ngày 21 thỏng 02 năm 2013 của Chớnh phủ) Bảng 1. Tiờu chuẩn diện tớch làm việc Chức danh",
+      "noi_dung": [
         "STT",
         "Tiêu chuẩn m2 diện tích làm việc/người",
         "I",
@@ -614,8 +655,14 @@
         "- Tiêu chuẩn thiết bị vệ sinh của hạ sĩ quan, chiến sĩ chỉ áp dụng cho các cơ quan, đơn vị hành chính sự nghiệp; đối với đơn vị Cảnh sát cơ động, các trường đào tạo, khu nhà vệ sinh, tắm, giặt được xây dựng riêng.",
         "- Đơn vị có nữ phải bố trí nhà vệ sinh, tắm, giặt nam riêng và nữ riêng.",
         "- Thời hạn sử dụng đối với dụng cụ tắm giặt của đối tượng 1 có quy định riêng.",
-        "- Thiết bị vệ sinh: Xí bệt, tiểu treo, vòi sen, chậu rửa sứ.",
-        "Phụ lục VII ĐỊNH MỨC TIÊU CHUẨN DOANH CỤ (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) Bảng 1. Tiêu chuẩn doanh cụ trong nhà làm việc Tiêu chuẩn/người Bàn Bộ bàn Mắc Đèn Ghế Tủ tài Bàn làm ghế tiếp áo bàn tựa liệu họp việc khách",
+        "- Thiết bị vệ sinh: Xí bệt, tiểu treo, vòi sen, chậu rửa sứ."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VII",
+      "tieu_de": "ĐỊNH MỨC TIÊU CHUẨN DOANH CỤ (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) Bảng 1. Tiêu chuẩn doanh cụ trong nhà làm việc Tiêu chuẩn/người Bàn Bộ bàn Mắc Đèn Ghế Tủ tài Bàn làm ghế tiếp áo bàn tựa liệu họp việc khách",
+      "noi_dung": [
         "STT",
         "Chức danh Sĩ quan, hạ sĩ quan không giữ chức vụ chỉ huy Chỉ huy cấp trung đội và tương đương Chỉ huy cấp đại đội và tương đương Chỉ huy cấp tiểu đoàn và tương đương Chỉ huy cấp trung đoàn và tương đương Lãnh đạo cấp phòng, lãnh đạo Công an cấp huyện và tương đương Lãnh đạo vụ, cục, Công an cấp tỉnh và tương đương Lãnh đạo tổng cục và tương đương Lãnh đạo Bộ Ghi chú:",
         "- Đối với cán bộ, chiến sĩ là lái xe, thợ kỹ thuật không phải sử dụng bàn để làm việc thường xuyên, thì chỉ được đảm bảo 1 bàn làm việc sử dụng chung cho 3 người.",
@@ -678,8 +725,14 @@
         "12 - 15",
         "m2/cái Nhà ăn tổng cục, cấp cục, Công an cấp tỉnh, Công an cấp huyện và tương đương 1 - 3 1 - 3 3 - 6 1 - 3 1/người",
         "12 - 15",
-        "m2/cái Bảng 13. Tiêu chuẩn doanh cụ phòng học STT Bục giảng Ghế Bàn ghế Bảng đen (hoặc bàn Danh mục tựa học viên (hoặc phoóc) giảng viên) Quạt trần Phòng học 12 - 15 m2/cái 2HV/bộ Ghi chú: Các phòng học chuyên dùng khác theo tiêu chuẩn riêng.",
-        "Phụ lục VIII ĐỊNH MỨC SỬ DỤNG ĐIỆN NĂNG (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) I. ĐỊNH MỨC SỬ DỤNG ĐIỆN NĂNG CHO SINH HOẠT, LÀM VIỆC",
+        "m2/cái Bảng 13. Tiêu chuẩn doanh cụ phòng học STT Bục giảng Ghế Bàn ghế Bảng đen (hoặc bàn Danh mục tựa học viên (hoặc phoóc) giảng viên) Quạt trần Phòng học 12 - 15 m2/cái 2HV/bộ Ghi chú: Các phòng học chuyên dùng khác theo tiêu chuẩn riêng."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VIII",
+      "tieu_de": "ĐỊNH MỨC SỬ DỤNG ĐIỆN NĂNG (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) I. ĐỊNH MỨC SỬ DỤNG ĐIỆN NĂNG CHO SINH HOẠT, LÀM VIỆC",
+      "noi_dung": [
         "1. Điện năng sử dụng cho sinh hoạt, làm việc bao gồm",
         "- Chiếu sáng, làm mát tại các phòng làm việc, phòng ở và các công trình công cộng và một số công trình phụ trợ khác trong doanh trại phục vụ cho sinh hoạt và làm việc;",
         "- Sử dụng cho hoạt động của các thiết bị nghe nhìn: Tivi, radio, tăng âm, máy chiếu... (được trang bị theo quy định của Bộ Công an về tiêu chuẩn đời sống văn hóa tinh thần trong lực lượng Công an) để phục vụ sinh hoạt chính trị, văn hóa, tinh thần của cán bộ, chiến sĩ;",
@@ -720,8 +773,14 @@
         "Bảng 4. Định mức sử dụng điện năng cho phòng và khám chữa bệnh STT Danh mục Đơn vị tính Định mức Giường bệnh hạng I - mức 1 KWh/1 giường bệnh/tháng Giường bệnh hạng I - mức 2 KWh/1 giường bệnh/tháng Giường bệnh hạng I - mức 3 KWh/1 giường bệnh/tháng Giường bệnh hạng II - mức 1 KWh/1 giường bệnh/tháng Giường bệnh hạng II - mức 2 KWh/1 giường bệnh/tháng Giường bệnh hạng II - mức 3 KWh/1 giường bệnh/tháng Giường bệnh viện cấp tỉnh KWh/1 giường bệnh/tháng Giường bệnh xá, trung tâm y tế KWh/1 giường bệnh/tháng",
         "2. Phạm vi áp dụng: Số lượng giường bệnh tại các bệnh viện, bệnh xá, trung tâm y tế trong lực lượng Công an nhân dân.",
         "V. ĐỊNH MỨC SỬ DỤNG ĐIỆN NĂNG CHO NHIỆM VỤ KHÁC",
-        "Định mức sử dụng điện năng cho các nhiệm vụ khác là mức sử dụng điện năng (số KWh) quy định sử dụng trong một tháng cho các đối tượng, các công việc đặc thù không thuộc các nhiệm vụ đã nêu ở trên (như: An điều dưỡng, hoạt động văn hóa nghệ thuật, đối ngoại, công tác thư viện, bảo tàng, bảo tồn, nghiên cứu khoa học Công an, điện bơm nước, lọc nước...).",
-        "Phụ lục IX ĐỊNH MỨC SỬ DỤNG ĐIỆN THOẠI (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) Bảng 1. Định mức sử dụng điện thoại di động Chức danh",
+        "Định mức sử dụng điện năng cho các nhiệm vụ khác là mức sử dụng điện năng (số KWh) quy định sử dụng trong một tháng cho các đối tượng, các công việc đặc thù không thuộc các nhiệm vụ đã nêu ở trên (như: An điều dưỡng, hoạt động văn hóa nghệ thuật, đối ngoại, công tác thư viện, bảo tàng, bảo tồn, nghiên cứu khoa học Công an, điện bơm nước, lọc nước...)."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IX",
+      "tieu_de": "ĐỊNH MỨC SỬ DỤNG ĐIỆN THOẠI (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) Bảng 1. Định mức sử dụng điện thoại di động Chức danh",
+      "noi_dung": [
         "STT",
         "Trang bị máy/người Định mức sử dụng (đồng/máy/tháng) Lãnh đạo Bộ",
         "500.000",
@@ -738,15 +797,25 @@
         "200.000",
         "Lãnh đạo cấp cục, Công an cấp tỉnh và cán bộ có hệ số phụ cấp lãnh đạo từ 0,8 trở lên",
         "150.000",
-        "Ghi chú: Được cấp kinh phí trang bị lần đầu với mức tiền 300.000 đồng.",
-        "Phụ lục X TIÊU CHUẨN NHU YẾU PHẨM (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) TT Tên vật phẩm Tiêu chuẩn Đường kết tinh 01 kg/người/tháng Xà phòng giặt 0,5 kg/người/ tháng Xà phòng tắm 01 bánh/người/tháng Dầu gội đầu 200 ml/người/quý Kem đánh răng 01 ống/người/quý Bàn chải răng 01 cái/người/quý Bàn cạo 01 cái/người/năm Lưỡi dao cạo 02 cái/người/tháng Bút bi 01 cái/người/tháng Giấy viết thư 04 tờ/người/tháng Phong bì thư 04 cái/người/tháng Tem thư 04 cái/người/tháng Khăn mùi xoa 02 cái/người/năm Chè khô 100 gam/người/tháng Bánh kẹo 200 gam/người/tháng Chỉ khâu 01 cuộn/người/năm Kim khâu 05 cái/người/năm Bật lửa 01 cái/người/quý Đèn pin 01 cái/người/năm Pin đèn 04 đôi/người/năm"
+        "Ghi chú: Được cấp kinh phí trang bị lần đầu với mức tiền 300.000 đồng."
       ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "X",
+      "tieu_de": "TIÊU CHUẨN NHU YẾU PHẨM (Ban hành kèm theo Nghị định số 18/2013/NĐ-CP ngày 21 tháng 02 năm 2013 của Chính phủ) TT Tên vật phẩm Tiêu chuẩn Đường kết tinh 01 kg/người/tháng Xà phòng giặt 0,5 kg/người/ tháng Xà phòng tắm 01 bánh/người/tháng Dầu gội đầu 200 ml/người/quý Kem đánh răng 01 ống/người/quý Bàn chải răng 01 cái/người/quý Bàn cạo 01 cái/người/năm Lưỡi dao cạo 02 cái/người/tháng Bút bi 01 cái/người/tháng Giấy viết thư 04 tờ/người/tháng Phong bì thư 04 cái/người/tháng Tem thư 04 cái/người/tháng Khăn mùi xoa 02 cái/người/năm Chè khô 100 gam/người/tháng Bánh kẹo 200 gam/người/tháng Chỉ khâu 01 cuộn/người/năm Kim khâu 05 cái/người/năm Bật lửa 01 cái/người/quý Đèn pin 01 cái/người/năm Pin đèn 04 đôi/người/năm"
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "25/2006/NĐ-CP"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

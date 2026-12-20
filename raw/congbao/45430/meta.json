@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45430",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-2025-qd-ttg-45430.htm",
+  "fetched_at": "2026-12-19T17:29:56.189874974Z",
+  "page_sha256": "57cd25687dd61a09e51ff48cb841826122c1e90f08b078d59908b682c7d93c9d",
+  "attrs": {
+    "Công báo": "919 + 920 , 921 + 922",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "19/2025/QĐ-TTg",
+    "Trích yếu": "ban hành Bảng danh mục và mã số các đơn vị hành chính Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/919-920-45429.htm",
+  "cong_bao_title": "Công báo số 919 + 920 ngày 2025-07-18",
+  "files": [
+    {
+      "name": "2025_919 + 920_19-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGI8oe2BywSA90jYU6SKDm2ixcLxCSmI1Ynno48EYqBA8RGp84YMcX5k0r_KiKN7R2doNYuUP0PGP66yIWLhVlg~~&file_name=2025_919+%2b+920_19-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_919 + 920_19-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGI8oe2BywSA90jYU6SKDm_BOSYeZSGoAu_LIkrJ0PL1K9VjzNuUqC9Eox747Kg8AT-kzL2YO6MIKD0DS-Vw1Cg~~&file_name=2025_919+%2b+920_19-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/45430/2025_919---920_19-2025-QĐ-TTg.doc",
+      "sha256": "51365c1a8c0a62fef667719eee1cf80e4e0dd1188298d1d29a22937bed11edf9",
+      "bytes": 2366464,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_921 + 922_19-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGI8oe2BywSA90jYU6SKDm3L7JS6kipUaGh4PrA-CEn9kW0V5XjAsdu6CJjM6LCQe7aYOHIIuLcQs7YYqfev0_A~~&file_name=2025_921+%2b+922_19-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_921 + 922_19-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGI8oe2BywSA90jYU6SKDmyBQ16qv4ghiHI6Cm-gWnozb3Q5Ur_6GbGo3DxO3IH9cF9t9QN0NdD3ZxFchbobAqw~~&file_name=2025_921+%2b+922_19-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/45430/2025_921---922_19-2025-QĐ-TTg.doc",
+      "sha256": "bafba08e34f911139df7cfee3b96ce588e554725d0bd078364fd99bfd3f8ecfd",
+      "bytes": 2242048,
+      "content_type": "application/msword"
+    }
+  ]
+}

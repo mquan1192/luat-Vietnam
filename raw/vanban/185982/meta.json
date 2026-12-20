@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "185982",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=185982&classid=1",
+  "fetched_at": "2026-12-19T18:28:29.840570704Z",
+  "page_sha256": "7db98090e4ca343d8b95f8ce8a43849393e17937652bccbf772a904f5859524b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động, Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/06/2016",
+    "Ngày hiệu lực": "30/08/2016",
+    "Người ký": "Huỳnh Văn Tí",
+    "Số, ký hiệu": "11/2016/TT-BLĐTBXH",
+    "Trích yếu": "Sửa đổi, bổ sung Điều 1 Thông tư số 18/2015/TT-BLĐTBXH ngày 16 tháng 6 năm 2015 của Bộ Lao động - Thương binh và Xã hội về việc ban hành Danh mục thiết bị dạy nghề tối thiểu trình độ trung cấp nghề, trình độ cao đẳng nghề cho các nghề; Chạm khắc đá; Kỹ thuật khai thác mỏ hầm lò; Kỹ thuật cơ điện mỏ hầm lò; Lái tàu đường sắt; Thông tin tín hiệu đường sắt; Điều hành chạy tàu hỏa; Gò; Luyện gang; Luyện thép; Công nghệ cán, kéo kim loại; Công nghệ sơn tàu thủy"
+  },
+  "files": [
+    {
+      "name": "11-bldtbxh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/11-bldtbxh.signed.pdf",
+      "path": "raw/vanban/185982/11-bldtbxh.signed.pdf",
+      "sha256": "2a4aee334a266065f2e32e38eb1f5801ebf0849d26a185cc5d9204a687e39b9a",
+      "bytes": 237307,
+      "content_type": "application/pdf"
+    }
+  ]
+}

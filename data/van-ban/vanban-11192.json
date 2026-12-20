@@ -151,7 +151,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng Bộ Tài nguyên và Môi trường, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Bộ trưởng Bộ Tài nguyên và Môi trường, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -181,14 +186,20 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "34/CP",
-      "id": "vanban-3015"
+      "loai": "thay_the",
+      "so_ky_hieu": "34/CP"
     },
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "62/CP",
-      "id": "vanban-3224"
+      "loai": "thay_the",
+      "so_ky_hieu": "62/CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "25/2008/NĐ-CP",
+      "id": "vanban-59237"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

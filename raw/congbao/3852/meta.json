@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3852",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2014-qd-ttg-3852.htm",
+  "fetched_at": "2026-12-19T18:02:23.235080036Z",
+  "page_sha256": "1b25e945367c69a5bd5eb98da1d237ec44ba18e951157f12673a637f8edd292d",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/01/2014",
+    "Ngày hiệu lực": "20/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2014/QĐ-TTg",
+    "Trích yếu": "về việc công khai chế độ, chính sách liên quan đến phương tiện, điều kiện làm việc, chế độ đãi ngộ của Đảng, Nhà nước đối với cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-3847.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2014-01-30",
+  "files": [
+    {
+      "name": "2014_159 + 160-05_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5dcCwLadPqN68gIS4mDCLs19QIdoH7AIcTVdyzaNi00cDB5kOTujIgkHBL2f9Hg5&file_name=2014_159+%2b+160-05_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3852/2014_159---160-05_2014_QĐ-TTg.pdf",
+      "sha256": "6d6bf33455115d0fb7bb1939cadfcde5ce4b8f687cdb55dab73221c8dbc20c31",
+      "bytes": 306069,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

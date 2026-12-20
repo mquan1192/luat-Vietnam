@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "62779",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=62779&classid=1",
+  "fetched_at": "2026-12-20T00:09:19.141956997Z",
+  "page_sha256": "96f8350e78277dab544f19163dd43336db36fa80fa86eff522d75916357d8090",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "30/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính các huyện: Nam Sách, Gia Lộc, Tứ Kỳ, Cẩm Giàng để mở rộng thành phố Hải Dương; thành lập phường Tứ Minh, phường Việt Hoà và mở rộng địa giới hành chính phường Hải Tân thuộc thành phố Hải Dương, tỉnh Hải Dương"
+  },
+  "files": [
+    {
+      "name": "64838_qd30cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/64838_qd30cp.doc",
+      "path": "raw/vanban/62779/64838_qd30cp.doc",
+      "sha256": "837b7d25bdfd9e0147665a8f54253c51265990d1f97cc3309aa6de3b42cb92bf",
+      "bytes": 55808,
+      "content_type": "application/msword"
+    }
+  ]
+}

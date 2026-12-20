@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16035",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16035&classid=1",
+  "fetched_at": "2026-12-20T00:23:21.250148602Z",
+  "page_sha256": "fcb90db9133dc0f4c64e6f49a89457d4eea5b631d2984d5fc66b7d8bea3e7b4d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "105/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và quản lý nhà nước về sở hữu trí tuệ"
+  },
+  "files": [
+    {
+      "name": "16498_nd105cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16498_nd105cp.doc",
+      "path": "raw/vanban/16035/16498_nd105cp.doc",
+      "sha256": "1a3156ecfa7d9a10992479d328276d14a6cb726ac7984e9e006f52cd5cbd3fac",
+      "bytes": 209920,
+      "content_type": "application/msword"
+    }
+  ]
+}

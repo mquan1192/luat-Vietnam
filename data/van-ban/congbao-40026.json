@@ -90,7 +90,12 @@
       "so": "4",
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -109,5 +114,12 @@
       "id": "congbao-26327"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "321/2025/NĐ-CP",
+      "id": "congbao-46844"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

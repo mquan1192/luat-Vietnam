@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "93963",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93963&classid=1",
+  "fetched_at": "2026-12-19T23:59:00.667381416Z",
+  "page_sha256": "7b031543ff84157c201bb6d755b73ee8befcf642de277b65698cd78e462ea826",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "31/2010/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực thủy sản"
+  },
+  "files": [
+    {
+      "name": "99040_nd31cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99040_nd31cp1.doc",
+      "path": "raw/vanban/93963/99040_nd31cp1.doc",
+      "sha256": "3f359bfb41b91db381cc8898cadd07ab73811a2873a3b3dab165d7982a1aa01c",
+      "bytes": 219648,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "99041_nd31cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99041_nd31cp2.doc",
+      "path": "raw/vanban/93963/99041_nd31cp2.doc",
+      "sha256": "8b5e946ac4b6249b12c5aa098b44456797bb70fefbaabbacd0119b28fb9428ec",
+      "bytes": 226816,
+      "content_type": "application/msword"
+    }
+  ]
+}

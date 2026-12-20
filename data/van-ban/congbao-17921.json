@@ -1704,7 +1704,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1716,17 +1721,37 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "19/2008/QH12",
+      "id": "vanban-73977"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "65/2014/QH13",
       "id": "congbao-15594"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2013/NĐ-CP",
+      "id": "congbao-4174"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2009/NĐ-CP",
+      "id": "vanban-87622"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2010/NĐ-CP",
+      "id": "congbao-385"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "84/2013/NĐ-CP",
+      "id": "congbao-7152"
     }
   ],
   "bi_tac_dong": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "101/NQ-CP",
-      "id": "congbao-24862"
-    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "30/2019/NĐ-CP",
@@ -1736,7 +1761,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "30/2021/NĐ-CP",
       "id": "congbao-33533"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "95/2024/NĐ-CP",
+      "id": "congbao-42427"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15256",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15256&classid=1",
+  "fetched_at": "2026-12-20T00:24:06.485924152Z",
+  "page_sha256": "2b9a0cc6d9b85becdda99b943bd77be6d5e07fa2bd829ce5e3579eba1127b720",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "09/2006/NQ-CP",
+    "Trích yếu": "Nghị quyết về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bắc Ninh"
+  },
+  "files": [
+    {
+      "name": "15769_nq9cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15769_nq9cp.rtf",
+      "path": "raw/vanban/15256/15769_nq9cp.rtf",
+      "sha256": "e0bd7739539eb2d1a39f6cdf1b8ff7d79d77194865a2ff0b8e4113634c2550be",
+      "bytes": 398848,
+      "content_type": "text/rtf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26245",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2018-qd-ttg-26245.htm",
+  "fetched_at": "2026-12-19T17:49:54.206364908Z",
+  "page_sha256": "4f5425d01c0e7da9caa8d86fa29cc0e6580ee3c47fc2c08d3d7c2f7bad219d62",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/04/2018",
+    "Ngày hiệu lực": "20/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "18/2018/QĐ-TTg",
+    "Trích yếu": "về hướng dẫn cấp bù chênh lệch lãi suất thực hiện chính sách cho vay nhà ở xã hội theo Nghị định số 100/2015/NĐ-CP ngày 20 tháng 10 năm 2015 của Chính phủ về phát triển và quản lý nhà ở xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-26244.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2018-04-16",
+  "files": [
+    {
+      "name": "2018_503 + 504_18-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmLqkUUm0D6yOnlKmFPBR14arWoNRVq6713KC9x51xB-vLyQ6O6DPd_S-6p3FxA-NotJz801KbcUo2y-o662vDQ~~&file_name=2018_503+%2b+504_18-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_503 + 504_18-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmLqkUUm0D6yOnlKmFPBR131LH7PgbT52Xc5KWpCkuir5VGMXky4ftl5WhfGhg9Sic61c1aeqfZoUj3xhQk-bxA~~&file_name=2018_503+%2b+504_18-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26245/2018_503---504_18-2018-QĐ-TTg.doc",
+      "sha256": "56af30284af38cd8e8dbd72dad47016b365d64ece1b8d83f492df958a7ec85c3",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

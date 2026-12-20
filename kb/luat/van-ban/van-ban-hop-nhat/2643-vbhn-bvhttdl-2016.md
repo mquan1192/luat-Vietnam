@@ -62,6 +62,26 @@ linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo", "Đất �
   - Điều 22. Trách nhiệm của các cơ quan, đơn vị thuộc Bộ Văn hóa, Thể thao và Du lịch
   - Điều 23. Hiệu lực thi hành11
   - Điều 24. Tổ chức thực hiện
+- **Phụ lục**
+- **Phụ lục I. Mẫu Trình bày và thể hiện nội dung quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) I. BỐ CỤC QUY CHUẨN KỸ THUẬT QUỐC GIA Bố cục của quy chuẩn kỹ thuật quốc gia bao gồm những phần chính sau:**
+- **Phụ lục II. Mẫu Dự án xây dựng tiêu chuẩn quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) DỰ ÁN XÂY DỰNG TIÊU CHUẨN QUỐC GIA**
+- **Phụ lục III. Mẫu đăng ký kế hoạch xây dựng tiêu chuẩn quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch)**
+- **Phụ lục IV. Mẫu bản nhận xét dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc**
+- **Phụ lục V. Mẫu Phiếu đánh giá Dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH HỘI ĐỒNG TƯ VẤN XÉT CHỌN DỰ ÁN XÂY DỰNG TCVN, QCVN**
+- **Phụ lục VI. Mẫu Biên bản kiểm phiếu (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH HỘI ĐỒNG TƯ VẤN XÉT CHỌN DỰ ÁN XÂY DỰNG TCVN, QCVN**
+- **Phụ lục VII. Mẫu Hợp đồng thực hiện dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH Số:**
+- **Phụ lục 1. TCVN, QCVN/HĐ-KHCNMT ngày tháng năm 20....)**
+- **Phụ lục 2. TCVN, QCVN/HĐ-KHCNMT ngày tháng năm 20....)**
+- **Phụ lục 3. TCVN, QCVN/HĐ-KHCNMT ngày tháng năm 20....)**
+- **Phụ lục VIII. Mẫu Thuyết minh dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch)**
+- **Phụ lục A. (bắt buộc)...**
+- **Phụ lục B. (tham khảo)...**
+- **Phụ lục IX. Mẫu phiếu trưng cầu ý kiến dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) PHIẾU TRƯNG CẦU Ý KIẾN DỰ THẢO TIÊU CHUẨN QUỐC GIA, QUY CHUẨN KỸ THUẬT QUỐC GIA Tên dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia:**
+- **Phụ lục X. Mẫu Phiếu đánh giá dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH**
+- **Phụ lục XI. Mẫu biên bản họp Hội đồng thẩm tra dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH**
+- **Phụ lục XII. Mẫu Dự án xây dựng quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) DỰ ÁN XÂY DỰNG QUY CHUẨN KỸ THUẬT QUỐC GIA**
+- **Phụ lục XIII. Mẫu đăng ký kế hoạch xây dựng quy chuẩn quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) KẾ HOẠCH XÂY DỰNG QUY CHUẨN KỸ THUẬT QUỐC GIA NĂM....**
+- **Phụ lục XIV. MẪU BẢN ĐĂNG KÝ QUY CHUẨN KỸ THUẬT QUỐC GIA (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BẢN ĐĂNG KÝ QUY CHUẨN KỸ THUẬT QUỐC GIA Số:............ (số thứ tự đăng ký/năm đăng ký)**
 
 ## Toàn văn
 
@@ -661,17 +681,21 @@ _2643/VBHN-BVHTTDL · Chương IV_
 
 3. Trong quá trình thực hiện nếu có vấn đề cần bổ sung, sửa đổi, các cơ quan đơn vị, các tổ chức và cá nhân báo cáo về Bộ Văn hóa, Thể thao và Du lịch để nghiên cứu, sửa đổi, bổ sung./.
 
+### Phần cuối
+
 BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Số: 2643/VBHN-BVHTTDL Hà Nội, ngày 08 tháng 7 năm 2016 BỘ TRƯỞNG Nguyễn Ngọc Thiện
 
+### Phụ lục
+
 BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục I Mẫu Trình bày và thể hiện nội dung quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) I. BỐ CỤC QUY CHUẨN KỸ THUẬT QUỐC GIA Bố cục của quy chuẩn kỹ thuật quốc gia bao gồm những phần chính sau:
+### Phụ lục I. Mẫu Trình bày và thể hiện nội dung quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) I. BỐ CỤC QUY CHUẨN KỸ THUẬT QUỐC GIA Bố cục của quy chuẩn kỹ thuật quốc gia bao gồm những phần chính sau:
 
 1. Phần quy định chung
 
@@ -757,7 +781,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục II Mẫu Dự án xây dựng tiêu chuẩn quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) DỰ ÁN XÂY DỰNG TIÊU CHUẨN QUỐC GIA
+### Phụ lục II. Mẫu Dự án xây dựng tiêu chuẩn quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) DỰ ÁN XÂY DỰNG TIÊU CHUẨN QUỐC GIA
 
 1. Tên tiêu chuẩn quốc gia
 
@@ -951,7 +975,7 @@ BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VI�
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục III Mẫu đăng ký kế hoạch xây dựng tiêu chuẩn quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch)
+### Phụ lục III. Mẫu đăng ký kế hoạch xây dựng tiêu chuẩn quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch)
 
 TT
 
@@ -961,7 +985,7 @@ BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VI�
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục IV Mẫu bản nhận xét dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+### Phụ lục IV. Mẫu bản nhận xét dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
 
 BẢN NHẬN XÉT DỰ ÁN
 
@@ -1007,7 +1031,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục V Mẫu Phiếu đánh giá Dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH HỘI ĐỒNG TƯ VẤN XÉT CHỌN DỰ ÁN XÂY DỰNG TCVN, QCVN
+### Phụ lục V. Mẫu Phiếu đánh giá Dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH HỘI ĐỒNG TƯ VẤN XÉT CHỌN DỰ ÁN XÂY DỰNG TCVN, QCVN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1033,7 +1057,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục VI Mẫu Biên bản kiểm phiếu (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH HỘI ĐỒNG TƯ VẤN XÉT CHỌN DỰ ÁN XÂY DỰNG TCVN, QCVN
+### Phụ lục VI. Mẫu Biên bản kiểm phiếu (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH HỘI ĐỒNG TƯ VẤN XÉT CHỌN DỰ ÁN XÂY DỰNG TCVN, QCVN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1075,7 +1099,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục VII Mẫu Hợp đồng thực hiện dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH Số:
+### Phụ lục VII. Mẫu Hợp đồng thực hiện dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH Số:
 
 /20....../HĐNCKH-KHCNMT
 
@@ -1229,7 +1253,7 @@ BÊN B TỔ CHỨC BIÊN SOẠN
 
 (Ký, ghi rõ họ tên) (Theo Hợp đồng số
 
-Phụ lục 1 TCVN, QCVN/HĐ-KHCNMT ngày tháng năm 20....)
+### Phụ lục 1. TCVN, QCVN/HĐ-KHCNMT ngày tháng năm 20....)
 
 DANH MỤC SẢN PHẨM
 
@@ -1249,7 +1273,7 @@ TỔ CHỨC BIÊN SOẠN
 
 (Theo Hợp đồng số
 
-Phụ lục 2 TCVN, QCVN/HĐ-KHCNMT ngày tháng năm 20....)
+### Phụ lục 2. TCVN, QCVN/HĐ-KHCNMT ngày tháng năm 20....)
 
 NỘI DUNG VÀ SẢN PHẨM CẦN ĐẠT THEO NĂM
 
@@ -1273,7 +1297,7 @@ TỔ CHỨC BIÊN SOẠN
 
 (Theo Hợp đồng số
 
-Phụ lục 3 TCVN, QCVN/HĐ-KHCNMT ngày tháng năm 20....)
+### Phụ lục 3. TCVN, QCVN/HĐ-KHCNMT ngày tháng năm 20....)
 
 KINH PHÍ THỰC HIỆN CÁC NỘI DUNG CÔNG VIỆC CỦA DỰ ÁN
 
@@ -1321,7 +1345,7 @@ BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VI�
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục VIII Mẫu Thuyết minh dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch)
+### Phụ lục VIII. Mẫu Thuyết minh dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch)
 
 1. Khái niệm Thuyết minh dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia là tài liệu giải thích nhằm tạo điều kiện cho các đối tượng tham gia đánh giá, thẩm định Dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia có nhận xét xác đáng về nội dung, mục đích, ý nghĩa thực tiễn, tính khả thi của tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia và trên cơ sở đó cơ quan quản lý có quyết định đúng đắn về việc ban hành, công bố và áp dụng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia.
 
@@ -1351,9 +1375,9 @@ Bảng đối chiếu nội dung tiêu chuẩn quốc gia, quy chuẩn kỹ thu�
 
 4. Quy định quản lý
 
-Phụ lục A (bắt buộc)...
+### Phụ lục A. (bắt buộc)...
 
-Phụ lục B (tham khảo)...
+### Phụ lục B. (tham khảo)...
 
 Tài liệu tham khảo EN 300 xxx, điều 2 EN 300 xxx, điều 3 Sửa đổi, bổ sung Tự xây dựng Tự xây dựng Chấp nhận nguyên vẹn Chấp nhận nguyên vẹn EN 300 xxx, điều 4.1 EN 300 xxx, điều 4.2 Chấp nhận nguyên vẹn Đã sửa đổi:... (nêu những điểm sửa đổi) EN 300 xxx, điều 4.3 Chấp nhận nguyên vẹn EN 300 xxx, điều 5 Đã sửa đổi tại mục 5.x.x...
 
@@ -1365,7 +1389,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục IX Mẫu phiếu trưng cầu ý kiến dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) PHIẾU TRƯNG CẦU Ý KIẾN DỰ THẢO TIÊU CHUẨN QUỐC GIA, QUY CHUẨN KỸ THUẬT QUỐC GIA Tên dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia:
+### Phụ lục IX. Mẫu phiếu trưng cầu ý kiến dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) PHIẾU TRƯNG CẦU Ý KIẾN DỰ THẢO TIÊU CHUẨN QUỐC GIA, QUY CHUẨN KỸ THUẬT QUỐC GIA Tên dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia:
 
 Cơ quan/Tiểu ban kỹ thuật chuyên ngành16 biên soạn:
 
@@ -1409,7 +1433,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục X Mẫu Phiếu đánh giá dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH
+### Phụ lục X. Mẫu Phiếu đánh giá dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1621,7 +1645,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục XI Mẫu biên bản họp Hội đồng thẩm tra dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH
+### Phụ lục XI. Mẫu biên bản họp Hội đồng thẩm tra dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1685,7 +1709,7 @@ BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VI�
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục XII Mẫu Dự án xây dựng quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) DỰ ÁN XÂY DỰNG QUY CHUẨN KỸ THUẬT QUỐC GIA
+### Phụ lục XII. Mẫu Dự án xây dựng quy chuẩn kỹ thuật quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) DỰ ÁN XÂY DỰNG QUY CHUẨN KỸ THUẬT QUỐC GIA
 
 1. Tên gọi quy chuẩn kỹ thuật quốc gia
 
@@ -1875,7 +1899,7 @@ BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VI�
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục XIII Mẫu đăng ký kế hoạch xây dựng quy chuẩn quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) KẾ HOẠCH XÂY DỰNG QUY CHUẨN KỸ THUẬT QUỐC GIA NĂM....
+### Phụ lục XIII. Mẫu đăng ký kế hoạch xây dựng quy chuẩn quốc gia (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) KẾ HOẠCH XÂY DỰNG QUY CHUẨN KỸ THUẬT QUỐC GIA NĂM....
 
 (năm kế hoạch)
 
@@ -1943,7 +1967,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục XIV MẪU BẢN ĐĂNG KÝ QUY CHUẨN KỸ THUẬT QUỐC GIA (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BẢN ĐĂNG KÝ QUY CHUẨN KỸ THUẬT QUỐC GIA Số:............ (số thứ tự đăng ký/năm đăng ký)
+### Phụ lục XIV. MẪU BẢN ĐĂNG KÝ QUY CHUẨN KỸ THUẬT QUỐC GIA (Ban hành theo Thông tư số 05 ngày 29 tháng 7 năm 2013 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BẢN ĐĂNG KÝ QUY CHUẨN KỸ THUẬT QUỐC GIA Số:............ (số thứ tự đăng ký/năm đăng ký)
 
 1. Bộ Văn hóa, Thể thao và Du lịch
 

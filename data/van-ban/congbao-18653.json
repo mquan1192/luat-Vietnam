@@ -120,11 +120,23 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2016.",
-        "2. Tổng thư ký Quốc hội - Chủ nhiệm Văn phòng Quốc hội, thành viên Ban thư ký và các cơ quan có liên quan theo trách nhiệm thi hành Nghị quyêt này ./.",
+        "2. Tổng thư ký Quốc hội - Chủ nhiệm Văn phòng Quốc hội, thành viên Ban thư ký và các cơ quan có liên quan theo trách nhiệm thi hành Nghị quyêt này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Hà Nội, ngày 2] tháng 12 năm 2015 TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Sinh Hùng"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2023/UBTVQH15",
+      "id": "congbao-39198"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

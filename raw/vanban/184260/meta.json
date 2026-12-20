@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "184260",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184260&classid=1",
+  "fetched_at": "2026-12-19T17:56:57.824436420Z",
+  "page_sha256": "549a2c5da8edba66991e219d36c4520d664fffa72f668a19e5586d9c056e86e2",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/03/2016",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "114/2016/QH13",
+    "Trích yếu": "Miễn nhiệm chức vụ Chủ tịch Quốc hội khóa XIII và chức vụ Chủ tịch Hội đồng bầu cử quốc gia"
+  },
+  "files": [
+    {
+      "name": "114.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/04/114.signed.pdf",
+      "path": "raw/vanban/184260/114.signed.pdf",
+      "sha256": "7050df99590a42c8e1a6ded60f331225d2d19c5065c4ba8838b3dfd23cbb7ccc",
+      "bytes": 179007,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218755",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218755&classid=1",
+  "fetched_at": "2026-12-19T18:35:45.311871343Z",
+  "page_sha256": "3ee3655752eae2c08d44d564849e3e4e783d817801176b50ccb5988e65abcd6d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "40/2026/TT-BCT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia đối với sản phẩm tinh bột sắn thực phẩm"
+  },
+  "files": [
+    {
+      "name": "40-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/40-bct.signed.pdf",
+      "path": "raw/vanban/218755/40-bct.signed.pdf",
+      "sha256": "170298a7a4e873f806c8c861a237c3a85da27c00e5b4af41700dfaa9e16fd7fd",
+      "bytes": 2258408,
+      "content_type": "application/pdf"
+    }
+  ]
+}

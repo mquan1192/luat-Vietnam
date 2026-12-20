@@ -323,7 +323,12 @@
       "tieu_de": "Điều khoản thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan, tổ chức, đơn vị, doanh nghiệp liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan, tổ chức, đơn vị, doanh nghiệp liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     }
@@ -335,14 +340,24 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "186/2025/NĐ-CP",
+      "id": "congbao-45548"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "433/2026/NĐ-CP",
+      "id": "vanban-220540"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "74/2026/NĐ-CP",
       "id": "congbao-469096"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "99/2026/NĐ-CP",
       "id": "congbao-469247"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

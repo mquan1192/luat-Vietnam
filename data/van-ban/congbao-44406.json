@@ -310,7 +310,12 @@
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
         "2. Bộ trưởng Bộ Tài chính chịu trách nhiệm sắp xếp lại 63 Chi cục Thống kê thuộc Cục Thống kê để tổ chức hoạt động theo khu vực.",
-        "Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, giao Bộ trưởng Bộ Tài chính tổng hợp, báo cáo Chính phủ sửa đổi, bổ sung quy định tại Nghị định này./.",
+        "Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, giao Bộ trưởng Bộ Tài chính tổng hợp, báo cáo Chính phủ sửa đổi, bổ sung quy định tại Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     }
@@ -320,12 +325,39 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/2023/NĐ-CP",
+      "id": "congbao-39229"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "36/2015/NĐ-CP",
+      "id": "congbao-10543"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/2020/NĐ-CP",
+      "id": "congbao-31825"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/2022/NĐ-CP",
+      "id": "congbao-38115"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "166/2025/NĐ-CP",
       "id": "congbao-45317"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "376/2026/NĐ-CP",
+      "id": "congbao-470642"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

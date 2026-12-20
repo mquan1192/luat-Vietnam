@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209161",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209161&classid=1",
+  "fetched_at": "2026-12-19T18:10:17.657311001Z",
+  "page_sha256": "03018d2bc2b0f31d72b04d50daed6b432e2e467ab7af3673d861dc59570c855c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/12/2023",
+    "Ngày hiệu lực": "01/02/2024",
+    "Người ký": "Hồ Đức Phớc",
+    "Số, ký hiệu": "72/2023/TT-BTC",
+    "Trích yếu": "Quy định tiêu chí phân loại, điều kiện thành lập, sáp nhập, hợp nhất, giải thể đơn vị sự nghiệp công lập thuộc lĩnh vực tài chính"
+  },
+  "files": [
+    {
+      "name": "72-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/72-btc.pdf",
+      "path": "raw/vanban/209161/72-btc.pdf",
+      "sha256": "2df184599a8954ce91f0b6c442cb33d21102273e96aabebe9258bd2aa6c37079",
+      "bytes": 1833344,
+      "content_type": "application/pdf"
+    }
+  ]
+}

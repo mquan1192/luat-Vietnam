@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219730",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219730&classid=1",
+  "fetched_at": "2026-12-19T16:49:08.496070054Z",
+  "page_sha256": "42ff0a12eb7ece946ebdcb287f9393e915d04715b8848dcb2a22531bbbb2ed08",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Đào Hồng Lan",
+    "Số, ký hiệu": "36/2026/TT-BYT",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Thi đua, khen thưởng đối với ngành y tế"
+  },
+  "files": [
+    {
+      "name": "36-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/36-byt.signed.pdf",
+      "path": "raw/vanban/219730/36-byt.signed.pdf",
+      "sha256": "385f496f68425337d1d3841b9c6915079fee91e3b410f44f3c2c12d201f46abf",
+      "bytes": 16272375,
+      "content_type": "application/pdf"
+    }
+  ]
+}

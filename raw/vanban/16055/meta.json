@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16055",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16055&classid=1",
+  "fetched_at": "2026-12-20T00:23:29.312417968Z",
+  "page_sha256": "47fb7c691a5ce72ab75c1636c884c45c429a739f20ddf3fd7a9a968925264d10",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "100/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Dân sự, Luật Sở hữu trí tuệ về quyền tác giả và quyền liên quan"
+  },
+  "files": [
+    {
+      "name": "16474_nd100cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16474_nd100cp.doc",
+      "path": "raw/vanban/16055/16474_nd100cp.doc",
+      "sha256": "06a9351862cf57b92bc8933657f3c3069fd3d30b6a8dd8a41f8a1417711704a0",
+      "bytes": 312832,
+      "content_type": "application/msword"
+    }
+  ]
+}

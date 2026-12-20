@@ -116,7 +116,12 @@
       "so": "2",
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
-        "Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2014 và được áp dụng kể từ năm ngân sách 2014./.",
+        "Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2014 và được áp dụng kể từ năm ngân sách 2014./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -134,5 +139,12 @@
       "id": "vanban-14927"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "75/2026/NĐ-CP",
+      "id": "congbao-469101"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

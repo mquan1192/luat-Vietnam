@@ -1954,7 +1954,12 @@
       "noi_dung": [
         "1. Các loại giấy chứng nhận, giấy phép, phạm vi hoạt động, văn bản chấp thuận đã được cấp trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục có giá trị sử dụng cho đến hết thời hạn hiệu lực ghi trên giấy chứng nhận, giấy phép, phạm vi hoạt động, văn bản chấp thuận đó trừ trường hợp quy định tại khoản 3 Điều này. Trường hợp tổ chức, cá nhân có yêu cầu cấp lại, sửa đổi, bổ sung thì thực hiện theo quy định tại Nghị định này.",
         "2. Trường hợp hồ sơ của các tổ chức, cá nhân có yêu cầu cấp, cấp lại, sửa đổi, bổ sung, gia hạn các loại giấy chứng nhận, giấy phép, phạm vi hoạt động, văn bản chấp thuận và đã được Cục Hàng không Việt Nam tiếp nhận trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục thực hiện theo quy định tại thời điểm nộp hồ sơ.",
-        "3. Giấy chứng nhận tổ chức bảo dưỡng, giấy chứng nhận người khai thác tàu bay, giấy chứng nhận tổ chức thiết kế, thử nghiệm, giấy chứng nhận tổ chức sản xuất có hiệu lực sau ngày 29 tháng 7 năm 2026 thì tiếp tục có hiệu lực đến hết ngày 30 tháng 6 năm 2027.",
+        "3. Giấy chứng nhận tổ chức bảo dưỡng, giấy chứng nhận người khai thác tàu bay, giấy chứng nhận tổ chức thiết kế, thử nghiệm, giấy chứng nhận tổ chức sản xuất có hiệu lực sau ngày 29 tháng 7 năm 2026 thì tiếp tục có hiệu lực đến hết ngày 30 tháng 6 năm 2027."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [Phạm Gia Túc |"
       ]
     },
@@ -2610,6 +2615,18 @@
         "| Tài liệu bay điện tử Electronic Flight Bag (EFB) |  |  |  |  |",
         "| Khác/Other |  |  |  |  |"
       ]
+    }
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "246/2025/NĐ-CP",
+      "id": "congbao-46260"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2015/NĐ-CP",
+      "id": "congbao-16259"
     }
   ],
   "tinh_trang": "con_hieu_luc"

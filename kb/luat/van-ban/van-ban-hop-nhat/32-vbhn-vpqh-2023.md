@@ -2297,5 +2297,7 @@ _32/VBHN-VPQH · Chương VIII_
 
 Ủy ban Thường vụ Quốc hội, Chính phủ quy định chi tiết các điều, khoản được giao trong Luật và hướng dẫn việc thi hành Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 32/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

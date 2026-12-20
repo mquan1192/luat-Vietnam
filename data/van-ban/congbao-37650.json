@@ -151,7 +151,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -162,6 +167,18 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "141/2013/NĐ-CP",
+      "id": "congbao-3032"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "40/2014/NĐ-CP",
+      "id": "congbao-10199"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

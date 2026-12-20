@@ -1694,5 +1694,7 @@ _110/VBHN-VPQH · Chương VI_
 
 Chính phủ, Viện kiểm sát nhân dân tối cao và các cơ quan hữu quan trong phạm vi nhiệm vụ, quyền hạn của mình quy định chi tiết và hướng dẫn thi hành khoản 2 Điều 31, các điều 86, 87, 90, 94, 95, 96, 97, 98 và 99 của Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 110/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

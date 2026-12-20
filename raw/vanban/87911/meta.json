@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "87911",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=87911&classid=1",
+  "fetched_at": "2026-12-20T00:02:27.713987917Z",
+  "page_sha256": "23c8cc652a87d5adb4b1845aef6588373bc3b899f58eef7262c5a86f0669e05e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "55/2009/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính về bình đẳng giới"
+  },
+  "files": [
+    {
+      "name": "91262_nd55cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91262_nd55cp.doc",
+      "path": "raw/vanban/87911/91262_nd55cp.doc",
+      "sha256": "17c1b58ebc05f7076aca02055ba04db9af9a217636518d1bfa5ff2ae7ea02a74",
+      "bytes": 110592,
+      "content_type": "application/msword"
+    }
+  ]
+}

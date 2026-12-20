@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "219925",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219925&classid=1",
+  "fetched_at": "2026-12-19T16:48:01.984355838Z",
+  "page_sha256": "a11a980416b4bc2292cfe87a5f3011968a459c86f6e5dcfecf0f1d26a4779f0a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/10/2026",
+    "Ngày hiệu lực": "09/04/2027",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "38/2026/TT-BYT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia - Giá trị giới hạn tiếp xúc cho phép đối với 80 yếu tố hóa học tại nơi làm việc"
+  },
+  "files": [
+    {
+      "name": "38-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/38-byt.signed.pdf",
+      "path": "raw/vanban/219925/38-byt.signed.pdf",
+      "sha256": "f602eae5a4992299803dac0bc4422beb66da797aa8c3a10cc3cdb1f57d7a95fa",
+      "bytes": 874335,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "38-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/38-byt-kem.pdf",
+      "path": "raw/vanban/219925/38-byt-kem.pdf",
+      "sha256": "202d10714f161ae61df40112a736e6d8f780c1dd64b8db8879927c1dd429b1da",
+      "bytes": 741341,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -387,7 +387,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng trong phạm vi chức năng, nhiệm vụ, quyền hạn được giao có trách nhiệm tổ chức thực hiện và hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -403,7 +408,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "47/2013/NĐ-CP",
       "id": "congbao-4852"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2020/NĐ-CP",
+      "id": "congbao-31107"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

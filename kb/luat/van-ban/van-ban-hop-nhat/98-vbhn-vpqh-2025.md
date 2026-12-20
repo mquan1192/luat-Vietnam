@@ -1729,5 +1729,7 @@ _98/VBHN-VPQH · Chương IX_
 
 2. Kể từ ngày Luật này có hiệu lực thi hành, các trường hợp được bồi thường theo quy định của Luật Trách nhiệm bồi thường của Nhà nước số 35/2009/QH12 mà còn thời hiệu theo quy định của Luật Trách nhiệm bồi thường của Nhà nước số 35/2009/QH12 nhưng chưa yêu cầu Nhà nước bồi thường hoặc đã yêu cầu nhưng chưa được thụ lý giải quyết thì áp dụng quy định của Luật này để giải quyết./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 98/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

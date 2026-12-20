@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94264",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94264&classid=1",
+  "fetched_at": "2026-12-19T23:58:26.630723557Z",
+  "page_sha256": "8b5f42afc7f64cbae9c8d94b4b77f266ece6888c31a2152a834d214bc33008fb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "45/2010/NĐ-CP",
+    "Trích yếu": "Quy định về tổ chức, hoạt động và quản lý hội"
+  },
+  "files": [
+    {
+      "name": "99322_nd45cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99322_nd45cp.doc",
+      "path": "raw/vanban/94264/99322_nd45cp.doc",
+      "sha256": "95eb75bd7053e191d81f9831da4d78284541a429805971f213c4f1ea2b39f77a",
+      "bytes": 135168,
+      "content_type": "application/msword"
+    }
+  ]
+}

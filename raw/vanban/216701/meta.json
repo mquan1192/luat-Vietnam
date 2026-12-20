@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216701",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216701&classid=1",
+  "fetched_at": "2026-12-19T18:34:41.502135045Z",
+  "page_sha256": "dbcb564149ecac0789b12603eaf947b4029a1321ffeea70927ef9f8c03d7b8bc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/01/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Đỗ Thanh Bình",
+    "Số, ký hiệu": "02/2026/TT-BNV",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nội vụ ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "02-bnv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/02-bnv.pdf",
+      "path": "raw/vanban/216701/02-bnv.pdf",
+      "sha256": "0df92e4bf00639f89489a7bd82f426a3faa1cb353725166bfb5633e2043f9ad1",
+      "bytes": 936796,
+      "content_type": "application/pdf"
+    }
+  ]
+}

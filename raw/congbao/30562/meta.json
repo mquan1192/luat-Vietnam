@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30562",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2020-qd-ttg-30562.htm",
+  "fetched_at": "2026-12-19T17:44:29.987139352Z",
+  "page_sha256": "db7b65b01583fa1741ef54d83f940f047a2a72ca857381dc4a77c502a4d67618",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/01/2020",
+    "Ngày hiệu lực": "28/02/2020",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "04/2020/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế hoạt động ứng phó sự cố hóa chất độc ban hành kèm theo Quyết định số 26/2016/QĐ-TTg ngày 01 tháng 7 năm 2016 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-30561.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2020-01-30",
+  "files": [
+    {
+      "name": "2020_155 + 156_04-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO_xcoCdyqpX9P_pguJJiOc1iRM6jvhTEqHfJ3prnhFXh983sPxBpcUX3L1DnsiGZ4vhEKzDBQLmn7RqFkPzpdg~~&file_name=2020_155+%2b+156_04-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_155 + 156_04-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO_xcoCdyqpX9P_pguJJiOalrdQx20IchAlpfnR74Ucwoq1089ofmwOofNOBTkxh_C96GYt6KxNNgaL4Lg9-joA~~&file_name=2020_155+%2b+156_04-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30562/2020_155---156_04-2020-QĐ-TTg.doc",
+      "sha256": "c9a31f995ad9feba1b3973ec403e3231da99228f2eb7a3882635294ecb666a10",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

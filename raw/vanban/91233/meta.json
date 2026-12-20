@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91233",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91233&classid=1",
+  "fetched_at": "2026-12-20T00:01:09.296652744Z",
+  "page_sha256": "9e0f1e38b4fa2908980dc7f4080448c368d13ce61f2dc27a8e4e197d79c80f94",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "92/2009/NĐ-CP",
+    "Trích yếu": "Về chức danh, số lượng, một số chế độ, chính sách đối với cán bộ, công chức ở xã, phường, thị trấn và những người hoạt động không chuyên trách ở cấp xã"
+  },
+  "files": [
+    {
+      "name": "94875_nd92cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94875_nd92cp.doc",
+      "path": "raw/vanban/91233/94875_nd92cp.doc",
+      "sha256": "b23ed9d4cd064af21668ef1d56a91751c1ca9b1bc3e3b00c5c50761a458c81bc",
+      "bytes": 100864,
+      "content_type": "application/msword"
+    }
+  ]
+}

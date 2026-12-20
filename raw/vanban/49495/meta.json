@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "49495",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=49495&classid=1",
+  "fetched_at": "2026-12-20T00:11:41.150091936Z",
+  "page_sha256": "e5ff90655b07a1628b229d90c7264ed100129c8051dcf55f3d39304ddfc3bc2b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "176/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã; thành lập xã, thị trấn thuộc huyện Bắc Bình, huyện Hàm Tân, tỉnh Bình Thuận"
+  },
+  "files": [
+    {
+      "name": "51194_nq176cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/51194_nq176cp.doc",
+      "path": "raw/vanban/49495/51194_nq176cp.doc",
+      "sha256": "cafc43b75dcd4723edccf984b1686f77edd8e4c5f81570b8c332a45642543028",
+      "bytes": 45056,
+      "content_type": "application/msword"
+    }
+  ]
+}

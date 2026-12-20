@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "43518",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=43518&classid=1",
+  "fetched_at": "2026-12-20T00:13:00.564558154Z",
+  "page_sha256": "0f992b70cf64e698fbd6c744109f0c8390ff71836cbb32b1927b9465ee83bd94",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "153/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành Luật Kinh doanh bất động sản"
+  },
+  "files": [
+    {
+      "name": "45177_nd153cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/45177_nd153cp.doc",
+      "path": "raw/vanban/43518/45177_nd153cp.doc",
+      "sha256": "a3495a6e91f91894d03aee320e45718b42ed30a293d8bf44077bf033da52c919",
+      "bytes": 132608,
+      "content_type": "application/msword"
+    }
+  ]
+}

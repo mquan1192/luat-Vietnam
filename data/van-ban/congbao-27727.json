@@ -478,10 +478,19 @@
         "2. Đối với các cơ quan, tổ chức, đơn vị đã được cấp có thẩm quyền phê duyệt đề án, kế hoạch tổ chức tuyển dụng công chức, viên chức, thi nâng ngạch công chức, thi hoặc xét thăng hạng chức danh nghề nghiệp viên chức trước ngày ban hành Nghị định này thì được tiếp tục thực hiện theo đề án, kế hoạch đã được phê duyệt trong thời hạn 06 tháng kể từ ngày Nghị định này có hiệu lực thi hành. Sau thời hạn này nếu không hoàn thành thì thực hiện theo quy định tại Nghị định này.",
         "Điều 5. Tổ chức thực hiện và trách nhiệm thi hành",
         "1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, tổ chức do Chính phủ, Thủ tướng Chính phủ thành lập mà không phải là đơn vị sự nghiệp công lập, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm chỉ đạo người đứng đầu các cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý khi tuyển dụng, sử dụng, quản lý công chức, viên chức và thực hiện chế độ hợp đồng một số loại công việc trong cơ quan hành chính nhà nước và đơn vị sự nghiệp công lập phải thực hiện đúng quy định tại Nghị định này và các quy định khác có liên quan. Trường hợp phát hiện có vi phạm thì hủy bỏ các quyết định, văn bản đã ban hành và xử lý người có hành vi vi phạm theo quy định của Đảng và của pháp luật.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
-        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |",
-        "Phụ lục",
-        "MẪU PHIẾU ĐĂNG KÝ DỰ TUYỂN",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU PHIẾU ĐĂNG KÝ DỰ TUYỂN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 161/2018/NĐ-CP",
         "ngày 29 tháng 11 năm 2018 của Chính phủ)",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
@@ -523,6 +532,23 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "111/2022/NĐ-CP",
+      "id": "congbao-38434"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "115/2020/NĐ-CP",
+      "id": "congbao-32142"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "138/2020/NĐ-CP",
+      "id": "congbao-32591"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

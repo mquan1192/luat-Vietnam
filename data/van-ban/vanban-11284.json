@@ -90,7 +90,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các Phó Thủ tướng Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương, - Văn phòng Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng Trung ương và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Toà án nhân dân tối cao, - Cơ quan Trung ương của các đoàn thể, - Công báo, - VPCP : BTCN, các PCN, các Vụ, Cục, các đơn vị trực thuộc, - Lưu : NC (3b), Văn thư. | Tm. chính phủ Thủ tướng Đã ký : Phan Văn Khải |"
       ]
     }
@@ -101,6 +106,10 @@
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "89/1998/NĐ-CP"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "89/1998/NĐ"

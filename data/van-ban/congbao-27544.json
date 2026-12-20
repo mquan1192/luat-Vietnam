@@ -127,7 +127,12 @@
       "so": "3",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, doanh nghiệp, hợp tác xã và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, doanh nghiệp, hợp tác xã và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -140,11 +145,6 @@
     "Lao động, việc làm, an sinh xã hội"
   ],
   "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "05/2015/NĐ-CP",
-      "id": "congbao-5199"
-    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "47/2015/TT-BLĐTXH"
@@ -160,5 +160,12 @@
       "id": "congbao-2771"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "145/2020/NĐ-CP",
+      "id": "congbao-32732"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -77,10 +77,20 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2012.",
         "2. Bộ Tài chính chủ trì, phối hợp với các Bộ, cơ quan liên quan chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC HÀNG DỰ TRỮ QUỐC GIA VÀ PHÂN CÔNG CƠ QUAN QUẢN LÝ HÀNG DỰ TRỮ QUỐC GIA (Ban hành kèm theo Nghị định số 43/2012/NĐ-CP ngày 17 tháng 5 năm 2012 của Chính phủ) STT Danh mục hàng Cơ quan quản lý",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC HÀNG DỰ TRỮ QUỐC GIA VÀ PHÂN CÔNG CƠ QUAN QUẢN LÝ HÀNG DỰ TRỮ QUỐC GIA (Ban hành kèm theo Nghị định số 43/2012/NĐ-CP ngày 17 tháng 5 năm 2012 của Chính phủ) STT Danh mục hàng Cơ quan quản lý",
+      "noi_dung": [
         "- Lương thực (thóc, gạo).",
         "- Vật tư, thiết bị cứu hộ, cứu nạn.",
         "Bộ Tài chính",
@@ -134,10 +144,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "94/2013/NĐ-CP",
       "id": "congbao-3560"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

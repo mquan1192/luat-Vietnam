@@ -536,10 +536,20 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch hướng dẫn việc thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC MỘT SỐ BIỂU MẪU TRONG LĨNH VỰC BIỂU DIỄN NGHỆ THUẬT, TRÌNH DIỄN THỜI TRANG;",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC MỘT SỐ BIỂU MẪU TRONG LĨNH VỰC BIỂU DIỄN NGHỆ THUẬT, TRÌNH DIỄN THỜI TRANG;",
+      "noi_dung": [
         "THI NGƯỜI ĐẸP VÀ NGƯỜI MẪU; LƯU HÀNH, KINH DOANH BẢN GHI ÂM, GHI HÌNH CA MÚA NHẠC, SÂN KHẤU",
         "(Ban hành kèm theo Nghị định số 79/2012/NĐ-CP ngày 05 tháng 10 năm 2012 của Chính phủ)",
         "1. Mẫu số 01: Đơn đề nghị cấp giấy phép biểu diễn nghệ thuật, trình diễn thời trang.",
@@ -736,14 +746,45 @@
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "07/2011/TT-BVHTTDL"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2009/NĐ-CP",
+      "id": "vanban-91461"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "453/VHTT-TB"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "47/2004/QĐ-BVHTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/1999/QĐ-BVHTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87/2008/QĐ-BVHTTDL"
     }
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2016/NĐ-CP",
+      "id": "congbao-19277"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "15/2016/NĐ-CP",
       "id": "congbao-19277"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "144/2020/NĐ-CP",
+      "id": "congbao-32726"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

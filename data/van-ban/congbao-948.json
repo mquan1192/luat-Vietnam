@@ -1237,7 +1237,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1249,15 +1254,27 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "18/2009/NĐ-CP"
+      "loai": "thay_the",
+      "so_ky_hieu": "18/2009/NĐ-CP",
+      "id": "vanban-83802"
     },
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "97/2007/NĐ-CP"
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2007/NĐ-CP",
+      "id": "vanban-27058"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "45/2016/NĐ-CP",
+      "id": "congbao-19719"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "45/2016/NĐ-CP",

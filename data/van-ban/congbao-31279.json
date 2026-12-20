@@ -174,7 +174,12 @@
       "so": "4",
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
-        "Nghị định này có hiệu lực thi hành từ ngày ký ban hành./.",
+        "Nghị định này có hiệu lực thi hành từ ngày ký ban hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG [da Nguyễn Xuân Phúc |"
       ]
     }
@@ -186,6 +191,11 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "14/2014/NĐ-CP",
+      "id": "congbao-6339"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "14/2014/NĐ-CP",
       "id": "congbao-6339"
@@ -196,5 +206,12 @@
       "id": "vanban-13657"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "62/2025/NĐ-CP",
+      "id": "congbao-44564"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

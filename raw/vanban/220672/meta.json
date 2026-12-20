@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220672",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220672&classid=1",
+  "fetched_at": "2026-12-19T16:31:58.482068633Z",
+  "page_sha256": "eb18d7d6f13c45fa58ad2224afe723f8fc017a59f090761db386d001a613b5ca",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/01/2028",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "58/2026/QH16",
+    "Trích yếu": "Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác"
+  },
+  "files": [
+    {
+      "name": "luatso58hien_lay_ghepmo_bophancothenguoivahien_layxac_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso58hien_lay_ghepmo_bophancothenguoivahien_layxac_0001.signed.pdf",
+      "path": "raw/vanban/220672/luatso58hien_lay_ghepmo_bophancothenguoivahien_layxac_0001.signed.pdf",
+      "sha256": "d47c35f2a335e442a447583f5b8bb0493f4178e8b2a78d892bbe7bb2385d7868",
+      "bytes": 13225131,
+      "content_type": "application/pdf"
+    }
+  ]
+}

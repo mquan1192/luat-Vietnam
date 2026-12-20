@@ -329,10 +329,21 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Tài chính hướng dẫn các chỉ tiêu cụ thể của báo cáo tài chính nhà nước và một số điều theo quy định tại Nghị định này, kiểm tra, đôn đốc việc lập báo cáo tài chính nhà nước.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I (Ban hành kèm theo Nghị định số 25/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ) ĐƠN VỊ CHỦ QUẢN:… ĐƠN VỊ LẬP:… BÁO CÁO TÌNH HÌNH TÀI CHÍNH NHÀ NƯỚC (Cho năm tài chính kết thúc tại ngày 31/12/20X2) Đơn vị:",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 25/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ) ĐƠN VỊ CHỦ QUẢN:… ĐƠN VỊ LẬP:… BÁO CÁO TÌNH HÌNH TÀI CHÍNH NHÀ NƯỚC (Cho năm tài chính kết thúc tại ngày 31/12/20X2) Đơn vị:",
+      "noi_dung": [
         "TT",
         "Nội dung A. TÀI SẢN I. Tài sản ngắn hạn",
         "1. Tiền và các khoản tương đương tiền",
@@ -360,8 +371,14 @@
         "31/12/20X2",
         "31/12/20X1",
         "…….., ngày… tháng… năm…….",
-        "Thủ trưởng đơn vị",
-        "Phụ lục II (Ban hành kèm theo Nghị định số 25/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ) ĐƠN VỊ CHỦ QUẢN:… ĐƠN VỊ LẬP:… BÁO CÁO KẾT QUẢ HOẠT ĐỘNG TÀI CHÍNH NHÀ NƯỚC (Cho năm tài chính kết thúc tại ngày 31/12/20X2) Đơn vị:",
+        "Thủ trưởng đơn vị"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 25/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ) ĐƠN VỊ CHỦ QUẢN:… ĐƠN VỊ LẬP:… BÁO CÁO KẾT QUẢ HOẠT ĐỘNG TÀI CHÍNH NHÀ NƯỚC (Cho năm tài chính kết thúc tại ngày 31/12/20X2) Đơn vị:",
+      "noi_dung": [
         "TT",
         "Nội dung Mã số Thuyết Năm Năm minh 20X2 20X1",
         "I. THU NHẬP",
@@ -369,14 +386,26 @@
         "2. Doanh thu không thuộc ngân sách nhà nước 2.1 Doanh thu từ hoạt động sản xuất kinh doanh, dịch vụ 2.2 Doanh thu hoạt động khác TỔNG THU NHẬP (1+2) II. CHI PHÍ",
         "1. Chi phí từ nguồn ngân sách nhà nước 1.1 Chi phí tiền lương, tiền công và chi phí khác cho con người 1.2 Chi phí vật tư, công cụ và dịch vụ 1.3 Chi phí hao mòn 1.4 Chi phí tài chính 1.5 Chi phí khác",
         "2. Chi phí từ nguồn ngoài ngân sách nhà nước 2.1 Chi phí tiền lương, tiền công và chi phí khác cho con người 2.2 Chi phí vật tư, công cụ và dịch vụ 2.3 Chi phí khấu hao 2.4 Chi phí tài chính 2.5 Chi phí khác TỔNG CHI PHÍ (1+2) III. THẶNG DƯ (HOẶC THÂM HỤT) (I-II) Người lập Kiểm soát ............, ngày..... tháng..... năm....",
-        "Thủ trưởng đơn vị",
-        "Phụ lục III (Ban hành kèm theo Nghị định số 25/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ) ĐƠN VỊ CHỦ QUẢN:… ĐƠN VỊ LẬP:… BÁO CÁO LƯU CHUYỂN TIỀN TỆ (Cho năm tài chính kết thúc tại ngày 31/12/20X2) Đơn vị:",
+        "Thủ trưởng đơn vị"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 25/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ) ĐƠN VỊ CHỦ QUẢN:… ĐƠN VỊ LẬP:… BÁO CÁO LƯU CHUYỂN TIỀN TỆ (Cho năm tài chính kết thúc tại ngày 31/12/20X2) Đơn vị:",
+      "noi_dung": [
         "Nội dung Mã Thuyết Năm Năm số minh 20X2 20X1",
         "I. LƯU CHUYỂN TIỀN TỆ TỪ HOẠT ĐỘNG CHỦ YẾU",
         "I.1. Thặng dư/(Thâm hụt) trong kỳ báo cáo I.2. Điều chỉnh các khoản:",
         "Khấu hao, hao mòn tài sản cố định (Lãi)/Lỗ từ hoạt động đầu tư Chi phí lãi vay (Tăng)/Giảm hàng tồn kho (Tăng)/Giảm các khoản phải thu Tăng/(Giảm) các khoản phải trả Các khoản điều chỉnh khác I.3 Lưu chuyển tiền thuần từ hoạt động chủ yếu (I.1+I.2) II. LƯU CHUYỂN TIỀN TỆ TỪ HOẠT ĐỘNG ĐẦU TƯ II.1. Tiền chi mua sắm, đầu tư xây dựng tài sản cố định và các tài sản dài hạn khác Tiền thu thanh lý, nhượng bán tài sản cố định và các tài sản dài II.2.",
-        "hạn khác II.3. Tiền chi cho vay, góp vốn và đầu tư II.4. Tiền thu gốc khoản cho vay; thu từ bán cổ phần, vốn góp và các khoản đầu tư II.5. Tiền thu từ lãi cho vay, cổ tức và lợi nhuận được chia II.6. Lưu chuyển tiền thuần từ hoạt động đầu tư (I.1+I.2+I.3+I.4+I.5) III. LƯU CHUYỂN TIỀN TỆ TỪ HOẠT ĐỘNG TÀI CHÍNH III.1. Tiền thu từ khoản đi vay III.2. Tiền chi từ hoàn trả khoản gốc vay III.3. Tiền thu từ hoạt động tài chính khác III.4. Tiền chi từ hoạt động tài chính khác III.5. Lưu chuyển tiền thuần từ hoạt động tài chính (III.1+III.2+III.3+III.4) IV. Lưu chuyển tiền thuần trong kỳ (I.3+II.6+III.5) V. Tiền và các khoản tương đương tiền đầu kỳ VI. Ảnh hưởng của chênh lệch tỷ giá VII. Tiền và các khoản tương đương tiền cuối kỳ (IV+ V+VI) Người lập Kiểm soát Ngày…. tháng…. năm.… Thủ trưởng đơn vị",
-        "Phụ lục IV (Ban hành kèm theo Nghị định số 25/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ)",
+        "hạn khác II.3. Tiền chi cho vay, góp vốn và đầu tư II.4. Tiền thu gốc khoản cho vay; thu từ bán cổ phần, vốn góp và các khoản đầu tư II.5. Tiền thu từ lãi cho vay, cổ tức và lợi nhuận được chia II.6. Lưu chuyển tiền thuần từ hoạt động đầu tư (I.1+I.2+I.3+I.4+I.5) III. LƯU CHUYỂN TIỀN TỆ TỪ HOẠT ĐỘNG TÀI CHÍNH III.1. Tiền thu từ khoản đi vay III.2. Tiền chi từ hoàn trả khoản gốc vay III.3. Tiền thu từ hoạt động tài chính khác III.4. Tiền chi từ hoạt động tài chính khác III.5. Lưu chuyển tiền thuần từ hoạt động tài chính (III.1+III.2+III.3+III.4) IV. Lưu chuyển tiền thuần trong kỳ (I.3+II.6+III.5) V. Tiền và các khoản tương đương tiền đầu kỳ VI. Ảnh hưởng của chênh lệch tỷ giá VII. Tiền và các khoản tương đương tiền cuối kỳ (IV+ V+VI) Người lập Kiểm soát Ngày…. tháng…. năm.… Thủ trưởng đơn vị"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 25/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ)",
+      "noi_dung": [
         "ĐƠN VỊ CHỦ QUẢN:… ĐƠN VỊ LẬP:… THUYẾT MINH BÁO CÁO TÀI CHÍNH",
         "(Cho năm tài chính kết thúc tại ngày 31/12/20X2)",
         "I. KHÁI QUÁT TÌNH HÌNH KINH TẾ, XÃ HỘI ……………………………………………………………………………………………………..…… II. KỲ BÁO CÁO, ĐƠN VỊ TIỀN TỆ SỬ DỤNG ĐỂ BÁO CÁO …………………………………………………………………………………………………………..",

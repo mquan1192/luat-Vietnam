@@ -118,7 +118,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Tổng giám đốc Thông tấn xã Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Tổng giám đốc Thông tấn xã Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -147,5 +152,19 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/1998/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2008/NĐ-CP",
+      "id": "vanban-59295"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

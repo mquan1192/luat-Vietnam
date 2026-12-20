@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27247",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-39-2018-qd-ttg-27247.htm",
+  "fetched_at": "2026-12-19T17:48:35.202547643Z",
+  "page_sha256": "f453befca1ca5b33c11ab89f062bfdad7c2ecba9038064a0823470577a1fb754",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "39/2018/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 37/2011/QĐ-TTg ngày 29 tháng 6 năm 2011 của Thủ tướng Chính phủ về cơ chế hỗ trợ phát triển các dự án điện gió tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-27244.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2018-09-17",
+  "files": [
+    {
+      "name": "2018_911 + 912_39-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO6dX2Fg-KTu1bxsRXFxFX5YUddTMRvSHfRzyp_YTRRpx0uPahK41K3nrTaNAuwu2nOAhuswQgIfQaV4i9e3T9g~~&file_name=2018_911+%2b+912_39-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_911 + 912_39-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO6dX2Fg-KTu1bxsRXFxFX_d23EfoN59C4zrCEfqm4_n5FYyGRVMLA2Sd51hm0FCHTMoLNzkbI4UGM8ajvJJkIA~~&file_name=2018_911+%2b+912_39-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27247/2018_911---912_39-2018-QĐ-TTg.doc",
+      "sha256": "407551b569abc61d881fed6c895d5c0307090ce9e7a6e8ff592f072258c68a2f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

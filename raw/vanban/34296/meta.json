@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "34296",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=34296&classid=1",
+  "fetched_at": "2026-12-20T00:14:14.028752069Z",
+  "page_sha256": "cb59cabbe37f6705187ab273f4c2cfa3e385a9206e96e1bb3e4db98003f846f6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "124/2007/NĐ-CP",
+    "Trích yếu": "Về quản lý vật liệu xây dựng"
+  },
+  "files": [
+    {
+      "name": "35755_nd124cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/35755_nd124cp.doc",
+      "path": "raw/vanban/34296/35755_nd124cp.doc",
+      "sha256": "6240275c50e1b7d4f32864f83bc8639915d5615955e9882ef3922bafc11de5de",
+      "bytes": 179200,
+      "content_type": "application/msword"
+    }
+  ]
+}

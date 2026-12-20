@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34205",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2021-qd-ktnn-34205.htm",
+  "fetched_at": "2026-12-19T17:40:17.698926113Z",
+  "page_sha256": "c694f5967cf6ad891b823809129fd8d8f89d463c66a3b6bd9e7be404ae7e39f7",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/08/2021",
+    "Ngày hiệu lực": "01/09/2021",
+    "Người ký": "Trần Sỹ Thanh",
+    "Số, ký hiệu": "02/2021/QĐ-KTNN",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Tổng Kiểm toán nhà nước ban hành"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-34200.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2021-08-30",
+  "files": [
+    {
+      "name": "2021_735 + 736_02-2021-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGa1_Xj63aURmlGjZ7jykmntpAe1vy1BTwMwLd_ltzZWmrDqCYDd8wi90oH6dLP1aamZJvs0v0Zq3Ve2m30B_zw~~&file_name=2021_735+%2b+736_02-2021-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2021_735 + 736_02-2021-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGa1_Xj63aURmlGjZ7jykmsCThnbDc19MSuqHvW4pq7lKQG5KAHzS5vc3Mc4JcK5ykyTSUzxs7fzxiVUqHta0Qg~~&file_name=2021_735+%2b+736_02-2021-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/34205/2021_735---736_02-2021-QĐ-KTNN.doc",
+      "sha256": "e4314eb37f769c2c61803722a33173e7f76d03bdc41f19da06e7d69a148415c4",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

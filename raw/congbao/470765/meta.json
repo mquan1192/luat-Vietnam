@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470765",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1936-qd-ttg-470765.htm",
+  "fetched_at": "2026-12-19T16:22:19.949630883Z",
+  "page_sha256": "cf0ff881b99b600aa6705300dcb942ca00e19949da060471781e42288c174bb6",
+  "attrs": {
+    "Công báo": "556",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/10/2026",
+    "Ngày hiệu lực": "06/10/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "1936/QĐ-TTg",
+    "Trích yếu": "Về việc ban hành Quy trình vận hành liên hồ chứa trên lưu vực sông hồng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/556-47558.htm",
+  "cong_bao_title": "Công báo số 556 ngày 2026-10-19",
+  "files": [
+    {
+      "name": "2026_556_1936/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4vl8_-SlngxYeIhUwD53hSlD23OmTAFGSYjjg5I9c_fGzJLxEdwlwVdq5jwkaV_6G99FI1ZQfYmomZUYR8q5KA~~&file_name=2026_556_1936%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470765/2026_556_1936-QĐ-TTg.docx",
+      "sha256": "b0de3faed7488c26eb7799329a73af18ed72da70f2be6ff6acb03c6c3bceb9ed",
+      "bytes": 279862,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_556_1936/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4vl8_-SlngxYeIhUwD53hWdmc9oDSczfMXw2UIAlVghSGbnVl0IGDMPUwTGHbzgLzQ5_jRPGxPe9dgTyFwsqBQ~~&file_name=2026_556_1936%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

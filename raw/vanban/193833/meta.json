@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "193833",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=193833&classid=1",
+  "fetched_at": "2026-12-19T18:21:44.575462597Z",
+  "page_sha256": "de92567fdb780fd387a61c2cff702fd36b90e72c449fd981d2e2e64447fcc21a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/2018",
+    "Ngày hiệu lực": "22/05/2018",
+    "Người ký": "Phạm Mạnh Hùng",
+    "Số, ký hiệu": "11/2018/TT-BGDĐT",
+    "Trích yếu": "Ban hành Tiêu chí để xác định hàng hóa chuyên dùng phục vụ trực tiếp cho giáo dục"
+  },
+  "files": [
+    {
+      "name": "11-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/06/11-bgddt.signed.pdf",
+      "path": "raw/vanban/193833/11-bgddt.signed.pdf",
+      "sha256": "43aba79daee0a629e752f658a849809a0b8a88476d4d152ab160d456de8de62c",
+      "bytes": 197245,
+      "content_type": "application/pdf"
+    }
+  ]
+}

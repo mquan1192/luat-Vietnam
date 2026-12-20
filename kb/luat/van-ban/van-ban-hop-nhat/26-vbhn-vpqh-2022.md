@@ -717,5 +717,7 @@ _26/VBHN-VPQH · Chương VIII_
 
 Chính phủ quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 26/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 12 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

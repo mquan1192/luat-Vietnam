@@ -68,7 +68,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Giám đốc Học viện Chính trị quốc gia Hồ Chí Minh, các Bộ truởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Giám đốc Học viện Chính trị quốc gia Hồ Chí Minh, các Bộ truởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nơi nhận:",
@@ -95,5 +100,13 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "129/2008/NĐ-CP",
+      "id": "vanban-81381"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

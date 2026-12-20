@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17235",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17235&classid=1",
+  "fetched_at": "2026-12-20T00:22:37.205131809Z",
+  "page_sha256": "4ea881727038c2e2d5f7e50b6cfe0d8d3210a14a21ec3bd4106650aa8c36e724",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "26/2006/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bạc Liêu"
+  },
+  "files": [
+    {
+      "name": "17754_nq26cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/17754_nq26cp.doc",
+      "path": "raw/vanban/17235/17754_nq26cp.doc",
+      "sha256": "bfc63f1a0a53dc889f6957d7eed4525ff0662c58b3b0810df8ac5e9217ee37a8",
+      "bytes": 417792,
+      "content_type": "application/msword"
+    }
+  ]
+}

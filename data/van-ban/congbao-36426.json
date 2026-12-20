@@ -49,7 +49,17 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "80/2023/QH15",
+      "id": "congbao-38727"
+    },
+    {
       "loai": "huong_dan",
+      "so_ky_hieu": "29/2022/NĐ-CP",
+      "id": "congbao-37081"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "29/2022/NĐ-CP",
       "id": "congbao-37081"
     }

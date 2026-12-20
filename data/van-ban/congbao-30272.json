@@ -129,7 +129,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.",
         "2. Nghị định này thay thế Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ quy định về khung giá đất.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -431,6 +436,13 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "104/2014/NĐ-CP",
+      "id": "congbao-14808"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

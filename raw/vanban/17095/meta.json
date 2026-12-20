@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17095",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17095&classid=1",
+  "fetched_at": "2026-12-20T00:22:48.502275393Z",
+  "page_sha256": "3fc63f36e9c88d0d0f220f8429e569e540735cf361b97235dea8a93ef240c238",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "122/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật sửa đổi,bổ sung một số điều của Luật Nghĩa vụ quân sự năm 2005 về chế độ, chính sách đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ"
+  },
+  "files": [
+    {
+      "name": "17594_122cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/17594_122cp.doc",
+      "path": "raw/vanban/17095/17594_122cp.doc",
+      "sha256": "3c219443d7053c423f12a9326eb9894dbb0d69904e2ff543fa750d6190afe79a",
+      "bytes": 57344,
+      "content_type": "application/msword"
+    }
+  ]
+}

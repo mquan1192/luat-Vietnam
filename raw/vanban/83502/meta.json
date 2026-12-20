@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83502",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83502&classid=1",
+  "fetched_at": "2026-12-20T00:03:39.666854068Z",
+  "page_sha256": "981d0a1e88e0f6d37ef237569eb512d571eeb96881ae83d8bfee4134677417ed",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "19/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy chế tạm giữ người theo thủ tục hành chính ban hành kèm theo Nghị định số 162/2004/NĐ-CP ngày 07 tháng 9 năm 2004 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "86200_nd19cp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86200_nd19cp.pdf",
+      "path": "raw/vanban/83502/86200_nd19cp.pdf",
+      "sha256": "7699794b9a3db44d4f352e26365da5ca3028c682f723ee81f032382aa40111e2",
+      "bytes": 330919,
+      "content_type": "application/pdf"
+    }
+  ]
+}

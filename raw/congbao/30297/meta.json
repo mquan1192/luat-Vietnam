@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30297",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-34-2019-qd-ttg-30297.htm",
+  "fetched_at": "2026-12-19T17:44:57.405411492Z",
+  "page_sha256": "7fbbf6f511cc0eea90ed8fe3b57f24f32a856c287e8dcea7700f789a5a84d506",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/12/2019",
+    "Ngày hiệu lực": "03/02/2019",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "34/2019/QĐ-TTg",
+    "Trích yếu": "quy định tiêu chí xác định dự án, phương án sản xuất kinh doanh ứng dụng công nghệ cao trong nông nghiệp và bổ sung Danh mục công nghệ cao được ưu tiên đầu tư phát triển ban hành kèm theo Quyết định số 66/2014/QĐ-TTg ngày 25 tháng 11 năm 2014 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-30295.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2020-01-01",
+  "files": [
+    {
+      "name": "2020_01 + 02_34-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw6cdVKKnHkYSnCRTYzrLevVRToD19S_U8YxCfYTJdsMqXLwGyzm0VFdkEr08nlL21Cil_BGnYKrr_NmHWZZhPA~~&file_name=2020_01+%2b+02_34-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_01 + 02_34-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw6cdVKKnHkYSnCRTYzrLeq6LK_IpC_3aMb6lZ4SJI2gSjmsZJuUn2Oks8ifbHMDHU8TCnZE4e7nox_FTiLifMA~~&file_name=2020_01+%2b+02_34-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30297/2020_01---02_34-2019-QĐ-TTg.doc",
+      "sha256": "28313d8ea7065ab9e92591fd1141a88b2b3391344c243b868c45d907c953509a",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -161,10 +161,21 @@
       "tieu_de": "Hiệu lực và trách nhiệm thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 10 tháng 6 năm 2013.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH MỤC CÁC LĨNH VỰC ĐẦU TƯ KẾT CẤU HẠ TẦNG KINH TẾ XÃ HỘI QUỸ ĐẦU TƯ PHÁT TRIỂN ĐỊA PHƯƠNG THỰC HIỆN ĐẦU TƯ TRỰC TIẾP VÀ CHO VAY (Ban hành kèm theo Nghị định số 37/2013/NĐ-CP ngày 22 tháng 4 năm 2013 của Chính phủ) STT Lĩnh vực đầu tư kết cấu hạ tầng kinh tế - xã hội",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC CÁC LĨNH VỰC ĐẦU TƯ KẾT CẤU HẠ TẦNG KINH TẾ XÃ HỘI QUỸ ĐẦU TƯ PHÁT TRIỂN ĐỊA PHƯƠNG THỰC HIỆN ĐẦU TƯ TRỰC TIẾP VÀ CHO VAY (Ban hành kèm theo Nghị định số 37/2013/NĐ-CP ngày 22 tháng 4 năm 2013 của Chính phủ) STT Lĩnh vực đầu tư kết cấu hạ tầng kinh tế - xã hội",
+      "noi_dung": [
         "I",
         "Kết cấu hạ tầng giao thông, năng lượng, môi trường Đầu tư kết cấu hạ tầng Đầu tư phát triển điện, sử dụng năng lượng mặt trời, năng lượng gió Đầu tư hệ thống cấp nước sạch, thoát nước, xử lý nước thải, rác thải, khí thải, đầu tư hệ thống tái chế, tái sử dụng chất thải, đầu tư sản xuất các sản phẩm thân thiện với môi trường Đầu tư, phát triển hệ thống phương tiện vận tải công cộng",
         "II",
@@ -187,8 +198,16 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "138/2007/NĐ-CP"
+      "so_ky_hieu": "138/2007/NĐ-CP",
+      "id": "vanban-37775"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "147/2020/NĐ-CP",
+      "id": "congbao-32742"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

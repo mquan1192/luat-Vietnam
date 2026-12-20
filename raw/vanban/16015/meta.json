@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16015&classid=1",
+  "fetched_at": "2026-12-20T00:23:17.074531976Z",
+  "page_sha256": "7892792eb935a7d56961c1a0af941832fe3cdb3346348a668ccd6a499f23a56e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "107/2006/NĐ-CP",
+    "Trích yếu": "Quy định xử lý trách nhiệm của người đứng đầu cơ quan, tổ chức, đơn vị khi để xảy ra tham nhũng trong cơ quan, tổ chức, đơn vị do mình quản lý, phụ trách"
+  },
+  "files": [
+    {
+      "name": "16494_nd107cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16494_nd107cp.doc",
+      "path": "raw/vanban/16015/16494_nd107cp.doc",
+      "sha256": "dbe619f84f812a0840921bc9db0d3ae38d5e054448edcde1940683334abc9d87",
+      "bytes": 84992,
+      "content_type": "application/msword"
+    }
+  ]
+}

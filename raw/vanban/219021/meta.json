@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219021",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219021&classid=1",
+  "fetched_at": "2026-12-19T18:33:40.371371916Z",
+  "page_sha256": "96d41ae80486561670b54ef5a5db3d136a6cadbce9719d3a4eb8edb13894675e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "15/08/2026",
+    "Người ký": "Ngô Lê Văn",
+    "Số, ký hiệu": "05/2026/TT-BNG",
+    "Trích yếu": "Hướng dẫn dịch Quốc hiệu, tên các cơ quan, đơn vị và chức danh lãnh đạo, cán bộ, công chức trong hệ thống chính trị sang tiếng Anh"
+  },
+  "files": [
+    {
+      "name": "05-bng.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/05-bng.signed.pdf",
+      "path": "raw/vanban/219021/05-bng.signed.pdf",
+      "sha256": "f3b00de2a69bf49676b4c6d1fa9507dbc022d2316dd4a8e2a4eccf7aa407669a",
+      "bytes": 1474211,
+      "content_type": "application/pdf"
+    }
+  ]
+}

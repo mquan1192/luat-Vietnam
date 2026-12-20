@@ -140,7 +140,12 @@
       "so": "6",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Tổng Giám đốc Đài Tiếng nói Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Tổng Giám đốc Đài Tiếng nói Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -149,5 +154,19 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/2014/NĐ-CP",
+      "id": "congbao-10586"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2022/NĐ-CP",
+      "id": "congbao-38160"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

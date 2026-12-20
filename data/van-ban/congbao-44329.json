@@ -847,7 +847,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.",
-        "2. Nghị quyết này thay thế Nghị quyết liên tịch số 525/2012/NQLT/UBTVQH13 -ĐCTUBTWMTTQVN ngày 27 tháng 9 năm 2012 của Ủy ban Thường vụ Quốc hội và Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam về việc tiếp xúc cử tri của đại biểu Quốc hội và Nghị quyết số 753/2005/UBTVQH11 ngày 02 tháng 4 năm 2005 của Ủy ban Thường vụ Quốc hội ban hành Quy chế hoạt động của Hội đồng nhân dân./.",
+        "2. Nghị quyết này thay thế Nghị quyết liên tịch số 525/2012/NQLT/UBTVQH13 -ĐCTUBTWMTTQVN ngày 27 tháng 9 năm 2012 của Ủy ban Thường vụ Quốc hội và Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam về việc tiếp xúc cử tri của đại biểu Quốc hội và Nghị quyết số 753/2005/UBTVQH11 ngày 02 tháng 4 năm 2005 của Ủy ban Thường vụ Quốc hội ban hành Quy chế hoạt động của Hội đồng nhân dân./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| TM. ĐOÀN CHỦ TỊCH ỦY BAN TRUNG ƯƠNG MẶT TRẬN TỔ QUỐC VIỆT NAM CHỦ TỊCH Đỗ Văn Chiến | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |"
       ]
     }
@@ -855,6 +860,16 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "525/2012/NQLT/UBTVQH13"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "753/2005/UBTVQH11"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

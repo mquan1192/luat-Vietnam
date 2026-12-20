@@ -109,7 +109,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Ban Tổ chức Trung ương, Văn phòng Quốc hội, Văn phòng Chủ tịch nước, Toà án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Kiểm toán Nhà nước căn cứ vào các quy định tại Nghị định này hướng dẫn, kiểm tra và chịu trách nhiệm về việc thực hiện tinh giản biên chế của các cơ quan, đơn vị thuộc quyền quản lý bảo đảm đúng đối tượng, chính sách theo quy định tại Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -130,5 +135,12 @@
       "id": "congbao-27222"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2023/NĐ-CP",
+      "id": "congbao-39430"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

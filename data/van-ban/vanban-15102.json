@@ -110,7 +110,12 @@
       "so": "7",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng Bộ Thương mại, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Chủ tịch Hội đồng xử lý chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Thương mại, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Chủ tịch Hội đồng xử lý chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. Chính phủ",
         "Thủ tướng",
         "Phan Văn Khải – Đã ký",
@@ -139,5 +144,13 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2018/NĐ-CP",
+      "id": "congbao-25762"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

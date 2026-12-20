@@ -364,7 +364,12 @@
       "tieu_de": "Hiệu lực và trách nhiệm thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính |"
       ]
     },
@@ -589,5 +594,12 @@
       "id": "congbao-37047"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "358/2025/NĐ-CP",
+      "id": "congbao-468567"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

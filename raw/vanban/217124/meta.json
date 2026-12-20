@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217124",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217124&classid=1",
+  "fetched_at": "2026-12-19T18:37:16.952581329Z",
+  "page_sha256": "1ff73f870dff4f0d4648851163c599550014276644463cc75dab7a7030106f04",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/03/2026",
+    "Ngày hiệu lực": "05/03/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "16/2026/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 89/2021/TT-BTC ngày 11 tháng 10 năm 2021 của Bộ trưởng Bộ Tài chính quy định quản lý, kiểm soát cam kết chi ngân sách nhà nước qua Kho bạc Nhà nước và Thông tư số 17/2024/TT-BTC ngày 14 tháng 03 năm 2024 của Bộ trưởng Bộ Tài chính hướng dẫn kiểm soát, thanh toán các khoản chi thường xuyên qua Kho bạc Nhà nước"
+  },
+  "files": [
+    {
+      "name": "16-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/16-btc.pdf",
+      "path": "raw/vanban/217124/16-btc.pdf",
+      "sha256": "f18b3bc4e6cdee4803fb3612f164b2be721c38b271563ba2469052816578bdaa",
+      "bytes": 785294,
+      "content_type": "application/pdf"
+    }
+  ]
+}

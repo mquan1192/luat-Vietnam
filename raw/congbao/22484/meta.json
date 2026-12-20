@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22484",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2017-qd-ktnn-22484.htm",
+  "fetched_at": "2026-12-19T17:54:21.009514610Z",
+  "page_sha256": "5c08029408095ab3b6b4c692578d6e307752c8f044977adabc4be5c1d6f1496f",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/03/2017",
+    "Ngày hiệu lực": "27/04/2017",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "02/2017/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán dự án đầu tư xây dựng công trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-22483.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2017-03-26",
+  "files": [
+    {
+      "name": "02_2017_QĐ-KTNN(17007).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC53BxA0pAU2jknHqGmOfFre2zmUby1hSdd6vOpD8gqpkuilsRCPTPOyQSQo1Iibx&file_name=02_2017_Q%c4%90-KTNN(17007).pdf",
+      "path": "raw/congbao/22484/02_2017_QĐ-KTNN-17007-.pdf",
+      "sha256": "676872ed267dc096100186b9cb90d873d939764f4a3d3a14c6cfc1da6cd12abe",
+      "bytes": 712286,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

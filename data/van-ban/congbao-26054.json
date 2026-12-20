@@ -1030,7 +1030,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Chánh Văn phòng, Cục trưởng Cục Phát thanh, truyền hình và thông tin điện tử,...... chịu trách nhiệm thi hành Quyết định này./.",
+        "Chánh Văn phòng, Cục trưởng Cục Phát thanh, truyền hình và thông tin điện tử,...... chịu trách nhiệm thi hành Quyết định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Nơi nhận:",
         "- Như Điều 3;",
         "- Bộ Công an;",
@@ -1041,7 +1046,13 @@
         "- Lưu: VT, Cục PTTH&TTĐT.",
         "BỘ TRƯỞNG",
         "Mẫu số 19",
-        "TÊN DOANH NGHIỆP",
+        "TÊN DOANH NGHIỆP"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "ĐƠN ĐỀ NGHỊ CẤP GIẤY CHỨNG NHẬN ĐĂNG KÝ CUNG CẤP DỊCH VỤ TRÒ CHƠI ĐIỆN TỬ G2, G3, G4",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:...........",
         "..., ngày... tháng... năm...",
@@ -1314,8 +1325,14 @@
         "6. Trách nhiệm do vi phạm hợp đồng.",
         "7. Trách nhiệm khi chấm dứt hợp đồng.",
         "8. Phạt vi phạm hợp đồng.",
-        "9. Các nội dung khác theo quy định của pháp luật về hợp đồng dân sự.",
-        "Phụ lục II KỸ NĂNG QUẢN TRỊ MẠNG TRANG THÔNG TIN ĐIỆN TỬ (Kèm theo Nghị định số 27/2018/NĐ-CP ngày 01 tháng 3 năm 2018 của Chính phủ) Mã tham chiếu Nội dung/Yêu cầu cần đạt",
+        "9. Các nội dung khác theo quy định của pháp luật về hợp đồng dân sự."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "KỸ NĂNG QUẢN TRỊ MẠNG TRANG THÔNG TIN ĐIỆN TỬ (Kèm theo Nghị định số 27/2018/NĐ-CP ngày 01 tháng 3 năm 2018 của Chính phủ) Mã tham chiếu Nội dung/Yêu cầu cần đạt",
+      "noi_dung": [
         "IU13.1",
         "Kiến thức cơ bản về trang thông tin điện tử (website), xuất bản website và các vấn đề liên quan",
         "IU13.1.1",
@@ -1442,8 +1459,14 @@
         "IU13.5.2.1",
         "Hiểu tiến trình tải nội dung lên máy chủ web, tải một website xuống từ một máy chủ web.",
         "IU13.5.2.2",
-        "Biết cách tải lên, tải xuống một website.",
-        "Phụ lục III KỸ NĂNG AN TOÀN, BẢO MẬT THÔNG TIN (Kèm theo Nghị định số 27/2018/NĐ-CP ngày 01 tháng 3 năm 2018 của Chính phủ) Mã tham chiếu Nội dung/Yêu cầu cần đạt",
+        "Biết cách tải lên, tải xuống một website."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "KỸ NĂNG AN TOÀN, BẢO MẬT THÔNG TIN (Kèm theo Nghị định số 27/2018/NĐ-CP ngày 01 tháng 3 năm 2018 của Chính phủ) Mã tham chiếu Nội dung/Yêu cầu cần đạt",
+      "noi_dung": [
         "IU14.1",
         "Kiến thức cơ bản về an toàn thông tin",
         "IU14.1.1",
@@ -1604,10 +1627,29 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "09/2014/TT-BTTTT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "24/2015/TT-BTTTT"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "72/2013/NĐ-CP",
       "id": "congbao-2542"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2013/TT-BTTTT"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "147/2024/NĐ-CP",
+      "id": "congbao-43155"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

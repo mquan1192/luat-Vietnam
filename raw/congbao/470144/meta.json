@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470144",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1328-qd-ttg-470144.htm",
+  "fetched_at": "2026-12-19T16:25:31.998223425Z",
+  "page_sha256": "87d5bcd04908a83f25015228361e32584bd70798b9f93ca2cfc270b6cdb72047",
+  "attrs": {
+    "Công báo": "455",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/07/2026",
+    "Ngày hiệu lực": "21/07/2026",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "1328/QĐ-TTg",
+    "Trích yếu": "Kiện toàn Ban Chỉ đạo Phòng thủ dân sự quốc gia"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-47385.htm",
+  "cong_bao_title": "Công báo số 455 ngày 2026-08-01",
+  "files": [
+    {
+      "name": "2026_455_1328/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwqwUsYC9V5NicLf4hIftGl-eHgbCRmbT9x2gxpi9ssrgqZH5Z7CaFMce-_wUZpq71NdL8y4uX7rL4V3aoM2sfNA~~&file_name=2026_455_1328%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470144/2026_455_1328-QĐ-TTg.docx",
+      "sha256": "be735d69ef24479b13e1ea2568a2f970247fd726e5c20a925ad6635e8d218a54",
+      "bytes": 65104,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_455_1328/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwqwUsYC9V5NicLf4hIftGlyKHSljCendfRlmIkPli1ZmO5gw2QD-ybx17j2-DXF4FADU2PYWh5NW-1HrtrBddsw~~&file_name=2026_455_1328%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

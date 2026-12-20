@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4503",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-20-2013-qd-ttg-4503.htm",
+  "fetched_at": "2026-12-19T18:03:50.947947957Z",
+  "page_sha256": "75d3d6cb41e194ae26b9b29b5184e7b77f96d52c30762a63a2defbdb57f4412b",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/04/2013",
+    "Ngày hiệu lực": "10/06/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "20/2013/QĐ-TTg",
+    "Trích yếu": "quy định mức giá trị của giao dịch có giá trị lớn phải báo cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-4502.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2013-04-27",
+  "files": [
+    {
+      "name": "2013_223 + 224-20_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgmvmeyusrvtkY7UV1sOsn03AYOHt-nEPBxA7XWPi-cnK_-dqW9Fi4rnPEBApD8PB&file_name=2013_223+%2b+224-20_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4503/2013_223---224-20_2013_QĐ-TTg.pdf",
+      "sha256": "f15aae4ff19de046e36697668df894772db593dcade7fdf761df4b279aa78d70",
+      "bytes": 202612,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

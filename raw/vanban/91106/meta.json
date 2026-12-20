@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91106",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91106&classid=1",
+  "fetched_at": "2026-12-20T00:01:17.352631328Z",
+  "page_sha256": "4b6d828dd29c473447a296a9d34e97f9fe1d36a083a6be37fc7238db12150e80",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "88/2009/NĐ-CP",
+    "Trích yếu": "Về cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất"
+  },
+  "files": [
+    {
+      "name": "94782_nd88cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94782_nd88cp.doc",
+      "path": "raw/vanban/91106/94782_nd88cp.doc",
+      "sha256": "84f08d32c34c68d9eb4fcf58da2a1c4c0fb76ca2aabd13c8e9a053c53ccc4fa1",
+      "bytes": 250368,
+      "content_type": "application/msword"
+    }
+  ]
+}

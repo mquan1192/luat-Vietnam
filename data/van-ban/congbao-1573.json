@@ -236,10 +236,21 @@
       "tieu_de": "Trách nhiệm tổ chức thực hiện",
       "noi_dung": [
         "1. Bộ Nông nghiệp và Phát triển nông thôn chủ trì, phối hợp với các Bộ, ngành có liên quan hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I MẪU ĐỀ NGHỊ CẤP GIẤY PHẪP, CHỨNG CHỈ/ (Ban hành kốm theo Nghị định số 98/2011/NĐ-CP ngày 26 thỏng 10 năm 2011 của Chớnh phủ) Annex I SAMPLE REQUEST FOR PERMIT, CERTIFICATE (in accompanied with Decree of Government No 98/2011/NĐ-CP, October, 26, 2011) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM/ THE SOCIALIST REPUBLIC OF VIETNAM Độc lập - Tự do - Hạnh phỳc/ Independence - Freedom - Happiness _______________________________ ĐỀ NGHỊ CẤP GIẤY PHẪP, CHỨNG CHỈ/ REQUEST FOR PERMIT, CERTIFICATE Kớnh gửi/To: Cơ quan quản lý CITES Việt Nam/ Viet Nam CITES Management Authority",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "MẪU ĐỀ NGHỊ CẤP GIẤY PHẪP, CHỨNG CHỈ/ (Ban hành kốm theo Nghị định số 98/2011/NĐ-CP ngày 26 thỏng 10 năm 2011 của Chớnh phủ) Annex I SAMPLE REQUEST FOR PERMIT, CERTIFICATE (in accompanied with Decree of Government No 98/2011/NĐ-CP, October, 26, 2011) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM/ THE SOCIALIST REPUBLIC OF VIETNAM Độc lập - Tự do - Hạnh phỳc/ Independence - Freedom - Happiness _______________________________ ĐỀ NGHỊ CẤP GIẤY PHẪP, CHỨNG CHỈ/ REQUEST FOR PERMIT, CERTIFICATE Kớnh gửi/To: Cơ quan quản lý CITES Việt Nam/ Viet Nam CITES Management Authority",
+      "noi_dung": [
         "1. Tên tổ chức, cá nhân đề nghị cấp phép/Name of requesting organization, individual:",
         "- Tổ chức: Tên đầy đủ bằng tiếng Việt và tên giao dịch bằng tiếng Anh (nếu có)/Organization: Fullname of the organization in Vietnamese and transaction name in English (if any):",
         "- Cá nhân: Họ, tên ghi trong CMND/Hộ chiếu/Individual: Fullname as appeared in ID/Passport:",
@@ -263,8 +274,14 @@
         "Địa điểm/place... Ngày/date... tháng/month... năm/year..",
         "Ký tên/Signature (Tổ chức: ghi rõ họ, tên, chức vụ của người đại diện và đóng dấu;",
         "cá nhân: ghi rõ họ, tên)/ (Organization: specify Fullname and position of the authorized person and stamp;",
-        "Individual: specify Fullname).",
-        "Phụ lục III-A MẪU ĐỀ NGHỊ CẤP GIẤY PHÉP, CHỨNG NHẬN CƠ SỞ TRỒNG CẤY NHÂN TẠO CÁC LOÀI PHỤ LỤC I CỦA CÔNG ƯỚC CITES (Ban hành kèm theo Nghị định số 98/2011/NĐ-CP ngày 26 tháng 10 năm 2011 của Chính phủ) Annex III-A SAMPLE REQUEST FOR REGISTRATION FARM OF PLANT SPECIES BELONG TO CITES APPENDIX I (in accompanied with Decree of Government No 98 /2011/NĐ-CP October, 26, 2011)",
+        "Individual: specify Fullname)."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "A MẪU ĐỀ NGHỊ CẤP GIẤY PHÉP, CHỨNG NHẬN CƠ SỞ TRỒNG CẤY NHÂN TẠO CÁC LOÀI PHỤ LỤC I CỦA CÔNG ƯỚC CITES (Ban hành kèm theo Nghị định số 98/2011/NĐ-CP ngày 26 tháng 10 năm 2011 của Chính phủ) Annex III-A SAMPLE REQUEST FOR REGISTRATION FARM OF PLANT SPECIES BELONG TO CITES APPENDIX I (in accompanied with Decree of Government No 98 /2011/NĐ-CP October, 26, 2011)",
+      "noi_dung": [
         "1. Tên và địa chỉ của cơ sở/Name and address of the requested farm:",
         "2. Họ, tên chủ cơ sở hoặc người đại diện/Full name owners or their representatives:",
         "Số CMND/Hộ chiếu/ID/Passport:",
@@ -277,8 +294,14 @@
         "7. Mô tả điều kiện hạ tầng cơ sở/Description of infrastructure conditions:",
         "8. Sản lượng hàng năm trước đây, hiện tại và dự kiến trong các năm tới/Annual output of previous, current and expected in the coming years:",
         "9. Giấy chứng nhận mẫu vật không mang dịch bệnh hoặc không gây hại cho các hoạt động kinh tế khác của quốc gia đối với các cơ sở trồng cấy nhân tạo những loài không phân bố ở Việt Nam/Certificate specimens do not carry diseases or harmful to other economic activities of national institutions for the artificial propagation of the species are not distributed in Vietnam:",
-        "10. Các thông tin khác theo yêu cầu của Công ước CITES đối với những loài thực vật quy định tại Phụ lục I của Công ước CITES/Other required information by CITES for plant species in Appendix I of the CITES:",
-        "Phụ lục III-B MẪU HỒ SƠ GỬI KẨM CỄNG VĂN ĐỀ NGHỊ ĐĂNG Kí CÁC TRẠI NUỄI SINH SẢN ĐỘNG VẬT HOANG DÃ QUY ĐỊNH TẠI PHỤ LỤC I CỦA CỄNG ƯỚC CITES (Ban hành kốm theo Nghị định số 98/2011/NĐ-CP ngày 26 thỏng 10 năm 2011 của Chớnh phủ) Annex III-B SAMPLE REQUEST FOR REGISTRATION FARM OF SPECIES BELONG TO CITES APPENDIX I (in accompanied with Decree of Government No 98/2011/NĐ-CP October, 26, 2011)",
+        "10. Các thông tin khác theo yêu cầu của Công ước CITES đối với những loài thực vật quy định tại Phụ lục I của Công ước CITES/Other required information by CITES for plant species in Appendix I of the CITES:"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "B MẪU HỒ SƠ GỬI KẨM CỄNG VĂN ĐỀ NGHỊ ĐĂNG Kí CÁC TRẠI NUỄI SINH SẢN ĐỘNG VẬT HOANG DÃ QUY ĐỊNH TẠI PHỤ LỤC I CỦA CỄNG ƯỚC CITES (Ban hành kốm theo Nghị định số 98/2011/NĐ-CP ngày 26 thỏng 10 năm 2011 của Chớnh phủ) Annex III-B SAMPLE REQUEST FOR REGISTRATION FARM OF SPECIES BELONG TO CITES APPENDIX I (in accompanied with Decree of Government No 98/2011/NĐ-CP October, 26, 2011)",
+      "noi_dung": [
         "1. Tên và địa chỉ của trại/Name and address of the farm:",
         "2. Họ, tên chủ cơ sở hoặc người đại diện/Full name owners or their representatives:",
         "Số CMND/Hộ chiếu/ID/Passport:",
@@ -294,8 +317,14 @@
         "10. Mô tả cơ sở hạ tầng của trại nuôi: diện tích, công nghệ chăn nuôi, cung cấp thức ăn, khả năng thú y, vệ sinh môi trường, cách thức lưu trữ thông tin/Describes the infrastructure of the farm: area, breeding technologies, food supply, veterinary capacity, environmental hygiene, how to store information:",
         "11. Các trại nuôi sinh sản những loài không phân bố ở Việt Nam phải trình bằng chứng nguồn giống là mẫu vật tiền Công ước, có nguồn gốc từ mẫu vật tiền Công ước hoặc được đánh bắt tại quốc gia có loài đó phân bố theo đúng các quy định của Công ước và luật pháp của quốc gia đó/The Vietnamese breeding farms but their species are not distributed in Viet Nam have to provide the evidence of specimens were derived from pre-Convention specimens or to colected in countries such species distribution accordance with the provisions of the Convention and the laws of that country:",
         "12. Các trại nuôi sinh sản những loài không phân bố ở Việt Nam phải trình giấy chứng nhận mẫu vật không mang dịch bệnh hoặc không gây hại cho các hoạt động kinh tế khác của quốc gia/Submit a certificate of non – disease samples or not harmful to other economic activites of Vietnam if the species are not distributed in Vietnam:",
-        "13. Các thông tin khác theo yêu cầu của Công ước CITES đối với những loài động vật quy định tại Phụ lục I của Công ước CITES/Other information required by CITES to those animals specified in Annex I of the CITES:",
-        "Phụ lục IV-A HỒ SƠ KẨM THEO CỄNG VĂN ĐỀ NGHỊ ĐĂNG Kí CƠ SỞ TRỒNG CẤY NHÂN TẠO THỰC VẬT HOANG DÃ QUY ĐỊNH TẠI PHỤ LỤC II, III CỦA CỄNG ƯỚC CITES VÀ THEO QUY ĐỊNH CỦA PHÁP LUẬT VIỆT NAM (Ban hành kốm theo Nghị định số 98/2011/NĐ-CP ngày 26 thỏng 10 năm 2011 của Chớnh phủ) Annex IV-A ATTACHED DOCUMENTS REQUEST FOR REGISTRATION OF ESTABLISHMENTS FOR ARTIFICIAL PROPAGATION OF WILD PLANTS SPECIFIED IN APPENDIX II AND APPENDIX III OF CITES AND IN ACCORDANCE WITH THE LAWS OF VIETNAM (in accompanied with Decree of Government No 98/2011/NĐ-CP October, 26, 2011)",
+        "13. Các thông tin khác theo yêu cầu của Công ước CITES đối với những loài động vật quy định tại Phụ lục I của Công ước CITES/Other information required by CITES to those animals specified in Annex I of the CITES:"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "A HỒ SƠ KẨM THEO CỄNG VĂN ĐỀ NGHỊ ĐĂNG Kí CƠ SỞ TRỒNG CẤY NHÂN TẠO THỰC VẬT HOANG DÃ QUY ĐỊNH TẠI PHỤ LỤC II, III CỦA CỄNG ƯỚC CITES VÀ THEO QUY ĐỊNH CỦA PHÁP LUẬT VIỆT NAM (Ban hành kốm theo Nghị định số 98/2011/NĐ-CP ngày 26 thỏng 10 năm 2011 của Chớnh phủ) Annex IV-A ATTACHED DOCUMENTS REQUEST FOR REGISTRATION OF ESTABLISHMENTS FOR ARTIFICIAL PROPAGATION OF WILD PLANTS SPECIFIED IN APPENDIX II AND APPENDIX III OF CITES AND IN ACCORDANCE WITH THE LAWS OF VIETNAM (in accompanied with Decree of Government No 98/2011/NĐ-CP October, 26, 2011)",
+      "noi_dung": [
         "1. Tên và địa chỉ của cơ sở/Name and address of the farm:",
         "2. Họ, tên chủ cơ sở hoặc người đại diện/Full name owners or their representatives:",
         "Số CMND/Hộ chiếu/ID/Passport:",
@@ -304,8 +333,14 @@
         "3. Loài đăng ký trồng cấy nhân tạo (tên khoa học và tên thông thường)/ Registration species for artificial propagation (the scientific name and common names):",
         "4. Mô tả số lượng nguồn giống khai thác hợp pháp từ tự nhiên/Describes the number of seed sources from the legal exploitation of natural:",
         "5. Mô tả điều kiện hạ tầng và phương thức trồng cấy/Description infrastructure conditions and cultivation method:",
-        "6. Sản lượng hàng năm trước đây, hiện tại và dự kiến trong các năm tới/Annual output of previous, current and expected in the coming years:",
-        "Phụ lục IV-B HỒ SƠ KẨM THEO CỄNG VĂN ĐỀ NGHỊ ĐĂNG Kí TRẠI NUỄI SINH SẢN ĐỘNG VẬT HOANG DÃ QUY ĐỊNH TẠI CÁC PHỤ LỤC II, III CỦA CỄNG ƯỚC CITES VÀ THEO QUY ĐỊNH CỦA PHÁP LUẬT VIỆT NAM (Ban hành kốm theo Nghị định số 98/2011/NĐ-CP ngày 26 thỏng 10 năm 2011 của Chớnh phủ) Annex IV-B DOCUMENTS ATTACHED REQUEST FOR REGISTRATION OF FARMS FOR BREEDING OF WILD ANIMALS SPECIFIED IN APPENDIX II AND APPENDIX III OF CITES AND IN ACCORDANCE WITH THE LAWS OF VIETNAM ((in accompanied with Decree of Government No 98/2011/NĐ-CP October, 26, 2011) Tờn và địa chỉ của trại/Name and address of the farm:",
+        "6. Sản lượng hàng năm trước đây, hiện tại và dự kiến trong các năm tới/Annual output of previous, current and expected in the coming years:"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "B HỒ SƠ KẨM THEO CỄNG VĂN ĐỀ NGHỊ ĐĂNG Kí TRẠI NUỄI SINH SẢN ĐỘNG VẬT HOANG DÃ QUY ĐỊNH TẠI CÁC PHỤ LỤC II, III CỦA CỄNG ƯỚC CITES VÀ THEO QUY ĐỊNH CỦA PHÁP LUẬT VIỆT NAM (Ban hành kốm theo Nghị định số 98/2011/NĐ-CP ngày 26 thỏng 10 năm 2011 của Chớnh phủ) Annex IV-B DOCUMENTS ATTACHED REQUEST FOR REGISTRATION OF FARMS FOR BREEDING OF WILD ANIMALS SPECIFIED IN APPENDIX II AND APPENDIX III OF CITES AND IN ACCORDANCE WITH THE LAWS OF VIETNAM ((in accompanied with Decree of Government No 98/2011/NĐ-CP October, 26, 2011) Tờn và địa chỉ của trại/Name and address of the farm:",
+      "noi_dung": [
         "1. Họ, tên chủ trại hoặc người đại diện/The full name of the farmer or his representative:",
         "Số CMND/Hộ chiếu/ID/Passport:",
         "Ngày cấp/date:",
@@ -322,6 +357,18 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "06/2019/NĐ-CP",
+      "id": "congbao-28311"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2016/NĐ-CP",
+      "id": "congbao-19781"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

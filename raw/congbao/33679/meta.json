@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33679",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2021-qd-ttg-33679.htm",
+  "fetched_at": "2026-12-19T17:40:50.442914785Z",
+  "page_sha256": "27e223bc077f151567b4d05c460c4426b21252d96ac4b3a443cb74547ccfee84",
+  "attrs": {
+    "Công báo": "573 + 574 , 575 + 576",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/04/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "18/2021/QĐ-TTg",
+    "Trích yếu": "quy định về dự báo, cảnh báo, truyền tin thiên tai và cấp độ rủi ro thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-33677.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2021-05-08",
+  "files": [
+    {
+      "name": "2021_573 + 574_18-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzF_mCwhDX0rZ1EDiJxnZGZZzzjdFwp7W1Z9tyH9pmpXV_hZjkNv5YEoSVKuD0bRMaNhlXiJPR8rqX1QFWuOJqQ~~&file_name=2021_573+%2b+574_18-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_573 + 574_18-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzF_mCwhDX0rZ1EDiJxnZGWqPxKm5l-zjlVvrnlbHWcpEeO_vikqDZvAYRkiV7RLOsZjgdv7_ybJbOSDd_7itYQ~~&file_name=2021_573+%2b+574_18-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33679/2021_573---574_18-2021-QĐ-TTg.doc",
+      "sha256": "c0796b3711a0afce256435c4d16f010c9207085bd43d9dd26a4051264f8ee360",
+      "bytes": 3211264,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_575 + 576_18-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzF_mCwhDX0rZ1EDiJxnZGVnid9oiVlwTFUwBIdSp6eS0exzTOk34G2_7K0NNN-xDXqC2dUcZcIbykLM3Y5w0lw~~&file_name=2021_575+%2b+576_18-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_575 + 576_18-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzF_mCwhDX0rZ1EDiJxnZGTJ-mvjzoSiQvcBgY-mEQzI9pKBbENXlm2gXcPs6LjNSBAYtlJl0sIm1eSluhW5_oQ~~&file_name=2021_575+%2b+576_18-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33679/2021_575---576_18-2021-QĐ-TTg.doc",
+      "sha256": "3ae2dc29c585fff53a3b927660d387a55c61e7ef1f59f64ca317c1d935daea6d",
+      "bytes": 4816896,
+      "content_type": "application/msword"
+    }
+  ]
+}

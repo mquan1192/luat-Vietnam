@@ -74,10 +74,21 @@
       "so": "4",
       "tieu_de": "Nghị quyết này có hiệu lực thi hành từ ngày ký ban hành.",
       "noi_dung": [
-        "Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "A. NỘI DUNG PHƯƠNG ÁN ĐƠN GIẢN HÓA",
+      "noi_dung": [
         "| CHÍNH PHỦ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "PHƯƠNG ÁN",
         "Đơn giản hóa thủ tục hành chính, giấy tờ công dân",
@@ -137,20 +148,6 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
-  ],
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "23/2015/TT-BNNPTNT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "24/2011/TT-BNNPTNT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "77/2008/QĐ-BNN"
-    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

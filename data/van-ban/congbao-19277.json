@@ -241,7 +241,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ Văn hóa, Thể thao và Du lịch hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -254,10 +259,22 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "79/2012/NĐ-CP",
+      "id": "congbao-2739"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "79/2012/NĐ-CP",
       "id": "congbao-2739"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "144/2020/NĐ-CP",
+      "id": "congbao-32726"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

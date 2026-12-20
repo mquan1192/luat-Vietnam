@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "47337",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=47337&classid=1",
+  "fetched_at": "2026-12-20T00:12:15.650554447Z",
+  "page_sha256": "a9fa49854b972e68aa5d7fa0c7f009d7b5dc8faadd7933c9c4c2abe36334d72f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "166/2007/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu chung"
+  },
+  "files": [
+    {
+      "name": "49056_nd166cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/49056_nd166cp.doc",
+      "path": "raw/vanban/47337/49056_nd166cp.doc",
+      "sha256": "a6f51bc4048b54f77f4e839bde8619299205c6a5bf29335a77ba9360a47cab80",
+      "bytes": 55296,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219553",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219553&classid=1",
+  "fetched_at": "2026-12-19T18:32:44.038572690Z",
+  "page_sha256": "7af5493eb65795fdf1489df9414dbf97b7d480bf15faa044e0a53e52dcc91b52",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/08/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Nguyễn Thị Quyên Thanh",
+    "Số, ký hiệu": "67/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định chi tiết, hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng đối với ngành Giáo dục"
+  },
+  "files": [
+    {
+      "name": "67-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/67-bgddt.signed.pdf",
+      "path": "raw/vanban/219553/67-bgddt.signed.pdf",
+      "sha256": "bb2f6ca1bf957d18d9fe3a3da981b5c581f13d3d65e0cc2e1b79f255464c0173",
+      "bytes": 12443111,
+      "content_type": "application/pdf"
+    }
+  ]
+}

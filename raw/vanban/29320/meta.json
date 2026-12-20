@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29320",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29320&classid=1",
+  "fetched_at": "2026-12-20T00:15:08.279346333Z",
+  "page_sha256": "2658344992b73af1fb2672b917cc2a67d7cc513c14c35e8d06350effff382dab",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "110/2007/NĐ-CP",
+    "Trích yếu": "Về chính sách đối với người lao động dôi dư do sắp xếp lại công ty nhà nước"
+  },
+  "files": [
+    {
+      "name": "30319_nd110cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/30319_nd110cp.doc",
+      "path": "raw/vanban/29320/30319_nd110cp.doc",
+      "sha256": "09724ff6d604cc2c261743cea8272b53bab7a2acdde76825ec79d79656a31b3b",
+      "bytes": 130560,
+      "content_type": "application/msword"
+    }
+  ]
+}

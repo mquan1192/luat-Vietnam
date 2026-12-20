@@ -1018,7 +1018,12 @@
       "so": "7",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -1035,6 +1040,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "146/2026/NĐ-CP",
       "id": "congbao-469484"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "204/2026/NĐ-CP",
+      "id": "congbao-469748"
     },
     {
       "loai": "bai_bo_mot_phan",

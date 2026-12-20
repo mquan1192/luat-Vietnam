@@ -324,7 +324,12 @@
       "tieu_de": "Trách nhiệm thi hành Nghị định",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTT Chính phủ, - ủy ban Quốc phòng an ninh của Quốc hội, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc CP, - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương, - Văn phòng Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng Trung ương và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Toà án nhân dân tối cao, - Cơ quan TW của các đoàn thể, - Học viện CTQG Hồ Chí Minh, - Học viện Hành chính Quốc gia, - Học viện Quốc phòng, - Công báo, - VPCP : BTCN, các PCN, các Vụ, Cục, các đơn vị trực thuộc, - Lưu : NC (5), Văn thư. | TM. Chính phủ Thủ tướng Phan Văn Khải đã ký |"
       ]
     }
@@ -336,9 +341,16 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "71/CP",
-      "id": "vanban-3061"
+      "loai": "thay_the",
+      "so_ky_hieu": "71/CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2007/NĐ-CP",
+      "id": "vanban-33580"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

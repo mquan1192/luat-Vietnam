@@ -1,0 +1,40 @@
+{
+  "id": "vanban-90497",
+  "so_ky_hieu": "73/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-09-07",
+  "trich_yeu": "Quy định chi tiết thi hành một số điều của Pháp lệnh Công an xã",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90497&classid=1",
+    "fetched_at": "2026-12-20T00:01:47.289095434Z",
+    "page_sha256": "2b85bbc86ab2036de08763f54d64d48b8224fff200bbfe4d8b8c3a664e8b6b23",
+    "files": [
+      {
+        "name": "93957_nd73cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/09/93957_nd73cp.doc",
+        "path": "raw/vanban/90497/93957_nd73cp.doc",
+        "sha256": "c4835a85b24a516ff391d91d7bc5ba5560de5b04c07f5cf9946c59fa8c1ccbf6",
+        "bytes": 71459,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/73-2009-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "40/2024/NĐ-CP",
+      "id": "congbao-41733"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

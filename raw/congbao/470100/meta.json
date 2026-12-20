@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470100",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1273-qd-ttg-470100.htm",
+  "fetched_at": "2026-12-19T16:25:51.737672986Z",
+  "page_sha256": "470eec88dda2901d0faac2d4a2eb45410144c8d8d0a0e1d9ab0b12f1ef0eaffa",
+  "attrs": {
+    "Công báo": "447",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/07/2026",
+    "Ngày hiệu lực": "14/07/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "1273/QĐ-TTg",
+    "Trích yếu": "Ban hành danh sách các đơn vị sự nghiệp công lập trực thuộc Bộ Tư pháp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-47376.htm",
+  "cong_bao_title": "Công báo số 447 ngày 2026-07-28",
+  "files": [
+    {
+      "name": "2026_447_1273/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB8Po6FcV1IByJhAA70jSSe4hqAu3wxy474YDKz2PPN25CxjgK8DmBm6uYDNLx1Tj_lcvVsr7neNbWcHhmAB6xQ~~&file_name=2026_447_1273%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470100/2026_447_1273-QĐ-TTg.docx",
+      "sha256": "32f6c1a17fd0c034d93aa6be70c320116129525cd8311cd5790a61ef352a2aee",
+      "bytes": 67504,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_447_1273/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB8Po6FcV1IByJhAA70jSSamR4NHC3TSnAgk5BRKPaE7nRJ1pNMTMJGnFodkQdqly47n2G9Isj4H0XeaQ__kfoA~~&file_name=2026_447_1273%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

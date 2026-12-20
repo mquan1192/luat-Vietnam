@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94837",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94837&classid=1",
+  "fetched_at": "2026-12-19T23:57:59.995883096Z",
+  "page_sha256": "cb3b12efef3df1f2dd6e42d8434d9df1451aecab76733cc29ab4ca72d90dd366",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "56/2010/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 107/2007/NĐ-CP ngày 25 tháng 6 năm 2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Cư trú"
+  },
+  "files": [
+    {
+      "name": "99707_nd56cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/99707_nd56cp.doc",
+      "path": "raw/vanban/94837/99707_nd56cp.doc",
+      "sha256": "350586d80f9257470ba6f7dfdd3bd26f6ba3012525bde3aa0d189293baf3dd82",
+      "bytes": 64512,
+      "content_type": "application/msword"
+    }
+  ]
+}

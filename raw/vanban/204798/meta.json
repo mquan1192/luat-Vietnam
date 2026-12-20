@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "204798",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=204798&classid=1",
+  "fetched_at": "2026-12-19T18:13:18.525112072Z",
+  "page_sha256": "991fe4eae71e180229850516037ac05d0b7e9e4e3e1073f80456bc1ad60e5cf6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2021",
+    "Ngày hiệu lực": "26/01/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "110/2021/TT-BTC",
+    "Trích yếu": "Quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện nhiệm vụ bảo hộ công dân và pháp nhân Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "110-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/12/110-btc.pdf",
+      "path": "raw/vanban/204798/110-btc.pdf",
+      "sha256": "16910770d594384721dd43ce3776880e0accda91596731be6d8233d21163032a",
+      "bytes": 3893471,
+      "content_type": "application/pdf"
+    }
+  ]
+}

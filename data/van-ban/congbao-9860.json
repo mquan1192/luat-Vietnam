@@ -128,7 +128,12 @@
       "so": "3",
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ; Thủ trưởng cơ quan thuộc Chính phủ; Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; Chủ tịch Hội đồng thành viên, Tổng Giám đốc Công ty Quản lý tài sản; Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng Giám đốc (Giám đốc) tổ chức tín dụng và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ; Thủ trưởng cơ quan thuộc Chính phủ; Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; Chủ tịch Hội đồng thành viên, Tổng Giám đốc Công ty Quản lý tài sản; Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng Giám đốc (Giám đốc) tổ chức tín dụng và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -146,5 +151,12 @@
       "id": "congbao-2540"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "359/2026/NĐ-CP",
+      "id": "congbao-470495"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

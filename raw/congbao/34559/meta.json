@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34559",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-30-2021-qd-ttg-34559.htm",
+  "fetched_at": "2026-12-19T17:40:07.762854296Z",
+  "page_sha256": "2b63f1a532f6d503ded3037922d12f07f21b09ba78b3db08d5a17bd05862238c",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/10/2021",
+    "Ngày hiệu lực": "01/09/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "30/2021/QĐ-TTg",
+    "Trích yếu": "về việc ban hành các nguyên tắc, tiêu chí và định mức phân bổ dự toán chi thường xuyên ngân sách nhà nước năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-34557.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2021-10-19",
+  "files": [
+    {
+      "name": "2021_855 + 856_30-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQHvEOt-zhfcgyqgY5puImzpQsRTspY_zTVhCzCXiojBbzNqfrKZ1ABlkb_wnZsTx8n2wGViGrYtOjyWwB6uuIg~~&file_name=2021_855+%2b+856_30-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_855 + 856_30-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQHvEOt-zhfcgyqgY5puImzYdGuMV0IbJIlCjghKOoDeAB3NArKngWdGSG5I-O1m0C-6EAcrCU8ML8NeOdltGXg~~&file_name=2021_855+%2b+856_30-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34559/2021_855---856_30-2021-QĐ-TTg.doc",
+      "sha256": "65edb77efdb7354b736999be411fa7402bf6e8ee457f83eff823be1f1df79750",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

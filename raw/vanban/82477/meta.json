@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "82477",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=82477&classid=1",
+  "fetched_at": "2026-12-20T00:04:32.897806947Z",
+  "page_sha256": "e3423bcecdae73963d6a6df5b661b9b2a4ae0e43dbab02aeecde34ad8b8928d8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/2009/NĐ-CP",
+    "Trích yếu": "Quy định tiêu chuẩn vật chất hậu cần đối với người đang làm công tác cơ yếu"
+  },
+  "files": [
+    {
+      "name": "85136_nd1cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/01/85136_nd1cp.doc",
+      "path": "raw/vanban/82477/85136_nd1cp.doc",
+      "sha256": "6653b3a797eaf40a885d4fc8845970e977319322def44427086dc3622d3955dc",
+      "bytes": 519168,
+      "content_type": "application/msword"
+    }
+  ]
+}

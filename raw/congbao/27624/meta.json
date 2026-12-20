@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27624",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2018-qd-ktnn-27624.htm",
+  "fetched_at": "2026-12-19T17:47:59.261375917Z",
+  "page_sha256": "1b0059f3be721005fa5337f33058e2f58b3eb7eafb210637caba2c7519de8dc6",
+  "attrs": {
+    "Công báo": "1051 + 1052",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/11/2018",
+    "Ngày hiệu lực": "27/12/2018",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "01/2018/QĐ-KTNN",
+    "Trích yếu": "ban hành Hướng dẫn phương pháp tiếp cận kiểm toán dựa trên đánh giá rủi ro và xác định trọng yếu trong kiểm toán Báo cáo quyết toán dự án đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-27623.htm",
+  "cong_bao_title": "Công báo số 1051 + 1052 ngày 2018-11-22",
+  "files": [
+    {
+      "name": "2018_1051 + 1052_01-2018-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDLQIlDoVQXOeFU-ps3ZYr6i8jHVQwWfXhEZcvyC17H5VgzJYyeQ8R01BlDqs-PxNO61d9Tss1UfK6ecSSILM-A~~&file_name=2018_1051+%2b+1052_01-2018-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2018_1051 + 1052_01-2018-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDLQIlDoVQXOeFU-ps3ZYrxFsYU6kxrQPet9oduVe0VNLSMtQzQ0RiI5y0CaeLaPII9o_YrEmZQpHxwtydTXHGA~~&file_name=2018_1051+%2b+1052_01-2018-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/27624/2018_1051---1052_01-2018-QĐ-KTNN.doc",
+      "sha256": "3a1f18589a8c0a27fb4381a95e76fd57bafc330a6d12811eb30ed26a4355b0c3",
+      "bytes": 1441792,
+      "content_type": "application/msword"
+    }
+  ]
+}

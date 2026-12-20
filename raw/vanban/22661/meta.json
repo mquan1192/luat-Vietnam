@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22661",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22661&classid=1",
+  "fetched_at": "2026-12-20T00:17:50.468667573Z",
+  "page_sha256": "fba5c642fba2aace9e6a2528095658248eee4e8c8bd3350362d79c0b1f7a13bf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "66/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã; thành lập xã, thị trấn thuộc huyện Hoài Ân, huyện An Lão, tỉnh Bình Định"
+  },
+  "files": [
+    {
+      "name": "23300_nd66cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/23300_nd66cp.doc",
+      "path": "raw/vanban/22661/23300_nd66cp.doc",
+      "sha256": "37e5974f6c48f7a5b640c7d33f0f8c40c16d15817159411f0256c6cd6fbbdbf2",
+      "bytes": 58368,
+      "content_type": "application/msword"
+    }
+  ]
+}

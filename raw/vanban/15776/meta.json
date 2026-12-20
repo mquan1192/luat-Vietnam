@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15776",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15776&classid=1",
+  "fetched_at": "2026-12-20T00:23:43.449759795Z",
+  "page_sha256": "2e89963a122232348f20f7504c50a8fc6101e01bb357755923c00ed33e88b99a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "93/2006/NĐ-CP",
+    "Trích yếu": "Điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và điều chỉnh trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc"
+  },
+  "files": [
+    {
+      "name": "16275_nd93cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16275_nd93cp.doc",
+      "path": "raw/vanban/15776/16275_nd93cp.doc",
+      "sha256": "1cdb479bf8a59e0672ea4efeff39b090c3b953b6f047305339421587aea61bb0",
+      "bytes": 117248,
+      "content_type": "application/msword"
+    }
+  ]
+}

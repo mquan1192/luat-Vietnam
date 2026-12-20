@@ -595,9 +595,20 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "26/2001/NĐ-CP",
+      "id": "vanban-9086"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "26/2001/NĐ-CP",
       "id": "vanban-9086"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "164/2003/NĐ-CP",
+      "id": "vanban-12468"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

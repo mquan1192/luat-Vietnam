@@ -125,10 +125,20 @@
       "so": "8",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các đơn vị sử dụng lao động thuộc Danh mục đơn vị sử dụng lao động không được đình công chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các đơn vị sử dụng lao động thuộc Danh mục đơn vị sử dụng lao động không được đình công chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "DANH MỤC ĐƠN VỊ SỬ DỤNG LAO ĐỘNG KHỄNG ĐƯỢC ĐÌNH CỄNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC ĐƠN VỊ SỬ DỤNG LAO ĐỘNG KHỄNG ĐƯỢC ĐÌNH CỄNG",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 41/2013/NĐ-CP ngày 08 tháng 5 năm 2013 của Chính phủ) I. Sản xuất, truyền tải, điều độ hệ thống điện",
         "1. Công ty Thủy điện Hòa Bình.",
         "2. Công ty Thủy điện Sơn La.",
@@ -181,7 +191,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "122/2007/NĐ-CP"
+      "so_ky_hieu": "122/2007/NĐ-CP",
+      "id": "vanban-33935"
     },
     {
       "loai": "thay_the",
@@ -189,5 +200,12 @@
       "id": "congbao-4776"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "145/2020/NĐ-CP",
+      "id": "congbao-32732"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

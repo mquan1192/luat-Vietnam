@@ -615,6 +615,8 @@ _14/VBHN-VPQH · Chương IV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành các Điều 4, 7, 8, 9, 10, 11, 12, 13, 14, 15, 18 và các nội dung cần thiết khác của Luật này theo yêu cầu quản lý./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

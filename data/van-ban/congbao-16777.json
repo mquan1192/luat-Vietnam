@@ -497,13 +497,24 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưởng Bộ Quốc phòng chủ trì, phối hợp với các Bộ, Ban, ngành liên quan có trách nhiệm hướng dẫn thực hiện các điều, khoản trong Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp, người đứng đầu các tổ chức và cá nhân chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp, người đứng đầu các tổ chức và cá nhân chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "65/2002/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "thay_the",

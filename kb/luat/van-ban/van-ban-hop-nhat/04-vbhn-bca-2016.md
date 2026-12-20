@@ -273,6 +273,8 @@ Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ qu
 
 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.
 
+### Phần cuối
+
 BỘ CÔNG AN
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

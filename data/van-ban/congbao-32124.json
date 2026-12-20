@@ -834,7 +834,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -842,6 +847,28 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "112/2011/NĐ-CP",
+      "id": "congbao-4652"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "27/2012/NĐ-CP",
+      "id": "congbao-50"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2005/NĐ-CP",
+      "id": "vanban-14426"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2011/NĐ-CP",
+      "id": "congbao-44"
+    }
   ],
   "bi_tac_dong": [
     {

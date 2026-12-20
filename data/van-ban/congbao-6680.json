@@ -422,7 +422,12 @@
         "4. Bãi bỏ các Điều 7, 8, 9, 10, 19, 20, 21 và các quy định về thu nhập từ kinh doanh tại các Điều 12, 13 và 14 tại Nghị định số 65/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ.",
         "5. Bãi bỏ Điểm c Khoản 2 Điều 6 Nghị định số 209/2013/NĐ-CP ngày 18 tháng 12 năm 2013 của Chính phủ.",
         "6. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
-        "7. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "7. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -445,7 +450,8 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "26/2009/NĐ-CP"
+      "so_ky_hieu": "26/2009/NĐ-CP",
+      "id": "vanban-88025"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -463,6 +469,21 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "123/2020/NĐ-CP",
       "id": "congbao-32290"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "181/2025/NĐ-CP",
+      "id": "congbao-45379"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "253/2026/NĐ-CP",
+      "id": "congbao-469959"
     },
     {
       "loai": "sua_doi",

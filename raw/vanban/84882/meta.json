@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84882",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84882&classid=1",
+  "fetched_at": "2026-12-20T00:03:08.252307108Z",
+  "page_sha256": "af6714d8c5b3b63567ddb2f09d22e04da500be01e6b9d0088500139a9c1fb330",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "33/2009/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu chung"
+  },
+  "files": [
+    {
+      "name": "87660_nd33cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/04/87660_nd33cp.doc",
+      "path": "raw/vanban/84882/87660_nd33cp.doc",
+      "sha256": "2f2141233090f4c8471fd2371aae8b04d658e5dcab6f28a4be76d6db40b3ce45",
+      "bytes": 48128,
+      "content_type": "application/msword"
+    }
+  ]
+}

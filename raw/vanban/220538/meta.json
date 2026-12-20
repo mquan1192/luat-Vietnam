@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220538",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220538&classid=1",
+  "fetched_at": "2026-12-19T16:40:09.903126359Z",
+  "page_sha256": "17459037c62669907f514c7e45e56789aef3194a00c7cf21e3e5ae2176876aae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Đặng Ngọc Điệp",
+    "Số, ký hiệu": "75/2026/TT-BNNMT",
+    "Trích yếu": "Hướng dẫn việc xây dựng, cập nhật bản đồ nhạy cảm môi trường do tràn dầu khu vực ven biển và các hải đảo của Việt Nam để phục vụ công tác ứng phó sự cố tràn dầu"
+  },
+  "files": [
+    {
+      "name": "75-tt-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/75-tt-bnnmt.signed.pdf",
+      "path": "raw/vanban/220538/75-tt-bnnmt.signed.pdf",
+      "sha256": "e444a31122be6aa7aa999b896a006d9c6e0b062668fcdb53c682031d4b44d9da",
+      "bytes": 764477,
+      "content_type": "application/pdf"
+    }
+  ]
+}

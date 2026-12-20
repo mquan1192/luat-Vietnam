@@ -64,11 +64,22 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
-        "Trần Lưu Quang",
+        "Trần Lưu Quang"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
+      "noi_dung": [
         "| CHÍNH PHỦ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
         "Thực hiện Nghị quyết số 46-NQ/TW ngày 20/12/2023 của Bộ Chính trị",
@@ -153,9 +164,13 @@
         "g) Chủ động thực hiện giám sát, phản biện xã hội theo lĩnh vực được giao, góp phần xây dựng Đảng và hệ thống chính trị trong sạch, vững mạnh; tăng cường niềm tin của nông dân đối với Đảng, Nhà nước.",
         "15. Các cơ quan thông tấn, báo chí, truyền thanh, truyền hình chủ động phát huy vai trò, trách nhiệm trong việc phổ biến, tuyên truyền Nghị quyết số 46-NQ/TW và Chương trình hành động này vào cuộc sống; phát huy vai trò giám sát của báo chí, của công luận, chú trọng công tác giáo dục chính trị, tư tưởng; kịp thời phát hiện, biểu dương, khen thưởng, nhân rộng tấm gương điển hình, tiêu biểu trong quá trình thực hiện Nghị quyết số 46-NQ/TW.",
         "16. Chính phủ trân trọng đề nghị các cơ quan của Đảng, Quốc hội và các cơ quan của Quốc hội, Hội đồng nhân dân các cấp, các cơ quan tư pháp, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội và đoàn thể nhân dân tăng cường giám sát, phối hợp chặt chẽ với các cơ quan hành chính nhà nước từ trung ương đến địa phương trong tổ chức triển khai thực hiện Chương trình hành động của Chính phủ thực hiện Nghị quyết số 46-NQ/TW.",
-        "17. Trong quá trình tổ chức thực hiện Nghị quyết này, nếu thấy cần sửa đổi, bổ sung những nội dung cụ thể thuộc Chương trình hành động, các bộ, ngành, địa phương chủ động đề xuất, gửi Bộ Nội vụ để tổng hợp vào báo cáo Chính phủ, Thủ tướng Chính phủ xem xét, quyết định./.",
-        "Phụ lục",
-        "DANH MỤC CÁC NHIỆM VỤ TRIỂN KHAI THỰC HIỆN",
+        "17. Trong quá trình tổ chức thực hiện Nghị quyết này, nếu thấy cần sửa đổi, bổ sung những nội dung cụ thể thuộc Chương trình hành động, các bộ, ngành, địa phương chủ động đề xuất, gửi Bộ Nội vụ để tổng hợp vào báo cáo Chính phủ, Thủ tướng Chính phủ xem xét, quyết định./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC CÁC NHIỆM VỤ TRIỂN KHAI THỰC HIỆN",
+      "noi_dung": [
         "NGHỊ QUYẾT SỐ 46-NQ/TW CỦA BỘ CHÍNH TRỊ",
         "(Kèm theo Chương trình hành động của Chính phủ tại Nghị quyết số 69/NQ-CP ngày 11 tháng 5 năm 2024)",
         "| STT | Tên Chương trình/Đề án | Cơ quan chủ trì | Cơ quan phối hợp | Thời gian thực hiện | Cấp trình | Ghi chú |",

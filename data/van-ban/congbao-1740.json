@@ -305,7 +305,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Ngân hàng Nhà nước Việt Nam, Bộ Tài chính, Bộ Kế hoạch và Đầu tư, các cơ quan đại diện sở hữu vốn nhà nước, các cơ quan quản lý về đầu tư, các cơ quan đăng ký kinh doanh theo chức năng, nhiệm vụ, quyền hạn triển khai hướng dẫn Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -319,12 +324,20 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "134/2005/NĐ-CP",
-      "id": "vanban-14949"
+      "so_ky_hieu": "160/2006/NĐ-CP",
+      "id": "vanban-19098"
     },
     {
+      "loai": "thay_the",
+      "so_ky_hieu": "134/2005/NĐ-CP",
+      "id": "vanban-14949"
+    }
+  ],
+  "bi_tac_dong": [
+    {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "160/2006/NĐ-CP"
+      "so_ky_hieu": "366/2025/NĐ-CP",
+      "id": "congbao-468590"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -139,7 +139,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng Bộ Thủy sản, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Thủy sản, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các Phó Thủ tướng Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương, - Văn phòng Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng Trung ương và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Tòa án nhân dân tối cao, - Cơ quan Trung ương của các đoàn thể, - Công báo, - VPCP : BTCN, các PCN, các Vụ, Cục, các đơn vị trực thuộc, - Lưu: CCHC (5b), VT. | tm. chính phủ thủ tướng Phan Văn Khải - Đã ký |"
       ]
     }
@@ -147,5 +152,19 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "50/CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "01/2008/NĐ-CP",
+      "id": "vanban-53715"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

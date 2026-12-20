@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7827",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-52-2013-qd-ttg-7827.htm",
+  "fetched_at": "2026-12-19T18:03:08.186579871Z",
+  "page_sha256": "94787a02f34ea1e31b16915e74a4ff313823384ff95824db6d9097d4620aad75",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/08/2013",
+    "Ngày hiệu lực": "15/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "52/2013/QĐ-TTg",
+    "Trích yếu": "quy định chế độ trợ cấp đối với nhà giáo đã nghỉ hưu chưa được hưởng chế độ phụ cấp thâm niên trong lương hưu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-7824.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2013-09-13",
+  "files": [
+    {
+      "name": "2013_565 + 566-52_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFXsH_13GsbkBcx6reKmuhBVkZl7J_hQNi5gef2XI-TsF18wIyVwLhRUqAA7_j4u2&file_name=2013_565+%2b+566-52_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7827/2013_565---566-52_2013_QĐ-TTg.pdf",
+      "sha256": "0de3bb61d785f64bafaf930c397988daa28029d06ea7684d4b37f7564717c1de",
+      "bytes": 323513,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

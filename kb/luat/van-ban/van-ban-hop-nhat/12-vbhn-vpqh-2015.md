@@ -3336,6 +3336,8 @@ _12/VBHN-VPQH · Chương XVII_
 
 Chính phủ, cơ quan có thẩm quyền quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Bộ luật./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

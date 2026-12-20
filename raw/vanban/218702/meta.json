@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218702",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218702&classid=1",
+  "fetched_at": "2026-12-19T18:40:16.948519160Z",
+  "page_sha256": "c4fbbc9e14c61701fc0c3de929b9a216206881eab6dcbc51ccc75024947f2f41",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "22/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn danh mục máy móc, thiết bị cơ bản phục vụ hoạt động chuyên môn của Trạm Y tế xã, phường, đặc khu"
+  },
+  "files": [
+    {
+      "name": "22-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/22-byt.signed.pdf",
+      "path": "raw/vanban/218702/22-byt.signed.pdf",
+      "sha256": "1517dca42f54b0af798ac138dcf0c1253f1fa16ae17551981c25806857364c41",
+      "bytes": 1125628,
+      "content_type": "application/pdf"
+    }
+  ]
+}

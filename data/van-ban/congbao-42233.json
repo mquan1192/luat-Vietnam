@@ -611,7 +611,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.",
         "2. Trong quá trình thực hiện, nếu các văn bản quy phạm pháp luật được dẫn chiếu để áp dụng tại Nghị định này được sửa đổi, bổ sung, thay thế bằng văn bản quy phạm pháp luật mới thì áp dụng theo các văn bản mới đó.",
-        "3. Trong quá trình triển khai thực hiện, nếu có khó khăn, vướng mắc đề nghị các cơ quan, đơn vị phản ánh về Bộ Công Thương để nghiên cứu, tham mưu đề xuất Chính phủ sửa đổi, bổ sung cho phù hợp./.",
+        "3. Trong quá trình triển khai thực hiện, nếu có khó khăn, vướng mắc đề nghị các cơ quan, đơn vị phản ánh về Bộ Công Thương để nghiên cứu, tham mưu đề xuất Chính phủ sửa đổi, bổ sung cho phù hợp./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -1413,10 +1418,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "57/2025/NĐ-CP",
       "id": "congbao-44534"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

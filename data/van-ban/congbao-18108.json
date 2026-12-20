@@ -723,7 +723,12 @@
         "đ) Từ Mục 1 đến Mục 6 Chương III gồm các điều từ Điều 19 đến Điều 50 và Điểm a Khoản 1 Điều 63 của Nghị định số 126/2014/NĐ-CP ngày 31 tháng 12 năm 2014 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Hôn nhân và gia đình.",
         "3. Sửa đổi Khoản 2 Điều 63 của Nghị định số 126/2014/NĐ-CP ngày 31 tháng 12 năm 2014 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Hôn nhân và gia đình như sau:",
         "“2. Sở Tư pháp giúp Ủy ban nhân dân cấp tỉnh trong việc thực hiện quản lý nhà nước về hôn nhân và gia đình có yếu tố nước ngoài tại địa phương, thực hiện nhiệm vụ và quyền hạn cụ thể theo quy định của Nghị định này”.",
-        "4. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các tổ chức, cá nhân có liên quan có trách nhiệm thi hành Nghị định này./.",
+        "4. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các tổ chức, cá nhân có liên quan có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -735,9 +740,34 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "06/2012/NĐ-CP",
+      "id": "congbao-3985"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2014/NĐ-CP",
+      "id": "congbao-4232"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "60/2014/QH13",
       "id": "congbao-5264"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "158/2005/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "77/2001/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "87/2020/NĐ-CP",
+      "id": "congbao-31814"
     }
   ],
   "tinh_trang": "con_hieu_luc"

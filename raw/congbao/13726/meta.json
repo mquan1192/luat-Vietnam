@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13726",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-68-2011-qd-ttg-13726.htm",
+  "fetched_at": "2026-12-19T18:06:14.692216228Z",
+  "page_sha256": "ae5b90d65637e821217b43293fdc5ba125e4d1595202b7c4435ccbc17eebf664",
+  "attrs": {
+    "Công báo": "647 + 648",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "68/2011/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục phương tiện, thiết bị tiết kiệm năng lượng được trang bị, mua sắm đối với cơ quan, đơn vị sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/647-648-13722.htm",
+  "cong_bao_title": "Công báo số 647 + 648 ngày 2011-12-25",
+  "files": [
+    {
+      "name": "2011_647 + 648-68_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJxdv063kL1n2GABr0taYfoKgwzbUPo0U-Qc2hZwEr1QK0B4n3HiiJ9JKE3KtpixvL83xHjs8SP3z432PXIKkAQ~~&file_name=2011_647+%2b+648-68_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/13726/2011_647---648-68_2011_QĐ-TTg.pdf",
+      "sha256": "06328b37d24590791dd9b0178035b916818e1f0b3e35f6d0663cc9552924461c",
+      "bytes": 233592,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

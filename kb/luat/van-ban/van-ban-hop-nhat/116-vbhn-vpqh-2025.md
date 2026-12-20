@@ -1562,6 +1562,8 @@ _116/VBHN-VPQH · Chương V_
 
 9. Các chứng chỉ năng lực hoạt động xây dựng của tổ chức, chứng chỉ hành nghề hoạt động xây dựng của cá nhân đối với lĩnh vực lập thiết kế quy hoạch xây dựng được cấp trước ngày Luật này có hiệu lực thi hành mà còn hiệu lực thì được tiếp tục có hiệu lực đến hết thời hạn của chứng chỉ./.
 
+### Phần cuối
+
 __________________________________________________________________
 
 | VĂN PHÒNG QUỐC HỘI Số: 116/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |

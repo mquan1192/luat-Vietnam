@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46094",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-29-2025-qd-ttg-46094.htm",
+  "fetched_at": "2026-12-19T17:29:30.981343647Z",
+  "page_sha256": "cc8434209e3f21db4ab77c7367504b8ad07cec3265b7c075e0988ae3cade4521",
+  "attrs": {
+    "Công báo": "1313 + 1314",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/08/2025",
+    "Ngày hiệu lực": "28/08/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "29/2025/QĐ-TTg",
+    "Trích yếu": "về tín dụng đối với học sinh, sinh viên, học viên thạc sĩ, nghiên cứu sinh học các ngành khoa học, công nghệ, kỹ thuật và toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1313-1314-46093.htm",
+  "cong_bao_title": "Công báo số 1313 + 1314 ngày 2025-09-12",
+  "files": [
+    {
+      "name": "2025_1313 + 1314_29-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ9PzaKKCTX6FibdQzbymtbgJobK5q3OxW-ogyGhh7BcWsoT2RkIGH9ZhthdbWqx4R1jxz2o2GCPeZFPyl__1Ew~~&file_name=2025_1313+%2b+1314_29-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_1313 + 1314_29-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ9PzaKKCTX6FibdQzbymtR_1DkWDLR_Ae1YBej4FwxchzwCr_A1S6RZVbQ05TfhAxuGK_bqINTKdwYyzedkjqw~~&file_name=2025_1313+%2b+1314_29-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/46094/2025_1313---1314_29-2025-QĐ-TTg.doc",
+      "sha256": "dc111f223397e943be7ab513155671ec2a9dfb2d91642b8509e89a75bc5ae676",
+      "bytes": 731136,
+      "content_type": "application/msword"
+    }
+  ]
+}

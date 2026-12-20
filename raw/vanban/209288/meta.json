@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209288",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209288&classid=1",
+  "fetched_at": "2026-12-19T18:09:50.698349094Z",
+  "page_sha256": "7c12b11a3c8e4ea94b2f9cc15b0b099999c8f702bb4f6ca1d3f570ebc3348b6b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2023",
+    "Ngày hiệu lực": "01/02/2024",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "21/2023/TT-BNNPTNT",
+    "Trích yếu": "Quy định một số định mức kinh tế - kỹ thuật về Lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "21-bnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/21-bnn.signed.pdf",
+      "path": "raw/vanban/209288/21-bnn.signed.pdf",
+      "sha256": "51267e11993cb4b764279b55f7cb9e50fcfbee7f97b7a6677b808a3f7577ad34",
+      "bytes": 1263801,
+      "content_type": "application/pdf"
+    }
+  ]
+}

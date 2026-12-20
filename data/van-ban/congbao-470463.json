@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-09-11",
   "ngay_hieu_luc": "2026-09-15",
-  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CР ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
   "nguoi_ky": "Phạm Gia Túc",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -131,7 +131,12 @@
       "so": "5",
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
-        "Nghị định này có hiệu lực thi hành từ ngày 15 tháng 9 năm 2026.",
+        "Nghị định này có hiệu lực thi hành từ ngày 15 tháng 9 năm 2026."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
@@ -143,7 +148,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "33/2025/NĐ-C"
+      "so_ky_hieu": "33/2025/NĐ-CP",
+      "id": "congbao-44504"
     }
   ],
   "bi_tac_dong": [

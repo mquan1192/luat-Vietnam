@@ -697,7 +697,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -1094,5 +1099,19 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2010/NĐ-CP",
+      "id": "vanban-92648"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "268/2026/NĐ-CP",
+      "id": "congbao-469950"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

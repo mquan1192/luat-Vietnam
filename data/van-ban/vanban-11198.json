@@ -129,7 +129,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng Bộ Bưu chính, Viễn thông, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Bộ trưởng Bộ Bưu chính, Viễn thông, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -159,9 +164,16 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "12/CP",
-      "id": "vanban-6666"
+      "loai": "thay_the",
+      "so_ky_hieu": "12/CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "187/2007/NĐ-CP",
+      "id": "vanban-53798"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

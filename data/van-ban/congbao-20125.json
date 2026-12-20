@@ -312,10 +312,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch chịu trách nhiệm tổ chức triển khai, kiểm tra việc thực hiện Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục DANH MỤC MẪU VỀ HOẠT ĐỘNG NHIẾP ẢNH (Kèm theo Nghị định số 72/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp giấy phép triển lãm tác phẩm nhiếp ảnh tại Việt Nam Mẫu số 02 Giấy phép triển lãm tác phẩm nhiếp ảnh tại Việt Nam Mẫu số 03 Đơn đề nghị cấp giấy phép đưa tác phẩm nhiếp ảnh từ Việt Nam ra nước ngoài triển lãm Mẫu số 04 Giấy phép đưa tác phẩm nhiếp ảnh từ Việt Nam ra nước ngoài triển lãm Mẫu số 05 Quyết định về việc thu hồi giấy phép triển lãm tác phẩm nhiếp ảnh Mẫu số 06 Giấy biên nhận hồ sơ Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .............., ngày...... tháng....... năm.......",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC MẪU VỀ HOẠT ĐỘNG NHIẾP ẢNH (Kèm theo Nghị định số 72/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp giấy phép triển lãm tác phẩm nhiếp ảnh tại Việt Nam Mẫu số 02 Giấy phép triển lãm tác phẩm nhiếp ảnh tại Việt Nam Mẫu số 03 Đơn đề nghị cấp giấy phép đưa tác phẩm nhiếp ảnh từ Việt Nam ra nước ngoài triển lãm Mẫu số 04 Giấy phép đưa tác phẩm nhiếp ảnh từ Việt Nam ra nước ngoài triển lãm Mẫu số 05 Quyết định về việc thu hồi giấy phép triển lãm tác phẩm nhiếp ảnh Mẫu số 06 Giấy biên nhận hồ sơ Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .............., ngày...... tháng....... năm.......",
+      "noi_dung": [
         "ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP TRIỂN LÃM TÁC PHẨM NHIẾP ẢNH TẠI VIỆT NAM",
         "Kính gửi: (Tên cơ quan có thẩm quyền cấp giấy phép)............",
         "1. Tên tổ chức, cá nhân đề nghị cấp giấy phép triển lãm (viết chữ in hoa):",
@@ -460,6 +470,13 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "103/2009/NĐ-CP",
+      "id": "vanban-91461"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",

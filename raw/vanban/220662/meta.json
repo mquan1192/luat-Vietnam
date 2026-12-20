@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220662",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220662&classid=1",
+  "fetched_at": "2026-12-19T16:32:27.753820084Z",
+  "page_sha256": "a490241dd5ab60d9b4e8b4b5ef82d5636d4a7ede82420209a8c667a3de697310",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "49/2026/QH16",
+    "Trích yếu": "Luật Trưng mua, trưng dụng tài sản"
+  },
+  "files": [
+    {
+      "name": "luat49_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat49_0001.signed.pdf",
+      "path": "raw/vanban/220662/luat49_0001.signed.pdf",
+      "sha256": "98c7dd840443ab88dc7c1897d0088d5655fb16b308e90a34f43e49022294da05",
+      "bytes": 21673262,
+      "content_type": "application/pdf"
+    }
+  ]
+}

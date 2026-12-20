@@ -563,7 +563,12 @@
         "8. Đối với Đài Truyền hình Việt Nam, giao Bộ Lao động - Thương binh và Xã hội căn cứ quy định tại khoản 9 Điều 2 Nghị định số 60/2022/NĐ-CP ngày 08 tháng 9 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam và quy định pháp luật có liên quan, hướng dẫn quản lý tiền lương đối với Đài Truyền hình Việt Nam theo cơ chế tiền lương quy định tại Chương III Nghị định này, gắn với năng suất lao động và hiệu quả hoạt động, phù hợp với tính chất đặc thù của Đài.",
         "9. Chế độ ăn giữa ca hoặc ăn định lượng đối với người lao động, Ban điều hành, Thành viên Hội đồng, Kiểm soát viên được thực hiện theo thỏa thuận trong thỏa ước lao động tập thể hoặc nội quy, quy chế của doanh nghiệp theo quy định của Bộ luật Lao động.",
         "10. Tổ chức chính trị, tổ chức chính trị - xã hội xem xét, quyết định việc áp dụng quy định tại Nghị định này đối với doanh nghiệp do tổ chức chính trị, tổ chức chính trị - xã hội nắm giữ 100% vốn điều lệ hoặc nắm giữ trên 50% vốn điều lệ hoặc tổng số cổ phần có quyền biểu quyết.",
-        "11. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "11. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     },
@@ -613,12 +618,84 @@
     "Lao động, việc làm, an sinh xã hội",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "bi_tac_dong": [
+  "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "129/2020/NĐ-CP",
+      "id": "congbao-32320"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "151/2013/NĐ-CP",
+      "id": "congbao-4558"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "53/2013/NĐ-CP",
+      "id": "congbao-2540"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "121/2016/NĐ-CP",
+      "id": "congbao-20726"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2020/NĐ-CP",
+      "id": "congbao-30748"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/2024/NĐ-CP",
+      "id": "congbao-41384"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2016/NĐ-CP",
+      "id": "congbao-19838"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2016/NĐ-CP",
+      "id": "congbao-19839"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "53/2016/NĐ-CP",
+      "id": "congbao-19840"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/2023/NĐ-CP",
+      "id": "congbao-40025"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "74/2020/NĐ-CP",
+      "id": "congbao-31600"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/2024/NĐ-CP",
+      "id": "congbao-42229"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2021/NĐ-CP",
+      "id": "congbao-34272"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87/2021/NĐ-CP",
+      "id": "congbao-34539"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "248/2025/NĐ-CP",
       "id": "congbao-46267"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21196",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21196&classid=1",
+  "fetched_at": "2026-12-20T00:19:05.238998638Z",
+  "page_sha256": "846b12130fef851b9c7c122d4e7a17ce0e00430a5dfe1011ad0f640c28ee5738",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "19/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Lâm Đồng"
+  },
+  "files": [
+    {
+      "name": "21815_nq19cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21815_nq19cp.doc",
+      "path": "raw/vanban/21196/21815_nq19cp.doc",
+      "sha256": "cefe84596dfb7d7d75b8e5d8011ca6d7e645057e0609ec0c9be09caa58cc4c07",
+      "bytes": 476160,
+      "content_type": "application/msword"
+    }
+  ]
+}

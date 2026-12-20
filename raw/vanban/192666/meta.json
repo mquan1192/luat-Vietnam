@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "192666",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192666&classid=1",
+  "fetched_at": "2026-12-19T18:23:43.685251953Z",
+  "page_sha256": "297269701449a455c57e69ac4c781f17055ce77686d9391ad57bc531bd2b5a01",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "Nguyễn Văn Thể",
+    "Số, ký hiệu": "45/2017/TT-BGTVT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 01/2016/TT-BGTVT ngày 01 tháng 02 năm 2016 quy định chi tiết Chương trình an ninh hàng không và kiểm soát chất lượng an ninh hàng không Việt Nam"
+  },
+  "files": [
+    {
+      "name": "45-bgtvt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/01/45-bgtvt.signed.pdf",
+      "path": "raw/vanban/192666/45-bgtvt.signed.pdf",
+      "sha256": "8eee1d4785e0d8467a593af0f53102f7240bf2629233a2b17ad0e2cd275e1b54",
+      "bytes": 1160393,
+      "content_type": "application/pdf"
+    }
+  ]
+}

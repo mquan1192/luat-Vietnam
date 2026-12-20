@@ -2140,5 +2140,7 @@ _01/VBHN-VPQH · Chương VI_
 
 5. Đối với kế hoạch vốn đầu tư công năm 2019 và năm 2020, các Bộ, cơ quan trung ương, địa phương được phép thực hiện và giải ngân theo quy định của Luật Đầu tư công số 49/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 28/2018/QH14 và các văn bản quy định chi tiết, hướng dẫn thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 01/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 25 tháng 01 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

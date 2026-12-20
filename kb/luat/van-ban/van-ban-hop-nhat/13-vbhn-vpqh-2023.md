@@ -1330,5 +1330,7 @@ _13/VBHN-VPQH · Chương VI_
 
 3. Tổ chức thực hiện dịch vụ đánh giá, thẩm định giá, giám định công nghệ được thành lập và hoạt động trước ngày Luật này có hiệu lực, trong thời hạn 12 tháng kể từ ngày Luật này có hiệu lực, phải tiến hành đăng ký đủ điều kiện hoạt động tại cơ quan quản lý nhà nước có thẩm quyền./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 13/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

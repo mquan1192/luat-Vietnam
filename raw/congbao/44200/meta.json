@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44200",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2025-qd-ttg-44200.htm",
+  "fetched_at": "2026-12-19T17:31:54.158126213Z",
+  "page_sha256": "953d0397a55c2591069f881679e739b9383af56b26afb34fbd876f3857457076",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/02/2025",
+    "Ngày hiệu lực": "01/04/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "03/2025/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 15/2019/QĐ-TTg ngày 28 tháng 3 năm 2019 của Thủ tướng Chính phủ về việc thực hiện thủ tục biên phòng điện tử tại các cửa khẩu do Bộ Quốc phòng quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-44196.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2025-02-28",
+  "files": [
+    {
+      "name": "2025_361 + 362_03-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7fktr79LiQ29s_calSIneTkmrGaGTiR58OsKbztw0XjYFTJ3Pytstxe4yUGuWqj7Bipg-2FOjGzFI6usuvPOmA~~&file_name=2025_361+%2b+362_03-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_361 + 362_03-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7fktr79LiQ29s_calSIneY0igICh6DeNY4wiG4oUMPTZqQPtsUkculGb0s_un8cLZMZ98II4ShvV5hyVzwT78w~~&file_name=2025_361+%2b+362_03-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/44200/2025_361---362_03-2025-QĐ-TTg.doc",
+      "sha256": "026f40d22074213987b56ac8aae70864c3933065798383f744b6a383fed80e79",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

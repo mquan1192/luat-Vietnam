@@ -493,7 +493,12 @@
       "vi_tri": "Chương VIII",
       "noi_dung": [
         "Nghị định này có hiệu lực sau mười lăm ngày, kể từ ngày đăng Công báo và thay thế Nghị định số 81/CP ngày 01 tháng 8 năm 1994 của Chính phủ Quy định chi tiết thi hành Luật Bầu cử đại biểu Hội đồng nhân dân (sửa đổi) năm 1994.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. Chính phủ",
         "Thủ tướng",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -519,5 +524,11 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "81/CP"
+    }
   ]
 }

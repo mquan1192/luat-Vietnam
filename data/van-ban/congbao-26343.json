@@ -671,7 +671,12 @@
       "tieu_de": "Trách nhiệm hướng dẫn, thi hành",
       "noi_dung": [
         "1. Bộ Tài chính hướng dẫn, tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -725,7 +730,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "67/2020/NĐ-CP",
       "id": "congbao-31512"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "167/2025/NĐ-CP",
+      "id": "congbao-45351"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

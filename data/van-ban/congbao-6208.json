@@ -431,7 +431,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -441,7 +446,24 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "170/2004/NĐ-CP",
+      "id": "vanban-13440"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "200/2004/NĐ-CP",
+      "id": "vanban-13575"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "04/2024/NĐ-CP",
+      "id": "congbao-41014"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "04/2024/NĐ-CP",

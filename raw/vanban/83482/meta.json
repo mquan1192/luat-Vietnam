@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83482",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83482&classid=1",
+  "fetched_at": "2026-12-20T00:03:51.439029922Z",
+  "page_sha256": "bbeea16276d04c1888d4158b9dd76a3b0cb7a9a544ce5c3c5178498e9ce5eb00",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "13/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 98/2007/NĐ-CP ngày 07 tháng 6 năm 2007 của Chính phủ quy định về xử lý vi phạm pháp luật về thuế và cưỡng chế thi hành quyết định hành chính thuế"
+  },
+  "files": [
+    {
+      "name": "86180_nd13cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86180_nd13cp.doc",
+      "path": "raw/vanban/83482/86180_nd13cp.doc",
+      "sha256": "28232d432ce7cd4c543bc9f11b58845f7b4e1fb63e4fc37fea40f667bfb15589",
+      "bytes": 60416,
+      "content_type": "application/msword"
+    }
+  ]
+}

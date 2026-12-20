@@ -974,7 +974,12 @@
         "đ) Ban hành quy trình chuyển đổi mô hình quản lý, kinh doanh, khai thác chợ với các nội dung chính theo Phụ lục II Nghị định này;",
         "e) Chỉ đạo rà soát tài sản kết cấu hạ tầng chợ do Nhà nước đầu tư, quản lý;",
         "g) Chỉ đạo thực hiện, kiểm tra, thanh tra, giám sát việc thực hiện các quy định của pháp luật và chính sách về phát triển, quản lý chợ.",
-        "9. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "9. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     },
@@ -1366,5 +1371,17 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2003/NĐ-CP",
+      "id": "vanban-11870"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "114/2009/NĐ-CP",
+      "id": "vanban-92355"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

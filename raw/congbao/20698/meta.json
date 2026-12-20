@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20698",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-33-2016-qd-ttg-20698.htm",
+  "fetched_at": "2026-12-19T17:56:28.976499545Z",
+  "page_sha256": "34fffeb8d57f5bf6e624a407f439d054f8dadd7996d6c1b33dad56b009bdee00",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/08/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "33/2016/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế cung cấp, sử dụng thông tin tờ khai hải quan điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-20689.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2016-09-03",
+  "files": [
+    {
+      "name": "33_2016_QĐ-TTg(15216).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9jHCypzM3JcYkVSOoq83rjIWgCEORMapkxJnwYFf-faAeZX7rdfgTtIULzJCuOOS&file_name=33_2016_Q%c4%90-TTg(15216).pdf",
+      "path": "raw/congbao/20698/33_2016_QĐ-TTg-15216-.pdf",
+      "sha256": "617f9f709c87c01b2570a2464a73bd255869ad9527a5fe8e66f909ec3793abf5",
+      "bytes": 385228,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

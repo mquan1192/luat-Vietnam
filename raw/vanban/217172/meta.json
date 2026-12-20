@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217172",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217172&classid=1",
+  "fetched_at": "2026-12-19T18:34:21.682157214Z",
+  "page_sha256": "0331404d9f6256506ab197e17f654fd0cf9cdbc750995a33b1cc5b467a9eb330",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/03/2026",
+    "Ngày hiệu lực": "10/03/2026",
+    "Người ký": "Nguyễn Văn Gấu",
+    "Số, ký hiệu": "17/2026/TT-BQP",
+    "Trích yếu": "Quy định, hướng dẫn thực hiện một số điều Nghị định số 343/2025/NĐ-CP ngày 28 tháng 12 năm 2025 của Chính phủ về chế độ an điều dưỡng, chăm sóc khi mắc bệnh hiểm nghèo, chế độ thông tin, hỗ trợ tang lễ khi từ trần đối với sĩ quan Quân đội nghỉ hưu"
+  },
+  "files": [
+    {
+      "name": "17-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/17-bqp.pdf",
+      "path": "raw/vanban/217172/17-bqp.pdf",
+      "sha256": "8d5a7eec1f1be46d343ea680d75ce766233dced82b9889740a8e4503103e8cfc",
+      "bytes": 6544664,
+      "content_type": "application/pdf"
+    }
+  ]
+}

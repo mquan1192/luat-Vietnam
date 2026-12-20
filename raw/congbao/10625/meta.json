@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10625",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-16-2012-qd-ttg-10625.htm",
+  "fetched_at": "2026-12-19T18:01:34.252874833Z",
+  "page_sha256": "b36e7c599810888585c938cc35ee2f2c5625118e3f401b5a89e7f6098582d24e",
+  "attrs": {
+    "Công báo": "263 + 264",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/03/2012",
+    "Ngày hiệu lực": "01/05/2012",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "16/2012/QĐ-TTg",
+    "Trích yếu": "quy định về đấu giá, chuyển nhượng quyền sử dụng tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-15076.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2012-03-18",
+  "files": [
+    {
+      "name": "2012_263 + 264-16_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaQSEFnd-xf6d2qUB2dLqnbDGxtpZW-8fO3bfJ5OjsViq9hww0S9ngiOEvx5jkMx8MhtFSlC7PODH8GC-ICX2Tg~~&file_name=2012_263+%2b+264-16_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/10625/2012_263---264-16_2012_QĐ-TTg.pdf",
+      "sha256": "e7493f7fada622fe62acfe413d84ca73fe28458e7f3ea93f1b0594d641c99c34",
+      "bytes": 262693,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

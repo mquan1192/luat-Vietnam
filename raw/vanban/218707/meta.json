@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "218707",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218707&classid=1",
+  "fetched_at": "2026-12-19T18:40:02.825643267Z",
+  "page_sha256": "74cca107e8c220ef68fc4d05fb30b45864824ccdafae5af0e26481e4dc5b8a4c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Tri Thức",
+    "Số, ký hiệu": "28/2026/TT-BYT",
+    "Trích yếu": "Ban hành Danh mục thuốc hóa dược, thuốc dược liệu, vắc xin, sinh phẩm, nguyên liệu làm thuốc, bán thành phẩm thuốc và bán thành phẩm dược liệu có mức độ rủi ro cao, mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "28-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/28-byt.signed.pdf",
+      "path": "raw/vanban/218707/28-byt.signed.pdf",
+      "sha256": "b20ea7b104046ff48611c9566e184db7505701c2031b561f7f6b88540762a422",
+      "bytes": 742693,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "28-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/28-byt-kem.pdf",
+      "path": "raw/vanban/218707/28-byt-kem.pdf",
+      "sha256": "d327ba416a8ae5bb0fa35d7bef10b368187d6ef09d5a6b7946634b0abbf9c91a",
+      "bytes": 505417,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "58637",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=58637&classid=1",
+  "fetched_at": "2026-12-20T00:09:57.296437717Z",
+  "page_sha256": "aa8fa5804b6702470bd215c49888c9fd0e2729f5719f84d925715c0ade8bba53",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "20/2008/NĐ-CP",
+    "Trích yếu": "Về tiếp nhận, xử lý phản ánh, kiến nghị của cá nhân, tổ chức về quy định hành chính"
+  },
+  "files": [
+    {
+      "name": "60656_nd20cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/60656_nd20cp.doc",
+      "path": "raw/vanban/58637/60656_nd20cp.doc",
+      "sha256": "498266e7cb1d9893b865aec22941dda2597b806faa20a21e94f9f94317af582e",
+      "bytes": 146432,
+      "content_type": "application/msword"
+    }
+  ]
+}

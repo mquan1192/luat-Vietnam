@@ -452,7 +452,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTT Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc CP, - HĐND, UBND các tỉnh, thành phố trực thuộc TW, - Văn phòng Trung ương và các Ban của Đảng, - Văn phòng Quốc hội, - ủy ban Quốc phòng và An ninh của Quốc hội, - ủy ban Pháp luật của Quốc hội, - Văn phòng Chủ tịch nước, - Viện Kiểm sát nhân dân tối cao, - Toà án nhân dân tối cao, - Cơ quan Trung ương của các đoàn thể, - V19 - Bộ Công an, - Công báo, - VPCP : BTCN, các PCN, các Vụ, Cục, các đơn vị trực thuộc, - Lưu : NC (5b), VT. | TM. Chính phủ Thủ tướng Phan Văn Khải đã ký |"
       ]
     }
@@ -461,5 +466,20 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Giáo dục, khoa học, thông tin"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "19/CP",
+      "id": "vanban-3120"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "111/2013/NĐ-CP",
+      "id": "congbao-3024"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

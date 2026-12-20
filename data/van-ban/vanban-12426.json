@@ -687,7 +687,12 @@
       "vi_tri": "Chương X",
       "noi_dung": [
         "1. Ngân hàng Nhà nước Việt Nam có trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "thủ tướng",
         "Nơi nhận : , Phan Văn Khải - Đã ký",
@@ -718,8 +723,7 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "30/CP",
-      "id": "vanban-3834"
+      "so_ky_hieu": "30/CP"
     }
   ]
 }

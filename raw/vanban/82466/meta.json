@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "82466",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=82466&classid=1",
+  "fetched_at": "2026-12-20T00:04:49.687119115Z",
+  "page_sha256": "e6e9ab166beb30fce0e2f1c80d91a1f90b43564088d9ff8b874c36883986e6a6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "31/2008/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất kỳ cuối của tỉnh Long An"
+  },
+  "files": [
+    {
+      "name": "85125_nq31cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/01/85125_nq31cp.doc",
+      "path": "raw/vanban/82466/85125_nq31cp.doc",
+      "sha256": "85303c9ba21dc1d8d182636a1d4b1f00aaf72d868953a40cf66937e97074a8fd",
+      "bytes": 325120,
+      "content_type": "application/msword"
+    }
+  ]
+}

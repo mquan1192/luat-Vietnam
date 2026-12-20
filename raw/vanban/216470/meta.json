@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216470",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216470&classid=1",
+  "fetched_at": "2026-12-19T18:00:57.211515987Z",
+  "page_sha256": "2c1e6e952a7e1d47acb5188417485985ad2b0024ec2e9ad5ca2d561e11f9bf9a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "156/2025/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 199/2016/TT-BTC ngày 08 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý lệ phí cấp giấy chứng nhận bảo đảm chất lượng, an toàn kỹ thuật đối với máy, thiết bị, phương tiện giao thông vận tải có yêu cầu nghiêm ngặt về an toàn và Thông tư số 38/2022/TT-BTC ngày 24 tháng 6 năm 2022 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp lệ phí cấp giấy phép hoạt động xây dựng, lệ phí cấp chứng chỉ hành nghề kiến trúc sư"
+  },
+  "files": [
+    {
+      "name": "156-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/156-btc.pdf",
+      "path": "raw/vanban/216470/156-btc.pdf",
+      "sha256": "0ddd1de774e58ae16cfbc416dea698d26c81de865deb128b2b0637d34fe0fbb0",
+      "bytes": 1054939,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -107,7 +107,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực từ ngày 15 tháng 3 năm 2022.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Vũ Đức Đam |"
       ]
     },
@@ -199,7 +204,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "132/2008/NĐ-CP"
+      "so_ky_hieu": "132/2008/NĐ-CP",
+      "id": "vanban-82467"
     },
     {
       "loai": "sua_doi",
@@ -210,6 +216,13 @@
       "loai": "sua_doi",
       "so_ky_hieu": "86/2012/NĐ-CP",
       "id": "congbao-7027"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "37/2026/NĐ-CP",
+      "id": "congbao-468865"
     }
   ],
   "tinh_trang": "con_hieu_luc"

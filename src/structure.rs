@@ -307,9 +307,504 @@ pub fn split(blocks: &[Block]) -> Vec<Node> {
     nodes
 }
 
+/// Các ô có chữ của một dòng: dòng bảng "| a | b |" cho ["a", "b"], dòng thường cho chính nó.
+fn cac_o(line: &str) -> Vec<&str> {
+    let t = line.trim();
+    if t.starts_with('|') {
+        t.split('|')
+            .map(str::trim)
+            .filter(|c| !c.is_empty())
+            .collect()
+    } else if t.is_empty() {
+        Vec::new()
+    } else {
+        vec![t]
+    }
+}
+
+/// Dòng mở khối chữ ký hoặc nơi nhận: "TM. CHÍNH PHỦ", "KT. BỘ TRƯỞNG THỨ TRƯỞNG", "Nơi nhận:",
+/// kể cả khi nằm trong một ô bảng. Chức danh đứng một mình chỉ tính khi viết hoa cả ô, để không
+/// nhầm câu "Bộ trưởng ... chịu trách nhiệm thi hành".
+fn la_chu_ky(line: &str) -> bool {
+    const CHUC_DANH: [&str; 14] = [
+        "BỘ TRƯỞNG",
+        "THỨ TRƯỞNG",
+        "THỦ TƯỚNG",
+        "PHÓ THỦ TƯỚNG",
+        "CHỦ TỊCH",
+        "PHÓ CHỦ TỊCH",
+        "CHÁNH ÁN",
+        "VIỆN TRƯỞNG",
+        "THỐNG ĐỐC",
+        "PHÓ THỐNG ĐỐC",
+        "TỔNG THANH TRA",
+        "TỔNG KIỂM TOÁN",
+        "CHỦ NHIỆM",
+        "TỔNG GIÁM ĐỐC",
+    ];
+    cac_o(line).iter().any(|t| {
+        let hoa = t.to_uppercase();
+        if ["TM.", "KT.", "TL.", "TUQ.", "T.M.", "K.T."]
+            .iter()
+            .any(|k| hoa.starts_with(k))
+            || hoa.starts_with("NƠI NHẬN")
+        {
+            return true;
+        }
+        t.chars().count() <= 80 && is_upper_title(t) && CHUC_DANH.iter().any(|k| hoa.starts_with(k))
+    })
+}
+
+/// Dòng còn thuộc khối chữ ký, nơi nhận: chức danh, tên người ký, dòng "- Như Điều 3;", dòng ngắn.
+/// Câu dài và dòng bảng nhiều ô là nội dung.
+fn giong_chu_ky(line: &str) -> bool {
+    if la_chu_ky(line) {
+        return true;
+    }
+    let o = cac_o(line);
+    let t = line.trim();
+    if t.starts_with('|') {
+        return o.len() <= 2
+            && o.iter().all(|c| {
+                c.starts_with('-')
+                    || (c.chars().count() <= 40 && !c.chars().any(|ch| ch.is_ascii_digit()))
+            });
+    }
+    t.is_empty() || t.starts_with(['-', '+']) || t.ends_with([';', ',']) || t.chars().count() <= 60
+}
+
+/// Tiêu đề phụ lục: trả về (số, phần còn lại của dòng). "Phụ lục này ..." là câu văn, không tính.
+fn dau_phu_luc(line: &str) -> Option<(String, String)> {
+    static R: OnceLock<Regex> = OnceLock::new();
+    let r = R.get_or_init(|| {
+        Regex::new(
+            r"^(?:PHỤ LỤC|Phụ lục|PHỤ BIỂU|Phụ biểu)(?:\s+(?:số|SỐ|Số)\s*)?(?:\s*([IVXLC]+|\d+[a-zA-Z]?|[A-HK-Z])\b)?\s*[:.\-–]?\s*(.*)$",
+        )
+        .unwrap()
+    });
+    let c = r.captures(line.trim())?;
+    let so = c.get(1).map_or("", |m| m.as_str());
+    let con = c.get(2).map_or("", |m| m.as_str()).trim();
+    let dau = con.chars().next();
+    // Sau "Phụ lục I" phải hết dòng, mở ngoặc, hoặc một tên viết hoa.
+    if dau.is_some_and(|ch| ch.is_lowercase()) {
+        return None;
+    }
+    Some((so.to_string(), con.to_string()))
+}
+
+/// Như `dau_phu_luc`, nhận cả tiêu đề nằm trong bảng: "| Phụ lục số 01 BÁO CÁO ... |" hoặc
+/// "| BỘ Y TẾ | Phụ lục I |". Dòng bảng nhiều ô hơn là nội dung bảng có nhắc tới phụ lục.
+fn mo_phu_luc(line: &str) -> Option<(String, String)> {
+    let o = cac_o(line);
+    match o[..] {
+        [a] => dau_phu_luc(a),
+        [a, b] if line.trim().starts_with('|') => match (dau_phu_luc(a), dau_phu_luc(b)) {
+            (Some(x), None) if is_upper_title(b) => Some(x),
+            (None, Some(x)) if is_upper_title(a) => Some(x),
+            _ => None,
+        },
+        _ => None,
+    }
+}
+
+/// Tên của một văn bản kèm theo không mang chữ "Phụ lục": "QUY CHẾ ...", "DANH MỤC ...", viết hoa
+/// cả dòng hoặc có "(Ban hành kèm theo ...)" đi liền.
+fn ten_kem_theo(line: &str) -> Option<&str> {
+    const TU_DAU: [&str; 22] = [
+        "QUY CHẾ",
+        "QUY ĐỊNH",
+        "ĐIỀU LỆ",
+        "DANH MỤC",
+        "DANH SÁCH",
+        "BIỂU",
+        "BẢNG",
+        "MẪU",
+        "CHƯƠNG TRÌNH",
+        "KẾ HOẠCH",
+        "ĐỀ ÁN",
+        "PHƯƠNG ÁN",
+        "CHIẾN LƯỢC",
+        "QUY HOẠCH",
+        "QUY CHUẨN",
+        "TIÊU CHUẨN",
+        "HƯỚNG DẪN",
+        "NỘI DUNG",
+        "ĐỊNH MỨC",
+        "QUY TRÌNH",
+        "BỘ TIÊU CHÍ",
+        "BIỂU THUẾ",
+    ];
+    let [t] = cac_o(line)[..] else {
+        return None;
+    };
+    if t.chars().count() > 400 || !TU_DAU.iter().any(|k| t.starts_with(k)) {
+        return None;
+    }
+    let thuong = t.to_lowercase();
+    (is_upper_title(t) || thuong.contains("(ban hành kèm theo") || thuong.contains("(kèm theo"))
+        .then_some(t)
+}
+
+/// Dòng mở phần kèm theo đầu tiên sau chữ ký: tên văn bản kèm theo, dòng có "ban hành kèm theo",
+/// hoặc quốc hiệu mở đầu một biểu mẫu.
+fn mo_kem_theo(line: &str) -> bool {
+    let thuong = line.to_lowercase();
+    ten_kem_theo(line).is_some()
+        || thuong.contains("ban hành kèm theo")
+        || thuong.contains("(kèm theo")
+        || line.contains("CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM")
+}
+
+/// Tách phần đứng sau câu kết ("./.") hoặc sau khối chữ ký ra khỏi điều cuối. Nguồn không đánh dấu
+/// chỗ văn bản kết thúc, nên bộ tách điều gom cả chữ ký, nơi nhận, phụ lục, quy chế kèm theo vào
+/// điều cuối cùng. Chữ ký và nơi nhận thành nút "Phần cuối"; mỗi phụ lục, văn bản kèm theo thành
+/// một nút Phụ lục. Chạy lại trên kết quả đã tách thì không đổi gì.
+pub fn tach_cuoi(nodes: &mut Vec<Node>) {
+    let Some(i) = nodes.iter().rposition(|n| n.kind == Kind::Dieu) else {
+        return;
+    };
+    let dong = &nodes[i].noi_dung;
+    let cat = dong
+        .iter()
+        .position(|l| {
+            l.trim_end()
+                .trim_end_matches('|')
+                .trim_end()
+                .ends_with("./.")
+        })
+        .map(|k| k + 1)
+        .or_else(|| {
+            let tu = usize::from(nodes[i].tieu_de.is_empty());
+            dong.iter()
+                .enumerate()
+                .skip(tu)
+                .find(|(_, l)| la_chu_ky(l))
+                .map(|(k, _)| k)
+        });
+    let Some(cat) = cat.filter(|&k| k < dong.len()) else {
+        return;
+    };
+    let duoi = nodes[i].noi_dung.split_off(cat);
+    // Khối chữ ký kéo tới dòng mở phụ lục, văn bản kèm theo đầu tiên. Không thấy dòng mở nào mà
+    // sau chữ ký có từ 4 dòng nội dung (câu dài, dòng bảng) thì phần đó cũng là nội dung kèm theo,
+    // tính từ dòng nội dung đầu tiên. Vài dòng lẻ (chân trang Công báo) thì để yên trong phần cuối.
+    let (mut dai, mut lien, mut dau) = (0, 0, 0);
+    let mo = duoi.iter().enumerate().find_map(|(k, l)| {
+        if mo_phu_luc(l).is_some() || mo_kem_theo(l) {
+            return Some(k);
+        }
+        if giong_chu_ky(l) {
+            lien += 1;
+            if lien >= 6 {
+                dai = 0;
+            }
+            return None;
+        }
+        // Một dòng rất dài (bảng, biểu mẫu bị dồn thành một dòng) đã là nội dung kèm theo.
+        if l.len() >= 1500 {
+            return Some(if dai == 0 { k } else { dau });
+        }
+        if dai == 0 {
+            dau = k;
+        }
+        (dai, lien) = (dai + 1, 0);
+        let con: usize = duoi[dau..].iter().map(|x| x.len()).sum();
+        (dai >= 4 && con >= 1200).then_some(dau)
+    });
+    let (chu_ky, kem) = match mo {
+        Some(a) => duoi.split_at(a),
+        None => (&duoi[..], &duoi[..0]),
+    };
+    let mut moi: Vec<Node> = Vec::new();
+    if !chu_ky.is_empty() {
+        let mut n = Node::new(Kind::Cuoi, "", "", "");
+        n.noi_dung = chu_ky.to_vec();
+        moi.push(n);
+    }
+    for l in kem {
+        match mo_phu_luc(l) {
+            Some((so, ten)) => moi.push(Node::new(Kind::PhuLuc, &so, &ten, "")),
+            None if !moi.last().is_some_and(|n| n.kind == Kind::PhuLuc) => {
+                // Văn bản kèm theo không mang chữ "Phụ lục": dòng mở là tên của nó, nếu đọc được.
+                let ten = ten_kem_theo(l);
+                let mut n = Node::new(Kind::PhuLuc, "", ten.unwrap_or(""), "");
+                if ten.is_none() {
+                    n.noi_dung.push(l.clone());
+                }
+                moi.push(n);
+            }
+            None => {
+                let n = moi.last_mut().unwrap();
+                // "PHỤ LỤC I" xuống dòng rồi mới tới tên viết hoa.
+                match cac_o(l)[..] {
+                    [t] if n.tieu_de.is_empty() && n.noi_dung.is_empty() && is_upper_title(t) => {
+                        n.tieu_de = t.to_string();
+                    }
+                    _ => n.noi_dung.push(l.clone()),
+                }
+            }
+        }
+    }
+    // Phần kèm theo chưa có tên: lấy dòng viết hoa đầu tiên trong mấy dòng đầu làm tên, bỏ qua quốc
+    // hiệu và tên cơ quan ở góc biểu mẫu.
+    const CO_QUAN: [&str; 8] = [
+        "CỘNG HÒA",
+        "BỘ ",
+        "ỦY BAN",
+        "CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "NGÂN HÀNG",
+        "TỔNG CỤC",
+        "CỤC ",
+    ];
+    for n in moi
+        .iter_mut()
+        .filter(|n| n.kind == Kind::PhuLuc && n.tieu_de.is_empty())
+    {
+        let ten = n.noi_dung.iter().take(8).find_map(|l| match cac_o(l)[..] {
+            [t] if is_upper_title(t)
+                && (20..=200).contains(&t.chars().count())
+                && !CO_QUAN.iter().any(|k| t.starts_with(k))
+                && !la_chu_ky(t) =>
+            {
+                Some(t.to_string())
+            }
+            _ => None,
+        });
+        if let Some(t) = ten {
+            n.tieu_de = t;
+        }
+    }
+    // Luật đã có "Phần cuối" (câu "... thông qua ngày ...") ngay sau điều cuối: gộp chữ ký vào đó.
+    if moi.len() == 1
+        && moi[0].kind == Kind::Cuoi
+        && nodes.get(i + 1).is_some_and(|n| n.kind == Kind::Cuoi)
+    {
+        let mut d = std::mem::take(&mut moi[0].noi_dung);
+        d.append(&mut nodes[i + 1].noi_dung);
+        nodes[i + 1].noi_dung = d;
+        return;
+    }
+    nodes.splice(i + 1..i + 1, moi);
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    fn dieu(so: &str, ten: &str, dong: &[&str]) -> Node {
+        let mut n = Node::new(Kind::Dieu, so, ten, "");
+        n.noi_dung = dong.iter().map(|x| x.to_string()).collect();
+        n
+    }
+
+    #[test]
+    fn tach_chu_ky_va_phu_luc_khoi_dieu_cuoi() {
+        let mut v = vec![
+            dieu("1", "Phạm vi", &["Thông tư này quy định về bệnh nghề nghiệp."]),
+            dieu(
+                "6",
+                "Hiệu lực thi hành",
+                &[
+                    "1. Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2016.",
+                    "Trong quá trình thực hiện nếu có vướng mắc, phản ánh về Bộ Y tế để xem xét giải quyết./.",
+                    "KT. BỘ TRƯỞNG THỨ TRƯỞNG",
+                    "Nguyễn Thanh Long",
+                    "Phụ lục 1 HƯỚNG DẪN CHẨN ĐOÁN BỆNH BỤI PHỔI SILIC (Ban hành kèm theo Thông tư số 15/2016/TT-BYT)",
+                    "1. Định nghĩa Bệnh bụi phổi silic nghề nghiệp là bệnh xơ hóa phổi.",
+                    "Phụ lục này áp dụng cho người lao động.",
+                    "PHỤ LỤC 2",
+                    "HƯỚNG DẪN CHẨN ĐOÁN BỆNH BỤI PHỔI AMIĂNG",
+                    "| Thời gian | 5 năm |",
+                ],
+            ),
+        ];
+        tach_cuoi(&mut v);
+        let loai: Vec<Kind> = v.iter().map(|n| n.kind).collect();
+        assert_eq!(
+            loai,
+            [
+                Kind::Dieu,
+                Kind::Dieu,
+                Kind::Cuoi,
+                Kind::PhuLuc,
+                Kind::PhuLuc
+            ]
+        );
+        assert_eq!(v[1].noi_dung.len(), 2);
+        assert!(v[1].noi_dung[1].ends_with("./."));
+        assert_eq!(
+            v[2].noi_dung,
+            ["KT. BỘ TRƯỞNG THỨ TRƯỞNG", "Nguyễn Thanh Long"]
+        );
+        assert_eq!(v[3].so, "1");
+        assert!(v[3]
+            .tieu_de
+            .starts_with("HƯỚNG DẪN CHẨN ĐOÁN BỆNH BỤI PHỔI SILIC"));
+        // Câu "Phụ lục này ..." là nội dung, không mở phụ lục mới.
+        assert_eq!(v[3].noi_dung.len(), 2);
+        assert_eq!(
+            (v[4].so.as_str(), v[4].tieu_de.as_str()),
+            ("2", "HƯỚNG DẪN CHẨN ĐOÁN BỆNH BỤI PHỔI AMIĂNG")
+        );
+        assert_eq!(v[4].noi_dung, ["| Thời gian | 5 năm |"]);
+        // Chạy lại không đổi gì.
+        let truoc = v.clone();
+        tach_cuoi(&mut v);
+        assert_eq!(v, truoc);
+    }
+
+    #[test]
+    fn tach_cuoi_khong_co_cau_ket() {
+        // Không có "./.": cắt ở dòng chữ ký; quy chế kèm theo thành nút riêng, không lẫn vào chữ ký.
+        let mut v = vec![dieu(
+            "3",
+            "",
+            &[
+                "Bộ trưởng Bộ Tài chính chịu trách nhiệm thi hành Quyết định này.",
+                "| Nơi nhận: - Ban Bí thư; | THỦ TƯỚNG Nguyễn Tấn Dũng |",
+                "QUY CHẾ QUẢN LÝ QUỸ",
+                "(Ban hành kèm theo Quyết định số 10/2013/QĐ-TTg)",
+                "Điều 1. Phạm vi điều chỉnh",
+            ],
+        )];
+        tach_cuoi(&mut v);
+        assert_eq!(v.len(), 3);
+        assert_eq!(v[0].noi_dung.len(), 1);
+        assert_eq!((v[1].kind, v[1].noi_dung.len()), (Kind::Cuoi, 1));
+        assert_eq!(
+            (v[2].kind, v[2].tieu_de.as_str()),
+            (Kind::PhuLuc, "QUY CHẾ QUẢN LÝ QUỸ")
+        );
+        assert_eq!(v[2].noi_dung.len(), 2);
+        // Điều cuối chỉ có nội dung: giữ nguyên. Câu nhắc chức danh không phải chữ ký.
+        let mut v = vec![dieu(
+            "5",
+            "Trách nhiệm thi hành",
+            &["Bộ trưởng, Thủ trưởng cơ quan ngang bộ chịu trách nhiệm thi hành Nghị định này."],
+        )];
+        let truoc = v.clone();
+        tach_cuoi(&mut v);
+        assert_eq!(v, truoc);
+    }
+
+    #[test]
+    fn tach_cuoi_bang_va_bieu_mau() {
+        // Tiêu đề phụ lục nằm trong ô bảng; chữ ký cũng nằm trong bảng.
+        let mut v = vec![dieu(
+            "4",
+            "Hiệu lực thi hành",
+            &[
+                "Thông tư này có hiệu lực từ ngày 15 tháng 01 năm 2019./.",
+                "|  | KT. BỘ TRƯỞNG THỨ TRƯỞNG Nguyễn Trường Sơn |",
+                "| BỘ Y TẾ |  | Phụ lục I |",
+                "| GIÁ DỊCH VỤ KHÁM BỆNH |",
+                "| STT | Cơ sở y tế | Giá | Ghi chú |",
+                "| 1 | Phụ lục II | 37.000 |  |",
+                "| BỘ Y TẾ |  | Phụ lục II |",
+                "| GIÁ DỊCH VỤ NGÀY GIƯỜNG BỆNH |",
+            ],
+        )];
+        tach_cuoi(&mut v);
+        let ten: Vec<(Kind, &str, &str)> = v
+            .iter()
+            .map(|n| (n.kind, n.so.as_str(), n.tieu_de.as_str()))
+            .collect();
+        assert_eq!(
+            ten[1..],
+            [
+                (Kind::Cuoi, "", ""),
+                (Kind::PhuLuc, "I", "GIÁ DỊCH VỤ KHÁM BỆNH"),
+                (Kind::PhuLuc, "II", "GIÁ DỊCH VỤ NGÀY GIƯỜNG BỆNH"),
+            ]
+        );
+        // Dòng bảng có nhắc "Phụ lục II" ở giữa là nội dung của Phụ lục I.
+        assert_eq!(v[2].noi_dung.len(), 2);
+
+        // Không có dòng mở nào: bảng sau chữ ký vẫn tách ra, chữ ký và nơi nhận ở lại phần cuối.
+        let hang = "| 0101.21.00 | - - Loại thuần chủng để nhân giống | 0 | 0 | 0 |";
+        let mut dong = vec![
+            "Nghị định này có hiệu lực từ ngày ký ban hành./.",
+            "TM. CHÍNH PHỦ",
+            "KT. THỦ TƯỚNG",
+            "Lê Minh Khái",
+            "Nơi nhận:",
+            "- Ban Bí thư Trung ương Đảng;",
+            "| BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT |",
+        ];
+        dong.extend([hang; 30]);
+        let mut v = vec![dieu("5", "", &dong)];
+        tach_cuoi(&mut v);
+        assert_eq!((v[1].kind, v[1].noi_dung.len()), (Kind::Cuoi, 5));
+        assert_eq!(
+            (v[2].kind, v[2].tieu_de.as_str(), v[2].noi_dung.len()),
+            (Kind::PhuLuc, "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT", 30)
+        );
+        let mut v = vec![dieu("5", "", &[&dong[..6], &[hang; 30][..]].concat())];
+        tach_cuoi(&mut v);
+        assert_eq!((v[1].kind, v[1].noi_dung.len()), (Kind::Cuoi, 5));
+        assert_eq!((v[2].kind, v[2].noi_dung.len()), (Kind::PhuLuc, 30));
+
+        // Biểu mẫu mở bằng quốc hiệu: tên lấy từ dòng viết hoa kế đó.
+        let mut v = vec![dieu(
+            "9",
+            "",
+            &[
+                "Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2016./.",
+                "BỘ TRƯỞNG",
+                "Trương Minh Tuấn",
+                "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+                "Độc lập - Tự do - Hạnh phúc",
+                "VĂN BẢN ĐỀ NGHỊ CHUYỂN NHƯỢNG QUYỀN SỬ DỤNG TÊN MIỀN",
+                "1. Tên miền Internet đề nghị chuyển nhượng quyền sử dụng:",
+            ],
+        )];
+        tach_cuoi(&mut v);
+        assert_eq!(v[1].noi_dung, ["BỘ TRƯỞNG", "Trương Minh Tuấn"]);
+        assert_eq!(
+            (v[2].kind, v[2].tieu_de.as_str(), v[2].noi_dung.len()),
+            (
+                Kind::PhuLuc,
+                "VĂN BẢN ĐỀ NGHỊ CHUYỂN NHƯỢNG QUYỀN SỬ DỤNG TÊN MIỀN",
+                4
+            )
+        );
+        // Vài dòng chân trang sau chữ ký không thành phụ lục.
+        let mut v = vec![dieu(
+            "2",
+            "",
+            &[
+                "Quyết định này có hiệu lực từ ngày ký./.",
+                "THỦ TƯỚNG",
+                "Nguyễn Tấn Dũng",
+                "Văn phòng Chính phủ xuất bản, địa chỉ số 1 Hoàng Hoa Thám, Ba Đình, Hà Nội, điện thoại 080.44417.",
+            ],
+        )];
+        tach_cuoi(&mut v);
+        assert_eq!(v.len(), 2);
+        assert_eq!((v[1].kind, v[1].noi_dung.len()), (Kind::Cuoi, 3));
+    }
+
+    #[test]
+    fn luat_gop_chu_ky_vao_phan_cuoi_san_co() {
+        let mut cuoi = Node::new(Kind::Cuoi, "", "", "");
+        cuoi.noi_dung
+            .push("Luật này được Quốc hội thông qua ngày 18 tháng 01 năm 2024.".into());
+        let mut v = vec![
+            dieu(
+                "260",
+                "Quy định chuyển tiếp",
+                &["1. Nội dung./.", "CHỦ TỊCH QUỐC HỘI"],
+            ),
+            cuoi,
+        ];
+        tach_cuoi(&mut v);
+        assert_eq!(v.len(), 2);
+        assert_eq!(v[0].noi_dung, ["1. Nội dung./."]);
+        assert_eq!(v[1].noi_dung.len(), 2);
+        assert_eq!(v[1].noi_dung[0], "CHỦ TỊCH QUỐC HỘI");
+    }
 
     fn p(s: &str) -> Block {
         Block::Para(s.into())

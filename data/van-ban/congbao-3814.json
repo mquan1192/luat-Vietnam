@@ -298,7 +298,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Căn cứ trách nhiệm cụ thể được phân công theo quy định tại Nghị định này và các quy định khác của pháp luật có liên quan, các Bộ: Nông nghiệp và Phát triển nông thôn, Công Thương, Tài chính chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hiệp hội Cá Tra Việt Nam, Chủ tịch các hội, hiệp hội ngành hàng có liên quan trong phạm vi chức năng, nhiệm vụ của mình có trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hiệp hội Cá Tra Việt Nam, Chủ tịch các hội, hiệp hội ngành hàng có liên quan trong phạm vi chức năng, nhiệm vụ của mình có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -308,5 +313,12 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/2017/NĐ-CP",
+      "id": "congbao-23801"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

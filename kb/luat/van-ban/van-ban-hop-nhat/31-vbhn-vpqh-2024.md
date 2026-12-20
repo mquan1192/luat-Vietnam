@@ -197,5 +197,7 @@ Người nào sử dụng trang phục, phù hiệu, cấp hiệu, Giấy chứn
 
 2. Chính phủ, Viện trưởng Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị quyết này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 31/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

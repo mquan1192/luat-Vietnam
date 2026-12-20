@@ -937,5 +937,7 @@ _122/VBHN-VPQH · Chương IV_
 
 Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 122/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

@@ -83,7 +83,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG ] Phạm Minh Chính |"
       ]
     },
@@ -113,12 +118,5 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
-  "bi_tac_dong": [
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "167/NQ-CP",
-      "id": "congbao-40200"
-    }
-  ],
   "tinh_trang": "con_hieu_luc"
 }

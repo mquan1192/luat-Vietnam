@@ -381,7 +381,12 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Y tế quy định chi tiết và hướng dẫn thi hành các điều, khoản được giao trong Nghị định; hướng dẫn những nội dung cần thiết khác của Nghị định này để đáp ứng yêu cầu của quản lý nhà nước.",
         "2. Căn cứ các quy định của Nghị định này, Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng quy định cụ thể thẩm quyền, trình tự, thủ tục tiến hành cách ly y tế, cưỡng chế cách ly y tế đối với đối tượng đang thi hành hình phạt tù tại trại giam hoặc đang thi hành biện pháp xử lý vi phạm hành chính tại cơ sở giáo dục, trường giáo dưỡng thuộc thẩm quyền quản lý.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -398,5 +403,12 @@
       "id": "vanban-51257"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "165/2026/NĐ-CP",
+      "id": "congbao-469583"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

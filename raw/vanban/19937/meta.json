@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19937",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19937&classid=1",
+  "fetched_at": "2026-12-20T00:20:25.247429376Z",
+  "page_sha256": "979ad7392a419e39386134838b5b2313709c89796ca988adf80bdce11ef79ed9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "03/2007/NQ-CP",
+    "Trích yếu": "Về những giải pháp chủ yếu chỉ đạo, điều hành thực hiện kế hoạch kinh tế - xã hội và ngân sách nhà nước năm 2007"
+  },
+  "files": [
+    {
+      "name": "20516_nq3cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20516_nq3cp.doc",
+      "path": "raw/vanban/19937/20516_nq3cp.doc",
+      "sha256": "a7e9cd5b61b419f49e51271e89e42a29661ee33a0e15f03a2cc23ca389e827a8",
+      "bytes": 1527808,
+      "content_type": "application/msword"
+    }
+  ]
+}

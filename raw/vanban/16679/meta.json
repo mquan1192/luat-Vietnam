@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16679",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16679&classid=1",
+  "fetched_at": "2026-12-20T00:22:59.493029592Z",
+  "page_sha256": "1c3ba8b007531a3aff3c433ba702ae03c503712c47ebaf057e66d274e5930f97",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "117/2006/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của Thanh tra Công nghiệp"
+  },
+  "files": [
+    {
+      "name": "17158_nd117cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/17158_nd117cp.doc",
+      "path": "raw/vanban/16679/17158_nd117cp.doc",
+      "sha256": "63049e96777d4f727cbf44bbaf6e2e4170d7ec9017e2f7cac88da6f045646360",
+      "bytes": 91648,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -875,7 +875,12 @@
         "3. Các Bộ, cơ quan ngang Bộ rà soát quy định của pháp luật về cán bộ, công chức cấp xã, người hoạt động không chuyên trách ở cấp xã, ở thôn, tổ dân phố thuộc phạm vi quản lý bảo đảm phù hợp với quy định tại Nghị định này.",
         "4. Ủy ban nhân dân cấp tỉnh hướng dẫn việc kiêm nhiệm các chức danh để bảo đảm các lĩnh vực công tác ở địa phương đều có cán bộ, công chức đảm nhiệm; bố trí, hướng dẫn, kiểm tra việc sử dụng nguồn kinh phí để thực hiện chế độ, chính sách đối với cán bộ, công chức cấp xã, người hoạt động không chuyên trách ở cấp xã, ở thôn, tổ dân phố và người trực tiếp tham gia hoạt động ở thôn, tổ dân phố theo quy định tại Nghị định này.",
         "5. Ủy ban nhân dân cấp huyện hướng dẫn, kiểm tra Ủy ban nhân dân cấp xã trong việc thực hiện chế độ, chính sách đối với cán bộ, công chức cấp xã và người hoạt động không chuyên trách ở cấp xã, ở thôn, tổ dân phố, người trực tiếp tham gia hoạt động ở thôn, tổ dân phố theo quy định của Ủy ban nhân dân cấp tỉnh và theo quy định tại Nghị định này.",
-        "6. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "6. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Phạm Minh Chính"
@@ -894,17 +899,18 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "114/2003/NĐ-CP",
-      "id": "vanban-12279"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "34/2019/NĐ-CP",
       "id": "congbao-28899"
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "92/2009/NĐ-CP"
+      "so_ky_hieu": "92/2009/NĐ-CP",
+      "id": "vanban-91233"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "114/2003/NĐ-CP",
+      "id": "vanban-12279"
     }
   ],
   "bi_tac_dong": [

@@ -545,10 +545,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "DANH MỤC NGƯỜI PHẢI KÊ KHAI TÀI SẢN, THU NHẬP THEO KHOẢN 9, ĐIỀU 7 NGHỊ ĐỊNH VỀ MINH BẠCH TÀI SẢN, THU NHẬP",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC NGƯỜI PHẢI KÊ KHAI TÀI SẢN, THU NHẬP THEO KHOẢN 9, ĐIỀU 7 NGHỊ ĐỊNH VỀ MINH BẠCH TÀI SẢN, THU NHẬP",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 78/2013/NĐ-CP ngày 17 tháng 7 năm 2013 của Chính phủ) A. NGƯỜI QUẢN LÝ NGÂN SÁCH, TÀI SẢN TRONG CƠ QUAN, ĐƠN VỊ",
         "1. Phân bổ ngân sách.",
         "2. Kế toán.",
@@ -772,12 +782,24 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2007/NĐ-CP",
+      "id": "vanban-20998"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2011/NĐ-CP",
+      "id": "congbao-6971"
+    }
+  ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "130/2020/NĐ-CP",
       "id": "congbao-32366"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27042",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-31-2018-qd-ttg-27042.htm",
+  "fetched_at": "2026-12-19T17:48:57.296470731Z",
+  "page_sha256": "bf598c3781e2a4cc3bbb48b992ae33791ee699fd4aebf7be2a697760c5c1d573",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/08/2018",
+    "Ngày hiệu lực": "20/09/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "31/2018/QĐ-TTg",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật trong lĩnh vực quốc phòng; tài chính; ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-27041.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2018-08-10",
+  "files": [
+    {
+      "name": "2018_851 + 852_31-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfai5_9ZpYDq5fX_y5z42VofA9ZKfFFZ7putQVdtnZH5IdSlpeQTFjMFltaPLYvabP8PeZcnjxNwQVlwAzE0Blg~~&file_name=2018_851+%2b+852_31-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_851 + 852_31-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfai5_9ZpYDq5fX_y5z42ViqwTysRHQXKUHpi1AMUERoSOGtDbAnvwDd6CiAjlIyQ-5FrTeHMmqukDWdO4wBQsg~~&file_name=2018_851+%2b+852_31-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27042/2018_851---852_31-2018-QĐ-TTg.doc",
+      "sha256": "74ce17422ab247e43747cdb3143e6de8e8c367767320f3a3f7a3f3d7f1c16e62",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -96,7 +96,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ trưởng Bộ Lao động - Thương binh và Xã hội chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chính phủ",
         "thủ tướng",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -121,7 +126,12 @@
         "- Lưu: VX (5b), Văn thư.",
         "Biểu số 1",
         "mức trợ cấp, phụ cấp ưu đãi hàng tháng",
-        "đối với người có công với cách mạng",
+        "đối với người có công với cách mạng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số: 210/2004/NĐ-CP",
         "ngày 20 tháng 12 năm 2004 của Chính phủ)",
         "______",
@@ -281,5 +291,13 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2006/NĐ-CP",
+      "id": "vanban-15258"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39189",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2023-qd-ttg-39189.htm",
+  "fetched_at": "2026-12-19T17:36:40.735668388Z",
+  "page_sha256": "6aad44c01b5da9acb15a3fcce6d05be895d19606c3a94b2deee90b5349598d25",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/04/2023",
+    "Ngày hiệu lực": "01/06/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "08/2023/QĐ-TTg",
+    "Trích yếu": "về Mạng truyền số liệu chuyên dùng phục vụ các cơ quan Đảng, Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-39188.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2023-04-19",
+  "files": [
+    {
+      "name": "2023_671 + 672_08-2023-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2_T5Q0IaoPsDKZO3QTUy0lBMCyhGOCOrzeg4z6zjAC1u-lNvTAMOzhVQHa4MZr1JqJgZXJgiYUOr_c8Jwy8dVg~~&file_name=2023_671+%2b+672_08-2023-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2023_671 + 672_08-2023-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2_T5Q0IaoPsDKZO3QTUy0uBpCo5BbUQGUSdadvDvKLSusFRVGyMCITtzUKUa6zUn80tgHm3K5MhVlL2fMdyRcQ~~&file_name=2023_671+%2b+672_08-2023-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/39189/2023_671---672_08-2023-QĐ-TTg.doc",
+      "sha256": "91153e0bd3be725813315980d75d4547ce8cdae1ebd630c7f629bb12f40cce01",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

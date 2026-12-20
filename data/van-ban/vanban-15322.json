@@ -773,7 +773,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Giao thông vận tải có trách nhiệm tổ chức thực hiện Nghị định này.",
-        "2. Cỏc Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch Ủy ban nhõn dõn cỏc tỉnh, thành phố trực thuộc Trung ương chịu trỏch nhiệm thi hành Nghị định này./.",
+        "2. Cỏc Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch Ủy ban nhõn dõn cỏc tỉnh, thành phố trực thuộc Trung ương chịu trỏch nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Phan Văn Khải - Đã ký",
@@ -801,5 +806,13 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2011/NĐ-CP",
+      "id": "congbao-7091"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

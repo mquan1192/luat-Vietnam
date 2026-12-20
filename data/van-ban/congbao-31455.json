@@ -268,7 +268,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Giám đốc Bảo hiểm xã hội tỉnh/thành phố.............................................; Giám đốc Trung tâm Dịch vụ việc làm............. và ông/bà có tên trên chịu trách nhiệm thi hành Quyết định này./.",
+        "Giám đốc Bảo hiểm xã hội tỉnh/thành phố.............................................; Giám đốc Trung tâm Dịch vụ việc làm............. và ông/bà có tên trên chịu trách nhiệm thi hành Quyết định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận: - Như Điều 3; - Lưu: VT,.... | GIÁM ĐỐC (Ký, đóng dấu và ghi rõ họ tên) |"
       ]
     }
@@ -280,6 +285,11 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "28/2015/NĐ-CP",
+      "id": "congbao-8733"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "28/2015/NĐ-CP",
       "id": "congbao-8733"
@@ -290,5 +300,12 @@
       "id": "congbao-3071"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "374/2025/NĐ-CP",
+      "id": "congbao-468724"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "vanban-38115",
+  "so_ky_hieu": "141/2007/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-09-05",
+  "trich_yeu": "Quy định chế độ tiền lương đối với công ty mẹ do Nhà nước làm chủ sở hữu và các công ty con trong Tập đoàn kinh tế",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=38115&classid=1",
+    "fetched_at": "2026-12-20T00:13:27.466159823Z",
+    "page_sha256": "476e227ab0ea70b5f87dd47fa1a9fd5024db8db3cf7c6bb1c917b541cee6c8f3",
+    "files": [
+      {
+        "name": "39654_nd141cp.htm",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/39654_nd141cp.htm",
+        "path": "raw/vanban/38115/39654_nd141cp.htm",
+        "sha256": "4bc6941cbffed59f99e0a5db479ba1a7d87b012364ed7922d31ae1541380995a",
+        "bytes": 47687,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/141-2007-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ]
+}

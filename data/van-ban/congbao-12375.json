@@ -363,13 +363,34 @@
         "3. Kể từ ngày Nghị định này có hiệu lực, bãi bỏ các quy định sau:",
         "a) Khoản 6 Điều 64 Nghị định số 38/2013/NĐ-CP ngày 23 tháng 4 năm 2013 của Chính phủ về quản lý và sử dụng nguồn hỗ trợ phát triển chính thức và nguồn vốn vay ưu đãi của các nhà tài trợ;",
         "b) Khoản 4 Điều 49 Nghị định số 01/2011/NĐ-CP ngày 05 tháng 01 năm 2011 của Chính phủ về phát hành trái phiếu Chính phủ, trái phiếu được Chính phủ bảo lãnh và trái phiếu chính quyền địa phương;",
-        "c) Khoản 6 Điều 2, điểm b khoản 1 Điều 4, điểm c Khoản 6 điều 10 Nghị định số 15/2011/NĐ-CP ngày 16 tháng 02 năm 2011 của Chính phủ về cấp và quản lý bảo lãnh Chính phủ./.",
+        "c) Khoản 6 Điều 2, điểm b khoản 1 Điều 4, điểm c Khoản 6 điều 10 Nghị định số 15/2011/NĐ-CP ngày 16 tháng 02 năm 2011 của Chính phủ về cấp và quản lý bảo lãnh Chính phủ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/2011/NĐ-CP",
+      "id": "congbao-1463"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2011/NĐ-CP",
+      "id": "congbao-845"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "38/2013/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",

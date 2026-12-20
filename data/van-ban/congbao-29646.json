@@ -1166,7 +1166,12 @@
       "noi_dung": [
         "1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
         "2. Trong quá trình thực hiện các nội dung của Nghị định này, nếu có khó khăn, vướng mắc, các cơ quan, tổ chức, cá nhân cần phản ánh kịp thời về Bộ Thông tin và Truyền thông để xem xét hướng dẫn hoặc tổng hợp báo cáo cấp có thẩm quyền.",
-        "3. Bộ Thông tin và Truyền thông chủ trì, phối hợp với các bộ, cơ quan trung ương liên quan chịu trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này./.",
+        "3. Bộ Thông tin và Truyền thông chủ trì, phối hợp với các bộ, cơ quan trung ương liên quan chịu trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "[Nguyễn Xuân Phúc"
@@ -1352,11 +1357,12 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "102/2009/NĐ-CP"
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2009/NĐ-CP",
+      "id": "vanban-91462"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "80/2014/QĐ-TT"
     }
   ],
@@ -1370,7 +1376,17 @@
       "loai": "sua_doi",
       "so_ky_hieu": "82/2024/NĐ-CP",
       "id": "congbao-42310"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2025/NQ-CP",
+      "id": "congbao-45883"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2026/NĐ-CP",
+      "id": "congbao-468868"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

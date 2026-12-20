@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91306",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91306&classid=1",
+  "fetched_at": "2026-12-20T00:01:03.085108090Z",
+  "page_sha256": "f05ecdeadbe09cb59e9bc2a76468951e78f4797e480f23473abbe61f1cd987bc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "95/2009/NĐ-CP",
+    "Trích yếu": "Quy định niên hạn sử dụng đối với xe ô tô chở hàng và xe ô tô chở người"
+  },
+  "files": [
+    {
+      "name": "95195_nd95cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95195_nd95cp.doc",
+      "path": "raw/vanban/91306/95195_nd95cp.doc",
+      "sha256": "b5c8c0b36eaebde98c6f71a910810f4fe4daa8ec617dd6f8d930afffddd5b193",
+      "bytes": 22050,
+      "content_type": "application/msword"
+    }
+  ]
+}

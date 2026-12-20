@@ -1493,5 +1493,7 @@ Quốc hội lấy phiếu tín nhiệm, bỏ phiếu tín nhiệm theo quy trì
 
 6. Trình tự, thủ tục khác trong hoạt động của Quốc hội thực hiện theo quy định tại luật, nghị quyết của Quốc hội có liên quan./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 128/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 28 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

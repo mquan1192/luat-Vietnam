@@ -1,0 +1,40 @@
+{
+  "id": "vanban-88124",
+  "so_ky_hieu": "02/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-01-06",
+  "trich_yeu": "Quy định về tổ chức và hoạt động của thư viện tư nhân có phục vụ cộng đồng",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88124&classid=1",
+    "fetched_at": "2026-12-20T00:04:29.643444762Z",
+    "page_sha256": "cf930f646a6265f5c9c0bc4899d861bd425922cea63760dc101afddaf9bab0d1",
+    "files": [
+      {
+        "name": "91126_nd2cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91126_nd2cp.doc",
+        "path": "raw/vanban/88124/91126_nd2cp.doc",
+        "sha256": "10abc7cc4e87edb65bac4ef1b7eb7bdcbc662e7c7b061836b0e8cec8a9a2ebd5",
+        "bytes": 100104,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/02-2009-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "93/2020/NĐ-CP",
+      "id": "congbao-31929"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

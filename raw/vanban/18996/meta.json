@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18996",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18996&classid=1",
+  "fetched_at": "2026-12-20T00:21:11.912722532Z",
+  "page_sha256": "60c272f4b133fc3345fae2ca8368c29aaa3c5d9ba12a89ed2ece23f6eec50d99",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "156/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, huyện; thành lập xã thuộc các huyện Phong Thổ, Tam Đường, Sìn Hồ và Than Uyên, tỉnh Lai Châu"
+  },
+  "files": [
+    {
+      "name": "19515_nd156ttg.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/19515_nd156ttg.doc",
+      "path": "raw/vanban/18996/19515_nd156ttg.doc",
+      "sha256": "2037223c8ed70da7a2ef279efe1f98c532f2428f79dfb6b3a579143d3db9b7f1",
+      "bytes": 39936,
+      "content_type": "application/msword"
+    }
+  ]
+}

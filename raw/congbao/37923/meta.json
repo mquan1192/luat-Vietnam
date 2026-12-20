@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37923",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-2022-qd-ttg-37923.htm",
+  "fetched_at": "2026-12-19T17:38:12.325305644Z",
+  "page_sha256": "d667446dccbc32f19dc0d46d10cf2fb73058c6ca9c253e2c8cc29c42c17591d1",
+  "attrs": {
+    "Công báo": "739 + 740",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/09/2022",
+    "Ngày hiệu lực": "10/11/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "19/2022/QĐ-TTg",
+    "Trích yếu": "về chi phí quản lý bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế giai đoạn 2022 - 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/739-740-37921.htm",
+  "cong_bao_title": "Công báo số 739 + 740 ngày 2022-10-02",
+  "files": [
+    {
+      "name": "2022_739 + 740_19-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3d6OIhsO6yGcDfNwXIncwvJVz2fYW3WcxeCFoVSKHYrdZOJijcSSxUcqbD52fF0GSTc36EqkZJP8rV2uFZFi4A~~&file_name=2022_739+%2b+740_19-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_739 + 740_19-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3d6OIhsO6yGcDfNwXIncwtt5KJPbEdIgbHY_JSNRxENL887RL-Q0OqJZ0alU1biIDguWrErQQppY1tzbYvLIOw~~&file_name=2022_739+%2b+740_19-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/37923/2022_739---740_19-2022-QĐ-TTg.doc",
+      "sha256": "9935105412a69e4cbe6a159490a299c806d93659bb001a8ae8685c286162c85f",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

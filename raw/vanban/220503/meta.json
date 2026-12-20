@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220503",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220503&classid=1",
+  "fetched_at": "2026-12-19T16:39:57.565710453Z",
+  "page_sha256": "b24972dd1b37781b42eab2847031472a944d393a68a6296f0b08a88ac75123bd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "77/2026/TT-BCT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 09/2017/TT-BCT của Bộ trưởng Bộ Công Thương quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương"
+  },
+  "files": [
+    {
+      "name": "77-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/77-bct.signed.pdf",
+      "path": "raw/vanban/220503/77-bct.signed.pdf",
+      "sha256": "244ed96aeb2d0bd0eb9aab6ea9603a1d6571ab947e3503ca37d9d857f66462ef",
+      "bytes": 197450,
+      "content_type": "application/pdf"
+    }
+  ]
+}

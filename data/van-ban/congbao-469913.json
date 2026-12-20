@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-06-26",
   "ngay_hieu_luc": "2026-08-15",
-  "trich_yeu": "sửa đổi, bổ sung một số điều của Nghị định số 168/2024/NĐ-CР ngày 26 tháng 12 năm 2024 của Chính phủ quy định xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ; trừ điểm, phục hồi điểm giấy phép lái xe",
+  "trich_yeu": "sửa đổi, bổ sung một số điều của Nghị định số 168/2024/NĐ-CP ngày 26 tháng 12 năm 2024 của Chính phủ quy định xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ; trừ điểm, phục hồi điểm giấy phép lái xe",
   "nguoi_ky": "Phạm Gia Túc",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -396,7 +396,12 @@
       "tieu_de": "Điều khoản chuyển tiếp",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "Trường hợp hành vi vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ xảy ra và kết thúc trước ngày Nghị định này có hiệu lực thi hành sau đó mới bị phát hiện hoặc đang xem xét giải quyết thì áp dụng nghị định đang có hiệu lực tại thời điểm thực hiện hành vi vi phạm để xử phạt.",
+        "Trường hợp hành vi vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ xảy ra và kết thúc trước ngày Nghị định này có hiệu lực thi hành sau đó mới bị phát hiện hoặc đang xem xét giải quyết thì áp dụng nghị định đang có hiệu lực tại thời điểm thực hiện hành vi vi phạm để xử phạt."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG daky] Phạm Gia Túc |"
       ]
     }
@@ -408,7 +413,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "168/2024/NĐ-C"
+      "so_ky_hieu": "168/2024/NĐ-CP",
+      "id": "congbao-43733"
     }
   ],
   "tinh_trang": "con_hieu_luc"

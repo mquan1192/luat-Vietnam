@@ -872,7 +872,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -3741,6 +3746,16 @@
       "loai": "huong_dan",
       "so_ky_hieu": "06/2007/QH12",
       "id": "vanban-51260"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2008/NĐ-CP",
+      "id": "vanban-79077"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2011/NĐ-CP",
+      "id": "congbao-2516"
     }
   ],
   "bi_tac_dong": [

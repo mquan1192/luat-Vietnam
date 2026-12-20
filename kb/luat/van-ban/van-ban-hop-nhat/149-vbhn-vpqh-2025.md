@@ -921,5 +921,7 @@ d) Các quy định khác của Pháp lệnh này có lợi cho người bị đ
 
 2. Đối với những vụ việc đã được Tòa án nhân dân cấp huyện giải quyết theo quy định của Pháp lệnh số 09/2014/UBTVQH13 mà có khiếu nại, kiến nghị, kháng nghị thì từ ngày 01 tháng 02 năm 2023 Tòa án nhân dân cấp tỉnh giải quyết theo Pháp lệnh số 09/2014/UBTVQH13, trừ các nội dung quy định tại các điểm a, b, c và d khoản 1 Điều này thì áp dụng quy định của Pháp lệnh này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 149/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 05 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

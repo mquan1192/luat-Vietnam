@@ -1150,7 +1150,12 @@
       "noi_dung": [
         "1. Nhiệm vụ lập quy hoạch di tích, quy hoạch di tích, điều chỉnh quy hoạch di tích, Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật, Thiết kế bản vẽ thi công tu bổ di tích đã được phê duyệt trước ngày Nghị định này có hiệu lực thì được tiếp tục thực hiện cho đến hết thời hạn quy định.",
         "2. Đối với Nhiệm vụ lập quy hoạch di tích, quy hoạch di tích, điều chỉnh quy hoạch di tích, Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật, Thiết kế bản vẽ thi công tu bổ di tích đang tiến hành lập thì phải thực hiện theo quy định của Nghị định này.",
-        "3. Dự án đầu tư xây dựng, cải tạo, nâng cấp công trình kiến trúc, hạ tầng kỹ thuật và trưng bày bảo tàng công lập đã được phê duyệt trước ngày Nghị định này có hiệu lực thì được tiếp tục thực hiện cho đến hết thời hạn quy định./.",
+        "3. Dự án đầu tư xây dựng, cải tạo, nâng cấp công trình kiến trúc, hạ tầng kỹ thuật và trưng bày bảo tàng công lập đã được phê duyệt trước ngày Nghị định này có hiệu lực thì được tiếp tục thực hiện cho đến hết thời hạn quy định./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Mai Văn Chính |"
       ]
     },
@@ -1662,6 +1667,18 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "166/2018/NĐ-CP",
+      "id": "congbao-27946"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2022/NĐ-CP",
+      "id": "congbao-37916"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

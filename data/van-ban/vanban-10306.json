@@ -245,7 +245,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các cấp và Thủ trưởng cơ quan, đơn vị, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các cấp và Thủ trưởng cơ quan, đơn vị, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "KT. thủ tướng",
         "Phó Thủ tướng",
@@ -267,7 +272,12 @@
         "- VPCP : BTCN, CÁC PCN, CÁC VỤ, CỤC,",
         "các đơn vị trực thuộc,",
         "- Lưu : Vụ I (4b), Văn thư.",
-        "bản kê khai tài sản",
+        "bản kê khai tài sản"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 13 ngày 30 /01/2002 về sửa đổi, bổ sung",
         "một số điềucủa Nghị định số 64/1998/NĐ-CP ngày 17/8/1998)",
         "* Họ và tên người kê khai:",
@@ -334,5 +344,13 @@
       "loai": "sua_doi",
       "so_ky_hieu": "64/1998/ND-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2007/NĐ-CP",
+      "id": "vanban-20998"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

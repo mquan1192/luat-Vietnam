@@ -2292,5 +2292,7 @@ _06/VBHN-VPQH · Chương XII_
 
 4. Ủy ban nhân dân cấp tỉnh có trách nhiệm rà soát diện tích rừng tự nhiên hiện có để đưa vào quy hoạch rừng đặc dụng, rừng phòng hộ, rừng sản xuất trong thời hạn 12 tháng kể từ ngày Luật này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 06/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

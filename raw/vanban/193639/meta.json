@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "193639",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=193639&classid=1",
+  "fetched_at": "2026-12-19T18:22:33.001693517Z",
+  "page_sha256": "b1592ae47e34a2a6bdb2b36ad66bd755520122c05bb86dcedf3410ed5d61c007",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/02/2018",
+    "Ngày hiệu lực": "25/03/2018",
+    "Người ký": "Nguyễn Ngọc Thiện",
+    "Số, ký hiệu": "13/2018/TT-BVHTTDL",
+    "Trích yếu": "Quy định về cơ sở vật chất, trang thiết bị và tập huấn nhân viên chuyên môn đối với môn Quyền anh"
+  },
+  "files": [
+    {
+      "name": "13-bvhttdl.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/05/13-bvhttdl.signed.pdf",
+      "path": "raw/vanban/193639/13-bvhttdl.signed.pdf",
+      "sha256": "2e952b92184363ce6b3e55123c78eb462b35a5ca079131d1d625a8ec9be0346b",
+      "bytes": 249436,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1054-bvhttdl.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/05/1054-bvhttdl.signed.pdf",
+      "path": "raw/vanban/193639/1054-bvhttdl.signed.pdf",
+      "sha256": "61b0c28bd3198b0dbeb2efd8acf0ef3610b98b1c26ffac9daef2488610ae0c35",
+      "bytes": 134626,
+      "content_type": "application/pdf"
+    }
+  ]
+}

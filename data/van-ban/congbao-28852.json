@@ -557,7 +557,12 @@
       "noi_dung": [
         "1. Nghị định có hiệu lực thi hành từ ngày 01 tháng 6 năm 2019 và áp dụng từ năm ngân sách 2019.",
         "2. Nghị định này thay thế Nghị định số 130/2013/NĐ-CP ngày 16 tháng 10 năm 2013 của Chính phủ về sản xuất và cung ứng sản phẩm, dịch vụ công ích và Quyết định số 39/2008/QĐ-TTg ngày 14 tháng 3 năm 2008 của Thủ tướng Chính phủ ban hành quy chế đấu thầu, đặt hàng, giao nhiệm vụ cung cấp dịch vụ sự nghiệp công sử dụng kinh phí ngân sách nhà nước.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG [daky] Nguyễn Xuân Phúc |"
       ]
     },
@@ -889,6 +894,17 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "130/2013/NĐ-CP",
+      "id": "congbao-2938"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "39/2008/QĐ-TT"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

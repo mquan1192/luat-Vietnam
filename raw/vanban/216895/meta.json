@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216895",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216895&classid=1",
+  "fetched_at": "2026-12-19T18:40:50.371775358Z",
+  "page_sha256": "165cbbf204add276ba42bbe4d194d71104ea02f222913a6c6b1f66ea25916de7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/02/2026",
+    "Ngày hiệu lực": "25/03/2026",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "02/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung, bãi bỏ một số điều của Thông tư số 57/2024/TT-BYT ngày 31 tháng 12 năm 2024 của Bộ trưởng Bộ Y tế quy định việc phân cấp giải quyết thủ tục hành chính trong lĩnh vực khám bệnh, chữa bệnh thuộc thẩm quyền quản lý của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "02-byt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/02-byt.pdf",
+      "path": "raw/vanban/216895/02-byt.pdf",
+      "sha256": "061f20949473602db7eadfdf210613b43006629014b4e0c27b761b016b427c7c",
+      "bytes": 610517,
+      "content_type": "application/pdf"
+    }
+  ]
+}

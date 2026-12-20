@@ -765,5 +765,7 @@ Trường hợp thời hạn bảo vệ bí mật nhà nước kết thúc trư�
 
 Trường hợp thời hạn bảo vệ bí mật nhà nước kết thúc sau thời điểm Luật này có hiệu lực thi hành thì bí mật nhà nước thuộc danh mục bí mật nhà nước được ban hành theo quy định của Luật này tiếp tục được bảo vệ đến hết thời hạn đã được xác định hoặc gia hạn; nếu không còn thuộc danh mục bí mật nhà nước thì phải giải mật theo quy định của Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 100/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

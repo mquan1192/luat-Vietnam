@@ -69,7 +69,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Nghị quyết này có hiệu lực kể từ ngày ký ban hành. Nghị quyết số 952/NQ-UBTVQH13 ngày 28 tháng 5 năm 2015 của Ủy ban Thường vụ Quốc hội hết hiệu lực kể từ ngày Nghị quyết này có hiệu lực./.",
+        "Nghị quyết này có hiệu lực kể từ ngày ký ban hành. Nghị quyết số 952/NQ-UBTVQH13 ngày 28 tháng 5 năm 2015 của Ủy ban Thường vụ Quốc hội hết hiệu lực kể từ ngày Nghị quyết này có hiệu lực./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |"
       ]
     }
@@ -77,6 +82,12 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "952/NQ-UBTVQH13"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

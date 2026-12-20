@@ -528,7 +528,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo và thay thế Nghị định số 49/1999/NĐ-CP ngày 08 tháng 7 năm 1999 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực kế toán.",
         "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức thi hành Nghị định này.",
-        "3. Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn thi hành Nghị định này./.",
+        "3. Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -558,11 +563,23 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "49/1999/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "39/2011/NĐ-CP",
       "id": "congbao-8330"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "105/2013/NĐ-CP",
+      "id": "congbao-8331"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

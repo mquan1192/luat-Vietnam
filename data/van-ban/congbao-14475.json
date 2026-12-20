@@ -121,10 +121,20 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2014.",
         "2. Bộ trưởng Bộ Tư pháp, Bộ trưởng Bộ Ngoại giao và Bộ trưởng Bộ Công an có trách nhiệm phối hợp trong việc tổ chức triển khai thi hành Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC CÁC MẪU GIẤY TỜ VỀ ĐĂNG KÝ XÁC ĐỊNH CÓ QUỐC TỊCH VIỆT NAM VÀ CẤP HỘ CHIẾU VIỆT NAM (Ban hành kèm theo Nghị định số 97/2014/NĐ-CP ngày 17 tháng 10 năm 2014 của Chính phủ) Mẫu số Tên mẫu Mẫu số 01 Sổ đăng ký xác định có quốc tịch Việt Nam Mẫu số 02 Trích lục về việc đã được xác định có quốc tịch Việt Nam Mẫu số 03 Tờ khai đăng ký xác định có quốc tịch Việt Nam và cấp Hộ chiếu Việt Nam Quyển số……… Mở ngày……. tháng….. năm……… Khóa ngày…. tháng….. năm….……",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC CÁC MẪU GIẤY TỜ VỀ ĐĂNG KÝ XÁC ĐỊNH CÓ QUỐC TỊCH VIỆT NAM VÀ CẤP HỘ CHIẾU VIỆT NAM (Ban hành kèm theo Nghị định số 97/2014/NĐ-CP ngày 17 tháng 10 năm 2014 của Chính phủ) Mẫu số Tên mẫu Mẫu số 01 Sổ đăng ký xác định có quốc tịch Việt Nam Mẫu số 02 Trích lục về việc đã được xác định có quốc tịch Việt Nam Mẫu số 03 Tờ khai đăng ký xác định có quốc tịch Việt Nam và cấp Hộ chiếu Việt Nam Quyển số……… Mở ngày……. tháng….. năm……… Khóa ngày…. tháng….. năm….……",
+      "noi_dung": [
         "CƠ QUAN THỰC HIỆN:....................................................",
         "ĐĂNG KÝ XÁC ĐỊNH CÓ QUỐC TỊCH VIỆT NAM",
         "SỔ",
@@ -213,6 +223,10 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "51/SL"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "24/2008/QH12",
       "id": "vanban-81141"
@@ -220,7 +234,18 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "78/2009/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "53/SL"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2020/NĐ-CP",
+      "id": "congbao-30687"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

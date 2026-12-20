@@ -458,7 +458,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 22 tháng 10 năm 2024.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; Thủ trưởng các cơ quan, tổ chức, cá nhân liên quan có trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; Thủ trưởng các cơ quan, tổ chức, cá nhân liên quan có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG y] Trần Hồng Hà |"
       ]
     },
@@ -724,5 +729,12 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2025/NĐ-CP",
+      "id": "congbao-44542"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

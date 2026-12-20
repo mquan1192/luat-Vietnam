@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22135",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22135&classid=1",
+  "fetched_at": "2026-12-20T00:18:15.100756371Z",
+  "page_sha256": "fbff4d99a63f1de0aafd4a77b737e586ab0bd8bacb77053d5cfd9cf16466f460",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "54/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường, thị trấn thuộc các quận Hải An, Lê Chân, Kiến An và huyện An Lão, thành phố Hải Phòng"
+  },
+  "files": [
+    {
+      "name": "22754_nd54cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22754_nd54cp.doc",
+      "path": "raw/vanban/22135/22754_nd54cp.doc",
+      "sha256": "cb89541195be5299bbfc937055bba8a49ea57f3205a03cb25267725149bb9884",
+      "bytes": 51712,
+      "content_type": "application/msword"
+    }
+  ]
+}

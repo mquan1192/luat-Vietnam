@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26965",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-28-2018-qd-ttg-26965.htm",
+  "fetched_at": "2026-12-19T17:49:09.575535534Z",
+  "page_sha256": "8127a6a83bc989d90b43e9d0fb312c902251d435dd91016d5b2a79cc3f4cdda1",
+  "attrs": {
+    "Công báo": "811 + 812",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/07/2018",
+    "Ngày hiệu lực": "06/09/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "28/2018/QĐ-TTg",
+    "Trích yếu": "về việc gửi, nhận văn bản điện tử giữa các cơ quan trong hệ thống hành chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/811-812-26963.htm",
+  "cong_bao_title": "Công báo số 811 + 812 ngày 2018-07-28",
+  "files": [
+    {
+      "name": "2018_811 + 812_28-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfMzDyjjNfsUp1jlBq7WhR7zFexHjtnfqZHz7VeHEFR7Sd8tyUKhUgwiSueVwDwkFlvJaUK8g7oD8WXWaGfNhOw~~&file_name=2018_811+%2b+812_28-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_811 + 812_28-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfMzDyjjNfsUp1jlBq7WhRzLI8gvWTAf7U0xo6DTXOOGFEZ9adDoJy87G_EhYz3GzgwVHMnubBfr7SZmBbdSlfA~~&file_name=2018_811+%2b+812_28-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26965/2018_811---812_28-2018-QĐ-TTg.doc",
+      "sha256": "55837e9017af1890d141356d72128ea057188da9c22fcda5aeecd1c0f772264a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

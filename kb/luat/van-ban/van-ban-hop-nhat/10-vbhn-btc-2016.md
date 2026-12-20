@@ -1830,6 +1830,8 @@ _10/VBHN-BTC · Chương III_
 
 Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.
 
+### Phần cuối
+
 BỘ TÀI CHÍNH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

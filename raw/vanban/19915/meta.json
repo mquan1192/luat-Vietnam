@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19915",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19915&classid=1",
+  "fetched_at": "2026-12-20T00:20:38.691474205Z",
+  "page_sha256": "5f2fa20c35f876d55d0fba51cfc1cc7e4e8d6c292c9e6581522376aa7174b808",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "02/2007/NQ-CP",
+    "Trích yếu": "Về việc chấm dứt hiệu lực của Nghị định số 81/2000/NĐ-CP ngày 29 tháng 12 năm 2000 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Nghĩa vụ lao động công ích"
+  },
+  "files": [
+    {
+      "name": "20494_nq2cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20494_nq2cp.doc",
+      "path": "raw/vanban/19915/20494_nq2cp.doc",
+      "sha256": "0bb60730ba8e14cc833d39aeb17685bb85ffe471d30b8f535370e884bb576833",
+      "bytes": 84992,
+      "content_type": "application/msword"
+    }
+  ]
+}

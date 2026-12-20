@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216772",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216772&classid=1",
+  "fetched_at": "2026-12-19T18:37:23.726087684Z",
+  "page_sha256": "2fa190d75d95e4683d8afd5e21e6125970f5fccff2fd115a6e244f2925b9d87a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/01/2026",
+    "Ngày hiệu lực": "22/01/2026",
+    "Người ký": "Đỗ Thành Trung",
+    "Số, ký hiệu": "05/2026/TT-BTC",
+    "Trích yếu": "Quy định về phân cấp trong hoạt động kiểm tra chuyên ngành trong một số lĩnh vực của Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "05-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/05-btc.pdf",
+      "path": "raw/vanban/216772/05-btc.pdf",
+      "sha256": "e21b135cde26ca49da0405deaf0832f047acaa5f20e55430838d85b85d2c1c97",
+      "bytes": 2311948,
+      "content_type": "application/pdf"
+    }
+  ]
+}

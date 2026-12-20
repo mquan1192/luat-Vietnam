@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21355",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21355&classid=1",
+  "fetched_at": "2026-12-20T00:18:35.837296350Z",
+  "page_sha256": "dc18f22364583e6d0a569928a9ef435aed01a4d8f9cbf1afd0b4b1f9c414264e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "43/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "21974_nd43cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21974_nd43cp.doc",
+      "path": "raw/vanban/21355/21974_nd43cp.doc",
+      "sha256": "1b0b02c6031468549ac35f3694d057fed4f522ccc28e9eb4610a1fdabdfa1011",
+      "bytes": 185856,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39283",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2023-qd-ktnn-39283.htm",
+  "fetched_at": "2026-12-19T17:36:19.644942068Z",
+  "page_sha256": "b470b1d02b5c12b6a6fc95412382a339d4cb41e066497ca8a2f45df9a751c4fa",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/04/2023",
+    "Ngày hiệu lực": "28/04/2023",
+    "Người ký": "Đặng Thế Vinh",
+    "Số, ký hiệu": "04/2023/QĐ-KTNN",
+    "Trích yếu": "bãi bỏ Quyết định số 02/2018/QĐ-KTNN ngày 26 tháng 11 năm 2018 của Tổng Kiểm toán nhà nước ban hành Quy trình kiểm toán Báo cáo quyết toán ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-39280.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2023-05-17",
+  "files": [
+    {
+      "name": "2023_705 + 706_04-2023-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_UIrEJg9dj4d_V9F8iaaEy1JJsvPo2duO7Ttztn-03tlU9zxKUNZZ60UMvPEPgQ9qE101q1PMQawt-gibh3pvA~~&file_name=2023_705+%2b+706_04-2023-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2023_705 + 706_04-2023-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_UIrEJg9dj4d_V9F8iaaE-KwhuoWyqQMrNVPWoQVLIPisqnWCRlXUaqVY7WRwhRN0CijeS7V2w-SyVSEc2Fdeg~~&file_name=2023_705+%2b+706_04-2023-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/39283/2023_705---706_04-2023-QĐ-KTNN.doc",
+      "sha256": "5166f3f0ef24f3f2928adfb19a80c95e021a40baf970c1653c7dbab4dfe527f7",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

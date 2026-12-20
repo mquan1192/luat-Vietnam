@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93404",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93404&classid=1",
+  "fetched_at": "2026-12-19T23:59:30.400199358Z",
+  "page_sha256": "dcb2d424d535dfd479ea36c76675618291e3044ddafe1c4a9b0d740f87f9e455",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "14/2010/NĐ-CP",
+    "Trích yếu": "Quy định về tổ chức, nhiệm vụ, quyền hạn và cơ chế phối hợp của Ban Chỉ đạo phòng, chống lụt, bão Trung ương, Ban Chỉ huy phòng, chống lụt bão và tìm kiếm cứu nạn các Bộ, ngành và địa phương"
+  },
+  "files": [
+    {
+      "name": "98121_nd14cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98121_nd14cp.doc",
+      "path": "raw/vanban/93404/98121_nd14cp.doc",
+      "sha256": "53cfd99ae2d3ce7753c316b129ba0b0c72a7ada0be5a43b26e3217733288eb3f",
+      "bytes": 203776,
+      "content_type": "application/msword"
+    }
+  ]
+}

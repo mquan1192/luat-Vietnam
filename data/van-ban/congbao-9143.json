@@ -410,7 +410,12 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Lao động - Thương binh và Xã hội có trách nhiệm hướng dẫn thi hành Nghị định này.",
         "2. Ủy ban nhân dân xã, phường, thị trấn có trách nhiệm tiếp nhận thông báo sử dụng lao động là người giúp việc gia đình và chấm dứt hợp đồng lao động; hỗ trợ giải quyết tranh chấp lao động khi người lao động hoặc người sử dụng lao động yêu cầu; tiếp nhận, giải quyết tố cáo của người lao động khi người sử dụng lao động có hành vi ngược đãi, quấy rối tình dục, cưỡng bức lao động hoặc có những hành vi khác vi phạm pháp luật; tổng hợp, báo cáo tình hình thực hiện pháp luật về lao động đối với lao động là người giúp việc gia đình trên địa bàn.",
-        "3. Các Bộ trưởng, Thủ trưởng các cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng các cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -428,5 +433,12 @@
       "id": "congbao-2771"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "145/2020/NĐ-CP",
+      "id": "congbao-32732"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

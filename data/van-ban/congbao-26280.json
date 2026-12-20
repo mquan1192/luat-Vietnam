@@ -402,7 +402,12 @@
         "b) Chưa phù hợp với các tiêu chí quy định tại Điều 5 Nghị định này, Ủy ban nhân dân cấp tỉnh chỉ đạo các cơ quan chức năng tổ chức thực hiện việc khắc phục.",
         "3. Đối với những hồ sơ đã được cơ quan nhà nước có thẩm quyền tiếp nhận để giải quyết các chính sách theo quy định tại Nghị định số 66/2006/NĐ-CP ngày 07 tháng 7 năm 2006 trước ngày Nghị định này có hiệu lực thì được giải quyết theo quy định của pháp luật tại thời điểm tiếp nhận.",
         "4. Nghị định không hỗ trợ cho các đối tượng đã được hỗ trợ từ các chương trình khác trùng với các chương trình quy định tại Nghị định này.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -410,6 +415,12 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2006/NĐ-CP"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

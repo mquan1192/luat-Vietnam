@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191510",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191510&classid=1",
+  "fetched_at": "2026-12-19T18:24:50.083362216Z",
+  "page_sha256": "7360c521674653eda7bfd84a3e3956a5bb7c47248609350734994f1ff58ff4c3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "198/2017/TT-BQP",
+    "Trích yếu": "Ban hành Quy trình kiểm định kỹ thuật an toàn đối với Cáp và quang cẩu tên lửa sử dụng trong Bộ Quốc phòng (QTKĐ 02:2017/BQP)"
+  },
+  "files": [
+    {
+      "name": "198-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/198-bqp.signed.pdf",
+      "path": "raw/vanban/191510/198-bqp.signed.pdf",
+      "sha256": "6f81fd9369aa400c043dced671b5a36e92ded1e5a254e5e1231a493c762724c9",
+      "bytes": 541559,
+      "content_type": "application/pdf"
+    }
+  ]
+}

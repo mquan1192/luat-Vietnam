@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "34700",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=34700&classid=1",
+  "fetched_at": "2026-12-20T00:14:34.826695746Z",
+  "page_sha256": "cb92bb07e2c4671d58aa8968caaee75c6a498f5b4d0e48a1c3563c10af4335f4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "37/2007/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Lạng Sơn"
+  },
+  "files": [
+    {
+      "name": "36139_nq37cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/36139_nq37cp.doc",
+      "path": "raw/vanban/34700/36139_nq37cp.doc",
+      "sha256": "1cc67540ca4f5b0493ffd1a8900b1228d255d6c2f656cd398ae587b9a84c61e6",
+      "bytes": 428032,
+      "content_type": "application/msword"
+    }
+  ]
+}

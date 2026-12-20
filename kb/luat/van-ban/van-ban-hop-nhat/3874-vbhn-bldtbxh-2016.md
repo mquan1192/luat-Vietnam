@@ -282,6 +282,8 @@ Dạy nghề, các trường trung cấp nghề, trường cao đẳng nghề, t
 
 Trong quá trình thực hiện, nếu có vướng mắc, đề nghị phản ánh kịp thời về Bộ Lao động - Thương binh và Xã hội để nghiên cứu, giải quyết./.
 
+### Phần cuối
+
 BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21195",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21195&classid=1",
+  "fetched_at": "2026-12-20T00:19:03.254605401Z",
+  "page_sha256": "5ab9f26c86bbebb82b24b90dbb09c43b4cbdc353b3866e5614a4f46261be5a32",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "18/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Cao Bằng"
+  },
+  "files": [
+    {
+      "name": "21814_nq18cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21814_nq18cp.doc",
+      "path": "raw/vanban/21195/21814_nq18cp.doc",
+      "sha256": "dc535eedb0ded188f894953032bbad914f183503e1531ed951d1c5dab799f113",
+      "bytes": 366080,
+      "content_type": "application/msword"
+    }
+  ]
+}

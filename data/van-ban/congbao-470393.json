@@ -637,7 +637,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài chính hướng dẫn và tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     },
@@ -840,6 +845,26 @@
       "loai": "huong_dan",
       "so_ky_hieu": "145/2025/QH15",
       "id": "congbao-468705"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "126/2025/NĐ-CP",
+      "id": "congbao-45055"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "128/2015/NĐ-CP",
+      "id": "congbao-18331"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "56/2021/NĐ-CP",
+      "id": "congbao-33789"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2013/NĐ-CP",
+      "id": "congbao-3560"
     }
   ],
   "tinh_trang": "con_hieu_luc"

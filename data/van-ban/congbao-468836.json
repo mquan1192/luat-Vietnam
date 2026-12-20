@@ -465,10 +465,20 @@
         "4. Cơ quan được Bộ trưởng Bộ Nông nghiệp và Môi trường giao giải quyết thủ tục hành chính trong lĩnh vực chăn nuôi và thú y thực hiện kiểm tra, giảm kiểm tra chất lượng thức ăn chăn nuôi nhập khẩu đang thực hiện trực tuyến trên Cổng thông tin Một cửa quốc gia đến hết ngày 31 tháng 12 năm 2026.",
         "Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thực hiện kiểm tra, giảm kiểm tra chất lượng thức ăn chăn nuôi nhập khẩu từ ngày 01 tháng 01 năm 2027. Trường hợp Ủy ban nhân dân cấp tỉnh có hệ thống chuyên ngành kết nối Cổng thông tin Một cửa quốc gia để kiểm tra, giảm kiểm tra chất lượng thức ăn chăn nuôi nhập khẩu trước ngày 31 tháng 12 năm 2026 thì Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức kiểm tra, giảm kiểm tra chất lượng thức ăn chăn nuôi nhập khẩu kể từ ngày kết nối.",
         "5. Cơ quan được Bộ trưởng Bộ Nông nghiệp và Môi trường giao giải quyết thủ tục hành chính trong lĩnh vực chăn nuôi và thú y thẩm định để công bố, công bố lại, thay đổi thông tin sản phẩm thức ăn bổ sung đang thực hiện trực tuyến trên Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường đến hết ngày 31 tháng 12 năm 2026.",
-        "Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thẩm định để công bố, công bố lại, thay đổi thông tin sản phẩm thức ăn bổ sung từ ngày 01 tháng 01 năm 2027. Trường hợp Ủy ban nhân dân cấp tỉnh có hệ thống chuyên ngành kết nối Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường để công bố, công bố lại, thay đổi thông tin sản phẩm thức ăn bổ sung trước ngày 31 tháng 12 năm 2026 thì Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thẩm định để công bố, công bố lại, thay đổi thông tin sản phẩm thức ăn bổ sung kể từ ngày kết nối.",
-        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |",
-        "Phụ lục I",
-        "CÁC BIỂU MẪU VỀ CHĂN NUÔI",
+        "Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thẩm định để công bố, công bố lại, thay đổi thông tin sản phẩm thức ăn bổ sung từ ngày 01 tháng 01 năm 2027. Trường hợp Ủy ban nhân dân cấp tỉnh có hệ thống chuyên ngành kết nối Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường để công bố, công bố lại, thay đổi thông tin sản phẩm thức ăn bổ sung trước ngày 31 tháng 12 năm 2026 thì Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thẩm định để công bố, công bố lại, thay đổi thông tin sản phẩm thức ăn bổ sung kể từ ngày kết nối."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "CÁC BIỂU MẪU VỀ CHĂN NUÔI",
+      "noi_dung": [
         "(Kèm theo Nghị định số 32/2026/NĐ-CP",
         "ngày 21 tháng 01 năm 2026 của Chính phủ)",
         "| Tên biểu mẫu | Ghi chú |",
@@ -711,9 +721,13 @@
         "9. Kết luận của Đoàn đánh giá:.........................................................................",
         "10. Ý kiến của cơ sở:............................................................................................",
         "Biên bản đã được đọc lại cho các bên cùng nghe và thống nhất ký tên. Biên bản được lập thành 04 bản, mỗi bên giữ 02 bản có giá trị pháp lý như nhau.",
-        "| ĐẠI DIỆN CƠ SỞ CHĂN NUÔI | ĐẠI DIỆN ĐOÀN ĐÁNH GIÁ |",
-        "Phụ lục",
-        "BẢNG NỘI DUNG ĐÁNH GIÁ ĐIỀU KIỆN CHĂN NUÔI",
+        "| ĐẠI DIỆN CƠ SỞ CHĂN NUÔI | ĐẠI DIỆN ĐOÀN ĐÁNH GIÁ |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "BẢNG NỘI DUNG ĐÁNH GIÁ ĐIỀU KIỆN CHĂN NUÔI",
+      "noi_dung": [
         "(Kèm theo Biên bản đánh giá điều kiện chăn nuôi số:..../BB-ĐKCN)",
         "____________",
         "| STT | Chỉ tiêu đánh giá | Kết quả | Diễn giải kết quả đánh giá, hành động và thời gian khắc phục điểm không đạt |",
@@ -1301,8 +1315,13 @@
         "3. Cửa khẩu nhập khẩu: ……………………..……………………………..",
         "4. Các sản phẩm xử lý chất thải chăn nuôi nêu trên chỉ được dùng làm mẫu giới thiệu hội chợ, triển lãm/nghiên cứu/khảo nghiệm/làm mẫu phân tích tại phòng thử nghiệm/để sản xuất, gia công nhằm mục đích xuất khẩu không được sử dụng vào bất kỳ mục đích nào khác.",
         "5. Mẫu sản phẩm sau khi trưng bày và giới thiệu sản phẩm tại hội chợ, triển lãm/nghiên cứu/làm mẫu phân tích tại phòng thử nghiệm phải được xử lý theo quy định của pháp luật.",
-        "| Nơi nhận: - Như trên; - Cơ quan Hải quan nơi đăng ký; - Lưu: VT,... | QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ (Ký, ghi rõ họ tên và đóng dấu) |",
-        "Phụ lục IA",
+        "| Nơi nhận: - Như trên; - Cơ quan Hải quan nơi đăng ký; - Lưu: VT,... | QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ (Ký, ghi rõ họ tên và đóng dấu) |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IA",
+      "noi_dung": [
         "CÁC BIỂU MẪU VỀ THUỐC THÚ Y",
         "(Kèm theo Nghị định số: 32/2026/NĐ-CP",
         "ngày 21 tháng 01 năm 2026 của Chính phủ)",
@@ -2152,8 +2171,13 @@
         "|  | ĐẠI DIỆN TỔ CHỨC, CÁ NHÂN (Ký, ghi rõ họ tên và đóng dấu (nếu có)) |",
         "Ghi chú:",
         "(*) Cơ quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao giải quyết thủ tục hành chính;",
-        "(**) Văn bản quy phạm pháp luật hiện hành.",
-        "Phụ lục IB",
+        "(**) Văn bản quy phạm pháp luật hiện hành."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IB",
+      "noi_dung": [
         "CÁC BIỂU MẪU VỀ HÀNH NGHỀ THÚ Y",
         "(Kèm theo Nghị định số 32/2026/NĐ-CP",
         "ngày 21 tháng 01 năm 2026 của Chính phủ)",

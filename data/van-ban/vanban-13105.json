@@ -362,7 +362,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "Bộ Lao động - Thương binh và Xã hội, Bộ Công an, Bộ Tài chính, Bộ Tư pháp và các Bộ, ngành liên quan trong phạm vi chức năng, nhiệm vụ và quyền hạn của mình có trách nhiệm phối hợp hướng dẫn, kiểm tra việc thực hiện Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. Chính phủ",
         "thủ tướng",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -385,7 +390,12 @@
         "Người phát ngôn của Thủ tướng Chính phủ,",
         "các Vụ, Cục, các đơn vị trực thuộc,",
         "- LƯU: VX (5B), VT.",
-        "Mẫu số 1",
+        "Mẫu số 1"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "| UBND tỉnh, thành phố sở LĐTBXH .......................... _________ |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc ________________________________________________________________ |",
         "| SỐ : /QĐ-SLĐTBXH |  | Hà Nội, ngày....... tháng ....... năm ....... | TH. |",
         "Quyết định",
@@ -446,5 +456,13 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2009/NĐ-CP",
+      "id": "vanban-91266"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

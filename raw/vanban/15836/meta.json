@@ -1,0 +1,74 @@
+{
+  "source": "vanban",
+  "id": "15836",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15836&classid=1",
+  "fetched_at": "2026-12-20T00:23:58.781801565Z",
+  "page_sha256": "32392a06e7d3be0c4f972a688ceefb40d19c86333971990ee22425e42a0e2976",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "90/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành Luật Nhà ở"
+  },
+  "files": [
+    {
+      "name": "16335_nd90cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16335_nd90cp1.doc",
+      "path": "raw/vanban/15836/16335_nd90cp1.doc",
+      "sha256": "40caad8683501fc6a5da5bfb23e51be2f48c32083e43a098646dc633ab021aca",
+      "bytes": 321024,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "16336_nd90cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16336_nd90cp2.doc",
+      "path": "raw/vanban/15836/16336_nd90cp2.doc",
+      "sha256": "810064bfb03c148730e5aee0ba0b27b6fbff5e86568f429a1d7702fe3b5b976a",
+      "bytes": 201728,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "16337_nd90cp3.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16337_nd90cp3.doc",
+      "path": "raw/vanban/15836/16337_nd90cp3.doc",
+      "sha256": "f667556db0f354e2ac51a0e0167feed9ca2e17e973738d49addfbe50767b481e",
+      "bytes": 67584,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "16338_nd90cp4.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16338_nd90cp4.doc",
+      "path": "raw/vanban/15836/16338_nd90cp4.doc",
+      "sha256": "b5de3f65fcaad98324b58731041eafc8abe3739e22c9aa200df388317d01889f",
+      "bytes": 82944,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "16339_nd90cp5.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16339_nd90cp5.doc",
+      "path": "raw/vanban/15836/16339_nd90cp5.doc",
+      "sha256": "c4d2d284ea5b6a9f7765db7a50e45c55fd557bb1f08bfb17d366be49efb1f1a6",
+      "bytes": 94720,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "16340_nd90cp6.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16340_nd90cp6.doc",
+      "path": "raw/vanban/15836/16340_nd90cp6.doc",
+      "sha256": "78eae8e158292cdd5d5b6afd350be509ef9f5a75c5c4008b8df88e2bd76b969e",
+      "bytes": 154112,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "16341_nd90cp7.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16341_nd90cp7.doc",
+      "path": "raw/vanban/15836/16341_nd90cp7.doc",
+      "sha256": "f5407e667ae5bc71455c9a02904c703f7c8eadd775fc1eb62dcb59dc4c4a654b",
+      "bytes": 82432,
+      "content_type": "application/msword"
+    }
+  ]
+}

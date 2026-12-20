@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212396",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212396&classid=1",
+  "fetched_at": "2026-12-19T18:06:02.576789319Z",
+  "page_sha256": "c731dd8592cfce24d50638af6b58f1d05325c193bdc470b06d57845ef3e24466",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "15/02/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "97/2024/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 10/2005/TT-BTC ngày 02 tháng 02 năm 2005 của Bộ trưởng Bộ Tài chính; bãi bỏ một số quy định tại Thông tư số 343/2016/TT-BTC ngày 30 tháng 12 năm 2016 và Thông tư số 61/2017/TT-BTC ngày 15 tháng 6 năm 2017 của Bộ trưởng Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "97-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/97-btc.pdf",
+      "path": "raw/vanban/212396/97-btc.pdf",
+      "sha256": "e88aae352c27a0511d8f85c9e1d4f7b400f6afa2233d2ac744a2158d86dea5cd",
+      "bytes": 763514,
+      "content_type": "application/pdf"
+    }
+  ]
+}

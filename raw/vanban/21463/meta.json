@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21463",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21463&classid=1",
+  "fetched_at": "2026-12-20T00:18:29.668648601Z",
+  "page_sha256": "73346e7f4c486a13f7fc0bd5219773324973b368345d92a017e411800d84889d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "46/2007/NĐ-CP",
+    "Trích yếu": "Quy định chế độ tài chính đối với doanh nghiệp bảo hiểm và doanh nghiệp môi giới bảo hiểm"
+  },
+  "files": [
+    {
+      "name": "22082_nd46cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/22082_nd46cp.doc",
+      "path": "raw/vanban/21463/22082_nd46cp.doc",
+      "sha256": "0881b6aef62ca6fc463be2a70e81ceac17bc03c5a8cdd9db48391a109254709a",
+      "bytes": 121856,
+      "content_type": "application/msword"
+    }
+  ]
+}

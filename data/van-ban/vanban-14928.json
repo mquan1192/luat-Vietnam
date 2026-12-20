@@ -70,7 +70,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. chính phủ",
         "thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -107,5 +112,13 @@
       "loai": "sua_doi",
       "so_ky_hieu": "63/1998/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "160/2006/NĐ-CP",
+      "id": "vanban-19098"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

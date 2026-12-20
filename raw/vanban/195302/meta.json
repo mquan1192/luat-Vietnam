@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "195302",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195302&classid=1",
+  "fetched_at": "2026-12-19T18:19:54.699639496Z",
+  "page_sha256": "9e34575f76b6f4a78a47f95446eaaf91abd82b5c2c150a80db925d92153cc5c4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/10/2018",
+    "Ngày hiệu lực": "25/11/2018",
+    "Người ký": "Ngô Xuân Lịch",
+    "Số, ký hiệu": "151/2018/TT-BQP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi đua, khen thưởng trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "151-2018-tt-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/11/151-2018-tt-bqp.pdf",
+      "path": "raw/vanban/195302/151-2018-tt-bqp.pdf",
+      "sha256": "c7ec9cb3f01f29499c8eff4c6b3c1639d247ef07f6b31032bc77fa5e6aeb57c6",
+      "bytes": 4826244,
+      "content_type": "application/pdf"
+    }
+  ]
+}

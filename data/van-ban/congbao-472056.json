@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-11-30",
   "ngay_hieu_luc": "2026-12-01",
-  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CР ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CP ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền",
   "nguoi_ky": "Nguyễn Văn Thắng",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -111,7 +111,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 12 năm 2026.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     }
@@ -127,7 +132,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "19/2023/NĐ-C"
+      "so_ky_hieu": "19/2023/NĐ-CP",
+      "id": "congbao-39281"
     }
   ],
   "tinh_trang": "con_hieu_luc"

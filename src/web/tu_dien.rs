@@ -157,53 +157,296 @@ fn trich(s: &str) -> String {
     format!("\"{}\"", s.replace('"', ""))
 }
 
-/// Viết lại truy vấn thường (chỉ chữ, số, khoảng trắng) thành truy vấn Tantivy có nhóm đồng nghĩa.
-/// Trả `None` nếu không có cụm nào trong từ điển (giữ nguyên truy vấn).
+/// Khái niệm có cụm gõ dài nhất khớp tại vị trí `i` của truy vấn (đã gập dấu), kèm số từ khớp.
+fn khop_tai(gp: &[String], i: usize) -> Option<(usize, &'static KhaiNiem)> {
+    let mut best: Option<(usize, &KhaiNiem)> = None;
+    for k in tu_dien() {
+        for g in &k.go {
+            let n = g.len();
+            if i + n <= gp.len()
+                && gp[i..i + n] == g[..]
+                && best.map(|(m, _)| n > m).unwrap_or(true)
+            {
+                best = Some((n, k));
+            }
+        }
+    }
+    best
+}
+
+/// Phần truy vấn Tantivy cho một cụm khớp từ điển: nhóm `("gõ"^2 OR "văn bản" OR "rộng"^0.3)`,
+/// hoặc chỉ cụm gõ khi từ điển không thêm được gì.
+fn nhom(k: &KhaiNiem, go: &str) -> (String, Option<MoRong>) {
+    let go_gap = gap(go);
+    let mut nhom = vec![format!("{}^2", trich(go))];
+    let mut them = Vec::new();
+    for v in &k.van_ban {
+        if gap(v) != go_gap {
+            nhom.push(trich(v));
+            them.push(v.clone());
+        }
+    }
+    for r in &k.rong {
+        if gap(r) != go_gap {
+            nhom.push(format!("{}^0.3", trich(r)));
+            them.push(r.clone());
+        }
+    }
+    if them.is_empty() {
+        (trich(go), None)
+    } else {
+        (
+            format!("({})", nhom.join(" OR ")),
+            Some(MoRong {
+                go: go.to_string(),
+                them,
+            }),
+        )
+    }
+}
+
+/// Cụm hỏi, từ đệm của câu hỏi đời thường. Văn bản pháp luật không viết những cụm này ("cách tính
+/// lương hưu" được viết là "mức lương hưu hằng tháng"), nên bắt chúng phải khớp sẽ loại mất điều
+/// luật đúng. Viết không dấu, cụm dài đứng trước cụm ngắn cùng đầu.
+const CUM_HOI: &[&str] = &[
+    "cho toi hoi",
+    "cho em hoi",
+    "xin hoi",
+    "nhu the nao",
+    "the nao",
+    "ra sao",
+    "lam sao",
+    "bao nhieu phan tram",
+    "bao nhieu tien",
+    "la bao nhieu",
+    "bao nhieu",
+    "bao lau",
+    "can nhung giay to gi",
+    "can giay to gi",
+    "gom nhung gi",
+    "can nhung gi",
+    "la gi",
+    "gi",
+    "khi nao",
+    "luc nao",
+    "nao",
+    "co duoc khong",
+    "duoc khong",
+    "co phai",
+    "co can",
+    "co bi",
+    "hay khong",
+    "moi nhat",
+    "hien nay",
+    "hien hanh",
+    "may",
+];
+/// Từ nối: chỉ bỏ khi câu từ 4 từ trở lên và vẫn còn hơn hai từ khác.
+const TU_NOI: &[&str] = &[
+    "thi", "la", "khi", "ve", "cua", "va", "nhung", "cac", "phai",
+];
+/// Từ chỉ ý hỏi ("thủ tục ly hôn", "điều kiện kết hôn", "mức phạt"): có trong điều thì điều đó lên
+/// trên, nhưng không bắt buộc, vì điều luật trả lời câu hỏi thường không nhắc lại chính từ này
+/// (Điều 56 "Ly hôn theo yêu cầu của một bên" không có chữ "thủ tục").
+const TU_Y_HOI: &[&str] = &[
+    "thu tuc",
+    "trinh tu",
+    "ho so",
+    "dieu kien",
+    "quy dinh",
+    "muc",
+];
+/// "cách" đứng đầu câu là từ hỏi ("cách tính ..."), trừ khi đi với các từ này ("cách ly", "cách chức").
+const SAU_CACH: &[&str] = &["ly", "chuc", "mang", "thuc", "am", "nhiet", "dien", "tan"];
+
+/// Kết quả phân tích một truy vấn thường (chỉ chữ, số, khoảng trắng).
+#[derive(Debug, Default, Clone, PartialEq, Eq)]
+pub struct PhanTich {
+    /// Các phần của truy vấn Tantivy, theo thứ tự gõ: từ lẻ hoặc nhóm đồng nghĩa trong ngoặc.
+    pub phan: Vec<String>,
+    /// Các từ giữ lại, đúng như gõ (để cộng điểm cụm và cặp từ đứng liền).
+    pub tu: Vec<String>,
+    /// Các cụm đã mở rộng theo từ điển.
+    pub mo_rong: Vec<MoRong>,
+    /// Cụm hỏi, từ đệm đã bỏ, đúng như gõ.
+    pub da_bo: Vec<String>,
+    /// Từ chỉ ý hỏi ("thủ tục", "điều kiện"): không bắt buộc, có thì cộng điểm. Không nằm trong
+    /// `phan`; vẫn nằm trong `tu`.
+    pub tuy: Vec<String>,
+}
+
+/// Số từ của cụm hỏi bắt đầu tại `i`, 0 nếu không có. `ban[j]` = từ `j` đã thuộc cụm từ điển
+/// hoặc đã bỏ (không xét lại).
+fn cum_hoi_tai(gp: &[String], ban: &[bool], i: usize) -> usize {
+    let n = gp.len();
+    let ranh = |len: usize| i + len <= n && ban[i..i + len].iter().all(|b| !*b);
+    let mut best = 0;
+    for c in CUM_HOI {
+        let w: Vec<&str> = c.split(' ').collect();
+        if w.len() > best
+            && ranh(w.len())
+            && gp[i..i + w.len()]
+                .iter()
+                .map(String::as_str)
+                .eq(w.iter().copied())
+        {
+            best = w.len();
+        }
+    }
+    if best > 0 {
+        return best;
+    }
+    // "không" cuối câu hỏi: "... có cần bằng lái không".
+    if i == n - 1 && n >= 4 && gp[i] == "khong" {
+        return 1;
+    }
+    // Năm trong câu hỏi ("tuổi nghỉ hưu năm 2026"): người hỏi cần quy định đang áp dụng, và thứ tự
+    // kết quả đã ưu tiên văn bản mới, còn hiệu lực.
+    if gp[i] == "nam"
+        && ranh(2)
+        && gp[i + 1].len() == 4
+        && gp[i + 1].starts_with("20")
+        && gp[i + 1].chars().all(|c| c.is_ascii_digit())
+    {
+        return 2;
+    }
+    if i == 0 && n >= 2 && gp[0] == "cach" && !SAU_CACH.contains(&gp[1].as_str()) {
+        // "cách tính lương hưu": văn bản viết "Mức lương hưu hằng tháng ... được tính như sau", nên
+        // "tính" cũng thôi bắt buộc (xem `phan_tich`, phần từ chỉ ý hỏi).
+        return if n >= 3 && gp[1] == "tinh" && ranh(2) {
+            2
+        } else {
+            1
+        };
+    }
+    0
+}
+
+/// Phân tích truy vấn thường: nhận cụm trong từ điển trước (cụm dài nhất), rồi bỏ cụm hỏi và từ đệm
+/// ở các từ còn lại. Không còn từ nào thì giữ nguyên mọi từ.
+pub fn phan_tich(q: &str) -> PhanTich {
+    let goc: Vec<&str> = q.split_whitespace().collect();
+    let gp: Vec<String> = goc.iter().map(|w| gap(w)).collect();
+    let n = goc.len();
+    // 1. Cụm từ điển: khop[i] = (số từ, khái niệm) cho cụm bắt đầu tại i.
+    let mut khop: Vec<Option<(usize, &KhaiNiem)>> = vec![None; n];
+    let mut ban = vec![false; n];
+    let mut i = 0;
+    while i < n {
+        match khop_tai(&gp, i) {
+            Some((len, k)) => {
+                khop[i] = Some((len, k));
+                ban[i..i + len].iter_mut().for_each(|b| *b = true);
+                i += len;
+            }
+            None => i += 1,
+        }
+    }
+    // 2. Cụm hỏi và từ đệm ở phần còn lại.
+    let mut bo = vec![false; n];
+    let mut da_bo = Vec::new();
+    let mut i = 0;
+    while i < n {
+        let len = if ban[i] { 0 } else { cum_hoi_tai(&gp, &ban, i) };
+        if len > 0 {
+            da_bo.push(goc[i..i + len].join(" "));
+            for j in i..i + len {
+                bo[j] = true;
+                ban[j] = true;
+            }
+            i += len;
+        } else {
+            i += 1;
+        }
+    }
+    if n >= 4 {
+        for i in 0..n {
+            let con = bo.iter().filter(|b| !**b).count();
+            if !ban[i] && con > 2 && TU_NOI.contains(&gp[i].as_str()) {
+                bo[i] = true;
+                da_bo.push(goc[i].to_string());
+            }
+        }
+    }
+    if bo.iter().all(|b| *b) {
+        bo.iter_mut().for_each(|b| *b = false);
+        da_bo.clear();
+    }
+    // 3. Từ chỉ ý hỏi: không bắt buộc, miễn là còn ít nhất một phần bắt buộc khác.
+    let mut y = vec![0usize; n];
+    for i in 0..n {
+        if ban[i] {
+            continue;
+        }
+        for c in TU_Y_HOI {
+            let w: Vec<&str> = c.split(' ').collect();
+            if i + w.len() <= n
+                && ban[i..i + w.len()].iter().all(|b| !*b)
+                && gp[i..i + w.len()]
+                    .iter()
+                    .map(String::as_str)
+                    .eq(w.iter().copied())
+            {
+                y[i] = w.len();
+            }
+        }
+    }
+    let la_y: Vec<bool> = {
+        let mut v = vec![false; n];
+        for (i, dai) in y.iter().enumerate() {
+            v[i..i + dai].fill(true);
+        }
+        v
+    };
+    let con_bat_buoc = (0..n).any(|i| !bo[i] && !la_y[i]);
+    // 4. Dựng các phần theo thứ tự gõ.
+    let cach_tinh = da_bo.iter().any(|c| gap(c) == "cach tinh");
+    let mut pt = PhanTich {
+        da_bo,
+        ..PhanTich::default()
+    };
+    // Hỏi "cách tính X": điều trả lời thường mang tên "Mức X" và có chữ "tính" trong nội dung.
+    if cach_tinh {
+        pt.tuy.extend(["mức".to_string(), "tính".to_string()]);
+    }
+    let mut i = 0;
+    while i < n {
+        if let Some((len, k)) = khop[i] {
+            let go = goc[i..i + len].join(" ");
+            let (p, m) = nhom(k, &go);
+            pt.phan.push(p);
+            pt.mo_rong.extend(m);
+            pt.tu.extend(goc[i..i + len].iter().map(|s| s.to_string()));
+            i += len;
+        } else if y[i] > 0 && con_bat_buoc {
+            pt.tuy.push(trich(&goc[i..i + y[i]].join(" ")));
+            pt.tu.extend(goc[i..i + y[i]].iter().map(|s| s.to_string()));
+            i += y[i];
+        } else {
+            if !bo[i] {
+                pt.phan.push(goc[i].to_string());
+                pt.tu.push(goc[i].to_string());
+            }
+            i += 1;
+        }
+    }
+    pt
+}
+
+/// Viết lại truy vấn thường (chỉ chữ, số, khoảng trắng) thành truy vấn Tantivy có nhóm đồng nghĩa,
+/// không bỏ cụm hỏi. Trả `None` nếu không có cụm nào trong từ điển (giữ nguyên truy vấn).
 pub fn mo_rong(q: &str) -> Option<(String, Vec<MoRong>)> {
     let goc: Vec<&str> = q.split_whitespace().collect();
     let gp: Vec<String> = goc.iter().map(|w| gap(w)).collect();
-    let td = tu_dien();
     let mut phan: Vec<String> = Vec::new();
     let mut ghi: Vec<MoRong> = Vec::new();
     let mut i = 0;
     while i < goc.len() {
-        // Cụm dài nhất khớp tại vị trí i.
-        let mut best: Option<(usize, &KhaiNiem)> = None;
-        for k in td {
-            for g in &k.go {
-                let n = g.len();
-                if i + n <= gp.len()
-                    && gp[i..i + n] == g[..]
-                    && best.map(|(m, _)| n > m).unwrap_or(true)
-                {
-                    best = Some((n, k));
-                }
-            }
-        }
-        match best {
+        match khop_tai(&gp, i) {
             Some((n, k)) => {
-                let go = goc[i..i + n].join(" ");
-                let go_gap = gp[i..i + n].join(" ");
-                let mut nhom = vec![format!("{}^2", trich(&go))];
-                let mut them = Vec::new();
-                for v in &k.van_ban {
-                    if gap(v) != go_gap {
-                        nhom.push(trich(v));
-                        them.push(v.clone());
-                    }
-                }
-                for r in &k.rong {
-                    if gap(r) != go_gap {
-                        nhom.push(format!("{}^0.3", trich(r)));
-                        them.push(r.clone());
-                    }
-                }
-                if them.is_empty() {
-                    phan.push(trich(&go));
-                } else {
-                    phan.push(format!("({})", nhom.join(" OR ")));
-                    ghi.push(MoRong { go, them });
-                }
+                let (p, m) = nhom(k, &goc[i..i + n].join(" "));
+                phan.push(p);
+                ghi.extend(m);
                 i += n;
             }
             None => {
@@ -214,6 +457,8 @@ pub fn mo_rong(q: &str) -> Option<(String, Vec<MoRong>)> {
     }
     (!ghi.is_empty()).then(|| (phan.join(" "), ghi))
 }
+
+pub use crate::build::la_tinh;
 
 #[cfg(test)]
 mod tests {
@@ -254,5 +499,60 @@ mod tests {
         assert_eq!(ghi[0].go, "xe máy");
         assert_eq!(ghi[1].go, "vượt đèn đỏ");
         assert!(mo_rong("thời hạn sử dụng đất").is_none());
+    }
+
+    #[test]
+    fn bo_cum_hoi() {
+        let p = phan_tich("cách tính lương hưu");
+        assert_eq!(p.tu, ["lương", "hưu"]);
+        assert_eq!(p.da_bo, ["cách tính"]);
+        assert_eq!(p.tuy, ["mức", "tính"]);
+        assert_eq!(phan_tich("cách xin giấy phép xây dựng").da_bo, ["cách"]);
+        // "cách" trong từ ghép hoặc không đứng đầu câu thì giữ.
+        assert!(phan_tich("cách ly y tế").da_bo.is_empty());
+        assert!(phan_tich("cải cách tiền lương").da_bo.is_empty());
+        let p = phan_tich("thời gian thử việc tối đa bao lâu");
+        assert_eq!(p.da_bo, ["bao lâu"]);
+        assert_eq!(p.tu.len(), 6);
+        let p = phan_tich("tuoi nghi huu nam 2026");
+        assert_eq!(p.da_bo, ["nam 2026"]);
+        // Chỉ có cụm hỏi: giữ nguyên, không tìm rỗng.
+        let p = phan_tich("như thế nào");
+        assert!(p.da_bo.is_empty());
+        assert_eq!(p.phan.len(), 3);
+    }
+
+    #[test]
+    fn tu_dien_truoc_cum_hoi() {
+        // "khi" là từ nối nhưng nằm trong cụm từ điển thì không bỏ; từ điển vẫn mở rộng.
+        let p = phan_tich("xe máy điện có cần bằng lái không");
+        assert_eq!(p.da_bo, ["có cần", "không"]);
+        assert_eq!(p.mo_rong.len(), 2, "{p:?}");
+        assert_eq!(p.phan.len(), 2, "{p:?}");
+        // Không có cụm hỏi, không có trong từ điển: các phần là từng từ.
+        let p = phan_tich("thời hạn sử dụng đất");
+        assert!(p.da_bo.is_empty() && p.mo_rong.is_empty() && p.tuy.is_empty());
+        assert_eq!(p.phan, p.tu);
+    }
+
+    #[test]
+    fn tu_y_hoi_khong_bat_buoc() {
+        let p = phan_tich("điều kiện kết hôn");
+        assert_eq!(p.tuy, ["\"điều kiện\""]);
+        assert_eq!(p.tu.len(), 4);
+        assert!(!p.phan.iter().any(|x| x == "điều" || x == "kiện"), "{p:?}");
+        // Chỉ có từ chỉ ý hỏi: vẫn bắt buộc, không tìm rỗng.
+        let p = phan_tich("thủ tục");
+        assert!(p.tuy.is_empty());
+        assert_eq!(p.phan, ["thủ", "tục"]);
+    }
+
+    #[test]
+    fn doi_chu_kirin() {
+        assert_eq!(la_tinh("436/2026/NĐ-C\u{420}"), "436/2026/NĐ-CP");
+        assert!(matches!(
+            la_tinh("436/2026/NĐ-CP"),
+            std::borrow::Cow::Borrowed(_)
+        ));
     }
 }

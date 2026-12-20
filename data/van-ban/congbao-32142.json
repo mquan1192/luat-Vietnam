@@ -1274,7 +1274,12 @@
       "noi_dung": [
         "1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, tổ chức do Chính phủ, Thủ tướng Chính phủ thành lập mà không phải là đơn vị sự nghiệp công lập, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm chỉ đạo người đứng đầu các cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý khi tuyển dụng, sử dụng, quản lý viên chức phải thực hiện đúng quy định tại Nghị định này và các quy định khác có liên quan.",
         "2. Trường hợp tổ chức, cá nhân có vi phạm trong công tác tuyển dụng, sử dụng, quản lý viên chức thì tùy theo tính chất, mức độ của hành vi vi phạm cấp có thẩm quyền xem xét xử lý theo quy định của Đảng và của pháp luật.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./"
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -1640,12 +1645,29 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "161/2018/NĐ-CP",
+      "id": "congbao-27727"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2012/NĐ-CP",
+      "id": "congbao-49"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "85/2023/NĐ-CP",
       "id": "congbao-40684"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "259/2026/NĐ-CP",
+      "id": "congbao-469993"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -558,10 +558,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 90/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đăng ký tham gia điều trị nghiện chất dạng thuốc phiện bằng thuốc thay thế Mẫu số 02 Giấy tiếp nhận điều trị nghiện chất dạng thuốc phiện Mẫu số 03 Đơn đề nghị chuyển tiếp điều trị nghiện chất dạng thuốc phiện bằng thuốc thay thế Mẫu số 04 Bản tóm tắt bệnh án điều trị nghiện chất dạng thuốc phiện bằng thuốc thay thế Mẫu số 05 Đơn đề nghị công bố đủ điều kiện điều trị nghiện chất dạng thuốc phiện bằng thuốc thay thế Mẫu số 06 Danh sách nhân sự làm việc tại cơ sở điều trị Mẫu số 07 Bản kê khai trang thiết bị của cơ sở điều trị Mẫu số 08 Phiếu tiếp nhận hồ sơ công bố đủ điều kiện điều trị nghiện chất dạng thuốc phiện Mẫu số 01 Ảnh 4cm x 6cm",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 90/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đăng ký tham gia điều trị nghiện chất dạng thuốc phiện bằng thuốc thay thế Mẫu số 02 Giấy tiếp nhận điều trị nghiện chất dạng thuốc phiện Mẫu số 03 Đơn đề nghị chuyển tiếp điều trị nghiện chất dạng thuốc phiện bằng thuốc thay thế Mẫu số 04 Bản tóm tắt bệnh án điều trị nghiện chất dạng thuốc phiện bằng thuốc thay thế Mẫu số 05 Đơn đề nghị công bố đủ điều kiện điều trị nghiện chất dạng thuốc phiện bằng thuốc thay thế Mẫu số 06 Danh sách nhân sự làm việc tại cơ sở điều trị Mẫu số 07 Bản kê khai trang thiết bị của cơ sở điều trị Mẫu số 08 Phiếu tiếp nhận hồ sơ công bố đủ điều kiện điều trị nghiện chất dạng thuốc phiện Mẫu số 01 Ảnh 4cm x 6cm",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "ĐƠN ĐĂNG KÝ",
@@ -695,5 +705,19 @@
   "linh_vuc": [
     "Y tế, dược, thực phẩm"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2012/NĐ-CP",
+      "id": "congbao-2419"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "141/2024/NĐ-CP",
+      "id": "congbao-43066"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219533",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219533&classid=1",
+  "fetched_at": "2026-12-19T16:50:52.397063250Z",
+  "page_sha256": "fdf02789fcfe7d86e97610a74c353110b9ae17ae1bacc645ec830678b8dfca93",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Tòa án nhân dân tối cao, Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/09/2026",
+    "Ngày hiệu lực": "01/11/2026",
+    "Người ký": "Mai Lương Khôi, Nguyễn Văn Tiến, Nguyễn Đức Thái",
+    "Số, ký hiệu": "02/2026/TTLT-TANDTC-VKSNDTC-BTP",
+    "Trích yếu": "Quy định về thống kê giám định tư pháp trong hoạt động tố tụng dân sự, tố tụng hành chính"
+  },
+  "files": [
+    {
+      "name": "02-ttlt-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/02-ttlt-btp.signed.pdf",
+      "path": "raw/vanban/219533/02-ttlt-btp.signed.pdf",
+      "sha256": "dbabdab03c4f6eb34d74697d52f6b01a0eb9c8a84691b89958431705a4cc23c8",
+      "bytes": 7089481,
+      "content_type": "application/pdf"
+    }
+  ]
+}

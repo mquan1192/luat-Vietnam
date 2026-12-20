@@ -97,7 +97,12 @@
         "1. Bộ trưởng Bộ Công an chủ trì, phối hợp với Bộ Tài chính và các cơ quan liên quan hướng dẫn thi hành Nghị định này; lập dự toán và thực hiện chế độ trợ cấp khó khăn đột xuất đối với gia đình, thân nhân của hạ sĩ quan, chiến sĩ quy định tại Nghị định này.",
         "2. Bộ Tài chính có trách nhiệm phối hợp với Bộ Công an trong công tác lập và thực hiện dự toán ngân sách nhà nước theo quy định của Luật ngân sách nhà nước để đảm bảo thực hiện chế độ, chính sách quy định tại Nghị định này.",
         "3. Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm chỉ đạo, tổ chức thực hiện chế độ miễn học phí quy định tại Nghị định này đối với con của hạ sĩ quan, chiến sĩ cư trú trên địa bàn.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -110,8 +115,9 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "54/2008/NĐ-CP"
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2008/NĐ-CP",
+      "id": "vanban-64137"
     }
   ],
   "bi_tac_dong": [

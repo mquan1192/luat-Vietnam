@@ -1891,6 +1891,8 @@ _12/VBHN-VPQH · Chương IX_
 
 Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi chức năng, nhiệm vụ của mình quy định chi tiết, hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 XÁC THỰC VĂN BẢN HỢP NHẤT CHỦ NHIỆM
 
 Nguyễn Hạnh Phúc Luật số 20/2012/QH13 sửa đổi, bổ sung một số điều của Luật Luật sư, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.

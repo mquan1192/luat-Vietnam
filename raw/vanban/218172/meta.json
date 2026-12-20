@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218172",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218172&classid=1",
+  "fetched_at": "2026-12-19T18:34:03.622442783Z",
+  "page_sha256": "ef3a3bf58c2809de91a498ef370fd35c624b3c5869aa8bc3120338de223ad2ba",
+  "attrs": {
+    "Cơ quan ban hành": "Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2026",
+    "Ngày hiệu lực": "03/07/2026",
+    "Người ký": "Nguyễn Huy Tiến",
+    "Số, ký hiệu": "10/2026/TT-VKSTC",
+    "Trích yếu": "Quy định chế độ cấp phát trang phục, phù hiệu, cấp hiệu đối với công chức, viên chức và người lao động khác của Viện kiểm sát nhân dân"
+  },
+  "files": [
+    {
+      "name": "10-vkstc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/10-vkstc.pdf",
+      "path": "raw/vanban/218172/10-vkstc.pdf",
+      "sha256": "f4a5fae3d4b6a1dc5739168e3a6552a3dc08e9e1150c36e237738dd5f7705a48",
+      "bytes": 1092816,
+      "content_type": "application/pdf"
+    }
+  ]
+}

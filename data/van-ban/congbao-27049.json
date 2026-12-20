@@ -80,7 +80,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -160,5 +165,12 @@
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "403/NQ-CP",
+      "id": "congbao-46788"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

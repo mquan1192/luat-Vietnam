@@ -1,0 +1,713 @@
+{
+  "id": "vanban-15243",
+  "so_ky_hieu": "52/2006/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2006-05-19",
+  "trich_yeu": "Nghị đinh về phát hành trái phiếu doanh nghiệp",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15243&classid=1",
+    "fetched_at": "2026-12-20T00:24:12.529832748Z",
+    "page_sha256": "0f3f6e6ac2fa68d7c5cc33e5f67e33253fcf4998b896c33594133c2962dfc78a",
+    "files": [
+      {
+        "name": "15756_nd52cp.rtf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15756_nd52cp.rtf",
+        "path": "raw/vanban/15243/15756_nd52cp.rtf",
+        "sha256": "96f8d7d12e5970f9a490dff78d97911d945e9d9f964b674812fb5fd5ca8ae048",
+        "bytes": 167936,
+        "content_type": "text/rtf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/52-2006-nd-cp.md",
+  "so_dieu": 51,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ___ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số : 52/2006/NĐ-CP | ______________________________________________ |",
+        "|  | Hà Nội, ngày 19 tháng 5 năm 2006 |",
+        "NGHỊ ĐỊNH",
+        "Về phát hành trái phiếu doanh nghiệp",
+        "____",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Doanh nghiệp ngày 29 tháng 11 năm 2005;",
+        "Căn cứ Luật Đầu tư ngày 29 tháng 11 năm 2005;",
+        "Căn cứ Luật các Tổ chức tín dụng ngày 12 tháng 12 năm 1997; Luật sửa đổi, bổ sung một số điều của Luật các Tổ chức tín dụng ngày 15 tháng 6 năm 2004;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH :"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "QUY ĐỊNH CHUNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Nghị định này quy định việc phát hành trái phiếu riêng lẻ của các loại hình doanh nghiệp bao gồm: công ty cổ phần, công ty nhà nước trong thời gian chuyển đổi thành công ty trách nhiệm hữu hạn hoặc công ty cổ phần theo quy định của Luật Doanh nghiệp và doanh nghiệp có vốn đầu tư nước ngoài trên phạm vi lãnh thổ nước Cộng hoà xã hội chủ nghĩa Việt Nam.",
+        "2. Phát hành trái phiếu bổ sung vốn tự có của các tổ chức tín dụng thuộc sở hữu Nhà nước thực hiện theo quy định tại khoản 3 Điều 19, khoản 3 Điều 46, khoản 1 Điều 47 Nghị định này.",
+        "3. Phát hành trái phiếu của doanh nghiệp được Chính phủ bảo lãnh, phát hành trái phiếu ra công chúng không thuộc phạm vi điều chỉnh của Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Giải thích từ ngữ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong Nghị định này, các từ ngữ sau đây được hiểu như sau:",
+        "1. Trái phiếu doanh nghiệp (sau đây gọi tắt là trái phiếu) là một loại chứng khoán nợ do doanh nghiệp phát hành, xác nhận nghĩa vụ trả cả gốc và lãi của doanh nghiệp phát hành đối với người sở hữu trái phiếu.",
+        "2. Trái phiếu chuyển đổi là loại trái phiếu có thể chuyển đổi thành cổ phiếu phổ thông của cùng một tổ chức phát hành theo các điều kiện đã được xác định trong phương án phát hành.",
+        "3. Trái phiếu không chuyển đổi là loại trái phiếu không có khả năng chuyển đổi thành cổ phiếu.",
+        "4. Trái phiếu có bảo đảm là loại trái phiếu được bảo đảm thanh toán toàn bộ hoặc một phần gốc, lãi khi đến hạn bằng tài sản của tổ chức phát hành hoặc bên thứ ba hoặc bảo lãnh thanh toán của tổ chức tài chính, tín dụng.",
+        "5. Trái phiếu không có bảo đảm là loại trái phiếu không được bảo đảm thanh toán toàn bộ hoặc một phần gốc, lãi bằng tài sản của tổ chức phát hành hoặc bên thứ ba hoặc bảo lãnh thanh toán của tổ chức tài chính tín dụng.",
+        "6. Phát hành trái phiếu là việc bán trái phiếu lần đầu cho các đối tượng mua.",
+        "7. Phát hành trái phiếu riêng lẻ là các trường hợp phát hành trái phiếu không phải phát hành ra công chúng theo quy định của pháp luật về chứng khoán và thị trường chứng khoán.",
+        "8. Tổ chức phát hành là doanh nghiệp thực hiện phát hành trái phiếu theo quy định của Nghị định này.",
+        "9. Bảo lãnh phát hành là việc tổ chức bảo lãnh phát hành cam kết với tổ chức phát hành về việc thực hiện các thủ tục trước khi phát hành trái phiếu, phân phối trái phiếu cho các nhà đầu tư, nhận mua trái phiếu để bán lại hoặc mua số trái phiếu còn lại chưa phân phối hết.",
+        "10. Đại lý phát hành là các tổ chức thực hiện việc bán trái phiếu cho nhà đầu tư theo sự uỷ quyền của tổ chức phát hành.",
+        "11. Đại lý thanh toán là các tổ chức thực hiện thanh toán gốc, lãi trái phiếu khi đến hạn theo sự uỷ quyền của tổ chức phát hành.",
+        "12. Đấu thầu trái phiếu là việc lựa chọn các tổ chức, cá nhân tham gia dự thầu, đáp ứng đủ yêu cầu của tổ chức phát hành.",
+        "13. Đấu thầu cạnh tranh lãi suất là việc các tổ chức, cá nhân tham gia đấu thầu đưa ra các mức lãi suất dự thầu của mình để tổ chức phát hành hoặc tổ chức được uỷ quyền lựa chọn mức lãi suất trúng thầu.",
+        "14. Đấu thầu không cạnh tranh lãi suất là việc các tổ chức, cá nhân tham gia đấu thầu không đưa ra mức lãi suất dự thầu mà đăng ký mua trái phiếu theo mức lãi suất trúng thầu được xác định theo kết quả của đấu thầu cạnh tranh lãi suất.",
+        "15. Chứng quyền là loại chứng khoán phát hành kèm theo trái phiếu, xác nhận quyền của người sở hữu trái phiếu được mua một khối lượng cổ phiếu phổ thông nhất định theo các điều kiện đã xác định.",
+        "16. Tỷ lệ chuyển đổi trái phiếu thành cổ phiếu là số lượng cổ phiếu phổ thông mà chủ sở hữu trái phiếu nhận được khi thực hiện chuyển đổi một trái phiếu thành cổ phiếu.",
+        "17. Thời hạn chuyển đổi trái phiếu là khoảng thời gian kể từ khi tổ chức phát hành bắt đầu thực hiện việc chuyển đổi trái phiếu đến khi kết thúc việc chuyển đổi trái phiếu.",
+        "18. Cầm cố trái phiếu là việc chủ sở hữu trái phiếu giao trái phiếu của mình cho tổ chức, cá nhân khác nắm giữ để bảo đảm thực hiện nghĩa vụ dân sự.",
+        "19. Tổ chức định mức tín nhiệm là pháp nhân có chức năng đánh giá về mức độ uy tín của doanh nghiệp và khả năng thanh toán gốc, lãi trái phiếu của một tổ chức phát hành trong suốt kỳ hạn của trái phiếu.",
+        "20. Lưu ký trái phiếu là việc người sở hữu trái phiếu thực hiện ký gửi trái phiếu của mình tại một tổ chức được phép lưu giữ, bảo quản trái phiếu để tổ chức này thực hiện các quyền đối với trái phiếu cho người sở hữu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nguyên tắc phát hành trái phiếu",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Doanh nghiệp phát hành trái phiếu theo nguyên tắc tự vay, tự trả và tự chịu trách nhiệm về hiệu quả sử dụng vốn vay.",
+        "2. Các hoạt động phát hành trái phiếu phải đảm bảo công khai, minh bạch, công bằng, bảo vệ quyền và lợi ích hợp pháp của các nhà đầu tư.",
+        "3. Việc phát hành trái phiếu phải tuân thủ các quy định của Nghị định này và các quy định khác của pháp luật liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Mục đích sử dụng tiền thu từ phát hành trái phiếu:",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Thực hiện các dự án đầu tư.",
+        "2. Cơ cấu lại các khoản vay trung và dài hạn.",
+        "3. Tăng quy mô vốn hoạt động."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Đồng tiền phát hành, thanh toán",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trái phiếu doanh nghiệp được phát hành và thanh toán bằng đồng Việt Nam.",
+        "Đối với trái phiếu của các tổ chức tín dụng, đồng tiền phát hành, thanh toán bằng đồng Việt Nam và ngoại tệ thực hiện theo quy định của Ngân hàng Nhà nước Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Hình thức trái phiếu",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trái phiếu được phát hành dưới hình thức chứng chỉ, bút toán ghi sổ hoặc dữ liệu điện tử."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Mệnh giá trái phiếu",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trái phiếu doanh nghiệp có mệnh giá tối thiểu là 100.000 đồng (một trăm ngàn đồng). Các mệnh giá khác là bội số của 100.000 đồng.",
+        "Các loại mệnh giá của trái phiếu do doanh nghiệp phát hành quyết định cho từng đợt phát hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Đối tượng mua trái phiếu doanh nghiệp",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Đối tượng mua trái phiếu doanh nghiệp là các tổ chức, cá nhân Việt Nam; người Việt Nam định cư ở nước ngoài; các tổ chức và cá nhân nước ngoài.",
+        "2. Các đối tượng là tổ chức của Việt Nam không được sử dụng kinh phí do ngân sách nhà nước cấp để mua trái phiếu doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Lãi suất trái phiếu",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Căn cứ mức độ uy tín của doanh nghiệp, hiệu quả của dự án đầu tư và tình hình thị trường tài chính, tiền tệ, doanh nghiệp phát hành trái phiếu quyết định lãi suất trái phiếu cho từng đợt phát hành.",
+        "2. Lãi suất trái phiếu có thể xác định cố định cho cả kỳ hạn trái phiếu hoặc thả nổi trên thị trường.",
+        "Trường hợp phát hành trái phiếu với lãi suất thả nổi, tổ chức phát hành công bố mức lãi suất tham chiếu để làm căn cứ xác định lãi suất phải trả cho người sở hữu trái phiếu.",
+        "3. Trái phiếu được thanh toán lãi theo các phương thức:",
+        "a) Thanh toán lãi định kỳ;",
+        "b) Thanh toán lãi ngay khi phát hành;",
+        "c) Thanh toán một lần cùng với tiền gốc khi đến hạn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Phạm vi giao dịch của trái phiếu",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Trái phiếu doanh nghiệp được tự do chuyển nhượng, cho, tặng, để lại thừa kế hoặc sử dụng để chiết khấu, thế chấp, cầm cố trong các quan hệ tín dụng theo quy định hiện hành của pháp luật.",
+        "Doanh nghiệp không được sử dụng trái phiếu do chính doanh nghiệp phát hành để chiết khấu, thế chấp, cầm cố trong các quan hệ tín dụng.",
+        "2. Việc giao dịch trái phiếu trên thị trường tiền tệ; niêm yết, đăng ký, lưu ký và giao dịch trái phiếu tại các các Trung tâm giao dịch Chứng khoán (Sở Giao dịch chứng khoán) được thực hiện theo các quy định của pháp luật liên quan.",
+        "3. Không được sử dụng trái phiếu để thay thế tiền trong lưu thông và thực hiện các nghĩa vụ tài chính với Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Mua lại trái phiếu trước hạn",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Tổ chức phát hành được mua lại trái phiếu đã phát hành trước hạn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Lưu ký, ký gửi trái phiếu",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Chủ sở hữu trái phiếu được lưu ký trái phiếu tại các tổ chức được phép lưu ký chứng khoán hoặc ký gửi tại các tổ chức tín dụng để bảo quản theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Trách nhiệm của tổ chức phát hành trái phiếu",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Sử dụng tiền thu từ phát hành trái phiếu theo đúng mục đích đã cam kết với các nhà đầu tư.",
+        "2. Thanh toán đầy đủ, đúng hạn gốc, lãi trái phiếu khi đến hạn.",
+        "3. Thực hiện đầy đủ nghĩa vụ công bố thông tin và chịu trách nhiệm về tính chính xác, trung thực của các thông tin đã công bố.",
+        "4. Thực hiện đầy đủ trách nhiệm cam kết với tổ chức bảo lãnh phát hành, đại lý phát hành, đại lý thanh toán và tổ chức được ủy quyền đấu thầu trái phiếu.",
+        "5. Thực hiện chế độ quản lý tài chính, báo cáo và kế toán thống kê theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Quyền lợi của người mua trái phiếu",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Được tổ chức phát hành bảo đảm thanh toán đầy đủ, đúng hạn gốc và lãi trái phiếu khi đến hạn.",
+        "2. Được dùng trái phiếu để chuyển nhượng, cho, tặng, để lại thừa kế, chiết khấu, thế chấp và cầm cố trong các quan hệ dân sự theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Giải quyết thanh toán trái phiếu trong trường hợp mất hoặc bị hư hỏng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Trái phiếu không ghi tên bị mất hoặc bị rách nát, hư hỏng, không còn giữ được hình dạng, nội dung ban đầu sẽ không được thanh toán.",
+        "2. Trái phiếu ghi tên bị mất hoặc rách nát, hư hỏng, nếu người làm mất trái phiếu chứng minh được quyền sở hữu trái phiếu của mình và trái phiếu đó chưa bị lợi dụng thanh toán sẽ được tổ chức phát hành thanh toán khi đến hạn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Xử lý hành vi làm giả trái phiếu",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Mọi hành vi lợi dụng hoặc làm giả trái phiếu, tuỳ theo tính chất mức độ vi phạm sẽ bị xử lý theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "ĐIỀU KIỆN VÀ THẨM QUYỀN QUYẾT ĐỊNH PHÁT HÀNH TRÁI PHIẾU"
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Điều kiện phát hành trái phiếu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Doanh nghiệp phát hành trái phiếu khi có đủ các điều kiện sau:",
+        "1. Là doanh nghiệp thuộc đối tượng quy định tại khoản 1 Điều 1 Nghị định này.",
+        "2. Có thời gian hoạt động tối thiểu là 01 năm kể từ ngày doanh nghiệp chính thức đi vào hoạt động.",
+        "3. Có báo cáo tài chính của năm liền kề trước năm phát hành được kiểm toán.",
+        "4. Kết quả hoạt động sản xuất, kinh doanh năm liền kề năm phát hành phải có lãi.",
+        "5. Có phương án phát hành trái phiếu được tổ chức, cá nhân có thẩm quyền thông qua."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Phương án phát hành trái phiếu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Phương án phát hành trái phiếu do tổ chức phát hành xây dựng để làm cơ sở tổ chức phát hành trái phiếu và công bố công khai cho các nhà đầu tư biết.",
+        "2. Nội dung của phương án phát hành trái phiếu, gồm:",
+        "a) Mục đích phát hành trái phiếu;",
+        "b) Các thông tin về ngành nghề, lĩnh vực kinh doanh và kết quả hoạt động của doanh nghiệp;",
+        "c) Khối lượng, kỳ hạn, lãi suất trái phiếu phát hành;",
+        "d) Tỷ lệ chuyển đổi, thời hạn chuyển đổi, biên độ biến động giá cổ phiếu (đối với trường hợp phát hành trái phiếu chuyển đổi);",
+        "đ) Phương thức phát hành trái phiếu và các tổ chức tham gia bảo lãnh phát hành, bảo lãnh thanh toán, đại lý phát hành, đại lý thanh toán trái phiếu;",
+        "e) Địa điểm bán trái phiếu và thanh toán gốc, lãi trái phiếu;",
+        "g) Kế hoạch bố trí nguồn thanh toán gốc, lãi trái phiếu;",
+        "h) Các cam kết khác đối với người sở hữu trái phiếu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Thông qua phương án phát hành trái phiếu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Đại hội cổ đông thông qua phương án phát hành trái phiếu chuyển đổi. Tổng giám đốc (Giám đốc) doanh nghiệp tổ chức thực hiện phương án phát hành trái phiếu.",
+        "2. Hội đồng quản trị, Hội đồng thành viên hoặc đại diện chủ sở hữu vốn thông qua phương án phát hành trái phiếu không có khả năng chuyển đổi. Tổng giám đốc (Giám đốc) doanh nghiệp tổ chức thực hiện phương án phát hành trái phiếu.",
+        "3. Đối với trái phiếu bổ sung vốn tự có do các tổ chức tín dụng thuộc sở hữu nhà nước và trái phiếu của các doanh nghiệp nhà nước (kể cả công ty nhà nước, công ty cổ phần nhà nước, Công ty trách nhiệm hữu hạn nhà nước một thành viên, Công ty trách nhiệm hữu hạn nhà nước có từ hai thành viên trở lên trong thời gian chuyển đổi theo quy định), phương án phát hành trái phiếu phải được Bộ Tài chính chấp thuận."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "CÁC LOẠI TRÁI PHIẾU DOANH NGHIỆP",
+      "noi_dung": [
+        "Mục I",
+        "TRÁI PHIẾU CHUYỂN ĐỔI"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Đối tượng phát hành trái phiếu chuyển đổi",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Trái phiếu chuyển đổi do công ty cổ phần phát hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Nguyên tắc phát hành trái phiếu chuyển đổi",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Công khai tại thời điểm phát hành các thông tin về điều kiện chuyển đổi, thời hạn chuyển đổi, tỷ lệ chuyển đổi trái phiếu, biên độ biến động giá cổ phiếu, mục đích sử dụng nguồn thu từ phát hành trái phiếu và các quyền lợi khác của người sở hữu trái phiếu.",
+        "2. Đảm bảo tỷ lệ tham gia của bên nước ngoài trong các doanh nghiệp Việt Nam theo quy định của Thủ tướng Chính phủ trong từng thời kỳ.",
+        "3. Tổng mức phát hành không vượt hạn mức phát hành được duyệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Thời hạn chuyển đổi trái phiếu",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Thời hạn chuyển đổi trái phiếu do tổ chức phát hành xác định và công bố công khai cho các nhà đầu tư biết khi phát hành trái phiếu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Tỷ lệ chuyển đổi trái phiếu",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Tỷ lệ chuyển đổi trái phiếu do tổ chức phát hành xác định tại thời điểm phát hành.",
+        "2. Tại thời điểm thực hiện chuyển đổi trái phiếu, giá cổ phiếu biến động vượt quá biên độ biến động giá cổ phiếu được công bố khi phát hành trái phiếu, chủ sở hữu doanh nghiệp có quyền điều chỉnh tỷ lệ chuyển đổi trái phiếu cho phù hợp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "tieu_de": "Bảo đảm thanh toán cho trái phiếu chuyển đổi",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Trái phiếu chuyển đổi có thể là trái phiếu có bảo đảm hoặc trái phiếu không có bảo đảm.",
+        "2. Trái phiếu được bảo đảm theo các phương thức:",
+        "a) Bảo lãnh thanh toán của các tổ chức tài chính, tín dụng;",
+        "b) Bảo đảm bằng tài sản của tổ chức phát hành;",
+        "c) Bảo đảm bằng tài sản của bên thứ ba.",
+        "3. Bộ Tài chính quy định cụ thể việc bảo đảm thanh toán của trái phiếu phát hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Chứng quyền phát hành kèm theo trái phiếu chuyển đổi",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Chứng quyền phát hành kèm theo trái phiếu chuyển đổi xác nhận quyền của người sở hữu trái phiếu được mua một số lượng cổ phiếu phổ thông nhất định của tổ chức phát hành theo các điều kiện đã xác định.",
+        "2. Tổ chức phát hành công khai các thông tin có liên quan đến quyền mua cổ phiếu phổ thông của người sở hữu chứng quyền khi phát hành trái phiếu, bao gồm:",
+        "a) Điều kiện được mua cổ phiếu phổ thông của người sở hữu chứng quyền.",
+        "b) Số lượng cổ phiếu được mua của từng đơn vị chứng quyền.",
+        "c) Các quyền lợi và trách nhiệm khác của người nắm giữ chứng quyền.",
+        "Mục II",
+        "TRÁI PHIẾU KHÔNG CHUYỂN ĐỔI"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Đối tượng phát hành trái phiếu không chuyển đổi",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Doanh nghiệp nhà nước.",
+        "2. Công ty cổ phần.",
+        "3. Công ty trách nhiệm hữu hạn.",
+        "4. Doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "tieu_de": "Nguyên tắc phát hành trái phiếu không chuyển đổi",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Công khai mục đích sử dụng nguồn thu từ phát hành trái phiếu.",
+        "2. Tổng mức phát hành không vượt hạn mức phát hành được duyệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "tieu_de": "Bảo đảm thanh toán cho trái phiếu không chuyển đổi",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Trái phiếu không chuyển đổi có thể là trái phiếu có bảo đảm hoặc trái phiếu không có bảo đảm.",
+        "Việc bảo đảm thanh toán cho trái phiếu không chuyển đổi được thực hiện theo quy định tại Điều 24 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "tieu_de": "Chứng quyền phát hành kèm theo trái phiếu không chuyển đổi",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Chỉ có các công ty cổ phần mới được phát hành chứng quyền kèm theo trái phiếu không có khả năng chuyển đổi.",
+        "2. Việc phát hành chứng quyền kèm theo trái phiếu không chuyển đổi được thực hiện theo quy định tại Điều 25 Nghị định này."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "PHƯƠNG THỨC PHÁT HÀNH TRÁI PHIẾU",
+      "noi_dung": [
+        "Mục I",
+        "BẢO LÃNH PHÁT HÀNH TRÁI PHIẾU"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "30",
+      "tieu_de": "Tổ chức bảo lãnh phát hành trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Tổ chức bảo lãnh phát hành trái phiếu doanh nghiệp gồm các công ty chứng khoán và các định chế tài chính khác theo quy định của pháp luật.",
+        "2. Bộ Tài chính quy định tiêu chuẩn của tổ chức bảo lãnh phát hành trái phiếu và công bố công khai hàng năm để doanh nghiệp phát hành trái phiếu và các tổ chức bảo lãnh phát hành trái phiếu thực hiện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "31",
+      "tieu_de": "Phương thức bảo lãnh phát hành trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Việc bảo lãnh phát hành trái phiếu doanh nghiệp có thể do một hoặc một số tổ chức đồng thời thực hiện.",
+        "2. Trường hợp nhiều tổ chức cùng thực hiện bảo lãnh phát hành trái phiếu, thực hiện theo phương thức đồng bảo lãnh phát hành trái phiếu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "32",
+      "tieu_de": "Phí bảo lãnh phát hành trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Phí bảo lãnh phát hành trái phiếu do tổ chức phát hành thoả thuận với tổ chức nhận bảo lãnh phát hành.",
+        "2. Phí bảo lãnh phát hành trái phiếu được tính vào chi phí phát hành trái phiếu và hạch toán vào chi phí kinh doanh hoặc giá trị dự án, công trình sử dụng nguồn thu từ phát hành trái phiếu.",
+        "Mục II",
+        "ĐẠI LÝ PHÁT HÀNH TRÁI PHIẾU"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "33",
+      "tieu_de": "Tổ chức đại lý phát hành trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Tổ chức đại lý phát hành trái phiếu là các công ty chứng khoán, tổ chức tín dụng và các định chế tài chính khác theo quy định của pháp luật.",
+        "2. Bộ Tài chính quy định tiêu chuẩn của tổ chức làm đại lý phát hành trái phiếu doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "34",
+      "tieu_de": "Phương thức đại lý phát hành trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Tổ chức phát hành trái phiếu có thể uỷ thác cho một hoặc một số tổ chức cùng làm nhiệm vụ đại lý phát hành trái phiếu.",
+        "2. Đại lý phát hành thực hiện bán trái phiếu cho các nhà đầu tư theo đúng cam kết với tổ chức phát hành. Trường hợp không bán hết, đại lý được trả lại cho tổ chức phát hành số trái phiếu còn lại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "35",
+      "tieu_de": "Phí đại lý phát hành trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Phí đại lý phát hành trái phiếu do tổ chức phát hành thoả thuận với đại lý phát hành trái phiếu.",
+        "2. Phí đại lý phát hành trái phiếu được tính vào chi phí phát hành trái phiếu và hạch toán vào chi phí kinh doanh hoặc giá trị dự án, công trình sử dụng nguồn thu từ phát hành trái phiếu.",
+        "Mục III",
+        "ĐẤU THẦU TRÁI PHIẾU"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "36",
+      "tieu_de": "Phương thức đấu thầu trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Tổ chức phát hành trái phiếu được lựa chọn các phương thức đấu thầu sau:",
+        "1. Đấu thầu trực tiếp tại doanh nghiệp phát hành trái phiếu.",
+        "2. Đấu thầu thông qua các tổ chức tài chính trung gian.",
+        "3. Đầu thầu thông qua Trung tâm giao dịch chứng khoán (Sở Giao dịch chứng khoán)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "37",
+      "tieu_de": "Nguyên tắc đấu thầu trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Bí mật về thông tin của các tổ chức, cá nhân tham gia dự thầu.",
+        "2. Bảo đảm sự bình đẳng giữa các tổ chức, cá nhân tham gia đấu thầu.",
+        "3. Cạnh tranh về lãi suất giữa các tổ chức, cá nhân tham gia đấu thầu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "38",
+      "tieu_de": "Đối tượng tham gia đấu thầu trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Đối tượng tham gia đấu thầu trái phiếu là các tổ chức, cá nhân quy định tại Điều 8 Nghị định này.",
+        "2. Các đối tượng tham gia đấu thầu trái phiếu thông qua Trung tâm Giao dịch chứng khoán (Sở Giao dịch chứng khoán) phải đáp ứng đủ các điều kiện theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "39",
+      "tieu_de": "Hình thức đấu thầu trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Đấu thầu cạnh tranh lãi suất.",
+        "2. Kết hợp giữa đấu thầu cạnh tranh lãi suất với đấu thầu không cạnh tranh lãi suất.",
+        "Tỷ lệ trái phiếu đấu thầu không cạnh tranh lãi suất trong từng đợt đấu thầu do doanh nghiệp phát hành quyết định nhưng tối đa bằng 30% tổng khối lượng trái phiếu thông báo phát hành của đợt đấu thầu đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "40",
+      "tieu_de": "Phí đấu thầu trái phiếu",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Phí đấu thầu trái phiếu do tổ chức phát hành thoả thuận với tổ chức được ủy quyền tổ chức đấu thầu trái phiếu.",
+        "2. Phí đấu thầu trái phiếu được tính vào chi phí phát hành trái phiếu và hạch toán vào chi phí kinh doanh hoặc giá trị dự án, công trình sử dụng nguồn thu từ phát hành trái phiếu (kể cả trường hợp tổ chức phát hành tự tổ chức đấu thầu trái phiếu)."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "CÔNG BỐ THÔNG TIN"
+    },
+    {
+      "kind": "dieu",
+      "so": "41",
+      "tieu_de": "Nguyên tắc công bố thông tin",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Đảm bảo cung cấp đầy đủ, kịp thời các thông tin cần thiết cho người mua trái phiếu.",
+        "2. Tổ chức phát hành, tổ chức kiểm toán, tổ chức định mức tín nhiệm (nếu có) chịu trách nhiệm về tính chính xác, trung thực của các thông tin công bố hoặc xác nhận."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "42",
+      "tieu_de": "Nội dung công bố thông tin phát hành trái phiếu",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Báo cáo tài chính năm trước năm phát hành được kiểm toán.",
+        "2. Phương án phát hành trái phiếu được tổ chức, cá nhân có thẩm quyền thông qua.",
+        "3. Kết quả xếp loại của tổ chức định mức tín nhiệm đối với tổ chức phát hành trái phiếu và loại trái phiếu phát hành (nếu có).",
+        "4. Quyền lợi của người mua trái phiếu và cam kết của tổ chức phát hành trái phiếu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "43",
+      "tieu_de": "Thực hiện công bố thông tin",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Tổ chức phát hành thực hiện việc công bố thông tin theo quy định sau:",
+        "1. Công bố các thông tin về việc phát hành trái phiếu ít nhất trên 3 số báo liên tiếp của 01 tờ báo Trung ương hoặc 01 tờ báo địa phương nơi tổ chức phát hành đặt trụ sở chính.",
+        "2. Niêm yết công khai các thông tin theo quy định tại Điều 42 Nghị định này tại trụ sở của tổ chức phát hành, tổ chức bảo lãnh phát hành, đại lý phát hành, tổ chức đấu thầu và các địa điểm phân phối trái phiếu.",
+        "Tuỳ thuộc vào điều kiện cụ thể, các tổ chức phát hành có thể sử dụng thêm các phương tiện khác để công bố thông tin như đài phát thanh, truyền hình, báo điện tử, website,…"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "THANH TOÁN GỐC, LÃI TRÁI PHIẾU"
+    },
+    {
+      "kind": "dieu",
+      "so": "44",
+      "tieu_de": "Nguồn thanh toán gốc, lãi trái phiếu",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Tổ chức phát hành trái phiếu có trách nhiệm bố trí nguồn thanh toán gốc, lãi trái phiếu cho người sở hữu trái phiếu từ nguồn khấu hao cơ bản của các dự án, công trình đầu tư và các nguồn vốn hợp pháp khác của doanh nghiệp.",
+        "2. Đối với trái phiếu bảo đảm, khi tổ chức phát hành không cân đối được nguồn thanh toán, các tài sản bảo đảm sẽ được phát mại để hoàn trả nợ vay khi đến hạn.",
+        "Trường hợp các tổ chức tài chính, tín dụng bảo lãnh thanh toán cho trái phiếu, các tổ chức tài chính, tín dụng có trách nhiệm bố trí nguồn vốn để trả nợ cho người sở hữu trái phiếu. Tổ chức phát hành có nghĩa vụ nhận nợ và thanh toán lại cho tổ chức bảo lãnh thanh toán hoặc bên thứ ba theo đúng các điều kiện đã cam kết."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "45",
+      "tieu_de": "Tổ chức thanh toán gốc, lãi trái phiếu",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Tổ chức phát hành có thể trực tiếp thanh toán hoặc uỷ thác cho tổ chức tài chính, tín dụng có đủ điều kiện để thực hiện thanh toán gốc, lãi trái phiếu.",
+        "2. Tổ chức phát hành và đại lý thanh toán có thể cam kết về việc ứng vốn của đại lý thanh toán để thanh toán gốc, lãi trái phiếu cho người sở hữu trái phiếu. Tổ chức phát hành có trách nhiệm hoàn trả vốn tạm ứng cho đại lý thanh toán và chịu phí sử dụng vốn trong thời gian chậm trả theo hợp đồng thoả thuận giữa các tổ chức.",
+        "3. Phí thanh toán gốc, lãi trái phiếu được tính vào chi phí phát hành trái phiếu và hạch toán vào chi phí kinh doanh hoặc giá trị quyết toán dự án, công trình đầu tư bằng nguồn phát hành trái phiếu."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VII",
+      "tieu_de": "TRÁCH NHIỆM CỦA CÁC CƠ QUAN QUẢN LÝ NHÀ NƯỚC VÀ ĐẠI DIỆN CHỦ SỞ HỮU DOANH NGHIỆP"
+    },
+    {
+      "kind": "dieu",
+      "so": "46",
+      "tieu_de": "Bộ Tài chính",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "1. Thống nhất quản lý nhà nước đối với hoạt động phát hành trái phiếu doanh nghiệp.",
+        "2. Giám sát giới hạn an toàn nợ đối với doanh nghiệp nhà nước trong tổng giới hạn an toàn nợ của Nhà nước.",
+        "3. Xem xét, có ý kiến chấp thuận phương án phát hành trái phiếu của các tổ chức theo quy định tại khoản 3 Điều 19 Nghị định này.",
+        "4. Đình chỉ việc phát hành trái phiếu của các doanh nghiệp vi phạm các quy định của Nhà nước về phát hành trái phiếu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "47",
+      "tieu_de": "Ngân hàng Nhà nước",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "1. Xem xét, quyết định việc phát hành trái phiếu của các tổ chức tín dụng theo quy định của Luật các Tổ chức tín dụng, Luật sửa đổi, bổ sung một số điều của Luật các Tổ chức tín dụng sau khi có ý kiến chấp thuận của Bộ Tài chính theo quy định tại khoản 3 Điều 19 Nghị định này.",
+        "2. Phối hợp với Bộ Tài chính hướng dẫn các tổ chức tín dụng thực hiện nghiệp vụ bảo lãnh và đại lý phát hành trái phiếu.",
+        "3. Quản lý nhà nước đối với việc sử dụng trái phiếu doanh nghiệp để giao dịch trên thị trường tiền tệ; chiết khấu, thế chấp, cầm cố trái phiếu trong các quan hệ tín dụng giữa các tổ chức tín dụng với người sở hữu trái phiếu theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "48",
+      "tieu_de": "Đại diện chủ sở hữu doanh nghiệp",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "1. Phê duyệt phương án phát hành trái phiếu của các doanh nghiệp thuộc phạm vi quản lý.",
+        "2. Giám sát việc phát hành, sử dụng và thanh toán gốc, lãi trái phiếu khi đến hạn."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VIII",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "49",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2006 và thay thế Nghị định 120/CP ngày 17 tháng 9 năm 1994 của Chính phủ ban hành Quy chế tạm thời về việc phát hành cổ phiếu, trái phiếu của các doanh nghiệp nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "50",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
+        "Bộ trưởng Bộ Tài chính có trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "51",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương; Hội đồng quản trị, Hội đồng thành viên, Tổng giám đốc, Giám đốc các doanh nghiệp phát hành trái phiếu chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "Nơi nhận:",
+        "- Ban Bí thư Trung ương Đảng; Phan Văn Khải - ĐÃ KÝ",
+        "- Thủ tướng, các PTT Chính phủ;",
+        "- Các Bộ, cơ quan ngang Bộ,",
+        "cơ quan thuộc Chính phủ;",
+        "- HĐND, UBND các tỉnh,",
+        "thành phố trực thuộc Trung ương;",
+        "- Văn phòng Trung ương và các Ban của Đảng;",
+        "- Văn phòng Chủ tịch nước;",
+        "- Hội đồng Dân tộc và các UB của Quốc hội;",
+        "- Văn phòng Quốc hội;",
+        "- Viện Kiểm sát nhân dân tối cao;",
+        "- Toà án nhân dân tối cao;",
+        "- Cơ quan Trung ương của các đoàn thể;",
+        "- Học viện Hành chính quốc gia;",
+        "- VPCP: BTCN, TBNC, các PCN, BNC,",
+        "Website Chính phủ, Ban Điều hành 112,",
+        "Người phát ngôn của Thủ tướng Chính phủ,",
+        "các Vụ, Cục, đơn vị trực thuộc, Công báo;",
+        "- Lưu: VT, KTTH (5b). minh"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "120/CP",
+      "id": "vanban-2114"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2011/NĐ-CP",
+      "id": "congbao-2828"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

@@ -69,8 +69,19 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
-        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Bình Minh |",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Bình Minh |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
+      "noi_dung": [
         "| CHÍNH PHỦ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
         "Thực hiện Nghị quyết số 11-NQ/TW ngày 10 tháng 02 năm 2022",
@@ -267,5 +278,12 @@
     "Hình sự, an ninh, quốc phòng",
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "358/NQ-CP",
+      "id": "congbao-470940"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

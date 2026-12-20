@@ -1046,7 +1046,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Thương mại chịu trách nhiệm quy định chi tiết và tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -1083,9 +1088,17 @@
       "so_ky_hieu": "01/2002/NĐ-CP"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "01/CP",
       "id": "vanban-3121"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2008/NĐ-CP",
+      "id": "vanban-55735"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

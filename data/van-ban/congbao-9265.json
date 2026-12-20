@@ -293,10 +293,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục (Ban hành kèm theo Nghị định số 30/2014/NĐ-CP ngày 14 tháng 4 năm 2014 của Chính phủ) Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP/CẤP LẠI Giấy phép kinh doanh vận tải biển Kính gửi: Cục Hàng hải Việt Nam Đề nghị cấp/cấp lại Giấy phép kinh doanh vận tải biển với nội dung sau:",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 30/2014/NĐ-CP ngày 14 tháng 4 năm 2014 của Chính phủ) Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP/CẤP LẠI Giấy phép kinh doanh vận tải biển Kính gửi: Cục Hàng hải Việt Nam Đề nghị cấp/cấp lại Giấy phép kinh doanh vận tải biển với nội dung sau:",
+      "noi_dung": [
         "1. Tên doanh nghiệp:.............................................................................................",
         "2. Địa chỉ trụ sở chính:..........................................................................................",
         "Điện thoại:................ Fax:................. Email:.................. Website:.......................",
@@ -339,12 +349,19 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "115/2007/NĐ-CP",
+      "id": "vanban-30998"
+    }
+  ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "160/2016/NĐ-CP",
       "id": "congbao-21444"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

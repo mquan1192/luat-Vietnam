@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33973",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-22-2021-qd-ttg-33973.htm",
+  "fetched_at": "2026-12-19T17:40:35.675986378Z",
+  "page_sha256": "1a0fb606bf5612c49217e9d319269792f25a58b2be888ae36ae95f48936545b4",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/07/2021",
+    "Ngày hiệu lực": "19/08/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "22/2021/QĐ-TTg",
+    "Trích yếu": "về Tiêu chí phân loại doanh nghiệp nhà nước, doanh nghiệp có vốn nhà nước thực hiện chuyển đổi sở hữu, sắp xếp lại, thoái vốn giai đoạn 2021 - 2025"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-33969.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2021-07-12",
+  "files": [
+    {
+      "name": "2021_665 + 666_22-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVC41D3UK2pCDv4L2nxjVBAsmh0WpcW-UlBdf-4U_xN4O0djv93cvMjpaCbIisxBrs4gaKNOLdoFTmOK0VGEFgg~~&file_name=2021_665+%2b+666_22-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_665 + 666_22-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVC41D3UK2pCDv4L2nxjVBM8lrpS5f542NwfyZuieZ2jTBoxXDmYK2Q_AYPbtSKY-FfCSdz46560F_0z0q7InoA~~&file_name=2021_665+%2b+666_22-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33973/2021_665---666_22-2021-QĐ-TTg.doc",
+      "sha256": "faeb3c323678a4f29d6d77b24a42cfdce95556cd4715966dcad2788e41135283",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

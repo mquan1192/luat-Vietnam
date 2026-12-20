@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "48516",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=48516&classid=1",
+  "fetched_at": "2026-12-20T00:11:59.569362106Z",
+  "page_sha256": "d1b3fca8ee52c0d036d5dd8e1f0547692cc3befe5c41b2f447dc978f87e2536a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "58/2007/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Bắc Kạn"
+  },
+  "files": [
+    {
+      "name": "50175_nq58cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/50175_nq58cp.doc",
+      "path": "raw/vanban/48516/50175_nq58cp.doc",
+      "sha256": "ffd87363b7b42a637c0b6313d88c032de76a80912d527378d4eb05bb4d2ee565",
+      "bytes": 469504,
+      "content_type": "application/msword"
+    }
+  ]
+}

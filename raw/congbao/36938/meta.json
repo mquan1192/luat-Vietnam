@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36938",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2022-qd-ktnn-36938.htm",
+  "fetched_at": "2026-12-19T17:39:04.801890404Z",
+  "page_sha256": "ddbebbbb257b7ef7072474fe411b25e3b559eceb5a0c1f0831cc6c16860fbf79",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/03/2022",
+    "Ngày hiệu lực": "02/05/2022",
+    "Người ký": "Trần Sỹ Thanh",
+    "Số, ký hiệu": "01/2022/QĐ-KTNN",
+    "Trích yếu": "ban hành quy định trình tự lập, thẩm định, xét duyệt và phát hành báo cáo kiểm toán của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-36935.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2022-04-01",
+  "files": [
+    {
+      "name": "2022_283 + 284_01-2022-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRizM9TIqZtUAwZTlAhYGKac8TkGMV3o1D6rxvLptv1Zn_Wpd2j3kbV2QNrGxllgu8A86LGDrrzCsJhmQiokn-tA~~&file_name=2022_283+%2b+284_01-2022-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2022_283 + 284_01-2022-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRizM9TIqZtUAwZTlAhYGKaZAsjjITa4HILXneSr1_WIQWNgSMrgsqjXSwRzZiPtc0hhGpY23QY1ZpW8cxL6Nxlw~~&file_name=2022_283+%2b+284_01-2022-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/36938/2022_283---284_01-2022-QĐ-KTNN.doc",
+      "sha256": "f299a07f084d12577b99c94b3ba8513ee8bde1647bcabebe0cf07581f7a68a41",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

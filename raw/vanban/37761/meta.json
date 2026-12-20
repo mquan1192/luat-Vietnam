@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "37761",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=37761&classid=1",
+  "fetched_at": "2026-12-20T00:13:39.401532604Z",
+  "page_sha256": "b5c566e92cae8a5da92628f06ba11cac7c3fb0a0d489694c64fd48ed0de4b977",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "137/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã để thành lập xã thuộc các huyện: Krông Ana, Ea Kar, Krông Búk, M'Drắk, Ea H'Leo; điều chỉnh địa giới hành chính huyện Krông Ana để thành lập huyện Cư Kuin, tỉnh Đắk Lắk."
+  },
+  "files": [
+    {
+      "name": "39260_nd137ttg.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/39260_nd137ttg.doc",
+      "path": "raw/vanban/37761/39260_nd137ttg.doc",
+      "sha256": "88d6e0b7cd94250341a8477306faf695539aabfb7a17bd7ce5aed37ffcd59024",
+      "bytes": 50688,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -619,5 +619,7 @@ _20/VBHN-VPQH · Chương IV_
 
 2. Kể từ ngày Luật này có hiệu lực thi hành, các cam kết do Quỹ phát triển doanh nghiệp nhỏ và vừa thực hiện trước ngày Luật này có hiệu lực được tiếp tục thực hiện, nếu các bên không có thỏa thuận khác./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 20/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

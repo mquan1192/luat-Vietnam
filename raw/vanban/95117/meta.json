@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "95117",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=95117&classid=1",
+  "fetched_at": "2026-12-19T23:57:40.804858791Z",
+  "page_sha256": "ca6ee302e8cf9a053d31a9a2b6ff67334bab77f3c9baede7cd6c0098a973299c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/06/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "64/2010/NĐ-CP",
+    "Trích yếu": "Về quản lý cây xanh đô thị"
+  },
+  "files": [
+    {
+      "name": "99920_nd64cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/06/99920_nd64cp.doc",
+      "path": "raw/vanban/95117/99920_nd64cp.doc",
+      "sha256": "8dd10fc06bd33fa2d63cf560b970569699094cbf50415dec2cea8b13dba44eb9",
+      "bytes": 160256,
+      "content_type": "application/msword"
+    }
+  ]
+}

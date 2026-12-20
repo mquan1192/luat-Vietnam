@@ -1081,7 +1081,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn, kiểm tra và giám sát việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1092,11 +1097,28 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "105/2010/NĐ-CP",
+      "id": "congbao-4365"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2009/NĐ-CP",
+      "id": "vanban-86488"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "174/2024/NĐ-CP",
       "id": "congbao-43744"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "48/2018/NĐ-CP",
+      "id": "congbao-26187"
     },
     {
       "loai": "sua_doi",
@@ -1107,7 +1129,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "80/2019/NĐ-CP",
       "id": "congbao-29894"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "389/2026/NĐ-CP",
+      "id": "congbao-470828"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

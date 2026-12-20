@@ -154,7 +154,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -186,44 +191,7 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "13/CP",
-      "id": "vanban-3149"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "346/TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "347/TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "348/TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "349/TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "350/TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "352/TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "353/TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "354/TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "355/TT"
+      "so_ky_hieu": "13/CP"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -231,9 +199,52 @@
       "id": "vanban-2352"
     },
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "73/CP",
-      "id": "vanban-3228"
+      "loai": "thay_the",
+      "so_ky_hieu": "346/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "347/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "348/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "349/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "350/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "352/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "353/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "354/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "355/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "73/CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "01/2008/NĐ-CP",
+      "id": "vanban-53715"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

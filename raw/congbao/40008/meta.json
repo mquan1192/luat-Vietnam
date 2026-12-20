@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40008",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-22-2023-qd-ttg-40008.htm",
+  "fetched_at": "2026-12-19T17:35:23.567059303Z",
+  "page_sha256": "d9168392705fa59403ed2b7bb46fa2b0f95d03734731fc16052fc9d9b40fd183",
+  "attrs": {
+    "Công báo": "961 + 962",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/08/2023",
+    "Ngày hiệu lực": "10/10/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "22/2023/QĐ-TTg",
+    "Trích yếu": "về tín dụng đối với người chấp hành xong án phạt tù."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/961-962-40005.htm",
+  "cong_bao_title": "Công báo số 961 + 962 ngày 2023-08-28",
+  "files": [
+    {
+      "name": "2023_961 + 962_22-2023-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTgkYknpcBF2vp1hK8maTrIpnaJamLPT9k-gD5cxMY-S-EcjEB4u-s8h4wXSZdZXkEIg-PQ1JzJM2qRLC2zsvHA~~&file_name=2023_961+%2b+962_22-2023-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2023_961 + 962_22-2023-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTgkYknpcBF2vp1hK8maTrPlE75xL-jAe41avvxjLAG6Vgh7pDEbf6Mt1vqghqyx_Hr5U8dfGi9JDMJiT2aJzQQ~~&file_name=2023_961+%2b+962_22-2023-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/40008/2023_961---962_22-2023-QĐ-TTg.doc",
+      "sha256": "628d0704e11e2967fbd8fabd2abbd5ecbd5ab6832d2a6dfedad9563bf0c5f2f7",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

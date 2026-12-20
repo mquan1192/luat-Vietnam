@@ -157,7 +157,12 @@
       "tieu_de": "Hiệu lực và trách nhiệm thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 03 năm 2025 và thay thế Nghị định số 106/2022/NĐ-CP ngày 24 tháng 12 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Hàn lâm Khoa học và Công nghệ Việt Nam.",
-        "2. Chủ tịch Viện Hàn lâm Khoa học và Công nghệ Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Chủ tịch Viện Hàn lâm Khoa học và Công nghệ Việt Nam, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Bùi Thanh Sơn |"
       ]
     }
@@ -166,6 +171,13 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "106/2022/NĐ-CP",
+      "id": "congbao-38398"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

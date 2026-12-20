@@ -544,7 +544,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch quy định chi tiết các Điều, khoản được giao tại Nghị định và hướng dẫn thực hiện Nghị định này theo chức năng, nhiệm vụ, bảo đảm yêu cầu quản lý; trường hợp phát sinh khó khăn, vướng mắc thì chủ trì, phối hợp với các bộ, cơ quan liên quan hướng dẫn, xử lý hoặc tổng hợp, báo cáo Chính phủ, Thủ tướng Chính phủ hoặc cấp có thẩm quyền xem xét, quyết định.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     },
@@ -1147,9 +1152,29 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "116/2026/NĐ-CP",
+      "id": "congbao-469315"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "18/2026/NQ-CP",
+      "id": "congbao-469465"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "126/2025/QH15",
       "id": "congbao-468687"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2016/NĐ-CP",
+      "id": "congbao-18864"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2022/NĐ-CP",
+      "id": "congbao-37981"
     }
   ],
   "tinh_trang": "con_hieu_luc"

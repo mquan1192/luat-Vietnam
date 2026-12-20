@@ -629,7 +629,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưởng, Chủ nhiệm ủy ban Dân số, Gia đình và Trẻ em, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ căn cứ chức năng, nhiệm vụ và quyền hạn của mình có trách nhiệm hướng dẫn việc thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Phan Văn Khải - Đã ký",
@@ -669,6 +674,23 @@
       "loai": "huong_dan",
       "so_ky_hieu": "25/2004/QH11",
       "id": "vanban-29435"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "374/HĐBT"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "62/2009/NĐ-CP",
+      "id": "vanban-89474"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2011/NĐ-CP",
+      "id": "congbao-5275"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

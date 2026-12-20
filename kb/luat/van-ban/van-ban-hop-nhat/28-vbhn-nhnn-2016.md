@@ -111,6 +111,8 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 - **Chương VII. TỔ CHỨC THỰC HIỆN57,58,59 Khoản này được bổ sung theo quy định tại khoản 39 Điều 1 của Thông tư số 14/2015/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 19/2013/TT-NHNN ngày 06 tháng 9 năm 2013 của Thống đốc NHNN quy định về việc mua, bán và xử lý nợ xấu của VAMC, có hiệu lực kể từ ngày 15 tháng 10 năm 2015.**
   - Điều 53. Hiệu lực thi hành
   - Điều 54. Tổ chức thực hiện
+- **Phụ lục 01. Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn trước khi đề nghị gia hạn60 Đơn vị: triệu đồng Chỉ tiêu Năm 1 Năm 2 Năm 3 Năm 4 Năm...**
+- **Phụ lục 02. Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn sau khi đề nghị gia hạn61 Đơn vị: triệu đồng Chỉ tiêu Năm Năm Năm Năm Năm Năm ...**
 
 ## Toàn văn
 
@@ -1720,11 +1722,13 @@ _28/VBHN-NHNN · Chương VII_
 
 Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) của tổ chức tín dụng Việt Nam; Chủ tịch Hội đồng thành viên và Tổng giám đốc của Công ty Quản lý tài sản và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.
 
+### Phần cuối
+
 Điều 3. Tổ chức thực hiện
 
 Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) của tổ chức tín dụng Việt Nam; Chủ tịch Hội đồng thành viên và Tổng giám đốc của Công ty Quản lý tài sản chịu trách nhiệm tổ chức thi hành Thông tư này./. ”
 
-Phụ lục số 01. Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn trước khi đề nghị gia hạn60 Đơn vị: triệu đồng Chỉ tiêu Năm 1 Năm 2 Năm 3 Năm 4 Năm...
+### Phụ lục 01. Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn trước khi đề nghị gia hạn60 Đơn vị: triệu đồng Chỉ tiêu Năm 1 Năm 2 Năm 3 Năm 4 Năm...
 
 Năm n
 
@@ -1768,7 +1772,7 @@ Chỉ tiêu (1.2) TPĐB đề nghị gia hạn: Số TPĐB tổ chức tín dụ
 
 6. Chỉ tiêu (5) Chênh lệch thu chi trước thuế: Chênh lệch thu chi trước thuế (chưa gồm trích lập dự phòng TPĐB) tại Chỉ tiêu (2) trừ (-) Trích lập dự phòng TPĐB tại Chỉ tiêu (4).
 
-Phụ lục số 02. Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn sau khi đề nghị gia hạn61 Đơn vị: triệu đồng Chỉ tiêu Năm Năm Năm Năm Năm Năm ...
+### Phụ lục 02. Báo cáo trích lập dự phòng dự kiến đối với trái phiếu đặc biệt (TPĐB) theo thời hạn sau khi đề nghị gia hạn61 Đơn vị: triệu đồng Chỉ tiêu Năm Năm Năm Năm Năm Năm ...
 
 n
 

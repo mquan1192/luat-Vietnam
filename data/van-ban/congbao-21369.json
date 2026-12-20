@@ -479,15 +479,30 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương VIII",
       "noi_dung": [
-        "Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng giám đốc (Giám đốc) ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, ngân hàng chính sách, ngân hàng hợp tác xã, quỹ tín dụng nhân dân, tổ chức tài chính vi mô chịu trách nhiệm tổ chức thực hiện Thông tư này./.",
+        "Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng giám đốc (Giám đốc) ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, ngân hàng chính sách, ngân hàng hợp tác xã, quỹ tín dụng nhân dân, tổ chức tài chính vi mô chịu trách nhiệm tổ chức thực hiện Thông tư này./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "Điều 5, 6 và Điều 7 của Thông tư số 30/2016/TT-NHNN sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán, có hiệu lực kể từ ngày 28 tháng 11 năm 2016 quy định như sau:",
         "“Điều 5. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 28 tháng 11 năm 2016.",
         "Điều 6. Điều khoản chuyển tiếp",
         "Đối với hợp đồng, thỏa thuận đã được ký kết trước thời điểm Thông tư này có hiệu lực thi hành, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán có trách nhiệm thông báo tới khách hàng về quy định mới liên quan đến việc tiếp nhận và xử lý đề nghị tra soát, khiếu nại bằng các hình thức theo quy định tại hợp đồng, thỏa thuận và trên trang thông tin điện tử chính thức của mình; thực hiện ký lại hợp đồng, thỏa thuận khi khách hàng có yêu cầu. Việc sửa đổi, bổ sung hợp đồng đã ký kết phải phù hợp với quy định tại Thông tư này.",
         "Điều 7. Tổ chức thực hiện",
-        "Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị (Hội đồng thành viên), Tổng Giám đốc (Giám đốc) các tổ chức cung ứng dịch vụ thanh toán, các tổ chức cung ứng dịch vụ trung gian thanh toán, các tổ chức, cá nhân khác có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này./.”",
-        "Phụ lục 01a MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (Mặt trước)",
-        "Phụ lục 01b MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (mặt sau) Phần trả bằng tiền mặt:",
+        "Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị (Hội đồng thành viên), Tổng Giám đốc (Giám đốc) các tổ chức cung ứng dịch vụ thanh toán, các tổ chức cung ứng dịch vụ trung gian thanh toán, các tổ chức, cá nhân khác có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này./.”"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "01a",
+      "tieu_de": "MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (Mặt trước)"
+    },
+    {
+      "kind": "phu_luc",
+      "so": "01b",
+      "tieu_de": "MẪU SÉC TRẮNG THANH TOÁN QUA TRUNG TÂM THANH TOÁN BÙ TRỪ (mặt sau) Phần trả bằng tiền mặt:",
+      "noi_dung": [
         "Thanh toán vào tài khoản số:",
         ".............",
         "Tại Ngân hàng:",
@@ -517,8 +532,14 @@
         "- Đủ rộng để bảo đảm: Chứa được ít nhất 04 hàng chữ theo kích cỡ chuẩn;",
         "- Chứa được ít nhất 02 hàng chữ theo kích cỡ mở rộng;",
         "- Đủ rộng cho con dấu của tổ chức, cá nhân chuyển nhượng séc.",
-        "6. Thiết kế nội dung phần cuống séc và mặt sau của tờ séc có tính tham khảo.",
-        "Phụ lục 02 BẢNG KÊ NỘP SÉC Phần dành cho khách hàng lập Số bảng kê:",
+        "6. Thiết kế nội dung phần cuống séc và mặt sau của tờ séc có tính tham khảo."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "02",
+      "tieu_de": "BẢNG KÊ NỘP SÉC Phần dành cho khách hàng lập Số bảng kê:",
+      "noi_dung": [
         "Ngày.../.../......",
         "Tên người thụ hưởng:..................................................................................................",
         "Số hiệu TK:.................................................................................................................",
@@ -536,8 +557,14 @@
         "Kế toán Ngày.... tháng..... năm.....",
         "Kiểm soát (Ký tên, đóng dấu) Chủ tài khoản Phần dành cho người bị ký phát Thanh toán ngày Số tiền thanh toán (bằng số) Bằng chữ □ Toàn bộ số séc □ Trả lại tờ séc số.........................",
         "Kế toán Ngày.... tháng..... năm.....",
-        "Kiểm soát (Ký tên, đóng dấu) Người bị ký phát (ngân hàng)...",
-        "Phụ lục 03 LỆNH THU Phần dành cho khách hàng lập ....., ngày....../....../......",
+        "Kiểm soát (Ký tên, đóng dấu) Người bị ký phát (ngân hàng)..."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "03",
+      "tieu_de": "LỆNH THU Phần dành cho khách hàng lập ....., ngày....../....../......",
+      "noi_dung": [
         "Căn cứ thông báo của quý ngân hàng về việc tờ séc số:.............................................",
         "ngày ký phát:....../...../......... người ký phát............... không đủ khả năng thanh toán, Tôi.............................................................. (tên người thụ hưởng).",
         "Địa chỉ:........................................................................................................................",
@@ -550,8 +577,14 @@
         "(Bằng chữ)..................................................................................................................",
         "Số tiền từ chối thanh toán (Bằng số)..........................................................................",
         "(Bằng chữ).................................................................................................................",
-        "Kế toán Kiểm soát (Ký tên, đóng dấu)",
-        "Phụ lục 04 GIẤY BIÊN NHẬN ......... ngày....../.. .../......",
+        "Kế toán Kiểm soát (Ký tên, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "04",
+      "tieu_de": "GIẤY BIÊN NHẬN ......... ngày....../.. .../......",
+      "noi_dung": [
         "Kính gửi:........... (Ngân hàng thanh toán séc).....................",
         "Tôi:............................................. (người thụ hưởng hoặc người thu hộ).....................",
         "Địa chỉ:........................................................................................................................",
@@ -565,8 +598,14 @@
         ".....................................................................................................................................",
         ".....................................................................................................................................",
         "Người lập giấy ký vào một trong hai ô thích hợp dưới đây Người thụ hưởng Người thu hộ (Người được người thụ hưởng ủy quyền) Kế toán trưởng Chủ tài khoản (Nếu có) (Ký tên, đóng dấu (nếu có)) Kế toán Kiểm soát Ký tên, đóng dấu Phần dành cho người bị ký phát Nhận được ngày...../...../..............",
-        "Kế toán Kiểm soát Ký tên, đóng dấu",
-        "Phụ lục 05 Người bị ký phát .......(ngân hàng)..........",
+        "Kế toán Kiểm soát Ký tên, đóng dấu"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "05",
+      "tieu_de": "Người bị ký phát .......(ngân hàng)..........",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ..........., ngày......./........./........",
         "GIẤY XÁC NHẬN TỪ CHỐI THANH TOÁN SÉC",
@@ -588,8 +627,14 @@
         "KẾ TOÁN",
         "KẾ TOÁN TRƯỞNG",
         "NGƯỜI ĐẠI DIỆN HỢP PHÁP",
-        "(Ký tên, đóng dấu)",
-        "Phụ lục 06 Người bị ký phát .......(ngân hàng)..........",
+        "(Ký tên, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "06",
+      "tieu_de": "Người bị ký phát .......(ngân hàng)..........",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ..........., ngày......./........./........",
         "GIẤY XÁC NHẬN TỪ CHỐI THANH TOÁN SÉC",
@@ -611,8 +656,14 @@
         "KẾ TOÁN",
         "KẾ TOÁN TRƯỞNG",
         "NGƯỜI ĐẠI DIỆN HỢP PHÁP",
-        "(Ký tên, đóng dấu)",
-        "Phụ lục 07 Mẫu số: S01/CIC Người bị ký phát (ngân hàng)................",
+        "(Ký tên, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "07",
+      "tieu_de": "Mẫu số: S01/CIC Người bị ký phát (ngân hàng)................",
+      "noi_dung": [
         "Số hiệu:.......................",
         "THỄNG TIN SẪC KHỄNG ĐỦ KHẢ NĂNG THANH TOÁN",
         "Kính gửi:",
@@ -640,8 +691,14 @@
         "3. Gửi qua Fax (04 33824693)/thư bưu điện/cầm tay (với số ít).",
         "4. Tra cứu trực tiếp trên WEB site CIC.",
         "5. Gửi yêu cầu đến CIC qua FAX hoặc Email.",
-        "(Mọi thông tin chi tiết xem trên WEB site CIC địa chỉ http://www.creditinfo.org.vn hoặc điện thoại số 04 33824473).",
-        "Phụ lục 08 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......, ngày... tháng..... năm....",
+        "(Mọi thông tin chi tiết xem trên WEB site CIC địa chỉ http://www.creditinfo.org.vn hoặc điện thoại số 04 33824473)."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "08",
+      "tieu_de": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......, ngày... tháng..... năm....",
+      "noi_dung": [
         "GIẤY ĐỀ NGHỊ ĐĂNG KÝ MẪU SÉC TRẮNG",
         "Kính gửi: Vụ Thanh toán - Ngân hàng Nhà nước Việt Nam",
         "- Căn cứ Luật Các công cụ chuyển nhượng số 49/2005/QH11 ngày 29 tháng 11 năm 2005.",

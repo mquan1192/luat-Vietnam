@@ -555,6 +555,11 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "bi_tac_dong": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "52/2009/NĐ-CP",
+      "id": "vanban-87846"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "04/2016/NĐ-CP",
       "id": "congbao-18691"

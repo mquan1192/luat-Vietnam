@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "194709",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194709&classid=1",
+  "fetched_at": "2026-12-19T18:21:08.311301821Z",
+  "page_sha256": "031fcca7ab1cc2db2ab9b3d7e3cc5712f203b55254e9ff808d29a9af5ac8533e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/07/2018",
+    "Ngày hiệu lực": "15/08/2018",
+    "Người ký": "Trần Văn Tùng",
+    "Số, ký hiệu": "09/2018/TT-BKHCN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều Thông tư số 09/2016/TT-BKHCN ngày 09/6/2016 của Bộ trưởng Bộ Khoa học và Công nghệ quy định trình tự, thủ tục cấp giấy phép vận chuyển hàng nguy hiểm là các chất oxy hóa, các hợp chất ô xít hữu cơ (thuộc loại 5) và các chất ăn mòn (thuộc loại 8) bằng phương tiện giao thông cơ giới đường bộ, đường sắt và đường thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "09-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/09/09-bkhcn.signed.pdf",
+      "path": "raw/vanban/194709/09-bkhcn.signed.pdf",
+      "sha256": "bbc24a0b5b2469c34e62a88f6f19d15efb0b239c214b0beb55d72013df039ad5",
+      "bytes": 240333,
+      "content_type": "application/pdf"
+    }
+  ]
+}

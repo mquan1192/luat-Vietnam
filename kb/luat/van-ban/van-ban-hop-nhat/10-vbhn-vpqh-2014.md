@@ -1024,6 +1024,8 @@ _10/VBHN-VPQH · Chương V_
 
 Chính phủ quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

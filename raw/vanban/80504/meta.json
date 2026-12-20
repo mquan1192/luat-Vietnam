@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80504",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80504&classid=1",
+  "fetched_at": "2026-12-20T00:10:48.329235949Z",
+  "page_sha256": "205408b4ca24fe91cd7579b6d0001abec284f07f9eb3ed41b3b9c003b5c15dbf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "02/2008/NQ-CP",
+    "Trích yếu": "Về những giải pháp chủ yếu chỉ đạo, điều hành thực hiện kế hoạch phát triển kinh tế-xã hội và dự toán NSNN năm 2008"
+  },
+  "files": [
+    {
+      "name": "82863_nq2cp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82863_nq2cp.pdf",
+      "path": "raw/vanban/80504/82863_nq2cp.pdf",
+      "sha256": "7d886bc5207e6b99039db92827d3fbb160a0613a7190f720d38b7fe33a6fa5a6",
+      "bytes": 2564522,
+      "content_type": "application/pdf"
+    }
+  ]
+}

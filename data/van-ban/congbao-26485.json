@@ -547,7 +547,12 @@
       "so": "3",
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -997,7 +1002,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "132/2008/NĐ-CP"
+      "so_ky_hieu": "132/2008/NĐ-CP",
+      "id": "vanban-82467"
     }
   ],
   "bi_tac_dong": [
@@ -1005,7 +1011,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "13/2022/NĐ-CP",
       "id": "congbao-36738"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2026/NĐ-CP",
+      "id": "congbao-468865"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

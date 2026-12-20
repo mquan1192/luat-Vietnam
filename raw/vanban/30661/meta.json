@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30661",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30661&classid=1",
+  "fetched_at": "2026-12-20T00:15:12.349097922Z",
+  "page_sha256": "b271fcdab30d26f068b83150ea3634a60f6d814fd9d685dd5a645c2b47e94858",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "108/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS)"
+  },
+  "files": [
+    {
+      "name": "31880_nd108cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31880_nd108cp.doc",
+      "path": "raw/vanban/30661/31880_nd108cp.doc",
+      "sha256": "78850474eb06cca1ca26961656f30ab298a7dccc725196505cb141ff9f9a14e2",
+      "bytes": 97280,
+      "content_type": "application/msword"
+    }
+  ]
+}

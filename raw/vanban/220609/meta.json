@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220609",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220609&classid=1",
+  "fetched_at": "2026-12-19T16:39:45.599458124Z",
+  "page_sha256": "b3dfe096ea814315e9f83da74d12918cf054d77c453a2811fd80260ade291e1e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "102/2026/TT-BGDĐT",
+    "Trích yếu": "Hướng dẫn tổ chức, tham dự thi kỹ năng nghề các cấp trong nước và quốc tế"
+  },
+  "files": [
+    {
+      "name": "102-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/102-bgddt.signed.pdf",
+      "path": "raw/vanban/220609/102-bgddt.signed.pdf",
+      "sha256": "a90df65309f31b47418cfd4ce9cbf802dc518a42c5d8f82ab63a8ebfcaf0823a",
+      "bytes": 10493597,
+      "content_type": "application/pdf"
+    }
+  ]
+}

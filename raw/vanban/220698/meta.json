@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220698",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220698&classid=1",
+  "fetched_at": "2026-12-19T16:36:25.013693252Z",
+  "page_sha256": "d3f8a41f48b8bf71f03b39a87453dc9eeb8a20472de76be719dc1bc34bf67ac5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Vũ Chiến Thắng",
+    "Số, ký hiệu": "35/2026/TT-BNV",
+    "Trích yếu": "Hướng dẫn tiêu chí phân loại, điều kiện thành lập, tổ chức lại, giải thể các đơn vị sự nghiệp công lập thuộc ngành, lĩnh vực nội vụ"
+  },
+  "files": [
+    {
+      "name": "35-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/35-bnv.signed.pdf",
+      "path": "raw/vanban/220698/35-bnv.signed.pdf",
+      "sha256": "6fdd627909ae4e26a944ba813a7747b0d41bb6bbbb94a237ad733a65afed235b",
+      "bytes": 706385,
+      "content_type": "application/pdf"
+    }
+  ]
+}

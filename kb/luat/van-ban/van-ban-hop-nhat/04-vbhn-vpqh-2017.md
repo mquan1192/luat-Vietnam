@@ -1689,6 +1689,8 @@ _04/VBHN-VPQH · Chương VII_
 
 3. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 04/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 28 tháng 6 năm 2017 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|
 

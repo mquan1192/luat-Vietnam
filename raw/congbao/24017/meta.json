@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24017",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-20-2017-qd-ttg-24017.htm",
+  "fetched_at": "2026-12-19T17:53:08.002639130Z",
+  "page_sha256": "369da705860d02c1b43f8e36fdc8be6120473260b4ac8c2e0a49c89e80422bd8",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/06/2017",
+    "Ngày hiệu lực": "01/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "20/2017/QĐ-TTg",
+    "Trích yếu": "quy định về hoạt động của chương trình, dự án tài chính vi mô của tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức phi chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-24016.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2017-06-26",
+  "files": [
+    {
+      "name": "2017_465 + 466_20-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoS46yUQrbPSqSxWUKdBRHEC2pGLYv0107DuozMTDUp1nJ04btOzV7cye0y6cOlH8lXXtwzbgJYvCzCMuoF4r_A~~&file_name=2017_465+%2b+466_20-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_465 + 466_20-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoS46yUQrbPSqSxWUKdBRHFmTN0v6bUdOwdWUnEfaLz4qlG1G5mqODV730pWgY4ILP-VCbfdz8Op_wqHI1tN_kA~~&file_name=2017_465+%2b+466_20-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24017/2017_465---466_20-2017-QĐ-TTg.doc",
+      "sha256": "6e4e846256202d50afbce3d049e35d30dbb9394ff55813eff6324cb91278ef6d",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

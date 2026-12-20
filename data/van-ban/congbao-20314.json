@@ -312,10 +312,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục DANH MỤC BIỂU MẪU (Kèm theo Nghị định số 87/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp Giấy chứng nhận đủ điều kiện sản xuất mũ bảo hiểm Mẫu số 02 Giấy chứng nhận đủ điều kiện sản xuất mũ bảo hiểm Mẫu số 03 Đơn đề nghị cấp lại/điều chỉnh nội dung Giấy chứng nhận đủ điều kiện sản xuất mũ bảo hiểm Mẫu số 04 Giấy chứng nhận điều chỉnh nội dung đủ điều kiện sản xuất mũ bảo hiểm Mẫu số 01 TÊN DOANH NGHIỆP",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC BIỂU MẪU (Kèm theo Nghị định số 87/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp Giấy chứng nhận đủ điều kiện sản xuất mũ bảo hiểm Mẫu số 02 Giấy chứng nhận đủ điều kiện sản xuất mũ bảo hiểm Mẫu số 03 Đơn đề nghị cấp lại/điều chỉnh nội dung Giấy chứng nhận đủ điều kiện sản xuất mũ bảo hiểm Mẫu số 04 Giấy chứng nhận điều chỉnh nội dung đủ điều kiện sản xuất mũ bảo hiểm Mẫu số 01 TÊN DOANH NGHIỆP",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:..../....",
         "..., ngày... tháng... năm...",
@@ -411,5 +421,12 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "154/2018/NĐ-CP",
+      "id": "congbao-27627"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

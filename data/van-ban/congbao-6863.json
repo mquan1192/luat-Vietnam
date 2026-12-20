@@ -1112,7 +1112,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương XI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng và quyền hạn của mình có trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng và quyền hạn của mình có trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1122,5 +1127,28 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2009/NĐ-CP",
+      "id": "vanban-91857"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2011/NĐ-CP",
+      "id": "congbao-653"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2010/QĐ-TT"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2018/NĐ-CP",
+      "id": "congbao-26370"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

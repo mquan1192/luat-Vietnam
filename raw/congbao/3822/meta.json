@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3822",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-79-2014-qd-ttg-3822.htm",
+  "fetched_at": "2026-12-19T18:00:14.763360229Z",
+  "page_sha256": "08f6efd9a3a839cf431719ce7d8b983421980334928148e194f2c77dc64c29e9",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "79/2014/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế thực hiện quy định sử dụng đường dây nóng Việt Nam Trung Quốc về các vụ việc phát sinh đột xuất của hoạt động nghề cá trên biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-3820.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2015-01-14",
+  "files": [
+    {
+      "name": "2015_53 + 54-79_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhxBlz66B6Pw9tf6rhx4jfyZMlo1X1XE2u1LrwN_Dzi5B1wwCykbK-Sys64wQHzBe&file_name=2015_53+%2b+54-79_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3822/2015_53---54-79_2014_QĐ-TTg.pdf",
+      "sha256": "3f4aeaf21bd36a9ffe95ccbeb9164f150836ec4acb8922ebca8122e1a3c89b0e",
+      "bytes": 489033,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

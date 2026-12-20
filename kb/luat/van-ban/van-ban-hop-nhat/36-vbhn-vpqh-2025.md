@@ -128,6 +128,8 @@ tinh_trang: con_hieu_luc
   - Điều 73. Sửa đổi, bổ sung, thay thế, bãi bỏ một số khoản, điều của các luật có liên quan
   - Điều 74. Hiệu lực thi hành
   - Điều 75. Quy định chuyển tiếp
+- **Phụ lục 01. DANH MỤC HÀNG HÓA, DỊCH VỤ BÌNH ỔN GIÁ**
+- **Phụ lục 02. DANH MỤC HÀNG HÓA, DỊCH VỤ DO NHÀ NƯỚC ĐỊNH GIÁ**
 
 ## Toàn văn
 
@@ -1711,12 +1713,12 @@ _36/VBHN-VPQH · Chương VIII_
 
 2. Người được cấp thẻ thẩm định viên về giá theo quy định của Luật Giá số 11/2012/QH13 thì được tiếp tục đăng ký hành nghề thẩm định giá trong lĩnh vực thẩm định giá tài sản và thẩm định giá doanh nghiệp theo quy định của Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 36/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|
 
-PHỤ LỤC SỐ 01
-
-DANH MỤC HÀNG HÓA, DỊCH VỤ BÌNH ỔN GIÁ
+### Phụ lục 01. DANH MỤC HÀNG HÓA, DỊCH VỤ BÌNH ỔN GIÁ
 
 (Ban hành kèm theo Luật Giá số 16/2023/QH15)
 
@@ -1738,9 +1740,7 @@ DANH MỤC HÀNG HÓA, DỊCH VỤ BÌNH ỔN GIÁ
 
 9. Thuốc thuộc Danh mục thuốc thiết yếu.
 
-PHỤ LỤC SỐ 02
-
-DANH MỤC HÀNG HÓA, DỊCH VỤ DO NHÀ NƯỚC ĐỊNH GIÁ
+### Phụ lục 02. DANH MỤC HÀNG HÓA, DỊCH VỤ DO NHÀ NƯỚC ĐỊNH GIÁ
 
 (Ban hành kèm theo Luật Giá số 16/2023/QH15)
 

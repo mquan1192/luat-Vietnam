@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21732",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2016-qd-ktnn-21732.htm",
+  "fetched_at": "2026-12-19T17:53:15.846986554Z",
+  "page_sha256": "a26224f00c655a9926d134a167d1193dc7870a12a5262dedec159d1083538e60",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/12/2016",
+    "Ngày hiệu lực": "06/02/2017",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "08/2016/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-21731.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2017-01-07",
+  "files": [
+    {
+      "name": "08_2016_QĐ-KTNN(16226).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPZ507XBB9lQv8ibnTzUCqT5Ft2bfqNVQbx157C5ymGl6iGJlZeP2nrom1bzt6eJH&file_name=08_2016_Q%c4%90-KTNN(16226).pdf",
+      "path": "raw/congbao/21732/08_2016_QĐ-KTNN-16226-.pdf",
+      "sha256": "ecc9e5bbfa9226d8a49ca98f0be134fe50c84c3b7374c1f5bdb7be224bd62a03",
+      "bytes": 463392,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

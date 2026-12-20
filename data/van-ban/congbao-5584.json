@@ -91,7 +91,12 @@
       "so": "7",
       "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký.",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng",
         "PHƯƠNG ÁN ĐƠN GIẢN HỂA THỦ TỤC HÀNH CHÍNH THUỘC PHẠM VI CHỨC NĂNG QUẢN Lí CỦA BỘ CỄNG THƯƠNG",
@@ -102,7 +107,12 @@
         "a) Quy định thành phần hồ sơ gồm: Văn bản đề nghị; Báo cáo tình hình tạm nhập, tái xuất, chuyển khẩu; Giấy chứng nhận đăng ký kinh doanh; Hợp đồng mua và hợp đồng bán;",
         "b) Sửa đổi, bổ sung quy định nộp “bản sao hợp lệ” bằng các hình thức “bản sao” phù hợp với từng cách thức thực hiện để cá nhân, tổ chức chọn: Bản sao có chứng thực (Đối với trường hợp nộp hồ sơ qua đường bưu điện/công văn hành chính); Bản chụp kèm theo bản chính để đối chiếu (Đối với trường hợp nộp hồ sơ trực tiếp); Bản scan từ bản gốc (nếu thủ tục hành chính có áp dụng nộp hồ sơ qua mạng điện tử);",
         "c) Quy định cách thức thực hiện: nộp trực tiếp, nộp qua bưu điện/công văn hành chính; thời hạn giải quyết của từng cách thức;",
-        "d) Quy định số bộ hồ sơ phải nộp là 01 bộ.",
+        "d) Quy định số bộ hồ sơ phải nộp là 01 bộ."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "2. Thủ tục Cấp phép nhập khẩu thuốc lá điếu, xì gà phục vụ kinh doanh miễn thuế (B-BCT-001871-TT)",
         "a) Quy định số bộ hồ sơ phải nộp là 01 bộ;",
         "b) Sửa đổi, bổ sung quy định nộp “bản sao hợp lệ” bằng các hình thức “bản sao” phù hợp với từng cách thức thực hiện để cá nhân, tổ chức chọn: Bản sao có chứng thực (Đối với trường hợp nộp hồ sơ qua đường bưu điện/công văn hành chính);",
@@ -692,19 +702,5 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "15/2008/QĐ-BCT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "31/2006/QĐ-BCN"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "32/2006/QĐ-BCN"
-    }
-  ],
   "tinh_trang": "con_hieu_luc"
 }

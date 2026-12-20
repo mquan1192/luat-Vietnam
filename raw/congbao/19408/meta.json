@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19408",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2016-qd-ttg-19408.htm",
+  "fetched_at": "2026-12-19T17:57:44.983797246Z",
+  "page_sha256": "ea3c63d7b7be709b12d5f23424e15cb9867fa543bd133339954de30d6afcb63a",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/04/2016",
+    "Ngày hiệu lực": "01/04/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/2016/QĐ-TTg",
+    "Trích yếu": "về việc bãi bỏ Quyết định số 110/2006/QĐ-TTg ngày 19 tháng 5 năm 2006 của Thủ tướng Chính phủ về việc phê duyệt Điều lệ tổ chức và hoạt động của Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-19402.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2016-04-14",
+  "files": [
+    {
+      "name": "14_2016_QĐ-TTg(13942).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuEIDvqTi3gNg9OySByDuf8M0-N0Ayxc8UBGCvp2tZ82dqrgigeM_eVnlcpNThUa1&file_name=14_2016_Q%c4%90-TTg(13942).pdf",
+      "path": "raw/congbao/19408/14_2016_QĐ-TTg-13942-.pdf",
+      "sha256": "b57cd30f5d270a5461d962230555aeaf93776eec35e00d4956a69055e602b3da",
+      "bytes": 275285,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

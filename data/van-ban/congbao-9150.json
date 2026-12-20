@@ -1071,7 +1071,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài nguyên và Môi trường có trách nhiệm hướng dẫn, tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1081,5 +1086,29 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "150/2004/NĐ-CP",
+      "id": "vanban-13152"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2005/NĐ-CP",
+      "id": "vanban-14425"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "77/2007/NĐ-CP",
+      "id": "vanban-25935"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2017/NĐ-CP",
+      "id": "congbao-22649"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

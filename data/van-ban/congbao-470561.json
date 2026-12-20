@@ -514,7 +514,12 @@
       "tieu_de": "Điều khoản thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Hiệp hội Lương thực Việt Nam, Chủ tịch Hiệp hội ngành hàng lúa gạo Việt Nam và các cá nhân, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Hiệp hội Lương thực Việt Nam, Chủ tịch Hiệp hội ngành hàng lúa gạo Việt Nam và các cá nhân, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     },
@@ -879,18 +884,18 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "85/2024/NĐ-CP",
+      "id": "congbao-42318"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "01/2025/NĐ-CP",
       "id": "congbao-43794"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "107/2018/NĐ-CP",
       "id": "congbao-27141"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "85/2024/NĐ-CP",
-      "id": "congbao-42318"
     }
   ],
   "tinh_trang": "con_hieu_luc"

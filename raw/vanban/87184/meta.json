@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "87184",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=87184&classid=1",
+  "fetched_at": "2026-12-20T00:02:41.294724383Z",
+  "page_sha256": "7ad1860df316d028d29edafdc28463e48bd554b155cf275313bebebfa39e2ed1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "48/2009/NĐ-CP",
+    "Trích yếu": "Quy định về các biện pháp bảo đảm bình đẳng giới"
+  },
+  "files": [
+    {
+      "name": "90759_nd48cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/05/90759_nd48cp.doc",
+      "path": "raw/vanban/87184/90759_nd48cp.doc",
+      "sha256": "d2db2b2a048984c0f26123a73f43bb52bd486617d69abbd83b92a95a1e568452",
+      "bytes": 88064,
+      "content_type": "application/msword"
+    }
+  ]
+}

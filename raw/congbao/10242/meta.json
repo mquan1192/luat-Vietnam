@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10242",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-70-2013-qd-ttg-10242.htm",
+  "fetched_at": "2026-12-19T18:02:49.684335045Z",
+  "page_sha256": "1b194357e683b06cd15ab10dd68ce0b81cfe2a50c3c28ab41fcc3b245381d388",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/11/2013",
+    "Ngày hiệu lực": "10/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "70/2013/QĐ-TTg",
+    "Trích yếu": "về việc công bố Danh mục phân loại cảng biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-10234.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2013-12-07",
+  "files": [
+    {
+      "name": "2013_881 + 882-70_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBDodc5xfIKzMGj9k1pH8t733vNGfLOSrYekmYI3P8SGT1wgqKpORsjum0ekcXHPlK6qdWpT1lGhNAIG0qo0yjw~~&file_name=2013_881+%2b+882-70_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/10242/2013_881---882-70_2013_QĐ-TTg.pdf",
+      "sha256": "ce863ef39860bbc4e094c74c8c09b27afc0089112ce1e1e25a6ae021cf79e591",
+      "bytes": 384908,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -655,7 +655,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -667,9 +672,19 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "106/2010/NĐ-CP",
+      "id": "congbao-149"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "04/2007/QH12",
       "id": "vanban-51258"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2008/NĐ-CP",
+      "id": "vanban-75957"
     }
   ],
   "bi_tac_dong": [
@@ -677,7 +692,17 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "12/2015/NĐ-CP",
       "id": "congbao-6680"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "253/2026/NĐ-CP",
+      "id": "congbao-469959"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

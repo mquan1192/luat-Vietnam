@@ -1,14 +1,24 @@
 name: release
-# Chỉ chạy khi gắn tag phát hành (vd. v0.3.0), để tiết kiệm phút Actions.
-# Kết quả: file chạy luat và luat-web cho Linux x86_64 trên GitHub Releases;
-# máy nhà tải về bằng deploy/cai-ban-phat-hanh.sh, không cần cài Rust.
+# Chỉ chạy khi gắn tag phát hành (vd. v0.3.0), hoặc khi bấm "Run workflow" và gõ tên tag (workflow
+# tự tạo tag ở đầu nhánh main), để tiết kiệm phút Actions.
+# Kết quả trên GitHub Releases: file chạy luat và luat-web cho Linux x86_64, gói Thông tư, Quyết
+# định và kho vectơ tìm theo nghĩa (deploy/phat-hanh-du-lieu.sh). Máy nhà tải về bằng
+# deploy/cai-ban-phat-hanh.sh, không cần cài Rust.
+# Hai file dữ liệu của bản ghi trong deploy/goi-nen.txt nằm ở kho R2 dùng chung; job du-lieu-r2
+# lấy về bằng khóa trong Environment `release` (chỉ mở cho tag v*), nên bản đó phải phát hành
+# bằng cách đẩy tag. Bấm "Run workflow" thì job này không chạy.
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tên tag của bản phát hành, vd. v0.3.0 (tạo ở đầu nhánh main nếu chưa có)"
+        required: true
 permissions:
   contents: write
 concurrency:
-  group: release-${{ github.ref }}
+  group: release-${{ inputs.tag || github.ref }}
   cancel-in-progress: false
 jobs:
   build:
@@ -17,7 +27,14 @@ jobs:
     timeout-minutes: 30
     env:
       ASSET: luat-x86_64-linux
+      TAG: ${{ inputs.tag || github.ref_name }}
     steps:
+      - name: Kiểm tên tag
+        run: |
+          case "$TAG" in
+            v[0-9]*.[0-9]*.[0-9]*) ;;
+            *) echo "Tên tag không hợp lệ: $TAG (cần dạng v0.3.0)" >&2; exit 1 ;;
+          esac
       # Repo dùng định dạng đối tượng SHA-256; actions/checkout tạo repo SHA-1 nên không fetch được.
       - name: Checkout (SHA-256)
         env:
@@ -35,8 +52,6 @@ jobs:
       - name: Build
         run: cargo build --release --locked --bins
       - name: Đóng gói
-        env:
-          TAG: ${{ github.ref_name }}
         run: |
           mkdir -p "dist/$ASSET"
           cp target/release/luat target/release/luat-web "dist/$ASSET/"
@@ -47,13 +62,79 @@ jobs:
       - name: Đưa lên GitHub Releases
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
         run: |
           files=("dist/$ASSET.tar.gz" "dist/$ASSET.tar.gz.sha256")
           # Bản phát hành có thể đã được tạo tay trên trang Releases: khi đó chỉ đưa file lên (ghi đè).
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release upload "$TAG" "${files[@]}" --repo "$GITHUB_REPOSITORY" --clobber
+          elif [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            # Bấm tay: tạo tag ở đúng commit vừa build (đầu nhánh đã chọn khi bấm).
+            # Repo dùng mã SHA-256; nếu API không nhận mã commit làm đích thì lấy tên nhánh.
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+              --generate-notes --title "$TAG" "${files[@]}" ||
+              gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_REF_NAME" \
+                --generate-notes --title "$TAG" "${files[@]}"
           else
             gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes \
               --title "$TAG" "${files[@]}"
           fi
+      # Tag không ghim trong deploy/goi-nen.txt: chép hai file dữ liệu từ bản phát hành trước.
+      # Tag được ghim: bước này chỉ báo chưa có, job du-lieu-r2 lấy từ R2.
+      - name: Gói dữ liệu và kho vectơ
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: deploy/phat-hanh-du-lieu.sh "$TAG"
+
+  du-lieu-r2:
+    needs: build
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    environment: release
+    env:
+      TAG: ${{ github.ref_name }}
+    steps:
+      # Chỉ giá trị đúng / sai: bước này không giữ giá trị secret nào.
+      - name: Environment release có khóa R2 chưa
+        id: khoa
+        env:
+          HAS_R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID != '' }}
+          HAS_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID != '' }}
+          HAS_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY != '' }}
+          HAS_R2_BUCKET: ${{ secrets.R2_BUCKET != '' }}
+        run: |
+          thieu=""
+          for n in R2_ACCOUNT_ID R2_ACCESS_KEY_ID R2_SECRET_ACCESS_KEY R2_BUCKET; do
+            [ "$(printenv "HAS_$n")" = true ] || thieu="$thieu $n"
+          done
+          if [ -n "$thieu" ]; then
+            echo "::warning::Environment release thiếu$thieu; không lấy file dữ liệu từ R2."
+            echo "co=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "co=1" >> "$GITHUB_OUTPUT"
+          fi
+      # Chỉ cần thư mục deploy/: lấy riêng thư mục đó, không tải cả repo dữ liệu.
+      - name: Checkout deploy/ (SHA-256)
+        if: steps.khoa.outputs.co == '1'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
+          auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $auth"
+          git sparse-checkout set --no-cone '/deploy/'
+          git fetch -q --depth=1 --filter=blob:none origin "$GITHUB_REF"
+          git checkout -q FETCH_HEAD
+          git config --unset http.https://github.com/.extraheader
+      - name: Lấy file dữ liệu từ R2 và gắn vào bản phát hành
+        if: steps.khoa.outputs.co == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          aws --version
+          deploy/phat-hanh-du-lieu.sh "$TAG"

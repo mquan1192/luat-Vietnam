@@ -898,7 +898,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương, doanh nghiệp quản lý quỹ hưu trí và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương, doanh nghiệp quản lý quỹ hưu trí và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     },
@@ -1310,6 +1315,13 @@
         "6. Đối với trái phiếu niêm yết trên thị trường chứng khoán: Là các trái phiếu niêm yết được xếp hạng tín nhiệm bởi tổ chức xếp hạng tín nhiệm độc lập ngoại trừ trường hợp trái phiếu phát hành của tổ chức tín dụng hoặc trái phiếu được tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức tài chính ở nước ngoài, tổ chức tài chính quốc tế bảo lãnh thanh toán toàn bộ gốc và lãi trái phiếu.",
         "7. Đối với chứng chỉ quỹ đầu tư chứng khoán: Là chứng chỉ quỹ đầu tư chứng khoán đã được chào bán ra công chúng theo quy định của pháp luật chứng khoán."
       ]
+    }
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "88/2016/NĐ-CP",
+      "id": "congbao-20315"
     }
   ],
   "tinh_trang": "con_hieu_luc"

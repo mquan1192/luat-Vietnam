@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "87622",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=87622&classid=1",
+  "fetched_at": "2026-12-20T00:02:33.465765679Z",
+  "page_sha256": "8b3d38f7d9cad59e85362c318a1e3dd74172832ec00c7abfe927a04fa3becef5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "51/2009/NĐ-CP",
+    "Trích yếu": "Hướng dẫn thi hành một số Điều của Nghị quyết số 19/2008/QH12 ngày 03 tháng 6 năm 2008 của Quốc hội về việc thí điểm cho tổ chức, cá nhân nước ngoài mua và sở hữu nhà ở tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "90732_nd51cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/90732_nd51cp.doc",
+      "path": "raw/vanban/87622/90732_nd51cp.doc",
+      "sha256": "3bf5d594c83ab5288abdf3b19aaf8c4b10418a66aa2e5f87f49d11c5ec1a5647",
+      "bytes": 102400,
+      "content_type": "application/msword"
+    }
+  ]
+}

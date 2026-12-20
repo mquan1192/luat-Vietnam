@@ -98,7 +98,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn và tổ chức triển khai thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -112,7 +117,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "30/2007/NĐ-CP"
+      "so_ky_hieu": "30/2007/NĐ-CP",
+      "id": "vanban-20861"
     }
   ],
   "tinh_trang": "con_hieu_luc"

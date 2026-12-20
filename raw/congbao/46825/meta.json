@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46825",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-48-2025-qd-ttg-46825.htm",
+  "fetched_at": "2026-12-19T17:27:46.973777886Z",
+  "page_sha256": "9f8f83f3bb535f5f13cf7330a856e6a8746c4c1b527bcc2bddd8a7fcc20544c9",
+  "attrs": {
+    "Công báo": "1723 + 1724",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/12/2025",
+    "Ngày hiệu lực": "30/01/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "48/2025/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế tiếp nhận, xử lý phản ánh, kiến nghị trên Hệ thống thông tin tiếp nhận, xử lý phản ánh, kiến nghị về văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1723-1724-46823.htm",
+  "cong_bao_title": "Công báo số 1723 + 1724 ngày 2025-12-26",
+  "files": [
+    {
+      "name": "2025_1723 + 1724_48-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUol754HmlHvwP5NT1SR7UJlLAvws1xLH2zmDzlwQltAq398CZ5VxjFZ2sjgtd3C9GrSKToKzOrEFhXjf8d98MA~~&file_name=2025_1723+%2b+1724_48-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_1723 + 1724_48-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUol754HmlHvwP5NT1SR7ULyFD27i47jjbveECLAJJhuJ4mOEegXdGFzzuwcbV_L4GXJ7goDOEZ9SmlPIAEO2Ug~~&file_name=2025_1723+%2b+1724_48-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/46825/2025_1723---1724_48-2025-QĐ-TTg.doc",
+      "sha256": "f283907be6fdda584b2adb56bdeb781be556f42f526f192f567bbd7de020e117",
+      "bytes": 624128,
+      "content_type": "application/msword"
+    }
+  ]
+}

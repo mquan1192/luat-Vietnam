@@ -337,7 +337,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an có trách nhiệm quy định cụ thể việc phân cấp giải quyết cấp, đổi, cấp lại thẻ Căn cước công dân; quy trình chỉnh sửa thông tin về công dân trong Cơ sở dữ liệu quốc gia về dân cư; quy định cụ thể về các mã số trong số định danh cá nhân và đôn đốc, kiểm tra, hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -352,6 +357,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "59/2014/QH13",
       "id": "congbao-7667"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2010/NĐ-CP",
+      "id": "congbao-2191"
     }
   ],
   "bi_tac_dong": [

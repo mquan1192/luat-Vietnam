@@ -586,7 +586,12 @@
         "g) Quản lý tổ chức được Sở Lao động - Thương binh và Xã hội phân cấp, ủy quyền, giao nhiệm vụ, đặt hàng hoặc đấu thầu về tuyển dụng, quản lý người lao động Việt Nam làm việc cho tổ chức, cá nhân nước ngoài;",
         "h) Thanh tra, kiểm tra và giám sát việc thực hiện quy định pháp luật về người lao động nước ngoài làm việc tại Việt Nam và tuyển dụng, quản lý người lao động Việt Nam làm việc cho tổ chức, cá nhân nước ngoài thuộc phạm vi quản lý của địa phương;",
         "i) Trước ngày 30 tháng 12 hằng năm hoặc đột xuất khi có yêu cầu, Sở Lao động - Thương binh và Xã hội báo cáo Bộ Lao động - Thương binh và Xã hội về tình hình tuyển dụng, quản lý người lao động Việt Nam làm việc cho tổ chức, cá nhân nước ngoài thuộc phạm vi quản lý theo Mẫu số 03/PLII Phụ lục II ban hành kèm theo Nghị định này. Thời gian chốt số liệu báo cáo hằng năm thực hiện theo quy định của Chính phủ về chế độ báo cáo của cơ quan hành chính nhà nước.",
-        "7. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "7. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -1093,20 +1098,20 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "sua_doi",
-      "so_ky_hieu": "70/2023/NĐ-CP",
-      "id": "congbao-40131"
-    },
-    {
-      "loai": "thay_the",
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "219/2025/NĐ-CP",
       "id": "congbao-45798"
     },
     {
-      "loai": "thay_the",
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "371/2026/NĐ-CP",
       "id": "congbao-470596"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "70/2023/NĐ-CP",
+      "id": "congbao-40131"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "con_hieu_luc"
 }

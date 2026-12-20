@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "178737",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=178737&classid=1",
+  "fetched_at": "2026-12-19T18:29:13.720194754Z",
+  "page_sha256": "217a9b998b86431808a0eda808bf5723e689bc8957a5f8f7440b8aa40afa39f6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "Đinh Trung Tụng",
+    "Số, ký hiệu": "25/2014/TT-BTP",
+    "Trích yếu": "Hướng dẫn kiểm tra việc thực hiện hoạt động kiểm soát thủ tục hành chính"
+  },
+  "files": [
+    {
+      "name": "25-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/01/25-btp.signed.pdf",
+      "path": "raw/vanban/178737/25-btp.signed.pdf",
+      "sha256": "548541bc72722c04c01663fafeea22454f6b9f74abbc18f2c80607d7c2d73229",
+      "bytes": 562536,
+      "content_type": "application/pdf"
+    }
+  ]
+}

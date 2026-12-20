@@ -165,7 +165,12 @@
         "Chế độ, chính sách đối với cán bộ quy định tại khoản 5 Điều 2 Nghị định này (bao gồm cả trường hợp chưa bị xử lý kỷ luật tại thời điểm thôi việc, nghỉ hưu) đã được cấp có thẩm quyền cho thôi giữ chức vụ, nghỉ công tác, nghỉ hưu trước ngày Nghị định này có hiệu lực nhưng chưa giải quyết chế độ, chính sách nghỉ hưu được thực hiện theo quy định tại Nghị định này.",
         "Cán bộ diện Bộ Chính trị, Ban Bí thư quản lý không thuộc đối tượng quy định tại khoản 5 Điều 2 Nghị định này có nguyện vọng thôi việc, nghỉ hưu trước tuổi khi chưa đến tuổi nghỉ hưu hoặc chưa hết nhiệm kỳ bầu cử, chưa hết thời hạn giữ chức vụ bổ nhiệm và được cấp có thẩm quyền đồng ý thì cấp có thẩm quyền xem xét, quyết định áp dụng chế độ phù hợp quy định tại khoản 2 Điều 3 Nghị định này, chế độ khác (nếu có) theo thẩm quyền.",
         "4. Trường hợp đối tượng quy định tại Điều 2 Nghị định này đồng thời thuộc đối tượng áp dụng chính sách, chế độ trong thực hiện sắp xếp tổ chức bộ máy thì được lựa chọn hưởng chính sách, chế độ cao hơn.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     }
@@ -173,6 +178,13 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2015/NĐ-CP",
+      "id": "congbao-8171"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

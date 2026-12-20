@@ -1,0 +1,13 @@
+# Hai file dữ liệu lớn không nằm trong git, ghim cho một bản phát hành:
+#   ban <tag>          bản phát hành mà các mã dưới đây áp dụng
+#   r2 <thư mục>       thư mục trong kho R2 dùng chung (bucket ở secret R2_BUCKET của Environment
+#                      `release`) chứa hai file; job du-lieu-r2 của workflow release lấy từ đây
+#   url <địa chỉ>      (tùy chọn) thư mục công khai chứa <tên file> và <tên file>.sha256;
+#                      deploy/cai-ban-phat-hanh.sh cũng lấy ở đây khi bản phát hành không kèm file
+#   <tên file> <mã>    SHA-256 của file
+# deploy/phat-hanh-du-lieu.sh đọc file này. Với tag khác dòng "ban", nó chép file từ bản phát hành
+# "du-lieu" hoặc bản phát hành trước.
+ban v0.1.8
+r2 qlaw/v0.1.8
+luat-du-lieu-goi.tar.gz 6c3c2a362c69694791da9c7957f5d3eeb66d399dddac814145493914f0a941b1
+luat-kho-vecto.tar 8250020fc37db8372bc8930d09bba507308b03a0f463453b737004bb5f200ac8

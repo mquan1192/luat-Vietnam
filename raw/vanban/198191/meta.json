@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198191",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198191&classid=1",
+  "fetched_at": "2026-12-19T18:17:15.195581176Z",
+  "page_sha256": "4dea27e42f646381bce0ba43bb1f9572ceb3f278184daf01488137e89b922548",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/10/2019",
+    "Ngày hiệu lực": "09/12/2019",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "158/2019/TT-BQP",
+    "Trích yếu": "Ban hành Quy chuẩn QCVN 08:2019/BQP, Quy chuẩn kỹ thuật quốc gia về hủy nổ lựu đạn sát thương và đầu đạn nổ phá, nổ sát thương, nổ phá sát thương"
+  },
+  "files": [
+    {
+      "name": "158.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/158.signed.pdf",
+      "path": "raw/vanban/198191/158.signed.pdf",
+      "sha256": "9e82274c994cfdcc05a04ded8e9986c827fed511b95097bdb6dee2222eb444c6",
+      "bytes": 1147548,
+      "content_type": "application/pdf"
+    }
+  ]
+}

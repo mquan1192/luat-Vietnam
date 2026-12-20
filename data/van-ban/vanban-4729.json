@@ -168,7 +168,12 @@
       "so": "3",
       "noi_dung": [
         "Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn, kiểm tra việc thực hiện Nghị định này.",
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Hội đồng quản trị, Tổng giám đốc, Giám đốc các doanh nghiệp nhà nước hoạt động kinh doanh chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Hội đồng quản trị, Tổng giám đốc, Giám đốc các doanh nghiệp nhà nước hoạt động kinh doanh chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "kt. Thủ tướng",
         "phó thủ tướng",
@@ -200,8 +205,7 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "59/CP",
-      "id": "vanban-2721"
+      "so_ky_hieu": "59/CP"
     }
   ]
 }

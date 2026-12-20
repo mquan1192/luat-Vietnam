@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1723",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-80-2013-qd-ttg-1723.htm",
+  "fetched_at": "2026-12-19T18:02:39.043050450Z",
+  "page_sha256": "1e354af2284a12f7bebb7704c7899d663f7f4eba1fe2da1c2f5c3d8ad682461f",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "10/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "80/2013/QĐ-TTg",
+    "Trích yếu": "về việc ban hành một số cơ chế, chính sách đặc thù phát triển đảo Phú Quốc, tỉnh Kiên Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-1719.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2014-01-10",
+  "files": [
+    {
+      "name": "2014_69 + 70-80_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrP1P9q7Pxx0vxiVtWDz0ASBUMe1PPB-o_4qT04Zo2ZoYj12fAtCEVAckC8FONTNK&file_name=2014_69+%2b+70-80_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1723/2014_69---70-80_2013_QĐ-TTg.pdf",
+      "sha256": "beeed021ac02afdffd82d8db5a1f85a0d2863a926e72b94bbd3d1521591df40d",
+      "bytes": 298158,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

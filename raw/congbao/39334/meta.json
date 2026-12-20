@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39334",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2023-qd-ktnn-39334.htm",
+  "fetched_at": "2026-12-19T17:36:08.716957250Z",
+  "page_sha256": "a702c4b954ff9a9be6fbeb3165a1339537bb352d73129ae3f36f88a07ace7f3d",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/05/2023",
+    "Ngày hiệu lực": "30/06/2023",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "07/2023/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán vụ việc có dấu hiệu tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-39330.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2023-05-29",
+  "files": [
+    {
+      "name": "2023_719 + 720_07-2023-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWS75plpV0UPyKIKOkcd83UAMJIevnUAwAHoqdcDQIf6k3LvLt3h2VbRRZfpEbBR5AkfbNaXJd5k9On35yQeiPA~~&file_name=2023_719+%2b+720_07-2023-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2023_719 + 720_07-2023-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWS75plpV0UPyKIKOkcd83RxJWyvkkzMXXbrp8qiyK0tnJxdhBfGQCMoPyuN8jJiNL0-bijSbsZXapqaqeMIPZA~~&file_name=2023_719+%2b+720_07-2023-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/39334/2023_719---720_07-2023-QĐ-KTNN.doc",
+      "sha256": "451d4a500b4b4d25cae02592c24cef687c5d90e7db0eccaa11959e5ac71d677a",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

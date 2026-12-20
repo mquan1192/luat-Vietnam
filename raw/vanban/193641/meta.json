@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "193641",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=193641&classid=1",
+  "fetched_at": "2026-12-19T18:22:05.572032005Z",
+  "page_sha256": "fe359ad6998fea83e553b50f6cec295eccd83efcb217df32a29fc3c53c5c6b26",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/03/2018",
+    "Ngày hiệu lực": "15/05/2018",
+    "Người ký": "Lê Vĩnh Tân",
+    "Số, ký hiệu": "04/2018/TT-BNV",
+    "Trích yếu": "Hướng dẫn về thẩm quyền, thủ tục bổ nhiệm, bổ nhiệm lại, miễn nhiệm, thay thế và phụ cấp trách nhiệm công việc của kế toán trưởng, phụ trách kế toán của các đơn vị kế toán trong lĩnh vực kế toán nhà nước"
+  },
+  "files": [
+    {
+      "name": "04-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/05/04-bnv.signed.pdf",
+      "path": "raw/vanban/193641/04-bnv.signed.pdf",
+      "sha256": "ede929ab62991fceaf4d00e804bc26adba1090d19683db03f6fda9f608508703",
+      "bytes": 439591,
+      "content_type": "application/pdf"
+    }
+  ]
+}

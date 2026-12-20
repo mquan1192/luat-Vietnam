@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20858",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20858&classid=1",
+  "fetched_at": "2026-12-20T00:19:25.336554416Z",
+  "page_sha256": "41233cedb3eabc0445eed9a6b7112bd3c533f56c0243134c064013f1ac4dfa4c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "15/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Hải Dương"
+  },
+  "files": [
+    {
+      "name": "21478_nq15cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21478_nq15cp.doc",
+      "path": "raw/vanban/20858/21478_nq15cp.doc",
+      "sha256": "d2bcc70f666c1f8ad8c31f747335ab22b3483336f5eabc20568de23013e60542",
+      "bytes": 414720,
+      "content_type": "application/msword"
+    }
+  ]
+}

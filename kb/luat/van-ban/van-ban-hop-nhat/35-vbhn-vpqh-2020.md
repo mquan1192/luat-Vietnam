@@ -1381,6 +1381,8 @@ _35/VBHN-VPQH · Chương X_
 
 Các loại giấy phép trong lĩnh vực thủy lợi đã được cấp trước ngày Luật này có hiệu lực thi hành mà chưa hết thời hạn của giấy phép thì được tiếp tục sử dụng cho đến khi hết thời hạn./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 35/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 07 tháng 12 năm 2020 |
 |---|---|
 |  | CHỦ NHIỆM Nguyễn Hạnh Phúc |

@@ -87,7 +87,12 @@
       "noi_dung": [
         "1. Bộ Quốc phòng, Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính ban hành Thông tư liên tịch hướng dẫn thực hiện chế độ đối với đối tượng quy định tại khoản 1 Điều 1 Nghị định này.",
         "2. Bộ Công an, Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính ban hành Thông tư liên tịch hướng dẫn thực hiện chế độ đối với đối tượng quy định tại khoản 2 Điều 1 Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -101,7 +106,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "159/2006/NĐ-CP"
+      "so_ky_hieu": "159/2006/NĐ-CP",
+      "id": "vanban-19175"
     }
   ],
   "tinh_trang": "con_hieu_luc"

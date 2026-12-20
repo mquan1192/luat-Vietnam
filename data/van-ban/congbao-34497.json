@@ -134,7 +134,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ Nông nghiệp và Phát triển nông thôn chủ trì, phối hợp với Bộ Tài nguyên và Môi trường và các cơ quan liên quan công bố Danh mục loài động vật hoang dã theo quy định tại điểm đ khoản 29 Điều 3 Nghị định số 06/2019/NĐ-CP trước ngày 30 tháng 11 năm 2021, định kỳ rà soát, điều chỉnh 3 năm một lần hoặc khi cần thiết.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Văn Thành |"
       ]
     },
@@ -748,5 +753,12 @@
       "id": "congbao-28311"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2026/NĐ-CP",
+      "id": "congbao-468875"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

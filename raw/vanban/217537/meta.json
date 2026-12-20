@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217537",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217537&classid=1",
+  "fetched_at": "2026-12-19T18:38:54.788970872Z",
+  "page_sha256": "24e91808878694f616410d1eba67b8198b4f52d7cfdf2314febd7b80d945f07a",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/04/2026",
+    "Ngày hiệu lực": "01/06/2026",
+    "Người ký": "Nguyễn Văn Quảng",
+    "Số, ký hiệu": "07/2026/TT-TANDTC",
+    "Trích yếu": "Quy định việc thực hiện nhiệm vụ xét xử, giải quyết vụ án, vụ việc của Thẩm phán Tòa án nhân dân công tác tại Tòa án nhân dân tối cao"
+  },
+  "files": [
+    {
+      "name": "07-tandtc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/07-tandtc.pdf",
+      "path": "raw/vanban/217537/07-tandtc.pdf",
+      "sha256": "5b66e29a2707189d21c07c0f7f0f6a50d16d410d6031ebf57d5c8a373b54556e",
+      "bytes": 1715018,
+      "content_type": "application/pdf"
+    }
+  ]
+}

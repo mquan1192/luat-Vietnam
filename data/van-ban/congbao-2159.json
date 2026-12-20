@@ -65,10 +65,21 @@
       "so": "3",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH MỤC CÔNG NGHỆ KHUYẾN KHÍCH CHUYỂN GIAO (Ban hành kèm theo Nghị định số 120/2014/NĐ-CP ngày 17 tháng 12 năm 2014 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC CÔNG NGHỆ KHUYẾN KHÍCH CHUYỂN GIAO (Ban hành kèm theo Nghị định số 120/2014/NĐ-CP ngày 17 tháng 12 năm 2014 của Chính phủ)",
+      "noi_dung": [
         "1. Công nghệ nano.",
         "2. Công nghệ chế tạo hệ thống vi cơ điện tử (MENS), hệ thống nano cơ điện tử (NEMS) và thiết bị sử dụng MENS, NEMS.",
         "3. Công nghệ sản xuất mạch tích hợp, các bộ nhớ dung lượng cao.",
@@ -118,8 +129,14 @@
         "47. Công nghệ sản xuất thuốc điều trị ung thư, tim mạch, tiểu đường, HIV/AIDS, thuốc cai nghiện ma túy, thuốc phục vụ sinh đẻ có kế hoạch.",
         "48. Công nghệ phát hiện, thu gom, giám sát và xử lý các loại chất thải nguy hại.",
         "49. Công nghệ dự báo bão, lũ, động đất, sóng thần và các hiện tượng thiên tai khác.",
-        "50. Các công nghệ hiện đại hóa ngành nghề truyền thống.",
-        "Phụ lục II DANH MỤC CÔNG NGHỆ HẠN CHẾ CHUYỂN GIAO (Ban hành kèm theo Nghị định số 120/2014/NĐ-CP ngày 17 tháng 12 năm 2014 của Chính phủ) I. CÔNG NGHỆ CHUYỂN GIAO TỪ NƯỚC NGOÀI VÀO VIỆT NAM VÀ TRONG LÃNH THỔ VIỆT NAM",
+        "50. Các công nghệ hiện đại hóa ngành nghề truyền thống."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH MỤC CÔNG NGHỆ HẠN CHẾ CHUYỂN GIAO (Ban hành kèm theo Nghị định số 120/2014/NĐ-CP ngày 17 tháng 12 năm 2014 của Chính phủ) I. CÔNG NGHỆ CHUYỂN GIAO TỪ NƯỚC NGOÀI VÀO VIỆT NAM VÀ TRONG LÃNH THỔ VIỆT NAM",
+      "noi_dung": [
         "1. Công nghệ sản xuất đèn chiếu sáng bằng sợi đốt trong khí trơ.",
         "2. Công nghệ sản xuất linh kiện điện tử chân không, linh kiện bán dẫn mức độ tích hợp thấp.",
         "3. Công nghệ sản xuất các loại mạch in 1 lớp, 2 lớp.",
@@ -146,8 +163,14 @@
         "23. Công nghệ nuôi trồng, sản xuất, chế biến thực phẩm sử dụng chất bảo quản thực phẩm, chất kích thích tăng trưởng chưa được thử nghiệm độ an toàn.",
         "II. CÔNG NGHỆ CHUYỂN GIAO TỪ VIỆT NAM RA NƯỚC NGOÀI",
         "1. Công nghệ sản xuất giống, nuôi, trồng thủy sản thuộc sản phẩm xuất khẩu chủ lực.",
-        "2. Công nghệ sản xuất thực phẩm thuộc ngành nghề truyền thống có sử dụng các chủng giống vi sinh vật có đặc tính quý hiếm.",
-        "Phụ lục III DANH MỤC CÔNG NGHỆ CẤM CHUYỂN GIAO (Ban hành kèm theo Nghị định số 120/2014/NĐ-CP ngày 17 tháng 12 năm 2014 của Chính phủ) I. CÔNG NGHỆ CHUYỂN GIAO TỪ NƯỚC NGOÀI VÀO VIỆT NAM VÀ TRONG LÃNH THỔ VIỆT NAM",
+        "2. Công nghệ sản xuất thực phẩm thuộc ngành nghề truyền thống có sử dụng các chủng giống vi sinh vật có đặc tính quý hiếm."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "DANH MỤC CÔNG NGHỆ CẤM CHUYỂN GIAO (Ban hành kèm theo Nghị định số 120/2014/NĐ-CP ngày 17 tháng 12 năm 2014 của Chính phủ) I. CÔNG NGHỆ CHUYỂN GIAO TỪ NƯỚC NGOÀI VÀO VIỆT NAM VÀ TRONG LÃNH THỔ VIỆT NAM",
+      "noi_dung": [
         "1. Công nghệ điều chế chất ma túy.",
         "2. Công nghệ nhân bản vô tính phôi người.",
         "3. Công nghệ in, sắp chữ bằng bản chì.",
@@ -189,10 +212,6 @@
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
   "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "133/2008/NĐ-CP"
-    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "133/2008/NĐ-CP"

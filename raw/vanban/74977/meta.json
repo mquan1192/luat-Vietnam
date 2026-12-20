@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74977",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74977&classid=1",
+  "fetched_at": "2026-12-20T00:07:00.152756410Z",
+  "page_sha256": "30044c85df5fb694ce101f81b3d2c7c3ab0be71648f8e0373cb13a4af91abb8b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "94/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bảo hiểm Xã hội Việt Nam"
+  },
+  "files": [
+    {
+      "name": "77136_nd94cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77136_nd94cp.doc",
+      "path": "raw/vanban/74977/77136_nd94cp.doc",
+      "sha256": "9a2a89c90cdc66b435f6858171865f074bc53e5038992e47c9c086f728933f39",
+      "bytes": 100864,
+      "content_type": "application/msword"
+    }
+  ]
+}

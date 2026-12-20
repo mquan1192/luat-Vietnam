@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219256",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219256&classid=1",
+  "fetched_at": "2026-12-19T18:33:25.960434670Z",
+  "page_sha256": "4e1c237adaced98634e3acf99b24762d9b3ab52ce1cde910aac93637704634bb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/08/2026",
+    "Ngày hiệu lực": "16/10/2026",
+    "Người ký": "Trương Hải Long",
+    "Số, ký hiệu": "19/2026/TT-BNV",
+    "Trích yếu": "Quy định về quản lý, cập nhật, kết nối, chia sẻ, khai thác và sử dụng cơ sở dữ liệu ngành Nội vụ"
+  },
+  "files": [
+    {
+      "name": "19-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/19-bnv.signed.pdf",
+      "path": "raw/vanban/219256/19-bnv.signed.pdf",
+      "sha256": "6c882460e7ba1daa670dedd6057e60002910506db665b294210d96905cec123b",
+      "bytes": 772680,
+      "content_type": "application/pdf"
+    }
+  ]
+}

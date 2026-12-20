@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91186",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91186&classid=1",
+  "fetched_at": "2026-12-20T00:01:15.101044222Z",
+  "page_sha256": "3213b96a739032cce1198bf98df47f05df798f817d1a8b69b05233c4f920eec3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "89/2009/NĐ-CP",
+    "Trích yếu": "Về hoạt động đối ngoại biên phòng"
+  },
+  "files": [
+    {
+      "name": "94866_nd89cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94866_nd89cp.doc",
+      "path": "raw/vanban/91186/94866_nd89cp.doc",
+      "sha256": "27067d250690c1d6f457059a05943d1a1867f7173bc7b7f49f0cba5e3b33e20e",
+      "bytes": 95744,
+      "content_type": "application/msword"
+    }
+  ]
+}

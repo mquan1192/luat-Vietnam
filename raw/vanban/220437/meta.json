@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220437",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220437&classid=1",
+  "fetched_at": "2026-12-19T16:41:09.055344379Z",
+  "page_sha256": "52188d4d79b81d6f9b1f3b51b441cd36ef6ab7aed20ae1322410152df44d830c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Lê Trọng Yên",
+    "Số, ký hiệu": "71/2026/TT-BNNMT",
+    "Trích yếu": "Quy định chi tiết về kế hoạch tác động vào thời tiết"
+  },
+  "files": [
+    {
+      "name": "71-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/71-bnnmt.signed.pdf",
+      "path": "raw/vanban/220437/71-bnnmt.signed.pdf",
+      "sha256": "2e74fd84af2a45246910f48d51493d6ae83902098e816733583efaa4281377c4",
+      "bytes": 3050842,
+      "content_type": "application/pdf"
+    }
+  ]
+}

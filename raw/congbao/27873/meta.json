@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27873",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-49-2018-qd-ttg-27873.htm",
+  "fetched_at": "2026-12-19T17:47:43.299457604Z",
+  "page_sha256": "3ee1c9d225f39614ea0eaeb936e3b00f7f015688cde8588f3b08385848efce98",
+  "attrs": {
+    "Công báo": "1155 + 1156",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/12/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "49/2018/QĐ-TTg",
+    "Trích yếu": "thành lập, phê duyệt Điều lệ tổ chức và hoạt động của Quỹ hỗ trợ phát triển du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1155-1156-27872.htm",
+  "cong_bao_title": "Công báo số 1155 + 1156 ngày 2018-12-27",
+  "files": [
+    {
+      "name": "2018_1155 + 1156_49-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDFGoDnskw2nd8UusYunZFEZ0SZ2M3TZwc3n4GGqEawBHfU1bLPG9zuJpwWXm7IkgNraZ6wBVlbvlh2V87HgwMQ~~&file_name=2018_1155+%2b+1156_49-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_1155 + 1156_49-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDFGoDnskw2nd8UusYunZFHozjSFsH2UXEGKUBf_pVcjzQGF_nouq1wtD5zbPEUPXc7REyRRFm93-lluGcbeuWQ~~&file_name=2018_1155+%2b+1156_49-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27873/2018_1155---1156_49-2018-QĐ-TTg.doc",
+      "sha256": "a4f9d3b904e9b92973137f4ce8961c3f6ec518232c05eeb50f5f3278d312b0ee",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "33695",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=33695&classid=1",
+  "fetched_at": "2026-12-20T00:14:42.185843879Z",
+  "page_sha256": "f7d75239a2c02794b69eb76a6f16c5d5eec5054b5deed885d31e29b64e5ec2df",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "120/2007/NĐ-CP",
+    "Trích yếu": "Hướng dẫn thi hành một số điều của Luật Thanh niên"
+  },
+  "files": [
+    {
+      "name": "35094_nd120cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/35094_nd120cp.doc",
+      "path": "raw/vanban/33695/35094_nd120cp.doc",
+      "sha256": "4853dc229e57344c3363255438e24a723e30ad49749fd251230eb540fd9ffab1",
+      "bytes": 126464,
+      "content_type": "application/msword"
+    }
+  ]
+}

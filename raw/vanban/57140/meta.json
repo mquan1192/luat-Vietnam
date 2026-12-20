@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "57140",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=57140&classid=1",
+  "fetched_at": "2026-12-20T00:10:19.914279468Z",
+  "page_sha256": "4152c0be0b75d987cc4d5bfb24c896ff9ee3c5d280b736638a507c02d0caaefe",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "10/2008/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Hội An thuộc tỉnh Quảng Nam"
+  },
+  "files": [
+    {
+      "name": "59099_nd10cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/59099_nd10cp.doc",
+      "path": "raw/vanban/57140/59099_nd10cp.doc",
+      "sha256": "78a8c6de92476129faf252600748775d85e5a99e8853e23db5b2750731758f00",
+      "bytes": 37376,
+      "content_type": "application/msword"
+    }
+  ]
+}

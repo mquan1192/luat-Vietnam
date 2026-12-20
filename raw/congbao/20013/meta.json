@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20013",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-26-2016-qd-ttg-20013.htm",
+  "fetched_at": "2026-12-19T17:57:07.073019393Z",
+  "page_sha256": "5e6ae87c89abe601064745d22921dc980eac4be12e9cb6f9f89798279eb7382b",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "26/2016/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế hoạt động ứng phó sự cố hóa chất độc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-20012.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "26_2016_QĐ-TTg(14484).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1EBtJT3_-ClDnK72boS0HTBjLWrCxXRai81kWqtP_5pSJfWHXKqmFeCMvmArU59y&file_name=26_2016_Q%c4%90-TTg(14484).pdf",
+      "path": "raw/congbao/20013/26_2016_QĐ-TTg-14484-.pdf",
+      "sha256": "b3c6b1a98a87797016f201fd1521bfa753bd85cc260fac2e9fe8a1250d6c1a4e",
+      "bytes": 861687,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

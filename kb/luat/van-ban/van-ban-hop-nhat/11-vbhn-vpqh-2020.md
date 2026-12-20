@@ -1552,5 +1552,7 @@ _11/VBHN-VPQH · Chương X_
 
 2. Luật Phòng, chống tham nhũng số 55/2005/QH11 được sửa đổi, bổ sung một số điều theo Luật số 01/2007/QH12 và Luật số 27/2012/QH13 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 11/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

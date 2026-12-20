@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20857",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20857&classid=1",
+  "fetched_at": "2026-12-20T00:19:30.109380353Z",
+  "page_sha256": "a84ef7857175a2335f969c38aed30f2b0f9fa9f048e652dd1b23b7a97b869e5c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "13/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Hà Nam"
+  },
+  "files": [
+    {
+      "name": "21477_nq13cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21477_nq13cp.doc",
+      "path": "raw/vanban/20857/21477_nq13cp.doc",
+      "sha256": "33b7a00447dea49258d96a2c4efb7afa124d61f3f1026f3d6f0fc014af1c6720",
+      "bytes": 472576,
+      "content_type": "application/msword"
+    }
+  ]
+}

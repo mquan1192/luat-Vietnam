@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21723",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2016-qd-ktnn-21723.htm",
+  "fetched_at": "2026-12-19T17:53:17.848344374Z",
+  "page_sha256": "5ee8be98d7da42077edd5adc5c2ce57aa5e20ac6f9846bb2d2805b6f0b28d532",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/12/2016",
+    "Ngày hiệu lực": "28/01/2017",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "07/2016/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định về theo dõi, kiểm tra việc thực hiện kết luận, kiến nghị kiểm toán của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-21721.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2017-01-06",
+  "files": [
+    {
+      "name": "07_2016_QĐ-KTNN(16216).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLGBautaYxfcLuC3Kr9TAhyJ9HdrbKIqAbXtT_uBoX0R09kU18dXQE9Gd3duBNAea&file_name=07_2016_Q%c4%90-KTNN(16216).pdf",
+      "path": "raw/congbao/21723/07_2016_QĐ-KTNN-16216-.pdf",
+      "sha256": "f22216861e2668595fa901d3e6eee0f8c6dbe267683c61292ed5c2c9b2ca17de",
+      "bytes": 1350159,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

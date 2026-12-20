@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219657",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219657&classid=1",
+  "fetched_at": "2026-12-19T16:50:15.665439616Z",
+  "page_sha256": "fc3e2e7e0218fc7a68149ff77537acc393cf51bd7328d4ca0ab06d1a3a53d1dc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2026",
+    "Ngày hiệu lực": "10/11/2026",
+    "Người ký": "Nguyễn Thị Hà",
+    "Số, ký hiệu": "21/2026/TT-BNV",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 03/2020/TT-BLĐTBXH ngày 25 tháng 02 năm 2020 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội hướng dẫn thực hiện chế độ, chính sách đối với cựu chiến binh theo quy định tại Nghị định số 157/2016/NĐ-CP ngày 24 tháng 11 năm 2016 của Chính phủ sửa đổi, bổ sung Nghị định số 150/2006/NĐ-CP ngày 12 tháng 12 năm 2006 quy định chi tiết và hướng dẫn thi hành một số điều Pháp lệnh Cựu chiến binh và Thông tư số 24/2009/TT-BLĐTBXH ngày 10 tháng 7 năm 2009 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội hướng dẫn thực hiện Quyết định số 170/2008/QĐ-TTg ngày 18 tháng 12 năm 2008 của Thủ tướng Chính phủ về chế độ bảo hiểm y tế và trợ cấp mai táng đối với thanh niên xung phong thời kỳ kháng chiến chống Pháp"
+  },
+  "files": [
+    {
+      "name": "21-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/21-bnv.signed.pdf",
+      "path": "raw/vanban/219657/21-bnv.signed.pdf",
+      "sha256": "5becdeaba597bce9a51b073e467839e5b906bcf5285fb01a853ed0f661c3a710",
+      "bytes": 1735205,
+      "content_type": "application/pdf"
+    }
+  ]
+}

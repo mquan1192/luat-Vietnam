@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33069",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2021-qd-ttg-33069.htm",
+  "fetched_at": "2026-12-19T17:41:45.808609251Z",
+  "page_sha256": "bc5cff4551abf207abee5574502d4fb77b54845792a85661c438745d659d1676",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/01/2021",
+    "Ngày hiệu lực": "30/03/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "02/2021/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 28/2015/QĐ-TTg ngày 21 tháng 7 năm 2015 của Thủ tướng Chính phủ về tín dụng đối với hộ mới thoát nghèo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-33068.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_131 + 132_02-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzL4ZCFUDPtMmt1oVwin-TIVAPAN9GOy7AVzWr0r7iqYgcvldLw0PcIvlZkED7rSK_OCsUcre637yEej6mQvg5g~~&file_name=2021_131+%2b+132_02-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_131 + 132_02-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzL4ZCFUDPtMmt1oVwin-TNWEMP35Eay3Uo2xUxIejWYlLpNcjjQ4N2h7KdxtJcGa2I_AB6uqtQewAMBexxmcmg~~&file_name=2021_131+%2b+132_02-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33069/2021_131---132_02-2021-QĐ-TTg.doc",
+      "sha256": "34f98d593437ced97d6716b88de96ba5efa8a107ff195746d6f82aa622ef56f2",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

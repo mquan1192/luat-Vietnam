@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "194648",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194648&classid=1",
+  "fetched_at": "2026-12-19T18:20:58.211736508Z",
+  "page_sha256": "87048c9bd250f4d3267436e8c6de2e0c8be7bc64e3c5f39966d2b5ad8441ba51",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/07/2018",
+    "Ngày hiệu lực": "08/09/2018",
+    "Người ký": "Ngô Xuân Lịch",
+    "Số, ký hiệu": "105/2018/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 147/2016/TT-BQP ngày 21 tháng 9 năm 2016 của Bộ trưởng Bộ Quốc phòng quy định quản lý Người giữ chức danh, chức vụ tại doanh nghiệp nhà nước do Bộ Quốc phòng quản lý và Người đại diện tại các công ty cổ phần có vốn góp của Nhà nước nắm giữ trên 50% vốn điều lệ do Bộ Quốc phòng cử người đại diện"
+  },
+  "files": [
+    {
+      "name": "105-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/09/105-bqp.signed.pdf",
+      "path": "raw/vanban/194648/105-bqp.signed.pdf",
+      "sha256": "cc8c7a30447644100cc69f94f4b7312f4ecfff4cd638a3a96e2d7ebc07f28bd6",
+      "bytes": 475634,
+      "content_type": "application/pdf"
+    }
+  ]
+}

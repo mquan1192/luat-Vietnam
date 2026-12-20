@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191685",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191685&classid=1",
+  "fetched_at": "2026-12-19T18:24:18.130878098Z",
+  "page_sha256": "027fe761cbbd21a17bb30645309f04bc99ff70f88e04d7e82fe5f1535d56c44a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/09/2017",
+    "Ngày hiệu lực": "15/11/2017",
+    "Người ký": "Ngô Xuân Lịch",
+    "Số, ký hiệu": "241/2017/TT-BQP",
+    "Trích yếu": "Quy định về tuyển chọn, tuyển dụng quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng"
+  },
+  "files": [
+    {
+      "name": "241-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/241-bqp.signed.pdf",
+      "path": "raw/vanban/191685/241-bqp.signed.pdf",
+      "sha256": "1ed19bf73a39eaec46a88aafa33e506e25f379b0a96411f6cfd6a091f7340a8c",
+      "bytes": 921599,
+      "content_type": "application/pdf"
+    }
+  ]
+}

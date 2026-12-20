@@ -37,7 +37,8 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
             }
             let src = store.root.join(p);
             let dst = store.root.join(format!("{p}{CONVERTED_SUFFIX}"));
-            if dst.exists() {
+            // File gốc không có trên máy này (kho chỉ commit meta.json): bỏ qua, không gọi LibreOffice.
+            if dst.exists() || !src.exists() {
                 continue;
             }
             fs::create_dir_all(&tmp)?;
@@ -51,14 +52,21 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
                 }
                 None => src.clone(),
             };
-            let out = Command::new(soffice)
-                .args(["--headless", "--convert-to", "docx", "--outdir"])
-                .arg(&tmp)
-                .arg(&input)
-                .output()
-                .context("chạy LibreOffice")?;
+            let st = chay_co_han(
+                Command::new(soffice)
+                    .args(["--headless", "--convert-to", "docx", "--outdir"])
+                    .arg(&tmp)
+                    .arg(&input),
+                HAN_CHUYEN_DOC,
+            )
+            .context("chạy LibreOffice")?;
             let produced = tmp.join(src.with_extension("docx").file_name().unwrap());
-            if !out.status.success() || !produced.exists() {
+            let Some(st) = st else {
+                eprintln!("  x quá {} giây, bỏ qua {p}", HAN_CHUYEN_DOC.as_secs());
+                let _ = fs::remove_file(&produced);
+                continue;
+            };
+            if !st.success() || !produced.exists() {
                 eprintln!("  x không chuyển được {p}");
                 continue;
             }
@@ -70,6 +78,45 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
     }
     let _ = fs::remove_dir_all(&tmp);
     Ok(n)
+}
+
+/// Thời hạn cho một lần LibreOffice chuyển file: có file .doc hỏng làm LibreOffice treo vô hạn.
+const HAN_CHUYEN_DOC: std::time::Duration = std::time::Duration::from_secs(180);
+
+/// Chạy lệnh với thời hạn. Quá hạn thì dừng cả nhóm tiến trình (LibreOffice chạy qua tiến trình
+/// con) và trả về None.
+fn chay_co_han(
+    cmd: &mut std::process::Command,
+    han: std::time::Duration,
+) -> Result<Option<std::process::ExitStatus>> {
+    #[cfg(unix)]
+    {
+        use std::os::unix::process::CommandExt;
+        cmd.process_group(0);
+    }
+    let mut con = cmd
+        .stdin(std::process::Stdio::null())
+        .stdout(std::process::Stdio::null())
+        .stderr(std::process::Stdio::null())
+        .spawn()?;
+    let t0 = std::time::Instant::now();
+    loop {
+        if let Some(st) = con.try_wait()? {
+            return Ok(Some(st));
+        }
+        if t0.elapsed() >= han {
+            #[cfg(unix)]
+            {
+                let _ = std::process::Command::new("kill")
+                    .args(["-KILL", "--", &format!("-{}", con.id())])
+                    .status();
+            }
+            let _ = con.kill();
+            let _ = con.wait();
+            return Ok(None);
+        }
+        std::thread::sleep(std::time::Duration::from_millis(200));
+    }
 }
 
 /// RTF thiếu ngoặc đóng: trả về nội dung đã thêm đủ "}" (None nếu không cần sửa).
@@ -149,6 +196,39 @@ fn nfc(s: &str) -> String {
     s.nfc().collect()
 }
 
+/// Đổi chữ Kirin trông giống chữ Latinh về chữ Latinh. Nguồn có số hiệu gõ lẫn chữ Kirin
+/// ("436/2026/NĐ-CР" với "Р" Kirin): không đổi thì gõ đúng số hiệu không khớp, và bản cùng số
+/// hiệu ở nguồn khác không được nhận là trùng.
+pub fn la_tinh(s: &str) -> std::borrow::Cow<'_, str> {
+    if !s.chars().any(|c| ('\u{400}'..='\u{4ff}').contains(&c)) {
+        return std::borrow::Cow::Borrowed(s);
+    }
+    const KIRIN: &str = "АВЕКМНОРСТХаеорсху";
+    const LATIN: &str = "ABEKMHOPCTXaeopcxy";
+    let doi: Vec<(char, char)> = KIRIN.chars().zip(LATIN.chars()).collect();
+    std::borrow::Cow::Owned(
+        s.chars()
+            .map(|c| {
+                doi.iter()
+                    .find(|(k, _)| *k == c)
+                    .map(|(_, l)| *l)
+                    .unwrap_or(c)
+            })
+            .collect(),
+    )
+}
+
+/// Tên file KB theo số hiệu; số hiệu không có năm (vd. 44/VBHN-VPQH lặp lại mỗi năm) thêm năm
+/// ban hành cho khỏi trùng. `id` = "<nguồn>-<mã>", dùng khi không có số hiệu.
+fn so_slug(so: &str, id: &str, ban_hanh: Option<NaiveDate>) -> String {
+    let has_year = regex::Regex::new(r"(19|20)\d{2}").unwrap().is_match(so);
+    match (so.is_empty(), has_year, ban_hanh) {
+        (true, _, _) => id.to_string(),
+        (false, false, Some(d)) => format!("{}-{}", slugify(so), d.format("%Y")),
+        _ => slugify(so),
+    }
+}
+
 pub fn parse_date(s: &str) -> Option<NaiveDate> {
     NaiveDate::parse_from_str(s.trim(), "%d/%m/%Y").ok()
 }
@@ -203,7 +283,8 @@ fn has_local_original(store: &Store, m: &RawMeta) -> bool {
 const NOTE_THIN: &str =
     "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.";
 
-fn finish(nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<String>) {
+fn finish(mut nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<String>) {
+    structure::tach_cuoi(&mut nodes);
     // Trang bìa / lệnh công bố chỉ vài trăm chữ. Đếm chữ thay vì đếm đoạn: Chỉ thị, Nghị quyết
     // cá biệt không chia điều, chỉ có ít đoạn dài nhưng vẫn là toàn văn.
     let words: usize = nodes
@@ -570,11 +651,36 @@ pub fn loai_theo_so(so: &str) -> Option<&'static str> {
     Some(loai)
 }
 
+/// vanban.chinhphu.vn ghi một số văn bản cũ là "Chưa được phân loại" hoặc "Qui phạm pháp luật":
+/// đó không phải loại văn bản. Coi như để trống, để loại được suy từ số ký hiệu.
+fn bo_loai_gia(loai: String) -> String {
+    match loai.trim().to_lowercase().as_str() {
+        "chưa được phân loại" | "qui phạm pháp luật" | "quy phạm pháp luật" => {
+            String::new()
+        }
+        _ => loai,
+    }
+}
+
+/// Số hiệu văn bản của Quốc hội không mang mã loại ("40/2026/QH16"). Khi trang nguồn để trống
+/// loại, nhận Luật, Bộ luật theo đầu trích yếu (kho xếp Bộ luật chung loại "Luật").
+fn loai_quoc_hoi(so: &str, trich_yeu: &str) -> Option<&'static str> {
+    let tail = so.trim().rsplit('/').next()?;
+    let qh = tail
+        .strip_prefix("QH")
+        .is_some_and(|n| !n.is_empty() && n.chars().all(|c| c.is_ascii_digit()));
+    let t = trich_yeu.trim_start().to_lowercase();
+    (qh && (t.starts_with("luật ") || t.starts_with("bộ luật "))).then_some("Luật")
+}
+
 /// Trang nguồn đôi khi để trống loại và trích yếu (thường là văn bản chỉ có PDF). Bù loại theo số
 /// ký hiệu, trích yếu theo dòng ngay sau tên loại in hoa ở phần mở đầu ("NGHỊ ĐỊNH" → dòng sau).
 fn bu_thuoc_tinh(loai: String, trich_yeu: String, so: &str, cau_truc: &[Node]) -> (String, String) {
     let loai = if loai.trim().is_empty() {
-        loai_theo_so(so).map(str::to_string).unwrap_or(loai)
+        loai_theo_so(so)
+            .or_else(|| loai_quoc_hoi(so, &trich_yeu))
+            .map(str::to_string)
+            .unwrap_or(loai)
     } else {
         loai
     };
@@ -611,19 +717,16 @@ fn bu_thuoc_tinh(loai: String, trich_yeu: String, so: &str, cau_truc: &[Node]) -
 
 fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
     let a = |k: &str| m.attrs.get(k).map(|v| nfc(v)).unwrap_or_default();
-    let so = a("Số, ký hiệu");
-    let (loai, trich_yeu) = sua_loai(a("Loại văn bản"), a("Trích yếu"));
+    let so = la_tinh(&a("Số, ký hiệu")).into_owned();
+    let (loai, trich_yeu) = sua_loai(
+        bo_loai_gia(a("Loại văn bản")),
+        la_tinh(&a("Trích yếu")).into_owned(),
+    );
     let (cau_truc, ghi_chu) = extract(store, m)?;
     let (loai, trich_yeu) = bu_thuoc_tinh(loai, trich_yeu, &so, &cau_truc);
     let loai_dir = slugify(if loai.is_empty() { "khac" } else { &loai });
     let ban_hanh = parse_date(&a("Ngày ban hành"));
-    // Số hiệu không có năm (vd. 44/VBHN-VPQH lặp lại mỗi năm): thêm năm ban hành cho khỏi trùng.
-    let has_year = regex::Regex::new(r"(19|20)\d{2}").unwrap().is_match(&so);
-    let so_slug = match (so.is_empty(), has_year, ban_hanh) {
-        (true, _, _) => format!("{}-{}", m.source, m.id),
-        (false, false, Some(d)) => format!("{}-{}", slugify(&so), d.format("%Y")),
-        _ => slugify(&so),
-    };
+    let so_slug = so_slug(&so, &format!("{}-{}", m.source, m.id), ban_hanh);
     Ok(VanBan {
         id: format!("{}-{}", m.source, m.id),
         so_dieu: cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count(),
@@ -736,6 +839,20 @@ fn build_set(
             .join(format!("{}-{}.json", m.source, m.id));
         if !has_local_original(store, &m) && cached.exists() {
             let mut d: VanBan = serde_json::from_slice(&fs::read(&cached)?)?;
+            // Bản trích trước khi tách chữ ký, phụ lục khỏi điều cuối: tách ngay (đã tách thì không đổi).
+            structure::tach_cuoi(&mut d.cau_truc);
+            // Bản trích trước khi đổi chữ Kirin trong số hiệu, trích yếu: đổi ngay, đặt lại tên file KB.
+            if let std::borrow::Cow::Owned(so) = la_tinh(&d.so_ky_hieu) {
+                d.so_ky_hieu = so;
+                let thu_muc = d.kb_path.rsplit_once('/').map_or("", |x| x.0).to_string();
+                d.kb_path = format!(
+                    "{thu_muc}/{}.md",
+                    so_slug(&d.so_ky_hieu, &d.id, d.ngay_ban_hanh)
+                );
+            }
+            if let std::borrow::Cow::Owned(ty) = la_tinh(&d.trich_yeu) {
+                d.trich_yeu = ty;
+            }
             if d.loai.trim().is_empty() || d.trich_yeu.trim().is_empty() {
                 // Bản trích trước khi có bù thuộc tính: bù ngay, chuyển file KB khỏi thư mục "khac".
                 let truoc = d.loai.clone();
@@ -1356,6 +1473,26 @@ pub fn fmt_num(n: usize) -> String {
 
 #[cfg(test)]
 mod tests {
+    #[cfg(unix)]
+    #[test]
+    fn lenh_qua_han_bi_dung() {
+        use std::time::Duration;
+        let t0 = std::time::Instant::now();
+        let st = super::chay_co_han(
+            std::process::Command::new("sh").args(["-c", "sleep 30 & wait"]),
+            Duration::from_millis(400),
+        )
+        .unwrap();
+        assert!(st.is_none());
+        assert!(t0.elapsed() < Duration::from_secs(5));
+        let st = super::chay_co_han(
+            std::process::Command::new("sh").args(["-c", "exit 0"]),
+            Duration::from_secs(5),
+        )
+        .unwrap();
+        assert!(st.is_some_and(|s| s.success()));
+    }
+
     #[test]
     fn loai_tu_so_ky_hieu() {
         assert_eq!(super::loai_theo_so("127/2013/NĐ-CP"), Some("Nghị định"));
@@ -1364,6 +1501,18 @@ mod tests {
         assert_eq!(super::loai_theo_so("19/2011/QĐ-TTg"), Some("Quyết định"));
         assert_eq!(super::loai_theo_so("1605/TTg-KGVX"), Some("Công văn"));
         assert_eq!(super::loai_theo_so("45/2013/QH13"), None);
+        assert_eq!(
+            super::loai_quoc_hoi("40/2026/QH16", "Luật Xử lý vi phạm hành chính"),
+            Some("Luật")
+        );
+        assert_eq!(
+            super::loai_quoc_hoi("55/2026/QH16", "Nghị quyết về kế hoạch"),
+            None
+        );
+        assert_eq!(super::loai_quoc_hoi("12/2026/NĐ-CP", "Luật ..."), None);
+        assert_eq!(super::bo_loai_gia("Chưa được phân loại".into()), "");
+        assert_eq!(super::bo_loai_gia("Qui phạm pháp luật".into()), "");
+        assert_eq!(super::bo_loai_gia("Nghị định".into()), "Nghị định");
     }
 
     use super::*;

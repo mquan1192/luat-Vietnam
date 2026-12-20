@@ -536,7 +536,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
-        "Văn phòng Chính phủ đôn đốc, kiểm tra việc thực hiện Nghị định này./.",
+        "Văn phòng Chính phủ đôn đốc, kiểm tra việc thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chính phủ",
         "Thủ tướng",
         "Nơi nhận:",
@@ -567,6 +572,11 @@
     "Đất đai, xây dựng, giao thông"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2003/NĐ-CP",
+      "id": "vanban-11719"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "86/2002/NĐ-CP",

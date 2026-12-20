@@ -11753,9 +11753,19 @@
       "so": "6",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
-        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT CỦA VIỆT NAM",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT CỦA VIỆT NAM",
+      "noi_dung": [
         "ĐỂ THỰC HIỆN HIỆP ĐỊNH THƯƠNG MẠI TỰ DO GIỮA MỘT BÊN",
         "LÀ NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "VÀ BÊN KIA LÀ LIÊN MINH KINH TẾ Á - ÂU",
@@ -16522,7 +16532,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "137/2016/NĐ-CP",
       "id": "congbao-21066"
     }

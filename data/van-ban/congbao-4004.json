@@ -505,7 +505,12 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Y tế chủ trì, phối hợp với Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Nội vụ hướng dẫn triển khai Nghị định này.",
         "2. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an căn cứ vào các quy định tại Nghị định này để hướng dẫn cụ thể việc triển khai thực hiện đối với các đơn vị sự nghiệp y tế công lập thuộc thẩm quyền quản lý.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này; chỉ đạo, tổ chức hướng dẫn, thường xuyên tổ chức kiểm tra, giám sát các đơn vị sự nghiệp y tế công lập thuộc phạm vi quản lý trong việc chấp hành các quy định tại Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này; chỉ đạo, tổ chức hướng dẫn, thường xuyên tổ chức kiểm tra, giám sát các đơn vị sự nghiệp y tế công lập thuộc phạm vi quản lý trong việc chấp hành các quy định tại Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -516,5 +521,18 @@
     "Y tế, dược, thực phẩm",
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "95/CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2021/NĐ-CP",
+      "id": "congbao-33931"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -460,7 +460,12 @@
       "noi_dung": [
         "1. Căn cứ quy định của Nghị định này, các Bộ: Công Thương, Nông nghiệp và Phát triển nông thôn, Y tế, Tài chính và Ngân hàng Nhà nước Việt Nam ban hành văn bản quy định chi tiết, hướng dẫn thi hành Nghị định này.",
         "Các Bộ: Nông nghiệp và Phát triển nông thôn, Y tế ban hành văn bản hướng dẫn việc xác định các loại gạo theo quy định tại điểm đ khoản 2, khoản 3 Điều 22 Nghị định này để thực hiện kể từ ngày Nghị định này có hiệu lực; ban hành quy định về tiêu chí, phương pháp xác định đối với các loại gạo này trước ngày 31 tháng 12 năm 2018.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hiệp hội Lương thực Việt Nam chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hiệp hội Lương thực Việt Nam chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -594,22 +599,22 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "109/2010/NĐ-CP",
       "id": "congbao-2288"
     }
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "365/2026/NĐ-CP",
-      "id": "congbao-470561"
-    },
-    {
       "loai": "sua_doi",
       "so_ky_hieu": "01/2025/NĐ-CP",
       "id": "congbao-43794"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "365/2026/NĐ-CP",
+      "id": "congbao-470561"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

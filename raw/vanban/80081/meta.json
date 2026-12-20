@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80081",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80081&classid=1",
+  "fetched_at": "2026-12-20T00:24:14.421894576Z",
+  "page_sha256": "361b08afb9007fe54121f27bd4bc2f2d9b34ab1e60c42158802cc573df9cbea8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/04/2006",
+    "Người ký": "Phan Văn Khai",
+    "Số, ký hiệu": "37/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết Luật Thương mại về hoạt động xúc tiến thương mại"
+  },
+  "files": [
+    {
+      "name": "82439_nd37cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82439_nd37cp.doc",
+      "path": "raw/vanban/80081/82439_nd37cp.doc",
+      "sha256": "478f425a44c3efb99a7d30d1817cf085efd9cc1546f504695e1fdb08a072e6ca",
+      "bytes": 130048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -306,10 +306,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Vũ Đức Đam |",
-        "| ĐƠN VỊ: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
-        "| Phụ lục I TỔNG HỢP KINH PHÍ THỰC HIỆN XÉT NGHIỆM HIV CHO PHỤ NỮ MANG THAI (Kèm theo Nghị định số 63/2021/NĐ-CP ngày 30 tháng 6 năm 2021 của Chính phủ) ________________ |  |",
+        "| ĐƠN VỊ: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "TỔNG HỢP KINH PHÍ THỰC HIỆN XÉT NGHIỆM HIV CHO PHỤ NỮ MANG THAI (Kèm theo Nghị định số 63/2021/NĐ-CP ngày 30 tháng 6 năm 2021 của Chính phủ) ________________",
+      "noi_dung": [
         "|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Đơn vị: nghìn đồng |  |",
         "| STT | Chỉ tiêu (*) | Tổng cộng NSNN đảm bảo | Phụ nữ mang thai có thẻ BHYT xét nghiệm HIV | Phụ nữ mang thai không có thẻ BHYT xét nghiệm HIV | Ghi chú |",
         "|  |  |  | Số lần xét nghiệm | Giá dịch vụ xét nghiệm | Tổng chi phí xét nghiệm | Quỹ BHYT thanh toán | Nguồn vốn viện trợ của nhà tài trợ nước ngoài | Nguồn hỗ trợ của các cơ quan, tổ chức, cá nhân | NSNN chi trả | Số lần xét nghiệm | Giá dịch vụ xét nghiệm | Tổng chi phí xét nghiệm | Nguồn vốn viện trợ của nhà tài trợ nước ngoài | Nguồn hỗ trợ của các cơ quan, tổ chức, cá nhân | NSNN chi trả |  |",
@@ -322,8 +333,14 @@
         "Ghi chú (*): Ghi rõ họ tên trong trường hợp đã chi các năm trước chưa được bố trí dự toán (nếu có) và dự kiến số lượng đối tượng hưởng chế độ trong năm.",
         "THỦ TRƯỞNG ĐƠN VỊ",
         "(Ký tên, đóng dấu)",
-        "| ĐƠN VỊ: (Dùng cho đơn vị dự toán cấp trên và cơ quan tài chính) |  |  |  |  |  |  |  |  |  |  |",
-        "| Phụ lục II TỔNG HỢP KINH PHÍ THỰC HIỆN XÉT NGHIỆM HIV CHO PHỤ NỮ MANG THAI (Kèm theo Nghị định số 63/2021/NĐ-CP ngày 30 tháng 6 năm 2021 của Chính phủ) ____________ |",
+        "| ĐƠN VỊ: (Dùng cho đơn vị dự toán cấp trên và cơ quan tài chính) |  |  |  |  |  |  |  |  |  |  |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "TỔNG HỢP KINH PHÍ THỰC HIỆN XÉT NGHIỆM HIV CHO PHỤ NỮ MANG THAI (Kèm theo Nghị định số 63/2021/NĐ-CP ngày 30 tháng 6 năm 2021 của Chính phủ) ____________",
+      "noi_dung": [
         "| Đơn vị: nghìn đồng |",
         "| STT | Chỉ tiêu | Tổng cộng NSNN đảm bảo | Phụ nữ mang thai có thẻ BHYT xét nghiệm (XN) | Phụ nữ mang thai không có thẻ BHYT xét nghiệm (XN) | Ghi chú |",
         "|  |  |  | Số lần xét nghiệm | Giá dịch vụ xét nghiệm | Tổng chi phí xét nghiệm | Quỹ BHYT thanh toán | Nguồn vốn viện trợ của nhà tài trợ nước ngoài | Nguồn hỗ trợ của các cơ quan, tổ chức, cá nhân | NSNN chi trả | Số lần xét nghiệm | Giá dịch vụ xét nghiệm | Tổng chi phí xét nghiệm | Nguồn vốn viện trợ của nhà tài trợ nước ngoài | Nguồn hỗ trợ của các cơ quan, tổ chức, cá nhân | NSNN chi trả |  |",

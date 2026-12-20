@@ -1296,7 +1296,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ Công Thương chịu trách nhiệm hướng dẫn, kiểm tra việc thực hiện Nghị định này",
-        "2. Bộ trưởng, Thủ trưởng các cơ quan ngang Bộ, Thủ trưởng các cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng các cơ quan ngang Bộ, Thủ trưởng các cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1306,12 +1311,23 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "57/2006/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "85/2021/NĐ-CP",
       "id": "congbao-34525"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "id": "congbao-469983"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

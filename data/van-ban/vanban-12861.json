@@ -255,7 +255,12 @@
       "so": "16",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân, Chủ tịch ủy ban nhân dân các cấp chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân, Chủ tịch ủy ban nhân dân các cấp chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -281,11 +286,28 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "174/CP",
+      "id": "vanban-2311"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2008/NĐ-CP",
+      "id": "vanban-84687"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "36/2011/NĐ-CP",
       "id": "congbao-10872"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "82/2008/NĐ-CP",
+      "id": "vanban-73485"
     },
     {
       "loai": "thay_the",

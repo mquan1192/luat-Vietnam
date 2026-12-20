@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220474",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220474&classid=1",
+  "fetched_at": "2026-12-19T16:42:04.724589021Z",
+  "page_sha256": "81fef72aeb00adc15f5d2bad9b795453ca5c0012a21d7796e7af3dcab2c8dc98",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2026",
+    "Ngày hiệu lực": "19/01/2027",
+    "Người ký": "Võ Văn Hưng",
+    "Số, ký hiệu": "69/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về thuyền viên tàu cá, tàu phục vụ nuôi trồng thủy sản, tàu công vụ thủy sản"
+  },
+  "files": [
+    {
+      "name": "69-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/69-bnnmt.signed.pdf",
+      "path": "raw/vanban/220474/69-bnnmt.signed.pdf",
+      "sha256": "3e3b408fd331d59dd660e15b19c811b6a104ae5c538852ba9adc88f2697a7534",
+      "bytes": 2963904,
+      "content_type": "application/pdf"
+    }
+  ]
+}

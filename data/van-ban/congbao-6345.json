@@ -414,7 +414,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Bộ trưởng Bộ Công an, Bộ trưởng Bộ Công Thương và Bộ trưởng Bộ Y tế hướng dẫn thi hành Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -432,7 +437,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "34/2008/NĐ-CP"
+      "so_ky_hieu": "34/2008/NĐ-CP",
+      "id": "vanban-61197"
     },
     {
       "loai": "thay_the",

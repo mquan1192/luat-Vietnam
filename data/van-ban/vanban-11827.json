@@ -309,7 +309,12 @@
       "so": "19",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, doanh nghiệp và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, doanh nghiệp và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -342,6 +347,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "10/2012/QH13",
       "id": "congbao-2771"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "198/CP",
+      "id": "vanban-2180"
     }
   ],
   "bi_tac_dong": [

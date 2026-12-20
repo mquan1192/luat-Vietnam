@@ -1659,5 +1659,7 @@ Chính phủ quy định chi tiết các điều, khoản được giao trong Lu
 
 Tòa án nhân dân tối cao chủ trì phối hợp với Viện kiểm sát nhân dân tối cao và Bộ Tư pháp hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 121/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

@@ -712,10 +712,20 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Lao động - Thương binh và Xã hội có trách nhiệm hướng dẫn, tổ chức và kiểm tra việc thi hành Nghị định này.",
         "2. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an có trách nhiệm hướng dẫn việc xử lý vi phạm hành chính trong lĩnh vực bảo hiểm xã hội trong Bộ Quốc phòng, Bộ Công an.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC MỘT SỐ MẪU BIÊN BẢN VÀ QUYẾT ĐỊNH SỬ DỤNG TRONG XỬ PHẠT VI PHẠM HÀNH CHÍNH TRONG LĨNH VỰC BẢO HIỂM XÃ HỘI (Ban hành kèm theo Nghị định số 86/2010/NĐ-CP ngày 13 tháng 8 năm 2010 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC MỘT SỐ MẪU BIÊN BẢN VÀ QUYẾT ĐỊNH SỬ DỤNG TRONG XỬ PHẠT VI PHẠM HÀNH CHÍNH TRONG LĨNH VỰC BẢO HIỂM XÃ HỘI (Ban hành kèm theo Nghị định số 86/2010/NĐ-CP ngày 13 tháng 8 năm 2010 của Chính phủ)",
+      "noi_dung": [
         "1. Mẫu biên bản số 01:",
         "Biên bản vi phạm hành chính trong lĩnh vực bảo hiểm xã hội",
         "2. Mẫu biên bản số 02:",
@@ -1015,6 +1025,13 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "135/2007/NĐ-CP",
+      "id": "vanban-36637"
+    }
   ],
   "bi_tac_dong": [
     {

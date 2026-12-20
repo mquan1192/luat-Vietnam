@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91121",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91121&classid=1",
+  "fetched_at": "2026-12-20T00:01:19.332502573Z",
+  "page_sha256": "7668868dbaa78f4b616448ddf683415ab44d848ecba5bec0e4ba2316ac53bc6e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "87/2009/NĐ-CP",
+    "Trích yếu": "Về vận tải đa phương thức"
+  },
+  "files": [
+    {
+      "name": "94781_nd87cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94781_nd87cp.doc",
+      "path": "raw/vanban/91121/94781_nd87cp.doc",
+      "sha256": "b2570757492528470f471b00ea5f8094fea7350405ef22470fc2a8ea5f1725b5",
+      "bytes": 138240,
+      "content_type": "application/msword"
+    }
+  ]
+}

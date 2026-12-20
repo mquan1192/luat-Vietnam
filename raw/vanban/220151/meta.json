@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220151",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220151&classid=1",
+  "fetched_at": "2026-12-19T16:47:23.464597892Z",
+  "page_sha256": "02e0e8a156f80313a55eea1aac278869fa765a1af6d404ef42376dd0a3b04a18",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/10/2026",
+    "Ngày hiệu lực": "08/12/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "91/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành Chương trình bồi dưỡng nghiệp vụ sư phạm cho người có nguyện vọng trở thành giáo viên cơ sở giáo dục phổ thông"
+  },
+  "files": [
+    {
+      "name": "91-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/91-bgddt.signed.pdf",
+      "path": "raw/vanban/220151/91-bgddt.signed.pdf",
+      "sha256": "27c0b1c9bdd2d29b188ec17de9c837ccb9a10deef09e5e1fc3250c5164f7ecaf",
+      "bytes": 16329794,
+      "content_type": "application/pdf"
+    }
+  ]
+}

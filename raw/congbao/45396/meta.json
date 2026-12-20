@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45396",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-20-2025-qd-ttg-45396.htm",
+  "fetched_at": "2026-12-19T17:29:54.238861356Z",
+  "page_sha256": "14ea4b12de6eb72bd5ce3db20ed9c6077240c4be6ca7a32e760bdb99468a2992",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "20/2025/QĐ-TTg",
+    "Trích yếu": "ban hành danh mục dữ liệu quan trọng, dữ liệu cốt lõi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-45393.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2025-07-17",
+  "files": [
+    {
+      "name": "2025_909 + 910_20-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLEtfVutWc6FZTS8dY_nBkCojOzr1UPPBiqY6QaWVm4oxmkOBrkyWco6iOO1CuygB-aJ9FCBQuIBz7gi-qSRKeA~~&file_name=2025_909+%2b+910_20-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_909 + 910_20-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLEtfVutWc6FZTS8dY_nBkBD71y0dmJWTdMmjs1XEASQSrwdI9YyY7JfEoT6iGu3fOLvRwLJzy7ndFjsHhx_QTw~~&file_name=2025_909+%2b+910_20-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/45396/2025_909---910_20-2025-QĐ-TTg.doc",
+      "sha256": "4e649ece86e8087f1c355b141f0b58ccb29089ddac9c270effd6c1251af73b65",
+      "bytes": 630272,
+      "content_type": "application/msword"
+    }
+  ]
+}

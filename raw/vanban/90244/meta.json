@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90244",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90244&classid=1",
+  "fetched_at": "2026-12-20T00:01:53.522566112Z",
+  "page_sha256": "a79a484899a0adce0c6ab4cce991275105b74403e5d6991add9c088e2c8431ef",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/08/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "70/2009/NĐ-CP",
+    "Trích yếu": "Quy định trách nhiệm quản lý nhà nước về dạy nghề"
+  },
+  "files": [
+    {
+      "name": "93842_nd70cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/08/93842_nd70cp.doc",
+      "path": "raw/vanban/90244/93842_nd70cp.doc",
+      "sha256": "d77d17585abc88032354ff0a591db6a56127f0b2c0a248ccafe1666a53a3e346",
+      "bytes": 143360,
+      "content_type": "application/msword"
+    }
+  ]
+}

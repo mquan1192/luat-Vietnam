@@ -325,7 +325,12 @@
         "c) Mức thu lệ phí trước bạ đối với ô tô, rơ moóc hoặc sơ mi rơ moóc được kéo bởi ô tô, các loại xe tương tự xe ô tô sản xuất, lắp ráp trong nước thực hiện theo quy định tại Nghị định số 103/2021/NĐ-CP ngày 26 tháng 11 năm 2021 của Chính phủ về mức thu lệ phí trước bạ đối với ô tô, rơ moóc hoặc sơ mi rơ moóc được kéo bởi ô tô, các loại xe tương tự xe ô tô sản xuất, lắp ráp trong nước đến hết ngày 31 tháng 5 năm 2022.",
         "3. Nghị định này bãi bỏ:",
         "a) Nghị định số 140/2016/NĐ-CP ngày 10 tháng 10 năm 2016 của Chính phủ về lệ phí trước bạ.",
-        "b) Nghị định số 20/2019/NĐ-CP ngày 21 tháng 02 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 140/2016/NĐ-CP ngày 10 tháng 10 năm 2016 của Chính phủ về lệ phí trước bạ./.",
+        "b) Nghị định số 20/2019/NĐ-CP ngày 21 tháng 02 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 140/2016/NĐ-CP ngày 10 tháng 10 năm 2016 của Chính phủ về lệ phí trước bạ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     }
@@ -333,6 +338,18 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "140/2016/NĐ-CP",
+      "id": "congbao-21150"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2019/NĐ-CP",
+      "id": "congbao-28530"
+    }
   ],
   "bi_tac_dong": [
     {
@@ -344,11 +361,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "202/2026/NĐ-CP",
       "id": "congbao-469730"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "202/2026/NĐ-CР",
-      "id": "vanban-218368"
     },
     {
       "loai": "sua_doi",

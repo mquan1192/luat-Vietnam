@@ -2796,7 +2796,12 @@
         "a) Các tài liệu yêu cầu phải nộp bản chính hoặc bản sao có chứng thực tại các thủ tục hành chính quy định tại Nghị định này phải là bản chụp dưới dạng điện tử có nội dung đầy đủ, chính xác như nội dung của bản chính dạng văn bản giấy;",
         "b) Phải tuân thủ các quy định về thực hiện thủ tục hành chính trên môi trường điện tử theo quy định của Nghị định số 45/2020/NĐ-CP ngày 08 tháng 4 năm 2020 của Chính phủ về thực hiện thủ tục hành chính trên môi trường điện tử.",
         "c) Phải lưu trữ bản chính hoặc bản sao có chứng thực cùng toàn bộ hồ sơ đã nộp để phục vụ công tác hậu kiểm và chịu trách nhiệm về tính chính xác, tính hợp pháp của hồ sơ đã nộp.",
-        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -5238,9 +5243,34 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "155/2018/NĐ-CP",
+      "id": "congbao-27636"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "181/2013/NĐ-CP",
+      "id": "congbao-9928"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "85/2024/NĐ-CP",
+      "id": "congbao-42318"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "105/2016/QH13",
       "id": "congbao-19626"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2017/NĐ-CP",
+      "id": "congbao-23714"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "88/2023/NĐ-CP",
+      "id": "congbao-40616"
     }
   ],
   "tinh_trang": "con_hieu_luc"

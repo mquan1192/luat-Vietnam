@@ -234,10 +234,20 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 9 năm 2016.",
         "2. Các Quyết định số: 85/2010/QĐ-TTg ngày 21 tháng 12 năm 2010 của Thủ tướng Chính phủ ban hành một số chính sách hỗ trợ học sinh bán trú và trường phổ thông dân tộc bán trú; 12/2013/QĐ-TTg ngày 24 tháng 01 năm 2013 của Thủ tướng Chính phủ quy định chính sách hỗ trợ học sinh phổ thông ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn; 36/2013/QĐ-TTg ngày 18 tháng 6 năm 2013 của Thủ tướng Chính phủ về chính sách hỗ trợ gạo cho học sinh các trường ở khu vực có điều kiện kinh tế - xã hội đặc biệt khó khăn hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 116/2016/NĐ-CP ngày 18 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị hỗ trợ (dùng cho cha, mẹ học sinh tiểu học học bán trú tại các trường phổ thông ở xã, thôn đặc biệt khó khăn) Mẫu số 02 Đơn đề nghị hỗ trợ (dùng cho học sinh THCS, học sinh THPT học bán trú tại các trường phổ thông ở xã, thôn đặc biệt khó khăn) Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ HỖ TRỢ (Dùng cho cha, mẹ học sinh tiểu học học bán trú tại trường phổ thông ở xã, thôn đặc biệt khó khăn) Kính gửi Trường:..........................................................................",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 116/2016/NĐ-CP ngày 18 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị hỗ trợ (dùng cho cha, mẹ học sinh tiểu học học bán trú tại các trường phổ thông ở xã, thôn đặc biệt khó khăn) Mẫu số 02 Đơn đề nghị hỗ trợ (dùng cho học sinh THCS, học sinh THPT học bán trú tại các trường phổ thông ở xã, thôn đặc biệt khó khăn) Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ HỖ TRỢ (Dùng cho cha, mẹ học sinh tiểu học học bán trú tại trường phổ thông ở xã, thôn đặc biệt khó khăn) Kính gửi Trường:..........................................................................",
+      "noi_dung": [
         "Họ và tên:..............................................................................................................",
         "Là cha/mẹ (hoặc người giám hộ) của học sinh:....................................................",
         "Sinh ngày....................... tháng......................... năm.............................................",
@@ -295,5 +305,12 @@
       "so_ky_hieu": "85/2010/QĐ-TT"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2025/NĐ-CP",
+      "id": "congbao-44585"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -647,7 +647,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ trưởng Bộ Nội vụ có trách nhiệm triển khai thực hiện và kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, người đứng đầu các doanh nghiệp nhà nước và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, người đứng đầu các doanh nghiệp nhà nước và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -1671,7 +1676,8 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "09/2010/NĐ-CP"
+      "so_ky_hieu": "09/2010/NĐ-CP",
+      "id": "vanban-93220"
     },
     {
       "loai": "thay_the",

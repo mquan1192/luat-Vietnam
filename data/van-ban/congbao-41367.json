@@ -128,7 +128,12 @@
         "2. Điều khoản chuyển tiếp:",
         "a) Các Giấy chứng nhận đã được cơ quan có thẩm quyền cấp theo quy định của pháp luật trước thời điểm Nghị định này có hiệu lực thi hành thì tiếp tục có giá trị cho đến khi được cấp lại, sửa đổi, bổ sung hoặc bị thu hồi theo quy định của pháp luật.",
         "b) Đối với hồ sơ các thủ tục hành chính đã được cơ quan có thẩm quyền tiếp nhận hồ sơ trước ngày Nghị định này có hiệu lực thi hành thì cơ quan có thẩm quyền đã tiếp nhận hồ sơ tiếp tục thực hiện theo quy định của văn bản quy phạm pháp luật tại thời điểm tiếp nhận hồ sơ.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -406,5 +411,12 @@
       "id": "congbao-37900"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "205/2026/NĐ-CP",
+      "id": "congbao-469767"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

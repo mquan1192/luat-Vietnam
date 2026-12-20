@@ -1,0 +1,46 @@
+{
+  "id": "vanban-91335",
+  "so_ky_hieu": "97/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-10-30",
+  "trich_yeu": "Quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các tổ chức khác của Việt Nam có thuê mướn lao động",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91335&classid=1",
+    "fetched_at": "2026-12-20T00:00:55.591770713Z",
+    "page_sha256": "96a5252e25c430f175911216c395a138db8fecb5c99151166a65b4ee2fb4c65b",
+    "files": [
+      {
+        "name": "95196_nd97cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95196_nd97cp.doc",
+        "path": "raw/vanban/91335/95196_nd97cp.doc",
+        "sha256": "c9790a07ec4e06e51ad86478f979b0b6a00c30d5b5de750a57d96d72af8a95db",
+        "bytes": 33365,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/97-2009-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "25/2011/NĐ-CP",
+      "id": "congbao-2061"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2010/NĐ-CP",
+      "id": "congbao-5014"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

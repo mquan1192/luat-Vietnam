@@ -482,12 +482,63 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Công Thương có trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này.",
         "2. Bộ trưởng Bộ Tài chính có trách nhiệm chủ trì, phối hợp với Bộ Công Thương và các Bộ, ngành có liên quan quy định chi tiết việc thực hiện quy định tại Điểm d Khoản 4 Điều 5, Khoản 3 Điều 20 và Điều 22 Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "06/2008/NĐ-CP",
+      "id": "vanban-55735"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "06/2009/NĐ-CP",
+      "id": "vanban-83302"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2011/NĐ-CP",
+      "id": "congbao-1182"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2010/NĐ-CP",
+      "id": "vanban-93408"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "26/2003/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "33/2005/NĐ-CP",
+      "id": "vanban-14654"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "47/2005/NĐ-CP",
+      "id": "vanban-14480"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "93/2011/NĐ-CP",
+      "id": "congbao-1179"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "97/2007/NĐ-CP",
+      "id": "vanban-27058"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

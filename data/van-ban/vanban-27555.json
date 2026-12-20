@@ -1,0 +1,45 @@
+{
+  "id": "vanban-27555",
+  "so_ky_hieu": "98/2007/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-06-07",
+  "trich_yeu": "Quy định về xử lý vi phạm pháp luật về thuế và cưỡng chế thi hành quyết định hành chính thuế",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=27555&classid=1",
+    "fetched_at": "2026-12-20T00:16:14.662609765Z",
+    "page_sha256": "0ed0baad3b604f6c9097fbe1ffd3c5c3fed65e6707bc1c5f235164780f81d67c",
+    "files": [
+      {
+        "name": "28474_nd98cp.htm",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/28474_nd98cp.htm",
+        "path": "raw/vanban/27555/28474_nd98cp.htm",
+        "sha256": "afbeea1aa0fafad5b559fc314c172b0f580accfe1bc08341641f621762ada5fc",
+        "bytes": 205765,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/98-2007-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "13/2009/NĐ-CP",
+      "id": "vanban-83482"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "129/2013/NĐ-CP",
+      "id": "congbao-4160"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

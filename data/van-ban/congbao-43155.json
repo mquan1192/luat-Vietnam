@@ -1913,7 +1913,12 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Thông tin và Truyền thông chịu trách nhiệm hướng dẫn, kiểm tra việc thi hành Nghị định này.",
         "2. Bộ trưởng Bộ Thông tin và Truyền thông ban hành Thông tư hướng dẫn chi tiết các nội dung quy định tại Điều 9, khoản 2 Điều 11, Điều 12, Điều 13, Điều 14, Điều 15, Điều 16, Điều 17, Điều 19 Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     },
@@ -4064,6 +4069,30 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "150/2018/NĐ-CP",
+      "id": "congbao-27595"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2018/NĐ-CP",
+      "id": "congbao-26054"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "72/2013/NĐ-CP",
+      "id": "congbao-2542"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "237/2026/NĐ-CP",
+      "id": "congbao-469862"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

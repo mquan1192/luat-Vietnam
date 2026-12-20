@@ -150,7 +150,12 @@
       "so": "5",
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng cơ quan khác có liên quan theo quy định của Luật thống kê 2015 có trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng cơ quan khác có liên quan theo quy định của Luật thống kê 2015 có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -4617,5 +4622,12 @@
       "so_ky_hieu": "15/2014/QĐ-TT"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "139/2026/NĐ-CP",
+      "id": "congbao-469377"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "195133",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195133&classid=1",
+  "fetched_at": "2026-12-19T18:20:29.319712822Z",
+  "page_sha256": "136591f1597558f436b2bda53ae166e13a1075be731a2ca83824e9f10841bd12",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/08/2018",
+    "Ngày hiệu lực": "15/09/2018",
+    "Người ký": "Trần Văn Tùng",
+    "Số, ký hiệu": "11/2018/TT-BKHCN",
+    "Trích yếu": "Quy định định mức kinh tế kỹ thuật hoạt động kiểm định, hiệu chuẩn phương tiện đo cho trạm quan trắc môi trường không khí tự động, liên tục"
+  },
+  "files": [
+    {
+      "name": "11-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/10/11-bkhcn.signed.pdf",
+      "path": "raw/vanban/195133/11-bkhcn.signed.pdf",
+      "sha256": "c0569bf6bbdab08df3ef99429844a6cb5382d189830f948b613f589f82798c6a",
+      "bytes": 446970,
+      "content_type": "application/pdf"
+    }
+  ]
+}

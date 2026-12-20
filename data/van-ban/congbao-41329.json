@@ -4946,17 +4946,22 @@
   ],
   "quan_he": [
     {
-      "loai": "thay_the",
-      "so_ky_hieu": "45/2013/QH13",
-      "id": "congbao-5391"
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "61/2022/QH15",
+      "id": "congbao-37461"
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "61/2022/QH15",
-      "id": "congbao-37461"
+      "so_ky_hieu": "45/2013/QH13",
+      "id": "congbao-5391"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "146/2025/QH15",
+      "id": "congbao-468706"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "49/2026/NĐ-CP",

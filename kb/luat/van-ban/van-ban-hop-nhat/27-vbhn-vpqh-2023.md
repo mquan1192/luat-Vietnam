@@ -1284,5 +1284,7 @@ _27/VBHN-VPQH · Chương VI_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 27/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

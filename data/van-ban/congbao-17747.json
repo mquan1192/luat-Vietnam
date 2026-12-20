@@ -791,7 +791,12 @@
         "5. Các công ty mẹ của tập đoàn kinh tế nhà nước, công ty mẹ của tổng công ty nhà nước, công ty mẹ trong nhóm công ty mẹ - công ty con có trách nhiệm:",
         "a) Xây dựng, ban hành quy chế quản lý tài chính đối với công ty con là công ty trách nhiệm hữu hạn một thành viên do công ty mẹ nắm giữ 100% vốn điều lệ;",
         "b) Nội dung quy chế quản lý tài chính do công ty mẹ ban hành trên cơ sở vận dụng các quy định tại Nghị định này phù hợp với quy định của Luật Doanh nghiệp năm 2014 và pháp luật khác có liên quan.",
-        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp nhà nước, người đại diện phần vốn nhà nước chịu trách nhiệm thi hành Nghị định này./.",
+        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp nhà nước, người đại diện phần vốn nhà nước chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -801,7 +806,29 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "25/2010/NĐ-CP",
+      "id": "vanban-93833"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/2009/NĐ-CP",
+      "id": "vanban-82936"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2013/NĐ-CP",
+      "id": "congbao-624"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "32/2018/NĐ-CP",
+      "id": "congbao-26099"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "121/2020/NĐ-CP",
@@ -821,7 +848,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "32/2018/NĐ-CP",
       "id": "congbao-26099"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "366/2025/NĐ-CP",
+      "id": "congbao-468590"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

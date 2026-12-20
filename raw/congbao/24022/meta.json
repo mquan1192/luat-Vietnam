@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24022",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-21-2017-qd-ttg-24022.htm",
+  "fetched_at": "2026-12-19T17:53:04.837566556Z",
+  "page_sha256": "dfbfe122be685e145df422114a651be071f86319fc253b2bea69de507ed7364b",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/06/2017",
+    "Ngày hiệu lực": "05/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "21/2017/QĐ-TTg",
+    "Trích yếu": "về hạn mức trả tiền bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-24020.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2017-06-27",
+  "files": [
+    {
+      "name": "2017_467 + 468_21-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRREm6yJFWDms_FbW_mucrlSb6ZIHKjBKiS73uWOPKi7CbPb6q7RjskNnFF1eIqXi7kUqNsiZg1Zgky-LI5uCNBg~~&file_name=2017_467+%2b+468_21-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_467 + 468_21-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRREm6yJFWDms_FbW_mucrlZRZIt0bgAM-FqCmm41Y7RnSzny_A1c2ppdtFFD1QzZjMOx61wSiGe3YBQt8lAN90Q~~&file_name=2017_467+%2b+468_21-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24022/2017_467---468_21-2017-QĐ-TTg.doc",
+      "sha256": "9a8fc9c4958c82020d690857e0a8b2738616a1a84bb080de11175242c459e3b6",
+      "bytes": 529408,
+      "content_type": "application/msword"
+    }
+  ]
+}

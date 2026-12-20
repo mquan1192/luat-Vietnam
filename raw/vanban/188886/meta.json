@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "188886",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=188886&classid=1",
+  "fetched_at": "2026-12-19T18:27:39.347871879Z",
+  "page_sha256": "203cf649167374fdfaeb09b9263956a582b5ce90cb60d94e26f7e58e514bf515",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "51/2016/TT-BYT",
+    "Trích yếu": "Quy định giá cụ thể đối với dịch vụ kiểm dịch y tế, y tế dự phòng tại cơ sở y tế công lập sử dụng ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "51-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/03/51-byt.signed.pdf",
+      "path": "raw/vanban/188886/51-byt.signed.pdf",
+      "sha256": "316099db04b6af708b963744f39ffba61a2f3b2d8df195d0eb76cf8dd31706e3",
+      "bytes": 180477,
+      "content_type": "application/pdf"
+    }
+  ]
+}

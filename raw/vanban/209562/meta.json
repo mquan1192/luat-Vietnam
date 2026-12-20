@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209562",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209562&classid=1",
+  "fetched_at": "2026-12-19T18:08:40.698626569Z",
+  "page_sha256": "eb097463a179dee660eb44bf77b982b3718c143f5adbe336410438d171ca365b",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh tra Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2023",
+    "Ngày hiệu lực": "10/02/2024",
+    "Người ký": "Lê Sỹ Bảy",
+    "Số, ký hiệu": "02/2023/TT-TTCP",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn và tổ chức của Thanh tra tỉnh, thành phố trực thuộc trung ương; Thanh tra huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc trung ương"
+  },
+  "files": [
+    {
+      "name": "02-tt-ttcp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/02-tt-ttcp.signed.pdf",
+      "path": "raw/vanban/209562/02-tt-ttcp.signed.pdf",
+      "sha256": "98170a752e339a399e780d753fc338b845d148ca943e7fd2020bd883de28d0e4",
+      "bytes": 575654,
+      "content_type": "application/pdf"
+    }
+  ]
+}

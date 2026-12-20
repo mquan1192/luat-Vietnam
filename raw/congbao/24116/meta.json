@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24116",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-25-2017-qd-ttg-24116.htm",
+  "fetched_at": "2026-12-19T17:52:50.842773200Z",
+  "page_sha256": "a31b3dd613e1a9d71fa646e733230ff5456ef3d5515f0a58b20e20ebab1e4938",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/07/2017",
+    "Ngày hiệu lực": "18/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/2017/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Thủy lợi trực thuộc Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-24113.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2017-07-15",
+  "files": [
+    {
+      "name": "2017_493 + 494_25-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyO5DcFhRUisr1Sk3Zy4hIsxOZ0s8g8C19L7k6w9pcpjXAyu6ybkXY5WEx2YRNhA3WwfEibWxpN843-j7BB9W3g~~&file_name=2017_493+%2b+494_25-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_493 + 494_25-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyO5DcFhRUisr1Sk3Zy4hIvBAJAHhP9ParlupjLAQ4UNHakS7c581JlE2brUvo-ev6RhrKYx4LXPSK8L30bdHow~~&file_name=2017_493+%2b+494_25-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24116/2017_493---494_25-2017-QĐ-TTg.doc",
+      "sha256": "c5c8d5ec4245373529a2ea85750161bedafc1327f335f80c07fed585866fefde",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "44002",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=44002&classid=1",
+  "fetched_at": "2026-12-20T00:12:56.471707558Z",
+  "page_sha256": "6e50220db7f929e9d41e372538345b7539f6a32942318540e4041fb6c98776fa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "155/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã; thành lập xã, thị trấn thuộc các huyện: Đắk R'lấp, Đắk Song, Đắk Glong và Krông Nô, tỉnh Đắk Nông"
+  },
+  "files": [
+    {
+      "name": "45681_nd155cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/45681_nd155cp.doc",
+      "path": "raw/vanban/44002/45681_nd155cp.doc",
+      "sha256": "dedf6f39d156189fd8f36682e937299bd1dc397a50b2a9097e6cc16c45f95bcd",
+      "bytes": 74752,
+      "content_type": "application/msword"
+    }
+  ]
+}

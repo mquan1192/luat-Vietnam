@@ -438,7 +438,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, đơn vị chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, đơn vị chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -452,14 +457,14 @@
       "id": "congbao-1005"
     },
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "89/CP",
-      "id": "vanban-3413"
-    },
-    {
       "loai": "huong_dan",
       "so_ky_hieu": "42/2013/QH13",
       "id": "congbao-4233"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/CP",
+      "id": "vanban-3413"
     }
   ],
   "bi_tac_dong": [

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "199859",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=199859&classid=1",
+  "fetched_at": "2026-12-19T18:15:17.605515076Z",
+  "page_sha256": "2b0aa9a6aaa43d3fdfaadd18c3c5e157c29c8be976269f5d0d4f9eb5e0c0cf83",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/04/2020",
+    "Ngày hiệu lực": "20/05/2020",
+    "Người ký": "Huỳnh Quang Hải",
+    "Số, ký hiệu": "20/2020/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 312/2016/TT-BTC ngày 24 tháng 11 năm 2016 của Bộ Tài chính quy định chế độ tài chính đối với Bảo hiểm tiền gửi Việt Nam"
+  },
+  "files": [
+    {
+      "name": "20-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/04/20-btc.signed.pdf",
+      "path": "raw/vanban/199859/20-btc.signed.pdf",
+      "sha256": "14976505cad51e915e907cbb830282113418491d6dcc5977e2d7ee4f4554570a",
+      "bytes": 432348,
+      "content_type": "application/pdf"
+    }
+  ]
+}

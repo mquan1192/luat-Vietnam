@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220636",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220636&classid=1",
+  "fetched_at": "2026-12-19T16:36:53.311374003Z",
+  "page_sha256": "5806d44a81efeef4641b27a910ae8ab3e5dfe75e11393a29b5d647743dcecc50",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "176/2026/TT-BTC",
+    "Trích yếu": "Ban hành các chỉ tiêu thông tin để thực hiện thủ tục hải quan theo quy định tại Nghị định số 417/2026/NĐ-CP ngày 20 tháng 11 năm 2026 của Chính phủ quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử"
+  },
+  "files": [
+    {
+      "name": "176-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/176-btc.signed.pdf",
+      "path": "raw/vanban/220636/176-btc.signed.pdf",
+      "sha256": "3c13bf44a2d0134907c04253e78ad692792325a73f513a09a9a19659574b89ca",
+      "bytes": 2004369,
+      "content_type": "application/pdf"
+    }
+  ]
+}

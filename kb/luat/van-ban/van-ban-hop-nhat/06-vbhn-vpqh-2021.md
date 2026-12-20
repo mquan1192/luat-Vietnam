@@ -1211,5 +1211,7 @@ _06/VBHN-VPQH · Chương X_
 
 Chính phủ, Viện kiểm sát nhân dân tối cao quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 06/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 03 tháng 12 năm 2021 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

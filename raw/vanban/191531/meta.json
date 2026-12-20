@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191531",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191531&classid=1",
+  "fetched_at": "2026-12-19T18:25:43.010222430Z",
+  "page_sha256": "07679e1b749516adb7d0b6bd3e3f3cfab573eb1841e9c2e050111371e4429cab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "206/2017/TT-BQP",
+    "Trích yếu": "Ban hành quy trình kiểm định kỹ thuật an toàn Máy đánh gỉ đạn sử dụng trong Bộ Quốc phòng (QTKĐ 10:2017/BQP)"
+  },
+  "files": [
+    {
+      "name": "206-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/206-bqp.signed.pdf",
+      "path": "raw/vanban/191531/206-bqp.signed.pdf",
+      "sha256": "328d17ff507b2ea6d0517e2e36caa60a56ad6f01e8ba5437b0037d9ccd8c7650",
+      "bytes": 793634,
+      "content_type": "application/pdf"
+    }
+  ]
+}

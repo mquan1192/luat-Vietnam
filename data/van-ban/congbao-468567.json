@@ -1196,7 +1196,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     },
@@ -1485,6 +1490,23 @@
         "|  | ĐẠI DIỆN CỘNG ĐỒNG DÂN CƯ (Ký, ghi rõ họ tên) |",
         "| THÀNH VIÊN THỨ NHẤT (Ký, ghi rõ họ tên) | THÀNH VIÊN THỨ HAI (Ký, ghi rõ họ tên) | THÀNH VIÊN THỨ ….. (Ký, ghi rõ họ tên) |"
       ]
+    }
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "125/2025/NĐ-CP",
+      "id": "congbao-45072"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2022/NĐ-CP",
+      "id": "congbao-37047"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "38/2023/NĐ-CP",
+      "id": "congbao-39660"
     }
   ],
   "bi_tac_dong": [

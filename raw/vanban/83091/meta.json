@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83091",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83091&classid=1",
+  "fetched_at": "2026-12-20T00:03:55.639139596Z",
+  "page_sha256": "453eb50f84c2c6dec25b96652cb8b4a109a54f843d5ba8a2cf087466072c2377",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "11/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung Nghị định số 111/2005/NĐ-CP ngày 26 tháng 8 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xuất bản"
+  },
+  "files": [
+    {
+      "name": "85925_nd11cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/85925_nd11cp.doc",
+      "path": "raw/vanban/83091/85925_nd11cp.doc",
+      "sha256": "d425a648f33481b01af25f6f606db1d58af260381fff5d3593a770bd024b5d19",
+      "bytes": 86016,
+      "content_type": "application/msword"
+    }
+  ]
+}

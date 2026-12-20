@@ -129,7 +129,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -210,13 +215,6 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Giáo dục, khoa học, thông tin"
-  ],
-  "bi_tac_dong": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "11/2016/NĐ-CP",
-      "id": "congbao-19031"
-    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

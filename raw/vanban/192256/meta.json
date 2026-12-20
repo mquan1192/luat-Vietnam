@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "192256",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192256&classid=1",
+  "fetched_at": "2026-12-19T18:24:02.040429844Z",
+  "page_sha256": "388726b4dd4e33d72f138c4ab49b178938525873730b87ac4133aacccc6db03c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/10/2017",
+    "Ngày hiệu lực": "15/12/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "278/2017/TT-BQP",
+    "Trích yếu": "Ban hành Quy chuẩn QCVN 03:2017/BQP, Quy chuẩn kỹ thuật quốc gia về hủy đốt đạn súng, ngòi đạn và hỏa cụ"
+  },
+  "files": [
+    {
+      "name": "278-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/278-bqp.signed.pdf",
+      "path": "raw/vanban/192256/278-bqp.signed.pdf",
+      "sha256": "e0c406ec60576288fc10ed80664bca7a59ab39626d7961d4c315f1f519584f67",
+      "bytes": 786264,
+      "content_type": "application/pdf"
+    }
+  ]
+}

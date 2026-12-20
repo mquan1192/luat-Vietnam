@@ -1381,5 +1381,7 @@ _25/VBHN-VPQH · Chương X_
 
 Ủy ban Thường vụ Quốc hội, Chính phủ và các cơ quan khác có thẩm quyền quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật này; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 25/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 12 năm 2019 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

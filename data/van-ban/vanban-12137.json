@@ -105,7 +105,12 @@
         "2. Quân nhân, công an nhân dân bắt đầu hưởng chế độ trợ cấp bảo hiểm xã hội từ ngày 01 tháng 01 năm 2003 trở đi cũng được áp dụng thực hiện theo quy định tại Nghị định này.",
         "Không tính lại chế độ bảo hiểm xã hội cho các đối tượng hưởng bảo hiểm xã hội trước ngày 01 tháng 01 năm 2003.",
         "Điều 4. Bộ trưởng Bộ Quốc phòng chủ trì, phối hợp với Bộ Lao động - Thương binh và Xã hội, Bộ Công an chịu trách nhiệm hướng dẫn thực hiện Nghị định này sau khi trao đổi với Bộ Tài chính.",
-        "Điều 5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Điều 5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. chính phủ",
         "KT. Thủ tướng",
         "PHó thủ tướng",
@@ -142,6 +147,18 @@
       "loai": "sua_doi",
       "so_ky_hieu": "45/CP",
       "id": "vanban-2717"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/1999/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2007/NĐ-CP",
+      "id": "vanban-23335"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

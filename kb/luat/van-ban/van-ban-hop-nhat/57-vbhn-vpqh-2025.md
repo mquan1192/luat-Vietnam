@@ -245,5 +245,7 @@ Văn bản hành chính, văn bản được ban hành theo ủy quyền phải 
 
 3. Căn cứ tình hình thực tế, Chính phủ báo cáo Quốc hội xem xét, quyết định kéo dài thời gian thực hiện Nghị quyết này trước khi kết thúc thời hạn quy định tại khoản 2 Điều này, nếu thấy cần thiết./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 57/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

@@ -76,7 +76,12 @@
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 06 tháng 6 năm 2016.",
         "2. Bộ trưởng Bộ Công an quy định cụ thể về lộ trình sản xuất, cấp phát trang phục, phù hiệu, cấp hiệu Công an nhân dân theo Nghị định này bảo đảm tiết kiệm, hiệu quả.",
         "3. Giao Bộ trưởng Bộ Công an quy định chi tiết thi hành và đôn đốc, kiểm tra, hướng dẫn việc thực hiện Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -89,7 +94,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "160/2007/NĐ-CP"
+      "so_ky_hieu": "160/2007/NĐ-CP",
+      "id": "vanban-45136"
     }
   ],
   "tinh_trang": "con_hieu_luc"

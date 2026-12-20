@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73258",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73258&classid=1",
+  "fetched_at": "2026-12-20T00:08:07.754589620Z",
+  "page_sha256": "af306d64343ada52d827d24d9aa73c470a35b66bf54b9a9ed192101c46fdbb74",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "68/2008/NĐ-CP",
+    "Trích yếu": "Quy định điều kiện, thủ tục thành lập, tổ chức, hoạt động và giải thể cơ sở bảo trợ xã hội"
+  },
+  "files": [
+    {
+      "name": "75318_nd68cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75318_nd68cp.doc",
+      "path": "raw/vanban/73258/75318_nd68cp.doc",
+      "sha256": "36de8bb75e8bd834865b77a52714a78014af1a9a8473a5e10c14aee8e047b4c9",
+      "bytes": 94720,
+      "content_type": "application/msword"
+    }
+  ]
+}

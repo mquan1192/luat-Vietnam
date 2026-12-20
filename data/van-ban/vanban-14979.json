@@ -431,7 +431,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ trưởng Bộ Văn hóa – Thông tin có trách nhiệm phối hợp với các Bộ, ngành, cơ quan liên quan hướng dẫn việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. chính phủ",
         "thủ tướng",
         "Nơi nhận:",
@@ -463,8 +468,16 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "345/TT"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2009/NĐ-CP",
+      "id": "vanban-90351"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

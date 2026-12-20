@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10205",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2014-qd-ktnn-10205.htm",
+  "fetched_at": "2026-12-19T17:56:56.809593017Z",
+  "page_sha256": "757c5f61ac235c3d3ab300ee29e1669f156315c090d2b7bb9cf187aea2c60eb8",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/05/2014",
+    "Ngày hiệu lực": "21/06/2014",
+    "Người ký": "NGUYỄN HỮU VẠN",
+    "Số, ký hiệu": "01/2014/QĐ-KTNN",
+    "Trích yếu": "ban hành Chuẩn mực kiểm toán nhà nước số 30 Bộ Quy tắc đạo đức nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-10198.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2014-05-27",
+  "files": [
+    {
+      "name": "2014_531 + 532-01_2014_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-nNeLue_3p7b70CFoSrgpsGXwnOkUfUEdtqr07szW1GhE0pnrN6qKF2GwMl2nkemRFX1NHb9bUi5yq-uS-zG-Q~~&file_name=2014_531+%2b+532-01_2014_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/10205/2014_531---532-01_2014_QĐ-KTNN.pdf",
+      "sha256": "3c4445116ee52ed9b8cb640b9b419682ca9ea45c3d906115eb0a884ce1c7e676",
+      "bytes": 423033,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

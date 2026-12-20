@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "57141",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=57141&classid=1",
+  "fetched_at": "2026-12-20T00:10:17.949203609Z",
+  "page_sha256": "8b060663dc627f07a0424dd21f5fd24fcdcf574b5ddaff36f0bf1d5266cef01b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "11/2008/NĐ-CP",
+    "Trích yếu": "Quy định về việc bồi thường thiệt hại trong trường hợp cuộc đình công bất hợp pháp gây thiệt hại cho người sử dụng lao động"
+  },
+  "files": [
+    {
+      "name": "59100_nd11cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/59100_nd11cp.doc",
+      "path": "raw/vanban/57141/59100_nd11cp.doc",
+      "sha256": "dd3de216f443ac32a3dc558ecd900a6490e756c49a2e3a3de2aaea25cafd160f",
+      "bytes": 53760,
+      "content_type": "application/msword"
+    }
+  ]
+}

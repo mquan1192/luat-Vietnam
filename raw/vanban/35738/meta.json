@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35738",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35738&classid=1",
+  "fetched_at": "2026-12-20T00:13:51.910413228Z",
+  "page_sha256": "40cb818206027ccd9cd7e14e65714fbe505c35e0bfede3c4d897b7be917921f0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "133/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Bộ luật Lao độngvề giải quyết tranh chấp lao động"
+  },
+  "files": [
+    {
+      "name": "37177_nd133cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37177_nd133cp.doc",
+      "path": "raw/vanban/35738/37177_nd133cp.doc",
+      "sha256": "328f2c07b939faabfed5ccb2a2e13905e0cbb45ce6631d34f526f805e364e39a",
+      "bytes": 89088,
+      "content_type": "application/msword"
+    }
+  ]
+}

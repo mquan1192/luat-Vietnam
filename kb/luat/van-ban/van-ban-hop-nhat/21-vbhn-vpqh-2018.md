@@ -4261,5 +4261,7 @@ _21/VBHN-VPQH · Chương XIV_
 
 Chính phủ quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 21/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 10 tháng 12 năm 2018 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10626",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-32-2012-qd-ttg-10626.htm",
+  "fetched_at": "2026-12-19T17:58:05.126184369Z",
+  "page_sha256": "fff9e06db311228ec81de4edd685eef9ac016f346632531ab2393a852700b7e0",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/07/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "32/2012/QĐ-TTg",
+    "Trích yếu": "phê duyệt Quy hoạch phát triển viễn thông quốc gia đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-16480.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2012-08-10",
+  "files": [
+    {
+      "name": "2012_487 + 488-32_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9CV8YWm-5CI8DTxOMCkNzFvthd4XpD1o9_YYt310v0KGi6jdgWYFnb3fv9yPBCdATHw4UUWqb6P3sW-zB_iZDA~~&file_name=2012_487+%2b+488-32_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/10626/2012_487---488-32_2012_QĐ-TTg.pdf",
+      "sha256": "7ade7ecc99169d74132733a297544b026b346b8c64759bf588c7118ead3e4bc7",
+      "bytes": 384782,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17550",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-55-2012-qd-ttg-17550.htm",
+  "fetched_at": "2026-12-19T18:04:33.516525293Z",
+  "page_sha256": "99b2781c0eed94cdc31a608aae1ac5abd368544e4000ad61ad55bb5abe69b4a3",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/12/2012",
+    "Ngày hiệu lực": "15/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "55/2012/QĐ-TTg",
+    "Trích yếu": "về việc sửa đổi, bổ sung Quyết định số 62/2009/QĐ-TTg ngày 20 tháng 4 năm 2009 của Thủ tướng Chính phủ về việc miễn tiền thuê đất để xây dựng trạm bảo dưỡng, sửa chữa, bãi đỗ xe của doanh nghiệp kinh doanh vận tải hành khách công cộng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-17547.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2012-12-30",
+  "files": [
+    {
+      "name": "2012_781 + 782-55_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK_rvPT3MNnutQJwjNLPvk-mv_trmYG6BNa5GoYzWxWYAHqbLYRUkdeUcy8nxbtnFna3mbwiyOaj953Q5YcBFHg~~&file_name=2012_781+%2b+782-55_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/17550/2012_781---782-55_2012_QĐ-TTg.pdf",
+      "sha256": "7d6a7762435fd5f20193171d61a1809cf587782ea880de0c7ffaa39b24e11f3d",
+      "bytes": 213010,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

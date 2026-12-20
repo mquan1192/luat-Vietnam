@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219103",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219103&classid=1",
+  "fetched_at": "2026-12-19T18:35:19.922291087Z",
+  "page_sha256": "a8b5bbcdb641e1a8975c609ca7883a62ca7a9e1912b431403a338d15fc7dd62e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2026",
+    "Ngày hiệu lực": "31/07/2026",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "112/2026/TT-BTC",
+    "Trích yếu": "Quy định quản lý, sử dụng và quyết toán kinh phí thường xuyên nguồn ngân sách nhà nước của Chương trình mục tiêu quốc gia hiện đại hóa, nâng cao chất lượng giáo dục và đào tạo giai đoạn 2026 - 2035, giai đoạn I: từ năm 2026 đến năm 2030"
+  },
+  "files": [
+    {
+      "name": "112-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/112-btc.signed.pdf",
+      "path": "raw/vanban/219103/112-btc.signed.pdf",
+      "sha256": "a2a17a6d165c175e870d808893c14ed4803dc9d1c42898a68ea6052700e51c9d",
+      "bytes": 5433627,
+      "content_type": "application/pdf"
+    }
+  ]
+}

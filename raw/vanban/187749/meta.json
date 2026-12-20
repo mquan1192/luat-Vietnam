@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "187749",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=187749&classid=1",
+  "fetched_at": "2026-12-19T17:53:56.837318890Z",
+  "page_sha256": "e41139ceff690f7e9113eacb8a1da99d60c24b4f983d8fdd0e7e0a1b90a35dc2",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/11/2016",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "31/2016/QH14",
+    "Trích yếu": "Nghị quyết dùng thực hiện chủ trương đầu tư dự án điện hạt nhân Ninh Thuận"
+  },
+  "files": [
+    {
+      "name": "31.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/12/31.signed.pdf",
+      "path": "raw/vanban/187749/31.signed.pdf",
+      "sha256": "bc7a0432c0e07c2fd567a4912e36439f14d73e64002ffb7a30c665e477b31a18",
+      "bytes": 167500,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1549,7 +1549,12 @@
       "noi_dung": [
         "Việc bãi bỏ hoặc thay thế thông tư liên tịch giữa các Bộ trưởng, Thủ trưởng cơ quan ngang bộ ban hành trước ngày 01 tháng 7 năm 2016 được thực hiện như sau:",
         "1. Trường hợp cần bãi bỏ toàn bộ thông tư liên tịch thì Bộ trưởng, Thủ trưởng cơ quan ngang bộ đã chủ trì xây dựng thông tư liên tịch ban hành thông tư bãi bỏ thông tư liên tịch đó sau khi có ý kiến thống nhất bằng văn bản của các bộ, cơ quan ngang bộ đã liên tịch ban hành thông tư;",
-        "2. Trường hợp cần thay thế một phần thông tư liên tịch thì Bộ trưởng, Thủ trưởng cơ quan ngang bộ ban hành thông tư quy định nội dung thuộc thẩm quyền quản lý ngành, lĩnh vực của mình và bãi bỏ các nội dung đã được thay thế trong thông tư liên tịch sau khi có ý kiến thống nhất bằng văn bản của các bộ, cơ quan ngang bộ đã liên tịch ban hành thông tư./.",
+        "2. Trường hợp cần thay thế một phần thông tư liên tịch thì Bộ trưởng, Thủ trưởng cơ quan ngang bộ ban hành thông tư quy định nội dung thuộc thẩm quyền quản lý ngành, lĩnh vực của mình và bãi bỏ các nội dung đã được thay thế trong thông tư liên tịch sau khi có ý kiến thống nhất bằng văn bản của các bộ, cơ quan ngang bộ đã liên tịch ban hành thông tư./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -3841,12 +3846,28 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "63/2010/NĐ-CP"
+      "so_ky_hieu": "63/2010/NĐ-CP",
+      "id": "vanban-95074"
     },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "80/2015/QH13",
       "id": "congbao-15326"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "154/2020/NĐ-CP",
+      "id": "congbao-32969"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2016/NĐ-CP",
+      "id": "congbao-19699"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "59/2024/NĐ-CP",
+      "id": "congbao-41974"
     }
   ],
   "bi_tac_dong": [

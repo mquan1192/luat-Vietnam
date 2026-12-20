@@ -215,10 +215,21 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "Thông tư này có hiệu lực từ ngày 15 tháng 02 năm 2011. Quyết định số 4880/2002/ QĐ-BYT ngày 06 tháng 02 năm 2002 của Bộ trưởng Bộ Y tế về việc ban hành Quy chế thông tin, báo cáo bệnh truyền nhiễm hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành.",
-        "Trong quá trình thực hiện nếu có vướng mắc, đề nghị phản ánh kịp thời về Bộ Y tế (Cục Y tế dự phòng) để nghiên cứu giải quyết./.",
+        "Trong quá trình thực hiện nếu có vướng mắc, đề nghị phản ánh kịp thời về Bộ Y tế (Cục Y tế dự phòng) để nghiên cứu giải quyết./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "KT. BỘ TRƯỞNG THỨ TRƯỞNG",
-        "Trịnh Quân Huấn",
-        "Phụ lục 1 DANH MỤC CÁC BỆNH TRUYỀN NHIỄM NHÓM A (Ban hành kèm theo Thông tư số 48/2010/TT-BYT ngày 31 tháng 12 năm 2010)",
+        "Trịnh Quân Huấn"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "1",
+      "tieu_de": "DANH MỤC CÁC BỆNH TRUYỀN NHIỄM NHÓM A (Ban hành kèm theo Thông tư số 48/2010/TT-BYT ngày 31 tháng 12 năm 2010)",
+      "noi_dung": [
         "- Bại liệt",
         "- Cúm A(H5N1)",
         "- Dịch hạch",
@@ -245,16 +256,28 @@
         "(Báo cáo số...............) Cơ quan chủ quản:....................",
         "Đơn vị:......................................",
         "Số:......................",
-        "Mẫu số 01 ban hành kèm theo Thông tư số 48/2010/TT- BYT ngày 31 tháng 12 năm 2010",
-        "Phụ lục 2 Nơi nhận:",
+        "Mẫu số 01 ban hành kèm theo Thông tư số 48/2010/TT- BYT ngày 31 tháng 12 năm 2010"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "2",
+      "tieu_de": "Nơi nhận:",
+      "noi_dung": [
         "- ............................",
         "Người viết báo cáo Thủ trưởng đơn vị",
         "....................................................................................................................................................................................",
         "IV. NHẬN XÉT, ĐỀ NGHỊ",
         ".....................................................................................................................................................................................",
         "III. CÁC HOẠT ĐỘNG PHÒNG CHỐNG DỊCH ĐÃ TRIỂN KHAI",
-        ".....................................................................................................................................................................................",
-        "Phụ lục 3 (Ban hành kèm theo Thông tư số 48/2010/TT-BYT ngày 31 tháng 12 năm 2010) DANH MỤC CÁC BỆNH TRUYỀN NHIỄM PHẢI BÁO CÁO A. Các bệnh truyền nhiễm phải báo cáo theo tuần TT Tên bệnh Nhóm Mã số theo ICD-10 Tả",
+        "....................................................................................................................................................................................."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "3",
+      "tieu_de": "(Ban hành kèm theo Thông tư số 48/2010/TT-BYT ngày 31 tháng 12 năm 2010) DANH MỤC CÁC BỆNH TRUYỀN NHIỄM PHẢI BÁO CÁO A. Các bệnh truyền nhiễm phải báo cáo theo tuần TT Tên bệnh Nhóm Mã số theo ICD-10 Tả",
+      "noi_dung": [
         "A",
         "A00",
         "Thương hàn",
@@ -369,8 +392,14 @@
         "B08.4",
         "Bệnh do liên cầu lợn ở người",
         "B",
-        "B95",
-        "Phụ lục 4 Mẫu số 02 ban hành kèm theo Thông tư số 48/2010/TT-BYT ngày 31 tháng 12 năm 2010 Cơ quan chủ quản:...............",
+        "B95"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "4",
+      "tieu_de": "Mẫu số 02 ban hành kèm theo Thông tư số 48/2010/TT-BYT ngày 31 tháng 12 năm 2010 Cơ quan chủ quản:...............",
+      "noi_dung": [
         "Đơn vị:.................................",
         "Số:......................",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
@@ -404,8 +433,14 @@
         "- Báo cáo TT. YT huyện trước 14h00 thứ 3 tuần kế tiếp",
         "- Báo cáo TT. YTDP/PCSR tỉnh trước 14h00 thứ 4 tuần kế tiếp",
         "- Báo cáo các Viện VSDT/Pasteur, SR-KST-CT trước 12h00 thứ 5 tuần kế tiếp",
-        "- Báo cáo Cục YTDP trước 16h00 thứ 5 tuần kế tiếp",
-        "Phụ lục 5 Mẫu số 03 ban hành kèm theo Thông tư số 48/2010/ TT-BYT ngày 31 tháng 12 năm 2010 Cơ quan chủ quản:..............",
+        "- Báo cáo Cục YTDP trước 16h00 thứ 5 tuần kế tiếp"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "5",
+      "tieu_de": "Mẫu số 03 ban hành kèm theo Thông tư số 48/2010/ TT-BYT ngày 31 tháng 12 năm 2010 Cơ quan chủ quản:..............",
+      "noi_dung": [
         "Đơn vị:................................",
         "Số:......................",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
@@ -441,8 +476,14 @@
         "BÁO CÁO TUẦN TÌNH HÌNH BỆNH TRUYỀN NHIỄM",
         "Tuần thứ: ...... (từ ..../.../..... đến ..../.../.....) (Dùng cho các phòng khám, bệnh viện báo cáo tình hình bệnh truyền nhiễm theo tuần) Cơ quan chủ quản:...............",
         "Đơn vị:................................",
-        "Số:......................",
-        "Phụ lục 6 Mẫu 5a",
+        "Số:......................"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "6",
+      "tieu_de": "Mẫu 5a",
+      "noi_dung": [
         "BÁO CÁO BỆNH TRUYỀN NHIỄM THÁNG/NĂM",
         "(tháng............ năm.................)",
         "...",
@@ -450,8 +491,14 @@
         "(16) M C",
         "Ho gà ....................., ngày....... tháng...... năm........",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
-        "Độc lập - Tự do - Hạnh phúc ________________________ Mẫu số 05 ban hành kèm theo Thông tư số 48/2010/TT-BYT ngày 31 tháng 12 năm 2010 I. Tình hình bệnh truyền nhiễm",
-        "Phụ lục 7 Cơ quan chủ quản:.............",
+        "Độc lập - Tự do - Hạnh phúc ________________________ Mẫu số 05 ban hành kèm theo Thông tư số 48/2010/TT-BYT ngày 31 tháng 12 năm 2010 I. Tình hình bệnh truyền nhiễm"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "7",
+      "tieu_de": "Cơ quan chủ quản:.............",
+      "noi_dung": [
         "Đơn vị:..............................",
         "Số:......................",
         "…",
@@ -496,8 +543,14 @@
         "- Báo cáo TT. YT huyện trước ngày 05 của tháng kế tiếp",
         "- Báo cáo TYT xã trước ngày 03 của tháng kế tiếp Ghi chú:",
         "- .............................",
-        "Nơi nhận:",
-        "Phụ lục 8 Mẫu số 06 ban hành kèm theo Thông tư số 48/2010/ TT-BYT ngày 31 tháng 12 năm 2010 Cơ quan chủ quản:...........",
+        "Nơi nhận:"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "8",
+      "tieu_de": "Mẫu số 06 ban hành kèm theo Thông tư số 48/2010/ TT-BYT ngày 31 tháng 12 năm 2010 Cơ quan chủ quản:...........",
+      "noi_dung": [
         "Đơn vị:............................",
         "Số:.....................",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
@@ -523,8 +576,14 @@
         "BÁO CÁO TỔNG HỢP BỆNH TRUYỀN NHIỄM 12 THÁNG",
         "Cơ quan chủ quản:..............",
         "Đơn vị:...............................",
-        "Số:......................",
-        "Phụ lục 9 Tên bệnh Người lập báo cáo Ghi chú: (M: Số mắc, C: Số chết) 14 Ho gà 15 Uốn ván sơ sinh 16 Uốn ván không phải sơ sinh 17 Liệt mềm cấp nghi bại liệt 18 Sởi 19 Quai bị 20 Rubeon (Rubella) 21 Cúm 22 Cúm A(H5N1) 23 Bệnh do vi rút Adeno 24 Dịch hạch 25 Than 26 Xoắn khuẩn vàng da (Leptospira) 27 Tay - chân - miệng 28 Bệnh do liên cầu lợn ở người",
+        "Số:......................"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "9",
+      "tieu_de": "Tên bệnh Người lập báo cáo Ghi chú: (M: Số mắc, C: Số chết) 14 Ho gà 15 Uốn ván sơ sinh 16 Uốn ván không phải sơ sinh 17 Liệt mềm cấp nghi bại liệt 18 Sởi 19 Quai bị 20 Rubeon (Rubella) 21 Cúm 22 Cúm A(H5N1) 23 Bệnh do vi rút Adeno 24 Dịch hạch 25 Than 26 Xoắn khuẩn vàng da (Leptospira) 27 Tay - chân - miệng 28 Bệnh do liên cầu lợn ở người",
+      "noi_dung": [
         "TT",
         "Thủ trưởng đơn vị (Ký tên, đóng dấu) Tháng Tháng Tháng Tháng Tháng Tháng Tháng Tháng Tháng Tháng Tháng Tháng Cộng M C M C M C M C M C M C M C M C M C M C M C M C M C",
         "- Báo cáo Cục YTDP trước ngày 20 của tháng 01 năm kế tiếp",

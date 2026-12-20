@@ -38,6 +38,9 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Hình sự, an ni
   - Điều 2
   - Điều 3
   - Điều 4
+- **Phụ lục 5. Bàn đổi ngoại tệ của..... (tên cá nhân) Số:......**
+- **Phụ lục 6. Chi nhánh Ngân hàng..... (Ngân hàng được phép) tỉnh.....**
+- **Phụ lục 7. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh:.......**
 
 ## Toàn văn
 
@@ -397,6 +400,8 @@ Cụm từ “Chi nhánh Ngân hàng Nhà nước” được sửa đổi thàn
 
 Quyết định này có hiệu lực kể từ ngày ký. Ông (Bà) có tên tại Điều 1 nêu trên,.................. có trách nhiệm thi hành quyết định này.
 
+### Phần cuối
+
 Nơi nhận:
 
 - Tên người được cấp giấy phép;
@@ -407,7 +412,7 @@ Nơi nhận:
 
 GIÁM ĐỐC
 
-Phụ lục 5 Bàn đổi ngoại tệ của..... (tên cá nhân) Số:......
+### Phụ lục 5. Bàn đổi ngoại tệ của..... (tên cá nhân) Số:......
 
 Tỉnh:.........
 
@@ -427,7 +432,7 @@ Kính gửi: Ngân hàng Nhà nước Chi nhánh tỉnh..........
 
 Chủ Bàn đổi ngoại tệ
 
-Phụ lục 6 Chi nhánh Ngân hàng..... (Ngân hàng được phép) tỉnh.....
+### Phụ lục 6. Chi nhánh Ngân hàng..... (Ngân hàng được phép) tỉnh.....
 
 BÁO CÁO TÈNH HÈNH MUA, BÁN ĐỒNG VIỆT NAM VỚI TIỀN CỦA NƯỚC Cể CHUNG BIẤN GIỚI
 
@@ -445,7 +450,7 @@ II. Kết quả mua, bán Đồng Việt Nam với tiền của nước có chun
 
 Giám đốc
 
-Phụ lục 7 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh:.......
+### Phụ lục 7. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Chi nhánh tỉnh:.......
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

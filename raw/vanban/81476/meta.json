@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81476",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81476&classid=1",
+  "fetched_at": "2026-12-20T00:05:08.856697729Z",
+  "page_sha256": "1cb15eed2b4741f087475dbc900c2d73b1bd03153501ed87fa254209bf705d9d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "124/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế thu nhập doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "83965_nd124cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83965_nd124cp.doc",
+      "path": "raw/vanban/81476/83965_nd124cp.doc",
+      "sha256": "ad76f01ed169ccf7965b819d5effbe0c69308dfc2871e98b9450ad5868bdfebd",
+      "bytes": 268288,
+      "content_type": "application/msword"
+    }
+  ]
+}

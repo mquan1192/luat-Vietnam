@@ -505,7 +505,12 @@
       "tieu_de": "Điều khoản chuyển tiếp",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Đối với những nội dung liên quan đến hoạt động công nghiệp công nghệ thông tin đã được phê duyệt, hoặc tổ chức triển khai trước ngày Luật Công nghiệp công nghệ số số 71/2025/QH15 có hiệu lực thì tiếp tục thực hiện theo quy định của Luật Công nghệ thông tin số 67/2006/QH11 và các văn bản quy phạm pháp luật quy định chi tiết liên quan đến công nghiệp công nghệ thông tin trừ trường hợp cơ quan, tổ chức, doanh nghiệp, cá nhân lựa chọn áp dụng quy định tại Nghị định này.",
+        "Đối với những nội dung liên quan đến hoạt động công nghiệp công nghệ thông tin đã được phê duyệt, hoặc tổ chức triển khai trước ngày Luật Công nghiệp công nghệ số số 71/2025/QH15 có hiệu lực thì tiếp tục thực hiện theo quy định của Luật Công nghệ thông tin số 67/2006/QH11 và các văn bản quy phạm pháp luật quy định chi tiết liên quan đến công nghiệp công nghệ thông tin trừ trường hợp cơ quan, tổ chức, doanh nghiệp, cá nhân lựa chọn áp dụng quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Chí Dũng |"
       ]
     },
@@ -1062,7 +1067,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "71/2007/NĐ-CP"
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "id": "vanban-23938"
     }
   ],
   "tinh_trang": "con_hieu_luc"

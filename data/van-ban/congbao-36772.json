@@ -1038,7 +1038,12 @@
         "Điều 5. Quy định chuyển tiếp",
         "Đối với hành vi vi phạm hành chính xảy ra trước ngày Nghị định này có hiệu lực, sau đó mới bị phát hiện hoặc đang xem xét xử lý mà Nghị định này không quy định trách nhiệm pháp lý hoặc quy định trách nhiệm pháp lý nhẹ hơn thì áp dụng các quy định của Nghị định này.",
         "Điều 6. Trách nhiệm thi hành",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm hướng dẫn và thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm hướng dẫn và thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -1053,6 +1058,21 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "119/2020/NĐ-CP",
+      "id": "congbao-32212"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2020/NĐ-CP",
+      "id": "congbao-30682"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "49/2017/NĐ-CP",
+      "id": "congbao-23639"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "119/2020/NĐ-CP",
       "id": "congbao-32212"
@@ -1061,6 +1081,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "15/2020/NĐ-CP",
       "id": "congbao-30682"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "174/2013/NĐ-CP",
+      "id": "congbao-9920"
     }
   ],
   "bi_tac_dong": [

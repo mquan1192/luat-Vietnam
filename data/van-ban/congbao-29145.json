@@ -366,7 +366,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Tư pháp có trách nhiệm phối hợp với các bộ, cơ quan ngang bộ, chính quyền địa phương cấp tỉnh triển khai Nghị định này và báo cáo Chính phủ, Thủ tướng Chính phủ tình hình thực hiện.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, chính quyền địa phương cấp tỉnh chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, chính quyền địa phương cấp tỉnh chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -374,6 +379,13 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2008/NĐ-CP",
+      "id": "vanban-73457"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

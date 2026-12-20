@@ -1270,5 +1270,7 @@ _145/VBHN-VPQH · Chương VI_
 
 Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi chức năng, nhiệm vụ của mình có trách nhiệm hướng dẫn thi hành Pháp lệnh này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 145/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 05 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

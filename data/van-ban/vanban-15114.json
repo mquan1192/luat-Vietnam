@@ -638,7 +638,12 @@
       "vi_tri": "Chương VIII",
       "noi_dung": [
         "Các Bộ trưởng: Bộ Công an, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Quốc phòng, Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Kế hoạch và Đầu tư, Bộ Tài nguyên và Môi trường trong phạm vi chức năng, nhiệm vụ của mình hướng dẫn thực hiện Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chÝnh phñ",
         "Thñ tíng",
         "N¬i nhËn:",
@@ -668,5 +673,12 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "22/CP",
+      "id": "vanban-3087"
+    }
   ]
 }

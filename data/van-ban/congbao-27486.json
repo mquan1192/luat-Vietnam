@@ -103,7 +103,12 @@
         "a) Chương 3 Nghị định số 87/2009/NĐ-CP ngày 19 tháng 10 năm 2009 của Chính phủ về vận tải đa phương thức;",
         "b) Nghị định số 89/2011/NĐ-CP ngày 10 tháng 10 năm 2011 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 87/2009/NĐ-CP ngày 19 tháng 10 năm 2009 của Chính phủ về vận tải đa phương thức.",
         "3. Các tổ chức đã được cấp Giấy phép kinh doanh vận tải đa phương thức quốc tế của Việt Nam trước thời điểm Nghị định này có hiệu lực thi hành được tiếp tục hoạt động đến hết thời hạn của Giấy phép đó.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -111,6 +116,18 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "87/2009/NĐ-CP",
+      "id": "vanban-91121"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/2011/NĐ-CP",
+      "id": "congbao-12824"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

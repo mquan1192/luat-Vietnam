@@ -674,10 +674,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Giao thông vận tải chịu trách nhiệm chủ trì, phối hợp với các bộ, ngành và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có liên quan tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục MẪU CÁC VĂN BẢN SỬ DỤNG TRONG HOẠT ĐỘNG QUẢN LÝ ĐẦU TƯ, KHAI THÁC CẢNG CẠN (Kèm theo Nghị định số 38/2017/NĐ-CP ngày 04 tháng 4 năm 2017 của Chính phủ) Mẫu số 01 Đề nghị trả lời sự phù hợp quy hoạch cảng cạn Mẫu số 02 Tờ khai về việc mở cảng cạn Mẫu số 03 Quyết định công bố mở cảng cạn Mẫu số 04 Tờ khai dừng hoạt động, đóng cảng cạn Mẫu số 05 Quyết định về việc đóng cảng cạn Mẫu số 06 Tờ khai đổi tên cảng cạn Mẫu số 07 Báo cáo tình hình hoạt động cảng cạn Mẫu số 01 TÊN CHỦ ĐẦU TƯ",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU CÁC VĂN BẢN SỬ DỤNG TRONG HOẠT ĐỘNG QUẢN LÝ ĐẦU TƯ, KHAI THÁC CẢNG CẠN (Kèm theo Nghị định số 38/2017/NĐ-CP ngày 04 tháng 4 năm 2017 của Chính phủ) Mẫu số 01 Đề nghị trả lời sự phù hợp quy hoạch cảng cạn Mẫu số 02 Tờ khai về việc mở cảng cạn Mẫu số 03 Quyết định công bố mở cảng cạn Mẫu số 04 Tờ khai dừng hoạt động, đóng cảng cạn Mẫu số 05 Quyết định về việc đóng cảng cạn Mẫu số 06 Tờ khai đổi tên cảng cạn Mẫu số 07 Báo cáo tình hình hoạt động cảng cạn Mẫu số 01 TÊN CHỦ ĐẦU TƯ",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:..............",
         "......, ngày... tháng... năm......",
@@ -853,7 +863,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "47/2014/QĐ-TT"
     }
   ],

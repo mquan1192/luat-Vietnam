@@ -1019,7 +1019,12 @@
       "vi_tri": "Chương VIII",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài chính chủ trì, phối hợp với các bộ, ngành có liên quan hướng dẫn các nội dung được giao quy định chi tiết tại Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     },
@@ -1044,6 +1049,18 @@
   ],
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "151/2018/NĐ-CP",
+      "id": "congbao-27596"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2017/NĐ-CP",
+      "id": "congbao-22113"
+    }
   ],
   "tinh_trang": "chua_co_hieu_luc"
 }

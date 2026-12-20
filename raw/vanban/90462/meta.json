@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90462",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90462&classid=1",
+  "fetched_at": "2026-12-20T00:01:49.329636268Z",
+  "page_sha256": "044965b6552c4f08263efab4d64d98c6ff281a8d815cfd56113a374ff8959308",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/09/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "72/2009/NĐ-CP",
+    "Trích yếu": "Quy định điều kiện về an ninh, trật tự đối với một số ngành, nghề kinh doanh có điều kiện"
+  },
+  "files": [
+    {
+      "name": "72.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/01/72.doc",
+      "path": "raw/vanban/90462/72.doc",
+      "sha256": "ae33895073bb5f381a2b2d7893cdd6c4f221ed6d7d13ec147da3d7407a28b582",
+      "bytes": 60416,
+      "content_type": "application/msword"
+    }
+  ]
+}

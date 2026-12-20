@@ -86,7 +86,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ñy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "N¬i nhËn:",
@@ -125,6 +130,18 @@
       "loai": "sua_doi",
       "so_ky_hieu": "13/2008/QH12",
       "id": "vanban-70797"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "123/2008/NĐ-CP",
+      "id": "vanban-81217"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "26/2008/NĐ-CP",
+      "id": "vanban-84587"
     }
   ]
 }

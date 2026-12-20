@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13107",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-52-2014-qd-ttg-13107.htm",
+  "fetched_at": "2026-12-19T18:00:53.159145136Z",
+  "page_sha256": "6793a87f5a245da35ffcd39b9e9ccd42f56a360a4079b5a62643671bcd715685",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/09/2014",
+    "Ngày hiệu lực": "05/11/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "52/2014/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục bí mật nhà nước độ Tuyệt mật và Tối mật của ngành Lao động Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-13105.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2014-09-28",
+  "files": [
+    {
+      "name": "2014_881 + 882-52_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7LmW3b9Jk9ftY_v_nZY5CWq9pM4imKDWdFnr3n--Z6AF575OdJf2uDPUhlFQfuq-&file_name=2014_881+%2b+882-52_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/13107/2014_881---882-52_2014_QĐ-TTg.pdf",
+      "sha256": "948ee963b2ecf4423d6a976fb27b3881fde7081c7979441ead5eb201ba415a29",
+      "bytes": 320365,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

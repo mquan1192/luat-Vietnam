@@ -863,5 +863,7 @@ _30/VBHN-VPQH · Chương VI_
 
 Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 30/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 07 tháng 12 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

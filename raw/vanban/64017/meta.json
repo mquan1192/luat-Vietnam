@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "64017",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=64017&classid=1",
+  "fetched_at": "2026-12-20T00:08:48.892812752Z",
+  "page_sha256": "aa94f7a264b4c9975726e64adcb81f5273d60846f561ab58cc973d55681b1cdf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "49/2008/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 209/2004/NĐ-CP ngày 16 tháng 12 năm 2004 của Chính phủ về Quản lý chất lượng công trình xây dựng"
+  },
+  "files": [
+    {
+      "name": "66116_nd49cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/66116_nd49cp.doc",
+      "path": "raw/vanban/64017/66116_nd49cp.doc",
+      "sha256": "d119c179939597c0edda176bd6a0d2d2b9c179f1f038ef3489d37138487c1608",
+      "bytes": 69120,
+      "content_type": "application/msword"
+    }
+  ]
+}

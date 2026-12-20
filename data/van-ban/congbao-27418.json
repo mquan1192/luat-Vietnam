@@ -174,7 +174,12 @@
       "so": "4",
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
-        "Bộ trưởng Bộ Tư pháp, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Liên đoàn luật sư Việt Nam chịu trách nhiệm tổ chức thực hiện Nghị định này./.",
+        "Bộ trưởng Bộ Tư pháp, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Liên đoàn luật sư Việt Nam chịu trách nhiệm tổ chức thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -187,6 +192,11 @@
     "Dân sự, gia đình, tư pháp"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "123/2013/NĐ-CP",
+      "id": "congbao-6201"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "123/2013/NĐ-CP",

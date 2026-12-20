@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23945",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2017-qd-ttg-23945.htm",
+  "fetched_at": "2026-12-19T17:53:25.856081121Z",
+  "page_sha256": "580914f6e637c9e7d3059e55124806129ed3bc346b0314ea64653d2c556295cb",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/05/2017",
+    "Ngày hiệu lực": "15/07/2017",
+    "Người ký": "",
+    "Số, ký hiệu": "18/2017/QĐ-TTg",
+    "Trích yếu": "quy định về liên thông giữa trình độ trung cấp, trình độ cao đẳng với trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-23944.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2017-06-14",
+  "files": [
+    {
+      "name": "2017_441 + 442_18-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfZjEWjzMCxHfN3OIB1jdMwa2ov5Yitnw4XSDXAVnsLHwOCI-5MTCnoYWAMR7RyGUSmryn9nKETpKZnwzbJFxYQ~~&file_name=2017_441+%2b+442_18-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_441 + 442_18-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfZjEWjzMCxHfN3OIB1jdM0g8SLPouH3f7YivTCBUWUhZxGmbLgWC_q5XGrMKnw85q6WjLIjsYwlN7jqi80mlaQ~~&file_name=2017_441+%2b+442_18-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/23945/2017_441---442_18-2017-QĐ-TTg.doc",
+      "sha256": "fb36a8577991fcbf9b53bc6ace1265de03ff81c30928d2640e3a7d58f8cde244",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

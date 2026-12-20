@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34036",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-24-2021-qd-ttg-34036.htm",
+  "fetched_at": "2026-12-19T17:40:28.674826222Z",
+  "page_sha256": "8c09fa6407aefb9b71ab8169b21dc8845a23dcbbf2c4e8bef61a0d36fb28e0e2",
+  "attrs": {
+    "Công báo": "681 + 682",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/07/2021",
+    "Ngày hiệu lực": "01/09/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "24/2021/QĐ-TTg",
+    "Trích yếu": "quy định quy trình rà soát hộ nghèo, hộ cận nghèo hằng năm và quy trình xác định hộ làm nông nghiệp, lâm nghiệp, ngư nghiệp và diêm nghiệp có mức sống trung bình giai đoạn 2022 - 2025"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/681-682-34035.htm",
+  "cong_bao_title": "Công báo số 681 + 682 ngày 2021-07-28",
+  "files": [
+    {
+      "name": "2021_681 + 682_24-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaffSopmhiWPB66uauMmWL43gL3cXNYpkTXTg441pfkKVdbfCfvsFqBI1pgn6T_edxCSmxiGvtEuv0WQEGHWT1Q~~&file_name=2021_681+%2b+682_24-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_681 + 682_24-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaffSopmhiWPB66uauMmWL53sjLbt5wQKXJfQB8jR4-902uUxQrH8wMR2bOoE7K6aNBJn1IB9ygeoyVnI_UO-3Q~~&file_name=2021_681+%2b+682_24-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34036/2021_681---682_24-2021-QĐ-TTg.doc",
+      "sha256": "fd06de6ad4cd477a8dcfb9eaba25ade0d7c92bcc509eb7be6bec2ad1edc6fb7b",
+      "bytes": 1916928,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -71,6 +71,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 30. Xử lý vi phạm
 - **Chương VI. ĐIỀU KHOẢN THI HÀNH15**
   - Điều 33. Tổ chức thực hiện
+- **Phụ lục 17. (Kèm theo Thông tư số 30/2016/TT-NHNN ngày 14 tháng 10 năm 2016 của Thống đốc Ngân hàng Nhà nước sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán) TÊN TỔ CHỨC PHÁT HÀNH THẺ**
 
 ## Toàn văn
 
@@ -722,7 +723,7 @@ _46/VBHN-NHNN · Chương VI_
 
 Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước Việt Nam, Giám đốc Ngân hàng Nhà nước chi nhánh các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng Giám đốc (Giám đốc) các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức chuyển mạch thẻ, tổ chức bù trừ điện tử giao dịch thẻ, các tổ chức, cá nhân khác có liên quan chịu trách nhiệm thực hiện Thông tư này./.
 
-Phụ lục17 (Kèm theo Thông tư số 30/2016/TT-NHNN ngày 14 tháng 10 năm 2016 của Thống đốc Ngân hàng Nhà nước sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán) TÊN TỔ CHỨC PHÁT HÀNH THẺ
+### Phụ lục 17. (Kèm theo Thông tư số 30/2016/TT-NHNN ngày 14 tháng 10 năm 2016 của Thống đốc Ngân hàng Nhà nước sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán) TÊN TỔ CHỨC PHÁT HÀNH THẺ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

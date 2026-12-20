@@ -121,7 +121,12 @@
         "b) Phối hợp chặt chẽ với Bộ Quốc phòng, Bộ Công an trong việc quản lý, kiểm soát an ninh, bảo vệ khu vực trọng yếu và không để phát sinh điểm nóng, khiếu kiện phức tạp ảnh hưởng đến ổn định chính trị, trật tự an toàn xã hội.",
         "c) Phối hợp chặt chẽ với Bộ Khoa học và Công nghệ, Bộ Công Thương đảm bảo an toàn bức xạ và an ninh hạt nhân tại khu vực dự án.",
         "d) Định kỳ báo cáo Thủ tướng Chính phủ; chỉ đạo kiểm tra, thanh tra, hậu kiểm việc thực hiện, bảo đảm tuân thủ quy định của pháp luật và đúng tiến độ được phê duyệt.",
-        "7. Trường hợp cấp có thẩm quyền quyết định điều chỉnh chủ trương đầu tư, phê duyệt điều chỉnh dự án điện hạt nhân Ninh Thuận, Ủy ban nhân dân tỉnh Khánh Hòa có trách nhiệm rà soát, cập nhật, điều chỉnh thông tin Dự án để bảo đảm thống nhất, đồng bộ phạm vi đầu tư./.",
+        "7. Trường hợp cấp có thẩm quyền quyết định điều chỉnh chủ trương đầu tư, phê duyệt điều chỉnh dự án điện hạt nhân Ninh Thuận, Ủy ban nhân dân tỉnh Khánh Hòa có trách nhiệm rà soát, cập nhật, điều chỉnh thông tin Dự án để bảo đảm thống nhất, đồng bộ phạm vi đầu tư./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG aBùi Thanh Sơn |"
       ]
     }
@@ -130,6 +135,12 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "1504/QĐ-TT"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

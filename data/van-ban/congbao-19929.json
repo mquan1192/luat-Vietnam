@@ -1208,10 +1208,20 @@
       "vi_tri": "Chương X",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài nguyên và Môi trường chịu trách nhiệm kiểm tra việc thực hiện Nghị định này; tổ chức rà soát các chiến lược, chương trình, kế hoạch liên quan đến quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo đã được phê duyệt trước ngày 01 tháng 7 năm 2016, kiến nghị cấp có thẩm quyền điều chỉnh hoặc bãi bỏ để bảo đảm phù hợp với quy định của Luật tài nguyên, môi trường biển và hải đảo và Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có biển chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có biển chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục MẪU CÁC VĂN BẢN TRONG HỒ SƠ ĐỀ XUẤT CÁC DỰ ÁN, ĐỀ ÁN, NHIỆM VỤ ĐƯA VÀO CHƯƠNG TRÈNH TRỌNG ĐIỂM ĐIỀU TRA CƠ BẢN TÀI NGUYẤN, MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO;",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU CÁC VĂN BẢN TRONG HỒ SƠ ĐỀ XUẤT CÁC DỰ ÁN, ĐỀ ÁN, NHIỆM VỤ ĐƯA VÀO CHƯƠNG TRÈNH TRỌNG ĐIỂM ĐIỀU TRA CƠ BẢN TÀI NGUYẤN, MỄI TRƯỜNG BIỂN VÀ HẢI ĐẢO;",
+      "noi_dung": [
         "HỒ SƠ CẤP, CẤP LẠI, GIA HẠN, SỬA ĐỔI, BỔ SUNG, TRẢ LẠI, THU HỒI GIẤY PHÉP NHẬN CHÌM Ở BIỂN",
         "(Kèm theo Nghị định số 40/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ) Mẫu số Tên mẫu Mẫu số 01 Danh mục dự án, đề án, nhiệm vụ đề xuất đưa vào chương trình trọng điểm điều tra cơ bản tài nguyên, môi trường biển và hải đảo Mẫu số 02 Đề cương sơ bộ dự án, đề án, nhiệm vụ đề xuất đưa vào chương trình trọng điểm điều tra cơ bản tài nguyên, môi trường biển và hải đảo Mẫu số 03 Dự án nhận chìm ở biển Mẫu số 04 Đơn đề nghị cấp Giấy phép nhận chìm ở biển Mẫu số 05 Đơn đề nghị cấp lại Giấy phép nhận chìm ở biển Mẫu số 06 Đơn đề nghị gia hạn Giấy phép nhận chìm ở biển Mẫu số 07 Đơn đề nghị trả lại Giấy phép nhận chìm ở biển Mẫu số 08 Đơn đề nghị sửa đổi, bổ sung Giấy phép nhận chìm ở biển Mẫu số 09 Bản đồ khu vực biển đề nghị sử dụng để nhận chìm Mẫu số 10 Bản đồ khu vực biển sử dụng để nhận chìm Mẫu số 11 Giấy phép nhận chìm ở biển Mẫu số 12 Quyết định về việc cho phép trả lại Giấy phép nhận chìm ở biển Mẫu số 13 Quyết định về việc thu hồi Giấy phép nhận chìm ở biển Mẫu số 14 Phiếu tiếp nhận và hẹn giải quyết hồ sơ đề nghị (cấp, cấp lại, gia hạn, sửa đổi, bổ sung, trả lại Giấy phép nhận chìm ở biển)",
         "....",
@@ -1532,10 +1542,16 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "25/2009/NĐ-CP"
+      "so_ky_hieu": "25/2009/NĐ-CP",
+      "id": "vanban-84304"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "44/2026/NĐ-CP",
+      "id": "congbao-468867"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "65/2025/NĐ-CP",

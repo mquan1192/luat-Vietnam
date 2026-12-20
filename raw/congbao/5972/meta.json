@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5972",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-06-2010-qd-ktnn-5972.htm",
+  "fetched_at": "2026-12-19T17:56:58.168421707Z",
+  "page_sha256": "f9ad37a7ebdb34e5fc53c550c8ebcb33368067e55f3e3768cf77293166a4f71d",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/11/2010",
+    "Ngày hiệu lực": "24/12/2010",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "06/2010/QĐ-KTNN",
+    "Trích yếu": "ban hành Hệ thống chuẩn mực Kiểm toán Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-5958.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2010-12-11",
+  "files": [
+    {
+      "name": "2010_717 + 718-06_2010_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV6Q4FM7cPy8AKgHIm1c6aWui1smWCOUWtvNWQOtDpHJisfaO3_LDNoBABpMRf-UeR75PI6VTVXZntLMO1BhefA~~&file_name=2010_717+%2b+718-06_2010_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/5972/2010_717---718-06_2010_QĐ-KTNN.pdf",
+      "sha256": "1c8156b7fcc789fe317acce658a63847b2727116875ae8864e9757c6b1e5b715",
+      "bytes": 580293,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

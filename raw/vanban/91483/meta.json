@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "91483",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91483&classid=1",
+  "fetched_at": "2026-12-20T00:00:39.773490423Z",
+  "page_sha256": "28229c850d4d06c8fc9ec195ee89dbe8feffae1a3abcd7e11eef10e4f8aa1c83",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "104/2009/NĐ-CP",
+    "Trích yếu": "Quy định danh mục hàng nguy hiểm và vận chuyển hàng nguy hiểm bằng phương tiện giao thông cơ giới đường bộ"
+  },
+  "files": [
+    {
+      "name": "95434_nd104cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95434_nd104cp1.doc",
+      "path": "raw/vanban/91483/95434_nd104cp1.doc",
+      "sha256": "d38e5095a0bbf3f8fd62e02ddd785626933180ae880a1f8abaa0465e806121df",
+      "bytes": 91136,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "95435_nd104cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95435_nd104cp2.doc",
+      "path": "raw/vanban/91483/95435_nd104cp2.doc",
+      "sha256": "0a0f81ea08818f94e137a0b02759284b590ddf6f0d7bcc314dff2392b26e254f",
+      "bytes": 2591232,
+      "content_type": "application/msword"
+    }
+  ]
+}

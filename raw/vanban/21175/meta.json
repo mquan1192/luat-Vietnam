@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21175",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21175&classid=1",
+  "fetched_at": "2026-12-20T00:18:41.799999007Z",
+  "page_sha256": "9a5e215d520eee4d9cde638908d7e97ab9028de5af7424b937076d0763e4479f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "40/2007/NĐ-CP",
+    "Trích yếu": "Quy định về việc xác định trị giá hải quan đối với hàng hoá xuất khẩu, nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "21794_nd40cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21794_nd40cp.doc",
+      "path": "raw/vanban/21175/21794_nd40cp.doc",
+      "sha256": "68a62c85f46d9c8dbd602e87d5240c77cef54afe0a56acbda9c454869091d8d9",
+      "bytes": 239104,
+      "content_type": "application/msword"
+    }
+  ]
+}

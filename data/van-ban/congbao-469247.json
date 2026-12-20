@@ -1878,7 +1878,12 @@
         "2. Bãi bỏ các Điều sau:",
         "a) Bãi bỏ Điều 16, Điều 19 Nghị định số 125/2025/NĐ-CP ngày 11 tháng 6 năm 2025 của Chính phủ quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Tài chính.",
         "b) Bãi bỏ các Điều 7, 10, 11 và 12 Nghị định số 127/2025/NĐ-CP ngày 11 tháng 6 năm 2025 của Chính phủ quy định về phân cấp thẩm quyền quản lý nhà nước trong lĩnh vực quản lý, sử dụng tài sản công.",
-        "3. Trường hợp các văn bản dẫn chiếu tại Nghị định này được sửa đổi, bổ sung, thay thế thì thực hiện theo quy định tương ứng tại văn bản sửa đổi, bổ sung, thay thế đó.",
+        "3. Trường hợp các văn bản dẫn chiếu tại Nghị định này được sửa đổi, bổ sung, thay thế thì thực hiện theo quy định tương ứng tại văn bản sửa đổi, bổ sung, thay thế đó."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     }
@@ -1894,6 +1899,11 @@
     },
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2017/QH14",
+      "id": "congbao-24275"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "127/2025/NĐ-CP",
       "id": "congbao-45073"
     }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1545",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-63-2011-qd-ttg-1545.htm",
+  "fetched_at": "2026-12-19T18:00:30.201977679Z",
+  "page_sha256": "056c8bdd03b733b2efbb925238712d326b7b4a465d443feca84db8c640a62450",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/11/2011",
+    "Ngày hiệu lực": "26/12/2011",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "63/2011/QĐ-TTg",
+    "Trích yếu": "về việc sửa đổi, bổ sung một số điều của Quy chế tổ chức và hoạt động của trường đại học tư thục ban hành kèm theo Quyết định số 61/2009/QĐ-TTg ngày 17 tháng 4 năm 2009 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-13292.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2011-11-22",
+  "files": [
+    {
+      "name": "2011_595 + 596-63_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRplVzRYmyAmr5J7KEYTNZadYiJXW2ttuPJpBOHt0D4VBOmlzvxwU8cXgMJih2e_dI&file_name=2011_595+%2b+596-63_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1545/2011_595---596-63_2011_QĐ-TTg.pdf",
+      "sha256": "25b44051f2987faa5a6d50f44ab26e7ee0acf7945aea0736a2c0cf22e558e855",
+      "bytes": 260229,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

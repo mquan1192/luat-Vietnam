@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19462",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-15-2016-qd-ttg-19462.htm",
+  "fetched_at": "2026-12-19T17:57:42.299671902Z",
+  "page_sha256": "a2deedfc70b9ff59ceb0b16211f6849033d8666bf65d1cdb002dd78327603013",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/04/2016",
+    "Ngày hiệu lực": "25/05/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "15/2016/QĐ-TTg",
+    "Trích yếu": "về mức chi phí quản lý bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế giai đoạn 2016 - 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-19447.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2016-04-20",
+  "files": [
+    {
+      "name": "15_2016_QĐ-TTg(13981).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6TpqS11iOrRIbaQVJROjVRq0RZySLKSRFoB5vUVmAbwDIZfZ-NN6Ss08qdeUXorV&file_name=15_2016_Q%c4%90-TTg(13981).pdf",
+      "path": "raw/congbao/19462/15_2016_QĐ-TTg-13981-.pdf",
+      "sha256": "b8a3a10b2d14da8e7440a63d95438dd465699af9473d0bb675d97170da073987",
+      "bytes": 286493,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

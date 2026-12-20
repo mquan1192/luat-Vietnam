@@ -78,7 +78,12 @@
       "tieu_de": "Hiệu lực và trách nhiệm thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 12 tháng 10 năm 2013.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Tư lệnh Cảnh sát biển chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Tư lệnh Cảnh sát biển chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -92,7 +97,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "86/2009/NĐ-CP"
+      "so_ky_hieu": "86/2009/NĐ-CP",
+      "id": "vanban-91124"
     }
   ],
   "bi_tac_dong": [

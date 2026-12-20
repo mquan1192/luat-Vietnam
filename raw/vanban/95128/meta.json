@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "95128",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=95128&classid=1",
+  "fetched_at": "2026-12-19T23:57:38.718194090Z",
+  "page_sha256": "52676fdd0c23e17164a457172fe5c9737b3756147dc9043d3553f1723e833c6d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/06/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "65/2010/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đa dạng sinh học"
+  },
+  "files": [
+    {
+      "name": "99921_nd65cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/06/99921_nd65cp.doc",
+      "path": "raw/vanban/95128/99921_nd65cp.doc",
+      "sha256": "5aab068b8669c3eff2f58c3f8b5319bab07fd2ad49cd89e8a1ee9759216e8dc8",
+      "bytes": 154112,
+      "content_type": "application/msword"
+    }
+  ]
+}

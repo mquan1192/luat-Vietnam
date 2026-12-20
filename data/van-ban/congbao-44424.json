@@ -470,7 +470,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày ký ban hành.",
         "2. Trường hợp các văn bản dẫn chiếu tại Nghị định này được sửa đổi, bổ sung, thay thế thì thực hiện theo quy định tương ứng tại văn bản sửa đổi, bổ sung, thay thế đó.",
-        "3. Các bộ, cơ quan trung ương, Hội đồng nhân dân cấp tỉnh, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức triển khai Nghị định này; rà soát các văn bản quy phạm pháp luật do mình ban hành không phù hợp với quy định của Luật, Nghị định này để bãi bỏ, sửa đổi, bổ sung cho phù hợp./.",
+        "3. Các bộ, cơ quan trung ương, Hội đồng nhân dân cấp tỉnh, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức triển khai Nghị định này; rà soát các văn bản quy phạm pháp luật do mình ban hành không phù hợp với quy định của Luật, Nghị định này để bãi bỏ, sửa đổi, bổ sung cho phù hợp./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     }
@@ -486,5 +491,12 @@
       "id": "congbao-24275"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "186/2025/NĐ-CP",
+      "id": "congbao-45548"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

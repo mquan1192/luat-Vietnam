@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29319",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29319&classid=1",
+  "fetched_at": "2026-12-20T00:15:10.395330703Z",
+  "page_sha256": "1be7726fc3adf3b3a5ecdc887a40b00fa532c18ebf5a812d51fe1ba55b854a29",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "109/2007/NĐ-CP",
+    "Trích yếu": "Về chuyển doanh nghiệp 100% vốn nhà nước thành công ty cổ phần"
+  },
+  "files": [
+    {
+      "name": "30318_nd109cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/30318_nd109cp.doc",
+      "path": "raw/vanban/29319/30318_nd109cp.doc",
+      "sha256": "af7946efc428b944ae316554e51fb9c8f4b12d8a85afe6af929027b8c1dceb99",
+      "bytes": 272896,
+      "content_type": "application/msword"
+    }
+  ]
+}

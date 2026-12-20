@@ -109,7 +109,10 @@ pub fn kiem(d: &VanBan) -> Vec<VanDe> {
     if chinh
         && d.loai != "Pháp lệnh"
         && d.so_dieu > 0
-        && !d.cau_truc.iter().any(|n| n.kind == Kind::Cuoi)
+        && !d.cau_truc.iter().any(|n| {
+            // "Phần cuối" chỉ có chữ ký (tách từ điều cuối) không thay được câu "... thông qua".
+            n.kind == Kind::Cuoi && n.noi_dung.iter().any(|l| l.contains("thông qua"))
+        })
     {
         add(
             "thieu_cau_ket",

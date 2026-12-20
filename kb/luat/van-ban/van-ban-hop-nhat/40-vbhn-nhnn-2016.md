@@ -43,6 +43,7 @@ fetched_at: 2026-12-14T09:44:47.151641749+00:00
   - Điều 11. Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước Việt Nam
   - Điều 12. Hiệu lực thi hành20
   - Điều 13. Tổ chức thực hiện
+- **Phụ lục. BIÊN BẢN KIỂM TRA ATM**
 
 ## Toàn văn
 
@@ -460,6 +461,8 @@ Mẫu này được thay thế theo quy định tại khoản 8 Điều 1 của 
 
 - Thực hiện nghiêm túc các quy định tại Thông tư quy định về trang bị, quản lý, vận hành và đảm bảo an toàn hoạt động của máy giao dịch tự động và các quy định liên quan của pháp luật. Tổ chức quản lý hoạt động ATM lưu động an toàn, thông suốt và chịu trách nhiệm về toàn bộ rủi ro của ATM lưu động./.
 
+### Phần cuối
+
 Nơi nhận:
 
 - Như trên;
@@ -489,6 +492,8 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 (6), (7): Trong trường hợp ATM lưu động hoạt động tại nhiều địa điểm khác nhau, thống kê danh sách địa điểm và thời gian hoạt động của ATM lưu động (giờ, ngày, tháng, năm) tương ứng với từng địa điểm mà tổ chức cung ứng dịch vụ thanh toán trên địa bàn triển khai dịch vụ ATM lưu động (có thể thống kê dưới dạng bảng biểu).
 
 Mẫu số 324 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM CHI NHÁNH TỈNH, TP...
+
+### Phụ lục. BIÊN BẢN KIỂM TRA ATM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

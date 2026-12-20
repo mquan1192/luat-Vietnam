@@ -491,7 +491,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Nhiệm vụ lập quy hoạch di tích, quy hoạch di tích, dự án tu bổ di tích, báo cáo kinh tế - kỹ thuật tu bổ di tích đã được phê duyệt trước ngày Nghị định này có hiệu lực thì được tiếp tục thực hiện cho đến hết thời hạn quy định.",
-        "2. Đối với nhiệm vụ lập quy hoạch di tích, quy hoạch di tích, dự án tu bổ di tích, báo cáo kinh tế - kỹ thuật tu bổ di tích đang tiến hành lập thì phải thực hiện theo quy định của Nghị định này./.",
+        "2. Đối với nhiệm vụ lập quy hoạch di tích, quy hoạch di tích, dự án tu bổ di tích, báo cáo kinh tế - kỹ thuật tu bổ di tích đang tiến hành lập thì phải thực hiện theo quy định của Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -698,12 +703,24 @@
     "Đất đai, xây dựng, giao thông",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "70/2012/NĐ-CP",
+      "id": "congbao-2087"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "67/2022/NĐ-CP",
       "id": "congbao-37916"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "208/2025/NĐ-CP",
+      "id": "congbao-45683"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "48519",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=48519&classid=1",
+  "fetched_at": "2026-12-20T00:11:57.021385138Z",
+  "page_sha256": "868ec34eeb1faa59a488af78a2dc8cf9289e042697f429d34753a06d7438b1a9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "172/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 57/2005/NĐ-CP ngày 27 tháng 4 năm 2005 của Chính phủ về việc xử phạt vi phạm hành chính trong lĩnh vực giống cây trồng"
+  },
+  "files": [
+    {
+      "name": "50178_nd172cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/50178_nd172cp.doc",
+      "path": "raw/vanban/48519/50178_nd172cp.doc",
+      "sha256": "abe53f9dfe513902a290e1d8851707ff671515e11c0908b550c5fcdca51f6d4c",
+      "bytes": 61952,
+      "content_type": "application/msword"
+    }
+  ]
+}

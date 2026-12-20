@@ -125,7 +125,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 16 tháng 9 năm 2019.",
         "2. Trong quá trình thực hiện, nếu có nội dung phát sinh, giao Bộ trưởng Bộ Khoa học và Công nghệ chịu trách nhiệm hướng dẫn.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, cơ quan nhà nước khác ở trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan có trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, cơ quan nhà nước khác ở trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -636,6 +641,11 @@
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "78/2014/NĐ-CP",
+      "id": "congbao-10509"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "78/2014/NĐ-CP",

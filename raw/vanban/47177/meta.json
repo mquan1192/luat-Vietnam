@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "47177",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=47177&classid=1",
+  "fetched_at": "2026-12-20T00:12:19.652875121Z",
+  "page_sha256": "08ddbd9d049cce2725135c1cd035ab9df7818ad4596c1ea0bf57c1a115b1bbf0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "165/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung, bãi bỏ một số điều Nghị định số 28/2005/NĐ-CP ngày 09 tháng 3 năm 2005 của Chính phủ về tổ chức và hoạt động của tổ chức tài chính quy mô nhỏ tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "48896_nd165cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/48896_nd165cp.doc",
+      "path": "raw/vanban/47177/48896_nd165cp.doc",
+      "sha256": "74c5a31866c342b502631e4ed7ec4130040bdc9b4fd273c055d3ead4f0d7500c",
+      "bytes": 65536,
+      "content_type": "application/msword"
+    }
+  ]
+}

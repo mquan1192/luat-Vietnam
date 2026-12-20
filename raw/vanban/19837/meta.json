@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19837",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19837&classid=1",
+  "fetched_at": "2026-12-20T00:20:32.757996974Z",
+  "page_sha256": "2e6a1991a986d5367b5d2ab4820be860a08d7bf3f7858454f304d530bed4b53a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "09/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 117/2003/NĐ-CP ngày 10 tháng 10 năm 2003 của Chính phủ về việc tuyển dụng, sử dụng và quản lý cán bộ, công chức trong các cơ quan nhà nước"
+  },
+  "files": [
+    {
+      "name": "20416_nd9cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20416_nd9cp.doc",
+      "path": "raw/vanban/19837/20416_nd9cp.doc",
+      "sha256": "1cf7f7db316a0eb3cf915dbe7900429e73e27c9515b55569b5ae56b192138638",
+      "bytes": 77824,
+      "content_type": "application/msword"
+    }
+  ]
+}

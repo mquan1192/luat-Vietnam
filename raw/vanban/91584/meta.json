@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91584",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91584&classid=1",
+  "fetched_at": "2026-12-20T00:00:33.115736948Z",
+  "page_sha256": "a0fe351ca379938a86b1982791081db1497c18fcf15c3e2d68f44fa83d959d0e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "106/2009/NĐ-CP",
+    "Trích yếu": "Quy định việc quản lý, sử dụng tài sản nhà nước tại đơn vị vũ trang nhân dân"
+  },
+  "files": [
+    {
+      "name": "95587_nd106cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95587_nd106cp.doc",
+      "path": "raw/vanban/91584/95587_nd106cp.doc",
+      "sha256": "fe59414aded7c56a4276d93a600d5bd3f1ffc75075276fb5b913c20143a3a456",
+      "bytes": 174080,
+      "content_type": "application/msword"
+    }
+  ]
+}

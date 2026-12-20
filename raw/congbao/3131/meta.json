@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3131",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2014-qd-ttg-3131.htm",
+  "fetched_at": "2026-12-19T18:00:17.412454201Z",
+  "page_sha256": "aaffcdecff1f2e27fb7bb58f421eafcd8511922b212c1132e2ee0228212c4198",
+  "attrs": {
+    "Công báo": "139 + 140",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/01/2014",
+    "Ngày hiệu lực": "25/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/2014/QĐ-TTg",
+    "Trích yếu": "về tổ chức và hoạt động của Quỹ Bảo vệ môi trường Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-3126.htm",
+  "cong_bao_title": "Công báo số 139 + 140 ngày 2014-01-25",
+  "files": [
+    {
+      "name": "2014_139 + 140-02_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuKVst9Q4l_zbJ4W2EW-ylRPpRmctuuOGir9aFuiXPlMoipjo2mGw7blNyqKSMmmz&file_name=2014_139+%2b+140-02_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3131/2014_139---140-02_2014_QĐ-TTg.pdf",
+      "sha256": "0ca78269a6b1ce3452c7f8ac56408bac4240888b93163b9ebcfb2399fb35cc09",
+      "bytes": 427428,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -619,10 +619,20 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Lao động - Thương binh và Xã hội có trách nhiệm hướng dẫn thi hành các điểm, khoản và điều được giao quy định tại Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC CÔNG VIỆC ẢNH HƯỞNG TRỰC TIẾP ĐẾN AN TOÀN VÀ SỨC KHỎE CỦA CÁ NHÂN NGƯỜI LAO ĐỘNG HOẶC CỘNG ĐỒNG PHẢI CÓ CHỨNG CHỈ KỸ NĂNG NGHỀ QUỐC GIA (Ban hành kèm theo Nghị định số 31/2015/NĐ-CP ngày 24 tháng 3 năm 2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Việc làm về đánh giá, cấp chứng chỉ kỹ năng nghề quốc gia) Cấp Cấp Cấp Cấp Cấp",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC CÔNG VIỆC ẢNH HƯỞNG TRỰC TIẾP ĐẾN AN TOÀN VÀ SỨC KHỎE CỦA CÁ NHÂN NGƯỜI LAO ĐỘNG HOẶC CỘNG ĐỒNG PHẢI CÓ CHỨNG CHỈ KỸ NĂNG NGHỀ QUỐC GIA (Ban hành kèm theo Nghị định số 31/2015/NĐ-CP ngày 24 tháng 3 năm 2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Việc làm về đánh giá, cấp chứng chỉ kỹ năng nghề quốc gia) Cấp Cấp Cấp Cấp Cấp",
+      "noi_dung": [
         "B",
         "Tên ngành Tên công việc Khai khoáng Khai thác than cứng và than non Khai thác và thu gom than cứng",
         "- Đào, chống lò",
@@ -664,5 +674,12 @@
       "id": "congbao-3071"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "138/2026/NĐ-CP",
+      "id": "congbao-469380"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

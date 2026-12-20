@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209326",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209326&classid=1",
+  "fetched_at": "2026-12-19T18:08:53.572511415Z",
+  "page_sha256": "a7a66fec46d94200b76beeaebc1b94a9744f95bfe01908ac55f8dd3ef96e7d66",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "118/2023/TT-BQP",
+    "Trích yếu": "Quy định và hướng dẫn thi đua, khen thưởng trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "118-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/118-bqp.signed.pdf",
+      "path": "raw/vanban/209326/118-bqp.signed.pdf",
+      "sha256": "a0823a5d8217f289981460d9c07cb50af117930056ce1c37a9b4b6583ad7ab83",
+      "bytes": 1784602,
+      "content_type": "application/pdf"
+    }
+  ]
+}

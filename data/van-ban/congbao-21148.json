@@ -534,7 +534,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 20 tháng 12 năm 2016.",
         "2. Các đơn vị sự nghiệp kinh tế, sự nghiệp khác đang được cấp có thẩm quyền giao cơ chế tài chính theo Nghị định số 43/2006/NĐ-CP ngày 25 tháng 4 năm 2006 của Chính phủ quy định quyền tự chủ, tự chịu trách nhiệm về thực hiện nhiệm vụ, tổ chức bộ máy, biên chế và tài chính đối với đơn vị sự nghiệp công lập, thì tiếp tục được thực hiện đến hết năm 2016.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -552,5 +557,12 @@
       "id": "congbao-19621"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2021/NĐ-CP",
+      "id": "congbao-33931"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

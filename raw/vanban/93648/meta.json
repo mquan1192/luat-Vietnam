@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93648",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93648&classid=1",
+  "fetched_at": "2026-12-19T23:59:22.425178825Z",
+  "page_sha256": "883f215ab691a2ade87cc5a6740824c3210d2051f313c42d66931c5957a11c22",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "18/2010/NĐ-CP",
+    "Trích yếu": "Về đào tạo, bồi dưỡng công chức"
+  },
+  "files": [
+    {
+      "name": "98074_nd18cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98074_nd18cp.doc",
+      "path": "raw/vanban/93648/98074_nd18cp.doc",
+      "sha256": "bd9a89d95bf6aac496ef25a2e267ce8ae18ca5c72214da75fbf87412d601c607",
+      "bytes": 112128,
+      "content_type": "application/msword"
+    }
+  ]
+}

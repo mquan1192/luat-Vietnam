@@ -1451,7 +1451,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố, người đứng đầu cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
-        "2. Chính phủ yêu cầu các Bộ, cơ quan trung ương, địa phương tổ chức thực hiện nghiêm Nghị định này; tăng cường kiểm tra, giám sát, công khai, minh bạch; kịp thời phát hiện và xử lý hành vi thất thoát, lãng phí, tiêu cực, trục lợi chính sách, lợi ích nhóm trong quản lý, phân bổ và sử dụng nguồn lực của Chương trình.",
+        "2. Chính phủ yêu cầu các Bộ, cơ quan trung ương, địa phương tổ chức thực hiện nghiêm Nghị định này; tăng cường kiểm tra, giám sát, công khai, minh bạch; kịp thời phát hiện và xử lý hành vi thất thoát, lãng phí, tiêu cực, trục lợi chính sách, lợi ích nhóm trong quản lý, phân bổ và sử dụng nguồn lực của Chương trình."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Quốc Dũng |"
       ]
     },
@@ -4508,6 +4513,13 @@
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "46/2026/QH16",
+      "id": "vanban-220659"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "191433",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191433&classid=1",
+  "fetched_at": "2026-12-19T18:24:34.269127849Z",
+  "page_sha256": "cf40adc70d42169cf44d066942c96fcab400665e810cc577a85e738f992b018a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/08/2017",
+    "Ngày hiệu lực": "10/10/2017",
+    "Người ký": "Trần Đơn",
+    "Số, ký hiệu": "207/2017/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện chuyển xếp lương đối với công nhân quốc phòng"
+  },
+  "files": [
+    {
+      "name": "207-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/207-bqp.signed.pdf",
+      "path": "raw/vanban/191433/207-bqp.signed.pdf",
+      "sha256": "4d403300428754dd9b905086131e1f4fcca9668a662bb000907a011d7a710394",
+      "bytes": 702000,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "207-bqp-dinhchinh.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/207-bqp-dinhchinh.pdf",
+      "path": "raw/vanban/191433/207-bqp-dinhchinh.pdf",
+      "sha256": "eac3689c1b0fb860050791fa0e5b2fc6da7ebc176c30b60df192e95c307586a2",
+      "bytes": 138738,
+      "content_type": "application/pdf"
+    }
+  ]
+}

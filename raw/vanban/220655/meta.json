@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220655",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220655&classid=1",
+  "fetched_at": "2026-12-19T16:33:50.005605646Z",
+  "page_sha256": "f1a173a7e0803365b57e0dd3927531bac6d148e3e16fe0e9e5766ec4c0171762",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "42/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ"
+  },
+  "files": [
+    {
+      "name": "luat42-2026-qh16_0003.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat42-2026-qh16_0003.signed.pdf",
+      "path": "raw/vanban/220655/luat42-2026-qh16_0003.signed.pdf",
+      "sha256": "f3cedc6d3a545b84f2bbdafaa611b5b95e8326eaec705526a7a29292b64684c7",
+      "bytes": 4242988,
+      "content_type": "application/pdf"
+    }
+  ]
+}

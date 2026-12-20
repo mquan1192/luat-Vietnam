@@ -275,10 +275,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
-        "Trong trường hợp cần thiết phải điều chỉnh phạm vi cụ thể địa bàn hoạt động hải quan tại từng khu vực cửa khẩu đường bộ, cửa khẩu biên giới đường thủy nội địa được quy định tại Phụ lục kèm theo Nghị định này, Bộ Tài chính chủ trì, phối hợp với Bộ Quốc phòng, Bộ Công Thương và Ủy ban nhân dân tỉnh, thành phố sở tại xem xét, trình Chính phủ quyết định./.",
+        "Trong trường hợp cần thiết phải điều chỉnh phạm vi cụ thể địa bàn hoạt động hải quan tại từng khu vực cửa khẩu đường bộ, cửa khẩu biên giới đường thủy nội địa được quy định tại Phụ lục kèm theo Nghị định này, Bộ Tài chính chủ trì, phối hợp với Bộ Quốc phòng, Bộ Công Thương và Ủy ban nhân dân tỉnh, thành phố sở tại xem xét, trình Chính phủ quyết định./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục PHẠM VI ĐỊA BÀN HOẠT ĐỘNG HẢI QUAN TẠI KHU VỰC CỬA KHẨU ĐƯỜNG BỘ, ĐƯỜNG THỦY NỘI ĐỊA TRONG KHU VỰC BIÊN GIỚI (Ban hành kèm theo Nghị định số 01/2015/NĐ-CP Ngày 02 tháng 01 năm 2015 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "PHẠM VI ĐỊA BÀN HOẠT ĐỘNG HẢI QUAN TẠI KHU VỰC CỬA KHẨU ĐƯỜNG BỘ, ĐƯỜNG THỦY NỘI ĐỊA TRONG KHU VỰC BIÊN GIỚI (Ban hành kèm theo Nghị định số 01/2015/NĐ-CP Ngày 02 tháng 01 năm 2015 của Chính phủ)",
+      "noi_dung": [
         "1. Tại tỉnh Quảng Ninh RANH GIỚI ĐỊA BÀN HOẠT ĐỘNG CỦA HẢI QUAN",
         "- Ranh giới chính diện trùng với đường biên giới quốc gia, giới hạn từ mốc quốc giới số 1368(1) tọa độ 21032’11,769” vĩ độ Bắc; 107057’58,103” kinh độ Đông chạy dọc đường biên giới đến mốc quốc giới số 1371(2) Cửa khẩu Bắc tọa độ 21032’48,250” vĩ độ Bắc; 107059’57,992 kinh độ Luân Đông tại ngầm Lục Lầm thuộc xã Hải Hòa.",
         "- Chiều sâu vào nội địa là 01 km tính từ các vị trí có tọa độ nêu trên.",
@@ -753,6 +763,13 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "107/2002/NĐ-CP",
+      "id": "vanban-11326"
+    }
   ],
   "bi_tac_dong": [
     {

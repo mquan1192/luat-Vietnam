@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220267",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220267&classid=1",
+  "fetched_at": "2026-12-19T16:46:03.476075616Z",
+  "page_sha256": "619483664fb051742527bde1d3e4089d578526cbc96eeed4385fc7e310fa158b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/11/2026",
+    "Ngày hiệu lực": "11/11/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "95/2026/TT-BGDĐT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các thông tư của Bộ Giáo dục và Đào tạo ban hành quy định về việc xác định số lượng tuyển sinh, chương trình đào tạo, tuyển sinh và đào tạo cao đẳng ngành Giáo dục mầm non, đại học và sau đại học"
+  },
+  "files": [
+    {
+      "name": "95-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/95-bgddt.signed.pdf",
+      "path": "raw/vanban/220267/95-bgddt.signed.pdf",
+      "sha256": "ea2573de3667290f08f71671bed11ed3ba8941127c6d3f25c8ff2ef6b8bc8cc8",
+      "bytes": 1018637,
+      "content_type": "application/pdf"
+    }
+  ]
+}

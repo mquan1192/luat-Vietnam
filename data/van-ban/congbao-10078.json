@@ -1350,10 +1350,21 @@
         "1. Chủ sở hữu VINALINES, các đơn vị và cá nhân có liên quan thuộc VINALINES có trách nhiệm tuân thủ các quy định tại Điều lệ này.",
         "2. Các quy chế nội bộ của VINALINES do Hội đồng thành viên, Tổng giám đốc ban hành phải tuân thủ nguyên tắc, nội dung của Điều lệ này.",
         "3. Các đơn vị trực thuộc, công ty con của VINALINES căn cứ vào các quy định của pháp luật tương ứng với hình thức pháp lý của mình và Điều lệ này để xây dựng Điều lệ hoặc Quy chế tổ chức và hoạt động của mình trình các cơ quan có thẩm quyền phê duyệt. Điều lệ hoặc Quy chế tổ chức và hoạt động của các đơn vị trực thuộc, công ty con của VINALINES không được trái với Điều lệ này.",
-        "4. Trong trường hợp các quy định của pháp luật hiện hành thay đổi dẫn đến mâu thuẫn với những quy định tại Điều lệ này thì phải thực hiện theo quy định của pháp luật./.",
+        "4. Trong trường hợp các quy định của pháp luật hiện hành thay đổi dẫn đến mâu thuẫn với những quy định tại Điều lệ này thì phải thực hiện theo quy định của pháp luật./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH SÁCH CÁC ĐƠN VỊ TRỰC THUỘC CỦA TỔNG CÔNG TY HÀNG HẢI VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tổng công ty Hàng hải Việt Nam được phê duyệt tại Nghị định số 184/2013/NĐ-CP ngày 15 tháng 11 năm 2013 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH SÁCH CÁC ĐƠN VỊ TRỰC THUỘC CỦA TỔNG CÔNG TY HÀNG HẢI VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tổng công ty Hàng hải Việt Nam được phê duyệt tại Nghị định số 184/2013/NĐ-CP ngày 15 tháng 11 năm 2013 của Chính phủ)",
+      "noi_dung": [
         "1. Công ty Vận tải biển Vinalines.",
         "2. Công ty Xuất khẩu lao động hàng hải.",
         "3. Công ty Thương mại xăng dầu đường biển Vinalines.",
@@ -1364,8 +1375,14 @@
         "8. Chi nhánh Tổng công ty Hàng hải Việt Nam tại Hải Phòng.",
         "9. Chi nhánh Tổng công ty Hàng hải Việt Nam tại thành phố Hồ Chí Minh.",
         "10. Văn phòng đại diện của Tổng công ty Hàng hải Việt Nam tại Singapore.",
-        "11. Ban Quản lý dự án Hàng hải I.",
-        "Phụ lục II DANH SÁCH CÁC CỄNG TY CON, CỄNG TY LIẤN KẾT CỦA TỔNG CỄNG TY HÀNG HẢI VIỆT NAM (Ban hành kốm theo Điều lệ tổ chức và hoạt động của Tổng cụng ty Hàng hải Việt Nam được phờ duyệt tại Nghị định số 184/2013/NĐ-CP ngày 15 thỏng 11 năm 2013 của Chớnh phủ) A. CỄNG TY CON I. CỄNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIẤN",
+        "11. Ban Quản lý dự án Hàng hải I."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH SÁCH CÁC CỄNG TY CON, CỄNG TY LIẤN KẾT CỦA TỔNG CỄNG TY HÀNG HẢI VIỆT NAM (Ban hành kốm theo Điều lệ tổ chức và hoạt động của Tổng cụng ty Hàng hải Việt Nam được phờ duyệt tại Nghị định số 184/2013/NĐ-CP ngày 15 thỏng 11 năm 2013 của Chớnh phủ) A. CỄNG TY CON I. CỄNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIẤN",
+      "noi_dung": [
         "1. Công ty TNHH một thành viên Cảng Sài Gòn",
         "2. Công ty TNHH một thành viên Cảng Hải Phòng",
         "3. Công ty TNHH một thành viên Cảng Quảng",
@@ -1442,6 +1459,12 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "476/QĐ-TT"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

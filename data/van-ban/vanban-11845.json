@@ -128,7 +128,12 @@
       "so": "6",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng, Chủ nhiệm ủy ban Dân tộc, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Bộ trưởng, Chủ nhiệm ủy ban Dân tộc, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -157,5 +162,19 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "59/1998/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2008/NĐ-CP",
+      "id": "vanban-65899"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

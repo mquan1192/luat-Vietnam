@@ -126,7 +126,12 @@
         "c) Đối với đơn vị sự nghiệp công lập tự chủ tài chính nhưng chưa có quyết định của cấp có thẩm quyền giao tài sản cho đơn vị quản lý theo cơ chế giao vốn cho doanh nghiệp nhưng đã có văn bản công nhận là đơn vị đủ điều kiện được Nhà nước xác định giá trị tài sản để giao cho đơn vị quản lý theo cơ chế giao vốn cho doanh nghiệp hoặc đã thực hiện kiểm kê, xác định giá trị tài sản theo quy định tại Nghị định số 52/2009/NĐ-CP ngày 03 tháng 6 năm 2009 của Chính phủ thì thực hiện các bước tiếp theo quy định tại Điều 1 Nghị định này; không phải làm lại các bước đã hoàn thành.",
         "3. Trường hợp tài sản của đơn vị sự nghiệp công lập do Nhà nước bảo đảm chi thường xuyên có khả năng sử dụng vào mục đích cho thuê, liên doanh, liên kết, đơn vị sự nghiệp công lập có phương án sử dụng tài sản hiệu quả và bảo đảm được các yêu cầu theo quy định của Luật Quản lý, sử dụng tài sản nhà nước thì Bộ trưởng, Thủ trưởng cơ quan trung ương quyết định sau khi có ý kiến thẩm định của Bộ Tài chính (đối với đơn vị sự nghiệp công lập thuộc trung ương quản lý); Ủy ban nhân dân cấp tỉnh quyết định sau khi có ý kiến của Thường trực Hội đồng nhân dân cùng cấp (đối với đơn vị sự nghiệp công lập thuộc địa phương quản lý) việc xác định giá trị tài sản nhà nước để giao cho đơn vị quản lý theo cơ chế giao vốn cho doanh nghiệp. Việc quản lý, sử dụng tài sản sau khi được xác định giá trị tài sản nhà nước để giao cho đơn vị quản lý theo cơ chế giao vốn cho doanh nghiệp được thực hiện theo quy định về quản lý, sử dụng tài sản nhà nước tại đơn vị sự nghiệp công lập tự chủ tài chính.",
         "Bộ Tài chính hướng dẫn việc lập phương án sử dụng tài sản vào mục đích cho thuê, liên doanh, liên kết, thủ tục xác định giá trị tài sản để giao cho đơn vị quản lý và quản lý, sử dụng số tiền thu được từ việc sử dụng tài sản vào mục đích cho thuê, liên doanh, liên kết; chịu trách nhiệm kiểm tra việc thực hiện.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng cơ quan khác ở Trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng cơ quan khác ở Trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -144,8 +149,16 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "52/2009/NĐ-CP"
+      "so_ky_hieu": "52/2009/NĐ-CP",
+      "id": "vanban-87846"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "151/2017/NĐ-CP",
+      "id": "congbao-25442"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

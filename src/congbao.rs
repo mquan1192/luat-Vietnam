@@ -65,6 +65,15 @@ pub fn parse_list(html: &str) -> Vec<(String, String)> {
         .collect()
 }
 
+/// Đường dẫn chi tiết có số hiệu dạng "số/năm/ký hiệu" (vd. `...-so-37-2026-qd-ttg-472099.htm`):
+/// văn bản quy phạm pháp luật mới có năm trong số hiệu, quyết định cá biệt (1273/QĐ-TTg) thì không.
+pub fn slug_la_qppl(path: &str) -> bool {
+    static R: OnceLock<Regex> = OnceLock::new();
+    let r = R.get_or_init(|| Regex::new(r"(?:^|-)\d{1,4}-(?:19|20)\d{2}-[a-z]").unwrap());
+    let stem = path.rsplit('/').next().unwrap_or(path);
+    r.is_match(stem)
+}
+
 pub fn parse_total_pages(html: &str) -> Option<u32> {
     static R: OnceLock<Regex> = OnceLock::new();
     let r = R.get_or_init(|| Regex::new(r"totalPageSodo\s*=\s*(\d+)").unwrap());
@@ -188,6 +197,10 @@ pub struct CrawlOpts {
     pub limit: Option<usize>,
     /// Chỉ lấy văn bản có đường dẫn chứa chuỗi này (vd. "vbhn-vpqh" = luật hợp nhất của Văn phòng Quốc hội).
     pub url_filter: Option<String>,
+    /// Chỉ lấy văn bản có số hiệu mang năm (quy phạm pháp luật), bỏ quyết định cá biệt.
+    pub chi_qppl: bool,
+    /// Bắt đầu đọc danh sách từ trang này (để chạy bù theo từng đoạn). 1 = từ đầu.
+    pub tu_trang: u32,
 }
 
 #[derive(Default, Debug)]
@@ -221,6 +234,14 @@ pub fn crawl(
             .and_then(|m| m.get(&key))
             .is_some_and(|e| e.complete);
         let complete = crawl_loai(f, store, opts, slug, !opts.full && prev_complete, &mut st)?;
+        // Chạy giữa chừng (--tu-trang) hoặc chỉ lấy quy phạm (--chi-qppl) không đủ để nói loại này
+        // đã thu đủ, nên không ghi gì vào manifest.
+        if opts.chi_qppl || opts.tu_trang > 1 {
+            if opts.limit.is_some_and(|l| st.new_docs >= l) {
+                break;
+            }
+            continue;
+        }
         let ten = LOAI
             .iter()
             .find(|(s, _)| s == slug)
@@ -261,10 +282,14 @@ fn crawl_loai(
         .get_text(&list_url(slug, 1))
         .with_context(|| format!("tải danh sách {slug}"))?;
     let total = parse_total_pages(&first).unwrap_or(1);
-    let last = opts.max_pages.map(|m| m.min(total)).unwrap_or(total);
-    eprintln!("== {slug}: {total} trang danh sách, đọc tới trang {last}");
+    let start = opts.tu_trang.max(1);
+    let last = opts
+        .max_pages
+        .map(|m| (start + m.max(1) - 1).min(total))
+        .unwrap_or(total);
+    eprintln!("== {slug}: {total} trang danh sách, đọc trang {start} tới {last}");
     let mut html = first;
-    for page in 1..=last {
+    for page in start..=last {
         if page > 1 {
             html = match f.get_text(&list_url(slug, page)) {
                 Ok(h) => h,
@@ -278,13 +303,15 @@ fn crawl_loai(
         if all.is_empty() {
             return Ok(true);
         }
-        let items: Vec<_> = match &opts.url_filter {
-            Some(flt) => all
-                .into_iter()
-                .filter(|(p, _)| p.contains(flt.as_str()))
-                .collect(),
-            None => all,
-        };
+        let items: Vec<_> = all
+            .into_iter()
+            .filter(|(p, _)| {
+                opts.url_filter
+                    .as_ref()
+                    .is_none_or(|f| p.contains(f.as_str()))
+            })
+            .filter(|(p, _)| !opts.chi_qppl || slug_la_qppl(p))
+            .collect();
         let mut new_on_page = 0;
         let items_empty = items.is_empty();
         for (path, id) in items {
@@ -312,7 +339,7 @@ fn crawl_loai(
             return Ok(true);
         }
     }
-    Ok(last == total)
+    Ok(last == total && start == 1)
 }
 
 fn fetch_doc(
@@ -421,5 +448,24 @@ mod tests {
         );
         assert_eq!(d.downloads[0].0, "2026_519_24/2026/QH16.docx");
         assert_eq!(loai_slug("luat").unwrap(), "luat-l13");
+    }
+
+    #[test]
+    fn loc_quy_pham() {
+        assert!(slug_la_qppl(
+            "/van-ban/quyet-dinh-so-53-2026-qd-ttg-471989.htm"
+        ));
+        assert!(slug_la_qppl("/van-ban/luat-so-24-2026-qh16-470458.htm"));
+        assert!(slug_la_qppl("/van-ban/nghi-dinh-so-12-1999-nd-cp-100.htm"));
+        assert!(!slug_la_qppl(
+            "/van-ban/quyet-dinh-so-2220-qd-ttg-470965.htm"
+        ));
+        assert!(!slug_la_qppl("/van-ban/nghi-quyet-so-418-nq-cp-472099.htm"));
+        assert!(!slug_la_qppl(
+            "/van-ban/quyet-dinh-so-1999-qd-ttg-472000.htm"
+        ));
+        assert!(!slug_la_qppl(
+            "/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-5.htm"
+        ));
     }
 }

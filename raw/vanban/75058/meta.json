@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "75058",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=75058&classid=1",
+  "fetched_at": "2026-12-20T00:16:55.081118736Z",
+  "page_sha256": "f05f30e78fd75bebb9cf6ae4cae1f3fced494e41a5ac1f000613b94bd405dee4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "85/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Quản lý thuế"
+  },
+  "files": [
+    {
+      "name": "77217_nd85cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77217_nd85cp.doc",
+      "path": "raw/vanban/75058/77217_nd85cp.doc",
+      "sha256": "442c96c66b9a7fae7410eb908ad96beef80c41db64dcaececd18214fcaaf2ed1",
+      "bytes": 276480,
+      "content_type": "application/msword"
+    }
+  ]
+}

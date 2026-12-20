@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92648",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92648&classid=1",
+  "fetched_at": "2026-12-19T23:59:55.686531417Z",
+  "page_sha256": "4c1078a826eac8ca4ffe266194b08cafd786388d826771ae5a4fa39f983dd9cc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "02/2010/NĐ-CP",
+    "Trích yếu": "Về khuyến nông"
+  },
+  "files": [
+    {
+      "name": "96906_nd2cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/96906_nd2cp.doc",
+      "path": "raw/vanban/92648/96906_nd2cp.doc",
+      "sha256": "e2d89da81156e4734720ae88992e26f5af581f595c76bc90ffbe2e31a3e2f125",
+      "bytes": 88576,
+      "content_type": "application/msword"
+    }
+  ]
+}

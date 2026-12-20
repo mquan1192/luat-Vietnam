@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216991",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216991&classid=1",
+  "fetched_at": "2026-12-19T18:34:25.692184046Z",
+  "page_sha256": "dcbdf9e459c7874acb2235093c8cae909633735c3700fa920660c6d23d987749",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/02/2026",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "03/2026/TT-BYT",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "03-byt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/03-byt.pdf",
+      "path": "raw/vanban/216991/03-byt.pdf",
+      "sha256": "1cf2e89897946583e518b1c809ddbdc9e50a450f5aa1b69044f7d85580b6aa6b",
+      "bytes": 591703,
+      "content_type": "application/pdf"
+    }
+  ]
+}

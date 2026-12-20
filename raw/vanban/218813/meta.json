@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "218813",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218813&classid=1",
+  "fetched_at": "2026-12-19T18:38:38.843260520Z",
+  "page_sha256": "9b6107553cde191fe45c5863ca032a168d4c9648b3309d32931240874be5dc40",
+  "attrs": {
+    "Cơ quan ban hành": "Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Huy Tiến",
+    "Số, ký hiệu": "09/2026/TT-VKSTC",
+    "Trích yếu": "Quy định biểu mẫu văn bản nghiệp vụ thực hiện trong hoạt động tương trợ tư pháp về hình sự"
+  },
+  "files": [
+    {
+      "name": "09-vkstc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/09-vkstc.signed.pdf",
+      "path": "raw/vanban/218813/09-vkstc.signed.pdf",
+      "sha256": "0678de1c17fea05d1e334257456e462390e434606b41628ed887997d87360b85",
+      "bytes": 875139,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "09-vkstc-1.rar",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/09-vkstc-1.rar",
+      "path": "raw/vanban/218813/09-vkstc-1.rar",
+      "sha256": "a3adaf1965bb405fc00c1e891cd5692fb4eb1d1e0189f83339f877e3374de1bd",
+      "bytes": 623410,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "09-vkstc-2.rar",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/09-vkstc-2.rar",
+      "path": "raw/vanban/218813/09-vkstc-2.rar",
+      "sha256": "f4751f4419e3c1f44673a0f95b0fcc4e16ba9e06a8d59cd5b379bad62ed493b4",
+      "bytes": 4714276,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

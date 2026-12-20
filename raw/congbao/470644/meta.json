@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470644",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1918-qd-ttg-470644.htm",
+  "fetched_at": "2026-12-19T16:22:30.952590263Z",
+  "page_sha256": "c65548700dc29e29e65efea248515b368cd3d48c831aef5fd5b09ea9bb85aaec",
+  "attrs": {
+    "Công báo": "547",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/10/2026",
+    "Ngày hiệu lực": "02/10/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "1918/QĐ-TTg",
+    "Trích yếu": "Phê duyệt mở rộng khu kinh tế Vũng Áng, tỉnh Hà Tĩnh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-47535.htm",
+  "cong_bao_title": "Công báo số 547 ngày 2026-10-14",
+  "files": [
+    {
+      "name": "2026_547_1918/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwtwiBjje--UWk85UzLUZj1HariJxsa26bWjLXmWnylyYAiTpQyRg7w6GFakbfpQJyNGGfnyvPaKzwood3HxztsQ~~&file_name=2026_547_1918%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470644/2026_547_1918-QĐ-TTg.docx",
+      "sha256": "0c648eea306af051bac65257216ae6e43721b67a96c370a0a5f4ef1e889fd141",
+      "bytes": 57259,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_547_1918/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwtwiBjje--UWk85UzLUZj1OeZHbM3sGHmt6aCVe4bagtr8oHfnI5dNeTq8EH4L5qw5V3PjgqVxzkU-aGyJv7kpg~~&file_name=2026_547_1918%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

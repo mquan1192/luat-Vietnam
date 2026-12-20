@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216985",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216985&classid=1",
+  "fetched_at": "2026-12-19T18:35:40.432744631Z",
+  "page_sha256": "c5e26ab137f1b2fb53d9484f1d7f4a4afcfb98f73d802da7a06b5491b637ba7a",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/02/2026",
+    "Ngày hiệu lực": "03/02/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "120/2026/UBTVQH15",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị quyết số 70/2025/UBTVQH15 ngày 07 tháng 02 năm 2025 của Ủy ban Thường vụ Quốc hội quy định về nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư công nguồn ngân sách nhà nước giai đoạn 2026 - 2030"
+  },
+  "files": [
+    {
+      "name": "120-2026ubtvqh.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/120-2026ubtvqh.pdf",
+      "path": "raw/vanban/216985/120-2026ubtvqh.pdf",
+      "sha256": "5ceb643ecd1dd41a968ab7b1909ba7497e8bffb670620e19e56468589a7c097d",
+      "bytes": 1085133,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -2402,5 +2402,7 @@ _66/VBHN-VPQH · Chương IX_
 
 3. Đối với Nghệ nhân nhân dân, Nghệ nhân ưu tú ở loại hình “Tiếng nói, chữ viết” và loại hình “Ngữ văn dân gian” được chuyển sang loại hình “Các biểu đạt và truyền thống truyền khẩu” kể từ ngày Luật này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 66/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

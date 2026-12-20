@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74979",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74979&classid=1",
+  "fetched_at": "2026-12-20T00:07:02.183992088Z",
+  "page_sha256": "db35bcc46fdf8601dc64cc701a1cad166e1e0ff2fa9dea8da4405321f3f69e9a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "93/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tư pháp"
+  },
+  "files": [
+    {
+      "name": "77138_nd93cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77138_nd93cp.doc",
+      "path": "raw/vanban/74979/77138_nd93cp.doc",
+      "sha256": "9f2099f1f75320ffbef5933078dc50ae5e8b79e3f76aa1a88463222b1c77702b",
+      "bytes": 82944,
+      "content_type": "application/msword"
+    }
+  ]
+}

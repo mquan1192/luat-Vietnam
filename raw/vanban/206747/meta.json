@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "206747",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206747&classid=1",
+  "fetched_at": "2026-12-19T18:11:52.923241067Z",
+  "page_sha256": "5a4a6f974d2337e8e31deecbdb2c1b71a01bcdca6cd6b9d5cc18ac43da971e18",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2022",
+    "Ngày hiệu lực": "15/11/2022",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "63/2022/TT-BQP",
+    "Trích yếu": "Quy định về chứng chỉ đào tạo, bồi dưỡng, tập huấn trong nhà trường Quân đội"
+  },
+  "files": [
+    {
+      "name": "63-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/10/63-bqp.signed.pdf",
+      "path": "raw/vanban/206747/63-bqp.signed.pdf",
+      "sha256": "b795c1df777e12be906bb3497daa4cca2535beeac9a9be76771cd65bc660f6ca",
+      "bytes": 665571,
+      "content_type": "application/pdf"
+    }
+  ]
+}

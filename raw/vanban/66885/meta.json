@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "66885",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=66885&classid=1",
+  "fetched_at": "2026-12-20T00:08:15.841189178Z",
+  "page_sha256": "5b28cb749d9693efd50ab8b5bdd116cd27c7689bae9943f8c9a3609f8869150e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "64/2008/NĐ-CP",
+    "Trích yếu": "Về vận động, tiếp nhận, phân phối và sử dụng các nguồn đóng góp tự nguyện hỗ trợ nhân dân khắc phục khó khăn do thiên tai, hoả hoạn, sự cố nghiêm trọng, các bệnh nhân mắc bệnh hiểm nghèo"
+  },
+  "files": [
+    {
+      "name": "69046_nd64cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/69046_nd64cp.doc",
+      "path": "raw/vanban/66885/69046_nd64cp.doc",
+      "sha256": "a750015a9e89e19ee7859e74124d186c70f73be25c5c6519e9714d4008bdf7b6",
+      "bytes": 161280,
+      "content_type": "application/msword"
+    }
+  ]
+}

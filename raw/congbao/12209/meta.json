@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12209",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-42-2014-qd-ttg-12209.htm",
+  "fetched_at": "2026-12-19T17:51:55.721037663Z",
+  "page_sha256": "f4e4a10da9afde7bad8a78e442b00283d5699b4a2c7c038148aea06c05c4211b",
+  "attrs": {
+    "Công báo": "745 + 746",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/07/2014",
+    "Ngày hiệu lực": "10/09/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "42/2014/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế theo dõi, đôn đốc, kiểm tra việc thực hiện nhiệm vụ do Chính phủ, Thủ tướng Chính phủ giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/745-746-12208.htm",
+  "cong_bao_title": "Công báo số 745 + 746 ngày 2014-08-10",
+  "files": [
+    {
+      "name": "2014_745 + 746-42_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFlBSydZo_FIqxtOPgc3YQ3KkZJAG7isssLoTvk9Kgnimhn31YO_6ODJLgCOSHjgB&file_name=2014_745+%2b+746-42_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12209/2014_745---746-42_2014_QĐ-TTg.pdf",
+      "sha256": "7445ec4decedfd1a0cedfd607c3e9bdc2e49f06e1b6cbd76104c48bac9b4ff42",
+      "bytes": 393799,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

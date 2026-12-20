@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218066",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218066&classid=1",
+  "fetched_at": "2026-12-19T18:34:07.424495987Z",
+  "page_sha256": "85777000bb40f20c1fb0f720c74463c728a66406df19ebee435394b97c2ad44c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/05/2026",
+    "Ngày hiệu lực": "11/05/2026",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "25/2026/TT-BCT",
+    "Trích yếu": "Quy định quản lý chương trình, nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng ngân sách nhà nước của Bộ Công Thương"
+  },
+  "files": [
+    {
+      "name": "25-bct.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/25-bct.pdf",
+      "path": "raw/vanban/218066/25-bct.pdf",
+      "sha256": "68b8eb2d41667f4adf67cbfd50042ed8b16458095a065d3d5dd7163082c015ed",
+      "bytes": 10504689,
+      "content_type": "application/pdf"
+    }
+  ]
+}

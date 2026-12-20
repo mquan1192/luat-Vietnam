@@ -634,7 +634,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương VIII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các doanh nghiệp, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các doanh nghiệp, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -644,6 +649,18 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2012/NĐ-CP",
+      "id": "vanban-160448"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "81/2010/NĐ-CP",
+      "id": "congbao-1121"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

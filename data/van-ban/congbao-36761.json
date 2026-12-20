@@ -67,12 +67,23 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
         "[daky]",
-        "Phạm Bình Minh",
+        "Phạm Bình Minh"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHIẾN LƯỢC CÔNG TÁC DÂN TỘC",
+      "noi_dung": [
         "| CHÍNH PHỦ ________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ |",
         "CHIẾN LƯỢC CÔNG TÁC DÂN TỘC",
         "GIAI ĐOẠN 2021 - 2030, TẦM NHÌN ĐẾN NĂM 2045",

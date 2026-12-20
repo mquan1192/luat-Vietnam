@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32848",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-37-2020-qd-ttg-32848.htm",
+  "fetched_at": "2026-12-19T17:41:56.811298066Z",
+  "page_sha256": "b227857a1968462737b69f92d72e1470dec40fd1d0594ee7c7de311c0dc29ac9",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/12/2020",
+    "Ngày hiệu lực": "20/02/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "37/2020/QĐ-TTg",
+    "Trích yếu": "thành lập, tổ chức và hoạt động của Sở giao dịch Chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-32846.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2021-01-10",
+  "files": [
+    {
+      "name": "2021_33 + 34_37-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPwKgw8BaN68Dxy7eXuNHDB_FfNPBjL2DQMVoZPolVzSzTwlILfSJfVeEpCjJhtqbfHecooacoKH_QCLzG8rTzg~~&file_name=2021_33+%2b+34_37-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_33 + 34_37-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPwKgw8BaN68Dxy7eXuNHDIST-aaqlcWsUoxVLrhhWrADA27cCGXpdFvVBJzGpwQUpizCjg8AWlzh_ocm0HjaQw~~&file_name=2021_33+%2b+34_37-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/32848/2021_33---34_37-2020-QĐ-TTg.doc",
+      "sha256": "82c3d5a08401185b4340c84c989a1fbfb4fb3e018ae930cf0a386736fddb0d4a",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

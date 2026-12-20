@@ -996,6 +996,8 @@ _26/VBHN-VPQH · Chương VIII_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành các điều 5, 6, 11, 12, 14, 24, 30, 31, 33, 34, 35, 38, 41 và 53 của Luật này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

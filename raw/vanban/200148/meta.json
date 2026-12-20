@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "200148",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=200148&classid=1",
+  "fetched_at": "2026-12-19T18:15:11.599886291Z",
+  "page_sha256": "4b1f21c0411f1d8743593d3eac15f4f0d50ac02bb8d865f7070595c03dcc81b5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/05/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Ngô Xuân Lịch",
+    "Số, ký hiệu": "57/2020/TT-BQP",
+    "Trích yếu": "Hướng dẫn công tác thi đua, khen thưởng về Dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "57-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/06/57-bqp.signed.pdf",
+      "path": "raw/vanban/200148/57-bqp.signed.pdf",
+      "sha256": "03681491a5363b3ecd68ec57385a19fa390a244b0cc7c0062fa1a11fe565743c",
+      "bytes": 1666922,
+      "content_type": "application/pdf"
+    }
+  ]
+}

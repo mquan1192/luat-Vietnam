@@ -1,0 +1,41 @@
+{
+  "id": "vanban-33075",
+  "so_ky_hieu": "119/2007/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-07-18",
+  "trich_yeu": "Về sản xuất và kinh doanh thuốc lá",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=33075&classid=1",
+    "fetched_at": "2026-12-20T00:14:44.114033899Z",
+    "page_sha256": "6f34be0efa4e7cfadc48452319da34a5c5505d1b29f7e64911fa464330ac9589",
+    "files": [
+      {
+        "name": "34434_nd119cp.htm",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/34434_nd119cp.htm",
+        "path": "raw/vanban/33075/34434_nd119cp.htm",
+        "sha256": "14088474db776fdbe76a23106e2b5019a9bd068c50fbb8b7b43c949ec69793d3",
+        "bytes": 90841,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/119-2007-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Y tế, dược, thực phẩm"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2013/NĐ-CP",
+      "id": "congbao-1016"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

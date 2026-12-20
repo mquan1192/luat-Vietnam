@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "183794",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=183794&classid=1",
+  "fetched_at": "2026-12-19T18:29:07.183027144Z",
+  "page_sha256": "a7f18f72f6df467e794f603c55f602864e72463b94fb024ce53262c576259371",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2015",
+    "Ngày hiệu lực": "25/01/2016",
+    "Người ký": "Trần Anh Tuấn, Đào Quang Thu",
+    "Số, ký hiệu": "21/2015/TTLT-BKHĐT-BNV",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Sở Kế hoạch và Đầu tư thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Phòng Tài chính - Kế hoạch thuộc Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh"
+  },
+  "files": [
+    {
+      "name": "21-ttlt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/03/21-ttlt.signed.pdf",
+      "path": "raw/vanban/183794/21-ttlt.signed.pdf",
+      "sha256": "bb56b060ec7ef1a173559d1b0d27ab7815878fc968d956685619ace4e148e5eb",
+      "bytes": 697220,
+      "content_type": "application/pdf"
+    }
+  ]
+}

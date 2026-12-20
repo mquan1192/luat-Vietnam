@@ -4742,5 +4742,7 @@ _67/VBHN-VPQH · Chương X_
 
 2. Đối tượng là người quản lý doanh nghiệp, Kiểm soát viên và người đại diện theo ủy quyền mà không đáp ứng đủ tiêu chuẩn, điều kiện quy định tại điểm b khoản 5 Điều 14, khoản 3 Điều 64, khoản 3 Điều 93, khoản 3 Điều 101, các điểm a, b và c khoản 3 Điều 103, điểm d khoản 1 Điều 155, điểm b khoản 5 Điều 162 và khoản 2 Điều 169 của Luật này được tiếp tục thực hiện nhiệm vụ đến hết thời gian còn lại của nhiệm kỳ./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 67/VBHN-VPQH . | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

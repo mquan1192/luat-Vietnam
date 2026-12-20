@@ -1123,10 +1123,21 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các doanh nghiệp, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này.",
-        "2. Bộ Tài chính hướng dẫn thi hành các nội dung của Nghị định này nếu cần thiết để đáp ứng yêu cầu quản lý nhà nước./.",
+        "2. Bộ Tài chính hướng dẫn thi hành các nội dung của Nghị định này nếu cần thiết để đáp ứng yêu cầu quản lý nhà nước./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I NỘI DUNG VÀ PHƯƠNG PHÁP THẨM ĐỊNH PHƯƠNG ÁN TÀI CHÍNH (Kèm theo Nghị định số 04/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ)",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "NỘI DUNG VÀ PHƯƠNG PHÁP THẨM ĐỊNH PHƯƠNG ÁN TÀI CHÍNH (Kèm theo Nghị định số 04/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ)",
+      "noi_dung": [
         "1. Nội dung thẩm định",
         "a) Thẩm định hồ sơ đề nghị cấp bảo lãnh.",
         "b) Thẩm định cơ cấu vốn đầu tư, trong đó xác định rõ (i) nguồn vốn đầu tư (gồm vốn chủ sở hữu, vốn vay); (ii) các chi phí vay.",
@@ -1144,8 +1155,14 @@
         "b) Phân tích độ nhậy theo “hệ số trả nợ vay có bảo lãnh”: Là hệ số thể hiện khả năng tự trả nợ vay có bảo lãnh chính phủ của dự án theo Bảng phân tích dòng tiền để tính khả năng trả nợ của dự án khi có biến động về tỷ giá ngoại hối so với phương án cơ sở.",
         "c) Phân tích độ nhậy theo “doanh thu”: Là hệ số thể hiện khả năng tự trả nợ vay có bảo lãnh chính phủ của dự án theo Bảng phân tích dòng tiền để tính khả năng trả nợ của dự án khi có biến động về doanh thu do với phương án cơ sở.",
         "d) Phân tích độ nhậy theo “chi phí sản xuất/chi phí vận hành”: Là hệ số thể hiện khả năng tự trả nợ vay có bảo lãnh chính phủ của dự án theo Bảng phân tích dòng tiền để tính khả năng trả nợ của dự án khi có biến động về chi phí sản xuất do với phương án cơ sở.",
-        "đ) Phân tích các rủi ro có liên quan tới khoản vay, khoản phát hành trái phiếu, rủi ro về tài chính và khả năng trả nợ của người vay, rủi ro về năng lực thực hiện và quản lý dự án của người vay.",
-        "Phụ lục II MẪU VĂN BẢN CAM KẾT (DO NGƯỜI ĐƯỢC BẢO LÃNH PHÁT HÀNH) (Có thể được bổ sung, sửa đổi theo yêu cầu thực tế) (Kèm theo Nghị định số 04/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ)",
+        "đ) Phân tích các rủi ro có liên quan tới khoản vay, khoản phát hành trái phiếu, rủi ro về tài chính và khả năng trả nợ của người vay, rủi ro về năng lực thực hiện và quản lý dự án của người vay."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "MẪU VĂN BẢN CAM KẾT (DO NGƯỜI ĐƯỢC BẢO LÃNH PHÁT HÀNH) (Có thể được bổ sung, sửa đổi theo yêu cầu thực tế) (Kèm theo Nghị định số 04/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ)",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ... ... , ngày... tháng ... năm.........",
         "VĂN BẢN CAM KẾT",
@@ -1193,15 +1210,27 @@
         "Công ty mẹ (nếu có của Người được bảo lãnh (tên cơ quan) ...............................................................................................................................",
         "Tên:.......................................................................................................................",
         "Chức danh:............................................................................................................",
-        "Dấu của cơ quan:...................................................................................................",
-        "Phụ lục III BIỂU PHÍ BẢO LÃNH CHÍNH PHỦ (Kèm theo Nghị định số 04/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ) I. ÁP DỤNG CHO KHOẢN VAY, KHOẢN PHÁT HÀNH CHO CÁC CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ (Tính trên cơ sở hệ số trả nợ bình quân 5 năm đầu khi dự án đi vào hoạt động và hệ số năng lực tài chính của doanh nghiệp):",
+        "Dấu của cơ quan:..................................................................................................."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "BIỂU PHÍ BẢO LÃNH CHÍNH PHỦ (Kèm theo Nghị định số 04/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ) I. ÁP DỤNG CHO KHOẢN VAY, KHOẢN PHÁT HÀNH CHO CÁC CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ (Tính trên cơ sở hệ số trả nợ bình quân 5 năm đầu khi dự án đi vào hoạt động và hệ số năng lực tài chính của doanh nghiệp):",
+      "noi_dung": [
         "1. Loại hình dự án Hệ số trả nợ bình quân Mức phí Nhóm 1: Các dự án có hợp đồng bao tiêu sản phẩm Hệ số ≥ 1,15 0,25%/năm 1,10 ≤ hệ số < 1,15 0,40%/năm 1,05 ≤ hệ số < 1,10 0,55%/năm 1,00 ≤ hệ số < 1,05 0,75%/năm 0,90 ≤ hệ số < 1,00 1,00%/năm Hệ số ≥ 1,30 0,25%/năm 1,20 ≤ hệ số < 1,30 0,40%/năm 1,10 ≤ hệ số < 1,20 0,55%/năm 1,05 ≤ hệ số < 1,10 0,75%/năm 1,00 ≤ hệ số < 1,05 1,00%/năm",
         "2. Hệ số năng lực tài chính doanh nghiệp Hệ số nợ trên vốn chủ sở hữu (lần) Mức phí Hệ số ≤ 0,5 0%/năm 0,5 < hệ số ≤ 1,0 0,10%/năm 1,0 < hệ số ≤ 2,0 0,2%/năm 2,0 < hệ số ≤ 3,0 0,3%/năm 3 < hệ số ≤ 3,5 0,50%/năm 3,5 < hệ số ≤ 4,0 0,70%/năm 4,5 < hệ số ≤ 5,0 1,00%/năm Nhóm 2: Các dự án khác",
         "II. ÁP DỤNG CHO CÁC KHOẢN VAY, KHOẢN PHÁT HÀNH CHO CHƯƠNG TRÈNH TÍN DỤNG Cể MỤC TIẤU CỦA NHÀ NƯỚC CỦA CÁC TỔ CHỨC TÀI CHÍNH, TÍN DỤNG",
         "Tỷ lệ an toàn vốn tối thiểu Mức phí bảo lãnh",
         "> 12%",
-        "0,50%/năm 10% < Tỷ lệ ≤ 12% 0,70%/năm 9% < Tỷ lệ ≤ 10% 1,00%/năm",
-        "Phụ lục IV PHƯƠNG PHÁP TÍNH TOÁN SỐ DƯ CAM KẾT DUY TRÌ HÀNG THÁNG TRONG TÀI KHOẢN DỰ ÁN (Kèm theo Nghị định số 04/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ)",
+        "0,50%/năm 10% < Tỷ lệ ≤ 12% 0,70%/năm 9% < Tỷ lệ ≤ 10% 1,00%/năm"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "PHƯƠNG PHÁP TÍNH TOÁN SỐ DƯ CAM KẾT DUY TRÌ HÀNG THÁNG TRONG TÀI KHOẢN DỰ ÁN (Kèm theo Nghị định số 04/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ)",
+      "noi_dung": [
         "N",
         "Di =",
         "_______",
@@ -1214,5 +1243,19 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2011/NĐ-CP",
+      "id": "congbao-845"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "91/2018/NĐ-CP",
+      "id": "congbao-26872"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

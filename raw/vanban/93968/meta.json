@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93968",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93968&classid=1",
+  "fetched_at": "2026-12-19T23:58:52.498721103Z",
+  "page_sha256": "b2796cf9da8cbe85a634b5b4d3adfce03167c9066343d4040ba985aad415c2ba",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "33/2010/NĐ-CP",
+    "Trích yếu": "Về quản lý hoạt động khai thác thủy sản của tổ chức, cá nhân Việt Nam trên các vùng biển"
+  },
+  "files": [
+    {
+      "name": "99042_nd33cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99042_nd33cp.doc",
+      "path": "raw/vanban/93968/99042_nd33cp.doc",
+      "sha256": "c31e1d685867076e505da773d40918d760cbe98637e30da04c9dfc655ee98556",
+      "bytes": 829952,
+      "content_type": "application/msword"
+    }
+  ]
+}

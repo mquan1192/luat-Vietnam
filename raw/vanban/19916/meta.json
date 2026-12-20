@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19916",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19916&classid=1",
+  "fetched_at": "2026-12-20T00:20:28.608356537Z",
+  "page_sha256": "1d14e94965445d34c3d3cab2d031994340bd23c95d7aa1216e35424e1f84cb83",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "11/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường, thị trấn thuộc các quận Ninh Kiều, Ô Môn và các huyện Phong Điền, Vĩnh Thạnh, thành phố Cần Thơ"
+  },
+  "files": [
+    {
+      "name": "20495_nd11cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/20495_nd11cp.doc",
+      "path": "raw/vanban/19916/20495_nd11cp.doc",
+      "sha256": "10efaa269c219c5964114f9abb607c65e75662dad3501d2b26e9a5325ba15103",
+      "bytes": 47104,
+      "content_type": "application/msword"
+    }
+  ]
+}

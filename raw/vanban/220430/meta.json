@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220430",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220430&classid=1",
+  "fetched_at": "2026-12-19T16:45:38.755369518Z",
+  "page_sha256": "a7edd9e4360c3a448b7272eb4bc041b78edb9f3926628baede6e99cfdf3f74f9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Lê Trọng Yên",
+    "Số, ký hiệu": "53/2026/TT-BNNMT",
+    "Trích yếu": "Quy định Kiến trúc dữ liệu, Khung quản trị, quản lý dữ liệu và Từ điển dữ liệu khí tượng thủy văn"
+  },
+  "files": [
+    {
+      "name": "53-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/53-bnnmt.signed.pdf",
+      "path": "raw/vanban/220430/53-bnnmt.signed.pdf",
+      "sha256": "cecc17e1cd6d19908f5a52ab863a1286553a2c7e9f823dd65e7e0d280693b20c",
+      "bytes": 1590917,
+      "content_type": "application/pdf"
+    }
+  ]
+}

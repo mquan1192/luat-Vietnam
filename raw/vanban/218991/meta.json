@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218991",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218991&classid=1",
+  "fetched_at": "2026-12-19T18:32:57.454092830Z",
+  "page_sha256": "429be798fe007d5bba8585c283354dabecccbf6dc1e16c1a4ba304de9eb8d951",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/07/2026",
+    "Ngày hiệu lực": "07/07/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "57/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về bảo đảm chất lượng giáo dục đối với cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục thường xuyên; công nhận đạt chuẩn quốc gia đối với trường mầm non và trường phổ thông"
+  },
+  "files": [
+    {
+      "name": "57-bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/57-bgddt.pdf",
+      "path": "raw/vanban/218991/57-bgddt.pdf",
+      "sha256": "0f94bb2ffc632c687340cee100832901c7fe7309ae08cf74e615bf66821bea1e",
+      "bytes": 33516014,
+      "content_type": "application/pdf"
+    }
+  ]
+}

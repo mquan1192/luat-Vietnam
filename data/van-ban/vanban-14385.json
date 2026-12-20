@@ -687,7 +687,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Tổ chức tôn giáo, tín đồ, nhà tu hành, chức sắc và các tổ chức, cá nhân có trách nhiệm thi hành Nghị định này và các quy định pháp luật khác có liên quan.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -718,5 +723,13 @@
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2012/NĐ-CP",
+      "id": "congbao-4059"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

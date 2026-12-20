@@ -858,12 +858,40 @@
         "b) Tổ chức, hướng dẫn việc đăng ký giao dịch bảo đảm bằng tài sản không phải là quyền sử dụng đất, tài sản gắn liền với đất, tàu bay, tàu biển;",
         "c) Chủ trì, phối hợp với Bộ Tài nguyên và Môi trường, Bộ Giao thông vận tải hướng dẫn việc đăng ký giao dịch bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với đất, đăng ký cầm cố tàu bay, thế chấp tàu bay, thế chấp tàu biển;",
         "d) Chủ trì, phối hợp với Bộ Tài nguyên và Môi trường, Bộ Giao thông vận tải, Ngân hàng Nhà nước, Bộ Tài chính và các Bộ, ngành khác có liên quan nghiên cứu, xây dựng Đề án thí điểm đăng ký tập trung các giao dịch bảo đảm, trình Thủ tướng Chính phủ xem xét, quyết định.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "163/2006/NĐ-CP",
+      "id": "vanban-19275"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "181/2004/NĐ-CP",
+      "id": "vanban-13535"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2000/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2017/NĐ-CP",
+      "id": "congbao-24582"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

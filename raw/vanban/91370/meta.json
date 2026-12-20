@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91370",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91370&classid=1",
+  "fetched_at": "2026-12-20T00:00:49.239648432Z",
+  "page_sha256": "a321c40e05023ccd64025e45af31673ca80cf7407350035d96b5f3bfb25060f8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "100/2009/NĐ-CP",
+    "Trích yếu": "Quy định thu phụ thu đối với phần dầu lãi được chia của nhà thầu dầu khí khi giá dầu thô biến động tăng"
+  },
+  "files": [
+    {
+      "name": "95198_nd100cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95198_nd100cp.doc",
+      "path": "raw/vanban/91370/95198_nd100cp.doc",
+      "sha256": "d7eadf577d0ffada8519a36bb8e4b7e95b1f7ef37c4b051d95529837dc99f484",
+      "bytes": 58368,
+      "content_type": "application/msword"
+    }
+  ]
+}

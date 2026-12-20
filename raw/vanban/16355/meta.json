@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16355",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16355&classid=1",
+  "fetched_at": "2026-12-20T00:23:05.840065270Z",
+  "page_sha256": "0ee72523f38018d259068cf56ed4a2c41d83cc5ba12eddc818ab828d95fe5483",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "112/2006/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều của Nghị định số 16/2005/NĐ-CP về quản lý dự án đầu tư xây dựng công trình"
+  },
+  "files": [
+    {
+      "name": "16814_nd112cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/16814_nd112cp.doc",
+      "path": "raw/vanban/16355/16814_nd112cp.doc",
+      "sha256": "eda0953a20f4dfb34e68c2d9eb5c8481fb958165fc25e02b40116b721cd401c5",
+      "bytes": 100352,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "95025",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=95025&classid=1",
+  "fetched_at": "2026-12-19T23:57:44.828171818Z",
+  "page_sha256": "3f5bb96b770cd8ee05f8d90f817854ff25803df148f226b4c5f46db4341d4cf4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "62/2010/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 53/2007/NĐ-CP ngày 04 tháng 4 năm 2007 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư"
+  },
+  "files": [
+    {
+      "name": "99917_nd62cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/06/99917_nd62cp.doc",
+      "path": "raw/vanban/95025/99917_nd62cp.doc",
+      "sha256": "d5b84335a0191728aad6ea48c1e292a317377dff78e6f68185e392d3aac9cd97",
+      "bytes": 254464,
+      "content_type": "application/msword"
+    }
+  ]
+}

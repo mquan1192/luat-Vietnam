@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32287",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2020-qd-ktnn-32287.htm",
+  "fetched_at": "2026-12-19T17:42:27.331460053Z",
+  "page_sha256": "638d8374a14bf47180bb95a2938709c37098ae72a75b7f8e7b3e3c42f07758fa",
+  "attrs": {
+    "Công báo": "1009 + 1010",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/10/2020",
+    "Ngày hiệu lực": "03/12/2020",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "03/2020/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của Đoàn Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1009-1010-32283.htm",
+  "cong_bao_title": "Công báo số 1009 + 1010 ngày 2020-10-31",
+  "files": [
+    {
+      "name": "2020_1009 + 1010_03-2020-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-W6RQMNu-H5Uc39BEaKhUZvKn9pFxBEpUTtqUBGpD3vAfpWf-fEyzqikcRnqtZjbUZ1XcWdP7mFp5AdXMjGhZA~~&file_name=2020_1009+%2b+1010_03-2020-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2020_1009 + 1010_03-2020-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-W6RQMNu-H5Uc39BEaKhUVaa1C5icMEv7hC9u1jhtCWDSMS3brgVKh5O6zoL3T__KVmI2Eyd7Ra154auQaScww~~&file_name=2020_1009+%2b+1010_03-2020-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/32287/2020_1009---1010_03-2020-QĐ-KTNN.doc",
+      "sha256": "3d76792349a84d82c2e84345f3929c9333709d3b1927407d025aa3f16bd0bb8d",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

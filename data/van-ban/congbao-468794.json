@@ -1302,7 +1302,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ trưởng Bộ Khoa học và Công nghệ có trách nhiệm hướng dẫn thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Chí Dũng |"
       ]
     },
@@ -1678,6 +1683,21 @@
       "loai": "huong_dan",
       "so_ky_hieu": "68/2006/QH11",
       "id": "vanban-30035"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "107/2016/NĐ-CP",
+      "id": "congbao-21042"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "127/2007/NĐ-CP",
+      "id": "vanban-34842"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/2018/NĐ-CP",
+      "id": "congbao-26563"
     }
   ],
   "tinh_trang": "con_hieu_luc"

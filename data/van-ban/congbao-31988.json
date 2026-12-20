@@ -609,7 +609,12 @@
       "noi_dung": [
         "1. Giao Bộ Tài chính có trách nhiệm xây dựng hệ thống xử lý dữ liệu điện tử để tiếp nhận, xử lý, theo dõi, quản lý hàng hóa đưa vào, đưa ra, bán tại cửa hàng miễn thuế và hướng dẫn các vướng mắc phát sinh đối với hoạt động kinh doanh hàng miễn thuế.",
         "2. Các bộ căn cứ chức năng, nhiệm vụ hướng dẫn thực hiện kiểm tra theo nguyên tắc đột xuất hoặc định kỳ lấy mẫu hàng hóa tại cửa hàng miễn thuế, kho chứa hàng miễn thuế để thực hiện việc kiểm tra chất lượng sản phẩm, hàng hóa và vệ sinh an toàn thực phẩm.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -851,7 +856,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "167/2016/NĐ-CP",
       "id": "congbao-22017"
     }

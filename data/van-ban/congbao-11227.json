@@ -1318,7 +1318,12 @@
       "noi_dung": [
         "1. Điều lệ này là cơ sở pháp lý cho tổ chức và hoạt động của SCIC. Bộ trưởng Bộ Tài chính, Hội đồng thành viên, Tổng Giám đốc, các cá nhân và đơn vị trong SCIC chịu trách nhiệm thi hành Điều lệ này.",
         "2. Các Bộ ngành, địa phương liên quan thực hiện quản lý nhà nước đối với SCIC theo Nghị định số 151/2013/NĐ-CP và theo quy định của pháp luật.",
-        "3. Các công ty con, công ty liên kết của SCIC căn cứ vào các quy định của pháp luật tương ứng với hình thức pháp lý của mình và Điều lệ này để xây dựng Điều lệ hoặc Quy chế tổ chức và hoạt động của mình trình các cơ quan có thẩm quyền phê duyệt. Điều lệ hoặc Quy chế tổ chức và hoạt động của các đơn vị trực thuộc và các công ty con, công ty liên kết không được trái với Điều lệ này./.",
+        "3. Các công ty con, công ty liên kết của SCIC căn cứ vào các quy định của pháp luật tương ứng với hình thức pháp lý của mình và Điều lệ này để xây dựng Điều lệ hoặc Quy chế tổ chức và hoạt động của mình trình các cơ quan có thẩm quyền phê duyệt. Điều lệ hoặc Quy chế tổ chức và hoạt động của các đơn vị trực thuộc và các công ty con, công ty liên kết không được trái với Điều lệ này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1327,6 +1332,12 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "152/2005/QĐ-TT"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

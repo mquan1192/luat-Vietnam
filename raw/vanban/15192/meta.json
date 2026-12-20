@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15192",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15192&classid=1",
+  "fetched_at": "2026-12-20T00:24:16.298782907Z",
+  "page_sha256": "e1dc992742aa3c77ae0b42c842ade565d6b8f0fa4c998d5d4213e2a69e9611c2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/03/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "31/2006/NĐ-CP",
+    "Trích yếu": "Nghị đinh về tổ chức và hoạt động của Thanh tra Lao động - Thương binh và Xã hội"
+  },
+  "files": [
+    {
+      "name": "15705_nd31cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15705_nd31cp.rtf",
+      "path": "raw/vanban/15192/15705_nd31cp.rtf",
+      "sha256": "77e2ef8c8ef4089ff7c93102bbf3938d6fb07f46849b81b121004c3f9d9251e3",
+      "bytes": 114688,
+      "content_type": "text/rtf"
+    }
+  ]
+}

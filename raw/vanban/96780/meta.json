@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "96780",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=96780&classid=1",
+  "fetched_at": "2026-12-20T00:24:22.374975706Z",
+  "page_sha256": "5fb840da2853d737b85b035dd156d4ede044173769867032043f0fc600e4d011",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/01/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "12/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành Luật Thương mại về hoạt động mua bán hàng hoá quốc tế và các hoạt động đại lý mua, bán, gia công và quá cảnh hàng hóa với nước ngoài"
+  },
+  "files": [
+    {
+      "name": "101654_nd12cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/09/101654_nd12cp.rtf",
+      "path": "raw/vanban/96780/101654_nd12cp.rtf",
+      "sha256": "e5a6edb26d012bb84f9f0201410110f311bbc64e34dfb24a8d783f20f5a6cf2a",
+      "bytes": 279454,
+      "content_type": "text/rtf"
+    }
+  ]
+}

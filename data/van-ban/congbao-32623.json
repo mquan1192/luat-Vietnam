@@ -121,5 +121,67 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2019/QH14",
+      "id": "congbao-30190"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "112/2015/QH13",
+      "id": "congbao-18291"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "113/2015/QH13",
+      "id": "congbao-18310"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2016/QH14",
+      "id": "congbao-21830"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2016/QH14",
+      "id": "congbao-21831"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2017/QH14",
+      "id": "congbao-24128"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2017/QH14",
+      "id": "congbao-24129"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/2017/QH14",
+      "id": "congbao-25233"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2018/QH14",
+      "id": "congbao-26875"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2018/QH14",
+      "id": "congbao-26880"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "83/2019/QH14",
+      "id": "congbao-29172"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2015/QH13",
+      "id": "congbao-18431"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94226",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94226&classid=1",
+  "fetched_at": "2026-12-19T23:58:33.509533194Z",
+  "page_sha256": "7d0b6bfab378ed0de9e6fb6612b9765b0fea7fb780d580a16a5071c793cef496",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "42/2010/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Thi đua, Khen thưởng và Luật sửa đổi, bổ sung một số điều của Luật Thi đua, Khen thưởng"
+  },
+  "files": [
+    {
+      "name": "99524_nd42cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99524_nd42cp.doc",
+      "path": "raw/vanban/94226/99524_nd42cp.doc",
+      "sha256": "24f7052bbe9015d39e474936065d28ec49101f0e515b69ea1a56a6c223db96ac",
+      "bytes": 334848,
+      "content_type": "application/msword"
+    }
+  ]
+}

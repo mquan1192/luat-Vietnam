@@ -264,7 +264,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 30 tháng 10 năm 2025.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -333,6 +338,11 @@
     "Tài nguyên, môi trường, nông nghiệp"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "171/2016/NĐ-CP",
+      "id": "congbao-21825"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "171/2016/NĐ-CP",

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216022",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216022&classid=1",
+  "fetched_at": "2026-12-19T18:01:22.468537358Z",
+  "page_sha256": "8b5656942591763296e37e4a00e7bbcabb22a51a9d24e8d0f87efb93248ab40b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2025",
+    "Ngày hiệu lực": "24/11/2025",
+    "Người ký": "Vũ Hải Sản",
+    "Số, ký hiệu": "127/2025/TT-BQP",
+    "Trích yếu": "Bãi bỏ Quyết định số 181/2006/QĐ-BQP ngày 31 tháng 10 năm 2006 của Bộ trưởng Bộ Quốc phòng ban hành Điều lệ Tổ chức và hoạt động của Viện Bỏng Lê Hữu Trác"
+  },
+  "files": [
+    {
+      "name": "127-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/127-bqp.pdf",
+      "path": "raw/vanban/216022/127-bqp.pdf",
+      "sha256": "779237b0789249da6b8eca17a8be2fae21602ded36fd1ad1874cc89d404e280c",
+      "bytes": 746820,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "38795",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=38795&classid=1",
+  "fetched_at": "2026-12-20T00:13:31.381443990Z",
+  "page_sha256": "c96466c2c3a516f8e0a4c04aa59f1cb21c6ad300ebdc7f0748d7af38e3644035",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "139/2007/NĐ-CP",
+    "Trích yếu": "Hướng dẫn chi tiết thi hành một số điều của Luật Doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "40354_nd139cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/40354_nd139cp.doc",
+      "path": "raw/vanban/38795/40354_nd139cp.doc",
+      "sha256": "cd812a29b87f65362436b67497b978f31072520cbcb475c614efbe73d8a2db4e",
+      "bytes": 218112,
+      "content_type": "application/msword"
+    }
+  ]
+}

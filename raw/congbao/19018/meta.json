@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19018",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2016-qd-ttg-19018.htm",
+  "fetched_at": "2026-12-19T17:57:59.713209006Z",
+  "page_sha256": "914be3235ea74bf5774335dc5bec865d296339c8172a64dc61ceae936228f4a3",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/01/2016",
+    "Ngày hiệu lực": "15/03/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/2016/QĐ-TTg",
+    "Trích yếu": "quy định điều kiện công bố dịch, công bố hết dịch bệnh truyền nhiễm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-19016.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2016-02-12",
+  "files": [
+    {
+      "name": "02_2016_QĐ-TTg(13586).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBSTAuloIcRmStcZtRfp6j0gtc_FRvwO5K53a9KD3vckyXIvcdEPrOvPJ-eE9NUzu&file_name=02_2016_Q%c4%90-TTg(13586).pdf",
+      "path": "raw/congbao/19018/02_2016_QĐ-TTg-13586-.pdf",
+      "sha256": "0cf650d590b33c615df5277022934fa8a3da7cdd316df20bb916aa50a79e4b87",
+      "bytes": 326699,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

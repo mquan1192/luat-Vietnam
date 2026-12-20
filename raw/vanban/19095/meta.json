@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19095",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19095&classid=1",
+  "fetched_at": "2026-12-20T00:21:18.129199065Z",
+  "page_sha256": "603fb280223fa8018a9753bab8c8e0dd69682625396bf234b13119b5900e8924",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "153/2006/NĐ-CP",
+    "Trích yếu": "Quy định về khám bệnh, chữa bệnh và tiêu chuẩn vật chất y tế đối với người đang làm công tác cơ yếu; thực hiện Bảo hiểm y tế bắt buộc đối với thân nhân người đang làm công tác cơ yếu"
+  },
+  "files": [
+    {
+      "name": "19614_nd153cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19614_nd153cp.doc",
+      "path": "raw/vanban/19095/19614_nd153cp.doc",
+      "sha256": "46747fbca4aea2f6aeeafdc7af9a534405c302dd24b7f9ded77a60da9a2e5830",
+      "bytes": 73216,
+      "content_type": "application/msword"
+    }
+  ]
+}

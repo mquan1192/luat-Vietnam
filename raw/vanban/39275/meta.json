@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "39275",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=39275&classid=1",
+  "fetched_at": "2026-12-20T00:13:15.447613463Z",
+  "page_sha256": "3fb78a5530f63babf28339405df711a8d530b60f1b74a1b1e4093fbb2d5b3566",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/09/2007",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "146/2007/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "40834_nd146cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/40834_nd146cp.doc",
+      "path": "raw/vanban/39275/40834_nd146cp.doc",
+      "sha256": "58b5da76c17cb1d59a48cb79b76a4f83c063bfe60a7e4c5fb8880382de8930b0",
+      "bytes": 340992,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84304",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84304&classid=1",
+  "fetched_at": "2026-12-20T00:03:27.441622462Z",
+  "page_sha256": "7539c4ff3ae5c084b1d505bdd3735c3c50c7bb1b7c5c11d7f0f2a6f5e90bcde9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/03/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "25/2009/NĐ-CP",
+    "Trích yếu": "Về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển, hải đảo"
+  },
+  "files": [
+    {
+      "name": "87044_nd25cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/03/87044_nd25cp.doc",
+      "path": "raw/vanban/84304/87044_nd25cp.doc",
+      "sha256": "f68d32def1c007eff7236b47c81f8f013157b90d35100cb2d92c1887289045c1",
+      "bytes": 177664,
+      "content_type": "application/msword"
+    }
+  ]
+}

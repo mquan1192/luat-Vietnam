@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38222",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-23-2022-qd-ttg-38222.htm",
+  "fetched_at": "2026-12-19T17:37:45.970107204Z",
+  "page_sha256": "c4c78a72ef4bdbdd13fd602bcdb08a95d8f1aabc1a5f7fd7ce262b8554a2c497",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/11/2022",
+    "Ngày hiệu lực": "18/11/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "23/2022/QĐ-TTg",
+    "Trích yếu": "quy định thí điểm về trình tự, thủ tục quyết định chủ trương chuyển mục đích sử dụng rừng sang mục đích khác thuộc thẩm quyền của Thủ tướng Chính phủ ủy quyền cho Hội đồng nhân dân tỉnh Khánh Hòa tại Nghị quyết số 55/2022/QH15 được Quốc hội khóa XV thông qua tại Kỳ họp thứ 3."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-38220.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2022-11-29",
+  "files": [
+    {
+      "name": "2022_871 + 872_23-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHd4WuTkF9hT3UfMrBBDO25Mc724igxePPutIIvIUvHL0EvlC6mIBBIATtF3pT5RdZYmQZalhHcjPU9DuYgheLA~~&file_name=2022_871+%2b+872_23-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_871 + 872_23-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHd4WuTkF9hT3UfMrBBDO20LbaQBpxOI4y9IQzNz6bAGlunJfdoBLcsMdSo4JFYTTa1DIEPKW3cSFbHt0K_raRA~~&file_name=2022_871+%2b+872_23-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/38222/2022_871---872_23-2022-QĐ-TTg.doc",
+      "sha256": "6f70229a4a71f56a655e84884bf01756ea7614d96bc8b140a044c693dabe93a3",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

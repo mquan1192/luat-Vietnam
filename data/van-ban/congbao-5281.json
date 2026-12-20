@@ -149,7 +149,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2014.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -168,7 +173,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "26/2007/NĐ-CP"
+      "so_ky_hieu": "26/2007/NĐ-CP",
+      "id": "vanban-20537"
     },
     {
       "loai": "sua_doi",

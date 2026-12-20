@@ -228,8 +228,19 @@
         "2. Nghị quyết này thay thế Nghị quyết số 01/2013/NQ-HĐTP ngày 06 tháng 11 năm 2013 của Hội đồng Thẩm phán Tòa án nhân dân tối cao hướng dẫn áp dụng Điều 60 của Bộ luật Hình sự về án treo. Các hướng dẫn khác của Hội đồng Thẩm phán Tòa án nhân dân tối cao về án treo trái với Nghị quyết này đều bãi bỏ.",
         "3. Trường hợp người phạm tội đã bị xét xử trước ngày Nghị quyết này có hiệu lực theo đúng các văn bản hướng dẫn trước đây và bản án đã có hiệu lực pháp luật thì không căn cứ vào Nghị quyết này để kháng nghị theo thủ tục giám đốc thẩm, tái thẩm.",
         "4. Đối với các trường hợp cho hưởng án treo trước ngày 01 tháng 01 năm 2018 thì không áp dụng quy định tại khoản 5 Điều 65 của Bộ luật Hình sự và Nghị quyết này để buộc người được hưởng án treo chấp hành hình phạt tù của bản án đã cho hưởng án treo nếu đang trong thời gian thử thách mà cố ý vi phạm nghĩa vụ theo quy định của Luật Thi hành án hình sự từ 02 lần trở lên.",
-        "5. Trong quá trình thực hiện nếu có vướng mắc cần phải giải thích hoặc hướng dẫn bổ sung thì đề nghị các Tòa án, cá nhân, cơ quan, tổ chức phản ánh cho Tòa án nhân dân tối cao (thông qua Vụ Pháp chế và Quản lý khoa học) để có sự giải thích hoặc hướng dẫn bổ sung kịp thời./.",
-        "|  | TM. HỘI ĐỒNG THẨM PHÁN CHÁNH ÁN Nguyễn Hòa Bình |",
+        "5. Trong quá trình thực hiện nếu có vướng mắc cần phải giải thích hoặc hướng dẫn bổ sung thì đề nghị các Tòa án, cá nhân, cơ quan, tổ chức phản ánh cho Tòa án nhân dân tối cao (thông qua Vụ Pháp chế và Quản lý khoa học) để có sự giải thích hoặc hướng dẫn bổ sung kịp thời./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. HỘI ĐỒNG THẨM PHÁN CHÁNH ÁN Nguyễn Hòa Bình |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "TÒA ÁN(4)..........................",
+      "noi_dung": [
         "Mẫu số 01-HS (Ban hành kèm theo Nghị quyết số 02/2018/NQ-HĐTP ngày 15 tháng 5 năm 2018 của Hội đồng Thẩm phán Tòa án nhân dân tối cao)",
         "| TÒA ÁN.....................(1) Số:...../..../......(2) | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày..... tháng..... năm......(3) |",
         "QUYẾT ĐỊNH",
@@ -382,14 +393,14 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "01/2013/NQ-HĐTP",
-      "id": "congbao-9506"
-    },
-    {
       "loai": "huong_dan",
       "so_ky_hieu": "100/2015/QH13",
       "id": "congbao-18442"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "01/2013/NQ-HĐTP",
+      "id": "congbao-9506"
     }
   ],
   "bi_tac_dong": [

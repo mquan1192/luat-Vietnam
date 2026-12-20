@@ -449,7 +449,12 @@
       "so": "37",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -473,7 +478,12 @@
         "các đơn vị trực thuộc,",
         "- Lưu : NC (5), Văn thư.",
         "danh sách",
-        "các xã, phường, thị trấn thuộc khu vực biên giới biển",
+        "các xã, phường, thị trấn thuộc khu vực biên giới biển"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(ban hành kèm theo Nghị định số 161/2003/NĐ-CP",
         "ngày 18 tháng 12 năm 2003 của Chính phủ)",
         "----------",
@@ -1101,5 +1111,13 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Tài nguyên, môi trường, nông nghiệp"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2015/NĐ-CP",
+      "id": "congbao-16740"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

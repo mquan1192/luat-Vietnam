@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "55138",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=55138&classid=1",
+  "fetched_at": "2026-12-20T00:10:53.750515151Z",
+  "page_sha256": "6ca21c41de0a5ec4c797100c7183a6fcb6771663c5eea434022eeaf7316946d8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "03/2008/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều của Nghị định số 99/2007/NĐ-CP ngày 13 tháng 6 năm 2007 của Chính phủ về quản lý chi phí đầu tư xây dựng công trình"
+  },
+  "files": [
+    {
+      "name": "56957_nd3cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/56957_nd3cp.doc",
+      "path": "raw/vanban/55138/56957_nd3cp.doc",
+      "sha256": "179dcd92ea5bdabafc4cd1cfe43cca0c8c057a6db971141042699f77da4a49f7",
+      "bytes": 53248,
+      "content_type": "application/msword"
+    }
+  ]
+}

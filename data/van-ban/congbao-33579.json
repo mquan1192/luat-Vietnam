@@ -2568,7 +2568,12 @@
         "a) Trình Chính phủ xem xét bãi bỏ, sửa đổi, bổ sung các điều kiện đầu tư kinh doanh đối với các ngành, nghề đầu tư kinh doanh có điều kiện đã được bãi bỏ, sửa đổi, bổ sung theo quy định của Luật Đầu tư;",
         "b) Trình Chính phủ xem xét ban hành, sửa đổi, bổ sung điều kiện đối với các ngành, nghề đầu tư ra nước ngoài có điều kiện theo quy định của Luật Đầu tư;",
         "c) Trình Chính phủ xem xét ban hành, sửa đổi, bổ sung các Nghị định khác liên quan đến đầu tư kinh doanh để bảo đảm thi hành Luật Đầu tư và Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, nhiệm vụ của mình, chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng, nhiệm vụ của mình, chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -2866,19 +2871,64 @@
       "loai": "huong_dan",
       "so_ky_hieu": "61/2020/QH14",
       "id": "congbao-31682"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "104/2007/NĐ-CP",
+      "id": "vanban-28096"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "118/2015/NĐ-CP",
+      "id": "congbao-18123"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2020/NĐ-CP",
+      "id": "congbao-31038"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2016/NĐ-CP",
+      "id": "congbao-20028"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/2016/NĐ-CP",
+      "id": "congbao-20307"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "83/2015/NĐ-CP",
+      "id": "congbao-17613"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "10/2024/NĐ-CP",
+      "id": "congbao-41263"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "23/2024/NĐ-CP",
       "id": "congbao-41429"
     },
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "97/2025/NĐ-CP",
+      "id": "congbao-44823"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "239/2025/NĐ-CP",
       "id": "congbao-46128"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2026/NĐ-CP",
+      "id": "congbao-469246"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

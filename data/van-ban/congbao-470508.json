@@ -1050,7 +1050,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Bộ trưởng Bộ Giáo dục và Đào tạo, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Bộ trưởng Bộ Giáo dục và Đào tạo, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Tiến Châu |"
       ]
     },
@@ -2523,6 +2528,33 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "125/2024/NĐ-CP",
+      "id": "congbao-42873"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2019/NĐ-CP",
+      "id": "congbao-28480"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "86/2018/NĐ-CP",
+      "id": "congbao-26753"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "95/2026/NĐ-CP",
+      "id": "congbao-469378"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "143/2016/NĐ-CP",
+      "id": "congbao-21198"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

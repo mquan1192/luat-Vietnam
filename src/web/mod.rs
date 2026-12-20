@@ -1,6 +1,8 @@
 //! Web tra cứu: axum + Tantivy, HTML dựng ở máy chủ.
 
+pub mod co_quan;
 pub mod html;
+pub mod nhat_ky;
 pub mod search;
 pub mod tu_dien;
 
@@ -17,6 +19,7 @@ use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::PathBuf;
 use std::sync::Arc;
 use tower_http::set_header::SetResponseHeaderLayer;
+use unicode_normalization::UnicodeNormalization;
 
 #[derive(Debug, Clone, Deserialize)]
 pub struct CatItem {
@@ -103,6 +106,79 @@ pub struct App {
     pub search: search::Search,
     /// Số ký hiệu (chuẩn hóa bằng `thieu::norm`) → mã văn bản, để nối các số hiệu nhắc trong nội dung.
     pub so_map: HashMap<String, String>,
+    /// Nhật ký câu tìm không ra kết quả (không ghi thông tin người gõ).
+    pub nhat_ky: nhat_ky::NhatKy,
+    /// Văn bản chỉ đạo điều hành (chỉ có số hiệu, ngày, trích yếu, liên kết nguồn), mới trước.
+    pub dieu_hanh: Vec<DhMuc>,
+}
+
+/// Một văn bản chỉ đạo điều hành kèm các từ đã tách sẵn để lọc theo từ khóa.
+pub struct DhMuc {
+    pub m: crate::dieu_hanh::Muc,
+    /// Từ có dấu (chữ thường, NFC) của tên loại và trích yếu.
+    tu: Vec<String>,
+    /// Như `tu` nhưng đã bỏ dấu.
+    kd: Vec<String>,
+    /// Số hiệu chữ thường, có dấu và không dấu.
+    so: String,
+    so_kd: String,
+}
+
+fn tach_tu(s: &str) -> Vec<String> {
+    s.split(|c: char| !c.is_alphanumeric())
+        .filter(|w| !w.is_empty())
+        .map(str::to_string)
+        .collect()
+}
+
+impl DhMuc {
+    pub fn moi(m: crate::dieu_hanh::Muc) -> Self {
+        let chu: String = format!("{} {}", m.loai(), m.trich_yeu)
+            .nfc()
+            .collect::<String>()
+            .to_lowercase();
+        let so: String = m.so.nfc().collect::<String>().to_lowercase();
+        DhMuc {
+            tu: tach_tu(&chu),
+            kd: tach_tu(&tu_dien::gap(&chu)),
+            so_kd: tu_dien::gap(&so),
+            so,
+            m,
+        }
+    }
+
+    /// Một từ của câu lọc khớp khi nó là một từ của tên loại hoặc trích yếu, hoặc nằm trong số
+    /// hiệu. Từ gõ có dấu thì so đúng dấu ("bão" không khớp "bảo đảm"); gõ không dấu thì so
+    /// không dấu.
+    fn khop(&self, w: &str) -> bool {
+        let wk = tu_dien::gap(w);
+        if self.so.contains(w) || self.so_kd.contains(wk.as_str()) {
+            return true;
+        }
+        let co_dau = wk != w;
+        tach_tu(w).iter().zip(tach_tu(&wk)).all(|(a, k)| {
+            if co_dau {
+                self.tu.contains(a)
+            } else {
+                self.kd.contains(&k)
+            }
+        })
+    }
+}
+
+impl App {
+    /// Văn bản chỉ đạo điều hành có số hiệu, tên loại hoặc trích yếu chứa mọi từ của `q`, lọc
+    /// thêm theo năm và loại; chuỗi rỗng = không lọc.
+    pub fn loc_dieu_hanh(&self, q: &str, nam: &str, loai: &str) -> Vec<&DhMuc> {
+        let q: String = q.nfc().collect::<String>().to_lowercase();
+        let tu: Vec<&str> = q.split_whitespace().collect();
+        self.dieu_hanh
+            .iter()
+            .filter(|d| nam.is_empty() || d.m.ngay.starts_with(nam))
+            .filter(|d| loai.is_empty() || d.m.loai() == loai)
+            .filter(|d| tu.iter().all(|t| d.khop(t)))
+            .collect()
+    }
 }
 
 pub struct Config {
@@ -111,6 +187,64 @@ pub struct Config {
     pub base: String,
     pub goc_base: Option<String>,
     pub site_url: Option<String>,
+    /// Ghi nhật ký câu tìm không ra kết quả vào thư mục chỉ mục.
+    pub nhat_ky: bool,
+    /// Thư mục mô hình tìm theo nghĩa (xem `crate::nghia`); None = tắt tìm theo nghĩa.
+    pub mo_hinh_dir: Option<PathBuf>,
+    /// Dịch vụ embedding dùng chung (xem `crate::nghia_xa`); None = nhúng câu hỏi tại chỗ.
+    pub nhung_xa: Option<crate::nghia_xa::CauHinh>,
+}
+
+/// Hàm nhúng câu hỏi qua dịch vụ dùng chung, có đường lui. Dịch vụ lỗi (quá hạn chờ, đang nghỉ sau
+/// ngắt mạch, lệch mô hình) thì lượt đó trả lỗi để máy tìm chỉ tìm theo từ; nếu máy có mô hình
+/// tại chỗ thì nạp nó ở luồng nền (một lần) và các lượt lỗi sau dùng mô hình tại chỗ. Bình thường
+/// mô hình tại chỗ không nằm trong bộ nhớ.
+fn nhung_co_duong_lui(
+    xa: crate::nghia_xa::NhungXa,
+    tai_cho: Option<PathBuf>,
+) -> search::NhungCauHoi {
+    use std::sync::atomic::{AtomicBool, Ordering};
+    use std::sync::{Arc, OnceLock};
+    let du_phong: Arc<OnceLock<Option<crate::nghia::MoHinh>>> = Arc::new(OnceLock::new());
+    let dang_nap = AtomicBool::new(false);
+    Box::new(move |q| {
+        let loi = match xa.nhung_cau_hoi(q) {
+            Ok(v) => return Ok((v, search::NguonNhung::DichVu)),
+            Err(e) => e,
+        };
+        if let Some(Some(mh)) = du_phong.get() {
+            return Ok((mh.nhung_cau_hoi(q)?, search::NguonNhung::TaiCho));
+        }
+        if let Some(dir) = &tai_cho {
+            if !dang_nap.swap(true, Ordering::Relaxed) {
+                let (dir, o) = (dir.clone(), du_phong.clone());
+                std::thread::spawn(move || {
+                    let mh = crate::nghia::MoHinh::mo(&dir, 1);
+                    match &mh {
+                        Ok(_) => eprintln!(
+                            "Tìm theo nghĩa: qai-embed chưa dùng được, đã nạp mô hình tại chỗ làm dự phòng."
+                        ),
+                        Err(e) => eprintln!(
+                            "Tìm theo nghĩa: không nạp được mô hình dự phòng tại chỗ ({e:#})."
+                        ),
+                    }
+                    let _ = o.set(mh.ok());
+                });
+            }
+        }
+        Err(loi)
+    })
+}
+
+/// Tên máy trong một địa chỉ http(s) (`http://ai.lan:8100/embed/v1` → `ai.lan`).
+fn ten_may(url: &str) -> String {
+    let s = url.split_once("://").map_or(url, |x| x.1);
+    let s = s.split(['/', '?', '#']).next().unwrap_or(s);
+    let s = s.rsplit_once('@').map_or(s, |x| x.1);
+    s.rsplit_once(':')
+        .filter(|x| x.1.chars().all(|c| c.is_ascii_digit()))
+        .map_or(s, |x| x.0)
+        .to_string()
 }
 
 impl App {
@@ -180,14 +314,102 @@ impl App {
                 tinh_trang: c.tinh_trang.clone(),
             })
             .collect();
-        let search = search::Search::open_or_build(&cfg.data_root, &cfg.index_dir, meta)?;
+        let mut search = search::Search::open_or_build(&cfg.data_root, &cfg.index_dir, meta)?;
         eprintln!(
             "Chỉ mục sẵn sàng sau {:.1}s ({} văn bản).",
             t.elapsed().as_secs_f32(),
             id_list.len()
         );
+        // Tìm theo nghĩa là phần thêm: thiếu mô hình, thiếu kho vectơ hay nạp lỗi thì máy chủ
+        // vẫn chạy, chỉ tìm theo từ.
+        if let Some(dir) = &cfg.mo_hinh_dir {
+            use crate::nghia_xa::{Khop, NhungXa, HAN_CHO_KIEM};
+            let kho_dir = cfg.index_dir.join(crate::nghia::THU_MUC);
+            let tai_cho = crate::nghia::co_mo_hinh(dir);
+            let t = std::time::Instant::now();
+            // Dịch vụ dùng chung (qai-embed) được ưu tiên khi đã cấu hình: mô hình khỏi nằm trong
+            // bộ nhớ của trang. Lệch mô hình với kho thì bỏ dịch vụ, dùng mô hình tại chỗ nếu có.
+            let xa = cfg
+                .nhung_xa
+                .clone()
+                .and_then(|c| match NhungXa::mo(c) {
+                    Ok(x) => Some(x),
+                    Err(e) => {
+                        eprintln!("qai-embed: không tạo được máy khách ({e:#}).");
+                        None
+                    }
+                })
+                .filter(|x| x.kiem(HAN_CHO_KIEM) != Khop::Lech);
+            if xa.is_none() && !tai_cho {
+                eprintln!("Tìm theo nghĩa: tắt (chưa có mô hình ở {}).", dir.display());
+            } else {
+                match crate::nghia::Kho::doc(&kho_dir) {
+                    Ok(kho) if kho.is_empty() => eprintln!(
+                        "Tìm theo nghĩa: tắt (chưa có kho vectơ ở {}; chạy `luat nhung`).",
+                        kho_dir.display()
+                    ),
+                    Ok(kho) => {
+                        let tong = kho.len();
+                        // Tên dịch vụ để ghi nhãn trên trang kết quả: chỉ tên máy, không kèm đường dẫn.
+                        let ten_dich_vu = xa.as_ref().map(|x| ten_may(x.url()));
+                        let nhung: Result<(search::NhungCauHoi, String)> = match xa {
+                            Some(xa) => {
+                                let mo_ta = format!(
+                                    "câu hỏi nhúng qua qai-embed ({}{}), dự phòng: {}",
+                                    xa.url(),
+                                    if xa.khop() == Khop::Khop {
+                                        ""
+                                    } else {
+                                        ", chưa trả lời"
+                                    },
+                                    if tai_cho {
+                                        "mô hình tại chỗ"
+                                    } else {
+                                        "tìm theo từ"
+                                    }
+                                );
+                                Ok((nhung_co_duong_lui(xa, tai_cho.then(|| dir.clone())), mo_ta))
+                            }
+                            None => crate::nghia::MoHinh::mo(dir, 1).map(|mh| {
+                                let f: search::NhungCauHoi = Box::new(move |q| {
+                                    Ok((mh.nhung_cau_hoi(q)?, search::NguonNhung::TaiCho))
+                                });
+                                (f, "mô hình tại chỗ".to_string())
+                            }),
+                        };
+                        match nhung {
+                            Ok((f, mo_ta)) => {
+                                let n = search.bat_nghia(kho, f);
+                                if let Some(ten) = ten_dich_vu {
+                                    search.dat_dich_vu(ten);
+                                }
+                                eprintln!(
+                                    "Tìm theo nghĩa: bật, {n} điều ({tong} trong kho), {mo_ta}, nạp {:.1}s.",
+                                    t.elapsed().as_secs_f32()
+                                );
+                            }
+                            Err(e) => {
+                                eprintln!("Tìm theo nghĩa: tắt (không nạp được mô hình: {e:#}).")
+                            }
+                        }
+                    }
+                    Err(e) => eprintln!("Tìm theo nghĩa: tắt (kho vectơ lỗi: {e:#})."),
+                }
+            }
+        }
         let base = cfg.base.trim_end_matches('/').to_string();
+        let nhat_ky = if cfg.nhat_ky {
+            nhat_ky::NhatKy::mo(&cfg.index_dir)
+        } else {
+            nhat_ky::NhatKy::tat()
+        };
+        let dieu_hanh = crate::dieu_hanh::doc(&cfg.data_root)
+            .into_iter()
+            .map(DhMuc::moi)
+            .collect();
         Ok(App {
+            nhat_ky,
+            dieu_hanh,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -243,9 +465,15 @@ struct ListQ {
     /// Tình trạng hiệu lực: het_hieu_luc | chua_co_hieu_luc | con_hieu_luc.
     #[serde(default)]
     tt: String,
-    /// Thứ tự trong danh mục: "" mới trước, "cu", "ten".
+    /// Thứ tự trong danh mục: "" mới trước, "cu", "ten". Trang tìm: "" khớp nhất, "moi", "cu".
     #[serde(default)]
     sx: String,
+    /// Trang tìm: cơ quan ban hành (tên đã chuẩn hóa; "-" = chưa nhận ra).
+    #[serde(default)]
+    cq: String,
+    /// Trang tìm: "1" = chỉ tìm trong tên văn bản.
+    #[serde(default)]
+    td: String,
     /// Cách xem kết quả tìm: "" gom theo văn bản, "dieu" từng điều, "luat" ưu tiên luật trước.
     #[serde(default)]
     xem: String,
@@ -292,6 +520,22 @@ async fn danh_muc(State(app): St, Query(q): Query<ListQ>) -> Html<String> {
 
 async fn tong_hop(State(app): St) -> Html<String> {
     Html(html::tong_hop(&app))
+}
+
+#[derive(serde::Deserialize)]
+struct DhQ {
+    #[serde(default)]
+    q: String,
+    #[serde(default)]
+    nam: String,
+    #[serde(default)]
+    loai: String,
+    trang: Option<usize>,
+}
+
+async fn dieu_hanh(State(app): St, Query(q): Query<DhQ>) -> Html<String> {
+    let page = q.trang.unwrap_or(1).max(1) - 1;
+    Html(html::dieu_hanh(&app, q.q.trim(), &q.nam, &q.loai, page))
 }
 
 /// Tìm theo đúng số hiệu (vd. 45/2013/QH13) thì mở thẳng văn bản.
@@ -437,6 +681,9 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
                 ("loai", &q.loai),
                 ("nam", &q.nam),
                 ("lv", &q.lv),
+                ("cq", &q.cq),
+                ("sx", &q.sx),
+                ("td", &q.td),
                 ("xem", &q.xem),
             ] {
                 if !v.is_empty() {
@@ -449,6 +696,13 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     let page = q.trang.unwrap_or(1).clamp(1, 50) - 1;
     let app2 = app.clone();
     let (loai, nam, lv, tt) = (q.loai.clone(), q.nam.clone(), q.lv.clone(), q.tt.clone());
+    let cq = q.cq.clone();
+    let sx: &'static str = match q.sx.as_str() {
+        "moi" => "moi",
+        "cu" => "cu",
+        _ => "",
+    };
+    let td = q.td == "1";
     let qq = query.clone();
     let xem = match q.xem.as_str() {
         x @ ("dieu" | "luat") => x,
@@ -469,11 +723,39 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
             lv: &lv,
             tt: &tt,
             dung,
+            cq: &cq,
+            td,
+            sx,
         };
-        app2.search
-            .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat, che_do)
+        let mut r = app2
+            .search
+            .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat, che_do)?;
+        // Câu hỏi, trang đầu, xếp theo độ khớp và khớp đủ mọi từ: trích điều đứng đầu.
+        if page == 0 && r.hoi && !r.noi && che_do == search::Xem::VanBan && !td && sx.is_empty() {
+            r.dieu_dau = search::dieu_dau(&app2.data_root, &r, |id| {
+                app2.by_id
+                    .get(id)
+                    .map(|&i| app2.catalog[i].tinh_trang.as_str())
+            });
+        }
+        anyhow::Ok(r)
     })
     .await;
+    // Câu hỏi kho chưa đáp được: ghi lại để bổ sung từ điển, văn bản. Chỉ tính trang đầu và khi
+    // không có bộ lọc nào, để lỗi là ở câu tìm chứ không phải ở bộ lọc.
+    if let Ok(Ok(res)) = &r {
+        let co_loc = [&q.loai, &q.nam, &q.lv, &q.tt, &q.cq]
+            .iter()
+            .any(|v| !v.is_empty());
+        if page == 0 && !co_loc && !td && !dung {
+            // Kết quả chỉ nhờ tìm theo nghĩa vẫn tính là "không văn bản nào chứa từ đã gõ".
+            if res.total == res.gan_nghia {
+                app.nhat_ky.ghi(nhat_ky::Loai::Khong, &query);
+            } else if res.noi {
+                app.nhat_ky.ghi(nhat_ky::Loai::Noi, &query);
+            }
+        }
+    }
     match r {
         Ok(Ok(res)) => Html(html::results_ex(
             &app,
@@ -484,6 +766,9 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
                 lv: &q.lv,
                 tt: &q.tt,
                 dung,
+                cq: &q.cq,
+                td,
+                sx,
             },
             xem,
             page,
@@ -887,6 +1172,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/tim", get(tim))
         .route("/danh-muc", get(danh_muc))
         .route("/tong-hop", get(tong_hop))
+        .route("/dieu-hanh", get(dieu_hanh))
         .route("/huong-dan", get(huong_dan))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
@@ -927,4 +1213,20 @@ pub fn router(app: Arc<App>) -> Router {
             header::X_FRAME_OPTIONS,
             HeaderValue::from_static("SAMEORIGIN"),
         ))
+}
+
+#[cfg(test)]
+mod kiem_ten_may {
+    #[test]
+    fn ten_may_bo_cong_va_duong_dan() {
+        for (url, ten) in [
+            ("http://ai.lan:8100/embed/v1", "ai.lan"),
+            ("https://ai.example/embed", "ai.example"),
+            ("http://127.0.0.1:8101/v1", "127.0.0.1"),
+            ("http://u:p@ai.lan/embed", "ai.lan"),
+            ("ai.lan", "ai.lan"),
+        ] {
+            assert_eq!(super::ten_may(url), ten, "{url}");
+        }
+    }
 }

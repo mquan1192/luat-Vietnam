@@ -181,7 +181,12 @@
       "so": "9",
       "tieu_de": "Trách nhiệm hướng dẫn thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -471,5 +476,29 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "115/2015/NĐ-CP",
+      "id": "congbao-18101"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "134/2015/NĐ-CP",
+      "id": "congbao-18598"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "33/2016/NĐ-CP",
+      "id": "congbao-19648"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "158/2025/NĐ-CP",
+      "id": "congbao-45240"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

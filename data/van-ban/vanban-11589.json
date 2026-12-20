@@ -1096,7 +1096,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -1129,7 +1134,7 @@
       "so_ky_hieu": "172/1999/NĐ-CP"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "39/2001/NĐ-CP"
     }
   ],
@@ -1138,6 +1143,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "92/2003/NĐ-CP",
       "id": "vanban-12174"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "152/2005/NĐ-CP",
+      "id": "vanban-15060"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

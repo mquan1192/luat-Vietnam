@@ -1215,7 +1215,12 @@
       "vi_tri": "Chương X",
       "noi_dung": [
         "1. Bộ Nội vụ chịu trách nhiệm hướng dẫn, kiểm tra và báo cáo Thủ tướng Chính phủ về việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng thành viên tập đoàn, tổng công ty và Chủ tịch công ty là công ty trách nhiệm hữu hạn một thành viên mà Nhà nước nắm giữ 100% vốn điều lệ chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng thành viên tập đoàn, tổng công ty và Chủ tịch công ty là công ty trách nhiệm hữu hạn một thành viên mà Nhà nước nắm giữ 100% vốn điều lệ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1225,5 +1230,24 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2011/NĐ-CP",
+      "id": "congbao-5702"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "99/2012/NĐ-CP",
+      "id": "congbao-910"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "159/2020/NĐ-CP",
+      "id": "congbao-32952"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

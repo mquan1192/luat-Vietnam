@@ -639,5 +639,7 @@ _92/VBHN-VPQH · Chương VII_
 
 2. Luật Thanh niên số 53/2005/QH11 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 92/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 22 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

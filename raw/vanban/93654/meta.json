@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93654",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93654&classid=1",
+  "fetched_at": "2026-12-19T23:59:24.395560809Z",
+  "page_sha256": "81561d7650e46986a6197da5fa66bc7b794a594ec3e0b6c613fd5d94d13eec30",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "17/2010/NĐ-CP",
+    "Trích yếu": "Về bán đấu giá tài sản"
+  },
+  "files": [
+    {
+      "name": "98123_nd17cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98123_nd17cp.doc",
+      "path": "raw/vanban/93654/98123_nd17cp.doc",
+      "sha256": "c0d7d490454bfbbfb4a23a242b8e89b1093262baf85cb8322b29fb8c65c764e0",
+      "bytes": 199168,
+      "content_type": "application/msword"
+    }
+  ]
+}

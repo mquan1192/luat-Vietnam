@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84926",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84926&classid=1",
+  "fetched_at": "2026-12-20T00:03:04.410475436Z",
+  "page_sha256": "626699a2521914845a69c85cf3ca5ea87b0c6cc0e29d23a0781bfe432344d16c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/04/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "35/2009/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của Thanh tra Tài nguyên và Môi trường"
+  },
+  "files": [
+    {
+      "name": "87710_nd35cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/04/87710_nd35cp.doc",
+      "path": "raw/vanban/84926/87710_nd35cp.doc",
+      "sha256": "c9c32f8f97404eb44ddec04bacf5e33c449068a8f351e774680fc091141d8dbe",
+      "bytes": 96256,
+      "content_type": "application/msword"
+    }
+  ]
+}

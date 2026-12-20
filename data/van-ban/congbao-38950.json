@@ -142,7 +142,12 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Công Thương quy định cụ thể chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ủy ban Cạnh tranh Quốc gia thực hiện nhiệm vụ quản lý nhà nước về cạnh tranh, bảo vệ quyền lợi người tiêu dùng và quản lý hoạt động kinh doanh theo phương thức đa cấp.",
         "2. Bộ Nội vụ chịu trách nhiệm hướng dẫn chế độ phụ cấp chức danh của Ủy ban Cạnh tranh Quốc gia và người giữ chức vụ lãnh đạo, quản lý các đơn vị trực thuộc Ủy ban Cạnh tranh Quốc gia.",
-        "3. Bộ trưởng Bộ Công Thương, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Chủ tịch Ủy ban Cạnh tranh Quốc gia chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng Bộ Công Thương, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Chủ tịch Ủy ban Cạnh tranh Quốc gia chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -154,6 +159,16 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2015/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2015/QĐ-TT"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

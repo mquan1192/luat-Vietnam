@@ -672,10 +672,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cá nhân, đơn vị có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cá nhân, đơn vị có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG",
-        "Trần Hồng Hà",
-        "Phụ lục I DANH MỤC HÀNG NGUY HIỂM (Kèm theo Nghị định số 161/2024/NĐ-CP ngày 18 tháng 12 năm 2024 của Chính phủ) ___________",
+        "Trần Hồng Hà"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC HÀNG NGUY HIỂM (Kèm theo Nghị định số 161/2024/NĐ-CP ngày 18 tháng 12 năm 2024 của Chính phủ) ___________",
+      "noi_dung": [
         "TT",
         "Tên gọi và mô tả",
         "(1)",
@@ -11309,9 +11320,13 @@
         "TRƯỜNG, THỂ LỎNG, N.O.S. SUBSTANCE LIQUID, N.O.S.",
         "Loại, hiệu nhóm Nhãn Số hiệu, hiệu biểu nguy trưng hiểm",
         "UN",
-        "hàng none none",
-        "Phụ lục II SỐ HIỆU NGUY HIỂM (Kèm theo Nghị định số 161/2024/NĐ-CP ngày 18 tháng 12 năm 2024 của Chính phủ)"
+        "hàng none none"
       ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "SỐ HIỆU NGUY HIỂM (Kèm theo Nghị định số 161/2024/NĐ-CP ngày 18 tháng 12 năm 2024 của Chính phủ)"
     },
     {
       "kind": "muc",

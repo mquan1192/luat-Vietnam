@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218261",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218261&classid=1",
+  "fetched_at": "2026-12-19T18:38:32.236870061Z",
+  "page_sha256": "09c89310d2a4b51e75f76e01d9ad403d52ca9407b86522fd33efab9a343a0e00",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "07/2026/TT-BTP",
+    "Trích yếu": "Về trình tự, thủ tục thu, nộp chi phí thực tế, thực hiện tống đạt giấy tờ của nước ngoài và các mẫu văn bản trong tương trợ tư pháp về dân sự"
+  },
+  "files": [
+    {
+      "name": "07-btp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/07-btp.pdf",
+      "path": "raw/vanban/218261/07-btp.pdf",
+      "sha256": "590a221d438e0acc6a875931b37b2d7a85c67c06572d742f70a8c9ea27d5610b",
+      "bytes": 6054145,
+      "content_type": "application/pdf"
+    }
+  ]
+}

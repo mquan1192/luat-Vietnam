@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34698",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-32-2021-qd-ttg-34698.htm",
+  "fetched_at": "2026-12-19T17:40:02.645417936Z",
+  "page_sha256": "77d1460ddbdfee34230c29faf18f4e678e3e434676892493005662a91fe1823c",
+  "attrs": {
+    "Công báo": "925 + 926",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/10/2021",
+    "Ngày hiệu lực": "12/12/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "32/2021/QĐ-TTg",
+    "Trích yếu": "về hạn mức trả tiền bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/925-926-34695.htm",
+  "cong_bao_title": "Công báo số 925 + 926 ngày 2021-10-31",
+  "files": [
+    {
+      "name": "2021_925 + 926_32-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFgxXHEaIGXNnrNtrGGYs4I6M3P51k02tzYGhgYq3ME6y66hA-mP_uMU1jK2r687bY6Af0cczG2JBx9-eA-b19Q~~&file_name=2021_925+%2b+926_32-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_925 + 926_32-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFgxXHEaIGXNnrNtrGGYs4Kvwo5X07VhWJLCu1hvujOIEXStgWkl6OdTY9abDssBK9zm2bzVM_czDSpVNYUCTiw~~&file_name=2021_925+%2b+926_32-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34698/2021_925---926_32-2021-QĐ-TTg.doc",
+      "sha256": "aed6fbfa8d0f69b577fc6f8094c1666d3698b925bc206adf488987c0efeb3ae8",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

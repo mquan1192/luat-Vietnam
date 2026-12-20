@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19275",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19275&classid=1",
+  "fetched_at": "2026-12-20T00:20:56.077745692Z",
+  "page_sha256": "18b17bf7e1bf4d91ff6d3a6464e20423f531c442d2d9a0779332e1d7bab426fd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "163/2006/NĐ-CP",
+    "Trích yếu": "Về giao dịch bảo đảm"
+  },
+  "files": [
+    {
+      "name": "19814_nd163cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19814_nd163cp.doc",
+      "path": "raw/vanban/19275/19814_nd163cp.doc",
+      "sha256": "0196d912628e4e1de1c9869afaa2f11f2b6a14907d0fd9c5e3ce793bd51a4f82",
+      "bytes": 190976,
+      "content_type": "application/msword"
+    }
+  ]
+}

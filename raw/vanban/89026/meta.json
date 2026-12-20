@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "89026",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=89026&classid=1",
+  "fetched_at": "2026-12-20T00:02:21.189405528Z",
+  "page_sha256": "ced61a30733c41368c9cf4d3cfd25961146c0ce4d5c53ee7ef3fa3e57318cff9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/07/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "58/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi hành án dân sự về thủ tục thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "92636_nd58cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/07/92636_nd58cp.doc",
+      "path": "raw/vanban/89026/92636_nd58cp.doc",
+      "sha256": "0e8ab67efe85db33c62e7c382e534e7b7926e5dbae337dae878a6184829869c7",
+      "bytes": 129536,
+      "content_type": "application/msword"
+    }
+  ]
+}

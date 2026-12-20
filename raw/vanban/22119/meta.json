@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22119",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22119&classid=1",
+  "fetched_at": "2026-12-20T00:18:21.125118631Z",
+  "page_sha256": "eed4e94789f3cc0717601ee30d983176e4dfd3ffb891c7eb8a47ae77b1ff961d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "51/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn Thổ Tang, thị trấn Thanh Lãng, thị trấn Gia Khánh thuộc các huyện Vĩnh Tường, Bình Xuyên, tỉnh Vĩnh Phúc"
+  },
+  "files": [
+    {
+      "name": "22740_nd51cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22740_nd51cp.doc",
+      "path": "raw/vanban/22119/22740_nd51cp.doc",
+      "sha256": "289922c333a21bf2b2d9b77935b1cfd967a2e88a3059e6fce036e1450d1b4526",
+      "bytes": 58368,
+      "content_type": "application/msword"
+    }
+  ]
+}

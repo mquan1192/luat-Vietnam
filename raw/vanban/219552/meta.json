@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "219552",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219552&classid=1",
+  "fetched_at": "2026-12-19T16:50:26.092979840Z",
+  "page_sha256": "c1df893b9f821e8efe1e509c896d192978cd504acb9bd347951ca94f6646bc39",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/09/2026",
+    "Ngày hiệu lực": "03/11/2026",
+    "Người ký": "Y Vinh Tơr",
+    "Số, ký hiệu": "07/2026/TT-BDTTG",
+    "Trích yếu": "Hướng dẫn một số nội dung tại Nghị định số 289/2025/NĐ-CP ngày 06/11/2025 của Chính phủ hướng dẫn thi hành Nghị quyết số 197/2025/QH15 ngày 17/5/2025 của Quốc hội về một số cơ chế, chính sách đặc biệt tạo đột phá trong xây dựng và tổ chức thi hành pháp luật"
+  },
+  "files": [
+    {
+      "name": "07-bdttg-2026.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/07-bdttg-2026.signed.pdf",
+      "path": "raw/vanban/219552/07-bdttg-2026.signed.pdf",
+      "sha256": "8ab5a31fff4b80fb527959332ae0af911b3aa956617e74f86c703248f27d137a",
+      "bytes": 5489467,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "908-bdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/908-bdttg.signed.pdf",
+      "path": "raw/vanban/219552/908-bdttg.signed.pdf",
+      "sha256": "1614c69b66e9bfa9971fd15f462cb3baf9e71ba8b438e28cdc3f20a669b40902",
+      "bytes": 951383,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "dinh-chinh-tt-07-bdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/dinh-chinh-tt-07-bdttg.signed.pdf",
+      "path": "raw/vanban/219552/dinh-chinh-tt-07-bdttg.signed.pdf",
+      "sha256": "5e3a6cbbb42dac7a9d70f224117bf59d18033f6c735ab52bc96354334835d9c5",
+      "bytes": 1058018,
+      "content_type": "application/pdf"
+    }
+  ]
+}

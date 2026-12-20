@@ -185,7 +185,12 @@
         "c) Có văn bản gửi Bộ Tài chính kèm đề án thu phí, lệ phí do tổ chức thu phí, lệ phí xây dựng đã được thẩm định hoặc đề án thu phí, lệ phí do mình xây dựng để Bộ Tài chính trình cấp có thẩm quyền ban hành hoặc ban hành theo thẩm quyền văn bản quy định mức thu, nộp, miễn, giảm, quản lý và sử dụng các khoản phí, lệ phí trong Danh mục phí, lệ phí ban hành kèm theo Luật Phí và lệ phí.",
         "d) Chủ trì, phối hợp với bộ, ngành liên quan xây dựng đề án bổ sung khoản phí, lệ phí mới chưa có trong Danh mục phí, lệ phí ban hành kèm theo Luật Phí và lệ phí hoặc đề án sửa đổi, bãi bỏ các khoản phí, lệ phí đã có trong Danh mục phí, lệ phí ban hành kèm theo Luật Phí và lệ phí và có công văn gửi Bộ Tài chính kèm theo đề án để Bộ Tài chính báo cáo cấp có thẩm quyền xem xét, quyết định hoặc tự báo cáo cấp có thẩm quyền xem xét, quyết định tại Luật chuyên ngành theo quy định tại khoản 1 Điều 5 Luật Phí và lệ phí và chịu trách nhiệm về khoản phí, lệ phí đã đề xuất theo quy định của pháp luật.",
         "4. Phí, lệ phí có tên trong Danh mục phí, lệ phí ban hành kèm theo Luật Phí và lệ phí chỉ được thu khi có văn bản quy định mức thu.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [daky] Hồ Đức Phớc |"
       ]
     }
@@ -196,23 +201,8 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "139/2016/NĐ-CP",
-      "id": "congbao-21056"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "153/2024/NĐ-CP",
       "id": "congbao-43270"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "22/2020/NĐ-CP",
-      "id": "congbao-30787"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "82/2023/NĐ-CP",
-      "id": "congbao-40551"
     },
     {
       "loai": "huong_dan",
@@ -223,6 +213,21 @@
       "loai": "thay_the",
       "so_ky_hieu": "120/2016/NĐ-CP",
       "id": "congbao-20725"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "139/2016/NĐ-CP",
+      "id": "congbao-21056"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "22/2020/NĐ-CP",
+      "id": "congbao-30787"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2023/NĐ-CP",
+      "id": "congbao-40551"
     }
   ],
   "tinh_trang": "con_hieu_luc"

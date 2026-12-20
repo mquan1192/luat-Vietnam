@@ -315,7 +315,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương theo chức năng, nhiệm vụ, quyền hạn được giao tổ chức thực hiện các quy định của Nghị định này.",
-        "2. Bộ Tài chính chủ trì, phối hợp với Bộ Tư pháp hướng dẫn việc lập, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước chi cho công tác hòa giải ở cơ sở; thủ tục, hồ sơ, mức thù lao cho hòa giải viên, hỗ trợ cho hòa giải viên khi gặp tai nạn hoặc rủi ro ảnh hưởng đến sức khỏe, tính mạng trong khi thực hiện hoạt động hòa giải./.",
+        "2. Bộ Tài chính chủ trì, phối hợp với Bộ Tư pháp hướng dẫn việc lập, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước chi cho công tác hòa giải ở cơ sở; thủ tục, hồ sơ, mức thù lao cho hòa giải viên, hỗ trợ cho hòa giải viên khi gặp tai nạn hoặc rủi ro ảnh hưởng đến sức khỏe, tính mạng trong khi thực hiện hoạt động hòa giải./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -330,6 +335,10 @@
       "loai": "huong_dan",
       "so_ky_hieu": "35/2013/QH13",
       "id": "congbao-6398"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "160/1999/NĐ-CP"
     }
   ],
   "tinh_trang": "con_hieu_luc"

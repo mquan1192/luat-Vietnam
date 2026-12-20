@@ -279,6 +279,8 @@ Việc xử lý chuyển tiếp sau khi Nghị quyết này hết hiệu lực t
 
 6. Chính quyền địa phương các cấp có trách nhiệm chỉ đạo, phối hợp với cơ quan, tổ chức có liên quan trong việc tổ chức thực hiện Nghị quyết này tại địa phương; lập phương án phân bổ nguồn vốn để thanh toán nợ đọng xây dựng cơ bản liên quan đến nợ xấu thuộc trách nhiệm chi của ngân sách địa phương./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 16/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 08 tháng 7 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|
 

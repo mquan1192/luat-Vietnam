@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "42756",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=42756&classid=1",
+  "fetched_at": "2026-12-20T00:13:02.408443935Z",
+  "page_sha256": "10b2b931d625e4256a5f7f002e72002803f31a7e3f9c8bf90f636b7d67130976",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "151/2007/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của tổ hợp tác"
+  },
+  "files": [
+    {
+      "name": "44415_nd151cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/44415_nd151cp.doc",
+      "path": "raw/vanban/42756/44415_nd151cp.doc",
+      "sha256": "d95c2a2f31a232bc339d82d7e7efe5ad688d7f2f8b848184a1d454bc04efadd8",
+      "bytes": 86016,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -359,7 +359,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Ban Tổ chức Trung ương, Ban Công tác đại biểu thuộc Ủy ban Thường vụ Quốc hội, Văn phòng Chủ tịch nước, Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao, Kiểm toán nhà nước căn cứ vào các quy định tại Nghị định này hướng dẫn các cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý thực hiện việc tinh giản biên chế.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, người đứng đầu các tổ chức do Chính phủ, Thủ tướng Chính phủ thành lập mà không phải là đơn vị sự nghiệp công lập, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, đơn vị, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, người đứng đầu các tổ chức do Chính phủ, Thủ tướng Chính phủ thành lập mà không phải là đơn vị sự nghiệp công lập, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, đơn vị, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Phạm Minh Chính"
@@ -370,5 +375,29 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2014/NĐ-CP",
+      "id": "congbao-8170"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "113/2018/NĐ-CP",
+      "id": "congbao-27222"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "143/2020/NĐ-CP",
+      "id": "congbao-32694"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "154/2025/NĐ-CP",
+      "id": "congbao-45096"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

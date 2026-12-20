@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "88124",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88124&classid=1",
+  "fetched_at": "2026-12-20T00:04:29.643444762Z",
+  "page_sha256": "cf930f646a6265f5c9c0bc4899d861bd425922cea63760dc101afddaf9bab0d1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "02/2009/NĐ-CP",
+    "Trích yếu": "Quy định về tổ chức và hoạt động của thư viện tư nhân có phục vụ cộng đồng"
+  },
+  "files": [
+    {
+      "name": "91126_nd2cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91126_nd2cp.doc",
+      "path": "raw/vanban/88124/91126_nd2cp.doc",
+      "sha256": "10abc7cc4e87edb65bac4ef1b7eb7bdcbc662e7c7b061836b0e8cec8a9a2ebd5",
+      "bytes": 100104,
+      "content_type": "application/msword"
+    }
+  ]
+}

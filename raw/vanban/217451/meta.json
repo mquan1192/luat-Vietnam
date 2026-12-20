@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217451",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217451&classid=1",
+  "fetched_at": "2026-12-19T18:33:16.292178056Z",
+  "page_sha256": "f3f9b39fd8eb429b7c0cf294956ec71828ecf67c1cc3efce61e5d979da7c4adc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/03/2026",
+    "Ngày hiệu lực": "12/05/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "18/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành Khung năng lực số đối với giáo viên, cán bộ quản lý cơ sở giáo dục mầm non, phổ thông và giáo dục thường xuyên"
+  },
+  "files": [
+    {
+      "name": "18-bgddt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/18-bgddt.pdf",
+      "path": "raw/vanban/217451/18-bgddt.pdf",
+      "sha256": "ef9b2c409dd4b2b57202f850e6ab66352d1e622cf5de92d1ba261728f72bafbf",
+      "bytes": 17504129,
+      "content_type": "application/pdf"
+    }
+  ]
+}

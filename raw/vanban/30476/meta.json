@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30476",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30476&classid=1",
+  "fetched_at": "2026-12-20T00:15:00.120377282Z",
+  "page_sha256": "8032f15f36582d3fa12adb263f28377bd78398bbff823de4b361b5a2abd53361",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "32/2007/NQ-CP",
+    "Trích yếu": "Về một số giải pháp cấp bách nhằm kiềm chế tai nạn giao thông và ùn tắc giao thông"
+  },
+  "files": [
+    {
+      "name": "31675_nq32cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31675_nq32cp.doc",
+      "path": "raw/vanban/30476/31675_nq32cp.doc",
+      "sha256": "e0f2979bd64fd3bc69b03a87edcd2fca092918d9e391e88a7f1d16ea1e9205ae",
+      "bytes": 139264,
+      "content_type": "application/msword"
+    }
+  ]
+}

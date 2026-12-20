@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "69040",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=69040&classid=1",
+  "fetched_at": "2026-12-20T00:07:57.418564840Z",
+  "page_sha256": "ccc7d6eb10532d058c99f181e44037eb5bc611e283ae19fd2895e45d56e292d6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "72/2008/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Phủ Lý thuộc tỉnh Hà Nam"
+  },
+  "files": [
+    {
+      "name": "71159_nd72cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/06/71159_nd72cp.doc",
+      "path": "raw/vanban/69040/71159_nd72cp.doc",
+      "sha256": "654e85ade5f336466a41472208ce24f635a6ab6485d50a2fd3170b9e16b9454d",
+      "bytes": 36864,
+      "content_type": "application/msword"
+    }
+  ]
+}

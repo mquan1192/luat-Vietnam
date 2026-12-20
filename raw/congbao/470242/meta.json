@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470242",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1499-qd-ttg-470242.htm",
+  "fetched_at": "2026-12-19T16:24:37.912011574Z",
+  "page_sha256": "026c0a0772a5984f58584e14591c22568a0783556e08dc859b5f5635e6a2f349",
+  "attrs": {
+    "Công báo": "472",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/08/2026",
+    "Ngày hiệu lực": "06/08/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "1499/QĐ-TTg",
+    "Trích yếu": "Về việc thành lập Khu Công nghệ cao tỉnh Hưng Yên"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/472-47408.htm",
+  "cong_bao_title": "Công báo số 472 ngày 2026-08-17",
+  "files": [
+    {
+      "name": "2026_472_1499/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrjcz0G1jX6gIQpco7doxmGcKHKcpU-IVIKlBsE2j7oiR4t-H9B9xpOgF2GR-hCoH6b_FVU4MmUSIV9tK3yECjg~~&file_name=2026_472_1499%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470242/2026_472_1499-QĐ-TTg.docx",
+      "sha256": "a109ebb338469f6df023f10690e17e10fab7f603861b183888d9ef6859b1883e",
+      "bytes": 123860,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_472_1499/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrjcz0G1jX6gIQpco7doxmIdGZDm6VoNhiqmT3I9Oxb8rx8-v45y57GylZFhO7hj3fHMRHgCGKl2FfoUXD9HjAA~~&file_name=2026_472_1499%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

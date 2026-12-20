@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22140",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22140&classid=1",
+  "fetched_at": "2026-12-20T00:18:06.791617264Z",
+  "page_sha256": "f36a183359c3b657e72239202aa79f772a260b0ff53101ddb2c34f38c1d2a916",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "58/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện; thành lập huyện U Minh Thượng và thành lập xã thuộc các huyện Vĩnh Thuận, Kiên Lương và Hòn Đất, tỉnh Kiên Giang"
+  },
+  "files": [
+    {
+      "name": "22759_nd58cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22759_nd58cp.doc",
+      "path": "raw/vanban/22140/22759_nd58cp.doc",
+      "sha256": "9cf3e55a9ef63179f12a9b1dcca688a0d31dd51e59236390263c382f582f1e50",
+      "bytes": 55808,
+      "content_type": "application/msword"
+    }
+  ]
+}

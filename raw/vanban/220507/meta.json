@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220507",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220507&classid=1",
+  "fetched_at": "2026-12-19T16:38:36.309975593Z",
+  "page_sha256": "1a598c9afe474e0c2ea0ef777e5934364609e35eee4a0a17954544622e1c8083",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "74/2026/TT-BKHCN",
+    "Trích yếu": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi của nhân viên bức xạ"
+  },
+  "files": [
+    {
+      "name": "74-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/74-bkhcn.signed.pdf",
+      "path": "raw/vanban/220507/74-bkhcn.signed.pdf",
+      "sha256": "b7daa2525cb8fd59d461c4e842356d7de2526f85655012af2c1ce6494ee944d6",
+      "bytes": 4330512,
+      "content_type": "application/pdf"
+    }
+  ]
+}

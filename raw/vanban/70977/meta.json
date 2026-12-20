@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "70977",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=70977&classid=1",
+  "fetched_at": "2026-12-20T00:07:53.459904414Z",
+  "page_sha256": "88e3d6f6d9ce4c1a33ed1c77d38019a5230cfa483aa722782d88e9429863fc2e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "74/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc huyện Sa Thầy, huyện Đắk Tô và thị xã Kon Tum, tỉnh Kon Tum"
+  },
+  "files": [
+    {
+      "name": "73016_nd74cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/07/73016_nd74cp.doc",
+      "path": "raw/vanban/70977/73016_nd74cp.doc",
+      "sha256": "74b5af1918fef029a4cda5fc18c24ca1ec4ee4459f58f214d8fae86d21453dee",
+      "bytes": 43520,
+      "content_type": "application/msword"
+    }
+  ]
+}

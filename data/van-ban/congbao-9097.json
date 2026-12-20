@@ -344,7 +344,12 @@
       "noi_dung": [
         "1. Bộ Khoa học và Công nghệ hướng dẫn quản lý các hoạt động tài trợ, hỗ trợ, cho vay, bảo lãnh vốn vay, cấp kinh phí thông qua Quỹ.",
         "2. Bộ Tài chính phối hợp với Bộ Khoa học và Công nghệ hướng dẫn thực hiện chế độ quản lý tài chính đối với Quỹ.",
-        "3. Việc sửa đổi, bổ sung Điều lệ này do Bộ trưởng Bộ Khoa học và Công nghệ trình Chính phủ quyết định./.",
+        "3. Việc sửa đổi, bổ sung Điều lệ này do Bộ trưởng Bộ Khoa học và Công nghệ trình Chính phủ quyết định./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -356,10 +361,20 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "19/2021/NĐ-CP",
+      "id": "congbao-33441"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "19/2021/NĐ-CP",
       "id": "congbao-33441"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "229/2026/NĐ-CP",
+      "id": "congbao-469861"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

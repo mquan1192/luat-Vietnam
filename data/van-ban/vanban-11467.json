@@ -314,7 +314,12 @@
       "so": "24",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -336,8 +341,13 @@
         "- Công báo,",
         "- VPCP : BTCN, các Phó Chủ nhiệm,",
         "các Vụ, Cục, các đơn vị trực thuộc,",
-        "- LƯU : NC (3), VT.",
-        "Phụ lục số 1",
+        "- LƯU : NC (3), VT."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "1",
+      "noi_dung": [
         "Các cặp tỉnh tương ứng biên giới Việt Nam - Lào",
         "(Ban hành kèm theo Nghị định số 05/2003/NĐ-CP",
         "ngày 21 tháng 01 năm 2003 của Chính phủ)",
@@ -352,8 +362,13 @@
         "| Tỉnh Quảng Trị | Savanakhét |",
         "| Tỉnh Thừa Thiên Huế | Salavan Xê Kong |",
         "| Tỉnh Quảng Nam | Xê Kong |",
-        "| Tỉnh Kon Tum | Xê Kong At Ta Pư |",
-        "Phụ lục số 2",
+        "| Tỉnh Kon Tum | Xê Kong At Ta Pư |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "2",
+      "noi_dung": [
         "Các cặp tỉnh tương ứng biên giới Việt Nam - Cămpuchia",
         "(Ban hành kèm theo Nghị định số 05/2003/NĐ-CP",
         "ngày 21 tháng 01 năm 2003 của Chính phủ)",
@@ -364,8 +379,13 @@
         "| Tỉnh Tây Ninh | Tỉnh Công Pông Chàm Tỉnh Xvay Riêng |",
         "| Tỉnh Long An | Tỉnh Xvay Riêng Tỉnh Pray Veng |",
         "| Tỉnh An Giang | Tỉnh Căng Đan Tỉnh Tà Kẹo Tỉnh Ki Ri Vông |",
-        "| Tỉnh Kiên Giang | Tỉnh Căm Pot |",
-        "Phụ lục số 3",
+        "| Tỉnh Kiên Giang | Tỉnh Căm Pot |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "3",
+      "noi_dung": [
         "Các cặp tỉnh tương ứng biên giới Việt Nam - Trung Quốc",
         "(Ban hành kèm theo Nghị định số 05/2003/NĐ-CP",
         "ngày 21 tháng 01 năm 2003 của Chính phủ)",

@@ -625,7 +625,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 7 năm 2018.",
-        "2. Nghị định số 37/2006/NĐ-CP ngày 04 tháng 4 năm 2006 của Chính phủ quy định chi tiết Luật thương mại về hoạt động xúc tiến thương mại hết hiệu lực kể từ ngày Nghị định này có hiệu lực./.",
+        "2. Nghị định số 37/2006/NĐ-CP ngày 04 tháng 4 năm 2006 của Chính phủ quy định chi tiết Luật thương mại về hoạt động xúc tiến thương mại hết hiệu lực kể từ ngày Nghị định này có hiệu lực./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -985,10 +990,16 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "37/2006/NĐ-CP"
+      "so_ky_hieu": "37/2006/NĐ-CP",
+      "id": "vanban-80081"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "17/2020/NĐ-CP",
+      "id": "congbao-30717"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "128/2024/NĐ-CP",

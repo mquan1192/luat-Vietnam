@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4756",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-44-2011-qd-ttg-4756.htm",
+  "fetched_at": "2026-12-19T17:59:14.977067100Z",
+  "page_sha256": "dad03c495af325010c208faf46381b3b83079cf3cc7296784e78cc4715442941",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/08/2011",
+    "Ngày hiệu lực": "10/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "44/2011/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục các chương trình, dự án ưu tiên được xem xét cấp bảo lãnh Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-12046.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2011-08-31",
+  "files": [
+    {
+      "name": "2011_467 + 468-44_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuY1at7Og-038bbcXqWydLOBuVRLRI5r6VZQloGtiZDGV06Jssim9n628LSHkBxW6&file_name=2011_467+%2b+468-44_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4756/2011_467---468-44_2011_QĐ-TTg.pdf",
+      "sha256": "5a476d2f8a06edc58fcb2a3be074c84f15d20d9ff8c7c239e8ea30c0f212ec79",
+      "bytes": 288626,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

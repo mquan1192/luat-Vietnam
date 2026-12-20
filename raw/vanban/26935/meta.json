@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "26935",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=26935&classid=1",
+  "fetched_at": "2026-12-20T00:16:27.002169959Z",
+  "page_sha256": "2c70db6778dba21cb53ef445b66e326bc76a2de755bfdfdafb59c7591b32ac8d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "92/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Du lịch"
+  },
+  "files": [
+    {
+      "name": "27837_nd92cp.htm",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/27837_nd92cp.htm",
+      "path": "raw/vanban/26935/27837_nd92cp.htm",
+      "sha256": "b61b116f1851b6fe31564eba7c706a12202e1fdd266a68fdde9ea8041e9d2c6c",
+      "bytes": 133857,
+      "content_type": "text/html"
+    }
+  ]
+}

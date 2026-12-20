@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "47339",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=47339&classid=1",
+  "fetched_at": "2026-12-20T00:12:10.283299103Z",
+  "page_sha256": "9d3f885916c149bfe68561431b53b22005cd0b043213397ef7a543f13a17a606",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "168/2007/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu vùng đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "49058_nd168cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/49058_nd168cp.doc",
+      "path": "raw/vanban/47339/49058_nd168cp.doc",
+      "sha256": "a5b3e3e9acc04bd4ea047e77b2b6da200d66c06f7290337923220f57faa34bae",
+      "bytes": 47616,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "77217",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=77217&classid=1",
+  "fetched_at": "2026-12-20T00:06:29.652106905Z",
+  "page_sha256": "556521bd98f0f07737580dcbdc7ea9772395f57c6d410a677f11cdbd34267440",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/09/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "103/2008/NĐ-CP",
+    "Trích yếu": "Về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới"
+  },
+  "files": [
+    {
+      "name": "79416_nd103cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/79416_nd103cp.doc",
+      "path": "raw/vanban/77217/79416_nd103cp.doc",
+      "sha256": "53b0f157919823536572a07f76b388b43ff4d993eeca0f26ef4f82616f66c44d",
+      "bytes": 160768,
+      "content_type": "application/msword"
+    }
+  ]
+}

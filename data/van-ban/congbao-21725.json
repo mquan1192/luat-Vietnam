@@ -563,10 +563,20 @@
         "b) Ban hành quy trình, nghiệp vụ giao dịch điện tử trong lĩnh vực bảo hiểm xã hội theo quy định của pháp luật về giao dịch điện tử, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp, an toàn, vệ sinh lao động và các quy định pháp luật có liên quan để tổ chức thực hiện Nghị định này;",
         "c) Xây dựng kế hoạch tổ chức thực hiện giao dịch điện tử trong lĩnh vực bảo hiểm xã hội theo quy định tại Nghị định này và bảo đảm thực hiện quy định tại khoản 2 Điều 9 và khoản 2 Điều 96 của Luật bảo hiểm xã hội.",
         "4. Bộ Quốc phòng, Bộ Công an hướng dẫn thực hiện giao dịch điện tử trong lĩnh vực bảo hiểm xã hội đối với đối tượng thuộc thẩm quyền quản lý của Bộ Quốc phòng, Bộ Công an.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương căn cứ chức năng, nhiệm vụ được giao có trách nhiệm triển khai thực hiện Nghị định này./.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương căn cứ chức năng, nhiệm vụ được giao có trách nhiệm triển khai thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 166/2016/NĐ-CP ngày 24 tháng 12 năm 2016 của Chính phủ) Mẫu số 01/ĐK-GD Mẫu số 02/SĐ-GD Mẫu số 03/NG-GD Mẫu số 04/ĐK-IVAN Mẫu số 05/SĐ-IVAN Mẫu số 06/NG-IVAN Tờ khai đăng ký sử dụng phương thức giao dịch điện tử trong lĩnh vực bảo hiểm xã hội Tờ khai thay đổi, bổ sung thông tin đăng ký sử dụng phương thức giao dịch điện tử trong lĩnh vực bảo hiểm xã hội Tờ khai đăng ký ngừng giao dịch điện tử trong lĩnh vực bảo hiểm xã hội Tờ khai đăng ký sử dụng dịch vụ I-VAN Tờ khai thay đổi, bổ sung thông tin đăng ký sử dụng dịch vụ I-VAN Tờ khai đăng ký ngừng sử dụng dịch vụ I-VAN Mẫu số 01/ĐK-GD CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............., ngày... tháng... năm........",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 166/2016/NĐ-CP ngày 24 tháng 12 năm 2016 của Chính phủ) Mẫu số 01/ĐK-GD Mẫu số 02/SĐ-GD Mẫu số 03/NG-GD Mẫu số 04/ĐK-IVAN Mẫu số 05/SĐ-IVAN Mẫu số 06/NG-IVAN Tờ khai đăng ký sử dụng phương thức giao dịch điện tử trong lĩnh vực bảo hiểm xã hội Tờ khai thay đổi, bổ sung thông tin đăng ký sử dụng phương thức giao dịch điện tử trong lĩnh vực bảo hiểm xã hội Tờ khai đăng ký ngừng giao dịch điện tử trong lĩnh vực bảo hiểm xã hội Tờ khai đăng ký sử dụng dịch vụ I-VAN Tờ khai thay đổi, bổ sung thông tin đăng ký sử dụng dịch vụ I-VAN Tờ khai đăng ký ngừng sử dụng dịch vụ I-VAN Mẫu số 01/ĐK-GD CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............., ngày... tháng... năm........",
+      "noi_dung": [
         "TỜ KHAI",
         "Đăng ký sử dụng phương thức giao dịch điện tử trong lĩnh vực bảo hiểm xã hội Kính gửi: Bảo hiểm xã hội Việt Nam Tên cơ quan/tổ chức/cá nhân:...............................................................................",
         "..............................................................................................................................",
@@ -665,6 +675,13 @@
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội",
     "Giáo dục, khoa học, thông tin"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2018/NĐ-CP",
+      "id": "congbao-27432"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

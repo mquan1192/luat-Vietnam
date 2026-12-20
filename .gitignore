@@ -9,6 +9,8 @@
 !/raw/**/
 !/raw/**/meta.json
 /.index/
+# Mô hình tìm theo nghĩa (deploy/tai-mo-hinh.sh tải về, 157 MB).
+/mo-hinh/
 
 # Gói dữ liệu Thông tư, Quyết định: dựng ở máy thu thập, phát hành qua GitHub Releases.
 /goi/

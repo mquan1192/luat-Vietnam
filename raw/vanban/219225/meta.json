@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219225",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219225&classid=1",
+  "fetched_at": "2026-12-19T18:35:58.410036067Z",
+  "page_sha256": "7417cd78f1eb2891455f0be1c7c0484b571d40a6aeb8d6249318f4d571e746ae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/08/2026",
+    "Ngày hiệu lực": "02/10/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "120/2026/TT-BTC",
+    "Trích yếu": "Quy định nội dung, mức chi cho công tác xác minh, xác định, bảo vệ và hỗ trợ nạn nhân, người đang trong quá trình xác định là nạn nhân bị mua bán và người dưới 18 tuổi đi cùng quy định tại Nghị định số 162/2025/NĐ-CP ngày 29 tháng 6 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều và biện pháp thi hành Luật Phòng, chống mua bán người"
+  },
+  "files": [
+    {
+      "name": "120-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/120-btc.signed.pdf",
+      "path": "raw/vanban/219225/120-btc.signed.pdf",
+      "sha256": "e40c241585d0828cc769e23b80b6cb3f66e10f7fbbfc6a65311a8eb2da2a73b1",
+      "bytes": 443807,
+      "content_type": "application/pdf"
+    }
+  ]
+}

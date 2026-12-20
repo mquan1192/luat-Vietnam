@@ -268,7 +268,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
         "1. Tổng cục trưởng Tổng cục Hải quan có trách nhiệm ban hành định dạng thông điệp dữ liệu trao đổi giữa cơ quan hải quan và doanh nghiệp để thực hiện quy định tại khoản 2 Điều 4, khoản 5 Điều 10, khoản 4 Điều 19, khoản 1 Điều 22, khoản 5 Điều 25, khoản 1 Điều 31, điểm c khoản 3 Điều 36 Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -411,6 +416,13 @@
       "loai": "sua_doi",
       "so_ky_hieu": "68/2016/NĐ-CP",
       "id": "congbao-20124"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "439/2026/NĐ-CP",
+      "id": "vanban-220580"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218073",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218073&classid=1",
+  "fetched_at": "2026-12-19T18:37:12.357016312Z",
+  "page_sha256": "158f79cb22d41ecf94df7089e3d34dab468f71dc45846bfb971e6de44b3cd06e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/05/2026",
+    "Ngày hiệu lực": "12/05/2026",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "47/2026/TT-BTC",
+    "Trích yếu": "Quy định mẫu biểu báo cáo thông tin về nợ công và việc tính toán dự kiến các chỉ tiêu rủi ro của danh mục nợ Chính phủ"
+  },
+  "files": [
+    {
+      "name": "47-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/47-btc.pdf",
+      "path": "raw/vanban/218073/47-btc.pdf",
+      "sha256": "5e3186d9525ea79ae88414602715cfb18752ad0a2997dfffc13fd1852eef8696",
+      "bytes": 6155697,
+      "content_type": "application/pdf"
+    }
+  ]
+}

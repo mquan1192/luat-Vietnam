@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14571",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-11-2012-qd-ttg-14571.htm",
+  "fetched_at": "2026-12-19T18:05:55.345243834Z",
+  "page_sha256": "a47b0ebb1900f08ff4000e88a3974cac181dbba8e15d2f5be1623b023a699fb8",
+  "attrs": {
+    "Công báo": "167 + 168",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/02/2012",
+    "Ngày hiệu lực": "30/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "11/2012/QĐ-TTg",
+    "Trích yếu": "phê duyệt Quy hoạch phát triển giao thông vận tải vùng kinh tế trọng điểm vùng đồng bằng sông Cửu Long đến năm 2020 và định hướng đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-14567.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2012-02-23",
+  "files": [
+    {
+      "name": "2012_167 + 168-11_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB_SP6cfCi3YtjyKCJDzYhA6gYWrxVpFabp_FPO68d7APJxPEJWynz7fMrXfgGkqb&file_name=2012_167+%2b+168-11_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/14571/2012_167---168-11_2012_QĐ-TTg.pdf",
+      "sha256": "0f276352db351e0069cc3c4d949a25b90130f30d078ad76c926961ab9203b864",
+      "bytes": 319471,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

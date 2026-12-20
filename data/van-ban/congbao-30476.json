@@ -1235,7 +1235,12 @@
       "noi_dung": [
         "1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh chịu trách nhiệm thi hành Nghị định này.",
         "2. Bộ trưởng Bộ Tư pháp trong phạm vi nhiệm vụ, quyền hạn của mình phối hợp với các bộ, ngành có liên quan hướng dẫn thi hành các điều, khoản được giao và những nội dung cần thiết khác của Nghị định này để đáp ứng yêu cầu quản lý nhà nước về công tác Thừa phát lại.",
-        "3. Ủy ban nhân dân cấp tỉnh chỉ đạo Ủy ban nhân dân các cấp và các cơ quan có liên quan trên địa bàn phối hợp, hỗ trợ, tạo điều kiện thuận lợi để Thừa phát lại thực hiện công việc của mình./.",
+        "3. Ủy ban nhân dân cấp tỉnh chỉ đạo Ủy ban nhân dân các cấp và các cơ quan có liên quan trên địa bàn phối hợp, hỗ trợ, tạo điều kiện thuận lợi để Thừa phát lại thực hiện công việc của mình./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -1252,8 +1257,16 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "61/2009/NĐ-CP"
+      "so_ky_hieu": "61/2009/NĐ-CP",
+      "id": "vanban-89445"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "151/2026/NĐ-CP",
+      "id": "congbao-469523"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

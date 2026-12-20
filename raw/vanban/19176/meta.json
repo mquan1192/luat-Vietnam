@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19176",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19176&classid=1",
+  "fetched_at": "2026-12-20T00:20:57.952606592Z",
+  "page_sha256": "a043b6fbb8dc476656887bf54258517fd8c5c5c4331bad7482c81d4b887f01cb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "162/2006/NĐ-CP",
+    "Trích yếu": "Về chế độ tiền lương, chế độ trang phục đối với cán bộ, công chức, viên chức Kiểm toán Nhà nước và chế độ ưu tiên đối với kiểm toán viên nhà nước"
+  },
+  "files": [
+    {
+      "name": "19715_nd162cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19715_nd162cp.doc",
+      "path": "raw/vanban/19176/19715_nd162cp.doc",
+      "sha256": "c5155d7f2f9a0aa5e3a7f8f6e6fc4a3aea6d5ec8c3d1256fec7fac1be7686429",
+      "bytes": 70144,
+      "content_type": "application/msword"
+    }
+  ]
+}

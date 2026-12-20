@@ -631,13 +631,30 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, người được Nhà nước cho thuê đất, thuê mặt nước chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, người được Nhà nước cho thuê đất, thuê mặt nước chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "121/2010/NĐ-CP",
+      "id": "congbao-137"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "142/2005/NĐ-CP",
+      "id": "vanban-14997"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
@@ -646,9 +663,24 @@
     },
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "114/2024/NĐ-CP",
+      "id": "congbao-42755"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "35/2017/NĐ-CP",
       "id": "congbao-22657"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2024/NĐ-CP",
+      "id": "congbao-42499"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

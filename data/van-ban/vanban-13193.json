@@ -690,7 +690,12 @@
       "tieu_de": "Trách nhiệm thi hành Nghị định",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận: - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTT Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc TW, - Văn phòng Quốc hội, - Hội đồng Dân tộc và các UB của Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng TW và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Toà án nhân dân tối cao, - Cơ quan Trung ương của các đoàn thể, - Cục Kiểm tra văn bản quy phạm pháp luật, Bộ Tư pháp, - Học viện Hành chính quốc gia, - Công báo, - VPCP: BTCN, TBNC, các PCN, BNC, Người phát ngôn của Thủ tướng Chính phủ, các Vụ, Cục, các đơn vị trực thuộc, - Lưu: CN (3), Văn thư. | TM. Chính phủ Thủ tướng Phan Văn Khải đã ký |"
       ]
     }
@@ -700,6 +705,11 @@
     "Giáo dục, khoa học, thông tin"
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "128/2007/NĐ-CP",
+      "id": "vanban-90805"
+    },
     {
       "loai": "thay_the",
       "so_ky_hieu": "47/2011/NĐ-CP",

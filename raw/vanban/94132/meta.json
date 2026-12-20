@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94132",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94132&classid=1",
+  "fetched_at": "2026-12-19T23:58:37.602375719Z",
+  "page_sha256": "fa29efd5366acf0c27c5c68b6d4cecf0387d56a1ace11ba4e4ebde8062c460ed",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "40/2010/NĐ-CP",
+    "Trích yếu": "Về kiểm tra và xử lý văn bản quy phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "98690_nd40cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/98690_nd40cp.doc",
+      "path": "raw/vanban/94132/98690_nd40cp.doc",
+      "sha256": "eef72c6fa9839c5feba4488d6a6af003563b29cf84673b0e121f5069fdbe7584",
+      "bytes": 241152,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "39116",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=39116&classid=1",
+  "fetched_at": "2026-12-20T00:13:21.419727726Z",
+  "page_sha256": "3f50b27269d2f8b6debc90b6b2cc3b8631fef975e93bd4b33ce7bcc8e0dc90ca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "144/2007/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong hoạt động đưa người lao động Việt Nam đi làm việc ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "40655_nd144cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/40655_nd144cp.doc",
+      "path": "raw/vanban/39116/40655_nd144cp.doc",
+      "sha256": "056996547dd43fd8cbea2493543f85f2c603a716c35617e4c19db23e3f11e54b",
+      "bytes": 188416,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4609",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-21-2013-qd-ttg-4609.htm",
+  "fetched_at": "2026-12-19T18:03:47.362889737Z",
+  "page_sha256": "db4fcc768d410a89672e0face3577d3a773e4684c9fad70d277f49a25a48bfe2",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/04/2013",
+    "Ngày hiệu lực": "10/06/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "21/2013/QĐ-TTg",
+    "Trích yếu": "về Danh mục bí mật nhà nước độ Tối mật trong lĩnh vực tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-4606.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2013-05-04",
+  "files": [
+    {
+      "name": "2013_231 + 232-21_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvIsax3ecV2SXXzMwb-k5RRBVCHfcnMCCounyfr49uWkZ2ZWUlmSn4ewofs9v_Mi0&file_name=2013_231+%2b+232-21_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4609/2013_231---232-21_2013_QĐ-TTg.pdf",
+      "sha256": "8f12a3471e1242b62e1667a930ca582c43f7816c6500d206523f5e2c44fbe7b7",
+      "bytes": 213443,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

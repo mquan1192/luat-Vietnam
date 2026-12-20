@@ -353,7 +353,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Thủy sản có trách nhiệm hướng dẫn việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -383,5 +388,29 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "86/2001/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "53/2012/NĐ-CP",
+      "id": "congbao-4908"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "14/2009/NĐ-CP",
+      "id": "vanban-84069"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2019/NĐ-CP",
+      "id": "congbao-28727"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

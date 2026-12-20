@@ -491,7 +491,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Ngoại giao phối hợp với Ủy ban Công tác về các tổ chức phi chính phủ nước ngoài chịu trách nhiệm hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ nhiệm Ủy ban Công tác về các tổ chức phi chính phủ nước ngoài, Chủ tịch Liên hiệp các tổ chức hữu nghị Việt Nam, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng cơ quan Trung ương của các đoàn thể chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ nhiệm Ủy ban Công tác về các tổ chức phi chính phủ nước ngoài, Chủ tịch Liên hiệp các tổ chức hữu nghị Việt Nam, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng cơ quan Trung ương của các đoàn thể chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -503,9 +508,16 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "340/TT"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2022/NĐ-CP",
+      "id": "congbao-37776"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

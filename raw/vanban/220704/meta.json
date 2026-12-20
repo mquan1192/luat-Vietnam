@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220704",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220704&classid=1",
+  "fetched_at": "2026-12-19T16:36:23.214379428Z",
+  "page_sha256": "b86de3a9c5b95484bbe5561feb6e3add973870c1b56d2abdc8e19b64efb3bd3c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Nguyễn Việt Sơn",
+    "Số, ký hiệu": "81/2026/TT-BCT",
+    "Trích yếu": "Quy định về đào tạo, cấp chứng chỉ quản lý năng lượng và kiểm toán viên năng lượng"
+  },
+  "files": [
+    {
+      "name": "81-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/81-bct.signed.pdf",
+      "path": "raw/vanban/220704/81-bct.signed.pdf",
+      "sha256": "b7773dcf3092352a834ffd98af6c2cecb3b6aaf88fc295de5aabd441a4d01286",
+      "bytes": 2977925,
+      "content_type": "application/pdf"
+    }
+  ]
+}

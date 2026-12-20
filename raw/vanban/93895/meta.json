@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93895",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93895&classid=1",
+  "fetched_at": "2026-12-19T23:59:04.255260331Z",
+  "page_sha256": "24f7cbd608bc9cdb953e2dbbaf86f33a1aa3671a7ecdb275fb0818cd3fbde1b9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "28/2010/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu chung"
+  },
+  "files": [
+    {
+      "name": "98469_nd28cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98469_nd28cp.doc",
+      "path": "raw/vanban/93895/98469_nd28cp.doc",
+      "sha256": "0eeadc868b7f81c00c313e5dd1131565addcc1d2897498d300bd281db2877e3a",
+      "bytes": 50176,
+      "content_type": "application/msword"
+    }
+  ]
+}

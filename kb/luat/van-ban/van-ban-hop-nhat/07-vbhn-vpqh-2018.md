@@ -1287,5 +1287,7 @@ _07/VBHN-VPQH · Chương X_
 
 Chính phủ quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 07/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 6 năm 2018 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

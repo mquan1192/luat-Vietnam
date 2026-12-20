@@ -207,7 +207,12 @@
         "3. Nghị định này bãi bỏ:",
         "a) Điều 3, khoản 6 và khoản 7 Điều 4 Nghị định số 69/2022/NĐ-CP ngày 23 tháng 9 năm 2022 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải;",
         "b) Điều 18 Nghị định số 29/2017/NĐ-CP ngày 20 tháng 3 năm 2017 của Chính phủ quy định về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -637,6 +642,30 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "29/2017/NĐ-CP",
+      "id": "congbao-22520"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "69/2022/NĐ-CP",
+      "id": "congbao-37922"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "106/2026/NĐ-CP",
+      "id": "congbao-469276"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "348/2026/NĐ-CP",
+      "id": "congbao-470422"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

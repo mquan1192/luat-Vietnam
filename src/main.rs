@@ -43,13 +43,20 @@ enum Cmd {
         /// Chỉ lấy văn bản có đường dẫn chứa chuỗi này (vd. vbhn-vpqh = luật, pháp lệnh hợp nhất).
         #[arg(long)]
         chi_gom: Option<String>,
+        /// Chỉ lấy văn bản quy phạm (số hiệu có năm, vd. 37/2026/QĐ-TTg), bỏ quyết định cá biệt.
+        #[arg(long)]
+        chi_qppl: bool,
+        /// Bắt đầu đọc danh sách từ trang này (chạy bù theo từng đoạn cùng --max-pages).
+        #[arg(long, default_value_t = 1)]
+        tu_trang: u32,
         /// Không dựng lại KB sau khi thu thập.
         #[arg(long)]
         no_build: bool,
     },
     /// Thu thập từ Hệ thống văn bản Chính phủ (vanban.chinhphu.vn), bỏ qua số hiệu đã có, rồi dựng lại KB.
     Vanban {
-        /// Cơ quan, cách nhau dấu phẩy: quoc-hoi, ubtvqh, chu-tich-nuoc, chinh-phu, hoi-dong-chinh-phu, thu-tuong.
+        /// Cơ quan, cách nhau dấu phẩy: quoc-hoi, ubtvqh, chu-tich-nuoc, chinh-phu, hoi-dong-chinh-phu, thu-tuong;
+        /// moi-co-quan = mọi cơ quan trung ương (cả bộ, ngành), bỏ văn bản UBND, HĐND.
         #[arg(long, default_value = "quoc-hoi")]
         co_quan: String,
         /// Loại văn bản: luat, nghi-dinh, nghi-quyet, quyet-dinh, chi-thi.
@@ -63,6 +70,10 @@ enum Cmd {
         /// Lấy cả nghị quyết, văn bản khác (mặc định chỉ Hiến pháp, Bộ luật, Luật).
         #[arg(long)]
         tat_ca: bool,
+        /// Chỉ đọc 500 văn bản mới nhất mỗi cơ quan, năm (trang nguồn giới hạn 500 kết quả một lần
+        /// tìm; mặc định lệnh tìm lại theo từng lĩnh vực để lấy đủ cả năm).
+        #[arg(long)]
+        moi_nhat: bool,
         #[arg(long)]
         limit: Option<usize>,
         #[arg(long, default_value_t = 1000)]
@@ -73,6 +84,31 @@ enum Cmd {
         #[arg(long)]
         no_build: bool,
     },
+    /// Bù theo số hiệu: tra trên vanban.chinhphu.vn các văn bản đã có trong kho nhưng file nguồn không có toàn văn (không dựng KB).
+    VanbanBu {
+        /// Chỉ tra tối đa N số hiệu.
+        #[arg(long)]
+        limit: Option<usize>,
+        /// Chỉ xét văn bản ban hành năm này.
+        #[arg(long)]
+        nam: Option<i32>,
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+    },
+    /// Thu danh sách văn bản chỉ đạo điều hành (quyết định cá biệt, thông báo, công điện, công văn)
+    /// từ vanban.chinhphu.vn vào data/dieu-hanh/<năm>.json. Chỉ lấy số hiệu, ngày, trích yếu, liên kết.
+    DieuHanh {
+        #[arg(long, default_value_t = 2025)]
+        tu_nam: i32,
+        /// Mặc định là năm hiện tại.
+        #[arg(long)]
+        den_nam: Option<i32>,
+        /// Chỉ đọc 500 văn bản mới nhất của mỗi năm (cho lần cập nhật hằng ngày).
+        #[arg(long)]
+        moi_nhat: bool,
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+    },
     /// Nhận dạng chữ (OCR) cho PDF scan chưa có lớp chữ, rồi dựng lại KB.
     Ocr {
         /// Độ phân giải ảnh trang (300 cho bản scan thường).
@@ -80,13 +116,31 @@ enum Cmd {
         dpi: u32,
         #[arg(long)]
         limit: Option<usize>,
+        /// Không dựng lại KB sau khi OCR.
+        #[arg(long)]
+        no_build: bool,
     },
     /// Dựng data/ và kb/ từ raw/ (không cần mạng).
     Build,
     /// Báo lỗi thiếu điều / văn bản bị cắt theo data/kiem-tra.json (sinh khi build); có lỗi thì thoát mã 1.
     KiemTra,
     /// Chuyển các bản gốc .doc (Word 97) sang .docx bằng LibreOffice để trích được toàn văn.
-    ChuyenDoc,
+    ChuyenDoc {
+        /// Không dựng lại KB sau khi chuyển.
+        #[arg(long)]
+        no_build: bool,
+    },
+    /// Tải lại file gốc của văn bản đang chờ OCR hoặc chờ chuyển .doc/.rtf (máy mới clone không có
+    /// file gốc); sau đó chạy `luat chuyen-doc` và `luat ocr`.
+    TaiGoc {
+        /// Chỉ tải một loại: pdf (chờ OCR) hoặc word (.doc/.rtf chờ chuyển). Mặc định cả hai.
+        #[arg(long)]
+        chi: Option<String>,
+        #[arg(long)]
+        limit: Option<usize>,
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+    },
     /// Tải PDF cho các văn bản chưa có file gốc (nguồn không có bản Word), rồi dựng lại KB.
     BoSungPdf {
         #[arg(long, default_value_t = 1000)]
@@ -121,6 +175,23 @@ enum Cmd {
         #[arg(long)]
         co_quan: Option<String>,
     },
+    /// Dựng kho vectơ cho tìm theo nghĩa (mỗi điều một vectơ; chỉ tính điều mới hoặc đổi nội
+    /// dung). Cần mô hình trong thư mục --mo-hinh (tải bằng deploy/tai-mo-hinh.sh).
+    Nhung {
+        /// Thư mục mô hình. Mặc định <root>/mo-hinh.
+        #[arg(long, env = "LUAT_MO_HINH")]
+        mo_hinh: Option<PathBuf>,
+        /// Thư mục chỉ mục của luat-web (kho vectơ nằm trong <chỉ mục>/nghia). Mặc định <root>/.index.
+        #[arg(long, env = "LUAT_INDEX")]
+        index: Option<PathBuf>,
+        /// Chỉ tính luật, pháp lệnh, nghị định, nghị quyết, văn bản hợp nhất (kho vectơ nhỏ hơn;
+        /// thông tư, quyết định khi đó chỉ tìm được theo từ). Mặc định tính mọi văn bản.
+        #[arg(long)]
+        chi_goc: bool,
+        /// Số luồng tính (mỗi luồng giữ một bản mô hình, khoảng 0,5 GB RAM).
+        #[arg(long, default_value_t = 2, env = "LUAT_NHUNG_LUONG")]
+        luong: usize,
+    },
     /// In danh sách loại văn bản hỗ trợ.
     Loai,
     /// In văn bản trích từ một file .docx (kiểm tra bộ tách điều).
@@ -139,6 +210,8 @@ fn main() -> Result<()> {
             pdf,
             delay_ms,
             chi_gom,
+            chi_qppl,
+            tu_trang,
             no_build,
         } => {
             if delay_ms < 1000 {
@@ -160,6 +233,8 @@ fn main() -> Result<()> {
                 with_pdf: pdf,
                 limit,
                 url_filter: chi_gom,
+                chi_qppl,
+                tu_trang,
             };
             let st = congbao::crawl(&mut f, &store, &mut manifest, &opts)?;
             eprintln!(
@@ -214,6 +289,7 @@ fn main() -> Result<()> {
             tu_nam,
             den_nam,
             tat_ca,
+            moi_nhat,
             limit,
             delay_ms,
             ocr,
@@ -246,6 +322,7 @@ fn main() -> Result<()> {
                     .map(|(k, _)| *k)
                     .ok_or_else(|| anyhow::anyhow!("không biết loại '{loai}'"))?,
                 limit,
+                moi_nhat,
             };
             let st = luat::vanban::crawl(&mut f, &store, &mut manifest, &o)?;
             eprintln!(
@@ -269,10 +346,99 @@ fn main() -> Result<()> {
                 std::process::exit(2);
             }
         }
-        Cmd::Ocr { dpi, limit } => {
+        Cmd::VanbanBu {
+            limit,
+            nam,
+            delay_ms,
+        } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên (tôn trọng máy chủ nguồn)");
+            }
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let st =
+                luat::vanban::bu_theo_so(&mut f, &store, &luat::vanban::BuOpts { limit, nam })?;
+            eprintln!(
+                "Bù theo số hiệu: đã tra {}, tải mới {}, đã có {}, không thấy {}, {} lỗi, {} yêu cầu HTTP. Chạy `luat build` để dựng lại KB.",
+                st.xet,
+                st.bu_duoc,
+                st.da_co,
+                st.khong_thay,
+                st.errors.len(),
+                f.requests
+            );
+            if !st.errors.is_empty() {
+                std::process::exit(2);
+            }
+        }
+        Cmd::DieuHanh {
+            tu_nam,
+            den_nam,
+            moi_nhat,
+            delay_ms,
+        } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên (tôn trọng máy chủ nguồn)");
+            }
+            let den_nam = den_nam.unwrap_or_else(|| {
+                use chrono::Datelike;
+                chrono::Utc::now().year()
+            });
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let st = luat::dieu_hanh::thu(
+                &mut f,
+                &store,
+                &luat::dieu_hanh::Opts {
+                    tu_nam,
+                    den_nam,
+                    moi_nhat,
+                },
+            )?;
+            eprintln!(
+                "Chỉ đạo điều hành: {} văn bản trong các năm đã đọc, {} mới, {} yêu cầu HTTP.",
+                st.tong, st.moi, f.requests
+            );
+            for c in &st.cham_tran {
+                eprintln!("  ! vẫn chạm trần 500 kết quả: {c} (có thể thiếu)");
+            }
+        }
+        Cmd::Ocr {
+            dpi,
+            limit,
+            no_build,
+        } => {
             let n = luat::ocr::run(&store, dpi, limit)?;
             eprintln!("Đã OCR {n} file.");
-            run_build(&store)?;
+            if !no_build {
+                run_build(&store)?;
+            }
+        }
+        Cmd::TaiGoc {
+            chi,
+            limit,
+            delay_ms,
+        } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên");
+            }
+            let chi = match chi.as_deref() {
+                None => None,
+                Some("pdf") => Some(luat::tai_goc::Can::Pdf),
+                Some("word") => Some(luat::tai_goc::Can::Word),
+                Some(x) => bail!("--chi chỉ nhận pdf hoặc word, không phải '{x}'"),
+            };
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let st = luat::tai_goc::run(&mut f, &store, chi, limit)?;
+            eprintln!(
+                "Đã tải lại {} file của {} văn bản, {} file khác bản đã ghi, {} lỗi.",
+                st.files,
+                st.van_ban,
+                st.doi_noi_dung,
+                st.errors.len()
+            );
+            for e in &st.errors {
+                eprintln!("  lỗi: {e}");
+            }
+            eprintln!("Tiếp theo: `luat chuyen-doc --no-build`, `luat ocr`.");
         }
         Cmd::BoSungPdf { delay_ms } => {
             if delay_ms < 1000 {
@@ -283,10 +449,20 @@ fn main() -> Result<()> {
             eprintln!("Đã tải {n} PDF.");
             run_build(&store)?;
         }
-        Cmd::ChuyenDoc => {
+        Cmd::ChuyenDoc { no_build } => {
             let n = build::convert_docs(&store)?;
             eprintln!("Đã chuyển {n} file .doc.");
-            run_build(&store)?;
+            if !no_build {
+                run_build(&store)?;
+            }
+        }
+        Cmd::Nhung {
+            mo_hinh,
+            index,
+            chi_goc,
+            luong,
+        } => {
+            luat::nghia::chay(&store.root, mo_hinh, index, chi_goc, luong)?;
         }
         Cmd::Thieu { top } => {
             let manifest = store.load_manifest()?;

@@ -574,7 +574,12 @@
       "kind": "dieu",
       "so": "38",
       "noi_dung": [
-        "Tổ chức, cá nhân vi phạm Quy chế này và các văn bản pháp luật liên quan, tùy theo tính chất, mức độ vi phạm sẽ bị xử lý hành chính hoặc phải bồi thường thiệt hại theo quy định của pháp luật. Trường hợp vi phạm nghiêm trọng sẽ bị truy cứu trách nhiệm hình sự./.",
+        "Tổ chức, cá nhân vi phạm Quy chế này và các văn bản pháp luật liên quan, tùy theo tính chất, mức độ vi phạm sẽ bị xử lý hành chính hoặc phải bồi thường thiệt hại theo quy định của pháp luật. Trường hợp vi phạm nghiêm trọng sẽ bị truy cứu trách nhiệm hình sự./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÝNH PHñ",
         "THñ TínG",
         "(đã ký)",
@@ -585,9 +590,10 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "219/2013/NĐ-CP",
       "id": "congbao-1740"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

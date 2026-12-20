@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19562",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-16-2016-qd-ttg-19562.htm",
+  "fetched_at": "2026-12-19T17:57:37.446705964Z",
+  "page_sha256": "f9abbb812ae17ef14080e2565c059a5a901126f0422899ff99e5555dd47217f1",
+  "attrs": {
+    "Công báo": "329 + 330",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/04/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "16/2016/QĐ-TTg",
+    "Trích yếu": "quy định việc thành lập và tổ chức, hoạt động của Ban Chỉ đạo phòng, chống dịch bệnh động vật các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/329-330-19558.htm",
+  "cong_bao_title": "Công báo số 329 + 330 ngày 2016-05-12",
+  "files": [
+    {
+      "name": "16_2016_QĐ-TTg(14081).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM00VC0NESghCHuY8J64U5_zStMuNfog7qukMlEQwWaOq57VYLNmd9VxZ5buqKA7D&file_name=16_2016_Q%c4%90-TTg(14081).pdf",
+      "path": "raw/congbao/19562/16_2016_QĐ-TTg-14081-.pdf",
+      "sha256": "93991029433204c7b01f497ab8c344973dadbacfcf006c1232e47833c48e3f73",
+      "bytes": 295710,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

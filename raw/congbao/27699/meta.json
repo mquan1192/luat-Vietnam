@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27699",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-47-2018-qd-ttg-27699.htm",
+  "fetched_at": "2026-12-19T17:47:52.097259085Z",
+  "page_sha256": "f0a4263a87fb455d21b9fc4f6e7264bc78aaaf87119af97de5aba2f6dc124ab9",
+  "attrs": {
+    "Công báo": "1083 + 1084",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/11/2018",
+    "Ngày hiệu lực": "10/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "47/2018/QĐ-TTg",
+    "Trích yếu": "thí điểm triển khai thanh tra chuyên ngành an toàn thực phẩm tại huyện, quận, thị xã, thành phố thuộc tỉnh và xã, phường, thị trấn thuộc huyện, quận, thị xã, thành phố của 09 tỉnh, thành phố trực thuộc Trung ương: Hà Nội, Thành phố Hồ Chí Minh, Hải Phòng, Đà Nẵng, Cần Thơ, Thanh Hóa, Hà Tĩnh, Đồng Nai, Gia Lai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1083-1084-27698.htm",
+  "cong_bao_title": "Công báo số 1083 + 1084 ngày 2018-12-06",
+  "files": [
+    {
+      "name": "2018_1083 + 1084_47-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR7iP6zuMRXVHWOkfh9dVU42KmmRfFfDgiwdt-WG-ZTHoqA_an9PMVcpBg_BQKiG9oRrXda9CTpd72d4Fivu7Pw~~&file_name=2018_1083+%2b+1084_47-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_1083 + 1084_47-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR7iP6zuMRXVHWOkfh9dVUyvSnj1ja62af6zTiAK60DriSAZKj0Z541D9Na6NagezBvyQWqUrNLSpiIKY5dZItw~~&file_name=2018_1083+%2b+1084_47-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27699/2018_1083---1084_47-2018-QĐ-TTg.doc",
+      "sha256": "e35107b4bd27057a590391c4467fe4ffa420db26db2f63dcd3770115b42ff667",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

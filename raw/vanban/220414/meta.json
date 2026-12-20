@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220414",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220414&classid=1",
+  "fetched_at": "2026-12-19T16:41:55.708801902Z",
+  "page_sha256": "08d0d3e19b22c4ea1037126a41444e9ad149303c6d31a5db26cbc2f2b14f7177",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2026",
+    "Ngày hiệu lực": "18/01/2027",
+    "Người ký": "Phan Thị Thắng",
+    "Số, ký hiệu": "75/2026/TT-BCT",
+    "Trích yếu": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi đối với người lao động làm các công việc phải thường trực 24/24 giờ trong lĩnh vực sản xuất, truyền tải, phân phối điện"
+  },
+  "files": [
+    {
+      "name": "75-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/75-bct.signed.pdf",
+      "path": "raw/vanban/220414/75-bct.signed.pdf",
+      "sha256": "67d0af7e23e7f3318f73d48053e87b58908331ac62c10583142e7fbd9bb1f4b3",
+      "bytes": 1169408,
+      "content_type": "application/pdf"
+    }
+  ]
+}

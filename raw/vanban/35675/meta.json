@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35675",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35675&classid=1",
+  "fetched_at": "2026-12-20T00:13:57.907204952Z",
+  "page_sha256": "da3fae97a1b5c4675ddb3e6fa6232edf167db6741936617d69e35439baefd3a4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "45/2007/NQ-CP",
+    "Trích yếu": "Về Kế hoạch thực hiện Nghị quyết của Quốc hội về cơ cấu, tổ chức của Chính phủ nhiệm kỳ Khoá XII"
+  },
+  "files": [
+    {
+      "name": "37114_nq45cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37114_nq45cp.doc",
+      "path": "raw/vanban/35675/37114_nq45cp.doc",
+      "sha256": "cdaf58171aeddf5d2c4f66c7bd9a392b854b0ca5aca2ac21285319e294192ee8",
+      "bytes": 54272,
+      "content_type": "application/msword"
+    }
+  ]
+}

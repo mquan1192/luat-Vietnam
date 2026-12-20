@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470127",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1306-qd-ttg-470127.htm",
+  "fetched_at": "2026-12-19T16:25:44.416242917Z",
+  "page_sha256": "8379f53fe2af4c431f2a3cf76db3ec125cba5672744c64ae09b497a7904a9fad",
+  "attrs": {
+    "Công báo": "452",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/07/2026",
+    "Ngày hiệu lực": "17/07/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "1306/QĐ-TTg",
+    "Trích yếu": "Phê duyệt Chiến lược văn hóa đối ngoại đến năm 2030, tầm nhìn đến năm 2045"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/452-47381.htm",
+  "cong_bao_title": "Công báo số 452 ngày 2026-07-30",
+  "files": [
+    {
+      "name": "2026_452_1306/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdAznpg9ghX-ZJMXB8hKtZxgcnLuztMvB9bFCOfvkheEEi1vOdunebSMqeggdrm51I796xnWMJkurvIfsZbaYTg~~&file_name=2026_452_1306%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470127/2026_452_1306-QĐ-TTg.docx",
+      "sha256": "c700ee383428bb12dbd03b9cfbeeef1e47c8bf203b907936a041b95e795d366a",
+      "bytes": 95295,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_452_1306/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdAznpg9ghX-ZJMXB8hKtZyf20bL2X2GdnLaq8kmgho86sRhvu7oA2ZclEtuUv-to8zxKQVBd5vmmatDfZTBsew~~&file_name=2026_452_1306%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

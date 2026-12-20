@@ -499,5 +499,7 @@ b) Thân huy hiệu: Hình sao vàng năm cánh dập nổi, đường kính đ�
 
 6. Thường trực Ủy ban Công tác đại biểu là cơ quan tham mưu, giúp Ủy ban Thường vụ Quốc hội về công tác thi đua, khen thưởng; chịu trách nhiệm chuẩn bị hiện vật khen thưởng; chủ trì, phối hợp với các cơ quan liên quan tham mưu, giúp Ủy ban Thường vụ Quốc hội hướng dẫn, kiểm tra, đôn đốc các cá nhân, tập thể thực hiện Nghị quyết này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 161/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 09 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

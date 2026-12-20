@@ -157,10 +157,20 @@
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
         "1. Bộ Thông tin và Truyền thông tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 81/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp Giấy phép kinh doanh dịch vụ viễn thông Mẫu số 02 Đơn đề nghị sửa đổi, bổ sung Giấy phép kinh doanh dịch vụ viễn thông Mẫu số 03 Đơn đề nghị gia hạn Giấy phép kinh doanh dịch vụ viễn thông Mẫu số 04 Kế hoạch kinh doanh trong 5 năm đầu tiên của (tên doanh nghiệp) Mẫu số 05 Kế hoạch kỹ thuật trong 5 năm đầu tiên của (tên doanh nghiệp) Mẫu số 06 Báo cáo tình hình thực hiện Giấy phép kinh doanh dịch vụ viễn thông Mẫu số 07 Cam kết thực hiện Giấy phép thiết lập mạng viễn thông công cộng Mẫu số 01 (TÊN DOANH NGHIỆP)",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 81/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị cấp Giấy phép kinh doanh dịch vụ viễn thông Mẫu số 02 Đơn đề nghị sửa đổi, bổ sung Giấy phép kinh doanh dịch vụ viễn thông Mẫu số 03 Đơn đề nghị gia hạn Giấy phép kinh doanh dịch vụ viễn thông Mẫu số 04 Kế hoạch kinh doanh trong 5 năm đầu tiên của (tên doanh nghiệp) Mẫu số 05 Kế hoạch kỹ thuật trong 5 năm đầu tiên của (tên doanh nghiệp) Mẫu số 06 Báo cáo tình hình thực hiện Giấy phép kinh doanh dịch vụ viễn thông Mẫu số 07 Cam kết thực hiện Giấy phép thiết lập mạng viễn thông công cộng Mẫu số 01 (TÊN DOANH NGHIỆP)",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:...........",
         "......, ngày..... tháng..... năm......",
@@ -451,10 +461,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "163/2024/NĐ-CP",
       "id": "congbao-43647"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

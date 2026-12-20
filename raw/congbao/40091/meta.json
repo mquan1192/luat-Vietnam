@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40091",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-11-2023-qd-ktnn-40091.htm",
+  "fetched_at": "2026-12-19T17:35:19.438043755Z",
+  "page_sha256": "dfecb08003f77afdd0b6dd8bc1d4b5c21aed82f63af5675a249d1e100349a22d",
+  "attrs": {
+    "Công báo": "1015 + 1016",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/09/2023",
+    "Ngày hiệu lực": "21/10/2023",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "11/2023/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định danh mục hồ sơ kiểm toán; chế độ nộp lưu, bảo quản, khai thác và hủy hồ sơ kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1015-1016-40089.htm",
+  "cong_bao_title": "Công báo số 1015 + 1016 ngày 2023-09-19",
+  "files": [
+    {
+      "name": "2023_1015 + 1016_11-2023-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5FBb7QIDDV4hIM-4AA1MFhAvPKrdZyzMtGRdB72v6tJF2zKQLmnnQ_RreDE0qWLIasPIzZwudQc8Ihk-NcYVFg~~&file_name=2023_1015+%2b+1016_11-2023-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2023_1015 + 1016_11-2023-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5FBb7QIDDV4hIM-4AA1MFj3sYE11UpALmtefG5wwyGdGEkTvwq491rHCiqUTue3FxMw2aNmsLOa3pZSWaqVBMQ~~&file_name=2023_1015+%2b+1016_11-2023-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/40091/2023_1015---1016_11-2023-QĐ-KTNN.doc",
+      "sha256": "5c138d752ee26e9989faa73716343e6d4a575a4b6737e7c7db1af541e4013968",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    }
+  ]
+}

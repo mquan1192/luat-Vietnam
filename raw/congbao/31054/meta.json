@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31054",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-12-2020-qd-ttg-31054.htm",
+  "fetched_at": "2026-12-19T17:43:58.890231760Z",
+  "page_sha256": "6261f1042470dbb92bef8984c0bd97c527a0a82e725bb335822cdabf553de01e",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/03/2020",
+    "Ngày hiệu lực": "15/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "12/2020/QĐ-TTg",
+    "Trích yếu": "thực hiện thí điểm ký quỹ đối với người lao động đi làm việc tại Hàn Quốc theo Chương trình cấp phép việc làm cho lao động nước ngoài của Hàn Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-31052.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2020-04-09",
+  "files": [
+    {
+      "name": "2020_353 + 354_12-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRva5NPB1Ypg-bwPVNIGevwEL9NtGXjszdYAFiNqpMtTPjJOq3aQeRGVofDwpOOhMBJlsLer1atYSCF87LkU_ZzQ~~&file_name=2020_353+%2b+354_12-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_353 + 354_12-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRva5NPB1Ypg-bwPVNIGevwD1KhD9urzlPSxELnRUcZq5pGOpqJ7Z75h9Q7aOWRiR4QmGeGtKSMWo4RXesC-EFhg~~&file_name=2020_353+%2b+354_12-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31054/2020_353---354_12-2020-QĐ-TTg.doc",
+      "sha256": "cc54215b1eb2298240831de1ccadfa2becb605a57e47979ce25eac3b4f8d2035",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

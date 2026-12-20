@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19096",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19096&classid=1",
+  "fetched_at": "2026-12-20T00:21:09.907362783Z",
+  "page_sha256": "48a3ea0a1413797a3a2781183b1f981ab7b0e605ce462141f8c4509d93805758",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "157/2006/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của Thanh tra Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "19615_nd157cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19615_nd157cp.doc",
+      "path": "raw/vanban/19096/19615_nd157cp.doc",
+      "sha256": "d3f92b6c7eb32f1267ac0be3ec2134cf08ae4bd28f89fe030c59574bd9b1b761",
+      "bytes": 74240,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94740",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94740&classid=1",
+  "fetched_at": "2026-12-19T23:58:10.210669350Z",
+  "page_sha256": "29db72d70dcc27787b23fd4007844530a77ed345f8bfe225371309c7975dec85",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "51/2010/NĐ-CP",
+    "Trích yếu": "Quy định về hóa đơn bán hàng hóa, cung ứng dịch vụ"
+  },
+  "files": [
+    {
+      "name": "99912_nd51cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/99912_nd51cp.doc",
+      "path": "raw/vanban/94740/99912_nd51cp.doc",
+      "sha256": "4db73ea20af52eb4cf2673c5ace5441b6bca49b08b8ff9f47b0008a3641c41dd",
+      "bytes": 203264,
+      "content_type": "application/msword"
+    }
+  ]
+}

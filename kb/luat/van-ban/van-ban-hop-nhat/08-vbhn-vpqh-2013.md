@@ -283,6 +283,8 @@ Viện trưởng Viện Nghiên cứu lập pháp quy định cụ thể về ch
 
 2. Thường trực Hội đồng dân tộc, Thường trực các Ủy ban, Trưởng các Ban và Chủ nhiệm Văn phòng Quốc hội chịu trách nhiệm thi hành Nghị quyết này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 Số: 08/VBHN-VPQH

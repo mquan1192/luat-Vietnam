@@ -176,5 +176,18 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "575/UBTVQH12"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2025/UBTVQH15",
+      "id": "congbao-44218"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

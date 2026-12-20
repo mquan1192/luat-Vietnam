@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "57598",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=57598&classid=1",
+  "fetched_at": "2026-12-20T00:10:04.445671529Z",
+  "page_sha256": "dcfdce1df682906749fcc7e29451b70684a6a55a7487e44689e1a0445028d3fe",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "17/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng"
+  },
+  "files": [
+    {
+      "name": "59537_nd17cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/59537_nd17cp.doc",
+      "path": "raw/vanban/57598/59537_nd17cp.doc",
+      "sha256": "73fe15cc74bd6d50674f39f00050ac9dfc1f034c0c4228b27fa32abebe5e1428",
+      "bytes": 188416,
+      "content_type": "application/msword"
+    }
+  ]
+}

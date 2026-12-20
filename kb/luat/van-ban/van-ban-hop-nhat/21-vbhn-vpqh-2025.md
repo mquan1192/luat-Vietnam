@@ -1392,5 +1392,7 @@ _21/VBHN-VPQH · Chương VI_
 
 Chính phủ quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 21/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

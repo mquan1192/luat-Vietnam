@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218884",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218884&classid=1",
+  "fetched_at": "2026-12-19T18:38:26.325711359Z",
+  "page_sha256": "9bfe5c00e0336e21b35262b733d4b9dee5ee315cd8d6debffe6dd4e489f6eccd",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/05/2026",
+    "Ngày hiệu lực": "01/08/2026",
+    "Người ký": "Nguyễn Văn Quảng",
+    "Số, ký hiệu": "12/2026/TT-TANDTC",
+    "Trích yếu": "Quy định về nội quy phiên tòa, phiên họp và việc ghi âm lời nói, ghi hình ảnh diễn biến phiên tòa, phiên họp"
+  },
+  "files": [
+    {
+      "name": "12-tandtc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/12-tandtc.pdf",
+      "path": "raw/vanban/218884/12-tandtc.pdf",
+      "sha256": "7e99718a745c514a706e4022ad4eba8babcc4d4a0164699372140583956dc4f2",
+      "bytes": 3153807,
+      "content_type": "application/pdf"
+    }
+  ]
+}

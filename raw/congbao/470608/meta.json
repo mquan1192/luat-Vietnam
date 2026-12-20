@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470608",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1875-qd-ttg-470608.htm",
+  "fetched_at": "2026-12-19T16:22:37.112569781Z",
+  "page_sha256": "0dafa6974dbbfb0036518c506cc079e293db8de7f1287c7f310a83cb533449c0",
+  "attrs": {
+    "Công báo": "543",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "30/09/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "1875/QĐ-TTg",
+    "Trích yếu": "Ban hành Khung kiến trúc an ninh Mạng quốc gia (Phiên bản 1.0)"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-47515.htm",
+  "cong_bao_title": "Công báo số 543 ngày 2026-10-12",
+  "files": [
+    {
+      "name": "2026_543_1875/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw8QwSIPpLCODfG7g7Eyn1EYJ1CVYT4hUS5CnfVWoGhwCs-DdGZzk39vh41KvCGbtjhC_5eBHrD9r0j6Y98d9dQQ~~&file_name=2026_543_1875%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/470608/2026_543_1875-QĐ-TTg.docx",
+      "sha256": "dc770005c70c203a831a61932bb5552f0fa447642f2ba74b7e03ad7efe0f96ba",
+      "bytes": 952646,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_543_1875/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw8QwSIPpLCODfG7g7Eyn1EUqmPNZYAGCyZ2qS9O3X_mGFbhDC0z9L9HK8WQbRNqGhcMCgSyhZZJ2L-fj13IStMQ~~&file_name=2026_543_1875%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

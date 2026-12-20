@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83706",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83706&classid=1",
+  "fetched_at": "2026-12-20T00:03:47.388363636Z",
+  "page_sha256": "24dda9504d0be5721051974daad405d8b4fd1d4a3c2e497b155b5b5483f46ffe",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "15/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 97/2006/NĐ-CP ngày 15 tháng 9 năm 2006 quy định việc áp dụng hình thức xử phạt trục xuất theo thủ tục hành chính"
+  },
+  "files": [
+    {
+      "name": "86404_nd15cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86404_nd15cp.doc",
+      "path": "raw/vanban/83706/86404_nd15cp.doc",
+      "sha256": "cf1c700d6e4a8495ee55f156e9d5a86928a214113b3e569e30935fad67635d67",
+      "bytes": 80384,
+      "content_type": "application/msword"
+    }
+  ]
+}

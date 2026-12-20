@@ -4517,5 +4517,7 @@ _15/VBHN-VPQH · Chương XVI_
 
 6. Chính phủ quy định chi tiết Điều này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 15/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 24 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

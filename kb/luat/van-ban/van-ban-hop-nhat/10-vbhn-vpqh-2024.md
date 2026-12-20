@@ -8374,5 +8374,7 @@ _10/VBHN-VPQH · Phần thứ chín_
 
 Chính phủ, Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao quy định chi tiết các điều, khoản được giao trong Bộ luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 10/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

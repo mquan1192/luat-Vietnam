@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36936",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2022-qd-ttg-36936.htm",
+  "fetched_at": "2026-12-19T17:39:02.755811479Z",
+  "page_sha256": "9f53cf5caa0332ee63fc2e87bfe028581165dd82446202e2d5d2eb010a70aa25",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/03/2022",
+    "Ngày hiệu lực": "19/05/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "05/2022/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 157/2007/QĐ-TTg ngày 27 tháng 9 năm 2007 của Thủ tướng Chính phủ về tín dụng đối với học sinh, sinh viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-36935.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2022-04-01",
+  "files": [
+    {
+      "name": "2022_283 + 284_05-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtC87AoSuzRR5c1ujuPjgse0MR-nqXsBXxMLk7Y2VtZRMDf2OxQISk5gFlD35D66XjAP1pytE_tshak_hn2bv_w~~&file_name=2022_283+%2b+284_05-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_283 + 284_05-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtC87AoSuzRR5c1ujuPjgsctwrFmhrJe3XIn9npYZVkQJ5WBt8bf6mpS_CpmDvCfbA1Fg1hMNQygtoq1Sxgd8Vw~~&file_name=2022_283+%2b+284_05-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/36936/2022_283---284_05-2022-QĐ-TTg.doc",
+      "sha256": "21aa237f2b2af896fa311cdaab12be956c789681e784fb3803664341d6cadf31",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

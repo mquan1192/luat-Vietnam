@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "220388",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220388&classid=1",
+  "fetched_at": "2026-12-19T16:44:24.677312787Z",
+  "page_sha256": "84262d641802b4353549fb95eb779bfe00923d43b019f8d5606776b5738a5d96",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/11/2026",
+    "Ngày hiệu lực": "11/01/2027",
+    "Người ký": "Nguyễn Hoàng Hiệp",
+    "Số, ký hiệu": "59/2026/TT-BNNMT",
+    "Trích yếu": "Hướng dẫn thống kê, đánh giá thiệt hại do thiên tai gây ra"
+  },
+  "files": [
+    {
+      "name": "59-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/59-bnnmt.signed.pdf",
+      "path": "raw/vanban/220388/59-bnnmt.signed.pdf",
+      "sha256": "a4c5ac0f1eb06b9577c4f1a483600e867e95b860c70fc2d07ff7f004b1bbcb62",
+      "bytes": 1977293,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "59-bnnmt-pl1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/59-bnnmt-pl1.pdf",
+      "path": "raw/vanban/220388/59-bnnmt-pl1.pdf",
+      "sha256": "6b032e9f6d5efd1514724f047e426ef63c25ebeb5e4dc36da213f3d32e028cb1",
+      "bytes": 2040349,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "59-bnnmt-pl2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/59-bnnmt-pl2.pdf",
+      "path": "raw/vanban/220388/59-bnnmt-pl2.pdf",
+      "sha256": "0caa381581c24ac60ee666c39af3efb51e36802a869b37f957f19d8a2aea9831",
+      "bytes": 2375788,
+      "content_type": "application/pdf"
+    }
+  ]
+}

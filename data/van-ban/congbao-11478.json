@@ -210,7 +210,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2012 và thay thế Nghị định số 94-CP ngày 25 tháng 8 năm 1994 của Chính phủ quy định chi tiết thi hành Pháp lệnh về thuế nhà, đất và Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh về thuế nhà, đất.",
         "2. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -226,6 +231,13 @@
       "loai": "huong_dan",
       "so_ky_hieu": "48/2010/QH12",
       "id": "congbao-2956"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
     }
   ],
   "tinh_trang": "con_hieu_luc"

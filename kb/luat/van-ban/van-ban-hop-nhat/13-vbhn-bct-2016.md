@@ -48,6 +48,21 @@ linh_vuc: ["Tài chính, thuế, ngân hàng", "Đất đai, xây dựng, giao t
   - Điều 12. Trách nhiệm của Bên mua
   - Điều 13. Trách nhiệm của các đơn vị điện lực khác
   - Điều 14. Hiệu lực thi hành3
+- **Phụ lục I. BIỂU GIÁ CHI PHÍ TRÁNH ĐƯỢC (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương) Bảng 1. Biểu giá chi phí tránh được Mùa khô Mùa mưa Phần Giờ Giờ Giờ Giờ Giờ Giờ điện cao bình thấp cao bình thấp năng điểm thường điểm điểm thường điểm dư Thành phần giá I. Giá điện năng tránh được Chi phí điện năng phát điện tránh được**
+- **Phụ lục II. PHƯƠNG PHÁP TÍNH TOÁN BIỂU GIÁ CHI PHÍ TRÁNH ĐƯỢC (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương)**
+- **Phụ lục III. PHƯƠNG PHÁP TÍNH TOÁN TỔN THẤT TRÊN ĐƯỜNG DÂY TRONG TRƯỜNG HỢP ĐIỂM ĐO ĐẾM KHÔNG TRÙNG VỚI ĐIỂM ĐẤU NỐI (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương)**
+- **Phụ lục IV. HỢP ĐỒNG MUA BÁN ĐIỆN MẪU ÁP DỤNG BIỂU GIÁ CHI PHÍ TRÁNH ĐƯỢC (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương) MỤC LỤC**
+- **Phụ lục A. Biểu giá mua bán điện**
+- **Phụ lục B. Thông số kỹ thuật của nhà máy điện**
+- **Phụ lục C. Yêu cầu đấu nối hệ thống**
+- **Phụ lục D. Yêu cầu trước ngày vận hành thương mại**
+- **Phụ lục. Đ: Thỏa thuận khác**
+- **Phụ lục A. BIỂU GIÁ MUA BÁN ĐIỆN (Được Cục Điều tiết điện lực công bố hàng năm)**
+- **Phụ lục B. THÔNG SỐ KỸ THUẬT CỦA NHÀ MÁY ĐIỆN Phần A. Các thông số chung**
+- **Phụ lục C. THỎA THUẬN ĐẤU NỐI HỆ THỐNG (Được áp dụng riêng lẻ cho từng dự án phụ thuộc vào đặc điểm kỹ thuật của dự án, bao gồm sơ đồ một sợi của thiết bị đấu nối, liệt kê đặc điểm của hệ thống đo đếm, điện áp và các yêu cầu đấu nối)**
+- **Phụ lục D. THỎA THUẬN ĐO ĐẾM**
+- **Phụ lục. Đ YÊU CẦU TRƯỚC NGÀY VẬN HÀNH THƯƠNG MẠI (Cam kết ngày vận hành thương mại, thỏa thuận các thủ tục chạy thử, nghiệm thu và đưa nhà máy vào vận hành thương mại…)**
+- **Phụ lục E. THỎA THUẬN KHÁC**
 
 ## Toàn văn
 
@@ -347,6 +362,8 @@ c) Sau khi nhà máy thủy điện tiếp theo trong cụm thủy điện bậc
 
 3. Trong quá trình thực hiện, nếu phát sinh vướng mắc, đơn vị có liên quan có trách nhiệm phản ánh về Bộ Công Thương để bổ sung, sửa đổi cho phù hợp./.
 
+### Phần cuối
+
 BỘ CÔNG THƯƠNG
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
@@ -355,7 +372,7 @@ Số: 13/VBHN-BCT Hà Nội, ngày 26 tháng 7 năm 2016 BỘ TRƯỞNG Trần T
 
 3. Trong quá trình thực hiện Thông tư này, nếu có vấn đề vướng mắc các đơn vị có liên quan có trách nhiệm báo cáo Cục Điều tiết điện lực để nghiên cứu, đề xuất, trình Bộ Công Thương sửa đổi, bổ sung Thông tư cho phù hợp”.
 
-Phụ lục I BIỂU GIÁ CHI PHÍ TRÁNH ĐƯỢC (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương) Bảng 1. Biểu giá chi phí tránh được Mùa khô Mùa mưa Phần Giờ Giờ Giờ Giờ Giờ Giờ điện cao bình thấp cao bình thấp năng điểm thường điểm điểm thường điểm dư Thành phần giá I. Giá điện năng tránh được Chi phí điện năng phát điện tránh được
+### Phụ lục I. BIỂU GIÁ CHI PHÍ TRÁNH ĐƯỢC (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương) Bảng 1. Biểu giá chi phí tránh được Mùa khô Mùa mưa Phần Giờ Giờ Giờ Giờ Giờ Giờ điện cao bình thấp cao bình thấp năng điểm thường điểm điểm thường điểm dư Thành phần giá I. Giá điện năng tránh được Chi phí điện năng phát điện tránh được
 
 X
 
@@ -417,7 +434,7 @@ Bảng 2. Biểu giá trần và giá sàn khi áp dụng cơ chế chia sẻ r�
 
 - Trong đó, k là thời hạn áp dụng cơ chế chia sẻ rủi ro tính theo năm, kể từ năm ký hợp đồng mua bán điện (không quá 12 năm).
 
-Phụ lục II PHƯƠNG PHÁP TÍNH TOÁN BIỂU GIÁ CHI PHÍ TRÁNH ĐƯỢC (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương)
+### Phụ lục II. PHƯƠNG PHÁP TÍNH TOÁN BIỂU GIÁ CHI PHÍ TRÁNH ĐƯỢC (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương)
 
 1. Chi phí điện năng tránh được Các bước tính chi phí điện năng tránh được như sau:
 
@@ -541,7 +558,7 @@ Giá công suất phát điện tránh được (đồng/kWh) xác định theo 
 
 Chi phí công suất phát điện tránh được [đồng/kWh] = AGC*/hd.
 
-Phụ lục III PHƯƠNG PHÁP TÍNH TOÁN TỔN THẤT TRÊN ĐƯỜNG DÂY TRONG TRƯỜNG HỢP ĐIỂM ĐO ĐẾM KHÔNG TRÙNG VỚI ĐIỂM ĐẤU NỐI (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương)
+### Phụ lục III. PHƯƠNG PHÁP TÍNH TOÁN TỔN THẤT TRÊN ĐƯỜNG DÂY TRONG TRƯỜNG HỢP ĐIỂM ĐO ĐẾM KHÔNG TRÙNG VỚI ĐIỂM ĐẤU NỐI (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương)
 
 1. Trường hợp điểm đo đếm khác với điểm đấu nối và khi các bên không có thỏa thuận khác, thì lượng điện năng Bên mua nhận tại điểm đấu nối (đo bằng kWh) trong giai đoạn lập hóa đơn sẽ được điều chỉnh theo hệ số tổn thất trung bình, được tính theo các công thức dưới đây.
 
@@ -579,7 +596,7 @@ X L = X (1 − L − T )
 
 5. Các giá trị của hệ số tổn thất có thể tính toán theo các công thức trên hoặc có thể theo thỏa thuận khác, các hệ số này được quy định trong Hợp đồng mua bán điện.
 
-Phụ lục IV HỢP ĐỒNG MUA BÁN ĐIỆN MẪU ÁP DỤNG BIỂU GIÁ CHI PHÍ TRÁNH ĐƯỢC (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương) MỤC LỤC
+### Phụ lục IV. HỢP ĐỒNG MUA BÁN ĐIỆN MẪU ÁP DỤNG BIỂU GIÁ CHI PHÍ TRÁNH ĐƯỢC (Ban hành kèm theo Thông tư số 32/2014/TT-BCT ngày 09 tháng 10 năm 2014 của Bộ trưởng Bộ Công Thương) MỤC LỤC
 
 Điều 1. Định nghĩa
 
@@ -603,15 +620,15 @@ Phụ lục IV HỢP ĐỒNG MUA BÁN ĐIỆN MẪU ÁP DỤNG BIỂU GIÁ CHI P
 
 Điều 11. Cam kết thực hiện
 
-Phụ lục A: Biểu giá mua bán điện
+### Phụ lục A. Biểu giá mua bán điện
 
-Phụ lục B: Thông số kỹ thuật của nhà máy điện
+### Phụ lục B. Thông số kỹ thuật của nhà máy điện
 
-Phụ lục C: Yêu cầu đấu nối hệ thống
+### Phụ lục C. Yêu cầu đấu nối hệ thống
 
-Phụ lục D: Yêu cầu trước ngày vận hành thương mại
+### Phụ lục D. Yêu cầu trước ngày vận hành thương mại
 
-Phụ lục Đ: Thỏa thuận khác
+### Phụ lục. Đ: Thỏa thuận khác
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1009,9 +1026,9 @@ Hợp đồng này được lập thành 09 bản có giá trị như nhau, mỗ
 
 (Chức danh) (Đóng dấu và chữ ký) (Đóng dấu và chữ ký) (Họ tên đầy đủ) (Họ tên đầy đủ)
 
-Phụ lục A BIỂU GIÁ MUA BÁN ĐIỆN (Được Cục Điều tiết điện lực công bố hàng năm)
+### Phụ lục A. BIỂU GIÁ MUA BÁN ĐIỆN (Được Cục Điều tiết điện lực công bố hàng năm)
 
-Phụ lục B THÔNG SỐ KỸ THUẬT CỦA NHÀ MÁY ĐIỆN Phần A. Các thông số chung
+### Phụ lục B. THÔNG SỐ KỸ THUẬT CỦA NHÀ MÁY ĐIỆN Phần A. Các thông số chung
 
 1. Tên nhà máy điện:______________________________________________
 
@@ -1047,10 +1064,10 @@ Phụ lục B THÔNG SỐ KỸ THUẬT CỦA NHÀ MÁY ĐIỆN Phần A. Các th
 
 6. Thời gian không có lưu lượng về/nhiên liệu:__________________________
 
-Phụ lục C THỎA THUẬN ĐẤU NỐI HỆ THỐNG (Được áp dụng riêng lẻ cho từng dự án phụ thuộc vào đặc điểm kỹ thuật của dự án, bao gồm sơ đồ một sợi của thiết bị đấu nối, liệt kê đặc điểm của hệ thống đo đếm, điện áp và các yêu cầu đấu nối)
+### Phụ lục C. THỎA THUẬN ĐẤU NỐI HỆ THỐNG (Được áp dụng riêng lẻ cho từng dự án phụ thuộc vào đặc điểm kỹ thuật của dự án, bao gồm sơ đồ một sợi của thiết bị đấu nối, liệt kê đặc điểm của hệ thống đo đếm, điện áp và các yêu cầu đấu nối)
 
-Phụ lục D THỎA THUẬN ĐO ĐẾM
+### Phụ lục D. THỎA THUẬN ĐO ĐẾM
 
-Phụ lục Đ YÊU CẦU TRƯỚC NGÀY VẬN HÀNH THƯƠNG MẠI (Cam kết ngày vận hành thương mại, thỏa thuận các thủ tục chạy thử, nghiệm thu và đưa nhà máy vào vận hành thương mại…)
+### Phụ lục. Đ YÊU CẦU TRƯỚC NGÀY VẬN HÀNH THƯƠNG MẠI (Cam kết ngày vận hành thương mại, thỏa thuận các thủ tục chạy thử, nghiệm thu và đưa nhà máy vào vận hành thương mại…)
 
-Phụ lục E THỎA THUẬN KHÁC
+### Phụ lục E. THỎA THUẬN KHÁC

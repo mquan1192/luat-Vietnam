@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31519",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-2020-qd-ttg-31519.htm",
+  "fetched_at": "2026-12-19T17:43:19.436393617Z",
+  "page_sha256": "91b1fe790b7ceb53b24355704b4c11f54b3e6c65f414125484a5ec16e622b6b3",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/06/2020",
+    "Ngày hiệu lực": "27/03/2017",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "19/2020/QĐ-TTg",
+    "Trích yếu": "về việc thu phí dịch vụ sử dụng đường bộ theo hình thức điện tử không dừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-31518.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2020-06-28",
+  "files": [
+    {
+      "name": "2020_655 + 656_19-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREvdIYT-deyIlu6sxk7jYz_vdQusWYikFQ-D069LKEkBVgf9Z3tkmMbY3WV9gjx8usxdT4IgipPKbOdVJz355jA~~&file_name=2020_655+%2b+656_19-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_655 + 656_19-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREvdIYT-deyIlu6sxk7jYzxOVM4YS_Em2DgO-YFJnHcGVFvc4E3vCl_eoedoU8XvFWnc_pGCJPw1uKhImEwMUIg~~&file_name=2020_655+%2b+656_19-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31519/2020_655---656_19-2020-QĐ-TTg.doc",
+      "sha256": "83a196cef21566958de7195c13eca4782f4b9e9bad1ff8171bf8fa1af7bc42b7",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

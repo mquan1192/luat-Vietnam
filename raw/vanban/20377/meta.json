@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20377",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20377&classid=1",
+  "fetched_at": "2026-12-20T00:19:59.926550573Z",
+  "page_sha256": "db478e20446a059dd979a962aec9a6f9235302305fbb4a17360eb3251ef2b593",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "08/2007/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Long An"
+  },
+  "files": [
+    {
+      "name": "20996_nq8cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/20996_nq8cp.doc",
+      "path": "raw/vanban/20377/20996_nq8cp.doc",
+      "sha256": "62aee46367923eaac505ac769849d9c56313e2d8a8d242d1963dcb75296bf914",
+      "bytes": 339968,
+      "content_type": "application/msword"
+    }
+  ]
+}

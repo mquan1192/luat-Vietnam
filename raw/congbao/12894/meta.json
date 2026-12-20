@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12894",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-55-2011-qd-ttg-12894.htm",
+  "fetched_at": "2026-12-19T18:04:53.997718265Z",
+  "page_sha256": "c9c0854121185fc3e4fd4344985d1df637f1c6057020bf32f80f872fd732421c",
+  "attrs": {
+    "Công báo": "541+ 542",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/10/2011",
+    "Ngày hiệu lực": "01/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "55/2011/QĐ-TTg",
+    "Trích yếu": "về danh mục doanh nghiệp cung cấp dịch vụ viễn thông có hạ tầng mạng do Nhà nước nắm cổ phần, vốn góp chi phối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/541-542-12891.htm",
+  "cong_bao_title": "Công báo số 541+ 542 ngày 2011-10-29",
+  "files": [
+    {
+      "name": "2011_541+ 542-55_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRohgn9mbMO51uhUyuuBCSbG7y6UQMKd9G9Uu8WhQk9OVzxeIPLLcccGWeaINfqBUjWAz5ok8njz6zeyStwjgxVg~~&file_name=2011_541%2b+542-55_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12894/2011_541--542-55_2011_QĐ-TTg.pdf",
+      "sha256": "13e1e6cc5c04d2c4894e131d3f0ee5fa32a694eafc9febec6eeec4c6d53331d9",
+      "bytes": 206921,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

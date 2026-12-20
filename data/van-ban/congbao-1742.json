@@ -96,7 +96,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 9 năm 2013.",
         "2. Bãi bỏ việc trợ cấp, miễn, giảm học phí cho các đối tượng quy định tại Điểm đ Khoản 3 Điều 33 của Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giáo dục.",
-        "3. Bãi bỏ Khoản 2 Điều 2 Quyết định số 82/2005/QĐ-TTg ngày 18 tháng 4 năm 2005 của Thủ tướng Chính phủ về chế độ ưu đãi đối với học sinh, sinh viên các bộ môn nghệ thuật truyền thống và đặc thù trong các trường văn hóa - nghệ thuật./.",
+        "3. Bãi bỏ Khoản 2 Điều 2 Quyết định số 82/2005/QĐ-TTg ngày 18 tháng 4 năm 2005 của Thủ tướng Chính phủ về chế độ ưu đãi đối với học sinh, sinh viên các bộ môn nghệ thuật truyền thống và đặc thù trong các trường văn hóa - nghệ thuật./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -118,7 +123,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "49/2010/NĐ-CP"
+      "so_ky_hieu": "49/2010/NĐ-CP",
+      "id": "vanban-94653"
     }
   ],
   "bi_tac_dong": [

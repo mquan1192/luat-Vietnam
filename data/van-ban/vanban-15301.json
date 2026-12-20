@@ -1609,7 +1609,12 @@
       "tieu_de": "Trách nhiệm thi hành Nghị định",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "N¬i nhËn: Phan Văn Khải - đã ký",
@@ -1640,7 +1645,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "31/2001/NĐ-CP",
       "id": "vanban-9285"
     }
@@ -1655,6 +1660,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "75/2010/NĐ-CP",
       "id": "congbao-1048"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "38/2021/NĐ-CP",
+      "id": "congbao-33559"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

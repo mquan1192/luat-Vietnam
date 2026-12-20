@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30415",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30415&classid=1",
+  "fetched_at": "2026-12-20T00:14:54.147829280Z",
+  "page_sha256": "0e474bbf66f6e314f53b52414d725e82c4a1d4e6b3d952d513d5d7a29c40cbef",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "114/2007/NĐ-CP",
+    "Trích yếu": "Quy định chế độ phụ cấp đối với cán bộ, viên chức làm việc tại các cơ sở quản lý người nghiện ma tuý, người bán dâm và người sau cai nghiện ma tuý"
+  },
+  "files": [
+    {
+      "name": "31554_nd114cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31554_nd114cp.doc",
+      "path": "raw/vanban/30415/31554_nd114cp.doc",
+      "sha256": "eb47a0101d8b3d35fddb4a731f018aed67c936a6da16f497ea0cb50b2987a93f",
+      "bytes": 68608,
+      "content_type": "application/msword"
+    }
+  ]
+}

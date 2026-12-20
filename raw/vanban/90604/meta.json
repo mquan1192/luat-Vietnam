@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90604",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90604&classid=1",
+  "fetched_at": "2026-12-20T00:01:41.274165273Z",
+  "page_sha256": "b5af1fffe6c1c5b9aa6e559eeef9cc172cec9d9732dbc415b67c3eb4a89833d1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/09/2009",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "76/2009/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều của Nghị định số 204/2004/NĐ-CP ngày 14 tháng 12 năm 2004 của Chính phủ về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang"
+  },
+  "files": [
+    {
+      "name": "94365_nd76cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/09/94365_nd76cp.doc",
+      "path": "raw/vanban/90604/94365_nd76cp.doc",
+      "sha256": "3523b0f5fc09bf1e26f58795ae4dbf7b3e89bedd89af75da778febdb379de011",
+      "bytes": 62976,
+      "content_type": "application/msword"
+    }
+  ]
+}

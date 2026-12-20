@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198561",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198561&classid=1",
+  "fetched_at": "2026-12-19T18:17:08.928971777Z",
+  "page_sha256": "9a5becaf2ba957dbe5ac2b1c38e5062b48819e02a573c332bde81159637ef998",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2019",
+    "Ngày hiệu lực": "16/01/2020",
+    "Người ký": "Ngô Xuân Lịch",
+    "Số, ký hiệu": "177/2019/TT-BQP",
+    "Trích yếu": "Quy định tiêu chuẩn, điều kiện, trình tự, thủ tục bổ nhiệm, miễn nhiệm, cách chức và mẫu Giấy chứng nhận Cảnh sát viên, Trinh sát viên của Cảnh sát biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "177-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/177-bqp.signed.pdf",
+      "path": "raw/vanban/198561/177-bqp.signed.pdf",
+      "sha256": "39b037ef7a56578432c4456191f69d1e3aab82bf6485722ec8322ccb7e43c954",
+      "bytes": 878995,
+      "content_type": "application/pdf"
+    }
+  ]
+}

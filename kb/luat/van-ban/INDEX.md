@@ -5,19 +5,19 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | Loại | Số văn bản |
 |---|---|
 | [Chỉ thị](#chi-thi) | 274 |
-| [Công văn](#cong-van) | 15 |
+| [Công văn](#cong-van) | 17 |
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
-| [Luật](#luat) | 581 |
+| [Luật](#luat) | 605 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2191 |
-| [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 5 |
-| [Nghị định](#nghi-dinh) | 3679 |
+| [Nghị quyết](#nghi-quyet) | 2298 |
+| [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 6 |
+| [Nghị định](#nghi-dinh) | 4228 |
 | [Pháp lệnh](#phap-lenh) | 25 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
-| [Thông tư](#thong-tu) | 8 |
+| [Thông tư](#thong-tu) | 9 |
 | [Văn bản hợp nhất](#van-ban-hop-nhat) | 730 |
 | [Đính chính](#dinh-chinh) | 5 |
 
@@ -319,6 +319,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [2224/BYT-TCDS](cong-van/2224-byt-tcds-2011.md) | 26/04/2011 | 26/04/2011 | BỘ Y TẾ | về việc đính chính Thông tư số 10/2011/TT-BYT. |
 | [2103/BNN-VP](cong-van/2103-bnn-vp-2011.md) | 19/04/2011 | 19/04/2011 | BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN | về việc đính chính ngày, tháng trích dẫn văn bản. |
 | [9231/BKH-QLĐT](cong-van/9231-bkh-qldt-2010.md) | 27/12/2010 | 27/12/2010 | BỘ KẾ HOẠCH VÀ ĐẦU TƯ | về việc đính chính Thông tư liên tịch số 20/2010/TTLT-BKH-BTC. |
+| [155/TTR-CP](cong-van/155-ttr-cp-2006.md) | 22/11/2006 |  | Chính phủ | Về kết quả đàm phán gia nhập Tổ chức Thương mại thế giới và phê chuẩn Nghị định thư gia nhập Hiệp định thành lập Tổ chức Thương mại thế giới |
+| [150/TTR-CP](cong-van/150-ttr-cp-2006.md) | 15/11/2006 |  | Chính phủ | Về kết quả đàm phán gia nhập Tổ chức Thương mại thế giới và phê chuẩn Nghị định thư gia nhập Hiệp định thành lập Tổ chức Thương mại thế giới |
 
 ## Công điện
 
@@ -345,13 +347,36 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [44/2026/QH16](luat/44-2026-qh16.md) | 21/11/2026 | 01/06/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Điện lực |
+| [45/2026/QH16](luat/45-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Tài nguyên, môi trường biển và hải đảo |
+| [46/2026/QH16](luat/46-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Bảo vệ môi trường |
+| [47/2026/QH16](luat/47-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Đất đai |
+| [48/2026/QH16](luat/48-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Kinh doanh bất động sản |
+| [49/2026/QH16](luat/49-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật Trưng mua, trưng dụng tài sản |
 | [50/2026/QH16](luat/50-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Bộ luật Tố tụng hình sự |
 | [51/2026/QH16](luat/51-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Thể dục, thể thao, Luật Du lịch, Luật Thư viện, Luật Điện ảnh, Luật Di sản văn hóa, Luật Quảng cáo, Luật Báo chí |
+| [52/2026/QH16](luat/52-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm |
 | [53/2026/QH16](luat/53-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội |
+| [54/2026/QH16](luat/54-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Trẻ em, Luật Người khuyết tật, Luật Khám bệnh, chữa bệnh, Luật Dược, Luật Người cao tuổi và Luật Bảo hiểm y tế |
+| [55/2026/QH16](luat/55-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống tác hại của thuốc lá |
 | [56/2026/QH16](luat/56-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Nhà ở |
+| [57/2026/QH16](luat/57-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động |
+| [58/2026/QH16](luat/58-2026-qh16.md) | 21/11/2026 | 01/01/2028 | Quốc hội | Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác |
 | [60/2026/QH16](luat/60-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật Đấu thầu |
 | [61/2026/QH16](luat/61-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ |
 | [62/2026/QH16](luat/62-2026-qh16.md) | 21/11/2026 | 01/01/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập |
+| [30/2026/QH16](luat/30-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Luật sư |
+| [31/2026/QH16](luat/31-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Nuôi con nuôi |
+| [32/2026/QH16](luat/32-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Văn bản quy phạm pháp luật |
+| [37/2026/QH16](luat/37-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Thỏa thuận quốc tế |
+| [39/2026/QH16](luat/39-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật An ninh dữ liệu |
+| [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 |  | Quốc hội | Luật Xử lý vi phạm hành chính |
+| [41/2026/QH16](luat/41-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật Bảo vệ công trình quan trọng liên quan đến an ninh quốc gia |
+| [42/2026/QH16](luat/42-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ |
+| [43/2026/QH16](luat/43-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật Định danh và xác thực điện tử |
+| [25/2026/QH16](luat/25-2026-qh16.md) | 13/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đo lường |
+| [26/2026/QH16](luat/26-2026-qh16.md) | 13/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán |
+| [27/2026/QH16](luat/27-2026-qh16.md) | 13/11/2026 | 01/07/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng |
 | [16/2026/QH16](luat/16-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Hòa giải ở cơ sở |
 | [17/2026/QH16](luat/17-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Xuất bản |
 | [18/2026/QH16](luat/18-2026-qh16.md) | 24/08/2026 | 01/10/2026 | QUỐC HỘI | Luật Phát triển đô thị |
@@ -361,6 +386,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [22/2026/QH16](luat/22-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
 | [23/2026/QH16](luat/23-2026-qh16.md) | 24/08/2026 | 01/12/2026 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Ngân hàng Nhà nước Việt Nam, Luật Phòng, chống rửa tiền và Luật Các tổ chức tín dụng |
 | [24/2026/QH16](luat/24-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Đầu tư |
+| [34/2026/QH16](luat/34-2026-qh16.md) | 24/08/2026 | 01/01/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư |
 | [10/2026/QH16](luat/10-2026-qh16.md) | 23/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Dầu khí |
 | [11/2026/QH16](luat/11-2026-qh16.md) | 23/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Hải quan |
 | [12/2026/QH16](luat/12-2026-qh16.md) | 23/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Phổ biến, giáo dục pháp luật |
@@ -937,24 +963,20 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [49/2026/NQ-CP](nghi-quyet/49-2026-nq-cp.md) | 16/12/2026 | 16/12/2026 | Chính phủ | Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào |
+| [418/NQ-CP](nghi-quyet/418-nq-cp-2026.md) | 04/12/2026 |  | CHÍNH PHỦ | Phiên họp Chính phủ thường kỳ tháng 11 năm 2026 (trực tuyến với địa phương) |
+| [25/2026/UBTVQH16](nghi-quyet/25-2026-ubtvqh16.md) | 25/11/2026 | 25/11/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số nội dung của Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30 tháng 9 năm 2004 của Ủy ban Thường vụ Quốc hội về việc phê chuẩn bảng lương chức vụ, bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước; bảng lương chuyên môn, nghiệp vụ ngành Tòa án, ngành Kiểm sát đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 823/2009/UBTVQH12, Nghị quyết số 888NQ/2010/UBTVQH12, Nghị quyết số 973/2015/UBTVQH13, Nghị quyết số 1212/2016/UBTVQH13, Nghị quyết số 66/2025/UBTVQH15 và Nghị quyết số 122/2026/UBTVQH15 |
 | [404/NQ-CP](nghi-quyet/404-nq-cp-2026.md) | 23/11/2026 | 23/11/2026 | CHÍNH PHỦ | Về việc chuyển giao, sắp xếp các đơn vị sự nghiệp công lập đang tạm giao Tập đoàn Dệt may Việt Nam quản lý |
 | [402/NQ-CP](nghi-quyet/402-nq-cp-2026.md) | 21/11/2026 | 21/11/2026 | CHÍNH PHỦ | Chương trình hành động của Chính phủ thực hiện Nghị quyết số 81/2023/QH15 ngày 09 tháng 01 năm 2023 của Quốc hội về Quy hoạch tổng thể quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050 và Nghị quyết số 252/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của Nghị quyết số 81/2023/QH15 |
 | [403/NQ-CP](nghi-quyet/403-nq-cp-2026.md) | 21/11/2026 | 21/11/2026 | CHÍNH PHỦ | Ban hành Kế hoạch tổng thể quản trị xuất siêu và phòng tránh các rủi ro trong hoạt động thương mại quốc tế giai đoạn 2026–2030 |
-| [55/2026/QH16](nghi-quyet/55-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chất vấn tại Kỳ họp thứ 2, Quốc hội khóa XVI |
-| [57/2026/QH16](nghi-quyet/57-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Quảng Ngãi - Kon Tum |
-| [58/2026/QH16](nghi-quyet/58-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Mộc Châu - Sơn La - Điện Biên, địa phận tỉnh Sơn La |
 | [59/2026/QH16](nghi-quyet/59-2026-qh16.md) | 21/11/2026 | 01/01/2027 | Quốc hội | Về một số cơ chế, chính sách đặc thù phát triển du lịch Việt Nam |
 | [63/2026/QH16](nghi-quyet/63-2026-qh16.md) | 21/11/2026 | 21/11/2026 | Quốc hội | Về chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp để tháo gỡ khó khăn cho người nộp thuế |
 | [64/2026/QH16](nghi-quyet/64-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Kỳ họp thứ 2, Quốc hội khóa XVI |
-| [54/2026/QH16](nghi-quyet/54-2026-qh16.md) | 20/11/2026 | 03/12/2026 | Quốc hội | Về việc thi hành Bộ luật Hình sự số 36/2026/QH16 |
-| [52/2026/QH16](nghi-quyet/52-2026-qh16.md) | 13/11/2026 | 13/11/2026 | Quốc hội | Cho thôi làm nhiệm vụ đại biểu Quốc hội khóa XVI đối với ông Hồ Sỹ Hùng |
+| [24/2026/UBTVQH16](nghi-quyet/24-2026-ubtvqh16.md) | 11/11/2026 | 11/11/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Nghị quyết về nhiệm vụ, quyền hạn cụ thể và cơ cấu tổ chức của Hội đồng Dân tộc, các Ủy ban của Quốc hội |
 | [48/2026/NQ-CP](nghi-quyet/48-2026-nq-cp.md) | 11/11/2026 | 11/11/2026 | CHÍNH PHỦ | Tiếp tục kéo dài hỗ trợ mức đóng bảo hiểm y tế đối với người dân tộc thiểu số đang sinh sống tại địa bàn các xã khu vực II, khu vực III, thôn đặc biệt khó khăn thuộc vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2016-2020 mà các xã này không còn trong danh sách của giai đoạn 2021-2025 |
 | [46/2026/NQ-CP](nghi-quyet/46-2026-nq-cp.md) | 10/11/2026 | 25/12/2026 | CHÍNH PHỦ | Về việc chia cổ tức của Tổng công ty Hàng hải Việt Nam - CTCP |
 | [47/2026/NQ-CP](nghi-quyet/47-2026-nq-cp.md) | 10/11/2026 | 10/11/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung Nghị quyết số 16/2026/NQ-CP ngày 07 tháng 4 năm 2026 của Chính phủ quy định về cơ chế, chính sách tháo gỡ khó khăn, vướng mắc đối với dự án đầu tư theo hình thức Xây dựng - Chuyển giao |
 | [358/NQ-CP](nghi-quyet/358-nq-cp-2026.md) | 09/11/2026 | 09/11/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 27-NQ/TW ngày 28 tháng 8 năm 2026 của Bộ Chính trị về phát triển các vùng và tổ chức không gian phát triển quốc gia trong giai đoạn mới |
-| [48/2026/QH16](nghi-quyet/48-2026-qh16.md) | 09/11/2026 |  | Quốc hội | Về dự toán ngân sách nhà nước năm 2027 |
-| [49/2026/QH16](nghi-quyet/49-2026-qh16.md) | 09/11/2026 |  | Quốc hội | Về phân bổ ngân sách trung ương năm 2027 |
-| [47/2026/QH16](nghi-quyet/47-2026-qh16.md) | 07/11/2026 |  | Quốc hội | Về Kế hoạch phát triển kinh tế - xã hội năm 2027 |
 | [353/NQ-CP](nghi-quyet/353-nq-cp-2026.md) | 06/11/2026 |  | CHÍNH PHỦ | Phiên họp Chính phủ thường kỳ tháng 10 năm 2026 |
 | [45/2026/NQ-CP](nghi-quyet/45-2026-nq-cp.md) | 31/10/2026 | 01/11/2026 | CHÍNH PHỦ | Ban hành quy định về thuế tiêu thụ đặc biệt đối với xăng |
 | [44/2026/NQ-CP](nghi-quyet/44-2026-nq-cp.md) | 30/10/2026 | 30/10/2026 | CHÍNH PHỦ | Về giải pháp tháo gỡ khó khăn trong triển khai hợp đồng lao động điện tử theo quy định tại Nghị định số 337/2025/NĐ-CP ngày 24 tháng 12 năm 2025 của Chính phủ |
@@ -967,6 +989,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [42/2026/NQ-CP](nghi-quyet/42-2026-nq-cp.md) | 26/09/2026 | 26/09/2026 | CHÍNH PHỦ | Về xác định cơ sở giáo dục nghề nghiệp công lập thuộc lĩnh vực đặc thù phục vụ sắp xếp, tổ chức lại |
 | [280/NQ-CP](nghi-quyet/280-nq-cp-2026.md) | 22/09/2026 | 22/09/2026 | CHÍNH PHỦ | Ban hành Kế hoạch hành động của Chính phủ thực hiện Nghị quyết số 10-NQ/TW ngày 08 tháng 6 năm 2026 của Bộ Chính trị về phát triển kinh tế có vốn đầu tư nước ngoài |
 | [282/NQ-CP](nghi-quyet/282-nq-cp-2026.md) | 22/09/2026 | 22/09/2026 | CHÍNH PHỦ | Ban hành Kế hoạch hành động của Chính phủ thực hiện Kết luận số 51-KL/TW ngày 17 tháng 6 năm 2026 của Bộ Chính trị về đẩy mạnh công tác sở hữu trí tuệ phục vụ phát triển kinh tế - xã hội trong tình hình mới |
+| [20/2026/UBTVQH16](nghi-quyet/20-2026-ubtvqh16.md) | 21/09/2026 | 21/09/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Chương trình lập pháp năm 2027 |
+| [18/2026/UBTVQH16](nghi-quyet/18-2026-ubtvqh16.md) | 11/09/2026 | 11/09/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Điều chỉnh Chương trình lập pháp năm 2026 |
 | [263/NQ-CP](nghi-quyet/263-nq-cp-2026.md) | 07/09/2026 | 07/09/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 26-NQ/TW ngày 22 tháng 8 năm 2026 của Bộ Chính trị về phát triển du lịch Việt Nam trở thành ngành kinh tế mũi nhọn trong kỷ nguyên mới |
 | [264/NQ-CP](nghi-quyet/264-nq-cp-2026.md) | 07/09/2026 | 07/09/2026 | CHÍNH PHỦ | Về việc chuyển giao Khu Liên hợp thể thao quốc gia |
 | [262/NQ-CP](nghi-quyet/262-nq-cp-2026.md) | 05/09/2026 |  | CHÍNH PHỦ | Nghị quyết phiên họp Chính phủ thường kỳ tháng 8 năm 2026 |
@@ -974,18 +998,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [40/2026/NQ-CP](nghi-quyet/40-2026-nq-cp.md) | 04/09/2026 | 04/09/2026 | CHÍNH PHỦ | Về cơ chế, chính sách xác định giá sản phẩm in, đúc tiền giai đoạn 2020 - 2024 để thanh toán, quyết toán chi phí in, đúc tiền giữa Ngân hàng Nhà nước Việt Nam với các cơ sở in, đúc tiền |
 | [66.25/2026/NQ-CP](nghi-quyet/66-25-2026-nq-cp.md) | 04/09/2026 | 15/09/2026 | CHÍNH PHỦ | Về xử lý khó khăn, vướng mắc liên quan đến chức năng, nhiệm vụ, quyền hạn quản lý nhà nước về khu công nghiệp, địa chất, khoáng sản |
 | [258/NQ-CP](nghi-quyet/258-nq-cp-2026.md) | 31/08/2026 |  | CHÍNH PHỦ | Về nhiệm vụ, giải pháp chủ yếu đẩy mạnh công tác cải cách thủ tục hành chính, góp phần thúc đẩy tăng trưởng hai con số giai đoạn 2026 - 2030 |
+| [17/2026/UBTVQH16](nghi-quyet/17-2026-ubtvqh16.md) | 28/08/2026 | 28/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội |
 | [39/2026/NQ-CP](nghi-quyet/39-2026-nq-cp.md) | 25/08/2026 | 25/08/2026 | CHÍNH PHỦ | Về cơ chế chuyển tiếp sử dụng nhãn, bao bì hàng hóa đã in tên cũ khi doanh nghiệp thay đổi tên nhưng không thay đổi pháp nhân và chủ thể chịu trách nhiệm về hàng hóa |
-| [34/2026/QH16](nghi-quyet/34-2026-qh16.md) | 24/08/2026 | 01/01/2027 | Quốc hội | Về công tác phòng, chống tội phạm và vi phạm pháp luật, công tác của Viện kiểm sát nhân dân, của Tòa án nhân dân và công tác thi hành án |
 | [35/2026/QH16](nghi-quyet/35-2026-qh16.md) | 24/08/2026 | 20/09/2026 | Quốc hội | Về việc di chuyển 02 di tích lịch sử - văn hóa trong phạm vi thực hiện Dự án đầu tư xây dựng tuyến đường kết nối Cảng hàng không quốc tế Gia Bình với Thủ đô Hà Nội theo quy định tại Điều 2 của Nghị quyết số 256/2025/QH15 của Quốc hội |
 | [36/2026/QH16](nghi-quyet/36-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Về việc thành lập thành phố Quảng Ninh |
-| [37/2026/QH16](nghi-quyet/37-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Về cơ chế, chính sách đặc thù để xử lý vi phạm pháp luật liên quan đến kinh tế nhà nước, kinh tế tư nhân và ứng dụng khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số |
 | [38/2026/QH16](nghi-quyet/38-2026-qh16.md) | 24/08/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 5 - Vùng Thủ đô Hà Nội |
-| [39/2026/QH16](nghi-quyet/39-2026-qh16.md) | 24/08/2026 | 20/09/2026 | Quốc hội | Về việc thành lập thành phố Bắc Ninh |
-| [40/2026/QH16](nghi-quyet/40-2026-qh16.md) | 24/08/2026 |  | Quốc hội | Về điều chỉnh chủ trương đầu tư Dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng |
-| [41/2026/QH16](nghi-quyet/41-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Quy định cơ chế, chính sách đặc thù tháo gỡ khó khăn, vướng mắc trong việc thực hiện các dự án, công trình phục vụ Hội nghị cấp cao AРЕС 2027 tại đặc khu Phú Quốc, tỉnh An Giang |
-| [43/2026/QH16](nghi-quyet/43-2026-qh16.md) | 24/08/2026 | 24/08/2026 | Quốc hội | Về giảm thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp đối với cá nhân và doanh nghiệp |
-| [44/2026/QH16](nghi-quyet/44-2026-qh16.md) | 24/08/2026 | 24/08/2026 | Quốc hội | Về việc tách Dự án điện hạt nhân Ninh Thuận thành các dự án độc lập |
-| [46/2026/QH16](nghi-quyet/46-2026-qh16.md) | 24/08/2026 | 24/08/2026 | Quốc hội | Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phát triển văn hóa - xã hội, nông thôn, dân tộc và miền núi giai đoạn 2026 - 2035 |
 | [38/2026/NQ-CP](nghi-quyet/38-2026-nq-cp.md) | 20/08/2026 | 20/08/2026 | CHÍNH PHỦ | Quy định chế độ, mức đài thọ của Chính phủ Việt Nam cho đại biểu tham dự các hội nghị trong Năm APEC 2027 |
 | [229/NQ-CP](nghi-quyet/229-nq-cp-2026.md) | 13/08/2026 | 13/08/2026 | CHÍNH PHỦ | Về việc ban hành Kế hoạch của Chính phủ thực hiện Nghị quyết số 21-NQ/TW ngày 28 tháng 7 năm 2026 của Ban Chấp hành Trung ương Đảng khóa XIV về quan điểm, định hướng sửa đổi Luật Đất đai và các luật có liên quan và Kế hoạch số 07-KH/TW ngày 28 tháng 7 năm 2026 của Bộ Chính trị thực hiện Nghị quyết số 21-NQ/TW |
 | [401/NQ-UBTVQH16](nghi-quyet/401-nq-ubtvqh16-2026.md) | 12/08/2026 | 10/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân thành phố Hải Phòng khóa XVII, nhiệm kỳ 2026-2031 |
@@ -1003,28 +1020,33 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [382/NQ-UBTVQH16](nghi-quyet/382-nq-ubtvqh16-2026.md) | 04/08/2026 | 28/07/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân tỉnh Ninh Bình khóa XVI, nhiệm kỳ 2026-2031 |
 | [388/NQ-UBTVQH16](nghi-quyet/388-nq-ubtvqh16-2026.md) | 04/08/2026 | 20/09/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Về việc thành lập các phường thuộc tỉnh Bắc Ninh |
 | [15/2026/UBTVQH16](nghi-quyet/15-2026-ubtvqh16.md) | 03/08/2026 | 03/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Nghị quyết số 95/2025/UBTVQH15 ngày 13 tháng 8 năm 2025 của Ủy ban Thường vụ Quốc hội quy định Danh mục nhiệm vụ, hoạt động và định mức khoán chi cho từng nhiệm vụ, hoạt động đối với nội dung thẩm tra, thông qua văn bản quy phạm pháp luật của Quốc hội, Ủy ban Thường vụ Quốc hội và thẩm tra, phê chuẩn, quyết định việc gia nhập điều ước quốc tế, tổ chức quốc tế thuộc thẩm quyền của Quốc hội |
-| [32/2026/QH16](nghi-quyet/32-2026-qh16.md) | 03/08/2026 | 03/08/2026 | QUỐC HỘI | Phê chuẩn đề nghị của Thủ tướng Chính phủ về việc miễn nhiệm chức vụ Bộ Trưởng Bộ Nội vụ nhiệm kỳ 2026-2031 |
 | [33/2026/QH16](nghi-quyet/33-2026-qh16.md) | 03/08/2026 | 03/08/2026 | QUỐC HỘI | Phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm Bộ trưởng Bộ Nội vụ nhiệm kỳ 2026-2031 |
 | [36/2026/NQ-CP](nghi-quyet/36-2026-nq-cp.md) | 31/07/2026 | 31/07/2026 | CHÍNH PHỦ | Quy định đơn giản hóa thủ tục hành chính về mã số vùng trồng, mã số cơ sở đóng gói |
 | [14/2026/UBTVQH16](nghi-quyet/14-2026-ubtvqh16.md) | 30/07/2026 | 01/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Quy chế làm việc của Ủy ban Thường vụ Quốc hội ban hành kèm theo Nghị quyết số 29/2022/UBTVQH15 ngày 12 tháng 12 năm 2022 của Ủy ban Thường vụ Quốc hội đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 90/2025/UBTVQH15 |
 | [204/NQ-CP](nghi-quyet/204-nq-cp-2026.md) | 30/07/2026 | 30/07/2026 | CHÍNH PHỦ | Ban hành Kế hoạch triển khai Nghị quyết số 1796/NQ-UBTVQH15 ngày 11 tháng 8 năm 2025 của Ủy ban Thường vụ Quốc hội về giám sát chuyên đề việc thực hiện chính sách, pháp luật về phát triển và sử dụng nguồn nhân lực đáp ứng yêu cầu phát triển kinh tế - xã hội, nhất là nguồn nhân lực chất lượng cao |
 | [312/NQ-UBTVQH16](nghi-quyet/312-nq-ubtvqh16-2026.md) | 30/07/2026 | 30/07/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Về việc bổ nhiệm nhân sự giữ chức Trợ lý Phó Chủ tịch Quốc hội Nguyễn Thị Hồng |
+| [12/2026/UBTVQH16](nghi-quyet/12-2026-ubtvqh16.md) | 29/07/2026 | 15/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quy định về nguyên tắc, tiêu chí và định mức phân bổ dự toán chi thường xuyên ngân sách nhà nước năm 2027 |
+| [13/2026/UBTVQH16](nghi-quyet/13-2026-ubtvqh16.md) | 28/07/2026 | 01/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quy định chi tiết và hướng dẫn thi hành Luật Hoạt động giám sát của Quốc hội và Hội đồng nhân dân về phối hợp giám sát việc thực hiện điều ước quốc tế, thỏa thuận quốc tế |
 | [66.24/2026/NQ-CP](nghi-quyet/66-24-2026-nq-cp.md) | 26/07/2026 | 26/07/2027 | CHÍNH PHỦ | Về xử lý khó khăn, vướng mắc trong quy định về lập, phân bổ và giao dự toán chi sự nghiệp cho hoạt động khoa học, công nghệ và đổi mới sáng tạo |
 | [66.23/2026/NQ-CP](nghi-quyet/66-23-2026-nq-cp.md) | 24/07/2026 | 24/07/2027 | CHÍNH PHỦ | Ban hành các cơ chế, chính sách đặc thù nhằm xử lý khó khăn, vướng mắc trong pháp luật về phòng, chống rửa tiền nhằm đáp ứng yêu cầu cấp bách trong thực hiện cam kết quốc tế về trao đổi thông tin theo yêu cầu về thuế |
 | [35/2026/NQ-CP](nghi-quyet/35-2026-nq-cp.md) | 23/07/2026 | 23/07/2026 | CHÍNH PHỦ | Gia hạn thời hạn hoạt động Dự án Phân hiệu Trường Đại học RMIT Việt Nam tại Hà Nội |
+| [11/2026/UBTVQH16](nghi-quyet/11-2026-ubtvqh16.md) | 21/07/2026 | 21/07/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Điều chỉnh Chương trình lập pháp năm 2026 |
 | [188/NQ-CP](nghi-quyet/188-nq-cp-2026.md) | 16/07/2026 | 16/07/2026 | CHÍNH PHỦ | Về việc chuyển giao Vườn quốc gia Cát Tiên về Ủy ban nhân dân thành phố Đồng Nai quản lý |
 | [185/NQ-CP](nghi-quyet/185-nq-cp-2026.md) | 10/07/2026 | 10/07/2026 | CHÍNH PHỦ | Ban hành Kế hoạch của Chính phủ thực hiện Kết luận số 17-KL/TW của Bộ Chính trị và Kế hoạch số 64/KH-UBTVQH16 của Ủy ban Thường vụ Quốc hội về Định hướng lập pháp nhiệm kỳ Quốc hội khóa XVI |
 | [66.22/2026/NQ-CP](nghi-quyet/66-22-2026-nq-cp.md) | 09/07/2026 | 15/08/2026 | CHÍNH PHỦ | Về phát triển công dân số |
+| [09/2026/UBTVQH16](nghi-quyet/09-2026-ubtvqh16.md) | 08/07/2026 | 01/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quy định về Quy chế lập, thẩm tra, quyết định kế hoạch tài chính 05 năm quốc gia, kế hoạch đầu tư công trung hạn vốn ngân sách nhà nước, dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương và phê chuẩn quyết toán ngân sách nhà nước hằng năm |
 | [180/NQ-CP](nghi-quyet/180-nq-cp-2026.md) | 06/07/2026 |  | CHÍNH PHỦ | Phiên họp chính phủ thường kỳ tháng 6 năm 2026 và Hội nghị trực tuyến Chính phủ với địa phương |
 | [34/2026/NQ-CP](nghi-quyet/34-2026-nq-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | về việc kéo dài thời hạn áp dụng thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường, thuế giá trị gia tăng đối với mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu và nhiên liệu bay |
 | [168/NQ-CP](nghi-quyet/168-nq-cp-2026.md) | 27/06/2026 |  | CHÍNH PHỦ | Về cập nhật kịch bản tăng trưởng và giải pháp trọng tâm trong các quý còn lại để thực hiện mục tiêu tăng trưởng năm 2026 phấn đấu từ 10% trở lên gắn với giữ vững ổn định kinh tế vĩ mô |
 | [169/NQ-CP](nghi-quyet/169-nq-cp-2026.md) | 27/06/2026 |  | CHÍNH PHỦ | Về mục tiêu tăng trưởng của các địa phương năm 2026 và giai đoạn 2026 - 2030 để thực hiện Kết luận số 18-KL/TW của Trung ương, Nghị quyết số 25/2026/QH16 của Quốc hội và Nghị quyết số 109/NQ-CP của Chính phủ |
+| [07/2026/UBTVQH16](nghi-quyet/07-2026-ubtvqh16.md) | 26/06/2026 | 26/06/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Điều chỉnh Chương trình lập pháp năm 2026 |
 | [166/NQ-CP](nghi-quyet/166-nq-cp-2026.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Kết luận số 26-KL/TW ngày 24 tháng 4 năm 2026 của Bộ Chính trị về phòng, chống sụt lún, sạt lở, ngập úng, hạn hán, xâm nhập mặn vùng đồng bằng sông Cửu Long giai đoạn 2026 - 2035 |
 | [167/NQ-CP](nghi-quyet/167-nq-cp-2026.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | Về áp dụng chính sách tinh giản biên chế đối với người làm việc tại Ban Chỉ huy quân sự xã, phường, đặc khu nghỉ việc do tổ chức lại Ban Chỉ huy quân sự xã, phường, đặc khu theo Nghị quyết số 66.12/2026/NQ-CP ngày 26 tháng 01 năm 2026 của Chính phủ |
 | [33/2026/NQ-CP](nghi-quyet/33-2026-nq-cp.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | Về việc xử lý vướng mắc về thời hạn lập hồ sơ giảm thuế đối với hàng hóa nhập khẩu đang chịu sự kiểm tra giám sát hải quan bị thiệt hại do hỏa hoạn |
 | [66.21/2026/NQ-CP](nghi-quyet/66-21-2026-nq-cp.md) | 26/06/2026 | 31/08/2026 | Chính phủ | Về việc ban hành cơ chế, chính sách đặc thù để tháo gỡ khó khăn, vướng mắc trong triển khai đấu giá tài sản trực tuyến theo quy định của Luật Đấu giá tài sản |
 | [32/2026/NQ-CP](nghi-quyet/32-2026-nq-cp.md) | 25/06/2026 | 25/06/2026 | CHÍNH PHỦ | Ban hành cơ chế, chính sách bảo đảm đưa Bệnh viện Bạch Mai cơ sở Ninh Bình và Bệnh viện Hữu nghị Việt Đức cơ sở Ninh Bình vào vận hành |
 | [31/2026/NQ-CP](nghi-quyet/31-2026-nq-cp.md) | 24/06/2026 | 24/06/2026 | CHÍNH PHỦ | Về các cơ chế, chính sách đặc thù nhằm đẩy nhanh tiến độ xử lý, khai thác nhà, đất dôi dư sau khi sắp xếp, tinh gọn tổ chức bộ máy của hệ thống chính trị, sắp xếp đơn vị hành chính |
+| [06/2026/UBTVQH16](nghi-quyet/06-2026-ubtvqh16.md) | 23/06/2026 | 01/07/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Nghị quyết số 524/2012/UBTVQH13 về một số chế độ chi tiêu bảo đảm hoạt động của Quốc hội |
 | [161/NQ-CP](nghi-quyet/161-nq-cp-2026.md) | 22/06/2026 | 22/06/2026 | CHÍNH PHỦ | Về việc bãi bỏ các quy định có liên quan đến việc dành tối thiểu 10% số thu ngân sách từ đất đai để thực hiện công tác đo đạc, đăng ký đất đai, cấp Giấy chứng nhận, xây dựng cơ sở dữ liệu đất đai và đăng ký biến động, chỉnh lý hồ sơ địa chính |
 | [155/NQ-CP](nghi-quyet/155-nq-cp-2026.md) | 19/06/2026 | 19/06/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số nội dung tại Nghị quyết số 30/NQ-CP ngày 24 tháng 02 năm 2026 của Chính phủ ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 80-NQ/TW ngày 07 tháng 01 năm 2026 của Bộ Chính trị về phát triển văn hóa Việt Nam |
 | [158/NQ-CP](nghi-quyet/158-nq-cp-2026.md) | 19/06/2026 | 19/06/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 02-NQ/TW ngày 17 tháng 3 năm 2026 của Bộ Chính trị về xây dựng và phát triến Thủ đô Hà Nội trong kỷ nguyên mới |
@@ -1033,6 +1055,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [30/2026/NQ-CP](nghi-quyet/30-2026-nq-cp.md) | 16/06/2026 | 16/06/2026 | CHÍNH PHỦ | Về việc tiếp tục hiệu lực của một số nghị định quy định chi tiết và biện pháp cụ thể để tổ chức, hướng dẫn thi hành các luật đã được sửa đổi, bổ sung, thay thế thuộc trách nhiệm quản lý nhà nước của Bộ Giáo dục và Đào tạo từ ngày 01 tháng 01 năm 2026 |
 | [28/2026/NQ-CP](nghi-quyet/28-2026-nq-cp.md) | 09/06/2026 | 09/06/2026 | CHÍNH PHỦ | Về cơ chế đặc thù cho phép khai thác vượt không quá 15% công suất đối với các giấy phép khai thác khoáng sản than đang còn hiệu lực nhằm bảo đảm an ninh năng lượng quốc gia |
 | [148/NQ-CP](nghi-quyet/148-nq-cp-2026.md) | 06/06/2026 |  | CHÍNH PHỦ | Phiên họp Chính phủ thường kỳ tháng 5 năm 2026 |
+| [5/2026/UBTVQH16](nghi-quyet/5-2026-ubtvqh16.md) | 05/06/2026 | 05/06/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Điều chỉnh Chương trình lập pháp năm 2026 |
 | [141/NQ-CP](nghi-quyet/141-nq-cp-2026.md) | 01/06/2026 | 01/06/2026 | CHÍNH PHỦ | Về chính sách của Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng |
 | [135/NQ-CP](nghi-quyet/135-nq-cp-2026.md) | 22/05/2026 | 22/05/2026 | CHÍNH PHỦ | Phạm vi, đối tượng và nguyên tắc thực hiện tiết kiệm chi ngân sách nhà nước năm 2026 |
 | [66.18/2026/NQ-CP](nghi-quyet/66-18-2026-nq-cp.md) | 18/05/2026 | 01/07/2026 | CHÍNH PHỦ | Phân quyền, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh |
@@ -1056,8 +1079,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [113/NQ-CP](nghi-quyet/113-nq-cp-2026.md) | 25/04/2026 | 25/04/2026 | CHÍNH PHỦ | Về thanh toán các chi phí khám bệnh, chữa bệnh bảo hiểm y tế vượt dự toán, vượt tổng mức thanh toán giai đoạn năm 2018 - 2022 |
 | [28/2026/QH16](nghi-quyet/28-2026-qh16.md) | 24/04/2026 | 01/07/2026 | Quốc hội | Về phát triển văn hóa Việt Nam |
 | [29/2026/QH16](nghi-quyet/29-2026-qh16.md) | 24/04/2026 | 01/05/2026 | Quốc hội | Cơ chế, chính sách đặc thù để xử lý vi phạm pháp luật về đất đai của tổ chức, cá nhân xảy ra trước khi Luật Đất đai năm 2024 có hiệu lực và tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài |
-| [30/2026/QH16](nghi-quyet/30-2026-qh16.md) | 24/04/2026 | 30/04/2026 | Quốc hội | Về việc thành lập thành phố Đồng Nai |
-| [31/2026/QH16](nghi-quyet/31-2026-qh16.md) | 24/04/2026 |  | Quốc hội | Kỳ họp thứ Nhất, Quốc hội khóa XVI |
+| [1/2026/UBTVQH16](nghi-quyet/1-2026-ubtvqh16.md) | 20/04/2026 | 20/04/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Điều chỉnh Chương trình lập pháp năm 2026 |
 | [02/2026/NQ-HĐTP](nghi-quyet/02-2026-nq-hdtp.md) | 17/04/2026 | 01/06/2026 | HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO | Hướng dẫn áp dụng một số quy định của Luật Phục hồi, phá sản |
 | [109/NQ-CP](nghi-quyet/109-nq-cp-2026.md) | 16/04/2026 | 16/04/2026 | CHÍNH PHỦ | Cập nhật, bổ sung Chương trình hành động của Chính phủ thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng và Kết luận số 18-KL/TW của Trung ương về Kế hoạch phát triển kinh tế - xã hội, tài chính quốc gia và vay, trả nợ công, đầu tư công trung hạn 5 năm 2026 - 2030 gắn với thực hiện mục tiêu phấn đấu tăng trưởng “2 con số" |
 | [105/NQ-CP](nghi-quyet/105-nq-cp-2026.md) | 08/04/2026 |  | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Kết luận số 210-KL/TW ngày 12 tháng 11 năm 2025 của Ban Chấp hành Trung ương Đảng khóa XIII về tiếp tục xây dựng, hoàn thiện tổ chức bộ máy của hệ thống chính trị trong thời gian tới |
@@ -1076,6 +1098,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [73/NQ-CP](nghi-quyet/73-nq-cp-2026.md) | 31/03/2026 | 01/04/2026 | CHÍNH PHỦ | Bãi bỏ Nghị định số 27/2025/NĐ-CP ngày 24 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thông tấn xã Việt Nam; Nghị định số 46/2025/NĐ-CP ngày 28 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Tiếng nói Việt Nam và Nghị định số 47/2025/NĐ-CP ngày 28 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam |
 | [74/NQ-CP](nghi-quyet/74-nq-cp-2026.md) | 31/03/2026 | 01/04/2026 | CHÍNH PHỦ | Bãi bỏ Nghị định số 32/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Hàn lâm Khoa học xã hội Việt Nam và Nghị định số 38/2025/NĐ-CP ngày 26 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Hàn lâm Khoa học và Công nghệ Việt Nam |
 | [75/NQ-CP](nghi-quyet/75-nq-cp-2026.md) | 31/03/2026 | 31/03/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Chỉ thị số 02-CT/TW ngày 31 tháng 01 năm 2026 của Ban Bí thư Trung ương Đảng khóa XIV về tăng cường sự lãnh đạo của Đảng đối với công tác phòng cháy, chữa cháy và cứu nạn, cứu hộ trong tình hình mới |
+| [121/2026/UBTVQH15](nghi-quyet/121-2026-ubtvqh15.md) | 30/03/2026 | 30/03/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Về bổ sung, điều chỉnh một số cơ chế, chính sách đặc biệt đầu tư xây dựng Dự án điện hạt nhân Ninh Thuận của Nghị quyết số 189/2025/QH15 |
 | [69/NQ-CP](nghi-quyet/69-nq-cp-2026.md) | 27/03/2026 | 27/03/2026 | CHÍNH PHỦ | triển khai thực hiện chi tạm ứng cho Quỹ Bình ổn giá xăng dầu từ nguồn tăng thu ngân sách trung ương năm 2025 |
 | [67/NQ-CP](nghi-quyet/67-nq-cp-2026.md) | 25/03/2026 | 25/03/2026 | CHÍNH PHỦ | Ban hành Kế hoạch triển khai Nghị quyết số 247/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội về tiếp tục nâng cao hiệu lực, hiệu quả việc thực hiện chính sách, pháp luật về bảo vệ môi trường |
 | [11/2026/NQ-CP](nghi-quyet/11-2026-nq-cp.md) | 19/03/2026 | 19/03/2026 | CHÍNH PHỦ | Về chi phí tiền lương Ngân hàng thương mại trách nhiệm hữu hạn một thành viên Xây dựng Việt Nam, Ngân hàng thương mại trách nhiệm hữu hạn một thành viên Dầu khí toàn cầu và Ngân hàng thương mại trách nhiệm hữu hạn một thành viên Đại dương đã chi trả cho cán bộ, nhân viên, người lao động phát sinh trước thời điểm chuyển giao bắt buộc |
@@ -1088,14 +1111,18 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [66.15/2026/NQ-CP](nghi-quyet/66-15-2026-nq-cp.md) | 13/02/2026 | 13/02/2026 | CHÍNH PHỦ | Về việc ban hành một số cơ chế xử lý khó khăn, vướng mắc do quy định của pháp luật về phát triển nhà ở xã hội |
 | [66.14/2026/NQ-CP](nghi-quyet/66-14-2026-nq-cp.md) | 10/02/2026 | 10/02/2026 | CHÍNH PHỦ | Xử lý khó khăn, vướng mắc trong việc xây dựng, quản lý Cơ sở dữ liệu công chứng |
 | [23/NQ-CP](nghi-quyet/23-nq-cp-2026.md) | 07/02/2026 | 07/02/2026 | CHÍNH PHỦ | Phiên họp Chính phủ thường kỳ tháng 01 năm 2026 |
+| [119/2026/UBTVQH15](nghi-quyet/119-2026-ubtvqh15.md) | 06/02/2026 | 06/02/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Điều chỉnh Chương trình lập pháp năm 2026 |
 | [09/2026/NQ-CP](nghi-quyet/09-2026-nq-cp.md) | 04/02/2026 | 04/02/2026 | CHÍNH PHỦ | Tạm ngưng hiệu lực và điều chỉnh thời hạn áp dụng Nghị định số 46/2026/NĐ-CP ngày 26 tháng 01 năm 2026 của Chính phủ quy định chi tiết thi hành một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật An toàn thực phẩm và Nghị quyết số 66.13/2026/NQ-CP ngày 27 tháng 01 năm 2026 của Chính phủ về công bố, đăng ký sản phẩm thực phẩm |
+| [120/2026/UBTVQH15](nghi-quyet/120-2026-ubtvqh15.md) | 03/02/2026 | 03/02/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Nghị quyết số 70/2025/UBTVQH15 ngày 07 tháng 02 năm 2025 của Ủy ban Thường vụ Quốc hội quy định về nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư công nguồn ngân sách nhà nước giai đoạn 2026 - 2030 |
 | [01/2026/NQ-CP](nghi-quyet/01-2026-nq-cp.md) | 30/01/2026 | 01/02/2026 | CHÍNH PHỦ | Thí điểm áp dụng điểm b khoản 1 Điều 15 và điểm c khoản 1, điểm a khoản 2 Điều 16 của Nghị định số 111/2017/NĐ-CP ngày 05 tháng 10 năm 2017 của Chính phủ quy định về tổ chức đào tạo thực hành trong đào tạo khối ngành sức khỏe đối với lực lượng vũ trang |
 | [66.13/2026/NQ-CP](nghi-quyet/66-13-2026-nq-cp.md) | 27/01/2026 | 27/01/2026 | CHÍNH PHỦ | Quy định về công bố, đăng ký sản phẩm thực phẩm |
 | [17/NQ-CP](nghi-quyet/17-nq-cp-2026.md) | 26/01/2026 | 26/01/2026 | CHÍNH PHỦ | Triển khai tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng kéo dài |
 | [66.12/2026/NQ-CP](nghi-quyet/66-12-2026-nq-cp.md) | 26/01/2026 | 26/01/2026 | CHÍNH PHỦ | Tổ chức và hoạt động của Ban Chỉ huy quân sự xã, phường, đặc khu trực thuộc Bộ Chỉ huy quân sự tỉnh, thành phố trực thuộc trung ương, Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh |
 | [13/NQ-CP](nghi-quyet/13-nq-cp-2026.md) | 16/01/2026 | 16/01/2026 | CHÍNH PHỦ | Về việc công bố Nghị định của Chính phủ quy định chế độ quản lý ngân quỹ nhà nước tiếp tục có hiệu lực |
-| [12/NQ-CP](nghi-quyet/12-nq-cp-2026.md) | 15/01/2026 | 15/01/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động thực hiện Kết luận 115-KL/TW ngày 16 tháng 01 năm 2025 của Bộ Chính trị về tiếp tục thực hiện Nghị quyết 39-NQ/TW ngày 15 tháng 01 năm 2019 của Bộ Chính trị khóa XII về nâng cao hiệu quả quản lý, khai thác, sử dụng và phát huy cáс nguồn lực của nền kinh tế |
+| [12/NQ-CP](nghi-quyet/12-nq-cp-2026.md) | 15/01/2026 | 15/01/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động thực hiện Kết luận 115-KL/TW ngày 16 tháng 01 năm 2025 của Bộ Chính trị về tiếp tục thực hiện Nghị quyết 39-NQ/TW ngày 15 tháng 01 năm 2019 của Bộ Chính trị khóa XII về nâng cao hiệu quả quản lý, khai thác, sử dụng và phát huy các nguồn lực của nền kinh tế |
 | [11/NQ-CP](nghi-quyet/11-nq-cp-2026.md) | 14/01/2026 | 14/01/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung, cập nhật Nghị quyết số 71/NQ-CP ngày 01 tháng 4 năm 2025 của Chính phủ sửa đổi, bổ sung cập nhật Chương trình hành động của Chính phủ thực hiện Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ Chính trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia |
+| [117/2026/UBTVQH15](nghi-quyet/117-2026-ubtvqh15.md) | 12/01/2026 | 01/03/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quy định chế độ cấp phát và sử dụng trang phục, phù hiệu, cấp hiệu của lãnh đạo Viện kiểm sát nhân dân các cấp, Kiểm sát viên, Điều tra viên, Cán bộ điều tra và Giấy chứng minh Kiểm sát viên |
+| [118/2026/UBTVQH15](nghi-quyet/118-2026-ubtvqh15.md) | 12/01/2026 | 12/01/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quy định về số lượng, cơ cấu tỷ lệ các ngạch Kiểm sát viên của Viện kiểm sát nhân dân, Viện kiểm sát quân sự |
 | [06/NQ-CP](nghi-quyet/06-nq-cp-2026.md) | 09/01/2026 | 09/01/2026 | CHÍNH PHỦ | Hội nghị Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 12 năm 2025 |
 | [01/NQ-CP](nghi-quyet/01-nq-cp-2026.md) | 08/01/2026 | 08/01/2026 | CHÍNH PHỦ | Về nhiệm vụ, giải pháp chủ yếu thực hiện Kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2026 |
 | [02/NQ-CP](nghi-quyet/02-nq-cp-2026.md) | 08/01/2026 | 08/01/2026 | CHÍNH PHỦ | Về những nhiệm vụ, giải pháp chủ yếu cải thiện môi trường kinh doanh, nâng cao năng lực cạnh tranh quốc gia năm 2026 |
@@ -1201,7 +1228,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [94/2025/UBTVQH15](nghi-quyet/94-2025-ubtvqh15.md) | 14/08/2025 | 14/08/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | điều chỉnh Chương trình lập pháp năm 2025. |
 | [1790/NQ-UBTVQH15](nghi-quyet/1790-nq-ubtvqh15-2025.md) | 13/08/2025 | 13/08/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về số lượng các đơn vị Kiểm toán nhà nước khu vực trực thuộc Kiểm toán nhà nước. |
 | [95/2025/UBTVQH15](nghi-quyet/95-2025-ubtvqh15.md) | 13/08/2025 | 01/01/1900 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quy định Danh mục nhiệm vụ, hoạt động và định mức khoán chi cho từng nhiệm vụ, hoạt động đối với nội dung thẩm tra, thông qua văn bản quy phạm pháp luật của Quốc hội, Ủy ban Thường vụ Quốc hội và thẩm tra, phê chuẩn, quyết định việc gia nhập điều ước quốc tế, tổ chức quốc tế thuộc thẩm quyền của Quốc hội. |
-| [93/2025/UBTVQH15](nghi-quyet/93-2025-ubtvqh15.md) | 12/08/2025 | 12/08/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quy định việc thực hiện dân chủ trong nội bộ Hội đồng Dân tộc, Ủy ban của Quốc hội, Thường trực Hội đồng nhân dân, Ban của Hội đồng nhân dân. |
+| [93/2025/UBTVQH15](nghi-quyet/93-2025-ubtvqh15.md) | 12/08/2025 | 12/08/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quy định việc thực hiện dân chủ trong nội bộ Hội đồng Dân tộc, Ủy ban của Quốc hội, Thường trực Hội đồng nhân dân, Ban của Hội đồng nhân dân |
 | [230/NQ-CP](nghi-quyet/230-nq-cp-2025.md) | 10/08/2025 | 10/08/2025 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 7 năm 2025 và Hội nghị trực tuyến Chính phủ với địa phương. |
 | [229/NQ-CP](nghi-quyet/229-nq-cp-2025.md) | 08/08/2025 | 15/08/2025 | CHÍNH PHỦ | về việc miễn thị thực theo Chương trình kích cầu phát triển du lịch cho công dân các nước: Vương quốc Bỉ, Cộng hòa Bulgaria, Cộng hòa Croatia, Cộng hòa Séc, Hungary, Đại Công quốc Luxembourg, Vương quốc Hà Lan, Cộng hòa Ba Lan, Romania, Cộng hòa Slovakia, Cộng hòa Slovenia và Liên bang Thụy Sỹ. |
 | [226/NQ-CP](nghi-quyet/226-nq-cp-2025.md) | 05/08/2025 | 15/08/2025 | CHÍNH PHỦ | về mục tiêu tăng trưởng các ngành, lĩnh vực, địa phương và các nhiệm vụ, giải pháp trọng tâm để bảo đảm tăng trưởng cả nước năm 2025 đạt 8,3 - 8,5%. |
@@ -1212,11 +1239,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [214/NQ-CP](nghi-quyet/214-nq-cp-2025.md) | 23/07/2025 | 23/07/2025 | CHÍNH PHỦ | ban hành Kế hoạch hành động của Chính phủ về thúc đẩy tạo lập dữ liệu phục vụ chuyển đổi số toàn diện. |
 | [66.1/2025/NQ-CP](nghi-quyet/66-1-2025-nq-cp.md) | 18/07/2025 | 18/07/2025 | CHÍNH PHỦ | quy định xử lý khó khăn, vướng mắc về việc lập mới, điều chỉnh và phê duyệt quy hoạch phân khu đối với khu vực hình thành đô thị khi thực hiện sắp xếp đơn vị hành chính các cấp và tổ chức chính quyền địa phương 02 cấp. |
 | [1767/NQ-UBTVQH15](nghi-quyet/1767-nq-ubtvqh15-2025.md) | 16/07/2025 | 16/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc bổ sung dự toán thu ngân sách nhà nước năm 2024; phân bổ, sử dụng nguồn tăng thu ngân sách trung ương năm 2024. |
-| [87/2025/UBTVQH15](nghi-quyet/87-2025-ubtvqh15.md) | 10/07/2025 | 10/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | điều chỉnh Chương trình lập pháp năm 2025. |
-| [88/2025/UBTVQH15](nghi-quyet/88-2025-ubtvqh15.md) | 10/07/2025 | 10/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quy định về bộ máy giúp việc của Hội đồng bầu cử quốc gia. |
+| [87/2025/UBTVQH15](nghi-quyet/87-2025-ubtvqh15.md) | 10/07/2025 | 10/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Điều chỉnh Chương trình lập pháp năm 2025 |
+| [88/2025/UBTVQH15](nghi-quyet/88-2025-ubtvqh15.md) | 10/07/2025 | 10/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quy định về bộ máy giúp việc của Hội đồng bầu cử quốc gia |
 | [89/2025/UBTVQH15](nghi-quyet/89-2025-ubtvqh15.md) | 10/07/2025 | 01/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về mức chi tổ chức và hoạt động bảo hiểm xã hội, bảo hiểm thất nghiệp giai đoạn 2025 - 2027. |
-| [90/2025/UBTVQH15](nghi-quyet/90-2025-ubtvqh15.md) | 10/07/2025 | 15/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | sửa đổi, bổ sung một số điều của Quy chế làm việc của Ủy ban Thường vụ Quốc hội ban hành kèm theo Nghị quyết số 29/2022/UBTVQH15 ngày 12 tháng 12 năm 2022 của Ủy ban Thường vụ Quốc hội. |
-| [91/2025/UBTVQH15](nghi-quyet/91-2025-ubtvqh15.md) | 08/07/2025 | 08/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | sửa đổi, bổ sung một số điều của Nghị quyết số 31/2023/UBTVQH15 ngày 14 tháng 02 năm 2023 của Ủy ban Thường vụ Quốc hội quy định, hướng dẫn một số điều khoản của Nội quy kỳ họp Quốc hội. |
+| [90/2025/UBTVQH15](nghi-quyet/90-2025-ubtvqh15.md) | 10/07/2025 | 15/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Quy chế làm việc của Ủy ban Thường vụ Quốc hội ban hành kèm theo Nghị quyết số 29/2022/UBTVQH15 ngày 12 tháng 12 năm 2022 của Ủy ban Thường vụ Quốc hội |
+| [91/2025/UBTVQH15](nghi-quyet/91-2025-ubtvqh15.md) | 08/07/2025 | 08/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Nghị quyết số 31/2023/UBTVQH15 ngày 14 tháng 02 năm 2023 của Ủy ban Thường vụ Quốc hội quy định, hướng dẫn một số điều khoản của Nội quy kỳ họp Quốc hội |
 | [205/NQ-CP](nghi-quyet/205-nq-cp-2025.md) | 06/07/2025 | 06/07/2025 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2025 và Hội nghị trực tuyến Chính phủ với địa phương. |
 | [1749/NQ-UBTVQH15](nghi-quyet/1749-nq-ubtvqh15-2025.md) | 01/07/2025 | 01/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về công tác quản lý cán bộ đối với đại biểu Quốc hội hoạt động chuyên trách. |
 | [1751/NQ-UBTVQH15](nghi-quyet/1751-nq-ubtvqh15-2025.md) | 01/07/2025 | 01/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc chỉ định đại biểu Quốc hội hoạt động chuyên trách khóa XV tỉnh Lâm Đồng. |
@@ -1509,7 +1536,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [233/NQ-CP](nghi-quyet/233-nq-cp-2024.md) | 10/12/2024 | 10/12/2024 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 11 năm 2024. |
 | [1314/NQ-UBTVQH15](nghi-quyet/1314-nq-ubtvqh15-2024.md) | 30/11/2024 | 01/01/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp đơn vị hành chính cấp huyện, cấp xã của thành phố Huế giai đoạn 2023 - 2025. |
 | [169/2024/QH15](nghi-quyet/169-2024-qh15.md) | 30/11/2024 | 01/01/2025 | QUỐC HỘI | tổ chức chính quyền đô thị tại thành phố Hải Phòng. |
-| [170/2024/QH15](nghi-quyet/170-2024-qh15.md) | 30/11/2024 | 30/11/2024 | QUỐC HỘI | cơ chế, chính sách đặc thù để tháo gỡ khó khăn, vướng mắc đối với các dự án, đất đai trong kết luận thanh tra, kiểm tra, bản án tại Thành phố Hồ Chí Minh, thành phố Đà Nẵng và tỉnh Khánh Hòa. |
+| [170/2024/QH15](nghi-quyet/170-2024-qh15.md) | 30/11/2024 | 01/04/2025 | Quốc hội | Cơ chế, chính sách đặc thù để tháo gỡ khó khăn, vướng mắc đối với các dự án, đất đai trong kết luận thanh tra, kiểm tra, bản án tại Thành phố Hồ Chí Minh, thành phố Đà Nẵng và tỉnh Khánh Hòa |
 | [171/2024/QH15](nghi-quyet/171-2024-qh15.md) | 30/11/2024 | 01/04/2025 | QUỐC HỘI | về thí điểm thực hiện dự án nhà ở thương mại thông qua thỏa thuận về nhận quyền sử dụng đất hoặc đang có quyền sử dụng đất. |
 | [172/2024/QH15](nghi-quyet/172-2024-qh15.md) | 30/11/2024 | 30/11/2024 | QUỐC HỘI | về chủ trương đầu tư Dự án đường sắt tốc độ cao trên trục Bắc - Nam. |
 | [173/2024/QH15](nghi-quyet/173-2024-qh15.md) | 30/11/2024 | 30/11/2024 | QUỐC HỘI | về hoạt động chất vấn tại Kỳ họp thứ 8, Quốc hội khóa XV. |
@@ -2544,7 +2571,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [115/NQ-CP](nghi-quyet/115-nq-cp-2018.md) | 31/08/2018 | 31/08/2018 | CHÍNH PHỦ | về việc thực hiện một số cơ chế, chính sách đặc thù hỗ trợ tỉnh Ninh Thuận phát triển kinh tế - xã hội, ổn định sản xuất, đời sống nhân dân giai đoạn 2018 - 2023. |
 | [113/NQ-CP](nghi-quyet/113-nq-cp-2018.md) | 30/08/2018 | 30/08/2018 | CHÍNH PHỦ | về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Ninh Thuận. |
 | [110/NQ-CP](nghi-quyet/110-nq-cp-2018.md) | 25/08/2018 | 25/08/2018 | CHÍNH PHỦ | về một số nhiệm vụ, giải pháp chủ yếu tháo gỡ khó khăn, vướng mắc về cơ chế, chính sách liên quan đến đầu tư xây dựng. |
-| [564/2018/UBTVQH14](nghi-quyet/564-2018-ubtvqh14.md) | 21/08/2018 | 05/10/2018 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quy định về kinh phí thực hiện chính sách tinh giản biên chế của Tổng cục Thuế các năm 2018, 2019, 2020 và xử lý kinh phí đã tạm ứng để thực hiện chính sách tinh giản biên chế từ năm 2012 trở về trước. |
+| [564/2018/UBTVQH14](nghi-quyet/564-2018-ubtvqh14.md) | 21/08/2018 |  | Ủy ban Thường vụ Quốc hội | Quy định về kinh phí thực hiện chính sách tinh giản biên chế của Tổng cục Thuế các năm 2018, 2019, 2020 và xử lý kinh phí đã tạm ứng để thực hiện chính sách tinh giản biên chế từ năm 2012 trở về trước |
 | [107/NQ-CP](nghi-quyet/107-nq-cp-2018.md) | 16/08/2018 | 16/08/2018 | CHÍNH PHỦ | về Chương trình hành động của Chính phủ thực hiện Nghị quyết số 27-NQ/TW ngày 21 tháng 5 năm 2018 của Hội nghị lần thứ bảy Ban Chấp hành Trung ương khóa XII về cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp. |
 | [108/NQ-CP](nghi-quyet/108-nq-cp-2018.md) | 16/08/2018 | 16/08/2018 | CHÍNH PHỦ | về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Sóc Trăng. |
 | [106/NQ-CP](nghi-quyet/106-nq-cp-2018.md) | 14/08/2018 | 14/08/2018 | CHÍNH PHỦ | về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Đắk Lắk. |
@@ -2660,8 +2687,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [52/2017/QH14](nghi-quyet/52-2017-qh14.md) | 22/11/2017 | 01/01/1900 | QUỐC HỘI | về chủ trương đầu tư Dự án xây dựng một số đoạn đường bộ cao tốc trên tuyến Bắc -Nam phía Đông giai đoạn 2017 - 2020. |
 | [51/2017/QH14](nghi-quyet/51-2017-qh14.md) | 21/11/2017 | 01/01/1900 | QUỐC HỘI | điều chỉnh lộ trình thực hiện chương trình, sách giáo khoa giáo dục phổ thông mới theo Nghị quyết số 88/2014/QH13 ngày 28 tháng 11 năm 2014 của Quốc hội về đổi mới chương trình, sách giáo khoa giáo dục phổ thông. |
 | [120/NQ-CP](nghi-quyet/120-nq-cp-2017.md) | 17/11/2017 | 17/11/2017 | CHÍNH PHỦ | về phát triển bền vững đồng bằng sông Cửu Long thích ứng với biến đổi khí hậu. |
-| [50/2017/QH14](nghi-quyet/50-2017-qh14.md) | 14/11/2017 | 01/01/1900 | QUỐC HỘI | về phân bổ ngân sách trung ương năm 2018. |
-| [49/2017/QH14](nghi-quyet/49-2017-qh14.md) | 13/11/2017 | 01/01/1900 | QUỐC HỘI | Nghị quyết số về dự toán ngân sách nhà nước năm 2018. |
+| [50/2017/QH14](nghi-quyet/50-2017-qh14.md) | 14/11/2017 |  | Quốc hội | Về phân bổ ngân sách trung ương năm 2018 |
+| [49/2017/QH14](nghi-quyet/49-2017-qh14.md) | 13/11/2017 |  | Quốc hội | Về dự toán ngân sách nhà nước năm 2018 |
 | [48/2017/QH14](nghi-quyet/48-2017-qh14.md) | 10/11/2017 | 01/01/1900 | QUỐC HỘI | về Kế hoạch phát triển kinh tế - xã hội năm 2018. |
 | [117/NQ-CP](nghi-quyet/117-nq-cp-2017.md) | 09/11/2017 | 09/11/2017 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 10 năm 2017. |
 | [112/NQ-CP](nghi-quyet/112-nq-cp-2017.md) | 30/10/2017 | 30/10/2017 | CHÍNH PHỦ | về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Công an. |
@@ -2686,7 +2713,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [75/NQ-CP](nghi-quyet/75-nq-cp-2017.md) | 09/08/2017 | 09/08/2017 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 7 năm 2017. |
 | [71/NQ-CP](nghi-quyet/71-nq-cp-2017.md) | 08/08/2017 | 08/08/2017 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ thực hiện Chỉ thị số 13-CT/TW ngày 12 tháng 01 năm 2017 của Ban Bí thư Trung ương Đảng về tăng cường sự lãnh đạo của Đảng đối với công tác quản lý, bảo vệ và phát triển rừng. |
 | [63/NQ-CP](nghi-quyet/63-nq-cp-2017.md) | 25/07/2017 | 25/07/2017 | CHÍNH PHỦ | về việc thực hiện chính sách hỗ trợ nhà ở đối với người có công với cách mạng theo Quyết định số 22/2013/QĐ-TTg ngày 26 tháng 4 năm 2013 của Thủ tướng Chính phủ. |
-| [412/2017/UBTVQH14](nghi-quyet/412-2017-ubtvqh14.md) | 24/07/2017 | 01/01/1900 |  | về chương trình giám sát của Ủy ban Thường vụ Quốc hội năm 2018. |
+| [412/2017/UBTVQH14](nghi-quyet/412-2017-ubtvqh14.md) | 24/07/2017 |  | Ủy ban Thường vụ Quốc hội | Về chương trình giám sát của Ủy ban Thường vụ Quốc hội năm 2018 |
 | [61/NQ-CP](nghi-quyet/61-nq-cp-2017.md) | 11/07/2017 | 11/07/2017 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2017. |
 | [60/NQ-CP](nghi-quyet/60-nq-cp-2017.md) | 06/07/2017 | 06/07/2017 | CHÍNH PHỦ | về việc đơn giản hóa thủ tục hành chính liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý của Bộ Y tế. |
 | [58/NQ-CP](nghi-quyet/58-nq-cp-2017.md) | 04/07/2017 | 04/07/2017 | CHÍNH PHỦ | về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Tư pháp. |
@@ -2726,10 +2753,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [32/2016/QH14](nghi-quyet/32-2016-qh14.md) | 23/11/2016 | 23/11/2016 | QUỐC HỘI | về tiếp tục nâng cao hiệu lực, hiệu quả việc thực hiện Chương trình mục tiêu quốc ia xây dựng nông thôn mới gắn với cơ cấu lại ngành nông nghiệp. |
 | [33/2016/QH14](nghi-quyet/33-2016-qh14.md) | 23/11/2016 | 23/11/2016 | QUỐC HỘI | về chất vấn và trả lời chất vấn tại kỳ họp thứ 2, Quốc hội khóa XIV. |
 | [30/2016/QH14](nghi-quyet/30-2016-qh14.md) | 22/11/2016 | 22/11/2016 | QUỐC HỘI | về thực hiện thí điểm cấp thị thực điện tử cho người nước ngoài nhập cảnh Việt Nam. |
-| [31/2016/QH14](nghi-quyet/31-2016-qh14.md) | 22/11/2016 | 22/11/2016 | QUỐC HỘI | dừng thực hiện chủ trương đầu tư Dự án điện hạt nhân Ninh Thuận. |
+| [31/2016/QH14](nghi-quyet/31-2016-qh14.md) | 22/11/2016 |  | Quốc hội | Nghị quyết dùng thực hiện chủ trương đầu tư dự án điện hạt nhân Ninh Thuận |
 | [29/2016/QH14](nghi-quyet/29-2016-qh14.md) | 14/11/2016 | 14/11/2016 | QUỐC HỘI | về phân bổ ngân sách Trung ương năm 2017. |
 | [27/2016/QH14](nghi-quyet/27-2016-qh14.md) | 11/11/2016 | 11/11/2016 | QUỐC HỘI | về Dự toán ngân sách nhà nước năm 2017. |
-| [28/2016/QH14](nghi-quyet/28-2016-qh14.md) | 11/11/2016 | 01/01/2017 | QUỐC HỘI | sửa đổi, bổ sung một số Điều của Nghị quyết số 55/2010/QH12 về miễn, giảm thuế sử dụng đất nông nghiệp. |
+| [28/2016/QH14](nghi-quyet/28-2016-qh14.md) | 11/11/2016 | 01/01/2017 | Quốc hội | Nghị quyết sửa đổi, bổ sung một số điều của Nghị quyết số 55/2010/QH12 về miễn, giảm thuế sử dụng đất nông nghiệp |
 | [26/2016/QH14](nghi-quyet/26-2016-qh14.md) | 10/11/2016 | 10/11/2016 | QUỐC HỘI | về Kế hoạch đầu tư công trung hạn giai đoạn 2016 - 2020. |
 | [25/2016/QH14](nghi-quyet/25-2016-qh14.md) | 09/11/2016 | 09/11/2016 | QUỐC HỘI | về Kế hoạch tài chính 5 năm quốc gia giai đoạn 2016 - 2020. |
 | [24/2016/QH14](nghi-quyet/24-2016-qh14.md) | 08/11/2016 | 08/11/2016 | QUỐC HỘI | về Kế hoạch cơ cấu lại nền kinh tế giai đoạn 2016 - 2020. |
@@ -2766,13 +2793,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [135/2016/QH13](nghi-quyet/135-2016-qh13.md) | 09/04/2016 | 09/04/2016 | CHỦ TỊCH NƯỚC - QUỐC HỘI | về việc phê chuẩn Công hàm Thỏa thuận về cấp thị thực giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Hợp chúng quốc Hoa Kỳ. |
 | [136/2016/QH13](nghi-quyet/136-2016-qh13.md) | 09/04/2016 | 09/04/2016 | QUỐC HỘI | phê chuẩn đề nghị của Thủ tướng Chính phủ bổ nhiệm một số Phó Thủ tướng Chính phủ. |
 | [137/2016/QH13](nghi-quyet/137-2016-qh13.md) | 09/04/2016 | 09/04/2016 | QUỐC HỘI | phê chuẩn đề nghị của Thủ tướng Chính phủ bổ nhiệm một số Bộ trưởng và thành viên khác của Chính phủ. |
-| [129/2016/QH13](nghi-quyet/129-2016-qh13.md) | 08/04/2016 | 08/04/2016 | QUỐC HỘI | bầu Phó Chủ tịch nước. |
-| [130/2016/QH13](nghi-quyet/130-2016-qh13.md) | 08/04/2016 | 08/04/2016 | QUỐC HỘI | bầu Chánh án Tòa án nhân dân tối cao. |
-| [131/2016/QH13](nghi-quyet/131-2016-qh13.md) | 08/04/2016 | 08/04/2016 | QUỐC HỘI | bầu Viện trưởng Viện kiểm sát nhân dân tối cao. |
+| [129/2016/QH13](nghi-quyet/129-2016-qh13.md) | 08/04/2016 |  | Quốc hội | NGHỊ QUYẾT BẦU PHÓ CHỦ TỊCH NƯỚC |
+| [130/2016/QH13](nghi-quyet/130-2016-qh13.md) | 08/04/2016 |  | Quốc hội | NGHỊ QUYẾT BẦU CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO |
+| [131/2016/QH13](nghi-quyet/131-2016-qh13.md) | 08/04/2016 |  | Quốc hội | NGHỊ QUYẾT BẦU VIỆN TRƯỞNG VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO |
 | [132/2016/QH13](nghi-quyet/132-2016-qh13.md) | 08/04/2016 | 08/04/2016 | QUỐC HỘI | phê chuẩn đề nghị của Thủ tướng Chính phủ miễn nhiệm một số Phó Thủ tướng Chính phủ. |
 | [133/2016/QH13](nghi-quyet/133-2016-qh13.md) | 08/04/2016 | 08/04/2016 | QUỐC HỘI | phê chuẩn đề nghị của Thủ tướng Chính phủ miễn nhiệm một số Bộ trưởng và thành viên khác của Chính phủ. |
 | [125/2016/QH13](nghi-quyet/125-2016-qh13.md) | 07/04/2016 | 07/04/2016 | QUỐC HỘI | bầu Thủ tướng Chính phủ. |
-| [126/2016/QH13](nghi-quyet/126-2016-qh13.md) | 07/04/2016 | 07/04/2016 | QUỐC HỘI | miễn nhiệm chức vụ Phó Chủ tịch nước. |
+| [126/2016/QH13](nghi-quyet/126-2016-qh13.md) | 07/04/2016 |  | Quốc hội | NGHỊ QUYẾT MIỄN NHIỆM CHỨC VỤ PHÓ CHỦ TỊCH NƯỚC |
 | [127/2016/QH13](nghi-quyet/127-2016-qh13.md) | 07/04/2016 | 08/04/2016 | QUỐC HỘI | miễn nhiệm chức vụ Chánh án Tòa án nhân dân tối cao. |
 | [128/2016/QH13](nghi-quyet/128-2016-qh13.md) | 07/04/2016 | 08/04/2016 | QUỐC HỘI | miễn nhiệm chức vụ Viện trưởng Viện kiểm sát nhân dân tối cao. |
 | [124/2016/QH13](nghi-quyet/124-2016-qh13.md) | 06/04/2016 | 07/04/2016 | QUỐC HỘI | miễn nhiệm chức vụ Thủ tướng Chính phủ. |
@@ -2781,12 +2808,12 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [122/2016/QH13](nghi-quyet/122-2016-qh13.md) | 05/04/2016 | 05/04/2016 | QUỐC HỘI | bầu Chủ tịch Hội đồng dân tộc, Chủ nhiệm Ủy ban của Quốc hội. |
 | [123/2016/QH13](nghi-quyet/123-2016-qh13.md) | 05/04/2016 | 05/04/2016 | QUỐC HỘI | bầu Tổng Kiểm toán nhà nước. |
 | [25/NQ-CP](nghi-quyet/25-nq-cp-2016.md) | 04/04/2016 |  | CHÍNH PHỦ | về việc phê duyệt Hiệp định Vận tải biển giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Liên bang Mi-an-ma. |
-| [117/2016/QH13](nghi-quyet/117-2016-qh13.md) | 02/04/2016 | 02/04/2016 | QUỐC HỘI | bầu Chủ tịch nước. |
-| [118/2016/QH13](nghi-quyet/118-2016-qh13.md) | 02/04/2016 | 02/04/2016 | QUỐC HỘI | miễn nhiệm chức vụ Phó Chủ tịch Quốc hội, Ủy viên Ủy ban thường vụ Quốc hội, Chủ tịch Hội đồng dân tộc, Chủ nhiệm Ủy ban của Quốc hội khóa XIII. |
+| [117/2016/QH13](nghi-quyet/117-2016-qh13.md) | 02/04/2016 |  | Quốc hội | Bầu Chủ tịch nước |
+| [118/2016/QH13](nghi-quyet/118-2016-qh13.md) | 02/04/2016 |  | Quốc hội | Miễn nhiệm chức vụ Phó Chủ tịch Quốc hội, Ủy viên Ủy ban Thường vụ Quốc hội, Chủ tịch Hội đồng Dân tộc, Chủ nhiệm Ủy ban của Quốc hội khóa XIII |
 | [119/2016/QH13](nghi-quyet/119-2016-qh13.md) | 02/04/2016 | 02/04/2016 | QUỐC HỘI | miễn nhiệm chức vụ Tổng Kiểm toán nhà nước. |
-| [115/2016/QH13](nghi-quyet/115-2016-qh13.md) | 31/03/2016 | 31/03/2016 | QUỐC HỘI | bầu Chủ tịch Quốc hội khóa XIII và Chủ tịch Hội đồng bầu cử quốc gia. |
-| [116/2016/QH13](nghi-quyet/116-2016-qh13.md) | 31/03/2016 | 02/04/2016 | QUỐC HỘI | miễn nhiệm chức vụ Chủ tịch nước. |
-| [114/2016/QH13](nghi-quyet/114-2016-qh13.md) | 30/03/2016 | 31/03/2016 | QUỐC HỘI | miễn nhiệm chức vụ Chủ tịch Quốc hội khóa XIII và chức vụ Chủ tịch Hội đồng bầu cử quốc gia. |
+| [115/2016/QH13](nghi-quyet/115-2016-qh13.md) | 31/03/2016 |  | Quốc hội | Bầu Chủ tịch Quốc hội khóa XIII và Chủ tịch Hội đồng bầu cử Quốc gia |
+| [116/2016/QH13](nghi-quyet/116-2016-qh13.md) | 31/03/2016 |  | Quốc hội | Miễn nhiệm chức vụ Chủ tịch nước |
+| [114/2016/QH13](nghi-quyet/114-2016-qh13.md) | 30/03/2016 |  | Quốc hội | Miễn nhiệm chức vụ Chủ tịch Quốc hội khóa XIII và chức vụ Chủ tịch Hội đồng bầu cử quốc gia |
 | [23/NQ-CP](nghi-quyet/23-nq-cp-2016.md) | 30/03/2016 |  | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 3 năm 2016. |
 | [21/NQ-CP](nghi-quyet/21-nq-cp-2016.md) | 21/03/2016 | 21/03/2016 | CHÍNH PHỦ | về phân cấp quản lý nhà nước giữa Chính phủ và Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương. |
 | [1156/2016/UBTVQH13](nghi-quyet/1156-2016-ubtvqh13.md) | 17/03/2016 | 01/07/2016 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về chức năng, nhiệm vụ, quyền hạn và tổ chức của Ban dân nguyện. |
@@ -3128,6 +3155,112 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [28/NQ-CP](nghi-quyet/28-nq-cp-2010.md) | 06/07/2010 | 06/07/2010 | CHÍNH PHỦ | về việc giải thể xã Đắk Plao, điều chỉnh địa giới hành chính xã, tái lập xã Đắk Plao thuộc huyện Đắk Glong, tỉnh Đắk Nông. |
 | [27/NQ-CP](nghi-quyet/27-nq-cp-2010.md) | 02/07/2010 | 02/07/2010 | CHÍNH PHỦ | về việc thành lập thành phố Tuyên Quang thuộc tỉnh Tuyên Quang. |
 | [44/2010/QH12](nghi-quyet/44-2010-qh12.md) | 16/06/2010 | 16/06/2010 | QUỐC HỘI | phê chuẩn quyết toán ngân sách nhà nước năm 2008. |
+| [02/NQ-CP](nghi-quyet/02-nq-cp-2010.md) | 11/01/2010 |  | Chính phủ | Nghị quyết phiên họp Chính phủ thường kỳ tháng 12 năm 2009 |
+| [01/NQ-CP](nghi-quyet/01-nq-cp-2010.md) | 07/01/2010 |  | Chính phủ | V/v thành lập phường Chiềng Cơi thuộc thành phố Sơn La, tỉnh Sơn La |
+| [31/2008/NQ-CP](nghi-quyet/31-2008-nq-cp.md) | 31/12/2008 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất kỳ cuối của tỉnh Long An |
+| [32/2008/NQ-CP](nghi-quyet/32-2008-nq-cp.md) | 31/12/2008 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 12 năm 2008 |
+| [33/2008/NQ-CP](nghi-quyet/33-2008-nq-cp.md) | 31/12/2008 |  | Chính phủ | Về thực hiện thí điểm một số thủ tục hành chính trong đầu tư xây dựng đối với dự án khu đô thị mới, dự án khu nhà ở, dự án hạ tầng kỹ thuật khu công nghiệp |
+| [30/A/2008/NQ-CP](nghi-quyet/30-a-2008-nq-cp.md) | 27/12/2008 |  | Chính phủ | Về Chương trình hỗ trợ giảm nghèo nhanh và bền vững đối với 61 huyện nghèo |
+| [30/2008/NQ-CP](nghi-quyet/30-2008-nq-cp.md) | 11/12/2008 |  | Chính phủ | Về những giải pháp cấp bách nhằm ngăn chặn suy giảm kinh tế, duy trì tăng trưởng kinh tế, bảo đảm an sinh xã hội |
+| [29/2008/NQ-CP](nghi-quyet/29-2008-nq-cp.md) | 10/12/2008 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 11 năm 2008 |
+| [28/2008/NQ-CP](nghi-quyet/28-2008-nq-cp.md) | 04/12/2008 |  | Chính phủ | Về việc xét duyệt kế hoạch sử dụng đất 5 năm (2006 - 2010) của thành phố Hà Nội |
+| [27/2008/NQ-CP](nghi-quyet/27-2008-nq-cp.md) | 25/11/2008 |  | Chính phủ | Phiên họp Chính phủ giữa tháng 11 năm 2008 |
+| [26/2008/NQ-CP](nghi-quyet/26-2008-nq-cp.md) | 17/11/2008 |  | Chính phủ | Sửa đổi, bổ sung một số quy định của Nghị quyết số 53/2007/NQ-CP ngày 07 tháng 11 năm 2007 của Chính phủ ban hành Chương trình hành động của Chính phủthực hiện Nghị quyết Hội nghị lần thứ năm Ban Chấp hành Trung ương Đảng khóa X về đẩy mạnh cải cách hành chính, nâng cao hiệu lực, hiệu quả quản lý của bộ máy nhà nước |
+| [25/2008/NQ-CP](nghi-quyet/25-2008-nq-cp.md) | 05/11/2008 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 10 năm 2008 |
+| [24/2008/NQ-CP](nghi-quyet/24-2008-nq-cp.md) | 28/10/2008 |  | Chính phủ | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết Hội nghị lần thứ 7 Ban Chấp hành Trung ương Đảng khóa X về nông nghiệp, nông dân, nông thôn |
+| [23/2008/NQ-CP](nghi-quyet/23-2008-nq-cp.md) | 03/10/2008 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 9 năm 2008 |
+| [22/2008/NQ-CP](nghi-quyet/22-2008-nq-cp.md) | 23/09/2008 |  | Chính phủ | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết Hội nghị lần thứ sáu Ban Chấp hành Trung ương Đảng khóa X về tiếp tục hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa |
+| [21/2008/NQ-CP](nghi-quyet/21-2008-nq-cp.md) | 06/09/2008 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 8 năm 2008 |
+| [20/2008/NQ-CP](nghi-quyet/20-2008-nq-cp.md) | 29/08/2008 |  | Chính phủ | Về việc tiếp tục thực hiện các biện pháp kiềm chế lạm phát, ổn định kinh tế vĩ mô, bảo đảm an sinh xã hội và tăng trưởng bền vững trong những tháng cuối năm 2008 theo Kết luận số 25-KL/TW của Bộ Chính trị và Kết luận của Hội nghị lần thứ bảy Ban Chấp hành Trung ương Đảng (khoá X) |
+| [19/2008/NQLT/CP-UBTUMTTQVN](nghi-quyet/19-2008-nqlt-cp-ubtumttqvn.md) | 22/08/2008 |  | Chính phủ, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nạm | Về việc ban hành Quy chế phối hợp công tác của Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam |
+| [18/2008/NQ-CP](nghi-quyet/18-2008-nq-cp.md) | 11/08/2008 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 tỉnh Bắc Ninh |
+| [17/2008/NQ-CP](nghi-quyet/17-2008-nq-cp.md) | 08/08/2008 |  | Chính phủ | Nghị quyết Phiên họp Chính phủ thường kỳ tháng 7 năm 2008 |
+| [16/2008/NQ-CP](nghi-quyet/16-2008-nq-cp.md) | 31/07/2008 |  | Chính phủ | Về từng bước khắc phục ùn tắc giao thông tại thành phố Hà Nội và thành phố Hồ Chí Minh |
+| [15/2008/NQ-CP](nghi-quyet/15-2008-nq-cp.md) | 08/07/2008 |  | Chính phủ | Nghị quyết phiên họp Chính phủ thường kỳ tháng 6 năm 2008 |
+| [14/2008/NQ-CP](nghi-quyet/14-2008-nq-cp.md) | 10/06/2008 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Hà Tĩnh |
+| [13/2008/NQ-CP](nghi-quyet/13-2008-nq-cp.md) | 06/06/2008 |  | Chính phủ | Ngị quyết Phiên họp Chính phủ thường kỳ tháng 5 năm 2008 |
+| [12/2008/NQ-CP](nghi-quyet/12-2008-nq-cp.md) | 05/05/2008 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 4 năm 2008 |
+| [11/2008/NQ-CP](nghi-quyet/11-2008-nq-cp.md) | 29/04/2008 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Hòa Bình |
+| [09/2008/NQLT-CP-UBTUMTTQVN](nghi-quyet/09-2008-nqlt-cp-ubtumttqvn.md) | 17/04/2008 |  | Chính phủ, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nạm | Hướng dẫn thi hành các Điều 11, Điều 14, Điều 16, Điều 22và Điều 26 của Pháp lệnh Thực hiện dân chủ ở xã, phường, thị trấn |
+| [08/2008/NQ-CP](nghi-quyet/08-2008-nq-cp.md) | 31/03/2008 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 3 năm 2008 |
+| [07//2008/NQ-CP](nghi-quyet/07-2008-nq-cp.md) | 21/03/2008 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Kiên Giang |
+| [06/2008/NQ-CP](nghi-quyet/06-2008-nq-cp.md) | 03/03/2008 |  | Chính phủ | Nghị quyết Phiên họp Chính phủ thường kỳ tháng 02 năm 2008 |
+| [05/2008/NQ-CP](nghi-quyet/05-2008-nq-cp.md) | 04/02/2008 |  | Chính phủ | Nghị quyết Phiên họp Chính phủ thường kỳ tháng 01 năm 2008 |
+| [04/2008/NQ-CP](nghi-quyet/04-2008-nq-cp.md) | 21/01/2008 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Sóc Trăng |
+| [03/2008/NQ-CP](nghi-quyet/03-2008-nq-cp.md) | 11/01/2008 |  | Chính phủ | Chương trình hành động của Chính phủ nhiệm kỳ 2007 - 2011 |
+| [02/2008/NQ-CP](nghi-quyet/02-2008-nq-cp.md) | 09/01/2008 |  | Chính phủ | Về những giải pháp chủ yếu chỉ đạo, điều hành thực hiện kế hoạch phát triển kinh tế-xã hội và dự toán NSNN năm 2008 |
+| [01/2008/NQ-CP](nghi-quyet/01-2008-nq-cp.md) | 08/01/2008 |  | Chính phủ | Về viêch điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006-2010) tỉnh Gia Lai |
+| [62/2007/NQ-CP](nghi-quyet/62-2007-nq-cp.md) | 26/12/2007 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 12 năm 2007 |
+| [61/2007/NQ-CP](nghi-quyet/61-2007-nq-cp.md) | 07/12/2007 |  | Chính phủ | Về việc tiếp tục thực hiện Chỉ thị số 32-CT/TW ngày 09 tháng 12 năm 2003 của Ban Bí thư Trung ương Đảng (khóa IX) về tăng cường sự lãnh đạo của Đảng trong công tác phổ biến, giáo dục pháp luật, nâng cao ý thức chấp hành pháp luật của cán bộ, nhân dân. |
+| [176/2007/NĐ-CP](nghi-quyet/176-2007-nd-cp.md) | 03/12/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã; thành lập xã, thị trấn thuộc huyện Bắc Bình, huyện Hàm Tân, tỉnh Bình Thuận |
+| [60/2007/NQ-CP](nghi-quyet/60-2007-nq-cp.md) | 03/12/2007 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 11 năm 2007 |
+| [59/2007/NQ-CP](nghi-quyet/59-2007-nq-cp.md) | 30/11/2007 |  | Chính phủ | Về một số giải pháp xử lý những vướng mắc trong hoạt động đầu tư xây dựng và cải cách một số thủ tục hành chính đối với doanh nghiệp |
+| [58/2007/NQ-CP](nghi-quyet/58-2007-nq-cp.md) | 28/11/2007 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Bắc Kạn |
+| [56/2007/NQ-CP](nghi-quyet/56-2007-nq-cp.md) | 20/11/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Phú Thọ |
+| [55/2007/NQ-CP](nghi-quyet/55-2007-nq-cp.md) | 14/11/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bình Định |
+| [54/2007/NQ-CP](nghi-quyet/54-2007-nq-cp.md) | 12/11/2007 |  | Chính phủ | Về việc kỳ hạn trái phiếu quốc tế của Chính phủ Cộng hoà xã hôi chủ nghĩa Việt Nam |
+| [53/2007/NQ-CP](nghi-quyet/53-2007-nq-cp.md) | 07/11/2007 |  | Chính phủ | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết Hội nghị lần thứ năm Ban chấp hành Trung ương Đảng khóa Xvề đẩy mạnh cải cách hành chính, nâng cao hiệu lực,hiệu quả quản lý của Bộ máy nhà nước |
+| [51/2007/NQ-CP](nghi-quyet/51-2007-nq-cp.md) | 09/10/2007 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 9 năm 2007 |
+| [50/2007/NQ-CP](nghi-quyet/50-2007-nq-cp.md) | 13/09/2007 |  | Chính phủ | Về việc xét duyệt điều chỉnh Quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Nghệ An |
+| [49/2007/NQ-CP](nghi-quyet/49-2007-nq-cp.md) | 04/09/2007 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 8 năm 2007 |
+| [48/2007/NQ-CP](nghi-quyet/48-2007-nq-cp.md) | 30/08/2007 |  | Chính phủ | Về việc điều chỉnh một số nội dung chính sách bán nhà ở thuộc sở hữu nhà nước cho người đang thuê theo Nghị định số 61/CP ngày 05 tháng 7 năm 1994 của Chính phủ và giá cho thuê nhà ở thuộc sở hữu nhà nước chưa được cải tạo, xây dựng lại. |
+| [47/2007/NQ-CP](nghi-quyet/47-2007-nq-cp.md) | 22/08/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Đồng Tháp |
+| [46/2007/NQ-CP](nghi-quyet/46-2007-nq-cp.md) | 15/08/2007 |  | Chính phủ | Về việc điều chỉnh Quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Khánh Hoà |
+| [45/2007/NQ-CP](nghi-quyet/45-2007-nq-cp.md) | 07/08/2007 |  | Chính phủ | Về Kế hoạch thực hiện Nghị quyết của Quốc hội về cơ cấu, tổ chức của Chính phủ nhiệm kỳ Khoá XII |
+| [37/2007/NQ-CP](nghi-quyet/37-2007-nq-cp.md) | 31/07/2007 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Lạng Sơn |
+| [38/2007/NQ-CP](nghi-quyet/38-2007-nq-cp.md) | 31/07/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 vàkế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Trà Vinh |
+| [40/2007/NQ-CP](nghi-quyet/40-2007-nq-cp.md) | 31/07/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 vàkế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Tiền Giang |
+| [42/2007/NQ-CP](nghi-quyet/42-2007-nq-cp.md) | 31/07/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Hà Tây |
+| [43/2007/NQ-CP](nghi-quyet/43-2007-nq-cp.md) | 31/07/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Kon Tum |
+| [44/2007/NQ-CP](nghi-quyet/44-2007-nq-cp.md) | 31/07/2007 |  | Chính phủ | Về việc điều chỉnh Quy hoạch sử dụng đất đến năm 2010và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Sơn La |
+| [34/2007/NQ-CP](nghi-quyet/34-2007-nq-cp.md) | 03/07/2007 |  | Chính phủ | Về một số giải pháp để thực hiện việc cải tạo, xây dựng lại các chung cư cũ bị hư hỏng, xuống cấp |
+| [33/2007/NQ-CP](nghi-quyet/33-2007-nq-cp.md) | 02/07/2007 |  | Chính phủ | Về việc điều chỉnh Quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bắc Giang |
+| [32/2007/NQ-CP](nghi-quyet/32-2007-nq-cp.md) | 29/06/2007 |  | Chính phủ | Về một số giải pháp cấp bách nhằm kiềm chế tai nạn giao thông và ùn tắc giao thông |
+| [31/2007/NQ-CP](nghi-quyet/31-2007-nq-cp.md) | 21/06/2007 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Hưng Yên |
+| [30/2007/NQ-CP](nghi-quyet/30-2007-nq-cp.md) | 20/06/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Quảng Trị |
+| [29/2007/NQ-CP](nghi-quyet/29-2007-nq-cp.md) | 18/06/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Đồng Nai |
+| [25/2007/NQ-CP](nghi-quyet/25-2007-nq-cp.md) | 04/05/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Phú Yên |
+| [24/2007/NQ-CP](nghi-quyet/24-2007-nq-cp.md) | 25/04/2007 |  | Chính phủ | Về việc điều chỉnh Quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Thái Bình |
+| [21/2007/NQ-CP](nghi-quyet/21-2007-nq-cp.md) | 19/04/2007 |  | Chính phủ | Về việc quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Lai Châu |
+| [22/2007/NQ-CP](nghi-quyet/22-2007-nq-cp.md) | 19/04/2007 |  | Chính phủ | Về việc kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Quảng Ngãi |
+| [23/2007/NQ-CP](nghi-quyet/23-2007-nq-cp.md) | 19/04/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Cà Mau |
+| [17/2007/NQ-CP](nghi-quyet/17-2007-nq-cp.md) | 08/03/2007 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 02 năm 2007 |
+| [18/2007/NQ-CP](nghi-quyet/18-2007-nq-cp.md) | 08/03/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Cao Bằng |
+| [19/2007/NQ-CP](nghi-quyet/19-2007-nq-cp.md) | 08/03/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Lâm Đồng |
+| [13/2007/NQ-CP](nghi-quyet/13-2007-nq-cp.md) | 27/02/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Hà Nam |
+| [14/2007/NQ-CP](nghi-quyet/14-2007-nq-cp.md) | 27/02/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Nam Định |
+| [15/2007/NQ-CP](nghi-quyet/15-2007-nq-cp.md) | 27/02/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Hải Dương |
+| [16/2007/NQ-CP](nghi-quyet/16-2007-nq-cp.md) | 27/02/2007 |  | Chính phủ | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết Hội nghị lần thứ 4 Ban Chấp hành Trung ương Đảng khoá X về một số chủ trương, chính sách lớn để nền kinh tế phát triển nhanh và bền vững khi Việt Nam là thành viên của Tổ chức Thương mại thế giới |
+| [10/2007/NQ-CP](nghi-quyet/10-2007-nq-cp.md) | 13/02/2007 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của thành phố Hồ Chí Minh |
+| [11/2007/NQ-CP](nghi-quyet/11-2007-nq-cp.md) | 13/02/2007 |  | Chính phủ | Về việc quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Hậu Giang |
+| [12/2007/NQ-CP](nghi-quyet/12-2007-nq-cp.md) | 13/02/2007 |  | Chính phủ | Về việc quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) thành phố Cần Thơ |
+| [08/2007/NQ-CP](nghi-quyet/08-2007-nq-cp.md) | 07/02/2007 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Long An |
+| [09/2007/NQ-CP](nghi-quyet/09-2007-nq-cp.md) | 07/02/2007 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh An Giang |
+| [07/2007/NQ-CP](nghi-quyet/07-2007-nq-cp.md) | 06/02/2007 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 01 năm 2007 |
+| [06/2007/NQ-CP](nghi-quyet/06-2007-nq-cp.md) | 29/01/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bà Rịa - Vũng Tàu |
+| [05/2007/NQ-CP](nghi-quyet/05-2007-nq-cp.md) | 25/01/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bình Phước |
+| [04/2007/NQ-CP](nghi-quyet/04-2007-nq-cp.md) | 23/01/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Ninh Bình |
+| [03/2007/NQ-CP](nghi-quyet/03-2007-nq-cp.md) | 19/01/2007 |  | Chính phủ | Về những giải pháp chủ yếu chỉ đạo, điều hành thực hiện kế hoạch kinh tế - xã hội và ngân sách nhà nước năm 2007 |
+| [02/2007/NQ-CP](nghi-quyet/02-2007-nq-cp.md) | 12/01/2007 |  | Chính phủ | Về việc chấm dứt hiệu lực của Nghị định số 81/2000/NĐ-CP ngày 29 tháng 12 năm 2000 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Nghĩa vụ lao động công ích |
+| [01/2007/NQ-CP](nghi-quyet/01-2007-nq-cp.md) | 03/01/2007 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 12 năm 2006 |
+| [36/2006/NQ-CP](nghi-quyet/36-2006-nq-cp.md) | 28/12/2006 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của thành phố Hải Phòng |
+| [35/2006/NQ-CP](nghi-quyet/35-2006-nq-cp.md) | 11/12/2006 |  | Chính phủ | Về việc quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Đắk Lắk |
+| [34/2006/NQ-CP](nghi-quyet/34-2006-nq-cp.md) | 08/12/2006 |  | Chính phủ | Phiên họp Chính phủ thường kỳ tháng 11 năm 2006 |
+| [33/2006/NQ-CP](nghi-quyet/33-2006-nq-cp.md) | 06/12/2006 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Quảng Bình |
+| [31/2006/NQ-CP](nghi-quyet/31-2006-nq-cp.md) | 17/11/2006 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Tây Ninh |
+| [32/2006/NQ-CP](nghi-quyet/32-2006-nq-cp.md) | 17/11/2006 |  | Chính phủ | Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Vĩnh Long |
+| [30/2006/NQ-CP](nghi-quyet/30-2006-nq-cp.md) | 14/11/2006 |  | Chính phủ | Về việc xét duyệt quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Đắk Nông |
+| [29/2006/NQ-CP](nghi-quyet/29-2006-nq-cp.md) | 09/11/2006 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Quảng Nam |
+| [26/2006/NQ-CP](nghi-quyet/26-2006-nq-cp.md) | 31/10/2006 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bạc Liêu |
+| [27/2006/NQ-CP](nghi-quyet/27-2006-nq-cp.md) | 31/10/2006 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Thanh Hóa |
+| [23/2006/NQ-CP](nghi-quyet/23-2006-nq-cp.md) | 07/09/2006 |  | Chính phủ | Về một số giải pháp nhằm đẩy nhanh tiến độ bán nhà ở thuộc sở hữu nhà nước cho người đang thuê theo quy định tại Nghị định số 61/CP ngày 05 tháng 7 năm 1994 của Chính phủ |
+| [08/2006/NQ-CP](nghi-quyet/08-2006-nq-cp.md) | 26/05/2006 |  | Chính phủ | Nghị quyết về việc quy hoạch sử dụng đất đến năm 2010 tỉnh Tuyên Quang |
+| [09/2006/NQ-CP](nghi-quyet/09-2006-nq-cp.md) | 26/05/2006 |  | Chính phủ | Nghị quyết về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bắc Ninh |
+| [10/2006/NQ-CP](nghi-quyet/10-2006-nq-cp.md) | 26/05/2006 |  | Chính phủ | Nghị quyết về việc quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Điện Biên |
+| [07/2006/NQ-CP](nghi-quyet/07-2006-nq-cp.md) | 25/05/2006 |  | Chính phủ | Nghị quyết về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bình Thuận |
+| [03/2006/NQ-CP](nghi-quyet/03-2006-nq-cp.md) | 02/03/2006 |  | Chính phủ | Nghị quyết phiên họp Chính phủ thường kỳ tháng 2 năm 2006 |
+| [02/2006/NQ-CP](nghi-quyet/02-2006-nq-cp.md) | 26/01/2006 |  | Chính phủ | Nghị quyết phiên họp Chính phủ thường kỳ tháng 1 năm 2006 |
+| [01/2006/NQ-CP](nghi-quyet/01-2006-nq-cp.md) | 16/01/2006 |  | Chính phủ | Nghị quyết về những giải pháp chủ yếu chỉ đạo điều hành thực hiện kế hoạch kinh tế - xã hội và ngân sách nhà nước năm 2006 |
 
 ## Nghị quyết liên tịch
 
@@ -3138,27 +3271,29 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [403/2017/NQLT-UBTVQH14-CP-ĐCTUBTWMTTQVN](nghi-quyet-lien-tich/403-2017-nqlt-ubtvqh14-cp-dctubtwmttqvn.md) | 15/06/2017 | 15/06/2017 | CHÍNH PHỦ | quy định chi tiết các hình thức giám sát, phản biện xã hội của Mặt trận Tổ quốc Việt Nam. |
 | [01/2014/NQLT-CP-UBTƯMTTQVN](nghi-quyet-lien-tich/01-2014-nqlt-cp-ubtumttqvn.md) | 18/11/2014 | 10/01/2015 | ỦY BAN TRUNG ƯƠNG MẶT TRẬN TỔ QUỐC VIỆT NAM - CHÍNH PHỦ | hướng dẫn phối hợp thực hiện một số quy định của pháp luật về hòa giải ở cơ sở. |
 | [01/2012/NQLT/CP- BCHTWĐTN](nghi-quyet-lien-tich/01-2012-nqlt-cp-bchtwdtn.md) | 14/12/2012 | 01/03/2013 | BCH TRUNG ƯƠNG ĐOÀN TNCS HỒ CHÍ MINH - CHÍNH PHỦ | ban hành Quy chế phối hợp công tác của Chính phủ và Ban Chấp hành Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh. |
+| [15/NQLT/CP-TANDTC-VKSNDTC](nghi-quyet-lien-tich/15-nqlt-cp-tandtc-vksndtc-2010.md) | 31/03/2010 |  | Chính phủ, viện kiểm sát nhân dân tối cao, tòa án nhân dân tối cao | Ban hành Quy chế phối hợp công tác giữa Chính phủ với Tòa án nhân dân tối cao, Viện Kiểm sát nhân dân tối cao |
 
 ## Nghị định
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [442/2026/NĐ-CP](nghi-dinh/442-2026-nd-cp.md) | 15/12/2026 | 30/01/2027 | Chính phủ | Quy định chức năng, nhiệm vụ và quyền hạn của đại học quốc gia |
+| [443/2026/NĐ-CP](nghi-dinh/443-2026-nd-cp.md) | 15/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 105/2020/NĐ-CP ngày 08 tháng 9 năm 2020 của Chính phủ quy định chính sách phát triển giáo dục mầm non |
+| [441/2026/NĐ-CP](nghi-dinh/441-2026-nd-cp.md) | 14/12/2026 | 14/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CP |
 | [440/2026/NĐ-CP](nghi-dinh/440-2026-nd-cp.md) | 13/12/2026 | 01/02/2027 | Chính phủ | Quy định chi tiết một số điều của Luật Hợp tác xã |
 | [439/2026/NĐ-CP](nghi-dinh/439-2026-nd-cp.md) | 11/12/2026 | 01/02/2027 | Chính phủ | Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu |
-| [437/2026/NĐ-CP](nghi-dinh/437-2026-nd-cp.md) | 08/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CР ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan |
+| [437/2026/NĐ-CP](nghi-dinh/437-2026-nd-cp.md) | 08/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan |
 | [438/2026/NĐ-CP](nghi-dinh/438-2026-nd-cp.md) | 08/12/2026 | 01/02/2027 | Chính phủ | Quy định Cơ sở dữ liệu về di cư |
-| [435/2026/NĐ-CP](nghi-dinh/435-2026-nd-cp.md) | 05/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác |
-| [436/2026/NĐ-CР](nghi-dinh/436-2026-nd-c.md) | 05/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt |
-| [434/2026/NĐ-CР](nghi-dinh/434-2026-nd-c.md) | 04/12/2026 | 04/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng |
+| [435/2026/NĐ-CP](nghi-dinh/435-2026-nd-cp.md) | 05/12/2026 | 01/02/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác |
+| [436/2026/NĐ-CP](nghi-dinh/436-2026-nd-cp.md) | 05/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-CP ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt |
+| [434/2026/NĐ-CP](nghi-dinh/434-2026-nd-cp.md) | 04/12/2026 | 04/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng |
 | [433/2026/NĐ-CP](nghi-dinh/433-2026-nd-cp.md) | 03/12/2026 | 03/12/2026 | Chính phủ | Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch |
 | [432/2026/NĐ-CP](nghi-dinh/432-2026-nd-cp.md) | 01/12/2026 | 01/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài |
-| [432/2026/NĐ-CР](nghi-dinh/432-2026-nd-c.md) | 01/12/2026 | 01/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài |
-| [427/2026/NĐ-CP](nghi-dinh/427-2026-nd-cp.md) | 30/11/2026 | 01/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CР ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền |
+| [427/2026/NĐ-CP](nghi-dinh/427-2026-nd-cp.md) | 30/11/2026 | 01/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CP ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền |
 | [428/2026/NĐ-CP](nghi-dinh/428-2026-nd-cp.md) | 30/11/2026 | 15/01/2027 | CHÍNH PHỦ | Về kinh doanh casino |
 | [429/2026/NĐ-CP](nghi-dinh/429-2026-nd-cp.md) | 30/11/2026 | 10/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng, được sửa đổi, bổ sung bởi Nghị định số 109/2025/NĐ-CP, Nghị định số 193/2025/NĐ-CP, Nghị định số 35/2026/NĐ-CP và Nghị định số 354/2026/NĐ-CP |
 | [430/2026/NĐ-CP](nghi-dinh/430-2026-nd-cp.md) | 30/11/2026 | 20/01/2027 | CHÍNH PHỦ | Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội |
-| [430/2026/NĐ-CР](nghi-dinh/430-2026-nd-c.md) | 30/11/2026 | 20/01/2027 | Chính phủ | Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội |
-| [431/2026/NĐ-CP](nghi-dinh/431-2026-nd-cp.md) | 30/11/2026 | 15/01/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 49/2024/NĐ-CР ngày 10 tháng 5 năm 2024 của Chính phủ quy định về hoạt động thông tin cơ sở |
+| [431/2026/NĐ-CP](nghi-dinh/431-2026-nd-cp.md) | 30/11/2026 | 15/01/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 49/2024/NĐ-CP ngày 10 tháng 5 năm 2024 của Chính phủ quy định về hoạt động thông tin cơ sở |
 | [424/2026/NĐ-CP](nghi-dinh/424-2026-nd-cp.md) | 27/11/2026 | 01/02/2027 | CHÍNH PHỦ | Quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp |
 | [425/2026/NĐ-CP](nghi-dinh/425-2026-nd-cp.md) | 27/11/2026 | 15/01/2027 | CHÍNH PHỦ | Quy định cơ chế hoạt động, cơ chế quản lý tài chính đặc thù đối với Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam |
 | [426/2026/NĐ-CP](nghi-dinh/426-2026-nd-cp.md) | 27/11/2026 | 27/11/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 49/2019/NĐ-CP ngày 06 tháng 6 năm 2019 của Chính phủ quy định chi tiết và biện pháp thi hành một số điều của Luật Công an nhân dân được sửa đổi, bổ sung bởi Nghị định số 57/2023/NĐ-CP ngày 11 tháng 8 năm 2023 và Nghị định số 184/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ |
@@ -3168,7 +3303,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [419/2026/NĐ-CP](nghi-dinh/419-2026-nd-cp.md) | 23/11/2026 | 15/01/2027 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản |
 | [420/2026/NĐ-CP](nghi-dinh/420-2026-nd-cp.md) | 23/11/2026 | 10/01/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 61/2023/NĐ-CP ngày 16 tháng 8 năm 2023 của Chính phủ về xây dựng và thực hiện hương ước, quy ước của cộng đồng dân cư |
 | [417/2026/NĐ-CP](nghi-dinh/417-2026-nd-cp.md) | 20/11/2026 | 01/03/2027 | CHÍNH PHỦ | Quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử |
-| [418/2026/NĐ-CP](nghi-dinh/418-2026-nd-cp.md) | 20/11/2026 | 05/01/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 143/2024/NĐ-CР ngày 01 tháng 11 năm 2024 của Chính phủ quy định về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động |
+| [418/2026/NĐ-CP](nghi-dinh/418-2026-nd-cp.md) | 20/11/2026 | 05/01/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 143/2024/NĐ-CP ngày 01 tháng 11 năm 2024 của Chính phủ quy định về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động |
 | [415/2026/NĐ-CP](nghi-dinh/415-2026-nd-cp.md) | 19/11/2026 | 05/01/2027 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ |
 | [416/2026/NĐ-CP](nghi-dinh/416-2026-nd-cp.md) | 19/11/2026 | 19/11/2026 | CHÍNH PHỦ | Quy định về chính sách tín dụng ưu đãi hỗ trợ phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi |
 | [414/2026/NĐ-CP](nghi-dinh/414-2026-nd-cp.md) | 17/11/2026 | 01/01/2027 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tín ngưỡng, tôn giáo |
@@ -3202,12 +3337,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [384/2026/NĐ-CP](nghi-dinh/384-2026-nd-cp.md) | 09/10/2026 | 01/01/2027 | CHÍNH PHỦ | Quy định xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước |
 | [385/2026/NĐ-CP](nghi-dinh/385-2026-nd-cp.md) | 09/10/2026 | 10/10/2026 | CHÍNH PHỦ | Về kiểm soát thủ tục hành chính |
 | [383/2026/NĐ-CP](nghi-dinh/383-2026-nd-cp.md) | 08/10/2026 | 01/11/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 09/2026/NĐ-CP ngày 10 tháng 01 năm 2026 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tư pháp |
-| [382/2026/NĐ-CP](nghi-dinh/382-2026-nd-cp.md) | 06/10/2026 | 06/10/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 94/2025/NĐ-СР ngày 29 tháng 4 năm 2025 của Chính phủ quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng |
+| [382/2026/NĐ-CP](nghi-dinh/382-2026-nd-cp.md) | 06/10/2026 | 06/10/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 94/2025/NĐ-CP ngày 29 tháng 4 năm 2025 của Chính phủ quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng |
 | [379/2026/NĐ-CP](nghi-dinh/379-2026-nd-cp.md) | 02/10/2026 | 16/11/2026 | CHÍNH PHỦ | Quy định tiêu chuẩn, định mức sử dụng xe ô tô |
-| [379/2026/NĐ-CР](nghi-dinh/379-2026-nd-c.md) | 02/10/2026 | 16/11/2026 | Chính phủ | Quy định tiêu chuẩn, định mức sử dụng xe ô tô |
 | [381/2026/NĐ-CP](nghi-dinh/381-2026-nd-cp.md) | 02/10/2026 | 02/10/2026 | Chính phủ | Quy định phụ cấp công vụ đối với cán bộ, công chức làm việc trong các cơ quan của Đảng, Nhà nước, Mặt trận Tổ quốc Việt Nam, tổ chức chính trị xã hội trực thuộc Mặt trận Tổ quốc Việt Nam ở xã, phường, đặc khu |
 | [376/2026/NĐ-CP](nghi-dinh/376-2026-nd-cp.md) | 01/10/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính |
-| [376/2026/NĐ-СР](nghi-dinh/376-2026-nd.md) | 01/10/2026 | 01/10/2026 | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính |
 | [377/2026/NĐ-CP](nghi-dinh/377-2026-nd-cp.md) | 01/10/2026 | 01/10/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều của Luật Đầu tư theo phương thức đối tác công tư |
 | [378/2026/NĐ-CP](nghi-dinh/378-2026-nd-cp.md) | 01/10/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Luật Phát triển đô thị |
 | [373/2026/NĐ-CP](nghi-dinh/373-2026-nd-cp.md) | 30/09/2026 | 30/09/2026 | CHÍNH PHỦ | Về chuyển đơn vị sự nghiệp công lập thành doanh nghiệp |
@@ -3220,22 +3353,19 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [371/2026/NĐ-CP](nghi-dinh/371-2026-nd-cp.md) | 25/09/2026 | 15/11/2026 | CHÍNH PHỦ | Quy định chi tiết việc tuyển dụng, quản lý người lao động Việt Nam làm việc cho các tổ chức, cá nhân nước ngoài tại Việt Nam |
 | [366/2026/NĐ-CP](nghi-dinh/366-2026-nd-cp.md) | 24/09/2026 | 24/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 104/2018/NĐ-CP ngày 08 tháng 8 năm 2018 của Chính phủ quy định chi tiết một số điều của Luật sửa đổi, bổ sung một số điều của Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài và Nghị định số 08/2019/NĐ-CP ngày 23 tháng 01 năm 2019 của Chính phủ quy định một số chế độ đối với thành viên cơ quan Việt Nam ở nước ngoài được sửa đổi, bổ sung bởi Nghị định số 51/2024/NĐ-CP ngày 15 tháng 5 năm 2024 |
 | [365/2026/NĐ-CP](nghi-dinh/365-2026-nd-cp.md) | 23/09/2026 | 01/10/2026 | CHÍNH PHỦ | Về kinh doanh xuất, nhập khẩu gạo |
-| [365/2026/NĐ-СР](nghi-dinh/365-2026-nd.md) | 23/09/2026 | 01/10/2026 | Chính phủ | Về kinh doanh xuất, nhập khẩu gạo |
 | [364/2026/NĐ-CP](nghi-dinh/364-2026-nd-cp.md) | 21/09/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Nghị quyết số 24/2026/QH16 ngày 24 tháng 4 năm 2026 của Quốc hội về việc thí điểm thực hiện chế định luật sư công |
-| [364/2026/NĐ-CР](nghi-dinh/364-2026-nd-c.md) | 21/09/2026 | 01/10/2026 | Chính phủ | Quy định chi tiết một số điều và biện pháp thi hành Nghị quyết số 24/2026/QH16 ngày 24 tháng 4 năm 2026 của Quốc hội về việc thí điểm thực hiện chế định luật sư công |
 | [363/2026/NĐ-CP](nghi-dinh/363-2026-nd-cp.md) | 19/09/2026 | 11/11/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực dữ liệu |
 | [362/2026/NĐ-CP](nghi-dinh/362-2026-nd-cp.md) | 18/09/2026 | 02/11/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 95/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực thống kê được sửa đổi, bổ sung bởi Nghị định số 100/2021/NĐ-CP ngày 15 tháng 11 năm 2021 của Chính phủ |
 | [359/2026/NĐ-CP](nghi-dinh/359-2026-nd-cp.md) | 17/09/2026 | 06/11/2026 | CHÍNH PHỦ | Về thành lập, tổ chức, hoạt động và cơ chế tài chính của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam |
 | [360/2026/NĐ-CP](nghi-dinh/360-2026-nd-cp.md) | 17/09/2026 | 17/09/2026 | CHÍNH PHỦ | Quy định về điều kiện đầu tư và hoạt động của cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục thường xuyên và cơ sở giáo dục khác thuộc hệ thống giáo dục quốc dân |
 | [361/2026/NĐ-CP](nghi-dinh/361-2026-nd-cp.md) | 17/09/2026 | 17/09/2026 | CHÍNH PHỦ | Quy định về điều kiện đầu tư và hoạt động trong giáo dục nghề nghiệp, giáo dục đại học và kiểm định chất lượng giáo dục |
 | [357/2026/NĐ-CP](nghi-dinh/357-2026-nd-cp.md) | 15/09/2026 | 01/11/2026 | CHÍNH PHỦ | Về quản lý, sử dụng nguồn thu từ cơ cấu lại vốn nhà nước tại doanh nghiệp, chuyển đơn vị sự nghiệp công lập thành công ty cổ phần |
-| [357/2026/NĐ-CР](nghi-dinh/357-2026-nd-c.md) | 15/09/2026 | 01/11/2026 | Chính phủ | Về quản lý, sử dụng nguồn thu từ cơ cấu lại vốn nhà nước tại doanh nghiệp, chuyển đơn vị sự nghiệp công lập thành công ty cổ phần |
 | [358/2026/NĐ-CP](nghi-dinh/358-2026-nd-cp.md) | 15/09/2026 | 30/10/2026 | CHÍNH PHỦ | Về cơ chế hoạt động và quản lý tài chính của Công ty trách nhiệm hữu hạn một thành viên Mua bán nợ Việt Nam |
 | [356/2026/NĐ-CP](nghi-dinh/356-2026-nd-cp.md) | 14/09/2026 | 01/12/2026 | CHÍNH PHỦ | Bãi bỏ một số nghị định của Chính phủ |
 | [351/2026/NĐ-CP](nghi-dinh/351-2026-nd-cp.md) | 11/09/2026 | 15/09/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương |
 | [352/2026/NĐ-CP](nghi-dinh/352-2026-nd-cp.md) | 11/09/2026 | 11/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 123/2025/NĐ-CP ngày 11 tháng 6 năm 2025 của Chính phủ quy định chi tiết về thiết kế kỹ thuật tổng thể và cơ chế đặc thù cho một số dự án đường sắt và Nghị định số 67/2026/NĐ-CP ngày 04 tháng 3 năm 2026 của Chính phủ quy định chi tiết và biện pháp thi hành về thiết kế kỹ thuật tổng thể của dự án đầu tư xây dựng tuyến đường sắt quốc gia, tuyến đường sắt địa phương |
 | [353/2026/NĐ-CP](nghi-dinh/353-2026-nd-cp.md) | 11/09/2026 | 01/11/2026 | CHÍNH PHỦ | Quy định về phổ cập giáo dục mầm non cho trẻ em từ 5 đến 6 tuổi, giáo dục bắt buộc và xóa mù chữ |
-| [354/2026/NĐ-CP](nghi-dinh/354-2026-nd-cp.md) | 11/09/2026 | 15/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CР ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng |
+| [354/2026/NĐ-CP](nghi-dinh/354-2026-nd-cp.md) | 11/09/2026 | 15/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng |
 | [355/2026/NĐ-CP](nghi-dinh/355-2026-nd-cp.md) | 11/09/2026 | 15/09/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường |
 | [349/2026/NĐ-CP](nghi-dinh/349-2026-nd-cp.md) | 09/09/2026 | 09/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu |
 | [350/2026/NĐ-CP](nghi-dinh/350-2026-nd-cp.md) | 09/09/2026 | 09/09/2026 | CHÍNH PHỦ | Quy định chế độ phụ cấp ưu đãi nghề đối với nhân viên y tế |
@@ -3269,7 +3399,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [321/2026/NĐ-CP](nghi-dinh/321-2026-nd-cp.md) | 15/08/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định mức hưởng trợ cấp, phụ cấp và các chế độ ưu đãi người có công với cách mạng |
 | [319/2026/NĐ-CP](nghi-dinh/319-2026-nd-cp.md) | 13/08/2026 | 01/07/2027 | CHÍNH PHỦ | Quy định về thiết bị giám sát hành trình, thiết bị ghi nhận hình ảnh người lái xe, thiết bị ghi nhận hình ảnh khoang chở khách trên phương tiện giao thông đường bộ |
 | [320/2026/NĐ-CP](nghi-dinh/320-2026-nd-cp.md) | 13/08/2026 | 28/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 69/2024/NĐ-CP ngày 25 tháng 6 năm 2024 của Chính phủ quy định về định danh và xác thực điện tử |
-| [320/2026/NĐ-CР](nghi-dinh/320-2026-nd-c.md) | 13/08/2026 | 28/09/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 69/2024/NĐ-CР ngày 25 tháng 6 năm 2024 của Chính phủ quy định về định danh và xác thực điện tử |
 | [318/2026/NĐ-CP](nghi-dinh/318-2026-nd-cp.md) | 12/08/2026 | 12/08/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Phục hồi, phá sản về các trường hợp không áp dụng đối với hợp đồng phái sinh có điều khoản về thanh toán ròng |
 | [316/2026/NĐ-CP](nghi-dinh/316-2026-nd-cp.md) | 11/08/2026 | 01/10/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 135/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ về chế độ tài chính đối với tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và giám sát tài chính, đánh giá hiệu quả đầu tư vốn nhà nước tại tổ chức tín dụng do Nhà nước nắm giữ 100% vốn điều lệ và tổ chức tín dụng có vốn nhà nước |
 | [317/2026/NĐ-CP](nghi-dinh/317-2026-nd-cp.md) | 11/08/2026 | 01/10/2026 | CHÍNH PHỦ | Quy định về tổ chức, quản lý và sử dụng Quỹ Học bổng Quốc gia |
@@ -3279,10 +3408,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [312/2026/NĐ-CP](nghi-dinh/312-2026-nd-cp.md) | 07/08/2026 | 22/09/2026 | CHÍNH PHỦ | Về kết hợp an ninh với kinh tế - xã hội và kinh tế - xã hội với an ninh |
 | [311/2026/NĐ-CP](nghi-dinh/311-2026-nd-cp.md) | 06/08/2026 | 26/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 189/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết Luật Xử lý vi phạm hành chính về thẩm quyền xử phạt vi phạm hành chính |
 | [308/2026/NĐ-CP](nghi-dinh/308-2026-nd-cp.md) | 05/08/2026 | 05/08/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Giáo dục nghề nghiệp về chính sách hỗ trợ của Nhà nước đối với doanh nghiệp và Quỹ đào tạo nhân lực của doanh nghiệp |
-| [309/2026/NĐ-CP](nghi-dinh/309-2026-nd-cp.md) | 05/08/2026 | 05/08/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 118/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại Bộ phận Một cửa và Cổng Dịch vụ công quốc gia, được sửa đổi, bổ sung bởi Nghị định số 367/2025/NĐ-СР |
+| [309/2026/NĐ-CP](nghi-dinh/309-2026-nd-cp.md) | 05/08/2026 | 05/08/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 118/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại Bộ phận Một cửa và Cổng Dịch vụ công quốc gia, được sửa đổi, bổ sung bởi Nghị định số 367/2025/NĐ-CP |
 | [310/2026/NĐ-CP](nghi-dinh/310-2026-nd-cp.md) | 05/08/2026 | 05/08/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 45/2020/NĐ-CP ngày 08 tháng 4 năm 2020 của Chính phủ về thực hiện thủ tục hành chính trên môi trường điện tử, được sửa đổi, bổ sung bởi Nghị định số 68/2024/NĐ-CP, Nghị định số 69/2024/NĐ-CP và Nghị định số 118/2025/NĐ-CP |
 | [307/2026/NĐ-CP](nghi-dinh/307-2026-nd-cp.md) | 04/08/2026 | 20/09/2026 | CHÍNH PHỦ | Quy định về lựa chọn, công nhận, chính sách đối với người có uy tín trong vùng đồng bào dân tộc thiểu số và chính sách thăm hỏi, chúc mừng, tặng quà, động viên, gặp mặt, biểu dương, tôn vinh đối với một số tổ chức, cá nhân người dân tộc thiểu số |
-| [307/2026/NĐ-СР](nghi-dinh/307-2026-nd.md) | 04/08/2026 | 20/09/2026 | Chính phủ | Quy định về lựa chọn, công nhận, chính sách đối với người có uy tín trong vùng đồng bào dân tộc thiểu số và chính sách thăm hỏi, chúc mừng, tặng quà, động viên, gặp mặt, biểu dương, tôn vinh đối với một số tổ chức, cá nhân người dân tộc thiểu số |
 | [304/2026/NĐ-CP](nghi-dinh/304-2026-nd-cp.md) | 03/08/2026 | 01/10/2026 | CHÍNH PHỦ | Huy động tiềm lực khoa học và công nghệ, kỹ thuật phục vụ hoạt động của Công an nhân dân |
 | [305/2026/NĐ-CP](nghi-dinh/305-2026-nd-cp.md) | 03/08/2026 | 17/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 28/2019/NĐ-CP ngày 20 tháng 3 năm 2019 của Chính phủ quy định về tố cáo và giải quyết tố cáo trong Quân đội nhân dân |
 | [306/2026/NĐ-CP](nghi-dinh/306-2026-nd-cp.md) | 03/08/2026 | 03/08/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao |
@@ -3301,8 +3429,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [288/2026/NĐ-CP](nghi-dinh/288-2026-nd-cp.md) | 21/07/2026 | 21/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 122/2021/NĐ-CP ngày 28 tháng 12 năm 2021 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư |
 | [289/2026/NĐ-CP](nghi-dinh/289-2026-nd-cp.md) | 21/07/2026 | 01/10/2026 | CHÍNH PHỦ | Về quản lý, bảo đảm an ninh, trật tự tại cửa khẩu cảng do Bộ Công an quản lý |
 | [290/2026/NĐ-CP](nghi-dinh/290-2026-nd-cp.md) | 21/07/2026 | 15/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 06/2013/NĐ-CP ngày 09 tháng 01 năm 2013 của Chính phủ quy định về bảo vệ cơ quan, doanh nghiệp |
-| [290/2026/NĐ-CР](nghi-dinh/290-2026-nd-c.md) | 21/07/2026 | 15/09/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 06/2013/NĐ-CP ngày 09 tháng 01 năm 2013 của Chính phủ quy định về bảo vệ cơ quan, doanh nghiệp |
-| [291/2026/NĐ-CP](nghi-dinh/291-2026-nd-cp.md) | 21/07/2026 | 21/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 125/2020/NĐ-СР ngày 19 tháng 10 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính về thuế, hóa đơn được sửa đổi, bổ sung bởi Nghị định số 102/2021/NĐ-CP ngày 16 tháng 11 năm 2021 của Chính phủ và Nghị định số 310/2025/NĐ-CP ngày 02 tháng 12 năm 2025 của Chính phủ |
+| [291/2026/NĐ-CP](nghi-dinh/291-2026-nd-cp.md) | 21/07/2026 | 21/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 125/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính về thuế, hóa đơn được sửa đổi, bổ sung bởi Nghị định số 102/2021/NĐ-CP ngày 16 tháng 11 năm 2021 của Chính phủ và Nghị định số 310/2025/NĐ-CP ngày 02 tháng 12 năm 2025 của Chính phủ |
 | [285/2026/NĐ-CP](nghi-dinh/285-2026-nd-cp.md) | 17/07/2026 | 01/09/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2019/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực thể thao được sửa đổi, bổ sung bởi Nghị định số 129/2021/NĐ-CP |
 | [286/2026/NĐ-CP](nghi-dinh/286-2026-nd-cp.md) | 17/07/2026 | 15/09/2026 | CHÍNH PHỦ | Quy định cơ chế phối hợp giữa các bộ, cơ quan ngang bộ, Ủy ban nhân dân tỉnh, thành phố trong công tác quản lý nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam |
 | [287/2026/NĐ-CP](nghi-dinh/287-2026-nd-cp.md) | 17/07/2026 | 01/09/2026 | CHÍNH PHỦ | Quy định về tiền bản quyền trong các lĩnh vực: Điện ảnh, mỹ thuật, nhiếp ảnh, nghệ thuật biểu diễn, báo chí, xuất bản |
@@ -3310,7 +3437,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [283/2026/NĐ-CP](nghi-dinh/283-2026-nd-cp.md) | 15/07/2026 | 10/09/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
 | [282/2026/NĐ-CP](nghi-dinh/282-2026-nd-cp.md) | 14/07/2026 | 14/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và hướng dẫn thi hành Nghị quyết số 28/2026/QH16 ngày 24 tháng 4 năm 2026 của Quốc hội về phát triển văn hóa Việt Nam |
 | [280/2026/NĐ-CP](nghi-dinh/280-2026-nd-cp.md) | 13/07/2026 | 13/07/2026 | CHÍNH PHỦ | Quy định về tổ chức, hoạt động và quản lý, đầu tư vốn nhà nước, giám sát, đánh giá hiệu quả đầu tư vốn tại Bảo hiểm tiền gửi Việt Nam |
-| [280/2026/NĐ-CР](nghi-dinh/280-2026-nd-c.md) | 13/07/2026 | 13/07/2026 | Chính phủ | Quy định về tổ chức, hoạt động và quản lý, đầu tư vốn nhà nước, giám sát, đánh giá hiệu quả đầu tư vốn tại Bảo hiểm tiền gửi Việt Nam |
 | [281/2026/NĐ-CP](nghi-dinh/281-2026-nd-cp.md) | 13/07/2026 | 31/08/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 123/2024/NĐ-CP ngày 04 tháng 10 năm 2024 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực đất đai |
 | [279/2026/NĐ-CP](nghi-dinh/279-2026-nd-cp.md) | 12/07/2026 | 12/07/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo |
 | [277/2026/NĐ-CP](nghi-dinh/277-2026-nd-cp.md) | 09/07/2026 | 09/07/2026 | CHÍNH PHỦ | Về Hạ tầng văn hóa số |
@@ -3336,7 +3462,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [253/2026/NĐ-CP](nghi-dinh/253-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập cá nhân |
 | [254/2026/NĐ-CP](nghi-dinh/254-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử |
 | [255/2026/NĐ-CP](nghi-dinh/255-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về quản lý thuế đối với các giao dịch liên kết của những doanh nghiệp có quan hệ liên kết |
-| [255/2026/NĐ-CР](nghi-dinh/255-2026-nd-c.md) | 30/06/2026 | 01/07/2026 | Chính phủ | Quy định về quản lý thuế đối với các giao dịch liên kết của những doanh nghiệp có quan hệ liên kết |
 | [256/2026/NĐ-CP](nghi-dinh/256-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về phù hiệu, cấp hiệu, trang phục và biến hiệu của công chức thuế |
 | [257/2026/NĐ-CP](nghi-dinh/257-2026-nd-cp.md) | 30/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định biện pháp tổ chức quản lý người bị áp dụng biện pháp tư pháp bắt buộc chữa bệnh trong thời gian điều trị tại cơ sở khám bệnh, chữa bệnh |
 | [258/2026/NĐ-CP](nghi-dinh/258-2026-nd-cp.md) | 30/06/2026 | 30/06/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều về cơ chế, chính sách phát huy nguồn lực nhằm nâng cao hiệu quả hội nhập quốc tế theo Nghị quyết số 250/2025/QH15 của Quốc hội |
@@ -3352,25 +3477,23 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [234/2026/NĐ-CP](nghi-dinh/234-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về xử lý kỷ luật viên chức |
 | [235/2026/NĐ-CP](nghi-dinh/235-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Về hợp đồng thực hiện công việc trong đơn vị sự nghiệp công lập |
 | [236/2026/NĐ-CP](nghi-dinh/236-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 151/2024/NĐ-CP ngày 15 tháng 11 năm 2024 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Trật tự, an toàn giao thông đường bộ được sửa đổi, bổ sung bởi Nghị định số 184/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ |
-| [236/2026/NĐ-CР](nghi-dinh/236-2026-nd-c.md) | 26/06/2026 | 01/07/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 151/2024/NĐ-CP ngày 15 tháng 11 năm 2024 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Trật tự, an toàn giao thông đường bộ được sửa đổi, bổ sung bởi Nghị định số 184/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ |
 | [237/2026/NĐ-CP](nghi-dinh/237-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết thi hành một số điều của Luật Báo chí |
-| [238/2026/NĐ-CP](nghi-dinh/238-2026-nd-cp.md) | 26/06/2026 | 15/08/2026 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 168/2024/NĐ-CР ngày 26 tháng 12 năm 2024 của Chính phủ quy định xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ; trừ điểm, phục hồi điểm giấy phép lái xe |
+| [238/2026/NĐ-CP](nghi-dinh/238-2026-nd-cp.md) | 26/06/2026 | 15/08/2026 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 168/2024/NĐ-CP ngày 26 tháng 12 năm 2024 của Chính phủ quy định xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ; trừ điểm, phục hồi điểm giấy phép lái xe |
 | [239/2026/NĐ-CP](nghi-dinh/239-2026-nd-cp.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 81/2028/NĐ-CP ngày 22 tháng 5 năm 2018 của Chính phủ quy định chi tiết Luật Thương mại về hoạt động xúc tiến thương mại đã được sửa đổi, bổ sung theo Nghị định số 128/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ |
 | [240/2026/NĐ-CP](nghi-dinh/240-2026-nd-cp.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | Quy định chi tiết và biện pháp thi hành một số điều về cơ chế, chính sách phát huy nguồn lực xây dựng, vận hành Hệ sinh thái tận dụng các Hiệp định thương mại tự do và Quỹ Xúc tiến xuất khẩu ngành hàng theo Nghị quyết số 250/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội về một số cơ chế, chính sách đặc thù nhằm nâng cao hiệu quả hội nhập quốc tế |
 | [241/2026/NĐ-CP](nghi-dinh/241-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 165/2024/NĐ-CP ngày 26 tháng 12 năm 2024 của Chính phủ quy định chi tiết, hướng dẫn thi hành một số điều của Luật Đường bộ và Điều 77 Luật Trật tự, an toàn giao thông đường bộ |
 | [242/2026/NĐ-CP](nghi-dinh/242-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết và biện pháp thi hành Luật Báo chí về quản lý hoạt động phát thanh, truyền hình và dịch vụ phát thanh, truyền hình |
 | [243/2026/NĐ-CP](nghi-dinh/243-2026-nd-cp.md) | 26/06/2026 | 26/06/2026 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 57/2025/NĐ-CP ngày 03 tháng 3 năm 2025 của Chính phủ quy định cơ chế mua bán điện trực tiếp giữa đơn vị phát điện năng lượng tái tạo và khách hàng sử dụng điện lớn và Nghị định số 58/2025/NĐ-CP ngày 03 tháng 3 năm 2025 của Chính phủ quy định chi tiết một số điều của Luật Điện lực về phát triển điện năng lượng tái tạo, điện năng lượng mới |
 | [244/2026/NĐ-CP](nghi-dinh/244-2026-nd-cp.md) | 26/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết việc phát ngôn và cung cấp thông tin cho báo chí của các cơ quan hành chính nhà nước |
-| [228/2026/NĐ-CP](nghi-dinh/228-2026-nd-cp.md) | 25/06/2026 | 15/08/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 18/2020/NĐ-СР ngày 11 tháng 02 năm 2020 của Chính phủ xử phạt vi phạm hành chính trong lĩnh vực đo đạc và bản đồ được sửa đổi, bổ sung một số điều bởi Nghị định số 04/2022/NĐ-CP ngày 06 tháng 01 năm 2022 của Chính phủ |
+| [228/2026/NĐ-CP](nghi-dinh/228-2026-nd-cp.md) | 25/06/2026 | 15/08/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 18/2020/NĐ-CP ngày 11 tháng 02 năm 2020 của Chính phủ xử phạt vi phạm hành chính trong lĩnh vực đo đạc và bản đồ được sửa đổi, bổ sung một số điều bởi Nghị định số 04/2022/NĐ-CP ngày 06 tháng 01 năm 2022 của Chính phủ |
 | [229/2026/NĐ-CP](nghi-dinh/229-2026-nd-cp.md) | 25/06/2026 |  | CHÍNH PHỦ | Quy định về tổ chức và hoạt động của Quỹ Phát triển khoa học và công nghệ Quốc gia |
-| [230/2026/NĐ-CP](nghi-dinh/230-2026-nd-cp.md) | 25/06/2026 | 25/06/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 28/2018/NĐ-СР ngày 01 tháng 3 năm 2018 của Chính phủ quy định chi tiết Luật Quản lý ngoại thương về một số biện pháp phát triển ngoại thương đã được sửa đổi, bổ sung theo Nghị định số 14/2024/NĐ-CP ngày 07 tháng 02 năm 2024 của Chính phủ |
+| [230/2026/NĐ-CP](nghi-dinh/230-2026-nd-cp.md) | 25/06/2026 | 25/06/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 28/2018/NĐ-CP ngày 01 tháng 3 năm 2018 của Chính phủ quy định chi tiết Luật Quản lý ngoại thương về một số biện pháp phát triển ngoại thương đã được sửa đổi, bổ sung theo Nghị định số 14/2024/NĐ-CP ngày 07 tháng 02 năm 2024 của Chính phủ |
 | [231/2026/NĐ-CP](nghi-dinh/231-2026-nd-cp.md) | 25/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về quản lý, giám sát, giáo dục người chấp hành án hình sự tại cộng đồng |
 | [224/2026/NĐ-CP](nghi-dinh/224-2026-nd-cp.md) | 24/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Luật Chuyển đổi số |
-| [224/2026/NĐ-CР](nghi-dinh/224-2026-nd-c.md) | 24/06/2026 | 01/07/2026 | Chính phủ | Quy định chi tiết một số điều và biện pháp thi hành Luật Chuyển đổi số |
 | [225/2026/NĐ-CP](nghi-dinh/225-2026-nd-cp.md) | 24/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ |
 | [227/2026/NĐ-CP](nghi-dinh/227-2026-nd-cp.md) | 24/06/2026 | 24/06/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều về thúc đẩy tham gia tổ chức, diễn đàn, mạng lưới hợp tác; hội nhập quốc tế của địa phương; khoán chi nghiên cứu phục vụ hội nhập quốc tế và một số cơ chế, chính sách đặc thù theo Nghị quyết số 250/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội |
 | [223/2026/NĐ-CP](nghi-dinh/223-2026-nd-cp.md) | 23/06/2026 | 01/07/2026 | CHÍNH PHỦ | về tàu bay và khai thác tàu bay |
-| [220/2026/NĐ-CP](nghi-dinh/220-2026-nd-cp.md) | 22/06/2026 | 01/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định 67/2023/NĐ-CР ngày 06 tháng 9 năm 2023 của Chính phủ quy định về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, bảo hiểm cháy, nổ bắt buộc, bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng |
+| [220/2026/NĐ-CP](nghi-dinh/220-2026-nd-cp.md) | 22/06/2026 | 01/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định 67/2023/NĐ-CP ngày 06 tháng 9 năm 2023 của Chính phủ quy định về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, bảo hiểm cháy, nổ bắt buộc, bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng |
 | [221/2026/NĐ-CP](nghi-dinh/221-2026-nd-cp.md) | 22/06/2026 | 01/07/2026 | CHÍNH PHỦ | Về Nhà chức trách hàng không Việt Nam và quản lý an toàn hàng không |
 | [222/2026/NĐ-CP](nghi-dinh/222-2026-nd-cp.md) | 22/06/2026 | 01/07/2026 | CHÍNH PHỦ | Về hoạt động bay |
 | [219/2026/NĐ-CP](nghi-dinh/219-2026-nd-cp.md) | 21/06/2026 | 08/08/2026 | CHÍNH PHỦ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực khí tượng thủy văn |
@@ -3379,7 +3502,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [213/2026/NĐ-CP](nghi-dinh/213-2026-nd-cp.md) | 18/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Thi hành tạm giữ, tạm giam và cấm đi khỏi nơi cư trú |
 | [214/2026/NĐ-CP](nghi-dinh/214-2026-nd-cp.md) | 18/06/2026 | 05/08/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực trồng trọt, bảo vệ và kiểm dịch thực vật |
 | [215/2026/NĐ-CP](nghi-dinh/215-2026-nd-cp.md) | 18/06/2026 | 01/07/2026 | CHÍNH PHỦ | Về an ninh hàng không |
-| [215/2026/NĐ-CР](nghi-dinh/215-2026-nd-c.md) | 18/06/2026 | 01/07/2026 | Chính phủ | Về an ninh hàng không |
 | [216/2026/NĐ-CP](nghi-dinh/216-2026-nd-cp.md) | 18/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Lý lịch tư pháp |
 | [212/2026/NĐ-CP](nghi-dinh/212-2026-nd-cp.md) | 17/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về điều kiện năng lực hoạt động xây dựng, Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng |
 | [211/2026/NĐ-CP](nghi-dinh/211-2026-nd-cp.md) | 16/06/2026 | 05/08/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính về chăn nuôi |
@@ -3389,13 +3511,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [208/2026/NĐ-CP](nghi-dinh/208-2026-nd-cp.md) | 15/06/2026 | 01/07/2026 | CHÍNH PHỦ | Về vận tải hàng không |
 | [209/2026/NĐ-CP](nghi-dinh/209-2026-nd-cp.md) | 15/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý vật liệu xây dựng |
 | [210/2026/NĐ-CP](nghi-dinh/210-2026-nd-cp.md) | 15/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về hợp đồng xây dựng |
-| [210/2026/NĐ-CР](nghi-dinh/210-2026-nd-c.md) | 15/06/2026 | 01/07/2026 | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về hợp đồng xây dựng |
 | [203/2026/NĐ-CP](nghi-dinh/203-2026-nd-cp.md) | 11/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về thi hành án tử hình bằng tiêm thuốc độc |
 | [204/2026/NĐ-CP](nghi-dinh/204-2026-nd-cp.md) | 11/06/2026 | 01/08/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực thú y |
 | [201/2026/NĐ-CP](nghi-dinh/201-2026-nd-cp.md) | 08/06/2026 | 23/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung thuế suất thuế xuất khẩu của một số mặt hàng tại Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan |
-| [201/2026/NĐ-CР](nghi-dinh/201-2026-nd-c.md) | 08/06/2026 | 23/07/2026 | Chính phủ | Sửa đổi, bổ sung thuế suất thuế xuất khẩu của một số mặt hàng tại Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan |
 | [202/2026/NĐ-CP](nghi-dinh/202-2026-nd-cp.md) | 08/06/2026 | 01/03/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 10/2022/NĐ-CP ngày 15 tháng 01 năm 2022 của Chính phủ quy định về lệ phí trước bạ |
-| [202/2026/NĐ-CР](nghi-dinh/202-2026-nd-c.md) | 08/06/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 10/2022/NĐ-CP ngày 15 tháng 01 năm 2022 của Chính phủ quy định về lệ phí trước bạ |
 | [199/2026/NĐ-CP](nghi-dinh/199-2026-nd-cp.md) | 05/06/2026 | 20/07/2026 | CHÍNH PHỦ | Quy định chính sách hỗ trợ phục vụ |
 | [200/2026/NĐ-CP](nghi-dinh/200-2026-nd-cp.md) | 05/06/2026 | 05/06/2026 | CHÍNH PHỦ | Quy định về chào bán, giao dịch trái phiếu doanh nghiệp riêng lẻ tại thị trường trong nước và chào bán trái phiếu doanh nghiệp ra thị trường quốc tế |
 | [197/2026/NĐ-CP](nghi-dinh/197-2026-nd-cp.md) | 03/06/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định Cơ sở dữ liệu quốc gia về tiếp công dân, xử lý đơn, giải quyết khiếu nại, tố cáo |
@@ -3405,16 +3524,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [192/2026/NĐ-CP](nghi-dinh/192-2026-nd-cp.md) | 30/05/2026 | 15/07/2026 | CHÍNH PHỦ | Quy định một số chế độ phụ cấp đặc thù trong lĩnh vực y tế; hỗ trợ hằng tháng đối với nhân viên y tế thôn, tổ dân phố và cô đỡ thôn, bản |
 | [190/2026/NĐ-CP](nghi-dinh/190-2026-nd-cp.md) | 29/05/2026 | 13/07/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Tình trạng khẩn cấp |
 | [191/2026/NĐ-CP](nghi-dinh/191-2026-nd-cp.md) | 29/05/2026 | 29/05/2026 | CHÍNH PHỦ | Ban hành Quy chế làm việc của Chính phủ |
-| [191/2026/NĐ-CР](nghi-dinh/191-2026-nd-c.md) | 29/05/2026 | 29/05/2026 | Chính phủ | Ban hành Quy chế làm việc của Chính phủ |
 | [189/2026/NĐ-CP](nghi-dinh/189-2026-nd-cp.md) | 28/05/2026 | 15/07/2026 | CHÍNH PHỦ | Quy định về phát hành, phổ biến phim phục vụ nhiệm vụ chính trị |
 | [187/2026/NĐ-CP](nghi-dinh/187-2026-nd-cp.md) | 27/05/2026 | 27/05/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Phục hồi, phá sản về việc thay đổi người đại diện theo pháp luật của doanh nghiệp có vốn nhà nước sau khi Tòa án thụ lý đơn yêu cầu áp dụng thủ tục phục hồi; hoạt động và giám sát hoạt động của doanh nghiệp, hợp tác xã sau khi có quyết định mở thủ tục phá sản |
-| [187/2026/NĐ-CР](nghi-dinh/187-2026-nd-c.md) | 27/05/2026 | 27/05/2026 | Chính phủ | Quy định chi tiết một số điều của Luật Phục hồi, phá sản về việc thay đổi người đại diện theo pháp luật của doanh nghiệp có vốn nhà nước sau khi Tòa án thụ lý đơn yêu cầu áp dụng thủ tục phục hồi; hoạt động và giám sát hoạt động của doanh nghiệp, hợp tác xã sau khi có quyết định mở thủ tục phá sản |
 | [188/2026/NĐ-CP](nghi-dinh/188-2026-nd-cp.md) | 27/05/2026 | 15/07/2026 | CHÍNH PHỦ | Quy định chính sách cho học sinh trường phổ thông nội trú và trường phổ thông nội trú tại các xã biên giới đất liền |
 | [185/2026/NĐ-CP](nghi-dinh/185-2026-nd-cp.md) | 26/05/2026 | 26/05/2026 | CHÍNH PHỦ | Quy định về tổ chức, hoạt động của thôn, tổ dân phố và chế độ, chính sách đối với người hoạt động không chuyên trách ở thôn, tổ dân phố |
 | [186/2026/NĐ-CP](nghi-dinh/186-2026-nd-cp.md) | 26/05/2026 | 15/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp đã được sửa đổi, bổ sung một số điều theo Nghị định số 126/2021/NĐ-CP ngày 30 tháng 12 năm 2021 và Nghị định số 46/2024/NĐ-CP ngày 04 tháng 5 năm 2024 của Chính phủ |
 | [183/2026/NĐ-CP](nghi-dinh/183-2026-nd-cp.md) | 25/05/2026 | 10/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 03/2022/NĐ-CP ngày 06 tháng 01 năm 2022 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực phòng, chống thiên tai; thủy lợi; đê điều |
 | [184/2026/NĐ-CP](nghi-dinh/184-2026-nd-cp.md) | 25/05/2026 | 01/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 59/2019/NĐ-CP ngày 01 tháng 7 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tham nhũng đã được sửa đổi, bổ sung một số điều tại Nghị định số 134/2021/NĐ-CP ngày 30 tháng 12 năm 2021 của Chính phủ |
-| [184/2026/NĐ-CР](nghi-dinh/184-2026-nd-c.md) | 25/05/2026 | 01/07/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 59/2019/NĐ-CP ngày 01 tháng 7 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tham nhũng đã được sửa đổi, bổ sung một số điều tại Nghị định số 134/2021/NĐ-CP ngày 30 tháng 12 năm 2021 của Chính phủ |
 | [182/2026/NĐ-CP](nghi-dinh/182-2026-nd-cp.md) | 22/05/2026 | 07/07/2026 | CHÍNH PHỦ | Quy định chế độ phụ cấp ưu đãi theo nghề đối với nhà giáo, cán bộ quản lý cơ sở giáo dục và nhân sự hỗ trợ giáo dục công tác trong các cơ sở giáo dục công lập |
 | [180/2026/NĐ-CP](nghi-dinh/180-2026-nd-cp.md) | 21/05/2026 | 15/07/2026 | CHÍNH PHỦ | Quy định về dịch vụ hấp thụ và lưu giữ các-bon của rừng |
 | [181/2026/NĐ-CP](nghi-dinh/181-2026-nd-cp.md) | 21/05/2026 | 21/05/2026 | CHÍNH PHỦ | Quy định về quản lý người giữ chức danh, chức vụ và người đại diện phần vốn nhà nước tại doanh nghiệp |
@@ -3483,7 +3599,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [110/2026/NĐ-CP](nghi-dinh/110-2026-nd-cp.md) | 01/04/2026 | 25/05/2026 | CHÍNH PHỦ | Quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường về trách nhiệm tái chế sản phẩm, bao bì và trách nhiệm xử lý chất thải của nhà sản xuất, nhập khẩu |
 | [112/2026/NĐ-CP](nghi-dinh/112-2026-nd-cp.md) | 01/04/2026 | 19/05/2026 | CHÍNH PHỦ | Về trao đổi quốc tế kết quả giảm nhẹ phát thải khí nhà kính và tín chỉ các-bon |
 | [113/2026/NĐ-CP](nghi-dinh/113-2026-nd-cp.md) | 01/04/2026 | 01/04/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 38/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều của Luật Khí tượng thủy văn được sửa đổi, bổ sung bởi Nghị định số 48/2020/NĐ-CP, Nghị định số 22/2023/NĐ-CP và Nghị định số 136/2025/NĐ-CP |
-| [100/2026/NĐ-CP](nghi-dinh/100-2026-nd-cp.md) | 31/03/2026 | 01/04/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 65/2023/NĐ-CР ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ được sửa đổi, bổ sung bởi Nghị định số 15/2026/NĐ-CР ngày 14 tháng 01 năm 2026 và Nghị định số 33/2026/NĐ-CР ngày 21 tháng 01 năm 2026 của Chính phủ |
+| [100/2026/NĐ-CP](nghi-dinh/100-2026-nd-cp.md) | 31/03/2026 | 01/04/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ được sửa đổi, bổ sung bởi Nghị định số 15/2026/NĐ-CP ngày 14 tháng 01 năm 2026 và Nghị định số 33/2026/NĐ-CP ngày 21 tháng 01 năm 2026 của Chính phủ |
 | [101/2026/NĐ-CP](nghi-dinh/101-2026-nd-cp.md) | 31/03/2026 | 01/04/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp để hướng dẫn thi hành Luật Chuyển giao công nghệ |
 | [102/2026/NĐ-CP](nghi-dinh/102-2026-nd-cp.md) | 31/03/2026 | 20/05/2026 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 75/2019/NĐ-CP ngày 26 tháng 9 năm 2019 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực cạnh tranh |
 | [103/2026/NĐ-CP](nghi-dinh/103-2026-nd-cp.md) | 31/03/2026 | 03/04/2026 | CHÍNH PHỦ | Quy định về đầu tư ra nước ngoài |
@@ -4342,7 +4458,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [139/2021/NĐ-CP](nghi-dinh/139-2021-nd-cp.md) | 31/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường thủy nội địa. |
 | [140/2021/NĐ-CP](nghi-dinh/140-2021-nd-cp.md) | 31/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định chế độ áp dụng biện pháp xử lý hành chính đưa vào trường giáo dưỡng và cơ sở giáo dục bắt buộc. |
 | [142/2021/NĐ-CP](nghi-dinh/142-2021-nd-cp.md) | 31/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định hình thức xử phạt trục xuất, biện pháp tạm giữ người, áp giải người vi phạm theo thủ tục hành chính và quản lý người nước ngoài vi phạm pháp luật Việt Nam trong thời gian làm thủ tục trục xuất. |
-| [143/2021/NĐ-CP](nghi-dinh/143-2021-nd-cp.md) | 31/12/2021 | 01/01/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 88/2019/NĐ-CP ngày 14 tháng 11 năm 2019 quy định về xử phạt vi phạm hành chính trong lĩnh vực tiền tệ và ngân hàng. |
+| [143/2021/NĐ-CP](nghi-dinh/143-2021-nd-cp.md) | 31/12/2021 | 01/01/2022 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 88/2019/NĐ-CP ngày 14 tháng 11 năm 2019 quy định về xử phạt vi phạm hành chính trong lĩnh vực tiền tệ và ngân hàng |
 | [144/2021/NĐ-CP](nghi-dinh/144-2021-nd-cp.md) | 31/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng cháy, chữa cháy; cứu nạn, cứu hộ; phòng, chống bạo lực gia đình. |
 | [148/2021/NĐ-CP](nghi-dinh/148-2021-nd-cp.md) | 31/12/2021 | 01/04/2022 | CHÍNH PHỦ | về quản lý, sử dụng nguồn thu từ chuyển đổi sở hữu doanh nghiệp, đơn vị sự nghiệp công lập, nguồn thu từ chuyển nhượng vốn nhà nước và chênh lệch vốn chủ sở hữu lớn hơn vốn điều lệ tại doanh nghiệp. |
 | [126/2021/NĐ-CP](nghi-dinh/126-2021-nd-cp.md) | 30/12/2021 | 01/01/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của các nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp; tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa; hoạt động khoa học và công nghệ, chuyển giao công nghệ; năng lượng nguyên tử. |
@@ -5370,7 +5486,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [90/2014/NĐ-CP](nghi-dinh/90-2014-nd-cp.md) | 29/09/2014 | 15/11/2014 | CHÍNH PHỦ | về “Giải thưởng Hồ Chí Minh”, “Giải thưởng Nhà nước” về văn học, nghệ thuật. |
 | [88/2014/NĐ-CP](nghi-dinh/88-2014-nd-cp.md) | 26/09/2014 | 15/11/2014 | CHÍNH PHỦ | quy định về dịch vụ xếp hạng tín nhiệm. |
 | [87/2014/NĐ-CP](nghi-dinh/87-2014-nd-cp.md) | 22/09/2014 | 10/11/2014 | CHÍNH PHỦ | quy định về thu hút cá nhân hoạt động khoa học và công nghệ là người Việt Nam ở nước ngoài và chuyên gia nước ngoài tham gia hoạt động khoa học và công nghệ tại Việt Nam. |
-| [85/2014/NĐ-CP](nghi-dinh/85-2014-nd-cp.md) | 10/09/2014 | 01/11/2014 | CHÍNH PHỦ | quy định mẫu huân chương, huy chương, huy hiệu, kỷ niệm chương; mẫu bằng, khung, hộp, cờ của các hình thức khen thưởng và danh hiệu thi đua; quản lý, cấp phát, cấp đổi, cấp lại, thu hồi hiện vật khen thưởng. |
+| [85/2014/NĐ-CP](nghi-dinh/85-2014-nd-cp.md) | 10/09/2014 | 01/11/2014 | Chính phủ | Quy định mẫu huân chương, huy chương, huy hiệu, kỷ niệm chương; mẫu bằng, khung, hộp, cờ của các hình thức khen thưởng và danh hiệu thi đua; quản lý, cấp phát, cấp đổi, cấp lại, thu hồi hiện vật khen thưởng |
 | [86/2014/NĐ-CP](nghi-dinh/86-2014-nd-cp.md) | 10/09/2014 | 01/12/2014 | CHÍNH PHỦ | về kinh doanh và điều kiện kinh doanh vận tải bằng xe ô tô. |
 | [84/2014/NĐ-CP](nghi-dinh/84-2014-nd-cp.md) | 08/09/2014 | 01/11/2014 | CHÍNH PHỦ | quy định chi tiết một số điều của Luật Thực hành tiết kiệm, chống lãng phí. |
 | [83/2014/NĐ-CP](nghi-dinh/83-2014-nd-cp.md) | 03/09/2014 | 01/11/2014 | CHÍNH PHỦ | về kinh doanh xăng dầu. |
@@ -5715,7 +5831,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [53/2012/NĐ-CP](nghi-dinh/53-2012-nd-cp.md) | 20/06/2012 | 10/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của các Nghị định về lĩnh vực thủy sản. |
 | [52/2012/NĐ-CP](nghi-dinh/52-2012-nd-cp.md) | 14/06/2012 |  |  | Quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy |
 | [50/2012/NĐ-CP](nghi-dinh/50-2012-nd-cp.md) | 11/06/2012 | 15/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 70/2007/NĐ-CP ngày 20 tháng 4 năm 2007 của Chính phủ về đăng ký quốc tịch và đăng ký các quyền đối với tàu bay dân dụng. |
-| [51/2012/NĐ-CP](nghi-dinh/51-2012-nd-cp.md) | 11/06/2012 | 01/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 81/2010/NĐ-CP ngày 14 tháng 7 năm 2010 của Chính phủ về an ninh hàng không dân dụng. |
+| [51/2012/NĐ-CP](nghi-dinh/51-2012-nd-cp.md) | 11/06/2012 | 01/08/2012 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 81/2010/NĐ-CP ngày 14 tháng 7 năm 2010 của Chính phủ về an ninh hàng không dân dụng |
 | [48/2012/NĐ-CP](nghi-dinh/48-2012-nd-cp.md) | 04/06/2012 | 01/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 157/2005/NĐ-CP ngày 23 tháng 12 năm 2005 của Chính phủ quy định một số chế độ đối với cán bộ, công chức công tác nhiệm kỳ tại cơ quan Việt Nam ở nước ngoài. |
 | [47/2012/NĐ-CP](nghi-dinh/47-2012-nd-cp.md) | 28/05/2012 | 15/07/2012 | CHÍNH PHỦ | quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng. |
 | [46/2012/NĐ-CP](nghi-dinh/46-2012-nd-cp.md) | 22/05/2012 | 15/07/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 3 5/2003/NĐ-CP ngày 04 tháng 4 năm 2003 quy định chi tiết thi hành một số điều của Luật phòng cháy và chữa cháy và Nghị định số 130/2006/NĐ- CP ngày 08 tháng 11 năm 2006 quy định chế độ bảo hiểm cháy, nổ bắt buộc. |
@@ -5938,11 +6054,574 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [71/2010/NĐ-CP](nghi-dinh/71-2010-nd-cp.md) | 23/06/2010 | 08/08/2010 | CHÍNH PHỦ | quy định chi tiết và hướng dẫn thi hành Luật Nhà ở. |
 | [70/2010/NĐ-CP](nghi-dinh/70-2010-nd-cp.md) | 22/06/2010 | 10/08/2010 | CHÍNH PHỦ | quy định chi tiết và hướng dẫn thi hành một số điều của Luật Năng lượng nguyên tử về Nhà máy điện hạt nhân. |
 | [69/2010/NĐ-CP](nghi-dinh/69-2010-nd-cp.md) | 21/06/2010 | 10/08/2010 | CHÍNH PHỦ | về an toàn sinh học đối với sinh vật biến đổi gen, mẫu vật di truyền và sản phẩm của sinh vật biến đổi gen. |
+| [67/2010/NĐ-CP](nghi-dinh/67-2010-nd-cp.md) | 15/06/2010 |  | Chính phủ | Về chế độ, chính sách đối với cán bộ không đủ tuổi tái cử, tái bổ nhiệm giữ các chức vụ, chức danh theo nhiệm kỳ trong cơ quan của Đảng Cộng sản Việt Nam, Nhà nước, tổ chức chính trị - xã hội |
 | [68/2010/NĐ-CP](nghi-dinh/68-2010-nd-cp.md) | 15/06/2010 | 01/08/2010 | CHÍNH PHỦ | quy định về xử phạt vi phạm pháp luật trong lĩnh vực điện lực. |
+| [64/2010/NĐ-CP](nghi-dinh/64-2010-nd-cp.md) | 11/06/2010 |  | Chính phủ | Về quản lý cây xanh đô thị |
+| [65/2010/NĐ-CP](nghi-dinh/65-2010-nd-cp.md) | 11/06/2010 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đa dạng sinh học |
+| [63/2010/NĐ-CP](nghi-dinh/63-2010-nd-cp.md) | 08/06/2010 |  | Chính phủ | Về kiểm soát thủ tục hành chính |
+| [61/2010/NĐ-CP](nghi-dinh/61-2010-nd-cp.md) | 04/06/2010 |  | Chính phủ | Chính sách khuyến khích doanh nghiệp đầu tư vào nông nghiệp, nông thôn |
+| [62/2010/NĐ-CP](nghi-dinh/62-2010-nd-cp.md) | 04/06/2010 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 53/2007/NĐ-CP ngày 04 tháng 4 năm 2007 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư |
+| [60/2010/NĐ-CP](nghi-dinh/60-2010-nd-cp.md) | 03/06/2010 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng |
+| [59/2010/NĐ-CP](nghi-dinh/59-2010-nd-cp.md) | 02/06/2010 |  | Chính phủ | Sửa đổi, bổ sung một số điều về chế độ, chính sách đối với sĩ quan, hạ sĩ quan Công an nhân dân nghỉ hưu, hy sinh, từ trần quy định tại Nghị định số 43/2007/NĐ-CP ngày 26 tháng 3 năm 2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Công an nhân dân |
+| [58/2010/NĐ-CP](nghi-dinh/58-2010-nd-cp.md) | 01/06/2010 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Dân quân tự vệ |
+| [57/2010/NĐ-CP](nghi-dinh/57-2010-nd-cp.md) | 25/05/2010 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành Pháp lệnh Thủ tục bắt giữ tàu biển |
+| [55/2010/NĐ-CP](nghi-dinh/55-2010-nd-cp.md) | 24/05/2010 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 142/2004/NĐ-CP ngày 08 tháng 7 năm 2004 của Chính phủ quy định xử phạt vi phạm hành chính về bưu chính, viễn thông và tần số vô tuyến điện |
+| [56/2010/NĐ-CP](nghi-dinh/56-2010-nd-cp.md) | 24/05/2010 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 107/2007/NĐ-CP ngày 25 tháng 6 năm 2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Cư trú |
+| [54/2010/NĐ-CP](nghi-dinh/54-2010-nd-cp.md) | 21/05/2010 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Điện ảnh số 62/2006/QH11 và Luật sửa đổi, bổ sung một số điều của Luật Điện ảnh số 31/2009/QH12 |
+| [53/2010/NĐ-CP](nghi-dinh/53-2010-nd-cp.md) | 19/05/2010 |  | Chính phủ | Quy định về địa bàn ưu đãi đầu tư, ưu đãi thuế thu nhập doanh nghiệp đối với đơn vị hành chính mới thành lập do Chính phủ điều chỉnh địa giới hành chính |
+| [52/2010/NĐ-CP](nghi-dinh/52-2010-nd-cp.md) | 17/05/2010 |  | Chính phủ | Về nhập khẩu tàu cá |
+| [49/2010/NĐ-CP](nghi-dinh/49-2010-nd-cp.md) | 14/05/2010 |  | Chính phủ | Quy định về miễn, giảm học phí, hỗ trợ chi phí học tập và cơ chế thu, sử dụng học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân từ năm học 2010-2011 đến năm học 2014-2015 |
+| [50/2010/NĐ-CP](nghi-dinh/50-2010-nd-cp.md) | 14/05/2010 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế tài nguyên |
+| [51/2010/NĐ-CP](nghi-dinh/51-2010-nd-cp.md) | 14/05/2010 |  | Chính phủ | Quy định về hóa đơn bán hàng hóa, cung ứng dịch vụ |
+| [48/2010/NĐ-CP](nghi-dinh/48-2010-nd-cp.md) | 07/05/2010 |  | Chính phủ | Về hợp đồng trong hoạt động xây dựng |
+| [47/2010/NĐ-CP](nghi-dinh/47-2010-nd-cp.md) | 06/05/2010 |  | Chính phủ | Quy định xử phạt hành chính về hành vi vi phạm pháp luật lao động |
+| [46/2010/NĐ-CP](nghi-dinh/46-2010-nd-cp.md) | 27/04/2010 |  | Chính phủ | Quy định về thôi việc và thủ tục nghỉ hưu đối với công chức |
+| [45/2010/NĐ-CP](nghi-dinh/45-2010-nd-cp.md) | 21/04/2010 |  | Chính phủ | Quy định về tổ chức, hoạt động và quản lý hội |
+| [44/2010/NĐ-CP](nghi-dinh/44-2010-nd-cp.md) | 20/04/2010 |  | Chính phủ | Sửa đổi, bổ sung một số điều về Quy chế quản lý tài chính của Công ty mẹ - Tập đoàn Dầu khí Việt Nam ban hành kèm theo Nghị định số 142/2007/NĐ-CP ngày 05 tháng 9 năm 2007 của Chính phủ |
+| [42/2010/NĐ-CP](nghi-dinh/42-2010-nd-cp.md) | 15/04/2010 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Thi đua, Khen thưởng và Luật sửa đổi, bổ sung một số điều của Luật Thi đua, Khen thưởng |
+| [43/2010/NĐ-CP](nghi-dinh/43-2010-nd-cp.md) | 15/04/2010 |  | Chính phủ | Về đăng ký doanh nghiệp |
+| [40/2010/NĐ-CP](nghi-dinh/40-2010-nd-cp.md) | 12/04/2010 |  | Chính phủ | Về kiểm tra và xử lý văn bản quy phạm pháp luật |
+| [41/2010/NĐ-CP](nghi-dinh/41-2010-nd-cp.md) | 12/04/2010 |  | Chính phủ | Về chính sách tín dụng phục vụ phát triển nông nghiệp, nông thôn |
+| [37/2010/NĐ-CP](nghi-dinh/37-2010-nd-cp.md) | 07/04/2010 |  | Chính phủ | Về lập, thẩm định, phê duyệt và quản lý quy hoạch đô thị |
+| [38/2010/NĐ-CP](nghi-dinh/38-2010-nd-cp.md) | 07/04/2010 |  | Chính phủ | Về quản lý không gian, kiến trúc, cảnh quan đô thị |
+| [39/2010/NĐ-CP](nghi-dinh/39-2010-nd-cp.md) | 07/04/2010 |  | Chính phủ | Về quản lý không gian xây dựng ngầm đô thị |
+| [35/2010/NĐ-CP](nghi-dinh/35-2010-nd-cp.md) | 06/04/2010 |  | Chính phủ | Quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng |
+| [34/2010/NĐ-CP](nghi-dinh/34-2010-nd-cp.md) | 02/04/2010 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ |
+| [33/2010/NĐ-CP](nghi-dinh/33-2010-nd-cp.md) | 31/03/2010 |  | Chính phủ | Về quản lý hoạt động khai thác thủy sản của tổ chức, cá nhân Việt Nam trên các vùng biển |
+| [32/2010/NĐ-CP](nghi-dinh/32-2010-nd-cp.md) | 30/03/2010 |  | Chính phủ | Về quản lý hoạt động thủy sản của tàu cá nước ngoài trong vùng biển Việt Nam |
+| [31/2010/NĐ-CP](nghi-dinh/31-2010-nd-cp.md) | 29/03/2010 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực thủy sản |
+| [28/2010/NĐ-CP](nghi-dinh/28-2010-nd-cp.md) | 25/03/2010 |  | Chính phủ | Quy định mức lương tối thiểu chung |
+| [29/2010/NĐ-CP](nghi-dinh/29-2010-nd-cp.md) | 25/03/2010 |  | Chính phủ | Điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc |
+| [27/2010/NĐ-CP](nghi-dinh/27-2010-nd-cp.md) | 24/03/2010 |  | Chính phủ | Quy định việc huy động các lực lượng Cảnh sát khác và Công an xã phối hợp với Cảnh sát giao thông đường bộ tham gia tuần tra, kiểm soát trật tự, an toàn giao thông đường bộ trong trường hợp cần thiết |
+| [25/2010/NĐ-CP](nghi-dinh/25-2010-nd-cp.md) | 19/03/2010 |  | Chính phủ | Về chuyển đổi công ty nhà nước thành công ty trách nhiệm hữu hạn một thành viên và tổ chức quản lý công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu |
+| [24/2010/NĐ-CP](nghi-dinh/24-2010-nd-cp.md) | 15/03/2010 |  | Chính phủ | Quy định về tuyển dụng, sử dụng và quản lý công chức |
+| [23/2010/NĐ-CP](nghi-dinh/23-2010-nd-cp.md) | 12/03/2010 |  | Chính phủ | Quy định việc quản lý, sử dụng tài sản nhà nước của Cơ quan Việt Nam ở nước ngoài |
+| [22/2010/NĐ-CP](nghi-dinh/22-2010-nd-cp.md) | 09/03/2010 |  | Chính phủ | Sửa đổi, bổ sung Điều 3 Nghị định số 188/2007/NĐ-CP ngày 27 tháng 12 năm 2007 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y Tế |
+| [20/2010/NĐ-CP](nghi-dinh/20-2010-nd-cp.md) | 08/03/2010 |  | Chính phủ | Quy định chi tiết thi hành Pháp lệnh sửa đổi Điều 10 của Pháp lệnh Dân số |
+| [21/2010/NĐ-CP](nghi-dinh/21-2010-nd-cp.md) | 08/03/2010 |  | Chính phủ | Về quản lý biên chế công chức |
+| [18/2010/NĐ-CP](nghi-dinh/18-2010-nd-cp.md) | 05/03/2010 |  | Chính phủ | Về đào tạo, bồi dưỡng công chức |
+| [19/2010/NĐ-CP](nghi-dinh/19-2010-nd-cp.md) | 05/03/2010 |  | Chính phủ | Sửa đổi, bổ sung các điểm c, d, g, h và i khoản 5 Điều 2 Nghị định số 25/2008/NĐ-CP ngày 04 tháng 3 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài nguyên và Môi trường |
+| [17/2010/NĐ-CP](nghi-dinh/17-2010-nd-cp.md) | 04/03/2010 |  | Chính phủ | Về bán đấu giá tài sản |
+| [16/2010/NĐ-CP](nghi-dinh/16-2010-nd-cp.md) | 03/03/2010 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trách nhiệm bồi thường của Nhà nước |
+| [15/2010/NĐ-CP](nghi-dinh/15-2010-nd-cp.md) | 01/03/2010 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong hoạt động sản xuất, kinh doanh phân bón |
+| [13/2010/NĐ-CP](nghi-dinh/13-2010-nd-cp.md) | 27/02/2010 |  | Chính phủ | Về sửa đổi, bổ sung một số điều của Nghị định số 67/2007/NĐ-CP ngày 13 tháng 4 năm 2007 của Chính phủ về chính sách trợ giúp các đối tượng bảo trợ xã hội |
+| [14/2010/NĐ-CP](nghi-dinh/14-2010-nd-cp.md) | 27/02/2010 |  | Chính phủ | Quy định về tổ chức, nhiệm vụ, quyền hạn và cơ chế phối hợp của Ban Chỉ đạo phòng, chống lụt, bão Trung ương, Ban Chỉ huy phòng, chống lụt bão và tìm kiếm cứu nạn các Bộ, ngành và địa phương |
+| [11/2010/NĐ-CP](nghi-dinh/11-2010-nd-cp.md) | 24/02/2010 |  | Chính phủ | Quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ |
+| [10/2010/NĐ-CP](nghi-dinh/10-2010-nd-cp.md) | 12/02/2010 |  | Chính phủ | Về hoạt động thông tin tín dụng |
+| [09/2010/NĐ-CP](nghi-dinh/09-2010-nd-cp.md) | 08/02/2010 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 110/2004/NĐ-CP ngày 08 tháng 4 năm 2004 của Chính phủ về công tác văn thư |
+| [08/2010/NĐ-CP](nghi-dinh/08-2010-nd-cp.md) | 05/02/2010 |  | Chính phủ | Về quản lý thức ăn chăn nuôi |
+| [06/2010/NĐ-CP](nghi-dinh/06-2010-nd-cp.md) | 25/01/2010 |  | Chính phủ | Quy định những người là công chức |
+| [07/2010/NĐ-CP](nghi-dinh/07-2010-nd-cp.md) | 25/01/2010 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Năng lượng nguyên tử |
+| [05/2010/NĐ-CP](nghi-dinh/05-2010-nd-cp.md) | 18/01/2010 |  | Chính phủ | Quy định việc áp dụng Luật Phá sản đối với các tổ chức tín dụng |
+| [04/2010/NĐ-CP](nghi-dinh/04-2010-nd-cp.md) | 15/01/2010 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực phòng, chống lụt, bão |
+| [03/2010/NĐ-CP](nghi-dinh/03-2010-nd-cp.md) | 13/01/2010 |  | Chính phủ | Quy định nhiệm vụ, quyền hạn và tổ chức thống kê Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ |
+| [02/2010/NĐ-CP](nghi-dinh/02-2010-nd-cp.md) | 08/01/2010 |  | Chính phủ | Về khuyến nông |
+| [01/2010/NĐ-CP](nghi-dinh/01-2010-nd-cp.md) | 04/01/2010 |  | Chính phủ | Về chào bán cổ phần riêng lẻ |
+| [116/2009/NĐ-CP](nghi-dinh/116-2009-nd-cp.md) | 31/12/2009 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực dạy nghề |
+| [115/2009/NĐ-CP](nghi-dinh/115-2009-nd-cp.md) | 24/12/2009 |  | Chính phủ | Về sửa đổi, bổ sung một số điều của Nghị định số 48/2000/NĐ-CP quy định chi tiết thi hành Luật Dầu khí và Quy chế đấu thầu dự án tìm kiếm thăm dò và khai thác dầu khí ban hành kèm theo Nghị định số 34/2001/NĐ-CP |
+| [114/2009/NĐ-CP](nghi-dinh/114-2009-nd-cp.md) | 23/12/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 02/2003/NĐ-CP ngày 14 tháng 01 năm 2003 của Chính phủ về phát triển và quản lý chợ |
+| [113/2009/NĐ-CP](nghi-dinh/113-2009-nd-cp.md) | 15/12/2009 |  | Chính phủ | Về giám sát và đánh giá đầu tư |
+| [112/2009/NĐ-CP](nghi-dinh/112-2009-nd-cp.md) | 14/12/2009 |  | Chính phủ | Về quản lý chi phí đầu tư xây dựng công trình |
+| [111/2009/NĐ-CP](nghi-dinh/111-2009-nd-cp.md) | 11/12/2009 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực năng lượng nguyên tử |
+| [110/2009/NĐ-CP](nghi-dinh/110-2009-nd-cp.md) | 10/12/2009 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực phòng, chống bạo lực gia đình |
+| [109/2009/NĐ-CP](nghi-dinh/109-2009-nd-cp.md) | 01/12/2009 |  | Chính phủ | Quy định về tín hiệu của xe được quyền ưu tiên |
+| [108/2009/NĐ-CP](nghi-dinh/108-2009-nd-cp.md) | 27/11/2009 |  | Chính phủ | Về đầu tư theo hình thức Hợp đồng xây dựng - Kinh doanh - Chuyển giao, Hợp đồng xây dựng - Chuyển giao - Kinh doanh, Hợp đồng Xây dựng - Chuyển giao |
+| [107/2009/NĐ-CP](nghi-dinh/107-2009-nd-cp.md) | 26/11/2009 |  | Chính phủ | Về kinh doanh khí dầu mỏ hóa lỏng |
+| [106/2009/NĐ-CP](nghi-dinh/106-2009-nd-cp.md) | 16/11/2009 |  | Chính phủ | Quy định việc quản lý, sử dụng tài sản nhà nước tại đơn vị vũ trang nhân dân |
+| [105/2009/NĐ-CP](nghi-dinh/105-2009-nd-cp.md) | 11/11/2009 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực đất đai |
+| [104/2009/NĐ-CP](nghi-dinh/104-2009-nd-cp.md) | 09/11/2009 |  | Chính phủ | Quy định danh mục hàng nguy hiểm và vận chuyển hàng nguy hiểm bằng phương tiện giao thông cơ giới đường bộ |
+| [102/2009/NĐ-CP](nghi-dinh/102-2009-nd-cp.md) | 06/11/2009 |  | Chính phủ | Về quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước |
+| [103/2009/NĐ-CP](nghi-dinh/103-2009-nd-cp.md) | 06/11/2009 |  | Chính phủ | Ban hành Quy chế hoạt động văn hóa và kinh doanh dịch vụ văn hóa công cộng |
+| [101/2009/NĐ-CP](nghi-dinh/101-2009-nd-cp.md) | 05/11/2009 |  | Chính phủ | Thí điểm thành lập, tổ chức, hoạt động và quản lý tập đoàn kinh tế nhà nước |
+| [100/2009/NĐ-CP](nghi-dinh/100-2009-nd-cp.md) | 03/11/2009 |  | Chính phủ | Quy định thu phụ thu đối với phần dầu lãi được chia của nhà thầu dầu khí khi giá dầu thô biến động tăng |
+| [99/2009/NĐ-CP](nghi-dinh/99-2009-nd-cp.md) | 02/11/2009 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản |
+| [95/2009/NĐ-CP](nghi-dinh/95-2009-nd-cp.md) | 30/10/2009 |  | Chính phủ | Quy định niên hạn sử dụng đối với xe ô tô chở hàng và xe ô tô chở người |
+| [96/2009/NĐ-CP](nghi-dinh/96-2009-nd-cp.md) | 30/10/2009 |  | Chính phủ | V/v xử lý tài sản bị chôn giấu, bị chìm đắm được phát hiện hoặc tìm thấy thuộc đất liền, các hải đảo và vùng biển Việt Nam |
+| [97/2009/NĐ-CP](nghi-dinh/97-2009-nd-cp.md) | 30/10/2009 |  | Chính phủ | Quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các tổ chức khác của Việt Nam có thuê mướn lao động |
+| [98/2009/NĐ-CP](nghi-dinh/98-2009-nd-cp.md) | 30/10/2009 |  | Chính phủ | Quy định mức lương tối thiểu vùng đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam |
+| [94/2009/NĐ-CP](nghi-dinh/94-2009-nd-cp.md) | 26/10/2009 |  | Chính phủ | Quy định chi tiết thi hành Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống ma túy về quản lý sau cai nghiện ma túy |
+| [92/2009/NĐ-CP](nghi-dinh/92-2009-nd-cp.md) | 22/10/2009 |  | Chính phủ | Về chức danh, số lượng, một số chế độ, chính sách đối với cán bộ, công chức ở xã, phường, thị trấn và những người hoạt động không chuyên trách ở cấp xã |
+| [93/2009/NĐ-CP](nghi-dinh/93-2009-nd-cp.md) | 22/10/2009 |  | Chính phủ | Ban hành Quy chế quản lý và sử dụng viện trợ phi Chính phủ nước ngoài |
+| [91/2009/NĐ-CP](nghi-dinh/91-2009-nd-cp.md) | 21/10/2009 |  | Chính phủ | Về kinh doanh và điều kiện kinh doanh vận tải bằng xe ô tô |
+| [90/2009/NĐ-CP](nghi-dinh/90-2009-nd-cp.md) | 20/10/2009 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong hoạt động hóa chất |
+| [86/2009/NĐ-CP](nghi-dinh/86-2009-nd-cp.md) | 19/10/2009 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh lực lượng Cảnh sát biển Việt Nam |
+| [87/2009/NĐ-CP](nghi-dinh/87-2009-nd-cp.md) | 19/10/2009 |  | Chính phủ | Về vận tải đa phương thức |
+| [88/2009/NĐ-CP](nghi-dinh/88-2009-nd-cp.md) | 19/10/2009 |  | Chính phủ | Về cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất |
+| [89/2009/NĐ-CP](nghi-dinh/89-2009-nd-cp.md) | 19/10/2009 |  | Chính phủ | Về hoạt động đối ngoại biên phòng |
+| [83/2009/NĐ-CP](nghi-dinh/83-2009-nd-cp.md) | 15/10/2009 |  | Chính phủ | Về sửa đổi, bổ sung một số điều Nghị định số 12/2009/NĐ-CP ngày 12 tháng 02 năm 2009 của Chính phủ về quản lý dự án đầu tư xây dựng công trình |
+| [84/2009/NĐ-CP](nghi-dinh/84-2009-nd-cp.md) | 15/10/2009 |  | Chính phủ | Về kinh doanh xăng dầu |
+| [85/2009/NĐ-CP](nghi-dinh/85-2009-nd-cp.md) | 15/10/2009 |  | Chính phủ | Hướng dẫn thi hành Luật Đấu thầu và lựa chọn nhà thầu xây dựng theo Luật Xây dựng |
+| [81/2009/NĐ-CP](nghi-dinh/81-2009-nd-cp.md) | 12/10/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 106/2005/NĐ-CP ngày 17 tháng 8 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện lực về bảo vệ an toàn công trình lưới điện cao áp |
+| [82/2009/NĐ-CP](nghi-dinh/82-2009-nd-cp.md) | 12/10/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 63/2008/NĐ-CP ngày 13 tháng 5 năm 2008 của Chính phủ về phí bảo vệ môi trường đối với khai thác khoáng sản |
+| [80/2009/NĐ-CP](nghi-dinh/80-2009-nd-cp.md) | 01/10/2009 |  | Chính phủ | Quy định xe ô tô của người nước ngoài đăng ký tại nước ngoài có tay lái ở bên phải tham gia giao thông Việt nam |
+| [79/2009/NĐ-CP](nghi-dinh/79-2009-nd-cp.md) | 28/09/2009 |  | Chính phủ | Về quản lý chiếu sáng đô thị |
+| [78//2009/NĐ-CP](nghi-dinh/78-2009-nd-cp.md) | 22/09/2009 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Quốc tịch Việt Nam |
+| [76/2009/NĐ-CP](nghi-dinh/76-2009-nd-cp.md) | 15/09/2009 |  | Chính phủ | Về sửa đổi, bổ sung một số điều của Nghị định số 204/2004/NĐ-CP ngày 14 tháng 12 năm 2004 của Chính phủ về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang |
+| [75/2009/NĐ-CP](nghi-dinh/75-2009-nd-cp.md) | 10/09/2009 |  | Chính phủ | Sửa đổi Điều 3 Nghị định số 01/2008/NĐ-CP ngày 03 tháng 01 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Phát triển nông thôn |
+| [74/2009/NĐ-CP](nghi-dinh/74-2009-nd-cp.md) | 09/09/2009 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi hành án dân sự về cơ quan quản lý thi hành án dân sự, cơ quan thi hành án dân sự và công chức làm công tác thi hành án dân sự |
+| [73/2009/NĐ-CP](nghi-dinh/73-2009-nd-cp.md) | 07/09/2009 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Pháp lệnh Công an xã |
+| [72/2009/NĐ-CP](nghi-dinh/72-2009-nd-cp.md) | 03/09/2009 |  | Chính phủ | Quy định điều kiện về an ninh, trật tự đối với một số ngành, nghề kinh doanh có điều kiện |
+| [71/2009/NĐ-CP](nghi-dinh/71-2009-nd-cp.md) | 28/08/2009 |  | Chính phủ | Về tổ chức và hoạt động của Thanh tra Văn hóa, Thể thao và Du lịch |
+| [70/2009/NĐ-CP](nghi-dinh/70-2009-nd-cp.md) | 21/08/2009 |  | Chính phủ | Quy định trách nhiệm quản lý nhà nước về dạy nghề |
+| [69/2009/NĐ-CP](nghi-dinh/69-2009-nd-cp.md) | 13/08/2009 |  | Chính phủ | Quy định bổ sung về quy hoạch sử dụng đất, giá đất, thu hồi đất, bồi thường, hỗ trợ và tái định cư |
+| [68/2009/NĐ-CP](nghi-dinh/68-2009-nd-cp.md) | 06/08/2009 |  | Chính phủ | Sửa đổi, bổ sung khoản 7 Điều 4 nghị định số 37/2006/NĐ-CP ngày 04 tháng 4 năm 2006 của Chính phủ quy định chi tiết Luật Thương mại về hoạt động xúc tiến thương mại |
+| [67/2009/NĐ-CP](nghi-dinh/67-2009-nd-cp.md) | 03/08/2009 |  | Chính phủ | Sửa đổi một số điều của Nghị định số 127/2007/NĐ-CP ngày 01 tháng 8 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật và Nghị định số 132/2008/NĐ-CP ngày 31 tháng 12 năm 2008 của Chính phủ quy định chi tiết thi hành một số điều của Luật Chất lượng sản phẩm, hàng hóa |
+| [66/2009/NĐ-CP](nghi-dinh/66-2009-nd-cp.md) | 01/08/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 142/2003/NĐ-CP ngày 24 tháng 11 năm 2003 của Chính phủ quy định việc áp dụng biện pháp xử lý hành chính đưa vào trường giáo dưỡng |
+| [65/2009/NĐ-CP](nghi-dinh/65-2009-nd-cp.md) | 31/07/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 123/2003/NĐ-CP ngày 22 tháng 10 năm 2003 quy định về tiêu chuẩn vật chất hậu cần đối với quân nhân tại ngũ |
+| [62/2009/NĐ-CP](nghi-dinh/62-2009-nd-cp.md) | 27/07/2009 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật bảo hiểm y tế |
+| [61/2009/NĐ-CP](nghi-dinh/61-2009-nd-cp.md) | 24/07/2009 |  | Chính phủ | Về tổ chức và hoạt động của Thừa phát lại thực hiện thí điểm tại thành phố Hồ Chí Minh |
+| [60/2009/NĐ-CP](nghi-dinh/60-2009-nd-cp.md) | 23/07/2009 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực tư pháp |
+| [59/2009/NĐ-CP](nghi-dinh/59-2009-nd-cp.md) | 16/07/2009 |  | Chính phủ | Về tổ chức và hoạt động của ngân hàng thương mại |
+| [58/2009/NĐ-CP](nghi-dinh/58-2009-nd-cp.md) | 13/07/2009 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi hành án dân sự về thủ tục thi hành án dân sự |
+| [57/2009/NĐ-CP](nghi-dinh/57-2009-nd-cp.md) | 08/07/2009 |  | Chính phủ | Sửa đổi, bổ sung khoản 3 Điều 8 của Nghị định số 12/2007/NĐ-CP ngày 17 tháng 01 năm 2007 của Chính phủ quy định về công dân phục vụ có thời hạn trong Công an nhân dân |
+| [56/2009/NĐ-CP](nghi-dinh/56-2009-nd-cp.md) | 30/06/2009 |  | Chính phủ | Về trợ giúp phát triển doanh nghiệp nhỏ và vừa |
+| [55/2009/NĐ-CP](nghi-dinh/55-2009-nd-cp.md) | 10/06/2009 |  | Chính phủ | Quy định xử phạt vi phạm hành chính về bình đẳng giới |
+| [54/2009/NĐ-CP](nghi-dinh/54-2009-nd-cp.md) | 05/06/2009 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa |
+| [53/2009/NĐ-CP](nghi-dinh/53-2009-nd-cp.md) | 04/06/2009 |  | Chính phủ | Về phát hành trái phiếu quốc tế |
+| [51/2009/NĐ-CP](nghi-dinh/51-2009-nd-cp.md) | 03/06/2009 |  | Chính phủ | Hướng dẫn thi hành một số Điều của Nghị quyết số 19/2008/QH12 ngày 03 tháng 6 năm 2008 của Quốc hội về việc thí điểm cho tổ chức, cá nhân nước ngoài mua và sở hữu nhà ở tại Việt Nam |
+| [52/2009/NĐ-CP](nghi-dinh/52-2009-nd-cp.md) | 03/06/2009 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Quản lý, sử dụng tài sản nhà nước |
+| [49/2009/NĐ-CP](nghi-dinh/49-2009-nd-cp.md) | 21/05/2009 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong hoạt động chuyển giao công nghệ |
+| [50/2009/NĐ-CP](nghi-dinh/50-2009-nd-cp.md) | 21/05/2009 |  | Chính phủ | Bổ sung Điều 12a Nghị định số 142/2004/NĐ-CP ngày 08 tháng 7 năm 2004 của Chính phủ quy định xử phạt vi phạm hành chính về bưu chính, viễn thông và tần số vô tuyến điện |
+| [48/2009/NĐ-CP](nghi-dinh/48-2009-nd-cp.md) | 19/05/2009 |  | Chính phủ | Quy định về các biện pháp bảo đảm bình đẳng giới |
+| [46/2009/NĐ-CP](nghi-dinh/46-2009-nd-cp.md) | 13/05/2009 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Công nghiệp quốc phòng |
+| [47/2009/NĐ-CP](nghi-dinh/47-2009-nd-cp.md) | 13/05/2009 |  | Chính phủ | Quy định xử phạt vi phạm hành chính về quyền tác giả, quyền liên quan |
+| [42/2009/NĐ-CP](nghi-dinh/42-2009-nd-cp.md) | 07/05/2009 |  | Chính phủ | Về việc phân loại đô thị |
+| [43/2009/NĐ-CP](nghi-dinh/43-2009-nd-cp.md) | 07/05/2009 |  | Chính phủ | Sửa đổi, bổ sung Danh mục hàng hóa, dịch vụ cấm kinh doanh của Nghị định 59/2006/NĐ-CP ngày 12 tháng 6 năm 2006 hướng dẫn thi hành Luật Thương mại về hàng hóa, dịch vụ cấm kinh doanh, hạn chế kinh doanh và kinh doanh có điều kiện |
+| [41/2009/NĐ-CP](nghi-dinh/41-2009-nd-cp.md) | 05/05/2009 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực kinh doanh bảo hiểm |
+| [40/2009/NĐ-CP](nghi-dinh/40-2009-nd-cp.md) | 24/04/2009 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực thú y |
+| [38/2009/NĐ-CP](nghi-dinh/38-2009-nd-cp.md) | 23/04/2009 |  | Chính phủ | Quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng |
+| [39/2009/NĐ-CP](nghi-dinh/39-2009-nd-cp.md) | 23/04/2009 |  | Chính phủ | Về vật liệu nổ công nghiệp |
+| [17/NĐ-CP](nghi-dinh/17-nd-cp-2009.md) | 16/04/2009 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường để thành lập xã thuộc huyện Mường Nhé và thành phố Điện Biên Phủ, tỉnh Điện Biên |
+| [36/2009/NĐ-CP](nghi-dinh/36-2009-nd-cp.md) | 15/04/2009 |  | Chính phủ | Về quản lý, sử dụng pháo |
+| [35/2009/NĐ-CP](nghi-dinh/35-2009-nd-cp.md) | 07/04/2009 |  | Chính phủ | Về tổ chức và hoạt động của Thanh tra Tài nguyên và Môi trường |
+| [33/2009/NĐ-CP](nghi-dinh/33-2009-nd-cp.md) | 06/04/2009 |  | Chính phủ | Quy định mức lương tối thiểu chung |
+| [34/2009/NĐ-CP](nghi-dinh/34-2009-nd-cp.md) | 06/04/2009 |  | Chính phủ | Điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc |
+| [31/2009/NĐ-CP](nghi-dinh/31-2009-nd-cp.md) | 01/04/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 58/2001/NĐ-CPngày 24 tháng 8 năm 2001 về quản lý và sử dụng con dấu |
+| [11/NĐ-CP](nghi-dinh/11-nd-cp-2009.md) | 31/03/2009 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã; thành lập thị trấn huyện lỵ tại các huyện Đồng Văn, Bắc Mê và Xín Mần thuộc tỉnh Hà Giang |
+| [30/2009/NĐ-CP](nghi-dinh/30-2009-nd-cp.md) | 30/03/2009 |  | Chính phủ | Về việc sửa đổi, bổ sung một số điều của Nghị định số 105/2004/NĐ-CP ngày 30 tháng 3 năm 2004 của Chính phủ về kiểm toán độc lập |
+| [29/2009/NĐ-CP](nghi-dinh/29-2009-nd-cp.md) | 26/03/2009 |  | Chính phủ | Về đăng ký và mua, bán tàu biển |
+| [28/2009/NĐ-CP](nghi-dinh/28-2009-nd-cp.md) | 20/03/2009 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin điện tử trên Internet |
+| [27/2008/NĐ-CP](nghi-dinh/27-2008-nd-cp.md) | 19/03/2009 |  | Chính phủ | Sửa đổi, bổ sung Nghị định số 107/2004/NĐ-CP ngày 01 tháng 4 năm 2004 của Chính phủ quy định số lượng Phó Chủ tịch và cơ cấu thành viên Ủy ban nhân dân các cấp |
+| [26/2008/NĐ-CP](nghi-dinh/26-2008-nd-cp.md) | 16/03/2009 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt |
+| [26/2009/NĐ-CP](nghi-dinh/26-2009-nd-cp.md) | 16/03/2009 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt |
+| [10/NĐ-CP](nghi-dinh/10-nd-cp-2009.md) | 06/03/2009 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc thành phố Đà Lạt, huyện Đức Trọng, huyện Di Linh, tỉnh Lâm Đồng |
+| [25/2009/NĐ-CP](nghi-dinh/25-2009-nd-cp.md) | 06/03/2009 |  | Chính phủ | Về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển, hải đảo |
+| [24/2009/NĐ-CP](nghi-dinh/24-2009-nd-cp.md) | 05/03/2009 |  | Chính phủ | Quy định chi tiết và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật |
+| [23/2009/NĐ-CP](nghi-dinh/23-2009-nd-cp.md) | 27/02/2009 |  | Chính phủ | Về xử phạt vi phạm hành chính trong hoạt động xây dựng; kinh doanh bất động sản; khai thác, sản xuất, kinh doanh vật liệu xây dựng; quản lý công trình hạ tầng kỹ thuật; quản lý phát triển nhà và công sở |
+| [22/2009/NĐ-CP](nghi-dinh/22-2009-nd-cp.md) | 24/02/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều Nghị định số 70/2006/NĐ-CP ngày 24 tháng 7 năm 2006 quy định việc quản lý tang vật, phương tiện bị tạm giữ theo thủ tục hành chính |
+| [21/2009/NĐ-CP](nghi-dinh/21-2009-nd-cp.md) | 23/02/2009 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam về chế độ, chính sách đối với sĩ quan thôi phục vụ tại ngũ; sĩ quan tại ngũ hy sinh, từ trần; sĩ quan tại ngũ chuyển sang quân nhân chuyên nghiệp hoặc công chức quốc phòng |
+| [19/2009/NĐ-CP](nghi-dinh/19-2009-nd-cp.md) | 19/02/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Quy chế tạm giữ người theo thủ tục hành chính ban hành kèm theo Nghị định số 162/2004/NĐ-CP ngày 07 tháng 9 năm 2004 của Chính phủ |
+| [18/2009/NĐ-CP](nghi-dinh/18-2009-nd-cp.md) | 18/02/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều Nghị định số 97/2007/NĐ-CP ngày 07 tháng 6 năm 2007 của Chính phủ quy định việc xử lý vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan |
+| [16/2009/NĐ-CP](nghi-dinh/16-2009-nd-cp.md) | 16/02/2009 |  | Chính phủ | Sửa đổi, bổ sung khoản 2 Điều 8 Nghị định số 13/2008/NĐ-CP ngày 04 tháng 02 năm 2008 của Chính phủ quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương |
+| [17/2009/NĐ-CP](nghi-dinh/17-2009-nd-cp.md) | 16/02/2009 |  | Chính phủ | Về sửa đổi, bổ sung một số điều của Nghị định số 21/2007/NĐ-CP ngày 25 tháng 7 năm 2007 quy định về đầu tư trực tiếp ra nước ngoài trong hoạt động dầu khí |
+| [13/2009/NĐ-CP](nghi-dinh/13-2009-nd-cp.md) | 13/02/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 98/2007/NĐ-CP ngày 07 tháng 6 năm 2007 của Chính phủ quy định về xử lý vi phạm pháp luật về thuế và cưỡng chế thi hành quyết định hành chính thuế |
+| [14/2009/NĐ-CP](nghi-dinh/14-2009-nd-cp.md) | 13/02/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định 59/2005/NĐ-CPngày 04/05/2005 về điều kiện sản xuất, kinh doanh một số ngành nghề thủy sản |
+| [15/2009/NĐ-CP](nghi-dinh/15-2009-nd-cp.md) | 13/02/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 97/2006/NĐ-CP ngày 15 tháng 9 năm 2006 quy định việc áp dụng hình thức xử phạt trục xuất theo thủ tục hành chính |
+| [12/2009/NĐ-CP](nghi-dinh/12-2009-nd-cp.md) | 12/02/2009 |  | Chính phủ | Về quản lý dự án đầu tư xây dựng công trình |
+| [11/2009/NĐ-CP](nghi-dinh/11-2009-nd-cp.md) | 10/02/2009 |  | Chính phủ | Sửa đổi, bổ sung Nghị định số 111/2005/NĐ-CP ngày 26 tháng 8 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xuất bản |
+| [07/NĐ-CP](nghi-dinh/07-nd-cp-2009.md) | 09/02/2009 |  | Chính phủ | Về việc giải thể xã và điều chỉnh địa giới hành chính xã, thành lập xã thuộc các huyện Tương Dương, Thanh Chương, Anh Sơn, Yên Thành, Hưng Nguyên tỉnh Nghệ An |
+| [08/NĐ-CP](nghi-dinh/08-nd-cp-2009.md) | 09/02/2009 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường để thành lập xã, phường thuộc huyện Mỏ Cày, huyện Chợ Lách, thị xã Bến Tre; điều chỉnh địa giới hành chính huyện Mỏ Cày, huyện Chợ Lách để thành lập huyện Mỏ Cày Bắc thuộc tỉnh Bến Tre |
+| [10/2009/NĐ-CP](nghi-dinh/10-2009-nd-cp.md) | 06/02/2009 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong quá trình tiến hành thủ tục phá sản |
+| [09/2009/NĐ-CP](nghi-dinh/09-2009-nd-cp.md) | 05/02/2009 |  | Chính phủ | Ban hành Quy chế quản lý tài chính của công ty nhà nước và quản lý vốn nhà nước đầu tư vào doanh nghiệp khác |
+| [08/2009/NĐ-CP](nghi-dinh/08-2009-nd-cp.md) | 04/02/2009 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng, chống bạo lực gia đình |
+| [06/2009/NĐ-CP](nghi-dinh/06-2009-nd-cp.md) | 22/01/2009 |  | Chính phủ | Xử phạt vi phạm hành chính trong lĩnh vực sản xuất, kinh doanh rượu và thuốc lá |
+| [07/2009/NĐ-CP](nghi-dinh/07-2009-nd-cp.md) | 22/01/2009 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 160/2005/NĐ-CP ngày 27 tháng 12 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành Luật Khoáng sản và Luật sửa đổi, bổ sung một số điều của Luật Khoáng sản |
+| [02/NĐ-CP](nghi-dinh/02-nd-cp-2009.md) | 19/01/2009 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã, phường thuộc thị xã An Khê, huyện Chư Păh, tỉnh Gia Lai |
+| [03/NĐ-CP](nghi-dinh/03-nd-cp-2009.md) | 19/01/2009 |  | Chính phủ | Về việc thành lập phường thuộc thị xã Hồng Lĩnh; điều chỉnh địa giới hành chính xã để mở rộng thị trấn Hương Khêthuộc huyện Hương Khê, tỉnh Hà Tĩnh |
+| [04/NĐ-CP](nghi-dinh/04-nd-cp-2009.md) | 19/01/2009 |  | Chính phủ | Về việc thành lập thành phố Hưng Yên thuộc tỉnh Hưng Yên |
+| [05/2009/NĐ-CP](nghi-dinh/05-2009-nd-cp.md) | 19/01/2009 |  | Chính phủ | Quy định chi tiết thi hành Pháp lệnh Thuế tài nguyên và Pháp lệnh sửa đổi, bổ sung Điều 6 Pháp lệnh Thuế tài nguyên |
+| [05/NĐ-CP](nghi-dinh/05-nd-cp-2009.md) | 19/01/2009 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc huyện Phù Ninh, huyện Thanh Ba; xác định địa giới hành chính xã Tân Đức thuộc thành phố Việt Trì, tỉnh Phú Thọ |
+| [04/2009/NĐ-CP](nghi-dinh/04-2009-nd-cp.md) | 14/01/2009 |  | Chính phủ | Về ưu đãi, hỗ trợ hoạt động bảo vệ môi trường |
+| [03/2009/NĐ-CP](nghi-dinh/03-2009-nd-cp.md) | 09/01/2009 |  | Chính phủ | Về công tác bảo đảm chuyến bay chuyên cơ |
+| [02/2009/NĐ-CP](nghi-dinh/02-2009-nd-cp.md) | 06/01/2009 |  | Chính phủ | Quy định về tổ chức và hoạt động của thư viện tư nhân có phục vụ cộng đồng |
+| [01/2009/NĐ-CP](nghi-dinh/01-2009-nd-cp.md) | 02/01/2009 |  | Chính phủ | Quy định tiêu chuẩn vật chất hậu cần đối với người đang làm công tác cơ yếu |
+| [131/2008/NĐ-CP](nghi-dinh/131-2008-nd-cp.md) | 31/12/2008 |  | Chính phủ | Hướng dẫn thi hành các quy định của Luật Luật sư về tổ chức xã hội - nghề nghiệp của luật sư |
+| [132/2008/NĐ-CP](nghi-dinh/132-2008-nd-cp.md) | 31/12/2008 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Chất lượng sản phẩm, hàng hoá |
+| [134/2008/NĐ-CP](nghi-dinh/134-2008-nd-cp.md) | 31/12/2008 |  | Chính phủ | Điều chỉnh thu nhập tháng đã đóng bảo hiểm xã hội đối với người lao động tham gia bảo hiểm xã hội tự nguyện |
+| [129/2008/NĐ-CP](nghi-dinh/129-2008-nd-cp.md) | 17/12/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Học viện Chính trị - Hành chính quốc gia Hồ Chí Minh |
+| [128/2008/NĐ-CP](nghi-dinh/128-2008-nd-cp.md) | 16/12/2008 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Pháp lệnh Xử lý vi phạm hành chính năm 2002 và Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Xử lý vi phạm hành chính năm 2008 |
+| [127/2008/NĐ-CP](nghi-dinh/127-2008-nd-cp.md) | 12/12/2008 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm xã hội về bảo hiểm thất nghiệp |
+| [124/2008/NĐ-CP](nghi-dinh/124-2008-nd-cp.md) | 11/12/2008 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế thu nhập doanh nghiệp |
+| [125/2008/NĐ-CP](nghi-dinh/125-2008-nd-cp.md) | 11/12/2008 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 76/2003/NĐ-CP ngày 27 tháng 6 năm 2003 về quy định và hướng dẫn việc áp dụng biện pháp đưa vào cơ sở giáo dục |
+| [126/2008/NĐ-CP](nghi-dinh/126-2008-nd-cp.md) | 11/12/2008 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh Bảo vệ công trình quan trọng liên quan đến an ninh quốc gia |
+| [123/2008/NĐ-CP](nghi-dinh/123-2008-nd-cp.md) | 08/12/2008 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế giá trị gia tăng |
+| [122/2008/NĐ-CP](nghi-dinh/122-2008-nd-cp.md) | 04/12/2008 |  | Chính phủ | Về việc thực hiện phụ cấp khu vực đối với người hưởng lương hưu, bảo hiểm xã hội một lần, trợ cấp mất sức lao động và trợ cấp tai nạn lao động, bệnh nghề nghiệp hàng tháng |
+| [121/2008/NĐ-CP](nghi-dinh/121-2008-nd-cp.md) | 03/12/2008 |  | Chính phủ | Về hoạt động đầu tư trong lĩnh vực bưu chính, viễn thông |
+| [120/2008/NĐ-CP](nghi-dinh/120-2008-nd-cp.md) | 01/12/2008 |  | Chính phủ | Về quản lý lưu vực sông |
+| [119/2008/NĐ-CP](nghi-dinh/119-2008-nd-cp.md) | 28/11/2008 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 33/2005/NĐ-CPngày 15 tháng 3 năm 2005 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Thú y |
+| [118/2008/NĐ-CP](nghi-dinh/118-2008-nd-cp.md) | 27/11/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính |
+| [115/2008/NĐ-CP](nghi-dinh/115-2008-nd-cp.md) | 14/11/2008 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 143/2003/NĐ-CP ngày 28 tháng 11 năm 2003 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Khai thác và Bảo vệ công trình thuỷ lợi |
+| [116/2008/NĐ-CP](nghi-dinh/116-2008-nd-cp.md) | 14/11/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Kế hoạch và Đầu tư |
+| [117/2008/NĐ-CP](nghi-dinh/117-2008-nd-cp.md) | 14/11/2008 |  | Chính phủ | Về phòng thủ dân sự |
+| [06/NĐ-CP](nghi-dinh/06-nd-cp-2008.md) | 06/11/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã để mở rộng thị trấn thuộc huyện Nho Quan và huyện Gia Viễn, tỉnh Ninh Bình |
+| [114/2008/NĐ-CP](nghi-dinh/114-2008-nd-cp.md) | 03/11/2008 |  | Chính phủ | Hướng dẫn chi tiết thi hành một số điều của Luật Phá sản đối với doanh nghiệp hoạt động kinh doanh trong lĩnh vực bảo hiểm, chứng khoán và tài chính khác |
+| [112/2008/NĐ-CP](nghi-dinh/112-2008-nd-cp.md) | 20/10/2008 |  | Chính phủ | Về quản lý, bảo vệ, khai thác tổng hợp tài nguyên và môi trường các hồ chứa thuỷ điện, thuỷ lợi |
+| [109/2008/NĐ-CP](nghi-dinh/109-2008-nd-cp.md) | 10/10/2008 |  | Chính phủ | Về bán, giao doanh nghiệp 100% vốn nhà nước |
+| [110/2008/NĐ-CP](nghi-dinh/110-2008-nd-cp.md) | 10/10/2008 |  | Chính phủ | Quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các tổ chức khác của Việt Nam có thuê mướn lao động |
+| [111/2008/NĐ-CP](nghi-dinh/111-2008-nd-cp.md) | 10/10/2008 |  | Chính phủ | Quy định mức lương tối thiểu vùng đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam |
+| [108/2008/NĐ-CP](nghi-dinh/108-2008-nd-cp.md) | 07/10/2008 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất |
+| [01/NĐ-CP](nghi-dinh/01-nd-cp-2008.md) | 24/09/2008 |  | Chính phủ | Về việc thành lập thị xã Từ Sơn, thành lập các phường thuộc thị xã Từ Sơn, tỉnh Bắc Ninh |
+| [107/NĐ-CP](nghi-dinh/107-nd-cp-2008.md) | 22/09/2008 |  | Chính phủ | Quy định xử phạt hành chính các hành vi đầu cơ, găm hàng, tăng giá quá mức, đưa tin thất thiệt, buôn lậu và gian lận thương mại |
+| [103/2008/NĐ-CP](nghi-dinh/103-2008-nd-cp.md) | 16/09/2008 |  | Chính phủ | Về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới |
+| [105/2008/NĐ-CP](nghi-dinh/105-2008-nd-cp.md) | 16/09/2008 |  | Chính phủ | Quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng |
+| [101/2008/NĐ-CP](nghi-dinh/101-2008-nd-cp.md) | 12/09/2008 |  | Chính phủ | Điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc |
+| [100/2008/NĐ-CP](nghi-dinh/100-2008-nd-cp.md) | 08/09/2008 |  | Chính phủ | Quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân |
+| [98/2008/NĐ-CP](nghi-dinh/98-2008-nd-cp.md) | 03/09/2008 |  | Chính phủ | Về việc thành lập thành phố Sơn La thuộc tỉnh Sơn La |
+| [99/2008/NĐ-CP](nghi-dinh/99-2008-nd-cp.md) | 03/09/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Yên Sơn để mở rộng thị xã Tuyên Quang và thành lập một số phường thuộc thị xã Tuyên Quang, tỉnh Tuyên Quang |
+| [97/2008/NĐ-CP](nghi-dinh/97-2008-nd-cp.md) | 28/08/2008 |  | Chính phủ | Về quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin điện tử trên Internet |
+| [96/2008/NĐ-CP](nghi-dinh/96-2008-nd-cp.md) | 26/08/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ngân hàng Nhà nước Việt Nam |
+| [93/2008/NĐ-CP](nghi-dinh/93-2008-nd-cp.md) | 22/08/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tư pháp |
+| [94/2008/NĐ-CP](nghi-dinh/94-2008-nd-cp.md) | 22/08/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bảo hiểm Xã hội Việt Nam |
+| [91/2008/NĐ-CP](nghi-dinh/91-2008-nd-cp.md) | 18/08/2008 |  | Chính phủ | Về công khai kết quả kiểm toán và kết quả thực hiện kết luận, kiến nghị kiểm toán của Kiểm toán Nhà nước |
+| [89/2008/NĐ-CP](nghi-dinh/89-2008-nd-cp.md) | 13/08/2008 |  | Chính phủ | Hướng dẫn thi hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh ưu đãi người có công với cách mạng |
+| [90/2008/NĐ-CP](nghi-dinh/90-2008-nd-cp.md) | 13/08/2008 |  | Chính phủ | Về chống thư rác |
+| [88/2008/NĐ-CP](nghi-dinh/88-2008-nd-cp.md) | 05/08/2008 |  | Chính phủ | Về xác định lại giới tính |
+| [87/2008/NĐ-CP](nghi-dinh/87-2008-nd-cp.md) | 04/08/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Trấn Yên để mở rộng thành phố Yên Bái và huyện Yên Bình, tỉnh Yên Bái |
+| [85/2008/NĐ-CP](nghi-dinh/85-2008-nd-cp.md) | 01/08/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc huyện Đông Hải, huyện Hồng Dân, tỉnh Bạc Liêu |
+| [86/2008/NĐ-CP](nghi-dinh/86-2008-nd-cp.md) | 01/08/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã thị trấn thuộc huyện Trà Cú, tỉnh Trà Vinh |
+| [83/2008/NĐ-CP](nghi-dinh/83-2008-nd-cp.md) | 31/07/2008 |  | Chính phủ | Điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hộiđối với người lao động thực hiện chế độ tiền lương do người sử dụng lao động quyết định |
+| [84/2008/NĐ-CP](nghi-dinh/84-2008-nd-cp.md) | 31/07/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Đồng Hỷ để mở rộng thành phố Thái Nguyên, tỉnh Thái Nguyên |
+| [82/2008/NĐ-CP](nghi-dinh/82-2008-nd-cp.md) | 30/07/2008 |  | Chính phủ | Sửa đổi bổ sung một số điều của Nghị định số 107/2004/NĐ-CP ngày 01 tháng 4 năm 2004 của Chính phủ quy định Phó Chủ tịch và cơ cấu thành viên Ủy ban nhân dân các cấp |
+| [80/2008/NĐ-CP](nghi-dinh/80-2008-nd-cp.md) | 29/07/2008 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 176/1999/NĐ-CP ngày 21 tháng 12 năm 1999 và Nghị định số 47/2003/NĐ-CP ngày 12 tháng 5 năm 2003 của Chính phủ về lệ phí trước bạ |
+| [81/2008/NĐ-CP](nghi-dinh/81-2008-nd-cp.md) | 29/07/2008 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 79/2002/NĐ-CP ngày 04 tháng 10 năm 2002 của Chính phủ về tổ chức và hoạt động của Công ty Tài chính |
+| [79/2008/NĐ-CP](nghi-dinh/79-2008-nd-cp.md) | 18/07/2008 |  | Chính phủ | Quy định hệ thống tổ chức quản lý, thanh tra và kiểm nghiệm về vệ sinh an toàn thực phẩm |
+| [78/2008/NĐ-CP](nghi-dinh/78-2008-nd-cp.md) | 17/07/2008 |  | Chính phủ | Về quản lý hợp tác với nước ngoài về pháp luật |
+| [77/2008/NĐ-CP](nghi-dinh/77-2008-nd-cp.md) | 16/07/2008 |  | Chính phủ | Về tư vấn pháp luật |
+| [76/2008/NĐ-CP](nghi-dinh/76-2008-nd-cp.md) | 04/07/2008 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Đặc xá |
+| [72/2008/NĐ-CP](nghi-dinh/72-2008-nd-cp.md) | 09/06/2008 |  | Chính phủ | Về việc thành lập thành phố Phủ Lý thuộc tỉnh Hà Nam |
+| [73/2008/NĐ-CP](nghi-dinh/73-2008-nd-cp.md) | 09/06/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường thuộc thị xã Thủ Dầu Một, tỉnh Bình Dương |
+| [74/2008/NĐ-CP](nghi-dinh/74-2008-nd-cp.md) | 09/06/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc huyện Sa Thầy, huyện Đắk Tô và thị xã Kon Tum, tỉnh Kon Tum |
+| [75/2008/NĐ-CP](nghi-dinh/75-2008-nd-cp.md) | 09/06/2008 |  | Chính phủ | Về việc sửa đổi, bổ sung một số điều của Nghị định số 170/2003/NĐ-CP ngày 25 tháng 12 năm 2003 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Giá |
+| [71/2008/NĐ-CP](nghi-dinh/71-2008-nd-cp.md) | 05/06/2008 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 19/2005/NĐ-CP ngày 28 tháng 02 năm 2005 của Chính phủ quy định điều kiện, thủ tục thành lập và hoạt động của tổ chức giới thiệu việc làm |
+| [70/2008/NĐ-CP](nghi-dinh/70-2008-nd-cp.md) | 04/06/2008 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Bình đẳng giới |
+| [68/2008/NĐ-CP](nghi-dinh/68-2008-nd-cp.md) | 30/05/2008 |  | Chính phủ | Quy định điều kiện, thủ tục thành lập, tổ chức, hoạt động và giải thể cơ sở bảo trợ xã hội |
+| [69/2008/NĐ-CP](nghi-dinh/69-2008-nd-cp.md) | 30/05/2008 |  | Chính phủ | Về chính sách khuyến khích xã hội hóa đối với các hoạt động trong lĩnh vực giáo dục, dạy nghề, y tế, văn hóa, thể thao, môi trường |
+| [67/2008/NĐ-CP](nghi-dinh/67-2008-nd-cp.md) | 29/05/2008 |  | Chính phủ | Sửa đổi, bổ sung khoản 3 Điều 42 Nghị định số 146/2007/NĐ-CP ngày 14 tháng 9 năm 2007 quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ |
+| [66/2008/NĐ-CP](nghi-dinh/66-2008-nd-cp.md) | 28/05/2008 |  | Chính phủ | Về hỗ trợ pháp lý cho doanh nghiệp |
+| [65/2008/NĐ-CP](nghi-dinh/65-2008-nd-cp.md) | 20/05/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạnvà cơ cấu tổ chức của Thanh tra Chính phủ |
+| [64/2008/NĐ-CP](nghi-dinh/64-2008-nd-cp.md) | 14/05/2008 |  | Chính phủ | Về vận động, tiếp nhận, phân phối và sử dụng các nguồn đóng góp tự nguyện hỗ trợ nhân dân khắc phục khó khăn do thiên tai, hoả hoạn, sự cố nghiêm trọng, các bệnh nhân mắc bệnh hiểm nghèo |
+| [63/2008/NĐ-CP](nghi-dinh/63-2008-nd-cp.md) | 13/05/2008 |  | Chính phủ | Về phí bảo vệ môi trường đối với khai thác khoáng sản |
+| [62/2008/NĐ-CP](nghi-dinh/62-2008-nd-cp.md) | 12/05/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Khoa học và Công nghệ Việt Nam |
+| [60/2008/NĐ-CP](nghi-dinh/60-2008-nd-cp.md) | 09/05/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ủy ban Dân tộc |
+| [61/2008/NĐ-CP](nghi-dinh/61-2008-nd-cp.md) | 09/05/2008 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực khí tượng thủy văn |
+| [59/2008/NĐ-CP](nghi-dinh/59-2008-nd-cp.md) | 08/05/2008 |  | Chính phủ | Về Giấy chứng minh Công an nhân dân |
+| [57/2008/NĐ-CP](nghi-dinh/57-2008-nd-cp.md) | 02/05/2008 |  | Chính phủ | Ban hành Quy chế quản lý các Khu bảo tồn biển Việt Nam có tầm quan trọng quốc gia và quốc tế |
+| [56/2008/NĐ-CP](nghi-dinh/56-2008-nd-cp.md) | 29/04/2008 |  | Chính phủ | Quy định về tổ chức, hoạt động của ngân hàng mô và Trung tâm điều phối quốc gia về ghép bộ phận cơ thể người |
+| [54/2008/NĐ-CP](nghi-dinh/54-2008-nd-cp.md) | 24/04/2008 |  | Chính phủ | Quy định chế độ, chính sách đối với thân nhân hạ sĩ quan, chiến sĩ đang phục vụ có thời hạn trong Công an nhân dân |
+| [55/2008/NĐ-CP](nghi-dinh/55-2008-nd-cp.md) | 24/04/2008 |  | Chính phủ | Quy định chi tiết thi hành Pháp lệnh Bảo vệ quyền lợi người tiêu dùng |
+| [51/2008/NĐ-CP](nghi-dinh/51-2008-nd-cp.md) | 22/04/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải |
+| [52/2008/NĐ-CP](nghi-dinh/52-2008-nd-cp.md) | 22/04/2008 |  | Chính phủ | Về quản lý kinh doanh dịch vụ bảo vệ |
+| [53/2008/NĐ-CP](nghi-dinh/53-2008-nd-cp.md) | 22/04/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Khoa học xã hội Việt Nam |
+| [50/2008/NĐ-CP](nghi-dinh/50-2008-nd-cp.md) | 21/04/2008 |  | Chính phủ | Về quản lý, bảo vệ an ninh, trật tự tại cửa khẩu cảng biển |
+| [45/2008/NĐ-CP](nghi-dinh/45-2008-nd-cp.md) | 17/04/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính các huyện: Hưng Nguyên, Nghi Lộc để mở rộng địa giới hành chính thành phố Vinh; thành lập phường Vinh Tân thuộc thành phố Vinh, tỉnh Nghệ An |
+| [46/2008/NĐ-CP](nghi-dinh/46-2008-nd-cp.md) | 17/04/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường,thành lập xã, phường, thị trấn thuộc thành phố Pleiku và các huyện Chư Prông, Chư Sê, tỉnh Gia Lai |
+| [47/2008/NĐ-CP](nghi-dinh/47-2008-nd-cp.md) | 17/04/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập các huyện Mai Sơn, Bắc Yên, tỉnh Sơn La |
+| [48/2008/NĐ-CP](nghi-dinh/48-2008-nd-cp.md) | 17/04/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ |
+| [49/2008/NĐ-CP](nghi-dinh/49-2008-nd-cp.md) | 17/04/2008 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 209/2004/NĐ-CP ngày 16 tháng 12 năm 2004 của Chính phủ về Quản lý chất lượng công trình xây dựng |
+| [44/2008/NĐ-CP](nghi-dinh/44-2008-nd-cp.md) | 09/04/2008 |  | Chính phủ | Về sửa đổi, bổ sung một số điều của Nghị định số 198/2004/NĐ-CP ngày 03 tháng 12 năm 2004 của Chính phủ về thu tiền sử dụng đất |
+| [41/2008/NĐ-CP](nghi-dinh/41-2008-nd-cp.md) | 08/04/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã, thị trấn thuộc huyện Than Uyên, huyện Tam Đường, huyện Mường Tè, tỉnh Lai Châu |
+| [43/2008/NĐ-CP](nghi-dinh/43-2008-nd-cp.md) | 08/04/2008 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành Điều 62 và Điều 72 của Luật Dạy nghề |
+| [40/2008/NĐ-CP](nghi-dinh/40-2008-nd-cp.md) | 07/04/2008 |  | Chính phủ | Về sản xuất, kinh doanh rượu |
+| [38/2008/NĐ-CP](nghi-dinh/38-2008-nd-cp.md) | 04/04/2008 |  | Chính phủ | Về việc giải thể các xã Xuân Mỹ, Xuân Liên và Xuân Khao(vùng lòng hồ chứa nước Cửa Đặt) thuộc huyện Thường Xuân, tỉnh Thanh Hoá và điều chỉnh địa giới hành chính các xã giải thể |
+| [39/2008/NĐ-CP](nghi-dinh/39-2008-nd-cp.md) | 04/04/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường, thành lập thị trấn, phường thuộc huyện Mê Linh, huyện Lập Thạch, thị xã Phúc Yên, tỉnh Vĩnh Phúc |
+| [42/2008/NĐ-CP](nghi-dinh/42-2008-nd-cp.md) | 04/04/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc huyện Quế Sơn, huyện Phước Sơn; điều chỉnh địa giới hành chính huyện Quế Sơn để thành lập huyện Nông Sơn, tỉnh Quảng Nam |
+| [37/2008/NĐ-CP](nghi-dinh/37-2008-nd-cp.md) | 01/04/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Quản lý Lăng Chủ tịch Hồ Chí Minh |
+| [30/2008/NĐ-CP](nghi-dinh/30-2008-nd-cp.md) | 30/03/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính các huyện: Nam Sách, Gia Lộc, Tứ Kỳ, Cẩm Giàng để mở rộng thành phố Hải Dương; thành lập phường Tứ Minh, phường Việt Hoà và mở rộng địa giới hành chính phường Hải Tân thuộc thành phố Hải Dương, tỉnh Hải Dương |
+| [36/2008/NĐ-CP](nghi-dinh/36-2008-nd-cp.md) | 28/03/2008 |  | Chính phủ | Về quản lý tàu bay không người lái và các phương tiện bay siêu nhẹ |
+| [47/2007/NĐ-CP](nghi-dinh/47-2007-nd-cp.md) | 27/03/2008 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng, chống tham nhũng về vai trò, trách nhiệm của xã hội trong phòng, chống tham nhũng |
+| [34/2008/NĐ-CP](nghi-dinh/34-2008-nd-cp.md) | 25/03/2008 |  | Chính phủ | Quy định về tuyển dụng và quản lý người nước ngoài làm việc tại Việt Nam |
+| [35/2008/NĐ-CP](nghi-dinh/35-2008-nd-cp.md) | 25/03/2008 |  | Chính phủ | Về xây dựng, quản lý và sử dụng nghĩa trang |
+| [31/2008/NĐ-CP](nghi-dinh/31-2008-nd-cp.md) | 19/03/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Hải Lăng, huyện Triệu Phong để mở rộng địa giới hành chính thị xã Quảng Trị; điều chỉnh địa giới hành chính xã, phường để thành lập phường thuộc thị xã Quảng Trị tỉnh Quảng Trị |
+| [32/2008/NĐ-CP](nghi-dinh/32-2008-nd-cp.md) | 19/03/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo |
+| [33/2008/NĐ-CP](nghi-dinh/33-2008-nd-cp.md) | 19/03/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạnvà cơ cấu tổ chức của Văn phòng Chính phủ |
+| [28/2008/NĐ-CP](nghi-dinh/28-2008-nd-cp.md) | 14/03/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ |
+| [29/2008/NĐ-CP](nghi-dinh/29-2008-nd-cp.md) | 14/03/2008 |  | Chính phủ | Quy định về khu công nghiệp, khu chế xuất và khu kinh tế |
+| [25/2008/NĐ-CP](nghi-dinh/25-2008-nd-cp.md) | 04/03/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài nguyên và Môi trường |
+| [24/2008/NĐ-CP](nghi-dinh/24-2008-nd-cp.md) | 03/03/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thông tấn xã Việt Nam |
+| [22/2008/NĐ-CP](nghi-dinh/22-2008-nd-cp.md) | 01/03/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã để thành lập xã thuộc các huyện Lộc Ninh, Phước Long và Bù Đăng, tỉnh Bình Phước |
+| [23/2008/NĐ-CP](nghi-dinh/23-2008-nd-cp.md) | 01/03/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường, để thành lập phường thuộc thành phố Hà Đông, thành phố Sơn Tây, tỉnh Hà Tây |
+| [21/2008/NĐ-CP](nghi-dinh/21-2008-nd-cp.md) | 28/02/2008 |  | Chính phủ | Về sửa đổi, bổ sung một số điều của Nghị định số 80/2006/NĐ-CP ngày 09 tháng 8 năm 2006 của Chính phủ về việc quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo vệ môi trường |
+| [19/2008/NĐ-CP](nghi-dinh/19-2008-nd-cp.md) | 14/02/2008 |  | Chính phủ | Quy định chế độ phụ cấp trách nhiệm trong hoạt động phòng, chống tham nhũng |
+| [20/2008/NĐ-CP](nghi-dinh/20-2008-nd-cp.md) | 14/02/2008 |  | Chính phủ | Về tiếp nhận, xử lý phản ánh, kiến nghị của cá nhân, tổ chức về quy định hành chính |
+| [13/2008/NĐ-CP](nghi-dinh/13-2008-nd-cp.md) | 04/02/2008 |  | Chính phủ | Quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương |
+| [14/2008/NĐ-CP](nghi-dinh/14-2008-nd-cp.md) | 04/02/2008 |  | Chính phủ | Quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh |
+| [15/2008/NĐ-CP](nghi-dinh/15-2008-nd-cp.md) | 04/02/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao |
+| [16/2008/NĐ-CP](nghi-dinh/16-2008-nd-cp.md) | 04/02/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Tiếng nói Việt Nam |
+| [17/2008/NĐ-CP](nghi-dinh/17-2008-nd-cp.md) | 04/02/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng |
+| [18/2008/NĐ-CP](nghi-dinh/18-2008-nd-cp.md) | 04/02/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam |
+| [11/2008/NĐ-CP](nghi-dinh/11-2008-nd-cp.md) | 30/01/2008 |  | Chính phủ | Quy định về việc bồi thường thiệt hại trong trường hợp cuộc đình công bất hợp pháp gây thiệt hại cho người sử dụng lao động |
+| [12/2008/NĐ-CP](nghi-dinh/12-2008-nd-cp.md) | 30/01/2008 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành Điều 176 của Bộ luật Lao động về hoãn hoặc ngừng đình công và giải quyết quyền lợi của tập thể lao động |
+| [10/2008/NĐ-CP](nghi-dinh/10-2008-nd-cp.md) | 29/01/2008 |  | Chính phủ | Về việc thành lập thành phố Hội An thuộc tỉnh Quảng Nam |
+| [07/2008/NĐ-CP](nghi-dinh/07-2008-nd-cp.md) | 21/01/2008 |  | Chính phủ | Quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng |
+| [08/2008/NĐ-CP](nghi-dinh/08-2008-nd-cp.md) | 21/01/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường, thành lập phường thuộc thành phố Phan Rang - Tháp Chàm, tỉnh Ninh Thuận |
+| [09/2008/NĐ-CP](nghi-dinh/09-2008-nd-cp.md) | 21/01/2008 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Gò Công Đông và Gò Công Tây để mở rộng thị xã Gò Công và thành lập huyện Tân Phú Đông, tỉnh Tiền Giang |
+| [06/2008/NĐ-CP](nghi-dinh/06-2008-nd-cp.md) | 16/01/2008 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong hoạt động thương mại |
+| [05/2008/NĐ-CP](nghi-dinh/05-2008-nd-cp.md) | 14/01/2008 |  | Chính phủ | Về Quỹ bảo vệ và phát triển rừng |
+| [04/2008/NĐ-CP](nghi-dinh/04-2008-nd-cp.md) | 11/01/2008 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 92/2006/NĐ-CP ngày 07 tháng 9 năm 2006 của Chính phủ về lập, phê duyệt và quản lý quy hoạch tổng thể phát triển kinh tế - xã hội |
+| [03/2008/NĐ-CP](nghi-dinh/03-2008-nd-cp.md) | 07/01/2008 |  | Chính phủ | Về sửa đổi, bổ sung một số điều của Nghị định số 99/2007/NĐ-CP ngày 13 tháng 6 năm 2007 của Chính phủ về quản lý chi phí đầu tư xây dựng công trình |
+| [02/2008/NĐ-CP](nghi-dinh/02-2008-nd-cp.md) | 04/01/2008 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Công chứng |
+| [01/2008/NĐ-CP](nghi-dinh/01-2008-nd-cp.md) | 03/01/2008 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Phát triển nông thôn |
+| [191/2007/NĐ-CP](nghi-dinh/191-2007-nd-cp.md) | 31/12/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 113/2003/NĐ-CP ngày 07 tháng 10 năm 2003 của Chính phủ về việc quản lý sản xuất, kinh doanh phân bón |
+| [190/2007/NĐ-CP](nghi-dinh/190-2007-nd-cp.md) | 28/12/2007 |  | Chính phủ | Hướng dẫn một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội tự nguyện |
+| [188/2007/NĐ-CP](nghi-dinh/188-2007-nd-cp.md) | 27/12/2007 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y tế |
+| [189/2007/NĐ-CP](nghi-dinh/189-2007-nd-cp.md) | 27/12/2007 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương |
+| [185/2007/NĐ-CP](nghi-dinh/185-2007-nd-cp.md) | 25/12/2007 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hoá, Thể thao và Du lịch |
+| [186/2007/NĐ-CP](nghi-dinh/186-2007-nd-cp.md) | 25/12/2007 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Lao động - Thương binh và Xã hội |
+| [187/2007/NĐ-CP](nghi-dinh/187-2007-nd-cp.md) | 25/12/2007 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông |
+| [184/2007/NĐ-CP](nghi-dinh/184-2007-nd-cp.md) | 17/12/2007 |  | Chính phủ | Điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hằng tháng đối với cán bộ xã đã nghỉ việc |
+| [181/2007/NĐ-CP](nghi-dinh/181-2007-nd-cp.md) | 13/12/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Đông Hưng, huyện Kiến Xương, huyện Vũ Thư để mở rộng thành phố Thái Bình; điều chỉnh địa giới hành chính phường, xã; thành lập phường thuộc thành phố Thái Bình, tỉnh Thái Bình |
+| [182/2007/NĐ-CP](nghi-dinh/182-2007-nd-cp.md) | 13/12/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã Lương Tâm, xã Vĩnh Viễn để thành lập xã Lương Nghĩa, xã Vĩnh Viễn A thuộc huyện Long Mỹ, tỉnh Hậu Giang |
+| [183/2007/NĐ-CP](nghi-dinh/183-2007-nd-cp.md) | 13/12/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã, thị trấn thuộc các huyện: Bảo Lạc, Thông Nông, Trùng Khánh, Phục Hòa, tỉnh Cao Bằng |
+| [180/2007/NĐ-CP](nghi-dinh/180-2007-nd-cp.md) | 07/12/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về xử lý vi phạm trật tự xây dựng đô thị |
+| [175/2007/NĐ-CP](nghi-dinh/175-2007-nd-cp.md) | 03/12/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường, thị trấn thuộc huyện Phú Hòa, thành phố Tuy Hòa, tỉnh Phú Yên |
+| [177/2007/NĐ-CP](nghi-dinh/177-2007-nd-cp.md) | 03/12/2007 |  | Chính phủ | Về việc thành lập phường Ninh Sơn thuộc thành phố Ninh Bình, tỉnh Ninh Bình |
+| [178/2007/NĐ-CP](nghi-dinh/178-2007-nd-cp.md) | 03/12/2007 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ, cơ quan ngang Bộ |
+| [179/2007/NĐ-CP](nghi-dinh/179-2007-nd-cp.md) | 03/12/2007 |  | Chính phủ | Ban hành Quy chế làm việc của Chính phủ |
+| [174/2007/NĐ-CP](nghi-dinh/174-2007-nd-cp.md) | 29/11/2007 |  | Chính phủ | Về phí bảo vệ môi trường đối với chất thải rắn |
+| [172/2007/NĐ-CP](nghi-dinh/172-2007-nd-cp.md) | 28/11/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 57/2005/NĐ-CP ngày 27 tháng 4 năm 2005 của Chính phủ về việc xử phạt vi phạm hành chính trong lĩnh vực giống cây trồng |
+| [173/2007/NĐ-CP](nghi-dinh/173-2007-nd-cp.md) | 28/11/2007 |  | Chính phủ | Về tổ chức và hoạt động của hoa tiêu hàng hải |
+| [169/2007/NĐ-CP](nghi-dinh/169-2007-nd-cp.md) | 19/11/2007 |  | Chính phủ | Về huy động tiềm lực khoa học và công nghệ phục vụ công tác công an |
+| [170/2007/NĐ-CP](nghi-dinh/170-2007-nd-cp.md) | 19/11/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 05/1999/NĐ-CP ngày 03 tháng 02 năm 1999 của Chính phủ về Chứng minh nhân dân |
+| [171/2007/NĐ-CP](nghi-dinh/171-2007-nd-cp.md) | 19/11/2007 |  | Chính phủ | Về việc thành lập thị trấn Quỹ Nhất thuộc huyện Nghĩa Hưng, tỉnh Nam Định |
+| [166/2007/NĐ-CP](nghi-dinh/166-2007-nd-cp.md) | 16/11/2007 |  | Chính phủ | Quy định mức lương tối thiểu chung |
+| [167/2007/NĐ-CP](nghi-dinh/167-2007-nd-cp.md) | 16/11/2007 |  | Chính phủ | Quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các tổ chức khác của Việt Nam có thuê mướn lao động |
+| [168/2007/NĐ-CP](nghi-dinh/168-2007-nd-cp.md) | 16/11/2007 |  | Chính phủ | Quy định mức lương tối thiểu vùng đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam |
+| [164/2007/NĐ-CP](nghi-dinh/164-2007-nd-cp.md) | 15/11/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Nghĩa Đàn để thành lập thị xã Thái Hòa; thành lập các phường thuộc thị xã Thái Hoà, tỉnh Nghệ An |
+| [165/2007/NĐ-CP](nghi-dinh/165-2007-nd-cp.md) | 15/11/2007 |  | Chính phủ | Sửa đổi, bổ sung, bãi bỏ một số điều Nghị định số 28/2005/NĐ-CP ngày 09 tháng 3 năm 2005 của Chính phủ về tổ chức và hoạt động của tổ chức tài chính quy mô nhỏ tại Việt Nam |
+| [163/2007/NĐ-CP](nghi-dinh/163-2007-nd-cp.md) | 12/11/2007 |  | Chính phủ | Sửa tên, bổ sung, chuyển, loại bỏ một số chất thuộc danh mục các chất ma tuý và tiền chất ban hành kèm theo Nghị định số 67/2001/NĐ-CP ngày 01 tháng 10 năm 2001 của Chính phủ ban hành các danh mục chất ma tuý và tiền chất |
+| [162/2007/NĐ-CP](nghi-dinh/162-2007-nd-cp.md) | 06/11/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường; thành lập xã, phường thuộc quận Bình Thuỷ, quận Ô Môn, huyện Thốt Nốt và huyện Vĩnh Thạnh, thành phố Cần Thơ |
+| [161/2007/NĐ-CP](nghi-dinh/161-2007-nd-cp.md) | 31/10/2007 |  | Chính phủ | Sửa đổi, bổ sung Điều 48 Nghị định số 41/2005/NĐ-CP ngày 25 tháng 3 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thanh tra |
+| [159/2007/NĐ-CP](nghi-dinh/159-2007-nd-cp.md) | 30/10/2007 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản |
+| [160/2007/NĐ-CP](nghi-dinh/160-2007-nd-cp.md) | 30/10/2007 |  | Chính phủ | Quy định Cờ truyền thống, Công an hiệu, cấp hiệu, phù hiệu và trang phục của lực lượng Công an nhân dân |
+| [157/2007/NĐ-CP](nghi-dinh/157-2007-nd-cp.md) | 27/10/2007 |  | Chính phủ | Quy định chế độ trách nhiệm đối với người đứng đầu cơ quan, tổ chức, đơn vị của Nhà nước trong thi hành nhiệm vụ, công vụ |
+| [158/2007/NĐ-CP](nghi-dinh/158-2007-nd-cp.md) | 27/10/2007 |  | Chính phủ | Quy định danh mục các vị trí công tác và thời hạn định kỳ chuyển đổi vị trí công tác đối với cán bộ, công chức, viên chức |
+| [156/2007/NĐ-CP](nghi-dinh/156-2007-nd-cp.md) | 19/10/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 09/2005/NĐ-CP ngày 27 tháng 01 năm 2005 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường thủy nội địa và Nghị định số 44/2006/NĐ-CP ngày 25 tháng 4 năm 2006 của Chính phủ về việc xử phạt vi phạm hành chính trong lĩnh vực giao thông vận tải đường sắt |
+| [155/2007/NĐ-CP](nghi-dinh/155-2007-nd-cp.md) | 18/10/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã; thành lập xã, thị trấn thuộc các huyện: Đắk R'lấp, Đắk Song, Đắk Glong và Krông Nô, tỉnh Đắk Nông |
+| [153/2007/NĐ-CP](nghi-dinh/153-2007-nd-cp.md) | 15/10/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành Luật Kinh doanh bất động sản |
+| [154/2007/NĐ-CP](nghi-dinh/154-2007-nd-cp.md) | 15/10/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 143/2003/NĐ-CP ngày 28 tháng 11 năm 2003 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Khai thác và bảo vệ công trình thuỷ lợi |
+| [151/2007/NĐ-CP](nghi-dinh/151-2007-nd-cp.md) | 10/10/2007 |  | Chính phủ | Về tổ chức và hoạt động của tổ hợp tác |
+| [149/2007/NĐ-CP](nghi-dinh/149-2007-nd-cp.md) | 09/10/2007 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực du lịch |
+| [150/2007/NĐ-CP](nghi-dinh/150-2007-nd-cp.md) | 09/10/2007 |  | Chính phủ | Về huấn luyện quân nhân dự bị hạng hai |
+| [148/2007/NĐ-CP](nghi-dinh/148-2007-nd-cp.md) | 25/09/2007 |  | Chính phủ | Về tổ chức, hoạt động của quỹ xã hội, quỹ từ thiện |
+| [147/2007/NĐ-CP](nghi-dinh/147-2007-nd-cp.md) | 21/09/2007 |  | Chính phủ | Về việc giải thể xã Phước Thắng; điều chỉnh địa giới hành chính các xã Phước Tiến, Phước Chính, Phước Đại; thành lập xã Phước Thắng(mới) thuộc huyện Bác Ái, tỉnh Ninh Thuận |
+| [146/2007/NĐ-CP](nghi-dinh/146-2007-nd-cp.md) | 14/09/2007 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ |
+| [145/2007/NĐ-CP](nghi-dinh/145-2007-nd-cp.md) | 12/09/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Kiến Thụy để thành lập quận Dương Kinh; thành lập quận Đồ Sơn; thành lập phường thuộc các quận Dương Kinh, Đồ Sơn, thành phố Hải Phòng |
+| [143/2007/NĐ-CP](nghi-dinh/143-2007-nd-cp.md) | 10/09/2007 |  | Chính phủ | Quy định về thủ tục thực hiện nghỉ hưu đối với cán bộ, công chức đủ điều kiện nghỉ hưu |
+| [144/2007/NĐ-CP](nghi-dinh/144-2007-nd-cp.md) | 10/09/2007 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong hoạt động đưa người lao động Việt Nam đi làm việc ở nước ngoài |
+| [139/2007/NĐ-CP](nghi-dinh/139-2007-nd-cp.md) | 05/09/2007 |  | Chính phủ | Hướng dẫn chi tiết thi hành một số điều của Luật Doanh nghiệp |
+| [140/2007/NĐ-CP](nghi-dinh/140-2007-nd-cp.md) | 05/09/2007 |  | Chính phủ | Quy định chi tiết Luật Thương mại về điều kiện kinh doanh dịch vụ lô-gi-stíc và giới hạn trách nhiệm đối với thương nhân kinh doanh dịch vụ lô-gi-stíc |
+| [141/2007/NĐ-CP](nghi-dinh/141-2007-nd-cp.md) | 05/09/2007 |  | Chính phủ | Quy định chế độ tiền lương đối với công ty mẹ do Nhà nước làm chủ sở hữu và các công ty con trong Tập đoàn kinh tế |
+| [142/2007/NĐ-CP](nghi-dinh/142-2007-nd-cp.md) | 05/09/2007 |  | Chính phủ | Ban hành Quy chế quản lý tài chính của Công ty mẹ - Tập đoàn Dầu khí Việt Nam |
+| [138/2007/NĐ-CP](nghi-dinh/138-2007-nd-cp.md) | 28/08/2007 |  | Chính phủ | Về tổ chức và hoạt động của Quỹ đầu tư phát triển địa phương. |
+| [137/2007/NĐ-CP](nghi-dinh/137-2007-nd-cp.md) | 27/08/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã để thành lập xã thuộc các huyện: Krông Ana, Ea Kar, Krông Búk, M'Drắk, Ea H'Leo; điều chỉnh địa giới hành chính huyện Krông Ana để thành lập huyện Cư Kuin, tỉnh Đắk Lắk. |
+| [136/2007/NĐ-CP](nghi-dinh/136-2007-nd-cp.md) | 17/08/2007 |  | Chính phủ | Về xuất cảnh, nhập cảnh của công dân Việt Nam. |
+| [135/2007/NĐ-CP](nghi-dinh/135-2007-nd-cp.md) | 16/08/2007 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo hiểm xã hội |
+| [134/2007/NĐ-CP](nghi-dinh/134-2007-nd-cp.md) | 15/08/2007 |  | Chính phủ | Quy định về đơn vị đo lường chính thức |
+| [09/NĐ-CP](nghi-dinh/09-nd-cp-2007.md) | 08/08/2007 |  | Chính phủ | Về việc chuyển Tổng cục Du lịch vào Bộ Văn hóa, Thể thao và Du lịch |
+| [132/2007/NĐ-CP](nghi-dinh/132-2007-nd-cp.md) | 08/08/2007 |  | Chính phủ | Về chính sách tinh giản biên chế. |
+| [133/2007/NĐ-CP](nghi-dinh/133-2007-nd-cp.md) | 08/08/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Bộ luật Lao độngvề giải quyết tranh chấp lao động |
+| [131/2007/NĐ-CP](nghi-dinh/131-2007-nd-cp.md) | 06/08/2007 |  | Chính phủ | Sửa đổi, bổ sung Nghị định số 157/2005/NĐ-CP ngày 23 tháng 12 năm 2005 của Chính phủ quy định một số chế độ đối với cán bộ, công chức công tác nhiệm kỳ tại cơ quan Việt Nam ở nước ngoài. |
+| [128/2007/NĐ-CP](nghi-dinh/128-2007-nd-cp.md) | 02/08/2007 |  | Chính phủ | Về dịch vụ chuyển phát |
+| [129/2007/NĐ-CP](nghi-dinh/129-2007-nd-cp.md) | 02/08/2007 |  | Chính phủ | Quy định xử phạt vi phạm hành chính về đê điều |
+| [130/2007/NĐ-CP](nghi-dinh/130-2007-nd-cp.md) | 02/08/2007 |  | Chính phủ | Về việc thành lập thành phố Sơn Tây thuộc tỉnh Hà Tây |
+| [126/2007/NĐ-CP](nghi-dinh/126-2007-nd-cp.md) | 01/08/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
+| [127/2007/NĐ-CP](nghi-dinh/127-2007-nd-cp.md) | 01/08/2007 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật |
+| [124/2007/NĐ-CP](nghi-dinh/124-2007-nd-cp.md) | 31/07/2007 |  | Chính phủ | Về quản lý vật liệu xây dựng |
+| [125/2007/NĐ-CP](nghi-dinh/125-2007-nd-cp.md) | 31/07/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Bình Minh để thành lập huyện Bình Tân, tỉnh Vĩnh Long |
+| [39/2007/NQ-CP](nghi-dinh/39-2007-nq-cp.md) | 31/07/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Ninh Thuận. |
+| [41/2007/NQ-CP](nghi-dinh/41-2007-nq-cp.md) | 31/07/2007 |  | Chính phủ | Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của thành phố Đà Nẵng. |
+| [122/2007/NĐ-CP](nghi-dinh/122-2007-nd-cp.md) | 27/07/2007 |  | Chính phủ | Quy định Danh mục doanh nghiệp không được đình công và việc giải quyết yêu cầu của tập thể lao động ở doanh nghiệp không được đình công |
+| [123/2007/NĐ-CP](nghi-dinh/123-2007-nd-cp.md) | 27/07/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 188/2004/NĐ-CP ngày 16 tháng 11 năm 2004 về phương pháp xác định giá đất và khung giá các loại đất |
+| [121/2007/NĐ-CP](nghi-dinh/121-2007-nd-cp.md) | 25/07/2007 |  | Chính phủ | Quy định về đầu tư trực tiếp ra nước ngoài trong hoạt động dầu khí |
+| [120/2007/NĐ-CP](nghi-dinh/120-2007-nd-cp.md) | 23/07/2007 |  | Chính phủ | Hướng dẫn thi hành một số điều của Luật Thanh niên |
+| [119/2007/NĐ-CP](nghi-dinh/119-2007-nd-cp.md) | 18/07/2007 |  | Chính phủ | Về sản xuất và kinh doanh thuốc lá |
+| [118/2007/NĐ-CP](nghi-dinh/118-2007-nd-cp.md) | 12/07/2007 |  | Chính phủ | Về việc giải thể thị trấn nông trường Cam Bố Hạ, huyện Lạng Giang; điều chỉnh địa giới hành chính xã Tân An để thành lập thị trấn Tân Dân, huyện Yên Dũng, tỉnh Bắc Giang |
+| [117/2007/NĐ-CP](nghi-dinh/117-2007-nd-cp.md) | 11/07/2007 |  | Chính phủ | Về sản xuất, cung cấp và tiêu thụ nước sạch |
+| [116/2007/NĐ-CP](nghi-dinh/116-2007-nd-cp.md) | 10/07/2007 |  | Chính phủ | Giáo dục quốc phòng - an ninh |
+| [115/2007/NĐ-CP](nghi-dinh/115-2007-nd-cp.md) | 05/07/2007 |  | Chính phủ | Về điều kiện kinh doanh dịch vụ vận tải biển |
+| [114/2007/NĐ-CP](nghi-dinh/114-2007-nd-cp.md) | 03/07/2007 |  | Chính phủ | Quy định chế độ phụ cấp đối với cán bộ, viên chức làm việc tại các cơ sở quản lý người nghiện ma tuý, người bán dâm và người sau cai nghiện ma tuý |
+| [113/2007/NĐ-CP](nghi-dinh/113-2007-nd-cp.md) | 28/06/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều |
+| [108/2007/NĐ-CP](nghi-dinh/108-2007-nd-cp.md) | 26/06/2007 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS) |
+| [109/2007/NĐ-CP](nghi-dinh/109-2007-nd-cp.md) | 26/06/2007 |  | Chính phủ | Về chuyển doanh nghiệp 100% vốn nhà nước thành công ty cổ phần |
+| [110/2007/NĐ-CP](nghi-dinh/110-2007-nd-cp.md) | 26/06/2007 |  | Chính phủ | Về chính sách đối với người lao động dôi dư do sắp xếp lại công ty nhà nước |
+| [111/2007/NĐ-CP](nghi-dinh/111-2007-nd-cp.md) | 26/06/2007 |  | Chính phủ | Về tổ chức, quản lý tổng công ty nhà nước và chuyển đổi tổng công ty nhà nước, công ty nhà nước độc lập, công ty mẹ là công ty nhà nước theo hình thức công ty mẹ - công ty con hoạt động theo Luật Doanh nghiệp |
+| [112/2007/NĐ-CP](nghi-dinh/112-2007-nd-cp.md) | 26/06/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật thể dục, thể thao |
+| [107/2007/NĐ-CP](nghi-dinh/107-2007-nd-cp.md) | 25/06/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Cư trú |
+| [106/2007/NĐ-CP](nghi-dinh/106-2007-nd-cp.md) | 22/06/2007 |  | Chính phủ | Về chế độ, chính sách đối với gia đình hạ sĩ quan và binh sĩ tại ngũ |
+| [105/2007/NĐ-CP](nghi-dinh/105-2007-nd-cp.md) | 21/06/2007 |  | Chính phủ | Về hoạt động in các sản phẩm không phải là xuất bản phẩm |
+| [102/2007/NĐ-CP](nghi-dinh/102-2007-nd-cp.md) | 14/06/2007 |  | Chính phủ | Quy định thời hạn không được kinh doanh trong lĩnh vực có trách nhiệm quản lý đối với những người là cán bộ, công chức, viên chức sau khi thôi giữ chức vụ |
+| [103/2007/NĐ-CP](nghi-dinh/103-2007-nd-cp.md) | 14/06/2007 |  | Chính phủ | Quy định trách nhiệm của người đứng đầu cơ quan, tổ chức, đơn vị và trách nhiệm của cán bộ, công chức, viên chức trong việc thực hành tiết kiệm, chống lãng phí |
+| [104/2007/NĐ-CP](nghi-dinh/104-2007-nd-cp.md) | 14/06/2007 |  | Chính phủ | Về kinh doanh dịch vụ đòi nợ |
+| [100/2007/NĐ-CP](nghi-dinh/100-2007-nd-cp.md) | 13/06/2007 |  | Chính phủ | Về thanh tra viên và cộng tác viên thanh tra |
+| [101/2007/NĐ-CP](nghi-dinh/101-2007-nd-cp.md) | 13/06/2007 |  | Chính phủ | Về việc thu thập, quản lý, khai thác và sử dụng dữ liệu tài nguyên, môi trường biển |
+| [99/2007/NĐ-CP](nghi-dinh/99-2007-nd-cp.md) | 13/06/2007 |  | Chính phủ | Về quản lý chi phí đầu tư xây dựng công trình |
+| [97/2007/NĐ-CP](nghi-dinh/97-2007-nd-cp.md) | 07/06/2007 |  | Chính phủ | Quy định việc xử lý vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan |
+| [98/2007/NĐ-CP](nghi-dinh/98-2007-nd-cp.md) | 07/06/2007 |  | Chính phủ | Quy định về xử lý vi phạm pháp luật về thuế và cưỡng chế thi hành quyết định hành chính thuế |
+| [96/2007/NĐ-CP](nghi-dinh/96-2007-nd-cp.md) | 06/06/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện ảnh |
+| [93/2007/NĐ-CP](nghi-dinh/93-2007-nd-cp.md) | 04/06/2007 |  | Chính phủ | Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chứccủa Tổng cục Thống kê thuộc Bộ Kế hoạch và Đầu tư |
+| [94/2007/NĐ-CP](nghi-dinh/94-2007-nd-cp.md) | 04/06/2007 |  | Chính phủ | Về quản lý hoạt động bay |
+| [95/2007/NĐ-CP](nghi-dinh/95-2007-nd-cp.md) | 04/06/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 126/2005/NĐ-CPngày 10 tháng 10 năm 2005 quy định về xử phạt vi phạm hành chính trong lĩnh vực đo lường và chất lượng sản phẩm, hàng hoá |
+| [91//2007/NĐ-CP](nghi-dinh/91-2007-nd-cp.md) | 01/06/2007 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng |
+| [92/2007/NĐ-CP](nghi-dinh/92-2007-nd-cp.md) | 01/06/2007 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Du lịch |
+| [90/2007/NĐ-CP](nghi-dinh/90-2007-nd-cp.md) | 31/05/2007 |  | Chính phủ | Quy định về quyền xuất khẩu, quyền nhập khẩu của thương nhân nước ngoài không có hiện diện tại Việt Nam |
+| [86/2007/NĐ-CP](nghi-dinh/86-2007-nd-cp.md) | 28/05/2007 |  | Chính phủ | Quy định quản lý lao động và tiền lương trong công ty trách nhiệm hữu hạn một thành viên do Nhà nước sở hữu 100% vốn điều lệ |
+| [87/2007/NĐ-CP](nghi-dinh/87-2007-nd-cp.md) | 28/05/2007 |  | Chính phủ | Ban hành Quy chế thực hiện dân chủ ở công ty cổ phần, công ty trách nhiệm hữu hạn |
+| [88/2007/NĐ-CP](nghi-dinh/88-2007-nd-cp.md) | 28/05/2007 |  | Chính phủ | Về thoát nước đô thị và khu công nghiệp |
+| [89/2007/NĐ-CP](nghi-dinh/89-2007-nd-cp.md) | 28/05/2007 |  | Chính phủ | Về việc thành lập thành phố Hà Tĩnh thuộc tỉnh Hà Tĩnh |
+| [83/2007/NĐ-CP](nghi-dinh/83-2007-nd-cp.md) | 25/05/2007 |  | Chính phủ | Về quản lý, khai thác cảng hàng không, sân bay |
+| [84/2007/NĐ-CP](nghi-dinh/84-2007-nd-cp.md) | 25/05/2007 |  | Chính phủ | Quy định bổ sung về việc cấp Giấy chứng nhận quyền sử dụng đất, thu hồi đất, thực hiện quyền sử dụng đất, trình tự, thủ tục bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất và giải quyết khiếu nại về đất đai |
+| [85/2007/NĐ-CP](nghi-dinh/85-2007-nd-cp.md) | 25/05/2007 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Quản lý thuế |
+| [85/NĐ-CP](nghi-dinh/85-nd-cp-2007.md) | 25/05/2007 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Quản lý thuế |
+| [81/2007/NĐ-CP](nghi-dinh/81-2007-nd-cp.md) | 23/05/2007 |  | Chính phủ | Quy định tổ chức, bộ phận chuyên môn về bảo vệ môi trường tại cơ quan nhà nước và doanh nghiệp nhà nước |
+| [82/2007/NĐ-CP](nghi-dinh/82-2007-nd-cp.md) | 23/05/2007 |  | Chính phủ | Quy định cung cấp thông tin phục vụ xây dựng và điều hành chính sách tiền tệ quốc gia |
+| [80/2007/NĐ-CP](nghi-dinh/80-2007-nd-cp.md) | 19/05/2007 |  | Chính phủ | Về doanh nghiệp khoa học và công nghệ |
+| [79/2007/NĐ-CP](nghi-dinh/79-2007-nd-cp.md) | 18/05/2007 |  | Chính phủ | Về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký |
+| [78/2007/NĐ-CP](nghi-dinh/78-2007-nd-cp.md) | 11/05/2007 |  | Chính phủ | Về đầu tư theo hình thức Hợp đồng Xây dựng-Kinh doanh-Chuyển giao, Hợp đồng Xây dựng-Chuyển giao-Kinh doanh, Hợp đồng Xây dựng-Chuyển giao |
+| [77/2007/NĐ-CP](nghi-dinh/77-2007-nd-cp.md) | 10/05/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 150/2004/NĐ-CPngày 29 tháng 7 năm 2004 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực khoáng sản |
+| [75/2007/NĐ-CP](nghi-dinh/75-2007-nd-cp.md) | 09/05/2007 |  | Chính phủ | Về điều tra sự cố, tai nạn tàu bay dân dụng |
+| [76/2007/NĐ-CP](nghi-dinh/76-2007-nd-cp.md) | 09/05/2007 |  | Chính phủ | Về kinh doanh vận chuyển hàng không và hoạt động hàng không chung |
+| [73/2007/NĐ-CP](nghi-dinh/73-2007-nd-cp.md) | 08/05/2007 |  | Chính phủ | Về hoạt động nghiên cứu, sản xuất, kinh doanh và sử dụng mật mã để bảo vệ thông tin không thuộc phạm vi bí mật nhà nước |
+| [72/2007/NĐ-CP](nghi-dinh/72-2007-nd-cp.md) | 07/05/2007 |  | Chính phủ | Về quản lý an toàn đập |
+| [71/2007/NĐ-CP](nghi-dinh/71-2007-nd-cp.md) | 03/05/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thực hiện một số điều của Luật Công nghệ thông tin về công nghiệp công nghệ thông tin |
+| [69/2007/NĐ-CP](nghi-dinh/69-2007-nd-cp.md) | 20/04/2007 |  | Chính phủ | Về việc nhà đầu tư nước ngoài mua cổ phần của ngân hàng thương mại Việt Nam |
+| [68/2007/NĐ-CP](nghi-dinh/68-2007-nd-cp.md) | 19/04/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc đối với quân nhân, công an nhân dân và người làm công tác cơ yếu hưởng lương như đối với quân nhân, công an nhân dân |
+| [67/2007/NĐ-CP](nghi-dinh/67-2007-nd-cp.md) | 13/04/2007 |  | Chính phủ | Về chính sách trợ giúp các đối tượng bảo trợ xã hội |
+| [65/2007/NĐ-CP](nghi-dinh/65-2007-nd-cp.md) | 11/04/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính thị xã Cam Ranh và huyện Diên Khánh để thành lập huyện Cam Lâm; điều chỉnh địa giới hành chính để thành lập xã, thị trấn thuộc các huyện: Cam Lâm, Trường Sa và mở rộng phường Cam Nghĩa thuộc thị xã Cam Ranh, tỉnh Khánh Hòa |
+| [66/2007/NĐ-CP](nghi-dinh/66-2007-nd-cp.md) | 11/04/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã; thành lập xã, thị trấn thuộc huyện Hoài Ân, huyện An Lão, tỉnh Bình Định |
+| [63/2007/NĐ-CP](nghi-dinh/63-2007-nd-cp.md) | 10/04/2007 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực công nghệ thông tin |
+| [64/2007/NĐ-CP](nghi-dinh/64-2007-nd-cp.md) | 10/04/2007 |  | Chính phủ | Ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước |
+| [59/2007/NĐ-CP](nghi-dinh/59-2007-nd-cp.md) | 09/04/2007 |  | Chính phủ | Về quản lý chất thải rắn |
+| [60/2007/NĐ-CP](nghi-dinh/60-2007-nd-cp.md) | 09/04/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Yên Phong, huyện Quế Võ, huyện Tiên Du để mở rộng thành phố Bắc Ninh; thành lập phường Võ Cường thuộc thành phố Bắc Ninh, tỉnh Bắc Ninh |
+| [61/2007/NĐ-CP](nghi-dinh/61-2007-nd-cp.md) | 09/04/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Thanh Sơn để thành lập huyện Tân Sơn, tỉnh Phú Thọ |
+| [62/2007/NĐ-CP](nghi-dinh/62-2007-nd-cp.md) | 09/04/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính phường Bắc Sơn, phường Nam Sơn, xã Yên Bình, xã Quang Sơn để thành lập phường Tân Bình và phường Tây Sơn thuộc thị xã Tam Điệp, tỉnh Ninh Bình |
+| [55/2007/NĐ-CP](nghi-dinh/55-2007-nd-cp.md) | 06/04/2007 |  | Chính phủ | Về kinh doanh xăng dầu |
+| [56/2007/NĐ-CP](nghi-dinh/56-2007-nd-cp.md) | 06/04/2007 |  | Chính phủ | Về việc thành lập phường Hải Hoà và phường Hải Yên thuộc thị xã Móng Cái, tỉnh Quảng Ninh |
+| [57/2007/NĐ-CP](nghi-dinh/57-2007-nd-cp.md) | 06/04/2007 |  | Chính phủ | Về việc thành lập thị trấn Châu Hưng thuộc huyện Vĩnh Lợi, |
+| [58/2007/NĐ-CP](nghi-dinh/58-2007-nd-cp.md) | 06/04/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện; thành lập huyện U Minh Thượng và thành lập xã thuộc các huyện Vĩnh Thuận, Kiên Lương và Hòn Đất, tỉnh Kiên Giang |
+| [54/2007/NĐ-CP](nghi-dinh/54-2007-nd-cp.md) | 05/04/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường, thị trấn thuộc các quận Hải An, Lê Chân, Kiến An và huyện An Lão, thành phố Hải Phòng |
+| [53/2007/NĐ-CP](nghi-dinh/53-2007-nd-cp.md) | 04/04/2007 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư |
+| [51/2007/NĐ-CP](nghi-dinh/51-2007-nd-cp.md) | 02/04/2007 |  | Chính phủ | Về việc thành lập thị trấn Thổ Tang, thị trấn Thanh Lãng, thị trấn Gia Khánh thuộc các huyện Vĩnh Tường, Bình Xuyên, tỉnh Vĩnh Phúc |
+| [52/2007/NĐ-CP](nghi-dinh/52-2007-nd-cp.md) | 02/04/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã; thành lập xã, mở rộng thị trấn thuộc các huyện Đô Lương, Tương Dương, Yên Thành, Nghi Lộc, tỉnh Nghệ An |
+| [50/2007/NĐ-CP](nghi-dinh/50-2007-nd-cp.md) | 30/03/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Ayun Pa; thành lập thị xã Ayun Pa và huyện Phú Thiện; thành lập các phường Cheo Reo, Hòa Bình, Đoàn Kết, Sông Bờ và xã Chư Băh thuộc thị xã Ayun Pa, tỉnh Gia Lai |
+| [48/2007/NĐ-CP](nghi-dinh/48-2007-nd-cp.md) | 28/03/2007 |  | Chính phủ | Về nguyên tắc và phương pháp xác định giá các loại rừng |
+| [49/2007/NĐ-CP](nghi-dinh/49-2007-nd-cp.md) | 28/03/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường để thành lập xã, phường thuộc các huyện Bình Long, Phước Long, Bù Đăng và thị xã Đồng Xoài, tỉnh Bình Phước |
+| [44/2007/NĐ-CP](nghi-dinh/44-2007-nd-cp.md) | 27/03/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã Hương Sơ và xã Thủy An để thành lập các phường An Hòa, Hương Sơ, An Đông và An Tây thuộc thành phố Huế, tỉnh Thừa Thiên Huế |
+| [45/2007/NĐ-CP](nghi-dinh/45-2007-nd-cp.md) | 27/03/2007 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm |
+| [46/2007/NĐ-CP](nghi-dinh/46-2007-nd-cp.md) | 27/03/2007 |  | Chính phủ | Quy định chế độ tài chính đối với doanh nghiệp bảo hiểm và doanh nghiệp môi giới bảo hiểm |
+| [42/2007/NĐ-CP](nghi-dinh/42-2007-nd-cp.md) | 26/03/2007 |  | Chính phủ | Quy định cấp bậc hàm của sĩ quan, hạ sĩ quan trong lực lượng Công an nhân dân |
+| [43/2007/NĐ-CP](nghi-dinh/43-2007-nd-cp.md) | 26/03/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Công an nhân dân |
+| [41/2007/NĐ-CP](nghi-dinh/41-2007-nd-cp.md) | 22/03/2007 |  | Chính phủ | Về xây dựng ngầm đô thị |
+| [39/2007/NĐ-CP](nghi-dinh/39-2007-nd-cp.md) | 16/03/2007 |  | Chính phủ | Về cá nhân hoạt động thương mại một cách độc lập, thường xuyên không phải đăng ký kinh doanh |
+| [40/2007/NĐ-CP](nghi-dinh/40-2007-nd-cp.md) | 16/03/2007 |  | Chính phủ | Quy định về việc xác định trị giá hải quan đối với hàng hoá xuất khẩu, nhập khẩu |
+| [38/2007/NĐ-CP](nghi-dinh/38-2007-nd-cp.md) | 15/03/2007 |  | Chính phủ | Về việc tạm hoãn gọi nhập ngũ và miễn gọi nhập ngũ thời bình đối với công dân nam trong độ tuổi gọi nhập ngũ |
+| [37/2007/NĐ-CP](nghi-dinh/37-2007-nd-cp.md) | 09/03/2007 |  | Chính phủ | Về minh bạch tài sản, thu nhập |
+| [33/2007/NĐ-CP](nghi-dinh/33-2007-nd-cp.md) | 08/03/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thị trấn; thành lập xã, phường, mở rộng thị trấn thuộc các huyện Đại Lộc, Bắc Trà My, Thăng Bình và thị xã Hội An, tỉnh Quảng Nam |
+| [34/2007/NĐ-CP](nghi-dinh/34-2007-nd-cp.md) | 08/03/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính các xã Thạnh Xuân, Tân Phú Thạnh để thành lập thị trấn Rạch Gòi, thị trấn Cái Tắc thuộc huyện Châu Thành A, tỉnh Hậu Giang |
+| [35/2007/NĐ-CP](nghi-dinh/35-2007-nd-cp.md) | 08/03/2007 |  | Chính phủ | Về giao dịch điện tử trong hoạt động ngân hàng |
+| [36/2007/NĐ-CP](nghi-dinh/36-2007-nd-cp.md) | 08/03/2007 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực chứng khoánvà thị trường chứng khoán |
+| [31/2007/NĐ-CP](nghi-dinh/31-2007-nd-cp.md) | 02/03/2007 |  | Chính phủ | Về xử phạt vi phạm hành chính trong lĩnh vực quản lý hoá chất nguy hiểm |
+| [32/2007/NĐ-CP](nghi-dinh/32-2007-nd-cp.md) | 02/03/2007 |  | Chính phủ | Quy định mức trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng |
+| [30/2007/NĐ-CP](nghi-dinh/30-2007-nd-cp.md) | 01/03/2007 |  | Chính phủ | Về kinh doanh xổ số |
+| [29/2007/NĐ-CP](nghi-dinh/29-2007-nd-cp.md) | 27/02/2007 |  | Chính phủ | Về quản lý kiến trúc đô thị |
+| [28/2007/NĐ-CP](nghi-dinh/28-2007-nd-cp.md) | 26/02/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Luật sư |
+| [27/2007/NĐ-CP](nghi-dinh/27-2007-nd-cp.md) | 23/02/2007 |  | Chính phủ | Về giao dịch điện tử trong hoạt động tài chính |
+| [25/2007/NĐ-CP](nghi-dinh/25-2007-nd-cp.md) | 15/02/2007 |  | Chính phủ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực dự trữ quốc gia |
+| [26/2007/NĐ-CP](nghi-dinh/26-2007-nd-cp.md) | 15/02/2007 |  | Chính phủ | Quy định chi tiết thi hành Luật Giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số |
+| [24/2007/NĐ-CP](nghi-dinh/24-2007-nd-cp.md) | 14/02/2007 |  | Chính phủ | Quy định chi tiết thi hành Luật Thuế thu nhập doanh nghiệp |
+| [23/2007/NĐ-CP](nghi-dinh/23-2007-nd-cp.md) | 12/02/2007 |  | Chính phủ | Quy định chi tiết Luật Thương mại về hoạt động mua bán hàng hoá và các hoạt động liên quan trực tiếp đến mua bán hàng hoá của doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam |
+| [21/2007/NĐ-CP](nghi-dinh/21-2007-nd-cp.md) | 08/02/2007 |  | Chính phủ | Về việc thành lập thành phố Phan Rang - Tháp Chàm thuộc tỉnh Ninh Thuận |
+| [22/2007/NĐ-CP](nghi-dinh/22-2007-nd-cp.md) | 08/02/2007 |  | Chính phủ | Về việc thành lập thành phố Sóc Trăng thuộc tỉnh Sóc Trăng |
+| [19/2007/NĐ-CP](nghi-dinh/19-2007-nd-cp.md) | 07/02/2007 |  | Chính phủ | Về việc thành lập thành phố Ninh Bình thuộc tỉnh Ninh Bình |
+| [20/2007/NĐ-CP](nghi-dinh/20-2007-nd-cp.md) | 07/02/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường, huyện; thành lập các phường thuộc thị xã Hà Tĩnh; thành lập huyện Lộc Hà, tỉnh Hà Tĩnh |
+| [17/2007/NĐ-CP](nghi-dinh/17-2007-nd-cp.md) | 01/02/2007 |  | Chính phủ | Về việc sửa đổi, bổ sung một số điều của Điều lệ phục vụ của hạ sĩ quan, binh sĩ Quân đội nhân dân Việt Nam ban hành kèm theo Nghị định số 54/CP ngày 07 tháng 8 năm 1995 của Chính phủ |
+| [18/2007/NĐ-CP](nghi-dinh/18-2007-nd-cp.md) | 01/02/2007 |  | Chính phủ | Quân nhân chuyên nghiệp trong Quân đội nhân dân Việt Nam |
+| [15/2007/NĐ-CP](nghi-dinh/15-2007-nd-cp.md) | 26/01/2007 |  | Chính phủ | Về phân loại đơn vị hành chính cấp tỉnh và cấp huyện |
+| [16/2007/NĐ-CP](nghi-dinh/16-2007-nd-cp.md) | 26/01/2007 |  | Chính phủ | Quy định về tìm kiếm, quy tập hài cốt liệt sĩ, quản lý mộ, nghĩa trang, đài tưởng niệm, bia ghi tên liệt sĩ |
+| [14/2007/NĐ-CP](nghi-dinh/14-2007-nd-cp.md) | 19/01/2007 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Chứng khoán |
+| [12/2007/NĐ-CP](nghi-dinh/12-2007-nd-cp.md) | 17/01/2007 |  | Chính phủ | Quy định về công dân phục vụ có thời hạn trong Công an nhân dân |
+| [10/2007/NĐ-CP](nghi-dinh/10-2007-nd-cp.md) | 16/01/2007 |  | Chính phủ | Về việc thành lập thành phố Cao Lãnh thuộc tỉnh Đồng Tháp |
+| [11/2007/NĐ-CP](nghi-dinh/11-2007-nd-cp.md) | 16/01/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường, thị trấn thuộc các quận Ninh Kiều, Ô Môn và các huyện Phong Điền, Vĩnh Thạnh, thành phố Cần Thơ |
+| [08/2007/NĐ-CP](nghi-dinh/08-2007-nd-cp.md) | 15/01/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 115/2003/NĐ-CP ngày 10 tháng 10 năm 2003 của Chính phủ về chế độ công chức dự bị |
+| [09/2007/NĐ-CP](nghi-dinh/09-2007-nd-cp.md) | 15/01/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 117/2003/NĐ-CP ngày 10 tháng 10 năm 2003 của Chính phủ về việc tuyển dụng, sử dụng và quản lý cán bộ, công chức trong các cơ quan nhà nước |
+| [07/2007/NĐ-CP](nghi-dinh/07-2007-nd-cp.md) | 12/01/2007 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trợ giúp pháp lý |
+| [05/2007/NĐ-CP](nghi-dinh/05-2007-nd-cp.md) | 09/01/2007 |  | Chính phủ | Về phòng, chống bệnh dại ở động vật |
+| [03/2007/NĐ-CP](nghi-dinh/03-2007-nd-cp.md) | 08/01/2007 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã; thành lập xã, thị trấn thuộc các huyện Mường La, Thuận Châu và Mộc Châu, tỉnh Sơn La |
+| [04/2007/NĐ-CP](nghi-dinh/04-2007-nd-cp.md) | 08/01/2007 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 67/2003/NĐ-CPngày 13 tháng 6 năm 2003 của Chính phủ về phí bảo vệ môi trường đối với nước thải |
+| [02/2007/NĐ-CP](nghi-dinh/02-2007-nd-cp.md) | 05/01/2007 |  | Chính phủ | Về kiểm dịch thực vật |
+| [163/2006/NĐ-CP](nghi-dinh/163-2006-nd-cp.md) | 29/12/2006 |  | Chính phủ | Về giao dịch bảo đảm |
+| [158/2006/NĐ-CP](nghi-dinh/158-2006-nd-cp.md) | 28/12/2006 |  | Chính phủ | Quy định chi tiết Luật Thương mại về hoạt động mua bán hàng hoá qua Sở Giao dịch hàng hóa |
+| [159/2006/NĐ-CP](nghi-dinh/159-2006-nd-cp.md) | 28/12/2006 |  | Chính phủ | Về việc thực hiện chế độ hưu trí đối với quân nhân trực tiếp tham gia kháng chiến chống Mỹ cứu nước từ ngày 30 tháng 4 năm 1975 trở về trước có 20 năm trở lên phục vụ quân đội đã phục viên, xuất ngũ |
+| [160/2006/NĐ-CP](nghi-dinh/160-2006-nd-cp.md) | 28/12/2006 |  | Chính phủ | Quy định chi tiết thi hành Pháp lệnh Ngoại hối |
+| [161/2006/NĐ-CP](nghi-dinh/161-2006-nd-cp.md) | 28/12/2006 |  | Chính phủ | Quy định về thanh toán bằng tiền mặt |
+| [162/2006/NĐ-CP](nghi-dinh/162-2006-nd-cp.md) | 28/12/2006 |  | Chính phủ | Về chế độ tiền lương, chế độ trang phục đối với cán bộ, công chức, viên chức Kiểm toán Nhà nước và chế độ ưu tiên đối với kiểm toán viên nhà nước |
+| [155/2006/NĐ-CP](nghi-dinh/155-2006-nd-cp.md) | 27/12/2006 |  | Chính phủ | Về việc thành lập thành phố Hà Đông thuộc tỉnh Hà Tây |
+| [156/2006/NĐ-CP](nghi-dinh/156-2006-nd-cp.md) | 27/12/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, huyện; thành lập xã thuộc các huyện Phong Thổ, Tam Đường, Sìn Hồ và Than Uyên, tỉnh Lai Châu |
+| [157/2006/NĐ-CP](nghi-dinh/157-2006-nd-cp.md) | 27/12/2006 |  | Chính phủ | Về tổ chức và hoạt động của Thanh tra Ngoại giao |
+| [154/2006/NĐ-CP](nghi-dinh/154-2006-nd-cp.md) | 25/12/2006 |  | Chính phủ | Sửa đổi, bổ sung Điều 17 Nghị định số 128/2005/NĐ-CP ngày 11 tháng 10 năm 2005 của Chính phủ quy định về xử lý vi phạm hành chính trong lĩnh vực thuỷ sản |
+| [152/2006/NĐ-CP](nghi-dinh/152-2006-nd-cp.md) | 22/12/2006 |  | Chính phủ | Hướng dẫn một số điều của Luật Bảo hiểm xã hộivề bảo hiểm xã hội bắt buộc |
+| [153/2006/NĐ-CP](nghi-dinh/153-2006-nd-cp.md) | 22/12/2006 |  | Chính phủ | Quy định về khám bệnh, chữa bệnh và tiêu chuẩn vật chất y tế đối với người đang làm công tác cơ yếu; thực hiện Bảo hiểm y tế bắt buộc đối với thân nhân người đang làm công tác cơ yếu |
+| [151/2006/NĐ-CP](nghi-dinh/151-2006-nd-cp.md) | 20/12/2006 |  | Chính phủ | Về tín dụng đầu tư và tín dụng xuất khẩu của Nhà nước |
+| [150/2006/NĐ-CP](nghi-dinh/150-2006-nd-cp.md) | 12/12/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hànhmột số điều Pháp lệnh Cựu chiến binh |
+| [149/2006/NĐ-CP](nghi-dinh/149-2006-nd-cp.md) | 11/12/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã Phước Long Thọ; thành lập thị trấn Đất Đỏ và thị trấn Phước Hải thuộc huyện Đất Đỏ, tỉnh Bà Rịa - Vũng Tàu |
+| [148/2006/NĐ-CP](nghi-dinh/148-2006-nd-cp.md) | 04/12/2006 |  | Chính phủ | Về quy hoạch, xây dựng, quản lý và bảo vệ Vành đai an toàn các kho đạn dược, vật liệu nổ, nhà máy sản xuất đạn dược, vật liệu nổ do Bộ Quốc phòng quản lý |
+| [146/2006/NĐ-CP](nghi-dinh/146-2006-nd-cp.md) | 01/12/2006 |  | Chính phủ | Về việc thành lập thành phố Vĩnh Yên thuộc tỉnh Vĩnh Phúc |
+| [145/2006/NĐ-CP](nghi-dinh/145-2006-nd-cp.md) | 30/11/2006 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực dầu khí |
+| [144/2006/NĐ-CP](nghi-dinh/144-2006-nd-cp.md) | 27/11/2006 |  | Chính phủ | Về họ, hụi, biêu, phường |
+| [143/2006/NĐ-CP](nghi-dinh/143-2006-nd-cp.md) | 23/11/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính phường, quận; thành lập phường thuộc quận Gò Vấp, quận 12 và quận Tân Bình, thành phố Hồ Chí Minh |
+| [140/2006/NĐ-CP](nghi-dinh/140-2006-nd-cp.md) | 22/11/2006 |  | Chính phủ | Quy định việc bảo vệ môi trường trong các khâu lập, thẩm định, phê duyệt và tổ chức thực hiện các chiến lược, quy hoạch, kế hoạch, chương trình và dự án phát triển |
+| [141/2006/NĐ-CP](nghi-dinh/141-2006-nd-cp.md) | 22/11/2006 |  | Chính phủ | Về ban hành Danh mục mức vốn pháp định của các tổ chức tín dụng |
+| [142/2006/NĐ-CP](nghi-dinh/142-2006-nd-cp.md) | 22/11/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, huyện; thành lập xã thuộc các huyện Đắk R'Lấp, Đắk Song, Đắk Mil và thành lập huyện Tuy Đức thuộc tỉnh Đắk Nông |
+| [139/2006/NĐ-CP](nghi-dinh/139-2006-nd-cp.md) | 20/11/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giáo dục và Bộ luật Lao động về dạy nghề |
+| [138/2006/NĐ-CP](nghi-dinh/138-2006-nd-cp.md) | 15/11/2006 |  | Chính phủ | Quy định chi tiết thi hành các quy định của Bộ luật dân sự về quan hệ dân sự có yếu tố nước ngoài |
+| [134/2006/NĐ-CP](nghi-dinh/134-2006-nd-cp.md) | 14/11/2006 |  | Chính phủ | Quy định chế độ cử tuyển vào các cơ sở giáo dục trình độ đại học, cao đẳng, trung cấp thuộc hệ thống giáo dục quốc dân |
+| [135/2006/NĐ-CP](nghi-dinh/135-2006-nd-cp.md) | 14/11/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, huyện; thành lập xã; mở rộng và đổi tên thị trấn Mường Ẳng thuộc huyện Tuần Giáo, huyện Mường Chà; thành lập huyện Mường Ảng, tỉnh Điện Biên |
+| [136/2006/NĐ-CP](nghi-dinh/136-2006-nd-cp.md) | 14/11/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Khiếu nại, tố cáo và các Luật sửa đổi, bổ sung một số điều của Luật Khiếu nại, tố cáo |
+| [137/2006/NĐ-CP](nghi-dinh/137-2006-nd-cp.md) | 14/11/2006 |  | Chính phủ | Quy định việc phân cấp quản lý nhà nước đối với tài sản nhà nước tại cơ quan hành chính, đơn vị sự nghiệp công lập, tài sản được xác lập quyền sở hữu của Nhà nước |
+| [132/2006/NĐ-CP](nghi-dinh/132-2006-nd-cp.md) | 10/11/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã để mở rộng thị trấn Nam Sách, huyện Nam Sách, tỉnh Hải Dương |
+| [133/2006/NĐ-CP](nghi-dinh/133-2006-nd-cp.md) | 10/11/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã thuộc huyện Lâm Thao, huyện Phù Ninh để mở rộng thành phố Việt Trì, tỉnh Phú Thọ |
+| [131/2006/NĐ-CP](nghi-dinh/131-2006-nd-cp.md) | 09/11/2006 |  | Chính phủ | Ban hành Quy chế quản lý và sử dụng nguồn hỗ trợ phát triển chính thức |
+| [130/2006/NĐ-CP](nghi-dinh/130-2006-nd-cp.md) | 08/11/2006 |  | Chính phủ | Quy định chế độ bảo hiểm cháy, nổ bắt buộc |
+| [129/2006/NĐ-CP](nghi-dinh/129-2006-nd-cp.md) | 31/10/2006 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong quản lý, bảo vệ biên giới quốc gia |
+| [123/2006/NĐ-CP](nghi-dinh/123-2006-nd-cp.md) | 27/10/2006 |  | Chính phủ | Về quản lý hoạt động khai thác thuỷ sản của tổ chức, cá nhân Việt Nam trên các vùng biển |
+| [124/2006/NĐ-CP](nghi-dinh/124-2006-nd-cp.md) | 27/10/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính, thành lập xã, thị trấn thuộc thị xã Vị Thanh, huyện Long Mỹ; đổi tên thị xã Tân Hiệp thành thị xã Ngã Bảy, tỉnh Hậu Giang |
+| [125/2006/NĐ-CP](nghi-dinh/125-2006-nd-cp.md) | 27/10/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính, thành lập xã, thị trấn thuộc các huyện Hà Quảng, Bảo Lâm và Hạ Lang, tỉnh Cao Bằng |
+| [126/2006/NĐ-CP](nghi-dinh/126-2006-nd-cp.md) | 27/10/2006 |  | Chính phủ | Về việc thành lập thành phố Hoà Bình thuộc tỉnh Hoà Bình |
+| [127/2006/NĐ-CP](nghi-dinh/127-2006-nd-cp.md) | 27/10/2006 |  | Chính phủ | Quy định về bảo đảm điều kiện cho hoạt động bảo vệ an ninh quốc gia và giữ gìn trật tự, an toàn xã hội |
+| [122/2006/NĐ-CP](nghi-dinh/122-2006-nd-cp.md) | 26/10/2006 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật sửa đổi,bổ sung một số điều của Luật Nghĩa vụ quân sự năm 2005 về chế độ, chính sách đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ |
+| [121/2006/NĐ-CP](nghi-dinh/121-2006-nd-cp.md) | 23/10/2006 |  | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 116/2003/NĐ-CP ngày 10 tháng 10 năm 2003 của Chính phủ về việc tuyển dụng, sử dụng và quản lý cán bộ, công chức trong các đơn vị sự nghiệp của Nhà nước |
+| [120/2006/NĐ-CP](nghi-dinh/120-2006-nd-cp.md) | 20/10/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng, chống tham nhũng |
+| [119/2006/NĐ-CP](nghi-dinh/119-2006-nd-cp.md) | 16/10/2006 |  | Chính phủ | Về tổ chức và hoạt động của Kiểm lâm |
+| [118/2006/NĐ-CP](nghi-dinh/118-2006-nd-cp.md) | 10/10/2006 |  | Chính phủ | Về xử lý trách nhiệm vật chất đối với cán bộ, công chức |
+| [117/2006/NĐ-CP](nghi-dinh/117-2006-nd-cp.md) | 09/10/2006 |  | Chính phủ | Về tổ chức và hoạt động của Thanh tra Công nghiệp |
+| [115/2006/NĐ-CP](nghi-dinh/115-2006-nd-cp.md) | 04/10/2006 |  | Chính phủ | Về tổ chức và hoạt động của Thanh tra Bưu chính, Viễn thông và Công nghệ thông tin |
+| [111/2006/NĐ-CP](nghi-dinh/111-2006-nd-cp.md) | 29/09/2006 |  | Chính phủ | Hướng dẫn thi hành Luật Đấu thầu và lựa chọn nhà thầu xây dựng theo Luật Xây dựng |
+| [112/2006/NĐ-CP](nghi-dinh/112-2006-nd-cp.md) | 29/09/2006 |  | Chính phủ | Về sửa đổi, bổ sung một số điều của Nghị định số 16/2005/NĐ-CP về quản lý dự án đầu tư xây dựng công trình |
+| [113/2006/NĐ-CP](nghi-dinh/113-2006-nd-cp.md) | 29/09/2006 |  | Chính phủ | Về việc thành lập thành phố Tam Kỳ thuộc tỉnh Quảng Nam |
+| [110/2006/NĐ-CP](nghi-dinh/110-2006-nd-cp.md) | 28/09/2006 |  | Chính phủ | Về điều kiện kinh doanh vận tải bằng ô tô |
+| [103/2006/NĐ-CP](nghi-dinh/103-2006-nd-cp.md) | 22/09/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về sở hữu công nghiệp |
+| [104/2006/NĐ-CP](nghi-dinh/104-2006-nd-cp.md) | 22/09/2006 |  | Chính phủ | Về việc quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng |
+| [105/2006/NĐ-CP](nghi-dinh/105-2006-nd-cp.md) | 22/09/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và quản lý nhà nước về sở hữu trí tuệ |
+| [106/2006/NĐ-CP](nghi-dinh/106-2006-nd-cp.md) | 22/09/2006 |  | Chính phủ | Quy định xử phạt vi phạm hành chính về sở hữu công nghiệp |
+| [107/2006/NĐ-CP](nghi-dinh/107-2006-nd-cp.md) | 22/09/2006 |  | Chính phủ | Quy định xử lý trách nhiệm của người đứng đầu cơ quan, tổ chức, đơn vị khi để xảy ra tham nhũng trong cơ quan, tổ chức, đơn vị do mình quản lý, phụ trách |
+| [108/2006/NĐ-CP](nghi-dinh/108-2006-nd-cp.md) | 22/09/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư |
+| [109/2006/NĐ-CP](nghi-dinh/109-2006-nd-cp.md) | 22/09/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đường sắt |
+| [100/2006/NĐ-CP](nghi-dinh/100-2006-nd-cp.md) | 21/09/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Dân sự, Luật Sở hữu trí tuệ về quyền tác giả và quyền liên quan |
+| [101/2006/NĐ-CP](nghi-dinh/101-2006-nd-cp.md) | 21/09/2006 |  | Chính phủ | Quy định việc đăng ký lại, chuyển đổi và đăng ký đổi Giấy chứng nhận đầu tư của các doanh nghiệp có vốn đầu tư nước ngoài theo quy định của Luật Doanh nghiệp và Luật Đầu tư |
+| [97/2006/NĐ-CP](nghi-dinh/97-2006-nd-cp.md) | 15/09/2006 |  | Chính phủ | Quy định việc áp dụng hình thức xử phạt trục xuất theo thủ tục hành chính |
+| [98/2006/NĐ-CP](nghi-dinh/98-2006-nd-cp.md) | 15/09/2006 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã; thành lập phường, xã thuộc thành phố Pleiku,huyện Ayun Pa và huyện Mang Yang, tỉnh Gia Lai |
+| [99/2006/NĐ-CP](nghi-dinh/99-2006-nd-cp.md) | 15/09/2006 |  | Chính phủ | Về công tác kiểm tra việc thực hiện chính sách,chiến lược, quy hoạch, kế hoạch |
+| [96/2006/NĐ-CP](nghi-dinh/96-2006-nd-cp.md) | 14/09/2006 |  | Chính phủ | Hướng dẫn thi hành Điều 153 Bộ luật Lao động về Ban Chấp hành Công đoàn lâm thời tại doanh nghiệp |
+| [95/2006/NĐ-CP](nghi-dinh/95-2006-nd-cp.md) | 08/09/2006 |  | Chính phủ | Về chuyển đổi công ty nhà nước thành công ty trách nhiệm hữu hạn một thành viên |
+| [92/2006/NĐ-CP](nghi-dinh/92-2006-nd-cp.md) | 07/09/2006 |  | Chính phủ | Về lập, phê duyệt và quản lý quy hoạch tổng thể phát triển kinh tế - xã hội |
+| [93/2006/NĐ-CP](nghi-dinh/93-2006-nd-cp.md) | 07/09/2006 |  | Chính phủ | Điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và điều chỉnh trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc |
+| [94/2006/NĐ-CP](nghi-dinh/94-2006-nd-cp.md) | 07/09/2006 |  | Chính phủ | Điều chỉnh mức lương tối thiểu chung |
+| [90/2006/NĐ-CP](nghi-dinh/90-2006-nd-cp.md) | 06/09/2006 |  | Chính phủ | Quy định chi tiết và hướng dẫn thi hành Luật Nhà ở |
+| [91//2006/NĐ-CP](nghi-dinh/91-2006-nd-cp.md) | 06/09/2006 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân |
 | [89/2006/NĐ-CP](nghi-dinh/89-2006-nd-cp.md) | 30/08/2006 |  | Chính phủ | Nghị định về nhãn hàng hoá |
 | [88/NĐ-CP](nghi-dinh/88-nd-cp-2006.md) | 29/08/2006 |  | Chính phủ | Nghị định về đăng ký kinh doanh |
 | [87/NĐ-CP](nghi-dinh/87-nd-cp-2006.md) | 28/08/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Khoa học và Công nghệ |
 | [86/2006/NĐ-CP](nghi-dinh/86-2006-nd-cp.md) | 21/08/2006 |  | Chính phủ | Nghị định sửa đổi, bổ sung một số điều của Nghị định số 132/2005/NĐ-CP ngày 20 tháng 10 năm 2005 của Chính phủ về thực hiện các quyền và nghĩa vụ của chủ sở hữu nhà nước đối với công ty nhà nước |
+| [84/2006/NĐ-CP](nghi-dinh/84-2006-nd-cp.md) | 18/08/2006 |  | Chính phủ | Quy định về bồi thường thiệt hại, xử lý kỷ luật, xử phạt vi phạm hành chính trong thực hành tiết kiệm, chống lãng phí |
 | [78/NĐ-CP](nghi-dinh/78-nd-cp-2006.md) | 09/08/2006 |  | Chính phủ | Nghị định quy định về đầu tư trực tiếp ra nước ngoài |
 | [80/NĐ-CP](nghi-dinh/80-nd-cp-2006.md) | 09/08/2006 |  | Chính phủ | Nghị định về việc quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo vệ môi trường |
 | [77/NĐ-CP](nghi-dinh/77-nd-cp-2006.md) | 03/08/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Y tế |
@@ -5967,6 +6646,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [53/2006/NĐ-CP](nghi-dinh/53-2006-nd-cp.md) | 25/05/2006 |  | Chính phủ | Nghị định về chính sách khuyến khích phát triển các cơ sở cung ứng dịch vụ ngoài công lập |
 | [50/2006/NĐ-CP](nghi-dinh/50-2006-nd-cp.md) | 19/05/2006 |  | Chính phủ | Nghị định Quy định mẫu Huân chương, Huy chương, Huy hiệu, Bằng Huân chương, Bằng Huy chương, Cờ Thi đua, Bằng khen, Giấy khen |
 | [51/2006/NĐ-CP](nghi-dinh/51-2006-nd-cp.md) | 19/05/2006 |  | Chính phủ | Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực an toàn và kiểm soát bức xạ |
+| [52/2006/NĐ-CP](nghi-dinh/52-2006-nd-cp.md) | 19/05/2006 |  | Chính phủ | Nghị đinh về phát hành trái phiếu doanh nghiệp |
 | [49/2006/NĐ-CP](nghi-dinh/49-2006-nd-cp.md) | 18/05/2006 |  | Chính phủ | Nghị định về đăng ký và mua, bán tàu biển |
 | [48/2006/NĐ-CP](nghi-dinh/48-2006-nd-cp.md) | 17/05/2006 |  | Chính phủ | Nghị định về Học viện Chính trị quốc gia Hồ Chí Minh |
 | [46/2006/NĐ-CP](nghi-dinh/46-2006-nd-cp.md) | 16/05/2006 |  | Chính phủ | Nghị định về xử lý hàng hóa do người vận chuyển lưu giữ tại cảng biển Việt Nam |
@@ -5976,11 +6656,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [44/2006/NĐ-CP](nghi-dinh/44-2006-nd-cp.md) | 25/04/2006 |  | Chính phủ | Nghị định về việc xử phạt vi phạm hành chính trong lĩnh vực giao thông vận tải đường sắt |
 | [40/2006/NĐ-CP](nghi-dinh/40-2006-nd-cp.md) | 21/04/2006 |  | Chính phủ | Nghị định về việc thành lập thị trấn Nhồi thuộc huyện Đông Sơn, tỉnh Thanh Hoá |
 | [41/2006/NĐ-CP](nghi-dinh/41-2006-nd-cp.md) | 21/04/2006 |  | Chính phủ | Nghị định về việc thành lập thị trấn Hoàng Mai thuộc huyện Quỳnh Lưu, tỉnh Nghệ An |
+| [37/2006/NĐ-CP](nghi-dinh/37-2006-nd-cp.md) | 04/04/2006 |  | Chính phủ | Quy định chi tiết Luật Thương mại về hoạt động xúc tiến thương mại |
 | [36/2006/NĐ-CP](nghi-dinh/36-2006-nd-cp.md) | 03/04/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra Dân số, Gia đình và Trẻ em |
 | [33/2006/NĐ-CP](nghi-dinh/33-2006-nd-cp.md) | 31/03/2006 |  | Chính phủ | Nghị định về bãi bỏ Nghị định số 19/1998/NĐ-CP ngày 26 tháng 3 năm 1998 của Chính phủ về việc thành lập xã Giao Hưng thuộc huyện Giao Thuỷ, tỉnh Nam Định |
 | [35/2006/NĐ-CP](nghi-dinh/35-2006-nd-cp.md) | 31/03/2006 |  | Chính phủ | Nghị định về quy định chi tiết Luật Thương mại về hoạt động nhượng quyền thương mại |
 | [32/2006/NĐ-CP](nghi-dinh/32-2006-nd-cp.md) | 30/03/2006 |  | Chính phủ | Nghị định về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm |
 | [30/2006/NĐ-CP](nghi-dinh/30-2006-nd-cp.md) | 29/03/2006 |  | Chính phủ | Nghị định về thống kê khoa học và công nghệ |
+| [31/2006/NĐ-CP](nghi-dinh/31-2006-nd-cp.md) | 29/03/2006 |  | Chính phủ | Nghị đinh về tổ chức và hoạt động của Thanh tra Lao động - Thương binh và Xã hội |
 | [28/2006/NĐ-CP](nghi-dinh/28-2006-nd-cp.md) | 22/03/2006 |  | Chính phủ | Nghị định về việc điều chỉnh nhân khẩu một số xã thuộc các huyện Sa Thầy, Đắk Hà và thị xã Kon Tum; điều chỉnh địa giới hành chính xã Sa Nhơn, thành lập xã Hơ Moong... |
 | [26/2006/NĐ-CP](nghi-dinh/26-2006-nd-cp.md) | 21/03/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra quốc phòng |
 | [27/2006/NĐ-CP](nghi-dinh/27-2006-nd-cp.md) | 21/03/2006 |  | Chính phủ | Nghị định về việc thành lập xã thuộc huyện Mường Nhé, tỉnh Điện Biên |
@@ -5995,6 +6677,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [15/2006/NĐ-CP](nghi-dinh/15-2006-nd-cp.md) | 25/01/2006 |  | Chính phủ | Nghị định thành lập thành phố Bắc Ninh thuộc tỉnh Bắc Ninh |
 | [16/2006/NĐ-CP](nghi-dinh/16-2006-nd-cp.md) | 25/01/2006 |  | Chính phủ | Nghị định quy định về việc khôi phục danh dự, đền bù, trợ cấp cho cơ quan, tổ chức, cá nhân bị thiệt hại do tham gia bảo vệ an ninh quốc gia |
 | [13/2006/NĐ-CP](nghi-dinh/13-2006-nd-cp.md) | 24/01/2006 |  | Chính phủ | Nghị định về xác định giá trị quyền sử dụng đất để tính vào giá trị tài sản của các tổ chức được Nhà nước giao đất không thu tiền sử dụng đất |
+| [12/2006/NĐ-CP](nghi-dinh/12-2006-nd-cp.md) | 23/01/2006 |  | Chính phủ | Quy định chi tiết thi hành Luật Thương mại về hoạt động mua bán hàng hoá quốc tế và các hoạt động đại lý mua, bán, gia công và quá cảnh hàng hóa với nước ngoài |
 | [11/2006/NĐ-CP](nghi-dinh/11-2006-nd-cp.md) | 18/01/2006 |  | Chính phủ | Nghị định ban hành Quy chế hoạt động văn hoá và kinh doanh dịch vụ văn hoá công cộng |
 | [10/2006/NĐ-CP](nghi-dinh/10-2006-nd-cp.md) | 17/01/2006 |  | Chính phủ | Nghị định về tổ chức và hoạt động của Thanh tra công tác dân tộc |
 | [08/2006/NĐ-CP](nghi-dinh/08-2006-nd-cp.md) | 16/01/2006 |  | Chính phủ | Nghị định quy định chi tiết một số điều của Pháp lệnh Phòng, chống lụt, bão đã được sửa đổi, bổ sung ngày 24 tháng 8 năm 2000 |
@@ -6833,7 +7516,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [01/2026/UBTVQH16](phap-lenh/01-2026-ubtvqh16.md) | 10/06/2026 | 01/07/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Pháp lệnh Hợp nhất văn bản quy phạm pháp luật |
 | [02/2026/UBTVQH16](phap-lenh/02-2026-ubtvqh16.md) | 10/06/2026 | 01/07/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa án nhân dân |
 | [09/2025/UBTVQH15](phap-lenh/09-2025-ubtvqh15.md) | 03/12/2025 | 15/12/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Cảnh sát môi trường |
-| [08/2025/UBTVQH15](phap-lenh/08-2025-ubtvqh15.md) | 27/06/2025 | 01/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | sửa đổi, bổ sung một số điều của Pháp lệnh Thủ tục bắt giữ tàu biển, Pháp lệnh Thủ tục bắt giữ tàu bay, Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiên bắt buộc, Pháp lệnh Xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng, Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa án nhân dân và Pháp lệnh Chi phí tố tụng. |
+| [08/2025/UBTVQH15](phap-lenh/08-2025-ubtvqh15.md) | 27/06/2025 | 01/07/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Pháp lệnh Thủ tục bắt giữ tàu biển, Pháp lệnh Thủ tục bắt giữ tàu bay, Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiên bắt buộc, Pháp lệnh Xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng, Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa ăn nhân dân và Pháp lệnh Chi phí tố tụng |
 | [06/2025/UBTVQH15](phap-lenh/06-2025-ubtvqh15.md) | 13/03/2025 | 19/05/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quản lý, bảo vệ Khu Di tích Lăng Chủ tịch Hồ Chí Minh. |
 | [03/2022/UBTVQH15](phap-lenh/03-2022-ubtvqh15.md) | 13/12/2022 | 01/02/2023 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại tòa án nhân dân. |
 | [01/2022/UBTVQH15](phap-lenh/01-2022-ubtvqh15.md) | 24/03/2022 | 24/03/2022 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiện bắt buộc. |
@@ -6877,6 +7560,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [73/2026/TT-BKHCN](thong-tu/73-2026-tt-bkhcn.md) | 30/11/2026 |  |  | Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Khoa học và Công nghệ |
 | [55/2012/TT-BNNPTNT](thong-tu/55-2012-tt-bnnptnt.md) | 31/10/2012 |  |  | Hướng dẫn thủ tục chỉ định tổ chức chứng nhận hợp quy và công bố hợp quy thuộc phạm vi quản lý của Bộ Nông nghiệp và Phát triển nông thôn |
 | [181/2012/TT-BTC](thong-tu/181-2012-tt-btc.md) | 24/10/2012 |  |  | Sửa đổi, bổ sung một số điều của Thông tư số 143/2007/TT-BTC ngày 03/12/2007 hướng dẫn thực hiện Nghị định số 196/2004/NĐ-CP ngày 02/12/2004 của Chính phủ quy định chi tiết thi hành Pháp lệnh Dự trữ quốc gia |
 | [49/2012/TT-BNNPTNT](thong-tu/49-2012-tt-bnnptnt.md) | 26/09/2012 |  |  | Ban hành “Danh mục bổ sung giống vật nuôi được phép sản xuất, kinh doanh” |

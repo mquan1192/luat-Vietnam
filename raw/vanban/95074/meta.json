@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "95074",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=95074&classid=1",
+  "fetched_at": "2026-12-19T23:57:43.002797210Z",
+  "page_sha256": "3edfa0500d704579624d09264f014b42c16df280cbdda9bce07956dba6c944f7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/06/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "63/2010/NĐ-CP",
+    "Trích yếu": "Về kiểm soát thủ tục hành chính"
+  },
+  "files": [
+    {
+      "name": "100397_nd63cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/06/100397_nd63cp.doc",
+      "path": "raw/vanban/95074/100397_nd63cp.doc",
+      "sha256": "9aa380c26cfde7c4aeb34d53021e3e05889161da7b27ac8d0bab7bdf7285941a",
+      "bytes": 366080,
+      "content_type": "application/msword"
+    }
+  ]
+}

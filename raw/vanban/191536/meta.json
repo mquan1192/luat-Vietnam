@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191536",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191536&classid=1",
+  "fetched_at": "2026-12-19T18:25:30.620024610Z",
+  "page_sha256": "0834e650af99d2e6e63b564c500016543a4b27e740e064c2a5b3baa42eb61cf4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "204/2017/TT-BQP",
+    "Trích yếu": "Ban hành Quy trình kiểm định kỹ thuật an toàn Hệ thống chai, mạng, đường ống dẫn nitơ sử dụng trong Bộ Quốc phòng (QTKĐ 07:2017/BQP)"
+  },
+  "files": [
+    {
+      "name": "204-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/204-bqp.signed.pdf",
+      "path": "raw/vanban/191536/204-bqp.signed.pdf",
+      "sha256": "39f4d986e8a22fed466b9fad797cb266d327913cb1f9b4efb9ef3172566bdc5d",
+      "bytes": 720168,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -64,7 +64,12 @@
       "so": "3",
       "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký.",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM.Chính phủ",
         "Thủ tướng",
         "Nơi nhận:",
@@ -87,7 +92,12 @@
         "Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam",
         "-------- Độc lập - Tự do - Hạnh phúc",
         "-----------------------",
-        "Danh mục thực vật, động vật hoang dã quý hiếm",
+        "Danh mục thực vật, động vật hoang dã quý hiếm"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Sửa đổi, bổ sung Danh mục thực vật rừng, động vật rừng quý, hiếm và chế độ quản lý, bảo vệ ban hành kèm theo Nghị định số 18/HĐBT ngày 17 tháng 01 năm 1992 của Hội đồng Bộ trưởng, nay là Chính phủ), (ban hành kèm theo",
         "Nghị định số 48/2002/NĐ-CP ngày 22 tháng 4 năm 2002).",
         "Nhóm I. Nghiêm cấm khai thác và sử dụng",
@@ -337,5 +347,13 @@
       "loai": "sua_doi",
       "so_ky_hieu": "18/HĐBT"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2006/NĐ-CP",
+      "id": "vanban-15193"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

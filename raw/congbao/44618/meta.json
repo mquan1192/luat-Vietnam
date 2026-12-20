@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44618",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-06-2025-qd-ttg-44618.htm",
+  "fetched_at": "2026-12-19T17:30:48.208318468Z",
+  "page_sha256": "75b12e7e8ba2ded24e148f566fcc69a445069b785f96322ec5f454129ae47b4f",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/03/2025",
+    "Ngày hiệu lực": "19/05/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "06/2025/QĐ-TTg",
+    "Trích yếu": "quy định về việc đặt hàng giữa Ngân hàng Nhà nước Việt Nam với cơ sở in, đúc tiền để in tiền giấy, sản xuất tiền kim loại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-44616.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2025-04-01",
+  "files": [
+    {
+      "name": "2025_611 + 612_06-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh5j_U2v1bfOTlJE_xAZpCNfwi-xJPIL07oaf3oNxy6o5PM0GVashNZzMVBYNDo0MAm0QC-FKshGWEynFfqvV9A~~&file_name=2025_611+%2b+612_06-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_611 + 612_06-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh5j_U2v1bfOTlJE_xAZpCJ0IFVhu3jCO02zhBIyWOVjE4T-QnDdKxEVNbuFjSa3lDqotfhFeHZVCV9V09sFuYQ~~&file_name=2025_611+%2b+612_06-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/44618/2025_611---612_06-2025-QĐ-TTg.doc",
+      "sha256": "01c2cff36a6619fc6179ff41e8223f058bd9e0f7875d40be10d85a5e9b6c56d4",
+      "bytes": 98304,
+      "content_type": "application/msword"
+    }
+  ]
+}

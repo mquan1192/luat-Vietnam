@@ -932,10 +932,20 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an chịu trách nhiệm tổ chức thực hiện, hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan đến ngành, nghề đầu tư kinh doanh có điều kiện về an ninh, trật tự chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan đến ngành, nghề đầu tư kinh doanh có điều kiện về an ninh, trật tự chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 96/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Tên mẫu Tên biểu mẫu Mẫu số 01 Giấy chứng nhận đủ điều kiện về an ninh, trật tự Mẫu số 02 Bản khai lý lịch của người làm ngành, nghề đầu tư kinh doanh có điều kiện về an ninh, trật tự Mẫu số 02b Bản khai nhân sự dùng cho người nước ngoài, người Việt Nam định cư ở nước ngoài mang hộ chiếu nước ngoài Mẫu số 03 Văn bản đề nghị cấp Giấy chứng nhận đủ điều kiện về an ninh, trật tự Mẫu số 04 Chứng chỉ nghiệp vụ bảo vệ",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 96/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Tên mẫu Tên biểu mẫu Mẫu số 01 Giấy chứng nhận đủ điều kiện về an ninh, trật tự Mẫu số 02 Bản khai lý lịch của người làm ngành, nghề đầu tư kinh doanh có điều kiện về an ninh, trật tự Mẫu số 02b Bản khai nhân sự dùng cho người nước ngoài, người Việt Nam định cư ở nước ngoài mang hộ chiếu nước ngoài Mẫu số 03 Văn bản đề nghị cấp Giấy chứng nhận đủ điều kiện về an ninh, trật tự Mẫu số 04 Chứng chỉ nghiệp vụ bảo vệ",
+      "noi_dung": [
         "HÒA"
       ]
     }
@@ -947,12 +957,14 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "52/2008/NĐ-CP"
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2008/NĐ-CP",
+      "id": "vanban-63880"
     },
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "72/2009/NĐ-CP"
+      "loai": "thay_the",
+      "so_ky_hieu": "72/2009/NĐ-CP",
+      "id": "vanban-90462"
     }
   ],
   "bi_tac_dong": [

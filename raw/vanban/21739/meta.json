@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21739",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21739&classid=1",
+  "fetched_at": "2026-12-20T00:18:24.326599536Z",
+  "page_sha256": "4cd724a981b6c678336617726abcb653e583c0db8021d9e2cea9cc5e8e38b46b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "50/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Ayun Pa; thành lập thị xã Ayun Pa và huyện Phú Thiện; thành lập các phường Cheo Reo, Hòa Bình, Đoàn Kết, Sông Bờ và xã Chư Băh thuộc thị xã Ayun Pa, tỉnh Gia Lai"
+  },
+  "files": [
+    {
+      "name": "22358_nd50cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22358_nd50cp.doc",
+      "path": "raw/vanban/21739/22358_nd50cp.doc",
+      "sha256": "bb01d9eb91a864c442b25db1a7eb200f9c2f2d5e9789d9c3a6d7256f6baed757",
+      "bytes": 54784,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -83,10 +83,20 @@
       "so": "6",
       "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký.",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "PHƯƠNG ÁN ĐƠN GIẢN HÓA THỦ TỤC HÀNH CHÍNH THUỘC PHẠM VI, CHỨC NĂNG QUẢN LÝ CỦA NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "PHƯƠNG ÁN ĐƠN GIẢN HÓA THỦ TỤC HÀNH CHÍNH THUỘC PHẠM VI, CHỨC NĂNG QUẢN LÝ CỦA NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị quyết số 60/NQ-CP ngày 17 tháng 12 năm 2010 của Chính phủ) CÁC CHỮ VIẾT TẮT:",
         "TCTD: Tổ chức tín dụng;",
         "QTDNDTW: Quỹ tín dụng nhân dân trung ương;",
@@ -697,29 +707,6 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
-  ],
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "02/2008/TT-NHNN"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "1389/2001/QĐ-NHNN"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "1389/2001/QĐNHNN"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "165/2007/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "28/2005/NĐ-CP",
-      "id": "vanban-14404"
-    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

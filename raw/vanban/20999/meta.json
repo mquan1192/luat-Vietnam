@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20999",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20999&classid=1",
+  "fetched_at": "2026-12-20T00:18:55.436191893Z",
+  "page_sha256": "6844c3cd37f78c7bbe59164bec46ba7de88bb605ab45f6dced1c6e5bd62a82b4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "36/2007/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong lĩnh vực chứng khoánvà thị trường chứng khoán"
+  },
+  "files": [
+    {
+      "name": "21622_nd36cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21622_nd36cp.doc",
+      "path": "raw/vanban/20999/21622_nd36cp.doc",
+      "sha256": "153b4728a09bd0cbd69b94333889e6bea46e7d89bcfbd2a633626fb0491390f4",
+      "bytes": 427008,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94592",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94592&classid=1",
+  "fetched_at": "2026-12-19T23:58:20.198396543Z",
+  "page_sha256": "e7aaa77b21631469cbe4fd0a91077f424769f94e857871421e944585a89818f4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "48/2010/NĐ-CP",
+    "Trích yếu": "Về hợp đồng trong hoạt động xây dựng"
+  },
+  "files": [
+    {
+      "name": "99402_nd48cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/99402_nd48cp.doc",
+      "path": "raw/vanban/94592/99402_nd48cp.doc",
+      "sha256": "0af884b40b4205abf5732bfb4a9676a36216989f0c2dc5c60dcdb1984a325d10",
+      "bytes": 365568,
+      "content_type": "application/msword"
+    }
+  ]
+}

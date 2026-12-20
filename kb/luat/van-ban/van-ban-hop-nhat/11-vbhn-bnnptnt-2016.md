@@ -51,6 +51,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng", "Tài nguyên, môi trường, n�
 - **Chương IV. ĐIỀU KHOẢN THI HÀNH5**
   - Điều 12. Hiệu lực thi hành
   - Điều 13. Tổ chức thực hiện
+- **Phụ lục I. QUY TRÌNH LẤY MẪU VÀ QUẢN LÝ MẪU (Ban hành kèm theo Thông tư số 57/TT-BNNPTNT ngày 07 tháng 11 năm 2012 của Bộ Nông nghiệp và Phát triển nông thôn)**
 - **Phụ lục II7**
 
 ## Toàn văn
@@ -239,6 +240,8 @@ _11/VBHN-BNNPTNT · Chương IV_
 
 Trong quá trình thực hiện, nếu có khó khăn vướng mắc, đề nghị cơ quan, đơn vị, cá nhân phản ánh về Bộ Nông nghiệp và Phát triển nông thôn xem xét sửa đổi, bổ sung./.
 
+### Phần cuối
+
 BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
@@ -251,7 +254,7 @@ Số: 11/VBHN-BNNPTNT Hà Nội, ngày 20 tháng 10 năm 2016 KT. BỘ TRƯỞNG
 
 Chánh Văn phòng Bộ, Cục trưởng Cục Chăn nuôi, Giám đốc Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các đơn vị thuộc Bộ và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.”
 
-Phụ lục I QUY TRÌNH LẤY MẪU VÀ QUẢN LÝ MẪU (Ban hành kèm theo Thông tư số 57/TT-BNNPTNT ngày 07 tháng 11 năm 2012 của Bộ Nông nghiệp và Phát triển nông thôn)
+### Phụ lục I. QUY TRÌNH LẤY MẪU VÀ QUẢN LÝ MẪU (Ban hành kèm theo Thông tư số 57/TT-BNNPTNT ngày 07 tháng 11 năm 2012 của Bộ Nông nghiệp và Phát triển nông thôn)
 
 1. Mẫu thức ăn chăn nuôi được lấy tại cơ sở sản xuất và kinh doanh thức ăn chăn nuôi, cơ sở chăn nuôi gia súc, gia cầm. Quy trình lấy mẫu được thực hiện theo quy định tại tiêu chuẩn Việt nam (TCVN 4325:2007).
 

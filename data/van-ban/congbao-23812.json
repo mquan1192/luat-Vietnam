@@ -474,7 +474,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2017.",
         "2. Bãi bỏ Điều 18, Điều 19 và Điều 20 Nghị định số 65/2010/NĐ-CP ngày 11 tháng 6 năm 2010 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật đa dạng sinh học.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -824,7 +829,15 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "65/2010/NĐ-CP"
+      "so_ky_hieu": "65/2010/NĐ-CP",
+      "id": "vanban-95128"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "43/2026/NĐ-CP",
+      "id": "congbao-468876"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73757",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73757&classid=1",
+  "fetched_at": "2026-12-20T00:07:31.195718503Z",
+  "page_sha256": "2f746b75ce34870b25f56aeac6108b501bff9ac3362f931bef2616ae82eb6794",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2008/NQ-CP",
+    "Trích yếu": "Về từng bước khắc phục ùn tắc giao thông tại thành phố Hà Nội và thành phố Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "75876_nq16cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75876_nq16cp.doc",
+      "path": "raw/vanban/73757/75876_nq16cp.doc",
+      "sha256": "58053903e3fb88b2c8e210fe9ae45d0fd7825723625a0c19a1b21cbfd37e991d",
+      "bytes": 52736,
+      "content_type": "application/msword"
+    }
+  ]
+}

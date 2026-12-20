@@ -1159,7 +1159,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn có trách nhiệm hướng dẫn, tổ chức, kiểm tra việc thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -1168,5 +1173,29 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "41/2017/NĐ-CP",
+      "id": "congbao-22679"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "64/2018/NĐ-CP",
+      "id": "congbao-26403"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2013/NĐ-CP",
+      "id": "congbao-8074"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "38/2024/NĐ-CP",
+      "id": "congbao-41687"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

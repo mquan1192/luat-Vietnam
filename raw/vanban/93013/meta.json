@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93013",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93013&classid=1",
+  "fetched_at": "2026-12-19T23:59:44.465435809Z",
+  "page_sha256": "b19e039276051b32aa4c69daa5e38a88bece7c462ad3bb3f1d02d168952d75e8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "06/2010/NĐ-CP",
+    "Trích yếu": "Quy định những người là công chức"
+  },
+  "files": [
+    {
+      "name": "97838_nd6cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/97838_nd6cp.doc",
+      "path": "raw/vanban/93013/97838_nd6cp.doc",
+      "sha256": "d2afe084e446a07a4cec9f619818370b745529f2a1ae8c7858f098066a284f30",
+      "bytes": 98816,
+      "content_type": "application/msword"
+    }
+  ]
+}

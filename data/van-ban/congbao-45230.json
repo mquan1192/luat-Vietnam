@@ -502,7 +502,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Quốc phòng, Bộ Công an căn cứ quy định tại Nghị định này, hướng dẫn các cơ quan, đơn vị thuộc phạm vi quản lý thực hiện các chế độ về bảo hiểm xã hội.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     }
@@ -517,6 +522,15 @@
       "loai": "huong_dan",
       "so_ky_hieu": "41/2024/QH15",
       "id": "congbao-42576"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "105/2016/TTLT-BQP-BCA-BLĐTBXH"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2016/NĐ-CP",
+      "id": "congbao-19648"
     }
   ],
   "tinh_trang": "con_hieu_luc"

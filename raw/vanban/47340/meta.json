@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "47340",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=47340&classid=1",
+  "fetched_at": "2026-12-20T00:12:22.460594487Z",
+  "page_sha256": "b3149254ea39a1f77d47fa975bd2521ee4f821e6d0fa12f45dbfbdc7000418e4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "164/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Nghĩa Đàn để thành lập thị xã Thái Hòa; thành lập các phường thuộc thị xã Thái Hoà, tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "49059_nd164cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/49059_nd164cp.doc",
+      "path": "raw/vanban/47340/49059_nd164cp.doc",
+      "sha256": "333569c9703b345f97db33977b145c0e8cf7ed08f845057d3ad250b562bf2a66",
+      "bytes": 57856,
+      "content_type": "application/msword"
+    }
+  ]
+}

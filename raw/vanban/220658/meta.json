@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220658",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220658&classid=1",
+  "fetched_at": "2026-12-19T16:33:18.325333408Z",
+  "page_sha256": "089fabc111fb99754e724fb446c4a720188aab97a1d8e59116d6cfe4c53e3680",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "45/2026/QH16",
+    "Trích yếu": "Luật Tài nguyên, môi trường biển và hải đảo"
+  },
+  "files": [
+    {
+      "name": "luat45_luattainguyen_moitruongbienvahaidao.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat45_luattainguyen_moitruongbienvahaidao.signed.pdf",
+      "path": "raw/vanban/220658/luat45_luattainguyen_moitruongbienvahaidao.signed.pdf",
+      "sha256": "aa9494f01354e9d405685a8ac6ad95b8e6f053246e8707c8191b80874d3d1c65",
+      "bytes": 50985906,
+      "content_type": "application/pdf"
+    }
+  ]
+}

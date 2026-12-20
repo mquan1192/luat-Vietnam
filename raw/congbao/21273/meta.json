@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21273",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-50-2016-qd-ttg-21273.htm",
+  "fetched_at": "2026-12-19T17:53:36.645065295Z",
+  "page_sha256": "ec4306b724921d7ef59f732e0b006e560c703540882934e589af618d8b47663b",
+  "attrs": {
+    "Công báo": "1175+1176",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/11/2016",
+    "Ngày hiệu lực": "20/12/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "50/2016/QĐ-TTg",
+    "Trích yếu": "về tiêu chí xác định thôn đặc biệt khó khăn, xã thuộc vùng dân tộc thiểu số và miền núi giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11751176-21259.htm",
+  "cong_bao_title": "Công báo số 1175+1176 ngày 2016-11-14",
+  "files": [
+    {
+      "name": "50_2016_QĐ-TTg(15784).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfP39Lh0_MCeL7uRBwsOgrRbIdrELWGXDw6ulX1brkMPQVQy3iV1gDNvRjQlkblSA&file_name=50_2016_Q%c4%90-TTg(15784).pdf",
+      "path": "raw/congbao/21273/50_2016_QĐ-TTg-15784-.pdf",
+      "sha256": "4b2e3e578224adbd0a529c16a7d032fbd8360d88272ca07da9c61dc9f5cac79d",
+      "bytes": 301650,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

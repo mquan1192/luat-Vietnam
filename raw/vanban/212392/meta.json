@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212392",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212392&classid=1",
+  "fetched_at": "2026-12-19T18:05:32.499023584Z",
+  "page_sha256": "6e424f6b8530ca2364484e9c90fef5d2cf71fe0a5e43313150e96f6c89a0b44b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "15/02/2025",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "92/2024/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định số 37/2023/NĐ-CP ngày 24 tháng 6 năm 2023 của Chính phủ về thành lập, tổ chức và hoạt động của Quỹ Hỗ trợ nông dân"
+  },
+  "files": [
+    {
+      "name": "92-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/92-btc.pdf",
+      "path": "raw/vanban/212392/92-btc.pdf",
+      "sha256": "2f476e39294e6fc1b601fdc2b79b7ccf3d28e359c09cf288e6c75d8be4988546",
+      "bytes": 5621186,
+      "content_type": "application/pdf"
+    }
+  ]
+}

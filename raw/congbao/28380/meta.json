@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28380",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2019-qd-ktnn-28380.htm",
+  "fetched_at": "2026-12-19T17:47:05.796971979Z",
+  "page_sha256": "ea539ba62b27e5e8096739af1bd54d3634e97673612fbac3f52d3ebfbd29cca4",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/01/2019",
+    "Ngày hiệu lực": "15/03/2019",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "01/2019/QĐ-KTNN",
+    "Trích yếu": "ban hành Hướng dẫn phương pháp tiếp cận kiểm toán dựa trên đánh giá rủi ro và xác định trọng yếu trong kiểm toán Báo cáo tài chính doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-28378.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2019-02-15",
+  "files": [
+    {
+      "name": "2019_195 + 196_01-2019-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRz5NYp6yQaXo1hWbP9lwSE7pAh0nEX7bQSCA6rQsO8URynkGTXiD1GAX2tgT5wNL-pi07Lz6x03KxBfEbk0BgA~~&file_name=2019_195+%2b+196_01-2019-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2019_195 + 196_01-2019-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRz5NYp6yQaXo1hWbP9lwSJfhvteWQZ7hJUVaP4xoJckgLdos90Up_CkGFpjzusmeeJmpPheYiuoKicB41kOvVQ~~&file_name=2019_195+%2b+196_01-2019-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/28380/2019_195---196_01-2019-QĐ-KTNN.doc",
+      "sha256": "020ee8659bae595ac85d3e2d674f837eea4e920b84a4ba39f93d043d38ca1daf",
+      "bytes": 2048000,
+      "content_type": "application/msword"
+    }
+  ]
+}

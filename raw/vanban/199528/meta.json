@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "199528",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=199528&classid=1",
+  "fetched_at": "2026-12-19T18:15:27.812514089Z",
+  "page_sha256": "b5031b1e2c811a34bc6b8eae90ef6e737117ad76d93ed0d374b63776440db91e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/03/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "29/2020/TT-BQP",
+    "Trích yếu": "Quy định mối quan hệ công tác của ban chỉ huy quân sự xã, phường, thị trấn và ban chỉ huy quân sự cơ quan, tổ chức; chức trách, nhiệm vụ, mối quan hệ công tác của các chức vụ chỉ huy Dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "29-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/03/29-bqp.signed.pdf",
+      "path": "raw/vanban/199528/29-bqp.signed.pdf",
+      "sha256": "7cbcf3149bc3d816ba779938a990d7b31f2ade84c15c0e06aa5ddcbefa817653",
+      "bytes": 916165,
+      "content_type": "application/pdf"
+    }
+  ]
+}

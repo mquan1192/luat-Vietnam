@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83296",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83296&classid=1",
+  "fetched_at": "2026-12-20T00:03:57.679914846Z",
+  "page_sha256": "b0e162226cbd18d3f838f1e47a746e90e8f96bfac5377d34bf44d8009343dfbe",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "08/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường để thành lập xã, phường thuộc huyện Mỏ Cày, huyện Chợ Lách, thị xã Bến Tre; điều chỉnh địa giới hành chính huyện Mỏ Cày, huyện Chợ Lách để thành lập huyện Mỏ Cày Bắc thuộc tỉnh Bến Tre"
+  },
+  "files": [
+    {
+      "name": "85994_nd8cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/85994_nd8cp.doc",
+      "path": "raw/vanban/83296/85994_nd8cp.doc",
+      "sha256": "ce9ad085b87166539bafddc3de6112edf187c6a958c8a05c67833b62f03c4b65",
+      "bytes": 68608,
+      "content_type": "application/msword"
+    }
+  ]
+}

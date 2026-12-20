@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24768",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-42-2017-qd-ttg-24768.htm",
+  "fetched_at": "2026-12-19T17:51:43.693734118Z",
+  "page_sha256": "ee03cf65fedd7389c5abae1333e9e5d0198d6af337be701ec2e79e8af8a8b87f",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/09/2017",
+    "Ngày hiệu lực": "04/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "42/2017/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 27/2013/QĐ-TTg ngày 19 tháng 5 năm 2013 của Thủ tướng Chính phủ quy định về thành phần và nhiệm vụ, quyền hạn của Hội đồng phối hợp phổ biến, giáo dục pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-24766.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2017-10-01",
+  "files": [
+    {
+      "name": "2017_729 + 730_42-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtvBUPOdM5npbJrdYWj-D1PmyETpqaL7m3X2oWwHqTiY2tZyXefVIDBkrF60eR_3rDloEV0klbpIZaDfGCq7LEA~~&file_name=2017_729+%2b+730_42-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_729 + 730_42-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtvBUPOdM5npbJrdYWj-D1CaSiimvMmu-nFSNxvcfN4SCcftiJz9AULPRYVUzFeQR-HH3WEyrCrVhiEDtvEv-oA~~&file_name=2017_729+%2b+730_42-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24768/2017_729---730_42-2017-QĐ-TTg.doc",
+      "sha256": "6191bc9febcb592b7964726948d8384cde40abea082ffa3591c836f6c87acf2f",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

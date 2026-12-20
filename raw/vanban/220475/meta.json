@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220475",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220475&classid=1",
+  "fetched_at": "2026-12-19T16:45:57.630508119Z",
+  "page_sha256": "81deae8c65d0b315c4dd42fb8dbc8b8ab2eaac5724ca277b8032435e01b90ea5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "71/2026/TT-BKHCN",
+    "Trích yếu": "Quy định việc nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu và thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "71-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/71-bkhcn.signed.pdf",
+      "path": "raw/vanban/220475/71-bkhcn.signed.pdf",
+      "sha256": "2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964",
+      "bytes": 3542159,
+      "content_type": "application/pdf"
+    }
+  ]
+}

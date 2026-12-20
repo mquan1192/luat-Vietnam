@@ -145,7 +145,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 9 năm 2023.",
         "2. Bộ trưởng Bộ Tư pháp chịu trách nhiệm chỉ đạo, hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -170,5 +175,12 @@
       "id": "congbao-23841"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "172/2024/NĐ-CP",
+      "id": "congbao-43688"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -98,7 +98,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ; Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ; Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. Chính phủ Đã Ký",
         "Thủ tướnG",
         "Nơi nhận :",
@@ -129,7 +134,8 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "162/1999/NĐ-CP"
+      "so_ky_hieu": "06/CP",
+      "id": "vanban-2609"
     },
     {
       "loai": "sua_doi",
@@ -140,6 +146,10 @@
       "loai": "sua_doi",
       "so_ky_hieu": "10/2012/QH13",
       "id": "congbao-2771"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "162/1999/NĐ-CP"
     }
   ],
   "bi_tac_dong": [

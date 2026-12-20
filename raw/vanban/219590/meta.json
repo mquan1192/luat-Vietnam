@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219590",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219590&classid=1",
+  "fetched_at": "2026-12-19T16:51:03.357288743Z",
+  "page_sha256": "65d1630db46e465a34771063f96af29d042fe6912186550ebb65539e2ca9748a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/09/2026",
+    "Ngày hiệu lực": "04/09/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "75/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy định kiến thức chương trình trung học phổ thông trong chương trình giáo dục trung học nghề"
+  },
+  "files": [
+    {
+      "name": "75-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/75-bgddt.signed.pdf",
+      "path": "raw/vanban/219590/75-bgddt.signed.pdf",
+      "sha256": "c3617c6173c999e37144ef58bd52b72e58bcae212f504bcf9962b80415768ddc",
+      "bytes": 4146878,
+      "content_type": "application/pdf"
+    }
+  ]
+}

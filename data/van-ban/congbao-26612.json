@@ -176,7 +176,12 @@
         "1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 7 năm 2018.",
         "2. Bãi bỏ Quyết định số 161/2008/QĐ-TTg ngày 04 tháng 12 năm 2008 của Thủ tướng Chính phủ về tiêu chuẩn, định mức và chế độ quản lý, sử dụng xe ô tô trong các cơ quan, đơn vị thuộc Bộ Quốc phòng và Quyết định số 40/2014/QĐ-TTg ngày 15 tháng 7 năm 2014 của Thủ tướng Chính phủ về tiêu chuẩn, định mức và chế độ quản lý, sử dụng xe ô tô trong Công an nhân dân.",
         "3. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an giao cơ quan có chức năng tổ chức kiểm tra việc tuân thủ tiêu chuẩn, định mức sử dụng xe ô tô tại các đơn vị lực lượng vũ trang nhân dân thuộc phạm vi quản lý theo quy định tại Điều 27 của Luật Quản lý sử dụng tài sản công.",
-        "4. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an, Thủ trưởng các cơ quan, đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an, Thủ trưởng các cơ quan, đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -255,6 +260,16 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "161/2008/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "40/2014/QĐ-TT"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

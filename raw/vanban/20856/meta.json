@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20856",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20856&classid=1",
+  "fetched_at": "2026-12-20T00:19:27.915646981Z",
+  "page_sha256": "f2d2be0e8d50b5cb4c9f15407198c618c0198d23de2e65b1b47c95c8d4569039",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "14/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Nam Định"
+  },
+  "files": [
+    {
+      "name": "21476_nq14cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21476_nq14cp.doc",
+      "path": "raw/vanban/20856/21476_nq14cp.doc",
+      "sha256": "764ac738e061bf393c67c3a4508ee67a9af923b6b8abfbf92474a815d06147ad",
+      "bytes": 358912,
+      "content_type": "application/msword"
+    }
+  ]
+}

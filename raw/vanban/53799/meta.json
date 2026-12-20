@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "53799",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=53799&classid=1",
+  "fetched_at": "2026-12-20T00:11:10.298665015Z",
+  "page_sha256": "81f22d287b052cf66ea4fd028f7a61d683908f5bbef47ecc7ff3e3574316a3a0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "189/2007/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương"
+  },
+  "files": [
+    {
+      "name": "55598_nd189cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/55598_nd189cp.doc",
+      "path": "raw/vanban/53799/55598_nd189cp.doc",
+      "sha256": "d42549c9e430804fa04f6c1ea85a85e23ad31f6e16f53f78da1db3ea9051d122",
+      "bytes": 97280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220642",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220642&classid=1",
+  "fetched_at": "2026-12-19T16:35:12.190851475Z",
+  "page_sha256": "165297ce3ed8dc87cea44481e1bfd3b2cc3e2a2c0d0931c39869b97919a39ed3",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "30/2026/QH16",
+    "Trích yếu": "Luật Luật sư"
+  },
+  "files": [
+    {
+      "name": "luat30luatsu2026.qh16.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat30luatsu2026.qh16.signed.pdf",
+      "path": "raw/vanban/220642/luat30luatsu2026.qh16.signed.pdf",
+      "sha256": "13dade011305588d9724e058cce5fa8d24aa85113d613ba316b1e42280a58a57",
+      "bytes": 24533080,
+      "content_type": "application/pdf"
+    }
+  ]
+}

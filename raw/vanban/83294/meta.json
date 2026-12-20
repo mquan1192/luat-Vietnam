@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83294",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83294&classid=1",
+  "fetched_at": "2026-12-20T00:04:23.010580513Z",
+  "page_sha256": "3eb0d7197be9274d89a2a043b6af3aa451ba77deec378ef54e47b35d80a03e5b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Chưa được phân loại",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "02/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã, phường thuộc thị xã An Khê, huyện Chư Păh, tỉnh Gia Lai"
+  },
+  "files": [
+    {
+      "name": "85992_2cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/85992_2cp.doc",
+      "path": "raw/vanban/83294/85992_2cp.doc",
+      "sha256": "b3b517cc31aa078150982ddb01f48916cd08493191cd4aeb4580a2a7a31ffe35",
+      "bytes": 62976,
+      "content_type": "application/msword"
+    }
+  ]
+}

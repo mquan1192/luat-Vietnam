@@ -205,7 +205,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2016 và thay thế các Nghị định số 26/2009/NĐ-CP ngày 16 tháng 3 năm 2009 và số 113/2011/NĐ-CP ngày 08 tháng 12 năm 2011 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt.",
         "2. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -220,6 +225,16 @@
       "loai": "sua_doi",
       "so_ky_hieu": "27/2008/QH12",
       "id": "vanban-81144"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "113/2011/NĐ-CP",
+      "id": "congbao-5791"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2009/NĐ-CP",
+      "id": "vanban-88025"
     }
   ],
   "bi_tac_dong": [

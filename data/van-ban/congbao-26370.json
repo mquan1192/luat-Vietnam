@@ -1212,7 +1212,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương XI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng và quyền hạn của mình có trách nhiệm hướng dẫn và thi hành Nghị định này, trường hợp phát sinh các nội dung chưa được quy định cụ thể tại Nghị định này thì báo cáo Thủ tướng Chính phủ xem xét, quyết định./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi chức năng và quyền hạn của mình có trách nhiệm hướng dẫn và thi hành Nghị định này, trường hợp phát sinh các nội dung chưa được quy định cụ thể tại Nghị định này thì báo cáo Thủ tướng Chính phủ xem xét, quyết định./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -1226,14 +1231,19 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "136/2015/NĐ-CP",
       "id": "congbao-18787"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2015/NĐ-CP",
+      "id": "congbao-6863"
     }
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "35/2021/NĐ-CP",
       "id": "congbao-33550"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

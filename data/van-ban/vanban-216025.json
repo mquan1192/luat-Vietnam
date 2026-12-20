@@ -23,9 +23,120 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-quyet/245-2025-qh15.md",
-  "so_dieu": 0,
-  "cau_truc": [],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "so_dieu": 5,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "QUÓC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Nghị quyết số: 245/2025/QH15 Gv NA TÔ NGHỊ QUYẾT Về dự toán ngân sách nhà nước năm 2026 QUÓC HỘI Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điễu theo Nghị quyết số 203/2025/QH15;",
+        "Căn cứ Luật Ngân sách nhà nước số 83/2015/QH13 đã được sửa đổi, bồ sưng một số điều theo Luật số 59/2020/QH14 và Luật số 56/2024/QH15; Luật Ngân sách nhà nước số 89/2025/QH15;",
+        "Trên cơ sở xem xét Báo cáo số 55/BC-CP ngày 16 tháng 10 năm 2025 của Chính phủ; Báo cáo thẩm tra số 72/BC-UBKTTC15-m ngày l8 tháng 10 năm 2025 của Ủy ban Kinh tế và Tài chính; Báo cáo tiếp thu, giải trình số 1041/BC- CP ngày 10 tháng 11 năm 2025 của Chính phủ và ý kiến đại biểu Quốc hội,",
+        "QUYÉT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thông qua dự toán ngân sách nhà nước năm 2026",
+      "noi_dung": [
+        "1. Số thu ngân sách nhà nước là 2.529.467 tỷ đồng (hai triệu, năm trăm hai mươi chín nghìn, bốn trăm sáu mươi bảy tỷ đồng). Trong đó: thu ngân sách trung ương là 1.225.356 tỷ đồng (một triệu, hai trăm hai mươi lăm nghìn, ba trăm năm mươi sáu tỷ đồng), thu ngân sách địa phương là 1.304.111 tỷ đồng (một triệu, ba trăm linh tư nghìn, một trăm mười một tỷ đồng).",
+        "2. Sử dụng 23.839 tỷ đồng (hai mươi ba nghìn, tám trăm ba mươi chín tỷ đồng) nguồn cải cách tiền lương của ngân sách địa phương đến hết năm 2025 còn dư chuyên sang bô trí dự toán năm 2026 của địa phương để thực hiện mức lương cơ sở 2,34 triệu đồng/tháng.",
+        "3. Tổng số chi ngân sách nhà nước là 3.159.106 tỷ đồng (ba triệu, một trăm năm mươi chín nghìn, một trăm linh sáu tỷ đồng). Trong đó:",
+        "Chi ngân sách trung ương là 1.809.056 tỷ đồng (một triệu, tám trăm linh chín nghìn, không trăm năm mươi sáu tỷ đồng), đã bao gồm dự toán 238.421 tỷ đồng (hai trăm ba mươi tám nghìn, bốn trăm hai mươi mốt tỷ đồng) để bố sung cân đối ngân sách địa phương, dự toán 187.175 tỷ đồng (một trăm tám mươi bảy nghìn, một trăm bảy mươi lăm tỷ đồng) bổ sung có mục tiêu cho ngân sách địa phương, dự toán 53.554 tỷ đồng (năm mươi ba nghìn, năm trăm năm mươi bốn tỷ đông) bô sung cho các địa phương bảo đảm thực hiện mức lương cơ sở 2,34 triệu | đồng/tháng.",
+        "Chi ngân sách địa phương là 1.350.050 tỷ đồng (một triệu, ba trăm năm mươi nghìn, không trăm năm mươi tỷ đồng), không bao gồm chỉ từ nguồn bổ | sung có mục tiêu, bỗ sung cân đối, bố sung để bảo đảm tiền lương cơ sở 2.34 triệu đông/tháng.",
+        "4. Mức bội chi ngân sách nhà nước là 605.800 tỷ đồng (sáu trăm linh năm nghìn, tám trăm tỷ đồng), tương đương 4,2% tổng sản phẩm trong nước (GDP), gôm:",
+        "Bội chỉ ngân sách trung ương là 583.700 tỷ đồng (năm trăm tám mươi ba nghìn, bảy trăm tỷ đông), tương đương 4%GDP;",
+        "Bội chỉ ngân sách địa phương là 22.100 tỷ đồng (hai mươi hai nghìn một trăm tỷ đông), tương đương 0,2%GDP.",
+        "5. Tổng nhu cầu huy động của ngân sách nhà nước là 985.784 tỷ đồng (chín trăm tám mươi lăm nghìn, bảy trăm tám mươi tư tỷ đông).",
+        "(Kèm theo các phụ lục số I, II, II và I V)"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Về điều hành ngân sách nhà nước năm 2025",
+      "noi_dung": [
+        "1. Chính phủ chỉ đạo rà soát tình hình sử dụng nguồn kinh phí ngân sách trung ương đã giao cho các Bộ, cơ quan trung ương và địa phương đê thực hiện chính sách, chế độ đối với cán bộ, công chức, viên chức, người lao động và lực lượng vũ trang trong thực hiện sắp xếp tô chức bộ máy của hệ thống chính trị, kết thúc năm 2025 không sử dụng hêt, thực hiện thu hôi, hoàn trả nguôn tích lũy cải cách tiền lương của ngân sách trung ương.",
+        "2. Cho phép sử dụng nguôn tiết kiệm chi thường xuyên ngân sách nhà nước năm 2025 (gồm: tiết kiệm 10% chi thường xuyên ngân sách nhà nước giao đầu năm 2025 tăng thêm so với dự toán giao đâu năm 2024; tiêt kiệm thêm 10% chi thường xuyên ngân sách nhà nước 07 tháng cuôi năm 2025) đê xây dựng các trường phổ thông nội trú liên cấp tiểu học và trung học cơ sở tại các xã biên giới đất liền. Giao Thủ tướng Chính phủ phân bổ nguồn vốn này khi đủ điều kiện phân bô theo quy định của pháp luật.",
+        "3. Cho phép chuyển nguồn tăng thu ngân sách trung ương năm 2024 và nguồn tiết kiệm chỉ thường xuyên ngân sách nhà nước năm 2025 để xây dựng các trường phô thông nội trú liên cấp tiêu học và trung học cơ sở tại các xã biên giới đất liền chưa sử dụng hết trong năm 2025 sang năm 2026 để tiếp tục thực hiện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Về thực hiện chính sách tiền lương, chính sách xã hội",
+      "noi_dung": [
+        "1. Các Bộ, cơ quan trung ương, địa phương tiếp tục thực hiện các giải pháp tạo nguồn cải cách chính sách tiền lương theo quy định. Năm 2026 tiếp tục loại trừ một số khoản thu khi tính số tăng thu ngân sách địa phương so với dự toán dành để cải cách chính sách tiền lương, bao gồm: Thu tiền thuê đất một lần được nhà đầu tư ứng trước để bồi thường, hỗ trợ và tái định cư; thu từ xử lý tài sản công tại cơ quan, tô chức, đơn vị được cơ quan có thâm quyền quyết định sử dụng để chỉ đầu tư theo quy định; thu tiền bảo vệ và phát triển đất trồng lúa; phí tham quan các khu di tích, di sản thế giới; phí sử dụng công trình kết cấu hạ tầng, công trình dịch vụ, tiện ích công cộng trong khu vực cửa khẩu; phí bảo vệ môi trường đối với nước thải; thu từ quỹ đất công ích, thu hoa lợi, công sản tại xã và thu tiền cho thuê và bán nhà thuộc sở hữu nhà nước.",
+        "2. Cho phép mở rộng phạm vi sử dụng nguồn tích lũy cải cách tiền lương của ngân sách trung ương để điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội, trợ cấp hằng tháng, trợ cấp ưu đãi người có công và tỉnh giản biên chế; cho phép sử dụng nguồn cải cách tiền lương của ngân sách địa phương để thực hiện các chính sách an sinh xã hội do Trung ương ban hành và tinh giản biên chế.",
+        "3. Giao Chính phủ rà soát kinh phí tiết kiệm chi hỗ trợ hoạt động thường xuyên (chi tiền lương và chỉ hoạt động theo quy định của pháp luật) do tỉnh giản biên chế, sắp xếp tổ chức bộ máy thực hiện mô hình chính quyền địa phương 02 cấp; cho phép các địa phương sử dụng số kinh phí tiết kiệm này để bổ sung nguồn cải cách tiền lương của ngân sách địa phương.",
+        "4. Từ năm 2026, giao Chính phủ chủ động sử dụng nguồn tích lũy cho cải cách tiền lương để đảm bảo thực hiện các chế độ tiền lương, phụ cấp, thu nhập theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Giao Chính phủ",
+      "noi_dung": [
+        "1. Điều hành chính sách tài khóa chủ động, phối hợp đồng bộ, hiệu quả, nhịp nhàng với chính sách tiền tệ và các chính sách khác, kịp thời ứng phó với biến động phức tạp của tình hình trong nước và ngoài nước, giữ vững ổn định kinh tế vĩ mô, bảo đảm các cân đối lớn của nền kinh tế, quyết tâm hoàn thành các mục tiêu phát triển kinh tế - xã hội, các nhiệm vụ tài chính - ngân sách nhà nước.",
+        "5 Tiếp tục nghiên cứu, hoàn thiện hệ thống chính sách và các công cụ quản lý thu ngân sách nhà nước, ứng dụng chuyền đổi số, đảm bảo minh bạch, hiện đại, hiệu lực, hiệu quả, tạo môi trường cạnh tranh bình đẳng, thúc đây phát triển kinh tế - xã hội. Trong điều hành, phấn đâu thu ngân sách nhà nước năm 2026 tăng ít nhất 10% so với ước thực hiện năm 2025. Quyết liệt thực hiện các giải pháp tăng cường quản lý thu, cơ cấu lại nguồn thu bảo đảm tính bền vững; mở rộng cơ sở thu; chống thất thu, chuyền giá trốn thuế; gian lận thương mại, đặc biệt trong các hoạt động thương mại dựa trên nền tảng số; đôn đốc thu hồi các khoản nợ đọng thuế; đây mạnh triển khai thực hiện cải cách thủ tục hành chính về thuế; thực hiện nghiêm quy định của pháp luật về chuyên nhượng, cho thuê tài sản công, giao đất, cho thuê đất. Hạn chế ban hành hoặc trình cấp có thâm quyền ban hành các chính sách làm giảm thu ngân sách nhà nước, trừ cam kết hội nhập quốc tế, các chính",
+        "Ạ",
+        "sách thu hút đầu tư và các trường hợp thực sự cấp thiết.",
+        "3. Tăng cường kỷ luật, kỷ cương trong phân bỏ, giao dự toán, quản lý, sử dụng tài chính, ngân sách nhà nước gắn với trách nhiệm người đứng đầu; điều hành chi ngân sách nhà nước theo dự toán, bảo đảm chặt chẽ, tiết kiệm, hiệu quả, đúng quy định của pháp luật. Chỉ đạo các Bộ, ngành, địa phương rà soát chặt chẽ nhu cầu kinh phí thực hiện các chủ trương của Đảng, chương trình, nhiệm vụ, dự án đã ban hành; chỉ ban hành chính sách làm tăng chi ngân sách",
+        "- nhà nước khi thực sự cần thiết, bảo đảm khả thị, hiệu quả, không trùng lặp, phù hợp với khả năng giải ngân và cân đối ngân sách nhà nước. Các cơ quan chủ Chương trình mục tiêu quốc gia rà soát, đảm bảo không trùng lặp giữa các Chương trình mục tiêu quốc gia, không trùng lặp với các chương trình, dự án, chế độ, chính sách, nhiệm vụ chi khác có cùng mục tiêu phát sinh trên địa bàn.",
+        "Chính phủ chỉ đạo các Bộ, cơ quan trung ương và địa phương thực hiện việc phân bổ và giao dự toán phù hợp với việc phân cấp thẩm quyên và triển khai chính quyền hai cấp tại địa phương, bảo đảm bố trí nguồn lực gắn với nhiệm vụ được giao.",
+        "Nâng cao chất lượng công tác chuẩn bị đầu tư, khắc phục triệt để tình trạng chậm triển khai thực hiện dự án đầu tư công, chậm giải ngân vốn đầu tư công;",
+        "kiên quyết điều chuyển vốn của các dự án chậm tiến độ sang các dự án có khả năng thực hiện và giải ngân nhưng thiếu vốn, hạn chế tối đa việc chuyển nguồn.",
+        "Có giải pháp hiệu quả nhằm nâng cao chất lượng đề xuất, công tác chuẩn bị, phê duyệt dự án ODA, xây dựng kế hoạch triển khai cụ thể cho từng giai đoạn thực hiện.",
+        "4. Chỉ đạo thực hành tiết kiệm, chống lãng phí; tăng cường thanh tra, kiểm tra, đánh giá, giám sát hiệu quả triển khai phân bổ, giao dự toán và thực hiện dự toán ngân sách nhà nước; xử lý trách nhiệm của các tổ chức, cá nhân trong việc chấp hành các quy định của pháp luật về quản lý, sử dụng ngân sách nhà nước, bảo đảm hiệu quả, tránh thất thoát, lãng phí, nhất là các lĩnh vực đột phá về khoa học, công nghệ, đổi mới sáng tạo và chuyên đổi số, giáo dục, y tế, phát triển kinh tế tư nhân, các dự án trọng điểm quốc gia, các chương trình mục tiêu quốc gia.",
+        "Trong dự toán ngân sách nhà nước năm 2026 tiết kiệm ngay 5% dự toán khi phân bồ chi đầu tư ngân sách từ đầu năm đề bổ sung nguồn đầu tư công trình đường sắt Lào Cai - Hà Nội - Hải Phòng và tiết kiệm thêm 10% chỉ thường xuyên (ngoài tiết kiệm tạo nguôn cải cách tiền lương) để bổ sung nguồn chỉ an sinh xã hội. Giao Chính phủ hướng dẫn thực hiện.",
+        "5. Quản lý chặt chẽ bội chi ngân sách nhà nước, bội chi ngân sách địa phương và mức vay nợ của ngân sách địa phương, nghĩa vụ trả nợ của Chính phủ.",
+        "Tăng cường kiểm tra, thanh tra việc vay, sử dụng vốn vay và trả nợ của các dự án, bao gồm các dự án sử dụng vốn vay nước ngoài, vay có bảo lãnh của Chính phủ;",
+        "đánh giá, dự báo rủi ro về khả năng vay, khả năng trả nợ đề có phương án quản lý, điều hành hiệu quả ngân sách nhà nước; chủ động thực hiện các giải pháp cơ câu lại nợ công theo quy định của Luật Quản lý nợ công; điêu hành việc phát hành, mua lại, hoán đôi, thanh toán trái phiêu Chính phủ bảo đảm tiệt kiệm, hiệu quả, chi phí tô chức thực hiện trong phạm vi dự toán chi trả nợ lãi của ngân sách trung ương năm 2026 được Quốc hội quyết định. Điều hành linh hoạt kỳ hạn phát hành trái phiếu Chính phủ, thời điểm phát hành, gắn với quản lý ngân quỹ để góp phần giảm chỉ phí, giảm áp lực huy động vốn cho ngân sách nhà nước, đáp ứng nhu cầu huy động và dự phòng trong thời điêm thị trường không thuận lợi, bảo đảm an toàn nợ công, thanh khoản của thị trường trái phiếu Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Giám sát và kiểm toán việc thực hiện Nghị quyết b Ủy ban Thường vụ Quốc hội, Hội đồng Dân tộc và các Ủy ban của Quốc hội, các Đoàn đại biểu Quốc hội, đại biêu Quốc hội, Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên, trong phạm vi nhiệm vụ, quyền hạn của mình, giám sát việc thực hiện Nghị quyết này.",
+        "2. Kiểm toán nhà nước, trong phạm vi nhiệm vụ, quyền hạn của mình, tiến hành kiêm toán việc thực hiện Nghị quyêt này bảo đảm đúng quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt ®:aiii khoá XV, Kỳ họp thứ 10 thông qua ngày 13 tháng l1 năm sg xế",
+        "CHỦ TỊCH QUÓC HỘI ⁄ \"⁄ * X 2\\..}^Y \"Z",
+        "À TU VM hị _% ~4 \"Trần Thanh Mẫn",
+        "Phụ lục I CÂN ĐÓI NGÂN SÁCH NHÀ NƯỚC NĂM 2026 (Kèm theo Nghị quyết số 245/2025/QHI5 ngày 13 tháng 11 năm 2025 của Quốc hội) Đơn vị: Tỷ đồng",
+        "NAM 2026",
+        "m1. Tố ẰẮẰ sẰ=. . h\"==ăx= TT Lá |Bnámempauiam [mạ L gmaassaan | — am [Thai 7 ——J — am L {[mehwadmmp 7 | — man L—[RwnhimttrmeiunhtmauME CC | - L nebwdmmeE | — lam [— ngdnbgriutinguenibpndiMfdr —— — [Tp Ghi chú:",
+        "(1) Số huy động sử dụng từ thu chuyển nguồn cải cách tiền lương của NSĐP còn dư đến hết năm 2025 chuyển sang bô trí dự toán năm 2026.",
+        "(2) Đã bao gôm số sử dụng từ nguôn cải cách tiền lương của NSĐP còn dư đến hết năm 2025 chuyển sang bố trí dự toán năm 2026.",
+        "-le",
+        "Phụ lục II DỰ TOÁN THU NGÂN SÁCH NHÀ NƯỚC THEO LĨNH VỰC NĂM 2026 (Kèm theo Nghị quyết số 245/2025/QH15 ngày 13 tháng 11 năm 2025 của Quốc hội) Đơn vị: Tỷ đồng NĂM 2026 man sa [q mua 7 | zssm L 1 [Tatthu vụ domhngiệp màn — ngán [6 |eesgm,g TT J— Tang [_ [mwwrlepMimdebg Da |_—_ | Tuếst dụng đấtnông nghp TỰ L_ Tuếst dụng đắtphinông nghp TT TT ssợ _ | Puun do thế đấ tên tóc CC [Tá LHườtaugá, CC [TT uuấg | — | mu nàn co Huế, bán nhà ở Huộc số hữu nhà mước — [TT rap | 8 [mutubepđộngxôôHinHh J — se Thu tiền cấp quyền khai thác khoáng sản, tài nguyên nước, thu tiền sử ST nhinnnnnnnninilKEEE...",
+        "[11 Jmatà quỹ đắtcông ch và ha healợicôngsdnKác TT [TT gạt chi của Ngân hàng Nhà nước [mimuwaun, [ — sa Hư ÌT cân đổi từ hoạt động xuất nhập khâu [T zrgap L1 [rồng mụtuhep động mắttpA 7 — ssiomg [_— [ Huế giá visa tng tu thùng hóa mập Mẫu — ——————ƑT———T3ãL77a [Eáwák CD | san [ mếmgba ————————DDDDD | giáp [_—Ƒ Huế ếu Hụ đặc hột dụ từ hàng lá dập Mẫu — [T373 [Tế báo vệ nôi trường tí từ hàng bón nhập hậu [ ———— L3] [ mé | — 1ø",
+        "1=",
+        "Phụ lục II CÂN ĐÓI NGUỀN THU, CHI DỰ TOÁN NGÂN SÁCH TRUNG ƯƠNG VÀ NGÂN SÁCH ĐỊA PHƯƠNG NĂM 2026 (Kốm theo Nghị quyết số 245/2025/OHI 5 ngày 13 thỏng 11 năm 2025 của Quốc hội) Đơn vị: Tỷ đồng ˆ DỰ TOÁN STT NỘI DUNG NĂM 2026 man n . . . . . . . ẽĨẽ.W aăaaa NGÂN SÁCH TRUNG ƯƠNG maamx \" Thu NSTW hưởng theo phõn cấp 1.225.356 mg Thu thuế, phớ và cỏc khoản thu khỏc 1.216.856 _mị| Tổng chi NSTW 1.809.056 mm Chi NSTW theo phõn cấp 1.329.906 Chỉ bổ sung cho NSĐP 479.150 | | Chỉ bổ sung cõn đối 238.421",
+        "- Chỉ bổ Sung có mục tiêu để thực hiện các đề án, dự án, chế độ, nhiệm vụ, kia . 187.175 chính sách theo quy định",
+        "- Chỉ bồ sung để thực hiện cải cách tiền lương theo mức lương cơ sở 2,34 mướn: Xu ng „\" 53.554 triệu đông/tháng cả năm 2026 Lm | Bội chỉ NSTW 583.700 TT =____ ==_=_—__—— =—S —ÏƒỶ KR Tổng thu NSĐP 1.807.100 Thu NSĐP hưởng theo phân cấp 1.304.111 Thu bồ sung từ NSTW 479.150 \"Han ne",
+        "- Bồ Sung có mục tiêu để thực hiện các đề án, dự án, chế độ, nhiệm vụ, chính \" 187.175 sách theo quy định",
+        "- Bồ Sung để thực hiện cải cách tiền lương theo mức lương cơ sở 2,34 triệu R ÔN HE\" 53.554 đồng/tháng cả năm 2026 Thu chuyền nguồn cải cách tiền lương 23.839 | 11 |Tổng chi NSĐP 1.829.200 Chi cân đối NSĐP theo phân cấp (không kể bổ sung có mục tiêu từ NSTW) 1.588.471 2 Chi từ nguồn bổ sung có mục tiêu của NSTW, bổ sung đề đảm bảo tiền 240.729 lương cơ sở 2,34 triệu đồng/tháng cả năm 2026 Im. Bội chỉ NSĐP ® 22.100 |_ 1 |Bội chỉ của các địa phương có bội chỉ NSĐP 22.439 Bội thu của các địa phương có bội thu NSĐP Ghi chú:",
+        "(1) Chênh lệch giữa số bội chỉ của các địa phương có bội chỉ NSĐP và số bội thu của các địa phương có bội thu NSĐP.",
+        "~tbu",
+        "Phụ lục IV DỰ TOÁN CHI NGÂN SÁCH NHÀ NƯỚC, CHI NGÂN SÁCH TRUNG ƯƠNG VÀ CHI NGÂN SÁCH ĐỊA PHƯƠNG THEO CƠ CÁU CHI NĂM 2026 (Kèm theo Nghị quyết số 245/2025/QH15 ngày 13 tháng 11 năm 2025 của Quốc hội) Đơn vị: Tỷ đồng STT NỘI DUNG NSNN NSTW NSĐP mm. na. an nSBHG San nã na EhnRnaĐnsa ¬ 1 | TONG CHI NSNN 3.159.106 1.517.080 K9 1.642.026 suyÃ, „m-. (2 @) Chỉ đầu tư phát triên 1.120.227 470.000 650.227 _m. Chỉ trả nợ lãi 121.131 117.400 3.731 . ` ˆ À .. 2.",
+        "y | JHJƑNONHEAWENDEM 1.808.996 860.430 948.566 cách tiên lương) ——w#=——————T————T————T|L À] - Chỉ giáo dục - đào tạo và dạy nghề 450.150 32.150 396.000",
+        "- Chỉ khoa học, công nghệ, đổi mới NHNNGPkósjP 42 ¬/ ý HỦ 30.720 20.000 10.720 sáng tạo và chuyên đôi sô Dự phòng NSNN 100.402 61.000 39.402 Ghi chú:",
+        "(1) Đã bao gồm số sử dụng từ nguôn cải cách tiền lương của NSĐP còn dự đến hết năm 2025 chuyển sang bồ trí dự toán năm 2026.",
+        "(2) Trong đó bố trí cho khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số khoảng 20 nghìn tỷ đồng.",
+        "(3) Trong đó bố trí cho khoa học công nghệ, đối mới sáng tạo và chuyển đổi số khoảng 14,3 nghìn tỷ đông.",
+        "(4) Chưa bao gôm số bồ trí trong các lĩnh vực chỉ thường xuyên khác cho nhiệm vụ có tính chất khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số tối thiểu 30 nghìn tỷ đông.",
+        "_cw"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ]

@@ -722,10 +722,20 @@
       "noi_dung": [
         "1. Bộ trưởng Bộ Tư pháp có trách nhiệm hướng dẫn thi hành Nghị định này.",
         "2. Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Ngoại giao trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm phối hợp với Bộ trưởng Bộ Tư pháp hướng dẫn thi hành Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục MẪU LỜI CHỨNG, MẪU SỔ CHỨNG THỰC (Ban hành kèm theo Nghị định số 23/2015/NĐ-CP ngày 16 tháng 02 năm 2015 của Chính phủ) I. LỜI CHỨNG Mẫu lời chứng được đánh máy hoặc khắc trên mẫu dấu, bao gồm:",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU LỜI CHỨNG, MẪU SỔ CHỨNG THỰC (Ban hành kèm theo Nghị định số 23/2015/NĐ-CP ngày 16 tháng 02 năm 2015 của Chính phủ) I. LỜI CHỨNG Mẫu lời chứng được đánh máy hoặc khắc trên mẫu dấu, bao gồm:",
+      "noi_dung": [
         "1. Lời chứng chứng thực bản sao từ bản chính Chứng thực bản sao đúng với bản chính Số chứng thực................ quyển số................ (1) - SCT/BS Ngày............. tháng................ năm................",
         "Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu (2)",
         "2. Lời chứng chứng thực chữ ký",
@@ -909,6 +919,27 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "06/2012/NĐ-CP",
+      "id": "congbao-3985"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "75/2000/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2012/NĐ-CP",
+      "id": "congbao-7658"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/2007/NĐ-CP",
+      "id": "vanban-25936"
+    }
   ],
   "bi_tac_dong": [
     {

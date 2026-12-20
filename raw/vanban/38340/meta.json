@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "38340",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=38340&classid=1",
+  "fetched_at": "2026-12-20T00:13:25.492877454Z",
+  "page_sha256": "3e398be4ddd94810b36dd8b8d80064a6a8eb405dafcbbbbc22f4c1448b7e5680",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "142/2007/NĐ-CP",
+    "Trích yếu": "Ban hành Quy chế quản lý tài chính của Công ty mẹ - Tập đoàn Dầu khí Việt Nam"
+  },
+  "files": [
+    {
+      "name": "39879_nd142cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/39879_nd142cp.doc",
+      "path": "raw/vanban/38340/39879_nd142cp.doc",
+      "sha256": "a6ae9c58cd5ef181444e2a4a2459e066234bffdaa9420ef4d1e4a39f63de99e7",
+      "bytes": 200192,
+      "content_type": "application/msword"
+    }
+  ]
+}

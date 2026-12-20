@@ -378,7 +378,12 @@
       "noi_dung": [
         "1. Chủ tịch Hội đồng thành viên (Chủ tịch công ty) công ty mẹ nêu tại Điểm a Khoản 1 Điều 2 căn cứ quy định tại Nghị định này và pháp luật liên quan để ban hành Quy chế quản lý nợ của doanh nghiệp trong thời gian 90 ngày kể từ ngày Nghị định này có hiệu lực thi hành.",
         "2. Các công ty mẹ căn cứ quy định tại Nghị định này và pháp luật liên quan để ban hành Quy chế quản lý nợ đối với công ty con do công ty mẹ nắm giữ 100% vốn điều lệ.",
-        "3. Các Bộ trưởng, Chủ tịch Ủy ban nhân dân cấp tỉnh và Chủ tịch Hội đồng thành viên, Chủ tịch công ty, Tổng giám đốc, Giám đốc doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ và Người đại diện theo ủy quyền đối với phần vốn nhà nước đầu tư vào doanh nghiệp chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Chủ tịch Ủy ban nhân dân cấp tỉnh và Chủ tịch Hội đồng thành viên, Chủ tịch công ty, Tổng giám đốc, Giám đốc doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ và Người đại diện theo ủy quyền đối với phần vốn nhà nước đầu tư vào doanh nghiệp chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng",
         "VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN",
@@ -395,5 +400,19 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2002/NĐ-CP",
+      "id": "vanban-10879"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "366/2025/NĐ-CP",
+      "id": "congbao-468590"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

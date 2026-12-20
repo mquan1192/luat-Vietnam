@@ -847,10 +847,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VIII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có cửa khẩu chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có cửa khẩu chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục CÁC MẪU GIẤY, BIỂU TƯỢNG, PHÙ HIỆU, BIỂN HIỆU, THẺ KIỂM DỊCH VIẤN Y TẾ, CỜ, TRANG PHỤC KIỂM DỊCH VIẤN Y TẾ, CON DẤU KIỂM DỊCH Y TẾ, SỔ LƯU MẪU DẤU DÙNG TRONG HỆ THỐNG KIỂM DỊCH Y TẾ BIẤN GIỚI (Kốm theo Nghị định số 89/2018/NĐ-CP ngày 25 thỏng 6 năm 2018 của Chớnh phủ) Mẫu số 01 Mẫu số 02 Mẫu số 03 Mẫu số 04 Mẫu số 05 Mẫu số 06 Mẫu số 07 Mẫu số 08 Mẫu số 09 Mẫu số 10 Mẫu số 11 Mẫu số 12 Mẫu số 13 Mẫu số 14 Mẫu số 15 Mẫu số 16 Mẫu số 17 Mẫu số 18 Mẫu số 19 Mẫu số 20 Mẫu số 21 Mẫu số 22 Mẫu số 23 Mẫu số 24 Tờ khai y tế đối với người;",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CÁC MẪU GIẤY, BIỂU TƯỢNG, PHÙ HIỆU, BIỂN HIỆU, THẺ KIỂM DỊCH VIẤN Y TẾ, CỜ, TRANG PHỤC KIỂM DỊCH VIẤN Y TẾ, CON DẤU KIỂM DỊCH Y TẾ, SỔ LƯU MẪU DẤU DÙNG TRONG HỆ THỐNG KIỂM DỊCH Y TẾ BIẤN GIỚI (Kốm theo Nghị định số 89/2018/NĐ-CP ngày 25 thỏng 6 năm 2018 của Chớnh phủ) Mẫu số 01 Mẫu số 02 Mẫu số 03 Mẫu số 04 Mẫu số 05 Mẫu số 06 Mẫu số 07 Mẫu số 08 Mẫu số 09 Mẫu số 10 Mẫu số 11 Mẫu số 12 Mẫu số 13 Mẫu số 14 Mẫu số 15 Mẫu số 16 Mẫu số 17 Mẫu số 18 Mẫu số 19 Mẫu số 20 Mẫu số 21 Mẫu số 22 Mẫu số 23 Mẫu số 24 Tờ khai y tế đối với người;",
+      "noi_dung": [
         "Giấy chứng nhận tiêm chủng quốc tế hoặc áp dụng biện pháp dự phòng;",
         "Tờ khai chung hàng không;",
         "Giấy khai báo y tế hàng hóa và phương tiện vận tải (đối với đường bộ, đường sắt);",
@@ -1345,5 +1355,12 @@
       "id": "congbao-933"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "165/2026/NĐ-CP",
+      "id": "congbao-469583"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

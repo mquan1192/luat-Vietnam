@@ -939,5 +939,7 @@ c) Các chức danh Công an xã bán chuyên trách được bổ nhiệm, bố
 
 2. (được bãi bỏ)./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 18/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

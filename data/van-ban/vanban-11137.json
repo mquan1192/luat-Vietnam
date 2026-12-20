@@ -743,7 +743,12 @@
       "vi_tri": "Chương VIII",
       "noi_dung": [
         "1. Bộ trưởng các Bộ : Khoa học và Công nghệ, Kế hoạch và Đầu tư, Tài chính, Giáo dục và Đào tạo, Lao động - Thương binh và Xã hội, Nội vụ theo chức năng, nhiệm vụ, quyền hạn của mình có trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này ./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -775,6 +780,13 @@
       "loai": "huong_dan",
       "so_ky_hieu": "21/2000/QH10",
       "id": "vanban-9619"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "164/2003/NĐ-CP",
+      "id": "vanban-12468"
     }
   ]
 }

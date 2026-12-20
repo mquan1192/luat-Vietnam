@@ -2189,5 +2189,7 @@ _119/VBHN-VPQH · Chương XIV_
 
 Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao quy định chi tiết và hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 119/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

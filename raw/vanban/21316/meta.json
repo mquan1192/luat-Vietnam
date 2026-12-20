@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21316",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21316&classid=1",
+  "fetched_at": "2026-12-20T00:18:39.615492155Z",
+  "page_sha256": "01036ce424a0e0e47cdea3ed05c140aee9c5eef35397010f9e98a5c8ca3dc035",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "41/2007/NĐ-CP",
+    "Trích yếu": "Về xây dựng ngầm đô thị"
+  },
+  "files": [
+    {
+      "name": "21935_nd41cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21935_nd41cp.doc",
+      "path": "raw/vanban/21316/21935_nd41cp.doc",
+      "sha256": "a7bfb16d0baf98f895cba9027b8b08e833765e77d07b7969f555bd883177e5d4",
+      "bytes": 152576,
+      "content_type": "application/msword"
+    }
+  ]
+}

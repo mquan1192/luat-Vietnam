@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34558",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-29-2021-qd-ttg-34558.htm",
+  "fetched_at": "2026-12-19T17:40:09.786089580Z",
+  "page_sha256": "8d5a405c1f33a29fb8f9e49fc973d2072c35d77831ec4a0030ac9c38908f8238",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/10/2021",
+    "Ngày hiệu lực": "06/10/2021",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "29/2021/QĐ-TTg",
+    "Trích yếu": "quy định về ưu đãi đầu tư đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-34557.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2021-10-19",
+  "files": [
+    {
+      "name": "2021_855 + 856_29-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR37zQTTKy7rnqbb9gK_u4yHRDeB64Iq0KQAXchIUqYlOI_mofGBm5Nl_A0bY7zBg7fZuxW0zq_bvyko9KiWJ-_w~~&file_name=2021_855+%2b+856_29-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_855 + 856_29-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR37zQTTKy7rnqbb9gK_u4yF4AVJe1BctrvBOcBSgEmPyJxs6Mih_WeVrtPp8R29iqrl7-917vU-pEAYo7aHqyrw~~&file_name=2021_855+%2b+856_29-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34558/2021_855---856_29-2021-QĐ-TTg.doc",
+      "sha256": "b80ccb189e546a1e6851101426ff2f909b363ba3d3fa4a51d94ebcd931e78636",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

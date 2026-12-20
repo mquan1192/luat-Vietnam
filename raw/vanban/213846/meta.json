@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213846",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213846&classid=1",
+  "fetched_at": "2026-12-19T18:04:00.548876028Z",
+  "page_sha256": "c1c273b658a2e0f7ef95e6175366970c0c7e5f8bf894b831b5e32d765e6f2233",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/06/2025",
+    "Ngày hiệu lực": "20/07/2025",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "33/2025/TT-BTC",
+    "Trích yếu": "Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí khai thác, sử dụng nguồn nước do cơ quan trung ương thực hiện"
+  },
+  "files": [
+    {
+      "name": "33-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/33-btc.pdf",
+      "path": "raw/vanban/213846/33-btc.pdf",
+      "sha256": "29187ff195911bb74340988657edd335266872475557f32c1d004fba7f223597",
+      "bytes": 2219081,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81598",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81598&classid=1",
+  "fetched_at": "2026-12-20T00:04:55.601272905Z",
+  "page_sha256": "3beae0d859caabbbb6af30444770179bf7b4de22e1df8af7490129da286c97ba",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "128/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Pháp lệnh Xử lý vi phạm hành chính năm 2002 và Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Xử lý vi phạm hành chính năm 2008"
+  },
+  "files": [
+    {
+      "name": "84097_nd128cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/84097_nd128cp.doc",
+      "path": "raw/vanban/81598/84097_nd128cp.doc",
+      "sha256": "b1c31edb99a37a6b2558339b6f56b005d7a5255317b7c633280c78c843a3cf28",
+      "bytes": 163328,
+      "content_type": "application/msword"
+    }
+  ]
+}

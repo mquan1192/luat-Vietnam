@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8185",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2015-qd-ttg-8185.htm",
+  "fetched_at": "2026-12-19T17:59:53.754490533Z",
+  "page_sha256": "03d20ead2e4e46283611096d6865129b9559c05453d6f67985729f4ccc891631",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/03/2015",
+    "Ngày hiệu lực": "01/05/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2015/QĐ-TTg",
+    "Trích yếu": "thí điểm về giao dịch điện tử trong việc thực hiện thủ tục tham gia bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và đề nghị cấp sổ bảo hiểm xã hội, thẻ bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-8184.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2015-03-27",
+  "files": [
+    {
+      "name": "2015_377 + 378-08_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGOvOlX2NenhZBlJ5fpQuBAJY923-FymXsbrqPFtV7DbO5xj5qgKQTl59z7D3lL5l&file_name=2015_377+%2b+378-08_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8185/2015_377---378-08_2015_QĐ-TTg.pdf",
+      "sha256": "ff733f2d69ca38093c37822d73e778453587a1581664762d2364c528ded2a5b4",
+      "bytes": 410955,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

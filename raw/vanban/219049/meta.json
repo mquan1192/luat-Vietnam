@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219049",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219049&classid=1",
+  "fetched_at": "2026-12-19T18:37:44.367229758Z",
+  "page_sha256": "c74261c1182397c56af5e3c5887acdee806e6df2004f1dc29d2865f4a8aeb873",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/07/2026",
+    "Ngày hiệu lực": "12/09/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "110/2026/TT-BTC",
+    "Trích yếu": "Bãi bỏ toàn bộ một số Thông tư và Quyết định của Bộ trưởng Bộ Tài chính trong lĩnh vực thuế"
+  },
+  "files": [
+    {
+      "name": "110-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/110-btc.signed.pdf",
+      "path": "raw/vanban/219049/110-btc.signed.pdf",
+      "sha256": "7721f173b8fc21efbbf9ab7a1fddd780083c6b5a05da62ace7aa8b5851fee289",
+      "bytes": 1769727,
+      "content_type": "application/pdf"
+    }
+  ]
+}

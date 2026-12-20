@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214666",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214666&classid=1",
+  "fetched_at": "2026-12-19T17:33:13.023451314Z",
+  "page_sha256": "0c6152ef21a867198a4c37572663b2ccea68c511622eb966fb254dae37dec2ab",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/2025",
+    "Ngày hiệu lực": "10/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "88/2025/UBTVQH15",
+    "Trích yếu": "Quy định về bộ máy giúp việc của Hội đồng bầu cử quốc gia"
+  },
+  "files": [
+    {
+      "name": "88-th15.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/88-th15.signed.pdf",
+      "path": "raw/vanban/214666/88-th15.signed.pdf",
+      "sha256": "243cc48bd688f2d49ae05dc842823637f76ef6f231584b710b2261feda1511dc",
+      "bytes": 215523,
+      "content_type": "application/pdf"
+    }
+  ]
+}

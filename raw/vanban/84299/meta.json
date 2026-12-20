@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84299",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84299&classid=1",
+  "fetched_at": "2026-12-20T00:03:29.307251002Z",
+  "page_sha256": "6c4faf7f3787e48753e835574ee3487f0651fff315ce734347244ee49dc14f0e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/03/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "10/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc thành phố Đà Lạt, huyện Đức Trọng, huyện Di Linh, tỉnh Lâm Đồng"
+  },
+  "files": [
+    {
+      "name": "87037_nd10cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/03/87037_nd10cp.doc",
+      "path": "raw/vanban/84299/87037_nd10cp.doc",
+      "sha256": "7b39d72c9f2d2f0b571a04cd689f865adb3dc986279be89ba85879a80854bdfd",
+      "bytes": 48128,
+      "content_type": "application/msword"
+    }
+  ]
+}

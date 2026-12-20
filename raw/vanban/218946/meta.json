@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "218946",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218946&classid=1",
+  "fetched_at": "2026-12-19T18:39:09.912496951Z",
+  "page_sha256": "17c773adc441304eadcbf0f388f865d66c836917df2376c3201a4a3918bbaeb6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/07/2026",
+    "Ngày hiệu lực": "15/09/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "21/2026/TT-BVHTTDL",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 02/2025/TT-BVHTTDL ngày 14 tháng 4 năm 2025 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch quy định về định mức kinh tế - kỹ thuật dịch vụ tổ chức các giải thi đấu thể thao trong nước và quốc tế do Việt Nam đăng cai"
+  },
+  "files": [
+    {
+      "name": "21-bvhttdl.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/21-bvhttdl.signed.pdf",
+      "path": "raw/vanban/218946/21-bvhttdl.signed.pdf",
+      "sha256": "3c63bbfd47bb331239d15c87d4c23958ed20dec59adb1f428187ab81f4bb4ccf",
+      "bytes": 700486,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "21-bvhttdl-1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/21-bvhttdl-1.pdf",
+      "path": "raw/vanban/218946/21-bvhttdl-1.pdf",
+      "sha256": "789d10572e0ad70e4ca0c831059bb0bc1a6e9846c0b0a4079d44033cbf537d01",
+      "bytes": 286931,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "21-bvhttdl-2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/21-bvhttdl-2.pdf",
+      "path": "raw/vanban/218946/21-bvhttdl-2.pdf",
+      "sha256": "593a6889654ffc0f097bafdae73647f72ea3e26bfaefb61730bfc6d895adf4d9",
+      "bytes": 2833344,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -493,7 +493,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "...(6).... thay thế cho Giấy phép thành lập Sở Giao dịch hàng hóa số..../ GP-BCT ngày..... tháng.... năm.... của Bộ trưởng Bộ Công Thương./.",
+        "...(6).... thay thế cho Giấy phép thành lập Sở Giao dịch hàng hóa số..../ GP-BCT ngày..... tháng.... năm.... của Bộ trưởng Bộ Công Thương./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận: - ........... (2); - ...........(5); - Lưu: VT,.......(3). | (Chức danh, ký, ghi rõ họ tên, đóng dấu) |",
         "Chú thích:",
         "(1): Tên văn bản quy định chức năng, nhiệm vụ, quyền hạn của cơ quan cấp phép.",
@@ -513,7 +518,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "158/2006/NĐ-CP"
+      "so_ky_hieu": "158/2006/NĐ-CP",
+      "id": "vanban-19097"
     },
     {
       "loai": "sua_doi",
@@ -521,5 +527,12 @@
       "id": "vanban-14765"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "302/2026/NĐ-CP",
+      "id": "congbao-470222"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

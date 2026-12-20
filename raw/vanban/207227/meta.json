@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "207227",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=207227&classid=1",
+  "fetched_at": "2026-12-19T18:11:15.602790081Z",
+  "page_sha256": "d20e60fdff2128e7cca1dda3e7699797e1012ee5fb11fe47a85a9cd241faee7a",
+  "attrs": {
+    "Cơ quan ban hành": "Ủy ban Dân tộc",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Hầu A Lềnh",
+    "Số, ký hiệu": "05/2022/TT-UBDT",
+    "Trích yếu": "Quy định Hệ thống chỉ tiêu thống kê công tác dân tộc"
+  },
+  "files": [
+    {
+      "name": "05-ubdt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/01/05-ubdt.pdf",
+      "path": "raw/vanban/207227/05-ubdt.pdf",
+      "sha256": "8540d03e93fecf0a3631e7eb13a02a936cd8e1ec6dbed8b1c9ed0ddb137f7c02",
+      "bytes": 38649922,
+      "content_type": "application/pdf"
+    }
+  ]
+}

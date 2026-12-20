@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12191",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-47-2011-qd-ttg-12191.htm",
+  "fetched_at": "2026-12-19T18:06:42.572477287Z",
+  "page_sha256": "64854c8430f5c261b344b7c733cba89ee6d42a58eb4d881fea996b3c5cf55241",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/08/2011",
+    "Ngày hiệu lực": "01/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "47/2011/QĐ-TTg",
+    "Trích yếu": "về chế độ phụ cấp ưu đãi theo nghề khí tượng thủy văn thuộc ngành tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-12189.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2011-09-03",
+  "files": [
+    {
+      "name": "2011_487 + 488-47_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbVwwhhAytEkdzxhAjFyNVN83XYVxdw2F9NxqjRWpiVNuuqQyQFnnX8uOGMSwvVTb&file_name=2011_487+%2b+488-47_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12191/2011_487---488-47_2011_QĐ-TTg.pdf",
+      "sha256": "5fe7cc37081c6275643d917bd2d7ce3453755355108b1100440713bf27ae38d0",
+      "bytes": 231220,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

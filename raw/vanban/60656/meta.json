@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "60656",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=60656&classid=1",
+  "fetched_at": "2026-12-20T00:09:38.528437191Z",
+  "page_sha256": "8ef03cb14f0c41c4c8014a441862fc313d017bfe983634e31ddc9ff1c8ccb8cf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "29/2008/NĐ-CP",
+    "Trích yếu": "Quy định về khu công nghiệp, khu chế xuất và khu kinh tế"
+  },
+  "files": [
+    {
+      "name": "62695_nd29cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/62695_nd29cp.doc",
+      "path": "raw/vanban/60656/62695_nd29cp.doc",
+      "sha256": "784a1de659815caa1d52ee7f53a4c253cd8314edc45aa9dde3c8dadc38218cb9",
+      "bytes": 328192,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -138,7 +138,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "Thông tư này có hiệu lực thi hành từ ngày 01/01/2012, thay thế Thông tư số 108/TC-HCVX ngày 30/12/1993 của Bộ Tài chính quy định chế độ phụ cấp tiền tàu, xe cho cán bộ, công nhân viên nhà nước đi nghỉ phép hàng năm. Chế độ thanh toán tiền nghỉ phép năm quy định tại Thông tư này được áp dụng đối với những ngày được nghỉ phép từ năm 2012 trở đi.",
-        "Trong quá trình thực hiện, nếu phát sinh vướng mắc, đề nghị phản ánh kịp thời về Bộ Tài chính để nghiên cứu hướng dẫn thực hiện./.",
+        "Trong quá trình thực hiện, nếu phát sinh vướng mắc, đề nghị phản ánh kịp thời về Bộ Tài chính để nghiên cứu hướng dẫn thực hiện./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "KT. BỘ TRƯỞNG THỨ TRƯỞNG",
         "Nguyễn Thị Minh"
       ]
@@ -148,5 +153,11 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/TC-HCVX"
+    }
   ]
 }

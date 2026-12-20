@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218510",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218510&classid=1",
+  "fetched_at": "2026-12-19T18:33:45.414214030Z",
+  "page_sha256": "e2bb33c38ef857dd35c514741e487e027bd0a15b905bc8da4fb494eb7d459d40",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/06/2026",
+    "Ngày hiệu lực": "01/08/2026",
+    "Người ký": "Nguyễn Đình Khang",
+    "Số, ký hiệu": "03/2026/TT-DTTG",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Dân tộc và Tôn giáo"
+  },
+  "files": [
+    {
+      "name": "03-bdttg.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/03-bdttg.pdf",
+      "path": "raw/vanban/218510/03-bdttg.pdf",
+      "sha256": "ec0f23791110d5e5fcb1e65e3165507d488352fabaaa2f2c6492add7a718ca50",
+      "bytes": 1182617,
+      "content_type": "application/pdf"
+    }
+  ]
+}

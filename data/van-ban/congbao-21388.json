@@ -295,10 +295,20 @@
         "b) Quy định việc đánh giá, lấy mẫu phân tích nước thải công nghiệp để xác định số phí phải nộp theo quy định tại Nghị định này.",
         "2. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trình Hội đồng nhân dân cùng cấp quy định cụ thể tỷ lệ để lại theo thẩm quyền quy định tại khoản 1",
         "Điều 9 Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 154/2016/NĐ-CP ngày 16 tháng 11 năm 2016 của Chính phủ) Mẫu số 01 Tờ khai nộp phí bảo vệ môi trường đối với nước thải sinh hoạt Mẫu số 02 Tờ khai nộp phí bảo vệ môi trường đối với nước thải công nghiệp Mẫu số 03 Thông báo nộp phí bảo vệ môi trường đối với nước thải công nghiệp Mẫu số 04 Tờ khai phí bảo vệ môi trường đối với nước thải công nghiệp Mẫu số 01 TÊN ĐƠN VỊ CẤP NƯỚC HOẶC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM UBND XÃ, PHƯỜNG, THỊ TRẤN Độc lập - Tự do - Hạnh phúc",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 154/2016/NĐ-CP ngày 16 tháng 11 năm 2016 của Chính phủ) Mẫu số 01 Tờ khai nộp phí bảo vệ môi trường đối với nước thải sinh hoạt Mẫu số 02 Tờ khai nộp phí bảo vệ môi trường đối với nước thải công nghiệp Mẫu số 03 Thông báo nộp phí bảo vệ môi trường đối với nước thải công nghiệp Mẫu số 04 Tờ khai phí bảo vệ môi trường đối với nước thải công nghiệp Mẫu số 01 TÊN ĐƠN VỊ CẤP NƯỚC HOẶC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM UBND XÃ, PHƯỜNG, THỊ TRẤN Độc lập - Tự do - Hạnh phúc",
+      "noi_dung": [
         "TỜ KHAI NỘP PHÍ BẢO VỆ MÔI TRƯỜNG ĐỐI VỚI NƯỚC THẢI SINH HOẠT",
         "Tháng...... năm......",
         "Kính gửi:",
@@ -398,5 +408,18 @@
     "Tài chính, thuế, ngân hàng",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "25/2013/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "53/2020/NĐ-CP",
+      "id": "congbao-31306"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

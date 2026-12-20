@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216771",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216771&classid=1",
+  "fetched_at": "2026-12-19T18:34:45.157821913Z",
+  "page_sha256": "6919602110567e0b8f55c2e1bdf457719effa64375184e5340515dfc92549ed4",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/01/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Nguyễn Văn Quảng",
+    "Số, ký hiệu": "03/2026/TT-TANDTC",
+    "Trích yếu": "Quy định về biểu trưng và nghi lễ trong công tác cán bộ của Tòa án nhân dân"
+  },
+  "files": [
+    {
+      "name": "03-tand.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/03-tand.pdf",
+      "path": "raw/vanban/216771/03-tand.pdf",
+      "sha256": "a8c9d5fdb609eb27d025e62ee8a9fd978cd8b8db99ba32c3dbd9c09bb6dfcf1d",
+      "bytes": 4930012,
+      "content_type": "application/pdf"
+    }
+  ]
+}

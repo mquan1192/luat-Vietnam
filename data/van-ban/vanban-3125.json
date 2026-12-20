@@ -108,8 +108,15 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "61/CP",
-      "id": "vanban-3223"
+      "so_ky_hieu": "61/CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2013/NĐ-CP",
+      "id": "congbao-4174"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

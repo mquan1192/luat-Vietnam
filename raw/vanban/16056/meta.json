@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16056",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16056&classid=1",
+  "fetched_at": "2026-12-20T00:23:25.247662602Z",
+  "page_sha256": "44d97ce5571108f2c40d9ece497f1bf104cf5dba4af45a10ac972cc488db6642",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "103/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về sở hữu công nghiệp"
+  },
+  "files": [
+    {
+      "name": "16475_nd103cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16475_nd103cp.doc",
+      "path": "raw/vanban/16056/16475_nd103cp.doc",
+      "sha256": "d3fcaf37a2ea9c03ce44c3a958227899820e6bbddf75d71a444f982dfa395b5f",
+      "bytes": 295424,
+      "content_type": "application/msword"
+    }
+  ]
+}

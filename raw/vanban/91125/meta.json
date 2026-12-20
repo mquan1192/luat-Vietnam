@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91125",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91125&classid=1",
+  "fetched_at": "2026-12-20T00:01:13.265919473Z",
+  "page_sha256": "264ac5fb5290dbc1580fbc039f2f4091179e7eff67e7b1a54e8d45eac220b4ce",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "90/2009/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong hoạt động hóa chất"
+  },
+  "files": [
+    {
+      "name": "94858_nd90cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94858_nd90cp.doc",
+      "path": "raw/vanban/91125/94858_nd90cp.doc",
+      "sha256": "ee0d6f41655b25e1332530847ad19425d3aae6ff4f3e4c38aa30faeab57583fa",
+      "bytes": 164864,
+      "content_type": "application/msword"
+    }
+  ]
+}

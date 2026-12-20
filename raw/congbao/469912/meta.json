@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469912",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-32-2026-qd-ttg-469912.htm",
+  "fetched_at": "2026-12-19T17:26:14.941523946Z",
+  "page_sha256": "92bb818bee93871ed9f0ddef8e1d32b61682b953a2ce0977324cab5358d6f35a",
+  "attrs": {
+    "Công báo": "394",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "14/08/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "32/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Hệ thống ngành sản phẩm Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/394-47315.htm",
+  "cong_bao_title": "Công báo số 394 ngày 2026-07-14",
+  "files": [
+    {
+      "name": "2026_394_32/2026/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCjf8xafi0g8Ofn8VutzcgoatzXdhdqTc_65aojRXX7WsxrwsX7CgG1qVQLK5kSRfRni11n54rC4KNLPNa_X72g~~&file_name=2026_394_32%2f2026%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/469912/2026_394_32-2026-QĐ-TTg.docx",
+      "sha256": "22436cb248d7234e225c1111922618d936a9ae193024356592e84e07743f58b0",
+      "bytes": 1273324,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_394_32/2026/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwCjf8xafi0g8Ofn8Vutzcglz91AFLKvUPTSesJgOtZ-M87tpz2V0amAYBLf8hnUEo1GX36AxzS0i3RgZeO5locQ~~&file_name=2026_394_32%2f2026%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

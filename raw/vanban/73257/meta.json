@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73257",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73257&classid=1",
+  "fetched_at": "2026-12-20T00:08:35.998563176Z",
+  "page_sha256": "d7ba22472d53a7642b31f079805ca1140ad6b1788429dd7da330e3e8ed61a00b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "55/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành Pháp lệnh Bảo vệ quyền lợi người tiêu dùng"
+  },
+  "files": [
+    {
+      "name": "75316_nd55cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75316_nd55cp.doc",
+      "path": "raw/vanban/73257/75316_nd55cp.doc",
+      "sha256": "bd084ea1d55789248749eff593ada060364744baa2767b0a0a16eb3eaff74780",
+      "bytes": 122368,
+      "content_type": "application/msword"
+    }
+  ]
+}

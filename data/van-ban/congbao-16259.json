@@ -577,10 +577,20 @@
       "noi_dung": [
         "1. Bộ Giao thông vận tải chịu trách nhiệm tổ chức thực hiện Nghị định này.",
         "2. Bộ Tài chính quy định mức thu và chế độ quản lý, sử dụng các loại phí, lệ phí liên quan đến việc đăng ký quốc tịch tàu bay, đăng ký các quyền đối với tàu bay, đăng ký quyền ưu tiên thanh toán tiền công cứu hộ, giữ gìn tàu bay, cấp mã số đăng ký, xóa đăng ký các quyền lợi quốc tế đối với tàu bay mang quốc tịch Việt Nam, đăng ký và xóa đăng ký văn bản chỉ định người có quyền yêu cầu xóa đăng ký hoặc xuất khẩu tàu bay; cung cấp thông tin trong Sổ đăng bạ tàu bay Việt Nam và sửa chữa, bổ sung thông tin về đăng ký quốc tịch và đăng ký các quyền đối với tàu bay theo đề nghị của Bộ Giao thông vận tải.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục MẪU TỜ KHAI, GIẤY CHỨNG NHẬN SỬ DỤNG KHI ĐĂNG KÝ QUỐC TỊCH VÀ ĐĂNG KÝ CÁC QUYỀN ĐỐI VỚI TÀU BAY (Ban hành kèm theo Nghị định số 68/2015/NĐ-CP ngày 18 tháng 8 năm 2015 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU TỜ KHAI, GIẤY CHỨNG NHẬN SỬ DỤNG KHI ĐĂNG KÝ QUỐC TỊCH VÀ ĐĂNG KÝ CÁC QUYỀN ĐỐI VỚI TÀU BAY (Ban hành kèm theo Nghị định số 68/2015/NĐ-CP ngày 18 tháng 8 năm 2015 của Chính phủ)",
+      "noi_dung": [
         "STT",
         "TÊN MẪU ĐƠN, GIẤY CHỨNG NHẬN",
         "Mẫu số 01 Tờ khai đăng ký tàu bay Mẫu số 02 Tờ khai xóa đăng ký Mẫu số 03 Tờ khai cấp lại giấy chứng nhận/sửa chữa, bổ sung thông tin Mẫu số 04 Giấy chứng nhận đăng ký tàu bay mang quốc tịch Việt Nam Mẫu số 05 Giấy chứng nhận đăng ký tàu bay tạm thời mang quốc tịch Việt Nam Mẫu số 06 Giấy chứng nhận xóa đăng ký quốc tịch tàu bay Việt Nam Mẫu số 07 Giấy chứng nhận đăng ký quyền sở hữu tàu bay Mẫu số 08 Giấy chứng nhận đăng ký quyền chiếm hữu tàu bay Mẫu số 09 Giấy chứng nhận đăng ký quyền ưu tiên thanh toán tiền công cứu hộ, giữ gìn tàu bay Mẫu số 10 Giấy chứng nhận xóa đăng ký quyền sở hữu, quyền chiếm hữu tàu bay Mẫu số 11 Tờ khai cấp mã số đăng ký, xóa đăng ký các quyền lợi quốc tế đối với tàu bay mang quốc tịch Việt Nam Mẫu số 12 Tờ khai đăng ký chỉ định người có quyền yêu cầu xóa đăng ký quốc tịch và xuất khẩu tàu bay Mẫu số 13 Tờ khai xóa đăng ký chỉ định người có quyền yêu cầu xóa đăng ký quốc tịch và xuất khẩu tàu bay Mẫu số 14 Tờ khai cung cấp thông tin Mẫu số 01",
@@ -898,6 +908,17 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "50/2012/NĐ-CP",
+      "id": "congbao-16114"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "70/2007/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
@@ -913,7 +934,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "246/2025/NĐ-CP",
       "id": "congbao-46260"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "223/2026/NĐ-CP",
+      "id": "congbao-469850"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -2798,5 +2798,7 @@ _09/VBHN-VPQH · Phần thứ sáu_
 
 Chính phủ, Tòa án nhân dân tối cao quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 09/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 12 tháng 12 năm 2017 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

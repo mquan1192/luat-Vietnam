@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "220413",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220413&classid=1",
+  "fetched_at": "2026-12-19T16:41:38.146394438Z",
+  "page_sha256": "e86c7de1162e4478dceea17287261f687cd8f39de6a66f371e72fdc0e9784823",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "54/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 02/2024/TT-BYT ngày 12 tháng 3 năm 2024 của Bộ trưởng Bộ Y tế quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh"
+  },
+  "files": [
+    {
+      "name": "54-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/54-byt.signed.pdf",
+      "path": "raw/vanban/220413/54-byt.signed.pdf",
+      "sha256": "72221a810d739c81cdf8c93e2be4a020bb30e5709dd6e91370b2cb1783b194a4",
+      "bytes": 1205963,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "54-byt-pl1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/54-byt-pl1.pdf",
+      "path": "raw/vanban/220413/54-byt-pl1.pdf",
+      "sha256": "e768a60acb9c443c6b237ca76334fc6ad7e8649b87ed9751be45ae69c3129511",
+      "bytes": 475211,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "54-byt-pl2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/54-byt-pl2.pdf",
+      "path": "raw/vanban/220413/54-byt-pl2.pdf",
+      "sha256": "a790d4f4d791f4e1f28ba594c1bf4bdf0194aa78cf51c23b1f1e833d2545a026",
+      "bytes": 401847,
+      "content_type": "application/pdf"
+    }
+  ]
+}

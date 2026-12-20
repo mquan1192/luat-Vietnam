@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3082",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-77-2014-qd-ttg-3082.htm",
+  "fetched_at": "2026-12-19T18:00:19.409389617Z",
+  "page_sha256": "8d960e3d09ea1fee148e90357b06a89dc52d0204327a84ef0be9b7ac6c45bd10",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/12/2014",
+    "Ngày hiệu lực": "10/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "77/2014/QĐ-TTg",
+    "Trích yếu": "quy định mức hỗ trợ học nghề đối với người lao động tham gia bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-3120.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2015-01-08",
+  "files": [
+    {
+      "name": "2015_31 + 32-77_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrfKXxprYhkCcVUjLUqkStYe-YaM6a3uz_eFZNi0poPjx_jU6X4eO5fYr8Z8-7VAH&file_name=2015_31+%2b+32-77_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3082/2015_31---32-77_2014_QĐ-TTg.pdf",
+      "sha256": "6b32ccaa9cc84bdfd494d08a3fd02756f63472aafcd5bb053d741841436c8be9",
+      "bytes": 853131,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

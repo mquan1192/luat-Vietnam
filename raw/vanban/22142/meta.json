@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22142",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22142&classid=1",
+  "fetched_at": "2026-12-20T00:17:58.464508995Z",
+  "page_sha256": "4b9565aae838db8e5536c465a0d242995dea91ee25e37f97ed2c700a7f9d8149",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "62/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính phường Bắc Sơn, phường Nam Sơn, xã Yên Bình, xã Quang Sơn để thành lập phường Tân Bình và phường Tây Sơn thuộc thị xã Tam Điệp, tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "22761_nd62cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22761_nd62cp.doc",
+      "path": "raw/vanban/22142/22761_nd62cp.doc",
+      "sha256": "37f18da73c540cc1d3e01f738cfca7f2e394903f53fd9285c02b6b299c684431",
+      "bytes": 44544,
+      "content_type": "application/msword"
+    }
+  ]
+}

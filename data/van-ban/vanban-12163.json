@@ -141,7 +141,12 @@
       "so": "6",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Tổng Kiểm toán Nhà nước, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, đơn vị, tổ chức có nghĩa vụ thu nộp, sử dụng ngân sách nhà nước và sử dụng tài sản công chịu trách nhiệm thi hành Nghị định này ./.",
+        "Tổng Kiểm toán Nhà nước, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, đơn vị, tổ chức có nghĩa vụ thu nộp, sử dụng ngân sách nhà nước và sử dụng tài sản công chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -172,9 +177,12 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "70/CP",
-      "id": "vanban-3230"
+      "loai": "thay_the",
+      "so_ky_hieu": "61/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "70/CP"
     }
   ]
 }

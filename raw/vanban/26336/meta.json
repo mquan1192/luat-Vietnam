@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "26336",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=26336&classid=1",
+  "fetched_at": "2026-12-20T00:16:22.685267376Z",
+  "page_sha256": "129c0fc444a60af807ea69eb188c7da9cd187d4696c15052616e29f1897d8ac1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "94/2007/NĐ-CP",
+    "Trích yếu": "Về quản lý hoạt động bay"
+  },
+  "files": [
+    {
+      "name": "27175_nd94cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/27175_nd94cp.doc",
+      "path": "raw/vanban/26336/27175_nd94cp.doc",
+      "sha256": "9673e593f346292162191738641c0e654a267d75f2e43e1749a0b52a8e52fa49",
+      "bytes": 137728,
+      "content_type": "application/msword"
+    }
+  ]
+}

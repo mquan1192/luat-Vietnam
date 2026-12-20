@@ -1540,7 +1540,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -5260,12 +5265,128 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "39/2017/NĐ-CP",
+      "id": "congbao-22674"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "66/2016/NĐ-CP",
+      "id": "congbao-20027"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "17/2003/QH11",
       "id": "vanban-80047"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "01/2011/TT-BNN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2006/CT-BTS"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2007/CT-BTS"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2005/CT-BTS"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2017/NĐ-CP",
+      "id": "congbao-24484"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2008/TT-BNN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2012/NĐ-CP",
+      "id": "congbao-3821"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/2009/NĐ-CP",
+      "id": "vanban-84069"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2006/QĐ-BTS"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "22/2006/CT-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2014/TT-BNNPTNT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2005/NĐ-CP",
+      "id": "vanban-14398"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2010/NĐ-CP",
+      "id": "vanban-93984"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2010/NĐ-CP",
+      "id": "vanban-93968"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2010/NĐ-CP",
+      "id": "vanban-94695"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "53/2012/NĐ-CP",
+      "id": "congbao-4908"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/2017/NĐ-CP",
+      "id": "congbao-23801"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "57/2008/NĐ-CP",
+      "id": "vanban-65300"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "57/2008/QĐ-BNN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "59/2005/NĐ-CP",
+      "id": "vanban-14522"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2005/NĐ-CP",
+      "id": "vanban-14549"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2012/NĐ-CP",
+      "id": "congbao-1706"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "309/2025/NĐ-CP",
+      "id": "congbao-46694"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "12/2020/NĐ-CP",
@@ -5280,7 +5401,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "37/2024/NĐ-CP",
       "id": "congbao-41659"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2026/NĐ-CP",
+      "id": "congbao-468858"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

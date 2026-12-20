@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218896",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218896&classid=1",
+  "fetched_at": "2026-12-19T18:36:11.922706102Z",
+  "page_sha256": "da909d712c1d9fae7dc174b9bf881529dd5a0428f8c4b89c731b04466a70054a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/07/2026",
+    "Ngày hiệu lực": "28/08/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "99/2026/TT-BTC",
+    "Trích yếu": "Quy định chế độ tài chính, mức chi cho giảng viên, sinh viên, học viên cao học, nghiên cứu sinh, cán bộ quản lý trong lĩnh vực điện hạt nhân"
+  },
+  "files": [
+    {
+      "name": "99-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/99-btc.pdf",
+      "path": "raw/vanban/218896/99-btc.pdf",
+      "sha256": "255c97797de3632014055632dcb8f8b1ec20d45897e9f9ebe7525c0a0287667a",
+      "bytes": 1877575,
+      "content_type": "application/pdf"
+    }
+  ]
+}

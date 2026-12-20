@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20997",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20997&classid=1",
+  "fetched_at": "2026-12-20T00:18:59.025494955Z",
+  "page_sha256": "5063bc2089390a02732684d5d8a8f205ab270aa6f41b99c5305552c7604feb77",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "34/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính các xã Thạnh Xuân, Tân Phú Thạnh để thành lập thị trấn Rạch Gòi, thị trấn Cái Tắc thuộc huyện Châu Thành A, tỉnh Hậu Giang"
+  },
+  "files": [
+    {
+      "name": "21616_nd34cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21616_nd34cp.doc",
+      "path": "raw/vanban/20997/21616_nd34cp.doc",
+      "sha256": "979123de6a62768bb558d095643aa36ac9f5c6816318d24b617d6781829e44e0",
+      "bytes": 46592,
+      "content_type": "application/msword"
+    }
+  ]
+}

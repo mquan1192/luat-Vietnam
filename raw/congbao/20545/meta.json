@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20545",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-30-2016-qd-ttg-20545.htm",
+  "fetched_at": "2026-12-19T17:56:34.531503335Z",
+  "page_sha256": "ef1839a5c04aa119d1574b4924a86701945393ec1a6e1008a15939fd6a408d28",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/07/2016",
+    "Ngày hiệu lực": "28/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/2016/QĐ-TTg",
+    "Trích yếu": "về việc thành lập, tổ chức và hoạt động của Phân ban Việt Nam trong các Ủy ban liên Chính phủ với nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-20541.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2016-08-09",
+  "files": [
+    {
+      "name": "30_2016_QĐ-TTg(15075).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0n5dWT4O04q3IAuBGBbbxiHv1aWdtOWsYJLGj71DKNXBWwctMPL3eiChAWgZAONo&file_name=30_2016_Q%c4%90-TTg(15075).pdf",
+      "path": "raw/congbao/20545/30_2016_QĐ-TTg-15075-.pdf",
+      "sha256": "4604b43784a0e17902541ace2afc3fe4d0c0a62fc53662db4a9d288e1acc42c6",
+      "bytes": 316009,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

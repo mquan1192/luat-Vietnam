@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196272",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196272&classid=1",
+  "fetched_at": "2026-12-19T18:18:59.942593364Z",
+  "page_sha256": "e78d13a5467b0818239a09a65089547f27458f42ca55af67f658f91ac144a0e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/01/2019",
+    "Ngày hiệu lực": "03/03/2019",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "03/2019/TT-BTC",
+    "Trích yếu": "Quy định về nguồn kinh phí, nội dung và mức chi từ ngân sách nhà nước để thực hiện hoạt động sáng kiến"
+  },
+  "files": [
+    {
+      "name": "03-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/02/03-btc.signed.pdf",
+      "path": "raw/vanban/196272/03-btc.signed.pdf",
+      "sha256": "0f30bcdf74064410c90837a7c3f0cf368f097c25defd7450113e30ae11538834",
+      "bytes": 432979,
+      "content_type": "application/pdf"
+    }
+  ]
+}

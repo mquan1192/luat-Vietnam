@@ -99,10 +99,20 @@
         "3. Khuyến khích doanh nghiệp tổ chức ăn giữa ca cho người lao động. Mức tiền ăn giữa ca do doanh nghiệp, Ban Chấp hành công đoàn cơ sở hoặc Ban Chấp hành công đoàn lâm thời và người lao động thỏa thuận, để bảo đảm chất lượng bữa ăn giữa ca cho người lao động.",
         "4. Công ty trách nhiệm hữu hạn nhà nước một thành viên do Nhà nước làm chủ sở hữu, công ty mẹ - tập đoàn kinh tế nhà nước trong thời gian chưa xây dựng được thang lương, bảng lương theo quy định tại Nghị định số 101/2009/NĐ-CP ngày 05 tháng 11 năm 2009 của Chính phủ, công ty nhà nước chưa chuyển đổi thành công ty trách nhiệm hữu hạn hoặc công ty cổ phần, các tổ chức, đơn vị hiện đang áp dụng chế độ tiền lương như công ty nhà nước được lựa chọn mức lương tối thiểu cao hơn so với mức lương tối thiểu chung do Chính phủ quy định để xác định đơn giá tiền lương của người lao động và quỹ tiền lương của viên chức quản lý từ năm 2012 khi đủ các điều kiện theo quy định tại Nghị định số 206/2004/NĐ-CP ngày 14 tháng 12 năm 2004; Nghị định số 207/2004/NĐ-CP ngày 14 tháng 12 năm 2004; Nghị định số 86/2007/NĐ-CP ngày 28 tháng 5 năm 2007;",
         "Nghị định số 141/2007/NĐ-CP ngày 05 tháng 9 năm 2007 của Chính phủ và bảo đảm mức tăng tiền lương của viên chức quản lý không vượt quá mức tăng tiền lương của người lao động. Trường hợp không bảo đảm đủ các điều kiện do Chính phủ quy định mà tiền lương tính theo chế độ của người lao động thấp hơn mức lương tối thiểu vùng quy định tại Điều 2 Nghị định này thì được tính bằng mức lương tối thiểu vùng quy định tại Điều 2 Nghị định này.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, doanh nghiệp chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, doanh nghiệp chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC ĐỊA BÀN ÁP DỤNG MỨC LƯƠNG TỐI THIỂU VÙNG TỪ NGÀY 01 THÁNG 10 NĂM 2011 (Ban hành kèm theo Nghị định số 70/2011/NĐ-CP ngày 22 tháng 8 năm 2011 của Chính phủ) _______________",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC ĐỊA BÀN ÁP DỤNG MỨC LƯƠNG TỐI THIỂU VÙNG TỪ NGÀY 01 THÁNG 10 NĂM 2011 (Ban hành kèm theo Nghị định số 70/2011/NĐ-CP ngày 22 tháng 8 năm 2011 của Chính phủ) _______________",
+      "noi_dung": [
         "1. Vùng I, gồm các địa bàn:",
         "- Các quận và các huyện Gia Lâm, Đông Anh, Sóc Sơn, Thanh Trì, Từ Liêm, Thường Tín, Hòai Đức, Thạch Thất, Quốc Oai, Thanh Oai, Mê Linh, Chương Mỹ và thị xã Sơn Tây thuộc thành phố Hà Nội;",
         "- Các quận và các huyện Thủy Nguyên, An Dương, An Lão, Vĩnh Bảo thuộc thành phố Hải Phòng;",
@@ -194,14 +204,21 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "108/2010/NĐ-CP",
-      "id": "congbao-5014"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "22/2011/NĐ-CP",
       "id": "congbao-7278"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2010/NĐ-CP",
+      "id": "congbao-5014"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2012/NĐ-CP",
+      "id": "congbao-814"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

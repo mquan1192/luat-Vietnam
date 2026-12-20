@@ -89,7 +89,12 @@
       "so": "4",
       "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -125,5 +130,13 @@
       "so_ky_hieu": "67/2001/NĐ-CP",
       "id": "vanban-9763"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2013/NĐ-CP",
+      "id": "congbao-7052"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

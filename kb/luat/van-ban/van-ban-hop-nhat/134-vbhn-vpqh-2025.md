@@ -2065,6 +2065,8 @@ b) Nhà đầu tư được cấp Giấy phép, Giấy chứng nhận đầu tư
 
 12. Chính phủ quy định chi tiết Điều này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 134/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 04 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|
 

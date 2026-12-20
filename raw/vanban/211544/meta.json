@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "211544",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211544&classid=1",
+  "fetched_at": "2026-12-19T18:07:32.717630646Z",
+  "page_sha256": "70350be75730136d4d136d7c96e8dcc75f0f30b6725b84e8e79a7ba7ea453f07",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/10/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Lê Huy Vịnh",
+    "Số, ký hiệu": "71/2024/TT-BQP",
+    "Trích yếu": "Quy định về kiểm soát quân sự, kiểm tra xe quân sự tham gia giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "71-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/10/71-bqp.signed.pdf",
+      "path": "raw/vanban/211544/71-bqp.signed.pdf",
+      "sha256": "626aba8d297a1f09d204df127cc5a127ac8d9f952a1820a7d9fd0bc5dd469d23",
+      "bytes": 1173747,
+      "content_type": "application/pdf"
+    }
+  ]
+}

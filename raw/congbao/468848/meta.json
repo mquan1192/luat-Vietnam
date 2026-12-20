@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468848",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2026-qd-ttg-468848.htm",
+  "fetched_at": "2026-12-19T17:27:26.714450997Z",
+  "page_sha256": "b7a31ece5b7f5a6a8f0a373fd2882665e41c00112fca25175c6402b142998081",
+  "attrs": {
+    "Công báo": "89",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/01/2026",
+    "Ngày hiệu lực": "10/02/2026",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "04/2026/QĐ-TTg",
+    "Trích yếu": "Ban hành Quy chế hoạt động ứng phó sự cố tràn dầu"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/89-46987.htm",
+  "cong_bao_title": "Công báo số 89 ngày 2026-02-07",
+  "files": [
+    {
+      "name": "2026_89_04/2026/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwuPKO1UxoFefuA6B2yfWGTCOI6nC2fUjqG0OMkashrQj4GHdxosKRa1pqbPqBf9pO&file_name=2026_89_04%2f2026%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/468848/2026_89_04-2026-QĐ-TTg.docx",
+      "sha256": "c922c6131c959fdb462cd759003113d4e9235e94c3bb2dbe6913f6ef2036c95f",
+      "bytes": 190236,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_89_04/2026/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwiLw-mQ1UqmN4CyOeEyEx76aD5nI8pcXgxm9wwEi4bdpzmeKBGSBoB-tHgCmOKWr2&file_name=2026_89_04%2f2026%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

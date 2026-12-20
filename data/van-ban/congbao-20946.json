@@ -253,10 +253,21 @@
         "1. Ủy ban nhân dân cấp tỉnh chỉ đạo các Sở, ngành, Ủy ban nhân dân cấp huyện, chủ đầu tư phát triển kết cấu hạ tầng cụm công nghiệp và các đơn vị, tổ chức có liên quan thực hiện xử lý các cụm công nghiệp hình thành trước khi Quy chế có hiệu lực theo quy định tại Thông tư này.",
         "2. Sở Công Thương chủ trì, tham mưu Ủy ban nhân dân cấp tỉnh triển khai thực hiện Thông tư này.",
         "3. Cục Công nghiệp địa phương (Bộ Công Thương), Vụ Quản lý các khu kinh tế (Bộ Kế hoạch và Đầu tư) tham mưu Lãnh đạo Bộ Công Thương, Bộ Kế hoạch và Đầu tư theo dõi, báo cáo kết quả thực hiện Thông tư này.",
-        "4. Trong quá trình thực hiện Thông tư này, nếu có vướng mắc, các cơ quan, đơn vị, cá nhân liên quan phản ánh kịp thời về Bộ Công Thương và Bộ Kế hoạch và Đầu tư để xem xét, thống nhất giải quyết./.",
+        "4. Trong quá trình thực hiện Thông tư này, nếu có vướng mắc, các cơ quan, đơn vị, cá nhân liên quan phản ánh kịp thời về Bộ Công Thương và Bộ Kế hoạch và Đầu tư để xem xét, thống nhất giải quyết./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "BỘ CÔNG THƯƠNG",
         "XÁC THỰC VĂN BẢN HỢP NHẤT",
-        "Số: 14/VBHN-BCT Hà Nội, ngày 12 tháng 9 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Hoàng Quốc Vượng",
+        "Số: 14/VBHN-BCT Hà Nội, ngày 12 tháng 9 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Hoàng Quốc Vượng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "UBND TỈNH……...........",
+      "noi_dung": [
         "Điều 2 của Thông tư số 17/2016/TT-BCT ngày 30 tháng 8 năm 2016 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung Điều 10 Thông tư số 31/2012/TTLT-BCT-BKHĐT ngày 10 tháng 10 năm 2012 hướng dẫn xử lý cụm công nghiệp hình thành trước khi Quy chế quản lý cụm công nghiệp ban hành kèm theo Quyết định số 105/2009/QĐ-TTg ngày 19 tháng 8 năm 2009 của Thủ tướng Chính phủ có hiệu lực, có hiệu lực kể từ ngày 30 tháng 8 năm 2016 quy định như sau:",
         "“Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày ký ban hành./.”",
         "CCN…",
@@ -268,8 +279,14 @@
         "SỞ CÔNG THƯƠNG TỈNH...........",
         "(Ký tên, đóng dấu) Ghi chú: CCN đã xử lý đúng theo Thông tư số 39/2009/TT-BCT thì không tổng hợp vào biểu trên.",
         "……, ngày…. tháng….. năm 20….",
-        "Tên Diện tích (ha) Tỉnh/thành phố: ………………...",
-        "Phụ lục 1. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH LỚN HƠN 75 HA",
+        "Tên Diện tích (ha) Tỉnh/thành phố: ………………..."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "1",
+      "tieu_de": "DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH LỚN HƠN 75 HA",
+      "noi_dung": [
         "TT",
         "CCN…",
         "CCN…",
@@ -281,9 +298,13 @@
         "(Ký tên, đóng dấu) Ghi chú: CCN đã xử lý đúng theo Thông tư số 39/2009/TT-BCT thì không tổng hợp vào biểu trên.",
         "Tên",
         "TT",
-        "Diện tích (ha) Tỉnh/thành phố:………………...",
-        "Phụ lục 2. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH KHỄNG QUÁ 75 HA"
+        "Diện tích (ha) Tỉnh/thành phố:………………..."
       ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "2",
+      "tieu_de": "DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH KHỄNG QUÁ 75 HA"
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",

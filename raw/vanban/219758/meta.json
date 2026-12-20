@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219758",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219758&classid=1",
+  "fetched_at": "2026-12-19T16:48:39.316487261Z",
+  "page_sha256": "62b8ef21eb596d162ed8de1ff3e86a8a5658b714ca573a2d16180f2bf8c8942c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "16/11/2026",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "145/2026/TT-BTC",
+    "Trích yếu": "Quy định hoạt động đăng ký, lưu ký, bù trừ và thanh toán giao dịch chứng khoán"
+  },
+  "files": [
+    {
+      "name": "145-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/145-btc.signed.pdf",
+      "path": "raw/vanban/219758/145-btc.signed.pdf",
+      "sha256": "5d9241774567f911371a3734a7a284a40821304536b03b885a194263f3856fcf",
+      "bytes": 2853813,
+      "content_type": "application/pdf"
+    }
+  ]
+}

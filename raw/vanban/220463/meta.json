@@ -1,0 +1,91 @@
+{
+  "source": "vanban",
+  "id": "220463",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220463&classid=1",
+  "fetched_at": "2026-12-19T16:43:52.083074148Z",
+  "page_sha256": "708dbcd3dcdc6b78c0309ea43384e5645501922622221eb262b7da2f9b65aa1d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "63/2026/TT-BNNMT",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp tổ chức thi hành Luật Lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "63-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/63-bnnmt.signed.pdf",
+      "path": "raw/vanban/220463/63-bnnmt.signed.pdf",
+      "sha256": "102366f437c5a9c95f54e178f9209f2e1a58faeb85f2e25aa52c0980409456ff",
+      "bytes": 1603058,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.1.phuluctrtt.banhanh_01122026154053_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.1.phuluctrtt.banhanh_01122026154053_signed.pdf",
+      "path": "raw/vanban/220463/2.1.phuluctrtt.banhanh_01122026154053_signed.pdf",
+      "sha256": "8268987c32eba1d0f0da6842ddc2574b320a67ea14af0fe45bd07e15104018de",
+      "bytes": 2173600,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.2.phulucpaqlrbv.banhanh_01122026154126_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.2.phulucpaqlrbv.banhanh_01122026154126_signed.pdf",
+      "path": "raw/vanban/220463/2.2.phulucpaqlrbv.banhanh_01122026154126_signed.pdf",
+      "sha256": "dff09a2673549b7ca090863b143c52694d707bda385bb69e8b3d7155764563ee",
+      "bytes": 1428776,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.3.phuluc.maubieukempaqlrbv.banhanh_01122026154148_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.3.phuluc.maubieukempaqlrbv.banhanh_01122026154148_signed.pdf",
+      "path": "raw/vanban/220463/2.3.phuluc.maubieukempaqlrbv.banhanh_01122026154148_signed.pdf",
+      "sha256": "8ded45218ab01db83080894412dd027525a97f5ce0491c66e651883740e43017",
+      "bytes": 1499320,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.4.phuluc.pdrgr.banhanh_01122026154213_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.4.phuluc.pdrgr.banhanh_01122026154213_signed.pdf",
+      "path": "raw/vanban/220463/2.4.phuluc.pdrgr.banhanh_01122026154213_signed.pdf",
+      "sha256": "0ac033b8c9071ae0abd72da9b64be53a0420f5c67dfebe52cfcd16cf489c24c2",
+      "bytes": 966672,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.5.phulucphanchiarung.banhanh_01122026154236_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.5.phulucphanchiarung.banhanh_01122026154236_signed.pdf",
+      "path": "raw/vanban/220463/2.5.phulucphanchiarung.banhanh_01122026154236_signed.pdf",
+      "sha256": "86754fe9d58131b9c7c6ac42ff06a801f6cf6c5bda6cb666eef29d805a128e29",
+      "bytes": 974946,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.6.phulucdtr.banhanh_01122026154258_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.6.phulucdtr.banhanh_01122026154258_signed.pdf",
+      "path": "raw/vanban/220463/2.6.phulucdtr.banhanh_01122026154258_signed.pdf",
+      "sha256": "131a9c8173855ff92230c20b84f165395dcb057786034d2451bcf89e4f3489b0",
+      "bytes": 1727519,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.7.phuluc.kkr.banhanh_01122026154323_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.7.phuluc.kkr.banhanh_01122026154323_signed.pdf",
+      "path": "raw/vanban/220463/2.7.phuluc.kkr.banhanh_01122026154323_signed.pdf",
+      "sha256": "49503f7ff5fd4c2bdafc154e0618140d462e0cd8597feb2f82d33953f720563f",
+      "bytes": 2116950,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.8.phuluc.theodoidbr.banhanh_01122026154348_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.8.phuluc.theodoidbr.banhanh_01122026154348_signed.pdf",
+      "path": "raw/vanban/220463/2.8.phuluc.theodoidbr.banhanh_01122026154348_signed.pdf",
+      "sha256": "a691d21ce01fa8d6ea10ec943687ad9767dfd7c0233ab0e115ea2035f3f5d6b6",
+      "bytes": 1393444,
+      "content_type": "application/pdf"
+    }
+  ]
+}

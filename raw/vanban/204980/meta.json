@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "204980",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=204980&classid=1",
+  "fetched_at": "2026-12-19T17:49:31.363942017Z",
+  "page_sha256": "7fc8952bb7d555f0d2c7f2976c0e5baad36246ae924a3bb9b3ad6fe361d099fb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Lê Minh Khái",
+    "Số, ký hiệu": "143/2021/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 88/2019/NĐ-CP ngày 14 tháng 11 năm 2019 quy định về xử phạt vi phạm hành chính trong lĩnh vực tiền tệ và ngân hàng"
+  },
+  "files": [
+    {
+      "name": "143.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/143.signed.pdf",
+      "path": "raw/vanban/204980/143.signed.pdf",
+      "sha256": "20d3f61e3263ae38dad7e83dbb9dad30a080d823faf9b541917f8ce898dc5319",
+      "bytes": 1752200,
+      "content_type": "application/pdf"
+    }
+  ]
+}

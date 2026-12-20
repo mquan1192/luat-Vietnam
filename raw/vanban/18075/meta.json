@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18075",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18075&classid=1",
+  "fetched_at": "2026-12-20T00:21:43.511478424Z",
+  "page_sha256": "499bd5b1d7f2ee05af31bd34ef824f27e20cc03d7476ce93ab6d08dedb8dcee8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "144/2006/NĐ-CP",
+    "Trích yếu": "Về họ, hụi, biêu, phường"
+  },
+  "files": [
+    {
+      "name": "18594_nd144cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18594_nd144cp.doc",
+      "path": "raw/vanban/18075/18594_nd144cp.doc",
+      "sha256": "1407c8a55cf62068f8a328ea6eaf99664e50112a8a250221d3087893249bc122",
+      "bytes": 72704,
+      "content_type": "application/msword"
+    }
+  ]
+}

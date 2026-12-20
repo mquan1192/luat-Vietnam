@@ -439,10 +439,20 @@
       "noi_dung": [
         "Bộ trưởng Bộ Y tế có trách nhiệm hướng dẫn thi hành Khoản 5 Điều 3, Khoản 2",
         "Điều 7 và Khoản 1 Điều 23 Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục MẪU CỄNG VĂN, BIẤN BẢN, ĐƠN, CAM KẾT, THỎA THUẬN, BÁO CÁO VỀ THỤ TINH TRONG ỐNG NGHIỆM VÀ ĐIỀU KIỆN MANG THAI HỘ Vè MỤC ĐÍCH NHÂN ĐẠO (Ban hành kốm theo Nghị định số 10/2015/NĐ-CP ngày 28 thỏng 01 năm 2015 của Chớnh phủ) STT Loại biểu mẫu Nội dung Mẫu số 01 Cụng văn đề nghị thẩm định cụng nhận cơ sở được thực hiện kỹ thuật thụ tinh trong ống nghiệm Mẫu số 02 Biờn bản thẩm định cơ sở được thực hiện kỹ thuật thụ tinh trong ống nghiệm, lưu giữ tinh trựng, lưu giữ phụi Mẫu số 03 Đơn đề nghị thực hiện kỹ thuật thụ tinh trong ống nghiệm Mẫu số 04 Đơn đề nghị thực hiện kỹ thuật mang thai hộ Mẫu số 05 Cam kết tự nguyện mang thai hộ vỡ mục đích nhõn đạo Mẫu số 06 Thỏa thuận về mang thai hộ vỡ mục đích nhõn đạo Mẫu số 07 Bỏo cỏo tỡnh hỡnh thực hiện kỹ thuật thụ tinh trong ống nghiệm và mang thai hộ vỡ mục đích nhõn đạo Mẫu số 01 CƠ SỞ KHÁM BỆNH, CHỮA BỆNH Số:",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU CỄNG VĂN, BIẤN BẢN, ĐƠN, CAM KẾT, THỎA THUẬN, BÁO CÁO VỀ THỤ TINH TRONG ỐNG NGHIỆM VÀ ĐIỀU KIỆN MANG THAI HỘ Vè MỤC ĐÍCH NHÂN ĐẠO (Ban hành kốm theo Nghị định số 10/2015/NĐ-CP ngày 28 thỏng 01 năm 2015 của Chớnh phủ) STT Loại biểu mẫu Nội dung Mẫu số 01 Cụng văn đề nghị thẩm định cụng nhận cơ sở được thực hiện kỹ thuật thụ tinh trong ống nghiệm Mẫu số 02 Biờn bản thẩm định cơ sở được thực hiện kỹ thuật thụ tinh trong ống nghiệm, lưu giữ tinh trựng, lưu giữ phụi Mẫu số 03 Đơn đề nghị thực hiện kỹ thuật thụ tinh trong ống nghiệm Mẫu số 04 Đơn đề nghị thực hiện kỹ thuật mang thai hộ Mẫu số 05 Cam kết tự nguyện mang thai hộ vỡ mục đích nhõn đạo Mẫu số 06 Thỏa thuận về mang thai hộ vỡ mục đích nhõn đạo Mẫu số 07 Bỏo cỏo tỡnh hỡnh thực hiện kỹ thuật thụ tinh trong ống nghiệm và mang thai hộ vỡ mục đích nhõn đạo Mẫu số 01 CƠ SỞ KHÁM BỆNH, CHỮA BỆNH Số:",
+      "noi_dung": [
         "/..........",
         "V/v đề nghị thẩm định công nhận cơ sở được thực hiện kỹ thuật thụ tinh trong ống nghiệm",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
@@ -680,7 +690,7 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "12/2003/NĐ-CP"
     }
   ],
@@ -689,7 +699,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "98/2016/NĐ-CP",
       "id": "congbao-20574"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "207/2025/NĐ-CP",
+      "id": "congbao-45634"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

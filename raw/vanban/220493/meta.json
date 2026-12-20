@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220493",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220493&classid=1",
+  "fetched_at": "2026-12-19T16:38:50.296587022Z",
+  "page_sha256": "0a4955977023a536a23b249d1f78db01b481e9f937c260161b7bf17aa72e2d8f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "172/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn đăng ký, cấp và sử dụng mã số đơn vị có quan hệ với ngân sách"
+  },
+  "files": [
+    {
+      "name": "172-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/172-btc.signed.pdf",
+      "path": "raw/vanban/220493/172-btc.signed.pdf",
+      "sha256": "974e009871add01ff641041cac8ba9b3b21260b2a95b964c2a681f8e1445841f",
+      "bytes": 23341227,
+      "content_type": "application/pdf"
+    }
+  ]
+}

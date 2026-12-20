@@ -753,7 +753,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Quốc phòng chủ trì, phối hợp với các bộ, ngành có liên quan tổ chức triển khai thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có cửa khẩu cảng chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có cửa khẩu cảng chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -956,12 +961,6 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Đất đai, xây dựng, giao thông"
-  ],
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "50/2008/NĐ-CP"
-    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -1754,7 +1754,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     },
@@ -2762,9 +2767,29 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2021/NĐ-CP",
+      "id": "congbao-33153"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2025/NĐ-CP",
+      "id": "congbao-44858"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "14/2026/NĐ-CP",
       "id": "congbao-468762"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2024/NĐ-CP",
+      "id": "congbao-41367"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2016/NĐ-CP",
+      "id": "congbao-20115"
     }
   ],
   "tinh_trang": "con_hieu_luc"

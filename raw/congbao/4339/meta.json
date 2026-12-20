@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4339",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2013-qd-ktnn-4339.htm",
+  "fetched_at": "2026-12-19T17:53:12.064168423Z",
+  "page_sha256": "d0eccb1dacc73835503949d905cbf897cad3a979a500fc1878631e4f2ead7934",
+  "attrs": {
+    "Công báo": "211 + 212",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/03/2013",
+    "Ngày hiệu lực": "13/05/2013",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "02/2013/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán Ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/211-212-4336.htm",
+  "cong_bao_title": "Công báo số 211 + 212 ngày 2013-04-23",
+  "files": [
+    {
+      "name": "2013_211 + 212-02_2013_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjFZrXw9fmAgNiZiMPw_mRVgeitDBOu0XywLLo3NWQx-Bsv-puCXiebYu-c50YnJ6&file_name=2013_211+%2b+212-02_2013_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/4339/2013_211---212-02_2013_QĐ-KTNN.pdf",
+      "sha256": "582d8989f92f700dec9676e6c4a8a8733fb4eb26fcc58bc4fa9ea7de68ffb613",
+      "bytes": 524323,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

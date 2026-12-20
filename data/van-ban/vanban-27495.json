@@ -1,0 +1,39 @@
+{
+  "id": "vanban-27495",
+  "so_ky_hieu": "85/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-05-25",
+  "trich_yeu": "Quy định chi tiết thi hành một số điều của Luật Quản lý thuế",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=27495&classid=1",
+    "fetched_at": "2026-12-20T00:16:51.625356408Z",
+    "page_sha256": "b49c0526e9bdfc1463160861adb9185102fb37b95cbe92a31f026db6e640b65c",
+    "files": [
+      {
+        "name": "28394_nd85cp.htm",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/28394_nd85cp.htm",
+        "path": "raw/vanban/27495/28394_nd85cp.htm",
+        "sha256": "70f36b28fc645ae41942473fce7323bf8d3071937e0f05b886dbcd2eb51efc80",
+        "bytes": 152386,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/85-nd-cp-2007.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "78/2006/QH11",
+      "id": "vanban-29975"
+    }
+  ]
+}

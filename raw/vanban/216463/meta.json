@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216463",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216463&classid=1",
+  "fetched_at": "2026-12-19T18:37:28.538825479Z",
+  "page_sha256": "dc7101284be1cf74fd473265165769880b13185d680a1a0b3c6ffba9a42897c3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/2026",
+    "Ngày hiệu lực": "20/02/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "03/2026/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 56/2022/TT-BTC ngày 16 tháng 9 năm 2022 của Bộ trưởng Bộ Tài chính hướng dẫn một số nội dung về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập; xử lý tài sản, tài chính khi tổ chức lại, giải thể đơn vị sự nghiệp công lập"
+  },
+  "files": [
+    {
+      "name": "03-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/03-btc.pdf",
+      "path": "raw/vanban/216463/03-btc.pdf",
+      "sha256": "eff412094c28fd53cbb1583ccb51afb4355e80248de1b7b90f1cd5fc5b647ac5",
+      "bytes": 1590872,
+      "content_type": "application/pdf"
+    }
+  ]
+}

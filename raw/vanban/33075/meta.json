@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "33075",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=33075&classid=1",
+  "fetched_at": "2026-12-20T00:14:44.114033899Z",
+  "page_sha256": "6f34be0efa4e7cfadc48452319da34a5c5505d1b29f7e64911fa464330ac9589",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "119/2007/NĐ-CP",
+    "Trích yếu": "Về sản xuất và kinh doanh thuốc lá"
+  },
+  "files": [
+    {
+      "name": "34434_nd119cp.htm",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/34434_nd119cp.htm",
+      "path": "raw/vanban/33075/34434_nd119cp.htm",
+      "sha256": "14088474db776fdbe76a23106e2b5019a9bd068c50fbb8b7b43c949ec69793d3",
+      "bytes": 90841,
+      "content_type": "text/html"
+    }
+  ]
+}

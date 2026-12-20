@@ -50,6 +50,9 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Đất đai, xây
   - Điều 10
   - Điều 11. Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước
   - Điều 12. Điều khoản thi hành24, 25
+- **Phụ lục 0227. Mẫu công văn và báo cáo kết quả cho vay hỗ trợ nhà ở NGÂN HÀNG........**
+- **Phụ lục 0328. Mẫu công văn đăng ký cho vay đối với doanh nghiệp NGÂN HÀNG........**
+- **Phụ lục 0429. Mẫu công văn đề nghị tham gia chương trình cho vay hỗ trợ nhà ở NGÂN HÀNG........**
 
 ## Toàn văn
 
@@ -513,6 +516,8 @@ Ngân hàng............... đề nghị Ngân hàng Nhà nước Việt Nam gi�
 
 Ngân hàng.............................. cam kết giải ngân số tiền tái cấp vốn đúng mục đích và thực hiện trả nợ gốc, lãi vay theo đúng quy định hiện hành./.
 
+### Phần cuối
+
 Nơi nhận:
 
 - ..................
@@ -523,7 +528,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 Phụ lục này được thay thế theo quy định tại khoản 5 Điều 1 của Thông tư số 25/2016/TT-NHNN sửa đổi, bổ sung một số điều tại Thông tư số 11/2013/TT-NHNN ngày 15 tháng 5 năm 2013 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về cho vay hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ, có hiệu lực kể từ ngày 01 tháng 8 năm 2016.
 
-PHỤ LỤC SỐ 0227 - Mẫu công văn và báo cáo kết quả cho vay hỗ trợ nhà ở NGÂN HÀNG........
+### Phụ lục 0227. Mẫu công văn và báo cáo kết quả cho vay hỗ trợ nhà ở NGÂN HÀNG........
 
 Số:..........
 
@@ -865,7 +870,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 Doanh số thu nợ lũy kế từ đầu chương trình (đồng)
 
-PHỤ LỤC SỐ 0328 - Mẫu công văn đăng ký cho vay đối với doanh nghiệp NGÂN HÀNG........
+### Phụ lục 0328. Mẫu công văn đăng ký cho vay đối với doanh nghiệp NGÂN HÀNG........
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -929,7 +934,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 Phụ lục này được bổ sung theo quy định tại khoản 7 Điều 1 của Thông tư số 32/2014/TT-NHNN sửa đổi, bổ sung một số điều tại Thông tư số 11/2013/TT-NHNN ngày 15 tháng 5 năm 2013 của Ngân hàng Nhà nước Việt Nam quy định về cho vay hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ, có hiệu lực kể từ ngày 25 tháng 11 năm 2014.
 
-PHỤ LỤC SỐ 0429- Mẫu công văn đề nghị tham gia chương trình cho vay hỗ trợ nhà ở NGÂN HÀNG........
+### Phụ lục 0429. Mẫu công văn đề nghị tham gia chương trình cho vay hỗ trợ nhà ở NGÂN HÀNG........
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

@@ -72,8 +72,13 @@
       "kind": "dieu",
       "so": "5",
       "noi_dung": [
-        "- Tổng cục trưởng Tổng cục Hải quan chịu trách nhiệm hướng dẫn và tổ chức thực hiện việc thi hành Nghị định này ./.",
-        "TIÊU CHUẨN HÀNH LÝ MIỄN THUẾ",
+        "- Tổng cục trưởng Tổng cục Hải quan chịu trách nhiệm hướng dẫn và tổ chức thực hiện việc thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "TIÊU CHUẨN HÀNH LÝ MIỄN THUẾ",
+      "noi_dung": [
         "CỦA KHÁCH XUẤT NHẬP CẢNH TẠI CÁC CỬA KHẨU VIỆT NAM",
         "(Ban hành kèm theo Nghị định số 17/CP",
         "ngày 6 tháng 2 năm 1995 của Chính phủ)",
@@ -115,5 +120,19 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2002/NĐ-CP",
+      "id": "vanban-10788"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

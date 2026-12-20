@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83485",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83485&classid=1",
+  "fetched_at": "2026-12-20T00:03:54.366825423Z",
+  "page_sha256": "4d04d721e953da112ada856f3db3eac5a6dfbf5100d3ca9c63369903144308ba",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "12/2009/NĐ-CP",
+    "Trích yếu": "Về quản lý dự án đầu tư xây dựng công trình"
+  },
+  "files": [
+    {
+      "name": "87591_nd12cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/87591_nd12cp.doc",
+      "path": "raw/vanban/83485/87591_nd12cp.doc",
+      "sha256": "c6a77adfda9525c6e065caec169634c32403621dae037c7f610d23e0afcdcc19",
+      "bytes": 373248,
+      "content_type": "application/msword"
+    }
+  ]
+}

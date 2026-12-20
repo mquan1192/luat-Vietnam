@@ -1,0 +1,23 @@
+{
+  "source": "vanban",
+  "id": "220506",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220506&classid=1",
+  "fetched_at": "2026-12-19T16:40:24.683661480Z",
+  "page_sha256": "0cd283ebd2244c2c4325b43a67dc3268f45c708da28fcc0772409cced8ee9e22",
+  "attrs": {
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Số, ký hiệu": "73/2026/TT-BKHCN",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "73-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/73-bkhcn.signed.pdf",
+      "path": "raw/vanban/220506/73-bkhcn.signed.pdf",
+      "sha256": "948e541b3806e2745ff34677d4b1bdd2fdfb9efe76c739db3d79e538a42a3b7c",
+      "bytes": 2021623,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90119",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90119&classid=1",
+  "fetched_at": "2026-12-20T00:01:55.490512064Z",
+  "page_sha256": "408876dbc2def5a4bec0121e0d77a19e01cc741d3e6936f4e0ebf070c2d227f8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/08/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "69/2009/NĐ-CP",
+    "Trích yếu": "Quy định bổ sung về quy hoạch sử dụng đất, giá đất, thu hồi đất, bồi thường, hỗ trợ và tái định cư"
+  },
+  "files": [
+    {
+      "name": "94897_nd69cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/08/94897_nd69cp.doc",
+      "path": "raw/vanban/90119/94897_nd69cp.doc",
+      "sha256": "e794b07c3664f5ce0c84a410a7a4a5c86f97b2a65cebcca2dc622461901b3244",
+      "bytes": 211456,
+      "content_type": "application/msword"
+    }
+  ]
+}

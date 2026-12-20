@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17135",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17135&classid=1",
+  "fetched_at": "2026-12-20T00:22:32.378270217Z",
+  "page_sha256": "7a8d47387befdbf286341b905b4610529651376de0d9d09b499b928e1c1d3e1a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "129/2006/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong quản lý, bảo vệ biên giới quốc gia"
+  },
+  "files": [
+    {
+      "name": "17654_nd129cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/17654_nd129cp.doc",
+      "path": "raw/vanban/17135/17654_nd129cp.doc",
+      "sha256": "a46128e23b90069cf8c68dc43b3fccbb98c5a68b38fe3756fb686893def871f4",
+      "bytes": 232960,
+      "content_type": "application/msword"
+    }
+  ]
+}

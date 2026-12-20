@@ -89,10 +89,20 @@
       "so": "7",
       "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký.",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng",
-        "PHƯƠNG ÁN ĐƠN GIẢN HỂA THỦ TỤC HÀNH CHÍNH THUỘC PHẠM VI CHỨC NĂNG QUẢN Lí CỦA BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH",
+        "PHƯƠNG ÁN ĐƠN GIẢN HỂA THỦ TỤC HÀNH CHÍNH THUỘC PHẠM VI CHỨC NĂNG QUẢN Lí CỦA BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị quyết số 69/NQ-CP ngày 27 tháng 12 năm 2010 của Chính phủ) A. NỘI DUNG PHƯƠNG ÁN ĐƠN GIẢN HÓA I. LĨNH VỰC QUẢNG CÁO",
         "1. Các thủ tục:",
         "- Cấp phép thực hiện quảng cáo trên bảng, biển, pa-nô đối với hàng hóa, dịch vụ thông thường - B-BVH-023871-TT",
@@ -809,16 +819,6 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
-  ],
-  "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "12/2006/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "48/2006/TTBVHTT"
-    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

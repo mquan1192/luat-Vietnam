@@ -1009,7 +1009,12 @@
         "2. Các bộ, cơ quan trung ương, chính quyền địa phương có trách nhiệm thanh tra, kiểm tra, giám sát, theo dõi, đánh giá việc chấp hành pháp luật về quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi thuộc phạm vi quản lý theo quy định tại Nghị định này và pháp luật có liên quan; xử lý vi phạm pháp luật về quản lý, sử dụng và khai thác đối với tài sản thuộc phạm vi quản lý, tránh thất thoát, lãng phí tài sản.",
         "3. Chủ tịch Ủy ban nhân dân cấp tỉnh ban hành quy định về phân cấp thẩm quyền quyết định khai thác, xử lý tài sản kết cấu hạ tầng thủy lợi, phê duyệt kế hoạch bảo trì tài sản kết cấu hạ tầng thủy lợi theo quy định tại Nghị định này.",
         "4. Tài sản kết cấu hạ tầng thủy lợi có giá trị lớn và có nguy cơ chịu rủi ro cao do thiên tai, hỏa hoạn và các nguyên nhân bất khả kháng khác gây ra được mua bảo hiểm để chủ động đối phó có hiệu quả và chuyển giao rủi ro theo quy định tại Điều 111 Nghị định số 186/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ, pháp luật về kinh doanh bảo hiểm và pháp luật có liên quan. Bộ trưởng, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định việc mua bảo hiểm cho rủi ro bão, lũ, lụt đối với tài sản kết cấu hạ tầng thủy lợi thuộc phạm vi quản lý.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và Thủ trưởng các cơ quan, đơn vị liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và Thủ trưởng các cơ quan, đơn vị liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -1215,11 +1220,6 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "08/2025/NĐ-CP",
-      "id": "congbao-43908"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "125/2025/NĐ-CP",
       "id": "congbao-45072"
     },
@@ -1227,6 +1227,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "127/2025/NĐ-CP",
       "id": "congbao-45073"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2025/NĐ-CP",
+      "id": "congbao-43908"
     }
   ],
   "tinh_trang": "con_hieu_luc"

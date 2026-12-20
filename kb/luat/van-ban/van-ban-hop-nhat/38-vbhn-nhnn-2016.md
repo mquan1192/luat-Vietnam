@@ -732,6 +732,8 @@ nước ngoài thì các tổ chức tín dụng, chi nhánh ngân hàng nước
 
 5. Chánh Văn phòng, Vụ trưởng Vụ Tín dụng, Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chịu trách nhiệm thi hành Thông tư này./.
 
+### Phần cuối
+
 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

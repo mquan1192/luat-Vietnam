@@ -314,6 +314,12 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/HĐBT"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
@@ -321,9 +327,10 @@
       "id": "vanban-14836"
     },
     {
-      "loai": "sua_doi",
-      "so_ky_hieu": "67/2002/NĐ-CP",
-      "id": "vanban-10853"
+      "loai": "thay_the",
+      "so_ky_hieu": "107/2007/NĐ-CP",
+      "id": "vanban-28836"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

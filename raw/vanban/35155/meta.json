@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35155",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35155&classid=1",
+  "fetched_at": "2026-12-20T00:13:55.950956928Z",
+  "page_sha256": "235aba8b5f71f1c17aef1d9c48787a9968d578c7475935859e2f1d674f6ff862",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "09/NĐ-CP",
+    "Trích yếu": "Về việc chuyển Tổng cục Du lịch vào Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "36576_nd9cp.htm",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/36576_nd9cp.htm",
+      "path": "raw/vanban/35155/36576_nd9cp.htm",
+      "sha256": "731b20d7d8dfe8c3031d652b8a664892948334d1329f000ea4b993a3d6af06aa",
+      "bytes": 13104,
+      "content_type": "text/html"
+    }
+  ]
+}

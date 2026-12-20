@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93348",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93348&classid=1",
+  "fetched_at": "2026-12-19T23:59:32.409755576Z",
+  "page_sha256": "46fa107b240921dd32538ac563e6a155d1d495d23a749873a2c0cd9cf0a2cc82",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "13/2010/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều của Nghị định số 67/2007/NĐ-CP ngày 13 tháng 4 năm 2007 của Chính phủ về chính sách trợ giúp các đối tượng bảo trợ xã hội"
+  },
+  "files": [
+    {
+      "name": "98092_nd13cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98092_nd13cp.doc",
+      "path": "raw/vanban/93348/98092_nd13cp.doc",
+      "sha256": "5c97621b755c46c3be64ff313379396b63ca4edcf814448c96d87a4c82ad3b5a",
+      "bytes": 121344,
+      "content_type": "application/msword"
+    }
+  ]
+}

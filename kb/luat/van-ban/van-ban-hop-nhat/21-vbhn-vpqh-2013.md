@@ -566,6 +566,8 @@ _21/VBHN-VPQH · Chương VIII_
 
 Chính phủ quy định chi tiết thi hành Pháp lệnh này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

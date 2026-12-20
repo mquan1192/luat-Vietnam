@@ -4256,5 +4256,7 @@ _11/VBHN-VPQH · Phần thứ sáu_
 
 Chính phủ, Tòa án nhân dân tối cao quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 11/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 08 tháng 7 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

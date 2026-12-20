@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469043",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2026-qd-ttg-469043.htm",
+  "fetched_at": "2026-12-19T17:27:14.574943889Z",
+  "page_sha256": "52a5bd9b701b8a0717235ab4b191c58d44f1015684d118e3883ccbcd77037f11",
+  "attrs": {
+    "Công báo": "152",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/03/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "08/2026/QĐ-TTg",
+    "Trích yếu": "Về tín dụng đối với người sau cai nghiện ma túy"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/152-47065.htm",
+  "cong_bao_title": "Công báo số 152 ngày 2026-03-19",
+  "files": [
+    {
+      "name": "2026_152_08/2026/QĐ-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwnvBwOe-mkOBCICtfuxyzZM9ibrWrnnTTSvE5njwUvEofSvl2K38SNYCBnV38V_iu&file_name=2026_152_08%2f2026%2fQ%c4%90-TTg.docx",
+      "path": "raw/congbao/469043/2026_152_08-2026-QĐ-TTg.docx",
+      "sha256": "bbb25ce0046b2e336ab677620001022b48eaaf228721e800b95c85cce78c1c9b",
+      "bytes": 7898570,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_152_08/2026/QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw3H18hS_5GAQc3UJFP-2SYPr8oXcJzI5iyz4Tug3WE4_eX0uJFGFCGLLxmuT7uPW3&file_name=2026_152_08%2f2026%2fQ%c4%90-TTg.pdf"
+    }
+  ]
+}

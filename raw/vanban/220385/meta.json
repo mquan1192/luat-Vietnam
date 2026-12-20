@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220385",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220385&classid=1",
+  "fetched_at": "2026-12-19T16:44:30.380733250Z",
+  "page_sha256": "5ba7441b99aa285a882de7dee34f726ac51326e89f6fea5ff6d20447fadb49b3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/11/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "32/2026/TT-BNV",
+    "Trích yếu": "Hướng dẫn việc xếp lương đối với người được tuyển dụng, tiếp nhận vào công chức và khi thay đổi vị trí việc làm đối với công chức"
+  },
+  "files": [
+    {
+      "name": "32-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/32-bnv.signed.pdf",
+      "path": "raw/vanban/220385/32-bnv.signed.pdf",
+      "sha256": "622d1e2ecc0d3dd979e0608271dea05e4606d585286eaf94ecf20892b6c3187d",
+      "bytes": 991136,
+      "content_type": "application/pdf"
+    }
+  ]
+}

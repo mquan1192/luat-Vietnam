@@ -311,10 +311,20 @@
         "1. Bộ Tài chính có trách nhiệm phối hợp với các bộ, ngành có liên quan xây dựng quy trình phối hợp liên thông điện tử thủ tục hành chính trong công tác cấp giấy chứng nhận quyền sở hữu, quyền sử dụng tài sản thuộc đối tượng chịu lệ phí trước bạ quy định tại Điều 2 Nghị định này.",
         "2. Bộ Giao thông vận tải có trách nhiệm chia sẻ thông tin phương tiện để phục vụ cho công tác xây dựng Bảng giá tính lệ phí trước bạ của Bộ Tài chính và hỗ trợ tổ chức, cá nhân khai nộp lệ phí trước bạ.",
         "3. Bộ Công an, Bộ Tài nguyên và Môi trường có trách nhiệm xây dựng hệ thống kết nối điện tử để giải quyết các thủ tục hành chính liên quan đến việc đăng ký tài sản; phối hợp cùng Bộ Tài chính kiểm soát giấy tờ hợp pháp của các hồ sơ khai thuế điện tử.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 140/2016/NĐ-CP ngày 10 tháng 10 năm 2016 của Chính phủ) Mẫu số 01 Tờ khai lệ phí trước bạ nhà, đất Mẫu số 02 Tờ khai lệ phí trước bạ Mẫu số 03 Thông báo nộp lệ phí trước bạ nhà, đất Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI LỆ PHÍ TRƯỚC BẠ NHÀ, ĐẤT [01] Kỳ tính thuế: Theo từng lần phát sinh [02] Lần đầu [03] Bổ sung lần thứ [04] Tên người nộp thuế:......................................................................................",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 140/2016/NĐ-CP ngày 10 tháng 10 năm 2016 của Chính phủ) Mẫu số 01 Tờ khai lệ phí trước bạ nhà, đất Mẫu số 02 Tờ khai lệ phí trước bạ Mẫu số 03 Thông báo nộp lệ phí trước bạ nhà, đất Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI LỆ PHÍ TRƯỚC BẠ NHÀ, ĐẤT [01] Kỳ tính thuế: Theo từng lần phát sinh [02] Lần đầu [03] Bổ sung lần thứ [04] Tên người nộp thuế:......................................................................................",
+      "noi_dung": [
         "[05] Mã số thuế:....................................................................................................",
         "[06] Địa chỉ:..........................................................................................................",
         "[07] Quận/huyện:................... [08] Tỉnh/Thành phố:............................................",
@@ -487,12 +497,42 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "13/2015/QĐ-TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "47/2015/QĐ-TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "83/2013/NĐ-CP",
+      "id": "congbao-950"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2013/NĐ-CP",
+      "id": "congbao-3951"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2011/NĐ-CP",
+      "id": "congbao-3948"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "20/2019/NĐ-CP",
       "id": "congbao-28530"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2022/NĐ-CP",
+      "id": "congbao-36658"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

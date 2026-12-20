@@ -611,7 +611,12 @@
         "c) Kiểm tra, thanh tra và xử lý vi phạm pháp luật về quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài thuộc phạm vi quản lý theo thẩm quyền;",
         "d) Báo cáo, đăng nhập dữ liệu về tình hình quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài thuộc phạm vi quản lý vào Cơ sở dữ liệu quốc gia về tài sản công theo hướng dẫn của Bộ Tài chính.",
         "3. Thủ trưởng cơ quan Việt Nam ở nước ngoài có trách nhiệm thực hiện quyền và nghĩa vụ theo quy định tại Điều 23 của Luật Quản lý, sử dụng tài sản công.",
-        "4. Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh, Thủ trưởng cơ quan, tổ chức, đơn vị và các chức danh làm việc tại Cơ quan Việt Nam ở nước ngoài chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh, Thủ trưởng cơ quan, tổ chức, đơn vị và các chức danh làm việc tại Cơ quan Việt Nam ở nước ngoài chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -712,6 +717,25 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2012/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2010/NĐ-CP",
+      "id": "vanban-93737"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/2010/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "341/2016/TT-BTC"
+    }
   ],
   "bi_tac_dong": [
     {

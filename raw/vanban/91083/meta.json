@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91083",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91083&classid=1",
+  "fetched_at": "2026-12-20T00:01:30.326822672Z",
+  "page_sha256": "381f81bdfe13e0984bda5e7cce30bef1d07a5a8cc9b8f911a29bd84d277091b9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "83/2009/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều Nghị định số 12/2009/NĐ-CP ngày 12 tháng 02 năm 2009 của Chính phủ về quản lý dự án đầu tư xây dựng công trình"
+  },
+  "files": [
+    {
+      "name": "94776_nd83cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94776_nd83cp.doc",
+      "path": "raw/vanban/91083/94776_nd83cp.doc",
+      "sha256": "6559278dce23e559fae37af3bc455ae2ec803c8b2e80d2267675c36c4200ad60",
+      "bytes": 88064,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -2156,5 +2156,7 @@ d) Dừng triển khai dự án mới áp dụng loại hợp đồng BT.
 
 7. Chính phủ quy định chi tiết Điều này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 02/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 25 tháng 01 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

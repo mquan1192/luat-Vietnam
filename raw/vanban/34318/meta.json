@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "34318",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=34318&classid=1",
+  "fetched_at": "2026-12-20T00:14:11.968979613Z",
+  "page_sha256": "9e9b29d316529100dbed609b9ad5237be4e6d86b1d4e550ae722e1510d5bbdd2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "125/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Bình Minh để thành lập huyện Bình Tân, tỉnh Vĩnh Long"
+  },
+  "files": [
+    {
+      "name": "35777_nd125cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/35777_nd125cp.doc",
+      "path": "raw/vanban/34318/35777_nd125cp.doc",
+      "sha256": "4ef9e4130b4eb0e996a96f15fabc5a63846d234494b3d42809c4fceb5ea6f1ec",
+      "bytes": 40960,
+      "content_type": "application/msword"
+    }
+  ]
+}

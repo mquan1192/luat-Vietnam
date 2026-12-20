@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214707",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214707&classid=1",
+  "fetched_at": "2026-12-19T18:03:09.710926816Z",
+  "page_sha256": "e277a4800ec484d8b4de13d3741a25affed8def74d80c6395ef47efea01ed11b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/07/2025",
+    "Ngày hiệu lực": "03/07/2025",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "68/2025/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 148/2018/TT-BQP ngày 04 tháng 10 năm 2018 của Bộ trưởng Bộ Quốc phòng quy định tuyển chọn và gọi công dân nhập ngũ"
+  },
+  "files": [
+    {
+      "name": "68-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/68-bqp.pdf",
+      "path": "raw/vanban/214707/68-bqp.pdf",
+      "sha256": "2b49f82e0fb2a5f594fe5631188f8aff90c34597b1e1085aa1ca4d7201515ea8",
+      "bytes": 3181298,
+      "content_type": "application/pdf"
+    }
+  ]
+}

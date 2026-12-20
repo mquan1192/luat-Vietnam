@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83302",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83302&classid=1",
+  "fetched_at": "2026-12-20T00:04:10.894726871Z",
+  "page_sha256": "313d26e6078df0fcebc6fa45c307916704c57eea70dfcc0ed948bc117dbfb1fa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "06/2009/NĐ-CP",
+    "Trích yếu": "Xử phạt vi phạm hành chính trong lĩnh vực sản xuất, kinh doanh rượu và thuốc lá"
+  },
+  "files": [
+    {
+      "name": "86000_nd6cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86000_nd6cp.doc",
+      "path": "raw/vanban/83302/86000_nd6cp.doc",
+      "sha256": "5f41a42f1d9a289ef920939bbc90a1f412ce3baaba5768120b4cacad5c3bd536",
+      "bytes": 194560,
+      "content_type": "application/msword"
+    }
+  ]
+}

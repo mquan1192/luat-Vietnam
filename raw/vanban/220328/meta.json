@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220328",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220328&classid=1",
+  "fetched_at": "2026-12-19T16:45:35.917533985Z",
+  "page_sha256": "680b168a7215cab9902c73b2fabfdbe7c355b67073fec898c6b94556c3432ef6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2026",
+    "Ngày hiệu lực": "08/01/2027",
+    "Người ký": "Nguyễn Việt Sơn",
+    "Số, ký hiệu": "71/2026/TT-BCT",
+    "Trích yếu": "Quy định tiêu chí phân loại, phân hạng trung tâm logistics"
+  },
+  "files": [
+    {
+      "name": "71-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/71-bct.signed.pdf",
+      "path": "raw/vanban/220328/71-bct.signed.pdf",
+      "sha256": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894",
+      "bytes": 1425902,
+      "content_type": "application/pdf"
+    }
+  ]
+}

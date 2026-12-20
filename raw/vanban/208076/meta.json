@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "208076",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=208076&classid=1",
+  "fetched_at": "2026-12-19T18:10:53.312188489Z",
+  "page_sha256": "d1a77c78eb6751708e1e7444bc0a0179296d0c2c5c9b5d37e3b95696698a6cf0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/06/2023",
+    "Ngày hiệu lực": "29/07/2023",
+    "Người ký": "Võ Minh Lương",
+    "Số, ký hiệu": "38/2023/TT-BQP",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật, văn bản quy phạm nội bộ thuộc thẩm quyền ban hành của Bộ trưởng Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "38-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/6/38-bqp.signed.pdf",
+      "path": "raw/vanban/208076/38-bqp.signed.pdf",
+      "sha256": "aa6aae9428a9a39aae8fd444e42931aaaa07e53076c68646b05f27e3c6a686d3",
+      "bytes": 183722,
+      "content_type": "application/pdf"
+    }
+  ]
+}

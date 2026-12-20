@@ -420,7 +420,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "vi_tri": "Chương I",
       "noi_dung": [
-        "Nghị định này có hiệu lực từ ngày 01 tháng 01 năm 2022./.",
+        "Nghị định này có hiệu lực từ ngày 01 tháng 01 năm 2022./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -443,6 +448,16 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "265/2026/NĐ-CP",
       "id": "congbao-469971"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "389/2026/NĐ-CP",
+      "id": "congbao-470828"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "55/2026/NĐ-CP",
+      "id": "congbao-468941"
     },
     {
       "loai": "sua_doi",

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74897",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74897&classid=1",
+  "fetched_at": "2026-12-20T00:06:54.148210445Z",
+  "page_sha256": "dd12c8ba19fa1ea43744986072cafccea536483f2169a5b5505f373adf43cf76",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "20/2008/NQ-CP",
+    "Trích yếu": "Về việc tiếp tục thực hiện các biện pháp kiềm chế lạm phát, ổn định kinh tế vĩ mô, bảo đảm an sinh xã hội và tăng trưởng bền vững trong những tháng cuối năm 2008 theo Kết luận số 25-KL/TW của Bộ Chính trị và Kết luận của Hội nghị lần thứ bảy Ban Chấp hành Trung ương Đảng (khoá X)"
+  },
+  "files": [
+    {
+      "name": "77236_nq20cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/77236_nq20cp.doc",
+      "path": "raw/vanban/74897/77236_nq20cp.doc",
+      "sha256": "8ec37e0a8c8a3450e9061561767d08cff9bb71f3b5e1b82ae9384b55233f0bc6",
+      "bytes": 86528,
+      "content_type": "application/msword"
+    }
+  ]
+}

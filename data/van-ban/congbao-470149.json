@@ -1118,7 +1118,12 @@
         "c) Điểm B.I, B.II mục 1; D.I, D.II, D.III, D.IV tiểu mục 2.2; các biểu mẫu số 03, 04, 05 mục 4 Phụ lục I.2 Nghị quyết số 66.18/2026/NQ-CP của Chính phủ phân quyền, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh.",
         "d) Quyết định số 11/2013/QĐ-TTg ngày 24 tháng 01 năm 2013 của Thủ tướng Chính phủ về việc cấm xuất khẩu, nhập khẩu, mua bán mẫu vật một số loài động vật hoang dã thuộc các Phụ lục của Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
         "3. Trường hợp các văn bản được dẫn chiếu trong Nghị định này bị thay thế hoặc sửa đổi, bổ sung thì thực hiện theo văn bản thay thế hoặc văn bản đã được sửa đổi, bổ sung.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh chịu trách nhiệm hướng dẫn và thi hành Nghị định này.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh chịu trách nhiệm hướng dẫn và thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     },
@@ -1915,9 +1920,33 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "146/2025/NĐ-CP",
+      "id": "congbao-45086"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "18/2026/NQ-CP",
+      "id": "congbao-469465"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "19/2026/NQ-CP",
+      "id": "congbao-469466"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "05/2017/QH14",
       "id": "congbao-24234"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "11/2013/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2018/NĐ-CP",
+      "id": "congbao-26559"
     }
   ],
   "tinh_trang": "con_hieu_luc"

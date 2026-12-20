@@ -511,15 +511,25 @@
         "- Phương tiện có sức chở người từ 50 người trở lên;",
         "- Phương tiện từ 500 GT trở lên;",
         "- Phương tiện có động cơ tổng công suất máy chính từ 300 sức ngựa trở lên.",
-        "b) Tàu biển Việt Nam không hoạt động tuyến quốc tế từ 500 GT trở lên./.",
+        "b) Tàu biển Việt Nam không hoạt động tuyến quốc tế từ 500 GT trở lên./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "* Ghi chú:",
         "- Tổng diện tích sàn được xác định đối với nhà có quy mô lớn nhất của dự án đầu tư xây dựng công trình, công trình;",
         "- Công trình, hạng mục công trình không thuộc diện thẩm định thiết kế về phòng cháy và chữa cháy triển khai thiết kế đồng thời với công trình quy định tại Phụ lục này trong dự án đầu tư xây dựng và có sử dụng chung hệ thống báo cháy tự động hoặc hệ thống chữa cháy với công trình thuộc diện thẩm định thiết kế về phòng cháy và chữa cháy thì phải thẩm định thiết kế về phòng cháy và chữa cháy đối với các nội dung quy định tại điểm a, điểm b khoản 2 Điều 9 Nghị định này;",
         "- Nhà ở riêng lẻ có kết hợp sản xuất, kinh doanh là nhà ở được xây dựng theo quy định của pháp luật về nhà ở và pháp luật về xây dựng;",
         "- Cấp công trình xác định theo quy định của pháp luật về xây dựng;",
-        "- GT: tổng dung tích của phương tiện theo pháp luật về hàng hải.",
-        "Phụ lục IV",
-        "DANH MỤC PHƯƠNG TIỆN PHÒNG CHÁY, CHỮA CHÁY,",
+        "- GT: tổng dung tích của phương tiện theo pháp luật về hàng hải."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "DANH MỤC PHƯƠNG TIỆN PHÒNG CHÁY, CHỮA CHÁY,",
+      "noi_dung": [
         "CỨU NẠN, CỨU HỘ",
         "(Kèm theo Nghị định số 347/2026/NĐ-CP",
         "ngày 08 tháng 9 năm 2026 của Chính phủ)",
@@ -539,9 +549,14 @@
         "9. Phương tiện cứu người: dây cứu nạn, cứu hộ; đai cứu nạn, cứu hộ; đệm cứu người; thang cứu người; ống tụt cứu người; thiết bị dò tìm người.",
         "10. Phương tiện, thiết bị phục vụ cứu nạn, cứu hộ: trên cao; dưới nước; trong không gian hạn chế; sự cố hóa chất (quần, áo, mũ, giày, ủng, găng tay, thiết bị bảo vệ hô hấp, máy phân tích nồng độ hóa chất, các thiết bị phụ trợ đi kèm); sự cố phóng xạ (quần, áo, mũ, giày, ủng, găng tay, thiết bị bảo vệ hô hấp, máy đo cường độ phóng xạ, các thiết bị phụ trợ đi kèm); thiết bị phục vụ sơ cứu người bị nạn.",
         "11. Phương tiện, dụng cụ phá dỡ thô sơ: kìm; cưa; búa; rìu; cuốc; xẻng; xà beng; dụng cụ phá dỡ đa năng.",
-        "12. Phương tiện, thiết bị thông tin liên lạc phục vụ chữa cháy, cứu nạn cứu hộ: bộ đàm; thiết bị của hệ thống thông tin hữu tuyến; thiết bị của hệ thống thông tin vô tuyến; các thiết bị giám sát phục vụ chữa cháy.",
-        "Phụ lục VIII",
-        "DANH MỤC CÁC BIỂU MẪU",
+        "12. Phương tiện, thiết bị thông tin liên lạc phục vụ chữa cháy, cứu nạn cứu hộ: bộ đàm; thiết bị của hệ thống thông tin hữu tuyến; thiết bị của hệ thống thông tin vô tuyến; các thiết bị giám sát phục vụ chữa cháy."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VIII",
+      "tieu_de": "DANH MỤC CÁC BIỂU MẪU",
+      "noi_dung": [
         "(Kèm theo Nghị định số 347/2026/NĐ-CP",
         "ngày 08 tháng 9 năm 2026 của Chính phủ)",
         "| Mẫu số PC01 | Phiếu thông tin của cơ sở |",

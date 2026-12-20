@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "84904",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84904&classid=1",
+  "fetched_at": "2026-12-20T00:03:17.453491870Z",
+  "page_sha256": "34a217f99d8a4e66946694b1498833c7465aaaba2f217d3802e927a60694f86d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/03/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "29/2009/NĐ-CP",
+    "Trích yếu": "Về đăng ký và mua, bán tàu biển"
+  },
+  "files": [
+    {
+      "name": "87682_nd29cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/04/87682_nd29cp1.doc",
+      "path": "raw/vanban/84904/87682_nd29cp1.doc",
+      "sha256": "a98a4a9e158a69ff2817d3681c607608b3103a735e139cf3647375d914da5fce",
+      "bytes": 107008,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "87683_nd29cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/04/87683_nd29cp2.doc",
+      "path": "raw/vanban/84904/87683_nd29cp2.doc",
+      "sha256": "e483862fbd2adac4b7746becbe0f762a492f042f62ad70a9ed1c40a04cf89071",
+      "bytes": 172544,
+      "content_type": "application/msword"
+    }
+  ]
+}

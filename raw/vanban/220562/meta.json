@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220562",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220562&classid=1",
+  "fetched_at": "2026-12-19T16:37:00.533517296Z",
+  "page_sha256": "b6e11d638c4cbef304acf03b41e58d9da95584ad26f88234fb5221cde6a87898",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/12/2026",
+    "Ngày hiệu lực": "09/12/2026",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "59/2026/TT-NHNN",
+    "Trích yếu": "Sửa đổi bổ sung một số điều của Thông tư số 26/2013/TT-NHNN ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam được sửa đổi, bổ sung bởi Thông tư số 33/2018/TT-NHNN, Thông tư số 15/2020/TT-NHNN và Thông tư số 12/2023/TT-NHNN"
+  },
+  "files": [
+    {
+      "name": "59-nhnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-nhnn.signed.pdf",
+      "path": "raw/vanban/220562/59-nhnn.signed.pdf",
+      "sha256": "f0e7d7992035ed4590604fb3c346e78e54722841e3f84db69eb30db6453361c3",
+      "bytes": 1226696,
+      "content_type": "application/pdf"
+    }
+  ]
+}

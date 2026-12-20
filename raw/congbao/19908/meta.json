@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19908",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2016-qd-ktnn-19908.htm",
+  "fetched_at": "2026-12-19T17:57:12.014250379Z",
+  "page_sha256": "1236884d7b8a0067c4757a47be3c6d4e432eb42c4b2665d3f4cec4d4544bb697",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/06/2016",
+    "Ngày hiệu lực": "04/08/2016",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "01/2016/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của Đoàn kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-19907.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2016-06-30",
+  "files": [
+    {
+      "name": "01_2016_QĐ-KTNN(14389).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMDTF74-fqPxv1BTTihStL3ouBvhNB6YYx5GxgYqHmGbhcju4IR2wbIJ8futykzxt&file_name=01_2016_Q%c4%90-KTNN(14389).pdf",
+      "path": "raw/congbao/19908/01_2016_QĐ-KTNN-14389-.pdf",
+      "sha256": "e6245281d7f90e8f3eefc91e415a45a4fe92f387d0baf49de16c6a3641e25178",
+      "bytes": 442395,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

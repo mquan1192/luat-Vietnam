@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20549",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2016-qd-ktnn-20549.htm",
+  "fetched_at": "2026-12-19T17:56:37.250559757Z",
+  "page_sha256": "7d956732f43085e8ba54919d0c80c3ca07c7ed43bd39e4cf93b78e9c37242bdf",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/07/2016",
+    "Ngày hiệu lực": "09/09/2016",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "03/2016/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định giải quyết khiếu nại của đơn vị được kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-20548.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2016-08-11",
+  "files": [
+    {
+      "name": "03_2016_QĐ-KTNN(15089).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ScI28xOhO0Tc-TXhQySjnE5YUm3USsA3C4vquWwQnpEuNQQ9uVQDCXHjOLZin7B&file_name=03_2016_Q%c4%90-KTNN(15089).pdf",
+      "path": "raw/congbao/20549/03_2016_QĐ-KTNN-15089-.pdf",
+      "sha256": "96a1cb85a99e7cf1993c08e5b53bdad5f727b7520528c84eb13be6bfd3fe9fd2",
+      "bytes": 536969,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

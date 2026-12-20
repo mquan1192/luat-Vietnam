@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218722",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218722&classid=1",
+  "fetched_at": "2026-12-19T18:33:24.136713202Z",
+  "page_sha256": "ebd88b1f7ce2ccd5650125ce68bc9dd4a9d3026cebc305a56cf366e53b19ad2f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "78/2026/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 203/2014/TT-BTC ngày 22 tháng 12 năm 2014 của Bộ trưởng Bộ Tài chính hướng dẫn xử lý hàng hóa tồn đọng thuộc địa bàn hoạt động hải quan"
+  },
+  "files": [
+    {
+      "name": "78-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/78-btc.signed.pdf",
+      "path": "raw/vanban/218722/78-btc.signed.pdf",
+      "sha256": "998a20512183f37e50634793ac5cc564286fb830b61704a7335f8f9e12e9fe39",
+      "bytes": 3495815,
+      "content_type": "application/pdf"
+    }
+  ]
+}

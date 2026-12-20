@@ -571,10 +571,20 @@
       "noi_dung": [
         "1. Bộ Tài chính có trách nhiệm hướng dẫn việc thực hiện, kiểm tra, thanh tra việc thực hiện xử phạt vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản nhà nước theo quy định tại Nghị định này.",
         "2. Các Bộ cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các cấp có trách nhiệm hướng dẫn việc thực hiện và kiểm tra việc thực hiện xử phạt vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản nhà nước theo quy định tại Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC MẪU BIẤN BẢN, MẪU QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH TRONG LĨNH VỰC QUẢN Lí, SỬ DỤNG TÀI SẢN NHÀ NƯỚC (Ban hành kốm theo Nghị định số 66/2012/NĐ-CP ngày 06 thỏng 9 năm 2012 của Chớnh phủ) I. CÁC MẪU BIẤN BẢN",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC MẪU BIẤN BẢN, MẪU QUYẾT ĐỊNH XỬ PHẠT VI PHẠM HÀNH CHÍNH TRONG LĨNH VỰC QUẢN Lí, SỬ DỤNG TÀI SẢN NHÀ NƯỚC (Ban hành kốm theo Nghị định số 66/2012/NĐ-CP ngày 06 thỏng 9 năm 2012 của Chớnh phủ) I. CÁC MẪU BIẤN BẢN",
+      "noi_dung": [
         "1. Mẫu biên bản số 01: Biên bản vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản nhà nước.",
         "2. Mẫu biên bản số 02: Biên bản tạm giữ tang vật, phương tiện vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản nhà nước.",
         "3. Mẫu biên bản số 03: Biên bản tịch thu tang vật, phương tiện vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản nhà nước.",
@@ -996,5 +1006,12 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "192/2013/NĐ-CP",
+      "id": "congbao-4326"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

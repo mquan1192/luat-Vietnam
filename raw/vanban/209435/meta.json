@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209435",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209435&classid=1",
+  "fetched_at": "2026-12-19T18:08:28.932667943Z",
+  "page_sha256": "a47d8fab709f097fe4af2a5a0eb481a83b353bce8e5fd23a3736fb6e18e5d948",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "31/2023/TT-BYT",
+    "Trích yếu": "Quy định thẩm quyền thu hồi GIấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm thuộc lĩnh vực quản lý của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "31-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/31-byt.signed.pdf",
+      "path": "raw/vanban/209435/31-byt.signed.pdf",
+      "sha256": "6d11387a73c9f6b175c53ce1fe7a9968e2b9a85bd85d838eb7884b0b0e15af8a",
+      "bytes": 255754,
+      "content_type": "application/pdf"
+    }
+  ]
+}

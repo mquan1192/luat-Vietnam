@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "79260",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=79260&classid=1",
+  "fetched_at": "2026-12-20T00:05:54.964832156Z",
+  "page_sha256": "9947d8a2f6c996ab8e81d7a86387fce1284b9a7a604873f732b9e9f42f6bf6e2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "110/2008/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các tổ chức khác của Việt Nam có thuê mướn lao động"
+  },
+  "files": [
+    {
+      "name": "81520_nd110cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/10/81520_nd110cp.doc",
+      "path": "raw/vanban/79260/81520_nd110cp.doc",
+      "sha256": "2dd1e82a2dbbfdbdcf43c70cf480d0c46b4acef4f5ec475394f032692961b561",
+      "bytes": 68096,
+      "content_type": "application/msword"
+    }
+  ]
+}

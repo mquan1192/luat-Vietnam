@@ -1231,5 +1231,7 @@ _112/VBHN-VPQH · Chương IX_
 
 Chính phủ quy định chi tiết Chương VI của Luật này và các điều, khoản được giao trong Luật; quy định về tố cáo và giải quyết tố cáo trong Quân đội nhân dân và Công an nhân dân./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 112/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

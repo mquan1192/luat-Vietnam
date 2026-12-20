@@ -47,6 +47,7 @@ tinh_trang: con_hieu_luc
   - Điều 8. Chế độ hội họp và trao đổi thông tin
   - Điều 9. Kinh phí hoạt động
   - Điều 10. Tổ chức thực hiện
+- **Phụ lục. DANH MỤC NHIỆM VỤ PHỐI HỢP CỦA CÁC BỘ, CƠ QUAN NGANG BỘ VỚI TRUNG ƯƠNG ĐOÀN THANH NIÊN CỘNG SẢN HỒ CHÍ MINH (Ban hành kèm theo Quy chế phối hợp công tác tại Nghị quyết liên tịch số 01/2012/NQLT-CP-BCHTWĐTN ngày 14 tháng 12 năm 2012 của Chính phủ và Ban Chấp hành Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh) Nội dung phối hợp Đơn vị chủ trì**
 
 ## Toàn văn
 
@@ -166,7 +167,7 @@ tỉnh, thành phố trực thuộc Trung ương có trách nhiệm chủ trì, 
 
 3. Định kỳ hàng năm, Văn phòng Chính phủ và Ban Bí thư Trung ương Đoàn chủ trì, phối hợp với các Bộ, ngành liên quan, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương theo dõi, kiểm tra, đánh giá việc thực hiện Quy chế này để tổng hợp, báo cáo Chính phủ và Ban Chấp hành Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh./.
 
-Phụ lục DANH MỤC NHIỆM VỤ PHỐI HỢP CỦA CÁC BỘ, CƠ QUAN NGANG BỘ VỚI TRUNG ƯƠNG ĐOÀN THANH NIÊN CỘNG SẢN HỒ CHÍ MINH (Ban hành kèm theo Quy chế phối hợp công tác tại Nghị quyết liên tịch số 01/2012/NQLT-CP-BCHTWĐTN ngày 14 tháng 12 năm 2012 của Chính phủ và Ban Chấp hành Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh) Nội dung phối hợp Đơn vị chủ trì
+### Phụ lục. DANH MỤC NHIỆM VỤ PHỐI HỢP CỦA CÁC BỘ, CƠ QUAN NGANG BỘ VỚI TRUNG ƯƠNG ĐOÀN THANH NIÊN CỘNG SẢN HỒ CHÍ MINH (Ban hành kèm theo Quy chế phối hợp công tác tại Nghị quyết liên tịch số 01/2012/NQLT-CP-BCHTWĐTN ngày 14 tháng 12 năm 2012 của Chính phủ và Ban Chấp hành Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh) Nội dung phối hợp Đơn vị chủ trì
 
 TT
 

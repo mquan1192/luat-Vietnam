@@ -249,7 +249,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 03 tháng 8 năm 2026.",
         "2. Nghị định này thay thế Nghị định số 28/2025/NĐ-CP ngày 24 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao.",
-        "3. Bộ trưởng Bộ Ngoại giao, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "3. Bộ trưởng Bộ Ngoại giao, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
@@ -257,6 +262,12 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "28/2025/NĐ-CP"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

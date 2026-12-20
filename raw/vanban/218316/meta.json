@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218316",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218316&classid=1",
+  "fetched_at": "2026-12-19T18:34:56.456462929Z",
+  "page_sha256": "d706b36f791ad061e47ec613f3859692d3bbef540993f1aa097dab9d56ad7ee4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "14/2026/TT-BNV",
+    "Trích yếu": "Quy định chi tiết việc điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hằng tháng"
+  },
+  "files": [
+    {
+      "name": "14-bnv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/14-bnv.pdf",
+      "path": "raw/vanban/218316/14-bnv.pdf",
+      "sha256": "c1a8cc86bd44f564dda12879dfe258492f8d1be11deaccd09e86eca03bc47c29",
+      "bytes": 944574,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -84,9 +84,21 @@
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành từ ngày 15 tháng 5 năm 2026.",
         "2. Nghị quyết này được thực hiện đến khi Nghị định thay thế Nghị định số 114/2018/NĐ-CP ngày 04 tháng 9 năm 2018 về quản lý an toàn đập, hồ chứa nước được Chính phủ ban hành có hiệu lực thi hành.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố có đập, hồ chứa nước chịu trách nhiệm thi hành Nghị quyết này.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố có đập, hồ chứa nước chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
+    }
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "114/2018/NĐ-CP",
+      "id": "congbao-27223"
     }
   ],
   "tinh_trang": "con_hieu_luc"

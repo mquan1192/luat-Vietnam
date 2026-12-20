@@ -758,13 +758,23 @@
       "so": "8",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
-        "Lê Minh Khái",
-        "Phụ lục A",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+        "Lê Minh Khái"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "A",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
         "| Mã hàng | Mô tả hàng hóa | Thuế suất RCEP (%) |",
@@ -2746,9 +2756,14 @@
         "| 1521.90.20 | - - Sáp cá nhà táng | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 15.22 | Chất nhờn; bã, cặn còn lại sau quá trình xử lý các chất béo hoặc sáp động vật hoặc thực vật |  |  |  |  |  |  |",
         "| 1522.00.10 | - Chất nhờn | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "| 1522.00.90 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục A",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+        "| 1522.00.90 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "A",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
         "| Mã hàng | Mô tả hàng hóa | Thuế suất RCEP (%) |",
@@ -4833,9 +4848,14 @@
         "| 2941.40.00 | - Cloramphenicol và các dẫn xuất của nó; muối của chúng | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 2941.50.00 | - Erythromycin và các dẫn xuất của nó; muối của chúng | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 2941.90.00 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "| 2942.00.00 | Hợp chất hữu cơ khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục A",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+        "| 2942.00.00 | Hợp chất hữu cơ khác | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "A",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
         "| Mã hàng | Mô tả hàng hóa | Thuế suất RCEP (%) |",
@@ -6732,9 +6752,14 @@
         "| 4114.20.00 | - Da láng và da láng bằng màng mỏng được tạo trước; da nhũ kim loại | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 41.15 | Da thuộc tổng hợp với thành phần cơ bản là da thuộc hoặc sợi da thuộc, dạng tấm, tấm mỏng hoặc dạng dải, có hoặc không ở dạng cuộn; da vụn và phế liệu khác từ da thuộc hoặc da tổng hợp, không phù hợp dùng cho sản xuất hàng da; bụi da và các loại bột da |  |  |  |  |  |  |",
         "| 4115.10.00 | - Da thuộc tổng hợp với thành phần cơ bản là da thuộc hoặc sợi da thuộc, dạng tấm, tấm mỏng hoặc dạng dải, có hoặc không ở dạng cuộn | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "| 4115.20.00 | - Da vụn và phế liệu khác từ da thuộc hoặc da tổng hợp, không phù hợp dùng cho sản xuất hàng da; bụi da, các loại bột da | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục A",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+        "| 4115.20.00 | - Da vụn và phế liệu khác từ da thuộc hoặc da tổng hợp, không phù hợp dùng cho sản xuất hàng da; bụi da, các loại bột da | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "A",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
         "| Mã hàng | Mô tả hàng hóa | Thuế suất RCEP (%) |",
@@ -8648,9 +8673,14 @@
         "| 5810.99.00 | - - Từ các vật liệu dệt khác | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 58.11 | Các sản phẩm dệt đã chần (quilted) dạng chiếc, bao gồm một hoặc nhiều lớp vật liệu dệt kết hợp với lớp đệm bằng cách khâu hoặc cách khác, trừ hàng thêu thuộc nhóm 58.10 |  |  |  |  |  |  |",
         "| 5811.00.10 | - Từ lông cừu hoặc lông động vật loại mịn hoặc loại thô | 11,2 | 10,4 | 9,6 | 8,8 | 8 | 7,2 |",
-        "| 5811.00.90 | - Loại khác | 11,2 | 10,4 | 9,6 | 8,8 | 8 | 7,2 |",
-        "Phụ lục A",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+        "| 5811.00.90 | - Loại khác | 11,2 | 10,4 | 9,6 | 8,8 | 8 | 7,2 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "A",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
         "| Mã hàng | Mô tả hàng hóa | Thuế suất RCEP (%) |",
@@ -10491,9 +10521,14 @@
         "| 7213.99 | - - Loại khác: |  |  |  |  |  |  |",
         "| 7213.99.10 | - - - Loại dùng để sản xuất que hàn | 4,5 | 4 | 3,5 | 3 | 2,5 | 2 |",
         "| 7213.99.20 | - - - Thép cốt bê tông | 15 | 15 | 15 | 15 | 15 | 15 |",
-        "| 7213.99.90 | - - - Loại khác | 3 | 3 | 3 | 3 | 3 | 3 |",
-        "Phụ lục A",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+        "| 7213.99.90 | - - - Loại khác | 3 | 3 | 3 | 3 | 3 | 3 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "A",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
         "| Mã hàng | Mô tả hàng hóa | Thuế suất RCEP (%) |",
@@ -12418,9 +12453,14 @@
         "| 8418.99 | - - Loại khác: |  |  |  |  |  |  |",
         "| 8418.99.10 | - - - Thiết bị làm bay hơi hoặc ngưng tụ | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 8418.99.40 | - - - Panel nhôm cán - ghép dùng cho hàng hóa thuộc phân nhóm 8418.10.31, 8418.10.32, 8418.21.10, 8418.21.90 hoặc 8418.29.00 | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "| 8418.99.90 | - - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục A",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+        "| 8418.99.90 | - - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "A",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
         "| Mã hàng | Mô tả hàng hóa | Thuế suất RCEP (%) |",
@@ -14311,9 +14351,14 @@
         "| 8516.90.29 | - - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 8516.90.30 | - - Của hàng hóa thuộc phân nhóm 8516.10 | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 8516.90.40 | - - Của điện trở đốt nóng bằng điện dùng cho máy đúc chữ hoặc máy sắp chữ | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "| 8516.90.90 | - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục A",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+        "| 8516.90.90 | - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "A",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
         "| Mã hàng | Mô tả hàng hóa | Thuế suất RCEP (%) |",
@@ -15971,9 +16016,14 @@
         "| 8703.90.96 | - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes) | 70 | 70 | 70 | 70 | 70 | 70 |",
         "| 8703.90.97 | - - - Ô tô kiểu Sedan | 70 | 70 | 70 | 70 | 70 | 70 |",
         "| 8703.90.98 | - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van) | 70 | 70 | 70 | 70 | 70 | 70 |",
-        "| 8703.90.99 | - - - Loại khác | 70 | 70 | 70 | 70 | 70 | 70 |",
-        "Phụ lục A",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+        "| 8703.90.99 | - - - Loại khác | 70 | 70 | 70 | 70 | 70 | 70 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "A",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT DÀNH CHO ASEAN",
+      "noi_dung": [
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
         "| Mã hàng | Mô tả hàng hóa | Thuế suất RCEP (%) |",
@@ -17821,9 +17871,14 @@
         "| 9705.39.00 | - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 97.06 | Đồ cổ có tuổi trên 100 năm |  |  |  |  |  |  |",
         "| 9706.10.00 | - Có tuổi trên 250 năm | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "| 9706.90.00 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục B",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+        "| 9706.90.00 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "B",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+      "noi_dung": [
         "DÀNH CHO ÔT-XTRÂY-LIA",
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
@@ -20025,9 +20080,14 @@
         "| 1806.90.10 | - - Kẹo sô cô la ở dạng viên (tablets) hoặc viên ngậm (pastilles) | 11,7 | 10,4 | 9,1 | 7,8 | 6,5 | 5,2 |",
         "| 1806.90.30 | - - Các chế phẩm thực phẩm từ bột, bột thô, tinh bột hoặc chiết xuất malt, có chứa từ 40% trở lên nhưng không quá 50% tính theo khối lượng là ca cao đã khử toàn bộ chất béo | 22,5 | 20 | 17,5 | 15 | 12,5 | 10 |",
         "| 1806.90.40 | - - Các chế phẩm thực phẩm làm từ sản phẩm thuộc các nhóm từ 04.01 đến 04.04, có chứa từ 5% trở lên nhưng không quá 10% tính theo khối lượng là ca cao đã khử toàn bộ chất béo, được chế biến đặc biệt cho trẻ sơ sinh hoặc trẻ nhỏ, chưa đóng gói để bán lẻ | 22,5 | 20 | 17,5 | 15 | 12,5 | 10 |",
-        "| 1806.90.90 | - - Loại khác | 18 | 16 | 14 | 12 | 10 | 8 |",
-        "Phụ lục B",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+        "| 1806.90.90 | - - Loại khác | 18 | 16 | 14 | 12 | 10 | 8 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "B",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+      "noi_dung": [
         "DÀNH CHO ÔT-XTRÂY-LIA",
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
@@ -22101,9 +22161,14 @@
         "| 3105.51.00 | - - Chứa nitrat và phosphat | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 3105.59.00 | - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 3105.60.00 | - Phân khoáng hoặc phân hóa học có chứa hai nguyên tố cấu thành phân bón là phospho và kali | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "| 3105.90.00 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục B",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+        "| 3105.90.00 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "B",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+      "noi_dung": [
         "DÀNH CHO ÔT-XTRÂY-LIA",
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
@@ -24237,9 +24302,14 @@
         "| 4503.90.00 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 45.04 | Lie kết dính (có hoặc không có chất gắn) và các sản phẩm bằng lie kết dính |  |  |  |  |  |  |",
         "| 4504.10.00 | - Dạng khối, tấm, lá và dải; tấm lát ở mọi hình dạng; dạng hình trụ đặc, kể cả dạng đĩa | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "| 4504.90.00 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục B",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+        "| 4504.90.00 | - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "B",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+      "noi_dung": [
         "DÀNH CHO ÔT-XTRÂY-LIA",
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
@@ -26404,9 +26474,14 @@
         "| 6217.10 | - Phụ kiện may mặc: |  |  |  |  |  |  |",
         "| 6217.10.10 | - - Đai Ju đô | 20 | 20 | 20 | 20 | 20 | 20 |",
         "| 6217.10.90 | - - Loại khác | 20 | 20 | 20 | 20 | 20 | 20 |",
-        "| 6217.90.00 | - Các chi tiết | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục B",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+        "| 6217.90.00 | - Các chi tiết | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "B",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+      "noi_dung": [
         "DÀNH CHO ÔT-XTRÂY-LIA",
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
@@ -28537,9 +28612,14 @@
         "| 7616.99.60 | - - - Máng và chén để hứng mủ cao su | 18 | 16 | 14 | 12 | 10 | 8 |",
         "| 7616.99.70 | - - - Hộp đựng thuốc lá điếu | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 7616.99.80 | - - - Sản phẩm dạng lưới được tạo hình bằng phương pháp đột dập và kéo giãn thành lưới | 13,5 | 12 | 10,5 | 9 | 7,5 | 6 |",
-        "| 7616.99.90 | - - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục B",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+        "| 7616.99.90 | - - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "B",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+      "noi_dung": [
         "DÀNH CHO ÔT-XTRÂY-LIA",
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
@@ -30599,9 +30679,14 @@
         "| 8479.90 | - Bộ phận: |  |  |  |  |  |  |",
         "| 8479.90.10 | - - Của hàng hóa thuộc phân nhóm 8479.89.10 | 0 | 0 | 0 | 0 | 0 | 0 |",
         "| 8479.90.50 | - - Của hàng hóa thuộc phân nhóm 8479.89.50 | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "| 8479.90.90 | - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |",
-        "Phụ lục B",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+        "| 8479.90.90 | - - Loại khác | 0 | 0 | 0 | 0 | 0 | 0 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "B",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+      "noi_dung": [
         "DÀNH CHO ÔT-XTRÂY-LIA",
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",
@@ -32425,9 +32510,14 @@
         "| 8702.90.71 | - - - - Khối lượng toàn bộ theo thiết kế không quá 24 tấn | 70 | 70 | 70 | 70 | 70 | 70 |",
         "| 8702.90.79 | - - - - Loại khác | 70 | 70 | 70 | 70 | 70 | 70 |",
         "| 8702.90.80 | - - - Loại khác, có khối lượng toàn bộ theo thiết kế trên 24 tấn | 70 | 70 | 70 | 70 | 70 | 70 |",
-        "| 8702.90.90 | - - - Loại khác | 70 | 70 | 70 | 70 | 70 | 70 |",
-        "Phụ lục B",
-        "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+        "| 8702.90.90 | - - - Loại khác | 70 | 70 | 70 | 70 | 70 | 70 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "B",
+      "tieu_de": "BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI ĐẶC BIỆT",
+      "noi_dung": [
         "DÀNH CHO ÔT-XTRÂY-LIA",
         "(Kèm theo Nghị định số 129/2022/NĐ-CP",
         "ngày 30 tháng 12 năm 2022 của Chính phủ)",

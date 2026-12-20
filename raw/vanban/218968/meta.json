@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218968",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218968&classid=1",
+  "fetched_at": "2026-12-19T18:39:29.489521887Z",
+  "page_sha256": "f4516f21f00ee32da3796ac81aa28317aa6d7363ddb0e7ae2c55eeca53444bbd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/07/2026",
+    "Ngày hiệu lực": "05/09/2026",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "105/2026/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 87/2019/TT- BТC ngày 19 tháng 12 năm 2019 của Bộ trưởng Bộ Tài chính hướng dẫn thực hiện xử phạt vi phạm hành chính trong lĩnh vực kho bạc nhà nước"
+  },
+  "files": [
+    {
+      "name": "105-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/105-btc.signed.pdf",
+      "path": "raw/vanban/218968/105-btc.signed.pdf",
+      "sha256": "16813d9cb849408a00eeeeb6791452dc63b68df7e508d5cfb3c99803ea5a122a",
+      "bytes": 805549,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -112,7 +112,12 @@
         "a) Chịu trách nhiệm về nội dung quyết định phê duyệt Phương án tạm sử dụng rừng và điều chỉnh Phương án tạm sử dụng rừng; kiểm tra việc thực hiện tạm sử dụng rừng của tổ chức, chủ đầu tư dự án; chịu trách nhiệm nếu vi phạm các điều kiện phê duyệt, điều chỉnh phương án tạm sử dụng rừng, nếu để xảy ra chặt, phá, mất rừng, khai thác, vận chuyển gỗ và lâm sản trái quy định của pháp luật, làm thay đổi cấu trúc cảnh quan tự nhiên của hệ sinh thái rừng do triển khai Phương án tạm sử dụng rừng; định kỳ trước ngày 31 tháng 12 hằng năm báo cáo kết quả tạm sử dụng rừng về Bộ Nông nghiệp và Phát triển nông thôn.",
         "b) Chỉ đạo cơ quan lâm nghiệp trên địa bàn tỉnh hướng dẫn, kiểm tra chủ đầu tư, chủ rừng trong quá trình triển khai Phương án tạm sử dụng rừng được phê duyệt, kiểm tra việc trồng lại rừng, đánh giá, nghiệm thu kết quả trồng lại rừng sau tạm sử dụng rừng.",
         "4. Chủ đầu tư dự án lưới điện: Chỉ được tác động vào rừng để triển khai xây dựng các công trình tạm phục vụ thi công dự án lưới điện sau khi Phương án tạm sử dụng rừng được cấp có thẩm quyền phê duyệt; thực hiện đúng Phương án tạm sử dụng rừng được cấp có thẩm quyền phê duyệt; chịu trách nhiệm nếu để xảy ra mất rừng, chặt phá rừng, hủy hoại hệ sinh thái, môi trường trong quá trình thi công các công trình tạm.",
-        "5. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -261,5 +266,12 @@
       "id": "congbao-25345"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "227/2025/NĐ-CP",
+      "id": "congbao-45831"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

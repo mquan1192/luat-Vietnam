@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23946",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-2017-qd-ttg-23946.htm",
+  "fetched_at": "2026-12-19T17:53:19.847929789Z",
+  "page_sha256": "35bbd75b2d3f17aa32012ab4785a0e883ad290c7155e6db126399e37c21a8529",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/06/2017",
+    "Ngày hiệu lực": "20/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "19/2017/QĐ-TTg",
+    "Trích yếu": "ban hành cơ chế tài chính áp dụng thí điểm đối với các chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi ngành y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-23944.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2017-06-14",
+  "files": [
+    {
+      "name": "2017_441 + 442_19-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvtnmeq8_E7q6ObZtPh6SDRD1X2YymiCGXsP25rskKAIK9tHnOYEOeYljSaNeVF9oMttEfJlMVl3kn3_f-kpLOw~~&file_name=2017_441+%2b+442_19-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_441 + 442_19-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvtnmeq8_E7q6ObZtPh6SDbcz2ATNnGukIhhLrvm5QbZCEFbIl799Eg5BpfCNC9ra93-MTofXBPdYvWX2d_wqgA~~&file_name=2017_441+%2b+442_19-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/23946/2017_441---442_19-2017-QĐ-TTg.doc",
+      "sha256": "5e5762825aeb6477656cf1a8c55fafd47b4f79b68718486cc14d9864119beecd",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

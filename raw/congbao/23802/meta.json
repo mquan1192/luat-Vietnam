@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23802",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-15-2017-qd-ttg-23802.htm",
+  "fetched_at": "2026-12-19T17:52:01.680046434Z",
+  "page_sha256": "20e52211478899bf2c1d54217d4c2355cd5697eacb3a1534cae54be8d8d6bed6",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "15/2017/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-23800.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2017-05-29",
+  "files": [
+    {
+      "name": "2017_381 + 382_15-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU6kGG3KPOzMZrgn6WOFArkKY38_zBTHQIRV3Y6--Ph9sasmW8fPrmpawKidmhNawkAz2hQ-okiPWgVy5bk8p8Q~~&file_name=2017_381+%2b+382_15-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_381 + 382_15-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU6kGG3KPOzMZrgn6WOFArgOl35zXBz1V8Fe7qTgeNndHx1ADoQfvw4Wp_kDVo8ODd97OkYY3LBc3G7ruFzUn6g~~&file_name=2017_381+%2b+382_15-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/23802/2017_381---382_15-2017-QĐ-TTg.doc",
+      "sha256": "e9f042de618fa52458b615913cebdfac22f2e0b44de49b8fb0d11b1acc60bbec",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

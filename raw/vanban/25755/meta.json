@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "25755",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25755&classid=1",
+  "fetched_at": "2026-12-20T00:17:08.164642786Z",
+  "page_sha256": "b0484e40a4efb058477aadf051f9fa1b7c0e5dcdbcb298aca0cfe4c952513656",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "82/2007/NĐ-CP",
+    "Trích yếu": "Quy định cung cấp thông tin phục vụ xây dựng và điều hành chính sách tiền tệ quốc gia"
+  },
+  "files": [
+    {
+      "name": "26534_nd82cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/26534_nd82cp.doc",
+      "path": "raw/vanban/25755/26534_nd82cp.doc",
+      "sha256": "79ad658ba37aa55a92982bca62ed6ae8c59c15c6aa24d48e647b532d12224832",
+      "bytes": 609792,
+      "content_type": "application/msword"
+    }
+  ]
+}

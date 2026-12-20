@@ -1237,7 +1237,12 @@
         "a) Chương II về điều kiện đầu tư kinh doanh trong lĩnh vực tài nguyên nước tại Nghị định số 60/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định một số điều kiện đầu tư, kinh doanh trong lĩnh vực tài nguyên môi trường;",
         "b) Các khoản 1, 2, 3, 4, 5, 6, 7 và 8 Điều 7 Nghị định số 136/2018/NĐ-CP ngày 05 tháng 10 năm 2018 của Chính phủ sửa đổi một số điều của các Nghị định liên quan đến điều kiện đầu tư kinh doanh trong lĩnh vực tài nguyên môi trường;",
         "c) Khoản 1 và khoản 2 Điều 2 (nội dung về tài nguyên nước) Nghị định số 22/2023/NĐ-CP ngày 12 tháng 5 năm 2023 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định liên quan đến hoạt động kinh doanh trong lĩnh vực tài nguyên và môi trường.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -3953,6 +3958,43 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2018/NĐ-CP",
+      "id": "congbao-27417"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "60/2016/NĐ-CP",
+      "id": "congbao-20018"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2023/NĐ-CP",
+      "id": "congbao-38878"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "22/2023/NĐ-CP",
+      "id": "congbao-39311"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2021/NĐ-CP",
+      "id": "congbao-33561"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2015/NĐ-CP",
+      "id": "congbao-13043"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2017/NĐ-CP",
+      "id": "congbao-24293"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

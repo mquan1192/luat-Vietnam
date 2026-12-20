@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35576",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35576&classid=1",
+  "fetched_at": "2026-12-20T00:14:28.617600398Z",
+  "page_sha256": "f829d48050592e760f85162541ad55c3e0946a0054b2331761ad006be2cea388",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Chưa được phân loại",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "40/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 vàkế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Tiền Giang"
+  },
+  "files": [
+    {
+      "name": "37015_40cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37015_40cp.doc",
+      "path": "raw/vanban/35576/37015_40cp.doc",
+      "sha256": "7eb32e020ca751100008bffbfc4c0629705f0a4dd84a117d3d1bd9eb980a56c1",
+      "bytes": 437760,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73437",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73437&classid=1",
+  "fetched_at": "2026-12-20T00:07:25.178823122Z",
+  "page_sha256": "3adb596f59ac6001a21d2d0682134a9a5441f1ef53d7c3120d1ae74758093815",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "85/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc huyện Đông Hải, huyện Hồng Dân, tỉnh Bạc Liêu"
+  },
+  "files": [
+    {
+      "name": "75496_nd85cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75496_nd85cp.doc",
+      "path": "raw/vanban/73437/75496_nd85cp.doc",
+      "sha256": "7788998b59105acc89f4a0ec6cc5bbaed69fb9cb56c345f1bbcb313ded83fab1",
+      "bytes": 36864,
+      "content_type": "application/msword"
+    }
+  ]
+}

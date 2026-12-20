@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "28075",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=28075&classid=1",
+  "fetched_at": "2026-12-20T00:16:06.039196712Z",
+  "page_sha256": "45967c49a4e9b1c32bbab7dad44712e6ae9a2ce344bd719e53cc73102336db9e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "102/2007/NĐ-CP",
+    "Trích yếu": "Quy định thời hạn không được kinh doanh trong lĩnh vực có trách nhiệm quản lý đối với những người là cán bộ, công chức, viên chức sau khi thôi giữ chức vụ"
+  },
+  "files": [
+    {
+      "name": "29014_nd102cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/29014_nd102cp.doc",
+      "path": "raw/vanban/28075/29014_nd102cp.doc",
+      "sha256": "ea821ae893bd012ebadccea330be329a8fdff71940adfccef76d113e27b1b58a",
+      "bytes": 61952,
+      "content_type": "application/msword"
+    }
+  ]
+}

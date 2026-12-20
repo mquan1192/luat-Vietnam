@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220526",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220526&classid=1",
+  "fetched_at": "2026-12-19T16:38:30.355579395Z",
+  "page_sha256": "864050070deb7e299ea46711b189997fb6706965071955692bf6b557786e6ab4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/2026",
+    "Ngày hiệu lực": "16/01/2027",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "216/2026/TT-BQP",
+    "Trích yếu": "Quy định quản lý, sử dụng thiết bị phát tín hiệu của xe quân sự được quyền ưu tiên thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "216-tt-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/216-tt-bqp.signed.pdf",
+      "path": "raw/vanban/220526/216-tt-bqp.signed.pdf",
+      "sha256": "7265a28df7e41a555060d50934af315e5e0a8e7473b58e2b5cc9ee8de58b59d6",
+      "bytes": 715026,
+      "content_type": "application/pdf"
+    }
+  ]
+}

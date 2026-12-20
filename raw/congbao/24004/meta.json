@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24004",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-06-2017-qd-ktnn-24004.htm",
+  "fetched_at": "2026-12-19T17:53:09.997461531Z",
+  "page_sha256": "5b8fd9f1ce4cc3e8a8b8c70939ec712d1d7d69e3a36e318bfe1bfb7259ca88a3",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/06/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "06/2017/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán ngân sách địa phương của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-24001.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2017-06-21",
+  "files": [
+    {
+      "name": "2017_457 + 458_06-2017-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzR0uvf8BnMoG-ORHFYMoObWwFjkJZhNrATcMU-M-nk4snz3En1fZSrKncAwrx9aHXWrhOysOGyOpxBkXWDV1Cg~~&file_name=2017_457+%2b+458_06-2017-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2017_457 + 458_06-2017-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzR0uvf8BnMoG-ORHFYMoOdaj1AYqlt4acYYa38xS8fa_jlXD3waE9idKa0sFAL5FGhLdTE6_R8MHcAM2jIinVA~~&file_name=2017_457+%2b+458_06-2017-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/24004/2017_457---458_06-2017-QĐ-KTNN.doc",
+      "sha256": "5c87d9071bf1e0b61463f610a1a3331bef681c9fcbd02a794928cf62613f2715",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

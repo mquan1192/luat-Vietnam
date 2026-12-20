@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92149",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92149&classid=1",
+  "fetched_at": "2026-12-20T00:00:24.076367928Z",
+  "page_sha256": "7a059628265bb39d081e641c6f76c9fac39f0cd9d2fa0669a0fde874616425c6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "110/2009/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực phòng, chống bạo lực gia đình"
+  },
+  "files": [
+    {
+      "name": "96195_nd110cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96195_nd110cp.doc",
+      "path": "raw/vanban/92149/96195_nd110cp.doc",
+      "sha256": "0d2b79d811e79b9fec7551e08d2fbd1ed7ba8eb1b54633bff5b27ecb0a6b2072",
+      "bytes": 121856,
+      "content_type": "application/msword"
+    }
+  ]
+}

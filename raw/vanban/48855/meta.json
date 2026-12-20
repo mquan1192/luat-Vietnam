@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "48855",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=48855&classid=1",
+  "fetched_at": "2026-12-20T00:11:53.091336415Z",
+  "page_sha256": "2e1d18707c637fa3c2dd5f216cbadc020a0c32991a5f979410ebec9086a030e2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "174/2007/NĐ-CP",
+    "Trích yếu": "Về phí bảo vệ môi trường đối với chất thải rắn"
+  },
+  "files": [
+    {
+      "name": "50514_nd174cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/50514_nd174cp.doc",
+      "path": "raw/vanban/48855/50514_nd174cp.doc",
+      "sha256": "507d9124850907116919e0c2ad1e65991b875856a51ae751244e4a38789bef76",
+      "bytes": 60416,
+      "content_type": "application/msword"
+    }
+  ]
+}

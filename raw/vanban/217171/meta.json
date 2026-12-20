@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "217171",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217171&classid=1",
+  "fetched_at": "2026-12-19T18:38:18.016285063Z",
+  "page_sha256": "df20cdbb4b4e393c666f7ddbff9e56686efe252fb1f094c0b65c1c4cf82807e1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/03/2026",
+    "Ngày hiệu lực": "10/03/2026",
+    "Người ký": "Phùng Đức Tiến",
+    "Số, ký hiệu": "17/2026/TT-BNNMT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 25/2018/TT-BNNPTNT ngày 15 tháng 11 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn hướng dẫn về đánh giá rủi ro, cấp phép thủy sản sống nhập khẩu đã được sửa đổi, bổ sung bởi Thông tư số 01/2022/TT-BNNPTNT ngày 18 tháng 01 năm 2022 sửa đổi, bổ sung một số thông tư trong lĩnh vực thủy sản"
+  },
+  "files": [
+    {
+      "name": "17-bnnmt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/17-bnnmt.pdf",
+      "path": "raw/vanban/217171/17-bnnmt.pdf",
+      "sha256": "50d9be88527ced6b0c2210906526022acb6c86979e7c6cb58bbead2d9facbad7",
+      "bytes": 1347847,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "17-bnnmt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/17-bnnmt-kem.pdf",
+      "path": "raw/vanban/217171/17-bnnmt-kem.pdf",
+      "sha256": "78310ca5ee290828758c1a340f36edc102c05197c8a09b8b85214c3a9b7ec322",
+      "bytes": 1798139,
+      "content_type": "application/pdf"
+    }
+  ]
+}

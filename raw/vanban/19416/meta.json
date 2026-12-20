@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19416",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19416&classid=1",
+  "fetched_at": "2026-12-20T00:20:46.770628523Z",
+  "page_sha256": "57309805107fddf9a351e391d680e3c00a3375146f10c54f4e2689f1a164a03f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "02/2007/NĐ-CP",
+    "Trích yếu": "Về kiểm dịch thực vật"
+  },
+  "files": [
+    {
+      "name": "19955_nd2cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19955_nd2cp.doc",
+      "path": "raw/vanban/19416/19955_nd2cp.doc",
+      "sha256": "e4b5b6165f5024dee7a0a1d3cf0d1db7accdb4e724917793b16b79a240b70716",
+      "bytes": 121856,
+      "content_type": "application/msword"
+    }
+  ]
+}

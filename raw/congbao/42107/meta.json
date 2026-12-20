@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42107",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2024-qd-ttg-42107.htm",
+  "fetched_at": "2026-12-19T17:33:33.713016702Z",
+  "page_sha256": "a376de2aa4390d917c08d3c0734a5577d6a7afdc8b388ffe1288973c00d32c9d",
+  "attrs": {
+    "Công báo": "763 + 764",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/06/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "07/2024/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/763-764-42106.htm",
+  "cong_bao_title": "Công báo số 763 + 764 ngày 2024-07-03",
+  "files": [
+    {
+      "name": "2024_763 + 764_07-2024-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdSGuYJqxwBp049LuWhFcY6rfFMvS6q8XeFtKia2QzBDueypJG2zLcfWD_C_bw5GyyzfwIRSaKliD3Zbi1DShAA~~&file_name=2024_763+%2b+764_07-2024-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2024_763 + 764_07-2024-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdSGuYJqxwBp049LuWhFcY4cyscEt0tIeKaV6trbiS3aTZsXL4lo_k-HKQTakfmQysMgcGgNvdGuDJx9PyMmw9A~~&file_name=2024_763+%2b+764_07-2024-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/42107/2024_763---764_07-2024-QĐ-TTg.doc",
+      "sha256": "0647efdd5529803a82ce1b6e2b2946261142a5f365e624cea3f248ba7b18c94f",
+      "bytes": 81920,
+      "content_type": "application/msword"
+    }
+  ]
+}

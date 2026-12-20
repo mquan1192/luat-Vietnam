@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "183130",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=183130&classid=1",
+  "fetched_at": "2026-12-19T18:29:00.332162506Z",
+  "page_sha256": "70958c3c7371dd84399b547030cc68e3696ef95095c9cb4721da534465e58757",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động, Thương binh và Xã hội, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "Huỳnh Quang Hải, Huỳnh Văn Tí, Nguyễn Thành Cung",
+    "Số, ký hiệu": "138/2015/TTLT-BQP-BLĐTBXH-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 49/2015/QĐ-TTg ngày 14 tháng 10 năm 2015 của Thủ tướng Chính phủ về một số chế độ, chính sách đối với dân công hỏa tuyến tham gia kháng chiến chống Pháp, chống Mỹ, chiến tranh bảo vệ Tổ quốc và làm nhiệm vụ quốc tế"
+  },
+  "files": [
+    {
+      "name": "138-ttlt-bldtbxh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/138-ttlt-bldtbxh.signed.pdf",
+      "path": "raw/vanban/183130/138-ttlt-bldtbxh.signed.pdf",
+      "sha256": "ab57be78d13b06c2c091d5256710c04daa0bef1c73709c093d0ab87eb11fc7b3",
+      "bytes": 1039401,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -110,7 +110,12 @@
       "so": "6",
       "tieu_de": "Điều khoản chuyển tiếp",
       "noi_dung": [
-        "Các nhiệm vụ đang tổ chức triển khai chưa được cấp có thẩm quyền theo quy định tại Luật Dự trữ quốc gia, Luật số 56/2024/QH15 và Nghị định số 94/2013/NĐ-CP ngày 21 tháng 8 năm 2013 của Chính phủ quyết định trước thời điểm Nghị định này có hiệu lực thì thực hiện phân quyền, phân cấp theo quy định của Nghị định này./.",
+        "Các nhiệm vụ đang tổ chức triển khai chưa được cấp có thẩm quyền theo quy định tại Luật Dự trữ quốc gia, Luật số 56/2024/QH15 và Nghị định số 94/2013/NĐ-CP ngày 21 tháng 8 năm 2013 của Chính phủ quyết định trước thời điểm Nghị định này có hiệu lực thì thực hiện phân quyền, phân cấp theo quy định của Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     }
@@ -119,5 +124,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "345/2026/NĐ-CP",
+      "id": "congbao-470393"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

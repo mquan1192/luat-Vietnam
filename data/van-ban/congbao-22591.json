@@ -382,11 +382,19 @@
         "Điều 75 Luật đầu tư công;",
         "c) Dự toán ngân sách địa phương và phân bổ ngân sách địa phương theo quy định tại khoản 2 Điều 48 Luật ngân sách nhà nước hoặc lập dự toán điều chỉnh ngân sách nhà nước theo quy định tại khoản 1, khoản 3, khoản 4, khoản 5 Điều 52 Luật ngân sách nhà nước.",
         "2. Trong trường hợp quyết toán ngân sách địa phương hàng năm chưa được Hội đồng nhân dân phê chuẩn, Ủy ban nhân dân tiếp tục làm rõ những vấn đề Hội đồng nhân dân yêu cầu theo quy định tại khoản 6 Điều 69 Luật ngân sách nhà nước.",
-        "3. Việc lập lại, điều chỉnh, thẩm tra, trình Thường trực Hội đồng nhân dân, Hội đồng nhân dân quyết định kế hoạch tài chính 05 năm địa phương, kế hoạch đầu tư công trung hạn 05 năm địa phương, dự toán ngân sách địa phương, phân bổ ngân sách địa phương năm sau, phê chuẩn quyết toán ngân sách địa phương trong các trường hợp nêu trên được thực hiện theo Quy chế này./.",
-        "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục HỆ THỐNG BIỂU MẪU (Kèm theo Nghị định số 31/2017/NĐ-CP ngày 23 tháng 3 năm 2017 của Chính phủ)"
+        "3. Việc lập lại, điều chỉnh, thẩm tra, trình Thường trực Hội đồng nhân dân, Hội đồng nhân dân quyết định kế hoạch tài chính 05 năm địa phương, kế hoạch đầu tư công trung hạn 05 năm địa phương, dự toán ngân sách địa phương, phân bổ ngân sách địa phương năm sau, phê chuẩn quyết toán ngân sách địa phương trong các trường hợp nêu trên được thực hiện theo Quy chế này./."
       ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "HỆ THỐNG BIỂU MẪU (Kèm theo Nghị định số 31/2017/NĐ-CP ngày 23 tháng 3 năm 2017 của Chính phủ)"
     },
     {
       "kind": "phan",
@@ -1738,7 +1746,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "73/2003/NĐ-CP",
       "id": "vanban-11994"
     }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "53798",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=53798&classid=1",
+  "fetched_at": "2026-12-20T00:11:16.238263520Z",
+  "page_sha256": "731a331d29705d5fd5b56b425f437a67da564ff8fcddbd410203602fcd3e4e86",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "187/2007/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông"
+  },
+  "files": [
+    {
+      "name": "55597_nd187cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/55597_nd187cp.doc",
+      "path": "raw/vanban/53798/55597_nd187cp.doc",
+      "sha256": "965678f104455d2cd7e3f7cfb80ca30e6881ed0cc968261d70e3ecb7163c6922",
+      "bytes": 86016,
+      "content_type": "application/msword"
+    }
+  ]
+}

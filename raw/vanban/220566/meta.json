@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "220566",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220566&classid=1",
+  "fetched_at": "2026-12-19T16:37:18.340424873Z",
+  "page_sha256": "544d2724531b5d908e476228b7865f4869ea26be6b88c13b213d251200ee0e49",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Bùi Xuân Dũng",
+    "Số, ký hiệu": "87/2026/TT-BXD",
+    "Trích yếu": "Ban hành Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới"
+  },
+  "files": [
+    {
+      "name": "87-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/87-bxd.signed.pdf",
+      "path": "raw/vanban/220566/87-bxd.signed.pdf",
+      "sha256": "f237b46313c3d1bdf312c2cb4029ac6e4ab778daa016d6c0804cda099080299f",
+      "bytes": 511545,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "87-bxd-pl1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/87-bxd-pl1.pdf",
+      "path": "raw/vanban/220566/87-bxd-pl1.pdf",
+      "sha256": "bd3e286e2cf0df94c975e3f314ced9db2ce1cd592cf50fe61f739bd1dcbcd5a1",
+      "bytes": 242550,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "87-bxd-pl2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/87-bxd-pl2.pdf",
+      "path": "raw/vanban/220566/87-bxd-pl2.pdf",
+      "sha256": "bd3705363d1ec0a8762e38df4ca3d25334d28447feaa6e9e3396063c54355eae",
+      "bytes": 244288,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "45135",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=45135&classid=1",
+  "fetched_at": "2026-12-20T00:12:47.944074754Z",
+  "page_sha256": "26821a6f744a0f77c52026dfa64ffc3dc4c0615af087ce5bbaabef533e9f34c6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "159/2007/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản"
+  },
+  "files": [
+    {
+      "name": "46794_nd159cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/46794_nd159cp.doc",
+      "path": "raw/vanban/45135/46794_nd159cp.doc",
+      "sha256": "357c15ece6bfcf74a57fa0145a013388eec1d1add480ab6ad9fff9f2522b50ed",
+      "bytes": 254464,
+      "content_type": "application/msword"
+    }
+  ]
+}

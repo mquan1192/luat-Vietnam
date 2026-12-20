@@ -77,7 +77,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ Ngoại giao, Bộ Nội vụ, Bộ Tài chính và Bộ Lao động - Thương binh và Xã hội chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Thủ trưởng cơ quan Việt Nam ở nước ngoài chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Thủ trưởng cơ quan Việt Nam ở nước ngoài chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -92,6 +97,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "157/2005/NĐ-CP",
       "id": "vanban-15090"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "131/2007/NĐ-CP",
+      "id": "vanban-35615"
     }
   ],
   "bi_tac_dong": [

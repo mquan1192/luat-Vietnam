@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80837",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80837&classid=1",
+  "fetched_at": "2026-12-20T00:05:27.445356767Z",
+  "page_sha256": "19446d0cec63a0d290c5b46abc7f69f1e9b07c3002f4f75ad331c7f9a913aafd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/11/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "118/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "83236_nd118cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/83236_nd118cp.doc",
+      "path": "raw/vanban/80837/83236_nd118cp.doc",
+      "sha256": "1c28f575277bcce794eda1fb236ea213a11f81365da711d8681b9da326926043",
+      "bytes": 132608,
+      "content_type": "application/msword"
+    }
+  ]
+}

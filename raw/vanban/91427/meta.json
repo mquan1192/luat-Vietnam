@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91427",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91427&classid=1",
+  "fetched_at": "2026-12-20T00:00:47.576014583Z",
+  "page_sha256": "ad0166cb134e3e698d898fa7f90bf3554f16c8efed21f0f65754b5b391f57908",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "101/2009/NĐ-CP",
+    "Trích yếu": "Thí điểm thành lập, tổ chức, hoạt động và quản lý tập đoàn kinh tế nhà nước"
+  },
+  "files": [
+    {
+      "name": "95205_nd101cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95205_nd101cp.doc",
+      "path": "raw/vanban/91427/95205_nd101cp.doc",
+      "sha256": "09e51b3f2ee48eb557a4665f2b9034c9bb062e6992e0b22eeec6625313b8cb1c",
+      "bytes": 357376,
+      "content_type": "application/msword"
+    }
+  ]
+}

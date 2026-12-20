@@ -1800,5 +1800,7 @@ _26/VBHN-VPQH · Chương VII_
 
 Chính phủ quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 26/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

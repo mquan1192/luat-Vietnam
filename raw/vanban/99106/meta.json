@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "99106",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=99106&classid=1",
+  "fetched_at": "2026-12-19T17:59:20.120346083Z",
+  "page_sha256": "5d27b7cc2c2458752bf328b12043cd3bc868b9ffc9fa1121848e0d065ae0d0b6",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Đính chính",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/02/2011",
+    "Người ký": "Trần Văn Tuấn",
+    "Số, ký hiệu": "260/ĐC-TTG",
+    "Trích yếu": "Chỉ thị số 192/CT-TTg ngày 30 tháng 01 năm 2011 của Thủ tướng Chính phủ về việc tổ chức cuộc bầu cử đại biểu Quốc hội khóa XIII và bầu cử đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2011 - 2016"
+  },
+  "files": [
+    {
+      "name": "104543_dc-cp260ttg.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2011/02/104543_dc-cp260ttg.pdf",
+      "path": "raw/vanban/99106/104543_dc-cp260ttg.pdf",
+      "sha256": "eb3dbe0c17e59fb3b761823529a7beb885cd135b7be8045d3eecd4964339c924",
+      "bytes": 53581,
+      "content_type": "application/pdf"
+    }
+  ]
+}

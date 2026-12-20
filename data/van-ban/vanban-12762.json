@@ -593,7 +593,12 @@
       "so": "41",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các quy định trước đây trái với Nghị định này đều bãi bỏ ./.",
+        "Các quy định trước đây trái với Nghị định này đều bãi bỏ ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -621,6 +626,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
@@ -631,6 +642,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "16/2011/NĐ-CP",
       "id": "congbao-8123"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2009/NĐ-CP",
+      "id": "vanban-88023"
     }
   ]
 }

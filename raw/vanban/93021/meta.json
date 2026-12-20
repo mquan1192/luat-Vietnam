@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93021",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93021&classid=1",
+  "fetched_at": "2026-12-19T23:59:42.582554240Z",
+  "page_sha256": "6f708d1cd544d72e577d13359b852d25e3a33eadf2681cc3a31a5927cc7f06e8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "07/2010/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Năng lượng nguyên tử"
+  },
+  "files": [
+    {
+      "name": "98299_nd7cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/98299_nd7cp.doc",
+      "path": "raw/vanban/93021/98299_nd7cp.doc",
+      "sha256": "5e4a21bdedf424781001e0a98d1f5d06ea118addbb98c5c4f280a42ed3f15fab",
+      "bytes": 106496,
+      "content_type": "application/msword"
+    }
+  ]
+}

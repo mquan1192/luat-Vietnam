@@ -661,7 +661,12 @@
       "so": "43",
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -676,7 +681,19 @@
       "loai": "huong_dan",
       "so_ky_hieu": "60/2005/QH11",
       "id": "vanban-29656"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "139/2007/NĐ-CP",
+      "id": "vanban-38795"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2015/NĐ-CP",
+      "id": "congbao-17833"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

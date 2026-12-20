@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "53715",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=53715&classid=1",
+  "fetched_at": "2026-12-20T00:10:57.831124681Z",
+  "page_sha256": "6ba8da1f2be7a57d86bd6d06156d04f9300797b596f7a371b18f9232a4197b30",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "55514_nd1cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/55514_nd1cp.doc",
+      "path": "raw/vanban/53715/55514_nd1cp.doc",
+      "sha256": "795f46ebabcb6ecb1544c70f3cb30b9d74503b8dd8df24ae10fd19cf305a9040",
+      "bytes": 129024,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20836",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20836&classid=1",
+  "fetched_at": "2026-12-20T00:19:16.213585326Z",
+  "page_sha256": "e503fe87ff3009fdbd623a893343465b5c4d9e4381202736a38decccbecdc5c7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "29/2007/NĐ-CP",
+    "Trích yếu": "Về quản lý kiến trúc đô thị"
+  },
+  "files": [
+    {
+      "name": "21455_nd29cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21455_nd29cp.doc",
+      "path": "raw/vanban/20836/21455_nd29cp.doc",
+      "sha256": "99e63aa14046e8a97e82d439ffb36b591cc7d48f423320be756221f1fce49f28",
+      "bytes": 197120,
+      "content_type": "application/msword"
+    }
+  ]
+}

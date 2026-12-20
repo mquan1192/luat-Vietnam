@@ -1587,5 +1587,7 @@ b) Dự án luật, nghị quyết của Quốc hội, pháp lệnh, nghị quy�
 
 Nghị quyết của Hội đồng nhân dân, quyết định của Ủy ban nhân dân cấp xã được ban hành trước ngày Luật này có hiệu lực thi hành thì tiếp tục có hiệu lực cho đến khi có văn bản bãi bỏ hoặc bị bãi bỏ bằng văn bản của cơ quan, người có thẩm quyền./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 54/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 11 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

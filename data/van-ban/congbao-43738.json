@@ -2488,7 +2488,12 @@
         "3. Bãi bỏ một số điều, khoản của các Nghị định sau đây:",
         "a) Điều 12, Phụ lục VI, Phụ lục VII của Nghị định số 35/2023/NĐ-CP ngày 20 tháng 6 năm 2023 của Chính phủ về sửa đổi, bổ sung một số điều của các Nghị định thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng;",
         "b) Điểm b, điểm c khoản 3 Điều 111 Nghị định số 102/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -4290,9 +4295,29 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "102/2024/NĐ-CP",
+      "id": "congbao-42485"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2023/NĐ-CP",
+      "id": "congbao-39622"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "50/2014/QH13",
       "id": "congbao-6862"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2021/NĐ-CP",
+      "id": "congbao-33408"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "53/2017/NĐ-CP",
+      "id": "congbao-23778"
     }
   ],
   "bi_tac_dong": [

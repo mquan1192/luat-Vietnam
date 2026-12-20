@@ -80,7 +80,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 4 năm 2013.",
         "2. Nhà giáo, cán bộ quản lý giáo dục công tác ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, ngoài việc được hưởng các chính sách quy định tại Nghị định 61/2006/NĐ-CP và quy định tại Nghị định này còn được hưởng chính sách trợ cấp một lần khi chuyển công tác ra khỏi vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn hoặc nghỉ hưu và được thanh toán tiền tàu, xe trong thời gian làm việc tại vùng có điều kiện kiện kinh tế - xã hội đặc biệt khó khăn khi đi và về thăm gia đình theo quy định tại Điều 8, Điều 9 Nghị định 116/2010/NĐ-CP.",
-        "3. Nghị định này bãi bỏ Khoản 2 Điều 2, Khoản 3 Điều 9 và Điều 10 của Nghị định 61/2006/NĐ-CP./.",
+        "3. Nghị định này bãi bỏ Khoản 2 Điều 2, Khoản 3 Điều 9 và Điều 10 của Nghị định 61/2006/NĐ-CP./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -92,6 +97,11 @@
     "Tài chính, thuế, ngân hàng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "61/2006/NĐ-CP",
+      "id": "vanban-15321"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "61/2006/NĐ-CP",

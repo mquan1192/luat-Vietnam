@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212646",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212646&classid=1",
+  "fetched_at": "2026-12-19T18:05:03.904411364Z",
+  "page_sha256": "2e1360b05e7d023f8908bc830992f0a7b03b4733d97e43cffc0405c5027a4e8a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/01/2025",
+    "Ngày hiệu lực": "24/01/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "07/2025/TT-BTC",
+    "Trích yếu": "Thông tư hướng dẫn việc xác định nguồn kinh phí và việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện chính sách quy định tại Nghị định số 178/2024/NĐ-CP ngày 31 tháng 12 năm 2024 của Chính phủ về chính sách, chế độ đối với cán bộ, công chức, viên chức, người lao động và lực lượng vũ trang trong thực hiện sắp xếp tổ chức bộ máy của hệ thống chính trị"
+  },
+  "files": [
+    {
+      "name": "07-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/07-btc.pdf",
+      "path": "raw/vanban/212646/07-btc.pdf",
+      "sha256": "eb2d26450bf22cae9d39a387673a9494d2976d1b44ccd801c66f178ce9ea1770",
+      "bytes": 2678747,
+      "content_type": "application/pdf"
+    }
+  ]
+}

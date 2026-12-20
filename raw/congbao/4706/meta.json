@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4706",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2015-qd-ttg-4706.htm",
+  "fetched_at": "2026-12-19T18:00:09.418536417Z",
+  "page_sha256": "080cde4a982ab4beeded3906d1d429c8fed9a89fb6ba56cf04b16f3a401f87b7",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/01/2015",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/2015/QĐ-TTg",
+    "Trích yếu": "Quy đinh chế độ bồi dưỡng đi biển đối với Kiểm ngư viên, Thuyền viên tàu Kiểm ngư và người thực hiện nhiệm vụ Kiểm ngư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-4705.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2015-01-22",
+  "files": [
+    {
+      "name": "2015_131 + 132-02_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRayemTLGyalIpn5bsabF9DBh_IWSFxkch9EOw95ApGhJTh7T2FH6v5_ECV7hw1EtC&file_name=2015_131+%2b+132-02_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4706/2015_131---132-02_2015_QĐ-TTg.pdf",
+      "sha256": "6712d8ee6f2c335d7d5e984c70a6ad0c01dde57fbd1d0db9467d97abe4157fef",
+      "bytes": 276637,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

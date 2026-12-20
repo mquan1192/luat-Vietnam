@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219769",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219769&classid=1",
+  "fetched_at": "2026-12-19T16:50:09.842639439Z",
+  "page_sha256": "6404353c694ca1582fac96a1b040b55b16f58a5bda2b7bdef03dda62b399efe0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/09/2026",
+    "Ngày hiệu lực": "10/11/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "80/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định chi tiết một số nội dung và biện pháp tổ chức thực hiện chính sách học bổng đối với người học các ngành khoa học cơ bản, kỹ thuật then chốt và công nghệ chiến lược theo Nghị định số 179/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "80-2026-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/80-2026-bgddt.signed.pdf",
+      "path": "raw/vanban/219769/80-2026-bgddt.signed.pdf",
+      "sha256": "62404e331b95d77df846f6ee9b298c6b77289ac19aeaa2a3cf1e11fb8af00c65",
+      "bytes": 1722350,
+      "content_type": "application/pdf"
+    }
+  ]
+}

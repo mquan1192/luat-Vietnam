@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216736",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216736&classid=1",
+  "fetched_at": "2026-12-19T18:37:35.678973200Z",
+  "page_sha256": "a456a84971bbedfcead34ce315d8b8584d86cf31cb1cf154cd1507952dbae1a2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/01/2026",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Lê Hoài Trung",
+    "Số, ký hiệu": "01/2026/TT-BNG",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Thi đua, khen thưởng và Nghị định 152/2025/NĐ-CP ngày 14 tháng 6 năm 2025 của Chính phủ quy định về phân cấp, phân quyền trong lĩnh vực thi đua, khen thưởng đối với ngành Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "01-bng.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/01-bng.pdf",
+      "path": "raw/vanban/216736/01-bng.pdf",
+      "sha256": "5db42e8a703fcaba888d837fe82fc2ce0e3c977965160a76e2249924b858a61d",
+      "bytes": 1369605,
+      "content_type": "application/pdf"
+    }
+  ]
+}

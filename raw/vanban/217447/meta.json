@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217447",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217447&classid=1",
+  "fetched_at": "2026-12-19T18:00:11.734423280Z",
+  "page_sha256": "94389ac5c147e63182b973ebb04fc515467ca090f477b312b011f316d444f060",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Cao Huy",
+    "Số, ký hiệu": "5/2026/TT-BNV",
+    "Trích yếu": "Quy định giám định tư pháp trong lĩnh vực nội vụ"
+  },
+  "files": [
+    {
+      "name": "05-bnv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/05-bnv.pdf",
+      "path": "raw/vanban/217447/05-bnv.pdf",
+      "sha256": "f6ae12724c056f884b9ead95206e04da8174af04188da926c72ea1da093ac1c8",
+      "bytes": 1612827,
+      "content_type": "application/pdf"
+    }
+  ]
+}

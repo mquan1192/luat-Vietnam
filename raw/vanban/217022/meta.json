@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217022",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217022&classid=1",
+  "fetched_at": "2026-12-19T18:37:21.259951348Z",
+  "page_sha256": "76b3a535809ac0c7bae1c8233e3a66fbfc5d2622d4e0bf37e202144142be8a5a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/02/2026",
+    "Ngày hiệu lực": "29/03/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "13/2026/TT-BTC",
+    "Trích yếu": "Bãi bỏ Quyết định số 47/2006/QĐ-BTC ngày 13 tháng 9 năm 2006 của Bộ trưởng Bộ Tài chính về việc ban hành Quy chế quản lý và sử dụng tài chính Quỹ chăm sóc người cao tuối"
+  },
+  "files": [
+    {
+      "name": "13-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/13-btc.pdf",
+      "path": "raw/vanban/217022/13-btc.pdf",
+      "sha256": "9c3c7322dc119a1464e66df50f794b332fce08a50d2b998d01b6b9ac9b127c90",
+      "bytes": 529005,
+      "content_type": "application/pdf"
+    }
+  ]
+}

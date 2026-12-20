@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "33316",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=33316&classid=1",
+  "fetched_at": "2026-12-20T00:14:46.098714298Z",
+  "page_sha256": "56527a1c2783d68c342c5819f089500980b3fb4b109ab1e90e88b24dc797911c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "118/2007/NĐ-CP",
+    "Trích yếu": "Về việc giải thể thị trấn nông trường Cam Bố Hạ, huyện Lạng Giang; điều chỉnh địa giới hành chính xã Tân An để thành lập thị trấn Tân Dân, huyện Yên Dũng, tỉnh Bắc Giang"
+  },
+  "files": [
+    {
+      "name": "34695_nd118cp.htm",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/34695_nd118cp.htm",
+      "path": "raw/vanban/33316/34695_nd118cp.htm",
+      "sha256": "756a97ef3a2f4a52282f9732b277811fc13b32108ada43eab0d0f4ef85845b44",
+      "bytes": 14548,
+      "content_type": "text/html"
+    }
+  ]
+}

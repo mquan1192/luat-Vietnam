@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20005",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-25-2016-qd-ttg-20005.htm",
+  "fetched_at": "2026-12-19T17:57:09.085385520Z",
+  "page_sha256": "f8be96c60304ec324a86293dc138f0107fadab948756ffb526b09a74c33fc624",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/2016/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế quản lý hoạt động của Cảng quốc tế Cam Ranh - Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-20000.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "25_2016_QĐ-TTg(14477).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR87XMjSuXxzDsfd_j7yXpAvrysxE8ia4yb300sMIWxOkZI0FaMJTMX1Gv9eQR3rto&file_name=25_2016_Q%c4%90-TTg(14477).pdf",
+      "path": "raw/congbao/20005/25_2016_QĐ-TTg-14477-.pdf",
+      "sha256": "a479c6308c7189eb73fc344f7dd988962331aac6d978d4002739ed8602c7fe09",
+      "bytes": 527194,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

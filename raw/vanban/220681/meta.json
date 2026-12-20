@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220681",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220681&classid=1",
+  "fetched_at": "2026-12-19T16:36:03.539526242Z",
+  "page_sha256": "bdb5a1761dd161c6687e4be4aba1bca820644890fcecef68844a283e3706920e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2026",
+    "Ngày hiệu lực": "15/12/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "56/2026/QĐ-TTg",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quyết định số 40/2026/QĐ-TTg ngày 05 tháng 8 năm 2026 của Thủ tướng Chính phủ về Tiêu chí phân loại doanh nghiệp để thực hiện cơ cấu lại vốn nhà nước tại doanh nghiệp nhà nước, doanh nghiệp có vốn nhà nước"
+  },
+  "files": [
+    {
+      "name": "56_2026_qdttg_15122026-signed-1-.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/56_2026_qdttg_15122026-signed-1-.signed.pdf",
+      "path": "raw/vanban/220681/56_2026_qdttg_15122026-signed-1-.signed.pdf",
+      "sha256": "0d5242340ef896baa4f1658b2744da1137892ff2333fdff8ed170430427d2688",
+      "bytes": 1779723,
+      "content_type": "application/pdf"
+    }
+  ]
+}

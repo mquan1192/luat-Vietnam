@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25117",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-46-2017-qd-ttg-25117.htm",
+  "fetched_at": "2026-12-19T17:51:13.436233087Z",
+  "page_sha256": "c0a5e6e301ece3ba89e786517032af2f8c12d48dfc2bc1f0fca94fe685d7524a",
+  "attrs": {
+    "Công báo": "879 + 880",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/11/2017",
+    "Ngày hiệu lực": "10/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "46/2017/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của Mạng lưới các cơ quan thông báo và hỏi đáp và Ban liên ngành về hàng rào kỹ thuật trong thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/879-880-25115.htm",
+  "cong_bao_title": "Công báo số 879 + 880 ngày 2017-12-07",
+  "files": [
+    {
+      "name": "2017_879 + 880_46-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc6SrAMaLuO3aG84l2LC3SBF49d7b_v_2t9n5u4masWMYCrpMstYGAJY3378ZamJOpeaScsYr21r8X9kPdmJ8kA~~&file_name=2017_879+%2b+880_46-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_879 + 880_46-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc6SrAMaLuO3aG84l2LC3SLfO0p0FgZ5k1QjeZs_Koozk5gfMVcWkeXTZQuX8gUgNPulJju4FzgsRKfVC51LRyA~~&file_name=2017_879+%2b+880_46-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/25117/2017_879---880_46-2017-QĐ-TTg.doc",
+      "sha256": "82180002f607b440a12f466fe243bf1a9c01369308c01394e70eb5251f325153",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

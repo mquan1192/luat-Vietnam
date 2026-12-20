@@ -53,6 +53,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 17. Phân loại tài sản có, mức trích, phương pháp trích lập dự phòng rủi ro và việc sử dụng dự phòng để xử lý rủi ro
   - Điều 18. Hạch toán kế toán, thống kê và báo cáo nghiệp vụ chiết khấu công cụ chuyển nhượng, giấy tờ có giá khác của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài
   - Điều 19. Tổ chức thực hiện6
+- **Phụ lục. XÁC THỰC VĂN BẢN HỢP NHẤT**
 
 ## Toàn văn
 
@@ -328,7 +329,11 @@ Thông tư số 04/2013/TT-NHNN ngày 01 tháng 3 năm 2013 của Thống đốc
 
 Chánh Văn phòng, Vụ trưởng Vụ Chính sách tiền tệ, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước Việt Nam, Giám đốc Ngân hàng Nhà nước Việt Nam chi nhánh các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch hội đồng thành viên, Tổng giám đốc (Giám đốc) tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thi hành Thông tư này./.
 
+### Phần cuối
+
 b) Quyết định số 17/2006/QĐ-NHNN ngày 20 tháng 4 năm 2006 về việc sửa đổi, bổ sung Điều 10 và Điều 12 Quy chế chiết khấu, tái chiết khấu giấy tờ có giá của tổ chức tín dụng đối với khách hàng ban hành theo Quyết định số 1325/2004/QĐ-NHNN;
+
+### Phụ lục. XÁC THỰC VĂN BẢN HỢP NHẤT
 
 c) Quy chế chiết khấu, tái chiết khấu công cụ chuyển nhượng của tổ chức tín dụng đối với khách hàng ban hành kèm theo Quyết định số 63/2006/QĐ-NHNN ngày 29 tháng 12 năm 2006.
 

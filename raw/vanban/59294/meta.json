@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "59294",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=59294&classid=1",
+  "fetched_at": "2026-12-20T00:09:49.204127736Z",
+  "page_sha256": "3589140d7554095f0db432cb0451bd5f3fe2d5af2c8ee5b40e42574615c1d323",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "23/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường, để thành lập phường thuộc thành phố Hà Đông, thành phố Sơn Tây, tỉnh Hà Tây"
+  },
+  "files": [
+    {
+      "name": "61355_nd23cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/61355_nd23cp.doc",
+      "path": "raw/vanban/59294/61355_nd23cp.doc",
+      "sha256": "0aaebe84ca33486db5bf1a38ea42be4fdc32438fd13f4218f26fc5d7acf2b0df",
+      "bytes": 60928,
+      "content_type": "application/msword"
+    }
+  ]
+}

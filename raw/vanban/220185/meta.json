@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "220185",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220185&classid=1",
+  "fetched_at": "2026-12-19T16:47:08.999603567Z",
+  "page_sha256": "ee647e10407c49790ee268a3ec4fae3da394f9d749a5290b9dda160ef545fb50",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2026",
+    "Ngày hiệu lực": "15/12/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "26/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định Bộ chỉ tiêu thống kê về đóng góp của các ngành công nghiệp văn hóa đối với phát triển kinh tế"
+  },
+  "files": [
+    {
+      "name": "26-bvhttdl.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/26-bvhttdl.signed.pdf",
+      "path": "raw/vanban/220185/26-bvhttdl.signed.pdf",
+      "sha256": "017f5feef9391892b11ed12f454dbbbf230c0b214760e2151e4669957cac46bc",
+      "bytes": 942785,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "26-bvhttdl-pl1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/26-bvhttdl-pl1.pdf",
+      "path": "raw/vanban/220185/26-bvhttdl-pl1.pdf",
+      "sha256": "a0f902904b5543ad1c8f392818b2428d86af844d78ec4fd0b8ed16ba5808bc2d",
+      "bytes": 397582,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "26-bvhttdl-pl2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/26-bvhttdl-pl2.pdf",
+      "path": "raw/vanban/220185/26-bvhttdl-pl2.pdf",
+      "sha256": "65e357ac13a8818adf37a976d40088c6e0ed615e1d6778f4ee3cfb88dfde9457",
+      "bytes": 552189,
+      "content_type": "application/pdf"
+    }
+  ]
+}

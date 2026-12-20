@@ -126,7 +126,12 @@
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày ký.",
         "2. Nghị quyết này thay thế Nghị quyết số 1050/2015/UBTVQH13 ngày 09 tháng 10 năm 2015 của Ủy ban Thường vụ Quốc hội.",
-        "3. Viện trưởng Viện Nghiên cứu lập pháp, Chủ nhiệm Văn phòng Quốc hội, Trưởng Ban Công tác đại biểu và các cơ quan, tổ chức, cá nhân có liên quan theo trách nhiệm thi hành Nghị quyết này./.",
+        "3. Viện trưởng Viện Nghiên cứu lập pháp, Chủ nhiệm Văn phòng Quốc hội, Trưởng Ban Công tác đại biểu và các cơ quan, tổ chức, cá nhân có liên quan theo trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Vương Đình Huệ |"
       ]
     }
@@ -135,5 +140,19 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "1050/2015/UBTVQH13",
+      "id": "congbao-17796"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2025/UBTVQH15",
+      "id": "congbao-43792"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

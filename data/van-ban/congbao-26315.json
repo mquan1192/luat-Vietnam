@@ -402,7 +402,12 @@
         "3. Doanh nghiệp đang hưởng ưu đãi đầu tư quy định tại Nghị định số 61/2010/NĐ-CP ngày 04 tháng 6 năm 2010 và Nghị định số 210/2013/NĐ-CP tiếp tục được hưởng các ưu đãi đã cấp hoặc có quyền hưởng ưu đãi theo quy định tại Nghị định này cho thời gian còn lại của dự án nếu đáp ứng được các điều kiện ưu đãi, hỗ trợ theo quy định tại Nghị định này.",
         "4. Doanh nghiệp có dự án đang thực hiện và đáp ứng quy định ưu đãi, hỗ trợ tại Nghị định số 210/2013/NĐ-CP thì tiếp tục được ưu đãi hỗ trợ theo Nghị định số 210/2013/NĐ-CP hoặc theo quy định tại Nghị định này.",
         "5. Dự án đang thực hiện theo quy định tại Nghị định số 210/2013/NĐ-CP và chưa hoàn thành thủ tục về đầu tư, xây dựng, đất đai, môi trường được phép áp dụng quy định về thủ tục tại Điều 16 Nghị định này để thực hiện đầu tư dự án.",
-        "6. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "6. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -582,6 +587,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "210/2013/NĐ-CP",
+      "id": "congbao-634"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

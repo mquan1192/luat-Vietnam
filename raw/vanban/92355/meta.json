@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92355",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92355&classid=1",
+  "fetched_at": "2026-12-20T00:00:15.879738463Z",
+  "page_sha256": "79cd2b563682a93b3c2cb54b3cb5fc5411835792bc367571eea050f74c266b54",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "114/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 02/2003/NĐ-CP ngày 14 tháng 01 năm 2003 của Chính phủ về phát triển và quản lý chợ"
+  },
+  "files": [
+    {
+      "name": "96668_nd114cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96668_nd114cp.doc",
+      "path": "raw/vanban/92355/96668_nd114cp.doc",
+      "sha256": "a2c62168fb11b482cf0c187f65ebeba607643fbb127c20b73f33bffcb0549985",
+      "bytes": 76288,
+      "content_type": "application/msword"
+    }
+  ]
+}

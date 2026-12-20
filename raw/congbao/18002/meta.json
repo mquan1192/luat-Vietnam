@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18002",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-55-2015-qd-ttg-18002.htm",
+  "fetched_at": "2026-12-19T17:58:42.417211363Z",
+  "page_sha256": "ab251ec6bd3aef9b5d7f47cc3c37b9201c236a063473ffda07c8f0962a80e8d7",
+  "attrs": {
+    "Công báo": "1135+1136",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/11/2015",
+    "Ngày hiệu lực": "25/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "55/2015/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 15/2012/QĐ-TTg ngày 06 tháng 3 năm 2012 của Thủ tướng Chính phủ về thực hiện thí điểm cơ chế tài chính đặc thù đối với Thông tấn xã Việt Nam giai đoạn 2012 - 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11351136-17992.htm",
+  "cong_bao_title": "Công báo số 1135+1136 ngày 2015-11-22",
+  "files": [
+    {
+      "name": "55_2015_QĐ-TTg(12629).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpGQymOmiFzEZnoCwRImw-blprhS1HHJh4gYUjmtSI3qiVh3acHzl4IGkq9bsic7T&file_name=55_2015_Q%c4%90-TTg(12629).pdf",
+      "path": "raw/congbao/18002/55_2015_QĐ-TTg-12629-.pdf",
+      "sha256": "c3fa78c61b3b0209fd04dd9e4c63118d6ca2308227e2e7d1731e47bb8c3508ca",
+      "bytes": 277761,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

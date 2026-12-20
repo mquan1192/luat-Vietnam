@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "76017",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=76017&classid=1",
+  "fetched_at": "2026-12-20T00:06:34.757891607Z",
+  "page_sha256": "3b22260f5037850cb0e79bef396725e155782134ad0ea2d379182a7af77ad190",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/09/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "101/2008/NĐ-CP",
+    "Trích yếu": "Điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc"
+  },
+  "files": [
+    {
+      "name": "78176_nd101cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/78176_nd101cp.doc",
+      "path": "raw/vanban/76017/78176_nd101cp.doc",
+      "sha256": "c5cbefb7c73d2e3666279efef5a0d4b0396d2c959b9b50099e33c982e9ccda86",
+      "bytes": 51712,
+      "content_type": "application/msword"
+    }
+  ]
+}

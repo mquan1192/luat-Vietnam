@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17538",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17538&classid=1",
+  "fetched_at": "2026-12-20T00:22:16.553480816Z",
+  "page_sha256": "256640fd05b8888a8d496a28d2d00784bfb1ae82d72adfaab983e13888685410",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "133/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã thuộc huyện Lâm Thao, huyện Phù Ninh để mở rộng thành phố Việt Trì, tỉnh Phú Thọ"
+  },
+  "files": [
+    {
+      "name": "18058_nd133cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18058_nd133cp.doc",
+      "path": "raw/vanban/17538/18058_nd133cp.doc",
+      "sha256": "214c4e6663127f2d33c02483274fd778012bc53b5f87219415afaca950cda6d7",
+      "bytes": 40960,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "85970",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=85970&classid=1",
+  "fetched_at": "2026-12-20T00:02:56.493531999Z",
+  "page_sha256": "6e96c91a791a9950b7739a14c835662b228d035e36506c2f01fa68d320614ef4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/04/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "39/2009/NĐ-CP",
+    "Trích yếu": "Về vật liệu nổ công nghiệp"
+  },
+  "files": [
+    {
+      "name": "88828_nd39cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/05/88828_nd39cp.doc",
+      "path": "raw/vanban/85970/88828_nd39cp.doc",
+      "sha256": "c4ca1d8ef9e14f961a6efbbd67a5cd6f08a5d6bc8aa34a71ad34053a38eeb80c",
+      "bytes": 212992,
+      "content_type": "application/msword"
+    }
+  ]
+}

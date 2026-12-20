@@ -86,7 +86,12 @@
       "tieu_de": "Hiệu lực và trách nhiệm thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 31 tháng 12 năm 2010.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -100,7 +105,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "11/2009/NĐ-CP"
+      "so_ky_hieu": "11/2009/NĐ-CP",
+      "id": "vanban-83091"
     },
     {
       "loai": "sua_doi",
@@ -113,5 +119,12 @@
       "id": "vanban-13659"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "195/2013/NĐ-CP",
+      "id": "congbao-4253"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

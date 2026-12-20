@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90982",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90982&classid=1",
+  "fetched_at": "2026-12-20T00:01:34.252578149Z",
+  "page_sha256": "830a85b428533d9d7c6d13942fcbe47a507f02ac70df19012257017e6b3c8704",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "82/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 63/2008/NĐ-CP ngày 13 tháng 5 năm 2008 của Chính phủ về phí bảo vệ môi trường đối với khai thác khoáng sản"
+  },
+  "files": [
+    {
+      "name": "94739_nd82cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94739_nd82cp.doc",
+      "path": "raw/vanban/90982/94739_nd82cp.doc",
+      "sha256": "c2af26aa2f5e78c8c585d8b6fe1ec9387eb768e6daa4ac292d8999b9682809d4",
+      "bytes": 16825,
+      "content_type": "application/msword"
+    }
+  ]
+}

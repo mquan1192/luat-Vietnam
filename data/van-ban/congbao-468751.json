@@ -117,7 +117,12 @@
       "so": "4",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     }
@@ -127,6 +132,11 @@
     "Lao động, việc làm, an sinh xã hội"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "204/2004/NĐ-CP",
+      "id": "vanban-13651"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "33/2023/NĐ-CP",
@@ -154,7 +164,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "76/2009/NĐ-CP"
+      "so_ky_hieu": "76/2009/NĐ-CP",
+      "id": "vanban-90604"
     }
   ],
   "tinh_trang": "con_hieu_luc"

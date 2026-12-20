@@ -1,0 +1,42 @@
+{
+  "source": "vanban",
+  "id": "94838",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94838&classid=1",
+  "fetched_at": "2026-12-19T23:57:57.723176841Z",
+  "page_sha256": "dbb2f7ab32e72486245fbb1b84254eda2102a25b164f3575c2b6658ac712f0fb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "57/2010/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành Pháp lệnh Thủ tục bắt giữ tàu biển"
+  },
+  "files": [
+    {
+      "name": "99711_nd57cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/99711_nd57cp1.doc",
+      "path": "raw/vanban/94838/99711_nd57cp1.doc",
+      "sha256": "9fc976476fd674e1a05ba6df9f9dd30a5ba23a91501a9bd46a3db6392ea73617",
+      "bytes": 164864,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "99712_nd57cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/99712_nd57cp2.doc",
+      "path": "raw/vanban/94838/99712_nd57cp2.doc",
+      "sha256": "340db96f8d194d1f271b7301c495249003b5a260b3d0aca06d3c7ed512780630",
+      "bytes": 60928,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "99713_nd57cp3.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/99713_nd57cp3.doc",
+      "path": "raw/vanban/94838/99713_nd57cp3.doc",
+      "sha256": "7156664d602f344465f9e12c9963560c0a387e00f4681a8ad4fa19d6a6c5aa2d",
+      "bytes": 39936,
+      "content_type": "application/msword"
+    }
+  ]
+}

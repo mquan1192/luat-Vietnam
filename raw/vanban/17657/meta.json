@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17657",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17657&classid=1",
+  "fetched_at": "2026-12-20T00:22:10.627944645Z",
+  "page_sha256": "6a0d08ea2510d3d991665c2c30bbd096d0cb63f7ec30be31bbde3542f563fb39",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "135/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, huyện; thành lập xã; mở rộng và đổi tên thị trấn Mường Ẳng thuộc huyện Tuần Giáo, huyện Mường Chà; thành lập huyện Mường Ảng, tỉnh Điện Biên"
+  },
+  "files": [
+    {
+      "name": "18176_nd135cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18176_nd135cp.doc",
+      "path": "raw/vanban/17657/18176_nd135cp.doc",
+      "sha256": "0ad04a4829b5831f5c0661c1af1cd55ace4818ac221fa9f9ad1a48f65f9b15fa",
+      "bytes": 66048,
+      "content_type": "application/msword"
+    }
+  ]
+}

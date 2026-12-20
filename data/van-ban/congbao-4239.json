@@ -319,10 +319,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Tài nguyên và Môi trường có trách nhiệm hướng dẫn, tổ chức thực hiện và kiểm tra việc thực hiện Nghị định này; giải quyết các vướng mắc trong quá trình tổ chức thực hiện Nghị định theo thẩm quyền.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục CÁC LOẠI BIỂU MẪU (Ban hành kèm theo Nghị định số 127/2014/NĐ-CP ngày 31 tháng 12 năm 2014 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CÁC LOẠI BIỂU MẪU (Ban hành kèm theo Nghị định số 127/2014/NĐ-CP ngày 31 tháng 12 năm 2014 của Chính phủ)",
+      "noi_dung": [
         "Phụ lục này bao gồm 05 loại biểu mẫu phục vụ việc đề nghị chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường, gồm:",
         "STT Loại biểu mẫu Nội dung Mẫu số 1 Mẫu đơn đề nghị cấp Giấy chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 2 Hồ sơ năng lực của tổ chức đề nghị chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 3 Mẫu đơn đề nghị gia hạn Giấy chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 4 Mẫu đơn đề nghị điều chỉnh nội dung Giấy chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 5 Mẫu đơn đề nghị cấp lại Giấy chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 1 TÊN TỔ CHỨC",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
@@ -602,6 +612,13 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2013/NĐ-CP",
+      "id": "congbao-4011"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

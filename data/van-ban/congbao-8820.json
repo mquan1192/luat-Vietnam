@@ -611,7 +611,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Văn hóa, Thể thao và Du lịch chủ trì, phối hợp với các Bộ, ngành có liên quan hướng dẫn, tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -626,7 +631,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "47/2009/NĐ-CP"
+      "so_ky_hieu": "47/2009/NĐ-CP",
+      "id": "vanban-86486"
     }
   ],
   "bi_tac_dong": [
@@ -634,7 +640,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "28/2017/NĐ-CP",
       "id": "congbao-22516"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "341/2025/NĐ-CP",
+      "id": "congbao-468563"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

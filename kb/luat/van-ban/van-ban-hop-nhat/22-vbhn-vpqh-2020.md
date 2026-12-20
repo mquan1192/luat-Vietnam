@@ -2613,5 +2613,7 @@ _22/VBHN-VPQH · Chương X_
 
 Căn cứ quy định tại Luật này, Chính phủ quy định xử lý chuyển tiếp việc sắp xếp lại tài sản công tại cơ quan, tổ chức, đơn vị; xử lý tài sản công; sử dụng tài sản công vào mục đích kinh doanh, cho thuê, liên doanh, liên kết; khai thác tài sản kết cấu hạ tầng theo hợp đồng và các nội dung khác trong quản lý, sử dụng tài sản công bảo đảm các nguyên tắc quy định tại Luật này kể từ ngày Luật này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 22/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

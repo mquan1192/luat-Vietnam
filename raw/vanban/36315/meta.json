@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "36315",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=36315&classid=1",
+  "fetched_at": "2026-12-20T00:13:43.731492774Z",
+  "page_sha256": "b53c2ab7ea4b4de55e623c84cff121efa7483c7825daa08d9e25342f4ce46475",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "136/2007/NĐ-CP",
+    "Trích yếu": "Về xuất cảnh, nhập cảnh của công dân Việt Nam."
+  },
+  "files": [
+    {
+      "name": "37854_nd136cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37854_nd136cp.doc",
+      "path": "raw/vanban/36315/37854_nd136cp.doc",
+      "sha256": "71454611e0b52d27fb0f10a693cf069b8b712d596dff9449d247990fbc9ddd0c",
+      "bytes": 123392,
+      "content_type": "application/msword"
+    }
+  ]
+}

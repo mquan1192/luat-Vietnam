@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220469",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220469&classid=1",
+  "fetched_at": "2026-12-19T16:41:27.228777653Z",
+  "page_sha256": "658961cbdff05ff95f6bf5e358b96da2be5b14e557dda457717ece0e570dd38f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "57/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn một số nội dung chính sách khuyến khích, hỗ trợ đối với tập thể, cá nhân thực hiện tốt công tác dân số"
+  },
+  "files": [
+    {
+      "name": "57-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/57-byt.signed.pdf",
+      "path": "raw/vanban/220469/57-byt.signed.pdf",
+      "sha256": "0032f7ca579921920dd1fbd9875113f4519104ef070577a6dd37d7c135679e32",
+      "bytes": 1239028,
+      "content_type": "application/pdf"
+    }
+  ]
+}

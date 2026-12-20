@@ -1565,10 +1565,20 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Giao thông vận tải chịu trách nhiệm chủ trì, phối hợp với các Bộ, ngành và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có liên quan tổ chức thực hiện Nghị định này.",
-        "2. Các Bổ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bổ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC MỘT SỐ MẪU BẢN KHAI, QUYẾT ĐỊNH, GIẤY PHÉP VÀ ĐƠN ĐỀ NGHỊ SỬ DỤNG TRONG HOẠT ĐỘNG HÀNG HẢI (Ban hành kèm theo Nghị định số 21/2012/NĐ-CP ngày 21 tháng 3 năm 2012 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC MỘT SỐ MẪU BẢN KHAI, QUYẾT ĐỊNH, GIẤY PHÉP VÀ ĐƠN ĐỀ NGHỊ SỬ DỤNG TRONG HOẠT ĐỘNG HÀNG HẢI (Ban hành kèm theo Nghị định số 21/2012/NĐ-CP ngày 21 tháng 3 năm 2012 của Chính phủ)",
+      "noi_dung": [
         "1. Mẫu số 01:",
         "2. Mẫu số 02:",
         "3. Mẫu số 03:",
@@ -2404,5 +2414,18 @@
     "Đất đai, xây dựng, giao thông",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2006/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2017/NĐ-CP",
+      "id": "congbao-23792"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

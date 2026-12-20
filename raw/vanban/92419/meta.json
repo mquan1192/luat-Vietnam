@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92419",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92419&classid=1",
+  "fetched_at": "2026-12-20T00:00:14.064305215Z",
+  "page_sha256": "d39809f2127fc204b469f2bc4a126294a41f0801462860d6582814ce883339c1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "115/2009/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều của Nghị định số 48/2000/NĐ-CP quy định chi tiết thi hành Luật Dầu khí và Quy chế đấu thầu dự án tìm kiếm thăm dò và khai thác dầu khí ban hành kèm theo Nghị định số 34/2001/NĐ-CP"
+  },
+  "files": [
+    {
+      "name": "96665_nd115cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96665_nd115cp.doc",
+      "path": "raw/vanban/92419/96665_nd115cp.doc",
+      "sha256": "5675fdb110f002e26f9ee624d820f7195d8f2e12d8858915eb275ad597fbacb8",
+      "bytes": 115712,
+      "content_type": "application/msword"
+    }
+  ]
+}

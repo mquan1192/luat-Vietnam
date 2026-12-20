@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74443",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74443&classid=1",
+  "fetched_at": "2026-12-20T00:07:08.509423894Z",
+  "page_sha256": "4cc7a713dc4fe20eb7ec069e2e76e2f7876f740c7925a25e5ebdd0415250df0f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "90/2008/NĐ-CP",
+    "Trích yếu": "Về chống thư rác"
+  },
+  "files": [
+    {
+      "name": "76562_nd90cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/76562_nd90cp.doc",
+      "path": "raw/vanban/74443/76562_nd90cp.doc",
+      "sha256": "8bf256863eee4562815fc95eb5a212801eed80a3f6394027677d4cbae4fd3527",
+      "bytes": 231936,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -638,7 +638,12 @@
       "so": "45",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHính phủ",
         "thủ TƯớNG",
         "Nơi nhận :",
@@ -677,5 +682,13 @@
       "so_ky_hieu": "11/1998/QH",
       "id": "vanban-5609"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "139/2006/NĐ-CP",
+      "id": "vanban-18675"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

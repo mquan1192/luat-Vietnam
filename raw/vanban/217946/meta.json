@@ -1,0 +1,59 @@
+{
+  "source": "vanban",
+  "id": "217946",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217946&classid=1",
+  "fetched_at": "2026-12-19T18:40:35.937290321Z",
+  "page_sha256": "283953b9a5fbad86534420f796e2ef926363b3a8b36d6c84f3eeb86521cec01a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/04/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "08/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn về giám định tư pháp trong lĩnh vực chuyên môn thuộc thẩm quyền quản lý của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "08-byt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/08-byt.pdf",
+      "path": "raw/vanban/217946/08-byt.pdf",
+      "sha256": "3c74ab0bdb19625c0e558392e5a1a4e16dc37577b031d235e6a3aef9458a8231",
+      "bytes": 812070,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "08-byt-pl1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/08-byt-pl1.pdf",
+      "path": "raw/vanban/217946/08-byt-pl1.pdf",
+      "sha256": "951488b4e5b07c90b7cc5199e399679b717f51e5b97f82fe576f1dd4370706e9",
+      "bytes": 592330,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "08-byt-pl2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/08-byt-pl2.pdf",
+      "path": "raw/vanban/217946/08-byt-pl2.pdf",
+      "sha256": "2cc0f267710a775c83ec106ae2a35c8a735b66cd25d355cb881b65ccab423c5a",
+      "bytes": 970689,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "08-byt-pl3.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/08-byt-pl3.pdf",
+      "path": "raw/vanban/217946/08-byt-pl3.pdf",
+      "sha256": "7ab9f939b7eaba8ef7a7ea3d3fd59b913a0991d5c236ee5c411ba33edaf553dc",
+      "bytes": 4112397,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "08-byt-pl4.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/08-byt-pl4.pdf",
+      "path": "raw/vanban/217946/08-byt-pl4.pdf",
+      "sha256": "d488c96b1864ed0445078d1e515c2aa7c0a0dc72cebf42fd134ad754e0c1d5b3",
+      "bytes": 748463,
+      "content_type": "application/pdf"
+    }
+  ]
+}

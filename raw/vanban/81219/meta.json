@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "81219",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=81219&classid=1",
+  "fetched_at": "2026-12-20T00:05:23.623145977Z",
+  "page_sha256": "27aa2175f78f03ef3dff9d74e868b36636908bd15f7d0e6504ab5db506fd94c2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "120/2008/NĐ-CP",
+    "Trích yếu": "Về quản lý lưu vực sông"
+  },
+  "files": [
+    {
+      "name": "83638_nd120cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/12/83638_nd120cp.doc",
+      "path": "raw/vanban/81219/83638_nd120cp.doc",
+      "sha256": "757cfaff454a3abf849647c36f25901562ac983514a9ce18a51fd8d8930f4ab0",
+      "bytes": 203776,
+      "content_type": "application/msword"
+    }
+  ]
+}

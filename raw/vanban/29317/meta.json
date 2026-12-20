@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29317",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29317&classid=1",
+  "fetched_at": "2026-12-20T00:16:18.651155505Z",
+  "page_sha256": "fe950c004cc4d32a889bcac3d5d11a6c3432b55caffbeb85acf2e7d1a1b3047c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "96/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện ảnh"
+  },
+  "files": [
+    {
+      "name": "30316_nd96cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/30316_nd96cp.doc",
+      "path": "raw/vanban/29317/30316_nd96cp.doc",
+      "sha256": "0c20d6f2505384dc00e1b9e6be95e285919e520739e89c4c04332ead4fbac347",
+      "bytes": 156672,
+      "content_type": "application/msword"
+    }
+  ]
+}

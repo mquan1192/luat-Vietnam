@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191555&classid=1",
+  "fetched_at": "2026-12-19T18:25:24.729197012Z",
+  "page_sha256": "7a6b63abb2b64ae5e5a6de5ac99a57ec9971efffbac8751d576088f7f7dd5a7c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "203/2017/TT-BQP",
+    "Trích yếu": "Ban hành Quy trình kiểm định kỹ thuật an toàn Hệ thống áp lực xe bệ phóng 9Π-117M sử dụng trong Bộ Quốc phòng (QTKĐ 08:2017/BQP)"
+  },
+  "files": [
+    {
+      "name": "203-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/203-bqp.signed.pdf",
+      "path": "raw/vanban/191555/203-bqp.signed.pdf",
+      "sha256": "2e8c30812389165ade81faf05d25cf78dfd45e45b252c2651c63f64db63d0305",
+      "bytes": 732837,
+      "content_type": "application/pdf"
+    }
+  ]
+}

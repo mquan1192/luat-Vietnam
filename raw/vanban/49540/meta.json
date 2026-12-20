@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "49540",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=49540&classid=1",
+  "fetched_at": "2026-12-20T00:11:43.127321468Z",
+  "page_sha256": "f4fb07b40af2fca2186906df08a143174dfa742281f97102fcccb2002dc6f66c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "175/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường, thị trấn thuộc huyện Phú Hòa, thành phố Tuy Hòa, tỉnh Phú Yên"
+  },
+  "files": [
+    {
+      "name": "51239_nd175cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/51239_nd175cp.doc",
+      "path": "raw/vanban/49540/51239_nd175cp.doc",
+      "sha256": "dc4713d463c83a973cff63c85ad881adabccf8ae9d4490232bf7226fe536150e",
+      "bytes": 45056,
+      "content_type": "application/msword"
+    }
+  ]
+}

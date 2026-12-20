@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80810",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80810&classid=1",
+  "fetched_at": "2026-12-20T00:05:29.444038190Z",
+  "page_sha256": "ac76218e1b82daf571e4fc7b2c5bb018dba03e3e1adff5cf0aceb7e3effc52c5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/11/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "27/2008/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ giữa tháng 11 năm 2008"
+  },
+  "files": [
+    {
+      "name": "83228_nq27cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/83228_nq27cp.doc",
+      "path": "raw/vanban/80810/83228_nq27cp.doc",
+      "sha256": "40aff7d9f9406b0e924ee66a81630c36f8fd75b94b270184ba9bb60784269dd3",
+      "bytes": 55808,
+      "content_type": "application/msword"
+    }
+  ]
+}

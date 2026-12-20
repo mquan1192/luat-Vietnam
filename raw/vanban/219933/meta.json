@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219933",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219933&classid=1",
+  "fetched_at": "2026-12-19T16:47:53.306303212Z",
+  "page_sha256": "c9b68167902c4f39163f4f8dfc6317ae4cef6b9b2f95f4efe07d855c6d752bb1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/10/2026",
+    "Ngày hiệu lực": "24/11/2026",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "151/2026/TT-BTC",
+    "Trích yếu": "Quy định chế độ quản lý, tính hao mòn, trích khấu hao tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý và hướng dẫn việc kê khai, báo cáo về tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý"
+  },
+  "files": [
+    {
+      "name": "151-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/151-btc.signed.pdf",
+      "path": "raw/vanban/219933/151-btc.signed.pdf",
+      "sha256": "4caadadb685108284aab02ce4177a54e1d1ab660c3989cc24a8a1f5fa10b034b",
+      "bytes": 1243662,
+      "content_type": "application/pdf"
+    }
+  ]
+}

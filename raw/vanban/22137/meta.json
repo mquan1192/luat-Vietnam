@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22137",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22137&classid=1",
+  "fetched_at": "2026-12-20T00:18:13.196555972Z",
+  "page_sha256": "379c4758d3a9320398d7c881c29792462973aacf6a724d74998be5d263062285",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "55/2007/NĐ-CP",
+    "Trích yếu": "Về kinh doanh xăng dầu"
+  },
+  "files": [
+    {
+      "name": "22756_nd55cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22756_nd55cp.doc",
+      "path": "raw/vanban/22137/22756_nd55cp.doc",
+      "sha256": "93db4556bcd278efeb815978e4fe3348b3d1bfe4f1e244eac7bf26951a85067d",
+      "bytes": 307200,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91338",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91338&classid=1",
+  "fetched_at": "2026-12-20T00:00:53.922552997Z",
+  "page_sha256": "477cf82ed845c9f2a54d9a00504ae5429f9ee59577f66526b45cd64056d55c06",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "98/2009/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu vùng đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "94898_nd98cp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/94898_nd98cp.pdf",
+      "path": "raw/vanban/91338/94898_nd98cp.pdf",
+      "sha256": "3a6aad3274e60605e803096bf88db623a8fb34c678983f253b25145d775a9def",
+      "bytes": 212109,
+      "content_type": "application/pdf"
+    }
+  ]
+}

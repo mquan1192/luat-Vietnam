@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219170",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219170&classid=1",
+  "fetched_at": "2026-12-19T18:39:02.934694626Z",
+  "page_sha256": "7f34a642105b80dbf82a2d0bcbbb49fb109def5b67aabafa4e761abf86bc0586",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2026",
+    "Ngày hiệu lực": "15/09/2026",
+    "Người ký": "Nguyễn Đình Khang",
+    "Số, ký hiệu": "04/2026/TT-BDTTG",
+    "Trích yếu": "Hướng dẫn quản lý, theo dõi trình độ phát triển vùng đồng bào dân tộc thiểu số và miền núi, danh sách các dân tộc còn gặp nhiều khó khăn, có khó khăn đặc thù giai đoạn 2026 - 2030"
+  },
+  "files": [
+    {
+      "name": "04-bdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/04-bdttg.signed.pdf",
+      "path": "raw/vanban/219170/04-bdttg.signed.pdf",
+      "sha256": "eda16cfb19bfcaa0e39852015aa673fad1648d2a1a5724d5d509dd945b2c0075",
+      "bytes": 9279579,
+      "content_type": "application/pdf"
+    }
+  ]
+}

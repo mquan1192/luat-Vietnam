@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33524",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-12-2021-qd-ttg-33524.htm",
+  "fetched_at": "2026-12-19T17:41:11.212626871Z",
+  "page_sha256": "92d70e05ad580fa12fa8d38bc97feb59f45bf77ab773965fa144d7dd211ac6de",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/03/2021",
+    "Ngày hiệu lực": "10/05/2021",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "12/2021/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế hoạt động ứng phó sự cố tràn dầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-33522.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2021-04-07",
+  "files": [
+    {
+      "name": "2021_509 + 510_12-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSQ2dhSfe6hWkSO6f0DPQHUJ_Eh9WbSelpUd9htFKtDeelnIMcRvlSowuZ6N43QaYTaDl3M6mGtVAS0J7cfC6-Q~~&file_name=2021_509+%2b+510_12-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_509 + 510_12-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSQ2dhSfe6hWkSO6f0DPQHfglQ7qBssKW0NJGzXFVpZ1yCcPAH09UiT0ShvIgN5D9fyAbNOHRC4ZH_YMP2kpKHQ~~&file_name=2021_509+%2b+510_12-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33524/2021_509---510_12-2021-QĐ-TTg.doc",
+      "sha256": "a0fdf8081c811f397628e6fcca1c8313fb5d5d3a9d6ece748ed3c8f2c194a9a6",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

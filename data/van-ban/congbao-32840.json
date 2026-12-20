@@ -1000,7 +1000,12 @@
       "noi_dung": [
         "Kể từ ngày Pháp lệnh này có hiệu lực thi hành:",
         "1. Người hy sinh, người bị thương, người bị bệnh trước ngày 01 tháng 7 năm 2021 nếu không đủ điều kiện, tiêu chuẩn công nhận người có công với cách mạng theo quy định tại Pháp lệnh này thì được áp dụng điều kiện, tiêu chuẩn theo quy định tại Pháp lệnh số 26/2005/PL-UBTVQH11 được sửa đổi, bổ sung một số điều theo Pháp lệnh số 04/2012/PL-UBTVQH13;",
-        "2. Người có công với cách mạng là thương binh, người hưởng chính sách như thương binh, bệnh binh, người hoạt động kháng chiến bị nhiễm chất độc hóa học có tỷ lệ tổn thương cơ thể từ 61% trở lên chết trước ngày 01 tháng 7 năm 2021 thì vợ từ đủ 55 tuổi trở lên hoặc chồng từ đủ 60 tuổi trở lên tại thời điểm người có công với cách mạng chết được hưởng trợ cấp tuất; trường hợp vợ chưa đủ 55 tuổi hoặc chồng chưa đủ 60 tuổi tại thời điểm người có công với cách mạng chết thì trợ cấp tuất được thực hiện theo quy định của Chính phủ./.",
+        "2. Người có công với cách mạng là thương binh, người hưởng chính sách như thương binh, bệnh binh, người hoạt động kháng chiến bị nhiễm chất độc hóa học có tỷ lệ tổn thương cơ thể từ 61% trở lên chết trước ngày 01 tháng 7 năm 2021 thì vợ từ đủ 55 tuổi trở lên hoặc chồng từ đủ 60 tuổi trở lên tại thời điểm người có công với cách mạng chết được hưởng trợ cấp tuất; trường hợp vợ chưa đủ 55 tuổi hoặc chồng chưa đủ 60 tuổi tại thời điểm người có công với cách mạng chết thì trợ cấp tuất được thực hiện theo quy định của Chính phủ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |"
       ]
     }
@@ -1044,6 +1049,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "05/2026/UBTVQH16",
       "id": "congbao-470184"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "89/2008/NĐ-CP",
+      "id": "vanban-74441"
     }
   ],
   "tinh_trang": "con_hieu_luc"

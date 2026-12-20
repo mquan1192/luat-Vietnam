@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73699",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73699&classid=1",
+  "fetched_at": "2026-12-20T00:08:58.923491297Z",
+  "page_sha256": "83b426fcb0b919ec495dc9c85ab0c33cc906c530cc6e1deac6d3092ff140c887",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nạm",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/04/2008",
+    "Người ký": "Huỳnh Đảm",
+    "Số, ký hiệu": "09/2008/NQLT-CP-UBTUMTTQVN",
+    "Trích yếu": "Hướng dẫn thi hành các Điều 11, Điều 14, Điều 16, Điều 22và Điều 26 của Pháp lệnh Thực hiện dân chủ ở xã, phường, thị trấn"
+  },
+  "files": [
+    {
+      "name": "75818_nq9cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75818_nq9cp.doc",
+      "path": "raw/vanban/73699/75818_nq9cp.doc",
+      "sha256": "afc65adc62e5acc35f5ed9849180f478e473dbdfaf89c851fbd030d89408b6f4",
+      "bytes": 206336,
+      "content_type": "application/msword"
+    }
+  ]
+}

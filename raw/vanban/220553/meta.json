@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220553",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+  "fetched_at": "2026-12-19T16:37:08.669390842Z",
+  "page_sha256": "f7dd63fb0108fd49939575910cf61bea282f43e5d5b3999438a222036e1dd2ef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "29/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định tiêu chí phân loại và tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập theo ngành, lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "29-bvhttdl.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/29-bvhttdl.signed.pdf",
+      "path": "raw/vanban/220553/29-bvhttdl.signed.pdf",
+      "sha256": "93c064a2f6fc268757193daf3175a0d72fd736af78471a9537e8efa73e270867",
+      "bytes": 766819,
+      "content_type": "application/pdf"
+    }
+  ]
+}

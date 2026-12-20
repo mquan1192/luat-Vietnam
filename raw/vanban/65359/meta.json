@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "65359",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=65359&classid=1",
+  "fetched_at": "2026-12-20T00:08:31.844436781Z",
+  "page_sha256": "0f3e78a3a76c728f7ee794e663af16e71fce137f97d382a27b59c87ea5db38cc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "56/2008/NĐ-CP",
+    "Trích yếu": "Quy định về tổ chức, hoạt động của ngân hàng mô và Trung tâm điều phối quốc gia về ghép bộ phận cơ thể người"
+  },
+  "files": [
+    {
+      "name": "67498_nd56cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/67498_nd56cp.doc",
+      "path": "raw/vanban/65359/67498_nd56cp.doc",
+      "sha256": "857672e6b406470aa8324f612a6a64779c153a842927e1bed7dc264e630de60e",
+      "bytes": 127488,
+      "content_type": "application/msword"
+    }
+  ]
+}

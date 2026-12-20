@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "64961",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=64961&classid=1",
+  "fetched_at": "2026-12-20T00:08:34.166975201Z",
+  "page_sha256": "d357a414ceb27bcfc2e90f19c41e12a158045d39bb524a9f8ca38e7f3a88823a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "11/2008/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Hòa Bình"
+  },
+  "files": [
+    {
+      "name": "67100_nq11cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/67100_nq11cp.doc",
+      "path": "raw/vanban/64961/67100_nq11cp.doc",
+      "sha256": "364f36a5e759d05f4bc553dad962e841699ebb461709312df9e248e519bde80c",
+      "bytes": 499712,
+      "content_type": "application/msword"
+    }
+  ]
+}

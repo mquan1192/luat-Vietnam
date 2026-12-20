@@ -1699,5 +1699,7 @@ _20/VBHN-VPQH · Chương X_
 
 4. Đối với những lối đi tự mở tồn tại đến trước thời điểm Luật này có hiệu lực mà chưa thực hiện được theo quy định tại điểm b khoản 4 Điều 17 của Luật này thì Ủy ban nhân dân các cấp chủ trì, phối hợp với cơ quan quản lý nhà nước liên quan và doanh nghiệp kinh doanh kết cấu hạ tầng đường sắt thực hiện biện pháp bảo đảm an toàn giao thông đường sắt, đường bộ./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 20/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

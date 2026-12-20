@@ -84,7 +84,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày ký.",
         "2. Khoản lợi nhuận sau thuế còn lại chưa thực hiện chia cổ tức cho các cổ đông đến thời điểm Nghị định này có hiệu lực thi hành được áp dụng quy định tại khoản 1 Điều 1 Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Hội đồng thành viên công ty mẹ của tập đoàn kinh tế, tổng công ty nhà nước, doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ, người đại diện phần vốn nhà nước chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Hội đồng thành viên công ty mẹ của tập đoàn kinh tế, tổng công ty nhà nước, doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ, người đại diện phần vốn nhà nước chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     }
@@ -111,5 +116,12 @@
       "id": "congbao-17747"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "366/2025/NĐ-CP",
+      "id": "congbao-468590"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

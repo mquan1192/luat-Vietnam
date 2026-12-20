@@ -57,10 +57,20 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Thành viên Chính phủ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Thành viên Chính phủ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ THỰC HIỆN THÔNG BÁO KẾT LUẬN CỦA BỘ CHÍNH TRỊ VỀ ĐỀ ÁN",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ THỰC HIỆN THÔNG BÁO KẾT LUẬN CỦA BỘ CHÍNH TRỊ VỀ ĐỀ ÁN",
+      "noi_dung": [
         "“ĐỔI MỚI CƠ CHẾ HOẠT ĐỘNG CỦA CÁC ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP, ĐẨY MẠNH XÃ HỘI HỂA MỘT SỐ LOẠI HÈNH DỊCH VỤ SỰ NGHIỆP CỄNG”",
         "(Ban hành kèm theo Nghị quyết số 40/NQ-CP ngày 09 tháng 8 năm 2012 của Chính phủ) Phần I MỤC TIÊU Xác định, phân công và tổ chức thực hiện có hiệu quả những nhiệm vụ chủ yếu của các cơ quan quản lý nhà nước nhằm triển khai thực hiện Thông báo kết luận của Bộ Chính trị về tiếp tục thực hiện chủ trương đổi mới cơ chế hoạt động của các đơn vị sự nghiệp công lập, đẩy mạnh xã hội hóa các đơn vị sự nghiệp dịch vụ công trong thời gian tới với quyết tâm cao hơn, đổi mới mạnh mẽ, đồng bộ và toàn diện hơn, góp phần thực hiện được mục tiêu đến năm 2020 đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại, đời sống vật chất và tinh thần của nhân dân được nâng lên rõ rệt.",
         "Phần II NHỮNG NHIỆM VỤ CHỦ YẾU Căn cứ chức năng, nhiệm vụ, quyền hạn quản lý nhà nước được giao, các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương tập trung chỉ đạo tổ chức triển khai những nhiệm vụ chủ yếu sau đây:",
@@ -103,8 +113,13 @@
         "5. Trong quá trình tổ chức thực hiện Chương trình hành động này, nếu thấy cần sửa đổi, bổ sung những nội dung cụ thể của Chương trình, các Bộ, ngành, địa phương chủ động phối hợp với Bộ Tài chính báo cáo Thủ tướng Chính phủ xem xét, quyết định.",
         "6. Bộ trưởng Bộ Tài chính căn cứ chức năng, nhiệm vụ, quyền hạn được giao, theo dõi, đôn đốc các Bộ, ngành, địa phương triển khai thực hiện Chương trình hành động này; định kỳ báo cáo, kiến nghị Chính phủ, Thủ tướng Chính phủ các biện pháp cần thiết nhằm bảo đảm Chương trình được thực hiện hiệu quả và đồng bộ./.",
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục CHƯƠNG TRÈNH HÀNH ĐỘNG CỦA CHÍNH PHỦ THỰC HIỆN THỄNG BÁO KẾT LUẬN CỦA BỘ CHÍNH TRỊ VỀ ĐỀ ÁN “ĐỔI MỚI CƠ CHẾ HOẠT ĐỘNG CỦA CÁC ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP, ĐẨY MẠNH XÃ HỘI HỂA MỘT SỐ LOẠI HÈNH DỊCH VỤ SỰ NGHIỆP CỄNG” (Ban hành kốm theo Nghị quyết số 40/NQ-CP ngày 09 thỏng 8 năm 2012 của Chớnh phủ) TT Nội dung cụng việc",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHƯƠNG TRÈNH HÀNH ĐỘNG CỦA CHÍNH PHỦ THỰC HIỆN THỄNG BÁO KẾT LUẬN CỦA BỘ CHÍNH TRỊ VỀ ĐỀ ÁN “ĐỔI MỚI CƠ CHẾ HOẠT ĐỘNG CỦA CÁC ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP, ĐẨY MẠNH XÃ HỘI HỂA MỘT SỐ LOẠI HÈNH DỊCH VỤ SỰ NGHIỆP CỄNG” (Ban hành kốm theo Nghị quyết số 40/NQ-CP ngày 09 thỏng 8 năm 2012 của Chớnh phủ) TT Nội dung cụng việc",
+      "noi_dung": [
         "I",
         "Nâng cao nhận thức về sự cần thiết của việc đổi mới cơ chế hoạt động của các đơn vị sự nghiệp công lập Sản phẩm hoàn thành Cơ quan chủ trì",
         "- Quán triệt nội dung và tinh thần của Kết luận số 37-TB/TW của Chuyên san, Bộ Chính trị về đổi chuyên đề về mới cơ chế hoạt động các nội dung của các đơn vị sự đổi mới của Bộ Thông nghiệp công lập và đẩy từng lĩnh tin và mạnh xã hội hóa một vực sự Truyền số loại hình dịch vụ sự nghiệp trên thông nghiệp công.",

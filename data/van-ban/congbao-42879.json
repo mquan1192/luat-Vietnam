@@ -73,9 +73,20 @@
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
         "1. Giao Thủ tướng Chính phủ quyết định và chịu trách nhiệm trong việc giao Kế hoạch đầu tư công trung hạn giai đoạn 2021 - 2025 tại Điều 1 của Nghị quyết này chi tiết cho từng dự án; giao bổ sung dự toán chi ngân sách nhà nước năm 2024 và kế hoạch đầu tư vốn ngân sách trung ương năm 2024 cho các Bộ, địa phương tại Điều 2 của Nghị quyết này theo quy định của Luật Đầu tư công, Luật Ngân sách nhà nước và các Nghị quyết của Quốc hội; chỉ đạo các Bộ, địa phương có liên quan triển khai thực hiện các nhiệm vụ, dự án theo đúng tiến độ và quy định của Luật Đầu tư công, Luật Ngân sách nhà nước và các Nghị quyết của Quốc hội.",
-        "2. Ủy ban Tài chính, Ngân sách, Hội đồng Dân tộc, các Ủy ban khác của Quốc hội, Đoàn đại biểu Quốc hội, đại biểu Quốc hội và Kiểm toán nhà nước, trong phạm vi nhiệm vụ, quyền hạn của mình, giám sát, kiểm toán việc thực hiện Nghị quyết này./.",
-        "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |",
-        "| PHỤ LỤC I PHÂN BỔ DỰ PHÒNG CHUNG NGUỒN NGÂN SÁCH TRUNG ƯƠNG CỦA KẾ HOẠCH ĐẦU TƯ CÔNG TRUNG HẠN GIAI ĐOẠN 2021-2025 CHO CÁC BỘ, ĐỊA PHƯƠNG |",
+        "2. Ủy ban Tài chính, Ngân sách, Hội đồng Dân tộc, các Ủy ban khác của Quốc hội, Đoàn đại biểu Quốc hội, đại biểu Quốc hội và Kiểm toán nhà nước, trong phạm vi nhiệm vụ, quyền hạn của mình, giám sát, kiểm toán việc thực hiện Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "PHÂN BỔ DỰ PHÒNG CHUNG NGUỒN NGÂN SÁCH TRUNG ƯƠNG CỦA KẾ HOẠCH ĐẦU TƯ CÔNG TRUNG HẠN GIAI ĐOẠN 2021-2025 CHO CÁC BỘ, ĐỊA PHƯƠNG",
+      "noi_dung": [
         "| (Kèm theo Nghị quyết số 1215/NQ-UBTVQH15 ngày 07 tháng 10 năm 2024 của Ủy ban Thường vụ Quốc hội) |",
         "|  |  |  |  |  | Đơn vị: Tỷ đồng |",
         "| STT | Bộ, địa phương | Phân bổ dự phòng chung nguồn NSTW của Kế hoạch đầu tư công trung hạn giai đoạn 2021 - 2025 tương ứng với nguồn tăng thu NSTW năm 2022 | Ghi chú |",
@@ -90,9 +101,14 @@
         "| 5 | Lâm Đồng | 2.500 |  | 2.500 | 2.500 |  |",
         "| 6 | Thành phố Hồ Chí Minh | 1.368 |  | 1.368 | 1.368 |  |",
         "| 7 | Tây Ninh | 1.504 |  | 1.504 | 1.504 |  |",
-        "| 8 | Bình Phước | 9.770 |  | 9.770 | 9.770 |  |",
-        "| PHỤ LỤC II |",
-        "| BỔ SUNG DỰ TOÁN NGÂN SÁCH NHÀ NƯỚC VÀ PHÂN BỔ VỐN KẾ HOẠCH ĐẦU TƯ CÔNG NGÂN SÁCH TRUNG ƯƠNG NĂM 2024 CHO CÁC BỘ, ĐỊA PHƯƠNG |",
+        "| 8 | Bình Phước | 9.770 |  | 9.770 | 9.770 |  |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "BỔ SUNG DỰ TOÁN NGÂN SÁCH NHÀ NƯỚC VÀ PHÂN BỔ VỐN KẾ HOẠCH ĐẦU TƯ CÔNG NGÂN SÁCH TRUNG ƯƠNG NĂM 2024 CHO CÁC BỘ, ĐỊA PHƯƠNG",
+      "noi_dung": [
         "| (Kèm theo Nghị quyết số 1215/NQ-UBTVQH15 ngày 07 tháng 10 năm 2024 của Ủy ban Thường vụ Quốc hội) |",
         "|  |  |  | Đơn vị: Tỷ đồng |",
         "| STT | Bộ, địa phương | Tổng số | Trong đó: Vốn trong nước | Ghi chú |",

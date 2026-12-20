@@ -85,10 +85,20 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2016.",
         "2. Khoản 2 Điều 7; điểm c khoản 1 Điều 9 và Điều 13 Nghị định số 10/2015/ NĐ-CP ngày 28 tháng 01 năm 2015 của Chính phủ quy định về sinh con bằng kỹ thuật thụ tinh trong ống nghiệm và điều kiện mang thai hộ vì mục đích nhân đạo hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 98/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 03a CƠ SỞ KHÁM BỆNH, CHỮA BỆNH",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 98/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 03a CƠ SỞ KHÁM BỆNH, CHỮA BỆNH",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:",
         "/..........",
@@ -117,5 +127,12 @@
       "id": "congbao-6128"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "207/2025/NĐ-CP",
+      "id": "congbao-45634"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

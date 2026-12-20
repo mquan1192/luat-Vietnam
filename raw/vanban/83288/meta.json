@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83288",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83288&classid=1",
+  "fetched_at": "2026-12-20T00:04:01.830890398Z",
+  "page_sha256": "c1ff0ed845f05049953e2ac8f4818489d151d56ae806d32918ceb94517afb798",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "10/2009/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong quá trình tiến hành thủ tục phá sản"
+  },
+  "files": [
+    {
+      "name": "85986_nd10cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/85986_nd10cp.doc",
+      "path": "raw/vanban/83288/85986_nd10cp.doc",
+      "sha256": "c0ed0e7731894c2816c230110bcb3015bdafecb4c1534e6f64e32bf2d8b11456",
+      "bytes": 94208,
+      "content_type": "application/msword"
+    }
+  ]
+}

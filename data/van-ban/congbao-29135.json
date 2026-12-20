@@ -332,7 +332,12 @@
         "Chính phủ sửa đổi, bổ sung một số điều của các Nghị định có quy định thủ tục",
         "hành chính liên quan đến yêu cầu nộp bản sao giấy tờ có công chứng, chứng thực thuộc phạm vi chức năng quản lý của Bộ Văn hóa, Thể thao và Du lịch.",
         "3. Trường hợp văn bản quy phạm pháp luật và quy định viện dẫn tại Nghị định này có sự thay đổi, bổ sung hoặc được thay thế thì áp dụng theo văn bản quy phạm pháp luật mới.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -496,9 +501,19 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "01/2012/NĐ-CP",
       "id": "congbao-14023"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2009/NĐ-CP",
+      "id": "vanban-91461"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "144/2020/NĐ-CP",
+      "id": "congbao-32726"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "148/2024/NĐ-CP",

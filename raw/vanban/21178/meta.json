@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21178",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21178&classid=1",
+  "fetched_at": "2026-12-20T00:18:43.647191047Z",
+  "page_sha256": "81b0b56cc4902a7c3cabfad734ac1a9c28879b48df2d77b14f6115b9f60cf2cc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "39/2007/NĐ-CP",
+    "Trích yếu": "Về cá nhân hoạt động thương mại một cách độc lập, thường xuyên không phải đăng ký kinh doanh"
+  },
+  "files": [
+    {
+      "name": "21798_nd39cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21798_nd39cp.doc",
+      "path": "raw/vanban/21178/21798_nd39cp.doc",
+      "sha256": "f07c9aa27cc74bebe0ba651125c3ba08f7f36f3fb6a7fbbe6eeb8c4b00a6b37c",
+      "bytes": 85504,
+      "content_type": "application/msword"
+    }
+  ]
+}

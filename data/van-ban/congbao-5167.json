@@ -334,26 +334,55 @@
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 18 tháng 01 năm 2011.",
         "2. Các hành vi gây ô nhiễm, suy thoái môi trường dẫn đến thiệt hại đối với môi trường xảy ra sau ngày Luật Bảo vệ môi trường năm 2005 có hiệu lực mà chưa bồi thường thiệt hại thì việc xác định thiệt hại và trách nhiệm bồi thường thiệt hại được thực hiện theo các quy định của Nghị định này.",
         "3. Bộ Tài nguyên và Môi trường chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I HỆ SỐ ĐIỀU CHỈNH THIỆT HẠI THEO MỤC ĐÍCH SỬ DỤNG MÔI TRƯỜNG NƯỚC ( CiN ) (Ban hành kèm theo Nghị định số 113/2010/NĐ-CP ngày 03 tháng 12 năm 2010 của Chính phủ) Mục đích sử dụng môi trường nước (i) Hệ số điều chỉnh ( Ci ) Thuộc phân khu bảo vệ nghiêm ngặt của khu bảo tồn thiên nhiên (i = 1) Thuộc các phân khu khác của khu bảo tồn thiên nhiên (i = 2) Thuộc vùng đệm của khu bảo tồn thiên nhiên (i = 3) Phục vụ sinh hoạt (i = 4) Phục vụ sản xuất công nghiệp, nông nghiệp, nuôi trồng thủy sản (i = 5)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "HỆ SỐ ĐIỀU CHỈNH THIỆT HẠI THEO MỤC ĐÍCH SỬ DỤNG MÔI TRƯỜNG NƯỚC ( CiN ) (Ban hành kèm theo Nghị định số 113/2010/NĐ-CP ngày 03 tháng 12 năm 2010 của Chính phủ) Mục đích sử dụng môi trường nước (i) Hệ số điều chỉnh ( Ci ) Thuộc phân khu bảo vệ nghiêm ngặt của khu bảo tồn thiên nhiên (i = 1) Thuộc các phân khu khác của khu bảo tồn thiên nhiên (i = 2) Thuộc vùng đệm của khu bảo tồn thiên nhiên (i = 3) Phục vụ sinh hoạt (i = 4) Phục vụ sản xuất công nghiệp, nông nghiệp, nuôi trồng thủy sản (i = 5)",
+      "noi_dung": [
         "1,5",
         "Phục vụ vui chơi giải trí (i = 6)",
         "1,5",
         "Phục vụ mục đích khác hoặc chưa được quy hoạch (i = 7)",
-        "N",
-        "Phụ lục II HỆ SỐ ĐIỀU CHỈNH THIỆT HẠI THEO MỤC ĐÍCH SỬ DỤNG MÔI TRƯỜNG ĐẤT ( CiĐ ) (Ban hành kèm theo Nghị định số 113/2010/NĐ-CP ngày 03 tháng 12 năm 2010 của Chính phủ) Mục đích sử dụng môi trường đất (i) Hệ số điều chỉnh ( Ci ) Thuộc phân khu bảo vệ nghiêm ngặt của khu bảo tồn thiên nhiên (i = 1) Thuộc các phân khu khác của khu bảo tồn thiên nhiên (i = 2) Thuộc vùng đệm của khu bảo tồn thiên nhiên (i = 3) Phục vụ sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản (i = 4)",
+        "N"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "HỆ SỐ ĐIỀU CHỈNH THIỆT HẠI THEO MỤC ĐÍCH SỬ DỤNG MÔI TRƯỜNG ĐẤT ( CiĐ ) (Ban hành kèm theo Nghị định số 113/2010/NĐ-CP ngày 03 tháng 12 năm 2010 của Chính phủ) Mục đích sử dụng môi trường đất (i) Hệ số điều chỉnh ( Ci ) Thuộc phân khu bảo vệ nghiêm ngặt của khu bảo tồn thiên nhiên (i = 1) Thuộc các phân khu khác của khu bảo tồn thiên nhiên (i = 2) Thuộc vùng đệm của khu bảo tồn thiên nhiên (i = 3) Phục vụ sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản (i = 4)",
+      "noi_dung": [
         "1,5",
         "Phục vụ mục đích khác hoặc chưa được quy hoạch (i = 5)",
-        "Đ",
-        "Phụ lục III HỆ SỐ ĐIỀU CHỈNH THIỆT HẠI THEO MỨC ĐỘ BẢO TỒN CỦA HỆ SINH THÁI ( CiHST ) (Ban hành kèm theo Nghị định số 113/2010/NĐ-CP ngày 03 tháng 12 năm 2010 của Chính phủ) Mức độ bảo tồn của hệ sinh thái (i) Hệ số điều chỉnh ( CiHST )",
+        "Đ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "HỆ SỐ ĐIỀU CHỈNH THIỆT HẠI THEO MỨC ĐỘ BẢO TỒN CỦA HỆ SINH THÁI ( CiHST ) (Ban hành kèm theo Nghị định số 113/2010/NĐ-CP ngày 03 tháng 12 năm 2010 của Chính phủ) Mức độ bảo tồn của hệ sinh thái (i) Hệ số điều chỉnh ( CiHST )",
+      "noi_dung": [
         "1. Khu bảo tồn thiên nhiên",
         "a) Phân khu bảo vệ nghiêm ngặt (i = 1)",
         "b) Phân khu khác (i = 2)",
         "c) Vùng đệm (i = 3)",
-        "2. Hệ sinh thái tự nhiên khác không thuộc khu bảo tồn thiên nhiên (i = 4)",
-        "Phụ lục IV HỆ SỐ ĐIỀU CHỈNH THIỆT HẠI THEO MỨC ĐỘ ƯU TIÊN BẢO VỆ LOÀI ( C kLBV ) (Ban hành kèm theo Nghị định số 113/2010/NĐ-CP ngày 03 tháng 12 năm 2010 của Chính phủ) Mức độ bảo vệ Hệ số điều chỉnh ( C k ) Loài thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ.",
+        "2. Hệ sinh thái tự nhiên khác không thuộc khu bảo tồn thiên nhiên (i = 4)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "HỆ SỐ ĐIỀU CHỈNH THIỆT HẠI THEO MỨC ĐỘ ƯU TIÊN BẢO VỆ LOÀI ( C kLBV ) (Ban hành kèm theo Nghị định số 113/2010/NĐ-CP ngày 03 tháng 12 năm 2010 của Chính phủ) Mức độ bảo vệ Hệ số điều chỉnh ( C k ) Loài thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ.",
+      "noi_dung": [
         "Loài thuộc Danh mục loài hoang dã bị cấm khai thác trong tự nhiên.",
         "Loài thuộc Danh mục loài hoang dã được khai thác có điều kiện trong tự nhiên.",
         "Các loài được ưu tiên bảo vệ khác theo quy định của pháp luật.",
@@ -365,5 +394,12 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2015/NĐ-CP",
+      "id": "congbao-5168"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

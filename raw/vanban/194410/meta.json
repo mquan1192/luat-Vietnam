@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "194410",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194410&classid=1",
+  "fetched_at": "2026-12-19T18:21:34.717453483Z",
+  "page_sha256": "88ed3bb5ac797c114df7c2333727d99390618b4da6a175cbd76abaa311ee1761",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "64/2018/TT-BQP",
+    "Trích yếu": "Quy định thực hiện cung cấp thông tin trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "64-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/64-bqp.signed.pdf",
+      "path": "raw/vanban/194410/64-bqp.signed.pdf",
+      "sha256": "cae440c3c12d5ffe10423c92017d295dab770c212181a43d181188fea9904d98",
+      "bytes": 335029,
+      "content_type": "application/pdf"
+    }
+  ]
+}

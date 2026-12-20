@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94749",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94749&classid=1",
+  "fetched_at": "2026-12-19T23:58:06.022753275Z",
+  "page_sha256": "59783d0a12ec8e2fa7b3cd599bb64d58af0e82082ec7e1c06b26280bcc959b9c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "53/2010/NĐ-CP",
+    "Trích yếu": "Quy định về địa bàn ưu đãi đầu tư, ưu đãi thuế thu nhập doanh nghiệp đối với đơn vị hành chính mới thành lập do Chính phủ điều chỉnh địa giới hành chính"
+  },
+  "files": [
+    {
+      "name": "100517_nd53cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/100517_nd53cp.doc",
+      "path": "raw/vanban/94749/100517_nd53cp.doc",
+      "sha256": "a6a0ee0ca14d66f803927a7ee02dac51cbba68e9f0c61daa947ac362c1617d54",
+      "bytes": 47616,
+      "content_type": "application/msword"
+    }
+  ]
+}

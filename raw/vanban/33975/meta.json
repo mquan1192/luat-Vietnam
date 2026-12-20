@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "33975",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=33975&classid=1",
+  "fetched_at": "2026-12-20T00:14:40.369038681Z",
+  "page_sha256": "243661b2850b21648d2aa1c61297c4a559171c2445fdc1b9964fcdbef42b4452",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "121/2007/NĐ-CP",
+    "Trích yếu": "Quy định về đầu tư trực tiếp ra nước ngoài trong hoạt động dầu khí"
+  },
+  "files": [
+    {
+      "name": "35394_nd121cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/35394_nd121cp.doc",
+      "path": "raw/vanban/33975/35394_nd121cp.doc",
+      "sha256": "9f4f52e0195256e5a4e03475b0597bf0717c4f42cc0c6276f1cf5d3fe7f44cdb",
+      "bytes": 131072,
+      "content_type": "application/msword"
+    }
+  ]
+}

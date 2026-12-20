@@ -1,0 +1,569 @@
+{
+  "id": "vanban-220652",
+  "so_ky_hieu": "39/2026/QH16",
+  "loai": "Luật",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-11-20",
+  "ngay_hieu_luc": "2027-07-01",
+  "trich_yeu": "Luật An ninh dữ liệu",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220652&classid=1",
+    "fetched_at": "2026-12-19T16:34:14.879985004Z",
+    "page_sha256": "5193aeadbd447e4761bd93a8f521d600080b2e6bdd08be77edd8135e9cf521a9",
+    "files": [
+      {
+        "name": "luat39.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat39.signed.pdf",
+        "path": "raw/vanban/220652/luat39.signed.pdf",
+        "sha256": "39a68ede72658803dad2bfb025af29d95eca1d33a2165d7abfb632d79fd99af3",
+        "bytes": 10864152,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/39-2026-qh16.md",
+  "so_dieu": 28,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "đ.\". tonglohilpbufcNin TA TỚ CNANG pRỢ QUỂC HỘI CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc Luật số: 39/2026/QH16 LUẬT AN NINH DỮ LIỆU Căn cứ Hiễn phỏp nước Cộng hũa xó hội chủ nghĩa Việt Nam đã được sửa đôi, bụ sung một sụ điêu theo Nghị quyết số 203/2025/QHI5;",
+        "Quốc hội ban hành Luật An ninh dữ liệu.",
+        "Chương Ï NHỮNG QUY ĐỊNH CHUNG"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phạm vi điều chỉnh và đối tượng áp dụng _ 1, Luật này quy định về nguyên tắc, biện pháp bảo vệ an ninh dữ liệu;",
+        "quyên, nghĩa vụ, trách nhiệm của cơ quan, tô chức, cá nhân và quản lý nhà nước vê an ninh dữ liệu.",
+        "2. Luật này áp dụng đối với:",
+        "a) Cơ quan, tô chức, cá nhân Việt Nam;",
+        "b) Cơ quan, tô chức, cá nhân nước ngoài tại Việt Nam;",
+        "e) Cơ quan, tổ chức, cá nhân nước ngoài ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam xử lý dữ liệu thuộc quyên tài phán của Việt Nam hoặc có hành vi xâm phạm an ninh dữ liệu của Việt Nam.",
+        "3. Luật này không áp dụng đối với việc xử lý dữ liệu cá nhân do cá nhân thực hiện chỉ phục vụ cho hoạt động, nhu câu cá nhân hoặc gia đình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Giải thích từ ngữ",
+      "noi_dung": [
+        "Trong Luật này, các từ ngữ dưới đây được hiểu như sau:",
+        "1. An ninh dữ liệu là trạng thái dữ liệu được bảo đảm tính nguyên vẹn, tính bảo mật và tính khả dụng trong suôt vòng đời và bảo đảm hoạt động xử lý dữ liệu không gây phương hại đên chủ quyên dữ liệu quôc gia, an ninh quôc gia, trật tự, an toàn xã hội, quyên và lợi ích hợp pháp của cơ quan, tô chức, cá nhân.",
+        "2. Bảo vệ an ninh dữ liệu là việc sử dụng lực lượng, phương tiện, biện pháp đề phòng ngừa, phát hiện, ngăn chặn, xử lý nguy cơ, hành vi xâm phạm an ninh dữ liệu và khắc phục hậu quả do hành vi xâm phạm an ninh dữ liệu gây ra.",
+        "3. Chủ quyên dữ liệu quốc gia là quyền tối cao của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam ban hành chính sách, pháp luật, quản lý, kiêm soát và bảo vệ dữ liệu thuộc quyên tài phán của Việt Nam.",
+        "4. Rúi ro an ninh đữ liệu là khả năng xảy ra sự có an ninh dữ liệu và thiệt hại có thê phát sinh từ sự cô đó.",
+        "5. Sự có an nỉnh dữ liệu là sự việc xảy ra xâm phạm an ninh dữ liệu.",
+        "6. Dữ liệu dẫn xuất là dữ liệu được tạo ra từ hoạt động phân tích, tổng hợp, suy luận, mô hình hóa, huân luyện hoặc tinh chỉnh trên cơ sở một hoặc nhiêu dữ liệu gốc, gôm dữ liệu thông kê, dữ liệu tông hợp, thông tin đặc trưng và tham sô của mô hình được hình thành từ quá trình đó.",
+        "7. Đâu độc dữ liệu là hành vi có ý đưa dữ liệu sai lệch, giả mạo hoặc không đúng sự thật vào cơ sở dữ liệu, tập dữ liệu huân luyện nhăm suy biên, lệch lạc hoặc thao túng kêt quả xử lý của thuật toán, mô hình trí tuệ nhân tạo hoặc hệ thông thông tin.",
+        "8. Dữ liệu độc hại là dữ liệu chứa mã độc hoặc dữ liệu bị đầu độc được sử dụng nhăm phá hoại, làm sai lệch hoạt động của hệ thông thông tin, hệ thông trí tuệ nhân tạo.",
+        "9. Quyển truy cập đặc quyền là quyền truy cập cho phép quản trị hệ thống thông tin thay đôi câu hình, phân quyên hoặc thực hiện thao tác trích xuât, sửa đôi, xóa dữ liệu hoặc làm thay đôi hoạt động của hệ thông thông tin.",
+        "10. Nhật ký sự kiện an ninh là bản ghi thông tin kỹ thuật về trạng thái, cầu hình, hành vi truy cập và sự kiện phát sinh trong quá trình xử lý dữ liệu, bao gôm siêu dữ liệu an ninh và chỉ báo tân công, không bao gôm nội dung của dữ liệu được xử lý.",
+        "11. Hạ tầng đữ liệu quốc gia trọng yếu là trung tâm dữ liệu, cơ sở dữ liệu quôc gia, nên tảng và hạ tâng mạng câp quốc gia lưu trữ, xử lý dữ liệu thuộc câp độ 4, câp độ 5, mà khi bị xâm phạm có thê làm tôn hại đặc biệt nghiêm trọng tới an ninh quôc gia.",
+        "12. Hệ thóng vật lý - só là hệ thông tích hợp dữ liệu, phần mềm, mạng, cảm biên và thành phân vật lý đê giám sát, điêu khiên, tự động hóa hoặc thực hiện hành động trong môi trường vật lý.",
+        "13. Dữ liệu điều khiển là dữ liệu, lệnh, tham số, khóa mật mã, thông tin xác thực được sử dụng đê giám sát, điêu khiên, xác lập quyên điêu khiên hoặc làm thay đôi trạng thái hoạt động của hệ thông vật lý - sô.",
+        "14. Bên xử lý đữ liệu là cơ quan, tổ chức, cá nhân thực hiện việc xử lý dữ liệu thay mặt chủ quản dữ liệu, chủ sở hữu dữ liệu hoặc theo ủy quyên, thỏa thuận trong hợp đông với chủ thê đó.",
+        "15. Lực lượng chuyên trách bảo vệ an ninh đữ liệu là bộ phận thuộc lực lượng chuyên trách bảo vệ an ninh mạng được giao nhiệm vụ bảo vệ an ninh dữ liệu.",
+        "1ó. Cơ quan chuyên trách bảo vệ an nỉnh đữ liệu là đơn vị thuộc lực lượng chuyên trách bảo vệ an ninh mạng tại Bộ Công an, Bộ Quôc phòng được giao nhiệm vụ bảo vệ an ninh dữ liệu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Áp dụng pháp luật về an ninh dữ liệu",
+      "noi_dung": [
+        "1. Hoạt động bảo vệ an ninh dữ liệu thực hiện theo quy định của Luật này và quy định khác của pháp luật có liên quan.",
+        "2. Việc áp dụng pháp luật đối với nội dung giao thoa được thực hiện như sau:",
+        "a) Việc bảo vệ dữ liệu cá nhân. đánh giá tác động chuyền dữ liệu cá nhân xuyên biên giới thực hiện theo quy định của pháp luật về bảo vệ dữ liệu cá nhân;",
+        "việc bảo vệ dữ liệu cá nhân theo câp độ rủi ro an ninh dữ liệu và theo vòng đời dữ liệu thực hiện theo quy định của Luật này:",
+        "b) Bảo vệ an ninh mạng đối với hệ thống thông tin thực hiện theo quy định của pháp luật về an ninh mạng; việc bảo vệ an ninh dữ liệu đôi với dữ liệu trên hệ thông thông tin thực hiện theo quy định của Luật này và pháp luật vê an ninh mạng;",
+        "c) Hoạt động xây dựng, phát triển, quản trị, xử lý, sử dụng dữ liệu thực hiện theo quy định của pháp luật vê dữ liệu; hoạt động đánh giá rủi ro an ninh dữ liệu, giám sát và cảnh báo sớm, đánh giá tác động chuyên, xử lý dữ liệu xuyên biên giới, bảo vệ an ninh dữ liệu theo câp độ rủi ro an ninh dữ liệu và theo vòng đời dữ liệu thực hiện theo quy định của Luật này;",
+        "d) Quản lý rủi ro, thử nghiệm có kiểm soát, gắn nhãn, giám sát của con người đổi với hệ thông trí tuệ nhân tạo, ứng dụng công nghệ sô, giao dịch điện tử, lưu trữ thực hiện theo quy định của pháp luật về trí tuệ nhân tạo, pháp luật vê công nghiệp công nghệ sô, pháp luật vê chuyên đôi sô, pháp luật vê giao dịch điện tử, pháp luật về khoa học, công nghệ và đôi mới sáng tạo và pháp luật về lưu trữ; bảo vệ an ninh dữ liệu trong quá trình tạo lập, lưu trữ, xử lý dữ liệu thực hiện theo quy định của Luật này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Nguyên tắc bảo vệ an ninh dữ liệu",
+      "noi_dung": [
+        "1. Tuân thủ Hiến pháp và pháp luật; bảo vệ chủ quyền dữ liệu quốc gia, an ninh quốc gia, lợi ích công cộng, quyên và lợi ích hợp pháp của cơ quan, tô chức, cá nhân.",
+        "2. Bảo vệ an ninh dữ liệu là yêu cầu xuyên suốt trong chuyển đổi số quốc gia, gắn với bảo đảm lưu thông dữ liệu hợp pháp, phục vụ phát triên Chính phủ số, kinh tê sô, xã hội sô và hội nhập quôc tê.",
+        "3. Phân loại dữ liệu theo cấp độ rủi ro an ninh dữ liệu; áp dụng biện pháp bảo vệ tương xứng với câp độ rủi ro và mức độ rủi ro thực tê, không cản trở hoạt động hợp pháp của cơ quan, tô chức, cá nhân.",
+        "4. Bảo vệ an ninh dữ liệu được thực hiện chủ động từ khâu thiết kế và xuyên suôt vòng đời dữ liệu.",
+        "5. Chủ quản dữ liệu tự đánh giá, xác định cấp độ rủi ro, tự áp dụng biện pháp bảo vệ và chịu trách nhiệm trước pháp luật. Cơ quan nhà nước thực hiện hậu kiểm là chủ yếu; chỉ thực hiện tiên kiêm đôi với dữ liệu, hệ thông có TỦI rO cao theo quy định của Luật này.",
+        "6. Công nhận, kế thừa kết quả đánh giá, thâm định an ninh dữ liệu đã thực hiện hợp pháp; không lặp lại việc đánh giá, thâm định đôi với cùng một đôi tượng và nội dung rủi ro, trừ trường hợp thay đôi câp độ rủi ro theo quy định tại Điêu 9 của Luật này.",
+        "7. Bảo đảm đồng bộ, thống nhất, liên thông giữa bảo vệ an ninh dữ liệu với bảo vệ an ninh mạng, bảo vệ dữ liệu cá nhân và bảo vệ bí mật nhà nước.",
+        "8. Không phân biệt đối xử giữa cơ quan, tổ chức, cá nhân trong nước và tô chức, cá nhân nước ngoài trong việc áp dụng biện pháp bảo vệ an ninh dữ liệu, trừ trường hợp luật quy định khác.",
+        "9. Chủ quyền dữ liệu quốc gia không làm phát sinh quyền sở hữu toàn dân đôi với dữ liệu không thuộc sở hữu toàn dân và không làm thay đôi quyên của chủ thê dữ liệu, quyền, lợi ích hợp pháp khác của tô chức, cá nhân theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Chính sách của Nhà nước về an ninh dữ liệu",
+      "noi_dung": [
+        "1. Bảo đảm chủ quyền dữ liệu quốc gia, xây dựng hệ thống đữ liệu quốc gia độc lập, tự chủ, an toàn.",
+        "2. Ưu tiên nguồn lực đầu tư phát triên hạ tầng dữ liệu, công nghệ bảo mật dữ liệu nội địa và các hệ thông thông tin quan trọng về an ninh quôc gia; từng bước tự chủ về sản phâm, dịch vụ và giải pháp an ninh dữ liệu; xây dựng, công bô các tiêu chuân quôc gia về an ninh dữ liệu theo đặc thù Việt Nam trên cơ sở kê thừa và phù hợp với các tiêu chuân quôc tê.",
+        "su Áp dụng chính sách ưu đãi, hỗ trợ đặc thù để phát triển thị trường công nghiệp an ninh dữ liệu và kinh tê sô; khuyên khích cơ quan, tô chức, cá nhân tham gia nghiên cứu, ứng dụng công nghệ trong bảo vệ an ninh dữ liệu.",
+        "4. Phát triển nguồn nhân lực an ninh dữ liệu; áp dụng cơ chế, chính sách đãi ngộ đặc thù đôi với lực lượng chuyên trách bảo vệ an ninh dữ liệu và chuyên gia làm nhiệm vụ bảo vệ an ninh dữ liệu.",
+        "5. Hỗ trợ, nâng cao năng lực quản trị, tự bảo vệ an ninh dữ liệu cho cơ quan, tô chức, doanh nghiệp và người dân; phô cập kiên thức, kỹ năng bảo vệ an ninh dữ liệu trong toàn xã hội.",
+        "6. Hợp tác quốc tế về an ninh dữ liệu trên cơ sở tôn trọng độc lập, chủ quyên, bình đăng, cùng có lợi và tuân thủ điêu ước quôc tê mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Các hành vi bị nghiêm cấm",
+      "noi_dung": [
+        "1. Chiếm đoạt dữ liệu; mua bán, trao đổi, thu thập, truy cập, trích xuất, làm lộ, làm mất, làm sai lệch, xóa, phá hủy hoặc can thiệp dữ liệu trái phép; cản trở trái phép việc truy cập, xử lý dữ liệu.",
+        "2. Đầu độc dữ liệu, sử dụng dữ liệu độc hại; lợi dụng dữ liệu, thuật toán và hệ thông trí tuệ nhân tạo đề thao túng thông tin nhăm xâm phạm an ninh quôc gia, trật tự, an toàn xã hội.",
+        "3. Lợi dụng hoạt động bảo vệ an ninh dữ liệu đề truy cập, thu thập, khai thác, sử dụng dữ liệu trái pháp luật hoặc đê trục lợi.",
+        "4. Che giấu sự cố an ninh dữ liệu, rủi ro an ninh dữ liệu đã phát hiện mà theo quy định của pháp luật phải báo cáo, thông báo; không báo cáo, thông báo trong trường hợp Luật này hoặc pháp luật có liên quan quy định phải báo cáo, thông báo.",
+        "° Tiết lộ, chuyền giao trái pháp luật khóa mật mã, thông tin xác thực hoặc tham sô an ninh làm suy giảm an ninh dữ liệu.",
+        "6. Cố ý cung cấp thông tin sai sự thật khi thực hiện nghĩa vụ bảo vệ an ninh dữ liệu; cô ý xác định câp độ rủi ro an ninh dữ liệu thâp hơn câp độ phải xác định theo quy định của Luật này.",
+        "7. Sản xuất, kinh doanh, cung cấp, sử dụng công cụ, phần mềm, thiết bị được thiệt kê hoặc chỉnh sửa chuyên dùng cho việc xâm phạm an ninh dữ liệu hoặc có chứa mã độc, tính năng ân, công hậu nhăm thu thập, trích xuât, phá hoại dữ liệu trái pháp luật.",
+        "8. Sử dụng trái pháp luật dữ liệu chứa bí mật nhà nước, dữ liệu từ cấp độ 3 trở lên thuộc lĩnh vực quôc phòng, an ninh đê huân luyện mô hình trí tuệ nhân tạo; chuyên giao trái pháp luật các dữ liệu này cho bên thứ ba.",
+        "9. Giả mạo sản phâm mật mã an ninh; kinh doanh sản phâm mật mã an ninh, dịch vụ mật mã an ninh không thuộc danh mục do Bộ Công an công bô quy định tại khoản 3 Điêu 16 của Luật này; tiệt lộ trái pháp luật thông tin vê sản phâm, giải pháp kỹ thuật mã hóa về mật mã an ninh hoặc thông tin vê cơ quan, tô chức, cá nhân sử dụng mật mã an ninh.",
+        "10. Vô hiệu hóa, can thiệp, xóa hoặc làm sai lệch trái phép nhật ký sự kiện an ninh, cơ chê kiêm soát truy cập hoặc biện pháp ngăn chặn việc sao chép, trích xuât dữ liệu trái phép.",
+        "11. Cần trở trái pháp luật việc thực hiện nhiệm vụ bảo vệ an ninh dữ liệu của cơ quan, người có thâm quyên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Biện pháp bảo vệ an ninh dữ liệu",
+      "noi_dung": [
+        "1. Biện pháp bảo vệ an ninh dữ liệu bao gồm:",
+        "a) Biện pháp quản lý: xác định cấp độ TỦI TO, đánh giá tác động, giám sát tuân thủ, kiêm toán, thâm định, thanh tra, kiêm tra, bô trí nhân sự bảo vệ an ninh dữ liệu;",
+        "b) Biện pháp kỹ thuật: mã hóa dữ liệu, quản lý khóa mật mã, quản lý truy cập bao gôm quyền truy cập đặc quyên, quản lý nhật ký sự kiện an ninh, chông thât thoát dữ liệu, định danh, sao lưu, phục hôi dữ liệu, tiêu hủy dữ liệu an toàn, kiêm thử an ninh dữ liệu và các biện pháp kỹ thuật khác;",
+        "e) Bảo vệ an ninh vật lý đối với thiết bị, hạ tầng lưu trữ, xử lý dữ liệu;",
+        "d) Đánh giá sự phù hợp, chứng nhận theo tiêu chuẩn, quy chuẩn kỹ thuật về an ninh dữ liệu;",
+        "đ) Ứng phó, khắc phục sự có an ninh dữ liệu;",
+        "e) Đào tạo, tuyên truyền, diễn tập về bảo vệ an ninh dữ liệu;",
+        "ø) Ngăn chặn, vô hiệu hóa dữ liệu độc hại, yêu cầu xóa bỏ, truy cập xóa bỏ dữ liệu độc hại;",
+        "h) Biện pháp kỹ thuật khân cấp bảo vệ an ninh dữ liệu;",
+        "¡) Khởi tố, điều tra, truy tố, xét xử theo quy định của pháp luật về tố tụng hình sự;",
+        "k) Biện pháp khác theo quy định của pháp luật về an ninh quốc gia, pháp luật về xử lý vi phạm hành chính.",
+        "_2. Chủ quản dữ liệu áp dụng biện pháp bảo vệ an ninh dữ liệu tương xứng với câp độ rủi ro theo quy định của Luật này.",
+        "3. Chính phủ quy định chi tiết khoản 2 Điều này; nội dung, trình tự, thủ tục, thâm quyên áp dụng biện pháp bảo vệ an ninh dữ liệu, trừ biện pháp quy định tại điêm ¡ và điêm k khoản 1 Điêu này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Hợp tác quốc tế về an ninh dữ liệu",
+      "noi_dung": [
+        "1. Nội dung hợp tác quốc tế về an ninh dữ liệu bao gồm:",
+        "¬ a) Đàm phán, ký kết và tô chức thực thi điều ước quốc tế, thỏa thuận quốc tê về an ninh dữ liệu;",
+        "b) Trao đổi thông tin, chia sẻ kinh nghiệm, đào tạo nguồn nhân lực, nghiên cứu khoa học và chuyên giao công nghệ;",
+        "c) Phối hợp kỹ thuật, cảnh báo sớm rủi ro, ngăn chặn và ứng cứu sự cố an ninh dữ liệu xuyên biên giới;",
+        "d) Phối hợp phòng ngừa, phát hiện, điều tra, xử lý vi phạm pháp luật và ứng cứu sự cô an ninh dữ liệu.",
+        "—___- Bộ Công an là cơ quan đầu mối giúp Chính phủ thực hiện hợp tác quốc tê về an ninh dữ liệu; chủ trì, phôi hợp với các Bộ, ngành, tô chức quôc tê và cơ quan thực thi pháp luật nước ngoài trong việc phòng ngừa, phát hiện, điêu tra, xử lý vi phạm pháp luật vê an ninh dữ liệu và ứng cứu sự cô an ninh dữ liệu xuyên biên giới.",
+        "- Chương H - s BẢO VỆ AN NINH DỮ LIỆU THEO CÁP ĐỌ RUI RO AN NINH DỮ LIỆU VÀ VÒNG ĐỜI DỮ LIỆU"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Cấp độ rủi ro an ninh dữ liệu",
+      "noi_dung": [
+        "1. Dữ liệu được phân loại theo 05 cấp độ rủi ro an ninh dữ liệu, căn cứ vào mức độ tôn hại tới an ninh quôc gia, trật tự, an toàn xã hội, lợi ích công cộng, quyền, lợi ích hợp pháp của cơ quan, tô chức, cá nhân khi bị sự cô hoặc có hành vi xâm phạm an ninh dữ liệu như sau:",
+        "a) Cấp độ 1: không làm tốn hại hoặc tôn hại không đáng kể tới quyên, lợi ích hợp pháp của cơ quan, tô chức, cá nhân;",
+        "b) Cấp độ 2: có thê làm gián đoạn hoạt động bình thường của cơ quan, tô chức hoặc làm tôn hại tới quyên, lợi ích hợp pháp của cơ quan, tô chức, cá nhân;",
+        "c) Cấp độ 3: có thể làm tốn hại nghiêm trọng, đặc biệt nghiêm trọng tới quyên, lợi ích hợp pháp của cơ quan, tô chức, cá nhân hoặc làm tôn hại, tôn hại nghiêm trọng tới trật tự, an toàn xã hội, lợi ích công cộng hoặc làm tôn hại tới an ninh quôc g1a;",
+        "d) Cấp độ 4: có thể làm tôn hại đặc biệt nghiêm trọng tới trật tự, an toàn xã hội, lợi ích công cộng hoặc làm tôn hại nghiêm trọng tới an ninh quôc gia;",
+        "đ) Cấp độ 5: có thê làm tôn hại đặc biệt nghiêm trọng tới an ninh quốc gia.",
+        "2. Tập dữ liệu hỗn hợp áp dụng biện pháp bảo vệ theo cấp độ rủi ro an ninh dữ liệu cao nhât. Trường hợp áp dụng biện pháp phân vùng kỹ thuật, quản trị truy cập độc lập thì áp dụng biện pháp bảo vệ theo câp độ rủi ro an ninh dữ liệu tương ứng với từng phân dữ liệu.",
+        "3. Chính phủ quy định chỉ tiết Điều này; quy định trường hợp xác định lại câp độ rủi ro an ninh dữ liệu, biện pháp, trách nhiệm, nghĩa vụ bảo vệ an ninh dữ liệu theo từng câp độ rủi ro an ninh dữ liệu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Bảo vệ an ninh dữ liệu theo vòng đời dữ liệu",
+      "noi_dung": [
+        "1. Bảo vệ an ninh dữ liệu là nghĩa vụ bắt buộc, xuyên suốt và liên tục trong toàn bộ vòng đời dữ liệu. Vòng đời dữ liệu bao gôm các giai đoạn: tạo lập, thu thập dữ liệu; lưu trữ, lưu trữ dự phòng dữ liệu; xử lý, khai thác, sử dụng dữ liệu; truyên tải, dịch chuyền dữ liệu; chia sẻ, cung câp, chuyên giao dữ liệu; xóa, tiêu hủy dữ liệu.",
+        "2. Đối với dữ liệu thuộc cấp độ 1, cấp độ 2, chủ quản dữ liệu có trách nhiệm tự bảo vệ an ninh dữ liệu theo vòng đời dữ liệu.",
+        "3. Đối với dữ liệu từ cấp độ 3 trở lên, chủ quản dữ liệu có trách nhiệm bảo vệ an ninh đữ liệu đôi với từng giai đoạn của vòng đời dữ liệu như sau:",
+        "a) Tạo lập, thu thập dữ liệu: kiểm định an ninh dữ liệu, xác định nguồn gốc và kiểm soát độc hại ngay từ khâu thiệt kê hệ thông; ngăn chặn thu thập dữ liệu trái phép, đâu độc dữ liệu;",
+        "b) Lưu trữ, lưu trữ dự phòng dữ liệu: mã hóa dữ liệu theo tiêu chuẩn, quy chuẩn kỹ thuật; phân vùng lưu trữ an toàn tương ứng với câp độ rủi ro an ninh dữ liệu; kiêm soát tài khoản và quyên quản trị hệ thông; bảo vệ nhật ký sự kiện an ninh, chông can thiệp trái phép;",
+        "c) Xử lý, khai thác, sử dụng dữ liệu: thiết lập môi trường xử lý cách ly an toàn; quản lý quyên truy cập xử lý dữ liệu; giám sát liên tục luông xử lý dữ liệu để tự động phát hiện, ngăn chặn kịp thời hành vi truy cập trái phép, thao tác sai quy trình an toàn và hành vi xâm phạm an ninh dữ liệu;",
+        "§",
+        "d) Truyền tải, dịch chuyền dữ liệu: bảo mật luồng truyền; kiểm soát an ninh dữ liệu xuyên biên giới và bảo vệ chủ quyền dữ liệu quôc gia;",
+        "- đ) Chia sẻ, cung cấp, chuyên giao dữ liệu: kiểm soát chặt chẽ về thẩm quyên, mục đích và phương thức thực hiện; xác định trách nhiệm bảo vệ an ninh dữ liệu và trách nhiệm của bên tiếp nhận; trường hợp chia, tách, sáp nhập, hợp nhất, tô chức lại, kêt thúc hoạt động phải có phương án bảo vệ an ninh dữ liệu, chuyền giao hoặc tiêu hủy dữ liệu theo quy định;",
+        "e) Xóa, tiêu hủy dữ liệu: thực hiện quy trình xóa, tiêu hủy vĩnh viễn, bảo đảm không thê khôi phục, tái dựng hoặc trích xuât lại dữ liệu.",
+        "4. Chính phủ quy định chỉ tiết Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Đánh giá tác động, kiểm toán và chứng nhận an ninh dữ liệu",
+      "noi_dung": [
+        "1. Đối với dữ liệu thuộc cấp độ 1, chủ quản dữ liệu không phải lập hồ sơ đánh giá tác động, kiêm toán an ninh dữ liệu và thực hiện thủ tục hành chính về an ninh dữ liệu theo quy định của Luật này, trừ trách nhiệm thâm định an ninh dữ liệu quy định tại khoản 2 Điêu 12 của Luật này, xử lý, báo cáo sự cô an ninh dữ liệu quy định tại khoản Š và khoản 6 Điêu 21 của Luật này.",
+        "2. Đối với dữ liệu thuộc cấp độ 2, chủ quản dữ liệu tự xây dựng phương án bảo vệ an ninh dữ liệu theo hướng dân của lực lượng chuyên trách bảo vệ an ninh dữ liệu có thâm quyên và tự lưu giữ đê phục vụ thanh tra, kiêm tra.",
+        "3. Hộ kinh doanh, doanh nghiệp siêu nhỏ, doanh nghiệp nhỏ, doanh nghiệp khởi nghiệp sáng tạo không phải lập phương án quy định tại khoản 2 Điêu này; áp dụng biện pháp bảo vệ cơ bản theo hướng dân của Bộ Công an.",
+        "4. Đối với dữ liệu từ cấp độ 3 trở lên, chủ quản dữ liệu có trách nhiệm thiệt lập danh mục dữ liệu từ câp độ 3 trở lên thuộc phạm vi quản lý, thực hiện đánh giá tác động rủi ro an ninh dữ liệu và tô chức kiêm toán an ninh dữ liệu định kỳ theo câp độ rủi ro an ninh dữ liệu; kêt quả đánh giá và kiêm toán phải được lưu giữ hoặc tích hợp vào hô sơ thâm định theo quy định của pháp luật.",
+        "5. Đối với dữ liệu thuộc cấp độ 4, cấp độ 5, chủ quản dữ liệu có trách nhiệm thực hiện kiêm toán an ninh dữ liệu đôi với dữ liệu thuộc câp độ 4, câp độ Š thuộc phạm vi quản lý; gửi báo cáo kêt quả kiêm toán về cơ quan chuyên trách bảo vệ an ninh dữ liệu có thâm quyên.",
+        "6. Hoạt động kiểm toán an ninh dữ liệu được thực hiện bởi chủ quản dữ liệu, tô chức độc lập hoặc tô chức cung câp dịch vụ đánh giá an ninh mạng đủ điêu kiện theo quy định của pháp luật.",
+        "7. Việc đánh giá tác động và chứng nhận an ninh dữ liệu được thực hiện theo nguyên tặc tích hợp, công nhận lân nhau và được quy định như sau:",
+        "a) Hồ sơ đánh giá tác động an ninh dữ liệu được tích hợp với hồ sơ bảo vệ dữ liệu cá nhân, hô sơ an ninh mạng hoặc hô sơ đánh giá rủi ro trí tuệ nhân tạo;",
+        "b) Chứng nhận an ninh dữ liệu hợp pháp theo tiêu chuẩn quốc. gia hoặc tiêu chuân quốc tê thuộc danh mục do cơ quan có thâm quyên công bô được sử dụng để thay thế nội dung đánh giá tác động, kiểm toán tương ứng; chủ quản dữ liệu chỉ phải bô sung những nội dung mà chứng nhận an ninh dữ liệu đã có nhưng chưa bao quát hệt.",
+        "_—_%. Sản phẩm, dịch vụ chuyên dùng bảo vệ an ninh dữ liệu sử dụng cho hệ thông thông tin lưu trữ, xử lý dữ liệu thuộc câp độ 4, câp độ 5 phải đáp ứng quy chuân kỹ thuật quốc gia; tài liệu chứng minh đáp ứng quy chuân được tích hợp vào hồ sơ thâm định, không thực hiện thủ tục chứng nhận, kiêm định an ninh dữ liệu độc lập theo quy định của Luật này.",
+        "9. Chính phủ quy định nội dung, hồ sơ đánh giá tác động an ninh dữ liệu, chê độ kiêm toán an ninh dữ liệu định kỳ, đột xuât theo từng câp độ rủi ro an ninh dữ liệu, chu kỳ kiêm thử xâm nhập, thời hạn gửi báo cáo kêt quả kiêm toán và tiêu chí công nhận các tiêu chuân, chứng nhận an ninh dữ liệu quy định tại Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Thâm định an ninh dữ liệu",
+      "noi_dung": [
+        "1. Thâm định an ninh dữ liệu được thực hiện đồng thời với thẩm định an ninh mạng trong cùng một bộ hô sơ, một quy trình theo quy định của pháp luật về an ninh mạng đôi với hệ thông thông tin thuộc danh mục hệ thông thông tin quan trọng về an ninh quôc gia; cơ quan thâm định ban hành một văn bản kêt quả chung; thời hạn thâm định an ninh dữ liệu không vượt quá thời hạn thâm định an ninh mạng đôi với cùng hệ thông thông tin.",
+        "____2. Hồ sơ thiết kế hệ thông thông tin lưu trữ, xử lý dữ liệu thuộc cấp độ I, câp độ 2 và câp độ 3 do chủ quản hệ thông thông tin tự thâm định an ninh dữ liệu trước khi triên khai xây dựng hệ thông thông tin và tự lưu hô sơ thâm định.",
+        "3. Hồ sơ thiết kế hệ thống thông tin lưu trữ, xử lý dữ liệu thuộc cấp độ 4, cập độ 5 do cơ quan có thâm quyên quy định tại khoản 4 Điêu này thâm định an ninh dữ liệu trước khi triên khai xây dựng hệ thông thông tin. Hệ thông thông tin chỉ được đưa vào vận hành chính thức khi có văn bản về kêt quả thâm định an ninh dữ liệu đạt yêu câu.",
+        "4. Thâm quyền thâm định an ninh dữ liệu đối với hệ thông thông tin lưu trữ, xử lý dữ liệu thuộc câp độ 4, câp độ 5 được quy định như sau:",
+        "a) Bộ Công an thấm định an ninh dữ liệu đối với hệ thống thông tin lưu trữ, xử lý dữ liệu thuộc câp độ 4, câp độ 5 trên phạm vi toàn quôc, trừ trường hợp quy định tại điêm b và điêm d khoản này;",
+        "b) Bộ Quốc phòng thâm định an ninh dữ liệu đối với hệ thống thông tin lưu trữ, xử lý dữ liệu quân sự, quôc phòng, trừ trường hợp quy định tại điêm c khoản này;",
+        "c) Bộ Công an chủ trì, phối hợp với Bộ Quốc phòng thâm định an ninh dữ liệu đôi với hệ thông thông tin lưu trữ, xử lý dữ liệu phục vụ hoạt động dân sự, kinh tê của đơn vị, doanh nghiệp thuộc Bộ Quôc phòng;",
+        "d) Ban Cơ yếu Chính phủ thẩm định an ninh dữ liệu đối với hệ thống thông tin lưu trữ, xử lý dữ liệu thuộc Ban Cơ yêu Chính phủ.",
+        "5. Người thực hiện thâm định an ninh dữ liệu đối với hệ thống thông tin quy định tại khoản 3 Điều này có trách nhiệm bảo mật thông tin kỹ thuật, bí mật kinh doanh, bí mật công nghệ của chủ quản hệ thông thông tin; không được yêu câu chủ quản hệ thông thông tin cung câp, bàn giao mã nguôn, trọng sô mô hình trí tuệ nhân tạo.",
+        "6. Chủ quản hệ thống thông tin có trách nhiệm cung cấp đây đủ, chính xác thông tin theo yêu câu của cơ quan thâm định an ninh dữ liệu đê phục vụ thâm định hồ sơ thiệt kê hệ thông thông in; thực hiện kêt luận thâm định an ninh dữ liệu, bô sung, khăc phục theo yêu câu của cơ quan thâm định an ninh dữ liệu.",
+        "7. Chính phủ quy định chỉ tiết Điều này.",
+        "- l Chương III | l BẢO VỆ AN NINH DỮ LIỆU TRONG CHUYẤẤN ĐÔI Sể, HẠ TẦNG SỐ VÀ HOẠT ĐỘNG XUYEN BIEN GIƠI"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Bảo vệ an ninh dữ liệu trong chuyền đỗi số",
+      "noi_dung": [
+        "1. Cơ quan, tô chức, cá nhân khi thực hiện chuyền đổi số có trách nhiệm sau đây:",
+        "a) Bảo vệ an ninh dữ liệu ngay từ giai đoạn thiết kế;",
+        "b) Bảo vệ an ninh dữ liệu theo vòng đời dữ liệu theo quy định tại Điều 10 của Luật này;",
+        "c) Xác định câp độ rủi ro an ninh dữ liệu và áp dụng biện pháp bảo vệ an ninh dữ liệu tương ứng;",
+        "d) Xác định trách nhiệm bảo vệ an ninh dữ liệu đối với chủ quản dữ liệu, cơ quan, tô chức, cá nhân khác có liên quan.",
+        "2. Dữ liệu hình thành từ việc số hóa hồ sơ, tài liệu được bảo vệ theo cấp độ rủi ro an ninh dữ liệu của hô sơ, tài liệu gôc; trường hợp hô sơ, tài liệu gôc chưa xác định câp độ rủi ro an ninh dữ liệu, cơ quan, tô chức, cá nhân thực hiện chuyên đôi sô phải xác định câp độ rủi ro an ninh dữ liệu đôi với dữ liệu được sô hóa theo quy định tại Điêu 9 của Luật này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Bảo vệ an ninh dữ liệu đối với hạ tầng số, hệ thống vật lý - số",
+      "noi_dung": [
+        "1. Bảo vệ an ninh dữ liệu đối với hạ tầng số được quy định như sau:",
+        "a) Doanh nghiệp cung cấp dịch vụ viễn thông, Internet, viễn thông vệ tinh, trung tâm dữ liệu, điện toán đám mây có trách nhiệm bảo vệ an ninh dữ liệu trong phạm vi kiêm soát kỹ thuật dịch vụ và theo phân định trách nhiệm trong hợp đông ký kêt với khách hàng;",
+        "b) Chủ quản dữ liệu chịu trách nhiệm xác định cấp độ rủi ro an ninh dữ liệu, mục đích xử lý và áp dụng biện pháp bảo vệ đôi với nội dung dữ liệu theo quy định của Luật này;",
+        "II",
+        "c) Trường hợp sử dụng dịch vụ hạ tầng SỐ, trung tâm dữ liệu, điện toán đám mây đề lưu trữ, xử lý dữ liệu, chủ quản dữ liệu có trách nhiệm bảo vệ an ninh dữ liệu trong chuỗi cung ứng sản phâm, dịch vụ dữ liệu theo quy định tại Điêu 18 của Luật này.",
+        "2. Cơ quan, tô chức quản lý, vận hành hạ tầng dữ liệu quốc gia trọng yếu có trách nhiệm thực hiện đánh giá tác động và kiêm toán an ninh dữ liệu định kỳ theo quy định; tô chức giám sát, phát hiện nguy cơ xâm phạm an ninh dữ liệu;",
+        "bảo đảm khả năng chông chịu, duy trì hoạt động liên tục của hạ tâng dữ liệu quôc gia trọng yêu; tô chức diên tập ứng phó sự cô an ninh dữ liệu.",
+        "3. Chủ quản hệ thống vật lý - số, hệ thống điều khiển tự động vận hành lưới điện, nhà máy, giao thông và hạ tâng thiệt yêu khác có trách nhiệm tô chức thực hiện các quy định về bảo vệ an ninh dữ liệu; nhận diện, đánh giá và quản lý rủi ro an ninh dữ liệu; triên khai các biện pháp kỹ thuật bảo vệ an ninh dữ liệu; bảo đảm an ninh vật lý đôi với hệ thông lưu trữ, xử lý dữ liệu; tô chức giám sát, kiêm tra và đánh giá an ninh dữ liệu; phòng ngừa, ứng phó, khăc phục sự cô an ninh dữ liệu.",
+        "4. Cơ quan, tổ chức, cá nhân khi sử dụng, khai thác hệ thống vật lý - SỐ cÓ trách nhiệm bảo vệ an ninh dữ liệu; phòng, chông hành vi can thiệp, làm sai lệch, đâu độc dữ liệu, chiêm đoạt dữ liệu cảm biên, dữ liệu điêu khiên trong quá trình thu thập, truyền tải và xử lý dữ liệu.",
+        "5. Hoạt động xử lý, khai thác dữ liệu đặc thù thuộc quyền tài phán của Việt Nam được quy định như sau:",
+        "a) Dữ liệu đo xa, theo dõi, điều khiển, định vị, dẫn đường, đồng bộ thời gian phát sinh được bảo vệ theo câp độ rủi ro an ninh dữ liệu;",
+        "b) Việc xử lý dữ liệu thuộc quyền tài phán của Việt Nam trên vệ tinh, phương tiện tự động hoặc nên tảng đặt ngoài lãnh thô nước Cộng hòa xã hội chủ nghĩa Việt Nam phải tuân thủ nghĩa vụ theo quy định của Luật này.",
+        "6. Chính phủ quy định chỉ tiết Điều này; quy định tiêu chí xác định hạ tâng dữ liệu quôc gia trọng yêu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Bảo vệ an ninh dữ liệu đối với công nghệ mới và trí tuệ nhân tạo",
+      "noi_dung": [
+        "1. Các cơ quan, tổ chức, cá nhân khi nghiên cứu, phát triển, thử nghiệm công nghệ mới và trí tuệ nhân tạo có trách nhiệm sau đây:",
+        "a) Tuân thủ nguyên tắc bảo vệ an ninh dữ liệu ngay từ khâu thiết kế, xây dựng thuật toán và mô hình thử nghiệm;",
+        "b) Áp dụng các giải pháp kỹ thuật phù hợp để kiểm soát, phân loại, loại bỏ dữ liệu giả mạo, dữ liệu sai lệch, dữ liệu độc hại hoặc dữ liệu chứa mã độc nhăm bảo đảm tính an toàn, toàn vẹn của mô hình huân luyện và hệ thông xử lý dữ liệu;",
+        "c) Nghiên cứu và ứng dụng các giải pháp mã hóa tiên tiến, mã hóa kháng lượng tử và các công nghệ bảo vệ dữ liệu trong quá trình xử lý dữ liệu;",
+        "d) Thiết lập môi trường thử nghiệm có kiểm soát và các biện pháp cách ly an toàn; không sử dụng dữ liệu từ cấp độ 3 trở lên thuộc lĩnh vực quốc phòng, an ninh đê thử nghiệm khi chưa được câp có thâm quyên cho phép.",
+        "2. Cơ quan, tô chức, cá nhân khi ứng dụng, triển khai, cung cấp sản phẩm, dịch vụ công nghệ mới và trí tuệ nhân tạo có trách nhiệm sau đây:",
+        "a) Xác định cấp độ rủi ro an ninh dữ liệu đối với dữ liệu được sử dụng; áp dụng các biện pháp bảo vệ an ninh dữ liệu tương ứng với từng câp độ rủi ro an ninh dữ liệu;",
+        "_b) Thiết lập cơ chế kiểm soát, can thiệp khẩn cấp và tạm ngừng vận hành hệ thông khi phát hiện sự cô an ninh dữ liệu đôi với dữ liệu từ câp độ 3 trở lên;",
+        "c) Chỉ được sử dụng dữ liệu từ cấp độ 3 trở lên thuộc lĩnh vực quốc phòng, an ninh đê huân luyện trên nên tảng trí tuệ nhân tạo khi được câp có thâm quyên cho phép.",
+        "3. Đánh giá, thâm định an ninh dữ liệu đối với hệ thống trí tuệ nhân tạo được tích hợp trong hồ sơ đánh giá rủi ro theo quy định của pháp luật về trí tuệ nhân tạo; Bộ Công an thực hiện đánh giá an ninh dữ liệu đôi với hệ thông trí tuệ nhân tạo lưu trữ, xử lý dữ liệu từ câp độ 3 trở lên, trừ hệ thông trí tuệ nhân tạo lưu trữ, xử lý dữ liệu phục vụ nhiệm vụ quân sự, quôc phòng thuộc phạm vi quản lý của Bộ Quôc phòng và hệ thông trí tuệ nhân tạo lưu trữ, xử lý dữ liệu của Ban Cơ yêu Chính phủ.",
+        ".ÃA ^ 4 .° ° Ẩ ^ 2° . .A",
+        "4. Dữ liệu dân xuât phải được phân loại câp độ rủi ro an ninh dữ liệu và áp dụng biện pháp bảo vệ an ninh dữ liệu tương ứng với câp độ rủi ro an ninh dữ liệu theo quy định của Luật này.",
+        "5. Trường hợp hệ thống trí tuệ nhân tạo bị đầu độc dữ liệu dẫn đến kết quả đâu ra đe dọa trực tiêp tới an ninh quôc gia, chủ quyên, toàn vẹn lãnh thô của nước Cộng hòa xã hội chủ nghĩa Việt Nam, chủ quản hệ thông trí tuệ nhân tạo có trách nhiệm khắc phục, xử lý và thực hiện các yêu câu của cơ quan chuyên trách bảo vệ an ninh dữ liệu.",
+        "6. Chính phủ quy định chỉ tiết Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Mật mã an ninh",
+      "noi_dung": [
+        "1. Mật mã an ninh là hệ thống sản phẩm, giải pháp kỹ thuật mã hóa do Bộ Công an quản lý đề bảo vệ dữ liệu, dữ liệu chứa bí mật nhà nước nhăm bảo vệ an ninh quôc gia, bảo đảm trật tự, an toàn xã hội.",
+        "2. Nhà nước ưu tiên nguồn lực đầu tư nghiên cứu, phát triển, thử nghiệm và làm chủ công nghệ mật mã an ninh nhăm nâng cao năng lực tự chủ quôc gia về mật mã.",
+        "3. Mật mã an ninh bảo vệ dữ liệu không chứa bí mật nhà nước được thực hiện theo cơ chê tự nguyện; cơ quan, tô chức, doanh nghiệp, cá nhân được lựa chọn sử dụng các sản phâm mật mã an ninh, dịch vụ mật mã an ninh thuộc danh mục do Bộ Công an công bô đê bảo vệ dữ liệu và hệ thông thông tin theo nhu câu.",
+        "4. Việc sử dụng mật mã an ninh bảo vệ dữ liệu chứa bí mật nhà nước được quy định như sau:",
+        "a) Bộ Công an sử dụng mật mã an ninh bảo vệ dữ liệu chứa bí mật nhà nước thuộc thâm quyên quản lý, hệ thông thông tin nghiệp vụ và cơ sở dữ liệu chuyên ngành phục vụ công tác bảo vệ an ninh quôc gia, trật tự, an toàn xã hội, thực hiện theo lộ trình;",
+        "b) Bộ Công an chủ trì, phối hợp với các cơ quan có liên quan đánh giá hiệu quả, tính an toàn, khả năng tương thích, báo cáo Thủ tướng Chính phủ xem xét, quyêt định việc mở rộng phạm vi sử dụng mật mã an ninh bảo vệ dữ liệu chứa bí mật nhà nước.",
+        "5. Chính phủ quy định chỉ tiết Điều này; quy định lộ trình sử dụng mật mã an ninh bảo vệ dữ liệu chứa bí mật nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Mật mã kháng lượng tử",
+      "noi_dung": [
+        "1. Mật mã kháng lượng tử là giải pháp mật mã được thiết kế để bảo đảm dữ liệu an toàn trước các phương pháp tân công băng máy tính lượng tử. Nhà nước ưu tiên đâu tư nghiên cứu, làm chủ công nghệ và định hướng lộ trình chuyên đôi sang mật mã kháng lượng tử phù hợp với sự phát triên công nghệ.",
+        "5 Ưu tiên chuyền đổi sang mật mã kháng lượng tử hoặc áp dụng mô hình mã hóa kêt hợp đôi với hệ thông thông tin quan trọng vê an ninh quôc gia, hệ thông xử lý dữ liệu từ câp độ 3 trở lên của cơ quan nhà nước, lực lượng vũ trang nhân dân và các hệ thông quản lý dữ liệu có thời hạn đê bảo mật dài hạn. Hệ thông xử lý dữ liệu thuộc câp độ 4, câp độ 5 đâu tư mới hoặc nâng câp phải bảo đảm khả năng chuyên đôi linh hoạt thành phân mật mã sang mật mã kháng lượng tử, không bắt buộc phải chuyên đôi toàn bộ hệ thông.",
+        "3. Chủ quản hệ thống quy định tại khoản 2 Điều này có trách nhiệm duy trì danh mục câu phân mật mã phục vụ quản trị rủi ro; không phải thực hiện thủ tục đăng ký hoặc báo cáo định kỳ cho cơ quan nhà nước, chỉ cung câp thông tin liên quan theo yêu câu băng văn bản của cơ quan có thâm quyên khi xảy ra sự cô an ninh đữ liệu hoặc khi thanh tra, kiêm tra.",
+        "4. Nhà nước khuyến khích tổ chức, doanh nghiệp chủ động áp dụng mật mã kháng lượng tử và hỗ trợ kỹ thuật cho doanh nghiệp siêu nhỏ, doanh nghiệp nhỏ, doanh nghiệp khởi nghiệp sáng tạo; bảo đảm kinh phí từ ngân sách nhà nước trong áp dụng mật mã kháng lượng tử đôi với hệ thông của cơ quan nhà nước theo phân câp.",
+        "5. Việc triển khai ứng dụng mật mã kháng lượng tử chính thức phải thông qua quá trình kiêm thử, đánh giá độc lập về mức độ an toàn, khả năng tương thích và vận hành.",
+        "6. Chính phủ quy định danh mục hệ thống thuộc diện chuyên đổi mật mã kháng lượng tử và lộ trình thực hiện; việc kiêm thử, đánh giá độc lập theo khoản 5 Điều này; thâm quyên, trách nhiệm nghiên cứu, phát triên, ứng dụng, quản lý mật mã kháng lượng tử."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Bảo vệ an ninh dữ liệu trong chuỗi cung ứng sản phẩm, dịch vụ dữ liệu",
+      "noi_dung": [
+        "1. Chuỗi cung ứng sản phâm, dịch vụ dữ liệu là tập hợp các tô chức, cá nhân và hoạt động, công nghệ có liên quan đên cung ứng sản phâm, dịch vụ dữ liệu.",
+        "2. Sản phâm, dịch vụ dữ liệu trong chuỗi cung ứng phải bảo đảm các yêu câu an ninh dữ liệu theo quy định của Chính phủ.",
+        "3. Chủ quản dữ liệu có trách nhiệm sau đây:",
+        "a) Kiểm soát điều kiện an ninh dữ liệu liên tục trong chuỗi cung ứng sản phâm, dịch vụ dữ liệu tương ứng với câp độ rủi ro an ninh dữ liệu;",
+        "b) Khi giao bên thứ ba xử lý dữ liệu, chủ quản dữ liệu vẫn phải chịu trách nhiệm đôi với nghĩa vụ của mình; bên xử lý dữ liệu chịu trách nhiệm đôi với nghĩa vụ, hành vi thuộc phạm vi được giao hoặc do mình trực tiêp thực hiện.",
+        "Trách nhiệm của các bên được phân định theo quy định của Luật này và hợp đông giữa các bên.",
+        "4. Bên cung cấp sản phẩm, dịch vụ dữ liệu có trách nhiệm sau đây:",
+        "a) Chỉ xử lý dữ liệu đúng phạm vi, mục đích đã thỏa thuận trong hợp đồng:",
+        "b) Bàn giao hoặc tiêu hủy toàn bộ dữ liệu, không lưu bản sao dưới bất kỳ hình thức nào khi kêt thúc hợp đông, trừ trường hợp pháp luật có quy định khác;",
+        "c) Thông báo ngay cho chủ quản dữ liệu khi phát hiện hành vi truy cập trái phép hoặc nguy cơ lộ dữ liệu thuộc phạm vi sản phâm, dịch vụ cung câp;",
+        "d) Chỉ được ủy quyên lại cho bên thứ ba xử lý dữ liệu từ cấp độ 3 trở lên khi được chủ quản dữ liệu đông ý băng văn bản và có trách nhiệm xác định nghĩa vụ bảo vệ an ninh dữ liệu của bên thứ ba không thâp hơn nghĩa vụ của mình.",
+        "5. Chính phủ quy định chi tiết Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Bảo vệ an ninh dữ liệu trong chuyến, xử lý dữ liệu xuyên biên giới",
+      "noi_dung": [
+        "1. Cơ quan, tô chức, cá nhân được tự do chuyên dữ liệu từ nước ngoài về Việt Nam, xử lý dữ liệu của nước ngoài tại Việt Nam, được Nhà nước bảo vệ các quyên và lợi ích hợp pháp theo quy định của pháp luật.",
+        "2. Chuyên, xử lý dữ liệu xuyên biên giới bao gồm:",
+        "a) Chuyền dữ liệu đang lưu trữ tại Việt Nam tới hệ thống lưu trữ dữ liệu đặt ngoài lãnh thô nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "b) Cơ quan, tô chức, cá nhân Việt Nam chuyên dữ liệu cho tổ chức, cá nhân nước ngoài;",
+        "c) Cơ quan, tổ chức, cá nhân Việt Nam sử dụng nên tảng ở ngoài lãnh thô nước Cộng hòa xã hội chủ nghĩa Việt Nam đê xử lý dữ liệu.",
+        "3. Trường hợp không được xác định là chuyền, xử lý dữ liệu xuyên biên giới bao gôm:",
+        "a) Truyền dẫn qua hệ thống kỹ thuật mà bên ở nước ngoài không có quyền truy cập, lưu trữ, xử lý;",
+        "b) Lưu trữ dữ liệu thuộc cấp độ 3 ở nước ngoài nhưng đã được mã hóa theo quy chuân kỹ thuật, trong đó khóa giải mã do chủ quản dữ liệu quản lý tại Việt Nam và bên nước ngoài không năm giữ, không kiêm soát.",
+        "4. Việc quản lý chuyên, xử lý dữ liệu xuyên biên giới được thực hiện theo câp độ rủi ro an ninh dữ liệu như sau:",
+        "a) Dữ liệu thuộc cấp độ 1, cấp độ 2 thực hiện theo quy định của pháp luật chuyên ngành có liên quan, không phải thực hiện thủ tục theo quy định của Luật này;",
+        "b) Chủ quản dữ liệu thuộc cấp độ 3 tự đánh giá an ninh dữ liệu trước khi thực hiện và lưu giữ hô sơ phục vụ công tác thanh tra, kiêm tra;",
+        "c) Chủ quản dữ liệu thuộc cấp độ 4, cấp độ 5 chỉ được thực hiện sau khi có văn bản châp thuận của cơ quan có thâm quyên, trừ trường hợp quy định tại điêm d khoản này;",
+        "—_ d) Dữ liệu thuộc cấp độ 5 đặc biệt quan trọng về quốc phòng, an ninh quôc gia, chủ quyên lãnh thô không được chuyên, xử lý dữ liệu xuyên biên giới, trừ trường hợp được Thủ tướng Chính phủ cho phép và các trường hợp khác theo quy định của pháp luật có liên quan.",
+        "5. Việc chuyên, xử lý dữ liệu xuyên biên giới phải bảo đảm quốc phòng, an ninh, bảo vệ lợi ích quôc gia, lợi ích công cộng, quyên và lợi ích hợp pháp của chủ thê dữ liệu, chủ sở hữu dữ liệu theo quy định của pháp luật Việt Nam và điêu ước quôc tê mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+        "6. Cơ quan chuyên trách bảo vệ an ninh dữ liệu chủ trì thầm định hồ sơ đánh giá tác động chuyên, xử lý dữ liệu xuyên biên giới đôi với dữ liệu thuộc câp độ 4, câp độ Š.",
+        "7. Nội dung đánh giá tác động về an ninh dữ liệu khi chuyển đữ liệu cá nhân xuyên biên giới được tích hợp vào hỗ sơ đánh giá tác động chuyên dữ liệu cá nhân xuyên biên giới theo quy định của pháp luật vê bảo vệ dữ liệu cá nhân.",
+        "§. Khi thực hiện chuyền, xử lý dữ liệu xuyên biên giới, chủ quản dữ liệu có trách nhiệm kiêm soát chặt chẽ luông dữ liệu; chủ động dừng, tạm dừng việc chuyên, xử lý dữ liệu khi phát hiện nguy cơ xâm phạm an ninh quôc gia hoặc sự cô an ninh dữ liệu và thực hiện chê độ báo cáo theo quy định; cung câp thông tin kỹ thuật liên quan trực tiêp khi có yêu câu của cơ quan chuyên trách bảo vệ an ninh dữ liệu.",
+        "9. Người đứng đầu cơ quan chuyên trách bảo vệ an ninh dữ liệu theo thâm quyên được quyết định dừng, tạm dừng việc chuyên, xử lý dữ liệu xuyên biên lồ giới khi có nguy cơ trực tiếp đe dọa nghiêm trọng tới chủ quyền, an ninh quốc gia, vi phạm pháp luật hoặc không khắc phục các yêu câu bảo vệ an ninh dữ liệu. Quyêt định dừng, tạm dừng phải xác định rõ phạm vi, thời hạn và bảo đảm quyên giải trình, khiêu nại của tô chức, cá nhân theo quy định của pháp luật.",
+        "10. Việc chuyển dữ liệu xuyên biên giới theo yêu cầu của cơ quan tư pháp, cơ quan thực thi pháp luật nước ngoài phải tuân thủ quy định của pháp luật vê tương trợ tư pháp hoặc điêu ước quôc tê mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+        "11. Chính phủ quy định chỉ tiết Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Đánh giá an ninh dữ liệu trong hoạt động đầu tư, chuyển giao công nghệ, mua bán, sáp nhập, chuyên nhượng vôn",
+      "noi_dung": [
+        "1. Việc xem xét yếu tố an ninh dữ liệu trong các hoạt động đầu tư, chuyển giao công nghệ, mua bán, sáp nhập, chuyên nhượng vôn được tích hợp vào các thủ tục hành chính theo quy định của pháp luật vê đâu tư, pháp luật vê doanh nghiệp, pháp luật vê cạnh tranh và pháp luật về chuyên giao công nghệ; không thiệt lập thủ tục thâm định hoặc câp phép độc lập theo quy định của Luật này.",
+        "2. Cơ quan giải quyết thủ tục có trách nhiệm lấy ý kiến cơ quan chuyên trách bảo vệ an ninh dữ liệu có thâm quyên đôi với các hoạt động quy định tại khoản 1 Điêu này khi các hoạt động đó làm thay đôi quyên kiêm soát dữ liệu thuộc câp độ 4, câp độ 5 của doanh nghiệp hoặc dữ liệu trong hệ thông thông tin quan trọng về an ninh quôc gia hoặc hạ tâng dữ liệu quôc gia trọng yêu.",
+        "3. Nội dung đánh giá an ninh dữ liệu đối với các hoạt động quy định tại khoản I Điêu này bao gôm: quyên tiêp cận dữ liệu, quản trị hệ thông; khả năng kiêm soát thuật toán, khóa, tham sô mật mã, công nghệ lõi; khả năng chuyên đôi nhà cung câp và mức độ phụ thuộc chiên lược về dữ liệu.",
+        "4. Việc lấy ý kiến và xử lý kết quả đánh giá an ninh dữ liệu đối với hoạt động quy định tại khoản I Điêu này được thực hiện theo nguyên tặc sau đây:",
+        "a) Ý kiến bằng văn bản của cơ quan được lấy ý kiến là căn cứ bắt buộc đề xem xét, quyết định;",
+        "b) Trường hợp cơ quan được lấy ý kiến kết luận hoạt động có nguy cơ đe dọa tới an ninh quôc gia mà cơ quan giải quyết thủ tục dự kiên quyêt định khác với kết luận của cơ quan được lây ý kiên thì phải báo cáo Thủ tướng Chính phủ xem xét, quyêt định;",
+        "c) Tổ chức, doanh nghiệp, cá nhân có liên quan được thông báo nội dung kiến nghị và có quyên giải trình trước khi cơ quan có thâm quyền ra quyết định, trừ trường hợp thuộc phạm vi bí mật nhà nước;",
+        "d) Kết quả đánh giá an ninh dữ liệu còn hiệu lực được kế thừa; việc lấy ý kiến không làm phát sinh nghĩa vụ kê khai, nộp hô sơ độc lập ngoài các quy định của thủ tục đang giải quyết.",
+        "5. Chính phủ quy định chỉ tiết khoản 2 và khoản 4 Điều này.",
+        "' Chương IV ỨNG PHO SỰ CO AN NINH DỮ LIỆU VÀ BIỆN PHÁP KY THUẬT KHÁN CÁP : BẢO VỆ AN NINH DỮ LIỆU"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Giám sát, cảnh báo và ứng phó sự cố an ninh dữ liệu",
+      "noi_dung": [
+        "1. Việc giám sát, cảnh báo sự có an ninh dữ liệu được thực hiện theo cấp độ rủi ro an ninh dữ liệu như sau:",
+        "——_a) Đối với dữ liệu thuộc cấp độ 1, cấp độ 2, chủ quản dữ liệu tự giám sát đê phát hiện sự cô an ninh dữ liệu;",
+        "b) Đối với dữ liệu thuộc cấp độ 3, chủ quản dữ liệu tự tổ chức giám sát theo phương án bảo vệ an ninh dữ liệu;",
+        "c) Chủ quản dữ liệu thuộc cấp độ 4, cấp độ Š và hạ tầng dữ liệu quốc gia trọng yêu tự tô chức giám sát thường xuyên hoặc sử dụng dịch vụ giám sát; chia sẻ chỉ báo tân công và thông tin sự cô an ninh dữ liệu về cơ quan chuyên trách bảo vệ an ninh dữ liệu có thâm quyên.",
+        "2. Cơ quan chuyên trách bảo vệ an ninh dữ liệu thường xuyên giám sát đề phát hiện, cảnh báo sớm nguy cơ từ bên ngoài hệ thông; ban hành cảnh báo kịp thời theo tiêu chí do pháp luật quy định.",
+        "3. Chủ quản dữ liệu từ cấp độ 3 trở lên có trách nhiệm khắc phục lỗ hồng, rủi ro đã được cảnh báo hoặc áp dụng biện pháp giảm thiêu thay thê, đông thời lưu giữ kêt quả đê phục vụ công tác thanh tra, kiêm tra.",
+        "4. Thông tin thu thập từ hoạt động giám sát, cảnh báo chỉ được sử dụng cho mục đích bảo vệ an ninh dữ liệu, trừ trường hợp khác theo quy định của pháp luật.",
+        "5. Khi phát hiện nguy cơ hoặc xảy ra sự cô an ninh dữ liệu, chủ quản dữ liệu phải kịp thời áp dụng biện pháp ngăn chặn và khắc phục hậu quả nhăm bảo vệ an ninh dữ liệu.",
+        "6. Chế độ báo cáo sự cô an ninh dữ liệu được thực hiện như sau:",
+        "a) Khi xảy ra sự cố an ninh dữ liệu đối với dữ liệu thuộc cấp độ 1, cấp độ 2, chủ quản dữ liệu tự xử lý, lưu hô sơ và không phải thực hiện chê độ báo cáo theo quy định tại điêm b khoản này;",
+        "b) Khi xảy ra sự có an ninh dữ liệu đối với dữ liệu từ cấp độ 3 trở lên, chủ quản dữ liệu báo cáo cơ quan chuyên trách bảo vệ an ninh dữ liệu theo thâm quyên trong thời hạn do Chính phủ quy định;",
+        "c) Trường hợp pháp luật về an ninh mạng, bảo vệ dữ liệu cá nhân, bảo vệ bí mật nhà nước quy định nghĩa vụ báo cáo, thông báo cho cơ quan có thâm quyên thì thực hiện theo thời hạn của pháp luật đó.",
+        "7. Trường hợp sự có an ninh dữ liệu có khả năng ảnh hưởng trực tiếp đến quyên và lợi ích hợp pháp của cơ quan, tô chức, cá nhân, chủ quản dữ liệu phải kịp thời thông báo cho cơ quan, tổ chức, cá nhân bị ảnh hưởng về tính chất sự cô, loại dữ liệu bị ảnh hưởng và hướng dân biện pháp tự bảo vệ. Việc thông báo cho chủ thê dữ liệu cá nhân thực hiện theo quy định của pháp luật vê bảo vệ dữ liệu cá nhân.",
+        "§. Công tác điều phối ứng phó sự cố an ninh dữ liệu nghiêm trọng đe dọa an ninh dữ liệu quôc gia do cơ quan chuyên trách bảo vệ an ninh dữ liệu thuộc Bộ Công an chủ trì, phôi hợp với các cơ quan liên quan thực hiện; trường hợp phát sinh vướng mắc liên ngành, báo cáo Thủ tướng Chính phủ xem xét, quyêt định.",
+        "9, Cơ quan, tô chức, cá nhân trực tiếp truy vét, xác định nguyên nhân hoặc khắc phục sự cô phải ghi nhận thời điêm, thao tác và bảo toàn nhật ký sự kiện an ninh, dữ liệu điện tử liên quan trong phạm vi công việc thực hiện.",
+        "10. Khi xử lý nguy cơ hoặc sự cố an ninh dữ liệu, cơ quan chuyên trách bảo vệ an ninh dữ liệu được yêu câu cung câp thông tin liên quan trực tiêp đên nguy cơ hoặc sự cô an ninh dữ liệu; thông tin cung câp phải được bảo mật và chỉ sử dụng cho mục đích bảo vệ an ninh dữ liệu.",
+        "11. Sau khi kiểm soát, khắc phục sự cô an ninh dữ liệu, chủ quản dữ liệu chịu trách nhiệm kiêm tra an ninh dữ liệu trước khi đưa hệ thông trở lại vận hành.",
+        "12. Chính phủ quy định tiêu chí nhận diện nguy cơ, chế độ báo cáo, trình tự yêu câu cung câp thông tin và quy trình phục hôi dữ liệu; tích hợp nội dung giám sát, cảnh báo, diễn tập, ứng phó sự cô an ninh dữ liệu vào hoạt động giảm sát, cảnh báo và ứng phó, diễn tập, khắc phục sự cô an ninh mạng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Biện pháp kỹ thuật khẩn cấp",
+      "noi_dung": [
+        "1. Biện pháp kỹ thuật khẩn cấp chỉ được áp dụng khi thuộc một trong các trường hợp sau đây:",
+        "a) Sự có an ninh dữ liệu đang xảy ra làm lộ, mất, sai lệch dữ liệu thuộc câp độ 4, câp độ 5 hoặc làm gián đoạn hoạt động của hạ tâng dữ liệu quôc gia trọng yêu;",
+        "b) Hành vi xâm phạm an ninh dữ liệu đang diễn ra đối với dữ liệu từ cấp độ 3 trở lên làm tôn hại hoặc đe dọa làm tôn hại đặc biệt nghiêm trọng tới an ninh quôc gia, trật tự, an toàn xã hội mà biện pháp của chủ quản dữ liệu không ngăn chặn được;",
+        "c) Trường hợp quy định tại khoản 5 Điều 15 của Luật này.",
+        "2. Biện pháp kỹ thuật khân cấp bao gồm:",
+        "a) Phong tỏa dữ liệu;",
+        "b) Vô hiệu hóa quyền truy cập của tài khoản, thiết bị, kết nối xác định;",
+        "c) Tạm dừng, ngăn chặn luồng truyền dữ liệu xác định;",
+        "đ) Tạm dừng vận hành một phần hoặc toàn bộ hệ thống thông tin, dịch vụ, mô hình trí tuệ nhân tạo bị xâm phạm hoặc bị đâu độc dữ liệu.",
+        "I9",
+        "3. Cơ quan, người thực hiện biện pháp kỹ thuật khẩn cấp không được truy cập nội dung dữ liệu nêu không có căn cứ theo quy định của pháp luật; không được áp dụng biện pháp kỹ thuật khân câp đê chuyên quyên sở hữu dữ liệu, xóa vĩnh viên dữ liệu, thu giữ, phong tỏa tài sản hoặc đình chỉ toàn bộ hoạt động của cơ quan, tô chức, cá nhân.",
+        "4. Thâm quyên quyết định áp dụng biện pháp kỹ thuật khẩn cấp được quy định như sau:",
+        "a) Người đứng đầu cơ quan chuyên trách bảo vệ an ninh dữ liệu được quyết định áp dụng biện pháp quy định tại các điểm a, b và e khoản 2 Điều này;",
+        "b) Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng quyết định áp dụng biện pháp quy định tại điêm d khoản 2 Điêu này.",
+        "5. Quyết định áp dụng biện pháp kỹ thuật khẩn cấp được lập thành văn bản, nêu rõ căn cứ, dữ liệu, hệ thông, cơ quan, tô chức, cá nhân bị áp dụng;",
+        "phạm vi, biện pháp và thời hạn áp dụng. Trường hợp đặc biệt không thê ra quyêt định băng văn bản thì người có thâm quyên được quyết định băng lời nói đê thực hiện nhiệm vụ được giao và phải có ghi âm hoặc ghi hình có âm thanh hoặc việt giây xác nhận ngay tại thời điêm áp dụng biện pháp; phải ban hành văn bản trong thời hạn 24 giờ kê từ khi quyêt định áp dụng biện pháp.",
+        "6. Thời hạn áp dụng biện pháp kỹ thuật khẩn cấp không quá 30 ngày kê từ thời điêm băt đâu thi hành quyêt định. Trường hợp căn cứ áp dụng vẫn còn, cập trên trực tiêp của người ra quyết định được gia hạn không quá 02 lân, mỗi lân không quá 1Š ngày.",
+        "7. Cơ quan, tô chức, cá nhân bị áp dụng biện pháp kỹ thuật khẩn cấp có các quyền sau đây:",
+        "a) Được thông báo về quyết định áp dụng, chấm dứt áp dụng biện pháp kỹ thuật khẩn cấp, trừ nội dung thuộc phạm vi bí mật nhà nước;",
+        "b) Kiến nghị bằng văn bản với người ra quyết định hoặc cấp trên trực tiếp của người ra quyêt định; cơ quan nhận kiên nghị phải trả lời băng văn bản trong thời hạn 15 ngày làm việc kê từ ngày tiêp nhận. Việc kiên nghị không làm tạm dừng việc thi hành quyết định;",
+        "c) Khiếu nại, khởi kiện và được bồi thường thiệt hại theo quy định của pháp luật.",
+        "§. Chủ quản dữ liệu thuộc cấp độ 4, cấp độ Š có trách nhiệm xây dựng phương án kỹ thuật đề thực hiện biện pháp kỹ thuật khân câp. Chủ quản dữ liệu có nghĩa vụ châp hành quyêt định áp dụng biện pháp kỹ thuật khân câp của người có thâm quyên.",
+        "9, Chính phủ quy định trình tự, thủ tục áp dụng, gia hạn, chấm dứt biện pháp kỹ thuật khân câp."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "NGUÒN LỰC BẢO VỆ VÀ QUẢN LÝ NHÀ NƯỚC VẺ AN NINH DỮ LIỆU"
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Lực lượng bảo vệ an ninh dữ liệu",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Lực lượng bảo vệ an ninh dữ liệu bao gồm:",
+        "a) Lực lượng chuyên trách bảo vệ an ninh dữ liệu;",
+        "b) Lực lượng bảo vệ an ninh dữ liệu được bó trí tại Ban, Bộ, cơ quan ngang Bộ, Uy ban nhân dân câp tỉnh, cơ quan, tô chức quản lý hệ thông thông tin lưu trữ, xử lý dữ liệu từ câp độ 3 trở lên;",
+        "e) Tổ chức, cá nhân được huy động tham gia bảo vệ an ninh dữ liệu theo quy định của pháp luật.",
+        "xà, Khuyến khích cơ quan, tô chức quản lý hệ thống xử lý dữ liệu thuộc câp độ I, câp độ 2 bô trí bộ phận hoặc nhân sự bảo vệ an ninh dữ liệu.",
+        "3. Lực lượng bảo vệ an ninh dữ liệu quy định tại điểm b khoản 1 Điều này được bô trí theo chê độ kiêm nhiệm hoặc chuyên trách căn cứ quy mô, câp độ rủi ro an ninh dữ liệu hoặc sử dụng dịch vụ bảo vệ an ninh dữ liệu của tô chức cung câp dịch vụ đề thực hiện nghĩa vụ, trách nhiệm bảo vệ an ninh dữ liệu theo quy định của Luật này.",
+        "4. Chính phủ quy định chỉ tiết Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "tieu_de": "Bảo đảm nhân lực và kinh phí bảo vệ an ninh dữ liệu",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Nhà nước đào tạo, phát triên nguồn nhân lực bảo vệ an ninh dữ liệu bảo đảm số lượng, chât lượng, đáp ứng yêu câu năng lực bảo vệ an ninh dữ liệu quôc gia. Ưu tiên đào tạo, phát triên lực lượng bảo vệ an ninh dữ liệu có chât lượng cao; phát hiện tài năng trẻ về an ninh dữ liệu, bảo mật dữ liệu để định hướng học tập, tuyên chọn, thu hút và sử dụng trong lĩnh vực an ninh dữ liệu.",
+        "2. Nhà nước khuyến khích cơ quan, tô chức, cá nhân đào tạo, nghiên cứu, phát triên giải pháp công nghệ, cung câp dịch vụ đánh giá, kiêm toán, ứng cứu sự cô an ninh dữ liệu; huy động chuyên gia, tô chức xã hội - nghê nghiệp tham gia bảo vệ an ninh dữ liệu.",
+        "3. Nhà nước khuyến khích, tạo điều kiện để cơ quan, tổ chức, cá nhân nâng cao năng lực tự chủ về an ninh dữ liệu; khuyên khích tô chức, cá nhân phát hiện, thông báo lỗ hông an ninh dữ liệu. Việc kiêm thử đê phát hiện lô hông an ninh dữ liệu phải được thực hiện trong phạm vi được cơ quan có thâm quyên cho phép hoặc theo quy định của pháp luật.",
+        "4. Nội dung giáo dục, bồi dưỡng, tập huấn kiến thức, kỹ năng chuyên sâu về an ninh dữ liệu được tích hợp vào nội dung giáo dục, bôi dưỡng, tập huân kiên thức, kỹ năng chuyên sâu về an ninh mạng.",
+        "5. Kinh phí bảo vệ an ninh dữ liệu được quy định như sau:",
+        "a) Cơ quan, tô chức chính trị, tổ chức chính trị - xã hội và đơn vị sự nghiệp công lập do ngân sách nhà nước bảo đảm theo quy định của pháp luật về ngân sách nhà nước;",
+        "b) Cơ quan, tô chức, đơn vị không thuộc quy định tại điểm a khoản này tự bảo đảm kinh phí bảo vệ an ninh dữ liệu cho cơ quan, tô chức, đơn vị mình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Quản lý nhà nước về an ninh dữ liệu",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Chính phủ thống nhất quản lý nhà nước về an ninh dữ liệu.",
+        "2. Nội dung quản lý nhà nước về an ninh dữ liệu bao gồm:",
+        "a) Xây dựng, ban hành, tô chức thực hiện chiến lược, văn bản quy phạm pháp luật vê an ninh dữ liệu; xây dựng, công bô tiêu chuân quôc gia, xây dựng, ban hành quy chuân kỹ thuật quôc gia về an ninh dữ liệu;",
+        "b) Hướng dẫn việc xác định cấp độ rủi ro an ninh dữ liệu; thâm định, chấp thuận, đánh giá sự phù hợp về an ninh dữ liệu, triên khai biện pháp bảo vệ an ninh dữ liệu theo vòng đời và tương ứng từng câp độ;",
+        "c) Giám sát, cảnh báo, điều phối ứng phó sự có an ninh dữ liệu;",
+        "d) Tuyên truyền, giáo dục, bồi dưỡng kiến thức về an ninh dữ liệu; tập huấn kiên thức, kỹ năng chuyên sâu về an ninh dữ liệu; đào tạo, phát triên nguôn nhân lực an ninh dữ liệu;",
+        "đ) Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật về an ninh dữ liệu;",
+        "e) Hợp tác quốc tế về an ninh dữ liệu;",
+        "ø) Sơ kết, tổng kết, đánh giá việc thi hành pháp luật về an ninh dữ liệu.",
+        "3. Bộ Công an có trách nhiệm sau đây:",
+        "a) Làm cơ quan đầu mối giúp Chính phủ thống nhất quản lý nhà nước về an ninh dữ liệu, trừ trường hợp quy định tại khoản 4 Điều này;",
+        "b) Chủ trì, phối hợp với Bộ Quốc phòng thực hiện quản lý nhà nước về an ninh dữ liệu đối với hoạt động dân sự, kinh tế của đơn vị, doanh nghiệp thuộc Bộ Quôc phòng.",
+        "4. Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về an ninh dữ liệu đối với dữ liệu quân sự, quốc phòng, trừ trường hợp quy định tại điểm b khoản 3 Điêu này. Ban Cơ yêu Chính phủ giúp Bộ trưởng Bộ Quốc phòng thực hiện quản lý nhà nước về an ninh dữ liệu đôi với dữ liệu, hệ thông thông tin thuộc Ban Cơ yêu Chính phủ.",
+        "5. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh phối hợp với Bộ Công an, Bộ Quốc phòng thực hiện quản lý nhà nước về an ninh dữ liệu trong lĩnh vực, địa bàn thuộc phạm vi nhiệm vụ, quyên hạn được phân công.",
+        "6. Người đứng đầu cơ quan của Đảng, Nhà nước, Mặt trận Tổ quốc Việt Nam, tô chức chính trị - xã hội chịu trách nhiệm bảo vệ an ninh dữ liệu trong cơ quan, tô chức mình; ban hành và tô chức thực hiện quy chê bảo vệ an ninh dữ liệu của cơ quan, tô chức."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "ĐIEU KHOAN THỊ HANH"
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Sửa đối, bỗ sung một số điều của các luật có liên quan",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "I. Sửa đổi, bổ sung một số điều của Luật An ninh mạng số 116/2025/QHI5 như sau:",
+        "a) Bãi bỏ khoản 3 Điều 2;",
+        "b) Sửa đôi, bô sung Điều 26 như sau:",
+        "\"Điều 26. Bảo vệ an ninh dữ liệu Việc bảo vệ an ninh dữ liệu thực hiện theo quy định của Luật này và Luật An ninh dữ liệu; việc bảo vệ an ninh mạng đôi với hệ thông thông tin xử lý dữ liệu thực hiện theo quy định của Luật này và quy định khác của pháp luật có liên quan.\";",
+        "c) Bồ sung điểm a1 vào trước điểm a khoản I Điều 28 như sau:",
+        "*a1) Sản phâm mật mã an ninh;\";",
+        "d) Bồ sung điểm bI vào sau điểm b khoản 2 Điều 28 như sau:",
+        "\"b1) Dịch vụ mật mã an ninh;\".",
+        "_2. Sửa đôi, bỗ sung một số điều của Luật Dữ liệu số 60/2024/QH15 đã được sửa đôi, bô sung một sô điêu theo Luật sô 116/2025/QHI5 như sau:",
+        "a) Sửa đổi, bổ sung điểm c khoản 1 Điều 8 như sau:",
+        "\"c) Quản lý, giám sát các hoạt động xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng dữ liệu; việc bảo vệ an ninh dữ liệu thực hiện theo quy định của Luật An ninh dữ liệu;\";",
+        "b) Sửa đồi, bỗ sung khoản 1 Điều 22 như sau:",
+        "\"1, Dữ liệu thuộc danh mục bí mật nhà nước phải được mã hóa bằng mật mã của cơ yêu khi lưu trữ, truyên, nhận, chia sẻ trên mạng máy tính, trừ trường hợp sử dụng mật mã an ninh theo quy định tại khoản 4 Điêu 16 của Luật An ninh đữ liệu.\";",
+        "e) Bãi bỏ Điều 23;",
+        "d) Sửa đổi, bồ sung khoản 1 Điều 25 như sau:",
+        "\"1. Rủi ro phát sinh trong xử lý dữ liệu bao gồm: rủi ro quyền riêng tư, rủi ro an ninh mạng, rủi ro an ninh dữ liệu, rủi ro nhận dạng và quản lý truy cập, rủi ro khác trong xử lý dữ liệu.\";",
+        "đ) Bồ sung khoản 4a vào sau khoản 4 Điều 25 như sau:",
+        "\"4a. Việc xác định và quản lý rủi ro an ninh dữ liệu phát sinh trong xử lý dữ liệu thực hiện theo quy định của pháp luật vê an ninh dữ liệu.\";",
+        "e) Bồ sung điểm bI vào sau điểm b khoản 1 Điều 27 như sau:",
+        "*b1) Bảo vệ an ninh dữ liệu theo vòng đời dữ liệu;\";",
+        "ø) Bồ sung khoản 3a vào sau khoản 3 Điều 27 như sau:",
+        "\"3a. Việc bảo vệ an ninh dữ liệu theo vòng đời dữ liệu thực hiện theo quy định của Luật An ninh đữ liệu.\".",
+        "3. Sửa đôi, bồ sung một số điều của Luật Cơ yếu số 05/2011/QH13 như sau:",
+        "a) Sửa đổi, bố sung khoản 1 Điều 9 như sau:",
+        "\"1, Thông tin bí mật nhà nước được truyền bằng các phương tiện thông tin, viên thông phải được mã hóa băng mật mã của cơ yêu hoặc mật mã an ninh.\";",
+        "b) Sửa đồi, bỗ sung khoản 2 Điều 11 như sau:",
+        "| \"2, Sử dụng sản phâm mật mã không do Ban Cơ yếu Chính phủ cung cấp đê bảo vệ thông tin bí mật nhà nước, trừ trường hợp sử dụng sản phâm mật mã an ninh theo quy định của pháp luật vê an ninh dữ liệu.\";",
+        "c) Sửa đổi, bồ sung khoản 4 Điều 11 như sau:",
+        "\"4, Truyền thông tin bí mật nhà nước qua các phương tiện thông tin, viễn thông mà không mã hóa băng mật mã của cơ yêu hoặc mật mã an ninh.\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027.",
+        "2. Hệ thống thông tin lưu trữ, xử lý dữ liệu đã đưa vào vận hành trước ngày Luật này có hiệu lực thi hành thực hiện như sau:",
+        "a) Hệ thống thông tin lưu trữ, xử lý dữ liệu từ cấp độ 3 trở lên hoàn thành việc xác định cấp độ rủi ro an ninh dữ liệu theo quy định tại Điêu 9 của Luật này, đánh giá tác động rủi ro an ninh dữ liệu và tự khắc phục nội dung chưa đáp ứng yêu câu bảo vệ an ninh dữ liệu trong thời hạn 24 tháng kê từ ngày Luật này có hiệu lực thi hành; đôi với doanh nghiệp nhỏ và vừa, thời hạn là 36 tháng kê từ ngày Luật này có hiệu lực thi hành;",
+        "b) Hệ thống thông tin lưu trữ, xử lý dữ liệu thuộc cấp độ 4, cấp độ 5 thực hiện kiểm toán an ninh dữ liệu lân đâu trong thời hạn 24 tháng kê từ ngày Luật này có hiệu lực thi hành, khắc phục rủi ro được phát hiện và lưu giữ kêt quả đê xuất trình khi thanh tra, kiêm tra; phải được tô chức giám sát theo quy định tại điểm c khoản 1 Điều 21 của Luật này trong thời hạn 24 tháng kê từ ngày Luật này có hiệu lực thi hành và xây dựng phương án theo quy định tại khoản § Điêu 22 của Luật này trong thời hạn 24 tháng kê từ ngày Luật này có hiệu lực thi hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "tieu_de": "Điều khoản chuyển tiếp",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Văn bản chấp thuận kết quả đánh giá tác động chuyển, xử lý dữ liệu xuyên biên giới đã được cơ quan có thâm quyên câp theo quy định của pháp luật vê bảo vệ dữ liệu cá nhân, pháp luật về dữ liệu trước ngày Luật này có hiệu lực thi hành thì tiêp tục có hiệu lực; trường hợp văn bản có ghi thời hạn thì được sử dụng đên hết thời hạn đó. Khi thay đôi mục đích, loại dữ liệu, bên nhận, quôc gia, vùng lãnh thô tiêp nhận hoặc biện pháp bảo vệ thì văn bản châp thuận hêt hiệu lực và phải đánh giá tác động chuyên, xử lý dữ liệu xuyên biên giới theo quy định của Luật này.",
+        "2. Hồ sơ đánh giá tác động chuyên, xử lý dữ liệu xuyên biên giới đã được cơ quan có thâm quyên tiêp nhận theo quy định của pháp luật về bảo vệ dữ liệu cá nhân, pháp luật về dữ liệu trước ngày Luật này có hiệu lực thi hành mà đên ngày Luật này có hiệu lực thi hành chưa có văn bản châp thuận thì tiêp tục được giải quyêt theo quy định của pháp luật đó, trừ trường hợp tô chức, cá nhân đề nghị áp dụng quy định của Luật này. rã Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XƯI, Kỳ họp thứ 2 thông qua ngày 20 tháng.L] năm 2026.",
+        "L) {Ổ3⁄£RE ĐH QUÓC HỌI (À2) S VỆ Vˆ 72⁄7⁄⁄%",
+        "\\ LÀi SA 4 © 4 _.3 \"Ã rần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

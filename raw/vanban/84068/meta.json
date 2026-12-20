@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84068",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84068&classid=1",
+  "fetched_at": "2026-12-20T00:03:33.890839040Z",
+  "page_sha256": "b43f18e73f620cd5e285563d6cd424b75da307fb2ca5a75e06fae2816162013e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "23/2009/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong hoạt động xây dựng; kinh doanh bất động sản; khai thác, sản xuất, kinh doanh vật liệu xây dựng; quản lý công trình hạ tầng kỹ thuật; quản lý phát triển nhà và công sở"
+  },
+  "files": [
+    {
+      "name": "86807_nd23cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/03/86807_nd23cp.doc",
+      "path": "raw/vanban/84068/86807_nd23cp.doc",
+      "sha256": "99383e11c38792e74a28186a563f0f6da9d810a21d246019818b09b853d797d8",
+      "bytes": 605696,
+      "content_type": "application/msword"
+    }
+  ]
+}

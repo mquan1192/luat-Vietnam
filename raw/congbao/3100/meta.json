@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3100",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-56-2010-qd-ttg-3100.htm",
+  "fetched_at": "2026-12-19T18:08:11.027875438Z",
+  "page_sha256": "1ca03ee163be6132e395f2aa41a5b510afdac21dafe8b2ef76c6eb9db241770b",
+  "attrs": {
+    "Công báo": "568 + 569",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/09/2010",
+    "Ngày hiệu lực": "01/11/2010",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "56/2010/QĐ-TTg",
+    "Trích yếu": "về việc quy định thẩm quyền thành lập, tổ chức và hoạt động của Ban Chỉ đạo chống dịch các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/568-569-3097.htm",
+  "cong_bao_title": "Công báo số 568 + 569 ngày 2010-09-28",
+  "files": [
+    {
+      "name": "2010_568 + 569-56_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTbzBqWYmy9sRoH9MAnxeJM5q6ttPYi34r6zkM1ly6nODwUrZGMkS-m83GdkJ4GEs&file_name=2010_568+%2b+569-56_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3100/2010_568---569-56_2010_QĐ-TTg.pdf",
+      "sha256": "c424968fc0ca1969bfc59aadf614b1d8932c387bed39b992ce7eefc5a48e1e1f",
+      "bytes": 278995,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

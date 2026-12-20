@@ -1271,10 +1271,20 @@
         "2. Các chế độ ưu đãi người có công với cách mạng và thân nhân của họ quy định tại Nghị định này được áp dụng từ ngày 01 tháng 01 năm 2013.",
         "3. Chế độ đối với người hoạt động cách mạng hoặc hoạt động kháng chiến bị địch bắt tù, đày; trợ cấp người phục vụ đối với Bà mẹ Việt Nam anh hùng, người hoạt động kháng chiến bị nhiễm chất độc hóa học bị suy giảm khả năng lao động từ 81% trở lên được thực hiện từ ngày 01 tháng 9 năm 2012.",
         "4. Tiếp tục xác nhận những hồ sơ đã hoàn thiện trước ngày Nghị định này có hiệu lực. Những hồ sơ chưa hoàn thiện hoặc mới lập thì thực hiện theo hướng dẫn mới.",
-        "5. Bãi bỏ Nghị định số 54/2006/NĐ-CP ngày 26 tháng 5 năm 2006 của Chính phủ hướng dẫn thi hành một số điều của Pháp lệnh ưu đãi người có công với cách mạng; Nghị định số 16/2007/NĐ-CP ngày 26 tháng 01 năm 2007 của Chính phủ quy định về tìm kiếm, quy tập hài cốt liệt sĩ, quản lý mộ, nghĩa trang, đài tưởng niệm, bia ghi tên liệt sĩ; Nghị định số 89/2008/NĐ-CP ngày 13 tháng 8 năm 2008 của Chính phủ hướng dẫn thi hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh ưu đãi người có công với cách mạng./.",
+        "5. Bãi bỏ Nghị định số 54/2006/NĐ-CP ngày 26 tháng 5 năm 2006 của Chính phủ hướng dẫn thi hành một số điều của Pháp lệnh ưu đãi người có công với cách mạng; Nghị định số 16/2007/NĐ-CP ngày 26 tháng 01 năm 2007 của Chính phủ quy định về tìm kiếm, quy tập hài cốt liệt sĩ, quản lý mộ, nghĩa trang, đài tưởng niệm, bia ghi tên liệt sĩ; Nghị định số 89/2008/NĐ-CP ngày 13 tháng 8 năm 2008 của Chính phủ hướng dẫn thi hành Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh ưu đãi người có công với cách mạng./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC NGÀY KHỞI NGHĨA TẠI CÁC ĐỊA PHƯƠNG TRONG CÁCH MẠNG THÁNG TÁM NĂM 1945 (Ban hành kèm theo Nghị định số 31/2013/NĐ-CP ngày 09 tháng 4 năm 2013 của Chính phủ) Tên địa phương Ngày khởi nghĩa",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC NGÀY KHỞI NGHĨA TẠI CÁC ĐỊA PHƯƠNG TRONG CÁCH MẠNG THÁNG TÁM NĂM 1945 (Ban hành kèm theo Nghị định số 31/2013/NĐ-CP ngày 09 tháng 4 năm 2013 của Chính phủ) Tên địa phương Ngày khởi nghĩa",
+      "noi_dung": [
         "14/8/1945",
         "Quảng Ngãi",
         "18/8/1945",
@@ -1311,21 +1321,23 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "16/2007/NĐ-CP"
+      "so_ky_hieu": "16/2007/NĐ-CP",
+      "id": "vanban-20076"
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "54/2006/NĐ-CP",
-      "id": "vanban-15258"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "89/2008/NĐ-CP"
+      "so_ky_hieu": "89/2008/NĐ-CP",
+      "id": "vanban-74441"
     },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "02/2020/UBTVQH14",
       "id": "congbao-32840"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2006/NĐ-CP",
+      "id": "vanban-15258"
     }
   ],
   "tinh_trang": "con_hieu_luc"

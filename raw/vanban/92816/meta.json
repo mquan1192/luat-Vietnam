@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92816",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92816&classid=1",
+  "fetched_at": "2026-12-19T23:59:51.536250677Z",
+  "page_sha256": "64ce47df9fc7847c54220e525d0f7b029519ddcbc25cdeaccbff155e510b67db",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "03/2010/NĐ-CP",
+    "Trích yếu": "Quy định nhiệm vụ, quyền hạn và tổ chức thống kê Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ"
+  },
+  "files": [
+    {
+      "name": "97156_nd3cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/97156_nd3cp.doc",
+      "path": "raw/vanban/92816/97156_nd3cp.doc",
+      "sha256": "e149a7491861a865fb98f55bb08451fb3ff2e64679b9495c75f8a8d6d4a00abb",
+      "bytes": 42496,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -708,10 +708,20 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ Văn hóa, Thể thao và Du lịch hướng dẫn thi hành các Điều 4, 9, 11, 12, 26, 29, 30 và 31 Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC BIỂU MẪU VỀ HOẠT ĐỘNG MỸ THUẬT (Ban hành kèm theo Nghị định số 113/2013/NĐ-CP ngày 02 tháng 10 năm 2013 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC BIỂU MẪU VỀ HOẠT ĐỘNG MỸ THUẬT (Ban hành kèm theo Nghị định số 113/2013/NĐ-CP ngày 02 tháng 10 năm 2013 của Chính phủ)",
+      "noi_dung": [
         "1. Mẫu số 1: Đơn đề nghị cấp giấy phép triển lãm mỹ thuật tại Việt Nam.",
         "2. Mẫu số 2: Đơn đề nghị cấp giấy phép đưa triển lãm mỹ thuật từ Việt Nam ra nước ngoài.",
         "3. Mẫu số 3: Giấy phép triển lãm mỹ thuật tại Việt Nam.",
@@ -948,6 +958,23 @@
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "07/2011/TT-BVHTTDL"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "103/2009/NĐ-CP",
+      "id": "vanban-91461"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2000/QĐ-BVHTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2000/QĐ-BVHTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2008/QĐ-BVHTTDL"
     }
   ],
   "bi_tac_dong": [

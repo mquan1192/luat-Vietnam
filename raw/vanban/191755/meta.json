@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191755",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191755&classid=1",
+  "fetched_at": "2026-12-19T18:24:11.843706512Z",
+  "page_sha256": "8a6e8918002385737e618e5ee9bd3b527ee761b1a7a828f4bd164eae024e3129",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/10/2017",
+    "Ngày hiệu lực": "20/11/2017",
+    "Người ký": "Trần Đơn",
+    "Số, ký hiệu": "242/2017/TT-BQP",
+    "Trích yếu": "Hướng dẫn điều chỉnh mức trợ cấp hàng tháng đối với quân nhân, người làm công tác cơ yếu hưởng lương như đối với quân nhân đã phục viên, xuất ngũ, thôi việc"
+  },
+  "files": [
+    {
+      "name": "242-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/11/242-bqp.signed.pdf",
+      "path": "raw/vanban/191755/242-bqp.signed.pdf",
+      "sha256": "45bad550d73f2c3021341d567be61c4f8cc1bbe236b07e62f952e880905e7bb1",
+      "bytes": 238968,
+      "content_type": "application/pdf"
+    }
+  ]
+}

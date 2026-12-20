@@ -605,7 +605,12 @@
         "1. Bộ Tài chính ban hành Quy chế hoạt động của Người đại diện theo ủy quyền đối với phần vốn nhà nước đầu tư vào doanh nghiệp.",
         "2. Bộ Kế hoạch và Đầu tư hằng năm báo cáo Chính phủ việc thực hiện các quyền, trách nhiệm và nghĩa vụ của chủ sở hữu nhà nước đối với doanh nghiệp nhà nước.",
         "3. Thanh tra Chính phủ chủ trì, phối hợp với Bộ Kế hoạch và Đầu tư, Bộ Tài chính trình Chính phủ ban hành Quy chế giám sát, kiểm tra, thanh tra đối với doanh nghiệp trong việc chấp hành pháp luật và tuân thủ các quyết định của chủ sở hữu.",
-        "4. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Hội đồng thành viên hoặc Chủ tịch công ty của các doanh nghiệp mà Nhà nước nắm giữ 100% vốn điều lệ là công ty trách nhiệm hữu hạn một thành viên và người đại diện theo ủy quyền đối với phần vốn Nhà nước đầu tư vào doanh nghiệp có trách nhiệm thi hành Nghị định này./.",
+        "4. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Hội đồng thành viên hoặc Chủ tịch công ty của các doanh nghiệp mà Nhà nước nắm giữ 100% vốn điều lệ là công ty trách nhiệm hữu hạn một thành viên và người đại diện theo ủy quyền đối với phần vốn Nhà nước đầu tư vào doanh nghiệp có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -627,5 +632,17 @@
       "id": "vanban-15390"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2019/NĐ-CP",
+      "id": "congbao-28351"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2015/NĐ-CP",
+      "id": "congbao-17834"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

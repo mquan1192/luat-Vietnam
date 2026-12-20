@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196413",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196413&classid=1",
+  "fetched_at": "2026-12-19T18:18:09.488940290Z",
+  "page_sha256": "0de3305da1d9400c67a97e86e1970b1b9c0c0936d45db8126ecffe216bf10af1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/02/2019",
+    "Ngày hiệu lực": "01/04/2019",
+    "Người ký": "Nguyễn Văn Công",
+    "Số, ký hiệu": "07/2019/TT-BGTVT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 52/2017/TT-BGTVT ngày 29 tháng 12 năm 2017 của Bộ trưởng Bộ Giao thông vận tải về bảo trì công trình hàng hải"
+  },
+  "files": [
+    {
+      "name": "07-bgtvt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/03/07-bgtvt.signed.pdf",
+      "path": "raw/vanban/196413/07-bgtvt.signed.pdf",
+      "sha256": "2a541ce0704af4f3eff0f40e77dbe5924ed8dd42dc0bbbe10b4a222059c62342",
+      "bytes": 260547,
+      "content_type": "application/pdf"
+    }
+  ]
+}

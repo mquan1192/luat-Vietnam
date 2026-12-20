@@ -251,7 +251,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Bộ trưởng Bộ Giao thông vận tải, Bộ trưởng Bộ Văn hoá - Thông tin, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Tài nguyên và Môi trường, Bộ trưởng các Bộ có liên quan, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Cục trưởng Cục Hàng hải Việt Nam, Thủ trưởng cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Giao thông vận tải, Bộ trưởng Bộ Văn hoá - Thông tin, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Tài nguyên và Môi trường, Bộ trưởng các Bộ có liên quan, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Cục trưởng Cục Hàng hải Việt Nam, Thủ trưởng cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Phan Văn Khải. Đã ký",
@@ -281,5 +286,19 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "39/1998/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "128/2013/NĐ-CP",
+      "id": "congbao-8805"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

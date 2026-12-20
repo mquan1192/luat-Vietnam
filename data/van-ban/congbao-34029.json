@@ -288,7 +288,12 @@
       "noi_dung": [
         "1. Bộ Tài chính chủ trì hướng dẫn thực hiện Nghị định này; xây dựng phần mềm và hướng dẫn các cơ quan, tổ chức, đơn vị, doanh nghiệp cập nhật thông tin về sắp xếp lại, xử lý nhà, đất vào cơ sở dữ liệu quốc gia về tài sản công.",
         "2. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh trong phạm vi nhiệm vụ, quyền hạn quản lý nhà nước được giao có trách nhiệm chỉ đạo, tổ chức thực hiện việc sắp xếp lại, xử lý nhà, đất.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương, Chủ tịch Hội đồng thành viên, Chủ tịch Hội đồng quản trị các tập đoàn kinh tế, tổng công ty nhà nước, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương, cơ quan, tổ chức, đơn vị, doanh nghiệp và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương, Chủ tịch Hội đồng thành viên, Chủ tịch Hội đồng quản trị các tập đoàn kinh tế, tổng công ty nhà nước, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương, cơ quan, tổ chức, đơn vị, doanh nghiệp và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     },
@@ -371,5 +376,12 @@
       "id": "congbao-25874"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2025/NĐ-CP",
+      "id": "congbao-43948"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

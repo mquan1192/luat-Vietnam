@@ -136,10 +136,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ Tài chính hướng dẫn thực hiện các Điều 2, 3, 4 và 5 Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 139/2016/NĐ-CP ngày 04 tháng 10 năm 2016 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI LỆ PHÍ MÔN BÀI [01] Kỳ tính lệ phí: năm........",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 139/2016/NĐ-CP ngày 04 tháng 10 năm 2016 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc TỜ KHAI LỆ PHÍ MÔN BÀI [01] Kỳ tính lệ phí: năm........",
+      "noi_dung": [
         "[02] Lần đầu [03] Bổ sung lần thứ [04] Người nộp lệ phí:...................................................................................................",
         "[05] Mã số thuế:..............................................................................................................",
         "[06] Địa chỉ:....................................................................................................................",
@@ -177,14 +187,19 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "362/2025/NĐ-CP",
-      "id": "congbao-468521"
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
     },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "22/2020/NĐ-CP",
       "id": "congbao-30787"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "362/2025/NĐ-CP",
+      "id": "congbao-468521"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

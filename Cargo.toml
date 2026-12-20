@@ -1,6 +1,6 @@
 [package]
 name = "luat"
-version = "0.1.5"
+version = "0.1.8"
 edition = "2021"
 rust-version = "1.87"
 default-run = "luat"
@@ -30,6 +30,14 @@ tower-http = { version = "0.7.1", features = ["compression-gzip", "set-header"] 
 unicode-normalization = "0.1"
 url = "2"
 zip = { version = "2", default-features = false, features = ["deflate"] }
+# Tìm theo nghĩa: nạp libonnxruntime.so lúc chạy (không liên kết tĩnh) để file chạy
+# vẫn dùng được trên máy glibc 2.35.
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "api-22"], optional = true }
+tokenizers = { version = "1.0.0", default-features = false, features = ["unigram", "normalizers", "convert", "regex"], optional = true }
+
+[features]
+default = ["nghia"]
+nghia = ["dep:ort", "dep:tokenizers"]
 
 [profile.release]
 opt-level = 3

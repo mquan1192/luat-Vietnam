@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7431",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-50-2013-qd-ttg-7431.htm",
+  "fetched_at": "2026-12-19T17:59:36.287873058Z",
+  "page_sha256": "3d134c5fdb1489eebbecb363aea6a37f29d6d9faf5a458f0a6727fab23cc567a",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/08/2013",
+    "Ngày hiệu lực": "25/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "50/2013/QĐ-TTg",
+    "Trích yếu": "quy định về thu hồi và xử lý sản phẩm thải bỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-7429.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2013-08-21",
+  "files": [
+    {
+      "name": "2013_489 + 490-50_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRngc9XF89YJfZ9u9KHBSvRyc2BRVFG7NE-sIJVtP6ymXTaUPHxRBKNHE2g0xPJsbn&file_name=2013_489+%2b+490-50_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7431/2013_489---490-50_2013_QĐ-TTg.pdf",
+      "sha256": "1bb1551ec28e6e523cd1b2d0aecaf315e1e04319eb45fb483265db773857f2f0",
+      "bytes": 368487,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

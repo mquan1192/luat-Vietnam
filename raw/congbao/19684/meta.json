@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19684",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-21-2016-qd-ttg-19684.htm",
+  "fetched_at": "2026-12-19T17:57:27.401847922Z",
+  "page_sha256": "fe1f316680d3a7c7ea334c539211eaefc5658b25192a76838b19e9ba10a68162",
+  "attrs": {
+    "Công báo": "355 + 356",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/05/2016",
+    "Ngày hiệu lực": "15/07/2016",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "21/2016/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế phối hợp liên ngành về phòng, chống bạo lực gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/355-356-19681.htm",
+  "cong_bao_title": "Công báo số 355 + 356 ngày 2016-05-27",
+  "files": [
+    {
+      "name": "21_2016_QĐ-TTg(14178).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlJkkwl31-6KT37NGt2k3GHqLhtUKFbcLGsz9WI3r1L48wPjkW-Sx8dF1lE72V-_2&file_name=21_2016_Q%c4%90-TTg(14178).pdf",
+      "path": "raw/congbao/19684/21_2016_QĐ-TTg-14178-.pdf",
+      "sha256": "8ec7c1f485bde551309230753cd88cf48064b395a6a2b803f6918d1d1e903666",
+      "bytes": 318389,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2982",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-75-2014-qd-ttg-2982.htm",
+  "fetched_at": "2026-12-19T18:00:23.554883346Z",
+  "page_sha256": "f79ec19a212a0807e5c1dc487978eec480ceee195bc6171699ad1df7fa5ac07d",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/12/2014",
+    "Ngày hiệu lực": "12/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "75/2014/QĐ-TTg",
+    "Trích yếu": "quy đinh chức năng, nhiêm vụ, quyền hạn và cơ cấu tố chức của Học viện Ngoại giao trực thuộc Bộ Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-2979.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2015-01-07",
+  "files": [
+    {
+      "name": "2015_29 + 30-75_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjOabmHOG4LGvgHleq-eV8beFk6lIWFq7PAZtrRIKKALewxB8yVirLhYP7kqiwmt8&file_name=2015_29+%2b+30-75_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2982/2015_29---30-75_2014_QĐ-TTg.pdf",
+      "sha256": "3925cdda23ff9bdd65d02dd566e13fae22eb5a10cf82b5b7e23613904e01bf19",
+      "bytes": 302832,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

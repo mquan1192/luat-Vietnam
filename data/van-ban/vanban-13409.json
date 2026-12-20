@@ -648,7 +648,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn chi tiết thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHính phủ",
         "Thủ tướng",
         "Nơi nhận: Phan Văn Khải - Đã ký",
@@ -679,7 +684,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "22/2000/NĐ-CP"
     }
   ]

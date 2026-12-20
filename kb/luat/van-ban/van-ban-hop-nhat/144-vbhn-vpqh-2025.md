@@ -1136,5 +1136,7 @@ _144/VBHN-VPQH · Chương VII_
 
 Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 144/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 05 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

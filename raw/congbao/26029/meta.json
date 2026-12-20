@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26029",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2018-qd-ttg-26029.htm",
+  "fetched_at": "2026-12-19T17:50:34.039009210Z",
+  "page_sha256": "e851b07c0104da3fc9d8ae099cd3fa22b87b8f1974ce01f2bd04e4fd53957970",
+  "attrs": {
+    "Công báo": "429 + 430",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/03/2018",
+    "Ngày hiệu lực": "15/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "09/2018/QĐ-TTg",
+    "Trích yếu": "về việc kéo dài thời hạn thí điểm áp dụng một số chế độ chi đặc thù của Cục Hàng hải Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/429-430-26027.htm",
+  "cong_bao_title": "Công báo số 429 + 430 ngày 2018-03-10",
+  "files": [
+    {
+      "name": "2018_429 + 430_09-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHlbjhRjr-h2VLMXuU0GprcaEojoSYJnYBWlbIeWre9O60xeS7N0KMqileGTnBil1YzBJKdw5S7oIFjSFf8oNfw~~&file_name=2018_429+%2b+430_09-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_429 + 430_09-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHlbjhRjr-h2VLMXuU0GprVrS2S5vyHnLiK4omqnzDnvWcXNqQDcJtdLwMABp86VN4ptt8rjhg4hCJjIxUrFSlg~~&file_name=2018_429+%2b+430_09-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26029/2018_429---430_09-2018-QĐ-TTg.doc",
+      "sha256": "676c2f74c24ce7fb3aeaf74e133db1e5ebc4dbb818fee1373311c1387a5791f4",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

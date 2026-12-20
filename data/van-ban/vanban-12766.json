@@ -595,7 +595,12 @@
       "noi_dung": [
         "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
         "Bộ trưởng Bộ Kế hoạch và Đầu tư thống nhất với Bộ trưởng Bộ Nội vụ ban hành Quy định hướng dẫn về tổ chức, bộ máy, biên chế và tiêu chuẩn cán bộ đăng ký kinh doanh.",
-        "Bộ trưởng Bộ Kế hoạch và Đầu tư có trách nhiệm hướng dẫn thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Kế hoạch và Đầu tư có trách nhiệm hướng dẫn thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận : Phan Văn Khải - Đã ký",
@@ -627,7 +632,11 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2000/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "05/2000/TTLB-BKH-TCCBCP"
     }
   ]

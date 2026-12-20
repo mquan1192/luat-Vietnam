@@ -548,13 +548,23 @@
         "1. Tổ chức, cá nhân hoạt động xông hơi khử trùng được quyền hoạt động xông hơi khử trùng kể từ khi có đủ các điều kiện quy định tại Điều 30 của Điều lệ này và cam kết thực hiện đúng các điều kiện đó trong suốt quá trình hoạt động;",
         "2. Được cấp giấy chứng nhận xông hơi khử trùng đối với vật thể thuộc diện kiểm dịch thực vật;",
         "3. Khi thực hiện biện pháp xông hơi khử trùng đối với vật thể nhiễm đối tượng kiểm dịch thực vật phải được cơ quan kiểm dịch thực vật chỉ định thực hiện và chịu sự giám sát của cơ quan kiểm dịch thực vật;",
-        "4. Tổ chức, cá nhân hoạt động khử trùng khi làm thủ tục cấp chứng chỉ hành nghề xông hơi khử trùng hoặc gia hạn phải nộp phí và lệ phí theo quy định của pháp luật ./.",
+        "4. Tổ chức, cá nhân hoạt động khử trùng khi làm thủ tục cấp chứng chỉ hành nghề xông hơi khử trùng hoặc gia hạn phải nộp phí và lệ phí theo quy định của pháp luật ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Phan Văn Khải",
         "| chính phủ |  | cộng hòa xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
         "|  |  |  | A. |",
-        "Điều lệ Quản lý Thuốc bảo vệ thực vật",
+        "Điều lệ Quản lý Thuốc bảo vệ thực vật"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 58 /2002/NĐ-CP",
         "ngày 03 tháng 6 năm 2002 của Chính phủ)",
         "_______"
@@ -729,9 +739,15 @@
   ],
   "quan_he": [
     {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "92/CP",
-      "id": "vanban-3007"
+      "so_ky_hieu": "02/2007/NĐ-CP",
+      "id": "vanban-19416"
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "219455",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219455&classid=1",
+  "fetched_at": "2026-12-19T18:32:30.984431127Z",
+  "page_sha256": "89aca180a85a67f4a7a02bf515f20c40f8ce78a5ef776069ea331398be0036ba",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/08/2026",
+    "Ngày hiệu lực": "12/10/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "74/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định Danh mục ngành đào tạo các trình độ của giáo dục đại học"
+  },
+  "files": [
+    {
+      "name": "74-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/74-bgddt.signed.pdf",
+      "path": "raw/vanban/219455/74-bgddt.signed.pdf",
+      "sha256": "09954764253ee2f32f99c0532a56b85e183c2deaa5a3d86e1f2f944e9c7957e4",
+      "bytes": 13260164,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "dinh-chinh-tt-74-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/dinh-chinh-tt-74-bgddt.signed.pdf",
+      "path": "raw/vanban/219455/dinh-chinh-tt-74-bgddt.signed.pdf",
+      "sha256": "30dad3786cc99e865d36f0b77275bb1a1a3814b8483341713d7029f70c36b249",
+      "bytes": 1095191,
+      "content_type": "application/pdf"
+    }
+  ]
+}

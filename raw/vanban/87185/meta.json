@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "87185",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=87185&classid=1",
+  "fetched_at": "2026-12-20T00:02:39.244644228Z",
+  "page_sha256": "2bebb4cdd281300011a72885946ba90c0ba549ec9e2633081f963208a96355ec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/05/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "49/2009/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong hoạt động chuyển giao công nghệ"
+  },
+  "files": [
+    {
+      "name": "90083_nd49cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/05/90083_nd49cp.doc",
+      "path": "raw/vanban/87185/90083_nd49cp.doc",
+      "sha256": "d350aeb87c9285382998d1d08263a5b22d6611a04c9e198e46ca0f988b54067e",
+      "bytes": 77824,
+      "content_type": "application/msword"
+    }
+  ]
+}

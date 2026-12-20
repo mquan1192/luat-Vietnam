@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22136",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22136&classid=1",
+  "fetched_at": "2026-12-20T00:18:17.863448802Z",
+  "page_sha256": "bdadc187a26774fd531747966d65e37b46f388e64e098930b1f15696a85f474f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "53/2007/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư"
+  },
+  "files": [
+    {
+      "name": "22755_nd53cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22755_nd53cp.doc",
+      "path": "raw/vanban/22136/22755_nd53cp.doc",
+      "sha256": "3c3b8b4345bbe2955d614800e527919c719cc1355c78b26fb6c70f5d237ac585",
+      "bytes": 471040,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220537",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220537&classid=1",
+  "fetched_at": "2026-12-19T16:39:55.720469521Z",
+  "page_sha256": "c2099a90283e527c8e87a6242342e607592ccadc6731840f4297e5b212155fa4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "80/2026/TT-BCT",
+    "Trích yếu": "Ban hành \"Sửa đổi 01:2026 QCVN 11:2012/BCT Quy chuẩn kỹ thuật quốc gia về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện\""
+  },
+  "files": [
+    {
+      "name": "80-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/80-bct.signed.pdf",
+      "path": "raw/vanban/220537/80-bct.signed.pdf",
+      "sha256": "87a1b9acf75f13cf686179077c3cabf3b6f601516823efbcc98f2232b748d92f",
+      "bytes": 267873,
+      "content_type": "application/pdf"
+    }
+  ]
+}

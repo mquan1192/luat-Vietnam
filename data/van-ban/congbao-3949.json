@@ -132,7 +132,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
         "Bộ Tài chính có trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -145,10 +150,27 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "198/2004/NĐ-CP",
+      "id": "vanban-13574"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "84/2007/NĐ-CP",
+      "id": "vanban-25764"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "198/2004/NĐ-CP",
       "id": "vanban-13574"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2014/NĐ-CP",
+      "id": "congbao-5393"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

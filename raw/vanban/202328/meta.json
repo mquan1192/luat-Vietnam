@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "202328",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=202328&classid=1",
+  "fetched_at": "2026-12-19T18:14:18.582727122Z",
+  "page_sha256": "8ef3bbcfc76708c708cdeb93b956fdfc2c668af637c507f753c82c3785914eb7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "16/02/2021",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "173/2020/TT-BQP",
+    "Trích yếu": "Quy định chi tiết một số điều của Nghị định số 96/2020/NĐ-CP ngày 24 tháng 8 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý, bảo vệ biên giới quốc gia"
+  },
+  "files": [
+    {
+      "name": "173-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/01/173-bqp.pdf",
+      "path": "raw/vanban/202328/173-bqp.pdf",
+      "sha256": "3dde71117d65058d1549893cfdeb96981c73bf9de4a41f08cb028e06daf4e7ed",
+      "bytes": 7097385,
+      "content_type": "application/pdf"
+    }
+  ]
+}

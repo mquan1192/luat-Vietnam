@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "42755",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=42755&classid=1",
+  "fetched_at": "2026-12-20T00:13:07.515783634Z",
+  "page_sha256": "4c3f2ee8bc437ee28155a19f37ceab2d4e7f2b13c89cc91d5ccb2ddb40a136ff",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "150/2007/NĐ-CP",
+    "Trích yếu": "Về huấn luyện quân nhân dự bị hạng hai"
+  },
+  "files": [
+    {
+      "name": "44414_nd150cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/44414_nd150cp.doc",
+      "path": "raw/vanban/42755/44414_nd150cp.doc",
+      "sha256": "231a5b67f8b2284d34237af64bbad5700f87d2b6681fc00594c15055d3813bbb",
+      "bytes": 62464,
+      "content_type": "application/msword"
+    }
+  ]
+}

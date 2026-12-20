@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219175",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219175&classid=1",
+  "fetched_at": "2026-12-19T18:35:23.121345752Z",
+  "page_sha256": "2c77bb2dd1d72352c363f001fc5e302eff1efc81d61de417b16ce094754345d2",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/07/2026",
+    "Ngày hiệu lực": "15/08/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "12/2026/UBTVQH16",
+    "Trích yếu": "Quy định về nguyên tắc, tiêu chí và định mức phân bổ dự toán chi thường xuyên ngân sách nhà nước năm 2027"
+  },
+  "files": [
+    {
+      "name": "nq12_ubtvqh_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/nq12_ubtvqh_0001.signed.pdf",
+      "path": "raw/vanban/219175/nq12_ubtvqh_0001.signed.pdf",
+      "sha256": "5b7d68d4b3a6f4a27c193fd8d920243cbce41f0b4a5c4ec86ef91946c78c1ba3",
+      "bytes": 6763560,
+      "content_type": "application/pdf"
+    }
+  ]
+}

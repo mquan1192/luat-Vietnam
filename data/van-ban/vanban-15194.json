@@ -58,7 +58,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Bộ trưởng Bộ Nội vụ, Ủy ban nhân dân tỉnh Nam Định và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Nội vụ, Ủy ban nhân dân tỉnh Nam Định và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Phan Văn Khải. Đã ký",
@@ -82,5 +87,11 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "19/1998/NĐ-CP"
+    }
   ]
 }

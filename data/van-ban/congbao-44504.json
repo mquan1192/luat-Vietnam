@@ -260,7 +260,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng Bộ Xây dựng, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng Bộ Xây dựng, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     }
@@ -270,7 +275,29 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2022/NĐ-CP",
+      "id": "congbao-37693"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "56/2022/NĐ-CP",
+      "id": "congbao-37727"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2026/NĐ-CP",
+      "id": "congbao-468845"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "354/2026/NĐ-CP",
+      "id": "congbao-470463"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "429/2026/NĐ-CP",

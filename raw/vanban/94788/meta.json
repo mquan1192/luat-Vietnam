@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94788",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94788&classid=1",
+  "fetched_at": "2026-12-19T23:58:04.161334518Z",
+  "page_sha256": "f6f75dc29dcfdaeb4e5b6b44daec702a12e7cdcb2d37bb175d69f5c1f39bac87",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "54/2010/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Điện ảnh số 62/2006/QH11 và Luật sửa đổi, bổ sung một số điều của Luật Điện ảnh số 31/2009/QH12"
+  },
+  "files": [
+    {
+      "name": "99929_nd54cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/99929_nd54cp.doc",
+      "path": "raw/vanban/94788/99929_nd54cp.doc",
+      "sha256": "b5f753938b9f1f2c3db7f48c9ae2b3acc19c25f4de2ed5995d0dbd0aba5a1364",
+      "bytes": 107520,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42765",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2024-qd-ttg-42765.htm",
+  "fetched_at": "2026-12-19T17:32:57.080282417Z",
+  "page_sha256": "38985f36b22dc0c25b9312fdc4c50922c56e58d2169b8ad20168210477faf5f2",
+  "attrs": {
+    "Công báo": "1069 + 1070",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/09/2024",
+    "Ngày hiệu lực": "19/09/2024",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "14/2024/QĐ-TTg",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1069-1070-42764.htm",
+  "cong_bao_title": "Công báo số 1069 + 1070 ngày 2024-09-30",
+  "files": [
+    {
+      "name": "2024_1069 + 1070_14-2024-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1zKU81G3P3iZhBjDKZtLjKkl3igrOz3lFaBfmCzSNzkvMHLmcLtUk-PXmbcCWnpn0bzrnyT-pHdJ4FqIRxE8uw~~&file_name=2024_1069+%2b+1070_14-2024-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2024_1069 + 1070_14-2024-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1zKU81G3P3iZhBjDKZtLjCitQ52IdTrkOAQkAVIjnF3rh8FPnja29zt9XpX_YLiEafNU4o6orcez2aOxetOYvg~~&file_name=2024_1069+%2b+1070_14-2024-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/42765/2024_1069---1070_14-2024-QĐ-TTg.doc",
+      "sha256": "fb7811778167c1bb52275ce9223cb2c4ad3c9c24440ff5d36cff8570cc502ab2",
+      "bytes": 98304,
+      "content_type": "application/msword"
+    }
+  ]
+}

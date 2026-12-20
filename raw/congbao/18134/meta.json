@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18134",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-57-2015-qd-ttg-18134.htm",
+  "fetched_at": "2026-12-19T17:58:37.171267154Z",
+  "page_sha256": "bb6376bbf7ad0a0ef3056b38376ad4f40d198346bcfc1610c7010c82e7cd2041",
+  "attrs": {
+    "Công báo": "1165+1166",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "57/2015/QĐ-TTg",
+    "Trích yếu": "về chính sách đối với hoạt động tình nguyện của thanh niên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11651166-18127.htm",
+  "cong_bao_title": "Công báo số 1165+1166 ngày 2015-12-04",
+  "files": [
+    {
+      "name": "57_2015_QĐ-TTg(12730).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf_vhTlJYH7A-TRCl_iviGy3eb74iTjVK0p5qVXFBF7Ha-J5LusnV3yBmJBQty-jw&file_name=57_2015_Q%c4%90-TTg(12730).pdf",
+      "path": "raw/congbao/18134/57_2015_QĐ-TTg-12730-.pdf",
+      "sha256": "0ee96982f89c4257989d2625346d1339798cb9590f8e8cf15cbf1eaad1d2d146",
+      "bytes": 320000,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

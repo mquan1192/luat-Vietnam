@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "49857",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=49857&classid=1",
+  "fetched_at": "2026-12-20T00:11:32.982646928Z",
+  "page_sha256": "9328429d78877d8d60b44c90d2b4b5a25b696818a0935384e80064ddd197b4f7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "61/2007/NQ-CP",
+    "Trích yếu": "Về việc tiếp tục thực hiện Chỉ thị số 32-CT/TW ngày 09 tháng 12 năm 2003 của Ban Bí thư Trung ương Đảng (khóa IX) về tăng cường sự lãnh đạo của Đảng trong công tác phổ biến, giáo dục pháp luật, nâng cao ý thức chấp hành pháp luật của cán bộ, nhân dân."
+  },
+  "files": [
+    {
+      "name": "51576_nq61cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/51576_nq61cp.doc",
+      "path": "raw/vanban/49857/51576_nq61cp.doc",
+      "sha256": "11ee8a7a4d9aeb4c9efc2980369fda208173038e78ee19c2a340377e621661da",
+      "bytes": 52224,
+      "content_type": "application/msword"
+    }
+  ]
+}

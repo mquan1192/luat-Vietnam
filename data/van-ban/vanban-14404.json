@@ -513,7 +513,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Thống đốc Ngân hàng Nhà nước ViÖt Nam chịu trách nhiệm hướng dẫn thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch ủy ban nhõn dõn các tỉnh, thành phố trực thuộc Trung ương chịu trỏch nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch ủy ban nhõn dõn các tỉnh, thành phố trực thuộc Trung ương chịu trỏch nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. ChÝnh phñ",
         "Thñ tíng",
         "Phan Văn Khải - Đã ký",
@@ -549,13 +554,13 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "60/NQ-CP",
-      "id": "congbao-6446"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "86/2019/NĐ-CP",
       "id": "congbao-29979"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "165/2007/NĐ-CP",
+      "id": "vanban-47177"
     }
   ]
 }

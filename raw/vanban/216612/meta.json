@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216612",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216612&classid=1",
+  "fetched_at": "2026-12-19T18:37:25.558621848Z",
+  "page_sha256": "1a8a9fce640cf5a8a747f49fde53f8c12f924e2de52e7676c7289bf5f7494e2f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/01/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "04/2026/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư liên tịch số 88/2005/TTLT-BTC-BYT ngày 11 tháng 10 năm 2005 và Thông tư liên tịch số 127/2010/TTLT-BTC-BYT ngày 24 tháng 8 năm 2010 sửa đổi, bổ sung một số điểm của Thông tư liên tịch số 88/2005/TTLT-BTC-BYT ngày 11 tháng 10 năm 2005 của Bộ Tài chính và Bộ Y tế hướng dẫn cơ chế quản lý tài chính và một số định mức chi tiêu của Dự án Phòng chống HIV/AIDS ở Việt Nam do Ngân hàng Thế giới viện trợ không hoàn lại"
+  },
+  "files": [
+    {
+      "name": "04-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/04-btc.pdf",
+      "path": "raw/vanban/216612/04-btc.pdf",
+      "sha256": "7c6d0d44c746251b893bef6a0cd6cf06a627ccd2e8d05dcda286af453cd8133c",
+      "bytes": 789436,
+      "content_type": "application/pdf"
+    }
+  ]
+}

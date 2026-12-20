@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218141",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218141&classid=1",
+  "fetched_at": "2026-12-19T18:40:28.493615514Z",
+  "page_sha256": "a6c37fa2581cefa4345cfb6a672abbc62835e9032a01bc46810c1b85fa39bd9b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "15/2026/TT-BYT",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Phòng bệnh"
+  },
+  "files": [
+    {
+      "name": "15-byt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/15-byt.pdf",
+      "path": "raw/vanban/218141/15-byt.pdf",
+      "sha256": "e60eb1c72e306bb43c2d8b54139f2aee5b8d5466f0f7f26bcf1bebc9f2ef5955",
+      "bytes": 1270744,
+      "content_type": "application/pdf"
+    }
+  ]
+}

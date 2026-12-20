@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "56555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=56555&classid=1",
+  "fetched_at": "2026-12-20T00:10:21.933163277Z",
+  "page_sha256": "4be43ee5f078f89410e2af1ae67ae75dd0d42cbc804ea16637078e9b14208b65",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "09/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Gò Công Đông và Gò Công Tây để mở rộng thị xã Gò Công và thành lập huyện Tân Phú Đông, tỉnh Tiền Giang"
+  },
+  "files": [
+    {
+      "name": "58474_nd9cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/58474_nd9cp.doc",
+      "path": "raw/vanban/56555/58474_nd9cp.doc",
+      "sha256": "3b4ed3fe9ae4893d4225c888a80c90973ddebe26c465c36fa1d2fbdfb4625fd6",
+      "bytes": 50688,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24346",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-33-2017-qd-ttg-24346.htm",
+  "fetched_at": "2026-12-19T17:52:26.554953871Z",
+  "page_sha256": "ce95100247771b57fbfefe6fa5f23b109158fe0d3c5d2fcdce9685f08df2352e",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "33/2017/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế tiếp nhận, giải quyết và trả lời kiến nghị của cử tri do Quốc hội chuyển đến."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-24344.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2017-08-03",
+  "files": [
+    {
+      "name": "2017_561 + 562_33-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6o1Z_1eIu1jSJGVh8rqi1-QAfPYlZ707n_2lkcW80EgAyYnn9Hh9O_YXkrO5d2UT_eepn9O3AK_2JiNhc4gQQ~~&file_name=2017_561+%2b+562_33-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_561 + 562_33-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6o1Z_1eIu1jSJGVh8rqi6PLBwlzW8JgCEwfMGiuwmOVRRRd96Kk3JXfUq6L2dFJ8XJdJ5rzJWxRx3uysFQ-7g~~&file_name=2017_561+%2b+562_33-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24346/2017_561---562_33-2017-QĐ-TTg.doc",
+      "sha256": "9499d6b53b5ef68a4ed7c6531159ee2f9bf2f0fa85c8f469ebbbcc2fd2a143c6",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "55139",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=55139&classid=1",
+  "fetched_at": "2026-12-20T00:10:52.009648703Z",
+  "page_sha256": "75eef3be9a58c9515a12f0c2386c1eb3b04c13d98684ab501b86dfa83b9974ad",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/2008/NQ-CP",
+    "Trích yếu": "Về viêch điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006-2010) tỉnh Gia Lai"
+  },
+  "files": [
+    {
+      "name": "56958_nq1cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/56958_nq1cp.doc",
+      "path": "raw/vanban/55139/56958_nq1cp.doc",
+      "sha256": "5a5fd0f15b64c63da27ccf3f3a7b115906e484613ed4daa81f9d20766d629f75",
+      "bytes": 446976,
+      "content_type": "application/msword"
+    }
+  ]
+}

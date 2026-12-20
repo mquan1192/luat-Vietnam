@@ -733,7 +733,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -1113,9 +1118,29 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "10/2020/NĐ-CP",
+      "id": "congbao-30576"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "36/2024/QH15",
       "id": "congbao-42555"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "109/2009/NĐ-CP",
+      "id": "vanban-91921"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/2024/NĐ-CP",
+      "id": "congbao-41450"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2009/NĐ-CP",
+      "id": "vanban-90858"
     }
   ],
   "bi_tac_dong": [
@@ -1128,11 +1153,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "236/2026/NĐ-CP",
       "id": "congbao-469899"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "236/2026/NĐ-CР",
-      "id": "vanban-218618"
     }
   ],
   "tinh_trang": "con_hieu_luc"

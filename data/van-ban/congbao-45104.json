@@ -280,7 +280,12 @@
         "4. Thanh tra Chính phủ và các cơ quan có chức năng thanh tra có trách nhiệm:",
         "a) Tổ chức thanh tra việc tuân thủ tiêu chuẩn, định mức sử dụng trụ sở làm việc, cơ sở hoạt động sự nghiệp và việc thực hiện quy định tại Nghị định này;",
         "b) Thực hiện các nhiệm vụ quy định tại khoản 3 Điều này.",
-        "5. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng cơ quan, tổ chức, đơn vị, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng cơ quan, tổ chức, đơn vị, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -336,6 +341,13 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "152/2017/NĐ-CP",
+      "id": "congbao-25428"
+    }
   ],
   "bi_tac_dong": [
     {

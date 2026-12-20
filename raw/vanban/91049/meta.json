@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91049",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91049&classid=1",
+  "fetched_at": "2026-12-20T00:01:28.531833405Z",
+  "page_sha256": "31a52e1d0a629ff6a503bee69d7ba43ed12ae6ce561eec2c68e898a0d9eff9df",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "84/2009/NĐ-CP",
+    "Trích yếu": "Về kinh doanh xăng dầu"
+  },
+  "files": [
+    {
+      "name": "94780_nd84cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94780_nd84cp.doc",
+      "path": "raw/vanban/91049/94780_nd84cp.doc",
+      "sha256": "38b2bb051c3707db7d38f1c43d498bb84db1c5c504f11f520fcb0aa01f1453da",
+      "bytes": 203264,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220432",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220432&classid=1",
+  "fetched_at": "2026-12-19T16:41:34.004270112Z",
+  "page_sha256": "acd4f455cd1b5df0c920c8037236b763173ffdcd6425453e8007c03ad5bc516a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "55/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 09/2018/TT-BLĐTBXH hướng dẫn quy trình trợ giúp trẻ em bị ảnh hưởng bởi HIV/AIDS; Thông tư số 28/2019/TT-BLĐTBXH hướng dẫn tổ chức Tháng hành động vì trẻ em; Thông tư số 14/2020/TT-BLĐTBXH hướng dẫn việc thực hiện các quy định về chăm sóc thay thế cho trẻ em"
+  },
+  "files": [
+    {
+      "name": "55-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/55-byt.signed.pdf",
+      "path": "raw/vanban/220432/55-byt.signed.pdf",
+      "sha256": "2bb2d540f8805e913f7442d6b69d5faf44e795182430db4962ebca8e6a789b54",
+      "bytes": 1185763,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "55-byt-pl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/55-byt-pl.pdf",
+      "path": "raw/vanban/220432/55-byt-pl.pdf",
+      "sha256": "9ea48afa5a157f2cbe42b1491cd2cf2cb648857ccf9251f39c6c7276c1b1367c",
+      "bytes": 479328,
+      "content_type": "application/pdf"
+    }
+  ]
+}

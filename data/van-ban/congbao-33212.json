@@ -179,7 +179,12 @@
         "7. Cơ quan, đơn vị được giao chủ trì thực hiện cách ly y tế tập trung tại các doanh trại quân đội, trường của quân đội, cơ sở khác của địa phương (không bao gồm hình thức cách ly tại khách sạn, resort, tại nhà, nơi lưu trú, doanh nghiệp) có trách nhiệm thu các khoản chi phí cách ly có liên quan mà người bị cách ly y tế phải tự chi trả theo quy định tại Điều 1 Nghị quyết này (sử dụng chứng từ là phiếu thu để thu), tổ chức việc ăn, ở, sinh hoạt bảo đảm an toàn vệ sinh, thuận lợi cho người bị áp dụng biện pháp cách ly y tế tập trung.",
         "8. Các khách sạn, resort được chọn làm nơi cách ly y tế tập trung, chủ phương tiện vận tải đưa đón người cách ly y tế có trách nhiệm thực hiện đầy đủ hướng dẫn của Bộ Y tế về biện pháp phòng, chống dịch COVID-19 cho người bị cách ly y tế; chấp hành việc công khai tổng chi phí về ăn, ở, sinh hoạt và chi phí đưa đón cho từng người khi tiếp nhận cách ly tập trung.",
         "9. Các cơ quan nhà nước, đơn vị, tổ chức, doanh nghiệp có trách nhiệm thực hiện đầy đủ hướng dẫn của Bộ Y tế về biện pháp phòng, chống dịch COVID-19 tại nơi làm việc, học tập, lưu trú của người lao động, học sinh, sinh viên nhằm hạn chế thấp nhất lây lan dịch bệnh, đảm bảo sức khỏe, an toàn vệ sinh lao động cho người lao động, học sinh, sinh viên. Kinh phí thực hiện nhiệm vụ này trong phạm vi dự toán chi thường xuyên đã được giao theo quy định của pháp luật về ngân sách nhà nước hoặc nguồn kinh phí hoạt động theo quy định của pháp luật hoặc hạch toán vào chi phí được khấu trừ khi xác định thu nhập chịu thuế theo pháp luật thuế thu nhập doanh nghiệp.",
-        "10. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./.",
+        "10. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -190,6 +195,13 @@
   "linh_vuc": [
     "Y tế, dược, thực phẩm",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/NQ-CP",
+      "id": "congbao-31047"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

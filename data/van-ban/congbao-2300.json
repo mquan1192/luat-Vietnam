@@ -160,7 +160,12 @@
       "tieu_de": "Trách nhiệm hướng dẫn thi hành",
       "noi_dung": [
         "1. Bộ trưởng Bộ Khoa học và Công nghệ, Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch, Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -174,7 +179,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "105/2006/NĐ-CP"
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "id": "vanban-16035"
     },
     {
       "loai": "sua_doi",
@@ -184,10 +190,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "65/2023/NĐ-CP",
       "id": "congbao-40056"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

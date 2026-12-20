@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220410",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220410&classid=1",
+  "fetched_at": "2026-12-19T16:41:48.519110101Z",
+  "page_sha256": "bfd5cc9852e22644fb36c04f40a947194a3c31d5cf1dfc83226b5087cbba8e2c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "51/2026/TT-BYT",
+    "Trích yếu": "Quy định tiêu chuẩn và nhiệm vụ cộng tác viên công tác xã hội xã, phường, đặc khu thuộc tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "51-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/51-byt.signed.pdf",
+      "path": "raw/vanban/220410/51-byt.signed.pdf",
+      "sha256": "10e96ab0b135bcc27207620309b4cd80dcb0f3800ecc55f9d9bafb7c75df1db9",
+      "bytes": 1079541,
+      "content_type": "application/pdf"
+    }
+  ]
+}

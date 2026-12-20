@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1827",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-06-2013-qd-ttg-1827.htm",
+  "fetched_at": "2026-12-19T18:03:17.031446390Z",
+  "page_sha256": "cc94cdc55f33896604c08e11f12243022c95c102eaeb7d61d5d416029f7f434d",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "06/2013/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cổng Thông tin điện tử Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-1823.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2013-02-07",
+  "files": [
+    {
+      "name": "2013_83 + 84-06_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfQwiCv_WbSb3l7VWOmDnCZkrlKyyVMorE5cMawPtcI6rE3oHDbVugyByijAc5jO5&file_name=2013_83+%2b+84-06_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1827/2013_83---84-06_2013_QĐ-TTg.pdf",
+      "sha256": "9939421f5c3c740e98ab77bd920518c4b1f640c1032a449fcf18121e8015c227",
+      "bytes": 238909,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

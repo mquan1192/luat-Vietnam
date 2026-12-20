@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91335",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91335&classid=1",
+  "fetched_at": "2026-12-20T00:00:55.591770713Z",
+  "page_sha256": "96a5252e25c430f175911216c395a138db8fecb5c99151166a65b4ee2fb4c65b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "97/2009/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các tổ chức khác của Việt Nam có thuê mướn lao động"
+  },
+  "files": [
+    {
+      "name": "95196_nd97cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95196_nd97cp.doc",
+      "path": "raw/vanban/91335/95196_nd97cp.doc",
+      "sha256": "c9790a07ec4e06e51ad86478f979b0b6a00c30d5b5de750a57d96d72af8a95db",
+      "bytes": 33365,
+      "content_type": "application/msword"
+    }
+  ]
+}

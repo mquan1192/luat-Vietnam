@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "212643",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212643&classid=1",
+  "fetched_at": "2026-12-19T18:05:19.016631594Z",
+  "page_sha256": "b7553a2c2f7ee818f9cc082a1caef8050e75ec587ffca51067118d54eaac0131",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/01/2025",
+    "Ngày hiệu lực": "22/01/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "03/2025/TT-BTC",
+    "Trích yếu": "Hướng dẫn về chế độ tài chính trong hoạt động đấu giá tài sản; quy định việc thu, chi, quản lý và sử dụng tiền bán hồ sơ mời tham gia đấu giá, tiền đặt trước của người tham gia đấu giá không được nhận lại theo quy định của pháp luật về đấu giá tài sản"
+  },
+  "files": [
+    {
+      "name": "03-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/03-btc.pdf",
+      "path": "raw/vanban/212643/03-btc.pdf",
+      "sha256": "ec04c7e60fb2d21a6d1f23c7c3b58c7b07e10f1b592634b5cef46f075ac84d41",
+      "bytes": 3338933,
+      "content_type": "application/pdf"
+    }
+  ]
+}

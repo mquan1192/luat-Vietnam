@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "65650",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=65650&classid=1",
+  "fetched_at": "2026-12-20T00:08:19.893077569Z",
+  "page_sha256": "4ed758fd145db4a4ad80d13d4657273e9e07c73af25bd2505603f05598614756",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Chưa được phân loại",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "62/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Khoa học và Công nghệ Việt Nam"
+  },
+  "files": [
+    {
+      "name": "67790_62cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/67790_62cp.doc",
+      "path": "raw/vanban/65650/67790_62cp.doc",
+      "sha256": "640820efabd37c3cd4a063d668ab225797f6b1ee2b62366c80d5b5db14cf141a",
+      "bytes": 66048,
+      "content_type": "application/msword"
+    }
+  ]
+}

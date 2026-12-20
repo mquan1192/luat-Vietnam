@@ -4512,5 +4512,7 @@ _09/VBHN-VPQH · Chương XVI_
 
 6. Chính phủ quy định chi tiết Điều này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 09/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

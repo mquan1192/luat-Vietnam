@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21356",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21356&classid=1",
+  "fetched_at": "2026-12-20T00:18:37.636387731Z",
+  "page_sha256": "5078ac3b838b714b69578c7cf1854b99aab7a77985aacd995280b3ecd643d91e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "42/2007/NĐ-CP",
+    "Trích yếu": "Quy định cấp bậc hàm của sĩ quan, hạ sĩ quan trong lực lượng Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "21975_nd42cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21975_nd42cp.doc",
+      "path": "raw/vanban/21356/21975_nd42cp.doc",
+      "sha256": "45f1c6c2ab087d0d47f6420001fa72e584ac894343e359e9e0d5949a38d41417",
+      "bytes": 50176,
+      "content_type": "application/msword"
+    }
+  ]
+}

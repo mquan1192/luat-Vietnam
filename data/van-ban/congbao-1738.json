@@ -179,7 +179,12 @@
       "so": "3",
       "noi_dung": [
         "1. Pháp lệnh này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2014.",
-        "2. Chính phủ, Thủ tướng Chính phủ và Ngân hàng Nhà nước Việt Nam quy định chi tiết các điều, khoản được giao trong Pháp lệnh này./.",
+        "2. Chính phủ, Thủ tướng Chính phủ và Ngân hàng Nhà nước Việt Nam quy định chi tiết các điều, khoản được giao trong Pháp lệnh này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Hà Nội, ngày 18 tháng 3 năm 2013 TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Sinh Hùng"
       ]
     }
@@ -187,6 +192,12 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "28/2005/PL-UBTVQH11"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

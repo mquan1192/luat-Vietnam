@@ -453,10 +453,20 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ trưởng Bộ Giao thông vận tải có trách nhiệm ban hành các quy định, quy chuẩn kỹ thuật quốc gia, định mức kinh tế - kỹ thuật phục vụ việc cung cấp dịch vụ bảo đảm an toàn hàng hải; hướng dẫn và chủ trì, phối hợp với các bộ, ngành và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có liên quan tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục CÁC MẪU VĂN BẢN SỬ DỤNG TRONG HOẠT ĐỘNG CUNG CẤP DỊCH VỤ BẢO ĐẢM AN TOÀN HÀNG HẢI (Kèm theo Nghị định số 70/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số Tên mẫu văn bản Mẫu số 01 Đơn đề nghị giao tuyến dẫn tàu hoa tiêu hàng hải Mẫu số 02 Giấy phép nhập khẩu pháo hiệu hàng hải Mẫu số 01 TÊN CÔNG TY Số:..............",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CÁC MẪU VĂN BẢN SỬ DỤNG TRONG HOẠT ĐỘNG CUNG CẤP DỊCH VỤ BẢO ĐẢM AN TOÀN HÀNG HẢI (Kèm theo Nghị định số 70/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số Tên mẫu văn bản Mẫu số 01 Đơn đề nghị giao tuyến dẫn tàu hoa tiêu hàng hải Mẫu số 02 Giấy phép nhập khẩu pháo hiệu hàng hải Mẫu số 01 TÊN CÔNG TY Số:..............",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ......, ngày... tháng... năm 20...",
         "ĐƠN ĐỀ NGHỊ",
@@ -500,6 +510,18 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "173/2007/NĐ-CP",
+      "id": "vanban-48517"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "49/2011/NĐ-CP",
+      "id": "congbao-10068"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

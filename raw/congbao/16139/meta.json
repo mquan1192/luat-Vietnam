@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16139",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-34-2015-qd-ttg-16139.htm",
+  "fetched_at": "2026-12-19T17:59:13.157974641Z",
+  "page_sha256": "6f6421f6bc9c5592f98dc6401db21cfcff310aa62e2b53c78b8126f3427ed981",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/08/2015",
+    "Ngày hiệu lực": "30/09/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "34/2015/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục các chương trình, dự án ưu tiên được xem xét cấp bảo lãnh Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-16136.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2015-08-26",
+  "files": [
+    {
+      "name": "2015_949 + 950-34_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlHuaCh_kuFMLzI3h26dvKz5i4j1j2aEYHWVHFnDCczvDIQI7E4khoIjZAzWhFFVQi0JlO_RDaa9F9xQlThaYUw~~&file_name=2015_949+%2b+950-34_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/16139/2015_949---950-34_2015_QĐ-TTg.pdf",
+      "sha256": "1a8895fb82da59c35da2d25021fb97cb263b856c4146834a83616639575ac300",
+      "bytes": 284101,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

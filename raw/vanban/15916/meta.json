@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15916",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15916&classid=1",
+  "fetched_at": "2026-12-20T00:23:37.258169663Z",
+  "page_sha256": "80dd58baab675223645534eb5e8167f4f91cdc37d8792b5498aebadbec72421d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "96/2006/NĐ-CP",
+    "Trích yếu": "Hướng dẫn thi hành Điều 153 Bộ luật Lao động về Ban Chấp hành Công đoàn lâm thời tại doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "16415_nd96cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16415_nd96cp.doc",
+      "path": "raw/vanban/15916/16415_nd96cp.doc",
+      "sha256": "44e19d9e4d0d925eb5430ba5b6b172b758c55f23935f8c07902a127480c9ccd1",
+      "bytes": 63488,
+      "content_type": "application/msword"
+    }
+  ]
+}

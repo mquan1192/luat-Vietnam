@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "88025",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88025&classid=1",
+  "fetched_at": "2026-12-20T00:03:25.255867288Z",
+  "page_sha256": "6562b318b9654607ba4806285ab3fb85756def508a3f13621cefdfd1b57b65b4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/03/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "26/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt"
+  },
+  "files": [
+    {
+      "name": "91005_nd26cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91005_nd26cp.doc",
+      "path": "raw/vanban/88025/91005_nd26cp.doc",
+      "sha256": "a9557bdb0aaebc4a8ab57787b726ccd3afbae7e8c0e2ed660fcfcf96679ff6a7",
+      "bytes": 46484,
+      "content_type": "application/msword"
+    }
+  ]
+}

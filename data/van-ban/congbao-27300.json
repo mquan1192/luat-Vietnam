@@ -157,7 +157,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.",
         "2. Nghị định này áp dụng cho cả các trường hợp đã quy định tại Nghị quyết số 70/NQ-CP ngày 03 tháng 8 năm 2017 của Chính phủ về những nhiệm vụ, giải pháp chủ yếu đẩy nhanh tiến độ thực hiện và giải ngân vốn đầu tư công phù hợp với Nghị định này.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -168,6 +173,11 @@
     "Doanh nghiệp, đầu tư, thương mại"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2015/NĐ-CP",
+      "id": "congbao-18787"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "136/2015/NĐ-CP",

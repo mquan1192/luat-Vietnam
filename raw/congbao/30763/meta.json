@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30763",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-06-2020-qd-ttg-30763.htm",
+  "fetched_at": "2026-12-19T17:44:19.431072004Z",
+  "page_sha256": "5e9563eb558421ef512ba13d33a59b5b1485717ccec32701632fbb1c448e24d1",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/02/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "06/2020/QĐ-TTg",
+    "Trích yếu": "về tổ chức và quản lý hội nghị, hội thảo quốc tế tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-30762.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2020-02-28",
+  "files": [
+    {
+      "name": "2020_247 + 248_06-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYf8Hz7nMbzoCv_Dv9ZMqAGE_ryo24-kAhEUq3M02WHr6NkRQ6Nfjy8Z3GouQgl5Ols-1wgQbBJnpKBDcv3trlQ~~&file_name=2020_247+%2b+248_06-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_247 + 248_06-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYf8Hz7nMbzoCv_Dv9ZMqABSE9_124EgnX0GB6cTa0lA1il3hJ2lpBFviXvCPbj8j5US5wfwpoX3853PE3qzisA~~&file_name=2020_247+%2b+248_06-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/30763/2020_247---248_06-2020-QĐ-TTg.doc",
+      "sha256": "f9f0db7c85104d37e4fa44cdd93812894f09bc4a303993244b8f8aec68723df7",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

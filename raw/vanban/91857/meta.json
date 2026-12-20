@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91857",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91857&classid=1",
+  "fetched_at": "2026-12-20T00:00:28.372374661Z",
+  "page_sha256": "2d779bcdeec0689379dba0c46c22b610f3012b73d509c3f612eff0ced24a6813",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "108/2009/NĐ-CP",
+    "Trích yếu": "Về đầu tư theo hình thức Hợp đồng xây dựng - Kinh doanh - Chuyển giao, Hợp đồng xây dựng - Chuyển giao - Kinh doanh, Hợp đồng Xây dựng - Chuyển giao"
+  },
+  "files": [
+    {
+      "name": "95910_nd108cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95910_nd108cp.doc",
+      "path": "raw/vanban/91857/95910_nd108cp.doc",
+      "sha256": "f1f6285a514e83743dc912b155f9b1c9e46ca20eadcd3e9e84c64d991fff1bca",
+      "bytes": 272384,
+      "content_type": "application/msword"
+    }
+  ]
+}

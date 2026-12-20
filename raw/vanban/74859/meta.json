@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74859",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74859&classid=1",
+  "fetched_at": "2026-12-20T00:19:45.975751530Z",
+  "page_sha256": "a0425e6c77c5e190b9da0805229ad0cbbd76c8e5f7f59143cd2a565be16501b9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "10/2007/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của thành phố Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "77018_nq10cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/77018_nq10cp.doc",
+      "path": "raw/vanban/74859/77018_nq10cp.doc",
+      "sha256": "b6c0b8ce10d4d2e8b7e7644f106785c3e3f7553b437b9418cb148f63d85a2945",
+      "bytes": 430592,
+      "content_type": "application/msword"
+    }
+  ]
+}

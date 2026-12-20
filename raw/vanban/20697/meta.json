@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20697",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20697&classid=1",
+  "fetched_at": "2026-12-20T00:19:41.898023045Z",
+  "page_sha256": "85b5e41b7ae21b58bc6fa0e97eb322c2f1742e4dd614b8246954ec7d3446551b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "12/2007/NQ-CP",
+    "Trích yếu": "Về việc quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) thành phố Cần Thơ"
+  },
+  "files": [
+    {
+      "name": "21316_nq12cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21316_nq12cp.doc",
+      "path": "raw/vanban/20697/21316_nq12cp.doc",
+      "sha256": "76fe1c50c1b4fb06e8934bedfc275d23ae84aaf47a69b0d0342e89ffeb6bc812",
+      "bytes": 293888,
+      "content_type": "application/msword"
+    }
+  ]
+}

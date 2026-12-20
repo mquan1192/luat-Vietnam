@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "26375",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=26375&classid=1",
+  "fetched_at": "2026-12-20T00:16:28.931820300Z",
+  "page_sha256": "967327244c3f695c49a462604957d5e83fc18fef6983966510fa4aeb1bc9c0c7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "91//2007/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng"
+  },
+  "files": [
+    {
+      "name": "27214_nd91cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/27214_nd91cp.doc",
+      "path": "raw/vanban/26375/27214_nd91cp.doc",
+      "sha256": "5ef1932fd64a92f9fec44b005d6a5c6a867f989230763c5d014a6ad7c5fc3e5c",
+      "bytes": 164352,
+      "content_type": "application/msword"
+    }
+  ]
+}

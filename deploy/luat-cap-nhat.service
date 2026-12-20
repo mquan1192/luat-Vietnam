@@ -1,15 +1,17 @@
 [Unit]
-Description=Cập nhật kho văn bản pháp luật (Công báo)
+Description=Cập nhật kho văn bản pháp luật (Công báo, vanban.chinhphu.vn)
 Wants=network-online.target
 After=network-online.target
 
 [Service]
 Type=oneshot
 User=luat
-Environment=LUAT_REPO=/opt/luat/repo
-ExecStart=/opt/luat/repo/deploy/luat-cap-nhat.sh
+Environment=LUAT_REPO=/var/lib/qlaw/repo
+ExecStart=/var/lib/qlaw/repo/deploy/luat-cap-nhat.sh
 Nice=10
 # Web tự dựng lại chỉ mục khi dữ liệu đổi; khởi động lại để nạp danh mục mới.
 ExecStartPost=+/bin/systemctl try-restart luat-web.service
 #Environment=LUAT_R2_REMOTE=r2:luat-goc
-MemoryMax=512M
+# OCR: mỗi luồng tesseract dùng vài trăm MB; hai luồng để vừa giới hạn bộ nhớ bên dưới.
+Environment=LUAT_OCR_LUONG=2
+MemoryMax=1500M

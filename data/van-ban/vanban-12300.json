@@ -290,10 +290,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTT Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - HĐND, UBND các tỉnh, thành phố trực thuộc Trung ương, - Văn phòng Quốc hội, - UB Quốc phòng và An ninh của Quốc hội, - UB Các vấn đề xã hội của Quốc hội, - Văn phòng Chủ tịch nước, - Văn phòng Trung ương và các Ban của Đảng, - Viện Kiểm sát nhân dân tối cao, - Toà án nhân dân tối cao, - Cơ quan Trung ương của các đoàn thể, - Công báo, - VPCP : BTCN, các PCN, các Vụ, Cục, các đơn vị trực thuộc, - Lưu : NC (5b), VT. | Tm. Chính phủ Thủ tướng Phan Văn Khải đã ký |",
         "Danh mục 1",
-        "tiêu chuẩn quân trang của hạ sĩ quan - chiến sĩ",
+        "tiêu chuẩn quân trang của hạ sĩ quan - chiến sĩ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 123/2003/NĐ-CP",
         "ngày 22 tháng 10 năm 2003 của Chính phủ)",
         "______",
@@ -842,5 +852,12 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2009/NĐ-CP",
+      "id": "vanban-89710"
+    }
   ]
 }

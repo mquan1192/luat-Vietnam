@@ -480,7 +480,12 @@
       "so": "29",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch Ủy ban nhõn dõn cỏc tỉnh, thành phố trực thuộc Trung ương chịu trỏch nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch Ủy ban nhõn dõn cỏc tỉnh, thành phố trực thuộc Trung ương chịu trỏch nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chÝnh phñ",
         "Thñ tíng",
         "N¬i nhËn:",
@@ -508,7 +513,12 @@
         "và khuyến khích đầu tư",
         "(Ban hành kÌm theo Nghị định số 149/2005/NĐ-CP",
         "ngày 08 tháng 12 năm 2005 của Chính phủ)",
-        "_____",
+        "_____"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "| I. | Danh mục lĩnh vực đặc biệt khuyến khích đầu tư: |",
         "| 1. | Sản xuất, chế biến xuất khẩu 80% sản phẩm trở lên; |",
         "| 2. | Chế biến nông sản, lâm sản (trừ gỗ), thủy sản từ nguồn nguyên liệu trong nước xuất khẩu 50% sản phẩm trở lên; |",
@@ -686,10 +696,6 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "48/2000/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "51/1999/NĐ-CP"
     },
     {
@@ -702,5 +708,18 @@
       "so_ky_hieu": "45/2005/QH11",
       "id": "vanban-93625"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "108/2006/NĐ-CP",
+      "id": "vanban-16135"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87/2010/NĐ-CP",
+      "id": "congbao-664"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

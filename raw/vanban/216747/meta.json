@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216747",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216747&classid=1",
+  "fetched_at": "2026-12-19T18:34:49.921768178Z",
+  "page_sha256": "5d11397e16b1cefde6c5bd513de85135dd56c40be56dcb19956424ebd4622bc0",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/01/2026",
+    "Ngày hiệu lực": "12/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "118/2026/UBTVQH15",
+    "Trích yếu": "Quy định về số lượng, cơ cấu tỷ lệ các ngạch Kiểm sát viên của Viện kiểm sát nhân dân, Viện kiểm sát quân sự"
+  },
+  "files": [
+    {
+      "name": "nq118_so_luong_co_cau_ngach_ksv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/nq118_so_luong_co_cau_ngach_ksv.pdf",
+      "path": "raw/vanban/216747/nq118_so_luong_co_cau_ngach_ksv.pdf",
+      "sha256": "57bc8f5baef71474357f4aee379f00199a7bd049871b525136e8743bb0300d85",
+      "bytes": 937092,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -75,6 +75,11 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
   - Điều 31. Trách nhiệm của tổ chức, cá nhân sản xuất, kinh doanh, xuất khẩu, nhập khẩu phân bón vô cơ
   - Điều 32. Quy định chuyển tiếp
   - Điều 33. Hiệu lực thi hành4
+- **Phụ lục**
+- **Phụ lục 4. MẪU GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương)**
+- **Phụ lục 7. MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Số:**
+- **Phụ lục 9. Hà Nội, ngày tháng**
+- **Phụ lục 12. MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Hà Nội, ngày thỏng**
 
 ## Toàn văn
 
@@ -686,6 +691,8 @@ b) Thông tư số 02/2007/TT-BCN ngày 22 tháng 3 năm 2007 của Bộ Công n
 
 4. Trong quá trình thực hiện, nếu có vướng mắc hoặc vấn đề phát sinh, các tổ chức, cá nhân kịp thời phản ánh về Bộ Công Thương để sửa đổi, bổ sung cho phù hợp./.
 
+### Phụ lục
+
 Điều 12 Thông tư số 04/2016/TT-BCT ngày 06 tháng 6 năm 2016 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số Thông tư của Bộ trưởng Bộ Công Thương về thủ tục hành chính trong lĩnh vực thương mại điện tử, hóa chất, sản xuất kinh doanh rượu, nhượng quyền thương mại, hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa, năng lượng, an toàn thực phẩm và điện lực, có hiệu lực kể từ ngày 20 tháng 7 năm 2016 quy định như sau:
 
 “Điều 12 Hiệu lực thi hành Thông tư này có hiệu lực thi hành từ ngày 20 tháng 7 năm 2016.
@@ -716,7 +723,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục 4 MẪU GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương)
+### Phụ lục 4. MẪU GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương)
 
 GIẤY PHÉP
 
@@ -822,7 +829,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục 7 MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Số:
+### Phụ lục 7. MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Số:
 
 GIẤY PHÉP
 
@@ -924,7 +931,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 MẪU GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC
 
-Phụ lục 9 Hà Nội, ngày tháng
+### Phụ lục 9. Hà Nội, ngày tháng
 
 BỘ TRƯỞNG BỘ CÔNG THƯƠNG
 
@@ -1028,7 +1035,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Phụ lục 12 MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Hà Nội, ngày thỏng
+### Phụ lục 12. MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Hà Nội, ngày thỏng
 
 CỤC TRƯỞNG CỤC HÓA CHẤT
 

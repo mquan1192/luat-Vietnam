@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17695",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17695&classid=1",
+  "fetched_at": "2026-12-20T00:22:08.912414805Z",
+  "page_sha256": "c43f96e15717ed4a933d9ae43fa881563a620867af60874f34f53d689e56a2bd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "136/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Khiếu nại, tố cáo và các Luật sửa đổi, bổ sung một số điều của Luật Khiếu nại, tố cáo"
+  },
+  "files": [
+    {
+      "name": "18214_nd136cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18214_nd136cp.doc",
+      "path": "raw/vanban/17695/18214_nd136cp.doc",
+      "sha256": "c167151c0696b59f359c0f271ef7681a28214752a0a3b489e8a87b611e0f51f5",
+      "bytes": 199680,
+      "content_type": "application/msword"
+    }
+  ]
+}

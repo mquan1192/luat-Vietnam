@@ -474,7 +474,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức, hộ gia đình, cá nhân sử dụng đất chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức, hộ gia đình, cá nhân sử dụng đất chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -484,7 +489,29 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "120/2010/NĐ-CP",
+      "id": "congbao-3949"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "198/2004/NĐ-CP",
+      "id": "vanban-13574"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2008/NĐ-CP",
+      "id": "vanban-62559"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "79/2019/NĐ-CP",
@@ -494,7 +521,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "79/2019/NĐ-CP",
       "id": "congbao-29865"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2024/NĐ-CP",
+      "id": "congbao-42499"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

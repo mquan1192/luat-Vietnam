@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "25761",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25761&classid=1",
+  "fetched_at": "2026-12-20T00:17:10.406095828Z",
+  "page_sha256": "3a3c4da7a9674c470048cb4abc72bea4441cb611b4357333765bb24494490626",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "81/2007/NĐ-CP",
+    "Trích yếu": "Quy định tổ chức, bộ phận chuyên môn về bảo vệ môi trường tại cơ quan nhà nước và doanh nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "26540_nd81cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/26540_nd81cp.doc",
+      "path": "raw/vanban/25761/26540_nd81cp.doc",
+      "sha256": "f7c875fe2f70e1de05385872eb1dc3ef79d25db68ba4f15f489fa276e7cbd7e9",
+      "bytes": 88576,
+      "content_type": "application/msword"
+    }
+  ]
+}

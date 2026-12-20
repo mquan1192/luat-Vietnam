@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15259",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15259&classid=1",
+  "fetched_at": "2026-12-20T00:24:08.282508651Z",
+  "page_sha256": "354efbadbed31eac9957afcd0359354a99cc930239684fdf7a13a85018646c3f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "08/2006/NQ-CP",
+    "Trích yếu": "Nghị quyết về việc quy hoạch sử dụng đất đến năm 2010 tỉnh Tuyên Quang"
+  },
+  "files": [
+    {
+      "name": "15772_nq8cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15772_nq8cp.rtf",
+      "path": "raw/vanban/15259/15772_nq8cp.rtf",
+      "sha256": "9272d7f2e146a4048649d5a01151ad96c9e3e9288b49e2c6b5eee1e4f00a8653",
+      "bytes": 163328,
+      "content_type": "text/rtf"
+    }
+  ]
+}

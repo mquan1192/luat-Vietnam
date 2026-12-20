@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219045",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219045&classid=1",
+  "fetched_at": "2026-12-19T18:32:47.699623089Z",
+  "page_sha256": "e4eac470c0a9a4240cad730f9ce5271c834c1a9cbd5acab3cc2799167add652c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/07/2026",
+    "Ngày hiệu lực": "12/09/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "62/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định quy trình biên soạn, ban hành chương trình, giáo trình dạy và học các môn học, học phần bắt buộc sử dụng chung trong chương trình đào tạo các trình độ của giáo dục đại học"
+  },
+  "files": [
+    {
+      "name": "62-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/62-bgddt.signed.pdf",
+      "path": "raw/vanban/219045/62-bgddt.signed.pdf",
+      "sha256": "eaf160c30ca3a4e96b82c1095a778f0275922d94200148136a4c95193f812b53",
+      "bytes": 3661424,
+      "content_type": "application/pdf"
+    }
+  ]
+}

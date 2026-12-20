@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73457",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73457&classid=1",
+  "fetched_at": "2026-12-20T00:08:11.375863548Z",
+  "page_sha256": "81a3dc7c302625d97117638d3c7462772fa7c1df9a267e3d13f3111f2e87caf1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "66/2008/NĐ-CP",
+    "Trích yếu": "Về hỗ trợ pháp lý cho doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "75536_nd66cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75536_nd66cp.doc",
+      "path": "raw/vanban/73457/75536_nd66cp.doc",
+      "sha256": "49b4537a184476c23e972f7c42a985fb02d69cd50289607f949d14b5908f35aa",
+      "bytes": 69120,
+      "content_type": "application/msword"
+    }
+  ]
+}

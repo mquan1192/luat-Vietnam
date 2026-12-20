@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "34841",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=34841&classid=1",
+  "fetched_at": "2026-12-20T00:14:04.080455713Z",
+  "page_sha256": "9f29ee0b1f54267d2963eb9b280ea9adf48bc84c28b3f34e638c1590c48e398a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "129/2007/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính về đê điều"
+  },
+  "files": [
+    {
+      "name": "36280_nd129cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/36280_nd129cp.doc",
+      "path": "raw/vanban/34841/36280_nd129cp.doc",
+      "sha256": "526a85a0d1697c823a626e6486b1b002f37cf447481f61258c901072b00406fc",
+      "bytes": 185344,
+      "content_type": "application/msword"
+    }
+  ]
+}

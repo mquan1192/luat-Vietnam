@@ -1224,7 +1224,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     },
@@ -1510,6 +1515,33 @@
   ],
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "14/2026/NĐ-CP",
+      "id": "congbao-468762"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2024/NĐ-CP",
+      "id": "congbao-41350"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/2013/NĐ-CP",
+      "id": "congbao-4071"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/2025/NĐ-CP",
+      "id": "congbao-44724"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2020/NĐ-CP",
+      "id": "congbao-31964"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

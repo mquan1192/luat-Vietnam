@@ -679,7 +679,12 @@
       "noi_dung": [
         "1. Bộ Khoa học và Công nghệ chủ trì, phối hợp với Bộ Tài chính hướng dẫn việc giao quyền sử dụng tài sản, việc hoàn trả giá trị tài sản và việc phân chia lợi nhuận với Nhà nước quy định tại khoản 3 Điều 7, khoản 3 Điều 19 và Điều 22 Nghị định này.",
         "2. Bộ Tài chính chủ trì, phối hợp với Bộ Khoa học và Công nghệ hướng dẫn việc xác định giá trị tài sản là kết quả, quản lý, sử dụng số tiền thu được từ tài sản và việc tổ chức thực hiện Nghị định này trong phạm vi nhiệm vụ, quyền hạn được giao.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -691,9 +696,19 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "24/2024/NĐ-CP",
+      "id": "congbao-41437"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "88/2025/NĐ-CP",
       "id": "congbao-44730"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "267/2025/NĐ-CP",
+      "id": "congbao-46422"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

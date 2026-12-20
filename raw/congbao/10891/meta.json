@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10891",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-29-2011-qd-ttg-10891.htm",
+  "fetched_at": "2026-12-19T18:07:15.759971288Z",
+  "page_sha256": "1669a794aff03bbcbec572303e0283834c9ee56f49f0ae764d025e4bb8dea890",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/06/2011",
+    "Ngày hiệu lực": "20/07/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "29/2011/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục ngành, lĩnh vực được hưởng mức lãi suất ưu đãi khi vay lại nguồn vốn vay ODA của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-10890.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2011-06-12",
+  "files": [
+    {
+      "name": "2011_363 + 364-29_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRPj0xHtgXRYXsxwB2UDb-WpXCiq4wV6YhLbTUDIdhqrBlGqeHVTDtmbsPhWYZnhw&file_name=2011_363+%2b+364-29_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/10891/2011_363---364-29_2011_QĐ-TTg.pdf",
+      "sha256": "2cb7bd6b4ba103e7e96873b73a5386ccfa6cc66727b59a11dcad78584a6a368a",
+      "bytes": 279154,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

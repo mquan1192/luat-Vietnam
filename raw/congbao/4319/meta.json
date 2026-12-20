@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4319",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2012-qd-ktnn-4319.htm",
+  "fetched_at": "2026-12-19T17:53:47.936874486Z",
+  "page_sha256": "fe92ec18863552141650044e644c93da016da525c3183d4c0b2fea391eafc076",
+  "attrs": {
+    "Công báo": "339 + 340",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/04/2012",
+    "Ngày hiệu lực": "19/05/2012",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "02/2012/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán Chương trình mục tiêu Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-15595.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2012-04-21",
+  "files": [
+    {
+      "name": "2012_339 + 340-02_2012_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR97tPgUUkKgIVyLx0qr6Jt9ygLrIcDF_DYkNfAO2b9QRqxMd1TYKunFD4YNgBUZy4BOxhxyuV7wOpo5wZmeE9dA~~&file_name=2012_339+%2b+340-02_2012_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/4319/2012_339---340-02_2012_QĐ-KTNN.pdf",
+      "sha256": "07bbd073161187c1969d15f18972ce3f71b117cc5b756fdd08ac8c68844ec014",
+      "bytes": 414582,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

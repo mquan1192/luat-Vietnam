@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15777",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15777&classid=1",
+  "fetched_at": "2026-12-20T00:23:41.111904237Z",
+  "page_sha256": "676afac525c784b8fac725a68585073aaf043c965d96d818df45ec1f8fbd19ce",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "94/2006/NĐ-CP",
+    "Trích yếu": "Điều chỉnh mức lương tối thiểu chung"
+  },
+  "files": [
+    {
+      "name": "16276_nd94cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16276_nd94cp.doc",
+      "path": "raw/vanban/15777/16276_nd94cp.doc",
+      "sha256": "cea46151cbd25c55bb6fb4c958df4435de65b7c0753413f83359af130e5a3919",
+      "bytes": 75264,
+      "content_type": "application/msword"
+    }
+  ]
+}

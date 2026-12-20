@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92178",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92178&classid=1",
+  "fetched_at": "2026-12-20T00:00:20.283614081Z",
+  "page_sha256": "4caedd3152b9defbacf2dbcff58cbe8a57f47879fa4ec6f826d2cf78fa694ba9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "112/2009/NĐ-CP",
+    "Trích yếu": "Về quản lý chi phí đầu tư xây dựng công trình"
+  },
+  "files": [
+    {
+      "name": "96185_nd112cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96185_nd112cp.doc",
+      "path": "raw/vanban/92178/96185_nd112cp.doc",
+      "sha256": "be1b164fb301156fce7375929574a0c98fdf924b81757cb1317e30df95db48b9",
+      "bytes": 337920,
+      "content_type": "application/msword"
+    }
+  ]
+}

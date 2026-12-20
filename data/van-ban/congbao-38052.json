@@ -192,7 +192,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 12 năm 2022.",
         "2. Nghị định này thay thế Nghị định số 26/2017/NĐ-CP ngày 14 tháng 3 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao và Nghị định số 29/2020/NĐ-CP ngày 03 tháng 3 năm 2020 của Chính phủ sửa đổi Điều 3 Nghị định số 26/2017/NĐ-CP ngày 14 tháng 3 năm 2017.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Bình Minh |"
       ]
     }
@@ -201,6 +206,18 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2017/NĐ-CP",
+      "id": "congbao-22486"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2020/NĐ-CP",
+      "id": "congbao-30843"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

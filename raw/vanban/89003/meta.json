@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "89003",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=89003&classid=1",
+  "fetched_at": "2026-12-20T00:02:23.026429992Z",
+  "page_sha256": "e7b181a4f3f256935b5a2e6c4b52ac4a52908cfe511ff1332fc9162d4ad9f39b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/07/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "57/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung khoản 3 Điều 8 của Nghị định số 12/2007/NĐ-CP ngày 17 tháng 01 năm 2007 của Chính phủ quy định về công dân phục vụ có thời hạn trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "92081_nd57cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/07/92081_nd57cp.doc",
+      "path": "raw/vanban/89003/92081_nd57cp.doc",
+      "sha256": "202d71895ad2ef605ab3f9bb28c6e73eb6c16dde1dc3a417198f488d186d71c5",
+      "bytes": 47616,
+      "content_type": "application/msword"
+    }
+  ]
+}

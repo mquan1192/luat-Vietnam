@@ -532,5 +532,13 @@
       "so_ky_hieu": "44/L/CTN",
       "id": "vanban-2671"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2006/NĐ-CP",
+      "id": "vanban-16055"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

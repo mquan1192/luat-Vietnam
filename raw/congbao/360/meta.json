@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "360",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-46-2010-qd-ttg-360.htm",
+  "fetched_at": "2026-12-19T18:06:51.651163518Z",
+  "page_sha256": "48ab5e4796d71ab106df36422f1fed148c2320c6714cbc5b8ef7e216ea757c37",
+  "attrs": {
+    "Công báo": "380 + 381",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/06/2010",
+    "Ngày hiệu lực": "15/08/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "46/2010/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế tài chính phục vụ di dời các cảng trên sông Sài Gòn và Nhà máy đóng tàu Ba Son."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/380-381-352.htm",
+  "cong_bao_title": "Công báo số 380 + 381 ngày 2010-07-07",
+  "files": [
+    {
+      "name": "2010_380 + 381-46_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbLZNUYK-cYvsxDsCpJW-dwtCiqfsU903kf1hXzSiXB6QDcS8DyEqlbfXTDue7I6Z&file_name=2010_380+%2b+381-46_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/360/2010_380---381-46_2010_QĐ-TTg.pdf",
+      "sha256": "28b9c63d4a81d1538c04bc0206295dc11cecc007ea2687f5327985a3224f6fb2",
+      "bytes": 346109,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

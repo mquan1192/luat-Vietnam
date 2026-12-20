@@ -356,10 +356,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Quốc phòng chủ trì, phối hợp với các Bộ, ngành liên quan hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH SÁCH XÃ, PHƯỜNG, THỊ TRẤN KHU VỰC BIÊN GIỚI ĐẤT LIỀN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM (Ban hành kèm theo Nghị định số 34/2014/NĐ-CP ngày 29 tháng 4 năm 2014 của Chính phủ) ____________________________",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH SÁCH XÃ, PHƯỜNG, THỊ TRẤN KHU VỰC BIÊN GIỚI ĐẤT LIỀN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM (Ban hành kèm theo Nghị định số 34/2014/NĐ-CP ngày 29 tháng 4 năm 2014 của Chính phủ) ____________________________",
+      "noi_dung": [
         "HUYỆN, THỊ XÃ, THÀNH PHỐ",
         "1. QUẢNG NINH 1. Thành phố Móng Cái TỈNH",
         "2. Huyện Hải Hà",
@@ -961,6 +971,12 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2000/NĐ-CP"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

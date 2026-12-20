@@ -320,10 +320,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Nội vụ có trách nhiệm hướng dẫn, đôn đốc, theo dõi, kiểm tra việc tổ chức thực hiện Nghị định này; tổng hợp kết quả thực hiện, báo cáo Chính phủ, Thủ tướng Chính phủ.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố, Chủ tịch Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố, người đứng đầu cơ quan, tổ chức hành chính và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố, Chủ tịch Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố, người đứng đầu cơ quan, tổ chức hành chính và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |",
-        "Bộ, cơ quan ngang bộ ….",
-        "| Phụ lục IA |",
+        "Bộ, cơ quan ngang bộ …."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IA",
+      "noi_dung": [
         "| KẾ HOẠCH BIÊN CHẾ CÔNG CHỨC NĂM…. HOẶC GIAI ĐOẠN 5 NĂM TRONG CƠ QUAN, TỔ CHỨC HÀNH CHÍNH |",
         "| (Kèm theo Nghị định số 405/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ) |",
         "| TT | Loại hình tổ chức | Số lượng tổ chức | Biên chế công chức được giao (năm trước liền kề với năm kế hoạch hoặc giai đoạn trước liền kề so với giai đoạn kế hoạch) | Số công chức có mặt đến thời điểm 01/01 năm trước liền kề năm bắt đầu kế hoạch giai đoạn hoặc thời điểm 01/6 năm trước liền kề năm kế hoạch | Kế hoạch biên chế công chức năm… hoặc giai đoạn… (nếu giai đoạn thì chia cụ thể từng năm trong giai đoạn) |",
@@ -355,8 +365,13 @@
         "|  | ... |  |  |  |  |  |  |  |  |",
         "|  | Cục ... |  |  |  |  |  |  |  |  |",
         "|  | ... |  |  |  |  |  |  |  |  |",
-        "Tỉnh, thành phố…",
-        "Phụ lục IB",
+        "Tỉnh, thành phố…"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IB",
+      "noi_dung": [
         "KẾ HOẠCH BIÊN CHẾ CÔNG CHỨC NĂM… HOẶC GIAI ĐOẠN 5 NĂM",
         "TRONG CƠ QUAN, TỔ CHỨC HÀNH CHÍNH",
         "(Kèm theo Nghị định số 405/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ)",
@@ -383,8 +398,13 @@
         "| a | Phòng |  |  |  |  |  |  |  |  |",
         "| b | Tổ chức khác |  |  |  |  |  |  |  |  |",
         "| ... | Xã, phường, đặc khu ... |  |  |  |  |  |  |  |  |",
-        "Bộ, ngành…",
-        "Phụ lục IIA",
+        "Bộ, ngành…"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IIA",
+      "noi_dung": [
         "TÈNH HÈNH QUẢN Lí, SỬ DỤNG BIẤN CHẾ CỄNG CHỨC TRONG CƠ QUAN,",
         "TỔ CHỨC HÀNH CHÍNH NĂM BÁO CÁO",
         "(Kèm theo Nghị định số 405/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ)",
@@ -416,8 +436,13 @@
         "|  | ………………….. |  |  |  |  |  |",
         "| ... | Cục …………….. |  |  |  |  |  |",
         "| … | ………………….. |  |  |  |  |  |",
-        "Tỉnh, thành phố…",
-        "Phụ lục IIB",
+        "Tỉnh, thành phố…"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IIB",
+      "noi_dung": [
         "TÈNH HÈNH QUẢN Lí, SỬ DỤNG BIẤN CHẾ CỄNG CHỨC TRONG CƠ QUAN,",
         "TỔ CHỨC HÀNH CHÍNH NĂM BÁO CÁO",
         "(Kèm theo Nghị định số 405/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ)",

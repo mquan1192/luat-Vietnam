@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33465",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-11-2021-qd-ttg-33465.htm",
+  "fetched_at": "2026-12-19T17:41:14.332891178Z",
+  "page_sha256": "9446f03e26d19656080529b768ab3a99156677321a2ae943a03a6dedc45ae76e",
+  "attrs": {
+    "Công báo": "481 + 482",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/03/2021",
+    "Ngày hiệu lực": "17/03/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "11/2021/QĐ-TTg",
+    "Trích yếu": "về việc kéo dài thời gian thực hiện cơ chế tài chính đặc thù của một số cơ quan, đơn vị hành chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-33464.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2021-03-29",
+  "files": [
+    {
+      "name": "2021_481 + 482_11-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv1MHB4CIP0wYBxWvPU3WUTv6MPabsGFVOdJASTtOPzjb4auYZbrIWwjpMDmxaovu1VRaN9OU8ttR07D0RjEVag~~&file_name=2021_481+%2b+482_11-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_481 + 482_11-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv1MHB4CIP0wYBxWvPU3WUZANDlQXMvhWc0Z1XkSBS5gagyTDFNPuBNpl2mmVY2g_lZ5VHJHLA1kuiNlUNm3IRg~~&file_name=2021_481+%2b+482_11-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33465/2021_481---482_11-2021-QĐ-TTg.doc",
+      "sha256": "497f77055e7ca73c2b6f7f66cf434eabef114330e4b9fa962c3ee61b0c0ac20d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

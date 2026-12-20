@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73639",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73639&classid=1",
+  "fetched_at": "2026-12-20T00:07:45.371724787Z",
+  "page_sha256": "16b9cd6c41eda0cfbb7960f80122b8826b08e5125752fd6ae2e4a291d322ebf3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "15/2008/NQ-CP",
+    "Trích yếu": "Nghị quyết phiên họp Chính phủ thường kỳ tháng 6 năm 2008"
+  },
+  "files": [
+    {
+      "name": "75758_nq15cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75758_nq15cp.doc",
+      "path": "raw/vanban/73639/75758_nq15cp.doc",
+      "sha256": "709ffd0d45c378c92607ad3e577155f284b927832e38059f86e072bd47d03f85",
+      "bytes": 61952,
+      "content_type": "application/msword"
+    }
+  ]
+}

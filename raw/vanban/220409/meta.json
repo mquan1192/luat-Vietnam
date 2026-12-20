@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220409",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220409&classid=1",
+  "fetched_at": "2026-12-19T16:44:27.435886912Z",
+  "page_sha256": "e1352ce4564fc6aa8504c3e07f5304d684dce55d4e9a7eb42a80b6161eb38f67",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Đào Xuân Cơ",
+    "Số, ký hiệu": "49/2026/TT-BYT",
+    "Trích yếu": "Quy định về hồ sơ và trình tự khám giám định để xác định mức độ khuyết tật do Hội đồng giám định y khoa thực hiện"
+  },
+  "files": [
+    {
+      "name": "49-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/49-byt.signed.pdf",
+      "path": "raw/vanban/220409/49-byt.signed.pdf",
+      "sha256": "1aa96ea8526545cb037470312c816eeffceed921ff9263ee6a76f636eceff4bb",
+      "bytes": 753457,
+      "content_type": "application/pdf"
+    }
+  ]
+}

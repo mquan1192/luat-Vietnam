@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219551",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219551&classid=1",
+  "fetched_at": "2026-12-19T16:50:31.670584402Z",
+  "page_sha256": "3fa70e16cee6a97c6f704486f6258274b65072d0f98f4578ef45e4b8f2517752",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/09/2026",
+    "Ngày hiệu lực": "03/11/2026",
+    "Người ký": "Y Vinh Tơr",
+    "Số, ký hiệu": "06/2026/TT-BDTTG",
+    "Trích yếu": "Quy định phân cấp thẩm quyền của Bộ trưởng Bộ Dân tộc và Tôn giáo trong các lĩnh vực quản lý ngân sách, tài sản công, đầu tư xây dựng và chuyển đổi số"
+  },
+  "files": [
+    {
+      "name": "06-2026-bdttg.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/06-2026-bdttg.signed.pdf",
+      "path": "raw/vanban/219551/06-2026-bdttg.signed.pdf",
+      "sha256": "c848b52fcd798ffceec7bb5378eace10e60f88a9a19e5cfe91096b7654e3a193",
+      "bytes": 4252820,
+      "content_type": "application/pdf"
+    }
+  ]
+}

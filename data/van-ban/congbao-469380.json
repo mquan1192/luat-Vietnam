@@ -730,7 +730,12 @@
         "a) Nghị định số 31/2015/NĐ-CP ngày 24 tháng 3 năm 2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Việc làm về đánh giá, cấp chứng chỉ kỹ năng nghề quốc gia;",
         "b) Điều 3 Nghị định số 140/2018/NĐ-CP ngày 08 tháng 10 năm 2018 của Chính phủ sửa đổi, bổ sung các Nghị định liên quan đến điều kiện đầu tư kinh doanh và thủ tục hành chính thuộc phạm vi quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội;",
         "c) Khoản 14 Điều 2 Nghị định số 37/2025/NĐ-CP ngày 26 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo.",
-        "3. Bộ Giáo dục và Đào tạo, Bộ Nội vụ theo chức năng, nhiệm vụ được giao, chủ trì hướng dẫn việc tổ chức hội giảng, hội thi các cấp; tổ chức hội giảng, hội thi cấp quốc gia và tham gia hội thi kỹ năng nghề khu vực và thế giới phù hợp với đối tượng quản lý kể từ ngày Nghị định này có hiệu lực thi hành.",
+        "3. Bộ Giáo dục và Đào tạo, Bộ Nội vụ theo chức năng, nhiệm vụ được giao, chủ trì hướng dẫn việc tổ chức hội giảng, hội thi các cấp; tổ chức hội giảng, hội thi cấp quốc gia và tham gia hội thi kỹ năng nghề khu vực và thế giới phù hợp với đối tượng quản lý kể từ ngày Nghị định này có hiệu lực thi hành."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Thành Long |"
       ]
     },
@@ -1306,9 +1311,24 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2018/NĐ-CP",
+      "id": "congbao-27432"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "37/2025/NĐ-CP",
+      "id": "congbao-44441"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "74/2025/QH15",
       "id": "congbao-45562"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/2015/NĐ-CP",
+      "id": "congbao-9699"
     }
   ],
   "tinh_trang": "con_hieu_luc"

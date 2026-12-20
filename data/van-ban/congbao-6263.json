@@ -77,8 +77,18 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ trưởng Bộ Lao động - Thương binh và Xã hội chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
-        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ THỦ TƯỚNG"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "Nguyễn Tấn Dũng Bảng số 1 MỨC TRỢ CẤP, PHỤ CẤP ƯU ĐÃI ĐỐI VỚI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG (Ban hành kèm theo Nghị định số 47/2012/NĐ-CP ngày 28 tháng 5 năm 2012 của Chính phủ) Đơn vị tính: nghìn đồng A. MỨC TRỢ CẤP, PHỤ CẤP ƯU ĐÃI HÀNG THÁNG",
         "TT",
         "Đối tượng người có công Mức trợ cấp, phụ cấp từ 01/5/2012 (mức chuẩn 1.110.000đ) Trợ cấp Phụ cấp 1 Người hoạt động cách mạng trước ngày 01 tháng 01 năm 1945:",
@@ -527,5 +537,19 @@
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2011/NĐ-CP",
+      "id": "congbao-11429"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2013/NĐ-CP",
+      "id": "congbao-6892"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

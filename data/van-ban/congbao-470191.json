@@ -589,9 +589,26 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 28 tháng 7 năm 2026.",
         "2. Nghị định này thay thế Nghị định số 120/2020/NĐ-CP ngày 07 tháng 10 năm 2020 của Chính phủ quy định về thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập và Nghị định số 283/2025/NĐ-CP ngày 31 tháng 10 năm 2025 sửa đổi, bổ sung một số điều của Nghị định số 120/2020/NĐ-CP ngày 07 tháng 10 năm 2020 của Chính phủ quy định về thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập.",
-        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương, người đứng đầu đơn vị sự nghiệp công lập và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương, người đứng đầu đơn vị sự nghiệp công lập và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
+    }
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "120/2020/NĐ-CP",
+      "id": "congbao-32220"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "283/2025/NĐ-CP",
+      "id": "congbao-46527"
     }
   ],
   "tinh_trang": "con_hieu_luc"

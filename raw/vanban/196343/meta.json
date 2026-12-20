@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196343",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196343&classid=1",
+  "fetched_at": "2026-12-19T18:18:53.013905613Z",
+  "page_sha256": "cba2852629fe24b7cbcf7e019c92347985ddfa9eeb583270a488f7b4b4ebf20b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/01/2019",
+    "Ngày hiệu lực": "10/03/2019",
+    "Người ký": "Nguyễn Duy Thăng",
+    "Số, ký hiệu": "02/2019/TT-BNV",
+    "Trích yếu": "Quy định tiêu chuẩn dữ liệu thông tin đầu vào và yêu cầu bảo quản tài liệu lưu trữ điện tử"
+  },
+  "files": [
+    {
+      "name": "02-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/03/02-bnv.signed.pdf",
+      "path": "raw/vanban/196343/02-bnv.signed.pdf",
+      "sha256": "b25d62ed96e6df9064b69a77615650ef21b47751195f464f9b29203df840a028",
+      "bytes": 1337557,
+      "content_type": "application/pdf"
+    }
+  ]
+}

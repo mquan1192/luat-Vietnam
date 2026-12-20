@@ -647,10 +647,42 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .many{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:0 0 12px;padding:14px 16px;border-radius:12px;background:var(--wash);border:1px solid color-mix(in srgb,var(--pri) 30%,var(--line))}
 .many b{font:800 30px/1 var(--serif);color:var(--pri)}
 .many a{color:var(--pri)}
+.ddau{margin:0 0 16px;padding:18px 20px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));border-left:4px solid var(--goldf);border-radius:12px;background:var(--paper)}
+.ddau-k{margin:0 0 6px;font:600 12.5px/1.4 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--gold)}
+.ddau h2{margin:0 0 4px;font:700 21px/1.35 var(--sans)}
+.ddau h2 a{color:var(--ink);text-decoration:none}
+.ddau h2 a:hover,.ddau h2 a:focus-visible{color:var(--pri);text-decoration:underline}
+.ddau-vb{margin:0 0 12px;color:var(--mute);font-size:14.5px;line-height:1.5}
+.ddau blockquote{margin:0 0 12px;padding:0 0 0 14px;border-left:2px solid var(--line);max-width:74ch;font:17px/1.7 var(--serif);overflow-wrap:anywhere}
+.ddau blockquote p{margin:0 0 8px}
+.ddau blockquote p:last-child{margin:0}
+.ddau-ft{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin:0;font-size:13.5px;line-height:1.5;color:var(--mute)}
+.ddau-ft a{color:var(--pri);font-weight:600;white-space:nowrap}
+@media (max-width:760px){.ddau{padding:14px 14px}.ddau h2{font-size:19px}.ddau blockquote{font-size:16px}}
+.dhl{margin:18px 0 0;padding:12px 14px;border:1px dashed var(--edge);border-radius:10px;color:var(--mute);font-size:14.5px;line-height:1.55}
+.dhl a{color:var(--pri);font-weight:600}
+.tbl.dh{min-width:640px}
+.tbl.dh td:first-child{white-space:nowrap}
 .morong{margin:0 0 12px;padding:10px 14px;border-left:3px solid var(--gold,var(--pri));border-radius:8px;background:var(--wash);font-size:.92rem;line-height:1.6}
 .morong b{color:var(--ink,inherit)}
 .morong a{color:var(--pri);white-space:nowrap}
+/* Dòng nhãn cách tìm: AI qua dịch vụ dùng chung, AI dự phòng tại chỗ, hay chỉ theo từ */
+.aitag{display:flex;gap:10px;align-items:baseline;margin:0 0 12px;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:.9rem;line-height:1.55;color:var(--mute)}
+.aitag b{flex:none;padding:1px 10px;border:1px solid transparent;border-radius:999px;font:700 12px/1.7 var(--sans);letter-spacing:.04em;white-space:nowrap}
+.aitag-dv{border-color:color-mix(in srgb,var(--pri) 35%,var(--line))}
+.aitag-dv b{background:var(--pri);color:var(--onpri)}
+.aitag-dv b::before,.aitag-dp b::before{content:"\2726";margin-right:5px;font-weight:400}
+.aitag-dp{border-color:color-mix(in srgb,var(--goldf) 55%,var(--line))}
+.aitag-dp b{background:var(--goldf);color:#1D1213}
+.aitag-lui b{border-color:var(--gold);color:var(--gold)}
+.aitag-tu b{border-color:var(--edge);color:var(--mute)}
+@media(max-width:560px){.aitag{flex-direction:column;gap:6px;align-items:flex-start}}
 .views{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.sxep{align-items:center;gap:6px 8px}
+.sxep span{font:500 13px var(--sans);color:var(--mute)}
+.sxep span:not(:first-child){margin-left:10px}
+.sxep .pill{min-height:34px;padding:0 12px;font-size:13px}
+@media (max-width:760px){.sxep .pill{min-height:40px}.sxep span:not(:first-child){margin-left:0;flex-basis:100%}}
 .pill{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--edge);border-radius:999px;background:var(--paper);color:var(--ink);font:500 14px var(--sans);text-decoration:none;cursor:pointer}
 .pill:hover{border-color:var(--pri);color:var(--pri)}
 .pill[aria-current],.pill[aria-pressed=true],.hd-demo .pill.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
@@ -759,6 +791,7 @@ dialog#helpDlg::backdrop{background:rgb(20 6 8/.55)}
 .stt{display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid var(--edge);border-radius:4px;background:transparent;color:var(--ink);font:600 12px/1.6 var(--sans);vertical-align:3px;white-space:nowrap}
 .stt-het{border-color:var(--line);background:var(--wash);color:var(--mute)}
 .stt-chua{border-color:var(--gold);color:var(--gold)}
+.stt-ai{border-color:var(--pri);color:var(--pri);letter-spacing:.04em}
 .title .stt{font-size:13px;vertical-align:.35em}
 .hit.het h3 a,tr.het td a{color:var(--mute)}
 .hit.het h3 a:hover,.hit.het h3 a:focus-visible,tr.het td a:hover{color:var(--pri)}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220433",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220433&classid=1",
+  "fetched_at": "2026-12-19T16:41:31.032501875Z",
+  "page_sha256": "964de0ac131eeb3fbc00ef07aed8d97eb2fcd5d84adaa78e99ea370d463eb88a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "56/2026/TT-BYT",
+    "Trích yếu": "Ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp"
+  },
+  "files": [
+    {
+      "name": "56-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/56-byt.signed.pdf",
+      "path": "raw/vanban/220433/56-byt.signed.pdf",
+      "sha256": "9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196",
+      "bytes": 1626183,
+      "content_type": "application/pdf"
+    }
+  ]
+}

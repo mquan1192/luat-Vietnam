@@ -77,7 +77,12 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -111,5 +116,18 @@
       "loai": "sua_doi",
       "so_ky_hieu": "176/1999/NĐ-CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "80/2008/NĐ-CP",
+      "id": "vanban-72697"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "80/2008/NĐ-CP",
+      "id": "vanban-72697"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

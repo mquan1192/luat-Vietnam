@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27248",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-40-2018-qd-ttg-27248.htm",
+  "fetched_at": "2026-12-19T17:48:32.202343560Z",
+  "page_sha256": "451a7f98ad801b2c50de79e7c82016181e4f1469a88ea7951bdc28676c3e5fab",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "40/2018/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện Chiến lược phát triển thuộc Bộ Kế hoạch và Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-27244.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2018-09-17",
+  "files": [
+    {
+      "name": "2018_911 + 912_40-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0KrLBtCFgKOprDi5LkecBWY1zI4BP1sT2sBJAo7xqGNp_yO5_05y4D9aJHG9szrwHj2Wrsex-zzOG7tIH68SAQ~~&file_name=2018_911+%2b+912_40-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_911 + 912_40-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0KrLBtCFgKOprDi5LkecBZi4lOaLbR6UEoaG9iJiHwIOzcWaIxQEaWWIx46VVtN8ceEvGrFTUZcDnVHwxReT5Q~~&file_name=2018_911+%2b+912_40-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27248/2018_911---912_40-2018-QĐ-TTg.doc",
+      "sha256": "4b98da154e9d6ddd1c73b02c20da6f11958ac5fc3b4db03973cb1e8e41531d6a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

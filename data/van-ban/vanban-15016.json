@@ -331,7 +331,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ trưởng Bộ Kế hoạch và Đầu tư cú trỏch nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Cỏc Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch Ủy ban nhõn dõn tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng cỏc cơ quan, đơn vị và cỏ nhõn chịu trỏch nhiệm thi hành Nghị định này./.",
+        "2. Cỏc Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch Ủy ban nhõn dõn tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng cỏc cơ quan, đơn vị và cỏ nhõn chịu trỏch nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Tm. chÝnh phñ",
         "thñ tíng",
         "Phan Văn Khải - Đã ký",
@@ -361,5 +366,13 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "216/2013/NĐ-CP",
+      "id": "congbao-1002"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

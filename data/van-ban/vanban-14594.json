@@ -457,7 +457,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Thống đốc Ngân hàng Nhà nước Việt Nam, Bộ trưưưởng Bộ Công an trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm hưưướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưưưởng, Thủ trưưưởng cơ quan ngang Bộ, Thủ trưưưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ưương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưưưởng, Thủ trưưưởng cơ quan ngang Bộ, Thủ trưưưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ưương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -485,5 +490,13 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2013/NĐ-CP",
+      "id": "congbao-3804"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

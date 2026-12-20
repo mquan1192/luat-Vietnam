@@ -1527,6 +1527,8 @@ _05/VBHN-VPQH · Chương VIII_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Hà Nội, ngày 13 tháng 9 năm 2012 CHỦ NHIỆM Nguyễn Hạnh Phúc

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31975",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-24-2020-qd-ttg-31975.htm",
+  "fetched_at": "2026-12-19T17:42:48.790716582Z",
+  "page_sha256": "dbd32f9933bdcf6d7d0ccb2c07dbfdf1f4781e276354ed34bb8ed499ba98a742",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/08/2020",
+    "Ngày hiệu lực": "20/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "24/2020/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 28/2017/QĐ-TTg ngày 03 tháng 7 năm 2017 của Thủ tướng Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Lâm nghiệp thuộc Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-31973.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2020-09-08",
+  "files": [
+    {
+      "name": "2020_857 + 858_24-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcSXdawBh7IDEx-dt6LMCMmAkhiyRxCIwn0SYbbUQg8OwXNiIx2PNSsCPYHaGA_jv8fqHCOOpM6g42CTNAYoekg~~&file_name=2020_857+%2b+858_24-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_857 + 858_24-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcSXdawBh7IDEx-dt6LMCMiOpyqH6NUsTNgeYDqbntFfnDDm_F4wH0ndLwmy-TiCbs1bGxTb1CJdjb0IRZ7ZrIg~~&file_name=2020_857+%2b+858_24-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31975/2020_857---858_24-2020-QĐ-TTg.doc",
+      "sha256": "58b3386e167fa8d3f4e9b9b1044e1a7779f5e6dae37790ae183e38ef0a3692ef",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

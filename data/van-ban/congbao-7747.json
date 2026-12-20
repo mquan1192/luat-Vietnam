@@ -1351,7 +1351,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công Thương chịu trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -1361,5 +1366,29 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "104/2011/NĐ-CP",
+      "id": "congbao-13357"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "105/2011/NĐ-CP",
+      "id": "congbao-13358"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "145/2006/NĐ-CP",
+      "id": "vanban-18255"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2017/NĐ-CP",
+      "id": "congbao-23914"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17996",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17996&classid=1",
+  "fetched_at": "2026-12-20T00:21:50.244019826Z",
+  "page_sha256": "7e865f4ee7cb7ebaf31f3d7d0f5bc3aae675bc858505d31d69c997096bb03a1b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "142/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, huyện; thành lập xã thuộc các huyện Đắk R'Lấp, Đắk Song, Đắk Mil và thành lập huyện Tuy Đức thuộc tỉnh Đắk Nông"
+  },
+  "files": [
+    {
+      "name": "18515_nd142cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18515_nd142cp.doc",
+      "path": "raw/vanban/17996/18515_nd142cp.doc",
+      "sha256": "9ef767d4db114f1e43fcf13671b49bd7e535013d6265abf3a57b0e0411f1ad14",
+      "bytes": 34304,
+      "content_type": "application/msword"
+    }
+  ]
+}

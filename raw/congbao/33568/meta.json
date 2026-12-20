@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33568",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-17-2021-qd-ttg-33568.htm",
+  "fetched_at": "2026-12-19T17:40:58.942154127Z",
+  "page_sha256": "7df88c3a4a6dd2c957f729eeb9ba80cad9d73cebb6211076e37c36ae9fea9d47",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "15/05/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "17/2021/QĐ-TTg",
+    "Trích yếu": "quy định mức hỗ trợ học nghề đối với người lao động tham gia bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-33566.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2021-04-13",
+  "files": [
+    {
+      "name": "2021_529 + 530_17-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRarTHHGm7DHXUjFbabQ3Yje4jloUP9AS8bUFy2sXW9GjWxy4D28LHqrkQlnrMZDhJ5aMQwkugv92M5SCG2Jwr5Q~~&file_name=2021_529+%2b+530_17-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_529 + 530_17-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRarTHHGm7DHXUjFbabQ3YjWf29bi3u6w9UilbqIvX086gRGJ8ndYWWHwxZ0oj1GQgpmwzhF-0OHJpNbMGiqRdpw~~&file_name=2021_529+%2b+530_17-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33568/2021_529---530_17-2021-QĐ-TTg.doc",
+      "sha256": "72d2cf9aa6327fd841dee1e06bc64f09706b4e2821efe25a35136cd4bae4d7b2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

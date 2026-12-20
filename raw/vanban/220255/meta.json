@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220255",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220255&classid=1",
+  "fetched_at": "2026-12-19T16:47:14.573941430Z",
+  "page_sha256": "e815e0c99dfcc63950469623cc64bb2b1c54722033626feccf97936e5569d37a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2026",
+    "Ngày hiệu lực": "15/12/2026",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "15/2026/TT-BTP",
+    "Trích yếu": "Quy định về hoạt động kiểm tra trong các lĩnh vực quản lý nhà nước của Bộ Tư pháp"
+  },
+  "files": [
+    {
+      "name": "15-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/15-btp.signed.pdf",
+      "path": "raw/vanban/220255/15-btp.signed.pdf",
+      "sha256": "87c10cf8528a23aca79409a6b8ecd9c2e3dc2f2963719e089f35403bce69dfd3",
+      "bytes": 593178,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "15-btp-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/15-btp-kem.pdf",
+      "path": "raw/vanban/220255/15-btp-kem.pdf",
+      "sha256": "631eeff0338fe2b01f26fe8289ca32f12965e21a9966e4eb6b8721a9eb7ae6f0",
+      "bytes": 214500,
+      "content_type": "application/pdf"
+    }
+  ]
+}

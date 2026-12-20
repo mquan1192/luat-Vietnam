@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "209235",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209235&classid=1",
+  "fetched_at": "2026-12-19T18:09:58.273698361Z",
+  "page_sha256": "0ec45f9b5d714b88ede99e9db5f46e2c8049f9dc517bcfe4f206b48fa2437ec7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/12/2023",
+    "Ngày hiệu lực": "15/06/2024",
+    "Người ký": "Lê Đình Thọ",
+    "Số, ký hiệu": "36/2023/TT-BGTVT",
+    "Trích yếu": "Ban hành Sửa đổi 01:2023 QCVN 109:2021/BGTVT Quy chuẩn kỹ thuật quốc gia về khí thải mức 5 đối với xe ô tô sản xuất, lắp ráp và nhập khẩu mới"
+  },
+  "files": [
+    {
+      "name": "36-bgtvt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/36-bgtvt.pdf",
+      "path": "raw/vanban/209235/36-bgtvt.pdf",
+      "sha256": "d98e5df352088450551cb2c4990fee133b6ccae05212d9fee52538c128b538c3",
+      "bytes": 1597920,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "36-bgtvt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/36-bgtvt-kem.pdf",
+      "path": "raw/vanban/209235/36-bgtvt-kem.pdf",
+      "sha256": "2081f1f57ddbaba57cfd0a6b0d9bf22466fd13bb7d6320b31e35ce0ac0593258",
+      "bytes": 279239,
+      "content_type": "application/pdf"
+    }
+  ]
+}

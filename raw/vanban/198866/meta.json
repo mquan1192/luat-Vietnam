@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198866",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198866&classid=1",
+  "fetched_at": "2026-12-19T18:15:46.390537784Z",
+  "page_sha256": "c97cb2260081d92245e1b25e0c9272dce98075d8c282a19628e51f3da1834a70",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "25/02/2020",
+    "Người ký": "Lê Anh Tuấn",
+    "Số, ký hiệu": "56/2019/TT-BGTVT",
+    "Trích yếu": "Quy định tiêu chí giám sát, nghiệm thu kết quả bảo trì tài sản kết cấu hạ tầng hàng không theo chất lượng thực hiện và chế độ, quy trình bảo trì tài sản kết cấu hạ tầng hàng không"
+  },
+  "files": [
+    {
+      "name": "56-bgtvt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/01/56-bgtvt.signed.pdf",
+      "path": "raw/vanban/198866/56-bgtvt.signed.pdf",
+      "sha256": "980e7213356fe06fd7b608283c0cc89b07edfe87ffe0d02226af6b11e740b859",
+      "bytes": 761079,
+      "content_type": "application/pdf"
+    }
+  ]
+}

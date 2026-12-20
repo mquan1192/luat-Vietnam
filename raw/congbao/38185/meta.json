@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38185",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-21-2022-qd-ttg-38185.htm",
+  "fetched_at": "2026-12-19T17:37:55.087537272Z",
+  "page_sha256": "88a17929a276ce7e806a8885bb111fc3e584420d95d6e167d29c47735cfa5671",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/11/2022",
+    "Ngày hiệu lực": "25/12/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "21/2022/QĐ-TTg",
+    "Trích yếu": "về cơ chế, chính sách khuyến khích phát triển giao thông vận tải đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-38184.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2022-11-21",
+  "files": [
+    {
+      "name": "2022_855 + 856_21-2022-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkXsSS_Du-AVLpjG8B_bcFsZnKX5fWm4mB-S1cfqoFiL4RopJ_ZL7rng6AbUacCNcUYD8oCSF4vnfCUbWB6__5w~~&file_name=2022_855+%2b+856_21-2022-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2022_855 + 856_21-2022-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkXsSS_Du-AVLpjG8B_bcFhm5ZLwAiZcv_73uOpQAMhHrXCs9eiNgrByWtnnhoC01Wt6ABoDSAGh0PDjD1fIMbQ~~&file_name=2022_855+%2b+856_21-2022-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/38185/2022_855---856_21-2022-QĐ-TTg.doc",
+      "sha256": "56ea39e4f6ced20966b894dce665b41cc3a72a4b9eab7370864f3893f7913266",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

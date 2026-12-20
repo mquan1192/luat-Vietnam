@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92014",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92014&classid=1",
+  "fetched_at": "2026-12-19T17:59:31.398468120Z",
+  "page_sha256": "006f99b6924d3ed0d14e3e291097f18aa9991f45ca1e040f668341fd32479113",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2009",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "2029/QĐ-TTG",
+    "Trích yếu": "V/v tặng thưởng Cờ thi đua của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "95722_qd2029ttg.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/95722_qd2029ttg.pdf",
+      "path": "raw/vanban/92014/95722_qd2029ttg.pdf",
+      "sha256": "1845a9f001af97758288b19cbd7656eb48f7f8458965ee25711d2d4d134e27a6",
+      "bytes": 57158,
+      "content_type": "application/pdf"
+    }
+  ]
+}

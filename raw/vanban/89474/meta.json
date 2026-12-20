@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "89474",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=89474&classid=1",
+  "fetched_at": "2026-12-20T00:02:05.297977384Z",
+  "page_sha256": "9bfc645dca7c43f812ae065de471d9ac9c8135648352a415ebcb875c474fa09d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/07/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "62/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật bảo hiểm y tế"
+  },
+  "files": [
+    {
+      "name": "92925_nd62cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/07/92925_nd62cp.doc",
+      "path": "raw/vanban/89474/92925_nd62cp.doc",
+      "sha256": "f4fd6dcfac9abe9751af946984b0e77780529986684535f6f5c597017bb0b942",
+      "bytes": 77312,
+      "content_type": "application/msword"
+    }
+  ]
+}

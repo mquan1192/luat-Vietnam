@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7661",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2015-qd-ttg-7661.htm",
+  "fetched_at": "2026-12-19T17:59:57.712731614Z",
+  "page_sha256": "9898db0bde54af4040c722f6bf87e386dffda3a6413a9032a3dc215e5b89825e",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/03/2015",
+    "Ngày hiệu lực": "20/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/2015/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý và thực hiện Chương trình phát triển thương mại điện tử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-7657.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2015-03-16",
+  "files": [
+    {
+      "name": "2015_357 + 358-07_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzb4J54WqZkzNi2AW2xiq9BkELBV1XTrJWAJf2YJhflEnr9J43TZoW7NBWfUqjGCV&file_name=2015_357+%2b+358-07_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7661/2015_357---358-07_2015_QĐ-TTg.pdf",
+      "sha256": "bbed7e7aaf801216123c6f81f7caeb5f93578f3ffdf79f9c213564ac7b45c032",
+      "bytes": 459645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

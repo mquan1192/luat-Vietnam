@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209251",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209251&classid=1",
+  "fetched_at": "2026-12-19T18:09:42.123052255Z",
+  "page_sha256": "305e7c1c963e96ca626f0277ff89fd07815e10a44226d5c5a66564557a8ce274",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "38/2023/TT-BGTVT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 40/2019/TT-BGTVT ngày 15 tháng 10 năm 2019 của Bộ trưởng Bộ Giao thông vận tải quy định thi, kiểm tra, cấp, cấp lại, chuyển đổi giấy chứng nhận khả năng chuyên môn, chứng chỉ chuyên môn thuyền viên, người lái phương tiện thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "38-bgtvt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/38-bgtvt.pdf",
+      "path": "raw/vanban/209251/38-bgtvt.pdf",
+      "sha256": "fe4dd2d997fe5431754133ded5cebff41fbd26e5914050782dcb0923cac1f114",
+      "bytes": 9267912,
+      "content_type": "application/pdf"
+    }
+  ]
+}

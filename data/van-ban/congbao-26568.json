@@ -110,11 +110,20 @@
         "3. Bãi bỏ Điều 26, Điều 27 và Điều 49 Nghị định số 135/2004/NĐ-CP.",
         "4. Trách nhiệm thực hiện",
         "a) Bộ Lao động - Thương binh và Xã hội thống nhất quản lý nhà nước về lĩnh vực cai nghiện ma túy tự nguyện; hướng dẫn tổ chức, hoạt động của cơ sở cai nghiện ma túy tự nguyện; tổ chức đào tạo, tập huấn, nâng cao năng lực cho người làm việc tại các cơ sở cai nghiện ma túy tự nguyện; thực hiện việc kiểm tra, thanh tra và báo cáo theo quy định.",
-        "b) Các bộ, cơ quan ngang bộ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "b) Các bộ, cơ quan ngang bộ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Kèm theo Nghị định số 80/2018/NĐ-CP",
         "ngày 17 tháng 5 năm 2018 của Chính phủ)",
         "| Mẫu số 01 | Hợp đồng cung cấp dịch vụ cai nghiện ma túy tự nguyện |",
@@ -210,5 +219,12 @@
       "id": "vanban-12385"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2021/NĐ-CP",
+      "id": "congbao-36404"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "92822",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92822&classid=1",
+  "fetched_at": "2026-12-19T23:59:49.519742757Z",
+  "page_sha256": "42eb23245def07f29b1cf2a95db9236acd1cb96e1bd1033c53a5e6b6dfb0ae72",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/2010/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực phòng, chống lụt, bão"
+  },
+  "files": [
+    {
+      "name": "97848_nd4cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/97848_nd4cp1.doc",
+      "path": "raw/vanban/92822/97848_nd4cp1.doc",
+      "sha256": "104e6624d107f4957792a998de7dac9dca8aa8ed7e39e98b3b4a3c1873f4d32d",
+      "bytes": 126464,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "97849_nd4cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/97849_nd4cp2.doc",
+      "path": "raw/vanban/92822/97849_nd4cp2.doc",
+      "sha256": "b4876e618dab6d9ad72452afcb71530a77e056ed56d747cdd5acc8487fb03773",
+      "bytes": 118272,
+      "content_type": "application/msword"
+    }
+  ]
+}

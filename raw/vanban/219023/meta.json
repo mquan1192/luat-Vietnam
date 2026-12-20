@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219023",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219023&classid=1",
+  "fetched_at": "2026-12-19T18:33:30.033547812Z",
+  "page_sha256": "1a032431079aeba0783a98c2e32da5307fcc6a0f75b545d23549bed2d7c5b6cf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/07/2026",
+    "Ngày hiệu lực": "28/07/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "16/2026/TT-BNV",
+    "Trích yếu": "Quy định Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý nhà nước của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "16-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/16-bnv.signed.pdf",
+      "path": "raw/vanban/219023/16-bnv.signed.pdf",
+      "sha256": "b907d726b9a2a51eb3268c8c7f956af7fd3ed756068c6ab48007c72d8e392667",
+      "bytes": 1133952,
+      "content_type": "application/pdf"
+    }
+  ]
+}

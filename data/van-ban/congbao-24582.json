@@ -1059,7 +1059,12 @@
         "1. Bộ Tư pháp có trách nhiệm:",
         "a) Tổ chức thi hành Nghị định này;",
         "b) Hướng dẫn một số nội dung về đăng ký biện pháp bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với đất, tàu bay, tàu biển và tài sản là động sản khác quy định tại Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và cá nhân, pháp nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và cá nhân, pháp nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -1072,7 +1077,19 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "05/2012/NĐ-CP",
       "id": "congbao-8422"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "83/2010/NĐ-CP",
+      "id": "congbao-1416"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "99/2022/NĐ-CP",
+      "id": "congbao-38274"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

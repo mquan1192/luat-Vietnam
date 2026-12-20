@@ -349,10 +349,20 @@
         "2. Nghị định này thay thế Nghị định số 61/2010/NĐ-CP ngày 04 tháng 6 năm 2010 về chính sách khuyến khích doanh nghiệp đầu tư vào nông nghiệp, nông thôn.",
         "3. Nhà đầu tư có dự án đầu tư đáp ứng các điều kiện ưu đãi quy định tại Nghị định này nếu đã triển khai thực hiện dự án trước khi Nghị định này có hiệu lực và chưa thực hiện ưu đãi theo Nghị định số 61/2010/NĐ-CP ngày 04 tháng 6 năm 2010 thì được hưởng ưu đãi, hỗ trợ theo quy định tại Nghị định này cho thời gian còn lại của dự án.",
         "4. Nhà đầu tư đang hưởng ưu đãi, hỗ trợ đầu tư quy định tại Nghị định số 61/2010/NĐ-CP ngày 04 tháng 6 năm 2010 tiếp tục được hưởng các ưu đãi, hỗ trợ đã cấp hoặc có quyền đề nghị hưởng ưu đãi, hỗ trợ theo quy định tại Nghị định này cho thời gian còn lại của dự án.",
-        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC LĨNH VỰC ĐẶC BIỆT ƯU ĐÃI ĐẦU TƯ TRONG NỄNG NGHIỆP VÀ NỄNG THỄN (Ban hành kốm theo Nghị định số 210/2013/NĐ-CP ngày 19 thỏng 12 năm 2013 của Chớnh phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC LĨNH VỰC ĐẶC BIỆT ƯU ĐÃI ĐẦU TƯ TRONG NỄNG NGHIỆP VÀ NỄNG THỄN (Ban hành kốm theo Nghị định số 210/2013/NĐ-CP ngày 19 thỏng 12 năm 2013 của Chớnh phủ)",
+      "noi_dung": [
         "1. Trồng rừng, bảo vệ rừng, trồng cây dược liệu.",
         "2. Xây dựng, phát triển vùng nguyên liệu tập trung cho công nghiệp chế biến.",
         "Xây dựng cánh đồng lớn.",
@@ -381,5 +391,19 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "61/2010/NĐ-CP",
+      "id": "vanban-95022"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "57/2018/NĐ-CP",
+      "id": "congbao-26315"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

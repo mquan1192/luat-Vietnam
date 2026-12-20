@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18955",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18955&classid=1",
+  "fetched_at": "2026-12-20T00:21:15.913302910Z",
+  "page_sha256": "55d91f159768bc41a903d448dc8dab1f98770f0eac5dbcaa4ce9990a8b71c938",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "154/2006/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung Điều 17 Nghị định số 128/2005/NĐ-CP ngày 11 tháng 10 năm 2005 của Chính phủ quy định về xử lý vi phạm hành chính trong lĩnh vực thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "19474_nd154ttg.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/19474_nd154ttg.doc",
+      "path": "raw/vanban/18955/19474_nd154ttg.doc",
+      "sha256": "3d7a91387bb40054cd1d51ef8e09332589a8cc0f5fc38e51bed6a59e3b152ad5",
+      "bytes": 52736,
+      "content_type": "application/msword"
+    }
+  ]
+}

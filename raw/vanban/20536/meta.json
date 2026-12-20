@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20536",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20536&classid=1",
+  "fetched_at": "2026-12-20T00:19:37.881045580Z",
+  "page_sha256": "5b9d748882bdf7afc01cab2d44b3b0460c615621af27effac3ca737a62a4ad55",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "25/2007/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực dự trữ quốc gia"
+  },
+  "files": [
+    {
+      "name": "21155_nd25cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21155_nd25cp.doc",
+      "path": "raw/vanban/20536/21155_nd25cp.doc",
+      "sha256": "a8461d0caed7747490dfb1806b082a38ef02043bf5277f27abc934307babf81b",
+      "bytes": 136192,
+      "content_type": "application/msword"
+    }
+  ]
+}

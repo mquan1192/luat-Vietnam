@@ -903,6 +903,8 @@ _19/VBHN-VPQH · Chương III_
 
 Nghị quyết này có hiệu lực thi hành từ ngày ký./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 19/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 12 năm 2022 |
 |---|---|
 |  | CHỦ NHIỆM Bùi Văn Cường |

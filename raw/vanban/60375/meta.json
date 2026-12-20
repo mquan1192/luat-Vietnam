@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "60375",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=60375&classid=1",
+  "fetched_at": "2026-12-20T00:09:31.218405772Z",
+  "page_sha256": "a3818517f4dbe7e9c7651b93086fe707d0387301c133c180191cc1da3d407b95",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "33/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạnvà cơ cấu tổ chức của Văn phòng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "62414_nd33cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/62414_nd33cp.doc",
+      "path": "raw/vanban/60375/62414_nd33cp.doc",
+      "sha256": "db49e814c639338db11d82e6b53937450ff9f00d3556933d013662bd3523994a",
+      "bytes": 101376,
+      "content_type": "application/msword"
+    }
+  ]
+}

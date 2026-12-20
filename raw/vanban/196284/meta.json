@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196284",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196284&classid=1",
+  "fetched_at": "2026-12-19T18:18:34.335841081Z",
+  "page_sha256": "99c2c83d930b9b599e0f30aa3ec124c0295bc38240b6649186087cc988552cc0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/01/2019",
+    "Ngày hiệu lực": "18/03/2019",
+    "Người ký": "Trần Đơn",
+    "Số, ký hiệu": "13/2019/TT-BQP",
+    "Trích yếu": "Quy định, hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản cố định và chế độ báo cáo tài sản cố định là tài sản chuyên dùng, tài sản phục vụ công tác quản lý tại các đơn vị thuộc Bộ Quốc phòng và tài sản cố định do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp thuộc Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "13-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/02/13-bqp.signed.pdf",
+      "path": "raw/vanban/196284/13-bqp.signed.pdf",
+      "sha256": "2a4a930e7b4816e8f3d1e1b6dc018df43fe8d6bb5580e0668a0e0bfa9f116f3c",
+      "bytes": 2774764,
+      "content_type": "application/pdf"
+    }
+  ]
+}

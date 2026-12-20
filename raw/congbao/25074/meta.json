@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "25074",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-10-2017-qd-ktnn-25074.htm",
+  "fetched_at": "2026-12-19T17:51:20.293038330Z",
+  "page_sha256": "ff19817c349fac66ca25127152f0e5a2a5163d67a5cdcd9c2e0276ddf071e4e0",
+  "attrs": {
+    "Công báo": "859 + 860 , 861 + 862",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/11/2017",
+    "Ngày hiệu lực": "05/01/2018",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "10/2017/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/859-860-25067.htm",
+  "cong_bao_title": "Công báo số 859 + 860 ngày 2017-12-01",
+  "files": [
+    {
+      "name": "2017_859 + 860_10-2017-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROoKjChMbLIpJ1mamQQNihrjNEWF7PcbylBH9g_w8WniTdKVO4JT_X-eVHfTv3s7S8KH91eYGX_0GI0PVXjKoTQ~~&file_name=2017_859+%2b+860_10-2017-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2017_859 + 860_10-2017-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROoKjChMbLIpJ1mamQQNihqyybtBWf7hF-eeWfvhWkTNH4N18OXHVqEv1fZzOlVHmISN67Sz5UWWZf-s4QoiK0w~~&file_name=2017_859+%2b+860_10-2017-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/25074/2017_859---860_10-2017-QĐ-KTNN.doc",
+      "sha256": "5bd1a020997457943f366da994d92aa24f44679a337c0e808f6298e42e505e7a",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_861 + 862_10-2017-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROoKjChMbLIpJ1mamQQNihgEt-8wrUL4XI2eWZiRF5BNn3KSNUZbjdzsb2Skfd9B1TAj19uR-SmsMntNzP0F4xA~~&file_name=2017_861+%2b+862_10-2017-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2017_861 + 862_10-2017-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROoKjChMbLIpJ1mamQQNihkcvudkg8OrUAJKIlXdrU5wW34Tx-OxvanfxnKcqSRablv00TE6jXmmhwPRhVzWpGQ~~&file_name=2017_861+%2b+862_10-2017-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/25074/2017_861---862_10-2017-QĐ-KTNN.doc",
+      "sha256": "5fe89f237637efd7bc81874ef6f1c30178e977e543d3350d42fde3de6d1e156f",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

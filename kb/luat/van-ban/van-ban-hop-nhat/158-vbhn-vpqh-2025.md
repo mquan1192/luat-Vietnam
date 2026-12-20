@@ -4487,5 +4487,7 @@ a) Dự án bất động sản chuyển nhượng phải đáp ứng điều ki
 
 b) Bên nhận chuyển nhượng dự án phải đáp ứng điều kiện quy định tại các khoản 2, 4 và 5 Điều 40 của Luật Kinh doanh bất động sản số 29/2023/QH15./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 158/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 09 tháng 9 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

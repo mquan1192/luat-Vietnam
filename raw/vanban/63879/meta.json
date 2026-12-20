@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "63879",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=63879&classid=1",
+  "fetched_at": "2026-12-20T00:08:44.586329147Z",
+  "page_sha256": "9440f1ada7ec3a3c266706c0a63604512e160893c671e36e700b6926c9ed1d40",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "51/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải"
+  },
+  "files": [
+    {
+      "name": "67257_nd51cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/67257_nd51cp.doc",
+      "path": "raw/vanban/63879/67257_nd51cp.doc",
+      "sha256": "b95ed1299c514aa54fbf3f59e001add9425b82ea0f2903caad30b647c8be6900",
+      "bytes": 80384,
+      "content_type": "application/msword"
+    }
+  ]
+}

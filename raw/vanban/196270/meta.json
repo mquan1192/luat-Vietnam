@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196270",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196270&classid=1",
+  "fetched_at": "2026-12-19T18:19:13.588486382Z",
+  "page_sha256": "7223b501e74dc6db107dca7250ae8f914156ecc4728067c2307faf9ead3c7596",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "12/02/2019",
+    "Người ký": "Nguyễn Hữu Độ",
+    "Số, ký hiệu": "34/2018/TT-BGDĐT",
+    "Trích yếu": "Quy định Chương trình giáo dục thường xuyên về tiếng Nhật thực hành"
+  },
+  "files": [
+    {
+      "name": "34-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/02/34-bgddt.signed.pdf",
+      "path": "raw/vanban/196270/34-bgddt.signed.pdf",
+      "sha256": "a86964b1dec16a1d823da3b103d02882a564021f7dc65f3897037bde0b69b221",
+      "bytes": 2410227,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -535,14 +535,34 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
-        "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 99/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Tên mẫu Tên biểu mẫu Mẫu số 01 Giấy chứng nhận đăng ký mẫu con dấu Mẫu số 02 Giấy chứng nhận thu hồi con dấu"
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
       ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 99/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Tên mẫu Tên biểu mẫu Mẫu số 01 Giấy chứng nhận đăng ký mẫu con dấu Mẫu số 02 Giấy chứng nhận thu hồi con dấu"
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/2009/NĐ-CP",
+      "id": "vanban-84905"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2001/NĐ-CP",
+      "id": "vanban-9615"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",

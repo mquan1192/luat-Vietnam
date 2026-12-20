@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93677",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93677&classid=1",
+  "fetched_at": "2026-12-19T23:59:16.422071806Z",
+  "page_sha256": "ec6a65aee4b6866b0b54f58256884068a8921fc23a08c54bb6ecd627f5a27dce",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "21/2010/NĐ-CP",
+    "Trích yếu": "Về quản lý biên chế công chức"
+  },
+  "files": [
+    {
+      "name": "98075_nd21cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98075_nd21cp.doc",
+      "path": "raw/vanban/93677/98075_nd21cp.doc",
+      "sha256": "691f3f4be47c558fcb5d73794ce5560d56d7030062cb35e900abf87b989a2bf1",
+      "bytes": 88064,
+      "content_type": "application/msword"
+    }
+  ]
+}

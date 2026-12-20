@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "215002",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215002&classid=1",
+  "fetched_at": "2026-12-19T18:02:49.856829160Z",
+  "page_sha256": "c08c8817340f5e374dcba4c972cbe631914830a103458cba841e058b9758e52f",
+  "attrs": {
+    "Cơ quan ban hành": "Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/07/2025",
+    "Ngày hiệu lực": "25/07/2025",
+    "Người ký": "Nguyễn Huy Tiến",
+    "Số, ký hiệu": "04/2025/TT-VKSTC",
+    "Trích yếu": "Quy định về nhiệm vụ, quyền hạn của các đơn vị thuộc bộ máy làm việc của Viện kiểm sát nhân dân tối cao"
+  },
+  "files": [
+    {
+      "name": "04-vkstc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/04-vkstc.pdf",
+      "path": "raw/vanban/215002/04-vkstc.pdf",
+      "sha256": "97b808bdebb95c9502150996c3f75eaf40b4cdffe2231cada4937059005929e3",
+      "bytes": 24896152,
+      "content_type": "application/pdf"
+    }
+  ]
+}

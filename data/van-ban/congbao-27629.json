@@ -80,10 +80,20 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Ủy ban Tài chính, Ngân sách, Hội đồng Dân tộc và các Ủy ban khác của Quốc hội, Kiểm toán nhà nước, Đoàn đại biểu Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn giám sát, kiểm toán việc thực hiện Nghị quyết này./.",
-        "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |",
-        "PHỤ LỤC SỐ 1",
-        "DANH MỤC DỰ ÁN THUỘC CHƯƠNG TRÈNH KIẤN CỐ HỂA TRƯỜNG, LỚP HỌC",
+        "Ủy ban Tài chính, Ngân sách, Hội đồng Dân tộc và các Ủy ban khác của Quốc hội, Kiểm toán nhà nước, Đoàn đại biểu Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn giám sát, kiểm toán việc thực hiện Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "1",
+      "tieu_de": "DANH MỤC DỰ ÁN THUỘC CHƯƠNG TRÈNH KIẤN CỐ HỂA TRƯỜNG, LỚP HỌC",
+      "noi_dung": [
         "VÀ NHÀ CÔNG VỤ CHO GIÁO VIÊN ĐƯỢC BỔ SUNG VỐN TPCP NĂM 2018",
         "(Kèm theo Nghị quyết số 597/NQ-UBTVQH14)",
         "Đơn vị: Triệu đồng",
@@ -302,9 +312,14 @@
         "|  | Xã Hóa Tiến |  |  |  |  |",
         "| 1 | Trường mầm non tại trung tâm xã Hóa Tiến | 2017-2018 | Hóa Tiến | 3421/QĐ-UBND; 28/9/2017 | 3.200 |",
         "|  | Xã Dân Hóa |  |  |  |  |",
-        "| 1 | Trường mầm non tại bản Bãi Dinh xã Dân Hóa | 2017-2018 | Dân Hóa | 3434/QĐ-UBND; 29/9/2017 | 900 |",
-        "PHỤ LỤC SỐ 2",
-        "DANH MỤC CÁC DỰ ÁN CẤP BÁCH VỀ GIAO THÔNG",
+        "| 1 | Trường mầm non tại bản Bãi Dinh xã Dân Hóa | 2017-2018 | Dân Hóa | 3434/QĐ-UBND; 29/9/2017 | 900 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "2",
+      "tieu_de": "DANH MỤC CÁC DỰ ÁN CẤP BÁCH VỀ GIAO THÔNG",
+      "noi_dung": [
         "THEO NGHỊ QUYẾT SỐ 468/NQ-UBTVQH14 ĐƯỢC BỔ SUNG VÀO DỰ TOÁN VỐN TPCP NĂM 2018",
         "(Kèm theo Nghị quyết số 597/NQ-UBTVQH14)",
         "Đơn vị: Triệu đồng",
@@ -319,9 +334,14 @@
         "| 2 | Đường Mũi Dinh - Cà Ná | 2011 - 2013 | Thuận Nam | 425 ngày 26/02/10; 397/QĐ-UBND ngày 25/02/2014 | 151.900 |",
         "| 3 | Cầu An Đông | 2010- 2013 | PRTC | 2355/QĐ-UBND ngày 26/10/10; 398/QĐ-UBND ngày 25/02/2014 | 305.296 |",
         "|  | KIÊN GIANG |  |  |  | 15.758 |",
-        "|  | Đường An Thới - Cửa Lấp | 2011-2015 | PQ | 1995, 24/8/2008 | 15.758 |",
-        "PHỤ LỤC SỐ 3",
-        "DANH MỤC CÁC DỰ ÁN CỦA TỈNH KIÊN GIANG",
+        "|  | Đường An Thới - Cửa Lấp | 2011-2015 | PQ | 1995, 24/8/2008 | 15.758 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "3",
+      "tieu_de": "DANH MỤC CÁC DỰ ÁN CỦA TỈNH KIÊN GIANG",
+      "noi_dung": [
         "THEO NGHỊ QUYẾT SỐ 726/NQ-UBTVQH14 ĐƯỢC BỔ SUNG VỐN TPCP NĂM 2018",
         "(Kèm theo Nghị quyết số 597/NQ-UBTVQH14)",
         "Đơn vị: Triệu đồng",

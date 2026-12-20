@@ -461,6 +461,8 @@ _09/VBHN-BCT · Chương VII_
 
 2. Trong quá trình thực hiện, nếu có vướng mắc hoặc vấn đề mới phát sinh, đề nghị các tổ chức, cá nhân phản ánh về Bộ Công Thương để kịp thời xử lý./.
 
+### Phần cuối
+
 BỘ CÔNG THƯƠNG
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

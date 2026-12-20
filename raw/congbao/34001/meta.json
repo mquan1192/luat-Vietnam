@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34001",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-23-2021-qd-ttg-34001.htm",
+  "fetched_at": "2026-12-19T17:40:32.727299441Z",
+  "page_sha256": "6eb4acee6d633960401460dee182e6aa0eb4cad6081708e8054818a598a9b33e",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/07/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "23/2021/QĐ-TTg",
+    "Trích yếu": "quy định về việc thực hiện một số chính sách hỗ trợ người lao động và người sử dụng lao động gặp khó khăn do đại dịch COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-34000.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2021-07-19",
+  "files": [
+    {
+      "name": "2021_671 + 672_23-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdDGF4X8D_AVbiVoPnMcqr47oOw0bhrs-0RS9ssO2ne-tMLZgj6pptewTBriUWV4lQ6ElQjQQe1eNdoIEUwv42g~~&file_name=2021_671+%2b+672_23-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_671 + 672_23-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdDGF4X8D_AVbiVoPnMcqr0iQ0eSKK629597hxu4tLRLZLUgTar7cTYLGOje7egCJjicMyTHE3Cyfm8QOxxvykQ~~&file_name=2021_671+%2b+672_23-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34001/2021_671---672_23-2021-QĐ-TTg.doc",
+      "sha256": "1fb5530b9d6280ce7fd1b03a7e197e80821d325bb806d794dc4ac4c8c78335ee",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "34795",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=34795&classid=1",
+  "fetched_at": "2026-12-20T00:14:21.409174137Z",
+  "page_sha256": "02d42560415b752439087c740f08b6fdfcac9c11d5e608d695d4fd4d5f93c22e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "42/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Hà Tây"
+  },
+  "files": [
+    {
+      "name": "36234_nq42cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/36234_nq42cp.doc",
+      "path": "raw/vanban/34795/36234_nq42cp.doc",
+      "sha256": "44b8104853c6a6fbfff74b2910942ec31c5518bb90af4e25ffbe005a260c0872",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

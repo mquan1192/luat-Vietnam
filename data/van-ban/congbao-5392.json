@@ -498,7 +498,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -511,16 +516,17 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "123/2007/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "188/2004/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "189/2013/NĐ-CP",
       "id": "congbao-5103"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "123/2007/NĐ-CP",
+      "id": "vanban-33955"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "188/2004/NĐ-CP"
     }
   ],
   "bi_tac_dong": [

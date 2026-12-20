@@ -1477,10 +1477,21 @@
       "vi_tri": "Chương X",
       "noi_dung": [
         "1. Điều lệ này là cơ sở pháp lý cho tổ chức và hoạt động của VINATEX. Tất cả các cá nhân, các đơn vị trực thuộc, các công ty con và các đơn vị sự nghiệp của VINATEX có trách nhiệm thi hành Điều lệ này.",
-        "2. Các đơn vị trực thuộc VINATEX, các công ty con của VINATEX căn cứ vào các quy định của pháp luật tương ứng với hình thức pháp lý của mình và Điều lệ này để xây dựng Điều lệ hoặc Quy chế tổ chức và hoạt động của mình trình các cơ quan có thẩm quyền phê duyệt. Điều lệ hoặc Quy chế tổ chức và hoạt động của các đơn vị trực thuộc, các công ty con không được trái với Điều lệ này./.",
+        "2. Các đơn vị trực thuộc VINATEX, các công ty con của VINATEX căn cứ vào các quy định của pháp luật tương ứng với hình thức pháp lý của mình và Điều lệ này để xây dựng Điều lệ hoặc Quy chế tổ chức và hoạt động của mình trình các cơ quan có thẩm quyền phê duyệt. Điều lệ hoặc Quy chế tổ chức và hoạt động của các đơn vị trực thuộc, các công ty con không được trái với Điều lệ này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH SÁCH CÁC ĐƠN VỊ TRỰC THUỘC CỦA TẬP ĐOÀN DỆT MAY VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tập đoàn Dệt May Việt Nam được phê duyệt tại Nghị định số 118/2013/NĐ-CP ngày 09 tháng 10 năm 2013 của Chính phủ) I. CÁC ĐƠN VỊ HẠCH TOÁN PHỤ THUỘC CÔNG TY MẸ - TẬP ĐOÀN DỆT MAY VIỆT NAM",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH SÁCH CÁC ĐƠN VỊ TRỰC THUỘC CỦA TẬP ĐOÀN DỆT MAY VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tập đoàn Dệt May Việt Nam được phê duyệt tại Nghị định số 118/2013/NĐ-CP ngày 09 tháng 10 năm 2013 của Chính phủ) I. CÁC ĐƠN VỊ HẠCH TOÁN PHỤ THUỘC CÔNG TY MẸ - TẬP ĐOÀN DỆT MAY VIỆT NAM",
+      "noi_dung": [
         "1. Trung tâm xử lý nước thải Khu công nghiệp Dệt may Phố Nối.",
         "2. Chi nhánh Tập đoàn Dệt May Việt Nam - Xí nghiệp sản xuất kinh doanh Veston Hải Phòng.",
         "II. CÁC ĐƠN VỊ SỰ NGHIỆP",
@@ -1490,8 +1501,14 @@
         "4. Trung tâm Y tế Dệt May.",
         "5. Trường Cao đẳng Công nghiệp Dệt May và Thời trang Hà Nội.",
         "6. Trường Cao đẳng Kinh tế Kỹ thuật Vinatex thành phố Hồ Chí Minh.",
-        "7. Trường Cao đẳng nghề Kinh tế Kỹ thuật Vinatex.",
-        "Phụ lục II DANH SÁCH CÁC CÔNG TY CON CỦA TẬP ĐOÀN DỆT MAY VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tập đoàn Dệt May Việt Nam được phê duyệt tại Nghị định số 118/2013/NĐ-CP ngày 09 tháng 10 năm 2013 của Chính phủ) I. CÁC CÔNG TY CON DO VINATEX NẮM GIỮ 100% VỐN ĐIỀU LỆ",
+        "7. Trường Cao đẳng nghề Kinh tế Kỹ thuật Vinatex."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH SÁCH CÁC CÔNG TY CON CỦA TẬP ĐOÀN DỆT MAY VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tập đoàn Dệt May Việt Nam được phê duyệt tại Nghị định số 118/2013/NĐ-CP ngày 09 tháng 10 năm 2013 của Chính phủ) I. CÁC CÔNG TY CON DO VINATEX NẮM GIỮ 100% VỐN ĐIỀU LỆ",
+      "noi_dung": [
         "1. Công ty trách nhiệm hữu hạn một thành viên Dệt 8 - 3.",
         "2. Công ty trách nhiệm hữu hạn một thành viên Dệt kim Đông Phương.",
         "3. Công ty trách nhiệm hữu hạn một thành viên Dệt kim Đông Xuân.",
@@ -1508,8 +1525,14 @@
         "9. Công ty cổ phần Dệt May Huế.",
         "10. Công ty cổ phần Phát triển hạ tầng Dệt may Phố Nối.",
         "11. Công ty cổ phần Đầu tư phát triển Vinatex.",
-        "12. Công ty cổ phần Hợp tác lao động và Thương mại.",
-        "Phụ lục III DANH SÁCH CÁC CÔNG TY LIÊN KẾT CỦA TẬP ĐOÀN DỆT MAY VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tập đoàn Dệt May Việt Nam được phê duyệt tại Nghị định số 118/2013/NĐ-CP ngày 09 tháng 10 năm 2013 của Chính phủ)",
+        "12. Công ty cổ phần Hợp tác lao động và Thương mại."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "DANH SÁCH CÁC CÔNG TY LIÊN KẾT CỦA TẬP ĐOÀN DỆT MAY VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tập đoàn Dệt May Việt Nam được phê duyệt tại Nghị định số 118/2013/NĐ-CP ngày 09 tháng 10 năm 2013 của Chính phủ)",
+      "noi_dung": [
         "1. Tổng công ty cổ phần May Việt Tiến.",
         "2. Tổng công ty cổ phần Phong Phú.",
         "3. Tổng công ty May 10 - CTCP.",
@@ -1540,5 +1563,11 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "340/QĐ-TT"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

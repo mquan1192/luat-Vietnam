@@ -448,10 +448,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân Việt Nam và nước ngoài có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân Việt Nam và nước ngoài có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 42/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị mở sân bay chuyên dùng trên mặt đất, mặt nước Mẫu số 02 Đơn đề nghị đóng sân bay chuyên dùng trên mặt đất, mặt nước Mẫu số 03 Đơn đề nghị mở bãi cất, hạ cánh trên mặt đất, các tòa nhà, công trình nhân tạo, nhà giàn, giàn khoan dầu khí Mẫu số 04 Đơn đề nghị đóng bãi cất, hạ cánh trên mặt đất, các tòa nhà, công trình nhân tạo, nhà giàn, giàn khoan dầu khí Mẫu số 05 Đơn đề nghị mở bãi cất, hạ cánh trên boong tàu Mẫu số 06 Đơn đề nghị đóng bãi cất, hạ cánh trên boong tàu Mẫu số 07 Đơn đề nghị đóng tạm thời sân bay chuyên dùng, bãi cất, hạ cánh Mẫu số 08 Đơn đề nghị mở lại sân bay chuyên dùng Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày....... tháng...... năm......",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 42/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ) Mẫu số 01 Đơn đề nghị mở sân bay chuyên dùng trên mặt đất, mặt nước Mẫu số 02 Đơn đề nghị đóng sân bay chuyên dùng trên mặt đất, mặt nước Mẫu số 03 Đơn đề nghị mở bãi cất, hạ cánh trên mặt đất, các tòa nhà, công trình nhân tạo, nhà giàn, giàn khoan dầu khí Mẫu số 04 Đơn đề nghị đóng bãi cất, hạ cánh trên mặt đất, các tòa nhà, công trình nhân tạo, nhà giàn, giàn khoan dầu khí Mẫu số 05 Đơn đề nghị mở bãi cất, hạ cánh trên boong tàu Mẫu số 06 Đơn đề nghị đóng bãi cất, hạ cánh trên boong tàu Mẫu số 07 Đơn đề nghị đóng tạm thời sân bay chuyên dùng, bãi cất, hạ cánh Mẫu số 08 Đơn đề nghị mở lại sân bay chuyên dùng Mẫu số 01 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày....... tháng...... năm......",
+      "noi_dung": [
         "ĐƠN ĐỀ NGHỊ MỞ SÂN BAY CHUYÊN DÙNG TRÊN MẶT ĐẤT, MẶT NƯỚC",
         "Kính gửi: Bộ Tổng Tham mưu/Quân đội nhân dân Việt Nam.",
         "Căn cứ Luật hàng không dân dụng Việt Nam ngày 29 tháng 6 năm 2006; Luật sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam ngày 21 tháng 11 năm 2014;",
@@ -645,7 +655,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "101/2025/NĐ-CP",
       "id": "congbao-44858"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "205/2026/NĐ-CP",
+      "id": "congbao-469767"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21075",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21075&classid=1",
+  "fetched_at": "2026-12-20T00:18:45.646413058Z",
+  "page_sha256": "1c852a098aa0dae856a528b695f596b8116cbdcf4512bc3ff77b4d8a018129cb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "38/2007/NĐ-CP",
+    "Trích yếu": "Về việc tạm hoãn gọi nhập ngũ và miễn gọi nhập ngũ thời bình đối với công dân nam trong độ tuổi gọi nhập ngũ"
+  },
+  "files": [
+    {
+      "name": "21694_nd38cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21694_nd38cp.doc",
+      "path": "raw/vanban/21075/21694_nd38cp.doc",
+      "sha256": "12c80c4c56c7341d58bb01dfeb61865f4d5d1a5519d6c99af30f08884e32a9ad",
+      "bytes": 59904,
+      "content_type": "application/msword"
+    }
+  ]
+}

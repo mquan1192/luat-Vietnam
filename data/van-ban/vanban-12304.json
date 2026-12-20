@@ -184,7 +184,12 @@
       "kind": "dieu",
       "so": "12",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chính phủ",
         "kt. thủ tướng",
         "phó thủ tướng",
@@ -223,6 +228,27 @@
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "46/2000/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/1998/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "50/CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "152/2006/NĐ-CP",
+      "id": "vanban-18935"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2009/NĐ-CP",
+      "id": "vanban-91233"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

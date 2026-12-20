@@ -340,7 +340,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Tài nguyên và Môi trường chịu trách nhiệm chủ trì, phối hợp các bộ, ngành liên quan tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./"
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -561,5 +566,17 @@
       "so_ky_hieu": "203/2013/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "193/2025/NĐ-CP",
+      "id": "congbao-45461"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

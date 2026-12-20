@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217571",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217571&classid=1",
+  "fetched_at": "2026-12-19T18:34:16.679583239Z",
+  "page_sha256": "79d2cb25d6b84ffb729bc912a65813d141feec069f5caa61539777124a5020c6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/04/2026",
+    "Ngày hiệu lực": "03/04/2026",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "18/2026/TT-BCT",
+    "Trích yếu": "Quy định hệ thống tiêu chí của Chương trình Thương hiệu quốc gia Việt Nam"
+  },
+  "files": [
+    {
+      "name": "18-bct.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/18-bct.pdf",
+      "path": "raw/vanban/217571/18-bct.pdf",
+      "sha256": "101b3def1b9cbba03b2fd671f22042974c176244d499496da7acb3893b9999ce",
+      "bytes": 5192078,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -901,7 +901,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Kế hoạch và Đầu tư có trách nhiệm theo dõi thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng thành viên hoặc Chủ tịch công ty của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng thành viên hoặc Chủ tịch công ty của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -915,9 +920,26 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
+      "so_ky_hieu": "128/2014/NĐ-CP",
+      "id": "congbao-4559"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "172/2013/NĐ-CP",
+      "id": "congbao-9891"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "69/2014/NĐ-CP",
       "id": "congbao-11080"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "366/2025/NĐ-CP",
+      "id": "congbao-468590"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -523,7 +523,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VIII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -558,6 +563,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "94/2011/NĐ-CP",
       "id": "congbao-12892"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2021/NĐ-CP",
+      "id": "congbao-36404"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

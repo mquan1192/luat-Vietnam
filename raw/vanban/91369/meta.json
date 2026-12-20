@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91369",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91369&classid=1",
+  "fetched_at": "2026-12-20T00:00:52.040988939Z",
+  "page_sha256": "d48ffac734cef05e77398e5ae56e3c3bdafc8366e548cca7ff60e6bbb74c3c60",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/11/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "99/2009/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản"
+  },
+  "files": [
+    {
+      "name": "95163_nd99cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/11/95163_nd99cp.doc",
+      "path": "raw/vanban/91369/95163_nd99cp.doc",
+      "sha256": "b8ee7047f36a0a86d0e60a42ab0d27e26d3b5b6072ab9039945798538621b525",
+      "bytes": 289280,
+      "content_type": "application/msword"
+    }
+  ]
+}

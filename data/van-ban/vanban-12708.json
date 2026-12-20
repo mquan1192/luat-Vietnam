@@ -59,7 +59,12 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Chủ tịch Hội đồng nhân dân, Chủ tịch Uỷ ban nhân dân tỉnh Nghệ An, Bộ trưởng Bộ Nội vụ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này./.",
+        "Chủ tịch Hội đồng nhân dân, Chủ tịch Uỷ ban nhân dân tỉnh Nghệ An, Bộ trưởng Bộ Nội vụ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -75,7 +80,12 @@
         "CÁC VỤ: TH, PC, TCCB,",
         "- Lưu: V.III (5b), Văn thư. Phan Văn Khải",
         "Danh sách đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị",
-        "bầu cử đại biểu HĐND tỉnh Nghệ An nhiệm kỳ 2004-2009",
+        "bầu cử đại biểu HĐND tỉnh Nghệ An nhiệm kỳ 2004-2009"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "| TT | Đơn vị hành chính | đơn vị bầu cử | Số đại biểu được bầu ở mỗi đơn vị |",
         "| 1 | Huyện Quỳnh Lưu | Đơn vị bầu cử số 01 Đơn vị bầu cử số 02 | 04 đại biểu 04 đại biểu |",
         "| 2 | Huyện Yên Thành | Đơn vị bầu cử số 03 Đơn vị bầu cử số 04 | 04 đại biểu 03 đại biểu |",

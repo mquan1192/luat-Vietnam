@@ -1948,5 +1948,7 @@ Chính phủ quy định chi tiết các điều 65, 80, 82, 90 và những nộ
 
 Luật này có hiệu lực từ ngày 01 tháng 9 năm 1993./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 20/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 02 tháng 8 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

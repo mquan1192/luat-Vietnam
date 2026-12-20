@@ -858,7 +858,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -868,7 +873,29 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "53/2009/NĐ-CP",
+      "id": "vanban-87774"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "141/2003/NĐ-CP",
+      "id": "vanban-12367"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "51/2015/NĐ-CP",
+      "id": "congbao-12375"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "91/2018/NĐ-CP",
+      "id": "congbao-26872"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "95/2018/NĐ-CP",

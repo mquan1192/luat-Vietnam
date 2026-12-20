@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92175",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92175&classid=1",
+  "fetched_at": "2026-12-20T00:00:22.198304278Z",
+  "page_sha256": "76d73fc730e442046386488dddb422acb582f7895d6083551e0aabc5fa3f46eb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "111/2009/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực năng lượng nguyên tử"
+  },
+  "files": [
+    {
+      "name": "96517_nd111cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96517_nd111cp.doc",
+      "path": "raw/vanban/92175/96517_nd111cp.doc",
+      "sha256": "cd4c3e3a3be3d17a50e83243f8de94b608fa5b952938760301fc8be91c9c0710",
+      "bytes": 240640,
+      "content_type": "application/msword"
+    }
+  ]
+}

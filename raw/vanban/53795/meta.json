@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "53795",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=53795&classid=1",
+  "fetched_at": "2026-12-20T00:11:12.149411070Z",
+  "page_sha256": "7191190b6b7f3c1bcaa7423e212ea82771443437ad45121041ebc23a26c33d04",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "188/2007/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "55594_nd188cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/55594_nd188cp.doc",
+      "path": "raw/vanban/53795/55594_nd188cp.doc",
+      "sha256": "10316006dc7497cbe4a2adcb5da797b8e3042e7701e2144e1c6f3abc53b1224d",
+      "bytes": 107520,
+      "content_type": "application/msword"
+    }
+  ]
+}

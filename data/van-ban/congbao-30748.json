@@ -332,7 +332,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Căn cứ quy định tại Nghị định này, Hội đồng thành viên, Hội đồng quản trị công ty mẹ quyết định thực hiện thí điểm quản lý đối với các công ty con do công ty mẹ sở hữu từ 51% vốn điều lệ trở lên, bảo đảm tiền lương, tiền thưởng của Hội đồng thành viên, Kiểm soát viên, Hội đồng quản trị công ty con không vượt quá mức tiền lương, tiền thưởng tối đa quy định đối với công ty mẹ.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -351,7 +356,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "87/2021/NĐ-CP",
       "id": "congbao-34539"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2025/NĐ-CP",
+      "id": "congbao-44512"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

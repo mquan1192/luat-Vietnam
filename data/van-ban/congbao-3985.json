@@ -172,7 +172,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 4 năm 2012.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -182,11 +187,27 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "77/2001/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "123/2015/NĐ-CP",
+      "id": "congbao-18108"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "126/2014/NĐ-CP",
       "id": "congbao-4232"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2015/NĐ-CP",
+      "id": "congbao-7659"
     }
   ],
   "tinh_trang": "con_hieu_luc"

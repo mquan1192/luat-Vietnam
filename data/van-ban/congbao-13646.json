@@ -1881,11 +1881,38 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2013/NĐ-CP",
+      "id": "congbao-494"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2009/NĐ-CP",
+      "id": "vanban-83485"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/2012/NĐ-CP",
+      "id": "congbao-741"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2005/NĐ-CP",
+      "id": "vanban-14592"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "83/2009/NĐ-CP",
+      "id": "vanban-91083"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "15/2021/NĐ-CP",
-      "id": "congbao-33408"
+      "so_ky_hieu": "100/2018/NĐ-CP",
+      "id": "congbao-26977"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -1896,7 +1923,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "42/2017/NĐ-CP",
       "id": "congbao-22682"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2021/NĐ-CP",
+      "id": "congbao-33408"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

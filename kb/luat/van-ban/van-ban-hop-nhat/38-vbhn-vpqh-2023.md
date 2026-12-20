@@ -68,6 +68,8 @@ tinh_trang: con_hieu_luc
   - Điều 23. Hiệu lực thi hành
   - Điều 24. (được bãi bỏ)
   - Điều 25. Quy định chi tiết
+- **Phụ lục 01. DANH MỤC PHÍ, LỆ PHÍ**
+- **Phụ lục 02. (được bãi bỏ)**
 
 ## Toàn văn
 
@@ -365,12 +367,12 @@ _38/VBHN-VPQH · Chương VI_
 
 Chính phủ quy định chi tiết các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 38/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 12 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|
 
-PHỤ LỤC SỐ 01
-
-DANH MỤC PHÍ, LỆ PHÍ
+### Phụ lục 01. DANH MỤC PHÍ, LỆ PHÍ
 
 (Ban hành kèm theo Luật Phí và lệ phí số 97/2015/QH13)
 
@@ -771,4 +773,4 @@ B. DANH MỤC LỆ PHÍ
 | 8 | Lệ phí công nhận chất lượng vật tư nông nghiệp được phép lưu hành tại Việt Nam | Bộ Tài chính |
 | 9 | Lệ phí cấp giấy phép xuất khẩu, nhập khẩu giống, nguồn gen cây trồng nông nghiệp | Bộ Tài chính |
 
-PHỤ LỤC SỐ 02 (được bãi bỏ)
+### Phụ lục 02. (được bãi bỏ)

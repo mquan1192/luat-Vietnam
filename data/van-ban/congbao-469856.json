@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-06-25",
   "ngay_hieu_luc": "2026-08-15",
-  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 18/2020/NĐ-СР ngày 11 tháng 02 năm 2020 của Chính phủ xử phạt vi phạm hành chính trong lĩnh vực đo đạc và bản đồ được sửa đổi, bổ sung một số điều bởi Nghị định số 04/2022/NĐ-CP ngày 06 tháng 01 năm 2022 của Chính phủ",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 18/2020/NĐ-CP ngày 11 tháng 02 năm 2020 của Chính phủ xử phạt vi phạm hành chính trong lĩnh vực đo đạc và bản đồ được sửa đổi, bổ sung một số điều bởi Nghị định số 04/2022/NĐ-CP ngày 06 tháng 01 năm 2022 của Chính phủ",
   "nguoi_ky": "Hồ Quốc Dũng",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -343,7 +343,12 @@
         "Nghị định này có hiệu lực thi hành từ ngày 15 tháng 8 năm 2026.",
         "Điều 19. Điều khoản chuyển tiếp",
         "1. Đối với hành vi vi phạm hành chính trong lĩnh vực đo đạc và bản đồ xảy ra và kết thúc trước thời điểm Nghị định này có hiệu lực mà sau đó mới bị phát hiện hoặc đang xem xét, giải quyết tại thời điểm Nghị định này đã có hiệu lực thì áp dụng Nghị định số 18/2020/NĐ-CP ngày 11 tháng 02 năm 2020 của Chính phủ xử phạt vi phạm hành chính trong lĩnh vực đo đạc và bản đồ được sửa đổi, bổ sung bởi Nghị định số 04/2022/NĐ-CP để xử lý.",
-        "2. Đối với hành vi vi phạm trong lĩnh vực đo đạc và bản đồ xảy ra trước thời điểm Nghị định này có hiệu lực thi hành nhưng vẫn đang diễn ra khi Nghị định này đã có hiệu lực thì áp dụng quy định của Nghị định này để xử lý.",
+        "2. Đối với hành vi vi phạm trong lĩnh vực đo đạc và bản đồ xảy ra trước thời điểm Nghị định này có hiệu lực thi hành nhưng vẫn đang diễn ra khi Nghị định này đã có hiệu lực thì áp dụng quy định của Nghị định này để xử lý."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Quốc Dũng |"
       ]
     }
@@ -359,7 +364,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "18/2020/NĐ"
+      "so_ky_hieu": "18/2020/NĐ-CP",
+      "id": "congbao-30708"
     }
   ],
   "tinh_trang": "con_hieu_luc"

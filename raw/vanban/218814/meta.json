@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218814",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218814&classid=1",
+  "fetched_at": "2026-12-19T18:39:40.612787938Z",
+  "page_sha256": "a2a13d6cf0164d9415220c5316e693b2a9ef789b748eda471a6cd509cfee2204",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/07/2026",
+    "Ngày hiệu lực": "25/08/2026",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "29/2026/TT-BYT",
+    "Trích yếu": "Quy định về thực hành công tác xã hội và cập nhật kiến thức công tác xã hội"
+  },
+  "files": [
+    {
+      "name": "29-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/29-byt.signed.pdf",
+      "path": "raw/vanban/218814/29-byt.signed.pdf",
+      "sha256": "a6250c17860c5b9e8869d08ef80cd84bdc0768e994bf1fd039274d887427cfc8",
+      "bytes": 1634300,
+      "content_type": "application/pdf"
+    }
+  ]
+}

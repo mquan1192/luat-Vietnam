@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35615",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35615&classid=1",
+  "fetched_at": "2026-12-20T00:13:59.891074530Z",
+  "page_sha256": "39f70557f8c6ea080de9d66541f4a99f09d55d1834b7839aa137836ff01891c0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "131/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung Nghị định số 157/2005/NĐ-CP ngày 23 tháng 12 năm 2005 của Chính phủ quy định một số chế độ đối với cán bộ, công chức công tác nhiệm kỳ tại cơ quan Việt Nam ở nước ngoài."
+  },
+  "files": [
+    {
+      "name": "37054_nd131cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37054_nd131cp.doc",
+      "path": "raw/vanban/35615/37054_nd131cp.doc",
+      "sha256": "d6c5816a7af7d0b65435d03534ef5ee0a8ff8bc3bcf379b4ee57a6b9d02efa0e",
+      "bytes": 40960,
+      "content_type": "application/msword"
+    }
+  ]
+}

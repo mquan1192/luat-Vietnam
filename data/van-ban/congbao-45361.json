@@ -1382,7 +1382,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     },
@@ -1490,6 +1495,31 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "33/2023/NĐ-CP",
       "id": "congbao-39586"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2010/NĐ-CP",
+      "id": "vanban-93013"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2023/NĐ-CP",
+      "id": "congbao-38995"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2024/NĐ-CP",
+      "id": "congbao-42773"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "138/2020/NĐ-CP",
+      "id": "congbao-32591"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "46/2010/NĐ-CP",
+      "id": "vanban-94313"
     }
   ],
   "bi_tac_dong": [

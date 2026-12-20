@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94313",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94313&classid=1",
+  "fetched_at": "2026-12-19T23:58:24.902635643Z",
+  "page_sha256": "50ecf54ea9bfa39065f965b436a2a219f006967c054ac94f5ae16460c24c4ecd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "46/2010/NĐ-CP",
+    "Trích yếu": "Quy định về thôi việc và thủ tục nghỉ hưu đối với công chức"
+  },
+  "files": [
+    {
+      "name": "99323_nd46cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99323_nd46cp.doc",
+      "path": "raw/vanban/94313/99323_nd46cp.doc",
+      "sha256": "9809714537a81db7364bcfcd28b09f40642bb220a8ff28b0ad0ac4008e8d2764",
+      "bytes": 111104,
+      "content_type": "application/msword"
+    }
+  ]
+}

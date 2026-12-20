@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15750",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-06-2012-qd-ktnn-15750.htm",
+  "fetched_at": "2026-12-19T18:05:33.387087585Z",
+  "page_sha256": "8887df34a4f9f1d8a1345783284a99d89e0ebb6a652bdf59f752328b9365d8f9",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/04/2012",
+    "Ngày hiệu lực": "26/05/2012",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "06/2012/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán các tổ chức tài chính, ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-15748.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2012-04-28",
+  "files": [
+    {
+      "name": "2012_353 + 354-06_2012_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROatuWqLTVHQIYlc7m9sBqiPKSp0QjnkzMkZ_oO7Fu-xppLsvHZL4p3r8NQMZzzQuHy2o5-39gZlK-VTiMxMvkw~~&file_name=2012_353+%2b+354-06_2012_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/15750/2012_353---354-06_2012_QĐ-KTNN.pdf",
+      "sha256": "de9c632e6d7670ae32b821db998fb862d6df4daf5a09fac92c728190d28ca5fd",
+      "bytes": 1086280,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4338",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2012-qd-ktnn-4338.htm",
+  "fetched_at": "2026-12-19T18:04:03.953999968Z",
+  "page_sha256": "3614dc25b0399cfcb8d786f6bea44c93550cadd30cddcc239762a7068c918432",
+  "attrs": {
+    "Công báo": "341 + 342",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/04/2012",
+    "Ngày hiệu lực": "21/05/2012",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "05/2012/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán Ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/341-342-15610.htm",
+  "cong_bao_title": "Công báo số 341 + 342 ngày 2012-04-22",
+  "files": [
+    {
+      "name": "2012_341 + 342-05_2012_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRcf6d9OocDK1mHUJLWMqSklY3rQGp0IeFt_vd9lLiUkAfeyGeLlE4sz72DnIExUrCrd4OVys-0l5NPnNu3yxbQ~~&file_name=2012_341+%2b+342-05_2012_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/4338/2012_341---342-05_2012_QĐ-KTNN.pdf",
+      "sha256": "135982cb6bb4fb97c5a3b80767faf0380b666d7385c18aa78879db03a31446f3",
+      "bytes": 525166,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

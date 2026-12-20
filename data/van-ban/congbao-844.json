@@ -419,7 +419,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
-        "2. Bộ trưởng Bộ Tư pháp chịu trách nhiệm hướng dẫn thi hành Nghị định này./.",
+        "2. Bộ trưởng Bộ Tư pháp chịu trách nhiệm hướng dẫn thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -437,7 +442,8 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "29/2008/NĐ-CP"
+      "so_ky_hieu": "29/2008/NĐ-CP",
+      "id": "vanban-60656"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -447,6 +453,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "82/2006/QH11",
       "id": "vanban-29495"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2008/NĐ-CP",
+      "id": "vanban-55137"
     }
   ],
   "bi_tac_dong": [

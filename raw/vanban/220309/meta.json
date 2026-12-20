@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "220309",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220309&classid=1",
+  "fetched_at": "2026-12-19T16:45:42.743226167Z",
+  "page_sha256": "b203497e0746e2a905861bd355dbaf61547b761077cf50b383cc651b5783e4fd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "19/2026/TT-BTP",
+    "Trích yếu": "Ban hành Quy chế quản lý chứng chỉ đào tạo, bồi dưỡng của Bộ Tư pháp"
+  },
+  "files": [
+    {
+      "name": "19-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/19-btp.signed.pdf",
+      "path": "raw/vanban/220309/19-btp.signed.pdf",
+      "sha256": "87549d4ea750c2d97626d76b3c51470e0710b169cbc714ccd7d8154630cd9a1f",
+      "bytes": 525826,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "19-btp-1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/19-btp-1.pdf",
+      "path": "raw/vanban/220309/19-btp-1.pdf",
+      "sha256": "ff9fe2c8c40916ad60e100d05aaaa0c25fe7eaf63d80ffff971ccebbf05fd5ab",
+      "bytes": 432262,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "19-btp-2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/19-btp-2.pdf",
+      "path": "raw/vanban/220309/19-btp-2.pdf",
+      "sha256": "cc628976d0d3a63249007a83ee4e64aad8694873a0a89221e08a9c37531b40c3",
+      "bytes": 221176,
+      "content_type": "application/pdf"
+    }
+  ]
+}

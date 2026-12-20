@@ -831,7 +831,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có biển và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có biển và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -1066,6 +1071,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "46/2014/NĐ-CP",
       "id": "congbao-5394"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2014/NĐ-CP",
+      "id": "congbao-10337"
     }
   ],
   "bi_tac_dong": [

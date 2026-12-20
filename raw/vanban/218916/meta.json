@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "218916",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218916&classid=1",
+  "fetched_at": "2026-12-19T18:31:55.311995461Z",
+  "page_sha256": "c445e893a73c53e2cd4a61c2e5cff1652aa6252fd2e43339eaea274443fb2e6d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/07/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Lê Đức Luận",
+    "Số, ký hiệu": "31/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn một số nội dung tại Nghị định số 289/2025/NĐ-CP của Chính phủ hướng dẫn thi hành Nghị quyết số 197/2025/QH15 của Quốc hội về một số cơ chế, chính sách đặc biệt tạo đột phá trong xây dựng và tổ chức thi hành pháp luật"
+  },
+  "files": [
+    {
+      "name": "31-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/31-byt.signed.pdf",
+      "path": "raw/vanban/218916/31-byt.signed.pdf",
+      "sha256": "8795937a0226df0e813e179cbd60cad96274d296f992bee750f31c5f71af0290",
+      "bytes": 714294,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "31-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/31-byt-kem.pdf",
+      "path": "raw/vanban/218916/31-byt-kem.pdf",
+      "sha256": "f01768d88b4baa8c5445bb1aab93d56f1a442cec28d753e7ff228ac4ee6172b9",
+      "bytes": 705899,
+      "content_type": "application/pdf"
+    }
+  ]
+}

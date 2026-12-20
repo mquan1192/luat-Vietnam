@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "47341",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=47341&classid=1",
+  "fetched_at": "2026-12-20T00:12:05.312758580Z",
+  "page_sha256": "e5acd60a269838dcd973b741a9324c52f594e47d9d73193833c59246726ffde2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "170/2007/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 05/1999/NĐ-CP ngày 03 tháng 02 năm 1999 của Chính phủ về Chứng minh nhân dân"
+  },
+  "files": [
+    {
+      "name": "49060_nd170cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/49060_nd170cp.doc",
+      "path": "raw/vanban/47341/49060_nd170cp.doc",
+      "sha256": "791a12d30a97113ff54790d87f9ed5253d539103503794e14624742e5b1d2b0a",
+      "bytes": 39936,
+      "content_type": "application/msword"
+    }
+  ]
+}

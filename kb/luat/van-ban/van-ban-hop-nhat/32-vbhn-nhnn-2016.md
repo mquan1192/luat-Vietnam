@@ -65,6 +65,24 @@ fetched_at: 2026-12-14T09:47:33.783820432+00:00
   - Điều 23. Quy định chuyển đổi 1.16 Nguyên tắc chuyển đổi:
   - Điều 24. Xử lý vi phạm
   - Điều 25. Điều khoản thi hành20
+- **Phụ lục 1. TÊN TỔ CHỨC KINH TẾ**
+- **Phụ lục 2. TỔNG CÔNG TY BƯU ĐIỆN VIỆT NAM**
+- **Phụ lục 3. TỔ CHỨC KINH TẾ/ TỔ CHỨC TÍN DỤNG/ CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
+- **Phụ lục 4. TỔNG CÔNG TY BƯU ĐIỆN VIỆT NAM**
+- **Phụ lục 5. TỔ CHỨC KINH TẾ/ TỔ CHỨC TÍN DỤNG/ CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
+- **Phụ lục 6. TỔ CHỨC KINH TẾ**
+- **Phụ lục 7. TỔ CHỨC KINH TẾ/ TỔ CHỨC TÍN DỤNG/ CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI**
+- **Phụ lục 8. NGÂN HÀNG NHÀ NƯỚC Chi nhánh tỉnh, thành phố...**
+- **Phụ lục 9. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:**
+- **Phụ lục 10. NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...**
+- **Phụ lục 11. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:**
+- **Phụ lục 12. NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...**
+- **Phụ lục 13. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:**
+- **Phụ lục 14. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:**
+- **Phụ lục 15. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:**
+- **Phụ lục 16. TÊN TỔ CHỨC.........................**
+- **Phụ lục 17. TÊN TỔ CHỨC.........................**
+- **Phụ lục 18. NGÂN HÀNG NHÀ NƯỚC Chi nhánh tỉnh, thành phố...**
 
 ## Toàn văn
 
@@ -706,7 +724,7 @@ d) Điều 4 và Điều 12 Thông tư số 25/2011/TT-NHNN ngày 31/8/2011 củ
 
 3. Chánh Văn phòng, Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước Việt Nam, Giám đốc Ngân hàng Nhà nước chi nhánh các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng Giám đốc (Giám đốc) các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thi hành Thông tư này./.
 
-Phụ lục 1 TÊN TỔ CHỨC KINH TẾ
+### Phụ lục 1. TÊN TỔ CHỨC KINH TẾ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -772,7 +790,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 2 TỔNG CÔNG TY BƯU ĐIỆN VIỆT NAM
+### Phụ lục 2. TỔNG CÔNG TY BƯU ĐIỆN VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -812,7 +830,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 3 TỔ CHỨC KINH TẾ/ TỔ CHỨC TÍN DỤNG/ CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
+### Phụ lục 3. TỔ CHỨC KINH TẾ/ TỔ CHỨC TÍN DỤNG/ CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -854,7 +872,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 4 TỔNG CÔNG TY BƯU ĐIỆN VIỆT NAM
+### Phụ lục 4. TỔNG CÔNG TY BƯU ĐIỆN VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -890,7 +908,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 5 TỔ CHỨC KINH TẾ/ TỔ CHỨC TÍN DỤNG/ CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
+### Phụ lục 5. TỔ CHỨC KINH TẾ/ TỔ CHỨC TÍN DỤNG/ CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -932,7 +950,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 6 TỔ CHỨC KINH TẾ
+### Phụ lục 6. TỔ CHỨC KINH TẾ
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1002,7 +1020,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 7 TỔ CHỨC KINH TẾ/ TỔ CHỨC TÍN DỤNG/ CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
+### Phụ lục 7. TỔ CHỨC KINH TẾ/ TỔ CHỨC TÍN DỤNG/ CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1046,7 +1064,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 8 NGÂN HÀNG NHÀ NƯỚC Chi nhánh tỉnh, thành phố...
+### Phụ lục 8. NGÂN HÀNG NHÀ NƯỚC Chi nhánh tỉnh, thành phố...
 
 Số:
 
@@ -1130,7 +1148,7 @@ GIÁM ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 9 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
+### Phụ lục 9. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 
 /QĐ-NHNN
 
@@ -1180,7 +1198,7 @@ THỐNG ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 10 NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...
+### Phụ lục 10. NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...
 
 Độc lập - Tự do - Hạnh phúc Số:
 
@@ -1236,7 +1254,7 @@ GIÁM ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 11 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
+### Phụ lục 11. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 
 /QĐ-NHNN
 
@@ -1280,7 +1298,7 @@ THỐNG ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 12 NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...
+### Phụ lục 12. NGÂN HÀNG NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Chi nhánh tỉnh, thành phố...
 
 Độc lập - Tự do - Hạnh phúc Số:
 
@@ -1344,7 +1362,7 @@ GIÁM ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 13 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
+### Phụ lục 13. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 
 /QĐ-NHNN
 
@@ -1402,7 +1420,7 @@ THỐNG ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 14 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
+### Phụ lục 14. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 
 /QĐ-NHNN
 
@@ -1446,7 +1464,7 @@ GIÁM ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 15 NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
+### Phụ lục 15. NGÂN HÀNG NHÀ NƯỚC VIỆT NAM Số:
 
 /QĐ-NHNN
 
@@ -1484,7 +1502,7 @@ THỐNG ĐỐC
 
 (Ký tên & đóng dấu)
 
-Phụ lục 16 TÊN TỔ CHỨC.........................
+### Phụ lục 16. TÊN TỔ CHỨC.........................
 
 ĐT: (Bộ phận trực tiếp làm báo cáo) BÁO CÁO SỐ LIỆU ĐẠI LÝ CHI TRẢ NGOẠI TỆ CỦA TỔ CHỨC KINH TẾ, TỔ CHỨC TÍN DỤNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI LÀM ĐẠI LÝ CHI, TRẢ NGOẠI TỆ Quý... năm...
 
@@ -1506,7 +1524,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 17 TÊN TỔ CHỨC.........................
+### Phụ lục 17. TÊN TỔ CHỨC.........................
 
 ĐT: (Bộ phận trực tiếp làm báo cáo) BÁO CÁO SỐ LIỆU NHẬN VÀ CHI, TRẢ NGOẠI TỆ CỦA TỔ CHỨC KINH TẾ TRỰC TIẾP NHẬN VÀ CHI, TRẢ NGOẠI TỆ Quý... năm...
 
@@ -1540,7 +1558,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 (Ký tên, đóng dấu)
 
-Phụ lục 18 NGÂN HÀNG NHÀ NƯỚC Chi nhánh tỉnh, thành phố...
+### Phụ lục 18. NGÂN HÀNG NHÀ NƯỚC Chi nhánh tỉnh, thành phố...
 
 Số:
 

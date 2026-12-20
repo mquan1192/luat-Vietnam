@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220650",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220650&classid=1",
+  "fetched_at": "2026-12-19T16:34:28.158479624Z",
+  "page_sha256": "b22fc1948ad26647bb8d9c10ccdab4df5e2e3040bbaf662cc69f753dc28ea683",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "37/2026/QH16",
+    "Trích yếu": "Luật Thỏa thuận quốc tế"
+  },
+  "files": [
+    {
+      "name": "luat37_suadoi.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat37_suadoi.signed.pdf",
+      "path": "raw/vanban/220650/luat37_suadoi.signed.pdf",
+      "sha256": "7cbc02b43dbf0d36eb0627e755c2a15178cf573956f21efc8d8f3a2eccd9c139",
+      "bytes": 9303837,
+      "content_type": "application/pdf"
+    }
+  ]
+}

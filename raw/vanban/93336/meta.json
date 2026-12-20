@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93336",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93336&classid=1",
+  "fetched_at": "2026-12-19T23:59:34.458292734Z",
+  "page_sha256": "39406b5a0e174a4fdfc806ffafef5485d85b49f2571fa8944cdf24877f21616f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/02/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "11/2010/NĐ-CP",
+    "Trích yếu": "Quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "97853_nd11cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/02/97853_nd11cp.doc",
+      "path": "raw/vanban/93336/97853_nd11cp.doc",
+      "sha256": "74c6cf2e304d8be4cae64ab2b21d956c90fa7e3e95f424f09cf78208b94b79da",
+      "bytes": 181248,
+      "content_type": "application/msword"
+    }
+  ]
+}

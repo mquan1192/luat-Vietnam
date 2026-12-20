@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219628",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219628&classid=1",
+  "fetched_at": "2026-12-19T16:49:55.017320561Z",
+  "page_sha256": "8e02ad19ae3ff70104f8a0518dcc7011f87bfc9567dc84afe8eb90fe2c2f1fee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/09/2026",
+    "Ngày hiệu lực": "10/11/2026",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "40/2026/TT-BNNMT",
+    "Trích yếu": "Ban hành định mức kinh tế - kỹ thuật thành lập bản đồ chuyên đề bằng công nghệ viễn thám"
+  },
+  "files": [
+    {
+      "name": "40-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/40-bnnmt.signed.pdf",
+      "path": "raw/vanban/219628/40-bnnmt.signed.pdf",
+      "sha256": "204382271b558f92e27370e46246053428070b9fd3b4ab1448d9e0677858a4cb",
+      "bytes": 5905155,
+      "content_type": "application/pdf"
+    }
+  ]
+}

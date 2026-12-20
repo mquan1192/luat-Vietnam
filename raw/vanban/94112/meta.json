@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94112",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94112&classid=1",
+  "fetched_at": "2026-12-19T23:58:39.403870701Z",
+  "page_sha256": "86d68d022ffb21124d34de6e33d83eeb95c31f927b63aa69d08835d9b3875d44",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "39/2010/NĐ-CP",
+    "Trích yếu": "Về quản lý không gian xây dựng ngầm đô thị"
+  },
+  "files": [
+    {
+      "name": "99386_nd39cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99386_nd39cp.doc",
+      "path": "raw/vanban/94112/99386_nd39cp.doc",
+      "sha256": "2823601b7cbd8b5b9c6ecfbcd6109b74a1eae3b736bc1fc47ac2f79cd0cc4d07",
+      "bytes": 165888,
+      "content_type": "application/msword"
+    }
+  ]
+}

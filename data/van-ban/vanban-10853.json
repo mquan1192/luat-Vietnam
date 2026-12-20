@@ -61,9 +61,19 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp có tên trong Danh mục quy định tại Điều 1 của Nghị định này chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp có tên trong Danh mục quy định tại Điều 1 của Nghị định này chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| Nơi nhận : - Ban Bí thư Trung ương Đảng, - Thủ tướng, các PTT Chính phủ, - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc CP, - HĐND, UBND các tỉnh, TP trực thuộc TW, - Văn phòng Trung ương và các Ban của Đảng, - Văn phòng Quốc hội, - Văn phòng Chủ tịch nước, - Toà án nhân dân tối cao, - Viện Kiểm sát nhân dân tối cao, - Cơ quan TW của các đoàn thể, - Tổng Liên đoàn Lao động Việt Nam, - Công báo, - VPCP : BTCN, các PCN, các Vụ, Cục, các đơn vị trực thuộc, - Lưu : VX (3), VT. | tm. chính phủ thủ tướng Phan Văn Khải |",
-        "Danh mục các doanh nghiệp không được đình công",
+        "Danh mục các doanh nghiệp không được đình công"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 67/2002/NĐ-CP",
         "ngày 09 tháng 7 năm 2002 của Chính phủ về việc sửa đổi, bổ sung Danh mục các doanh nghiệp không được đình công ban hành kèm theo",
         "Nghị định số 51/CP ngày 29 tháng 8 năm 1996 của Chính phủ)",
@@ -160,8 +170,14 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "51/CP",
-      "id": "vanban-6889"
+      "so_ky_hieu": "51/CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "122/2007/NĐ-CP",
+      "id": "vanban-33935"
     }
   ]
 }

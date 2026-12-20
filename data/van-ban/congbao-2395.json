@@ -376,7 +376,12 @@
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 01 năm 2014, trừ quy định tại Khoản 2 Điều này.",
         "2. Nội dung quy định về đăng ký lại đối với doanh nghiệp có vốn đầu tư nước ngoài được cấp giấy phép đầu tư trước ngày 01 tháng 7 năm 2006 đã hết thời hạn hoạt động sau ngày 01 tháng 7 năm 2006, nhưng chưa giải thể và có đề nghị được tiếp tục hoạt động quy định tại Điều 6 của Nghị định này được thực hiện từ ngày 01 tháng 01 năm 2014.",
         "3. Nghị định này thay thế các Nghị định số 101/2006/NĐ-CP ngày 21 tháng 9 năm 2006 của Chính phủ quy định về việc đăng ký lại, chuyển đổi và đăng ký đổi Giấy chứng nhận đầu tư của các doanh nghiệp có vốn đầu tư nước ngoài theo quy định của Luật doanh nghiệp và Luật đầu tư và Nghị định số 38/2003/NĐ-CP ngày 15 tháng 4 năm 2003 của Chính phủ về cổ phần hóa doanh nghiệp có vốn đầu tư nước ngoài.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -385,6 +390,13 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2006/NĐ-CP",
+      "id": "vanban-15995"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

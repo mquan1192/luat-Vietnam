@@ -270,7 +270,12 @@
       "tieu_de": "Trách nhiệm tổ chức thực hiện",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Người đứng đầu cơ quan Việt Nam ở nước ngoài chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Người đứng đầu cơ quan Việt Nam ở nước ngoài chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -368,13 +373,13 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "157/2005/NĐ-CP",
-      "id": "vanban-15090"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "48/2012/NĐ-CP",
       "id": "congbao-4825"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "157/2005/NĐ-CP",
+      "id": "vanban-15090"
     }
   ],
   "bi_tac_dong": [

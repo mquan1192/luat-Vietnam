@@ -448,7 +448,12 @@
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm tổ chức thực hiện Nghị định này.",
         "2. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch chủ trì phối hợp với Bộ trưởng Bộ Xây dựng, Bộ trưởng Bộ Tài chính ban hành định mức chi phí lập quy hoạch di tích, lập dự án tu bổ di tích, lập báo cáo kinh tế - kỹ thuật tu bổ di tích, lập thiết kế bản vẽ thi công tu bổ di tích.",
-        "3. Các quy hoạch, dự án tu bổ di tích được phê duyệt trước ngày Nghị định này có hiệu lực thì không phải trình duyệt lại quy hoạch, dự án, các nội dung công việc tiếp theo thực hiện theo quy định của Nghị định này./.",
+        "3. Các quy hoạch, dự án tu bổ di tích được phê duyệt trước ngày Nghị định này có hiệu lực thì không phải trình duyệt lại quy hoạch, dự án, các nội dung công việc tiếp theo thực hiện theo quy định của Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -459,5 +464,12 @@
     "Đất đai, xây dựng, giao thông",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "166/2018/NĐ-CP",
+      "id": "congbao-27946"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

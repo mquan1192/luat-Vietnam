@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209184",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209184&classid=1",
+  "fetched_at": "2026-12-19T18:10:09.065909215Z",
+  "page_sha256": "9435cde9fdb8ff01f4dbe90f738c9fdb8a4286f29ab84f591543f82065f95cea",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/12/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Vũ Hải Sản",
+    "Số, ký hiệu": "105/2023/TT-BQP",
+    "Trích yếu": "Quy định tiêu chuẩn sức khỏe, khám sức khỏe cho các đối tượng thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "105-bqp-.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/105-bqp-.signed.pdf",
+      "path": "raw/vanban/209184/105-bqp-.signed.pdf",
+      "sha256": "0d033e0fc21991713f8900193c6f46e9a21dae726ba4f85db5a402f06570bcce",
+      "bytes": 3647165,
+      "content_type": "application/pdf"
+    }
+  ]
+}

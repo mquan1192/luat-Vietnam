@@ -315,7 +315,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "Bộ trưởng; Thủ trưởng cơ quan ngang Bộ; Thủ trưởng cơ quan thuộc Chính phủ;",
-        "Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương; Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) tổ chức tín dụng Việt Nam; nhà đầu tư nước ngoài và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương; Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) tổ chức tín dụng Việt Nam; nhà đầu tư nước ngoài và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -325,6 +330,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2007/NĐ-CP",
+      "id": "vanban-23320"
+    }
   ],
   "bi_tac_dong": [
     {

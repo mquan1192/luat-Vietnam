@@ -1819,7 +1819,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Bộ Xây dựng quy định chi tiết Điều 15, Điều 79 của Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -1828,6 +1833,18 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "121/2013/NĐ-CP",
+      "id": "congbao-5800"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "180/2007/NĐ-CP",
+      "id": "vanban-51138"
+    }
   ],
   "bi_tac_dong": [
     {
@@ -1839,7 +1856,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "21/2020/NĐ-CP",
       "id": "congbao-30756"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2022/NĐ-CP",
+      "id": "congbao-36796"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

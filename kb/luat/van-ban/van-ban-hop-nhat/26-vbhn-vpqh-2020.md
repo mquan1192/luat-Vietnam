@@ -486,5 +486,7 @@ _26/VBHN-VPQH · Chương VI_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 26/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 07 tháng 12 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

@@ -426,7 +426,12 @@
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 10 tháng 12 năm 2015.",
         "2. Nghị quyết số 34/2007/NQ-CP ngày 03 tháng 7 năm 2007 của Chính phủ về một số giải pháp để thực hiện việc cải tạo, xây dựng lại các chung cư cũ bị hư hỏng, xuống cấp hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực thi hành.",
         "3. Các nội dung liên quan đến công tác phá dỡ, cải tạo, xây dựng lại nhà chung cư được quy định trong các Nghị định của Chính phủ, Quyết định của Thủ tướng Chính phủ, các văn bản quy phạm pháp luật do các Bộ, ngành và Ủy ban nhân dân cấp tỉnh ban hành trước ngày Nghị định này có hiệu lực thi hành mà trái với quy định thuộc phạm vi điều chỉnh của Nghị định này thì thực hiện theo quy định của Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -439,8 +444,16 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "34/2007/NQ-CP"
+      "so_ky_hieu": "34/2007/NQ-CP",
+      "id": "vanban-30477"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2021/NĐ-CP",
+      "id": "congbao-34047"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

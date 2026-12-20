@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "89445",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=89445&classid=1",
+  "fetched_at": "2026-12-20T00:02:07.447157316Z",
+  "page_sha256": "a061e7f6e7af90344b3c8aa8d7e984745876d172e597c6871e79bb6cc24170d7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/07/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "61/2009/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của Thừa phát lại thực hiện thí điểm tại thành phố Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "92928_nd61cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/07/92928_nd61cp.doc",
+      "path": "raw/vanban/89445/92928_nd61cp.doc",
+      "sha256": "f2463acdca4c1aacecf9aa4f3c4cbb8a35af3113bcb64f71b0637b81c42cd9a0",
+      "bytes": 135168,
+      "content_type": "application/msword"
+    }
+  ]
+}

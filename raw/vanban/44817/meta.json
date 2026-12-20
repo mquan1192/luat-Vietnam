@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "44817",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=44817&classid=1",
+  "fetched_at": "2026-12-20T00:12:49.725514164Z",
+  "page_sha256": "37641ec8cb889552d54536efbefe6ac00e6ec56875fdb3f1ef299f5629eb5b8b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "158/2007/NĐ-CP",
+    "Trích yếu": "Quy định danh mục các vị trí công tác và thời hạn định kỳ chuyển đổi vị trí công tác đối với cán bộ, công chức, viên chức"
+  },
+  "files": [
+    {
+      "name": "46476_nd158cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/46476_nd158cp.doc",
+      "path": "raw/vanban/44817/46476_nd158cp.doc",
+      "sha256": "a0f03b0fd7287ee7a21769155743284b0ee276b28ceb94060d673a79fe4963ea",
+      "bytes": 68608,
+      "content_type": "application/msword"
+    }
+  ]
+}

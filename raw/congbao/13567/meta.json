@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13567",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-2015-qd-ttg-13567.htm",
+  "fetched_at": "2026-12-19T17:59:32.059321073Z",
+  "page_sha256": "facee66efe88f46641bfa8208f7e733e9f76219b19c18ea8c58a6e1968697e1e",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/06/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "19/2015/QĐ-TTg",
+    "Trích yếu": "quy định tiêu chí xác định doanh nghiệp công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-13562.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2015-06-27",
+  "files": [
+    {
+      "name": "2015_627 + 628-19_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9kOqoJ_BkyeqIBEnvoUcMZ6Z528ojJAmIFja3SolYIZhXhBi-n97kYom4QpJcKc5&file_name=2015_627+%2b+628-19_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/13567/2015_627---628-19_2015_QĐ-TTg.pdf",
+      "sha256": "41a4b2a7485597fbe8dbb0dc665b6b13c750dd1123ab592efc7e3320ccd8d83b",
+      "bytes": 275088,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

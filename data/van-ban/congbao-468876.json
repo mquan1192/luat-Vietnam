@@ -788,7 +788,12 @@
         "a) Thực hiện các biện pháp quản lý rủi ro để bảo đảm an toàn sinh học theo quy định của pháp luật;",
         "b) Khi xảy ra rủi ro phải khẩn trương thực hiện các biện pháp khắc phục rủi ro, kịp thời báo cáo ngay với Ủy ban nhân dân cấp tỉnh nơi xảy ra rủi ro;",
         "c) Đối với tổ chức, cá nhân được cấp Giấy chứng nhận sinh vật biến đổi gen đủ điều kiện sử dụng trong sản xuất khép kín, báo cáo về Bộ Nông nghiệp và Môi trường khi có sự thay đổi về địa điểm sản xuất, đồng thời đảm bảo tuân thủ quy định không phát tán các sinh vật biến đổi gen trong sử dụng khép kín ra môi trường.",
-        "4. Tổ chức, cá nhân không tuân thủ các biện pháp quản lý rủi ro thì tùy theo mức độ vi phạm sẽ bị xử phạt vi phạm hành chính, bị truy cứu trách nhiệm hình sự hoặc bồi thường thiệt hại theo quy định của pháp luật.",
+        "4. Tổ chức, cá nhân không tuân thủ các biện pháp quản lý rủi ro thì tùy theo mức độ vi phạm sẽ bị xử phạt vi phạm hành chính, bị truy cứu trách nhiệm hình sự hoặc bồi thường thiệt hại theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -3268,6 +3273,58 @@
   ],
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "131/2025/NĐ-CP",
+      "id": "congbao-45085"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2025/NĐ-CP",
+      "id": "congbao-45098"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "59/2017/NĐ-CP",
+      "id": "congbao-23812"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "65/2010/NĐ-CP",
+      "id": "vanban-95128"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "66/2019/NĐ-CP",
+      "id": "congbao-29362"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "108/2011/NĐ-CP",
+      "id": "congbao-238"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "118/2020/NĐ-CP",
+      "id": "congbao-32192"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "160/2013/NĐ-CP",
+      "id": "congbao-9062"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/2019/NĐ-CP",
+      "id": "congbao-29323"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2010/NĐ-CP",
+      "id": "congbao-237"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -613,7 +613,12 @@
         "a) Thực hiện phương án sắp xếp lại, xử lý đã được cấp có thẩm quyền phê duyệt;",
         "b) Cung cấp hồ sơ, giấy tờ liên quan đến nhà, đất và tình hình thực hiện phương án được cấp có thẩm quyền phê duyệt phục vụ công tác kiểm tra của cơ quan chức năng kiểm tra;",
         "c) Tự kiểm tra việc tuân thủ tiêu chuẩn, định mức sử dụng tài sản công.",
-        "5. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương, Chủ tịch Hội đồng thành viên doanh nghiệp nhà nước, Chủ tịch Hội đồng quản trị công ty cổ phần, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, cơ quan, tổ chức, đơn vị, doanh nghiệp và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "5. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương, Chủ tịch Hội đồng thành viên doanh nghiệp nhà nước, Chủ tịch Hội đồng quản trị công ty cổ phần, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, cơ quan, tổ chức, đơn vị, doanh nghiệp và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -714,12 +719,43 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/2007/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "11/2016/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "140/2008/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2014/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2014/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "86/2010/QĐ-TT"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "67/2021/NĐ-CP",
       "id": "congbao-34029"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2025/NĐ-CP",
+      "id": "congbao-43948"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

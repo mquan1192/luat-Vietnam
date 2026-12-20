@@ -79,9 +79,19 @@
       "kind": "dieu",
       "so": "5",
       "noi_dung": [
-        "Chính phủ hướng dẫn thi hành Nghị quyết này./.",
-        "| VĂN PHÒNG QUỐC HỘI Số: 30/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |",
-        "BẢNG LƯƠNG CHỨC VỤ ĐỐI VỚI CÁN BỘ LÃNH ĐẠO CỦA NHÀ NƯỚC",
+        "Chính phủ hướng dẫn thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| VĂN PHÒNG QUỐC HỘI Số: 30/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "BẢNG LƯƠNG CHỨC VỤ ĐỐI VỚI CÁN BỘ LÃNH ĐẠO CỦA NHÀ NƯỚC",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11",
         "ngày 30/9/2004 của Ủy ban Thường vụ Quốc hội)",
         "I- Các chức danh lãnh đạo quy định một mức lương:",

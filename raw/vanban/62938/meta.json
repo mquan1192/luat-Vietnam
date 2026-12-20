@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "62938",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=62938&classid=1",
+  "fetched_at": "2026-12-20T00:09:07.134883419Z",
+  "page_sha256": "77f54b6439e10900c86acf3d390c212c3776faf4c5732a3737201ac4f69017aa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "40/2008/NĐ-CP",
+    "Trích yếu": "Về sản xuất, kinh doanh rượu"
+  },
+  "files": [
+    {
+      "name": "64997_nd40cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/64997_nd40cp.doc",
+      "path": "raw/vanban/62938/64997_nd40cp.doc",
+      "sha256": "81645a6173644da00a7859fb123f3120f39b3e82f01c23e37e5227ca30f13c4f",
+      "bytes": 119808,
+      "content_type": "application/msword"
+    }
+  ]
+}

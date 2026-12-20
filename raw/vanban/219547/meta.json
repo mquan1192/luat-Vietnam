@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219547",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219547&classid=1",
+  "fetched_at": "2026-12-19T16:50:36.727572039Z",
+  "page_sha256": "0fd99a59b144f2e314ab4f6d8c454a5f7b396868d78e40fde5fef1dde0e88f83",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/09/2026",
+    "Ngày hiệu lực": "02/11/2026",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "35/2026/TT-BYT",
+    "Trích yếu": "Quy định việc phân cấp thực hiện một số nhiệm vụ trong lĩnh vực bảo trợ xã hội thuộc thẩm quyền của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "35-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/35-byt.signed.pdf",
+      "path": "raw/vanban/219547/35-byt.signed.pdf",
+      "sha256": "027522d3fe26739589458195d338924218df2d6e3088ca4a1d10b5231c21020b",
+      "bytes": 1106732,
+      "content_type": "application/pdf"
+    }
+  ]
+}

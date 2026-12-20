@@ -142,7 +142,12 @@
         "Điều 7. Điều khoản thi hành",
         "Nghị định này cú hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Cụng bỏo. Bãi bỏ các quy định trước đây trái với quy định của Nghị định này.",
         "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chớnh phủ, Chủ tịch ủy ban nhân dân cỏc tỉnh, thành phố trực thuộc Trung ương chịu trỏch nhiệm thi hành Nghị định này.",
-        "Bộ Tài nguyên và Môi trường, Bộ Tài chính hướng dẫn thực hiện Nghị định này./.",
+        "Bộ Tài nguyên và Môi trường, Bộ Tài chính hướng dẫn thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. ChÝnh phñ",
         "Thñ tíng",
         "N¬i nhËn:",
@@ -188,6 +193,27 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "04/2013/NĐ-CP",
       "id": "congbao-844"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "123/2007/NĐ-CP",
+      "id": "vanban-33955"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "69/2009/NĐ-CP",
+      "id": "vanban-90119"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "84/2007/NĐ-CP",
+      "id": "vanban-25764"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2014/NĐ-CP",
+      "id": "congbao-7959"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

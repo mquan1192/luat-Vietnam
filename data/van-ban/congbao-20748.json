@@ -279,10 +279,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Văn hóa, Thể thao và Du lịch hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục (Kèm theo Nghị định số 106/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Giấy chứng nhận đủ điều kiện kinh doanh hoạt động thể thao Mẫu số 02 Đơn đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh hoạt động thể thao Mẫu số 03 Bản tóm tắt tình hình chuẩn bị các điều kiện kinh doanh hoạt động thể thao Mẫu số 04 Đơn đề nghị cấp lại Giấy chứng nhận đủ điều kiện kinh doanh hoạt động thể thao Mẫu số 01 Mặt trước:",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Kèm theo Nghị định số 106/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) Mẫu số 01 Giấy chứng nhận đủ điều kiện kinh doanh hoạt động thể thao Mẫu số 02 Đơn đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh hoạt động thể thao Mẫu số 03 Bản tóm tắt tình hình chuẩn bị các điều kiện kinh doanh hoạt động thể thao Mẫu số 04 Đơn đề nghị cấp lại Giấy chứng nhận đủ điều kiện kinh doanh hoạt động thể thao Mẫu số 01 Mặt trước:",
+      "noi_dung": [
         "ỦY BAN NHÂN DÂN TỈNH, CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM THÀNH PHỐ TRỰC",
         "Độc lập - Tự do - Hạnh phúc THUỘC TRUNG ƯƠNG ............., ngày...... tháng...... năm........",
         "Tên Sở Văn hóa, Thể thao và Du lịch hoặc Sở Văn hóa và Thể thao trong trường hợp được ủy quyền cấp Giấy chứng nhận đủ điều kiện Số:",
@@ -391,8 +401,16 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "112/2007/NĐ-CP"
+      "so_ky_hieu": "112/2007/NĐ-CP",
+      "id": "vanban-30145"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "36/2019/NĐ-CP",
+      "id": "congbao-28917"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

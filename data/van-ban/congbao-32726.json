@@ -536,7 +536,12 @@
         "b) Nghị định số 15/2016/NĐ-CP ngày 15 tháng 3 năm 2016 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 79/2012/NĐ-CP ngày 05 tháng 10 năm 2012 của Chính phủ quy định về biểu diễn nghệ thuật; trình diễn thời trang, thi người đẹp, người mẫu; lưu hành, kinh doanh bản ghi âm, ghi hình có nội dung biểu diễn nghệ thuật;",
         "c) Điều 6 Nghị định số 142/2018/NĐ-CP ngày 09 tháng 10 năm 2018 của Chính phủ sửa đổi một số quy định về điều kiện đầu tư kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch;",
         "d) Khoản 1 Điều 6 Nghị định số 54/2019/NĐ-CP ngày 19 tháng 6 năm 2019 của Chính phủ quy định về kinh doanh dịch vụ karaoke, dịch vụ vũ trường.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -831,6 +836,28 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "142/2018/NĐ-CP",
+      "id": "congbao-27433"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "54/2019/NĐ-CP",
+      "id": "congbao-29135"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2016/NĐ-CP",
+      "id": "congbao-19277"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "79/2012/NĐ-CP",
+      "id": "congbao-2739"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

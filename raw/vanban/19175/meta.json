@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19175",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19175&classid=1",
+  "fetched_at": "2026-12-20T00:21:03.958176459Z",
+  "page_sha256": "a7f6ad62496e876bffeb4b9b502c71ff55f27c354f8919ef36a3a9013077def3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "159/2006/NĐ-CP",
+    "Trích yếu": "Về việc thực hiện chế độ hưu trí đối với quân nhân trực tiếp tham gia kháng chiến chống Mỹ cứu nước từ ngày 30 tháng 4 năm 1975 trở về trước có 20 năm trở lên phục vụ quân đội đã phục viên, xuất ngũ"
+  },
+  "files": [
+    {
+      "name": "19714_nd159ttg.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19714_nd159ttg.doc",
+      "path": "raw/vanban/19175/19714_nd159ttg.doc",
+      "sha256": "52a3e8828179b4480b23f3edb212ad771be10fb9870933451758b7d809c8a6c2",
+      "bytes": 63488,
+      "content_type": "application/msword"
+    }
+  ]
+}

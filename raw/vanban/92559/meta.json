@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92559",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92559&classid=1",
+  "fetched_at": "2026-12-20T00:00:02.068353944Z",
+  "page_sha256": "cbc4388beedbd69da8ee9f56b7648711395174144006fb62fb29392fef6afb1a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/2010/NĐ-CP",
+    "Trích yếu": "Về chào bán cổ phần riêng lẻ"
+  },
+  "files": [
+    {
+      "name": "96715_nd1cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/96715_nd1cp.doc",
+      "path": "raw/vanban/92559/96715_nd1cp.doc",
+      "sha256": "a6fda8d671dc3a83d02208c5ee66920aab8da3ccf051db2a946ca543060e924a",
+      "bytes": 186368,
+      "content_type": "application/msword"
+    }
+  ]
+}

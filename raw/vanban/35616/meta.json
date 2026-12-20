@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "35616",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=35616&classid=1",
+  "fetched_at": "2026-12-20T00:13:53.995188692Z",
+  "page_sha256": "c37dc5eca59dccc8f5febe2eff9c11ccdbea81097868a723986b971e9d310760",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "132/2007/NĐ-CP",
+    "Trích yếu": "Về chính sách tinh giản biên chế."
+  },
+  "files": [
+    {
+      "name": "37055_nd132cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/37055_nd132cp.doc",
+      "path": "raw/vanban/35616/37055_nd132cp.doc",
+      "sha256": "aa3c79e04e8460f289c6286254f0458907113015a199a07e5c28394b7e606912",
+      "bytes": 101888,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90497",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90497&classid=1",
+  "fetched_at": "2026-12-20T00:01:47.289095434Z",
+  "page_sha256": "2b85bbc86ab2036de08763f54d64d48b8224fff200bbfe4d8b8c3a664e8b6b23",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "73/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Pháp lệnh Công an xã"
+  },
+  "files": [
+    {
+      "name": "93957_nd73cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/09/93957_nd73cp.doc",
+      "path": "raw/vanban/90497/93957_nd73cp.doc",
+      "sha256": "c4835a85b24a516ff391d91d7bc5ba5560de5b04c07f5cf9946c59fa8c1ccbf6",
+      "bytes": 71459,
+      "content_type": "application/msword"
+    }
+  ]
+}

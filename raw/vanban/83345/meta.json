@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83345",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83345&classid=1",
+  "fetched_at": "2026-12-20T00:03:45.388174383Z",
+  "page_sha256": "b7c872bdddfbd87e485226daf5c7e422c80e4b189b0b70cff097602fa510e70c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung khoản 2 Điều 8 Nghị định số 13/2008/NĐ-CP ngày 04 tháng 02 năm 2008 của Chính phủ quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "86046_nd16cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/86046_nd16cp.doc",
+      "path": "raw/vanban/83345/86046_nd16cp.doc",
+      "sha256": "859e8b5becb82a85fbac2b38070a7af425c0976c05634447bd6196e23612c664",
+      "bytes": 40448,
+      "content_type": "application/msword"
+    }
+  ]
+}

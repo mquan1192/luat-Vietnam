@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16118",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-27-2012-qd-ttg-16118.htm",
+  "fetched_at": "2026-12-19T18:05:24.374782314Z",
+  "page_sha256": "2d0333e8fbc92167432f5e7db4b47d695e503e2cc5e752d407bc741c67a76edc",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/06/2012",
+    "Ngày hiệu lực": "01/08/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "27/2012/QĐ-TTg",
+    "Trích yếu": "quy định chế độ phụ cấp trách nhiệm theo nghề đối với Chấp hành viên, Công chứng viên, Thẩm tra viên và Thư ký thi hành án."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-16113.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2012-06-21",
+  "files": [
+    {
+      "name": "2012_399 + 400-27_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwYMfvNtSchT-b3fZH9OT-G0d1eyw9Bcl6xXLsN6lNxJWQouPA-iOVhE0kwCB_-3UyF_cC_iElFXcCMvCDHm8dw~~&file_name=2012_399+%2b+400-27_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/16118/2012_399---400-27_2012_QĐ-TTg.pdf",
+      "sha256": "8f477d3875ce97566807c3e636acacc2b96a8b1e541dc2f13354d3b5ec36a7e9",
+      "bytes": 218900,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

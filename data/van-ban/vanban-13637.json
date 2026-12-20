@@ -897,7 +897,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -930,7 +935,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "20/2000/NĐ-CP"
     }
   ],
@@ -939,6 +944,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "95/2011/NĐ-CP",
       "id": "congbao-12908"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2014/NĐ-CP",
+      "id": "congbao-14473"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

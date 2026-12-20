@@ -111,7 +111,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, người sử dụng đất chịu trách nhiệm thi hành Nghị định này.",
-        "2. Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm chỉ đạo các cơ quan chức năng của địa phương khẩn trương triển khai thực hiện rà soát tất cả các trường hợp ghi nợ tiền sử dụng đất tại địa phương nhưng đến nay chưa hoàn thành việc trả nợ để thông báo đến các trường hợp còn nợ tiền sử dụng đất về việc ghi nợ, thanh toán nợ và xóa nợ tiền sử dụng đất theo đúng quy định tại Nghị định này./.",
+        "2. Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm chỉ đạo các cơ quan chức năng của địa phương khẩn trương triển khai thực hiện rà soát tất cả các trường hợp ghi nợ tiền sử dụng đất tại địa phương nhưng đến nay chưa hoàn thành việc trả nợ để thông báo đến các trường hợp còn nợ tiền sử dụng đất về việc ghi nợ, thanh toán nợ và xóa nợ tiền sử dụng đất theo đúng quy định tại Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -135,5 +140,12 @@
       "id": "congbao-5393"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2024/NĐ-CP",
+      "id": "congbao-42499"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

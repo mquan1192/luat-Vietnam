@@ -7749,5 +7749,7 @@ d) Quy định liên quan đến pháp nhân là người đại diện, ngườ
 
 2. Bộ luật Tố tụng dân sự số 24/2004/QH11 đã được sửa đổi, bổ sung theo Luật số 65/2011/QH12 hết hiệu lực kể từ ngày Bộ luật này có hiệu lực thi hành, trừ các quy định tại Điều 159 và điểm h khoản 1 Điều 192 tiếp tục có hiệu lực thi hành đến hết ngày 31 tháng 12 năm 2016./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 99/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

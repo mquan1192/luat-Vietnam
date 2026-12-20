@@ -101,5 +101,7 @@ b) Tạp chí Tòa án nhân dân.
 
 Chánh án Tòa án nhân dân tối cao có trách nhiệm thi hành Nghị quyết này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 51/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 3 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

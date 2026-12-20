@@ -123,7 +123,12 @@
       "so": "6",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Bộ trưởng, Chủ nhiệm ủy ban Dân số, Gia đình và Trẻ em, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Bộ trưởng, Chủ nhiệm ủy ban Dân số, Gia đình và Trẻ em, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -153,14 +158,21 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "118/CP",
       "id": "vanban-2105"
     },
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "42/CP",
-      "id": "vanban-2691"
+      "loai": "thay_the",
+      "so_ky_hieu": "42/CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "188/2007/NĐ-CP",
+      "id": "vanban-53795"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

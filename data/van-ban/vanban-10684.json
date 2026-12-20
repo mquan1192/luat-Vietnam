@@ -315,7 +315,12 @@
       "so": "21",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. Chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -337,7 +342,12 @@
         "- Lưu : KTTH (5b), Văn thư.",
         "| chính phủ --------- |  | cộng hoà xã hội chủ nghĩa việt nam Độc lập - Tự do - Hạnh phúc |",
         "|  |  | ---------------------------------------------------------------------------- |  |",
-        "danh mục chi tiết phí, lệ phí",
+        "danh mục chi tiết phí, lệ phí"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 57/2002/NĐ-CP",
         "ngày 03 tháng 6 năm 2002 của Chính phủ)",
         "___________",
@@ -706,7 +716,7 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "04/1999/NĐ-CP"
     }
   ]

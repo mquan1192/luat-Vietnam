@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27231",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-38-2018-qd-ttg-27231.htm",
+  "fetched_at": "2026-12-19T17:48:38.239994947Z",
+  "page_sha256": "1639e00f55f6fcf570c34fa0c66bd09bdd2f5d8f8b8f0275299abc10df9d85be",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/09/2018",
+    "Ngày hiệu lực": "22/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "38/2018/QĐ-TTg",
+    "Trích yếu": "sửa đổi Quyết định số 35/2015/QĐ-TTg ngày 20 tháng 8 năm 2015 về việc sửa đổi, bổ sung Quyết định số 02/2012/QĐ-TTg ngày 13 tháng 01 năm 2012 của Thủ tướng Chính phủ về việc ban hành danh mục hàng hóa, dịch vụ thiết yếu phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-27229.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2018-09-14",
+  "files": [
+    {
+      "name": "2018_907 + 908_38-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg50lyrvysWXFJfVHPUGQq28PYB3FXiIPMgLQzk2vVMaZyM0UjlITaJWzUozE_gLtCPuOObwrx1M_S8j_sH05UQ~~&file_name=2018_907+%2b+908_38-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_907 + 908_38-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg50lyrvysWXFJfVHPUGQq35oTpUj0DRpj5YCH2k--0Yn2B_YqYyPp_IambTKoVIYgO2BPrl4CWLdskLFJfe9Aw~~&file_name=2018_907+%2b+908_38-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27231/2018_907---908_38-2018-QĐ-TTg.doc",
+      "sha256": "5fd138986fda9c46dc2ca10812f941e42cd3668a6be9f768da3b4c0f4183dcef",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

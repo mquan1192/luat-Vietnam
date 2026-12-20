@@ -77,9 +77,19 @@
       "kind": "dieu",
       "so": "4",
       "noi_dung": [
-        "Bộ trưởng các bộ, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
-        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |",
-        "DANH MỤC CÁC CHỦ ĐỀ TƯƠNG TRỢ TƯ PHÁP;",
+        "Bộ trưởng các bộ, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC CÁC CHỦ ĐỀ TƯƠNG TRỢ TƯ PHÁP;",
+      "noi_dung": [
         "VĂN THƯ, LƯU TRỮ VÀ 28 ĐỀ MỤC",
         "(Ban hành kèm theo Nghị quyết số 07/NQ-CP",
         "ngày 16 tháng 01 năm 2018 của Chính phủ)",

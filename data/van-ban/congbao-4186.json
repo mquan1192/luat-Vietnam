@@ -924,7 +924,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Thông tư này có hiệu lực thi hành kể từ ngày 15/6/2012 và thay thế các thông tư: Thông tư số 63/2007/TT-BTC ngày 15/6/2007 của Bộ Tài chính hướng dẫn thực hiện đấu thầu mua sắm tài sản nhằm duy trì hoạt động thường xuyên của cơ quan nhà nước bằng vốn nhà nước và Thông tư số 131/2007/TT-BTC ngày 05/11/2007 của Bộ Tài chính sửa đổi, bổ sung Thông tư số 63/2007/TT-BTC ngày 15/6/2007.",
-        "2. Trong quá trình thực hiện, nếu có vướng mắc, đề nghị các cơ quan, đơn vị phản ánh về Bộ Tài chính để nghiên cứu giải quyết./.",
+        "2. Trong quá trình thực hiện, nếu có vướng mắc, đề nghị các cơ quan, đơn vị phản ánh về Bộ Tài chính để nghiên cứu giải quyết./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "KT. BỘ TRƯỞNG THỨ TRƯỞNG",
         "Nguyễn Thị Minh"
       ]
@@ -933,5 +938,15 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "131/2007/TT-BTC"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2007/TT-BTC"
+    }
   ]
 }

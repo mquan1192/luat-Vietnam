@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "57076",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=57076&classid=1",
+  "fetched_at": "2026-12-20T00:10:11.957587384Z",
+  "page_sha256": "f62017677ce1a869fd79dfcc2600b04c93d460e35d4cfc7f0c8569b9ef475d7c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/02/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "13/2008/NĐ-CP",
+    "Trích yếu": "Quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "59035_nd13cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/02/59035_nd13cp.doc",
+      "path": "raw/vanban/57076/59035_nd13cp.doc",
+      "sha256": "8237ff0798f5469a9b6def43e9b006deaf63a2a37dff3a6cfec0e7505c3c243b",
+      "bytes": 111104,
+      "content_type": "application/msword"
+    }
+  ]
+}

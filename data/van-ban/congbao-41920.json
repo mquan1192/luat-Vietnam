@@ -1974,7 +1974,12 @@
         "b) Nghị định số 120/2008/NĐ-CP ngày 01 tháng 12 năm 2008 của Chính phủ quy định về Quản lý lưu vực sông;",
         "c) Nghị định số 43/2015/NĐ-CP ngày 06 tháng 5 năm 2015 của Chính phủ quy định về lập, quản lý hành lang bảo vệ nguồn nước (trừ trường hợp quy định tại điểm a và điểm b khoản 2 Điều 97 Nghị định này);",
         "d) Nghị định số 167/2018/NĐ-CP ngày 26 tháng 12 năm 2018 của Chính phủ quy định việc hạn chế khai thác nước dưới đất.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -2123,6 +2128,26 @@
       "loai": "huong_dan",
       "so_ky_hieu": "28/2023/QH15",
       "id": "congbao-40862"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "112/2008/NĐ-CP",
+      "id": "vanban-79588"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "120/2008/NĐ-CP",
+      "id": "vanban-81219"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "167/2018/NĐ-CP",
+      "id": "congbao-28097"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2015/NĐ-CP",
+      "id": "congbao-11362"
     }
   ],
   "tinh_trang": "con_hieu_luc"

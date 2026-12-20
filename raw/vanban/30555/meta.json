@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30555",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30555&classid=1",
+  "fetched_at": "2026-12-20T00:14:58.478526376Z",
+  "page_sha256": "c01d1017053aae2b6b9ee13dba3bd04a3f7c0d3cd8148d532e43a03f1cd378c2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "33/2007/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh Quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bắc Giang"
+  },
+  "files": [
+    {
+      "name": "31774_nq33cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31774_nq33cp.doc",
+      "path": "raw/vanban/30555/31774_nq33cp.doc",
+      "sha256": "c695f6caf2272871b7bacf9b580bdc6ffacaa77787136ade4e8013df716c482f",
+      "bytes": 387072,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33926",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-21-2021-qd-ttg-33926.htm",
+  "fetched_at": "2026-12-19T17:40:38.810870249Z",
+  "page_sha256": "50ec0be35f613a8ae82e834af4e3042c9554dee93595a7a8d349db6c4bb79a8a",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/06/2021",
+    "Ngày hiệu lực": "08/08/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "21/2021/QĐ-TTg",
+    "Trích yếu": "quy định về thành phần và nhiệm vụ, quyền hạn của Hội đồng phối hợp phổ biến, giáo dục pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-33925.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2021-06-30",
+  "files": [
+    {
+      "name": "2021_651 + 652_21-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCj00HIB7MBxv0sK8OTKo87hFXtrvA7sCEXiz2x51gCBy4SZIHw22o7w_nTUor0NuF7Ax4Apy65ySSj2KBCvtDw~~&file_name=2021_651+%2b+652_21-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_651 + 652_21-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCj00HIB7MBxv0sK8OTKo8-K5zVeAWN7RmVLJfYzim34VFJkneRzlhpC2_cCH2iLSoYdOV6cFqwZgU-uMXOs8gQ~~&file_name=2021_651+%2b+652_21-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33926/2021_651---652_21-2021-QĐ-TTg.doc",
+      "sha256": "30597a4ba9207dd8eae3fe08016946a167b1b5958cc5a339ab8ec1fdacb66a4e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

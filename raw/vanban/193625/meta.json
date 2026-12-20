@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "193625",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=193625&classid=1",
+  "fetched_at": "2026-12-19T18:22:22.658961702Z",
+  "page_sha256": "4b6e4c56c6191c4ef7ed4733c6371b292a85c214fc41af03850406a17eb36687",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao, Bộ Quốc phòng, Viện Kiểm sát nhân dân tối cao, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/02/2018",
+    "Ngày hiệu lực": "28/03/2018",
+    "Người ký": "Lê Chiêm, Nguyễn Trí Tuệ, Lê Hữu Thể, Nguyễn Văn Sơn",
+    "Số, ký hiệu": "04/2018/TTLT-BCA-BQP-TANDTC-VKSNDTC",
+    "Trích yếu": "Quy định phối hợp thực hiện quy định của Bộ luật Tố tụng hình sự năm 2015 về tha tù trước thời hạn có điều kiện"
+  },
+  "files": [
+    {
+      "name": "04-ttlt-bca.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/05/04-ttlt-bca.signed.pdf",
+      "path": "raw/vanban/193625/04-ttlt-bca.signed.pdf",
+      "sha256": "89990c8c2e63b08e8f9243b975ed9eea3f32d0708a27cb2cd1405930eaf82c08",
+      "bytes": 765404,
+      "content_type": "application/pdf"
+    }
+  ]
+}

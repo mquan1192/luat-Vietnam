@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "36637",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=36637&classid=1",
+  "fetched_at": "2026-12-20T00:13:45.791333431Z",
+  "page_sha256": "0612f99f8c16a85db611ae8c14116c92a3144c976153b1a1d4ff8dd8fb2dc635",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "135/2007/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo hiểm xã hội"
+  },
+  "files": [
+    {
+      "name": "38096_nd135cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/38096_nd135cp.doc",
+      "path": "raw/vanban/36637/38096_nd135cp.doc",
+      "sha256": "bfe884608b58a0fab7076582fd8fe659ef53dcf3216c704a4c906a0e03481967",
+      "bytes": 152064,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vanban-88612",
+  "so_ky_hieu": "56/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-06-30",
+  "trich_yeu": "Về trợ giúp phát triển doanh nghiệp nhỏ và vừa",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88612&classid=1",
+    "fetched_at": "2026-12-20T00:02:25.240334153Z",
+    "page_sha256": "f9f249072cf396cbf9719c0687d8a4ef9833d04521f040eb6abd89c3c8fbdc7b",
+    "files": [
+      {
+        "name": "91865_nd56cp.doc",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/07/91865_nd56cp.doc",
+        "path": "raw/vanban/88612/91865_nd56cp.doc",
+        "sha256": "eee7f17375d72419526a0a8b18929be235aad27db32e6115c352d1ba93098b31",
+        "bytes": 65296,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/56-2009-nd-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "39/2018/NĐ-CP",
+      "id": "congbao-26153"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
+}

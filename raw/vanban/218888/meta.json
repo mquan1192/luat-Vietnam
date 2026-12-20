@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218888",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218888&classid=1",
+  "fetched_at": "2026-12-19T18:39:49.578398878Z",
+  "page_sha256": "3e95562b8f83400285a30bf3610651fd3b63f5990f237eca3a9f135756f4f591",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Lê Anh Tuấn",
+    "Số, ký hiệu": "45/2026/TT-BXD",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực đăng kiểm phương tiện giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "45-bxd.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/45-bxd.pdf",
+      "path": "raw/vanban/218888/45-bxd.pdf",
+      "sha256": "60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed",
+      "bytes": 8607783,
+      "content_type": "application/pdf"
+    }
+  ]
+}

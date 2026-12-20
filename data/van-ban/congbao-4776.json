@@ -62,10 +62,20 @@
       "so": "3",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp thuộc Danh mục doanh nghiệp không được đình công chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp thuộc Danh mục doanh nghiệp không được đình công chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "DANH MỤC DOANH NGHIỆP KHỄNG ĐƯỢC ĐÌNH CỄNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC DOANH NGHIỆP KHỄNG ĐƯỢC ĐÌNH CỄNG",
+      "noi_dung": [
         "(Ban hành kèm theo Nghị định số 28/2011/NĐ-CP ngày 14 tháng 4 năm 2011 của Chính phủ)",
         "I. NGÀNH ĐIỆN",
         "1. Công ty Thủy điện Hòa Bình",
@@ -138,7 +148,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "122/2007/NĐ-CP"
+      "so_ky_hieu": "122/2007/NĐ-CP",
+      "id": "vanban-33935"
     }
   ],
   "bi_tac_dong": [

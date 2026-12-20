@@ -1778,7 +1778,12 @@
       "vi_tri": "Chương X",
       "noi_dung": [
         "1. Bộ trưởng Bộ Y tế có trách nhiệm tổ chức triển khai, hướng dẫn và theo dõi thi hành Nghị định này.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG yPhạm Thị Thanh Trà |"
       ]
     },
@@ -2820,9 +2825,59 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "155/2018/NĐ-CP",
+      "id": "congbao-27636"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "114/2025/QH15",
       "id": "congbao-468676"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2016/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2010/NĐ-CP",
+      "id": "congbao-3460"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2016/NĐ-CP",
+      "id": "congbao-20640"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "104/2016/NĐ-CP",
+      "id": "congbao-20723"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "13/2024/NĐ-CP",
+      "id": "congbao-41280"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2006/CT-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2023/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "47/2013/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "56/2010/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/2018/NĐ-CP",
+      "id": "congbao-26857"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191509",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191509&classid=1",
+  "fetched_at": "2026-12-19T18:24:44.204261492Z",
+  "page_sha256": "949577b49a2fa4d64dd60e97e9609e9ad6583bbb3a7cd15ed3e1b78634c931f4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "197/2017/TT-BQP",
+    "Trích yếu": "Ban hành Quy trình kiểm định kỹ thuật an toàn đối với Bộ xe nâng chuyển tên lửa K350-110 sử dụng trong Bộ Quốc phòng (QTKĐ 01:2017/BQP)"
+  },
+  "files": [
+    {
+      "name": "197-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/197-bqp.signed.pdf",
+      "path": "raw/vanban/191509/197-bqp.signed.pdf",
+      "sha256": "cd7b955141568eaf270785b8287138f8589356297efb43d1d9b7630d0c96c6c4",
+      "bytes": 571439,
+      "content_type": "application/pdf"
+    }
+  ]
+}

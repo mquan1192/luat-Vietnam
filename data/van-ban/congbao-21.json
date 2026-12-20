@@ -204,7 +204,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2011. Nghị định này thay thế Nghị định số 166/2004/NĐ-CP ngày 16 tháng 9 năm 2004 của Chính phủ quy định trách nhiệm quản lý nhà nước về giáo dục.",
         "2. Bộ Giáo dục và Đào tạo chủ trì, phối hợp với Bộ Nội vụ hướng dẫn cụ thể về chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức, biên chế của Sở Giáo dục và Đào tạo thuộc UBND cấp tỉnh, Phòng Giáo dục và Đào tạo thuộc UBND cấp huyện theo quy định tại Nghị định này.",
-        "3. Bộ trưởng Bộ Giáo dục và Đào tạo, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Bộ trưởng Bộ Giáo dục và Đào tạo, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -215,11 +220,23 @@
     "Tài chính, thuế, ngân hàng",
     "Giáo dục, khoa học, thông tin"
   ],
-  "bi_tac_dong": [
+  "quan_he": [
     {
       "loai": "thay_the",
+      "so_ky_hieu": "166/2004/NĐ-CP",
+      "id": "vanban-13438"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "48/2015/NĐ-CP",
       "id": "congbao-12080"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "127/2018/NĐ-CP",
+      "id": "congbao-27344"
     }
   ],
   "tinh_trang": "het_hieu_luc"

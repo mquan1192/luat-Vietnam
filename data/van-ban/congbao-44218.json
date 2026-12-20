@@ -477,5 +477,17 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "1156/2016/UBTVQH13",
+      "id": "congbao-19338"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/2022/UBTVQH15",
+      "id": "congbao-37655"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

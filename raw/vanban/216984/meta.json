@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216984",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216984&classid=1",
+  "fetched_at": "2026-12-19T18:38:56.600083689Z",
+  "page_sha256": "120aaeca31c9764ae06d524d1eb96b60e1183cac5ff6596ac358cbf79b8154c5",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/02/2026",
+    "Ngày hiệu lực": "06/02/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "119/2026/UBTVQH15",
+    "Trích yếu": "Điều chỉnh Chương trình lập pháp năm 2026"
+  },
+  "files": [
+    {
+      "name": "119-2026ubtvqh.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/119-2026ubtvqh.pdf",
+      "path": "raw/vanban/216984/119-2026ubtvqh.pdf",
+      "sha256": "6d97137333720013da67d104db124acd52cabe3469a12a3d3aa93796778097e8",
+      "bytes": 742200,
+      "content_type": "application/pdf"
+    }
+  ]
+}

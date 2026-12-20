@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94143",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94143&classid=1",
+  "fetched_at": "2026-12-19T23:58:30.850847168Z",
+  "page_sha256": "6082196adffeb14463dcc54314539f83c9432e24726a27e1cb0653fcd1196dac",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/04/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "43/2010/NĐ-CP",
+    "Trích yếu": "Về đăng ký doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "99521_nd43cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/04/99521_nd43cp.doc",
+      "path": "raw/vanban/94143/99521_nd43cp.doc",
+      "sha256": "07d61c5e7af74f0a146c7925f44fe8e33f91fba0f96d15bb9bd440c85ff46b04",
+      "bytes": 354304,
+      "content_type": "application/msword"
+    }
+  ]
+}

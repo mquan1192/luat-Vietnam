@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40133",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-23-2023-qd-ttg-40133.htm",
+  "fetched_at": "2026-12-19T17:33:54.023651826Z",
+  "page_sha256": "5e58f4c5dbc37228951abbc9b15adcf658239b76876b688d4a4f6e86b64a64b9",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/09/2023",
+    "Ngày hiệu lực": "10/12/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "23/2023/QĐ-TTg",
+    "Trích yếu": "về thành lập, tổ chức và hoạt động của tổ chức phối hợp liên ngành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-40130.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2023-10-02",
+  "files": [
+    {
+      "name": "2023_1033 + 1034_23-2023-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuypwDsk6aettMzxRZQ31xh14MtxrfjG3njzG2g3YDPCeoE1xb7Ok1ONoUpJh_JKI5O7cIAE64RToSnrAxRjrBQ~~&file_name=2023_1033+%2b+1034_23-2023-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2023_1033 + 1034_23-2023-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuypwDsk6aettMzxRZQ31xmEIRdrw0btzk3prssaKxEPYKsutuL9kDB_L-YisA_s35cfZoGlC8dkXfEji_Y50vA~~&file_name=2023_1033+%2b+1034_23-2023-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/40133/2023_1033---1034_23-2023-QĐ-TTg.doc",
+      "sha256": "4d0f9b98b12fc55075402a40a5d21475ddbbb9d7657c15e7329051a9a635f241",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

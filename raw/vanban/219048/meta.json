@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219048",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219048&classid=1",
+  "fetched_at": "2026-12-19T18:36:08.914758206Z",
+  "page_sha256": "2fed4b6dfcdb569fd02bed8bd8ba04fe1dec7edfa9e6d980cd39a0b763068cc6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/07/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "107/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn kế toán nghiệp vụ thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "107-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/107-btc.signed.pdf",
+      "path": "raw/vanban/219048/107-btc.signed.pdf",
+      "sha256": "4b251aa5b954d10233213efef643d695076106864188a20756bb1f00955aa10f",
+      "bytes": 6597938,
+      "content_type": "application/pdf"
+    }
+  ]
+}

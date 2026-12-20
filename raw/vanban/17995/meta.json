@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17995",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17995&classid=1",
+  "fetched_at": "2026-12-20T00:21:52.313980696Z",
+  "page_sha256": "f9216dbbaa461d8c3fcc909c69e0eeab93cd922071f8b8180412946b858661b4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "141/2006/NĐ-CP",
+    "Trích yếu": "Về ban hành Danh mục mức vốn pháp định của các tổ chức tín dụng"
+  },
+  "files": [
+    {
+      "name": "18514_nd141cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18514_nd141cp.doc",
+      "path": "raw/vanban/17995/18514_nd141cp.doc",
+      "sha256": "086c2cb87534579a1bd86472277744e58f8066f970383a4d158dc8957329048f",
+      "bytes": 76288,
+      "content_type": "application/msword"
+    }
+  ]
+}

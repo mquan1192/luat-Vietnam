@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "29318",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=29318&classid=1",
+  "fetched_at": "2026-12-20T00:15:18.691324494Z",
+  "page_sha256": "0a927d463d4d3af4946be9725c171eb8e487588c65ad85db90e0ff21baf4b5b6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "105/2007/NĐ-CP",
+    "Trích yếu": "Về hoạt động in các sản phẩm không phải là xuất bản phẩm"
+  },
+  "files": [
+    {
+      "name": "30317_nd105cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/30317_nd105cp.doc",
+      "path": "raw/vanban/29318/30317_nd105cp.doc",
+      "sha256": "f5ce194abe5b8fba355e2175f495de98873869069c7c3e79f712702f9c7708b6",
+      "bytes": 93184,
+      "content_type": "application/msword"
+    }
+  ]
+}

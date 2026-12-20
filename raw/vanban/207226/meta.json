@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "207226",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=207226&classid=1",
+  "fetched_at": "2026-12-19T18:11:35.656859957Z",
+  "page_sha256": "b114ba4e213cd8beb114cd5c910f33e6d11817a3fbb304a18776172c0c5e2c0d",
+  "attrs": {
+    "Cơ quan ban hành": "Ủy ban Dân tộc",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/12/2022",
+    "Ngày hiệu lực": "04/02/2023",
+    "Người ký": "Hầu A Lềnh",
+    "Số, ký hiệu": "04/2022/TT-UBDT",
+    "Trích yếu": "Bãi bỏ một số Thông tư, Quyết định của Bộ trưởng, Chủ nhiệm Ủy ban Dân tộc"
+  },
+  "files": [
+    {
+      "name": "04-ubdt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/01/04-ubdt.pdf",
+      "path": "raw/vanban/207226/04-ubdt.pdf",
+      "sha256": "36329d1cd19141adf96964af570b4f7b2bddc5b7eb846fc9107ece650944e415",
+      "bytes": 2214017,
+      "content_type": "application/pdf"
+    }
+  ]
+}

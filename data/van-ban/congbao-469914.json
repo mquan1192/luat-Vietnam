@@ -573,7 +573,12 @@
         "3. Đối với các dự án đầu tư xây dựng kết cấu hạ tầng đường bộ, sửa chữa kết cấu hạ tầng đường bộ đã được cấp có thẩm quyền giao chuẩn bị dự án, quyết định chủ trương đầu tư, phê duyệt dự án trước ngày Nghị định này có hiệu lực thi hành, thì tiếp tục thực hiện dự án theo quyết định, văn bản giao.",
         "4. Đối với dự án mở rộng, nâng cấp đường cao tốc đã thỏa thuận giữa cơ quan ký kết hợp đồng với nhà đầu tư hiện hữu quy định tại Điều 46 và Điều 47 Nghị định số 165/2024/NĐ-CP, được thực hiện như sau:",
         "a) Trường hợp đã phê duyệt, phê duyệt điều chỉnh dự án trước ngày Nghị định này có hiệu lực thi hành thì thực hiện theo quyết định đã phê duyệt, việc triển khai các bước tiếp thực hiện theo quy định tại Nghị định này;",
-        "b) Trước ngày Nghị định này có hiệu lực thi hành nhưng chưa phê duyệt dự án, chưa phê duyệt điều chỉnh dự án, trình tự, thủ tục và nội dung phê duyệt, phê duyệt điều chỉnh dự án và việc triển khai các bước tiếp thực hiện theo quy định tại Nghị định này.",
+        "b) Trước ngày Nghị định này có hiệu lực thi hành nhưng chưa phê duyệt dự án, chưa phê duyệt điều chỉnh dự án, trình tự, thủ tục và nội dung phê duyệt, phê duyệt điều chỉnh dự án và việc triển khai các bước tiếp thực hiện theo quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     },
@@ -1327,6 +1332,11 @@
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2025/NĐ-CP",
+      "id": "congbao-45089"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "165/2024/NĐ-CP",

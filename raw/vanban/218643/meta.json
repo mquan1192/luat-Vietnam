@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218643",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218643&classid=1",
+  "fetched_at": "2026-12-19T18:39:52.192204852Z",
+  "page_sha256": "8b0799fab4eed481bf1302fadec9b426a744a6e1635bda34a3a355d6f38a6b02",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Bùi Xuân Dũng",
+    "Số, ký hiệu": "40/2026/TT-BXD",
+    "Trích yếu": "Hướng dẫn xác định chi phí bảo trì công trình xây dựng"
+  },
+  "files": [
+    {
+      "name": "40-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/40-bxd.signed.pdf",
+      "path": "raw/vanban/218643/40-bxd.signed.pdf",
+      "sha256": "70c8f78d70c63ec51c2d4bd6c232c45d1e094be2115a1b082c653a1466dc896d",
+      "bytes": 1101320,
+      "content_type": "application/pdf"
+    }
+  ]
+}

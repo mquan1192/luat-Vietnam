@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31053",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-11-2020-qd-ttg-31053.htm",
+  "fetched_at": "2026-12-19T17:44:00.756770845Z",
+  "page_sha256": "06e123fb1f01e593775bda659acd287c78569ee074d593244b91be3c4dfa8b96",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/03/2020",
+    "Ngày hiệu lực": "15/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "11/2020/QĐ-TTg",
+    "Trích yếu": "về chế độ quản lý tài chính đối với cơ quan Cục Quản lý, giám sát bảo hiểm -Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-31052.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2020-04-09",
+  "files": [
+    {
+      "name": "2020_353 + 354_11-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ8PBK8JsgWtvSvTnx4F-FHtZX5lDYLb1jVlflobeiF7lfbOcDNWzHjE4iDZDKakTaVSmWJZjuXZdgINdcNOdsg~~&file_name=2020_353+%2b+354_11-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_353 + 354_11-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ8PBK8JsgWtvSvTnx4F-FMKSy5Wt6KAK5mT5D34_35OkqwovJ6g9re00HT2MS025l8oCMZeybvSfUxjG129h1w~~&file_name=2020_353+%2b+354_11-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31053/2020_353---354_11-2020-QĐ-TTg.doc",
+      "sha256": "24ee71bfe2c8610234fce9a700832f2fed5563fe6eecf3c683117ae68489bc56",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

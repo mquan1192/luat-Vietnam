@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93649",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93649&classid=1",
+  "fetched_at": "2026-12-19T23:59:26.385327377Z",
+  "page_sha256": "1366abb80a8082231cccf7d11594753567feb4ac23d291dcc0cd039fdf8d4a34",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2010/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trách nhiệm bồi thường của Nhà nước"
+  },
+  "files": [
+    {
+      "name": "98208_nd16cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98208_nd16cp.doc",
+      "path": "raw/vanban/93649/98208_nd16cp.doc",
+      "sha256": "9d2f989b3a40e87e751b7bee63acfeef0ff05b223bf189fef9b2e8d0e8a2f32f",
+      "bytes": 159232,
+      "content_type": "application/msword"
+    }
+  ]
+}

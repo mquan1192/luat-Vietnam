@@ -865,7 +865,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Ngoài các quy định tại Quy chế này, EVN được áp dụng các quy định về quản lý tài chính đối với doanh nghiệp nhà nước và các văn bản pháp luật khác có liên quan.",
-        "2. Căn cứ vào Quy chế này và pháp luật có liên quan, Hội đồng thành viên EVN có trách nhiệm xây dựng các quy chế tài chính nội bộ để tổ chức công tác quản lý tài chính của các công ty con và các đơn vị trực thuộc của EVN cho phù hợp./.",
+        "2. Căn cứ vào Quy chế này và pháp luật có liên quan, Hội đồng thành viên EVN có trách nhiệm xây dựng các quy chế tài chính nội bộ để tổ chức công tác quản lý tài chính của các công ty con và các đơn vị trực thuộc của EVN cho phù hợp./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -875,6 +880,12 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "1876/QĐ-BTC"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

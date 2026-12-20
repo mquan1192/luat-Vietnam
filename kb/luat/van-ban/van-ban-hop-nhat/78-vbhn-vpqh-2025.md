@@ -716,5 +716,7 @@ _78/VBHN-VPQH · Chương VI_
 
 2. Pháp lệnh Bộ đội Biên phòng số 02/1997/PL-UBTVQH9 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 78/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 20 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

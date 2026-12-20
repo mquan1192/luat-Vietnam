@@ -1,0 +1,10 @@
+[Unit]
+Description=Kéo dữ liệu văn bản mới mỗi ngày lúc 05:30 (sau workflow cap-nhat 02:30)
+
+[Timer]
+OnCalendar=*-*-* 05:30:00
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -148,10 +148,20 @@
       "so": "4",
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục (Ban hành kèm theo Nghị định số 81/2012/NĐ-CP ngày 08 tháng 10 năm 2012 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 68/2008/NĐ-CP ngày 30 tháng 5 năm 2008 và Nghị định số 109/2002/NĐ-CP ngày 27 tháng 02 năm 2002 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 195/CP ngày 31 tháng 12 năm 1994 của Chính phủ) Mẫu số 1 Một số nội dung cơ bản của tờ trình thành lập cơ sở bảo trợ xã hội Mẫu số 2 Một số nội dung cơ bản của đề án thành lập cơ sở bảo trợ xã hội Mẫu số 3 Một số nội dung cơ bản của quy chế hoạt động của cơ sở bảo trợ xã hội Mẫu số 4 Đơn đề nghị giải thể cơ sở bảo trợ xã hội ngoài công lập Mẫu số 5 Đơn đề nghị thành lập cơ sở bảo trợ xã hội ngoài công lập Mẫu số 1 MỘT SỐ NỘI DUNG CƠ BẢN CỦA TỜ TRÌNH THÀNH LẬP CƠ SỞ BẢO TRỢ XÃ HỘI Tên cơ quan, đơn vị quản lý (nếu có)… Tên đơn vị, tổ chức đề nghị thành lập cơ sở BTXH … Số:",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 81/2012/NĐ-CP ngày 08 tháng 10 năm 2012 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 68/2008/NĐ-CP ngày 30 tháng 5 năm 2008 và Nghị định số 109/2002/NĐ-CP ngày 27 tháng 02 năm 2002 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 195/CP ngày 31 tháng 12 năm 1994 của Chính phủ) Mẫu số 1 Một số nội dung cơ bản của tờ trình thành lập cơ sở bảo trợ xã hội Mẫu số 2 Một số nội dung cơ bản của đề án thành lập cơ sở bảo trợ xã hội Mẫu số 3 Một số nội dung cơ bản của quy chế hoạt động của cơ sở bảo trợ xã hội Mẫu số 4 Đơn đề nghị giải thể cơ sở bảo trợ xã hội ngoài công lập Mẫu số 5 Đơn đề nghị thành lập cơ sở bảo trợ xã hội ngoài công lập Mẫu số 1 MỘT SỐ NỘI DUNG CƠ BẢN CỦA TỜ TRÌNH THÀNH LẬP CƠ SỞ BẢO TRỢ XÃ HỘI Tên cơ quan, đơn vị quản lý (nếu có)… Tên đơn vị, tổ chức đề nghị thành lập cơ sở BTXH … Số:",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc …, ngày …… tháng …… năm 20… /TTr-…",
         "TỜ TRÌNH",
@@ -245,7 +255,8 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "68/2008/NĐ-CP"
+      "so_ky_hieu": "68/2008/NĐ-CP",
+      "id": "vanban-73258"
     },
     {
       "loai": "sua_doi",
@@ -264,7 +275,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "68/2008/NĐ-CP"
+      "so_ky_hieu": "68/2008/NĐ-CP",
+      "id": "vanban-73258"
     }
   ],
   "bi_tac_dong": [

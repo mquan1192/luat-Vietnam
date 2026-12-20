@@ -214,7 +214,12 @@
         "2. Trường hợp người nộp thuế đã kê khai thuế theo mẫu biểu quy định tại Nghị định số 126/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính phủ và Thông tư số 80/2021/TT-BTC ngày 29 tháng 9 năm 2021 của Bộ Tài chính thì tiếp tục thực hiện kê khai thuế, quyết toán thuế cho kỳ tính thuế năm 2025 theo mẫu biểu quy định tại Nghị định số 126/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính phủ quy định chi tiết một số điều của Luật Quản lý thuế và Thông tư số 80/2021/TT-BTC ngày 29 tháng 9 năm 2021 của Bộ Tài chính.",
         "Đối với các chuyến dầu thô, khí thiên nhiên xuất bán kể từ ngày 01 tháng 01 năm 2026 thì người nộp thuế kê khai theo mẫu biểu quy định tại Nghị định này.",
         "3. Trong trường hợp các văn bản dẫn chiếu tại Nghị định này được sửa đổi, bổ sung, thay thế thì thực hiện theo quy định tương ứng tại văn bản sửa đổi, bổ sung, thay thế đó.",
-        "4. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "4. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG y] Hồ Đức Phớc |"
       ]
     },
@@ -1376,6 +1381,139 @@
     "Tài chính, thuế, ngân hàng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/APA-TV"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/APA-ĐN"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/GHAN"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/GHKS"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/LNCN-DK"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/LNCN-PSC"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/LNCN-VSP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/PL-DK"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/TAIN-DK"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/TBH"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/TK-DK"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/TK-SDDPNN"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/TK-VSP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/TNDN-DK"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/TTĐB"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/APA-CT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/GHKS"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/LNCN-DK"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/LNCN-PSC"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/LNCN-VSP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/PTHU-DK"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/TK-SDDPNN"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/TTĐB"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "03/APA-MAP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "03/GHKS"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "03/PTHU-DK"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "04/APA-BC"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "04/GHKS"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "04/TK-SDDPNN"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "1/PL-DK"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "1/TBH"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "80/2021/TT-BTC"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "108/2025/QH15",

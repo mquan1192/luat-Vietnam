@@ -720,7 +720,12 @@
         "đ) Tạo điều kiện để các cơ sở khác tham gia trợ giúp phòng, chống bạo lực gia đình; cơ sở cung cấp dịch vụ trợ giúp phòng, chống bạo lực gia đình hoạt động trên địa bàn;",
         "e) Kịp thời biểu dương, khen thưởng theo thẩm quyền hoặc đề nghị cấp có thẩm quyền biểu dương, khen thưởng tập thể, cá nhân trong phòng, chống bạo lực gia đình;",
         "g) Chủ tịch Ủy ban nhân dân cấp tỉnh chịu trách nhiệm về công tác phòng, chống bạo lực gia đình tại địa phương.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -1302,7 +1307,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "08/2009/NĐ-CP"
+      "so_ky_hieu": "08/2009/NĐ-CP",
+      "id": "vanban-83305"
     }
   ],
   "tinh_trang": "con_hieu_luc"

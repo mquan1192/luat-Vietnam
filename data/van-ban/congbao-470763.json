@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-10-06",
   "ngay_hieu_luc": "2026-10-06",
-  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 94/2025/NĐ-СР ngày 29 tháng 4 năm 2025 của Chính phủ quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 94/2025/NĐ-CP ngày 29 tháng 4 năm 2025 của Chính phủ quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng",
   "nguoi_ky": "Nguyễn Văn Thắng",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -219,7 +219,12 @@
       "noi_dung": [
         "1. Hồ sơ đăng ký tham gia Cơ chế thử nghiệm đã được Ngân hàng Nhà nước có văn bản xác nhận đã nhận đầy đủ hồ sơ hợp lệ trước thời điểm Nghị định này có hiệu lực thì thời hạn thẩm định hồ sơ, trình tự xử lý tiếp tục được xử lý theo quy định của pháp luật đang có hiệu lực tại thời điểm Ngân hàng Nhà nước có văn bản xác nhận đã nhận đầy đủ hồ sơ hợp lệ.",
         "2. Việc thẩm định điều kiện đối với người đại diện theo pháp luật, Tổng giám đốc (Giám đốc) của tổ chức đăng ký tham gia Cơ chế thử nghiệm đã được Ngân hàng Nhà nước có văn bản xác nhận đã nhận đầy đủ hồ sơ hợp lệ trước thời điểm Nghị định này có hiệu lực thực hiện theo quy định tại Nghị định này.",
-        "3. Hồ sơ đăng ký tham gia Cơ chế thử nghiệm đã được Ngân hàng Nhà nước tiếp nhận mà chưa có văn bản xác nhận đầy đủ hồ sơ hợp lệ trước thời điểm Nghị định này có hiệu lực, việc xem xét tính đầy đủ, hợp lệ của hồ sơ áp dụng theo quy định về thành phần hồ sơ đăng ký tham gia Cơ chế thử nghiệm đã được cắt giảm, đơn giản hóa theo quy định tại Nghị định này.",
+        "3. Hồ sơ đăng ký tham gia Cơ chế thử nghiệm đã được Ngân hàng Nhà nước tiếp nhận mà chưa có văn bản xác nhận đầy đủ hồ sơ hợp lệ trước thời điểm Nghị định này có hiệu lực, việc xem xét tính đầy đủ, hợp lệ của hồ sơ áp dụng theo quy định về thành phần hồ sơ đăng ký tham gia Cơ chế thử nghiệm đã được cắt giảm, đơn giản hóa theo quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     },
@@ -589,8 +594,14 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "24/2026/NQ-CP",
+      "id": "congbao-469471"
+    },
+    {
       "loai": "sua_doi",
-      "so_ky_hieu": "94/2025/NĐ"
+      "so_ky_hieu": "94/2025/NĐ-CP",
+      "id": "congbao-44816"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -418,6 +418,8 @@ a) Thương nhân đã được cấp giấy phép sản xuất, kinh doanh sả
 
 b) Kể từ ngày Thông tư này có hiệu lực, thương nhân đã được cấp Giấy phép sản xuất, kinh doanh sản phẩm rượu nhưng không hoạt động trong thời gian 12 tháng liên tục./.
 
+### Phần cuối
+
 BỘ CÔNG THƯƠNG
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

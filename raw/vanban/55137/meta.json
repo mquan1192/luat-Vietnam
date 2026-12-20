@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "55137",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=55137&classid=1",
+  "fetched_at": "2026-12-20T00:10:55.768743497Z",
+  "page_sha256": "770ac70fbc8c10a48537ad9db258d2acd9085e821ac1a99924b6c3ca41c5b0ec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "02/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Công chứng"
+  },
+  "files": [
+    {
+      "name": "56956_nd2cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/56956_nd2cp.doc",
+      "path": "raw/vanban/55137/56956_nd2cp.doc",
+      "sha256": "1e58a90212fa03a2dc3e8f59a5ba814352f5b99ffc9ef8fd36504b6775de3733",
+      "bytes": 59904,
+      "content_type": "application/msword"
+    }
+  ]
+}

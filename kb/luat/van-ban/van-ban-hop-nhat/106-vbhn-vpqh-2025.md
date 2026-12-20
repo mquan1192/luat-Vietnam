@@ -1073,5 +1073,7 @@ _106/VBHN-VPQH · Chương V_
 
 Chính phủ, Viện kiểm sát nhân dân tối cao quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 106/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

@@ -121,6 +121,7 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 - **Chương VI. ĐIỀU KHOẢN THI HÀNH32**
   - Điều 76. Hướng dẫn thi hành
   - Điều 77. Hiệu lực thi hành
+- **Phụ lục. VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN**
 
 ## Toàn văn
 
@@ -1490,9 +1491,13 @@ _29/VBHN-VPQH · Chương VI_
 
 Luật này có hiệu lực thi hành từ ngày 01 tháng 4 năm 2006./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục. VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 
 Số: 29/VBHN-VPQH Hà Nội, ngày 18 tháng 12 năm 2013 CHỦ NHIỆM Nguyễn Hạnh Phúc Điểm này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 

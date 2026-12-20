@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33799",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-20-2021-qd-ttg-33799.htm",
+  "fetched_at": "2026-12-19T17:40:42.204452155Z",
+  "page_sha256": "413b6f63245bc53c9b7e15307dc31a8659011bc05cff04d64970f1a8c554dce9",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/06/2021",
+    "Ngày hiệu lực": "20/07/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "20/2021/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục và quy định việc quản lý, sử dụng vật tư, phương tiện, trang thiết bị chuyên dùng phòng, chống thiên tai"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-33798.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2021-06-12",
+  "files": [
+    {
+      "name": "2021_635 + 636_20-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgPfJIxS_DcC1IGquPTogbvgU5v6APkVv-j63wm_WJ9KQ34UY9eSgeHmtDKUrOFNGfb8gyWbREJsd8B5XetXglg~~&file_name=2021_635+%2b+636_20-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_635 + 636_20-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgPfJIxS_DcC1IGquPTogbjsxfRuxpc2-Ez0b_qcs5m4hLtep1_knUz9uRF3FvxVpCPjptS3_6ZajyntHvoD3gA~~&file_name=2021_635+%2b+636_20-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33799/2021_635---636_20-2021-QĐ-TTg.doc",
+      "sha256": "59cf1a2fa012b67ce763085dc61215d655b10661919fed970c079f7b5e3fa87e",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

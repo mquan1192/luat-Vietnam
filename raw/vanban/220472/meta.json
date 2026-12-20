@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220472",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220472&classid=1",
+  "fetched_at": "2026-12-19T16:41:13.561620049Z",
+  "page_sha256": "c17e7d963254b166afab50cb995d459704c2fb97314c59f85263bbd9e93f55ab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "60/2026/TT-BYT",
+    "Trích yếu": "Ban hành danh mục và quản lý nhà nước về các chất ma túy, tiền chất được sử dụng trong lĩnh vực thiết bị y tế"
+  },
+  "files": [
+    {
+      "name": "60-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/60-byt.signed.pdf",
+      "path": "raw/vanban/220472/60-byt.signed.pdf",
+      "sha256": "ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562",
+      "bytes": 1587609,
+      "content_type": "application/pdf"
+    }
+  ]
+}

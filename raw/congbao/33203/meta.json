@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33203",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2021-qd-ttg-33203.htm",
+  "fetched_at": "2026-12-19T17:41:35.709457219Z",
+  "page_sha256": "40c6f35e4753770de68625c570c44f31141bbbe74075d77ba5064c0dee4d7cf3",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/02/2021",
+    "Ngày hiệu lực": "01/04/2021",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "05/2021/QĐ-TTg",
+    "Trích yếu": "quy định về trình tự, thủ tục điều chỉnh cục bộ quy hoạch chung thành phố Đà Nẵng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-33202.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2021-02-20",
+  "files": [
+    {
+      "name": "2021_309 + 310_05-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPsuu0roo7Sv7V__r8ULD9UrtJfSR8qaiXt_oWFPVQC8Y6Clo_vlrtSwrx0eV3ZAkePhEiqwjZ531v9XXpJxiNA~~&file_name=2021_309+%2b+310_05-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_309 + 310_05-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPsuu0roo7Sv7V__r8ULD9b73Ek6ws9gfNmOlKTgJrZPfdBBZiEEbaUKGUKj25trQAsR1zHvoFQpTEZE8j0YCOw~~&file_name=2021_309+%2b+310_05-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33203/2021_309---310_05-2021-QĐ-TTg.doc",
+      "sha256": "f8152a2d42163a93c9cf254a671be2c6763a41359c9232660d22646e15069a19",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

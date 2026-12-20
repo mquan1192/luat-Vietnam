@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16678",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16678&classid=1",
+  "fetched_at": "2026-12-20T00:22:57.547936555Z",
+  "page_sha256": "f7ad6607133314d69ca989879067b29050da28e7c1887845361ad991082a5df1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "118/2006/NĐ-CP",
+    "Trích yếu": "Về xử lý trách nhiệm vật chất đối với cán bộ, công chức"
+  },
+  "files": [
+    {
+      "name": "17157_nd118cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/17157_nd118cp.doc",
+      "path": "raw/vanban/16678/17157_nd118cp.doc",
+      "sha256": "a30cfb994614dff3c79693c16c6c3a17f1da2fc9fb5b86dc3ddfc37d76be3c75",
+      "bytes": 82432,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -785,9 +785,19 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
-        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |",
-        "DANH MỤC",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC",
+      "noi_dung": [
         "THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG NGUY CẤP, QUÝ, HIẾM",
         "(Kèm theo Nghị định số 06/2019/NĐ-CP",
         "ngày 22 tháng 01 năm 2019 của Chính phủ)",
@@ -1866,12 +1876,50 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "66/2016/NĐ-CP",
+      "id": "congbao-20027"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "98/2011/NĐ-CP",
+      "id": "congbao-1573"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2007/TT-BNN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2006/NĐ-CP",
+      "id": "vanban-15193"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "47/2012/TT-BNNPTNT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2006/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "95/2008/QĐ-BNN"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
       "so_ky_hieu": "84/2021/NĐ-CP",
       "id": "congbao-34497"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2026/NĐ-CP",
+      "id": "congbao-468875"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

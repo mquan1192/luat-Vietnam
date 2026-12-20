@@ -366,7 +366,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ Tài nguyên và Môi trường chịu trách nhiệm hướng dẫn, tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -572,10 +577,25 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "126/2020/NĐ-CP",
+      "id": "congbao-32310"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "41/2021/NĐ-CP",
+      "id": "congbao-33561"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "41/2021/NĐ-CP",
       "id": "congbao-33561"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2024/NĐ-CP",
+      "id": "congbao-41928"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

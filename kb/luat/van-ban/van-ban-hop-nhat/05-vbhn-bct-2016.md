@@ -91,6 +91,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Doanh nghiệp, �
   - Điều 48. Báo cáo định kỳ
   - Điều 49. Xử lý vi phạm
   - Điều 50. Hiệu lực thi hành46 47 48
+- **Phụ lục. XÁC THỰC VĂN BẢN HỢP NHẤT**
 
 ## Toàn văn
 
@@ -1044,7 +1045,11 @@ Công Thương quy định cụ thể một số điều của Luật Hóa chấ
 
 Trong quá trình thực hiện, nếu có vướng mắc, tổ chức, cá nhân gửi ý kiến về Bộ Công Thương để xem xét, hướng dẫn giải quyết./.
 
+### Phần cuối
+
 ”
+
+### Phụ lục. XÁC THỰC VĂN BẢN HỢP NHẤT
 
 “Điều 12 Thông tư số 04/2016/TT-BCT ngày 06 tháng 6 năm 2016 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số Thông tư của Bộ trưởng Bộ Công Thương về thủ tục hành chính trong lĩnh vực thương mại điện tử, hóa chất, sản xuất kinh doanh rượu, nhượng quyền thương mại, hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa, năng lượng, an toàn thực phẩm và điện lực, có hiệu lực kể từ ngày 20 tháng 7 năm 2016 quy định như sau:
 

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32162",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-30-2020-qd-ttg-32162.htm",
+  "fetched_at": "2026-12-19T17:42:34.791184602Z",
+  "page_sha256": "80d8bc586451c1e959ca37de943feece398c54b1f25311307ff5654402aa5b1e",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/09/2020",
+    "Ngày hiệu lực": "01/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/2020/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế tiếp nhận, giải quyết và trả lời kiến nghị của cử tri do Quốc hội chuyển đến ban hành kèm theo Quyết định số 33/2017/QĐ-TTg ngày 25 tháng 7 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-32161.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2020-10-09",
+  "files": [
+    {
+      "name": "2020_941 + 942_30-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXsqhki0lh3cViEO9_ZHu9YHcrI0tKb_ppmM-7eyNdW0PIbgfv6slo_MYaOxANx5r99ezCxMnKXC1nkIxDP17TA~~&file_name=2020_941+%2b+942_30-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_941 + 942_30-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXsqhki0lh3cViEO9_ZHu9Sgm4wUI553AU1OffmgezkfPqNcFkZttfrTuExN_1F-FoZh7vdtP_mtfWS33wvAKSg~~&file_name=2020_941+%2b+942_30-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/32162/2020_941---942_30-2020-QĐ-TTg.doc",
+      "sha256": "1ee941b3596c683254567c3ab684b6fc42786e108be17e88e582fcbb772509f9",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

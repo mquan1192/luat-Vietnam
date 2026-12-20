@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198557",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198557&classid=1",
+  "fetched_at": "2026-12-19T18:16:20.152918724Z",
+  "page_sha256": "501ced3611f4c58ee9e01361b7d34a9dc20fb73c26fd18b7f33abb1172c23c2b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/12/2019",
+    "Ngày hiệu lực": "22/01/2020",
+    "Người ký": "Lê Chiêm",
+    "Số, ký hiệu": "182/2019/TT-BQP",
+    "Trích yếu": "Quy định việc phạm nhân gặp thân nhân; nhận, gửi thư; nhận quà và liên lạc với thân nhân bằng điện thoại"
+  },
+  "files": [
+    {
+      "name": "182-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/182-bqp.signed.pdf",
+      "path": "raw/vanban/198557/182-bqp.signed.pdf",
+      "sha256": "80c3680b222d166e8812c7529e60a1a781a68b4d65600ccc4e3677f0f37d7f6b",
+      "bytes": 621689,
+      "content_type": "application/pdf"
+    }
+  ]
+}

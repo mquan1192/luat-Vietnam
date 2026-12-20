@@ -184,7 +184,12 @@
       "so": "2",
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
-        "Nghị định này có hiệu lực thi hành kể từ ngày 10 tháng 11 năm 2012./.",
+        "Nghị định này có hiệu lực thi hành kể từ ngày 10 tháng 11 năm 2012./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -197,8 +202,16 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "136/2007/NĐ-CP"
+      "so_ky_hieu": "136/2007/NĐ-CP",
+      "id": "vanban-36315"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2015/NĐ-CP",
+      "id": "congbao-17866"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

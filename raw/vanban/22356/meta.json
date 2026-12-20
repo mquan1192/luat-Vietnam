@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "22356",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=22356&classid=1",
+  "fetched_at": "2026-12-20T00:18:02.473288982Z",
+  "page_sha256": "d7428ca8e53cdbdacd04024fa29f0b6caaa7abd4947dcfc52e6be9e63a314ca0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "60/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Yên Phong, huyện Quế Võ, huyện Tiên Du để mở rộng thành phố Bắc Ninh; thành lập phường Võ Cường thuộc thành phố Bắc Ninh, tỉnh Bắc Ninh"
+  },
+  "files": [
+    {
+      "name": "22995_nd60cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/04/22995_nd60cp.doc",
+      "path": "raw/vanban/22356/22995_nd60cp.doc",
+      "sha256": "436d3ba4fc41aaf916b07afb62fd39a2e8a133380bd04dbde0d2fa859426b168",
+      "bytes": 46592,
+      "content_type": "application/msword"
+    }
+  ]
+}

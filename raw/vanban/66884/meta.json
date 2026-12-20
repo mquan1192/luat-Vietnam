@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "66884",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=66884&classid=1",
+  "fetched_at": "2026-12-20T00:08:17.924828918Z",
+  "page_sha256": "c0da04f84ec0ce1b420c9ec502579212642328e8a640ffe4fc0f49255553769c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "63/2008/NĐ-CP",
+    "Trích yếu": "Về phí bảo vệ môi trường đối với khai thác khoáng sản"
+  },
+  "files": [
+    {
+      "name": "69045_nd63cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/69045_nd63cp.doc",
+      "path": "raw/vanban/66884/69045_nd63cp.doc",
+      "sha256": "d2bd03ff2bc2893cc21c2ff464ada63e30ca80af00336e422de9940b7c0664ca",
+      "bytes": 91648,
+      "content_type": "application/msword"
+    }
+  ]
+}

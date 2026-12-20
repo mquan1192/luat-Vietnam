@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219035",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219035&classid=1",
+  "fetched_at": "2026-12-19T18:36:19.064142943Z",
+  "page_sha256": "c45f04cc734e58d1acf4563952fab2559d1d4fcb5abc5188334207f63f848897",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/07/2026",
+    "Ngày hiệu lực": "01/08/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "09/2026/UBTVQH16",
+    "Trích yếu": "Quy định về Quy chế lập, thẩm tra, quyết định kế hoạch tài chính 05 năm quốc gia, kế hoạch đầu tư công trung hạn vốn ngân sách nhà nước, dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương và phê chuẩn quyết toán ngân sách nhà nước hằng năm"
+  },
+  "files": [
+    {
+      "name": "nq09lap_tham_tra.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/nq09lap_tham_tra.signed.pdf",
+      "path": "raw/vanban/219035/nq09lap_tham_tra.signed.pdf",
+      "sha256": "10756cb0243d694c4f0d9d1173cf761749b8b1d27e1c319d1b18f15294a54144",
+      "bytes": 24673612,
+      "content_type": "application/pdf"
+    }
+  ]
+}

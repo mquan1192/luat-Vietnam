@@ -1,0 +1,83 @@
+{
+  "source": "vanban",
+  "id": "220160",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220160&classid=1",
+  "fetched_at": "2026-12-19T16:46:35.035245822Z",
+  "page_sha256": "851732e8419b9466d461a08409799ac8e53ea3b522bf18915b063863b7a23490",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "45/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều tại Thông tư số 28/2025/TT-BYT ngày 01/7/2025 của Bộ trưởng Bộ Y tế quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc"
+  },
+  "files": [
+    {
+      "name": "45-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/45-byt.signed.pdf",
+      "path": "raw/vanban/220160/45-byt.signed.pdf",
+      "sha256": "dfb3e744c851bfa6694091d5471524b2b8d937a12e98989d3fe04dd22c1f6b92",
+      "bytes": 1210742,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phu_luc_6.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_6.signed.pdf",
+      "path": "raw/vanban/220160/phu_luc_6.signed.pdf",
+      "sha256": "731f8355cd1de81b1ccf644a07cf14680d496c2a7b1dd301a8351cad28ac7436",
+      "bytes": 907227,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phu_luc_7.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_7.signed.pdf",
+      "path": "raw/vanban/220160/phu_luc_7.signed.pdf",
+      "sha256": "52908d0cb82b91a6da389222bf993c8fcf478f67ccc051abe0d30961e6b7f619",
+      "bytes": 382170,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phu_luc_9.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_9.signed.pdf",
+      "path": "raw/vanban/220160/phu_luc_9.signed.pdf",
+      "sha256": "dad59ec20a69910b8b3cc88317e9e3fdf8ba5286e477591a67ca385839c2a002",
+      "bytes": 321544,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phu_luc_10.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_10.signed.pdf",
+      "path": "raw/vanban/220160/phu_luc_10.signed.pdf",
+      "sha256": "eed0de3cb3b498b87207170a8100abebce6d4737d4d7a0422659e840d701159f",
+      "bytes": 947857,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phu_luc_11.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_11.signed.pdf",
+      "path": "raw/vanban/220160/phu_luc_11.signed.pdf",
+      "sha256": "c8b2e169afc93181320774e2e28347a82fcc4e7a52eae009cde1dfd0c2959d1b",
+      "bytes": 475999,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phu_luc_12.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_12.signed.pdf",
+      "path": "raw/vanban/220160/phu_luc_12.signed.pdf",
+      "sha256": "d39de0b5fe2999afda96c8986c0ddaa4bfbe94b12750f94bda8bdff205c35e53",
+      "bytes": 1258815,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phu_luc_13.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_13.pdf",
+      "path": "raw/vanban/220160/phu_luc_13.pdf",
+      "sha256": "73d1d52247e2ccd207908c75d77622a5a9a965448d1f3901197fe7f148f86d0f",
+      "bytes": 386942,
+      "content_type": "application/pdf"
+    }
+  ]
+}

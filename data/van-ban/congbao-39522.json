@@ -509,7 +509,12 @@
         "Trường hợp doanh nghiệp nhập khẩu bộ linh kiện CKD và bộ linh kiện không đồng bộ của ô tô để sản xuất, lắp ráp, bao gồm cả doanh nghiệp nhập khẩu ủy quyền, nhập khẩu ủy thác có hợp đồng ủy thác, doanh nghiệp nhập khẩu kinh doanh có hợp đồng mua bán với doanh nghiệp sản xuất lắp ráp ô tô trong giai đoạn từ ngày 01 tháng 10 năm 2022 đến ngày Nghị định này có hiệu lực thi hành lựa chọn cách tính thuế theo từng linh kiện, phụ tùng ô tô hoặc nhóm 98.21 thì phải đáp ứng các điều kiện quy định tại Nghị định số 57/2020/NĐ-CP ngày 25 tháng 5 năm 2020 của Chính phủ, riêng điều kiện về mức độ rời rạc tối thiểu của linh kiện ô tô không phải áp dụng.",
         "4. Thuế suất thuế nhập khẩu ưu đãi đối với linh kiện ô tô nhập khẩu thuộc nhóm 98.49 quy định tại Điều 8 Nghị định này được áp dụng đến ngày 31 tháng 12 năm 2027. Các doanh nghiệp đã đăng ký tham gia Chương trình ưu đãi thuế trước ngày Nghị định này có hiệu lực thi hành phải thực hiện đăng ký lại với cơ quan hải quan theo quy định tại Nghị định này.",
         "Trường hợp sau khi đã đăng ký tham gia Chương trình ưu đãi thuế mà thay đổi, bổ sung nhóm xe, mẫu xe, số lượng mẫu xe đã đăng ký tham gia Chương trình ưu đãi thuế, doanh nghiệp phải thực hiện đăng ký lại với cơ quan hải quan.",
-        "5. Thuế suất thuế nhập khẩu ưu đãi đối với nguyên liệu, vật tư, linh kiện để sản xuất, gia công (lắp ráp) các sản phẩm công nghiệp hỗ trợ ưu tiên phát triển cho ngành sản xuất, lắp ráp ô tô quy định tại Điều 9 Nghị định này được áp dụng đến ngày 31 tháng 12 năm 2024. Doanh nghiệp đã đăng ký tham gia Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô quy định trước thời điểm Nghị định này có hiệu lực thi hành không phải đăng ký lại Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô và được hưởng ưu đãi theo quy định tại Nghị định này./.",
+        "5. Thuế suất thuế nhập khẩu ưu đãi đối với nguyên liệu, vật tư, linh kiện để sản xuất, gia công (lắp ráp) các sản phẩm công nghiệp hỗ trợ ưu tiên phát triển cho ngành sản xuất, lắp ráp ô tô quy định tại Điều 9 Nghị định này được áp dụng đến ngày 31 tháng 12 năm 2024. Doanh nghiệp đã đăng ký tham gia Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô quy định trước thời điểm Nghị định này có hiệu lực thi hành không phải đăng ký lại Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô và được hưởng ưu đãi theo quy định tại Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái |"
       ]
     },
@@ -23890,6 +23895,33 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2021/NĐ-CP",
+      "id": "congbao-34821"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "122/2016/NĐ-CP",
+      "id": "congbao-20790"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "125/2017/NĐ-CP",
+      "id": "congbao-25131"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2022/NĐ-CP",
+      "id": "congbao-37686"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "57/2020/NĐ-CP",
+      "id": "congbao-31434"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
@@ -23910,11 +23942,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "201/2026/NĐ-CP",
       "id": "congbao-469729"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "201/2026/NĐ-CР",
-      "id": "vanban-218369"
     },
     {
       "loai": "sua_doi",

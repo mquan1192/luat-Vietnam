@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25978",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2018-qd-ttg-25978.htm",
+  "fetched_at": "2026-12-19T17:50:37.655716930Z",
+  "page_sha256": "c634d75a9410809a9198419ad5c92c4c042998330d1a89a9d1828f0ea88a643b",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/02/2018",
+    "Ngày hiệu lực": "10/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "07/2018/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục bí mật nhà nước độ Tối mật của Học viện Chính trị quốc gia Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-25975.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2018-03-06",
+  "files": [
+    {
+      "name": "2018_423 + 424_07-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4i35VdPof9hsXy8epOCLSbdrLkSMpeqPNBor_na0mFANvGDy2QsO8fIvWyxMeiovxeCvArVo1vhQ52Zi6fp0XA~~&file_name=2018_423+%2b+424_07-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_423 + 424_07-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4i35VdPof9hsXy8epOCLSZF4O-pDK0451UBvVnf65QQ7uLZRUEeNsp_7IEg-uwix3J8zbfWHuM_q2IKmuWwyYA~~&file_name=2018_423+%2b+424_07-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/25978/2018_423---424_07-2018-QĐ-TTg.doc",
+      "sha256": "d20bf05c66f1ae916237f8954f8bb39909f1d1780a26bbf0531ae7ab97a0291b",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

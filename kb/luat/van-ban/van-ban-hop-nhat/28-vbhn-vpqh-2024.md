@@ -2027,5 +2027,7 @@ _28/VBHN-VPQH · Chương X_
 
 13. Tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, công ty quản lý tài sản của các tổ chức tín dụng, công ty quản lý tài sản của các tổ chức tín dụng Việt Nam thành lập và hoạt động theo quy định của pháp luật về các tổ chức tín dụng đã nộp hồ sơ chuyển nhượng toàn bộ hoặc một phần dự án bất động sản là tài sản bảo đảm và được cơ quan có thẩm quyền tiếp nhận trước ngày Luật này có hiệu lực thi hành thì tiếp tục thực hiện theo quy định của Luật số 66/2014/QH13 và các văn bản quy định chi tiết, hướng dẫn thi hành./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 28/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

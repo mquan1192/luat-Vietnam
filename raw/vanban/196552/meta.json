@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "196552",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196552&classid=1",
+  "fetched_at": "2026-12-19T18:18:23.387743042Z",
+  "page_sha256": "a65194c74369eac51c0227f91488bb27cb1b6bba3754ff4e53e8b92d35905b41",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/01/2019",
+    "Ngày hiệu lực": "01/04/2019",
+    "Người ký": "Nguyễn Ngọc Đông",
+    "Số, ký hiệu": "06/2019/TT-BGTVT",
+    "Trích yếu": "Quy định tiêu chí giám sát, nghiệm thu kết quả bảo trì tài sản kết cấu hạ tầng đường sắt quốc gia theo chất lượng thực hiện và chế độ, quy trình bảo trì tài sản kết cấu hạ tầng đường sắt quốc gia"
+  },
+  "files": [
+    {
+      "name": "06-bgtvt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/03/06-bgtvt.pdf",
+      "path": "raw/vanban/196552/06-bgtvt.pdf",
+      "sha256": "b9b8de84016241e9506b0f3d43e23dc678e9bf10591796f9b9d1dceff908415e",
+      "bytes": 2213021,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -801,7 +801,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Thống đốc Ng©n hàng Nhà nước chịu tr¸ch nhiệm hướng dẫn thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. ChÝnh phñ",
         "THỦ TƯỚNG",
         "N¬i nhËn:",
@@ -838,6 +843,13 @@
     {
       "loai": "thay_the",
       "so_ky_hieu": "189/HĐBT"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "57/2012/NĐ-CP",
+      "id": "congbao-1840"
     }
   ]
 }

@@ -1,0 +1,155 @@
+{
+  "source": "vanban",
+  "id": "220508",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220508&classid=1",
+  "fetched_at": "2026-12-19T16:41:01.286976234Z",
+  "page_sha256": "d403856e8d4b5b27a9249f54b2bb09881e176e086b103a482af1a9ce736cdc71",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Võ Văn Hưng",
+    "Số, ký hiệu": "73/2026/TT-BNNMT",
+    "Trích yếu": "Quy định Kiến trúc dữ liệu, Khung quản trị, quản lý dữ liệu và Từ điển dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "73-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/73-bnnmt.signed.pdf",
+      "path": "raw/vanban/220508/73-bnnmt.signed.pdf",
+      "sha256": "fdefbb1428b6363462b6cfccc36bc146a8bd2906fa7ba3ac9279e9aca4f50c37",
+      "bytes": 1635674,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc01_kththoanthien_261130165156_03122026105514_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc01_kththoanthien_261130165156_03122026105514_signed.pdf",
+      "path": "raw/vanban/220508/phuluc01_kththoanthien_261130165156_03122026105514_signed.pdf",
+      "sha256": "813333f5f5161f6bc2004e22d6811fb16e2b1316a4129c66ca501a9b4d758370",
+      "bytes": 1030701,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc02_kththoanthien_261130165220_03122026105522_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc02_kththoanthien_261130165220_03122026105522_signed.pdf",
+      "path": "raw/vanban/220508/phuluc02_kththoanthien_261130165220_03122026105522_signed.pdf",
+      "sha256": "4ca0184de36d10877649a78d56f1febadf3c5ce0ec06aeaf6c1e486e328d4c2f",
+      "bytes": 1968573,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc03_kththoanthien_261130165245_03122026105528_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc03_kththoanthien_261130165245_03122026105528_signed.pdf",
+      "path": "raw/vanban/220508/phuluc03_kththoanthien_261130165245_03122026105528_signed.pdf",
+      "sha256": "71e9fad8acb91b915550d0aa269b3c1c207257d3368e27b279a1cdafa5eb7913",
+      "bytes": 1144335,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc04_kththoanthien_261130165305_03122026105535_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc04_kththoanthien_261130165305_03122026105535_signed.pdf",
+      "path": "raw/vanban/220508/phuluc04_kththoanthien_261130165305_03122026105535_signed.pdf",
+      "sha256": "89dfb6fa02e6e63c4306d73214f2e9fe14e8defefc9fb5004e2c743bc7a93243",
+      "bytes": 1219256,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc05_kththoanthien_261130165342_03122026105543_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc05_kththoanthien_261130165342_03122026105543_signed.pdf",
+      "path": "raw/vanban/220508/phuluc05_kththoanthien_261130165342_03122026105543_signed.pdf",
+      "sha256": "adb647fa7f561d7fcb4bf6e442d4e3751a378180f4a30a245316befe3fb346ba",
+      "bytes": 2333968,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc06_kththoanthien_261130165432_03122026105554_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc06_kththoanthien_261130165432_03122026105554_signed.pdf",
+      "path": "raw/vanban/220508/phuluc06_kththoanthien_261130165432_03122026105554_signed.pdf",
+      "sha256": "4073b54abe8633ce62be638b2a183ec47080887efbc3c01296ed0a4d9d2491f7",
+      "bytes": 3516266,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc07_kththoanthien_261130165504_03122026105601_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc07_kththoanthien_261130165504_03122026105601_signed.pdf",
+      "path": "raw/vanban/220508/phuluc07_kththoanthien_261130165504_03122026105601_signed.pdf",
+      "sha256": "cb8593158ca8ea5efe695bdf7c3b8bb8d55965cf5540252113d623cf3075a335",
+      "bytes": 1725936,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc08_kththoanthien_261130165526_03122026105609_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc08_kththoanthien_261130165526_03122026105609_signed.pdf",
+      "path": "raw/vanban/220508/phuluc08_kththoanthien_261130165526_03122026105609_signed.pdf",
+      "sha256": "23c7c81191efab76a778dccb084109537df7b125b2939890b96b91482e100d34",
+      "bytes": 1503681,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc09_kththoanthien_261130165552_03122026105616_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc09_kththoanthien_261130165552_03122026105616_signed.pdf",
+      "path": "raw/vanban/220508/phuluc09_kththoanthien_261130165552_03122026105616_signed.pdf",
+      "sha256": "1b966c39c58c9627af258270213ae8c2862b01e1ae9b4f4465ea36a8d188e3bd",
+      "bytes": 1554282,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc10_kththoanthien_261130165612_03122026105623_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc10_kththoanthien_261130165612_03122026105623_signed.pdf",
+      "path": "raw/vanban/220508/phuluc10_kththoanthien_261130165612_03122026105623_signed.pdf",
+      "sha256": "fecc4f70f4dbdc65dfaaee2d833c9a86bb7c37de60b344094c1c714441bff61f",
+      "bytes": 1190261,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc11_kththoanthien_261130165644_03122026105631_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc11_kththoanthien_261130165644_03122026105631_signed.pdf",
+      "path": "raw/vanban/220508/phuluc11_kththoanthien_261130165644_03122026105631_signed.pdf",
+      "sha256": "8ab90752e4fe92a393f11a547ebcd43632129b4270946f9951dcee84c04f5842",
+      "bytes": 1208116,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc12_kththoanthien_261130165702_03122026105640_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc12_kththoanthien_261130165702_03122026105640_signed.pdf",
+      "path": "raw/vanban/220508/phuluc12_kththoanthien_261130165702_03122026105640_signed.pdf",
+      "sha256": "e2251ec548b6715fbc44c370c78d0bf4c41d0d8edce749c68c38697a66e59091",
+      "bytes": 950871,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc13_kththoanthien_261130165722_03122026105646_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc13_kththoanthien_261130165722_03122026105646_signed.pdf",
+      "path": "raw/vanban/220508/phuluc13_kththoanthien_261130165722_03122026105646_signed.pdf",
+      "sha256": "652fbbbabcf9f864827358f8b865c8ea4ac6bc4c1b97409ea4f8d23d1dc5fe68",
+      "bytes": 972627,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc14_kththoanthien_261130165747_03122026105653_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc14_kththoanthien_261130165747_03122026105653_signed.pdf",
+      "path": "raw/vanban/220508/phuluc14_kththoanthien_261130165747_03122026105653_signed.pdf",
+      "sha256": "130b3e9240c08cd6bad09eb9a5c8b6ef90916fb68cf3870b6ffef6bcca566228",
+      "bytes": 1503344,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc15_kththoanthien_261130170020_03122026105704_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc15_kththoanthien_261130170020_03122026105704_signed.pdf",
+      "path": "raw/vanban/220508/phuluc15_kththoanthien_261130170020_03122026105704_signed.pdf",
+      "sha256": "8c6bbcd18f469d19d2de8816df4c4c493179f62d6291c586a9a91f18aae53a6d",
+      "bytes": 5580901,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluc16_kththoanthien_261130170042_03122026105720_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluc16_kththoanthien_261130170042_03122026105720_signed.pdf",
+      "path": "raw/vanban/220508/phuluc16_kththoanthien_261130170042_03122026105720_signed.pdf",
+      "sha256": "4eed1c8c5b96ed655b7584e47b43863815ce340e4f3a355b596d0c4e81d46a41",
+      "bytes": 1286108,
+      "content_type": "application/pdf"
+    }
+  ]
+}

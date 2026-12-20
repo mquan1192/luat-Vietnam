@@ -1062,7 +1062,12 @@
       "tieu_de": "Trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định",
       "vi_tri": "Chương VIII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Hội đồng nhân dân cấp tỉnh, Chủ tịch và Giám đốc Quỹ bảo lãnh tín dụng, các tổ chức và cá nhân chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Hội đồng nhân dân cấp tỉnh, Chủ tịch và Giám đốc Quỹ bảo lãnh tín dụng, các tổ chức và cá nhân chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -1071,6 +1076,12 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2013/QĐ-TT"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

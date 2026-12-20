@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "94695",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=94695&classid=1",
+  "fetched_at": "2026-12-19T23:58:08.194519675Z",
+  "page_sha256": "832caf2a7fb9b95d54a2b4916c99f2659f5bac231d139651b3c2edb73281dc6f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/05/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "52/2010/NĐ-CP",
+    "Trích yếu": "Về nhập khẩu tàu cá"
+  },
+  "files": [
+    {
+      "name": "100519_nd52cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/05/100519_nd52cp.doc",
+      "path": "raw/vanban/94695/100519_nd52cp.doc",
+      "sha256": "1221056640b71b3082e2024a3d72bce153816dee2e4eecc3a903f3c8c98f47d4",
+      "bytes": 179712,
+      "content_type": "application/msword"
+    }
+  ]
+}

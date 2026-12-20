@@ -2426,6 +2426,8 @@ _03/VBHN-VPQH · Chương XIV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành các điều 9, 19, 27, 30, 31, 32, 42, 43, 49, 60, 62, 72, 76, 89, 90, 91, 99, 104, 105, 111 của Luật này và các nội dung cần thiết khác theo yêu cầu quản lý thuế để thi hành Luật này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

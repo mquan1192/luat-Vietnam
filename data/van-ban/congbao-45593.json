@@ -1387,7 +1387,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương XII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Thành Long |"
       ]
     },
@@ -1934,9 +1939,34 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "146/2018/NĐ-CP",
+      "id": "congbao-27525"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "24/2024/NĐ-CP",
+      "id": "congbao-41437"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "74/2025/NĐ-CP",
+      "id": "congbao-44712"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "25/2008/QH12",
       "id": "vanban-81142"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2025/NĐ-CP",
+      "id": "congbao-43802"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "75/2023/NĐ-CP",
+      "id": "congbao-40269"
     }
   ],
   "tinh_trang": "con_hieu_luc"

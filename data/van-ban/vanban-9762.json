@@ -82,7 +82,12 @@
       "so": "6",
       "noi_dung": [
         "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
-        "Bộ trưởng Bộ Khoa học, Công nghệ và Môi trường tổ chức và hướng dẫn thực hiện Nghị định này./.",
+        "Bộ trưởng Bộ Khoa học, Công nghệ và Môi trường tổ chức và hướng dẫn thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -326,5 +331,19 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "186/CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "134/2007/NĐ-CP",
+      "id": "vanban-35816"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

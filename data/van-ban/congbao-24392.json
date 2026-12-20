@@ -1184,7 +1184,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn có trách nhiệm theo dõi, hướng dẫn và tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -1210,6 +1215,11 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "04/2020/NĐ-CP",
+      "id": "congbao-30381"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "14/2021/NĐ-CP",
       "id": "congbao-33377"
     },
@@ -1217,7 +1227,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "04/2020/NĐ-CP",
       "id": "congbao-30381"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "204/2026/NĐ-CP",
+      "id": "congbao-469748"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

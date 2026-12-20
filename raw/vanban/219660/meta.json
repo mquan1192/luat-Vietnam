@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "219660",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219660&classid=1",
+  "fetched_at": "2026-12-19T16:49:37.888769765Z",
+  "page_sha256": "b66878cab5b567c0658cdbc64543f68134cc9f72f698b62159b326663269c46f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/09/2026",
+    "Ngày hiệu lực": "15/11/2026",
+    "Người ký": "Vũ Chiến Thắng",
+    "Số, ký hiệu": "22/2026/TT-BNV",
+    "Trích yếu": "Quy định chế độ báo cáo công tác ngành Nội vụ"
+  },
+  "files": [
+    {
+      "name": "22-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/22-bnv.signed.pdf",
+      "path": "raw/vanban/219660/22-bnv.signed.pdf",
+      "sha256": "c18788c6f9a836d421f787efacb416ed9d72f53e149e67f81d4f9288e3d6569b",
+      "bytes": 598440,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "22-bnv-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/22-bnv-kem.pdf",
+      "path": "raw/vanban/219660/22-bnv-kem.pdf",
+      "sha256": "bd301d19b3760a211662bc4e658e2a33fe23a53a9a65856a257c11c1e31fb758",
+      "bytes": 3181827,
+      "content_type": "application/pdf"
+    }
+  ]
+}

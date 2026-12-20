@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11927",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-36-2014-qd-ttg-11927.htm",
+  "fetched_at": "2026-12-19T18:01:25.880956773Z",
+  "page_sha256": "a8543bfd0a4ffce5960563b93c296e6ac87a14c708435e8f951ed7f900018b75",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/07/2014",
+    "Ngày hiệu lực": "01/09/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "36/2014/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Quản lý Làng Văn hóa - Du lịch các dân tộc Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-11925.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2014-07-30",
+  "files": [
+    {
+      "name": "2014_721 + 722-36_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbGa2RF1niWJ5hNTmH-_7kUJghNS4VCo9SYqLUzHb1KzYEGwnxU_rrOYog1JROshr&file_name=2014_721+%2b+722-36_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11927/2014_721---722-36_2014_QĐ-TTg.pdf",
+      "sha256": "296282751ec33d951f0e0d641f5d3da7d7185ed50686205fe4941ae381782da9",
+      "bytes": 354902,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

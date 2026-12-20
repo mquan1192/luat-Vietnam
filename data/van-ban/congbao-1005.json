@@ -558,7 +558,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm tổ chức thực hiện Nghị định này./.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm tổ chức thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -575,13 +580,18 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "24/2018/NĐ-CP",
+      "id": "congbao-26043"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "64/2014/NĐ-CP",
       "id": "congbao-11451"
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "24/2018/NĐ-CP",
-      "id": "congbao-26043"
+      "so_ky_hieu": "124/2020/NĐ-CP",
+      "id": "congbao-32304"
     }
   ],
   "tinh_trang": "het_hieu_luc"

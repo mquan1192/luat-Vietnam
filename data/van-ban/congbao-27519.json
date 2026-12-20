@@ -95,7 +95,12 @@
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày ký.",
         "Quy định tại Điều 2 của Nghị quyết số 473a/2012/NQ-UBTVQH13 ngày 28 tháng 3 năm 2012 của Ủy ban Thường vụ Quốc hội về tổng biên chế và số lượng Thẩm phán của Tòa án nhân dân, Tòa án quân sự các cấp hết hiệu lực kể từ ngày Nghị quyết này có hiệu lực.",
-        "2. Chánh án Tòa án nhân dân tối cao, Bộ trưởng Bộ Quốc phòng trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị quyết này./.",
+        "2. Chánh án Tòa án nhân dân tối cao, Bộ trưởng Bộ Quốc phòng trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |"
       ]
     }
@@ -111,5 +116,12 @@
       "so_ky_hieu": "2012/NQ-UBTVQH13"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2025/UBTVQH15",
+      "id": "congbao-44131"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

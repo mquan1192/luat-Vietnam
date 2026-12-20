@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "218839",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218839&classid=1",
+  "fetched_at": "2026-12-19T18:37:58.570522503Z",
+  "page_sha256": "6ef5daccc2731bfd1aa085cc6101df453b3a54a1c35b68e44bc923f1cd2d2281",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "90/2026/TT-BTC",
+    "Trích yếu": "Quy định về đăng ký thuế"
+  },
+  "files": [
+    {
+      "name": "90-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/90-btc.signed.pdf",
+      "path": "raw/vanban/218839/90-btc.signed.pdf",
+      "sha256": "cf5949e7c8bc9129923f29f999686dcccbabd94dc31cbf5f490bd905a0e9194c",
+      "bytes": 4464179,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "90-btc.rar",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/90-btc.rar",
+      "path": "raw/vanban/218839/90-btc.rar",
+      "sha256": "0251e8a451f42d7a176d869eb6f0d4795d4530fbf68831f4f07f6a06fcdf7765",
+      "bytes": 6388257,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

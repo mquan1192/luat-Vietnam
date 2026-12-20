@@ -334,7 +334,19 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/2003/QH11",
+      "id": "vanban-93624"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "124/2008/NĐ-CP",
+      "id": "vanban-81476"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "218/2013/NĐ-CP",

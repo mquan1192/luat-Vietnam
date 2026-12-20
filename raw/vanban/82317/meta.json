@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "82317",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=82317&classid=1",
+  "fetched_at": "2026-12-20T00:04:28.378963273Z",
+  "page_sha256": "deabea894fa2b2de883e6754f6ca4dbfa3fb87acac6a2f4b3e7d3cb1f05d5246",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "03/2009/NĐ-CP",
+    "Trích yếu": "Về công tác bảo đảm chuyến bay chuyên cơ"
+  },
+  "files": [
+    {
+      "name": "84976_nd3cp.tif",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/01/84976_nd3cp.tif",
+      "path": "raw/vanban/82317/84976_nd3cp.tif",
+      "sha256": "f69d4f184e0af846c38f88c31b10099835c35c89b20eeb576cf214670c200c33",
+      "bytes": 7721758,
+      "content_type": "image/tiff"
+    }
+  ]
+}

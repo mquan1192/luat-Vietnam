@@ -559,10 +559,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I MẪU VĂN BẢN ĐỀ NGHỊ THÀNH LẬP, CHO PHÉP THÀNH LẬP CƠ SỞ GIÁO DỤC NGHỀ NGHIỆP (Kèm theo Nghị định số 143/2016/NĐ-CP ngày 14 tháng 10 năm 2016 của Chính phủ)",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "MẪU VĂN BẢN ĐỀ NGHỊ THÀNH LẬP, CHO PHÉP THÀNH LẬP CƠ SỞ GIÁO DỤC NGHỀ NGHIỆP (Kèm theo Nghị định số 143/2016/NĐ-CP ngày 14 tháng 10 năm 2016 của Chính phủ)",
+      "noi_dung": [
         "................(1).............",
         "...................(2).................",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
@@ -632,8 +643,14 @@
         "(10), (13): Trường cao đẳng (nếu dự kiến tổ chức đào tạo trình độ trung cấp), trường trung cấp điền thông tin và nội dung này;",
         "(11), (14): Trường cao đẳng, trường trung cấp (nếu dự kiến tổ chức đào tạo trình độ sơ cấp), trung tâm giáo dục nghề nghiệp điền thông tin vào nội dung này;",
         "(15): Người có thẩm quyền thành lập, cho phép thành lập cơ sở giáo dục nghề nghiệp;",
-        "(16): Chức danh người đứng đầu cơ quan, đơn vị, tổ chức đề nghị thành lập, cho phép thành lập cơ sở giáo dục nghề nghiệp. Đối với cá nhân không phải đóng dấu.",
-        "Phụ lục II MẪU ĐỀ ÁN THÀNH LẬP CƠ SỞ GIÁO DỤC NGHỀ NGHIỆP (Kèm theo Nghị định số 143/2016/NĐ-CP ngày 14 tháng 10 năm 2016 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày..... tháng..... năm 20....",
+        "(16): Chức danh người đứng đầu cơ quan, đơn vị, tổ chức đề nghị thành lập, cho phép thành lập cơ sở giáo dục nghề nghiệp. Đối với cá nhân không phải đóng dấu."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "MẪU ĐỀ ÁN THÀNH LẬP CƠ SỞ GIÁO DỤC NGHỀ NGHIỆP (Kèm theo Nghị định số 143/2016/NĐ-CP ngày 14 tháng 10 năm 2016 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày..... tháng..... năm 20....",
+      "noi_dung": [
         "ĐỀ ÁN THÀNH LẬP......... (1) ........."
       ]
     },
@@ -1165,6 +1182,10 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/2015/TT-BGDĐT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "08/2011/TT-BGDĐT"
     },
     {
@@ -1173,8 +1194,36 @@
     },
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "54/2011/TT-BGDĐT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "57/2015/TT-BLĐTBXH"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2011/TT-BLĐTBXH"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "25/2015/TT-BLĐTBXH"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2011/TT-BLĐTBXH"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "360/2026/NĐ-CP",
+      "id": "congbao-470507"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "361/2026/NĐ-CP",
+      "id": "congbao-470508"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

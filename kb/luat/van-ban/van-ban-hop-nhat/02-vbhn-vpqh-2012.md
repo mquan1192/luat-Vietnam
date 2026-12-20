@@ -1206,6 +1206,8 @@ _02/VBHN-VPQH · Chương VII_
 
 Luật này thay thế Luật Tổ chức Quốc hội ngày 15 tháng 4 năm 1992./.
 
+### Phần cuối
+
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Hà Nội, ngày 07 tháng 8 năm 2012 CHỦ NHIỆM Nguyễn Hạnh Phúc

@@ -416,10 +416,20 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Thông tư này có hiệu lực thi hành kể từ ngày 10/8/2011.",
-        "2. Các mẫu chứng từ ban hành kèm theo Thông tư này, bao gồm: Mẫu Bảng kê nộp thuế (Mẫu số 01/BKNT), Giấy nộp tiền vào NSNN (Mẫu số C1-02/NS), Giấy nộp tiền vào NSNN bằng ngoại tệ (Mẫu số C1-03/NS), Bảng kê giấy nộp tiền vào NSNN (Mẫu số C1-06/NS), Bảng kê chứng từ nộp NSNN (Mẫu số 04/BK-CTNNS), Bảng kê biên lai thu (Mẫu số 02/BK- BLT) thay thế các mẫu tương ứng tại Thông tư số 128/2008/TT-BTC ngày 24/12/2008 của Bộ Tài chính hướng dẫn thu và quản lý các khoản thu NSNN qua KBNN./.",
+        "2. Các mẫu chứng từ ban hành kèm theo Thông tư này, bao gồm: Mẫu Bảng kê nộp thuế (Mẫu số 01/BKNT), Giấy nộp tiền vào NSNN (Mẫu số C1-02/NS), Giấy nộp tiền vào NSNN bằng ngoại tệ (Mẫu số C1-03/NS), Bảng kê giấy nộp tiền vào NSNN (Mẫu số C1-06/NS), Bảng kê chứng từ nộp NSNN (Mẫu số 04/BK-CTNNS), Bảng kê biên lai thu (Mẫu số 02/BK- BLT) thay thế các mẫu tương ứng tại Thông tư số 128/2008/TT-BTC ngày 24/12/2008 của Bộ Tài chính hướng dẫn thu và quản lý các khoản thu NSNN qua KBNN./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "KT. BỘ TRƯỞNG THỨ TRƯỞNG",
-        "Phạm Sỹ Danh",
-        "BẢNG KÊ NỘP THUẾ",
+        "Phạm Sỹ Danh"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "BẢNG KÊ NỘP THUẾ",
+      "noi_dung": [
         "Mẫu số: 01/BKNT Theo TT số …./TT-BTC ngày …/…/.. của BTC Người nộp thuế: ............................................................................. Mã số thuế:...................",
         "Địa chỉ:............................................... Huyện ............................ Tỉnh, TP............................",
         "Người nộp thay:.............................................. Mã số thuế của người nộp thay.....................",

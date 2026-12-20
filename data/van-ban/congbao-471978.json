@@ -72,8 +72,18 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này.",
-        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "| CHÍNH PHỦ ________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ______________________________________ |",
         "Chương trình hành đỘng cỦa Chính phỦ",
         "Thực hiện Nghị quyết số 81/2023/QH15 ngày 09 tháng 01 năm 2023",
@@ -285,6 +295,11 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "81/2023/QH15",
+      "id": "congbao-38739"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "252/2025/QH15",
       "id": "vanban-216616"
@@ -293,6 +308,10 @@
       "loai": "sua_doi",
       "so_ky_hieu": "81/2023/QH15",
       "id": "congbao-38739"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/NQ-CP"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91275",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91275&classid=1",
+  "fetched_at": "2026-12-20T00:04:46.077983435Z",
+  "page_sha256": "6d56958a053547ab854fc782cf8972263c12e5332442bbbc6d0944727a697a27",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "33/2008/NQ-CP",
+    "Trích yếu": "Về thực hiện thí điểm một số thủ tục hành chính trong đầu tư xây dựng đối với dự án khu đô thị mới, dự án khu nhà ở, dự án hạ tầng kỹ thuật khu công nghiệp"
+  },
+  "files": [
+    {
+      "name": "94810_nq33cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94810_nq33cp.doc",
+      "path": "raw/vanban/91275/94810_nq33cp.doc",
+      "sha256": "ab22643bdc432488ffb9cf9a1eddd63353380b3730c03518263fa3d914c42b41",
+      "bytes": 72192,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -572,7 +572,12 @@
       "noi_dung": [
         "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
         "2. Trường hợp Ủy ban nhân dân cấp tỉnh quy định trách nhiệm của các cơ quan, người có thẩm quyền khi tổ chức thực hiện theo quy định của Nghị định này mà khác với quy định về trách nhiệm tại Nghị định số 151/2025/NĐ-CP và Nghị định số 226/2025/NĐ-CP thì thực hiện theo quy định của Ủy ban nhân dân cấp tỉnh.",
-        "3. Trường hợp Nghị định này và Nghị định khác có quy định khác nhau về cùng một vấn đề thì thực hiện theo quy định của Nghị định này./.",
+        "3. Trường hợp Nghị định này và Nghị định khác có quy định khác nhau về cùng một vấn đề thì thực hiện theo quy định của Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -669,6 +674,26 @@
     "Đất đai, xây dựng, giao thông"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "101/2024/NĐ-CP",
+      "id": "congbao-42434"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "102/2024/NĐ-CP",
+      "id": "congbao-42485"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "151/2025/NĐ-CP",
+      "id": "congbao-45191"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "71/2024/NĐ-CP",
+      "id": "congbao-42155"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "254/2025/QH15"

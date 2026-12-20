@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "65899",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=65899&classid=1",
+  "fetched_at": "2026-12-20T00:08:23.870360514Z",
+  "page_sha256": "f8787a99f33f11bd5a15840b036f8521e6787d1379e5d3fcf4451eaa1c53005e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "60/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ủy ban Dân tộc"
+  },
+  "files": [
+    {
+      "name": "68038_nd60cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/68038_nd60cp.doc",
+      "path": "raw/vanban/65899/68038_nd60cp.doc",
+      "sha256": "77290327a8178dafc3ea0d900098d89cf662759b04163376d820fc6883c23243",
+      "bytes": 84480,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214413",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214413&classid=1",
+  "fetched_at": "2026-12-19T18:03:00.974441252Z",
+  "page_sha256": "7498c94922e37fa4eca466ec7d664f41cad4e79c36e15af51c1c65ce06c7f014",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/07/2025",
+    "Ngày hiệu lực": "03/07/2025",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "65/2025/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Thông tư của Bộ trưởng Bộ Quốc phòng về tính tuổi quân; cấp, quản lý, sử dụng Giấy chứng minh, Thẻ; tuyển chọn, tuyển dụng quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng; phong, thăng, giáng cấp bậc, bổ nhiệm, giáng chức, cách chức và thực hiện xuất ngũ đối với hạ sĩ quan, binh sĩ; hình thức, nội dung, thời gian sinh hoạt của quân nhân dự bị"
+  },
+  "files": [
+    {
+      "name": "65-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/65-bqp.pdf",
+      "path": "raw/vanban/214413/65-bqp.pdf",
+      "sha256": "57fd03e6462d9ceab37153da0e970e5e9b5141e6f1e261c8cd67ba1a18b71860",
+      "bytes": 10750562,
+      "content_type": "application/pdf"
+    }
+  ]
+}

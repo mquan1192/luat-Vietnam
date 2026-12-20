@@ -1495,6 +1495,8 @@ _25/VBHN-VPQH · Chương VI_
 
 2. Căn cứ những nguyên tắc cơ bản của Luật này, Chính phủ quy định cụ thể nội dung công tác kế toán đối với văn phòng đại diện của doanh nghiệp nước ngoài hoạt động tại Việt Nam, hộ kinh doanh và tổ hợp tác./.
 
+### Phần cuối
+
 __________________________________________________________________
 
 | VĂN PHÒNG QUỐC HỘI Số: 25/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |

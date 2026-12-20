@@ -813,7 +813,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Nghị định này có hiệu lực thi hành kể từ ngày ký và thay thế Nghị định số 68/2019/NĐ-CP ngày 14 tháng 8 năm 2019 của Chính phủ về quản lý chi phí đầu tư xây dựng./.",
+        "Nghị định này có hiệu lực thi hành kể từ ngày ký và thay thế Nghị định số 68/2019/NĐ-CP ngày 14 tháng 8 năm 2019 của Chính phủ về quản lý chi phí đầu tư xây dựng./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -822,6 +827,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2019/NĐ-CP",
+      "id": "congbao-29410"
+    }
   ],
   "bi_tac_dong": [
     {

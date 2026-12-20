@@ -3349,6 +3349,8 @@ _09/VBHN-VPQH · Chương X_
 
 2. Luật này thay thế Luật hàng không dân dụng Việt Nam ngày 26 tháng 12 năm 1991 và Luật sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam ngày 20 tháng 4 năm 1995./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45163",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-16-2025-qd-ttg-45163.htm",
+  "fetched_at": "2026-12-19T17:30:09.397522375Z",
+  "page_sha256": "755260f5b918b9cdc09fc20cb47aff6b22747f40c0661783847e1759fb5e1125",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "16/2025/QĐ-TTg",
+    "Trích yếu": "về việc giải thể Ủy ban Giám sát tài chính Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-45161.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_819 + 820_16-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1DA_mAqV4tjmw11T5-vCJPK43t5-8MqAW7VQo9M_CdfP82YTlVZgYuNa2aPkwBTlBIkc7Sqc6XdqqQjdul57kw~~&file_name=2025_819+%2b+820_16-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_819 + 820_16-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1DA_mAqV4tjmw11T5-vCJKjT1J_-AMZlVKdv2Z4WMDYEuXvNXj5qt8xIg0nOU5qpGVG8NFasx5_AHSx4YtCkjw~~&file_name=2025_819+%2b+820_16-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/45163/2025_819---820_16-2025-QĐ-TTg.doc",
+      "sha256": "7dcb624364213a5977d33c76517c6cd48b930a9da748665e11ac0264a79f0a45",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

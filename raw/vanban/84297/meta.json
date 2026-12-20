@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84297",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84297&classid=1",
+  "fetched_at": "2026-12-20T00:03:31.764372121Z",
+  "page_sha256": "669861e4e45bf4643d2c32ee69c4cb4c03ff9cc7954cc241c20becffc65d1ef2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/03/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "24/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "87035_nd24cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/03/87035_nd24cp.doc",
+      "path": "raw/vanban/84297/87035_nd24cp.doc",
+      "sha256": "f0793c67085a86e23cfeb5559c689edcf6081ebbf2f2fe2681a9c5874ee7b709",
+      "bytes": 340992,
+      "content_type": "application/msword"
+    }
+  ]
+}

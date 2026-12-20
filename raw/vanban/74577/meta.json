@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "74577",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=74577&classid=1",
+  "fetched_at": "2026-12-20T00:09:23.143817196Z",
+  "page_sha256": "0a579dfaf182122a39d26147c71636c1254b9ceb28bb93cad382301b4e661e49",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "47/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng, chống tham nhũng về vai trò, trách nhiệm của xã hội trong phòng, chống tham nhũng"
+  },
+  "files": [
+    {
+      "name": "76716_nd47cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/76716_nd47cp.doc",
+      "path": "raw/vanban/74577/76716_nd47cp.doc",
+      "sha256": "dc51b81a959d1be19f2a3d385c92166536c3c5724b806c154a4b5e3c5707e81e",
+      "bytes": 138752,
+      "content_type": "application/msword"
+    }
+  ]
+}

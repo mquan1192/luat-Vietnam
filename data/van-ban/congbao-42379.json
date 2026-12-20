@@ -753,7 +753,12 @@
         "2. Các bên cam kết thực hiện trách nhiệm và nghĩa vụ một cách trung thực, công bằng và đảm bảo để thực hiện theo mục tiêu của hợp đồng.",
         "3. Hợp đồng này được lập thành 06 bản có giá trị pháp lý như nhau. Mỗi bên giữ 02 bản và gửi đến cơ quan thuế để xác định mức thu tiền cho thuê môi trường rừng 01 bản, Kho bạc nhà nước nơi thu tiền cho thuê môi trường rừng 01 bản.",
         "Cam kết khác (nếu có).",
-        "Hợp đồng này có hiệu lực kể từ ngày.................../.",
+        "Hợp đồng này có hiệu lực kể từ ngày.................../."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "| ĐẠI DIỆN BÊN A [Ghi tên, chức danh, ký tên và đóng dấu (nếu có)] | ĐẠI DIỆN BÊN B [Ghi tên, chức danh, ký tên và đóng dấu (nếu có)] |"
       ]
     },
@@ -1852,6 +1857,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "16/2017/QH14",
       "id": "congbao-25345"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "83/2020/NĐ-CP",
+      "id": "congbao-31704"
     }
   ],
   "tinh_trang": "con_hieu_luc"

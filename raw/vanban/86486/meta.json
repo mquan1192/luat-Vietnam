@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "86486",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=86486&classid=1",
+  "fetched_at": "2026-12-20T00:02:43.909068565Z",
+  "page_sha256": "587c3490db763c2d7026ae3dc7630543c38d394e65b4dc2b6919f2934ab635a5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/05/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "47/2009/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính về quyền tác giả, quyền liên quan"
+  },
+  "files": [
+    {
+      "name": "89404_nd47cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/05/89404_nd47cp.doc",
+      "path": "raw/vanban/86486/89404_nd47cp.doc",
+      "sha256": "a7b1c661a14ab04739234da1ad877af5832d8383839a9a45a54764d488461f12",
+      "bytes": 222208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33414",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2021-qd-ttg-33414.htm",
+  "fetched_at": "2026-12-19T17:41:21.204233692Z",
+  "page_sha256": "e31a9c162b22b7f3275606b0de809f0c432d276428a5bf3965a20c27e195f0be",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/03/2021",
+    "Ngày hiệu lực": "19/05/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "08/2021/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế xử lý nợ bị rủi ro tại Ngân hàng Chính sách xã hội ban hành kèm theo Quyết định số 50/2010/QĐ-TTg ngày 28 tháng 7 năm 2010 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-33413.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2021-03-21",
+  "files": [
+    {
+      "name": "2021_459 + 460_08-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIpIrLMlJ94fEyijZxami5kRm6T5kOGClLbpHfWAMyIHEWLLA1Q_3-YBadTr4jMCY57wgBIOz7wMTEjIBwZDAmw~~&file_name=2021_459+%2b+460_08-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_459 + 460_08-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIpIrLMlJ94fEyijZxami5oTWADS8RVqzhMIDteRNMyxxup8Y0jehn_67jszOfX_4ViSMuxTbWa3IEYr2y7FHKw~~&file_name=2021_459+%2b+460_08-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/33414/2021_459---460_08-2021-QĐ-TTg.doc",
+      "sha256": "c78b34cb38be2e9e6c03001cb9905c055e31213e45b06bcab7e6336e0b737960",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

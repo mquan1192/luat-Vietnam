@@ -2092,7 +2092,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "1. Bộ Tài chính hướng dẫn thi hành các điều, khoản được giao tại Nghị định.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -2105,14 +2110,6 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "19/2011/QĐ-TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "65/2004/QĐ-TT"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "83/2013/NĐ-CP",
       "id": "congbao-950"
     },
@@ -2120,6 +2117,39 @@
       "loai": "huong_dan",
       "so_ky_hieu": "54/2014/QH13",
       "id": "congbao-4248"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2003/NĐ-CP",
+      "id": "vanban-11468"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "154/2005/NĐ-CP",
+      "id": "vanban-15062"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "19/2011/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "40/2007/NĐ-CP",
+      "id": "vanban-21175"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "65/2004/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2002/NĐ-CP",
+      "id": "vanban-10788"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87/2012/NĐ-CP",
+      "id": "congbao-4939"
     }
   ],
   "bi_tac_dong": [
@@ -2132,6 +2162,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "68/2016/NĐ-CP",
       "id": "congbao-20124"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "85/2019/NĐ-CP",
+      "id": "congbao-29983"
     },
     {
       "loai": "sua_doi",

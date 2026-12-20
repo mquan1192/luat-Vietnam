@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26115",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-15-2018-qd-ttg-26115.htm",
+  "fetched_at": "2026-12-19T17:50:15.255950046Z",
+  "page_sha256": "e82a449371031b8a3949dbabb5b0386cd4aeb35dbf361e35ab4e01543dbea528",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/03/2018",
+    "Ngày hiệu lực": "10/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "15/2018/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Môi trường trực thuộc Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-26112.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2018-03-23",
+  "files": [
+    {
+      "name": "2018_467 + 468_15-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfbngy0i6jvPlGdmuhpKNAwHDV_VCmjVjGA0bFltr9Uc_A_euEW93SOIVy8RvvOaPx0EZXMZStjjoDmYnb8rY7Q~~&file_name=2018_467+%2b+468_15-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_467 + 468_15-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfbngy0i6jvPlGdmuhpKNAycsBfbsmYw_Rn9-A_0ykcIl2K0vF_YtGCMfFTC_mOGzKn_0ltIhnbdy1Iuj03G5Eg~~&file_name=2018_467+%2b+468_15-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/26115/2018_467---468_15-2018-QĐ-TTg.doc",
+      "sha256": "1e3b48f994bd3d3489762dbcedfc92df8bd259b7b480b08b3e1d3a7de49ad5a9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

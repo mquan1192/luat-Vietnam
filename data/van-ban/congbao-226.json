@@ -505,10 +505,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I MẪU GIẤY ĐỀ NGHỊ CẤP GIẤY PHÉP BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Tên__________ doanh nghiệp)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "MẪU GIẤY ĐỀ NGHỊ CẤP GIẤY PHÉP BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Tên__________ doanh nghiệp)",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ________________________ Số:........",
         "......, ngày...... tháng...... năm.....",
@@ -552,8 +563,14 @@
         "- Như trên;",
         "................",
         "NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA DOANH NGHIỆP",
-        "(Ký, ghi rõ họ tên, chức danh và đóng dấu)",
-        "Phụ lục II MẪU VĂN BẢN THÔNG BÁO HOẠT ĐỘNG BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Tên tổ___________ chức, doanh nghiệp) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________ Số:..........",
+        "(Ký, ghi rõ họ tên, chức danh và đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "MẪU VĂN BẢN THÔNG BÁO HOẠT ĐỘNG BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Tên tổ___________ chức, doanh nghiệp) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________ Số:..........",
+      "noi_dung": [
         "......, ngày...... tháng...... năm.....",
         "THÔNG BÁO HOẠT ĐỘNG BƯU CHÍNH",
         "Kính gửi: ............(tên cơ quan xác nhận thông báo hoạt động bưu chính).",
@@ -595,8 +612,14 @@
         "- Như trên;",
         ".............",
         "NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA TỔ CHỨC/DOANH NGHIỆP",
-        "(Ký, ghi rõ họ tên và chức danh, đóng dấu)",
-        "Phụ lục III MẪU VĂN BẢN THỄNG BÁO THAY ĐỔI NỘI DUNG LIẤN QUAN ĐẾN HỒ SƠ ĐỀ NGHỊ CẤP GIẤY PHẪP BƯU CHÍNH/VĂN BẢN XÁC NHẬN THỄNG BÁO HOẠT ĐỘNG BƯU CHÍNH (Ban hành kốm theo Nghị định số 47/2011/NĐ-CP ngày 17 thỏng 6 năm 2011 của Chớnh phủ) (Tờn tổ___________ chức, doanh nghiệp) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ________________________ Số:...........",
+        "(Ký, ghi rõ họ tên và chức danh, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "MẪU VĂN BẢN THỄNG BÁO THAY ĐỔI NỘI DUNG LIẤN QUAN ĐẾN HỒ SƠ ĐỀ NGHỊ CẤP GIẤY PHẪP BƯU CHÍNH/VĂN BẢN XÁC NHẬN THỄNG BÁO HOẠT ĐỘNG BƯU CHÍNH (Ban hành kốm theo Nghị định số 47/2011/NĐ-CP ngày 17 thỏng 6 năm 2011 của Chớnh phủ) (Tờn tổ___________ chức, doanh nghiệp) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ________________________ Số:...........",
+      "noi_dung": [
         "......, ngày...... tháng...... năm.....",
         "THỄNG BÁO THAY ĐỔI NỘI DUNG LIẤN QUAN ĐẾN HỒ SƠ CẤP GIẤY PHẪP BƯU CHÍNH/ VĂN BẢN XÁC NHẬN THỄNG BÁO HOẠT ĐỘNG BƯU CHÍNH",
         "Kính gửi: ..............(tên cơ quan đã cấp giấy phép, xác nhận thông báo).",
@@ -633,8 +656,14 @@
         "- Như trên;",
         ".............",
         "NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA TỔ CHỨC/DOANH NGHIỆP",
-        "(Ký, ghi rõ họ tên và chức danh, đóng dấu)",
-        "Phụ lục IV MẪU GIẤY ĐỀ NGHỊ SỬA ĐỔI, BỔ SUNG GIẤY PHÉP BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Tên doanh nghiệp) ___________",
+        "(Ký, ghi rõ họ tên và chức danh, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "MẪU GIẤY ĐỀ NGHỊ SỬA ĐỔI, BỔ SUNG GIẤY PHÉP BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Tên doanh nghiệp) ___________",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ________________________ Số:..............",
         "......, ngày...... tháng...... năm.....",
@@ -674,8 +703,14 @@
         "- Như trên;",
         ".............",
         "NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA DOANH NGHIỆP",
-        "(Ký, ghi rõ họ tên và chức danh, đóng dấu)",
-        "Phụ lục V MẪU GIẤY ĐỀ NGHỊ CẤP LẠI GIẤY PHẪP BƯU CHÍNH/ VĂN BẢN XÁC NHẬN THỄNG BÁO HOẠT ĐỘNG BƯU CHÍNH (Ban hành kốm theo Nghị định số 47/2011/NĐ-CP ngày 17 thỏng 6 năm 2011 của Chớnh phủ) (Tờn tổ___________ chức, doanh nghiệp) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ________________________ Số:.........",
+        "(Ký, ghi rõ họ tên và chức danh, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "V",
+      "tieu_de": "MẪU GIẤY ĐỀ NGHỊ CẤP LẠI GIẤY PHẪP BƯU CHÍNH/ VĂN BẢN XÁC NHẬN THỄNG BÁO HOẠT ĐỘNG BƯU CHÍNH (Ban hành kốm theo Nghị định số 47/2011/NĐ-CP ngày 17 thỏng 6 năm 2011 của Chớnh phủ) (Tờn tổ___________ chức, doanh nghiệp) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ________________________ Số:.........",
+      "noi_dung": [
         "......, ngày...... tháng...... năm.....",
         "GIẤY ĐỀ NGHỊ CẤP LẠI GIẤY PHÉP BƯU CHÍNH/ VĂN BẢN XÁC NHẬN THÔNG BÁO HOẠT ĐỘNG BƯU CHÍNH",
         "Kính gửi: ..........(tên cơ quan đã cấp giấy phép, xác nhận thông báo).",
@@ -710,8 +745,14 @@
         "- Như trên;",
         ".............",
         "NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA TỔ CHỨC/DOANH NGHIỆP",
-        "(Ký, ghi rõ họ tên và chức danh, đóng dấu)",
-        "Phụ lục VI MẪU GIẤY ĐỀ NGHỊ CẤP GIẤY PHÉP NHẬP KHẨU TEM BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _______________________ ............, ngày...... tháng...... năm 20....",
+        "(Ký, ghi rõ họ tên và chức danh, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VI",
+      "tieu_de": "MẪU GIẤY ĐỀ NGHỊ CẤP GIẤY PHÉP NHẬP KHẨU TEM BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _______________________ ............, ngày...... tháng...... năm 20....",
+      "noi_dung": [
         "GIẤY ĐỀ NGHỊ CẤP GIẤY PHÉP NHẬP KHẨU TEM BƯU CHÍNH",
         "Kính gửi: Bộ Thông tin và Truyền thông.",
         "Tên tổ chức/cá nhân đề nghị cấp phép: ................................................................",
@@ -727,8 +768,14 @@
         "Hồ sơ kèm theo:....................................................................................................",
         "Tôi/chúng tôi xin chịu trách nhiệm về sự chính xác của các thông tin cung cấp nêu trên và cam kết tuân thủ các quy định pháp luật về quản lý tem bưu chính./.",
         "TỔ CHỨC/CÁ NHÂN ĐỀ NGHỊ CẤP GIẤY PHÉP",
-        "(Ký, ghi rõ họ tên, đóng dấu)",
-        "Phụ lục VII MẪU GIẤY PHÉP BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Cơ quan cấp giấy phép bưu chính) _______",
+        "(Ký, ghi rõ họ tên, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VII",
+      "tieu_de": "MẪU GIẤY PHÉP BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Cơ quan cấp giấy phép bưu chính) _______",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ________________________ Số:........",
         "......, ngày...... tháng...... năm.....",
@@ -761,8 +808,14 @@
         "Điều 3. Giấy phép này có hiệu lực kể từ ngày ký đến hết ngày..........., trừ trường hợp bị thu hồi theo quy định của pháp luật.",
         "Điều 4. Giấy phép này được lập thành 02 bản gốc; 01 bản cấp cho (tên doanh nghiệp); 01 bản lưu tại (cơ quan cấp giấy phép bưu chính) và sao gửi cơ quan cấp đăng ký kinh doanh, cơ quan nhà nước có thẩm quyền liên quan./.",
         "QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ",
-        "(Ký, ghi rõ họ tên và đóng dấu)",
-        "Phụ lục VIII MẪU VĂN BẢN XÁC NHẬN THÔNG BÁO HOẠT ĐỘNG BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Cơ quan__________ xác nhận thông báo) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________ Số:..../XN-(tên viết tắt của cơ quan xác nhận thông báo) ........., ngày...... tháng...... năm......",
+        "(Ký, ghi rõ họ tên và đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VIII",
+      "tieu_de": "MẪU VĂN BẢN XÁC NHẬN THÔNG BÁO HOẠT ĐỘNG BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Cơ quan__________ xác nhận thông báo) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________ Số:..../XN-(tên viết tắt của cơ quan xác nhận thông báo) ........., ngày...... tháng...... năm......",
+      "noi_dung": [
         "VĂN BẢN XÁC NHẬN THÔNG BÁO HOẠT ĐỘNG BƯU CHÍNH (THẨM QUYỀN BAN HÀNH)",
         "Căn cứ Luật Bưu chính ngày 17 tháng 6 năm 2010;",
         "Căn cứ Nghị định../20../NĐ-CP ngày..tháng..năm 20..của Chính phủ về............;",
@@ -780,8 +833,14 @@
         "- (Tên tổ chức, doanh nghiệp);",
         ".......",
         "QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ",
-        "(Ký, ghi rõ họ tên và đóng dấu)",
-        "Phụ lục IX MẪU GIẤY PHÉP NHẬP KHẨU TEM BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Cơ quan cấp giấy phép __________",
+        "(Ký, ghi rõ họ tên và đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IX",
+      "tieu_de": "MẪU GIẤY PHÉP NHẬP KHẨU TEM BƯU CHÍNH (Ban hành kèm theo Nghị định số 47/2011/NĐ-CP ngày 17 tháng 6 năm 2011 của Chính phủ) (Cơ quan cấp giấy phép __________",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ________________________ Số:........",
         "......, ngày...... tháng...... năm.....",
@@ -803,8 +862,14 @@
         "Điều 2. Giấy phép này chỉ được sử dụng một lần, không được gia hạn và có hiệu lực kể từ ngày ký đến hết ngày.......................................................................",
         "Điều 3. Giấy phép này được lập thành 03 bản gốc; 01 bản cấp cho (tên tổ chức, cá nhân); 02 bản lưu tại (cơ quan cấp phép) và sao gửi cho cơ quan nhà nước có thẩm quyền liên quan./.",
         "QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ",
-        "(Ký, ghi rõ họ tên và đóng dấu)",
-        "Phụ lục X MẪU GIẤY BIẤN NHẬN HỒ SƠ ĐỀ NGHỊ CẤP GIẤY PHẪP BƯU CHÍNH/ VĂN BẢN XÁC NHẬN THỄNG BÁO HOẠT ĐỘNG BƯU CHÍNH/ CẤP GIẤY PHẪP NHẬP KHẨU TEM BƯU CHÍNH (Ban hành kốm theo Nghị định số 47/2011/NĐ-CP ngày 17 thỏng 6 năm 2011 của Chớnh phủ) TẤN CQ CHỦ QUẢN TẤN CQ CẤP GIẤY BIẤN NHẬN ___________",
+        "(Ký, ghi rõ họ tên và đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "X",
+      "tieu_de": "MẪU GIẤY BIẤN NHẬN HỒ SƠ ĐỀ NGHỊ CẤP GIẤY PHẪP BƯU CHÍNH/ VĂN BẢN XÁC NHẬN THỄNG BÁO HOẠT ĐỘNG BƯU CHÍNH/ CẤP GIẤY PHẪP NHẬP KHẨU TEM BƯU CHÍNH (Ban hành kốm theo Nghị định số 47/2011/NĐ-CP ngày 17 thỏng 6 năm 2011 của Chớnh phủ) TẤN CQ CHỦ QUẢN TẤN CQ CẤP GIẤY BIẤN NHẬN ___________",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ________________________ Số:......./GBN-(Tên viết tắt của cơ quan cấp giấy biên nhận) ........., ngày...... tháng...... năm ......",
         "GIẤY BIÊN NHẬN HỒ SƠ",
@@ -831,7 +896,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "128/2007/NĐ-CP"
+      "so_ky_hieu": "128/2007/NĐ-CP",
+      "id": "vanban-90805"
     },
     {
       "loai": "thay_the",
@@ -840,6 +906,11 @@
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "150/2018/NĐ-CP",
+      "id": "congbao-27595"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "25/2022/NĐ-CP",

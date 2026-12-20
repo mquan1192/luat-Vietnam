@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "197591",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=197591&classid=1",
+  "fetched_at": "2026-12-19T18:17:24.453012564Z",
+  "page_sha256": "2f6c427ffb387e9190eb7f7ea8bba067458f7c734c15e8c548622db979f52e15",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/07/2019",
+    "Ngày hiệu lực": "08/09/2019",
+    "Người ký": "Trần Đơn",
+    "Số, ký hiệu": "106/2019/TT-BQP",
+    "Trích yếu": "Hướng dẫn điều chỉnh trợ cấp hàng tháng đối với quân nhân, người làm công tác cơ yếu hưởng lương như đối với quân nhân đã phục viên, xuất ngũ, thôi việc"
+  },
+  "files": [
+    {
+      "name": "106-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/08/106-bqp.signed.pdf",
+      "path": "raw/vanban/197591/106-bqp.signed.pdf",
+      "sha256": "ee150dfad6af38a3b4d87ab210a6af70f91fdf2ded8ea2ce60c903bccfd84a67",
+      "bytes": 249019,
+      "content_type": "application/pdf"
+    }
+  ]
+}

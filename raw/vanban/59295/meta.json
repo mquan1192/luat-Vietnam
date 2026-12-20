@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "59295",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=59295&classid=1",
+  "fetched_at": "2026-12-20T00:09:45.435057481Z",
+  "page_sha256": "57763552a7771aa03e14381ebfabd80f5b42e6d2943599f5f20b8b69b300d37b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "24/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thông tấn xã Việt Nam"
+  },
+  "files": [
+    {
+      "name": "61356_nd24cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/61356_nd24cp.doc",
+      "path": "raw/vanban/59295/61356_nd24cp.doc",
+      "sha256": "ebf497a720cd8fae120f64770959ba0099a9d786a3f601e15cf3b4b8306d713b",
+      "bytes": 55296,
+      "content_type": "application/msword"
+    }
+  ]
+}

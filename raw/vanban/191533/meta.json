@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "191533",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191533&classid=1",
+  "fetched_at": "2026-12-19T18:25:07.536368168Z",
+  "page_sha256": "2987d431363f40ceac01c88315860c31892d1ab099e1d34191e11a9366f34020",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "201/2017/TT-BQP",
+    "Trích yếu": "Ban hành Quy trình kiểm định kỹ thuật an toàn Thiết bị thử tải 8E088 sử dụng trong Bộ Quốc phòng (QTKĐ 05:2017/BQP)"
+  },
+  "files": [
+    {
+      "name": "201-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/10/201-bqp.signed.pdf",
+      "path": "raw/vanban/191533/201-bqp.signed.pdf",
+      "sha256": "5b800d414fb1d3281a5a0259cae0d52df0f5adfc1a28e3bf9baf9036f5a51734",
+      "bytes": 565316,
+      "content_type": "application/pdf"
+    }
+  ]
+}

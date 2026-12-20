@@ -177,7 +177,12 @@
       "so": "3",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng Amiton: O,O-Dietyl S-[2dietylamino) etyl] phosphorothiolat và các muối alkyl hóa hoặc proton hóa tương ứng 1,1,3,3,3-Pentaflo-2-(triflorometyl)-1- 1-Propene,1,1,3,3,3propen pentafluoro-2(trifluoromethyl)- 3-Quinuclidinyl benzilat Các hóa chất, trừ các chất đã được liệt kê tại Bảng 1, chứa 1 nguyên tử phospho liên kết với một nhóm metyl, etyl hoặc propyl (mạch thẳng hoặc nhánh) nhưng không liên kết thêm với các nguyên tử các bon khác Ví dụ. Metanphosphonyl diclorua;",
         "Dimetyl metylphotphonat Ngoại trừ Fonofos: O-Etyl S-phenyl etylphotphonothiolothionat Dimethyl methylphosphonate 3-Quinuclidyl benzilate Phosphorothioic acid,S-[2(diethylamino)ethyl] O,Odiethyl ester Tên hóa chất theo tiếng Việt",
@@ -191,10 +196,22 @@
         "6581-06-2",
         "C10H24NO3PS",
         "Công thức hóa học",
-        "78-53-5",
+        "78-53-5"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC HÓA CHẤT HẠN CHẾ SẢN XUẤT, KINH DOANH ĐƯỢC SỬA ĐỔI, BỔ SUNG",
+      "noi_dung": [
         "Số CAS (Ban hành kèm theo Nghị định số 26/2011/NĐ-CP ngày 08 tháng 4 năm 2011 của Chính phủ) Bộ Công thương Bộ quản lý chuyên ngành",
-        "DANH MỤC HÓA CHẤT HẠN CHẾ SẢN XUẤT, KINH DOANH ĐƯỢC SỬA ĐỔI, BỔ SUNG",
-        "Phụ lục II Các hợp chất N,N-Dialkyl (Me, Et, n-Pr hoặc i-Pr) photphoramidic dihalit Các hợp chất Dialkyl (Me, Et, n-Pr hoặc i-Pr) N,N-dialkyl (Me, Et, n-Pr hoặc i-Pr)-photphoramidat Asen Triclorua Arsenous trichloride Axit 2,2-Diphenyl-2-hydroxy axetic 2-Hydroxy-2,2-diphenyl acetic acid 3-Quinuclidinol 3-Quinuclidinol Các hợp chất N,N-Dialkyl (Me, Et, n-Pr hoặc i-Pr) aminoetyl-2-clorit và các muối proton hóa tương ứng Các hợp chất N,N-Dialkyl (Me, Et, n-Pr hoặc i-Pr) aminoetan-2-ol và các muối proton hóa tương ứng ngoại trừ:",
+        "DANH MỤC HÓA CHẤT HẠN CHẾ SẢN XUẤT, KINH DOANH ĐƯỢC SỬA ĐỔI, BỔ SUNG"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "Các hợp chất N,N-Dialkyl (Me, Et, n-Pr hoặc i-Pr) photphoramidic dihalit Các hợp chất Dialkyl (Me, Et, n-Pr hoặc i-Pr) N,N-dialkyl (Me, Et, n-Pr hoặc i-Pr)-photphoramidat Asen Triclorua Arsenous trichloride Axit 2,2-Diphenyl-2-hydroxy axetic 2-Hydroxy-2,2-diphenyl acetic acid 3-Quinuclidinol 3-Quinuclidinol Các hợp chất N,N-Dialkyl (Me, Et, n-Pr hoặc i-Pr) aminoetyl-2-clorit và các muối proton hóa tương ứng Các hợp chất N,N-Dialkyl (Me, Et, n-Pr hoặc i-Pr) aminoetan-2-ol và các muối proton hóa tương ứng ngoại trừ:",
+      "noi_dung": [
         "N,N-Dimetylaminoetanol và các N,N-Dimethylethanolamine muối proton hóa chất tương ứng N,N-Dietylaminoetanol và các muối Diethylmonoethanolamine proton hóa chất tương ứng Các hợp chất N,N-Dialkyl (Me, Et, n-Pr hoặc i-Pr) aminoetan-2-thiol và các muối proton hóa tương ứng C4H11NO C6H15NO",
         "100-37-8",
         "C7H13NO",
@@ -427,8 +444,14 @@
         "Công thức hóa học",
         "50000",
         "50000",
-        "Ngưỡng khối lượng hóa chất tồn trữ lớn nhất tại một Mã số CAS thời điểm trong cơ sở sản xuất, kinh doanh (kg) (Ban hành kèm theo Nghị định số 26/2011/NĐ-CP ngày 08 tháng 4 năm 2011 của Chính phủ)",
-        "Phụ lục IV DANH MỤC HỂA CHẤT NGUY HIỂM PHẢI XÂY DỰNG KẾ HOẠCH PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT VÀ THIẾT LẬP KHOẢNG CÁCH AN TOÀN 1-Propen-2-clo-1,3-diol diaxetat 2,2’,4,4’,6,6’-Hexanitro stilben 2,2-Dimetyl propan 2,3,7,8-Tetraclo dibenzo-p- 2,3,7,8-tetrachlorodibenzo-pdioxin dioxin 2,4,6-Trinitroanisol 2,4,6-Trinitrophenetol 2,4,6-trinitrophenetole 2,4,6-trinitroanisole 2,2-Dimethylpropane (Propane, 2,2-dimethyl-) 2,2’,4,4’,6,6’-hexanitrostilbene 1-propen-2-chloro-1,3-dioldiacetate",
+        "Ngưỡng khối lượng hóa chất tồn trữ lớn nhất tại một Mã số CAS thời điểm trong cơ sở sản xuất, kinh doanh (kg) (Ban hành kèm theo Nghị định số 26/2011/NĐ-CP ngày 08 tháng 4 năm 2011 của Chính phủ)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "DANH MỤC HỂA CHẤT NGUY HIỂM PHẢI XÂY DỰNG KẾ HOẠCH PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT VÀ THIẾT LẬP KHOẢNG CÁCH AN TOÀN 1-Propen-2-clo-1,3-diol diaxetat 2,2’,4,4’,6,6’-Hexanitro stilben 2,2-Dimetyl propan 2,3,7,8-Tetraclo dibenzo-p- 2,3,7,8-tetrachlorodibenzo-pdioxin dioxin 2,4,6-Trinitroanisol 2,4,6-Trinitrophenetol 2,4,6-trinitrophenetole 2,4,6-trinitroanisole 2,2-Dimethylpropane (Propane, 2,2-dimethyl-) 2,2’,4,4’,6,6’-hexanitrostilbene 1-propen-2-chloro-1,3-dioldiacetate",
+      "noi_dung": [
         "C8H7N3O7",
         "C7H5N3O7",
         "4732-14-3",
@@ -985,8 +1008,14 @@
         "Ví dụ: Mục 59, Axit asenic và hoặc các muối asenat thì mã CAS được ghi: 7778-39-4 và công thức phân tử H3AsO4 là của axit asenic.",
         "283 Warfarin ((RS)-4-hydroxy- Warfarin ((RS)-4-hydroxy- 33-(3- oxo- 1-phenylbutyl)- (3- oxo- 1-phenylbutyl)- 2H2H- chromen- 2-on) chromen- 2-one) Vinyl ethyl ether (Ethene, ethoxy-) 278 Vinyl etyl ete Tên hóa chất theo tiếng Anh Vinyl chloride (Ethene, chloro) Tên hóa chất theo tiếng Việt 277 Vinyl clorua",
         "STT",
-        "Ngưỡng khối lượng hóa chất tồn trữ lớn nhất tại một Mã số CAS thời điểm trong cơ sở sản xuất, kinh doanh (kg)",
-        "Phụ lục V DANH MỤC HÓA CHẤT PHẢI KHAI BÁO ĐƯỢC SỬA ĐỔI, BỔ SUNG (Ban hành kèm theo Nghị định số 26/2011/NĐ-CP ngày 08 tháng 4 năm 2011 của Chính phủ) Hóa chất nguy Mã số hiểm phải lập Hải quan Phiếu an toàn hóa chất",
+        "Ngưỡng khối lượng hóa chất tồn trữ lớn nhất tại một Mã số CAS thời điểm trong cơ sở sản xuất, kinh doanh (kg)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "V",
+      "tieu_de": "DANH MỤC HÓA CHẤT PHẢI KHAI BÁO ĐƯỢC SỬA ĐỔI, BỔ SUNG (Ban hành kèm theo Nghị định số 26/2011/NĐ-CP ngày 08 tháng 4 năm 2011 của Chính phủ) Hóa chất nguy Mã số hiểm phải lập Hải quan Phiếu an toàn hóa chất",
+      "noi_dung": [
         "STT",
         "Tên hóa chất Cồn etylic và rượu mạnh khác, đã biến tính, ở mọi nồng độ",
         "2207 20",
@@ -1452,8 +1481,14 @@
         "79-06-1",
         "107-02-8",
         "75-05-8",
-        "Số CAS",
-        "Phụ lục VI DANH MỤC HÓA CHẤT ĐỘC PHẢI XÂY DỰNG PHIẾU KIỂM SOÁT MUA, BÁN HÓA CHẤT ĐỘC (Ban hành kèm theo Nghị định số 26/2011/NĐ-CP ngày 08 tháng 4 năm 2011 của Chính phủ)",
+        "Số CAS"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VI",
+      "tieu_de": "DANH MỤC HÓA CHẤT ĐỘC PHẢI XÂY DỰNG PHIẾU KIỂM SOÁT MUA, BÁN HÓA CHẤT ĐỘC (Ban hành kèm theo Nghị định số 26/2011/NĐ-CP ngày 08 tháng 4 năm 2011 của Chính phủ)",
+      "noi_dung": [
         "STT",
         "Tên hóa chất theo tiếng Việt Alphahexaclorocyclohexan Alphanaphthylthiourea Nhôm phốtphua Amoniac Aminocarb 4-Aminobiphenyl Amiton Amoni florua Anilin Anilin hydroclorua Anabasin Antimon hydrit Arsen",
         "STT",
@@ -2157,8 +2192,14 @@
         "Mã số CAS",
         "C6H4NH2NO2",
         "C7H7NO2",
-        "C5H10 Cl2 C7H6Cl2 Cl2C6H3NCO Công thức hóa học Khối lượng giới hạn (kg)",
-        "Phụ lục VII DANH MỤC HỂA CHẤT PHẢI XÂY DỰNG BIỆN PHÁP PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT (Ban hành kốm theo Nghị định số 26/2011/NĐ-CP ngày 08 thỏng 4 năm 2011 của Chớnh phủ) Nitrophenol Xylyl bromua Anisidin Clo toluen Toluidin Tờn húa chất theo tiếng Việt",
+        "C5H10 Cl2 C7H6Cl2 Cl2C6H3NCO Công thức hóa học Khối lượng giới hạn (kg)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VII",
+      "tieu_de": "DANH MỤC HỂA CHẤT PHẢI XÂY DỰNG BIỆN PHÁP PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT (Ban hành kốm theo Nghị định số 26/2011/NĐ-CP ngày 08 thỏng 4 năm 2011 của Chớnh phủ) Nitrophenol Xylyl bromua Anisidin Clo toluen Toluidin Tờn húa chất theo tiếng Việt",
+      "noi_dung": [
         "STT",
         "Nitrophenols (o-Nitrophenol, p-Nitrophenol, m-Nitrophenol) Xylyl bromide (o-xylyl bromide, m-xylyl bromide p-xylyl bromide) Anisidine (o-Anisidine, m-Anisidine, p-Anisidine) Chlorotoluene (o-chlorotoluene m-chlorotoluene p-chlorotoluene) Toluidine (o-toluidine, m-toluidine, p-toluidine) Tên hóa chất theo tiếng Anh",
         "(95-53-4, 108-44-1, 106-49-0)",
@@ -2662,8 +2703,14 @@
         "3882-06-2 3925-44-3",
         "Khối lượng giới hạn (kg)",
         "C4F8",
-        "C12H24N2O3",
-        "Phụ lục VII DANH MỤC HỂA CHẤT PHẢI XÂY DỰNG BIỆN PHÁP PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT (Ban hành kốm theo Nghị định số 26/2011/NĐ-CP ngày 08 thỏng 4 năm 2011 của Chớnh phủ) Mó số CAS Cụng thức húa học 699 Natri clo axetat 700 Thiophotphoryl clorua 701 Isopropyl 2-clo propionat 702 1,2-Epoxy-3ethoxypropan 703 4-Nitrobenzo triflo 704 Kẽm 705 Isophoron diisoxyanat 706 Phosacetim 707 Diclo silan 708 Butenal 2 709 Xianamit 710 Fluenetil 711 Butanedion (diacetyl) 712 N,N-Butylimidazol 713 2-Triflo metylanilin 714 Dodecyl triclo silan 715 Pentametylheptan (isododecan) 716 Đi xyanua 717 Flo benzen Sodium chloroacetate Thiophosphoryl chloride Isopropyl 2-chloropropionate",
+        "C12H24N2O3"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VII",
+      "tieu_de": "DANH MỤC HỂA CHẤT PHẢI XÂY DỰNG BIỆN PHÁP PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT (Ban hành kốm theo Nghị định số 26/2011/NĐ-CP ngày 08 thỏng 4 năm 2011 của Chớnh phủ) Mó số CAS Cụng thức húa học 699 Natri clo axetat 700 Thiophotphoryl clorua 701 Isopropyl 2-clo propionat 702 1,2-Epoxy-3ethoxypropan 703 4-Nitrobenzo triflo 704 Kẽm 705 Isophoron diisoxyanat 706 Phosacetim 707 Diclo silan 708 Butenal 2 709 Xianamit 710 Fluenetil 711 Butanedion (diacetyl) 712 N,N-Butylimidazol 713 2-Triflo metylanilin 714 Dodecyl triclo silan 715 Pentametylheptan (isododecan) 716 Đi xyanua 717 Flo benzen Sodium chloroacetate Thiophosphoryl chloride Isopropyl 2-chloropropionate",
+      "noi_dung": [
         "3926-62-3 3982-91-0 40058-87-5",
         "C2H3ClO2Na PSCl3 C6H11ClO2 1,2-Epoxy-3-ethoxypropane",
         "4016-11-9",
@@ -3182,8 +3229,21 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "108/2008/NĐ-CP"
+      "so_ky_hieu": "108/2008/NĐ-CP",
+      "id": "vanban-79077"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/2005/NĐ-CP",
+      "id": "vanban-14551"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "113/2017/NĐ-CP",
+      "id": "congbao-24884"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

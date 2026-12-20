@@ -649,9 +649,18 @@
         "Điều 4. Hiệu lực thi hành",
         "Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.",
         "Điều 5. Tổ chức thực hiện",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
-        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |",
-        "Phụ lục",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "(Kèm theo Nghị định số 245/2025/NĐ-CP",
         "ngày 11 tháng 9 năm 2025của Chính phủ)",
         "| STT | Mẫu | Tên mẫu |",
@@ -3813,6 +3822,11 @@
     "Tài chính, thuế, ngân hàng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "155/2020/NĐ-CP",
+      "id": "congbao-32880"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "155/2020/NĐ-CP",

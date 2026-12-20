@@ -562,7 +562,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ Kế hoạch và Đầu tư chủ trì, phối hợp với các bộ, ngành liên quan hướng dẫn thực hiện và có trách nhiệm theo dõi, đôn đốc việc tổ chức thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -577,24 +582,42 @@
       "loai": "huong_dan",
       "so_ky_hieu": "23/2012/QH13",
       "id": "congbao-1001"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "177/2004/NĐ-CP",
+      "id": "vanban-13480"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "77/2005/NĐ-CP",
+      "id": "vanban-14609"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87/2005/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "88/2005/NĐ-CP"
     }
   ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "113/2024/NĐ-CP",
-      "id": "congbao-42749"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "136/NQ-CP",
-      "id": "congbao-25402"
+      "so_ky_hieu": "45/2021/NĐ-CP",
+      "id": "congbao-33565"
     },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "107/2017/NĐ-CP",
       "id": "congbao-24755"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "113/2024/NĐ-CP",
+      "id": "congbao-42749"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

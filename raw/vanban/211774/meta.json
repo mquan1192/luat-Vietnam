@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "211774",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211774&classid=1",
+  "fetched_at": "2026-12-19T18:06:35.471768298Z",
+  "page_sha256": "85c7f6218dc62ce230448b115a2648f2272876f4fbaf63f4c6a506d1505ae0f5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/11/2024",
+    "Ngày hiệu lực": "22/12/2024",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "78/2024/TT-BTC",
+    "Trích yếu": "Bãi bỏ một số Thông tư trong lĩnh vực tài chính ngân hàng do Bộ trưởng Bộ Tài chính ban hành"
+  },
+  "files": [
+    {
+      "name": "78-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/78-btc.pdf",
+      "path": "raw/vanban/211774/78-btc.pdf",
+      "sha256": "d97b4265af4f9be956ae66fe05623957f8262f5bcb3b8c879e986dc24104944b",
+      "bytes": 731133,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "dinh-chinh-tt-78-btc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/dinh-chinh-tt-78-btc.pdf",
+      "path": "raw/vanban/211774/dinh-chinh-tt-78-btc.pdf",
+      "sha256": "675c6366eabc2da6b0dea417c21c862717d5b7de84e354d006a7e10b5c32b984",
+      "bytes": 339402,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1407,10 +1407,21 @@
       "vi_tri": "Chương X",
       "noi_dung": [
         "1. Điều lệ hoặc Quy chế tổ chức và hoạt động của đơn vị thành viên, đơn vị phụ thuộc không được trái với Điều lệ này.",
-        "2. Trường hợp các quy định của pháp luật hiện hành thay đổi dẫn đến mâu thuẫn với quy định tại Điều lệ này thì phải thực hiện theo quy định của pháp luật./.",
+        "2. Trường hợp các quy định của pháp luật hiện hành thay đổi dẫn đến mâu thuẫn với quy định tại Điều lệ này thì phải thực hiện theo quy định của pháp luật./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH SÁCH CÁC CÔNG TY CON THUỘC TẬP ĐOÀN (Ban hành theo Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Cao su Việt Nam tại Nghị định số 28/2014/NĐ-CP ngày 10 tháng 4 năm 2014 của Chính phủ) I. Công ty TNHH một thành viên do Tập đoàn sở hữu 100% vốn điều lệ",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH SÁCH CÁC CÔNG TY CON THUỘC TẬP ĐOÀN (Ban hành theo Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Cao su Việt Nam tại Nghị định số 28/2014/NĐ-CP ngày 10 tháng 4 năm 2014 của Chính phủ) I. Công ty TNHH một thành viên do Tập đoàn sở hữu 100% vốn điều lệ",
+      "noi_dung": [
         "1. Công ty TNHH MTV Tổng công ty Cao su Đồng Nai",
         "2. Công ty TNHH MTV Cao su Dầu Tiếng",
         "3. Công ty TNHH MTV Cao su Lộc Ninh",
@@ -1450,8 +1461,14 @@
         "15. Công ty cổ phần Khu công nghiệp Hố Nai",
         "16. Công ty cổ phần Thể thao Ngôi Sao Geru",
         "17. Công ty cổ phần VRG Khải Hoàn",
-        "18. Công ty cổ phần Đầu tư phát triển cao su Nghệ An.",
-        "Phụ lục II DANH SÁCH CÔNG TY LIÊN KẾT THUỘC TẬP ĐOÀN (Ban hành theo Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Cao su Việt Nam tại Nghị định số 28/2014/NĐ-CP ngày 10 tháng 4 năm 2014 của Chính phủ)",
+        "18. Công ty cổ phần Đầu tư phát triển cao su Nghệ An."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH SÁCH CÔNG TY LIÊN KẾT THUỘC TẬP ĐOÀN (Ban hành theo Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Cao su Việt Nam tại Nghị định số 28/2014/NĐ-CP ngày 10 tháng 4 năm 2014 của Chính phủ)",
+      "noi_dung": [
         "1. Công ty cổ phần Cao su thành phố Hồ Chí Minh",
         "2. Công ty cổ phần cao su Việt Lào",
         "3. Công ty cổ phần Cao su Phú Riềng - Kratie",
@@ -1471,8 +1488,14 @@
         "17. Công ty cổ phần Gỗ MDF VRG - Dongwha",
         "18. Công ty Đầu tư phát triển VRG Long Thành",
         "19. Công ty cổ phần Khu công nghiệp Nam Tân Uyên",
-        "20. Công ty cổ phần Khu công nghiệp An Điền.",
-        "Phụ lục III DANH SÁCH CÔNG TY THỰC HIỆN TÁI CƠ CẤU CỦA TẬP ĐOÀN (Ban hành theo Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Cao su Việt Nam tại Nghị định số 28/2014/NĐ-CP ngày 10 tháng 4 năm 2014 của Chính phủ)",
+        "20. Công ty cổ phần Khu công nghiệp An Điền."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "DANH SÁCH CÔNG TY THỰC HIỆN TÁI CƠ CẤU CỦA TẬP ĐOÀN (Ban hành theo Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Cao su Việt Nam tại Nghị định số 28/2014/NĐ-CP ngày 10 tháng 4 năm 2014 của Chính phủ)",
+      "noi_dung": [
         "1. Công ty TNHH MTV tài chính Cao su",
         "2. Công ty cổ phần Thủy điện Geruco Sông Côn",
         "3. Công ty cổ phần VRG Phú Yên",
@@ -1504,6 +1527,12 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "469/QĐ-TT"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

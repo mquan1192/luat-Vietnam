@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "184280",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184280&classid=1",
+  "fetched_at": "2026-12-19T17:56:36.360899622Z",
+  "page_sha256": "7cffeced0602c5c9147a354cb27d3090cdeddeba17dbb2d11e5d82cb2ff5beb3",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2016",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "118/2016/QH13",
+    "Trích yếu": "Miễn nhiệm chức vụ Phó Chủ tịch Quốc hội, Ủy viên Ủy ban Thường vụ Quốc hội, Chủ tịch Hội đồng Dân tộc, Chủ nhiệm Ủy ban của Quốc hội khóa XIII"
+  },
+  "files": [
+    {
+      "name": "118.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/04/118.signed.pdf",
+      "path": "raw/vanban/184280/118.signed.pdf",
+      "sha256": "6571bf2ace57cf82b72ca3773ce86f148ae3d47f88c2bbab190be9065c24008d",
+      "bytes": 215161,
+      "content_type": "application/pdf"
+    }
+  ]
+}

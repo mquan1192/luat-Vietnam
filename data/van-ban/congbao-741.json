@@ -494,7 +494,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 20 tháng 10 năm 2012 và thay thế cho các quy định về giấy phép xây dựng tại Nghị định số 12/2009/NĐ-CP ngày 12 tháng 02 năm 2009 và Nghị định số 83/2009/NĐ-CP ngày 15 tháng 10 năm 2009 của Chính phủ về Quản lý dự án đầu tư xây dựng công trình; các quy định về giấy phép xây dựng công trình ngầm quy định tại Nghị định số 39/2010/NĐ-CP ngày 07 tháng 4 năm 2010 của Chính phủ về Quản lý không gian xây dựng công trình ngầm. Các quy định trước đây của Chính phủ, các Bộ, cơ quan ngang Bộ và địa phương về giấy phép xây dựng trái với Nghị định này đều bãi bỏ.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các tổ chức chính trị, chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các tổ chức chính trị, chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -504,5 +509,29 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "12/2009/NĐ-CP",
+      "id": "vanban-83485"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "39/2010/NĐ-CP",
+      "id": "vanban-94112"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "83/2009/NĐ-CP",
+      "id": "vanban-91083"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "59/2015/NĐ-CP",
+      "id": "congbao-13646"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

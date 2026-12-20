@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "86488",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=86488&classid=1",
+  "fetched_at": "2026-12-20T00:02:51.413180849Z",
+  "page_sha256": "5caa5b8097e5fe365fed43a7167783093b3e2aa92a49af5f9fed39bbfcf9a85e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/05/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "41/2009/NĐ-CP",
+    "Trích yếu": "Về xử phạt vi phạm hành chính trong lĩnh vực kinh doanh bảo hiểm"
+  },
+  "files": [
+    {
+      "name": "89406_nd41cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/05/89406_nd41cp.doc",
+      "path": "raw/vanban/86488/89406_nd41cp.doc",
+      "sha256": "9638ef66165c0164f5a407b52a01bda6bac4447c46ef8e9069bc66e9ac6d6a4b",
+      "bytes": 163840,
+      "content_type": "application/msword"
+    }
+  ]
+}

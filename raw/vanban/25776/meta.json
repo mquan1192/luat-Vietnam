@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "25776",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=25776&classid=1",
+  "fetched_at": "2026-12-20T00:16:49.058798990Z",
+  "page_sha256": "7fc62993fe930eb7a0bcac8cf4679dfbabde8b0873a67e553a64fdda8b14b8e2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "86/2007/NĐ-CP",
+    "Trích yếu": "Quy định quản lý lao động và tiền lương trong công ty trách nhiệm hữu hạn một thành viên do Nhà nước sở hữu 100% vốn điều lệ"
+  },
+  "files": [
+    {
+      "name": "26555_nd86cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/05/26555_nd86cp.doc",
+      "path": "raw/vanban/25776/26555_nd86cp.doc",
+      "sha256": "fd99247fd5e9703eb245321ee3c5021def231769cc183608ffb037e7135fd4c8",
+      "bytes": 84480,
+      "content_type": "application/msword"
+    }
+  ]
+}

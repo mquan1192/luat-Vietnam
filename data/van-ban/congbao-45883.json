@@ -173,7 +173,12 @@
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.",
         "2. Nghị quyết này được thực hiện đến khi Chính phủ ban hành Nghị định thay thế Nghị định số 73/2019/NĐ-CP ngày 05 tháng 9 năm 2019 của Chính phủ quy định quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước, Nghị định số 82/2024/NĐ-CP ngày 10 tháng 7 năm 2024 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 73/2019/NĐ-CP ngày 05 tháng 9 năm 2019 của Chính phủ quy định quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước.",
         "3. Trong thời gian có hiệu lực của Nghị quyết, trường hợp có quy định khác nhau về cùng một vấn đề giữa Nghị quyết này với nghị định, nghị quyết khác của Chính phủ thì áp dụng quy định của Nghị quyết này.",
-        "4. Các quy định khác trong triển khai dự án, nhiệm vụ ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước không quy định tại Nghị quyết này thì tiếp tục thực hiện theo các quy định hiện hành./.",
+        "4. Các quy định khác trong triển khai dự án, nhiệm vụ ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước không quy định tại Nghị quyết này thì tiếp tục thực hiện theo các quy định hiện hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Chí Dũng |"
       ]
     }
@@ -182,6 +187,18 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "id": "congbao-29646"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2024/NĐ-CP",
+      "id": "congbao-42310"
+    }
   ],
   "bi_tac_dong": [
     {

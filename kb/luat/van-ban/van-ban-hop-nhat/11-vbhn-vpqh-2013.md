@@ -1248,6 +1248,8 @@ _11/VBHN-VPQH · Chương VIII_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 Số: 11/VBHN-VPQH

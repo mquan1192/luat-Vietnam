@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "65300",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=65300&classid=1",
+  "fetched_at": "2026-12-20T00:08:29.867991332Z",
+  "page_sha256": "034ce202f5e733c13376ec10f7ecb1ff3812c1c69a2c6c685186fdbf2d552f22",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "57/2008/NĐ-CP",
+    "Trích yếu": "Ban hành Quy chế quản lý các Khu bảo tồn biển Việt Nam có tầm quan trọng quốc gia và quốc tế"
+  },
+  "files": [
+    {
+      "name": "67439_nd57cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/05/67439_nd57cp.doc",
+      "path": "raw/vanban/65300/67439_nd57cp.doc",
+      "sha256": "fd2477e63294d9872816fb1296c5afdc9ec2643e319ea66a83f6e3f50e5bef0e",
+      "bytes": 145920,
+      "content_type": "application/msword"
+    }
+  ]
+}

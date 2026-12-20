@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219795",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219795&classid=1",
+  "fetched_at": "2026-12-19T16:49:17.901934077Z",
+  "page_sha256": "2611fb82ac08a41302432cf9dfeb6cbe8fbaffd7b803c67005fc16ea306cdc44",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "10/10/2026",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "13/2026/TT-BTP",
+    "Trích yếu": "Hướng dẫn thi hành một số nội dung về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại Bộ phận Một cửa và Cổng Dịch vụ công quốc gia"
+  },
+  "files": [
+    {
+      "name": "13-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/13-btp.signed.pdf",
+      "path": "raw/vanban/219795/13-btp.signed.pdf",
+      "sha256": "a98812419e6f03c535751e120a98343411c0b298e73dc39c070daa63bdc5a97f",
+      "bytes": 4440285,
+      "content_type": "application/pdf"
+    }
+  ]
+}

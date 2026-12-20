@@ -2259,12 +2259,22 @@
         "(Các nội dung khác do các bên thỏa thuận phải đảm bảo không trái luật, không trái đạo đức xã hội và không trái các quy định đã có trong văn bản này).",
         "Điều 9. Hiệu lực và thời hạn thực hiện hợp đồng",
         "Văn bản chuyển nhượng hợp đồng này có hiệu lực kể từ thời điểm đáp ứng đầy đủ các điều kiện sau đây: Được ký đầy đủ bởi các bên, được công chứng (nếu có) và được chủ đầu tư dự án (Công ty..............) xác nhận văn bản chuyển nhượng hợp đồng thuê mua nhà ở hình thành trong tương lai/hợp đồng thuê mua nhà, công trình xây dựng có sẵn.",
-        "Văn bản này được lập thành 06 bản (Bên A giữ 01 bản, Bên B giữ 01 bản, 01 bản nộp cho cơ quan thuế, 01 nộp cho cơ quan nhận hồ sơ cấp Giấy chứng nhận và 02 bản lưu tại chủ đầu tư (công ty........................) và có giá trị pháp lý như nhau./.",
+        "Văn bản này được lập thành 06 bản (Bên A giữ 01 bản, Bên B giữ 01 bản, 01 bản nộp cho cơ quan thuế, 01 nộp cho cơ quan nhận hồ sơ cấp Giấy chứng nhận và 02 bản lưu tại chủ đầu tư (công ty........................) và có giá trị pháp lý như nhau./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "BÊN B",
         "(Ký và ghi rõ họ tên;",
         "nếu là tổ chức thì đóng dấu)",
         "BÊN A",
-        "(Ký và ghi rõ họ tên;",
+        "(Ký và ghi rõ họ tên;"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "nếu là tổ chức thì đóng dấu) Chứng nhận của công chứng viên Thực hiện theo quy định của pháp luật về công chứng.",
         "Sau khi có chứng nhận này, hai Bên có trách nhiệm thực hiện nghĩa vụ nộp thuế, phí, lệ phí theo quy định của pháp luật và đề nghị chủ đầu tư (công ty..........................) xác nhận vào văn bản chuyển nhượng hợp đồng này.",
         "...., ngày... tháng... năm...",
@@ -2533,6 +2543,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "66/2014/QH13",
       "id": "congbao-15604"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "76/2015/NĐ-CP",
+      "id": "congbao-16962"
     }
   ],
   "bi_tac_dong": [

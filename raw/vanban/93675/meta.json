@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93675",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93675&classid=1",
+  "fetched_at": "2026-12-19T23:59:14.205652590Z",
+  "page_sha256": "31ebd2edd463bbeb2521e827b2af94ac686dfd561df406eeaff21413248aa8e2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "22/2010/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung Điều 3 Nghị định số 188/2007/NĐ-CP ngày 27 tháng 12 năm 2007 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y Tế"
+  },
+  "files": [
+    {
+      "name": "98077_nd22cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98077_nd22cp.doc",
+      "path": "raw/vanban/93675/98077_nd22cp.doc",
+      "sha256": "b4889347bfe850d34b7f7949524fb393f52207e845c740b95d543bc389292fb9",
+      "bytes": 58880,
+      "content_type": "application/msword"
+    }
+  ]
+}

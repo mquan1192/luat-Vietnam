@@ -690,7 +690,12 @@
         "d) Thông tin về người lao động nước ngoài dự kiến tuyển dụng phải đúng với thông tin trong thông báo tuyển dụng về vị trí công việc (cụ thể: lĩnh vực làm việc), hình thức làm việc, địa điểm làm việc, thời hạn làm việc và không thấp hơn yêu cầu về trình độ chuyên môn kỹ thuật, kinh nghiệm làm việc;",
         "đ) Quản lý thông tin về người lao động nước ngoài bằng bản giấy hoặc bản điện tử; báo cáo định kỳ trước ngày 05 tháng 6 và ngày 05 tháng 12 hằng năm theo Phụ lục IV kèm theo Nghị định này hoặc đột xuất khi cơ quan nhà nước có thẩm quyền tại địa phương yêu cầu hoặc có sự thay đổi về sử dụng người lao động nước ngoài, trừ trường hợp thông tin về người lao động nước ngoài khai thác được trong cơ sở dữ liệu người lao động nước ngoài làm việc tại Việt Nam;",
         "e) Kê khai trung thực, chịu trách nhiệm trước pháp luật về hồ sơ đề nghị cấp giấy phép lao động, giấy xác nhận không thuộc diện cấp giấy phép lao động theo quy định tại Nghị định này và pháp luật có liên quan.",
-        "7. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "7. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     },
@@ -1150,6 +1155,11 @@
     "Lao động, việc làm, an sinh xã hội"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "24/2026/NQ-CP",
+      "id": "congbao-469471"
+    },
     {
       "loai": "thay_the",
       "so_ky_hieu": "219/2025/NĐ-CP",

@@ -36,7 +36,9 @@ pub struct Thieu {
 }
 
 pub fn norm(s: &str) -> String {
-    s.trim().to_uppercase().replace('Ð', "Đ")
+    crate::build::la_tinh(s.trim())
+        .to_uppercase()
+        .replace('Ð', "Đ")
 }
 
 fn loai_tu_ky_hieu(so: &str) -> &'static str {

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15253",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15253&classid=1",
+  "fetched_at": "2026-12-20T00:24:10.473961357Z",
+  "page_sha256": "13429b92d8ffb70cb05024ec2b5604f5cb73e2d032c92be1dcaac2b3af95a48e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/05/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "07/2006/NQ-CP",
+    "Trích yếu": "Nghị quyết về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Bình Thuận"
+  },
+  "files": [
+    {
+      "name": "15766_nq7cp.rtf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/15766_nq7cp.rtf",
+      "path": "raw/vanban/15253/15766_nq7cp.rtf",
+      "sha256": "17e1250a3b2c41f215b3cd192239e866009a618f56b0a6f1c1e56b9e246a0612",
+      "bytes": 459264,
+      "content_type": "text/rtf"
+    }
+  ]
+}

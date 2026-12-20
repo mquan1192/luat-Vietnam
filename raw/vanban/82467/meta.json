@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "82467",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=82467&classid=1",
+  "fetched_at": "2026-12-20T00:04:41.771479374Z",
+  "page_sha256": "51798f1dce623364be690a7551a0bcffd1ab60bb184431ee5affb499de20639c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "132/2008/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Chất lượng sản phẩm, hàng hoá"
+  },
+  "files": [
+    {
+      "name": "85126_qd132cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/01/85126_qd132cp.doc",
+      "path": "raw/vanban/82467/85126_qd132cp.doc",
+      "sha256": "108b8a6a4b5b3ad580e830fca89f6052a637a8b2c5719025a4beb6117d6c830c",
+      "bytes": 236032,
+      "content_type": "application/msword"
+    }
+  ]
+}

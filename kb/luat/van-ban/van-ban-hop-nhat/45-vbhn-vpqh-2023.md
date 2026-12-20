@@ -2109,5 +2109,7 @@ g) Khoản 1 Điều 48 của Luật Bảo vệ quyền lợi người tiêu dù
 
 Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 45/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 12 năm 2023 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

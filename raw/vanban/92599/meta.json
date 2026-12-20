@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "92599",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92599&classid=1",
+  "fetched_at": "2026-12-19T23:59:59.529961352Z",
+  "page_sha256": "0ae686e8e79354fc423eaf26ed328141bf6363f11f9f17c752e42f6679bcf0f9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/NQ-CP",
+    "Trích yếu": "V/v thành lập phường Chiềng Cơi thuộc thành phố Sơn La, tỉnh Sơn La"
+  },
+  "files": [
+    {
+      "name": "96917_nq1cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/96917_nq1cp.doc",
+      "path": "raw/vanban/92599/96917_nq1cp.doc",
+      "sha256": "523b9f0472a8834b8671ec0ddbe1c3dc1bb491aeba7d6eaf088ac730e0a82a62",
+      "bytes": 29184,
+      "content_type": "application/msword"
+    }
+  ]
+}

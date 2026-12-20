@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18475",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18475&classid=1",
+  "fetched_at": "2026-12-20T00:21:31.270940590Z",
+  "page_sha256": "4cbe3c246c1268ccde568f2a605a88c6f9c47de5d73efa77449cded0b745c559",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "34/2006/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 11 năm 2006"
+  },
+  "files": [
+    {
+      "name": "18994_nq34cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/18994_nq34cp.doc",
+      "path": "raw/vanban/18475/18994_nq34cp.doc",
+      "sha256": "b837028785f8a97cfcf1e93de53ebbfdace9df9c64fecbd8eb6d15bd8aae9f52",
+      "bytes": 38912,
+      "content_type": "application/msword"
+    }
+  ]
+}

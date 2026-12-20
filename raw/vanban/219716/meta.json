@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219716",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219716&classid=1",
+  "fetched_at": "2026-12-19T16:50:06.956763193Z",
+  "page_sha256": "930088c5200903dc203d5ecc6aa73095b189d170521ef85ff0ae004efb95ffef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/09/2026",
+    "Ngày hiệu lực": "15/11/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "139/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn lập, quản lý, sử dụng và quyết toán kinh phí khuyến công"
+  },
+  "files": [
+    {
+      "name": "139-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/139-btc.signed.pdf",
+      "path": "raw/vanban/219716/139-btc.signed.pdf",
+      "sha256": "7b50bfdb41a241321d96bf7c2ddddae9f542abc7737f5c75e952ea48b672cd3c",
+      "bytes": 831612,
+      "content_type": "application/pdf"
+    }
+  ]
+}

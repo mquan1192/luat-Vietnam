@@ -422,9 +422,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./.",
-        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Mai Văn Chính |",
-        "| Phụ lục I MỨC THƯỞNG ĐỐI VỚI VẬN ĐỘNG VIÊN LẬP THÀNH TÍCH TẠI CÁC ĐẠI HỘI, GIẢI THI ĐẤU THỂ THAO QUỐC TẾ (Kèm theo Nghị định số 349/2025/NĐ-CP Ngày 30 tháng 12 năm 2025 của Chính phủ) |",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Mai Văn Chính |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "MỨC THƯỞNG ĐỐI VỚI VẬN ĐỘNG VIÊN LẬP THÀNH TÍCH TẠI CÁC ĐẠI HỘI, GIẢI THI ĐẤU THỂ THAO QUỐC TẾ (Kèm theo Nghị định số 349/2025/NĐ-CP Ngày 30 tháng 12 năm 2025 của Chính phủ)",
+      "noi_dung": [
         "|  | Đơn vị tính: Triệu đồng |",
         "| TT | Tên cuộc thi | HCV | HCB | HCĐ | Phá kỷ lục |",
         "| I | Đại hội thể thao |  |  |  |  |",
@@ -446,8 +457,14 @@
         "| 3 | Nhóm III | 20 | 12 | 8 | +8 |",
         "| V | Đại hội Thể thao khác |  |  |  |  |",
         "| 1 | Đại hội thể thao quy mô thế giới khác | 70 | 40 | 30 | +30 |",
-        "| 2 | Đại hội thể thao quy mô châu Á khác | 30 | 15 | 10 | +10 |",
-        "| Phụ lục II MỨC THƯỞNG ĐỐI VỚI VẬN ĐỘNG VIÊN LẬP THÀNH TÍCH TẠI CÁC ĐẠI HỘI, GIẢI THI ĐẤU THỂ THAO QUỐC TẾ DÀNH CHO NGƯỜI KHUYẾT TẬT (Kèm theo Nghị định số 349/2025/NĐ-CP Ngày 30 tháng 12 năm 2025 của Chính phủ) |",
+        "| 2 | Đại hội thể thao quy mô châu Á khác | 30 | 15 | 10 | +10 |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "MỨC THƯỞNG ĐỐI VỚI VẬN ĐỘNG VIÊN LẬP THÀNH TÍCH TẠI CÁC ĐẠI HỘI, GIẢI THI ĐẤU THỂ THAO QUỐC TẾ DÀNH CHO NGƯỜI KHUYẾT TẬT (Kèm theo Nghị định số 349/2025/NĐ-CP Ngày 30 tháng 12 năm 2025 của Chính phủ)",
+      "noi_dung": [
         "|  |  | Đơn vị tính: Triệu đồng |",
         "| TT | Tên cuộc thi | HCV | HCB | HCĐ | Phá kỷ lục |",
         "| I | Đại hội thể thao |  |  |  |  |",

@@ -121,10 +121,21 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 29 tháng 12 năm 2014.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I KHUNG GIÁ ĐẤT TRỒNG CÂY HÀNG NĂM GỒM ĐẤT TRỒNG LÚA VÀ ĐẤT TRỒNG CÂY HÀNG NĂM KHÁC (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Vùng kinh tế Loại xã Xã đồng bằng Giá Giá tối tối đa thiểu Xã trung du Xã miền núi Giá tối thiểu Giá tối đa Giá tối thiểu Giá tối đa",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "KHUNG GIÁ ĐẤT TRỒNG CÂY HÀNG NĂM GỒM ĐẤT TRỒNG LÚA VÀ ĐẤT TRỒNG CÂY HÀNG NĂM KHÁC (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Vùng kinh tế Loại xã Xã đồng bằng Giá Giá tối tối đa thiểu Xã trung du Xã miền núi Giá tối thiểu Giá tối đa Giá tối thiểu Giá tối đa",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "22,0",
         "105,0",
@@ -163,8 +174,14 @@
         "212,0",
         "12,0",
         "110,0",
-        "10,0 160,0",
-        "Phụ lục II KHUNG GIÁ ĐẤT TRỒNG CÂY LÂU NĂM (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Vùng kinh tế Xã đồng bằng Xã trung du Xã miền núi Giá tối Giá tối Giá tối Giá tối Giá tối Giá tối thiểu đa thiểu đa thiểu đa",
+        "10,0 160,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "KHUNG GIÁ ĐẤT TRỒNG CÂY LÂU NĂM (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Vùng kinh tế Xã đồng bằng Xã trung du Xã miền núi Giá tối Giá tối Giá tối Giá tối Giá tối Giá tối thiểu đa thiểu đa thiểu đa",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "25,0",
         "105,0",
@@ -202,8 +219,14 @@
         "7. Vùng đồng bằng sông Cửu Long",
         "15,0",
         "250,0",
-        "12,0 180,0",
-        "Phụ lục III KHUNG GIÁ ĐẤT RỪNG SẢN XUẤT (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Vùng kinh tế Xã đồng bằng Xã trung du Xã miền núi Giá tối Giá tối Giá tối Giá tối Giá tối Giá tối thiểu đa thiểu đa thiểu đa",
+        "12,0 180,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "KHUNG GIÁ ĐẤT RỪNG SẢN XUẤT (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Vùng kinh tế Xã đồng bằng Xã trung du Xã miền núi Giá tối Giá tối Giá tối Giá tối Giá tối Giá tối thiểu đa thiểu đa thiểu đa",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "7,0",
         "33,0",
@@ -240,8 +263,14 @@
         "7. Vùng đồng bằng sông Cửu Long",
         "8,0 142,0",
         "12,0 110,0",
-        "8,0 150,0",
-        "Phụ lục IV KHUNG GIÁ ĐẤT NUÔI TRỒNG THỦY SẢN (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Xã đồng bằng Xã trung du Xã miền núi Giá tối Giá tối Giá tối Giá tối Giá tối Giá tối thiểu đa thiểu đa thiểu đa Vùng kinh tế",
+        "8,0 150,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "KHUNG GIÁ ĐẤT NUÔI TRỒNG THỦY SẢN (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Xã đồng bằng Xã trung du Xã miền núi Giá tối Giá tối Giá tối Giá tối Giá tối Giá tối thiểu đa thiểu đa thiểu đa Vùng kinh tế",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "22,0",
         "2. Vùng đồng bằng sông Hồng",
@@ -274,8 +303,14 @@
         "7. Vùng đồng bằng sông Cửu Long",
         "12,0 250,0",
         "9,0 110,0",
-        "8,0 160,0",
-        "Phụ lục V KHUNG GIÁ ĐẤT LÀM MUỐI (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Vùng kinh tế",
+        "8,0 160,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "V",
+      "tieu_de": "KHUNG GIÁ ĐẤT LÀM MUỐI (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Vùng kinh tế",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "2. Vùng đồng bằng sông Hồng",
         "3. Vùng Bắc Trung bộ",
@@ -283,8 +318,14 @@
         "5. Vùng Đông Nam bộ",
         "6. Vùng đồng bằng sông Cửu Long Giá tối thiểu Giá tối đa",
         "8,0 16,0 5,0 10,0 18,0 12,0",
-        "75,0 80,0 100,0 135,0 135,0 142,0",
-        "Phụ lục VI KHUNG GIÁ ĐẤT Ở TẠI NÔNG THÔN (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Xã đồng bằng Xã trung du Xã miền núi Giá tối thiểu Giá tối đa Giá tối thiểu Giá tối đa",
+        "75,0 80,0 100,0 135,0 135,0 142,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VI",
+      "tieu_de": "KHUNG GIÁ ĐẤT Ở TẠI NÔNG THÔN (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Xã đồng bằng Xã trung du Xã miền núi Giá tối thiểu Giá tối đa Giá tối thiểu Giá tối đa",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "50,0",
         "8.500,0",
@@ -313,8 +354,14 @@
         "7. Vùng đồng bằng sông Cửu Long",
         "40,0 15.000,0",
         "50,0 12.000,0",
-        "40,0 9.000,0",
-        "Phụ lục VII KHUNG GIÁ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI NÔNG THÔN (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Xã đồng bằng Xã trung du Xã miền núi Giá tối thiểu Giá tối đa Giá tối thiểu Giá tối đa Giá tối thiểu Giá tối đa",
+        "40,0 9.000,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VII",
+      "tieu_de": "KHUNG GIÁ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI NÔNG THÔN (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Xã đồng bằng Xã trung du Xã miền núi Giá tối thiểu Giá tối đa Giá tối thiểu Giá tối đa Giá tối thiểu Giá tối đa",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "40,0",
         "6.800,0",
@@ -355,8 +402,14 @@
         "32,0",
         "12.000,0",
         "40,0",
-        "9.600,0",
-        "Phụ lục VIII KHUNG GIÁ ĐẤT SẢN XUẤT, KINH DOANH PHI NỄNG NGHIỆP KHỄNG PHẢI LÀ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI NỄNG THỄN (Ban hành kốm theo Nghị định số 104/2014/NĐ-CP ngày 14 thỏng 11 năm 2014 của Chớnh phủ) Đơn vị tớnh: Nghỡn đồng/m2 Loại xó Vựng kinh tế Xó đồng bằng Xó trung du Giỏ tối Giỏ tối Giỏ tối đa thiểu thiểu Giỏ tối đa Xó miền nỳi Giỏ tối thiểu Giỏ tối đa",
+        "9.600,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VIII",
+      "tieu_de": "KHUNG GIÁ ĐẤT SẢN XUẤT, KINH DOANH PHI NỄNG NGHIỆP KHỄNG PHẢI LÀ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI NỄNG THỄN (Ban hành kốm theo Nghị định số 104/2014/NĐ-CP ngày 14 thỏng 11 năm 2014 của Chớnh phủ) Đơn vị tớnh: Nghỡn đồng/m2 Loại xó Vựng kinh tế Xó đồng bằng Xó trung du Giỏ tối Giỏ tối Giỏ tối đa thiểu thiểu Giỏ tối đa Xó miền nỳi Giỏ tối thiểu Giỏ tối đa",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "30,0",
         "5.100,0",
@@ -383,8 +436,14 @@
         "24,0",
         "9.000,0",
         "30,0 7.200,0",
-        "24,0 5.400,0",
-        "Phụ lục IX KHUNG GIÁ ĐẤT Ở TẠI ĐÔ THỊ (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Vùng kinh tế",
+        "24,0 5.400,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IX",
+      "tieu_de": "KHUNG GIÁ ĐẤT Ở TẠI ĐÔ THỊ (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Vùng kinh tế",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "2. Vùng đồng bằng sông Hồng",
         "3. Vùng Bắc Trung bộ",
@@ -393,8 +452,14 @@
         "6. Vùng Đông Nam bộ",
         "7. Vùng đồng bằng sông Cửu Long Loại đô thị I II III IV V ĐB I II III IV V I II III IV V I II III IV V I II III IV V ĐB I II III IV V I II III IV V Giá tối thiểu Giá tối đa",
         "220,0 150,0 100,0 75,0 50,0 1.500,0 1.000,0 800,0 400,0 300,0 120,0 300,0 200,0 160,0 80,0 40,0 400,0 250,0 180,0 100,0 50,0 400,0 300,0 150,0 100,0 50,0 1.500,0 700,0 500,0 400,0 300,0 120,0 400,0 300,0 150,0 100,0 50,0",
-        "65.000,0 52.000,0 40.000,0 25.000,0 15.000,0 162.000,0 76.000,0 50.000,0 40.000,0 30.000,0 25.000,0 65.000,0 45.000,0 32.000,0 25.000,0 15.000,0 76.000,0 45.000,0 25.000,0 12.000,0 10.000,0 48.000,0 35.000,0 26.000,0 20.000,0 15.000,0 162.000,0 65.000,0 45.000,0 35.000,0 22.000,0 15.000,0 65.000,0 45.000,0 32.000,0 25.000,0 15.000,0",
-        "Phụ lục X KHUNG GIÁ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI ĐÔ THỊ (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Vùng kinh tế",
+        "65.000,0 52.000,0 40.000,0 25.000,0 15.000,0 162.000,0 76.000,0 50.000,0 40.000,0 30.000,0 25.000,0 65.000,0 45.000,0 32.000,0 25.000,0 15.000,0 76.000,0 45.000,0 25.000,0 12.000,0 10.000,0 48.000,0 35.000,0 26.000,0 20.000,0 15.000,0 162.000,0 65.000,0 45.000,0 35.000,0 22.000,0 15.000,0 65.000,0 45.000,0 32.000,0 25.000,0 15.000,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "X",
+      "tieu_de": "KHUNG GIÁ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI ĐÔ THỊ (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Vùng kinh tế",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "2. Vùng đồng bằng sông Hồng",
         "3. Vùng Bắc Trung bộ",
@@ -403,8 +468,14 @@
         "6. Vùng Đông Nam bộ",
         "7. Vùng đồng bằng sông Cửu Long Loại đô thị I II III IV V ĐB I II III IV V I II III IV V I II III IV V I II III IV V ĐB I II III IV V I II III IV V Giá tối thiểu Giá tối đa",
         "176,0 120,0 80,0 60,0 40,0 1.200,0 800,0 640,0 320,0 240,0 96,0 240,0 160,0 128,0 64,0 32,0 320,0 200,0 144,0 80,0 40,0 320,0 240,0 120,0 80,0 40,0 1.200,0 560,0 400,0 320,0 240,0 96,0 320,0 240,0 120,0 80,0 40,0",
-        "52.000,0 41.600,0 32.000,0 20.000,0 12.000,0 129.600,0 60.800,0 40.000,0 32.000,0 24.000,0 20.000,0 52.000,0 36.000,0 25.600,0 20.000,0 12.000,0 60.800,0 36.000,0 20.000,0 9.600,0 8.000,0 38.400,0 28.000,0 20.800,0 16.000,0 12.000,0 129.600,0 52.000,0 36.000,0 28.000,0 17.600,0 12.000,0 52.000,0 36.000,0 25.600,0 20.000,0 12.000,0",
-        "Phụ lục XI KHUNG GIÁ ĐẤT SẢN XUẤT, KINH DOANH PHI NỄNG NGHIỆP KHỄNG PHẢI LÀ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI ĐÔ THỊ (Ban hành kốm theo Nghị định số 104/2014/NĐ-CP ngày 14 thỏng 11 năm 2014 của Chớnh phủ) Đơn vị tớnh: Nghỡn đồng/m2 Vựng kinh tế",
+        "52.000,0 41.600,0 32.000,0 20.000,0 12.000,0 129.600,0 60.800,0 40.000,0 32.000,0 24.000,0 20.000,0 52.000,0 36.000,0 25.600,0 20.000,0 12.000,0 60.800,0 36.000,0 20.000,0 9.600,0 8.000,0 38.400,0 28.000,0 20.800,0 16.000,0 12.000,0 129.600,0 52.000,0 36.000,0 28.000,0 17.600,0 12.000,0 52.000,0 36.000,0 25.600,0 20.000,0 12.000,0"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "XI",
+      "tieu_de": "KHUNG GIÁ ĐẤT SẢN XUẤT, KINH DOANH PHI NỄNG NGHIỆP KHỄNG PHẢI LÀ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI ĐÔ THỊ (Ban hành kốm theo Nghị định số 104/2014/NĐ-CP ngày 14 thỏng 11 năm 2014 của Chớnh phủ) Đơn vị tớnh: Nghỡn đồng/m2 Vựng kinh tế",
+      "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "2. Vùng đồng bằng sông Hồng",
         "3. Vùng Bắc Trung bộ",
@@ -419,5 +490,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2019/NĐ-CP",
+      "id": "congbao-30272"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

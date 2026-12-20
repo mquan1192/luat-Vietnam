@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17096",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17096&classid=1",
+  "fetched_at": "2026-12-20T00:22:44.566463695Z",
+  "page_sha256": "658c8f75fbb493fd6aadd1f4b45f74880f6e64c18f382250b68ee5f9a037b825",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "123/2006/NĐ-CP",
+    "Trích yếu": "Về quản lý hoạt động khai thác thuỷ sản của tổ chức, cá nhân Việt Nam trên các vùng biển"
+  },
+  "files": [
+    {
+      "name": "17595_nd123cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/17595_nd123cp.doc",
+      "path": "raw/vanban/17096/17595_nd123cp.doc",
+      "sha256": "6127eb89fc798be018e048288120fbb8e25bbd4f9bf21f06a6063433438f923b",
+      "bytes": 128000,
+      "content_type": "application/msword"
+    }
+  ]
+}

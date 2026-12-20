@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "95129",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=95129&classid=1",
+  "fetched_at": "2026-12-19T23:57:37.181855800Z",
+  "page_sha256": "6fbba4de58393229245edf31fcb09eef94bce00291c0c1aae31e84d82b96a89d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/06/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "67/2010/NĐ-CP",
+    "Trích yếu": "Về chế độ, chính sách đối với cán bộ không đủ tuổi tái cử, tái bổ nhiệm giữ các chức vụ, chức danh theo nhiệm kỳ trong cơ quan của Đảng Cộng sản Việt Nam, Nhà nước, tổ chức chính trị - xã hội"
+  },
+  "files": [
+    {
+      "name": "99919_nd67cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/06/99919_nd67cp.doc",
+      "path": "raw/vanban/95129/99919_nd67cp.doc",
+      "sha256": "d212c2aa884c5b9c1d5195e91a84dbd7713133234d88e486760b5164c3a1eb59",
+      "bytes": 57344,
+      "content_type": "application/msword"
+    }
+  ]
+}

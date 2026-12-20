@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12533",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-45-2014-qd-ttg-12533.htm",
+  "fetched_at": "2026-12-19T18:01:00.945796300Z",
+  "page_sha256": "fbf86d1ce23c3beba148f693cb69e14eddfe946d3b8b34658f827344af909a23",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/08/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "45/2014/QĐ-TTg",
+    "Trích yếu": "về chế độ phụ cấp ưu đãi nghề nghiệp đối với người làm việc trong các đơn vị thuộc lĩnh vực năng lượng nguyên tử của Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-12531.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2014-08-29",
+  "files": [
+    {
+      "name": "2014_791 + 792-45_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYmGIL8-zaEVrC2PemaicUzonQn9r1WGlAWhEncwnn64fLV0Jnf7SrfWnlAID8TCe&file_name=2014_791+%2b+792-45_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12533/2014_791---792-45_2014_QĐ-TTg.pdf",
+      "sha256": "38c46ca04b82a53723136b9d5e369f3348c8451d9197d32d65f4d74407f86ac7",
+      "bytes": 285464,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

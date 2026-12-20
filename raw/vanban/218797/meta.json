@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218797",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218797&classid=1",
+  "fetched_at": "2026-12-19T18:37:46.359922373Z",
+  "page_sha256": "52c37845d61d869b21f9329bc1a4fb6674184ba59a70d8a7d682a92f79bd1777",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/07/2026",
+    "Ngày hiệu lực": "06/07/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "97/2026/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 55/2010/TT-BTC ngày 16 tháng 4 năm 2010 của Bộ trưởng Bộ Tài chính hướng dẫn về thuế giá trị gia tăng và thuế thu nhập doanh nghiệp đối với Đài truyền hình Việt Nam và các Đài truyền hình, Đài phát thanh truyền hình tỉnh, thành phố"
+  },
+  "files": [
+    {
+      "name": "97-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/97-btc.signed.pdf",
+      "path": "raw/vanban/218797/97-btc.signed.pdf",
+      "sha256": "7f46b5345189d1e27a7004040cff1d2d3f165a9d761b2a5a64bde17a3521e2e0",
+      "bytes": 771723,
+      "content_type": "application/pdf"
+    }
+  ]
+}

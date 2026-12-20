@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18535",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18535&classid=1",
+  "fetched_at": "2026-12-20T00:21:25.945729672Z",
+  "page_sha256": "c0add8943d6a5899644729a180811166dbb1c8206795fa943d6a488e547fdeac",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "150/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hànhmột số điều Pháp lệnh Cựu chiến binh"
+  },
+  "files": [
+    {
+      "name": "19054_nd150ttg.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/19054_nd150ttg.doc",
+      "path": "raw/vanban/18535/19054_nd150ttg.doc",
+      "sha256": "499e0c072478f34876940edf75aef5e98532da7360bc508a5c9e1f10ccd7d8a0",
+      "bytes": 145408,
+      "content_type": "application/msword"
+    }
+  ]
+}

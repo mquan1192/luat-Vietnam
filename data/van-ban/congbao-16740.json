@@ -448,10 +448,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Quốc phòng chủ trì, phối hợp với các Bộ, ngành có liên quan hướng dẫn, kiểm tra việc thi hành Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương ven biển chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương ven biển chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH SÁCH XÃ, PHƯỜNG, THỊ TRẤN KHU VỰC BIÊN GIỚI BIỂN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM (Ban hành kèm theo Nghị định số 71/2015/NĐ-CP ngày 03 tháng 9 năm 2015 của Chính phủ) Tỉnh, thành phố trực Huyện, thành phố, thuộc Trung ương TT Xã, phường, thị trấn thị xã biên giới biển biên giới biển",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH SÁCH XÃ, PHƯỜNG, THỊ TRẤN KHU VỰC BIÊN GIỚI BIỂN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM (Ban hành kèm theo Nghị định số 71/2015/NĐ-CP ngày 03 tháng 9 năm 2015 của Chính phủ) Tỉnh, thành phố trực Huyện, thành phố, thuộc Trung ương TT Xã, phường, thị trấn thị xã biên giới biển biên giới biển",
+      "noi_dung": [
         "1. Quảng Ninh",
         "1. Thành phố Móng Cái 1 Phường Trà Cổ",
         "- 10 huyện, thành phố, thị xã (10 xã, phường) 2 Phường Bình Ngọc",
@@ -680,6 +690,13 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "161/2003/NĐ-CP",
+      "id": "vanban-12433"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

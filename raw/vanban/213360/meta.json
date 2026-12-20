@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "213360",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213360&classid=1",
+  "fetched_at": "2026-12-19T18:04:31.241954041Z",
+  "page_sha256": "1bbc91cd94b8858bd25a945bb233c5d502c80c58fd1f58658a6e48c0c2ab02e5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/04/2025",
+    "Ngày hiệu lực": "11/04/2025",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "19/2025/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách, chế độ đối với các đối tượng thuộc phạm vi quản lý của Bộ Quốc phòng trong thực hiện sắp xếp tổ chức bộ máy"
+  },
+  "files": [
+    {
+      "name": "19-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/19-bqp.signed.pdf",
+      "path": "raw/vanban/213360/19-bqp.signed.pdf",
+      "sha256": "491ee1805fe606d3fe111870e9ba95dbda93a5951501078d04ca7edd9e8f11cd",
+      "bytes": 1217873,
+      "content_type": "application/pdf"
+    }
+  ]
+}

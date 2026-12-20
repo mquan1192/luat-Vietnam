@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73139",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73139&classid=1",
+  "fetched_at": "2026-12-20T00:07:29.188849058Z",
+  "page_sha256": "3ebeba45c0e3ba545df25326bca263facb947f0d60ebb3cd2535e2cd36f36e9b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "83/2008/NĐ-CP",
+    "Trích yếu": "Điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hộiđối với người lao động thực hiện chế độ tiền lương do người sử dụng lao động quyết định"
+  },
+  "files": [
+    {
+      "name": "75198_nd83cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75198_nd83cp.doc",
+      "path": "raw/vanban/73139/75198_nd83cp.doc",
+      "sha256": "dd08991c3f19b793b112ef3282712dbe8ac4efe81d8ce3219899552a743ab830",
+      "bytes": 48128,
+      "content_type": "application/msword"
+    }
+  ]
+}

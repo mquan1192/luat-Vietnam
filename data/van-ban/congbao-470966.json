@@ -322,10 +322,20 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ Nội vụ có trách nhiệm hướng dẫn, đôn đốc, theo dõi, kiểm tra việc tổ chức thực hiện Nghị định này; tổng hợp kết quả thực hiện, báo cáo Chính phủ, Thủ tướng Chính phủ.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố, Chủ tịch Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố, người đứng đầu đơn vị sự nghiệp công lập và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố, Chủ tịch Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố, người đứng đầu đơn vị sự nghiệp công lập và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |",
-        "BỘ, CƠ QUAN NGANG BỘ",
-        "Phụ lục IA",
+        "BỘ, CƠ QUAN NGANG BỘ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IA",
+      "noi_dung": [
         "KẾ HOẠCH SỐ LƯỢNG NGƯỜI LÀM VIỆC TRONG ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP NĂM… HOẶC GIAI ĐOẠN 5 NĂM",
         "(Kèm theo Nghị định số 406/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ)",
         "| STT | Loại hình | Số lượng đơn vị sự nghiệp công lập | Mức độ tự chủ về tài chính của đơn vị sự nghiệp công lập (%) | Số lượng người làm việc theo quy định định mức | Số lượng người làm việc được giao (năm trước liền kề với năm kế hoạch hoặc giai đoạn trước liền kề so với giai đoạn kế hoạch) | Số viên chức có mặt đến thời điểm 01/01 năm trước liền kề năm bắt đầu kế hoạch giai đoạn hoặc thời điểm 01/6 năm trước liền kề năm kế hoạch | Số lao động hợp đồng có mặt đến thời điểm 01/01 năm trước liền kề năm bắt đầu kế hoạch giai đoạn hoặc thời điểm 01/6 năm trước liền kề năm kế hoạch | Kế hoạch số lượng người làm việc năm… hoặc giai đoạn… (nếu giai đoạn thì chia cụ thể từng năm trong giai đoạn) |",
@@ -407,8 +417,13 @@
         "| VII | Lĩnh vực sự nghiệp kinh tế và sự nghiệp khác |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "|  | ... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "Ghi chú: Báo cáo số liệu cụ thể đối với từng đơn vị sự nghiệp công lập thuộc phạm vi quản lý; cột (3) = (4+5+6); cột (4), (5), (6) ở các hàng chi tiết ghi số 1.",
-        "TỈNH, THÀNH PHỐ",
-        "Phụ lục IB",
+        "TỈNH, THÀNH PHỐ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IB",
+      "noi_dung": [
         "KẾ HOẠCH SỐ LƯỢNG NGƯỜI LÀM VIỆC TRONG ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP NĂM… HOẶC GIAI ĐOẠN 5 NĂM",
         "(Kèm theo Nghị định số 406/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ)",
         "| STT | Loại hình | Số lượng đơn vị sự nghiệp công lập | Mức độ tự chủ về tài chính của đơn vị sự nghiệp công lập (%) | Số lượng người làm việc theo quy định định mức | Số lượng người làm việc được giao (năm trước liền kề với năm kế hoạch hoặc giai đoạn trước liền kề so với giai đoạn kế hoạch) | Số viên chức có mặt đến thời điểm 01/01 năm trước liền kề năm bắt đầu kế hoạch giai đoạn hoặc thời điểm 01/6 năm trước liền kề năm kế hoạch | Số lao động hợp đồng có mặt đến thời điểm 01/01 năm trước liền kề năm bắt đầu kế hoạch giai đoạn hoặc thời điểm 01/6 năm trước liền kề năm kế hoạch | Kế hoạch số lượng người làm việc năm… hoặc giai đoạn… (nếu giai đoạn thì chia cụ thể từng năm trong giai đoạn) |",
@@ -498,8 +513,13 @@
         "| VII | Lĩnh vực sự nghiệp kinh tế và sự nghiệp khác |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "|  | ... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "Ghi chú: Báo cáo số liệu cụ thể đối với từng đơn vị sự nghiệp công lập thuộc phạm vi quản lý; cột (3) = (4+5+6+7+8); cột (4), (5), (6), (7), (8) ở các hàng chi tiết ghi số 1.",
-        "BỘ, CƠ QUAN NGANG BỘ",
-        "Phụ lục IIA",
+        "BỘ, CƠ QUAN NGANG BỘ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IIA",
+      "noi_dung": [
         "TÈNH HÈNH QUẢN Lí, SỬ DỤNG SỐ LƯỢNG NGƯỜI LÀM VIỆC TRONG ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP NĂM...",
         "(Kèm theo Nghị định số 406/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ)",
         "| STT | Loại hình | Số lượng đơn vị sự nghiệp công lập | Mức độ tự chủ về tài chính của đơn vị sự nghiệp công lập (%) | Số lượng người làm việc theo quy định định mức | Số lượng người làm việc được cơ quan có thẩm quyền giao | Số viên chức có mặt tính đến thời điểm 30/10 năm ... | Số lượng người làm việc chưa thực hiện | Lý do chưa sử dụng hết số lượng người làm việc được giao |",
@@ -584,8 +604,13 @@
         "| D | ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP TỰ BẢO ĐẢM CHI THƯỜNG XUYÊN VÀ CHI ĐẦU TƯ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "|  | ... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "Ghi chú: Báo cáo số liệu cụ thể đối với từng đơn vị sự nghiệp công lập thuộc phạm vi quản lý; cột (3) = (4+5+6); cột (4), (5), (6) ở các hàng chi tiết ghi số 1.",
-        "TỈNH, THÀNH PHỐ",
-        "Phụ lục IIB",
+        "TỈNH, THÀNH PHỐ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "IIB",
+      "noi_dung": [
         "TÈNH HÈNH QUẢN Lí, SỬ DỤNG SỐ LƯỢNG NGƯỜI LÀM VIỆC TRONG ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP NĂM...",
         "(Kèm theo Nghị định số 406/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ)",
         "| STT | Loại hình | Số lượng đơn vị sự nghiệp công lập | Mức độ tự chủ về tài chính của đơn vị sự nghiệp công lập (%) | Số lượng người làm việc theo quy định định mức | Số lượng người làm việc được cơ quan có thẩm quyền giao | Số viên chức có mặt tính đến thời điểm 30/10 năm ... | Số lượng người làm việc chưa thực hiện | Lý do chưa sử dụng hết số lượng người làm việc được giao |",

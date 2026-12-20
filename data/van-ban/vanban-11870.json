@@ -369,7 +369,12 @@
         "1. Nghị định này có hiệu lực thi hành sau 60 ngày kể từ ngày ký.",
         "2. Các Bộ, ngành có trách nhiệm quy định tại Điều 15 phải ban hành các văn bản hướng dẫn thực hiện Nghị định này trong thời hạn quy định.",
         "3. Bãi bỏ các văn bản khác quy định về tổ chức, quản lý chợ của các Bộ, ngành, ủy ban nhân dân các cấp ban hành trước khi có Nghị định này.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -391,5 +396,18 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "114/2009/NĐ-CP",
+      "id": "vanban-92355"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2024/NĐ-CP",
+      "id": "congbao-42041"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "190531",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=190531&classid=1",
+  "fetched_at": "2026-12-19T17:53:48.657260219Z",
+  "page_sha256": "71776ca89b99f535aae200539fdf02ec1f18e8e80ee263b4fb3bb9d9b9593665",
+  "attrs": {
+    "Cơ quan ban hành": "Ủy ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/07/2017",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "412/2017/UBTVQH14",
+    "Trích yếu": "Về chương trình giám sát của Ủy ban Thường vụ Quốc hội năm 2018"
+  },
+  "files": [
+    {
+      "name": "412.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/07/412.signed.pdf",
+      "path": "raw/vanban/190531/412.signed.pdf",
+      "sha256": "e433145d0b80e603a21c4aa8c11759a380c051b900ba0941e3026659681a4529",
+      "bytes": 234819,
+      "content_type": "application/pdf"
+    }
+  ]
+}

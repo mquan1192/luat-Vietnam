@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214663",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214663&classid=1",
+  "fetched_at": "2026-12-19T17:33:26.699499398Z",
+  "page_sha256": "2208cba9551beae8e2a5004665a29374f406d76acc89be840fed1fb744d40d55",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/07/2025",
+    "Ngày hiệu lực": "08/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "91/2025/UBTVQH15",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị quyết số 31/2023/UBTVQH15 ngày 14 tháng 02 năm 2023 của Ủy ban Thường vụ Quốc hội quy định, hướng dẫn một số điều khoản của Nội quy kỳ họp Quốc hội"
+  },
+  "files": [
+    {
+      "name": "91-qh15.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/91-qh15.signed.pdf",
+      "path": "raw/vanban/214663/91-qh15.signed.pdf",
+      "sha256": "4cd1967c4ee5248c96b4aa092a512dccbd3feff83f3b7e447d46bf82b1833061",
+      "bytes": 228332,
+      "content_type": "application/pdf"
+    }
+  ]
+}

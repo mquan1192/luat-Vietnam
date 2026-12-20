@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "63578",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=63578&classid=1",
+  "fetched_at": "2026-12-20T00:08:50.831830712Z",
+  "page_sha256": "374653a070c50e42e4582ef6a57915ab4fab6b51469a87f3364372b313b0178d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "48/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "65617_nd48cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/65617_nd48cp.doc",
+      "path": "raw/vanban/63578/65617_nd48cp.doc",
+      "sha256": "8380be9ce93648e87d813e8f78d839f8d442b45e05df40ac7b6573cccc164df0",
+      "bytes": 100352,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "28815",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=28815&classid=1",
+  "fetched_at": "2026-12-20T00:15:16.682685571Z",
+  "page_sha256": "421bd0cb02a2aed56e3baaffd5867929344dedec9cf0bfb056a8ef928397c582",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "106/2007/NĐ-CP",
+    "Trích yếu": "Về chế độ, chính sách đối với gia đình hạ sĩ quan và binh sĩ tại ngũ"
+  },
+  "files": [
+    {
+      "name": "29814_nd106cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/29814_nd106cp.doc",
+      "path": "raw/vanban/28815/29814_nd106cp.doc",
+      "sha256": "7f949348f9fcc004778744aa4296ad1f658100587990e080d13f178ef891cd68",
+      "bytes": 61952,
+      "content_type": "application/msword"
+    }
+  ]
+}

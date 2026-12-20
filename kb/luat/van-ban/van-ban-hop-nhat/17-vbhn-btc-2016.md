@@ -50,6 +50,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 11. Nơi nộp thuế
 - **Chương 4. ĐIỀU KHOẢN THI HÀNH20**
   - Điều 12. Hiệu lực và trách nhiệm thi hành
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -723,9 +724,13 @@ Bãi bỏ Khoản 1 Điều 4 Nghị định số 92/2013/NĐ-CP ngày 13 tháng
 
 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.
 
+### Phần cuối
+
 BỘ TÀI CHÍNH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 17/VBHN-BTC Hà Nội, ngày 21 tháng 10 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai
 

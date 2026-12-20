@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216757",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216757&classid=1",
+  "fetched_at": "2026-12-19T18:00:50.966302492Z",
+  "page_sha256": "a18bc69ca10e3527e2d6a4bac3a27e281d6c5d5dfb6cfb58063a3d44c3090dfd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/01/2026",
+    "Ngày hiệu lực": "22/01/2026",
+    "Người ký": "Phạm Hoài Nam",
+    "Số, ký hiệu": "09/2026/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 98/2024/TT-BQP ngày 15 tháng 11 năm 2024 của Bộ trưởng Bộ Quốc phòng quy định về quản lý hoạt động vật liệu nổ công nghiệp, tiền chất thuốc nổ thuộc thẩm quyền quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "09-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/09-bqp.signed.pdf",
+      "path": "raw/vanban/216757/09-bqp.signed.pdf",
+      "sha256": "51196f01b6a040b70c6d22bc009b6c38cd5aebeab305eb5c34b63e514e7151d4",
+      "bytes": 246777,
+      "content_type": "application/pdf"
+    }
+  ]
+}

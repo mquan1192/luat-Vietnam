@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51138",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51138&classid=1",
+  "fetched_at": "2026-12-20T00:11:31.073000679Z",
+  "page_sha256": "042624742e2f8008774a96557ac972dd0a33e92dabb3e07c9b0b9646f6568971",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "180/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về xử lý vi phạm trật tự xây dựng đô thị"
+  },
+  "files": [
+    {
+      "name": "52817_nd180cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52817_nd180cp.doc",
+      "path": "raw/vanban/51138/52817_nd180cp.doc",
+      "sha256": "f1ef1e39d663e37a57d213a93eda30c0eb3c437e84ae8819284fff84e6c99424",
+      "bytes": 222720,
+      "content_type": "application/msword"
+    }
+  ]
+}

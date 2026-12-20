@@ -988,7 +988,12 @@
         "1. Các cơ quan, tổ chức, đơn vị và các đối tượng khác có liên quan được nộp hồ sơ điện tử thông qua trục liên thông văn bản quốc gia hoặc hệ thống thông tin giải quyết thủ tục hành chính trong trường hợp đã có chữ ký số khi thực hiện các thủ tục quy định tại Nghị định này và được sử dụng bản quét chữ ký số trên Hồ sơ công việc điện tử thay cho bản chính. Trường hợp thực hiện thủ tục quy định tại Nghị định này mà phải thực hiện qua nhiều bước thì các bản chính theo quy định của từng thủ tục được lưu tại cơ quan có thẩm quyền quyết định hoặc cơ quan của người có thẩm quyền quyết định; các cơ quan khác lưu bản sao.",
         "2. Bộ Nông nghiệp và Phát triển nông thôn, Ủy ban nhân dân cấp tỉnh chỉ đạo, kiểm tra việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi thuộc phạm vi quản lý theo quy định tại Nghị định này và pháp luật có liên quan.",
         "3. Ủy ban nhân dân cấp tỉnh ban hành quy định về phân cấp thẩm quyền quyết định xử lý tài sản kết cấu hạ tầng thủy lợi, phê duyệt kế hoạch bảo trì tài sản kết cấu hạ tầng thủy lợi theo quy định tại Nghị định này.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan, đơn vị liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các cơ quan, đơn vị liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -1428,12 +1433,19 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "129/2017/NĐ-CP",
+      "id": "congbao-25623"
+    }
+  ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "74/2026/NĐ-CP",
       "id": "congbao-469096"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "61065",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=61065&classid=1",
+  "fetched_at": "2026-12-20T00:09:25.360799725Z",
+  "page_sha256": "31ca677aad8943fd73a575ccc2d56661bfea4fff23b77e8f28931da4137c9a9c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/03/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "35/2008/NĐ-CP",
+    "Trích yếu": "Về xây dựng, quản lý và sử dụng nghĩa trang"
+  },
+  "files": [
+    {
+      "name": "63196_nd35cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/03/63196_nd35cp.doc",
+      "path": "raw/vanban/61065/63196_nd35cp.doc",
+      "sha256": "5d7daeffec24c3151cd641f9721ed6489abb94ccd1b6f98a7ba34e265df5071c",
+      "bytes": 222720,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25824",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2018-qd-ttg-25824.htm",
+  "fetched_at": "2026-12-19T17:50:47.522210889Z",
+  "page_sha256": "c9cb8f4cde6509bcbc2db55a4e77f7ff8d0a3447710d9d96ca5026281409490d",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/01/2018",
+    "Ngày hiệu lực": "09/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "03/2018/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Khí tượng Thủy văn trực thuộc Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-25823.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2018-02-08",
+  "files": [
+    {
+      "name": "2018_357 + 358_03-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnq0C_tp5WojcLOHNhoH5skzeX5oxZ4K-Zbl7wR_BQYPdfU56_5P49rATKuFth_1hRwPoIikyOHQV2G5EtoSIHA~~&file_name=2018_357+%2b+358_03-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_357 + 358_03-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnq0C_tp5WojcLOHNhoH5sr4LkPlGn1g4CsZutRER53P-YVo3hRZbN9eQiIuyY6ujk0xjasePuWeoFoNF1Z4o4A~~&file_name=2018_357+%2b+358_03-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/25824/2018_357---358_03-2018-QĐ-TTg.doc",
+      "sha256": "23e466091cc498dc1e976f8ffec72fb24a65baa4fb8ebd1da9480b1d3bfb9802",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21823",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-58-2016-qd-ttg-21823.htm",
+  "fetched_at": "2026-12-19T17:52:03.880488689Z",
+  "page_sha256": "d12f081214032361b653aaf34decb668d41c3fbc54742bc87a16cf3215093705",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "58/2016/QĐ-TTg",
+    "Trích yếu": "về Tiêu chí phân loại doanh nghiệp nhà nước, doanh nghiệp có vốn nhà nước và Danh mục doanh nghiệp nhà nước thực hiện sắp xếp giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-21817.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2017-01-12",
+  "files": [
+    {
+      "name": "58_2016_QĐ-TTg(16301).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReeb7S6cGSflYaS0ZCQ-fjWgxObyNw8RNFsreC0gZlz47zF4A7ALL6GZ42sHXY3JM&file_name=58_2016_Q%c4%90-TTg(16301).pdf",
+      "path": "raw/congbao/21823/58_2016_QĐ-TTg-16301-.pdf",
+      "sha256": "00bdd8a88477d140875534444abd6f664fb8aeed972dd647e5a97829afeda10f",
+      "bytes": 441280,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

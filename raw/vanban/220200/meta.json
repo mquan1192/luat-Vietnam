@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220200",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220200&classid=1",
+  "fetched_at": "2026-12-19T16:46:44.036533636Z",
+  "page_sha256": "bbab4d9221a52fdb95f24e0e9343320d3cd04d17ba61f576b4350598c0f35046",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/10/2026",
+    "Ngày hiệu lực": "30/10/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "93/2026/TT-BGDĐT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Thông tư quy định chuẩn nghề nghiệp, bổ nhiệm chức danh và xếp lương đối với nhà giáo trong cơ sở giáo dục"
+  },
+  "files": [
+    {
+      "name": "93-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/93-bgddt.signed.pdf",
+      "path": "raw/vanban/220200/93-bgddt.signed.pdf",
+      "sha256": "386f5f9c70bdc642d1b0a17cc0a4b6e2551cfcc18fef4ef35332c206bd721bf6",
+      "bytes": 5618854,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27628",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-45-2018-qd-ttg-27628.htm",
+  "fetched_at": "2026-12-19T17:48:04.788623009Z",
+  "page_sha256": "23e9fbdfdcb5876f079c41be539c7ec39f5875252e0727edf50d723849bc531c",
+  "attrs": {
+    "Công báo": "1053 + 1054",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/11/2018",
+    "Ngày hiệu lực": "25/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "45/2018/QĐ-TTg",
+    "Trích yếu": "quy định chế độ họp trong hoạt động quản lý, điều hành của cơ quan thuộc hệ thống hành chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1053-1054-27626.htm",
+  "cong_bao_title": "Công báo số 1053 + 1054 ngày 2018-11-24",
+  "files": [
+    {
+      "name": "2018_1053 + 1054_45-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdGw1E5-LbtBHqtFKo-_TDiVCKKeHvij0Zm99MhKpz93d6uL8g0FqsDlXHx-AyF1x0hesyI0MUeJfUbBbP5GrTA~~&file_name=2018_1053+%2b+1054_45-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_1053 + 1054_45-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdGw1E5-LbtBHqtFKo-_TDh5tz1kgmIQjCmLbWt8ESmd19ZPTgGcmorpIvCuU2GmR9b9KDw_78S4Cggtxxu5_QQ~~&file_name=2018_1053+%2b+1054_45-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27628/2018_1053---1054_45-2018-QĐ-TTg.doc",
+      "sha256": "f78a7cbd198e8d6a43090fd8929087096aa9eeee824cc0139bd738ec481b6250",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

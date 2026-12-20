@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "75059",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=75059&classid=1",
+  "fetched_at": "2026-12-20T00:17:46.678790302Z",
+  "page_sha256": "b03d93551004918f1c511bf6b36f9228b7831cf0c911bb2086c3fc39afea7b70",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "21/2007/NQ-CP",
+    "Trích yếu": "Về việc quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Lai Châu"
+  },
+  "files": [
+    {
+      "name": "77218_nq21cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/09/77218_nq21cp.doc",
+      "path": "raw/vanban/75059/77218_nq21cp.doc",
+      "sha256": "30809a2cbd57cacbeea62237da4b47a9b5a8b9bdbbf939cbf538a83015aa52f3",
+      "bytes": 358912,
+      "content_type": "application/msword"
+    }
+  ]
+}

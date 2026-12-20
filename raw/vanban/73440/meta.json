@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73440",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73440&classid=1",
+  "fetched_at": "2026-12-20T00:07:20.438630672Z",
+  "page_sha256": "b69b3239a985accf6a8771e052ed3836d946c55291be698d3636e9afbb9677dc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "87/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Trấn Yên để mở rộng thành phố Yên Bái và huyện Yên Bình, tỉnh Yên Bái"
+  },
+  "files": [
+    {
+      "name": "75499_nd87cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75499_nd87cp.doc",
+      "path": "raw/vanban/73440/75499_nd87cp.doc",
+      "sha256": "35291775ff267a97fc95811d61711fcae249a5fa6c0d4eaec2eb50e21892cc7f",
+      "bytes": 61952,
+      "content_type": "application/msword"
+    }
+  ]
+}

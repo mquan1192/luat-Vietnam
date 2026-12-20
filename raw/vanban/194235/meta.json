@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "194235",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194235&classid=1",
+  "fetched_at": "2026-12-19T18:21:21.487866207Z",
+  "page_sha256": "7144f598dd4f4b27ae57a3e2c76d7de25669bfffe3e61a4b83beabaafb358677",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/06/2018",
+    "Ngày hiệu lực": "12/08/2018",
+    "Người ký": "Trần Đơn",
+    "Số, ký hiệu": "88/2018/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện mức lương cơ sở đối với các đối tượng đang hưởng lương hoặc phụ cấp quân hàm từ ngân sách nhà nước trong các cơ quan, đơn vị thuộc Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "88-bqp-2.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/07/88-bqp-2.signed.pdf",
+      "path": "raw/vanban/194235/88-bqp-2.signed.pdf",
+      "sha256": "01277c1d331702e53e2c32da386256b518feb8fc6060019dd41c3a339399a940",
+      "bytes": 600320,
+      "content_type": "application/pdf"
+    }
+  ]
+}

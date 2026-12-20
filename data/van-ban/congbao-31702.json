@@ -2454,7 +2454,12 @@
       "tieu_de": "Trách nhiệm tổ chức thực hiện",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức thực hiện Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức thực hiện Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -2463,6 +2468,18 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "110/2013/NĐ-CP",
+      "id": "congbao-3794"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2015/NĐ-CP",
+      "id": "congbao-16138"
+    }
   ],
   "bi_tac_dong": [
     {
@@ -2474,7 +2491,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "117/2024/NĐ-CP",
       "id": "congbao-42796"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "109/2026/NĐ-CP",
+      "id": "congbao-469352"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

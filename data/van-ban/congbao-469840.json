@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-06-22",
   "ngay_hieu_luc": "2026-07-01",
-  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định 67/2023/NĐ-CР ngày 06 tháng 9 năm 2023 của Chính phủ quy định về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, bảo hiểm cháy, nổ bắt buộc, bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định 67/2023/NĐ-CP ngày 06 tháng 9 năm 2023 của Chính phủ quy định về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, bảo hiểm cháy, nổ bắt buộc, bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng",
   "nguoi_ky": "Nguyễn Văn Thắng",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -158,7 +158,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
         "2. Các hợp đồng bảo hiểm đã giao kết trước ngày Nghị định này có hiệu lực và còn thời hạn, hiệu lực hợp đồng thì tiếp tục thực hiện theo các quy định đã thỏa thuận tại hợp đồng bảo hiểm, trừ trường hợp các bên tham gia hợp đồng bảo hiểm có thỏa thuận về việc sửa đổi, bổ sung hợp đồng thì thực hiện theo quy định tại Nghị định này.",
-        "3. Đối với các dự án được bảo lãnh Chính phủ có điều khoản về ổn định pháp luật thì áp dụng theo quy định tại Thoả thuận bảo lãnh và cam kết của Chính phủ.",
+        "3. Đối với các dự án được bảo lãnh Chính phủ có điều khoản về ổn định pháp luật thì áp dụng theo quy định tại Thoả thuận bảo lãnh và cam kết của Chính phủ."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     },
@@ -689,7 +694,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "67/2023/NĐ-C"
+      "so_ky_hieu": "67/2023/NĐ-CP",
+      "id": "congbao-40096"
     }
   ],
   "tinh_trang": "con_hieu_luc"

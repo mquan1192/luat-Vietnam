@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18935",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18935&classid=1",
+  "fetched_at": "2026-12-20T00:21:20.315261017Z",
+  "page_sha256": "6899283f3ba3eb588eb6e3c0ed36084c4150b81b6ad0b4f2e371623ac6448eb1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Chưa được phân loại",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "152/2006/NĐ-CP",
+    "Trích yếu": "Hướng dẫn một số điều của Luật Bảo hiểm xã hộivề bảo hiểm xã hội bắt buộc"
+  },
+  "files": [
+    {
+      "name": "19454_152ttg.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/19454_152ttg.doc",
+      "path": "raw/vanban/18935/19454_152ttg.doc",
+      "sha256": "df5288fdf37d11eb705f66d3129282cd3b475262a74582280c10e13b20e6d441",
+      "bytes": 232448,
+      "content_type": "application/msword"
+    }
+  ]
+}

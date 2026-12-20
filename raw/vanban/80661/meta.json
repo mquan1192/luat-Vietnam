@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80661",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80661&classid=1",
+  "fetched_at": "2026-12-20T00:05:33.677170296Z",
+  "page_sha256": "16eda91a8a6c524859bd20b05468537f557a7709f1bbcdf5e0796035402421c5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/11/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "117/2008/NĐ-CP",
+    "Trích yếu": "Về phòng thủ dân sự"
+  },
+  "files": [
+    {
+      "name": "83060_nd117cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/83060_nd117cp.doc",
+      "path": "raw/vanban/80661/83060_nd117cp.doc",
+      "sha256": "c369ad7a3ec6794bd34580c559a3b7c1a6fa1744ef7ca9173ba716a421ade77e",
+      "bytes": 307200,
+      "content_type": "application/msword"
+    }
+  ]
+}

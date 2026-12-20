@@ -161,10 +161,20 @@
       "so": "4",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và cơ quan, tổ chức, đơn vị, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và cơ quan, tổ chức, đơn vị, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục MẪU BẢN KÊ KHAI TÀI SẢN, THU NHẬP (Ban hành kèm theo Nghị định số 68/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU BẢN KÊ KHAI TÀI SẢN, THU NHẬP (Ban hành kèm theo Nghị định số 68/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ)",
+      "noi_dung": [
         "1. Mẫu số 01: Mẫu bản kê khai tài sản, thu nhập áp dụng cho kê khai tài sản, thu nhập lần đầu.",
         "2. Mẫu số 02: Mẫu bản kê khai tài sản, thu nhập bổ sung áp dụng cho kê khai tài sản, thu nhập từ lần thứ hai trở đi.",
         "3. Mẫu số 03: Mẫu bản kê khai tài sản, thu nhập áp dụng cho kê khai tài sản, thu nhập phục vụ bổ nhiệm, miễn nhiệm, cách chức; ứng cử đại biểu Quốc hội, Hội đồng nhân dân; bầu, phê chuẩn tại Quốc hội, Hội đồng nhân dân.",
@@ -684,8 +694,16 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "37/2007/NĐ-CP"
+      "so_ky_hieu": "37/2007/NĐ-CP",
+      "id": "vanban-20998"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/2013/NĐ-CP",
+      "id": "congbao-6972"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

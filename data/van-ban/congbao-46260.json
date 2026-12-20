@@ -94,7 +94,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực từ ngày 01 tháng 11 năm 2025.",
         "2. Hồ sơ đề nghị xóa đăng ký quốc tịch tàu bay theo đề nghị của người được chỉ định tại văn bản IDERA đã gửi đến Cục Hàng không Việt Nam trước ngày Nghị định này có hiệu lực thì thực hiện theo quy định của Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -206,5 +211,12 @@
       "id": "congbao-16259"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "223/2026/NĐ-CP",
+      "id": "congbao-469850"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

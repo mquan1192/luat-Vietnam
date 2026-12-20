@@ -121,7 +121,12 @@
       "so": "6",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -153,9 +158,39 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "128/2018/NĐ-CP",
+      "id": "congbao-27370"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2025/NĐ-CP",
+      "id": "congbao-45089"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "54/2022/NĐ-CP",
+      "id": "congbao-37725"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "23/2004/QH11",
       "id": "vanban-29696"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2024/NĐ-CP",
+      "id": "congbao-41168"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2021/NĐ-CP",
+      "id": "congbao-33174"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2015/NĐ-CP",
+      "id": "congbao-7660"
     }
   ],
   "tinh_trang": "con_hieu_luc"

@@ -82,7 +82,12 @@
         "3. Bãi bỏ các Điều 2, 3, 6 và khoản 1 Điều 7.",
         "Điều 3.",
         "1. Nghị quyết này có hiệu lực từ ngày ký.",
-        "2. Chính phủ, Viện kiểm sát nhân dân tối cao và các cơ quan hữu quan hướng dân thi hành Nghị quyết này./.",
+        "2. Chính phủ, Viện kiểm sát nhân dân tối cao và các cơ quan hữu quan hướng dân thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Hà Nội, ngày 14 tháng 7 năm 2015 TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Sinh Hùng"
       ]
     }
@@ -99,6 +104,11 @@
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2026/UBTVQH16",
+      "id": "vanban-220519"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "66/2025/UBTVQH15",

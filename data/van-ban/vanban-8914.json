@@ -511,7 +511,12 @@
       "so": "38",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ sở văn hóa, giáo dục nước ngoài tại Việt Nam chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các cơ sở văn hóa, giáo dục nước ngoài tại Việt Nam chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -543,6 +548,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "49/2005/NĐ-CP",
       "id": "vanban-14482"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "73/2012/NĐ-CP",
+      "id": "congbao-3211"
     },
     {
       "loai": "thay_the",

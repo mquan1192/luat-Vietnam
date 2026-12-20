@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93737",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93737&classid=1",
+  "fetched_at": "2026-12-19T23:59:12.369042741Z",
+  "page_sha256": "8f300c88ff34f5e8cb37c9ba04edfb8cb00aed68ee3a4feb700d19cd01ce4d93",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "23/2010/NĐ-CP",
+    "Trích yếu": "Quy định việc quản lý, sử dụng tài sản nhà nước của Cơ quan Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "98403_nd23cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98403_nd23cp.doc",
+      "path": "raw/vanban/93737/98403_nd23cp.doc",
+      "sha256": "af2c3279b71840c42c538cf5359d5a30299ab002badb34da085bb218a9cb4017",
+      "bytes": 96256,
+      "content_type": "application/msword"
+    }
+  ]
+}

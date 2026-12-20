@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "34839",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=34839&classid=1",
+  "fetched_at": "2026-12-20T00:14:10.333284943Z",
+  "page_sha256": "3e3b9ae9c59cdb75ea6c88d89f61ddb8a5d50d8ed344bd50e32740249918f2a6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/08/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "126/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng"
+  },
+  "files": [
+    {
+      "name": "36278_nd126cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/08/36278_nd126cp.doc",
+      "path": "raw/vanban/34839/36278_nd126cp.doc",
+      "sha256": "32e08e3a2661374710eaa1a68ebd07d6ae1cd6941de229e1183719629c7df5cc",
+      "bytes": 123392,
+      "content_type": "application/msword"
+    }
+  ]
+}

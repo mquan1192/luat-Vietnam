@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46743",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-44-2025-qd-ttg-46743.htm",
+  "fetched_at": "2026-12-19T17:27:56.114234159Z",
+  "page_sha256": "467bc88b929153bf17e3c951dc7b877390bf3b93331096dcec01b362cfefdeac",
+  "attrs": {
+    "Công báo": "1683 + 1684",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/12/2025",
+    "Ngày hiệu lực": "20/01/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "44/2025/QĐ-TTg",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1683-1684-46742.htm",
+  "cong_bao_title": "Công báo số 1683 + 1684 ngày 2025-12-14",
+  "files": [
+    {
+      "name": "2025_1683 + 1684_44-2025-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPn2D5hux0R4ZzLAM-60XAhi6UqXlJa_tETpPHoivmzGXX6X7iiO_-7bj7B8jKt_VlohSyZJh4iPCpOn0x5JEDQ~~&file_name=2025_1683+%2b+1684_44-2025-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2025_1683 + 1684_44-2025-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPn2D5hux0R4ZzLAM-60XAoIZJgBiFTKJAJyt34llHWDf8ggQiF-9V6qxYrak8lxioZ0rEeBulSVexGi5UiY1fQ~~&file_name=2025_1683+%2b+1684_44-2025-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/46743/2025_1683---1684_44-2025-QĐ-TTg.doc",
+      "sha256": "dee42b430d90f5a6812e5b6292ab35237a87f249d9471c842d70e259373e2e4d",
+      "bytes": 96256,
+      "content_type": "application/msword"
+    }
+  ]
+}

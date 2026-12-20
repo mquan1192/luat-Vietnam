@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "217536",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217536&classid=1",
+  "fetched_at": "2026-12-19T18:40:47.030949082Z",
+  "page_sha256": "55f2bec8e5a14b34fad969b081fab0c39bc0470abdd7f9b42969d001ac5e1db6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/04/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "06/2026/TT-BYT",
+    "Trích yếu": "Quy định về mã hóa bệnh tật, nguyên nhân tử vong theo ICD-10"
+  },
+  "files": [
+    {
+      "name": "06-byt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/06-byt.pdf",
+      "path": "raw/vanban/217536/06-byt.pdf",
+      "sha256": "1216d8a2f980c56c5c300a7ab00e8cbb063d0ff0b0cfb404cf195eae6dbc5c92",
+      "bytes": 598417,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "06-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/06-byt-kem.pdf",
+      "path": "raw/vanban/217536/06-byt-kem.pdf",
+      "sha256": "8639f5eeb77b571363dc841923095895d2498748f9bc6620f50710a6da9159e2",
+      "bytes": 21988472,
+      "content_type": "application/pdf"
+    }
+  ]
+}

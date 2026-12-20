@@ -60,7 +60,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày ký.",
-        "2. Chánh án Tòa án nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị quyết này./.",
+        "2. Chánh án Tòa án nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |"
       ]
     }
@@ -69,5 +74,12 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2025/UBTVQH15",
+      "id": "congbao-44131"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -99,6 +99,14 @@ linh_vuc: ["Đất đai, xây dựng, giao thông"]
   - Điều 45. Phối hợp bảo vệ kết cấu hạ tầng giao thông đường bộ
 - **Chương VIII. ĐIỀU KHOẢN THI HÀNH18**
   - Điều 46. Hiệu lực thi hành và hướng dẫn thực hiện
+- **Phụ lục**
+- **Phụ lục 119. (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ BỘ GIAO THỄNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM Số:**
+- **Phụ lục 220. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ Hình thức chứng chỉ:**
+- **Phụ lục 321. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU TỜ TRÌNH CẤP CHỨNG CHỈ THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................**
+- **Phụ lục 422. (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ Kớnh gửi: Tổng cục Đường bộ Việt Nam Tụi là:........................................................ Quốc tịch:....................................;**
+- **Phụ lục 523. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU BẢN KHAI KINH NGHIỆM CÔNG TÁC (Xin cấp đổi chứng chỉ thẩm tra viên an toàn giao thông đường bộ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......, ngày..... tháng..... năm......**
+- **Phụ lục 624. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CÔNG VĂN ĐỀ NGHỊ CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................**
+- **Phụ lục 725. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CÔNG VĂN ĐỀ NGHỊ CẤP LẠI GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................**
 
 ## Toàn văn
 
@@ -1250,9 +1258,13 @@ _04/VBHN-BGTVT · Chương VIII_
 
 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.
 
+### Phần cuối
+
 BỘ GIAO THÔNG VẬN TẢI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
+
+### Phụ lục
 
 Số: 04/VBHN-BGTVT Hà Nội, ngày 29 tháng 7 năm 2016 BỘ TRƯỞNG Trương Quang Nghĩa
 
@@ -1272,7 +1284,7 @@ NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản l
 
 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.”
 
-Phụ lục 119 (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ BỘ GIAO THỄNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM Số:
+### Phụ lục 119. (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ BỘ GIAO THỄNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM Số:
 
 /GCT-TCĐBVN
 
@@ -1324,7 +1336,7 @@ TỔNG CỤC TRƯỞNG
 
 Phụ lục này được bổ sung theo quy định tại Phụ lục 1 Nghị định số 64/2016/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 11/2010/NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-Phụ lục 220 (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ Hình thức chứng chỉ:
+### Phụ lục 220. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ Hình thức chứng chỉ:
 
 1. Bìa cứng, một mặt, có kích thước 200 mm x 140 mm, có nền hoa văn chìm hình Quốc huy.
 
@@ -1336,7 +1348,7 @@ Phụ lục 220 (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01
 
 Phụ lục này được bổ sung theo quy định tại Phụ lục 2 Nghị định số 64/2016/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 11/2010/NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-Phụ lục 321 (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU TỜ TRÌNH CẤP CHỨNG CHỈ THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................
+### Phụ lục 321. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU TỜ TRÌNH CẤP CHỨNG CHỈ THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................
 
 ............... (1).................
 
@@ -1390,7 +1402,7 @@ Ghi chú:
 
 (2): Tên cơ quan cấp trên trực tiếp của cơ sở đào tạo (nếu có).
 
-Phụ lục 422 (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ Kớnh gửi: Tổng cục Đường bộ Việt Nam Tụi là:........................................................ Quốc tịch:....................................;
+### Phụ lục 422. (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ Kớnh gửi: Tổng cục Đường bộ Việt Nam Tụi là:........................................................ Quốc tịch:....................................;
 
 Ảnh màu Sinh ngày:............. tháng......... năm........;
 
@@ -1434,7 +1446,7 @@ Hướng dẫn ghi:
 
 Phụ lục này được bổ sung theo quy định tại Phụ lục 4 Nghị định số 64/2016/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 11/2010/NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-Phụ lục 523 (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU BẢN KHAI KINH NGHIỆM CÔNG TÁC (Xin cấp đổi chứng chỉ thẩm tra viên an toàn giao thông đường bộ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......, ngày..... tháng..... năm......
+### Phụ lục 523. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU BẢN KHAI KINH NGHIỆM CÔNG TÁC (Xin cấp đổi chứng chỉ thẩm tra viên an toàn giao thông đường bộ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......, ngày..... tháng..... năm......
 
 BẢN KHAI KINH NGHIỆM CÔNG TÁC
 
@@ -1454,7 +1466,7 @@ Người làm đơn (Ký, ghi rõ họ tên)
 
 Phụ lục này được bổ sung theo quy định tại Phụ lục 5 Nghị định số 64/2016/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 11/2010/NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-Phụ lục 624 (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CÔNG VĂN ĐỀ NGHỊ CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................
+### Phụ lục 624. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CÔNG VĂN ĐỀ NGHỊ CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................
 
 ............... (1).................
 
@@ -1520,7 +1532,7 @@ THỦ TRƯỞNG TỔ CHỨC, ĐƠN VỊ CÓ NHU CẦU
 
 Phụ lục này được bổ sung theo quy định tại Phụ lục 6 Nghị định số 64/2016/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 11/2010/NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-Phụ lục 725 (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CÔNG VĂN ĐỀ NGHỊ CẤP LẠI GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................
+### Phụ lục 725. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CÔNG VĂN ĐỀ NGHỊ CẤP LẠI GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................
 
 ............... (1).................
 

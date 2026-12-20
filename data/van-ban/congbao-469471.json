@@ -108,7 +108,12 @@
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành từ ngày 29 tháng 4 năm 2026 đến trước ngày 01 tháng 03 năm 2027.",
         "Trường hợp nghị định, nghị quyết của Chính phủ; quyết định của Thủ tướng Chính phủ có quy định về thủ tục hành chính, điều kiện kinh doanh liên quan đến quy định tại Nghị quyết này được thông qua hoặc ban hành sau thời điểm Nghị quyết này có hiệu lực và thời điểm có hiệu lực trong khoảng thời gian từ ngày 29 tháng 4 năm 2026 đến trước ngày 01 tháng 3 năm 2027 thì các quy định tương ứng trong Nghị quyết này hết hiệu lực kể từ thời điểm các văn bản quy phạm pháp luật đó có hiệu lực.",
-        "2. Trong thời gian quy định của Nghị quyết này có hiệu lực, nếu quy định về thủ tục hành chính, điều kiện kinh doanh trong Nghị quyết này khác với các văn bản quy phạm pháp luật có liên quan thì thực hiện theo quy định của Nghị quyết này./.",
+        "2. Trong thời gian quy định của Nghị quyết này có hiệu lực, nếu quy định về thủ tục hành chính, điều kiện kinh doanh trong Nghị quyết này khác với các văn bản quy phạm pháp luật có liên quan thì thực hiện theo quy định của Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     },
@@ -1942,6 +1947,18 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Hình sự, an ninh, quốc phòng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "382/2026/NĐ-CP",
+      "id": "congbao-470763"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "393/2026/NĐ-CP",
+      "id": "congbao-470855"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

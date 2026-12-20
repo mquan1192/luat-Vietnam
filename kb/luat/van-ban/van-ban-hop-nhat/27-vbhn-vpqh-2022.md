@@ -1066,5 +1066,7 @@ _27/VBHN-VPQH · Chương VIII_
 
 Chính phủ và các cơ quan có thẩm quyền quy định chi tiết và hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 27/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 12 năm 2022 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28775",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-16-2019-qd-ttg-28775.htm",
+  "fetched_at": "2026-12-19T17:46:30.598981405Z",
+  "page_sha256": "21841449d68131d47e4e94f8c42713881deaf68dec5ac7557a84f26df7fe74b0",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/03/2019",
+    "Ngày hiệu lực": "15/05/2019",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "16/2019/QĐ-TTg",
+    "Trích yếu": "quy định lộ trình áp dụng tiêu chuẩn khí thải đối với xe ô tô tham gia giao thông và xe ô tô đã qua sử dụng nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-28773.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2019-04-07",
+  "files": [
+    {
+      "name": "2019_377 + 378_16-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKt1bsvPwdTkZW0GbuByaLSA4emOA0fRCn7mluspNnUPKlyKTT-vu9O9_epnkn1GyxSFqS9jnKMNoiQxVqYKDWg~~&file_name=2019_377+%2b+378_16-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_377 + 378_16-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKt1bsvPwdTkZW0GbuByaLfNkJFFIRNYp2JUyHJb5Hcq1F_ez7QQC7G6B8JcTBZgrNkC1mDdA-G2bGbgYiQcC9Q~~&file_name=2019_377+%2b+378_16-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/28775/2019_377---378_16-2019-QĐ-TTg.doc",
+      "sha256": "6938c1a15781852c6cdce7e42dd6630cfadf1087e232a996ced34b49605bf2c5",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

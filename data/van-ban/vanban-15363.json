@@ -1020,7 +1020,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Giao thông vận tải chịu trách nhiệm chủ trì, phối hợp với các Bộ, ngành và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có liên quan tổ chức thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nơi nhận:",
@@ -1045,7 +1050,12 @@
         "- Lưu: Văn thư, CN (5b). A",
         "Phô lôc I",
         "| B¶n khai chung General Declaration |",
-        "|  |  | §Õn/Arrival |  | Rêi/Departure |",
+        "|  |  | §Õn/Arrival |  | Rêi/Departure |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "| Tên và loại tàu: Name and type of ship | Cảng đến/rời Port of arrival/departure | Thời gian đến/rời cảng Date - Time of arrival/departure |",
         "| Sè IMO: IMO number |  |  |",
         "| H« hiÖu: Call sign |  |  |",

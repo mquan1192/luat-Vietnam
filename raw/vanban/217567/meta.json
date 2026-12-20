@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217567",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217567&classid=1",
+  "fetched_at": "2026-12-19T18:38:52.426046560Z",
+  "page_sha256": "ba80d67c1b950802c63529fb40163955300f8f7eaa8a337dd951a27da0ab6301",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/2026",
+    "Ngày hiệu lực": "06/04/2026",
+    "Người ký": "Nguyễn Hải Ninh",
+    "Số, ký hiệu": "03/2026/TT-BTP",
+    "Trích yếu": "Về phân cấp quản lý tổ chức cán bộ của hệ thống Thi hành án dân sự thuộc Bộ Tư pháp"
+  },
+  "files": [
+    {
+      "name": "thong_tu_03_1775789452676.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/thong_tu_03_1775789452676.pdf",
+      "path": "raw/vanban/217567/thong_tu_03_1775789452676.pdf",
+      "sha256": "1fa86f91bc6e4119d6c3a786ac8863a83cdd4c7be46da144ccdb394f2be5e350",
+      "bytes": 8706262,
+      "content_type": "application/pdf"
+    }
+  ]
+}

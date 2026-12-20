@@ -65,7 +65,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 6 năm 2014.",
-        "2. Nghị định này bãi bỏ Khoản 3 Điều 39 Nghị định số 29/2011/NĐ-CP ngày 18 tháng 4 năm 2011 của Chính phủ quy định về đánh giá môi trường chiến lược, đánh giá tác động môi trường, cam kết bảo vệ môi trường./.",
+        "2. Nghị định này bãi bỏ Khoản 3 Điều 39 Nghị định số 29/2011/NĐ-CP ngày 18 tháng 4 năm 2011 của Chính phủ quy định về đánh giá môi trường chiến lược, đánh giá tác động môi trường, cam kết bảo vệ môi trường./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -77,6 +82,11 @@
     "Tài chính, thuế, ngân hàng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "29/2011/NĐ-CP",
+      "id": "congbao-802"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "29/2011/NĐ-CP",

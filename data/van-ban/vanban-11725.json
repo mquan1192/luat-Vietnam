@@ -143,7 +143,12 @@
       "so": "5",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "ưBộ trưởng Bộ Giao thông vận tải, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "ưBộ trưởng Bộ Giao thông vận tải, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "thủ tướng",
         "Nơi nhận :",
@@ -172,5 +177,43 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Bộ máy nhà nước, cán bộ, công chức"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "22/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "239/HĐBT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "68/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "75/TT"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2008/NĐ-CP",
+      "id": "vanban-63879"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

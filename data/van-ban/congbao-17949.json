@@ -354,10 +354,20 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ Công Thương có trách nhiệm phối hợp với các Bộ, ngành, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương triển khai Nghị định, báo cáo Thủ tướng Chính phủ tình hình thực hiện và những vấn đề mới nảy sinh cần xử lý.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC SẢN PHẨM CÔNG NGHIỆP HỖ TRỢ ƯU TIÊN PHÁT TRIỂN (Ban hành kèm theo Nghị định số 111/2015/NĐ-CP ngày 03 tháng 11 năm 2015 của Chính phủ) I. NGÀNH DỆT - MAY:",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC SẢN PHẨM CÔNG NGHIỆP HỖ TRỢ ƯU TIÊN PHÁT TRIỂN (Ban hành kèm theo Nghị định số 111/2015/NĐ-CP ngày 03 tháng 11 năm 2015 của Chính phủ) I. NGÀNH DỆT - MAY:",
+      "noi_dung": [
         "- Xơ thiên nhiên: Bông, đay, gai, tơ tằm;",
         "- Xơ tổng hợp: PE, Viscose;",
         "- Sợi dệt kim, sợi dệt thoi; sợi Polyester có độ bền cao, sợi Spandex, nylon có độ bền cao;",
@@ -431,11 +441,11 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "12/2011/QĐ-TT"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "1483/QĐ-TT"
     }
   ],

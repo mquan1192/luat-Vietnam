@@ -72,7 +72,12 @@
       "tieu_de": "Điều khoản thi hành",
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành kể từ ngày ký và thay thế Nghị quyết số 67/NQ-CP ngày 08 tháng 9 năm 2014 của Chính phủ về việc phân công cho Thủ tướng Chính phủ thay mặt Chính phủ thực hiện một số công việc về điều ước quốc tế.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng cơ quan liên quan chịu trách nhiệm thực hiện Nghị quyết này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng cơ quan liên quan chịu trách nhiệm thực hiện Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -82,6 +87,13 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/NQ-CP",
+      "id": "congbao-13029"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220646",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220646&classid=1",
+  "fetched_at": "2026-12-19T16:34:33.859410503Z",
+  "page_sha256": "e70322df613538cea666f37d91b2d2c44a8f8406f75fb66d72987e5bda0cf0c5",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "31/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "34/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư"
+  },
+  "files": [
+    {
+      "name": "luatso34sdbsmsdluatdautu-daky_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso34sdbsmsdluatdautu-daky_0001.signed.pdf",
+      "path": "raw/vanban/220646/luatso34sdbsmsdluatdautu-daky_0001.signed.pdf",
+      "sha256": "85cca24d06c1eb5686d21d52800af3b5ea27faed242b4003b659edc164da6c8c",
+      "bytes": 5412566,
+      "content_type": "application/pdf"
+    }
+  ]
+}

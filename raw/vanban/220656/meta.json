@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220656",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220656&classid=1",
+  "fetched_at": "2026-12-19T16:33:43.864426231Z",
+  "page_sha256": "5649b9a52faec251a5dfe669fa5f395f6ffd707dafbff549005d5511ba218ff0",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "43/2026/QH16",
+    "Trích yếu": "Luật Định danh và xác thực điện tử"
+  },
+  "files": [
+    {
+      "name": "luat43dinhdanhvaxacthucdientu.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat43dinhdanhvaxacthucdientu.signed.pdf",
+      "path": "raw/vanban/220656/luat43dinhdanhvaxacthucdientu.signed.pdf",
+      "sha256": "38a134ce4177f428ff5109f598df33b7c940d124411b74be8e9b516edf39d39e",
+      "bytes": 13432934,
+      "content_type": "application/pdf"
+    }
+  ]
+}

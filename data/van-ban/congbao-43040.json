@@ -251,7 +251,12 @@
         "a) Trường hợp điều lệ của quỹ đã được cơ quan quản lý nhà nước có thẩm quyền công nhận trước ngày Nghị định này có hiệu lực thi hành, khi hết nhiệm kỳ của Hội đồng quản lý quỹ theo quy định của điều lệ, quỹ thực hiện sửa đổi, bổ sung điều lệ gửi cơ quan quản lý nhà nước có thẩm quyền xem xét công nhận điều lệ quỹ theo quy định tại Nghị định số 93/2019/NĐ-CP và Nghị định này;",
         "b) Trường hợp Hội đồng quản lý quỹ có thành viên là người có quan hệ gia đình đã được cơ quan quản lý nhà nước có thẩm quyền công nhận trước ngày Nghị định này có hiệu lực thi hành tiếp tục hoạt động đến hết nhiệm kỳ.",
         "3. Thông tư số 04/2020/TT-BNV ngày 13 tháng 10 năm 2020 của Bộ trưởng Bộ Nội vụ quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 93/2019/NĐ-CP ngày 25 tháng 11 năm 2019 của Chính phủ về tổ chức, hoạt động của quỹ xã hội, quỹ từ thiện; Thông tư số 18/2023/TT-BNV ngày 08 tháng 12 năm 2023 của Bộ trưởng Bộ Nội vụ bãi bỏ một phần Thông tư số 04/2020/TT-BNV ngày 13 tháng 10 năm 2020 của Bộ trưởng Bộ Nội vụ quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 93/2019/NĐ-CP ngày 25 tháng 11 năm 2019 của Chính phủ về tổ chức, hoạt động của quỹ xã hội, quỹ từ thiện hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành.",
-        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG[d Nguyễn Hòa Bình |"
       ]
     },
@@ -1561,10 +1566,30 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "93/2019/NĐ-CP",
+      "id": "congbao-30022"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "93/2019/NĐ-CP",
       "id": "congbao-30022"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2020/TT-BNV"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "18/2023/TT-BNV"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2026/NĐ-CP",
+      "id": "congbao-468747"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

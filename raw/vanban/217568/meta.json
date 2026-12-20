@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217568",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217568&classid=1",
+  "fetched_at": "2026-12-19T18:34:13.527212246Z",
+  "page_sha256": "96994fed5c7ebcca3dc0a92e9f3c87fd928df179932804667ea72fe23bf2c602",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/04/2026",
+    "Ngày hiệu lực": "06/04/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "06/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định phân cấp thẩm quyền của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch trong quản lý tài chính và tài sản công tại các cơ quan, đơn vị thuộc Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "06-bvhttdl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/06-bvhttdl.pdf",
+      "path": "raw/vanban/217568/06-bvhttdl.pdf",
+      "sha256": "aeb3799122c981385a4a9974ef691bd809c60c051de624a2bbd0827aca08b912",
+      "bytes": 665655,
+      "content_type": "application/pdf"
+    }
+  ]
+}

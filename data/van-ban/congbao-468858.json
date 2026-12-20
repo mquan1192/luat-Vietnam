@@ -1280,7 +1280,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     },
@@ -4484,9 +4489,39 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "131/2025/NĐ-CP",
+      "id": "congbao-45085"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2025/NĐ-CP",
+      "id": "congbao-45098"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "17/2003/QH11",
       "id": "vanban-80047"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2020/NĐ-CP",
+      "id": "congbao-30582"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2019/NĐ-CP",
+      "id": "congbao-28727"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "309/2025/NĐ-CP",
+      "id": "congbao-46694"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2024/NĐ-CP",
+      "id": "congbao-41659"
     }
   ],
   "tinh_trang": "con_hieu_luc"

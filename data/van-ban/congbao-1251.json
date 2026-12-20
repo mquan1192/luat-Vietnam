@@ -619,7 +619,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch chịu trách nhiệm hướng dẫn, kiểm tra việc thực hiện Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -634,6 +639,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "45/2024/QH15",
       "id": "congbao-43550"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2002/NĐ-CP",
+      "id": "vanban-11195"
     }
   ],
   "bi_tac_dong": [
@@ -641,7 +651,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "109/2015/NĐ-CP",
       "id": "congbao-17948"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "308/2025/NĐ-CP",
+      "id": "congbao-46726"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

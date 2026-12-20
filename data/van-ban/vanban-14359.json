@@ -306,7 +306,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương; người đứng đầu các cơ quan, tổ chức sử dụng cơ yếu, mật mã; người đứng đầu các tổ chức cơ yếu chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương; người đứng đầu các cơ quan, tổ chức sử dụng cơ yếu, mật mã; người đứng đầu các tổ chức cơ yếu chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Nơi nhận: Thủ tướng",
         "- Ban Bí thư Trung ương Đảng,",
@@ -336,5 +341,13 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Hình sự, an ninh, quốc phòng"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2014/NĐ-CP",
+      "id": "congbao-9684"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -894,7 +894,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG ky] Phạm Gia Túc |"
       ]
     }
@@ -902,6 +907,18 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2020/NĐ-CP",
+      "id": "congbao-31108"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/2020/NĐ-CP",
+      "id": "congbao-31400"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

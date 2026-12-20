@@ -405,10 +405,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố ven biển trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố ven biển trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I (Ban hành kèm theo Nghị định số 80/2012/NĐ-CP ngày 08 tháng 10 năm 2012 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày...... tháng..... năm...........",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 80/2012/NĐ-CP ngày 08 tháng 10 năm 2012 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày...... tháng..... năm...........",
+      "noi_dung": [
         "ĐƠN ĐỀ NGHỊ CÔNG BỐ MỞ CẢNG CÁ",
         "Kính gửi:..............................................................",
         "Ban quản lý cảng cá: .............................................................................................",
@@ -426,8 +437,14 @@
         "7. Thời gian cảng cá bắt đầu hoạt động: ...............................................................",
         "Chúng tôi hoàn toàn chịu trách nhiệm về những nội dung trên đây và cam đoan thực hiện đầy đủ các quy định của pháp luật hiện hành về giao thông vận tải đường thủy nội địa và pháp luật khác có liên quan./.",
         "GIÁM ĐỐC CẢNG CÁ",
-        "(Ký tên, đóng dấu)",
-        "Phụ lục II (Ban hành kèm theo Nghị định số 80/2012/NĐ-CP ngày 08 tháng 10 năm 2012 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày...... tháng..... năm...........",
+        "(Ký tên, đóng dấu)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 80/2012/NĐ-CP ngày 08 tháng 10 năm 2012 của Chính phủ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày...... tháng..... năm...........",
+      "noi_dung": [
         "ĐƠN ĐỀ NGHỊ ĐÓNG CẢNG CÁ",
         "Kính gửi:...................................................................",
         "Ban quản lý/Chủ đầu tư cảng cá: ..........................................................................",
@@ -448,5 +465,12 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2019/NĐ-CP",
+      "id": "congbao-28727"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

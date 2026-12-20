@@ -1,32 +1,50 @@
 [Unit]
-Description=Web tra cứu văn bản pháp luật (luat-web)
+Description=QLaw: web tra cứu văn bản pháp luật (luat-web)
 After=network-online.target
 Wants=network-online.target
 
 [Service]
+# Theo hợp đồng trang của QHome (repo qhome-network, contracts/site.md): user riêng, chỉ nghe
+# 127.0.0.1, file chạy ở /opt/qlaw (chỉ đọc), chỉ ghi vào /var/lib/qlaw/index. MemoryMax,
+# CPUWeight và /etc/qhome/sites.env do drop-in qhome.conf của qhome-network đặt (gen/systemd.md);
+# hai giá trị dưới đây là mặc định khi chưa có drop-in. Cài lần đầu: deploy/cai-lan-dau.sh.
 User=luat
-WorkingDirectory=/opt/luat/repo
-# Dựng chỉ mục lần đầu khoảng 10 giây (1.275 văn bản); RAM khi chạy khoảng 60-80 MB.
-# Chỉ mục dựng lại bên trong /opt/luat/index (không xóa chính thư mục, hợp với ReadWritePaths).
-Environment=LUAT_DATA=/opt/luat/repo
-Environment=LUAT_INDEX=/opt/luat/index
-# Cổng 8092: trên máy nhà 8090 là khk-web, 8091 là qhome-stocks. Nghe 0.0.0.0 vì
-# Nginx Proxy Manager chạy ở máy khác, không gọi được 127.0.0.1.
-Environment=LUAT_LISTEN=0.0.0.0:8092
-Environment=LUAT_BASE=/luat
+WorkingDirectory=/var/lib/qlaw/repo
+Environment=LUAT_DATA=/var/lib/qlaw/repo
+# Chỉ mục dựng lại bên trong thư mục này (không xóa chính thư mục, hợp với ReadWritePaths).
+# Lần đầu khoảng 2 đến 3 phút cho ~20.000 văn bản; cổng chỉ mở khi chỉ mục xong, nên /healthz
+# chưa trả lời trong lúc đó và Caddy hiện trang bảo trì.
+Environment=LUAT_INDEX=/var/lib/qlaw/index
+# Cổng theo sites/qlaw.yaml của qhome-network. Caddy chạy cùng máy nên chỉ nghe 127.0.0.1.
+Environment=LUAT_LISTEN=127.0.0.1:8092
+# Chạy ở gốc / của subdomain riêng. Máy còn chạy dưới tiền tố thì đặt LUAT_BASE=/luat.
+Environment=LUAT_BASE=
 Environment=LUAT_THREADS=2
+# Địa chỉ công khai (canonical, Open Graph, sitemap.xml): lấy QHOME_URL_QLAW trong
+# /etc/qhome/sites.env. Máy không có sổ đăng ký trang thì đặt tay ở đây.
+#Environment=LUAT_SITE_URL=https://<tên miền>
+# Ghi câu tìm không có kết quả vào /var/lib/qlaw/index/nhat-ky (chỉ ngày và câu tìm, không ghi IP). Đặt 0 để tắt.
+#Environment=LUAT_NHAT_KY=0
 # Bật khi đã có kho bản gốc trên R2 (tên miền riêng), xem deploy/r2-dong-bo.sh
 #Environment=LUAT_GOC_BASE=https://vanban-luat.qhome.cloud
-# Địa chỉ công khai (gồm /luat) cho canonical, Open Graph và sitemap.xml; thay bằng tên miền thật.
-#Environment=LUAT_SITE_URL=https://<tên miền>/luat
-ExecStart=/opt/luat/current/luat-web
+# Tìm theo nghĩa: bật khi có mô hình ở thư mục này (deploy/tai-mo-hinh.sh) và kho vectơ ở
+# /var/lib/qlaw/index/nghia (luat-web --nhung; deploy/luat-keo-du-lieu.sh tự chạy). Thêm khoảng
+# 0,55 GB RAM. Thiếu một trong hai thì chỉ tìm theo từ. Đặt LUAT_NGHIA=0 để tắt hẳn.
+Environment=LUAT_MO_HINH=/var/lib/qlaw/mo-hinh
+#Environment=LUAT_NGHIA=0
+# Nhúng câu hỏi ở dịch vụ dùng chung (qai-embed): tự bật khi có QHOME_AI_EMBED_URL
+# (/etc/qhome/sites.env) và QHOME_AI_TOKEN (/etc/qhome/qlaw.env); mô hình ở LUAT_MO_HINH khi đó
+# chỉ nạp làm dự phòng lúc dịch vụ lỗi. Đặt LUAT_NHUNG_XA=0 để luôn nhúng tại chỗ.
+#Environment=LUAT_NHUNG_XA=0
+ExecStart=/opt/qlaw/current/luat-web
 Restart=on-failure
 RestartSec=3
-MemoryMax=768M
+MemoryMax=1536M
+CPUWeight=100
 NoNewPrivileges=true
 ProtectSystem=strict
 ProtectHome=true
-ReadWritePaths=/opt/luat/index
+ReadWritePaths=/var/lib/qlaw/index
 PrivateTmp=true
 
 [Install]

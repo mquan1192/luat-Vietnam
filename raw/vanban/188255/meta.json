@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "188255",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=188255&classid=1",
+  "fetched_at": "2026-12-19T18:27:49.504629148Z",
+  "page_sha256": "23763cb02a0255b45178f76aabb080c37c1692c6982e0bffcb779e0a31e0e0ac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/12/2016",
+    "Ngày hiệu lực": "06/02/2017",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "16/2016/TT-BKHĐT",
+    "Trích yếu": "Hướng dẫn lập hồ sơ mời sơ tuyển, hồ sơ mời thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất"
+  },
+  "files": [
+    {
+      "name": "16-bkhdt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/02/16-bkhdt.signed.pdf",
+      "path": "raw/vanban/188255/16-bkhdt.signed.pdf",
+      "sha256": "fb026aed467409453c7ee0c96fee4b2744bb4649354ecd9fd1a56db7422db4b5",
+      "bytes": 7850526,
+      "content_type": "application/pdf"
+    }
+  ]
+}

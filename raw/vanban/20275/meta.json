@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20275",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20275&classid=1",
+  "fetched_at": "2026-12-20T00:20:05.714150231Z",
+  "page_sha256": "89278e09b4cde2ba38c311455ed2917db8139d83a691878ef55b2ee63aed2e4e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "17/2007/NĐ-CP",
+    "Trích yếu": "Về việc sửa đổi, bổ sung một số điều của Điều lệ phục vụ của hạ sĩ quan, binh sĩ Quân đội nhân dân Việt Nam ban hành kèm theo Nghị định số 54/CP ngày 07 tháng 8 năm 1995 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "20894_nd17cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/20894_nd17cp.doc",
+      "path": "raw/vanban/20275/20894_nd17cp.doc",
+      "sha256": "f98cb31f2f74d419945355627e63be219eaefd5311c2585d05c2e2b3cee7d390",
+      "bytes": 67584,
+      "content_type": "application/msword"
+    }
+  ]
+}

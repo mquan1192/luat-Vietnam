@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "204842",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=204842&classid=1",
+  "fetched_at": "2026-12-19T18:12:56.358456976Z",
+  "page_sha256": "8efaaebb346d291a16faaf11fab2ccbbeb5d331233d9e842946a23036e8137d2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2021",
+    "Ngày hiệu lực": "24/12/2021",
+    "Người ký": "Vũ Thị Mai",
+    "Số, ký hiệu": "121/2021/TT-BTC",
+    "Trích yếu": "Quy định về thủ tục hải quan đối với hàng hóa nhập khẩu phục vụ công tác phòng, chống dịch COVID-19, nộp chứng từ thuộc hồ sơ hải quan và kiểm tra thực tế đối với hàng hóa xuất khẩu, nhập khẩu trong bối cảnh dịch COVID-19"
+  },
+  "files": [
+    {
+      "name": "121-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/12/121-btc.signed.pdf",
+      "path": "raw/vanban/204842/121-btc.signed.pdf",
+      "sha256": "024ae9d8481d1957d4f1fbeed446fdc17de0fc03cd66a49dc3321bcfab2e74d7",
+      "bytes": 497110,
+      "content_type": "application/pdf"
+    }
+  ]
+}

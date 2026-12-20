@@ -660,7 +660,12 @@
       "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Bộ Công an giúp Chính phủ theo dõi, kiểm tra, đôn đốc việc thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     }
@@ -673,6 +678,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "282/2025/NĐ-CP",
       "id": "congbao-46543"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "142/2021/NĐ-CP",
+      "id": "congbao-36488"
     }
   ],
   "tinh_trang": "con_hieu_luc"

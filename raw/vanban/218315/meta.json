@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218315",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218315&classid=1",
+  "fetched_at": "2026-12-19T18:34:58.462017201Z",
+  "page_sha256": "7ffdbfa4920acf54397d1b43dbec6759c7cfa07632d67c723245e62b9660acef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "13/2026/TT-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện mức lương cơ sở đối với các đối tượng hưởng lương, phụ cấp trong các cơ quan, tổ chức, đơn vị sự nghiệp công lập của Đảng, Nhà nước, Mặt trận Tổ quốc Việt Nam, tổ chức chính trị - xã hội và hội"
+  },
+  "files": [
+    {
+      "name": "13-bnv.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/13-bnv.pdf",
+      "path": "raw/vanban/218315/13-bnv.pdf",
+      "sha256": "bc68fc7cc658a6fd2c99c9ec369bf08dcb475a6c663cb2e847a994224df9db0a",
+      "bytes": 846069,
+      "content_type": "application/pdf"
+    }
+  ]
+}

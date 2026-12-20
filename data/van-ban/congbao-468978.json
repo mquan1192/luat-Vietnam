@@ -519,7 +519,12 @@
       "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Bộ trưởng các Bộ: Công an, Xây dựng, Quốc phòng, Nông nghiệp và Môi trường, Tài chính, Công Thương, Khoa học và Công nghệ tổ chức kiểm tra, thanh tra, xử lý vi phạm về quản lý, sử dụng phương tiện, thiết bị kỹ thuật nghiệp vụ; tập huấn, hướng dẫn về nghiệp vụ, quy trình quản lý, sử dụng phương tiện, thiết bị kỹ thuật nghiệp vụ và việc thu thập, sử dụng dữ liệu thu được từ phương tiện, thiết bị kỹ thuật do cá nhân, tổ chức cung cấp thuộc lĩnh vực quản lý nhà nước của bộ trong trường hợp cần thiết.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố chịu trách nhiệm thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     },
@@ -808,6 +813,23 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "184/2025/NĐ-CP",
+      "id": "congbao-45448"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "38/2024/NĐ-CP",
+      "id": "congbao-41687"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "135/2021/NĐ-CP",
+      "id": "congbao-36493"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

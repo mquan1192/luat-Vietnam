@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "219105",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219105&classid=1",
+  "fetched_at": "2026-12-19T18:36:02.759652363Z",
+  "page_sha256": "3b5f1eaa8c86e84a913acd084069d972d9df678454f75037b30d4084229fff2f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2026",
+    "Ngày hiệu lực": "15/09/2026",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "114/2026/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 22/2005/TT-BTC ngày 30 tháng 3 năm 2005 của Bộ trưởng Bộ Tài chính quy định cụ thể về phụ cấp chức vụ lãnh đạo trong các tổ chức chuyên ngành thuộc Bộ Tài chính và Thông tư số 54/2023/TT-BTС ngày 15 tháng 8 năm 2023 của Bộ trưởng Bộ Tài chính hướng dẫn về vị trí việc làm công chức nghiệp vụ chuyên ngành tài chính trong cơ quan tổ chức thuộc ngành, lĩnh vực tài chính"
+  },
+  "files": [
+    {
+      "name": "114-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/114-btc.signed.pdf",
+      "path": "raw/vanban/219105/114-btc.signed.pdf",
+      "sha256": "b3a832ff7f609b29ac3e4aa9f33f3022c6c6efa8d8800d11a5e000a251baaf7d",
+      "bytes": 1094004,
+      "content_type": "application/pdf"
+    }
+  ]
+}

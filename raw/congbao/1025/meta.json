@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1025",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-77-2013-qd-ttg-1025.htm",
+  "fetched_at": "2026-12-19T18:02:41.671152492Z",
+  "page_sha256": "9767dce9cf8e947bfc640942662965c235b15c8864389b3350c9eb1e206c02a8",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/12/2013",
+    "Ngày hiệu lực": "12/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "77/2013/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Trung tâm Khí tượng Thủy văn quốc gia trực thuộc Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-1022.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2014-01-06",
+  "files": [
+    {
+      "name": "2014_29 + 30-77_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcmq0_OFLR_0J6BzE7b7R4PCh-btkzNvEE4UhwlL-grkNdwCmsOduNqVP4dnaBbsd&file_name=2014_29+%2b+30-77_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1025/2014_29---30-77_2013_QĐ-TTg.pdf",
+      "sha256": "41e6e3f62196f966e568ae957d6e8930fe12bb617c0fae3a14e347439ef3aa4d",
+      "bytes": 312212,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -2122,7 +2122,12 @@
       "vi_tri": "Chương VII",
       "noi_dung": [
         "1. Nghị định này có hiệu lực từ ngày ký và thay thế Nghị định số 59/2015/NĐ-CP ngày 18 tháng 6 năm 2015 của Chính phủ về quản lý dự án đầu tư xây dựng; Nghị định số 42/2017/NĐ-CP ngày 05 tháng 4 năm 2017 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 59/2015/NĐ-CP ngày 18 tháng 6 năm 2015 của Chính phủ về quản lý dự án đầu tư xây dựng; Điều 1, Điều 4, từ Phụ lục I đến Phụ lục IX Nghị định số 100/2018/NĐ-CP ngày 16 tháng 7 năm 2018 của Chính phủ về sửa đổi, bổ sung, bãi bỏ một số quy định về điều kiện đầu tư kinh doanh thuộc các lĩnh vực quản lý nhà nước của Bộ Xây dựng. Các quy định trước đây của Chính phủ, các bộ, cơ quan ngang bộ và địa phương trái với Nghị định này đều bãi bỏ.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -3686,15 +3691,27 @@
       "id": "congbao-26977"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "42/2017/NĐ-CP",
       "id": "congbao-22682"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "59/2015/NĐ-CP",
       "id": "congbao-13646"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "102/2024/NĐ-CP",
+      "id": "congbao-42485"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "175/2024/NĐ-CP",
+      "id": "congbao-43738"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

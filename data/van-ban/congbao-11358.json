@@ -605,10 +605,20 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Bộ trưởng Bộ Tài nguyên và Môi trường, Bộ trưởng Bộ Quốc phòng và Bộ trưởng các Bộ, ngành có trách nhiệm hướng dẫn thi hành các điều, khoản được giao trong Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục (Ban hành kèm theo Nghị định số 45/2015/NĐ-CP ngày 06 tháng 5 năm 2015 của Chính phủ về hoạt động đo đạc và bản đồ) Mẫu số 1a Đơn đề nghị cấp giấy phép hoạt động đo đạc và bản đồ Mẫu số 1b Đơn đề nghị cấp bổ sung nội dung giấy phép hoạt động đo đạc và bản đồ Mẫu số 1c Đơn đề nghị gia hạn giấy phép hoạt động đo đạc và bản đồ Mẫu số 1d Đơn đề nghị cấp lại giấy phép hoạt động đo đạc và bản đồ Mẫu số 2 Biên bản thẩm định hồ sơ đề nghị cấp giấy phép hoạt động đo đạc và bản đồ Mẫu số 3 Giấy phép hoạt động đo đạc và bản đồ Mẫu số 1a CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày.... tháng.... năm.....",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "(Ban hành kèm theo Nghị định số 45/2015/NĐ-CP ngày 06 tháng 5 năm 2015 của Chính phủ về hoạt động đo đạc và bản đồ) Mẫu số 1a Đơn đề nghị cấp giấy phép hoạt động đo đạc và bản đồ Mẫu số 1b Đơn đề nghị cấp bổ sung nội dung giấy phép hoạt động đo đạc và bản đồ Mẫu số 1c Đơn đề nghị gia hạn giấy phép hoạt động đo đạc và bản đồ Mẫu số 1d Đơn đề nghị cấp lại giấy phép hoạt động đo đạc và bản đồ Mẫu số 2 Biên bản thẩm định hồ sơ đề nghị cấp giấy phép hoạt động đo đạc và bản đồ Mẫu số 3 Giấy phép hoạt động đo đạc và bản đồ Mẫu số 1a CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày.... tháng.... năm.....",
+      "noi_dung": [
         "ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐỒ",
         "Kính gửi: Cục Đo đạc và Bản đồ Việt Nam, Bộ Tài nguyên và Môi trường PHẦN I. NHỮNG THÔNG TIN CHUNG Tên tổ chức: ..........................................................................................................",
         "Giấy chứng nhận đăng ký kinh doanh/Quyết định thành lập:..............................",
@@ -794,6 +804,11 @@
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "102/2008/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2002/NĐ-CP",
+      "id": "vanban-10280"
     }
   ],
   "bi_tac_dong": [

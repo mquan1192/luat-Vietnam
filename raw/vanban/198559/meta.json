@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198559",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198559&classid=1",
+  "fetched_at": "2026-12-19T18:16:50.252992670Z",
+  "page_sha256": "62b101d1e84addd283516c3f4ec8101110770b33eb769c1378ecea8e3b3d7027",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2019",
+    "Ngày hiệu lực": "20/01/2020",
+    "Người ký": "Bế Xuân Trường",
+    "Số, ký hiệu": "180/2019/TT-BQP",
+    "Trích yếu": "Quy định trình tự, thủ tục đề xuất, xác định nhiệm vụ khoa học và công nghệ đặt hàng trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "180-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/180-bqp.signed.pdf",
+      "path": "raw/vanban/198559/180-bqp.signed.pdf",
+      "sha256": "98d0831d3df1ac964d47a142ef772a35964462eb36257bf1285da8188f013392",
+      "bytes": 1537767,
+      "content_type": "application/pdf"
+    }
+  ]
+}

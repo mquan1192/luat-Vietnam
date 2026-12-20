@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "15775",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=15775&classid=1",
+  "fetched_at": "2026-12-20T00:23:45.856280174Z",
+  "page_sha256": "7b49a81201c177ce1d81c377f100d9ad720d32428d053f08dfd6f0726f2221df",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "92/2006/NĐ-CP",
+    "Trích yếu": "Về lập, phê duyệt và quản lý quy hoạch tổng thể phát triển kinh tế - xã hội"
+  },
+  "files": [
+    {
+      "name": "16274_nd92cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/09/16274_nd92cp.doc",
+      "path": "raw/vanban/15775/16274_nd92cp.doc",
+      "sha256": "14ac36a78a9a7ca1e232efa6d5a10c0d0dbb80f0f870377ca1d0afe28e270829",
+      "bytes": 574464,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -110,12 +110,19 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "bi_tac_dong": [
+  "quan_he": [
     {
       "loai": "thay_the",
+      "so_ky_hieu": "751/2019/UBTVQH14",
+      "id": "congbao-29571"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "31/2024/QH15",
       "id": "congbao-41329"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "con_hieu_luc"
 }

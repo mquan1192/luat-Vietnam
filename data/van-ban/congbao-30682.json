@@ -3029,7 +3029,12 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "Bộ trưởng Bộ Thông tin và Truyền thông có trách nhiệm hướng dẫn, tổ chức thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -3043,16 +3048,21 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "174/2013/NĐ-CP",
-      "id": "congbao-9920"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "49/2017/NĐ-CP",
       "id": "congbao-23639"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "174/2013/NĐ-CP",
+      "id": "congbao-9920"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "14/2022/NĐ-CP",
+      "id": "congbao-36772"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "174/2026/NĐ-CP",

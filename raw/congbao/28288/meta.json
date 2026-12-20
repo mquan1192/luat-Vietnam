@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28288",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2019-qd-ttg-28288.htm",
+  "fetched_at": "2026-12-19T17:47:11.387025029Z",
+  "page_sha256": "79d7505e85bd7ae798db5c84ab68cab4acf5c0d5c675efaad4c851706e862510",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/01/2019",
+    "Ngày hiệu lực": "10/03/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "04/2019/QĐ-TTg",
+    "Trích yếu": "về việc thành lập, quản lý và sử dụng Quỹ phòng, chống tội phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-28286.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2019-02-07",
+  "files": [
+    {
+      "name": "2019_153 + 154_04-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwaxEcUUfgFbcBioGMz-M57kUfL6y7ZKCF4LOfanLvhuKDcljre954DRRSZ08OkVVNYxpsWWphWt5-Ff0kh6ITw~~&file_name=2019_153+%2b+154_04-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_153 + 154_04-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwaxEcUUfgFbcBioGMz-M58eSgOPJ787kbGWP6ML_AU7-1tguFrvxIIvKL0ruiYh-NnXJfUVesYryiP7NsNV84Q~~&file_name=2019_153+%2b+154_04-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/28288/2019_153---154_04-2019-QĐ-TTg.doc",
+      "sha256": "2f9f85699a8bd8f3da2569fb4c51a68bbe644482a56d78db643d76bff96fdc90",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

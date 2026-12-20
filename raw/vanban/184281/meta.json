@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "184281",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184281&classid=1",
+  "fetched_at": "2026-12-19T17:56:52.156555334Z",
+  "page_sha256": "95087310c43c03e19663c07bdf277643e32451f0d4120949304750a3b8bed866",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/03/2016",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "116/2016/QH13",
+    "Trích yếu": "Miễn nhiệm chức vụ Chủ tịch nước"
+  },
+  "files": [
+    {
+      "name": "116.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/04/116.signed.pdf",
+      "path": "raw/vanban/184281/116.signed.pdf",
+      "sha256": "2a2f70a42bc6a9e57ef2496c382fd639640295f360abdabe23450095e9018501",
+      "bytes": 163288,
+      "content_type": "application/pdf"
+    }
+  ]
+}

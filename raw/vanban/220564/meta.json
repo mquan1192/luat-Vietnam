@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220564",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220564&classid=1",
+  "fetched_at": "2026-12-19T16:39:53.962003696Z",
+  "page_sha256": "d06b48930d2f875ec227070303d9bd5383843da488f47cd261e12fba2c17c476",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Bùi Xuân Dũng",
+    "Số, ký hiệu": "85/2026/TT-BXD",
+    "Trích yếu": "Sửa đổi, bổ sung một số định mức ban hành kèm theo Thông tư số 38/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng ban hành định mức xây dựng"
+  },
+  "files": [
+    {
+      "name": "85-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/85-bxd.signed.pdf",
+      "path": "raw/vanban/220564/85-bxd.signed.pdf",
+      "sha256": "bf01ec8eea4d1b7c8683d48b741d37f1013e48148e1cd42aff1c045104bebf6d",
+      "bytes": 1370262,
+      "content_type": "application/pdf"
+    }
+  ]
+}

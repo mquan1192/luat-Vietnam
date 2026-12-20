@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218721",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218721&classid=1",
+  "fetched_at": "2026-12-19T18:35:25.197965590Z",
+  "page_sha256": "0f81aef6755ebd8d7ac89086230e0d13192fc25cc1c55dd711494fd0ef3d6676",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "77/2026/TT-BTC",
+    "Trích yếu": "Quy định lập dự toán, quản lý sử dụng và quyết toán kinh phí ngân sách nhà nước chi đào tạo lưu học sinh nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "77-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/77-btc.signed.pdf",
+      "path": "raw/vanban/218721/77-btc.signed.pdf",
+      "sha256": "ea6a9bf0bde9030f8ec70d0e204b8dd10e9386321e075cb7002fe1ffe6b39efb",
+      "bytes": 2830867,
+      "content_type": "application/pdf"
+    }
+  ]
+}

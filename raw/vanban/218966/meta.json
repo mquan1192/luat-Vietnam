@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "218966",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218966&classid=1",
+  "fetched_at": "2026-12-19T18:32:51.230406603Z",
+  "page_sha256": "b0279923671a6159b06d65979fd2ebbbe15210adf843d5789cf7d52d6d949303",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/07/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "61/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về khai thác, sử dụng tài nguyên giáo dục mở trong hoạt động giáo dục đại học"
+  },
+  "files": [
+    {
+      "name": "61-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/61-bgddt.signed.pdf",
+      "path": "raw/vanban/218966/61-bgddt.signed.pdf",
+      "sha256": "29a06d04726b5225f5b3ecce4068a9f1f4f13f495f085b82850201aeaed06c61",
+      "bytes": 4649731,
+      "content_type": "application/pdf"
+    }
+  ]
+}

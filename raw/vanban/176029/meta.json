@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "176029",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=176029&classid=1",
+  "fetched_at": "2026-12-19T17:57:58.384369757Z",
+  "page_sha256": "59414f90dfc6e58a2c5ef5f0556a1775b3e3cf1dcaf87d3436207643ec41110d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/09/2014",
+    "Ngày hiệu lực": "01/11/2014",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "85/2014/NĐ-CP",
+    "Trích yếu": "Quy định mẫu huân chương, huy chương, huy hiệu, kỷ niệm chương; mẫu bằng, khung, hộp, cờ của các hình thức khen thưởng và danh hiệu thi đua; quản lý, cấp phát, cấp đổi, cấp lại, thu hồi hiện vật khen thưởng"
+  },
+  "files": [
+    {
+      "name": "85-nd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/09/85-nd.signed.pdf",
+      "path": "raw/vanban/176029/85-nd.signed.pdf",
+      "sha256": "0db5a49925c60918c47f4fa24b563627628bd6b64c208bd38ff4570ca39b9d65",
+      "bytes": 3871122,
+      "content_type": "application/pdf"
+    }
+  ]
+}

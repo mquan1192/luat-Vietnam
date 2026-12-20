@@ -54,6 +54,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 - **Chương IV. ĐIỀU KHOẢN THI HÀNH19**
   - Điều 15. Hiệu lực thi hành
   - Điều 16. Hướng dẫn thi hành
+- **Phụ lục. VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN**
 
 ## Toàn văn
 
@@ -471,6 +472,8 @@ _05/VBHN-VPQH · Chương IV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành các điều 5, 7, 8, 12, 13 và các nội dung cần thiết khác của Luật này theo yêu cầu quản lý./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
@@ -480,6 +483,8 @@ Hà Nội, ngày 11 tháng 7 năm 2013 Số: 05/VBHN-VPQH
 CHỦ NHIỆM
 
 Nguyễn Hạnh Phúc
+
+### Phụ lục. VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 
 Điều 2 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014 quy định như sau:
 

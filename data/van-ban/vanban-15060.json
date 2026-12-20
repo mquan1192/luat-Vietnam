@@ -1204,7 +1204,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "tm. chính phủ",
         "Thủ tướng",
         "Nơi nhận:",
@@ -1234,11 +1239,29 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2003/NĐ-CP",
+      "id": "vanban-11589"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2003/NĐ-CP",
+      "id": "vanban-12174"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "81/2013/NĐ-CP",
       "id": "congbao-949"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "146/2007/NĐ-CP",
+      "id": "vanban-39275"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

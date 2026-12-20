@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "64137",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=64137&classid=1",
+  "fetched_at": "2026-12-20T00:08:38.165357692Z",
+  "page_sha256": "41b4e5a5627931173f4608e1008706867cd530d64285ca11525b389b3b46372b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "54/2008/NĐ-CP",
+    "Trích yếu": "Quy định chế độ, chính sách đối với thân nhân hạ sĩ quan, chiến sĩ đang phục vụ có thời hạn trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "66236_nd54cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/66236_nd54cp.doc",
+      "path": "raw/vanban/64137/66236_nd54cp.doc",
+      "sha256": "624f0b2e8e7dab10fcfd6a5431c9dddb2a2a3b84909e2fba20a512a426a0f096",
+      "bytes": 70144,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29649",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-27-2019-qd-ttg-29649.htm",
+  "fetched_at": "2026-12-19T17:45:30.108704717Z",
+  "page_sha256": "f377c55473dd33cb957a211f4b1955bd438b5bf28f978c526226dbd67bbc6d01",
+  "attrs": {
+    "Công báo": "763 + 764",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/09/2019",
+    "Ngày hiệu lực": "25/10/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "27/2019/QĐ-TTg",
+    "Trích yếu": "về tín dụng đối với người lao động tại huyện nghèo đi làm việc ở nước ngoài theo hợp đồng đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/763-764-29648.htm",
+  "cong_bao_title": "Công báo số 763 + 764 ngày 2019-09-18",
+  "files": [
+    {
+      "name": "2019_763 + 764_27-2019-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7ntl4082pXpl7sYq8WnWv0o1HOfqhuJUvs4aJse95nY8ZcanmMA6-q52H89-f61-1vcTJtpoFh1E7PL-81HsEA~~&file_name=2019_763+%2b+764_27-2019-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2019_763 + 764_27-2019-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7ntl4082pXpl7sYq8WnWvzb5MW8NcQVAjAZyIxJPt1qdnRXEVWf7pZA5S3T9QjvcTjD0JBD7ALyKuptcUQdnDw~~&file_name=2019_763+%2b+764_27-2019-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/29649/2019_763---764_27-2019-QĐ-TTg.doc",
+      "sha256": "b4b167027e1c270222139b2181f3758c881c3a125bab1a39b799210b8f8065ce",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

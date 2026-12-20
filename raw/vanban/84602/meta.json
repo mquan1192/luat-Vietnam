@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "84602",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=84602&classid=1",
+  "fetched_at": "2026-12-20T00:03:19.477664617Z",
+  "page_sha256": "15783c79ebb438218107690a54d95b830e7a39139ba6b00fcdbc85379cba0b5b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/03/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "28/2009/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin điện tử trên Internet"
+  },
+  "files": [
+    {
+      "name": "97904_nd28cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/03/97904_nd28cp.doc",
+      "path": "raw/vanban/84602/97904_nd28cp.doc",
+      "sha256": "53d60b6ef9113c2cb5ef118d36d22186c107e3785226a119d826f4e76c75bfcf",
+      "bytes": 178688,
+      "content_type": "application/msword"
+    }
+  ]
+}

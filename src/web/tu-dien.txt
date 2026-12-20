@@ -13,7 +13,7 @@ bán tải, xe bán tải, pick up, pick-up = pickup, ô tô tải, ô tô chở
 xe tải = ô tô tải, ô tô chở hàng ; xe cơ giới
 xe con, ô tô con, xe hơi, xe 4 chỗ, xe 7 chỗ = ô tô chở người, xe ô tô chở người ; ô tô
 xe máy, xe số, xe tay ga = xe mô tô, xe gắn máy ; xe cơ giới
-xe điện, xe máy điện = xe gắn máy điện, xe mô tô điện, xe đạp điện ; xe cơ giới
+xe điện, xe máy điện = xe gắn máy điện, xe mô tô điện, xe đạp điện, công suất động cơ điện ; xe cơ giới
 bằng lái, bằng lái xe, gplx = giấy phép lái xe
 cà vẹt, cavet, giấy tờ xe = chứng nhận đăng ký xe, giấy chứng nhận đăng ký xe ; đăng ký xe
 biển số = biển số xe ; đăng ký xe
@@ -61,6 +61,13 @@ bảo hiểm 1 lần, rút bảo hiểm 1 lần, rút bhxh, bhxh 1 lần, bhxh m
 kpcđ, kinh phí công đoàn = kinh phí công đoàn
 tai nạn lao động = tai nạn lao động, bệnh nghề nghiệp
 thử việc = thử việc, hợp đồng thử việc
+sa thải = kỷ luật sa thải, xử lý kỷ luật sa thải
+làm việc mấy tiếng một ngày, làm việc mấy tiếng, làm mấy tiếng, ngày làm mấy tiếng, giờ làm việc, thời gian làm việc = thời giờ làm việc bình thường, thời giờ làm việc
+ngày lễ, ngày tết, lễ tết = nghỉ lễ, ngày nghỉ lễ, nghỉ lễ tết
+báo trước = báo trước, thời hạn báo trước
+
+# Cách hỏi về giới hạn: văn bản viết "không quá", "ít nhất" thay cho "tối đa", "tối thiểu"
+tối đa = không quá, tối đa
 
 # Thuế, kế toán, hóa đơn
 tncn, thuế tncn = thu nhập cá nhân, thuế thu nhập cá nhân
@@ -93,6 +100,7 @@ bán hàng online, bán hàng qua mạng = thương mại điện tử
 
 # Dân sự, gia đình, hành chính
 ly hôn, ly dị = ly hôn
+ly hôn đơn phương, đơn phương ly hôn = ly hôn theo yêu cầu của một bên, đơn phương ly hôn ; ly hôn
 kết hôn, đăng ký kết hôn = đăng ký kết hôn, kết hôn
 nuôi con = nuôi con, cấp dưỡng, quyền nuôi con
 thừa kế, chia thừa kế, di chúc = thừa kế, di chúc, di sản

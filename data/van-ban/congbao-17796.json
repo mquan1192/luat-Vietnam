@@ -116,7 +116,12 @@
       "noi_dung": [
         "1. Nghị quyết này có hiệu lực kể từ ngày 01 tháng 01 năm 2016.",
         "2. Nghị quyết này thay thế Nghị quyết số 614/2008/UBTVQH12 ngày 29 tháng 4 năm 2008 của Ủy ban thường vụ Quốc hội.",
-        "3. Viện trưởng Viện nghiên cứu lập pháp, Chủ nhiệm Văn phòng Quốc hội, Trưởng Ban công tác đại biểu và các cơ quan, tổ chức, cá nhân có liên quan theo trách nhiệm thi hành Nghị quyết này./.",
+        "3. Viện trưởng Viện nghiên cứu lập pháp, Chủ nhiệm Văn phòng Quốc hội, Trưởng Ban công tác đại biểu và các cơ quan, tổ chức, cá nhân có liên quan theo trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "Hà Nội, ngày 09 tháng 10 năm 2015 TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Sinh Hùng"
       ]
     }
@@ -125,5 +130,18 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "614/2008/UBTVQH12"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2021/UBTVQH15",
+      "id": "congbao-34554"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

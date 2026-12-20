@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20455",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20455&classid=1",
+  "fetched_at": "2026-12-20T00:20:03.710457633Z",
+  "page_sha256": "6e28105e46135250012e1e8571e74e7b327227fd1f1b54f6cf57cb33c8f69e1e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "18/2007/NĐ-CP",
+    "Trích yếu": "Quân nhân chuyên nghiệp trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "21074_nd18cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21074_nd18cp.doc",
+      "path": "raw/vanban/20455/21074_nd18cp.doc",
+      "sha256": "5220114b383dbbcae82ea92427f130b144d8e79ad8b3738d6645d06dfffbe716",
+      "bytes": 76800,
+      "content_type": "application/msword"
+    }
+  ]
+}

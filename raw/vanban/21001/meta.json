@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "21001",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=21001&classid=1",
+  "fetched_at": "2026-12-20T00:19:01.016314397Z",
+  "page_sha256": "33076a91c080eb40f9f05d113165751827f5261e5331e58d240c043b30bb769c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "33/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thị trấn; thành lập xã, phường, mở rộng thị trấn thuộc các huyện Đại Lộc, Bắc Trà My, Thăng Bình và thị xã Hội An, tỉnh Quảng Nam"
+  },
+  "files": [
+    {
+      "name": "21624_nd33cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21624_nd33cp.doc",
+      "path": "raw/vanban/21001/21624_nd33cp.doc",
+      "sha256": "a4e1daf6fadb959c1a70b6d999e071f4348d0503cc9208926823765e19f733a6",
+      "bytes": 57856,
+      "content_type": "application/msword"
+    }
+  ]
+}

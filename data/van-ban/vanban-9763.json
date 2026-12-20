@@ -68,7 +68,12 @@
       "so": "4",
       "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký.",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -95,7 +100,12 @@
         "Các chất ma tuý rất độc, tuyệt đối cấm sử dụng trong lĩnh vực y tế,",
         "việc sử dụng các chất này trong phân tích, kiểm nghiệm, nghiên cứu khoa học và điều tra tội phạm theo quy định đặc biệt của cơ quan có thẩm quyền",
         "(có trong Bảng IV Công ước của Liên hợp quốc năm 1961",
-        "và Bảng I Công ước của Liên hợp quốc năm 1971)",
+        "và Bảng I Công ước của Liên hợp quốc năm 1971)"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
         "Ban hành kèm theo Nghị định số 67/2001/NĐ-CP",
         "ngày 01tháng 10 năm 2001 của Chính phủ",
         "----------",
@@ -390,6 +400,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "17/2011/NĐ-CP",
       "id": "congbao-7051"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2013/NĐ-CP",
+      "id": "congbao-7052"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

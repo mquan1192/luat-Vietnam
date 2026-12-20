@@ -317,7 +317,12 @@
       "so": "22",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -328,18 +333,19 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "07/2007/NĐ-CP"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "14/2013/NĐ-CP",
-      "id": "congbao-2102"
-    },
-    {
       "loai": "huong_dan",
       "so_ky_hieu": "11/2017/QH14",
       "id": "congbao-24282"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2007/NĐ-CP",
+      "id": "vanban-19835"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/2013/NĐ-CP",
+      "id": "congbao-2102"
     }
   ],
   "bi_tac_dong": [

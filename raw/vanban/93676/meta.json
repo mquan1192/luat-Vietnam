@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "93676",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=93676&classid=1",
+  "fetched_at": "2026-12-19T23:59:18.206050153Z",
+  "page_sha256": "99ec4e4192b335dd5d9f5364f518986fb5f942a47bb5c1de1f0ec55f0f11531e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/03/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "20/2010/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành Pháp lệnh sửa đổi Điều 10 của Pháp lệnh Dân số"
+  },
+  "files": [
+    {
+      "name": "98076_nd20cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/03/98076_nd20cp.doc",
+      "path": "raw/vanban/93676/98076_nd20cp.doc",
+      "sha256": "cd01d0885b0ff38fb12ad8b3937668d21415c960ff84ec74968caa28356706af",
+      "bytes": 48640,
+      "content_type": "application/msword"
+    }
+  ]
+}

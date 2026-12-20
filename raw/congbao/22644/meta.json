@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22644",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2017-qd-ktnn-22644.htm",
+  "fetched_at": "2026-12-19T17:53:45.056068194Z",
+  "page_sha256": "3fa17eec5f454fdfaa4ddbd4e124e9dd7e6b3b5e4aff161f3bb4a6c64ff7981b",
+  "attrs": {
+    "Công báo": "267 + 268",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/04/2017",
+    "Ngày hiệu lực": "19/05/2017",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "05/2017/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán Chương trình mục tiêu quốc gia của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/267-268-22643.htm",
+  "cong_bao_title": "Công báo số 267 + 268 ngày 2017-04-16",
+  "files": [
+    {
+      "name": "05_2017_QĐ-KTNN(17237).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx9Hxd6OS8yUeyexSGc9AJMJsK-0dFbxerpVuIvo9DVuDXoWDpH8-D-EB3B1t9CgE&file_name=05_2017_Q%c4%90-KTNN(17237).pdf",
+      "path": "raw/congbao/22644/05_2017_QĐ-KTNN-17237-.pdf",
+      "sha256": "7dece8d0a79bff97d34fb9b8581f502f6949bee007bd518bfaa4dc70e6891599",
+      "bytes": 530888,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

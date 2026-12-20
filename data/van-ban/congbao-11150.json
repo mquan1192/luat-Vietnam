@@ -1071,10 +1071,20 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 6 năm 2015.",
-        "2. Các điều (trừ Điều 7, 8, 9, 10, 11, 13, 15, 16, 17, 18) của Nghị định số 59/2007/ NĐ-CP ngày 09 tháng 4 năm 2007 của Chính phủ quy định về quản lý chất thải rắn; Khoản 4 Điều 4, Khoản 6 Điều 4, Khoản 3 Điều 45 của Nghị định số 80/2014/ NĐ-CP ngày 06 tháng 8 năm 2014 của Chính phủ về thoát nước và xử lý nước thải; Điểm 1.3 Mục X Phần A Danh mục chi tiết phí, lệ phí ban hành kèm theo Nghị định số 24/2006/NĐ-CP ngày 06 tháng 3 năm 2006 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 57/2002/NĐ-CP ngày 03 tháng 6 năm 2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Nghị định số 174/2007/NĐ-CP ngày 29 tháng 11 năm 2007 của Chính phủ về phí bảo vệ môi trường đối với chất thải rắn hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực thi hành./.",
+        "2. Các điều (trừ Điều 7, 8, 9, 10, 11, 13, 15, 16, 17, 18) của Nghị định số 59/2007/ NĐ-CP ngày 09 tháng 4 năm 2007 của Chính phủ quy định về quản lý chất thải rắn; Khoản 4 Điều 4, Khoản 6 Điều 4, Khoản 3 Điều 45 của Nghị định số 80/2014/ NĐ-CP ngày 06 tháng 8 năm 2014 của Chính phủ về thoát nước và xử lý nước thải; Điểm 1.3 Mục X Phần A Danh mục chi tiết phí, lệ phí ban hành kèm theo Nghị định số 24/2006/NĐ-CP ngày 06 tháng 3 năm 2006 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 57/2002/NĐ-CP ngày 03 tháng 6 năm 2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Nghị định số 174/2007/NĐ-CP ngày 29 tháng 11 năm 2007 của Chính phủ về phí bảo vệ môi trường đối với chất thải rắn hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực thi hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục DANH MỤC CÁC NGUỒN THẢI KHÍ THẢI LƯU LƯỢNG LỚN (Ban hành kèm theo Nghị định số 38/2015/NĐ-CP ngày 24 tháng 4 năm 2015 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC CÁC NGUỒN THẢI KHÍ THẢI LƯU LƯỢNG LỚN (Ban hành kèm theo Nghị định số 38/2015/NĐ-CP ngày 24 tháng 4 năm 2015 của Chính phủ)",
+      "noi_dung": [
         "STT",
         "Loại hình Đặc điểm Sản xuất phôi thép Sản lượng lớn hơn 200.000 tấn/năm Nhiệt điện Tất cả, trừ nhà máy nhiệt điện sử dụng nhiên liệu khí tự nhiên Xi măng Tất cả Hóa chất và phân bón hóa học Sản lượng lớn hơn 10.000 tấn/năm Công nghiệp sản xuất dầu mỏ Sản lượng lớn hơn 10.000 tấn/năm Lò hơi công nghiệp Sản lượng lớn hơn 20 tấn hơi/giờ"
       ]
@@ -1084,7 +1094,12 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "174/2007/NĐ-CP"
+      "so_ky_hieu": "174/2007/NĐ-CP",
+      "id": "vanban-48855"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2006/NĐ-CP"
     }
   ],
   "bi_tac_dong": [

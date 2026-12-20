@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34177",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-26-2021-qd-ttg-34177.htm",
+  "fetched_at": "2026-12-19T17:40:20.531829005Z",
+  "page_sha256": "94a4896deca37d7f0f804952688e23d07a3aea0a88159c18b46e349277013bc8",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/08/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "26/2021/QĐ-TTg",
+    "Trích yếu": "về danh mục ngành, lĩnh vực thực hiện chuyển đơn vị sự nghiệp công lập thành công ty cổ phần"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-34173.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2021-08-23",
+  "files": [
+    {
+      "name": "2021_723 + 724_26-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReXtcTsTqcU63w_9cgAjD7EsUxlxpLqH0fjyrIdVDc8eeOeMNKdgdng92CYQKDRjOto0cIZ2wdOTudaxQT7XmJg~~&file_name=2021_723+%2b+724_26-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_723 + 724_26-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReXtcTsTqcU63w_9cgAjD7DIPplWH8JEwxL9kMgS4udv26Fc2F15p4458lZ3gkRDsGCrr5CLZFfzCP3iqKQzDhw~~&file_name=2021_723+%2b+724_26-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34177/2021_723---724_26-2021-QĐ-TTg.doc",
+      "sha256": "4a07855fd2b6a1cd5946469aa2469a6ccee877b7e49a3bc123590c329056af49",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4321",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2013-qd-ktnn-4321.htm",
+  "fetched_at": "2026-12-19T18:04:05.955234144Z",
+  "page_sha256": "5216efb74f6faffac74fbec94efe7b736c56c2066d5589263e8860cea601957b",
+  "attrs": {
+    "Công báo": "207 + 208",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/03/2013",
+    "Ngày hiệu lực": "13/05/2013",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "01/2013/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán Chương trình mục tiêu Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-208-4291.htm",
+  "cong_bao_title": "Công báo số 207 + 208 ngày 2013-04-22",
+  "files": [
+    {
+      "name": "2013_207 + 208-01_2013_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl76Nb625QhXWWMJl-q1wpw0CRy7lYGrRPnOfZRqrTWCjfGc9jRHRltVB6UpNzfaV&file_name=2013_207+%2b+208-01_2013_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/4321/2013_207---208-01_2013_QĐ-KTNN.pdf",
+      "sha256": "3b7927a863a7b208e4dbc4e5fd9723b060a36c707564935a48021659e207edce",
+      "bytes": 407211,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

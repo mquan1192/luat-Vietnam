@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8831",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-60-2013-qd-ttg-8831.htm",
+  "fetched_at": "2026-12-19T18:03:00.195752973Z",
+  "page_sha256": "b66d59c000c11f6430c086218a23db848ae0c119cadf6bfcccad60175eab5c83",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/10/2013",
+    "Ngày hiệu lực": "10/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "60/2013/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Đường bộ Việt Nam thuộc Bộ Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-8827.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2013-11-01",
+  "files": [
+    {
+      "name": "2013_715 + 716-60_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6Vs_pEaL6n2stTbzkMObsYFv4xkYATeygdePYhvMoWR_9mdJVrxGBOod8AktWCZ1&file_name=2013_715+%2b+716-60_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8831/2013_715---716-60_2013_QĐ-TTg.pdf",
+      "sha256": "10cb5d9796c01be023651dc318149267f802e1fd0d52f81b4b4e01109bcfbe98",
+      "bytes": 368219,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

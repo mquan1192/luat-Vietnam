@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27056",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-33-2018-qd-ttg-27056.htm",
+  "fetched_at": "2026-12-19T17:48:53.296976182Z",
+  "page_sha256": "e2e96d532bd32d6a6920eb33a84a7c6fb0c090f34305a89a6ee62399f23b2f51",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/08/2018",
+    "Ngày hiệu lực": "20/09/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "33/2018/QĐ-TTg",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật trong lĩnh vực y tế thuộc thẩm quyền ban hành của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-27054.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2018-08-16",
+  "files": [
+    {
+      "name": "2018_855 + 856_33-2018-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLR6eDZqlTc5Pd3veaY-mRIE7u0uOYMBnGscMtX0QxJ98TStS19YkXw5kZ9ZwdnHA8WoGJrlDLfPYAQ7y1JsJpw~~&file_name=2018_855+%2b+856_33-2018-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2018_855 + 856_33-2018-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLR6eDZqlTc5Pd3veaY-mRNAj4DSXfRFMcdDvnrATa7DBjugw8AHYcHbouWfVSzEzPPQ9TfCZd2aKh2tdIXCsng~~&file_name=2018_855+%2b+856_33-2018-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/27056/2018_855---856_33-2018-QĐ-TTg.doc",
+      "sha256": "a506f6e613e3935ea5c503f75a295991a80150f8a22960d1ccad605d18bbf37c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

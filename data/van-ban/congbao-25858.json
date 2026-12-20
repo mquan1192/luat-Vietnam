@@ -765,7 +765,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương XIII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -1228,15 +1233,22 @@
       "so_ky_hieu": "13/2014/TTLT-BYT-BNNPTNT-BCT"
     },
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "38/2012/NĐ-CP",
-      "id": "congbao-791"
-    },
-    {
       "loai": "huong_dan",
       "so_ky_hieu": "55/2010/QH12",
       "id": "congbao-562"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "38/2012/NĐ-CP",
+      "id": "congbao-791"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "46/2026/NĐ-CP",
+      "id": "congbao-468886"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

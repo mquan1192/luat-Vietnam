@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16912",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-38-2012-qd-ttg-16912.htm",
+  "fetched_at": "2026-12-19T18:05:06.208988504Z",
+  "page_sha256": "2753d4839086e3d807e36a2e7aeb6795dad6f6d28c8ea3d33ac97dddb299222d",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/10/2012",
+    "Ngày hiệu lực": "01/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "38/2012/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung Khoản 2 Điều 2 Quy chế hoạt động Khu kinh tế Dung Quất, tỉnh Quảng Ngãi ban hành kèm theo Quyết định số 25/2010/QĐ-TTg ngày 03 tháng 3 năm 2010 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-16909.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2012-10-16",
+  "files": [
+    {
+      "name": "2012_627 + 628-38_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkWktH_FkKnnd8J9zbbZjIwNrHNMA3B1S2wfce2Zdutp6HAPKSj7YTEOO9SdnRQ3vX2BxFaWVDhtsGS0-zSDJfA~~&file_name=2012_627+%2b+628-38_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/16912/2012_627---628-38_2012_QĐ-TTg.pdf",
+      "sha256": "095a123ec558e63030ebef482fc4802975f1fd0b4bee9396adb4a4de7c95843c",
+      "bytes": 205723,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

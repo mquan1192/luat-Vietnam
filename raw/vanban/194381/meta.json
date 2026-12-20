@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "194381",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194381&classid=1",
+  "fetched_at": "2026-12-19T18:21:58.951408998Z",
+  "page_sha256": "10fef0fa9f33d431d0226124893748ad5c716f2a4544cb28d0f1970c943bce2c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/03/2018",
+    "Ngày hiệu lực": "11/05/2018",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "29/2018/TT-BTC",
+    "Trích yếu": "Hướng dẫn lập, quản lý và sử dụng kinh phí Chương trình phát triển công nghiệp hỗ trợ"
+  },
+  "files": [
+    {
+      "name": "29-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/29-btc.signed.pdf",
+      "path": "raw/vanban/194381/29-btc.signed.pdf",
+      "sha256": "1e7942bf271dd4bcfb3ef6482b6fda21e18811ec1a922f80621c9e535db097ea",
+      "bytes": 645831,
+      "content_type": "application/pdf"
+    }
+  ]
+}

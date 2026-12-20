@@ -1,0 +1,51 @@
+{
+  "source": "vanban",
+  "id": "220514",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220514&classid=1",
+  "fetched_at": "2026-12-19T16:42:24.104288223Z",
+  "page_sha256": "3fa364bab45fe9248e8226455fcf61b5064d478639e7b226719ea50bb94618f7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "65/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về quản lý lâm sản; xử lý lâm sản, thủy sản là tài sản được xác lập quyền sở hữu toàn dân"
+  },
+  "files": [
+    {
+      "name": "65-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-bnnmt.signed.pdf",
+      "path": "raw/vanban/220514/65-bnnmt.signed.pdf",
+      "sha256": "875c6d83d3889a195a79493dab7ab4fbe3fad123ae47ddcb06b9b5f4da844192",
+      "bytes": 1939819,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "65-bnnmt-pl1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-bnnmt-pl1.pdf",
+      "path": "raw/vanban/220514/65-bnnmt-pl1.pdf",
+      "sha256": "8d21c595caa2879bbd1f8fd193fdf34e0a68e92cbc5639cb009fb96205b42304",
+      "bytes": 764411,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "65-bnnmt-pl2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-bnnmt-pl2.pdf",
+      "path": "raw/vanban/220514/65-bnnmt-pl2.pdf",
+      "sha256": "3734443784d54587586de53d6d7d583e18c8a2890a214b59342559de4516bdcf",
+      "bytes": 2972347,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "65-bnnmt-pl3.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-bnnmt-pl3.pdf",
+      "path": "raw/vanban/220514/65-bnnmt-pl3.pdf",
+      "sha256": "1748856cc844beea3b09d2bed03c3905525b2ea3d8f76ed3c2f5c93b599d053f",
+      "bytes": 911617,
+      "content_type": "application/pdf"
+    }
+  ]
+}

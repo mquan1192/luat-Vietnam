@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "46715",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=46715&classid=1",
+  "fetched_at": "2026-12-20T00:12:30.548797559Z",
+  "page_sha256": "1e27f9449611b5ce17a6e0fa7385c6f20f91eccdc26322e34b1cc227976fbdbf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "163/2007/NĐ-CP",
+    "Trích yếu": "Sửa tên, bổ sung, chuyển, loại bỏ một số chất thuộc danh mục các chất ma tuý và tiền chất ban hành kèm theo Nghị định số 67/2001/NĐ-CP ngày 01 tháng 10 năm 2001 của Chính phủ ban hành các danh mục chất ma tuý và tiền chất"
+  },
+  "files": [
+    {
+      "name": "48414_nd163cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/11/48414_nd163cp.doc",
+      "path": "raw/vanban/46715/48414_nd163cp.doc",
+      "sha256": "6f60f9470f2c0f1048c9291ff5d3ed16fc1b8cd1deac9ede7cb6561a5b8b0b51",
+      "bytes": 117760,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -2607,7 +2607,12 @@
       "noi_dung": [
         "1. Bộ trưởng, Thủ trưởng cơ quan trung ương, Hội đồng nhân dân cấp tỉnh có trách nhiệm ban hành quy định về phân cấp quản lý tài sản công thuộc phạm vi quản lý theo quy định của Luật Quản lý, sử dụng tài sản công và Nghị định này trước ngày 31 tháng 7 năm 2018 để tổ chức thực hiện.",
         "2. Các bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức triển khai Nghị định này; rà soát các văn bản quy phạm pháp luật do mình ban hành không phù hợp với quy định của Luật Quản lý, sử dụng tài sản công, Nghị định này để bãi bỏ, sửa đổi, bổ sung cho phù hợp.",
-        "3. Người đứng đầu cơ quan, tổ chức, đơn vị được giao quản lý, sử dụng tài sản công có trách nhiệm ban hành và tổ chức thực hiện Quy chế quản lý, sử dụng tài sản công được Nhà nước giao theo hướng dẫn của Bộ Tài chính, bảo đảm phân định rõ quyền, nghĩa vụ của từng bộ phận, cá nhân trong việc đầu tư xây dựng, mua sắm, tiếp nhận, thuê, khoán kinh phí sử dụng tài sản công; sử dụng, khai thác tài sản công và xử lý tài sản công./.",
+        "3. Người đứng đầu cơ quan, tổ chức, đơn vị được giao quản lý, sử dụng tài sản công có trách nhiệm ban hành và tổ chức thực hiện Quy chế quản lý, sử dụng tài sản công được Nhà nước giao theo hướng dẫn của Bộ Tài chính, bảo đảm phân định rõ quyền, nghĩa vụ của từng bộ phận, cá nhân trong việc đầu tư xây dựng, mua sắm, tiếp nhận, thuê, khoán kinh phí sử dụng tài sản công; sử dụng, khai thác tài sản công và xử lý tài sản công./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     },
@@ -3158,6 +3163,34 @@
       "loai": "huong_dan",
       "so_ky_hieu": "15/2017/QH14",
       "id": "congbao-24275"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2016/NĐ-CP",
+      "id": "congbao-18691"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2016/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "106/2009/NĐ-CP",
+      "id": "vanban-91584"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "13/2006/NĐ-CP",
+      "id": "vanban-15130"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/2007/CT-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2009/NĐ-CP",
+      "id": "vanban-87846"
     }
   ],
   "bi_tac_dong": [
@@ -3165,7 +3198,17 @@
       "loai": "sua_doi",
       "so_ky_hieu": "114/2024/NĐ-CP",
       "id": "congbao-42755"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "114/2024/NĐ-CP",
+      "id": "congbao-42755"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "186/2025/NĐ-CP",
+      "id": "congbao-45548"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

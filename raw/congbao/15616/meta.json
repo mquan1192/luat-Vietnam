@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15616",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2012-qd-ktnn-15616.htm",
+  "fetched_at": "2026-12-19T18:05:43.307395973Z",
+  "page_sha256": "629de0e71db1cfbb8ee39fee38941327b80e488af2b33a580b988a366ec5d8fb",
+  "attrs": {
+    "Công báo": "341 + 342",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/04/2012",
+    "Ngày hiệu lực": "21/05/2012",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "04/2012/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy trình kiểm toán doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/341-342-15610.htm",
+  "cong_bao_title": "Công báo số 341 + 342 ngày 2012-04-22",
+  "files": [
+    {
+      "name": "2012_341 + 342-04_2012_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyvoRoadpqH_GZuqnN3zCG7gkEE33Wo-N1cBypq3bk641DSwH4Wg5JbxtWbAculB_krzE_fDlZ8AGJWjOi-Tk9Q~~&file_name=2012_341+%2b+342-04_2012_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/15616/2012_341---342-04_2012_QĐ-KTNN.pdf",
+      "sha256": "abb91a7035cabe2f67015c19e3fe9feb32852b10f4d506b814234c2f0b34a2f8",
+      "bytes": 476923,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

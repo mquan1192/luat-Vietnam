@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220489",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220489&classid=1",
+  "fetched_at": "2026-12-19T16:44:50.375128246Z",
+  "page_sha256": "27874c93ab7028b5ae772372dd3114dd4e4e98c47bc77f900a5ae5be8c66925e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/11/2026",
+    "Ngày hiệu lực": "10/01/2027",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "96/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về kiểm định viên giáo dục đại học và giáo dục nghề nghiệp"
+  },
+  "files": [
+    {
+      "name": "96-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/96-bgddt.signed.pdf",
+      "path": "raw/vanban/220489/96-bgddt.signed.pdf",
+      "sha256": "815599bfd11f653c6fef2c44ea5a930fe4c11c9c0c637ca9d396ea5cd4c77fe0",
+      "bytes": 12346342,
+      "content_type": "application/pdf"
+    }
+  ]
+}

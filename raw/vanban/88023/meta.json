@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "88023",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88023&classid=1",
+  "fetched_at": "2026-12-20T00:03:14.235893284Z",
+  "page_sha256": "4ef00fc8d97732b2ad4477cdde7b34a9097367cc8991a9d45bdb0290ab46c9b1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/03/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "30/2009/NĐ-CP",
+    "Trích yếu": "Về việc sửa đổi, bổ sung một số điều của Nghị định số 105/2004/NĐ-CP ngày 30 tháng 3 năm 2004 của Chính phủ về kiểm toán độc lập"
+  },
+  "files": [
+    {
+      "name": "91003_qd30cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91003_qd30cp.doc",
+      "path": "raw/vanban/88023/91003_qd30cp.doc",
+      "sha256": "a77b4d0e7ec1263af3bb4e5264cb6445d31dff38dc600ed726fdc971aa7ce7f8",
+      "bytes": 14330,
+      "content_type": "application/msword"
+    }
+  ]
+}

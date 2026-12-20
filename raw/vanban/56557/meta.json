@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "56557",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=56557&classid=1",
+  "fetched_at": "2026-12-20T00:10:32.074188630Z",
+  "page_sha256": "8f5b21abac8418094bc96c1cc13ed4807ba30a0816a13fcfeecb90fc35b1378a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/01/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "05/2008/NĐ-CP",
+    "Trích yếu": "Về Quỹ bảo vệ và phát triển rừng"
+  },
+  "files": [
+    {
+      "name": "58476_nd5cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/01/58476_nd5cp.doc",
+      "path": "raw/vanban/56557/58476_nd5cp.doc",
+      "sha256": "9256913fe8f0bc1e3938c207884c9ddb7e2ce646a5541b9dbddb30feade1e64b",
+      "bytes": 105984,
+      "content_type": "application/msword"
+    }
+  ]
+}

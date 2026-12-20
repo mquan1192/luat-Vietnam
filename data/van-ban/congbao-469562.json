@@ -866,7 +866,12 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Bộ trưởng Bộ Công an chịu trách nhiệm chủ trì, chỉ đạo, hướng dẫn, kiểm tra và tổ chức thực hiện Nghị định này trong phạm vi cả nước. Bộ trưởng Bộ Quốc phòng có trách nhiệm phối hợp với Bộ trưởng Bộ Công an trong quá trình tổ chức thực hiện; chỉ đạo các cơ quan, đơn vị thuộc phạm vi quản lý thực hiện các nội dung của Nghị định có liên quan.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố, các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Lê Minh Hưng |"
       ]
     },
@@ -963,24 +968,19 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "09/2023/NĐ-CP",
-      "id": "congbao-39099"
-    },
-    {
       "loai": "huong_dan",
       "so_ky_hieu": "127/2025/QH15",
       "id": "congbao-468573"
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "118/2024/NĐ-CP",
-      "id": "congbao-42840"
+      "so_ky_hieu": "09/2023/NĐ-CP",
+      "id": "congbao-39099"
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "54/2022/QH15",
-      "id": "congbao-37454"
+      "so_ky_hieu": "118/2024/NĐ-CP",
+      "id": "congbao-42840"
     }
   ],
   "tinh_trang": "con_hieu_luc"

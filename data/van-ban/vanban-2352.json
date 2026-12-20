@@ -236,18 +236,14 @@
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "171/2004/NĐ-CP",
-      "id": "vanban-13449"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "79/2020/NĐ-CP",
-      "id": "congbao-31636"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "86/2003/NĐ-CP",
       "id": "vanban-12088"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "171/2004/NĐ-CP",
+      "id": "vanban-13449"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

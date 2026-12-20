@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "85469",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=85469&classid=1",
+  "fetched_at": "2026-12-20T00:03:02.415564417Z",
+  "page_sha256": "a8218074fa720448e5a58828f97320ff192b57cfa1d67708909265c4a9a37e3d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/04/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "36/2009/NĐ-CP",
+    "Trích yếu": "Về quản lý, sử dụng pháo"
+  },
+  "files": [
+    {
+      "name": "88267_nd36cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/04/88267_nd36cp.doc",
+      "path": "raw/vanban/85469/88267_nd36cp.doc",
+      "sha256": "64f0667951a08915a9813ef8801e87478a4f59e6205e3e32902387202b0cdf39",
+      "bytes": 123904,
+      "content_type": "application/msword"
+    }
+  ]
+}

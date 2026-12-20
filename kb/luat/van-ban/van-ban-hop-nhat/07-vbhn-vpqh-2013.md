@@ -747,6 +747,8 @@ _07/VBHN-VPQH · Chương X_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Pháp lệnh này./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 Số: 07/VBHN-VPQH

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90744",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90744&classid=1",
+  "fetched_at": "2026-12-20T00:01:39.510566676Z",
+  "page_sha256": "946f582def137760b1fd40b3b10037cfb36a63122b390557bebf7067ca078a7c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/09/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "78//2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Quốc tịch Việt Nam"
+  },
+  "files": [
+    {
+      "name": "94355_nd78cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/09/94355_nd78cp.doc",
+      "path": "raw/vanban/90744/94355_nd78cp.doc",
+      "sha256": "ce7c4811f2293218e560d994c35081f3ae3a12513dd0082be3b647ab13a58ac3",
+      "bytes": 130560,
+      "content_type": "application/msword"
+    }
+  ]
+}

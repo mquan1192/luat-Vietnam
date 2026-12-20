@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "16438",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=16438&classid=1",
+  "fetched_at": "2026-12-20T00:23:02.537720287Z",
+  "page_sha256": "dd764cca209411728bf6032048173bdda9ac33778fc5a7de597ced75da031d00",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "04/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "115/2006/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của Thanh tra Bưu chính, Viễn thông và Công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "16897_nd115cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/10/16897_nd115cp.doc",
+      "path": "raw/vanban/16438/16897_nd115cp.doc",
+      "sha256": "3377722b53dec57d5f1be6a50868f902e8f7d71d1119ac5984d312470ae655f6",
+      "bytes": 106496,
+      "content_type": "application/msword"
+    }
+  ]
+}

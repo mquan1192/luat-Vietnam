@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "216875",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216875&classid=1",
+  "fetched_at": "2026-12-19T18:34:39.135245042Z",
+  "page_sha256": "8e71c0a2284e545b4fa85bd8ee12e08b267f52d9e802ead9f12c1b81c648d748",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/01/2026",
+    "Ngày hiệu lực": "06/03/2026",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "07/2026/TT-BQP",
+    "Trích yếu": "Ban hành, sửa đổi Quy chuẩn kỹ thuật quốc gia và Danh mục tiêu chuẩn kỹ thuật mật mã áp dụng bắt buộc trong lĩnh vực mật mã dân sự"
+  },
+  "files": [
+    {
+      "name": "07-bqp.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/07-bqp.pdf",
+      "path": "raw/vanban/216875/07-bqp.pdf",
+      "sha256": "9d34c6881fd86c6bcb6e3f5e2c568d6be638278ac9361596505a173e8b809955",
+      "bytes": 65949621,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34790",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-34-2021-qd-ttg-34790.htm",
+  "fetched_at": "2026-12-19T17:39:56.794889076Z",
+  "page_sha256": "2fe103525819290cb1e685214041e2ea5eb2700895b13a4a45c717ae3b046938",
+  "attrs": {
+    "Công báo": "977 + 978",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/11/2021",
+    "Ngày hiệu lực": "09/11/2021",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "34/2021/QĐ-TTg",
+    "Trích yếu": "quy định về định danh và xác thực điện tử trên nền tảng Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước công dân và Cơ sở dữ liệu quốc gia về xuất nhập cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/977-978-34789.htm",
+  "cong_bao_title": "Công báo số 977 + 978 ngày 2021-11-20",
+  "files": [
+    {
+      "name": "2021_977 + 978_34-2021-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4hJsI29Jb0JNvbM3u9b7lcRz3Q_nOqh6nv0jxebA0UemCtiMexwWsSP4Rg9BuPLmx7mtafCyyvILVgypXZgeXA~~&file_name=2021_977+%2b+978_34-2021-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2021_977 + 978_34-2021-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4hJsI29Jb0JNvbM3u9b7lbd3noO_G4qQ0nOZIYAZOTgx-6e2IhwIvirj_SWJt-ZqO-scp0fs7qMqr67cisvC6g~~&file_name=2021_977+%2b+978_34-2021-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/34790/2021_977---978_34-2021-QĐ-TTg.doc",
+      "sha256": "79dd6af0c4cda7d626f8face8047512ea6e2e17182c6bfbeff2c83188625af48",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214343",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214343&classid=1",
+  "fetched_at": "2026-12-19T18:03:41.013788798Z",
+  "page_sha256": "422eec71c8a630b31150256cf2cf0e6d29488cfd25b7241683e9ed2c219d7843",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Phan Văn Giang",
+    "Số, ký hiệu": "56/2025/TT-BQP",
+    "Trích yếu": "Quy định chế độ nghỉ của sĩ quan, quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng"
+  },
+  "files": [
+    {
+      "name": "56-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/56-bqp.signed.pdf",
+      "path": "raw/vanban/214343/56-bqp.signed.pdf",
+      "sha256": "0eeb45e26cdbbab26822db8c0dde1d227f12aa3670d4b18de045e811d22ffb1f",
+      "bytes": 342979,
+      "content_type": "application/pdf"
+    }
+  ]
+}

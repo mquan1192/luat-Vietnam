@@ -39,6 +39,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng", "Đất đai, xây dựng, giao t
   - Điều 3. Chứng từ thu phí
   - Điều 4. Quản lý và sử dụng tiền phí thu được
   - Điều 5. Tổ chức thực hiện4
+- **Phụ lục. BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TẠI KM1064+730 QUỐC LỘ 1, TỈNH QUẢNG NGÃI VÀ TRẠM THU PHÍ BẮC HẦM HẢI VÂN QUỐC LỘ 1, TỈNH THỪA THIÊN HUẾ5**
 
 ## Toàn văn
 
@@ -134,13 +135,15 @@ b) Trạm thu phí Nam hầm Hải Vân đã dừng thu phí.
 
 6. Trong quá trình thực hiện nếu phát sinh vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung./.
 
+### Phần cuối
+
 BỘ TÀI CHÍNH
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
 Số: 12/VBHN-BTC Hà Nội, ngày 29 tháng 8 năm 2016 KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai
 
-BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TẠI KM1064+730 QUỐC LỘ 1, TỈNH QUẢNG NGÃI VÀ TRẠM THU PHÍ BẮC HẦM HẢI VÂN QUỐC LỘ 1, TỈNH THỪA THIÊN HUẾ5
+### Phụ lục. BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TẠI KM1064+730 QUỐC LỘ 1, TỈNH QUẢNG NGÃI VÀ TRẠM THU PHÍ BẮC HẦM HẢI VÂN QUỐC LỘ 1, TỈNH THỪA THIÊN HUẾ5
 
 (Kèm theo Thông tư số 118/2016/TT-BTC ngày 08/7/2016 của Bộ Tài chính) Số tt Phương tiện chịu phí sử dụng đường bộ Xe dưới 12 ghế ngồi, xe tải có tải trọng dưới 2 tấn; các loại xe buýt vận tải khách công cộng Xe từ 12 ghế đến 30 ghế; xe tải có tải trọng từ 2 tấn đến dưới 4 tấn Xe từ 31 ghế ngồi trở lên; xe tải có tải trọng từ 4 tấn đến dưới 10 tấn Xe tải có tải trọng từ 10 tấn đến dưới 18 tấn; xe chở hàng bằng Container 20 fit Xe tải có tải trọng từ 18 tấn trở lên;
 

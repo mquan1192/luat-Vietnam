@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2515",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-82-2013-qd-ttg-2515.htm",
+  "fetched_at": "2026-12-19T18:02:33.259725239Z",
+  "page_sha256": "8ae9dcbe6f2ab3319e8a2909cbd19fa2b3a74d085da3e7c95989378df5484b34",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/12/2013",
+    "Ngày hiệu lực": "15/02/2014",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "82/2013/QĐ-TTg",
+    "Trích yếu": "về một số chính sách đặc thù đối với huấn luyện viên, vận động viên thể thao xuất sắc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-2514.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2014-01-15",
+  "files": [
+    {
+      "name": "2014_107 + 108-82_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwlCmGwzMvIakPsGO72oOzJdyFwGosTsxUcxcG3yQZskTOxUbYUXlgOMIDUMSS_Da&file_name=2014_107+%2b+108-82_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2515/2014_107---108-82_2013_QĐ-TTg.pdf",
+      "sha256": "0ddafb1d738c14d799f829ea9754c400ad35542d9c5158395f1e09c3ea8b6482",
+      "bytes": 286993,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

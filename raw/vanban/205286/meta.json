@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "205286",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205286&classid=1",
+  "fetched_at": "2026-12-19T18:12:40.887423023Z",
+  "page_sha256": "0242fac441156b0f055b64efc77036aeedd4576582639b56aec9ad0c48efe9ab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Vũ Thị Mai",
+    "Số, ký hiệu": "127/2021/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung khoản 1, khoản 2 Điều 1 Thông tư số 94/2020/TT-BTC ngày 16 tháng 11 năm 2020 của Bộ trưởng Bộ Tài chính sửa đổi, bổ sung một số điều của Thông tư số 307/2016/TT-BTC ngày 15 tháng 11 năm 2016 quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí quyền cung cấp dịch vụ truyền hình trả tiền và lệ phí cấp giấy chứng nhận đăng ký cung cấp kênh chương trình nước ngoài trên truyền hình trả tiền"
+  },
+  "files": [
+    {
+      "name": "127-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/02/127-btc.signed.pdf",
+      "path": "raw/vanban/205286/127-btc.signed.pdf",
+      "sha256": "a3e0c0f5a6648570264bc966f1607e525e30ae4e0ca9156fd803abdecf2e6035",
+      "bytes": 243991,
+      "content_type": "application/pdf"
+    }
+  ]
+}

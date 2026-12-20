@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "69419",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=69419&classid=1",
+  "fetched_at": "2026-12-20T00:07:55.462374147Z",
+  "page_sha256": "856dbd1a13af97f524bea4bbb7e3b52e48a3ab32c4b6c1248d89e91fc30aa1f2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/06/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "73/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường thuộc thị xã Thủ Dầu Một, tỉnh Bình Dương"
+  },
+  "files": [
+    {
+      "name": "71538_nd73cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/06/71538_nd73cp.doc",
+      "path": "raw/vanban/69419/71538_nd73cp.doc",
+      "sha256": "0a960e712e69832d32490b84e15780340852c3b8338e6e473eedce397673dc1a",
+      "bytes": 48640,
+      "content_type": "application/msword"
+    }
+  ]
+}

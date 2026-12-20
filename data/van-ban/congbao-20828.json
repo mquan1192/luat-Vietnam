@@ -120,10 +120,21 @@
       "so": "8",
       "tieu_de": "Tổ chức thực hiện",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Xuân Phúc",
-        "Phụ lục I DANH MỤC HÀNG HÓA CÓ XUẤT XỨ TỪ CHDCND LÀO ĐƯỢC HƯỞNG ƯU ĐÃI GIẢM 50% THUẾ SUẤT THUẾ NHẬP KHẨU ATIGA KHI NHẬP KHẨU VÀO VIỆT NAM (Kèm theo Nghị định số 124/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ) Mã hàng 04.07 0407.21.00 0407.29 0407.29.10 0407.29.90 0407.90 0407.90.10 0407.90.20 0407.90.90 10.06 1006.10 1006.10.90 1006.20 1006.20.10 1006.20.90 17.01 1701.13.00 1701.14.00 1701.91.00 1701.99 1701.99.11 1701.99.19 1701.99.90 Mô tả hàng hóa Trứng chim và trứng gia cầm, nguyên vỏ, sống, đã bảo quản hoặc đã làm chín",
+        "Nguyễn Xuân Phúc"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC HÀNG HÓA CÓ XUẤT XỨ TỪ CHDCND LÀO ĐƯỢC HƯỞNG ƯU ĐÃI GIẢM 50% THUẾ SUẤT THUẾ NHẬP KHẨU ATIGA KHI NHẬP KHẨU VÀO VIỆT NAM (Kèm theo Nghị định số 124/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ) Mã hàng 04.07 0407.21.00 0407.29 0407.29.10 0407.29.90 0407.90 0407.90.10 0407.90.20 0407.90.90 10.06 1006.10 1006.10.90 1006.20 1006.20.10 1006.20.90 17.01 1701.13.00 1701.14.00 1701.91.00 1701.99 1701.99.11 1701.99.19 1701.99.90 Mô tả hàng hóa Trứng chim và trứng gia cầm, nguyên vỏ, sống, đã bảo quản hoặc đã làm chín",
+      "noi_dung": [
         "- Trứng sống khác:",
         "- - Của gà thuộc loài Gallus domesticus",
         "- - Loại khác:",
@@ -148,8 +159,14 @@
         "- - - - Đường trắng",
         "- - - - Loại khác",
         "- - - Loại khác Chương này là Chương 17 của danh mục hàng hóa xuất khẩu nhập khẩu Việt Nam. Chú giải phân nhóm 2 của Chương 17 là phân nhóm 1701.13 chỉ bao gồm đường mía, thu được không qua quá trình ly tâm, trong đó hàm lượng đường saccaro tính theo trọng lượng, ở thể khô, tương ứng với kết quả trên phân cực kế từ 69o đến dưới 93o.",
-        "Sản phẩm này chỉ chứa các vi tinh thể anhedran tự nhiên, có hình dạng không đều, không thể quan sát được bằng mắt thường, được bao phủ bằng phế liệu từ mật mía và các thành phần khác của cây mía đường.",
-        "Phụ lục II DANH MỤC HÀNG HỂA NHẬP KHẨU Cể XUẤT XỨ TỪ CHDCND LÀO KHI NHẬP KHẨU VÀO VIỆT NAM KHỄNG ĐƯỢC HƯỞNG ƯU ĐÃI THUẾ QUAN (Kốm theo Nghị định số 124/2016/NĐ-CP ngày 01 thỏng 9 năm 2016 của Chớnh phủ) Mó hàng Mụ tả hàng húa",
+        "Sản phẩm này chỉ chứa các vi tinh thể anhedran tự nhiên, có hình dạng không đều, không thể quan sát được bằng mắt thường, được bao phủ bằng phế liệu từ mật mía và các thành phần khác của cây mía đường."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH MỤC HÀNG HỂA NHẬP KHẨU Cể XUẤT XỨ TỪ CHDCND LÀO KHI NHẬP KHẨU VÀO VIỆT NAM KHỄNG ĐƯỢC HƯỞNG ƯU ĐÃI THUẾ QUAN (Kốm theo Nghị định số 124/2016/NĐ-CP ngày 01 thỏng 9 năm 2016 của Chớnh phủ) Mó hàng Mụ tả hàng húa",
+      "noi_dung": [
         "12.07 1207.91.00",
         "Quả và hạt có dầu khác, đã hoặc chưa vỡ mảnh",
         "- - Hạt thuốc phiện Nhựa và các chiết xuất từ thực vật; chất pectic, muối của axit pectinic và muối của axit pectic; thạch rau câu (agar-agar) và các chất nhầy và các chất làm đặc, làm dày khác, đã hoặc chưa cải biến, thu được từ các sản phẩm thực vật",
@@ -519,9 +536,9 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "216/2015/TT-BTC"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

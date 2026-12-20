@@ -5,7 +5,7 @@
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2026-01-15",
   "ngay_hieu_luc": "2026-01-15",
-  "trich_yeu": "Ban hành Chương trình hành động thực hiện Kết luận 115-KL/TW ngày 16 tháng 01 năm 2025 của Bộ Chính trị về tiếp tục thực hiện Nghị quyết 39-NQ/TW ngày 15 tháng 01 năm 2019 của Bộ Chính trị khóa XII về nâng cao hiệu quả quản lý, khai thác, sử dụng và phát huy cáс nguồn lực của nền kinh tế",
+  "trich_yeu": "Ban hành Chương trình hành động thực hiện Kết luận 115-KL/TW ngày 16 tháng 01 năm 2025 của Bộ Chính trị về tiếp tục thực hiện Nghị quyết 39-NQ/TW ngày 15 tháng 01 năm 2019 của Bộ Chính trị khóa XII về nâng cao hiệu quả quản lý, khai thác, sử dụng và phát huy các nguồn lực của nền kinh tế",
   "nguoi_ky": "Phạm Minh Chính",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -67,8 +67,19 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan trực thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này.",
-        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG [daky] Phạm Minh Chính |",
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan trực thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG [daky] Phạm Minh Chính |"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHƯƠNG TRÌNH HÀNH ĐỘNG",
+      "noi_dung": [
         "| CHÍNH PHỦ _______ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________________________ |",
         "CHƯƠNG TRÌNH HÀNH ĐỘNG",
         "Thực hiện Kết luận số 115-KL/TW ngày 16 tháng 01 năm 2025",
@@ -370,6 +381,13 @@
         "| 14 | Đôn đốc các bộ, ngành, địa phương theo dõi, cập nhật và đưa ra biện pháp cải thiện Chỉ số đổi mới sáng tạo toàn cầu (GII). | Báo cáo | Bộ Khoa học và Công nghệ | Thủ tướng Chính phủ | Hằng năm |",
         "| 15 | Triển khai và công bố Chỉ số đổi mới sáng tạo cấp địa phương (PII). | Báo cáo | Bộ Khoa học và Công nghệ | Thủ tướng Chính phủ | Hằng năm |"
       ]
+    }
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/NQ-CP",
+      "id": "congbao-30892"
     }
   ],
   "tinh_trang": "con_hieu_luc"

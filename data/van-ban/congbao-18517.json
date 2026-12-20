@@ -711,10 +711,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục MẪU KẾ HOẠCH THẨM ĐỊNH (Ban hành kèm theo Nghị định số 131/2015/NĐ-CP ngày 25 tháng 12 năm 2015 của Chính phủ) HỘI ĐỒNG THẨM ĐỊNH NHÀ NƯỚC DỰ ÁN [Tên dự án]",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU KẾ HOẠCH THẨM ĐỊNH (Ban hành kèm theo Nghị định số 131/2015/NĐ-CP ngày 25 tháng 12 năm 2015 của Chính phủ) HỘI ĐỒNG THẨM ĐỊNH NHÀ NƯỚC DỰ ÁN [Tên dự án]",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Hà Nội, ngày tháng năm",
         "KẾ HOẠCH THẨM ĐỊNH I. NHIỆM VỤ VÀ NỘI DUNG THẨM ĐỊNH",
@@ -741,13 +751,13 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "03/2013/NĐ-CP",
-      "id": "congbao-790"
-    },
-    {
-      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "49/2010/QH12",
       "id": "congbao-58"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2013/NĐ-CP",
+      "id": "congbao-790"
     }
   ],
   "bi_tac_dong": [
@@ -755,7 +765,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "02/2020/NĐ-CP",
       "id": "congbao-30380"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2021/NĐ-CP",
+      "id": "congbao-33531"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

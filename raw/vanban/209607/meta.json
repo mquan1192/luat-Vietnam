@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "209607",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209607&classid=1",
+  "fetched_at": "2026-12-19T18:08:10.354503651Z",
+  "page_sha256": "6f017bc40a0eaf1d810f85a3abe31185c3d0262f8bb487aba920072854977cac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/01/2024",
+    "Ngày hiệu lực": "10/03/2024",
+    "Người ký": "Vũ Hải Sản",
+    "Số, ký hiệu": "06/2024/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ báo cáo, công bố thông tin, kiểm tra, giám sát đối với doanh nghiệp trực tiếp phục vụ quốc phòng, an ninh và doanh nghiệp kết hợp kinh tế với quốc phòng, an ninh thuộc Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "06-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/06-bqp.signed.pdf",
+      "path": "raw/vanban/209607/06-bqp.signed.pdf",
+      "sha256": "99926405d1f7743b42ec4b0a1ff3d03f7383603776744211efd85211b8959e93",
+      "bytes": 2070536,
+      "content_type": "application/pdf"
+    }
+  ]
+}

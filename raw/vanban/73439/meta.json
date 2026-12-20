@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73439",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73439&classid=1",
+  "fetched_at": "2026-12-20T00:07:18.055506207Z",
+  "page_sha256": "4e099628690b6df420ac8f55503a6d505802f0f537fc8407c9fc13ea85e52908",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "05/08/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "88/2008/NĐ-CP",
+    "Trích yếu": "Về xác định lại giới tính"
+  },
+  "files": [
+    {
+      "name": "75498_nd88cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75498_nd88cp.doc",
+      "path": "raw/vanban/73439/75498_nd88cp.doc",
+      "sha256": "4fae09866085b1157b72405c737a706caa3ba4534a139752ea65d74ac2bb4bbf",
+      "bytes": 65536,
+      "content_type": "application/msword"
+    }
+  ]
+}

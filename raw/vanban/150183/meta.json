@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "150183",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=150183&classid=1",
+  "fetched_at": "2026-12-19T23:59:53.574565537Z",
+  "page_sha256": "aa38cd45a41a6eabeb6600c6895644345ae296ab93a0298b108152e3937b3c6a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "02/NQ-CP",
+    "Trích yếu": "Nghị quyết phiên họp Chính phủ thường kỳ tháng 12 năm 2009"
+  },
+  "files": [
+    {
+      "name": "96723_nq2cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2010/01/96723_nq2cp.doc",
+      "path": "raw/vanban/150183/96723_nq2cp.doc",
+      "sha256": "4b0902202341648c23fa9eee7b75de6331b312b5ec4021a576f155ce29ac589a",
+      "bytes": 77312,
+      "content_type": "application/msword"
+    }
+  ]
+}

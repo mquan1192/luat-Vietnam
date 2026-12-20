@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24711",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-40-2017-qd-ttg-24711.htm",
+  "fetched_at": "2026-12-19T17:51:47.694281552Z",
+  "page_sha256": "44742436ca632af95dee12d0f54efc3bac517fa5d0b2d7a6a577c44aa0b61b95",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/09/2017",
+    "Ngày hiệu lực": "15/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "40/2017/QĐ-TTg",
+    "Trích yếu": "về việc áp dụng cơ chế tài chính đối với Cục Tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-24709.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2017-09-24",
+  "files": [
+    {
+      "name": "2017_701 + 702_40-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1soY77ZMyU-5YDrKRuiTUJ32VfnodoguAjIprhllhjKlTgRu278IdCDpUOgqWQAyR-PCXRVyGB-MXZD21JtvpQ~~&file_name=2017_701+%2b+702_40-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_701 + 702_40-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1soY77ZMyU-5YDrKRuiTUDp2LuvQUgKFXRPiVhYCSVLTfPOsA6_T3SDSbL4FFjhYpru0zxN0Is85guKB__j-DQ~~&file_name=2017_701+%2b+702_40-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/24711/2017_701---702_40-2017-QĐ-TTg.doc",
+      "sha256": "319ece6b67f45e63f6bb10d50f0376a83054c04054201543892c55073c8a7a01",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

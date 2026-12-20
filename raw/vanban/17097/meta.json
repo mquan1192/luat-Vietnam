@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17097",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17097&classid=1",
+  "fetched_at": "2026-12-20T00:22:42.513243339Z",
+  "page_sha256": "6b0f69c9b4570e97e191b408f344a334228a4e2dc2980ccd9d3f8667578d4ad5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "124/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính, thành lập xã, thị trấn thuộc thị xã Vị Thanh, huyện Long Mỹ; đổi tên thị xã Tân Hiệp thành thị xã Ngã Bảy, tỉnh Hậu Giang"
+  },
+  "files": [
+    {
+      "name": "17596_nd124cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/17596_nd124cp.doc",
+      "path": "raw/vanban/17097/17596_nd124cp.doc",
+      "sha256": "885b18e9818293a6e709759c24f854f8bed948908831abcec82e3bf97aedc7f2",
+      "bytes": 46080,
+      "content_type": "application/msword"
+    }
+  ]
+}

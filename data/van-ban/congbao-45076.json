@@ -985,7 +985,12 @@
       "vi_tri": "Chương VIII",
       "noi_dung": [
         "1. Ủy ban nhân dân cấp tỉnh có trách nhiệm giải quyết các thủ tục giải thể của hội, quỹ xã hội, quỹ từ thiện hoạt động trong phạm vi cấp huyện sau khi kết thúc hoạt động của đơn vị hành chính cấp huyện.",
-        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "KT. THỦ TƯỚNG",
         "PHÓ THỦ TƯỚNG",
@@ -1274,6 +1279,21 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "03/2026/NĐ-CP",
       "id": "congbao-468747"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "338/2025/NĐ-CP",
+      "id": "congbao-467951"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "388/2026/NĐ-CP",
+      "id": "congbao-470829"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "418/2026/NĐ-CP",
+      "id": "congbao-471981"
     }
   ],
   "tinh_trang": "con_hieu_luc"

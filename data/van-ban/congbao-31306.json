@@ -301,7 +301,12 @@
         "2. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trình Hội đồng nhân dân cùng cấp quy định cụ thể:",
         "a) Mức thu phí bảo vệ môi trường đối với nước thải sinh hoạt theo quy định tại khoản 1 Điều 6 Nghị định này (nếu cần);",
         "b) Tỷ lệ để lại tiền phí bảo vệ môi trường đối với nước thải sinh hoạt theo quy định tại khoản 1 Điều 9 Nghị định này.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -416,5 +421,19 @@
     "Tài chính, thuế, ngân hàng",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "154/2016/NĐ-CP",
+      "id": "congbao-21388"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "346/2025/NĐ-CP",
+      "id": "congbao-468585"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1014,10 +1014,21 @@
       "vi_tri": "Chương IX",
       "noi_dung": [
         "1. Bộ trưởng các Bộ: Công an, Tài chính, Xây dựng, Lao động - Thương binh và Xã hội, Giáo dục và Đào tạo trong phạm vi chức năng, nhiệm vụ của mình hướng dẫn thực hiện Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I DANH MỤC CƠ SỞ THUỘC DIỆN QUẢN LÝ VỀ PHÒNG CHÁY VÀ CHỮA CHÁY (Ban hành kèm theo Nghị định số 79/2014/NĐ-CP ngày 31 tháng 7 năm 2014 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "DANH MỤC CƠ SỞ THUỘC DIỆN QUẢN LÝ VỀ PHÒNG CHÁY VÀ CHỮA CHÁY (Ban hành kèm theo Nghị định số 79/2014/NĐ-CP ngày 31 tháng 7 năm 2014 của Chính phủ)",
+      "noi_dung": [
         "1. Học viện, trường đại học, trường cao đẳng, trường trung cấp, trường dạy nghề, trường phổ thông và trung tâm giáo dục; nhà trẻ, trường mẫu giáo.",
         "2. Bệnh viện, nhà điều dưỡng, trung tâm y tế, cơ sở y tế khám chữa bệnh khác.",
         "3. Trung tâm hội nghị, nhà hát, nhà văn hóa, rạp chiếu phim, rạp xiếc, nhà thi đấu thể thao trong nhà, sân vận động ngoài trời; vũ trường, cơ sở dịch vụ vui chơi giải trí đông người, công trình công cộng khác.",
@@ -1034,8 +1045,14 @@
         "14. Cửa hàng kinh doanh xăng dầu có từ 01 cột bơm trở lên; cửa hàng kinh doanh khí đốt có tổng lượng khí tồn chứa từ 70 kg trở lên.",
         "15. Nhà máy điện, trạm biến áp.",
         "16. Nhà máy đóng tàu, sửa chữa tàu; nhà máy sửa chữa, bảo dưỡng máy bay.",
-        "17. Kho hàng hóa, vật tư cháy được hoặc hàng hóa vật tư không cháy đựng trong các bao bì cháy được; bãi hàng hóa, vật tư cháy được./.",
-        "Phụ lục II DANH MỤC CƠ SỞ CÓ NGUY HIỂM VỀ CHÁY, NỔ (Ban hành kèm theo Nghị định số 79/2014/NĐ-CP ngày 31 tháng 7 năm 2014 của Chính phủ)",
+        "17. Kho hàng hóa, vật tư cháy được hoặc hàng hóa vật tư không cháy đựng trong các bao bì cháy được; bãi hàng hóa, vật tư cháy được./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "DANH MỤC CƠ SỞ CÓ NGUY HIỂM VỀ CHÁY, NỔ (Ban hành kèm theo Nghị định số 79/2014/NĐ-CP ngày 31 tháng 7 năm 2014 của Chính phủ)",
+      "noi_dung": [
         "1. Học viện, trường đại học, trường cao đẳng, trường trung cấp, trường dạy nghề, trường phổ thông và trung tâm giáo dục có khối lớp học có khối tích từ 5.000 m3 trở lên; nhà trẻ, trường mẫu giáo có từ 100 cháu trở lên.",
         "2. Bệnh viện tỉnh, Bộ, ngành; nhà điều dưỡng và các cơ sở y tế khám bệnh, chữa bệnh khác có quy mô từ 21 giường trở lên.",
         "3. Trung tâm hội nghị, nhà hát, nhà văn hóa, rạp chiếu phim, rạp xiếc có sức chứa từ 300 chỗ ngồi trở lên; nhà thi đấu thể thao trong nhà có thiết kế từ 200 chỗ ngồi trở lên; sân vận động có sức chứa từ 5.000 chỗ ngồi trở lên; vũ trường, cơ sở dịch vụ vui chơi giải trí đông người có khối tích từ 1.500 m3 trở lên; công trình công cộng khác có khối tích từ 1.000 m3 trở lên.",
@@ -1061,8 +1078,14 @@
         "b) Chất lỏng có nhiệt độ bùng cháy đến 610C với khối lượng có thể tạo thành hỗn hợp dễ nổ chiếm từ 5% thể tích không khí trong phòng trở lên hoặc các chất lỏng cháy khác có nhiệt độ bùng cháy cao hơn 610C với khối lượng từ 1.000 lít trở lên;",
         "c) Bụi hay xơ cháy được có giới hạn nổ dưới bằng hoặc nhỏ hơn 65g/m3 với khối lượng có thể tạo thành hỗn hợp dễ nổ chiếm từ 5% thể tích không khí trong phòng trở lên; các chất rắn, hàng hóa, vật tư là chất rắn cháy được với khối lượng trung bình từ 100 kg trên một mét vuông sàn trở lên;",
         "d) Các chất có thể cháy, nổ hoặc sinh ra chất cháy, nổ khi tác dụng với nhau với tổng khối lượng từ 1.000 kg trở lên;",
-        "đ) Các chất có thể cháy, nổ hoặc sinh ra chất cháy, nổ khi tác dụng với nước hay với ôxy trong không khí với khối lượng từ 500 kg trở lên./.",
-        "Phụ lục III DANH MỤC CƠ SỞ THUỘC DIỆN PHẢI THỄNG BÁO VỚI CƠ QUAN CẢNH SÁT PHỀNG CHÁY VÀ CHỮA CHÁY VỀ VIỆC BẢO ĐẢM CÁC ĐIỀU KIỆN AN TOÀN PHỀNG CHÁY VÀ CHỮA CHÁY TRƯỚC KHI ĐƯA VÀO SỬ DỤNG (Ban hành kốm theo Nghị định số 79/2014/NĐ-CP ngày 31 thỏng 7 năm 2014 của Chớnh phủ)",
+        "đ) Các chất có thể cháy, nổ hoặc sinh ra chất cháy, nổ khi tác dụng với nước hay với ôxy trong không khí với khối lượng từ 500 kg trở lên./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "III",
+      "tieu_de": "DANH MỤC CƠ SỞ THUỘC DIỆN PHẢI THỄNG BÁO VỚI CƠ QUAN CẢNH SÁT PHỀNG CHÁY VÀ CHỮA CHÁY VỀ VIỆC BẢO ĐẢM CÁC ĐIỀU KIỆN AN TOÀN PHỀNG CHÁY VÀ CHỮA CHÁY TRƯỚC KHI ĐƯA VÀO SỬ DỤNG (Ban hành kốm theo Nghị định số 79/2014/NĐ-CP ngày 31 thỏng 7 năm 2014 của Chớnh phủ)",
+      "noi_dung": [
         "1. Trụ sở cơ quan hành chính nhà nước, nhà chung cư có chiều cao từ 09 tầng trở lên; nhà đa năng, khách sạn, nhà khách, nhà nghỉ, trụ sở làm việc của cơ quan chuyên môn, doanh nghiệp, tổ chức chính trị xã hội và tổ chức khác, viện, trung tâm nghiên cứu cao từ 07 tầng trở lên.",
         "2. Cảng hàng không; nhà máy sửa chữa bảo dưỡng máy bay.",
         "3. Cơ sở khai thác, chế biến, sản xuất xăng dầu, khí đốt và hóa chất dễ cháy, nổ với mọi quy mô.",
@@ -1071,8 +1094,14 @@
         "6. Cửa hàng kinh doanh xăng dầu có từ 01 cột bơm trở lên; cửa hàng kinh doanh khí đốt có tổng lượng khí tồn chứa từ 70 kg trở lên.",
         "7. Chợ kiên cố hoặc bán kiên cố có tổng diện tích kinh doanh từ 1.200 m2 trở lên hoặc có từ 300 hộ kinh doanh trở lên; trung tâm thương mại, siêu thị, cửa hàng bách hóa có tổng diện tích các gian hàng từ 300 m2 trở lên hoặc có tổng khối tích từ 1.000 m3 trở lên.",
         "8. Nhà máy điện hạt nhân; nhà máy nhiệt điện có công suất từ 100 MW trở lên;",
-        "nhà máy thủy điện có công suất từ 20 MW trở lên; trạm biến áp có điện áp từ 220 KV trở lên./.",
-        "Phụ lục IV DANH MỤC DỰ ÁN, CỄNG TRÈNH DO CƠ QUAN CẢNH SÁT PHỀNG CHÁY VÀ CHỮA CHÁY THẨM DUYỆT THIẾT KẾ VỀ PHỀNG CHÁY VÀ CHỮA CHÁY (Ban hành kốm theo Nghị định số 79/2014/NĐ-CP ngày 31 thỏng 7 năm 2014 của Chớnh phủ)",
+        "nhà máy thủy điện có công suất từ 20 MW trở lên; trạm biến áp có điện áp từ 220 KV trở lên./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "DANH MỤC DỰ ÁN, CỄNG TRÈNH DO CƠ QUAN CẢNH SÁT PHỀNG CHÁY VÀ CHỮA CHÁY THẨM DUYỆT THIẾT KẾ VỀ PHỀNG CHÁY VÀ CHỮA CHÁY (Ban hành kốm theo Nghị định số 79/2014/NĐ-CP ngày 31 thỏng 7 năm 2014 của Chớnh phủ)",
+      "noi_dung": [
         "1. Dự án quy hoạch xây dựng mới hoặc cải tạo đô thị, khu dân cư, khu công nghiệp, khu chế xuất, khu công nghệ cao; dự án xây dựng mới hoặc cải tạo công trình hạ tầng kỹ thuật có liên quan đến phòng cháy và chữa cháy của đô thị, khu dân cư, khu công nghiệp, khu chế xuất, khu công nghệ cao thuộc thẩm quyền phê duyệt của cấp huyện trở lên.",
         "2. Học viện, trường đại học, trường cao đẳng, trường dạy nghề, trường phổ thông và các loại trường khác có khối lớp học có khối tích từ 5.000 m3 trở lên; nhà trẻ, trường mẫu giáo có từ 100 cháu trở lên.",
         "3. Bệnh viện cấp huyện trở lên; nhà điều dưỡng và các cơ sở y tế khám bệnh, chữa bệnh khác có quy mô từ 21 giường trở lên.",
@@ -1094,8 +1123,14 @@
         "17. Nhà máy điện (hạt nhân, nhiệt điện, thủy điện, phong điện…) trạm biến áp có điện áp từ 110 KV trở lên.",
         "18. Nhà máy đóng tàu, sửa chữa tàu; nhà máy sửa chữa, bảo dưỡng máy bay.",
         "19. Nhà kho hàng hóa, vật tư cháy được hoặc có bao bì cháy được có khối tích từ 1.000 m3 trở lên.",
-        "20. Công trình an ninh, quốc phòng có nguy hiểm về cháy, nổ hoặc có yêu cầu bảo vệ đặc biệt./.",
-        "Phụ lục V DANH MỤC PHƯƠNG TIỆN PHÒNG CHÁY VÀ CHỮA CHÁY (Ban hành kèm theo Nghị định số 79/2014/NĐ-CP ngày 31 tháng 7 năm 2014 của Chính phủ)",
+        "20. Công trình an ninh, quốc phòng có nguy hiểm về cháy, nổ hoặc có yêu cầu bảo vệ đặc biệt./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "V",
+      "tieu_de": "DANH MỤC PHƯƠNG TIỆN PHÒNG CHÁY VÀ CHỮA CHÁY (Ban hành kèm theo Nghị định số 79/2014/NĐ-CP ngày 31 tháng 7 năm 2014 của Chính phủ)",
+      "noi_dung": [
         "1. Phương tiện chữa cháy cơ giới:",
         "a) Các loại xe chữa cháy thông thường: Xe chữa cháy có téc, xe chữa cháy không téc (xe bơm);",
         "b) Các loại xe chữa cháy đặc biệt: Xe chữa cháy sân bay, xe chữa cháy rừng, xe chữa cháy hoá chất, xe chữa cháy chống biểu tình gây rối…",
@@ -1129,8 +1164,14 @@
         "c) Hệ thống thông tin vô tuyến.",
         "9. Hệ thống báo cháy, chữa cháy:",
         "a) Hệ thống báo cháy tự động, bán tự động;",
-        "b) Hệ thống chữa cháy tự động, bán tự động (bằng khí, nước, bột, bọt), hệ thống họng nước chữa cháy trong nhà, hệ thống cấp nước chữa cháy ngoài nhà./.",
-        "Phụ lục VI QUY CÁCH CÁC TÍN HIỆU ƯU TIÊN VÀ TÍN HIỆU SỬ DỤNG TRONG CHỮA CHÁY (Ban hành kèm theo Nghị định số 79/2014/NĐ-CP ngày 31 tháng 7 năm 2014 của Chính phủ)",
+        "b) Hệ thống chữa cháy tự động, bán tự động (bằng khí, nước, bột, bọt), hệ thống họng nước chữa cháy trong nhà, hệ thống cấp nước chữa cháy ngoài nhà./."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "VI",
+      "tieu_de": "QUY CÁCH CÁC TÍN HIỆU ƯU TIÊN VÀ TÍN HIỆU SỬ DỤNG TRONG CHỮA CHÁY (Ban hành kèm theo Nghị định số 79/2014/NĐ-CP ngày 31 tháng 7 năm 2014 của Chính phủ)",
+      "noi_dung": [
         "1. Cờ ưu tiên cho xe chữa cháy:",
         "Cờ có nền màu xanh, viền vàng, chữ vàng, mũi tên vàng.",
         "2. Dải băng phân định ranh giới khu vực chữa cháy:",
@@ -1149,10 +1190,27 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "46/2012/NĐ-CP",
+      "id": "congbao-4732"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "27/2001/QH10",
       "id": "vanban-80179"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "35/2003/NĐ-CP",
+      "id": "vanban-11741"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "136/2020/NĐ-CP",
+      "id": "congbao-32541"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -352,7 +352,12 @@
       "so": "3",
       "noi_dung": [
         "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Các Điều : từ Điều 4 đến Điều 13, khoản 1, 2 của Điều 25 và Điều 29 Nghị định số 77/CP ngày 29 tháng 11 năm 1996 hết hiệu lực thi hành.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -384,9 +389,22 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "77/CP",
+      "id": "vanban-3236"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "77/CP",
       "id": "vanban-3236"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "139/2004/NĐ-CP",
+      "id": "vanban-13148"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

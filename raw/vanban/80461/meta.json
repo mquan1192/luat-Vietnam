@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "80461",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80461&classid=1",
+  "fetched_at": "2026-12-20T00:05:39.440625534Z",
+  "page_sha256": "101dafecde618c5f4fd51a4c5fff01e0e4038c39250bb68f7fbcdac85883948e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "06/11/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "06/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã để mở rộng thị trấn thuộc huyện Nho Quan và huyện Gia Viễn, tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "82820_nd6cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82820_nd6cp.doc",
+      "path": "raw/vanban/80461/82820_nd6cp.doc",
+      "sha256": "85faf9e237baba1671be5ad918469a898298f1ace4e4b137c9ebcbf542d1524d",
+      "bytes": 40960,
+      "content_type": "application/msword"
+    }
+  ]
+}

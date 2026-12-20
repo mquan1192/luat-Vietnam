@@ -1,0 +1,42 @@
+{
+  "source": "vanban",
+  "id": "80363",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=80363&classid=1",
+  "fetched_at": "2026-12-20T00:05:47.872458928Z",
+  "page_sha256": "6594d12c058222ecf8448831d85ec8b5f10eeae7093850e0b07cc1ac583a552e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/10/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "24/2008/NQ-CP",
+    "Trích yếu": "Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết Hội nghị lần thứ 7 Ban Chấp hành Trung ương Đảng khóa X về nông nghiệp, nông dân, nông thôn"
+  },
+  "files": [
+    {
+      "name": "82703_nq24cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82703_nq24cp1.doc",
+      "path": "raw/vanban/80363/82703_nq24cp1.doc",
+      "sha256": "ebd0bddd61624faf89950b94a0913bb65e0d22fcadfc03225b1d9209321df60d",
+      "bytes": 34304,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "82704_nq24cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82704_nq24cp2.doc",
+      "path": "raw/vanban/80363/82704_nq24cp2.doc",
+      "sha256": "f60bc74d8654ece1dd3d2316c6b244b325552030e089a2568f0321aacbeee19d",
+      "bytes": 69632,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "82705_nq24cp3.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/11/82705_nq24cp3.doc",
+      "path": "raw/vanban/80363/82705_nq24cp3.doc",
+      "sha256": "57b85ff7cbe181c7fbbdb7bf7efc1d16fa2cbec91c220de0b862c1b29107dd41",
+      "bytes": 173568,
+      "content_type": "application/msword"
+    }
+  ]
+}

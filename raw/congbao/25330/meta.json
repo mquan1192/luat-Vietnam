@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25330",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-49-2017-qd-ttg-25330.htm",
+  "fetched_at": "2026-12-19T17:51:03.523438053Z",
+  "page_sha256": "92f0cd89ecfc2887faa7fba1da939c369bf4929a1cf148f2f40134feea546047",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "49/2017/QĐ-TTg",
+    "Trích yếu": "về việc thu dọn các công trình, thiết bị và phương tiện phục vụ hoạt động dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-25329.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2017-12-30",
+  "files": [
+    {
+      "name": "2017_1063 + 1064_49-2017-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2Q_hKYBXFkG8KPrRVgVbpj4gtWYeYYtNmQ1GkbDU02DVtW4Ky5xgPIw7kHDV7VdGFxTaLsaIi96EKhiGDFMpqA~~&file_name=2017_1063+%2b+1064_49-2017-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2017_1063 + 1064_49-2017-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2Q_hKYBXFkG8KPrRVgVbplYVVXW8UTo41laLgM1N2XluB21_8MSHYpeWZgtQdQHtMChTl-6AcD5GkMLvTYczJA~~&file_name=2017_1063+%2b+1064_49-2017-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/25330/2017_1063---1064_49-2017-QĐ-TTg.doc",
+      "sha256": "a739c1b1bc2c26332d350b125cffaa7609cb56394b4a51e65d3a120d5cc7b3a1",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

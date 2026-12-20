@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "88122",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=88122&classid=1",
+  "fetched_at": "2026-12-20T00:04:18.913095020Z",
+  "page_sha256": "2c65c480001774a6f7fd6174d0ea32355c17361d5899c86c33de56f36e20232f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "19/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Hưng Yên thuộc tỉnh Hưng Yên"
+  },
+  "files": [
+    {
+      "name": "91120_nd4cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/06/91120_nd4cp.doc",
+      "path": "raw/vanban/88122/91120_nd4cp.doc",
+      "sha256": "6f1086ac5b6dd2581d42580e587d1f22f910ca01cc75da4ee95dd8ecc894c7dd",
+      "bytes": 10114,
+      "content_type": "application/msword"
+    }
+  ]
+}

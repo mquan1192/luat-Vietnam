@@ -1,0 +1,34 @@
+{
+  "source": "vanban",
+  "id": "89379",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=89379&classid=1",
+  "fetched_at": "2026-12-20T00:02:16.607198539Z",
+  "page_sha256": "35dac80a0fefc85d0381b76a6deb7c6236e9efa1e91cbb94c5720050612d6215",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/07/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "60/2009/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực tư pháp"
+  },
+  "files": [
+    {
+      "name": "93080_nd60cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/07/93080_nd60cp1.doc",
+      "path": "raw/vanban/89379/93080_nd60cp1.doc",
+      "sha256": "4f9a47548b8fc81ef3dc0fc7b5ed75b3c16615da2ff2f1a820cf667e041561fb",
+      "bytes": 302592,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "93081_nd60cp2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/07/93081_nd60cp2.pdf",
+      "path": "raw/vanban/89379/93081_nd60cp2.pdf",
+      "sha256": "5fb3cf2cad529bb16a8aa4684f88b43857ec958f8cd2b9278dc038cb820a0b92",
+      "bytes": 986110,
+      "content_type": "application/pdf"
+    }
+  ]
+}

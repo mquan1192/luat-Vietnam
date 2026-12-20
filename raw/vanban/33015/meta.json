@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "33015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=33015&classid=1",
+  "fetched_at": "2026-12-20T00:14:48.703035414Z",
+  "page_sha256": "8f2ac09b74f222e959143ac2ff82bc0cdfae33fc8f0dff9c302b1d449611dafd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "11/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "117/2007/NĐ-CP",
+    "Trích yếu": "Về sản xuất, cung cấp và tiêu thụ nước sạch"
+  },
+  "files": [
+    {
+      "name": "34374_nd117cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/34374_nd117cp.doc",
+      "path": "raw/vanban/33015/34374_nd117cp.doc",
+      "sha256": "baa30359ccb0743198f23d02fe2b8461603c50e1fe99e4a0d6c02601ded21dd6",
+      "bytes": 215040,
+      "content_type": "application/msword"
+    }
+  ]
+}

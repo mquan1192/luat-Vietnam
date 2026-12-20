@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "178041",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=178041&classid=1",
+  "fetched_at": "2026-12-19T18:29:21.550340875Z",
+  "page_sha256": "ad325f3f1716ba142b697f2d4116f09adf7e6915a8e20b5c834c65da4520f702",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "02/12/2014",
+    "Ngày hiệu lực": "16/01/2015",
+    "Người ký": "Nguyễn Thị Nghĩa",
+    "Số, ký hiệu": "37/2014/TT-BGDĐT",
+    "Trích yếu": "Ban hành Danh mục thiết bị dạy học tối thiểu tiếng dân tộc thiểu số trong các cơ sở giáo dục phổ thông"
+  },
+  "files": [
+    {
+      "name": "37-gddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/12/37-gddt.signed.pdf",
+      "path": "raw/vanban/178041/37-gddt.signed.pdf",
+      "sha256": "2c324b618884b2c26c524d4802da1deda50624dd2531a2e1156f62d4a9a5807e",
+      "bytes": 2510066,
+      "content_type": "application/pdf"
+    }
+  ]
+}

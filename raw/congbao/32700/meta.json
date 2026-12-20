@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32700",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2020-qd-ktnn-32700.htm",
+  "fetched_at": "2026-12-19T17:42:06.126919676Z",
+  "page_sha256": "e317ca5f6552cc536f15a38df25acacec935bd311ca465b0214609705e3024d1",
+  "attrs": {
+    "Công báo": "1183 + 1184",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/12/2020",
+    "Ngày hiệu lực": "28/01/2021",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "04/2020/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định danh mục hồ sơ kiểm toán; chế độ nộp lưu, bảo quản, khai thác và hủy hồ sơ kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1183-1184-32697.htm",
+  "cong_bao_title": "Công báo số 1183 + 1184 ngày 2020-12-24",
+  "files": [
+    {
+      "name": "2020_1183 + 1184_04-2020-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd9lMRKD2IUEp0X3UPBrO_jpMOApiiMCox3xsknEi-h8lyehoIqZnqAhum6y-q6wVFicCiSVu2xLXAgMADO-Bcw~~&file_name=2020_1183+%2b+1184_04-2020-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2020_1183 + 1184_04-2020-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd9lMRKD2IUEp0X3UPBrO_vlmci6PjSUKZgBT-QQmy3NYUF7suVNigR3GGdmqtVlb7U7cn_CkBfKiARTLs-V0WA~~&file_name=2020_1183+%2b+1184_04-2020-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/32700/2020_1183---1184_04-2020-QĐ-KTNN.doc",
+      "sha256": "4799a66ceea0136d6989eebb052fed91a74a9722e7f07c22af81546ad5b9fe56",
+      "bytes": 1507328,
+      "content_type": "application/msword"
+    }
+  ]
+}

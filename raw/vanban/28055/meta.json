@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "28055",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=28055&classid=1",
+  "fetched_at": "2026-12-20T00:16:08.610113024Z",
+  "page_sha256": "12aa55e903643a37a8fab012ccf703e586974b78556c9246f3d26bbe863d508b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "101/2007/NĐ-CP",
+    "Trích yếu": "Về việc thu thập, quản lý, khai thác và sử dụng dữ liệu tài nguyên, môi trường biển"
+  },
+  "files": [
+    {
+      "name": "28994_nd101cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/28994_nd101cp.doc",
+      "path": "raw/vanban/28055/28994_nd101cp.doc",
+      "sha256": "7326edad19bd9f284a615b62537253e555548e67e14f2c4e46b57b141e09073f",
+      "bytes": 82944,
+      "content_type": "application/msword"
+    }
+  ]
+}

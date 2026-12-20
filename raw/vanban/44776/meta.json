@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "44776",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=44776&classid=1",
+  "fetched_at": "2026-12-20T00:12:51.927654554Z",
+  "page_sha256": "534d998c71b15292705a2e9327bef8b7f0f0cc5faeb59c2abc486277228bde7e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/10/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "157/2007/NĐ-CP",
+    "Trích yếu": "Quy định chế độ trách nhiệm đối với người đứng đầu cơ quan, tổ chức, đơn vị của Nhà nước trong thi hành nhiệm vụ, công vụ"
+  },
+  "files": [
+    {
+      "name": "46435_nd157cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/10/46435_nd157cp.doc",
+      "path": "raw/vanban/44776/46435_nd157cp.doc",
+      "sha256": "cc90ff5fc21d2a0b86e58125a744aee10edf43a5871997cd79656a2620a7518f",
+      "bytes": 77312,
+      "content_type": "application/msword"
+    }
+  ]
+}

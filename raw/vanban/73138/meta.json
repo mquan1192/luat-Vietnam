@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "73138",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=73138&classid=1",
+  "fetched_at": "2026-12-20T00:07:27.128186269Z",
+  "page_sha256": "b9219e4a6ac5c9da09eb63c423b8ec0e19a579d2164ce6f067171dba4b2e3db2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/07/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "84/2008/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Đồng Hỷ để mở rộng thành phố Thái Nguyên, tỉnh Thái Nguyên"
+  },
+  "files": [
+    {
+      "name": "75197_nd84cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/08/75197_nd84cp.doc",
+      "path": "raw/vanban/73138/75197_nd84cp.doc",
+      "sha256": "7c46256b110fd060e9b36933ed4bb350725c3c6aa932e278f586cc7cfcbfe3f2",
+      "bytes": 39424,
+      "content_type": "application/msword"
+    }
+  ]
+}

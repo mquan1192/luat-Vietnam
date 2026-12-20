@@ -177,6 +177,7 @@ tinh_trang: con_hieu_luc
 - **Chương XIV. ĐIỀU KHOẢN THI HÀNH98**
   - Điều 119. Hiệu lực thi hành
   - Điều 120. Quy định chi tiết và hướng dẫn thi hành
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -2392,9 +2393,13 @@ _09/VBHN-VPQH · Chương XIV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành các Điều 9, 19, 27, 30, 31, 32, 42, 43, 49, 60, 62, 72, 76, 89, 90, 91, 99, 104, 105, 111 của Luật này và các nội dung cần thiết khác theo yêu cầu quản lý thuế để thi hành Luật này./.
 
+### Phần cuối
+
 XÁC THỰC VĂN BẢN HỢP NHẤT CHỦ NHIỆM
 
 Nguyễn Hạnh Phúc
+
+### Phụ lục
 
 Điều 2 của Luật số 21/2012/QH13 sửa đổi, bổ sung một số điều của Luật Quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2013 quy định như sau:
 

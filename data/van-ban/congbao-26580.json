@@ -1132,7 +1132,12 @@
       "tieu_de": "Tổ chức thực hiện",
       "vi_tri": "Chương VII",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Trưởng Ban quản lý khu công nghiệp, khu chế xuất, khu kinh tế và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Trưởng Ban quản lý khu công nghiệp, khu chế xuất, khu kinh tế và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Xuân Phúc |"
       ]
     }
@@ -1144,7 +1149,8 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "29/2008/NĐ-CP"
+      "so_ky_hieu": "29/2008/NĐ-CP",
+      "id": "vanban-60656"
     }
   ],
   "bi_tac_dong": [

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "30155",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=30155&classid=1",
+  "fetched_at": "2026-12-20T00:15:06.281110648Z",
+  "page_sha256": "e56d0662ddfaa7b47e6edb58f2051953015bea9014b5a79f816f0a7d2ab902e4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "111/2007/NĐ-CP",
+    "Trích yếu": "Về tổ chức, quản lý tổng công ty nhà nước và chuyển đổi tổng công ty nhà nước, công ty nhà nước độc lập, công ty mẹ là công ty nhà nước theo hình thức công ty mẹ - công ty con hoạt động theo Luật Doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "31294_nd111cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/31294_nd111cp.doc",
+      "path": "raw/vanban/30155/31294_nd111cp.doc",
+      "sha256": "22bf0f48a2e758fc3c8a47ee88e1f4b24ed51579332044988b51d02102312f05",
+      "bytes": 216064,
+      "content_type": "application/msword"
+    }
+  ]
+}

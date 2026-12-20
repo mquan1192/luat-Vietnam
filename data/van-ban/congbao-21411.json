@@ -61,7 +61,12 @@
         "1. Nghị định này có hiệu lực thi hành từ ngày 10 tháng 01 năm 2017.",
         "2. Bãi bỏ quy định tại khoản 5 Điều 3, Điều 13, điểm g và điểm h khoản 1",
         "Điều 16 Nghị định số 27/2007/NĐ-CP.",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
       ]
@@ -75,8 +80,16 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "27/2007/NĐ-CP"
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "id": "vanban-20538"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "id": "congbao-27911"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

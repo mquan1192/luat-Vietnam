@@ -1542,5 +1542,7 @@ Việc cải tạo, xây dựng lại công trình ngầm, phần ngầm của c
 
 10. Đối với dự án đầu tư thuộc thẩm quyền quyết định đầu tư, chấp thuận chủ trương đầu tư của Ủy ban nhân dân Thành phố theo quy định của Luật này, nếu thuộc đối tượng phải thực hiện đánh giá tác động môi trường và báo cáo đánh giá tác động môi trường của dự án đã được gửi đến cơ quan có thẩm quyền thẩm định trước ngày Luật này có hiệu lực thi hành thì việc thẩm định, phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường tiếp tục được thực hiện theo quy định của pháp luật tại thời điểm nộp hồ sơ đề nghị thẩm định; nếu thuộc đối tượng phải có giấy phép môi trường và hồ sơ đề nghị cấp giấy phép môi trường đã được gửi đến cơ quan có thẩm quyền cấp giấy phép trước ngày Luật này có hiệu lực thi hành thì việc xem xét, thẩm định, cấp giấy phép môi trường tiếp tục được thực hiện theo thẩm quyền, trình tự, thủ tục theo quy định của pháp luật tại thời điểm nộp hồ sơ đề nghị cấp giấy phép./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 34/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

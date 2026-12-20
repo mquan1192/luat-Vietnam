@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91921",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91921&classid=1",
+  "fetched_at": "2026-12-20T00:00:26.082516560Z",
+  "page_sha256": "46e046c2f7c4979ad452a12eee94f8d21a78a64c5675a0a3e1bbbafa5e27f391",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "109/2009/NĐ-CP",
+    "Trích yếu": "Quy định về tín hiệu của xe được quyền ưu tiên"
+  },
+  "files": [
+    {
+      "name": "95953_nd109cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/95953_nd109cp.doc",
+      "path": "raw/vanban/91921/95953_nd109cp.doc",
+      "sha256": "6dde2d839293fffce7598eb5d8f84d6c9df431d83527661a53d7ea6814fd3fa9",
+      "bytes": 180736,
+      "content_type": "application/msword"
+    }
+  ]
+}

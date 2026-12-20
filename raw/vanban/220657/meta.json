@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220657",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220657&classid=1",
+  "fetched_at": "2026-12-19T16:33:28.666835929Z",
+  "page_sha256": "32f5d81a5797643501c94774dc3d1f22127845199bc1ee763a60ba524cdedaef",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/06/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "44/2026/QH16",
+    "Trích yếu": "Luật sửa đổi, bổ sung một số điều của Luật Điện lực"
+  },
+  "files": [
+    {
+      "name": "luatso44_sdbsmsdcualuatdienluc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso44_sdbsmsdcualuatdienluc.signed.pdf",
+      "path": "raw/vanban/220657/luatso44_sdbsmsdcualuatdienluc.signed.pdf",
+      "sha256": "09619f9bfe8ff38095811d0d7bd837406498abc92dd215183473d6da9185763d",
+      "bytes": 10444906,
+      "content_type": "application/pdf"
+    }
+  ]
+}

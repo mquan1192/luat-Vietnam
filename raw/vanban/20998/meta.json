@@ -1,0 +1,58 @@
+{
+  "source": "vanban",
+  "id": "20998",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20998&classid=1",
+  "fetched_at": "2026-12-20T00:18:51.641837593Z",
+  "page_sha256": "995f312384c5bc9f8582e1e20aa7205c2d01a795dd0a9200a3350d13087963ad",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "37/2007/NĐ-CP",
+    "Trích yếu": "Về minh bạch tài sản, thu nhập"
+  },
+  "files": [
+    {
+      "name": "21617_nd37cp1.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21617_nd37cp1.doc",
+      "path": "raw/vanban/20998/21617_nd37cp1.doc",
+      "sha256": "a4c3551105bfc222f80a5287f831717eee17863bbc3b4fdf5576fb857fba0ba2",
+      "bytes": 154112,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "21618_nd37cp2.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21618_nd37cp2.doc",
+      "path": "raw/vanban/20998/21618_nd37cp2.doc",
+      "sha256": "38e0edb912fcb2a50849a9fbaca32569529fa6d4bb57ecc56977f04bee3ed5f5",
+      "bytes": 83968,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "21619_nd37cp3.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21619_nd37cp3.doc",
+      "path": "raw/vanban/20998/21619_nd37cp3.doc",
+      "sha256": "f00f52e4fff4d7eb4845a1939147a4bae965099bc16f7d252b911775fcd71136",
+      "bytes": 31232,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "21620_nd37cp4.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21620_nd37cp4.doc",
+      "path": "raw/vanban/20998/21620_nd37cp4.doc",
+      "sha256": "4f2c78b572f1022707a1fb8c02caccddfb5d75df2c6079af17f6faccaed19a1f",
+      "bytes": 44544,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "21621_nd37cp5.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/03/21621_nd37cp5.doc",
+      "path": "raw/vanban/20998/21621_nd37cp5.doc",
+      "sha256": "66b5b9070805abab5a9fc2352b10707b33ef90dbc811db87604ac51ed258c955",
+      "bytes": 45568,
+      "content_type": "application/msword"
+    }
+  ]
+}

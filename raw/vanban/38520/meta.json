@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "38520",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=38520&classid=1",
+  "fetched_at": "2026-12-20T00:13:23.241933212Z",
+  "page_sha256": "862b9e9e2b77c42e5d3b32f86447c5d2a4eb7eea259514c4c594615454b943f7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "10/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "143/2007/NĐ-CP",
+    "Trích yếu": "Quy định về thủ tục thực hiện nghỉ hưu đối với cán bộ, công chức đủ điều kiện nghỉ hưu"
+  },
+  "files": [
+    {
+      "name": "40060_nd143cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/40060_nd143cp.doc",
+      "path": "raw/vanban/38520/40060_nd143cp.doc",
+      "sha256": "a0b733c3c90124d0a3798f28264ee8965069c623bb5f5119fda6a0da2b5d49d8",
+      "bytes": 61952,
+      "content_type": "application/msword"
+    }
+  ]
+}

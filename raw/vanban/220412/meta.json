@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220412",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220412&classid=1",
+  "fetched_at": "2026-12-19T16:41:42.157522542Z",
+  "page_sha256": "95af8f33dd9c7a2bc80de564cf9fe3ba78749358725dbfdb8d086a801c1a6b4a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "53/2026/TT-BYT",
+    "Trích yếu": "Hướng dẫn phương pháp, trình tự thống kê thiệt hại về y tế do dịch bệnh gây ra trong hoạt động phòng thủ dân sự"
+  },
+  "files": [
+    {
+      "name": "53-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/53-byt.signed.pdf",
+      "path": "raw/vanban/220412/53-byt.signed.pdf",
+      "sha256": "daed7f4baa1e85b283fc2648c279f4b9e2a36f6bf83a85e83a8e89f49eeea336",
+      "bytes": 964452,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "53-byt-pl.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/53-byt-pl.pdf",
+      "path": "raw/vanban/220412/53-byt-pl.pdf",
+      "sha256": "a2952e51163ef1208ec11d8a98cfcce99c15162c5f4a010e9f09b6ef39f6ff47",
+      "bytes": 651580,
+      "content_type": "application/pdf"
+    }
+  ]
+}

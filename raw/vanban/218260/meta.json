@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "218260",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218260&classid=1",
+  "fetched_at": "2026-12-19T18:40:25.590644914Z",
+  "page_sha256": "2ff352fecfb5c19fbf74090f82f7a11149f95395ec0b40aa407c81593302f8a6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/05/2026",
+    "Ngày hiệu lực": "10/07/2026",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "16/2026/TT-BYT",
+    "Trích yếu": "Quy định thực hiện chương trình hỗ trợ thuốc miễn phí cho cơ sở khám bệnh, chữa bệnh để điều trị cho người bệnh"
+  },
+  "files": [
+    {
+      "name": "16-byt.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/16-byt.pdf",
+      "path": "raw/vanban/218260/16-byt.pdf",
+      "sha256": "03c19f95e110c12b1e2d889efd0246a34d5ef788c231407648c8cc1dcfbfc4f2",
+      "bytes": 768326,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "16-byt-1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/16-byt-1.pdf",
+      "path": "raw/vanban/218260/16-byt-1.pdf",
+      "sha256": "f9dd99e4de91c08e430edaabe86bf9c09621142730bc62529c91bfa1f4ca7f3a",
+      "bytes": 407015,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "16-byt-2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/16-byt-2.pdf",
+      "path": "raw/vanban/218260/16-byt-2.pdf",
+      "sha256": "308f8c4245bc00d2ed862d6c8d2824f1368d2efeffddd938dc68c59da5e38576",
+      "bytes": 379111,
+      "content_type": "application/pdf"
+    }
+  ]
+}

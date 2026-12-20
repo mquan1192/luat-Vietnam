@@ -713,7 +713,12 @@
       "tieu_de": "Hiệu lực thi hành",
       "vi_tri": "Chương IX",
       "noi_dung": [
-        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Các quy định hướng dẫn về quản lý chất lượng công trình xây dựng trái với Nghị định này đều bãi bỏ ./.",
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Các quy định hướng dẫn về quản lý chất lượng công trình xây dựng trái với Nghị định này đều bãi bỏ ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nơi nhận :",
@@ -1180,9 +1185,15 @@
       "id": "congbao-544"
     },
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "sua_doi",
+      "so_ky_hieu": "49/2008/NĐ-CP",
+      "id": "vanban-64017"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "15/2013/NĐ-CP",
       "id": "congbao-494"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

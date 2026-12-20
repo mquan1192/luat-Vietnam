@@ -57,10 +57,21 @@
       "kind": "dieu",
       "so": "3",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng",
-        "CHÍNH PHỦ",
+        "CHÍNH PHỦ"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
+      "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "CHƯƠNG TRÌNH HÀNH ĐỘNG CỦA CHÍNH PHỦ",
@@ -222,8 +233,13 @@
         "1.1",
         "Cơ quan phối hợp Đổi mới, nâng cao nhận thức và tăng cường sự lãnh đạo của Đảng đối với ứng dụng, phát triển công nghệ thông tin Tên nhiệm vụ, đề án Thời gian thực hiện/ hoàn thành",
         "TT",
-        "Cơ quan chủ trì",
-        "Phụ lục DANH MỤC MỘT SỐ NHIỆM VỤ, ĐỀ ÁN CỤ THỂ (Ban hành kèm theo Chương trình hành động tại Nghị quyết số 26/NQ-CP ngày 15 tháng 4 năm 2015 của Chính phủ) Xây dựng và trình ban hành Quyết định của Thủ tướng Chính phủ quy định Quy chế hoạt động của Cổng Thông tin điện tử cơ quan hành chính nhà nước các cấp, thống nhất từ Trung ương đến địa phương Hoàn thiện Nghị định của Chính phủ quy định về quản lý các loại thiết bị, phần mềm ghi âm, ghi hình, định vị ngụy trang, chế áp thông tin di động tế bào Xây dựng Nghị định của Chính phủ về công tác an ninh mạng Xây dựng Nghị định của Chính phủ về quản lý, khai thác và vận hành Hệ thống thông tin tiếp nhận, xử lý phản ánh, kiến nghị về quy định hành chính và tình hình, kết quả giải quyết thủ tục hành chính tại các cấp chính quyền Xây dựng hệ thống hạ tầng thông tin quốc gia đồng bộ, hiện đại Xây dựng và trình ban hành Quyết định của Bộ Thông tin và Thủ tướng Chính phủ phê duyệt danh mục và Truyền thông tiêu chí xác định các cơ sở dữ liệu quốc gia",
+        "Cơ quan chủ trì"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH MỤC MỘT SỐ NHIỆM VỤ, ĐỀ ÁN CỤ THỂ (Ban hành kèm theo Chương trình hành động tại Nghị quyết số 26/NQ-CP ngày 15 tháng 4 năm 2015 của Chính phủ) Xây dựng và trình ban hành Quyết định của Thủ tướng Chính phủ quy định Quy chế hoạt động của Cổng Thông tin điện tử cơ quan hành chính nhà nước các cấp, thống nhất từ Trung ương đến địa phương Hoàn thiện Nghị định của Chính phủ quy định về quản lý các loại thiết bị, phần mềm ghi âm, ghi hình, định vị ngụy trang, chế áp thông tin di động tế bào Xây dựng Nghị định của Chính phủ về công tác an ninh mạng Xây dựng Nghị định của Chính phủ về quản lý, khai thác và vận hành Hệ thống thông tin tiếp nhận, xử lý phản ánh, kiến nghị về quy định hành chính và tình hình, kết quả giải quyết thủ tục hành chính tại các cấp chính quyền Xây dựng hệ thống hạ tầng thông tin quốc gia đồng bộ, hiện đại Xây dựng và trình ban hành Quyết định của Bộ Thông tin và Thủ tướng Chính phủ phê duyệt danh mục và Truyền thông tiêu chí xác định các cơ sở dữ liệu quốc gia",
+      "noi_dung": [
         "2.5",
         "2.6",
         "2.7",

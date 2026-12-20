@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12538",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2014-qd-ktnn-12538.htm",
+  "fetched_at": "2026-12-19T17:56:47.481174084Z",
+  "page_sha256": "f93f3d2577e0bd3650ec9f3a482762cd81d9eb9c88d3e9527055c6ca9493edd8",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/07/2014",
+    "Ngày hiệu lực": "14/09/2014",
+    "Người ký": "NGUYỄN HỮU VẠN",
+    "Số, ký hiệu": "04/2014/QĐ-KTNN",
+    "Trích yếu": "ban hành Chuẩn mực kiểm toán nhà nước số 200 Các nguyên tắc cơ bản của kiểm toán tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-12531.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2014-08-29",
+  "files": [
+    {
+      "name": "2014_791 + 792-04_2014_QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqFDMj0_dsEFpJOuzDVLgDWNOvR8gJvrSt_usJiPUXUlgpUu0usQrGFXq9r-hmrWJIHk-9-1IP0VIUzfTUW3k0g~~&file_name=2014_791+%2b+792-04_2014_Q%c4%90-KTNN.pdf",
+      "path": "raw/congbao/12538/2014_791---792-04_2014_QĐ-KTNN.pdf",
+      "sha256": "5080bf4ab3b7a0f174a0f151ed82efbcafb75a732e9a9c566343d6d602fbb69b",
+      "bytes": 871138,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34844",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2021-qd-ktnn-34844.htm",
+  "fetched_at": "2026-12-19T17:39:52.063588381Z",
+  "page_sha256": "94022e4455d0624cde42b7b9954d6a333e643706aae5dbe53f9371bafaaf20b0",
+  "attrs": {
+    "Công báo": "1001 + 1002",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Trần Sỹ Thanh",
+    "Số, ký hiệu": "03/2021/QĐ-KTNN",
+    "Trích yếu": "ban hành Quy định trình tự lập, thẩm định, xét duyệt và ban hành kế hoạch kiểm toán tổng quát của cuộc kiểm toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1001-1002-34838.htm",
+  "cong_bao_title": "Công báo số 1001 + 1002 ngày 2021-11-29",
+  "files": [
+    {
+      "name": "2021_1001 + 1002_03-2021-QĐ-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm_TKU2vkdhsyn3c3UMvj2Cawy0YU-ihYtZwrj0gc2afV35TR-GOLgm87pVF2W6DhVVJ_iNF7fRsz79B66063eA~~&file_name=2021_1001+%2b+1002_03-2021-Q%c4%90-KTNN.pdf"
+    },
+    {
+      "name": "2021_1001 + 1002_03-2021-QĐ-KTNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm_TKU2vkdhsyn3c3UMvj2BCLZ28BRB-Dl-3mOsLbUqRpk94ycm-72b9bLAcauul6cM6f2hGm-7TKFWw7fzjArw~~&file_name=2021_1001+%2b+1002_03-2021-Q%c4%90-KTNN.doc",
+      "path": "raw/congbao/34844/2021_1001---1002_03-2021-QĐ-KTNN.doc",
+      "sha256": "de16d03ece8cbed179b661a970245bbb67f3a9dfbc81a88223cfb7d29785bfb8",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

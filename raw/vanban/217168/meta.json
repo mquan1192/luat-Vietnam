@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "217168",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217168&classid=1",
+  "fetched_at": "2026-12-19T18:34:23.634692395Z",
+  "page_sha256": "2a8a6878281ec4f95247de10315ae8b56c348d98a50364d1d36a5e38a249c86a",
+  "attrs": {
+    "Cơ quan ban hành": "Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/03/2026",
+    "Ngày hiệu lực": "09/03/2026",
+    "Người ký": "Nguyễn Huy Tiến",
+    "Số, ký hiệu": "06/2026/TT-VKSTC",
+    "Trích yếu": "Quy định về việc chuyển đổi giữa chức danh, ngạch Kiểm sát viên và chức danh, ngạch Điều tra viên trong ngành Kiểm sát nhân dân"
+  },
+  "files": [
+    {
+      "name": "06-vkstc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/06-vkstc.pdf",
+      "path": "raw/vanban/217168/06-vkstc.pdf",
+      "sha256": "d0f8d31b35537d2eb79c300e69a20e03c32f14a8c3b8b91e0a0c866c64ec867a",
+      "bytes": 868125,
+      "content_type": "application/pdf"
+    }
+  ]
+}

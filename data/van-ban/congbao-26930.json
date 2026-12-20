@@ -621,7 +621,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các doanh nghiệp, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các doanh nghiệp, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ",
         "THỦ TƯỚNG",
         "Nguyễn Xuân Phúc"
@@ -866,7 +871,24 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2017/NĐ-CP",
+      "id": "congbao-23517"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/2010/NĐ-CP",
+      "id": "congbao-1118"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "242/2025/NĐ-CP",
+      "id": "congbao-46218"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "317/2025/NĐ-CP",

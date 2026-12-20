@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220613",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220613&classid=1",
+  "fetched_at": "2026-12-19T16:39:21.077784827Z",
+  "page_sha256": "afeae1495d0f51d0ec5c92eaa0dea2e1407347fdd62bf3a273533d627c12688c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "106/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về đánh giá học viên theo học Chương trình giáo dục thường xuyên cấp trung học cơ sở và cấp trung học phổ thông"
+  },
+  "files": [
+    {
+      "name": "106-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/106-bgddt.signed.pdf",
+      "path": "raw/vanban/220613/106-bgddt.signed.pdf",
+      "sha256": "2422a767be15b6f35d20c9a4fdcac12b5b3f068a090053b984539134cdf6ac36",
+      "bytes": 18217900,
+      "content_type": "application/pdf"
+    }
+  ]
+}

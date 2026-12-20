@@ -150,7 +150,12 @@
         "1. Nghị định này có hiệu lực thi hành từ ngày 02 tháng 12 năm 2011.",
         "2. Các cơ sở được cấp phép trước ngày Nghị định này có hiệu lực thì chậm nhất sau một năm phải bổ sung hoàn thiện theo quy định của Nghị định này.",
         "3. Trách nhiệm hướng dẫn thi hành Bộ Lao động - Thương binh và Xã hội chủ trì, phối hợp với Bộ Y tế và các Bộ, ngành liên quan chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -168,5 +173,12 @@
       "id": "vanban-12385"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2021/NĐ-CP",
+      "id": "congbao-36404"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

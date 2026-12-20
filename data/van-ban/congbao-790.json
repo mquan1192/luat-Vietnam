@@ -304,10 +304,20 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục MẪU KẾ HOẠCH THẨM ĐỊNH DỰ ÁN, CÔNG TRÌNH QUAN TRỌNG QUỐC GIA (Ban hành kèm theo Nghị định số 03/2013/NĐ-CP ngày 04 tháng 01 năm 2013 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "MẪU KẾ HOẠCH THẨM ĐỊNH DỰ ÁN, CÔNG TRÌNH QUAN TRỌNG QUỐC GIA (Ban hành kèm theo Nghị định số 03/2013/NĐ-CP ngày 04 tháng 01 năm 2013 của Chính phủ)",
+      "noi_dung": [
         "HỘI ĐỒNG THẨM ĐỊNH NHÀ NƯỚC",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc DỰ ÁN [Tên dự án] Hà Nội, ngày..... tháng.... năm....",
@@ -370,10 +380,10 @@
   ],
   "bi_tac_dong": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "131/2015/NĐ-CP",
       "id": "congbao-18517"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

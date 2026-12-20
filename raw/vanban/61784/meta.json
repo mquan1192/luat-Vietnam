@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "61784",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=61784&classid=1",
+  "fetched_at": "2026-12-20T00:09:15.102049113Z",
+  "page_sha256": "fd596f47323e993944b7286577c25fe41829a205da73505c6b412bfb35d1f041",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/04/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "37/2008/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Quản lý Lăng Chủ tịch Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "63843_37cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2008/04/63843_37cp.doc",
+      "path": "raw/vanban/61784/63843_37cp.doc",
+      "sha256": "b9a72cf0d19c413617c629647beb7ab51fea3d5792fb6a3418c6b008b5b8792a",
+      "bytes": 69120,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31359",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-16-2020-qd-ttg-31359.htm",
+  "fetched_at": "2026-12-19T17:43:39.951849450Z",
+  "page_sha256": "985f364f9d958b66ce7606795b00cd990d432e37f39b22ab967cd9a5d6feeb13",
+  "attrs": {
+    "Công báo": "593 + 594",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/05/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "16/2020/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý xăng dầu dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/593-594-31357.htm",
+  "cong_bao_title": "Công báo số 593 + 594 ngày 2020-05-25",
+  "files": [
+    {
+      "name": "2020_593 + 594_16-2020-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKCxh0zfwAh1EOPQy207hUoSM-bSnd-rs4iWvGcTgRp79G5sH5ZGrENSOmF1nF-TCT-Rcn2ea8-xSFbXj3iQS0g~~&file_name=2020_593+%2b+594_16-2020-Q%c4%90-TTg.pdf"
+    },
+    {
+      "name": "2020_593 + 594_16-2020-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKCxh0zfwAh1EOPQy207hUqUKFPsava-m1l5zyxb-vHFxHepmkB6cKRyQx8J7Rg2FQKNCqcBXEJfs1SMNGAboZA~~&file_name=2020_593+%2b+594_16-2020-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/31359/2020_593---594_16-2020-QĐ-TTg.doc",
+      "sha256": "76560903ff5bcee7a2b5192cee8c99717759b2e87438d9e56ad1999c3eeec92f",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

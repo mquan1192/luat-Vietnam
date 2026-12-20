@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "40775",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=40775&classid=1",
+  "fetched_at": "2026-12-20T00:13:11.354808306Z",
+  "page_sha256": "825bcc7e3e708546fd3a4eb70c73e8a6eaec24f9bae81a59899357750ba2d089",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "148/2007/NĐ-CP",
+    "Trích yếu": "Về tổ chức, hoạt động của quỹ xã hội, quỹ từ thiện"
+  },
+  "files": [
+    {
+      "name": "42374_nd148cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/42374_nd148cp.doc",
+      "path": "raw/vanban/40775/42374_nd148cp.doc",
+      "sha256": "ecdf4a85cde09e34d329f52469468193ebb66bd25d52525e845f7dba4ad5a13c",
+      "bytes": 149504,
+      "content_type": "application/msword"
+    }
+  ]
+}

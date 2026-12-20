@@ -761,7 +761,12 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "Tổng Thanh tra hướng dẫn thi hành Nghị định này.",
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. Chính Phủ",
         "Thủ tướng",
         "Nơi nhận :",
@@ -794,9 +799,18 @@
       "loai": "huong_dan",
       "so_ky_hieu": "22/2004/QH11",
       "id": "vanban-31755"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "244/HĐBT"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "161/2007/NĐ-CP",
+      "id": "vanban-45375"
+    },
     {
       "loai": "thay_the",
       "so_ky_hieu": "86/2011/NĐ-CP",

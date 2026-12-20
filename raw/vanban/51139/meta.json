@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "51139",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=51139&classid=1",
+  "fetched_at": "2026-12-20T00:11:26.415313818Z",
+  "page_sha256": "16c927f585ae27ed69ce49ac7bf335b6d86330d02c3f143d6b2ae9c97c1077da",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "13/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "182/2007/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã Lương Tâm, xã Vĩnh Viễn để thành lập xã Lương Nghĩa, xã Vĩnh Viễn A thuộc huyện Long Mỹ, tỉnh Hậu Giang"
+  },
+  "files": [
+    {
+      "name": "52818_nd182cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/12/52818_nd182cp.doc",
+      "path": "raw/vanban/51139/52818_nd182cp.doc",
+      "sha256": "fcf296549b9c0f175899229c960cd19d47a9c905f86514037c9e9131a4cf31a6",
+      "bytes": 43520,
+      "content_type": "application/msword"
+    }
+  ]
+}

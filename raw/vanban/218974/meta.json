@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "218974",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218974&classid=1",
+  "fetched_at": "2026-12-19T18:38:08.491798711Z",
+  "page_sha256": "1b8a9256f332b2bfa2bb38e76adb95965287f0c2377ebae1c22c3457aa5818d2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "89/2026/TT-BTC",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị định số 252/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế"
+  },
+  "files": [
+    {
+      "name": "89-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/89-btc.signed.pdf",
+      "path": "raw/vanban/218974/89-btc.signed.pdf",
+      "sha256": "952c45ffc0f10bfc176bd9ae6b3d204fd3a034294ee270278957b9c11e1471dc",
+      "bytes": 17281751,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "dinh-chinh-tt-89-2026-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/dinh-chinh-tt-89-2026-btc.signed.pdf",
+      "path": "raw/vanban/218974/dinh-chinh-tt-89-2026-btc.signed.pdf",
+      "sha256": "4f0c2c4f44783ead748b49786aecc5392936a9e4469acfc3e813387a601029d5",
+      "bytes": 627904,
+      "content_type": "application/pdf"
+    }
+  ]
+}

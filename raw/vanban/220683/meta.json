@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220683",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220683&classid=1",
+  "fetched_at": "2026-12-19T16:35:53.993037889Z",
+  "page_sha256": "ed294bcccc72b48a3402e80daa455e8353401084d1dd75c0e2ed75ce3099612f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "15/12/2026",
+    "Ngày hiệu lực": "30/01/2027",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "442/2026/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ và quyền hạn của đại học quốc gia"
+  },
+  "files": [
+    {
+      "name": "442_2026_ndcp_15122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/442_2026_ndcp_15122026-signed.signed.pdf",
+      "path": "raw/vanban/220683/442_2026_ndcp_15122026-signed.signed.pdf",
+      "sha256": "19be6cff499f1a82837e9c8ff065a52ed0f60f8d180fae9f75e56853b2f31d0f",
+      "bytes": 3252647,
+      "content_type": "application/pdf"
+    }
+  ]
+}

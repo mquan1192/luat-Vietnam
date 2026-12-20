@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "83293",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=83293&classid=1",
+  "fetched_at": "2026-12-20T00:03:59.882769291Z",
+  "page_sha256": "0c80e44e17a0cea5fec1041097c34ec452ceb7b3b4796347112f8679a79f3a9b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "09/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "07/NĐ-CP",
+    "Trích yếu": "Về việc giải thể xã và điều chỉnh địa giới hành chính xã, thành lập xã thuộc các huyện Tương Dương, Thanh Chương, Anh Sơn, Yên Thành, Hưng Nguyên tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "85991_nd7cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/02/85991_nd7cp.doc",
+      "path": "raw/vanban/83293/85991_nd7cp.doc",
+      "sha256": "58d94246354dc1ff254e646fd6161d0a42d729d80bb2e653370203e2382a5adf",
+      "bytes": 73728,
+      "content_type": "application/msword"
+    }
+  ]
+}

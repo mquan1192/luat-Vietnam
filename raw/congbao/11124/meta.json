@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11124",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-33-2011-qd-ttg-11124.htm",
+  "fetched_at": "2026-12-19T18:04:38.460488116Z",
+  "page_sha256": "9dd65ff092f499ba93552cdd89293413fc76d1f1a8546374e12b7a62e9f1db12",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/06/2011",
+    "Ngày hiệu lực": "05/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "33/2011/QĐ-TTg",
+    "Trích yếu": "về việc miễn tiền sử dụng đất ở cho hộ dân làng chài, dân sống trên sông nước, đầm phá di chuyển đến định cư tại các khu, điểm tại định cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-11121.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2011-06-24",
+  "files": [
+    {
+      "name": "2011_377 + 378-33_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjyHY0BMsn4bme6tA7iUyl8PQnl1aF215OWGx1q33Oi9s2vFzl2kL8KcC9ETJlLaA&file_name=2011_377+%2b+378-33_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11124/2011_377---378-33_2011_QĐ-TTg.pdf",
+      "sha256": "48b7435169093d745451ac6dbf94be4213564c5e7c6f5e02e5e74d0b52460fe6",
+      "bytes": 291298,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "40095",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=40095&classid=1",
+  "fetched_at": "2026-12-20T00:13:13.191327408Z",
+  "page_sha256": "165c4566b8bc57c39c8594c18b808935a9eca6b2971a294bc336e6dd10d673c1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/09/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "147/2007/NĐ-CP",
+    "Trích yếu": "Về việc giải thể xã Phước Thắng; điều chỉnh địa giới hành chính các xã Phước Tiến, Phước Chính, Phước Đại; thành lập xã Phước Thắng(mới) thuộc huyện Bác Ái, tỉnh Ninh Thuận"
+  },
+  "files": [
+    {
+      "name": "41714_nd147cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/09/41714_nd147cp.doc",
+      "path": "raw/vanban/40095/41714_nd147cp.doc",
+      "sha256": "dd7969a01e15229535b50533383c81f9ed23dee081bf2453ac42f519e2b01374",
+      "bytes": 63488,
+      "content_type": "application/msword"
+    }
+  ]
+}

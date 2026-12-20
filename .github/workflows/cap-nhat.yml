@@ -1,0 +1,154 @@
+name: cap-nhat
+# Thu văn bản mới mỗi ngày (Công báo, vanban.chinhphu.vn), nhận dạng chữ bản scan, dựng lại kho,
+# rồi đẩy lên một nhánh du-lieu/cap-nhat-<ngày> và mở một PR dữ liệu. PR còn mở thì các ngày sau
+# cộng dồn vào đúng PR đó, không mở thêm. Gói Thông tư, Quyết định (goi/, không nằm trong git) lưu ở
+# bản phát hành "du-lieu"; máy nhà lấy về bằng deploy/luat-keo-du-lieu.sh.
+# Repo công khai nên phút Actions miễn phí. Chạy tay: tab Actions, workflow cap-nhat, "Run workflow".
+on:
+  schedule:
+    # 19:30 UTC = 02:30 giờ Việt Nam.
+    - cron: "30 19 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: cap-nhat
+  cancel-in-progress: false
+env:
+  NHANH_DAU: du-lieu/cap-nhat
+  THE_GOI: du-lieu
+  GOI_ASSET: luat-du-lieu-goi
+  # Số văn bản ít nhất mà gói nền phải có (gói của bản 0.1.7). Gói nền cũ hơn thì các Thông tư,
+  # Quyết định thu sau đó mất nội dung khi dựng lại, nên workflow dừng thay vì đưa gói thiếu lên.
+  GOI_TOI_THIEU: "11891"
+jobs:
+  cap-nhat:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 180
+    steps:
+      # Repo dùng định dạng đối tượng SHA-256; actions/checkout tạo repo SHA-1 nên không fetch được.
+      # PR dữ liệu còn mở: làm tiếp trên nhánh của PR đó (gộp main vào trước). Không thì mở nhánh mới
+      # từ main, tên có ngày, nên không bao giờ phải ghi đè nhánh cũ.
+      - name: Checkout (SHA-256) và chọn nhánh dữ liệu
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $auth"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin main
+          nhanh=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?state=open&base=main&per_page=100" \
+            --jq "[.[] | select(.head.ref | startswith(\"${NHANH_DAU}\")) | .head.ref][0] // empty")
+          if [ -n "$nhanh" ] && git fetch -q origin "$nhanh"; then
+            git checkout -q -B "$nhanh" FETCH_HEAD
+            # File sinh tự động (danh mục, mục lục) hay lệch nhau: lấy bản của main, bước dựng sẽ sinh lại.
+            if ! git merge -q --no-edit -X theirs origin/main; then
+              git merge --abort || true
+              nhanh=""
+            fi
+          else
+            nhanh=""
+          fi
+          if [ -z "$nhanh" ]; then
+            nhanh="${NHANH_DAU}-$(TZ=Asia/Ho_Chi_Minh date +%Y%m%d-%H%M)"
+            git checkout -q -B "$nhanh" origin/main
+          fi
+          echo "NHANH=$nhanh" >> "$GITHUB_ENV"
+          echo "Nhánh dữ liệu: $nhanh"
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: release
+      - name: Build
+        run: cargo build --release --locked --bin luat
+      - name: Cài công cụ nhận dạng chữ và chuyển Word
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends \
+            tesseract-ocr tesseract-ocr-vie poppler-utils libreoffice-writer-nogui
+      # Bộ đệm của gói: lấy bản mới hơn giữa bản phát hành "du-lieu" và bản phát hành chính thức mới
+      # nhất. Thiếu bộ đệm thì văn bản trong gói mất nội dung khi dựng lại, nên không có là dừng.
+      - name: Lấy gói Thông tư, Quyết định
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          moi_nhat() {
+            gh api "repos/${GITHUB_REPOSITORY}/releases/$1" \
+              --jq ".assets[] | select(.name == \"${GOI_ASSET}.tar.gz\") | \"\(.updated_at) \(.browser_download_url)\"" 2>/dev/null || true
+          }
+          # Chỉ nhận dòng mở đầu bằng ngày (gh in thông báo lỗi ra khi chưa có bản phát hành).
+          chon=$(printf '%s\n%s\n' "$(moi_nhat "tags/${THE_GOI}")" "$(moi_nhat latest)" | { grep -E '^[0-9]{4}-' || true; } | sort | tail -n 1)
+          [ -n "$chon" ] || { echo "::error::Không tìm thấy ${GOI_ASSET}.tar.gz ở bản phát hành nào"; exit 1; }
+          echo "Dùng gói: $chon"
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/goi.tar.gz" "${chon#* }"
+          mkdir -p goi
+          tar -C goi -xzf "$RUNNER_TEMP/goi.tar.gz"
+          rm -f "$RUNNER_TEMP/goi.tar.gz"
+          co=$(jq -r '.so_van_ban // 0' goi/data/catalog.json 2>/dev/null || echo 0)
+          if [ "$co" -lt "$GOI_TOI_THIEU" ]; then
+            echo "::error::Gói nền chỉ có $co văn bản, cần ít nhất $GOI_TOI_THIEU. Đưa ${GOI_ASSET}.tar.gz của bản phát hành mới nhất lên trang Releases rồi chạy lại."
+            exit 1
+          fi
+          echo "Gói nền: $co văn bản"
+      - name: Thu thập, nhận dạng chữ, dựng kho
+        env:
+          LUAT_KHONG_GIT: "1"
+          LUAT_BIN: ./target/release/luat
+          LUAT_OCR_LUONG: "4"
+        run: |
+          rc=0
+          LUAT_REPO="$PWD" deploy/luat-cap-nhat.sh || rc=$?
+          echo "RC_THU=$rc" >> "$GITHUB_ENV"
+          [ "$rc" = 0 ] || echo "::warning::Có bước thu thập hoặc dựng báo lỗi (mã $rc), xem log"
+      - name: Kho không có văn bản bị cắt, thiếu điều
+        run: ./target/release/luat kiem-tra
+      - name: Commit
+        run: |
+          git add raw data kb docs/KIEM_TRA.md
+          if git diff --cached --quiet; then
+            echo "DOI=0" >> "$GITHUB_ENV"
+            echo "Không có văn bản mới." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          so=$(git diff --cached --name-only --diff-filter=A -- 'raw/**/meta.json' | wc -l)
+          git commit -q -m "Cập nhật dữ liệu $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
+          {
+            echo "DOI=1"
+            echo "SO_MOI=$so"
+          } >> "$GITHUB_ENV"
+          echo "Thêm $so văn bản mới trên nhánh \`$NHANH\`." >> "$GITHUB_STEP_SUMMARY"
+      - name: Đưa gói lên bản phát hành du-lieu
+        if: env.DOI == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view "$THE_GOI" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$THE_GOI" --repo "$GITHUB_REPOSITORY" --prerelease --target main \
+              --title "Dữ liệu cập nhật hằng ngày" \
+              --notes "Gói Thông tư, Quyết định do workflow cap-nhat dựng. Máy nhà lấy bằng deploy/luat-keo-du-lieu.sh."
+          fi
+          GH_REPO="$GITHUB_REPOSITORY" deploy/dong-goi-du-lieu.sh "$THE_GOI"
+      - name: Đẩy nhánh và mở PR
+        if: env.DOI == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git push -q -u origin "$NHANH"
+          co=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?state=open&base=main&head=${GITHUB_REPOSITORY_OWNER}:${NHANH}" --jq 'length')
+          if [ "$co" = "0" ]; then
+            # Cần bật "Allow GitHub Actions to create and approve pull requests" trong Settings,
+            # Actions, General. Chưa bật thì nhánh vẫn được đẩy, mở PR bằng tay.
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$NHANH" \
+              --title "Cập nhật dữ liệu $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)" \
+              --body "Văn bản mới do workflow cap-nhat thu từ Công báo và vanban.chinhphu.vn. PR này cộng dồn các ngày sau cho tới khi merge. Workflow đã chạy \`luat build\` và \`luat kiem-tra\`; CI không tự chạy trên PR do Actions mở." \
+              || echo "::warning::Chưa mở được PR tự động. Mở tay: https://github.com/${GITHUB_REPOSITORY}/compare/main...${NHANH}"
+          fi
+      - name: Báo lỗi thu thập
+        if: env.RC_THU != '0'
+        run: |
+          echo "Có bước thu thập hoặc dựng báo lỗi (mã $RC_THU). Phần thu được đã lưu." >> "$GITHUB_STEP_SUMMARY"
+          exit 1

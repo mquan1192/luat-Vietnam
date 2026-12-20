@@ -2598,5 +2598,7 @@ _01/VBHN-VPQH · Chương IX_
 
 3. Các quy chuẩn kỹ thuật quốc gia, định mức kinh tế - kỹ thuật đã được ban hành trước ngày Luật này có hiệu lực thì tiếp tục được áp dụng cho đến khi bị bãi bỏ hoặc thay thế./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 01/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
 |---|---|

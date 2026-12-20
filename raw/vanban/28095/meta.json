@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "28095",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=28095&classid=1",
+  "fetched_at": "2026-12-20T00:16:03.973782821Z",
+  "page_sha256": "649eb04e4796e334448cc11746e0d88d6265a49dc36ed75bd58e474c5b84aa83",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/06/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "103/2007/NĐ-CP",
+    "Trích yếu": "Quy định trách nhiệm của người đứng đầu cơ quan, tổ chức, đơn vị và trách nhiệm của cán bộ, công chức, viên chức trong việc thực hành tiết kiệm, chống lãng phí"
+  },
+  "files": [
+    {
+      "name": "29034_nd103cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/06/29034_nd103cp.doc",
+      "path": "raw/vanban/28095/29034_nd103cp.doc",
+      "sha256": "f1052f2660ea16f1de1aa2b3cd191c65e8359a9f02c5aa0ed2bc6220842cb061",
+      "bytes": 102400,
+      "content_type": "application/msword"
+    }
+  ]
+}

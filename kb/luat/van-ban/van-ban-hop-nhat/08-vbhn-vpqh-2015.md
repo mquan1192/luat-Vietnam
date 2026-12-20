@@ -122,6 +122,7 @@ linh_vuc: ["Giáo dục, khoa học, thông tin", "Tài chính, thuế, ngân h�
 - **Chương VI. (Điều khoản thi hành) gồm các điều 23, 24 và 25 của Luật phí và lệ phí số 97/2015/QH13, có hiệu lực kể từ ngày 01 tháng 01 năm 2017 quy định như sau:**
   - Điều 72. Hiệu lực thi hành
   - Điều 73. Quy định chi tiết và hướng dẫn thi hành
+- **Phụ lục**
 
 ## Toàn văn
 
@@ -1553,6 +1554,8 @@ _08/VBHN-VPQH · Chương VI_
 
 Chính phủ, cơ quan có thẩm quyền quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật./.
 
+### Phần cuối
+
 VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
@@ -1574,6 +1577,8 @@ c) Bỏ cụm từ “lệ phí tuyển sinh” tại Điều 101 và Điều 10
 d) Bãi bỏ khoản 4 Điều 18 của Luật bảo hiểm y tế số 25/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 46/2014/QH13;
 
 đ) Bãi bỏ Điều 25 và khoản 3 Điều 15 của Luật kiểm toán độc lập số 67/2011/QH12;
+
+### Phụ lục
 
 e) Bãi bỏ Chương IV-A về thuế môn bài quy định tại Nghị quyết số 200/NQ-TVQH ngày 18 tháng 01 năm 1966 của Ủy ban thường vụ Quốc hội ấn định thuế công thương nghiệp đối với các hợp tác xã, tổ chức hợp tác và hộ riêng lẻ kinh doanh công thương nghiệp đã được sửa đổi, bổ sung một số điều theo Pháp lệnh số 10-LCT/HĐNN7 sửa đổi một số điều về thuế công thương nghiệp ngày 26 tháng 02 năm 1983, Pháp lệnh bổ sung, sửa đổi một số điều lệ về thuế công thương nghiệp và điều lệ về thuế hàng hóa ngày 17 tháng 11 năm 1987 và Pháp lệnh sửa đổi, bổ sung một số điều trong Pháp lệnh, Điều lệ về thuế công thương nghiệp và thuế hàng hóa ngày 03 tháng 3 năm 1989.
 

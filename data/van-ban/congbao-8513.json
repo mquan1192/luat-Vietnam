@@ -446,7 +446,12 @@
       "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 20 tháng 12 năm 2012.",
         "2. Nghị định này thay thế Nghị định số 67/CP ngày 31 tháng 10 năm 1996 của Chính phủ ban hành “Quy chế hoạt động thông tin, báo chí của phóng viên nước ngoài, các cơ quan, tổ chức nước ngoài tại Việt Nam.”",
-        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -456,6 +461,12 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/CP"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

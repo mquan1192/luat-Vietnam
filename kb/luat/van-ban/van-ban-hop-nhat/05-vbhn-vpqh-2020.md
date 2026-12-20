@@ -938,5 +938,7 @@ _05/VBHN-VPQH · Chương VIII_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Điều 4, Điều 6, Điều 9, Điều 26, Điều 27, khoản 2 Điều 37, Điều 44 và Điều 46 của Luật này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 05/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
 |---|---|

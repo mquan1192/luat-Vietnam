@@ -90,7 +90,12 @@
       "so": "3",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Hội đồng quản lý và Tổng Giám đốc Bảo hiểm Xã hội Việt Nam chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Hội đồng quản lý và Tổng Giám đốc Bảo hiểm Xã hội Việt Nam chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -104,8 +109,16 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "94/2008/NĐ-CP"
+      "so_ky_hieu": "94/2008/NĐ-CP",
+      "id": "vanban-74977"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2014/NĐ-CP",
+      "id": "congbao-4090"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

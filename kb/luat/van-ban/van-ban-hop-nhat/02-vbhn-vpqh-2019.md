@@ -875,6 +875,8 @@ _02/VBHN-VPQH · Chương V_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Pháp lệnh này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 2/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT |
 |---|---|
 |  | Hà Nội, ngày 04 tháng 01 năm 2019 CHỦ NHIỆM Nguyễn Hạnh Phúc |

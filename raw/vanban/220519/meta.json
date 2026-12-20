@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220519",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220519&classid=1",
+  "fetched_at": "2026-12-19T16:44:56.869296626Z",
+  "page_sha256": "ba0ad675d442cc3e24efcf7eec7807e0ac6be44f15576ff5c71838785328cfed",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/11/2026",
+    "Ngày hiệu lực": "25/11/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "25/2026/UBTVQH16",
+    "Trích yếu": "Sửa đổi, bổ sung một số nội dung của Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30 tháng 9 năm 2004 của Ủy ban Thường vụ Quốc hội về việc phê chuẩn bảng lương chức vụ, bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước; bảng lương chuyên môn, nghiệp vụ ngành Tòa án, ngành Kiểm sát đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 823/2009/UBTVQH12, Nghị quyết số 888NQ/2010/UBTVQH12, Nghị quyết số 973/2015/UBTVQH13, Nghị quyết số 1212/2016/UBTVQH13, Nghị quyết số 66/2025/UBTVQH15 và Nghị quyết số 122/2026/UBTVQH15"
+  },
+  "files": [
+    {
+      "name": "nq25.2026.ubtvqh16_0001.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nq25.2026.ubtvqh16_0001.signed.pdf",
+      "path": "raw/vanban/220519/nq25.2026.ubtvqh16_0001.signed.pdf",
+      "sha256": "39ea3b00b7b7eb5f267176b3d5eae88e70d15f6f7608b592d5a59f460c383f18",
+      "bytes": 3101588,
+      "content_type": "application/pdf"
+    }
+  ]
+}

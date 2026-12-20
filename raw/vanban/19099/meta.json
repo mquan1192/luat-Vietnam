@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "19099",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=19099&classid=1",
+  "fetched_at": "2026-12-20T00:20:59.904452933Z",
+  "page_sha256": "03d9c3ed4c466c6c7c90950bfb00348b08673f97bbb7a82cf56bd6db05a8b152",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "161/2006/NĐ-CP",
+    "Trích yếu": "Quy định về thanh toán bằng tiền mặt"
+  },
+  "files": [
+    {
+      "name": "19618_nd161cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/01/19618_nd161cp.doc",
+      "path": "raw/vanban/19099/19618_nd161cp.doc",
+      "sha256": "99c00fec8a23e180a3bf074e86af22b1464eeed704ac3009ed71d89f3ea2500f",
+      "bytes": 60928,
+      "content_type": "application/msword"
+    }
+  ]
+}

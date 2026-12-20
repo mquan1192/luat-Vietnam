@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20535",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20535&classid=1",
+  "fetched_at": "2026-12-20T00:19:40.046588396Z",
+  "page_sha256": "3ee85e2bc50604992fb8e6e485cbda8ef06935f0929be75bfdade2d9a8f9eaf4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "24/2007/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành Luật Thuế thu nhập doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "21154_nd24cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21154_nd24cp.doc",
+      "path": "raw/vanban/20535/21154_nd24cp.doc",
+      "sha256": "ecc6a45fc065d70c086f111dd6ec1c16eb4afa6cf42c6816adf3db6ea589f529",
+      "bytes": 200192,
+      "content_type": "application/msword"
+    }
+  ]
+}

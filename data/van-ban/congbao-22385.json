@@ -137,7 +137,12 @@
       "so": "8",
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Xuân Phúc",
         "3,50 3,20 2,90 2,70",
@@ -160,9 +165,12 @@
         "- Loại C: Sắp xếp, bố trí theo vị trí việc làm yêu cầu chứng chỉ sơ cấp và bậc trình độ kỹ năng nghề tương ứng thực hiện các công việc tại cơ sở sản xuất, sửa chữa, bảo quản vũ khí, khí tài, trang thiết bị quân sự; bảo đảm phục vụ nhiệm vụ sẵn sàng chiến đấu, chiến đấu và thực hiện các nhiệm vụ khác.",
         "Ghi chú:",
         "Loại A Nhóm 1 Hệ số lương Nhóm 2 Hệ số lương Loại B Hệ số lương Loại C Hệ số lương",
-        "LOẠI, NHÓM, HỆ SỐ LƯƠNG",
-        "Phụ lục BẢNG LƯƠNG CÔNG NHÂN QUỐC PHÒNG (Kèm theo Nghị định số 19/2017/NĐ-CP ngày 24 tháng 02 năm 2017 của Chính phủ)"
+        "LOẠI, NHÓM, HỆ SỐ LƯƠNG"
       ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "BẢNG LƯƠNG CÔNG NHÂN QUỐC PHÒNG (Kèm theo Nghị định số 19/2017/NĐ-CP ngày 24 tháng 02 năm 2017 của Chính phủ)"
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",

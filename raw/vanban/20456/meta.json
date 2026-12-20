@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "20456",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=20456&classid=1",
+  "fetched_at": "2026-12-20T00:19:56.082420469Z",
+  "page_sha256": "77431b1603e69bd5488ad747c682e7732f161b94112f0122e866efd6f9af7137",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "07/02/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "19/2007/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Ninh Bình thuộc tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "21075_nd19cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/02/21075_nd19cp.doc",
+      "path": "raw/vanban/20456/21075_nd19cp.doc",
+      "sha256": "a99f38c9b18ae13dc2db20c9e292e4ff8d87282f864f1223f7c1626e9db85aab",
+      "bytes": 36864,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -783,7 +783,12 @@
       "tieu_de": "Trách nhiệm thi hành",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
         "Nguyễn Tấn Dũng"
       ]
@@ -793,5 +798,41 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "188/1998/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "189/1998/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/CP",
+      "id": "vanban-3125"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2006/NQ-CP",
+      "id": "vanban-15758"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2007/NQ-CP",
+      "id": "vanban-37517"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "61/CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "99/2015/NĐ-CP",
+      "id": "congbao-17921"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

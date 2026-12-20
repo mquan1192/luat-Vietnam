@@ -1728,5 +1728,7 @@ _87/VBHN-VPQH · Chương VI_
 
 3. Hương ước, quy ước của cộng đồng dân cư, các quyết định khác của cộng đồng dân cư được công nhận, thông qua trước ngày Luật này có hiệu lực thi hành thì tiếp tục thực hiện cho đến khi được sửa đổi, bổ sung, thay thế hoặc bãi bỏ theo quy định./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 87/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 22 tháng 8 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

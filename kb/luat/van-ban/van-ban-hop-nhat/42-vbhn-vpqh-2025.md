@@ -960,5 +960,7 @@ Việc cấp chứng thư số theo giấy phép, giấy chứng nhận quy đ�
 
 7. Chính phủ quy định chi tiết Điều này./.
 
+### Phần cuối
+
 | VĂN PHÒNG QUỐC HỘI Số: 42/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 02 năm 2025 CHỦ NHIỆM Lê Quang Tùng |
 |---|---|

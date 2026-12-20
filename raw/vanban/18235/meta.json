@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "18235",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=18235&classid=1",
+  "fetched_at": "2026-12-20T00:21:37.206925880Z",
+  "page_sha256": "7b294dafb1e079feb9a29cf5a89dd19a1fe189acd88709b9f43bdc7a10b46a93",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "146/2006/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Vĩnh Yên thuộc tỉnh Vĩnh Phúc"
+  },
+  "files": [
+    {
+      "name": "18754_nd146cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/12/18754_nd146cp.doc",
+      "path": "raw/vanban/18235/18754_nd146cp.doc",
+      "sha256": "7cba29018b2661525fefde977664db1c318a43c5a7058edc8b2dc682606c353f",
+      "bytes": 35840,
+      "content_type": "application/msword"
+    }
+  ]
+}

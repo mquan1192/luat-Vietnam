@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7448",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2011-qd-ttg-7448.htm",
+  "fetched_at": "2026-12-19T17:58:30.616683942Z",
+  "page_sha256": "8e22fcda087291a341b1a6e31823e5a5f2f7dcaa4f0668e249441b9b554f38da",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/01/2011",
+    "Ngày hiệu lực": "10/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2011/QĐ-TTg",
+    "Trích yếu": "phê duyệt Quy hoạch phát triển giao thông vận tải vùng kinh tế trọng điểm Bắc Bộ đến năm 2020 và định hướng đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-7444.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2011-02-04",
+  "files": [
+    {
+      "name": "2011_85 + 86-05_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQoq7Xcmmvi0y6wO7am7Zxw1DecFGTuXdSQO23nT5wE6jUaLEKXD-SBo77S-P0ZeQ&file_name=2011_85+%2b+86-05_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7448/2011_85---86-05_2011_QĐ-TTg.pdf",
+      "sha256": "2f3a73ae74d4b36627902884b89ef257dc428dc0b89d56becc6fea84338d5b7e",
+      "bytes": 340517,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

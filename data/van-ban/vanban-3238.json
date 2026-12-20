@@ -111,8 +111,16 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
+      "loai": "thay_the",
       "so_ky_hieu": "361/TT"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2003/NĐ-CP",
+      "id": "vanban-12155"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

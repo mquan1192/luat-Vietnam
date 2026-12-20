@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "198767",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198767&classid=1",
+  "fetched_at": "2026-12-19T18:16:07.233434971Z",
+  "page_sha256": "b36e443bb79727ffef76592b427fa0ebe214a199faa4e141571773145185fa58",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2019",
+    "Ngày hiệu lực": "10/02/2020",
+    "Người ký": "Nguyễn Văn Phúc",
+    "Số, ký hiệu": "23/2019/TT-BGDĐT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy chế quản lý việc ra nước ngoài của cán bộ, công chưc và viên chức ban hành kèm theo Thông tư số 17/2014/TT-BGDĐT ngày 26 tháng 5 năm 2014 của Bộ trưởng Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "23-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/01/23-bgddt.signed.pdf",
+      "path": "raw/vanban/198767/23-bgddt.signed.pdf",
+      "sha256": "29a6b438da403b860b78dec6faaff96ff2432bcc9e0f6976e7683987cb68ad81",
+      "bytes": 309774,
+      "content_type": "application/pdf"
+    }
+  ]
+}

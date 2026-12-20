@@ -351,7 +351,12 @@
         "d) Đề nghị cơ quan, người có thẩm quyền phân quyền, phân cấp điều chỉnh nội dung thực hiện nhiệm vụ, quyền hạn phân quyền, phân cấp nếu thực tế thực hiện nhiệm vụ có phát sinh vướng mắc vượt thẩm quyền.",
         "4. Trường hợp văn bản quy phạm pháp luật được dẫn chiếu trong Nghị định này được sửa đổi, bổ sung, thay thế bởi các văn bản quy phạm pháp luật mới thì áp dụng văn bản quy phạm pháp luật mới, trừ nội dung về phân quyền, phân cấp trong Nghị định này.",
         "5. Cơ quan, người có thẩm quyền phân quyền, phân cấp có trách nhiệm hướng dẫn, kiểm tra thực hiện các nhiệm vụ, quyền hạn theo Nghị định này.",
-        "6. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+        "6. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
       ]
     },
@@ -727,5 +732,24 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "74/2024/NĐ-CP",
+      "id": "congbao-42170"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "03/2026/NĐ-CP",
+      "id": "congbao-468747"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "219/2025/NĐ-CP",
+      "id": "congbao-45798"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

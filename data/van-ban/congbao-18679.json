@@ -382,10 +382,21 @@
       "tieu_de": "Trách nhiệm thi hành",
       "noi_dung": [
         "1. Bộ trưởng Bộ Quốc phòng quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Nghị định này.",
-        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, cơ quan, tổ chức liên quan, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, cơ quan, tổ chức liên quan, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "TM. CHÍNH PHỦ THỦ TƯỚNG",
-        "Nguyễn Tấn Dũng",
-        "Phụ lục I CÁC LOẠI MẪU QUYẾT ĐỊNH, GIẤY PHÉP SỬ DỤNG VŨ KHÍ, CCHT DÂN QUÂN TỰ VỆ (Ban hành kèm theo Nghị định số 03/2016/NĐ-CP ngày 05 tháng 01 năm 2016 của Chính phủ)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "CÁC LOẠI MẪU QUYẾT ĐỊNH, GIẤY PHÉP SỬ DỤNG VŨ KHÍ, CCHT DÂN QUÂN TỰ VỆ (Ban hành kèm theo Nghị định số 03/2016/NĐ-CP ngày 05 tháng 01 năm 2016 của Chính phủ)",
+      "noi_dung": [
         "1. Các loại mẫu quyết định Mẫu 1a: Quyết định công dân thực hiện nghĩa vụ tham gia dân quân tự vệ .........................1 .................................2",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số: /QĐ-......3 ..., ngày..... tháng..... năm......4",
@@ -483,8 +494,14 @@
         "Ngày..... tháng..... năm....",
         "CHỈ HUY TRƯỞNG",
         "Giấy phép sử dụng vũ khí, công cụ hỗ trợ in trên giấy cứng có kích thước:",
-        "10 cm x 07 cm.",
-        "Phụ lục II TRANG PHỤC DÂN QUÂN TỰ VỆ (Ban hành kèm theo Nghị định số 03/2016/NĐ-CP ngày 05 tháng 01 năm 2016 của Chính phủ) I. TRANG PHỤC",
+        "10 cm x 07 cm."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "II",
+      "tieu_de": "TRANG PHỤC DÂN QUÂN TỰ VỆ (Ban hành kèm theo Nghị định số 03/2016/NĐ-CP ngày 05 tháng 01 năm 2016 của Chính phủ) I. TRANG PHỤC",
+      "noi_dung": [
         "1. Trang phục cá nhân gồm:",
         "TT",
         "Tên trang phục",
@@ -536,6 +553,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "43/2009/QH12",
       "id": "vanban-92339"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2010/NĐ-CP",
+      "id": "vanban-94946"
     }
   ],
   "bi_tac_dong": [
@@ -543,7 +565,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "168/2018/NĐ-CP",
       "id": "congbao-27999"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "72/2020/NĐ-CP",
+      "id": "congbao-31579"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc"
 }

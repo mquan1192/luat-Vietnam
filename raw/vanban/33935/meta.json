@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "33935",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=33935&classid=1",
+  "fetched_at": "2026-12-20T00:14:38.216574423Z",
+  "page_sha256": "687d4090bccac4314722293a708140793d56098a748b86c0572c18111ca4bf20",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "122/2007/NĐ-CP",
+    "Trích yếu": "Quy định Danh mục doanh nghiệp không được đình công và việc giải quyết yêu cầu của tập thể lao động ở doanh nghiệp không được đình công"
+  },
+  "files": [
+    {
+      "name": "35354_nd122cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2007/07/35354_nd122cp.doc",
+      "path": "raw/vanban/33935/35354_nd122cp.doc",
+      "sha256": "bb0a07c74fe65d07d563ae06b4341bded96b3f25de9d91b2aed99ab7d31b76a8",
+      "bytes": 158208,
+      "content_type": "application/msword"
+    }
+  ]
+}

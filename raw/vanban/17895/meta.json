@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "17895",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=17895&classid=1",
+  "fetched_at": "2026-12-20T00:22:00.812591049Z",
+  "page_sha256": "d8df211b49e2cfbe16048cc9be26ac1d590d8af39e99f57eb2c8927190a069b3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "31/2006/NQ-CP",
+    "Trích yếu": "Về việc xét duyệt điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) của tỉnh Tây Ninh"
+  },
+  "files": [
+    {
+      "name": "18414_nq31cp.doc",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/11/18414_nq31cp.doc",
+      "path": "raw/vanban/17895/18414_nq31cp.doc",
+      "sha256": "43ba8a66ba73203cad3cfd4f99abad8d8cc92414fd129e3902896b3937801e6e",
+      "bytes": 359424,
+      "content_type": "application/msword"
+    }
+  ]
+}

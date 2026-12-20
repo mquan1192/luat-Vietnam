@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22452",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2017-qd-ttg-22452.htm",
+  "fetched_at": "2026-12-19T17:54:28.230141836Z",
+  "page_sha256": "14456a3abc3a77698049b406aefdfeba36cc6d17df1b95d8bfa31e81b2b521c2",
+  "attrs": {
+    "Công báo": "197 + 198",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/03/2017",
+    "Ngày hiệu lực": "25/04/2017",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "04/2017/QĐ-TTg",
+    "Trích yếu": "quy định danh mục phương tiện, thiết bị phải dán nhãn năng lượng, áp dụng mức hiệu suất năng lượng tối thiểu và lộ trình thực hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/197-198-22449.htm",
+  "cong_bao_title": "Công báo số 197 + 198 ngày 2017-03-23",
+  "files": [
+    {
+      "name": "04_2017_QĐ-TTg(16970).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF-_M6shhI4WHIkWGYBgS5DbI0W7Jxlwws23_wRoRnIfRtmLPPgUZgwYCZ0J6Ip9n&file_name=04_2017_Q%c4%90-TTg(16970).pdf",
+      "path": "raw/congbao/22452/04_2017_QĐ-TTg-16970-.pdf",
+      "sha256": "906fcc1458497e088482ecf742f305a447730e6f74241b87c0d4f318febb6c9f",
+      "bytes": 326010,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}
