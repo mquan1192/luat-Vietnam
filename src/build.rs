@@ -651,6 +651,17 @@ pub fn loai_theo_so(so: &str) -> Option<&'static str> {
     Some(loai)
 }
 
+/// vanban.chinhphu.vn ghi một số văn bản cũ là "Chưa được phân loại" hoặc "Qui phạm pháp luật":
+/// đó không phải loại văn bản. Coi như để trống, để loại được suy từ số ký hiệu.
+fn bo_loai_gia(loai: String) -> String {
+    match loai.trim().to_lowercase().as_str() {
+        "chưa được phân loại" | "qui phạm pháp luật" | "quy phạm pháp luật" => {
+            String::new()
+        }
+        _ => loai,
+    }
+}
+
 /// Số hiệu văn bản của Quốc hội không mang mã loại ("40/2026/QH16"). Khi trang nguồn để trống
 /// loại, nhận Luật, Bộ luật theo đầu trích yếu (kho xếp Bộ luật chung loại "Luật").
 fn loai_quoc_hoi(so: &str, trich_yeu: &str) -> Option<&'static str> {
@@ -707,7 +718,10 @@ fn bu_thuoc_tinh(loai: String, trich_yeu: String, so: &str, cau_truc: &[Node]) -
 fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
     let a = |k: &str| m.attrs.get(k).map(|v| nfc(v)).unwrap_or_default();
     let so = la_tinh(&a("Số, ký hiệu")).into_owned();
-    let (loai, trich_yeu) = sua_loai(a("Loại văn bản"), la_tinh(&a("Trích yếu")).into_owned());
+    let (loai, trich_yeu) = sua_loai(
+        bo_loai_gia(a("Loại văn bản")),
+        la_tinh(&a("Trích yếu")).into_owned(),
+    );
     let (cau_truc, ghi_chu) = extract(store, m)?;
     let (loai, trich_yeu) = bu_thuoc_tinh(loai, trich_yeu, &so, &cau_truc);
     let loai_dir = slugify(if loai.is_empty() { "khac" } else { &loai });
@@ -1496,6 +1510,9 @@ mod tests {
             None
         );
         assert_eq!(super::loai_quoc_hoi("12/2026/NĐ-CP", "Luật ..."), None);
+        assert_eq!(super::bo_loai_gia("Chưa được phân loại".into()), "");
+        assert_eq!(super::bo_loai_gia("Qui phạm pháp luật".into()), "");
+        assert_eq!(super::bo_loai_gia("Nghị định".into()), "Nghị định");
     }
 
     use super::*;
