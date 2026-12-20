@@ -1828,7 +1828,7 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
         };
         let _ = write!(
             s,
-            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong class="num">{name}</strong>{tt}<em class="ty" title="{ty}">{ty}</em><small class="num">{dem}</small></span></summary><ol class="gli">"#,
+            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong class="num">{name}</strong>{tt}{ai}<em class="ty" title="{ty}">{ty}</em><small class="num">{dem}</small></span></summary><ol class="gli">"#,
             open = if n < 3 { " open" } else { "" },
             k = if d.nghia {
                 "≈".to_string()
@@ -1841,6 +1841,13 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
             ty = esc(&ty),
             dem = esc(&dem),
             tt = cat.map_or(String::new(), |c| tt_badge(&c.tinh_trang)),
+            ai = if d.nghia {
+                r#"<span class="stt stt-ai" title="Văn bản có mặt nhờ AI so nghĩa câu hỏi">AI</span>"#
+            } else if d.dieu_nghia {
+                r#"<span class="stt stt-ai" title="Điều đứng đầu được AI chọn theo nghĩa câu hỏi">AI</span>"#
+            } else {
+                ""
+            },
         );
         for h in &d.hits {
             s.push_str(&hit_li(app, h, q, true));
@@ -1963,6 +1970,77 @@ fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Resul
         cau.join(" "),
         tim_url(app, q, Filt { dung: true, ..f }, xem, 0)
     )
+}
+
+/// Dòng nhãn cho biết lượt tìm này có dùng AI so nghĩa không và câu hỏi được đổi thành vectơ ở
+/// đâu: dịch vụ AI dùng chung, mô hình trên máy chủ này (dự phòng khi dịch vụ không trả lời), hay
+/// chỉ tìm theo từ. Máy chủ không bật tìm theo nghĩa thì không có dòng này.
+fn cach_tim_line(app: &App, r: &super::search::Results) -> String {
+    use super::search::{CachTim, NguonNhung};
+    let dv = app.search.dich_vu().map(esc);
+    let so = fmt_num(app.search.so_dieu_nghia().unwrap_or(0));
+    let ten_mh = crate::nghia::MO_HINH.trim_end_matches("-q8");
+    let (lop, nhan, cau) = match r.cach {
+        CachTim::Tu => return String::new(),
+        CachTim::KhongAp => (
+            "tu",
+            "Theo từ",
+            "Lượt này chỉ tìm theo từ đã gõ. AI so nghĩa dùng cho câu từ hai từ trở lên, khi xem gom theo văn bản và xếp theo độ khớp.".to_string(),
+        ),
+        CachTim::Lui => (
+            "lui",
+            "Chỉ theo từ",
+            match &dv {
+                Some(d) => format!(
+                    r#"Dịch vụ AI dùng chung (<span class="num">{d}</span>) không trả lời, nên lượt này chỉ tìm theo từ đã gõ."#
+                ),
+                None => "Mô hình so nghĩa gặp lỗi, nên lượt này chỉ tìm theo từ đã gõ.".to_string(),
+            },
+        ),
+        CachTim::Nghia { nguon, ms, nho } => {
+            let luc = if nho {
+                "từ lần tìm trước".to_string()
+            } else {
+                format!("trong {} ms", fmt_num(ms as usize))
+            };
+            let sau = format!(
+                r#"rồi so nghĩa với <span class="num">{so}</span> điều trong kho. Mô hình {ten_mh}."#
+            );
+            match (nguon, &dv) {
+                (NguonNhung::DichVu, d) => (
+                    "dv",
+                    "AI",
+                    format!(
+                        r#"Câu hỏi được đổi thành vectơ ở dịch vụ AI dùng chung{} <span class="num">{luc}</span>, {sau}"#,
+                        d.as_ref().map_or(String::new(), |d| format!(
+                            r#" (<span class="num">{d}</span>)"#
+                        ))
+                    ),
+                ),
+                (NguonNhung::TaiCho, Some(d)) => (
+                    "dp",
+                    "AI dự phòng",
+                    if nho {
+                        format!(
+                            r#"Câu hỏi được đổi thành vectơ bằng mô hình dự phòng trên máy chủ này từ lần tìm trước, lúc dịch vụ AI dùng chung (<span class="num">{d}</span>) không trả lời, {sau}"#
+                        )
+                    } else {
+                        format!(
+                            r#"Dịch vụ AI dùng chung (<span class="num">{d}</span>) không trả lời. Câu hỏi được đổi thành vectơ bằng mô hình dự phòng trên máy chủ này <span class="num">{luc}</span>, {sau}"#
+                        )
+                    },
+                ),
+                (NguonNhung::TaiCho, None) => (
+                    "dv",
+                    "AI",
+                    format!(
+                        r#"Câu hỏi được đổi thành vectơ bằng mô hình chạy trên máy chủ này <span class="num">{luc}</span>, {sau}"#
+                    ),
+                ),
+            }
+        }
+    };
+    format!(r#"<p class="aitag aitag-{lop}"><b>{nhan}</b><span>{cau}</span></p>"#)
 }
 
 /// Thẻ "Điều khớp nhất": trích nguyên văn phần đầu của điều đứng đầu kết quả, cho câu hỏi. Không
@@ -2110,6 +2188,7 @@ pub fn results_ex(
             String::new()
         }
     );
+    s.push_str(&cach_tim_line(app, r));
     s.push_str(&mo_rong_line(app, q, f, xem, r));
     s.push_str(&dieu_dau_card(app, q, r));
     if r.so_muc > 200 {
@@ -2986,7 +3065,7 @@ pub fn huong_dan(app: &App) -> String {
         r#"<div class="hd-demo"><span class="hd-q">thoi han su dung dat</span><span>tìm ra cả <mark>thời hạn sử dụng đất</mark></span></div>"#,
     );
     if app.search.so_dieu_nghia().is_some() {
-        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Hỏi bằng lời thường</h2><div><p>Câu hỏi từ hai từ trở lên còn được so theo nghĩa với từng điều của các văn bản trong kho. Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") vẫn ra điều luật viết bằng chữ khác. Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa. Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều. Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem từng điều hoặc sắp theo ngày thì chỉ còn kết quả khớp từ.</p></div></section>"#);
+        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Hỏi bằng lời thường</h2><div><p>Câu hỏi từ hai từ trở lên còn được so theo nghĩa với từng điều của các văn bản trong kho. Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") vẫn ra điều luật viết bằng chữ khác. Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa. Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều. Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem từng điều hoặc sắp theo ngày thì chỉ còn kết quả khớp từ. Đầu trang kết quả có một dòng nhãn: "AI" khi câu hỏi được so nghĩa (ghi rõ câu hỏi được đổi thành vectơ ở dịch vụ AI dùng chung hay trên máy chủ này, mất bao lâu), "AI dự phòng" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ theo từ" khi không so nghĩa được, "Theo từ" khi kiểu tìm đó không dùng AI. Văn bản hoặc điều do AI đưa lên có nhãn "AI" cạnh tên.</p></div></section>"#);
     }
     sec(
         &mut s,

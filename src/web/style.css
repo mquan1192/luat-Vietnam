@@ -666,6 +666,17 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .morong{margin:0 0 12px;padding:10px 14px;border-left:3px solid var(--gold,var(--pri));border-radius:8px;background:var(--wash);font-size:.92rem;line-height:1.6}
 .morong b{color:var(--ink,inherit)}
 .morong a{color:var(--pri);white-space:nowrap}
+/* Dòng nhãn cách tìm: AI qua dịch vụ dùng chung, AI dự phòng tại chỗ, hay chỉ theo từ */
+.aitag{display:flex;gap:10px;align-items:baseline;margin:0 0 12px;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:.9rem;line-height:1.55;color:var(--mute)}
+.aitag b{flex:none;padding:1px 10px;border:1px solid transparent;border-radius:999px;font:700 12px/1.7 var(--sans);letter-spacing:.04em;white-space:nowrap}
+.aitag-dv{border-color:color-mix(in srgb,var(--pri) 35%,var(--line))}
+.aitag-dv b{background:var(--pri);color:var(--onpri)}
+.aitag-dv b::before,.aitag-dp b::before{content:"\2726";margin-right:5px;font-weight:400}
+.aitag-dp{border-color:color-mix(in srgb,var(--goldf) 55%,var(--line))}
+.aitag-dp b{background:var(--goldf);color:#1D1213}
+.aitag-lui b{border-color:var(--gold);color:var(--gold)}
+.aitag-tu b{border-color:var(--edge);color:var(--mute)}
+@media(max-width:560px){.aitag{flex-direction:column;gap:6px;align-items:flex-start}}
 .views{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
 .sxep{align-items:center;gap:6px 8px}
 .sxep span{font:500 13px var(--sans);color:var(--mute)}
@@ -780,6 +791,7 @@ dialog#helpDlg::backdrop{background:rgb(20 6 8/.55)}
 .stt{display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid var(--edge);border-radius:4px;background:transparent;color:var(--ink);font:600 12px/1.6 var(--sans);vertical-align:3px;white-space:nowrap}
 .stt-het{border-color:var(--line);background:var(--wash);color:var(--mute)}
 .stt-chua{border-color:var(--gold);color:var(--gold)}
+.stt-ai{border-color:var(--pri);color:var(--pri);letter-spacing:.04em}
 .title .stt{font-size:13px;vertical-align:.35em}
 .hit.het h3 a,tr.het td a{color:var(--mute)}
 .hit.het h3 a:hover,.hit.het h3 a:focus-visible,tr.het td a:hover{color:var(--pri)}

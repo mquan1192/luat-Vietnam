@@ -195,8 +195,42 @@ const NGHIA_TU_DAN: usize = 3;
 /// Số vectơ câu hỏi giữ lại (sang trang, đổi bộ lọc không phải tính lại).
 const NGHIA_DEM: usize = 128;
 
-/// Hàm đổi câu hỏi thành vectơ đơn vị `nghia::CHIEU` chiều (mô hình thật, hoặc hàm giả khi kiểm thử).
-pub type NhungCauHoi = Box<dyn Fn(&str) -> Result<Vec<f32>> + Send + Sync>;
+/// Câu hỏi được đổi thành vectơ ở đâu.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum NguonNhung {
+    /// Dịch vụ embedding dùng chung (qai-embed).
+    DichVu,
+    /// Mô hình chạy trong tiến trình này.
+    TaiCho,
+}
+
+/// Lượt tìm đã dùng cách nào; trang kết quả ghi nhãn theo đây.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
+pub enum CachTim {
+    /// Máy chủ không bật tìm theo nghĩa.
+    #[default]
+    Tu,
+    /// Có tìm theo nghĩa nhưng kiểu tìm này không dùng (một từ, ngoặc kép, tìm đúng từ, tên văn
+    /// bản, xem từng điều, sắp theo ngày).
+    KhongAp,
+    /// Câu hỏi đã được so nghĩa. `ms`: thời gian đổi câu hỏi thành vectơ; `nho`: vectơ lấy từ bộ
+    /// đệm (câu hỏi này vừa được tìm), khi đó `ms` là 0.
+    Nghia {
+        nguon: NguonNhung,
+        ms: u32,
+        nho: bool,
+    },
+    /// Không đổi được câu hỏi thành vectơ (dịch vụ và mô hình đều không dùng được): lượt này chỉ
+    /// tìm theo từ.
+    Lui,
+}
+
+/// Hàm đổi câu hỏi thành vectơ đơn vị `nghia::CHIEU` chiều (mô hình thật, hoặc hàm giả khi kiểm
+/// thử), kèm nơi đã tính.
+pub type NhungCauHoi = Box<dyn Fn(&str) -> Result<(Vec<f32>, NguonNhung)> + Send + Sync>;
+
+/// Vectơ câu hỏi đang nhớ: câu hỏi, vectơ, nơi đã tính.
+type DemNhung = std::collections::VecDeque<(String, std::sync::Arc<Vec<f32>>, NguonNhung)>;
 
 /// Phần tìm theo nghĩa của máy tìm.
 struct Nghia {
@@ -204,28 +238,42 @@ struct Nghia {
     nhung: NhungCauHoi,
     /// Số thứ tự văn bản (trong `meta`) của từng dòng kho; `u32::MAX` = văn bản không còn trong danh mục.
     vb: Vec<u32>,
-    dem: std::sync::Mutex<std::collections::VecDeque<(String, std::sync::Arc<Vec<f32>>)>>,
+    dem: std::sync::Mutex<DemNhung>,
     da_bao_loi: std::sync::atomic::AtomicBool,
+    /// Tên dịch vụ embedding dùng chung nếu máy chủ được cấu hình gọi nó (để ghi nhãn).
+    dich_vu: Option<String>,
 }
 
 impl Nghia {
-    /// Vectơ của câu hỏi (có bộ đệm). Lỗi mô hình: báo một lần ra stderr, trả None.
-    fn vec_cau_hoi(&self, q: &str) -> Option<std::sync::Arc<Vec<f32>>> {
+    /// Vectơ của câu hỏi (có bộ đệm) và cách đã lấy. Lỗi mô hình: báo một lần ra stderr, trả None.
+    fn vec_cau_hoi(&self, q: &str) -> Option<(std::sync::Arc<Vec<f32>>, CachTim)> {
         if let Ok(dem) = self.dem.lock() {
             if let Some(x) = dem.iter().find(|x| x.0 == q) {
-                return Some(x.1.clone());
+                let cach = CachTim::Nghia {
+                    nguon: x.2,
+                    ms: 0,
+                    nho: true,
+                };
+                return Some((x.1.clone(), cach));
             }
         }
+        let t = std::time::Instant::now();
         match (self.nhung)(q) {
-            Ok(v) => {
+            Ok((v, nguon)) => {
+                let ms = t.elapsed().as_millis().min(u32::MAX as u128) as u32;
                 let v = std::sync::Arc::new(v);
                 if let Ok(mut dem) = self.dem.lock() {
                     if dem.len() >= NGHIA_DEM {
                         dem.pop_front();
                     }
-                    dem.push_back((q.to_string(), v.clone()));
+                    dem.push_back((q.to_string(), v.clone(), nguon));
                 }
-                Some(v)
+                let cach = CachTim::Nghia {
+                    nguon,
+                    ms,
+                    nho: false,
+                };
+                Some((v, cach))
             }
             Err(e) => {
                 if !self
@@ -366,6 +414,8 @@ pub struct Results {
     pub dieu_dau: Option<DieuDau>,
     /// Số văn bản (trong `total`) không khớp từ đã gõ, có mặt nhờ tìm theo nghĩa.
     pub gan_nghia: usize,
+    /// Lượt tìm này có so nghĩa không, câu hỏi được đổi thành vectơ ở đâu.
+    pub cach: CachTim,
 }
 
 /// Điều đứng đầu kết quả gom theo văn bản, kèm phần đầu nguyên văn của điều. Trong họ văn bản đứng
@@ -788,8 +838,20 @@ impl Search {
             vb,
             dem: Default::default(),
             da_bao_loi: Default::default(),
+            dich_vu: None,
         });
         n
+    }
+    /// Ghi tên dịch vụ embedding dùng chung mà máy chủ gọi (gọi sau `bat_nghia`). Khi đã có tên,
+    /// câu hỏi nhúng tại chỗ được coi là đường dự phòng.
+    pub fn dat_dich_vu(&mut self, ten: String) {
+        if let Some(n) = self.nghia.as_mut() {
+            n.dich_vu = Some(ten);
+        }
+    }
+    /// Tên dịch vụ embedding dùng chung, nếu máy chủ được cấu hình gọi nó.
+    pub fn dich_vu(&self) -> Option<&str> {
+        self.nghia.as_ref().and_then(|n| n.dich_vu.as_deref())
     }
 
     /// Có tìm theo nghĩa không, và kho có bao nhiêu điều.
@@ -1131,8 +1193,14 @@ impl Search {
                 && fl.sx.is_empty()
                 && q.split_whitespace().count() >= 2
         });
+        let mut cach = match (&self.nghia, nghia) {
+            (None, _) => CachTim::Tu,
+            (Some(_), None) => CachTim::KhongAp,
+            (Some(_), Some(_)) => CachTim::Lui,
+        };
         if let Some(ng) = nghia {
-            if let Some(v) = ng.vec_cau_hoi(q.trim()) {
+            if let Some((v, c)) = ng.vec_cau_hoi(q.trim()) {
+                cach = c;
                 // Điều của văn bản đã hết hiệu lực hoặc ban hành lâu lùi xuống: độ giống nghĩa không
                 // biết văn bản nào đang áp dụng, và nghị định cũ viết gần giống nghị định thay thế nó
                 // (kho cũng chưa ghi nhận hết văn bản nào đã bị thay thế).
@@ -1373,6 +1441,7 @@ impl Search {
                 hoi,
                 dieu_dau: None,
                 gan_nghia,
+                cach,
             });
         }
 
@@ -1572,6 +1641,7 @@ impl Search {
             hoi,
             dieu_dau: None,
             gan_nghia,
+            cach,
         })
     }
 }

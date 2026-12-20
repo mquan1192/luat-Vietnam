@@ -1370,7 +1370,7 @@ fn chi_dao_dieu_hanh() {
 #[test]
 fn tim_theo_nghia() {
     use luat::nghia::{luong_tu, Kho, Muc, CHIEU, THU_MUC};
-    use luat::web::search::{dieu_dau, Filt, Xem};
+    use luat::web::search::{dieu_dau, CachTim, Filt, NguonNhung, Xem};
     let root = fixture("nghia");
     let _ = fs::remove_file(root.join("data/van-ban/congbao-1.json"));
     let nguon = serde_json::json!({"ten": "Công báo", "url": "https://congbao.chinhphu.vn/van-ban/x.htm",
@@ -1469,6 +1469,9 @@ fn tim_theo_nghia() {
     let r = tim(&app, q, khong, Xem::VanBan);
     assert_eq!((r.total, r.gan_nghia), (1, 0));
     assert_eq!(r.nhom[0].dau.id, "kd");
+    // Chưa bật thì trang kết quả không có dòng nhãn cách tìm.
+    assert_eq!(r.cach, CachTim::Tu);
+    assert!(!html::results_ex(&app, q, khong, "", 0, &r, 20).contains("aitag"));
 
     // Hàm nhúng giả: câu nói về đuổi việc gần Điều 41 Bộ luật Lao động; câu có chữ "hỏng" thì lỗi.
     let kho = Kho::doc(&kho_dir).unwrap();
@@ -1485,7 +1488,13 @@ fn tim_theo_nghia() {
             } else {
                 v[3] = 1.0;
             }
-            Ok(v)
+            // Câu có chữ "sếp" coi như được nhúng ở dịch vụ dùng chung.
+            let nguon = if q.contains("sếp") {
+                NguonNhung::DichVu
+            } else {
+                NguonNhung::TaiCho
+            };
+            Ok((v, nguon))
         }),
     );
     // Dòng của văn bản không còn trong danh mục không tính.
@@ -1513,6 +1522,30 @@ fn tim_theo_nghia() {
         page.contains("1 văn bản, 1 điều khớp; thêm 1 văn bản gần nghĩa câu hỏi"),
         "{page}"
     );
+    // Dòng nhãn: AI, nhúng bằng mô hình trên máy chủ này; văn bản do AI đưa lên có nhãn riêng.
+    assert!(
+        matches!(
+            r.cach,
+            CachTim::Nghia {
+                nguon: NguonNhung::TaiCho,
+                nho: false,
+                ..
+            }
+        ),
+        "{:?}",
+        r.cach
+    );
+    assert!(
+        page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
+            && page.contains("mô hình chạy trên máy chủ này")
+            && page.contains("4</span> điều trong kho. Mô hình multilingual-e5-small."),
+        "{page}"
+    );
+    assert_eq!(page.matches(r#"class="stt stt-ai""#).count(), 1, "{page}");
+    // Tìm lại cùng câu: vectơ lấy từ bộ đệm.
+    let r2 = tim(&app, q, khong, Xem::VanBan);
+    assert!(matches!(r2.cach, CachTim::Nghia { nho: true, .. }));
+    assert!(html::results_ex(&app, q, khong, "", 0, &r2, 20).contains("từ lần tìm trước"));
     assert!(
         page.contains("gần nghĩa câu hỏi, không chứa đủ từ đã gõ"),
         "{page}"
@@ -1526,6 +1559,12 @@ fn tim_theo_nghia() {
     let rd = tim(&app, q, fd, Xem::VanBan);
     let pd = html::results_ex(&app, q, fd, "", 0, &rd, 20);
     assert!(pd.contains("Đang tìm đúng từ đã gõ"), "{pd}");
+    // Kiểu tìm không dùng AI: nhãn "Theo từ".
+    assert_eq!(rd.cach, CachTim::KhongAp);
+    assert!(
+        pd.contains(r#"<p class="aitag aitag-tu"><b>Theo từ</b>"#),
+        "{pd}"
+    );
     assert!(html::huong_dan(&app).contains("Hỏi bằng lời thường"));
     // Thẻ trích điều nói rõ điều được chọn theo nghĩa.
     let mut r = r;
@@ -1559,6 +1598,12 @@ fn tim_theo_nghia() {
         page.contains("Không văn bản nào chứa đủ các từ đã gõ"),
         "{page}"
     );
+    // Câu này được nhúng ở dịch vụ dùng chung.
+    assert!(
+        page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
+            && page.contains("ở dịch vụ AI dùng chung"),
+        "{page}"
+    );
     // Tìm đúng từ đã gõ, xem từng điều, sắp theo ngày, một từ: không dùng nghĩa.
     for (fl, xem, q) in [
         (
@@ -1581,4 +1626,39 @@ fn tim_theo_nghia() {
     // Mô hình lỗi: vẫn trả kết quả theo từ.
     let r = tim(&app, "đuổi việc hỏng", khong, Xem::VanBan);
     assert_eq!((r.total, r.gan_nghia), (0, 0));
+    assert_eq!(r.cach, CachTim::Lui);
+    let page = html::results_ex(&app, "đuổi việc hỏng", khong, "", 0, &r, 20);
+    assert!(
+        page.contains(r#"<p class="aitag aitag-lui"><b>Chỉ theo từ</b>"#)
+            && page.contains("Mô hình so nghĩa gặp lỗi"),
+        "{page}"
+    );
+
+    // Máy chủ được cấu hình gọi dịch vụ dùng chung: nhúng tại chỗ là đường dự phòng, lỗi thì nêu
+    // tên dịch vụ. Câu đã nhúng ở dịch vụ vẫn ghi "AI".
+    app.search.dat_dich_vu("ai.lan".to_string());
+    let r = tim(&app, q, khong, Xem::VanBan);
+    let page = html::results_ex(&app, q, khong, "", 0, &r, 20);
+    assert!(
+        page.contains(r#"<p class="aitag aitag-dp"><b>AI dự phòng</b>"#)
+            && page.contains("mô hình dự phòng trên máy chủ này từ lần tìm trước")
+            && page.contains(r#"(<span class="num">ai.lan</span>) không trả lời"#),
+        "{page}"
+    );
+    let r = tim(&app, q0, khong, Xem::VanBan);
+    let page = html::results_ex(&app, q0, khong, "", 0, &r, 20);
+    assert!(
+        page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
+            && page.contains(r#"dịch vụ AI dùng chung (<span class="num">ai.lan</span>)"#),
+        "{page}"
+    );
+    let r = tim(&app, "đuổi việc hỏng", khong, Xem::VanBan);
+    let page = html::results_ex(&app, "đuổi việc hỏng", khong, "", 0, &r, 20);
+    assert!(
+        page.contains(
+            r#"(<span class="num">ai.lan</span>) không trả lời, nên lượt này chỉ tìm theo từ"#
+        ),
+        "{page}"
+    );
+    assert!(html::huong_dan(&app).contains("AI dự phòng"));
 }

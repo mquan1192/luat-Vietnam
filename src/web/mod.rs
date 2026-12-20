@@ -209,11 +209,11 @@ fn nhung_co_duong_lui(
     let dang_nap = AtomicBool::new(false);
     Box::new(move |q| {
         let loi = match xa.nhung_cau_hoi(q) {
-            Ok(v) => return Ok(v),
+            Ok(v) => return Ok((v, search::NguonNhung::DichVu)),
             Err(e) => e,
         };
         if let Some(Some(mh)) = du_phong.get() {
-            return mh.nhung_cau_hoi(q);
+            return Ok((mh.nhung_cau_hoi(q)?, search::NguonNhung::TaiCho));
         }
         if let Some(dir) = &tai_cho {
             if !dang_nap.swap(true, Ordering::Relaxed) {
@@ -234,6 +234,17 @@ fn nhung_co_duong_lui(
         }
         Err(loi)
     })
+}
+
+/// Tên máy trong một địa chỉ http(s) (`http://ai.lan:8100/embed/v1` → `ai.lan`).
+fn ten_may(url: &str) -> String {
+    let s = url.split_once("://").map_or(url, |x| x.1);
+    let s = s.split(['/', '?', '#']).next().unwrap_or(s);
+    let s = s.rsplit_once('@').map_or(s, |x| x.1);
+    s.rsplit_once(':')
+        .filter(|x| x.1.chars().all(|c| c.is_ascii_digit()))
+        .map_or(s, |x| x.0)
+        .to_string()
 }
 
 impl App {
@@ -339,6 +350,8 @@ impl App {
                     ),
                     Ok(kho) => {
                         let tong = kho.len();
+                        // Tên dịch vụ để ghi nhãn trên trang kết quả: chỉ tên máy, không kèm đường dẫn.
+                        let ten_dich_vu = xa.as_ref().map(|x| ten_may(x.url()));
                         let nhung: Result<(search::NhungCauHoi, String)> = match xa {
                             Some(xa) => {
                                 let mo_ta = format!(
@@ -358,13 +371,18 @@ impl App {
                                 Ok((nhung_co_duong_lui(xa, tai_cho.then(|| dir.clone())), mo_ta))
                             }
                             None => crate::nghia::MoHinh::mo(dir, 1).map(|mh| {
-                                let f: search::NhungCauHoi = Box::new(move |q| mh.nhung_cau_hoi(q));
+                                let f: search::NhungCauHoi = Box::new(move |q| {
+                                    Ok((mh.nhung_cau_hoi(q)?, search::NguonNhung::TaiCho))
+                                });
                                 (f, "mô hình tại chỗ".to_string())
                             }),
                         };
                         match nhung {
                             Ok((f, mo_ta)) => {
                                 let n = search.bat_nghia(kho, f);
+                                if let Some(ten) = ten_dich_vu {
+                                    search.dat_dich_vu(ten);
+                                }
                                 eprintln!(
                                     "Tìm theo nghĩa: bật, {n} điều ({tong} trong kho), {mo_ta}, nạp {:.1}s.",
                                     t.elapsed().as_secs_f32()
@@ -1195,4 +1213,20 @@ pub fn router(app: Arc<App>) -> Router {
             header::X_FRAME_OPTIONS,
             HeaderValue::from_static("SAMEORIGIN"),
         ))
+}
+
+#[cfg(test)]
+mod kiem_ten_may {
+    #[test]
+    fn ten_may_bo_cong_va_duong_dan() {
+        for (url, ten) in [
+            ("http://ai.lan:8100/embed/v1", "ai.lan"),
+            ("https://ai.example/embed", "ai.example"),
+            ("http://127.0.0.1:8101/v1", "127.0.0.1"),
+            ("http://u:p@ai.lan/embed", "ai.lan"),
+            ("ai.lan", "ai.lan"),
+        ] {
+            assert_eq!(super::ten_may(url), ten, "{url}");
+        }
+    }
 }
