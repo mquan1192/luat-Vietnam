@@ -7,7 +7,7 @@
 #
 # Biến: LUAT_HOME (mặc định /opt/luat), LUAT_DATA (repo dữ liệu, mặc định $LUAT_HOME/repo),
 # LUAT_GITHUB (mquan1192/luat-Vietnam), LUAT_THE_GOI (du-lieu), LUAT_SERVICE (luat-web.service),
-# LUAT_MO_HINH ($LUAT_HOME/mo-hinh), LUAT_INDEX ($LUAT_HOME/index), LUAT_BIN ($LUAT_HOME/current/luat).
+# LUAT_MO_HINH ($LUAT_HOME/mo-hinh), LUAT_INDEX ($LUAT_HOME/index), LUAT_WEB_BIN ($LUAT_HOME/current/luat-web).
 set -euo pipefail
 REPO_SLUG="${LUAT_GITHUB:-mquan1192/luat-Vietnam}"
 HOME_DIR="${LUAT_HOME:-/opt/luat}"
@@ -68,13 +68,14 @@ fi
 # này không chặn việc cập nhật dữ liệu: web vẫn chạy, tìm theo từ như trước.
 MO_HINH="${LUAT_MO_HINH:-$HOME_DIR/mo-hinh}"
 INDEX="${LUAT_INDEX:-$HOME_DIR/index}"
-LUAT_BIN="${LUAT_BIN:-$HOME_DIR/current/luat}"
+# Dùng luat-web (--nhung) vì bản `luat` trong gói cài có thể dựng tĩnh, không nạp được ONNX Runtime.
+LUAT_WEB_BIN="${LUAT_WEB_BIN:-$HOME_DIR/current/luat-web}"
 KHO="$INDEX/nghia/kho.json"
-if [ -f "$MO_HINH/model_quantized.onnx" ] && [ -x "$LUAT_BIN" ] && [ -d "$INDEX" ] \
+if [ -f "$MO_HINH/model_quantized.onnx" ] && [ -x "$LUAT_WEB_BIN" ] && [ -d "$INDEX" ] \
   && { [ "$doi" = 1 ] || [ ! -f "$KHO" ]; }; then
   CHU_INDEX="$(stat -c %U "$INDEX")"
   truoc="$(stat -c %Y "$KHO" 2>/dev/null || echo 0)"
-  nhung=("$LUAT_BIN" --root "$DATA_REPO" nhung --mo-hinh "$MO_HINH" --index "$INDEX")
+  nhung=("$LUAT_WEB_BIN" --data "$DATA_REPO" --index "$INDEX" --mo-hinh "$MO_HINH" --nhung)
   if [ "$(id -un)" != "$CHU_INDEX" ]; then nhung=(runuser -u "$CHU_INDEX" -- "${nhung[@]}"); fi
   if nice -n 10 "${nhung[@]}"; then
     [ "$(stat -c %Y "$KHO" 2>/dev/null || echo 0)" = "$truoc" ] || doi=1

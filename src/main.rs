@@ -462,32 +462,7 @@ fn main() -> Result<()> {
             chi_goc,
             luong,
         } => {
-            let mo_hinh = mo_hinh.unwrap_or_else(|| store.root.join(luat::nghia::THU_MUC_MO_HINH));
-            if !luat::nghia::co_mo_hinh(&mo_hinh) {
-                bail!(
-                    "chưa có mô hình ở {} (cần {} và {}; chạy deploy/tai-mo-hinh.sh)",
-                    mo_hinh.display(),
-                    luat::nghia::FILE_MO_HINH,
-                    luat::nghia::FILE_TACH_TU
-                );
-            }
-            let kho = index
-                .unwrap_or_else(|| luat::web::search::default_index_dir(&store.root))
-                .join(luat::nghia::THU_MUC);
-            let t = std::time::Instant::now();
-            let tk = luat::nghia::dung(&store.root, &mo_hinh, &kho, chi_goc, luong)?;
-            eprintln!(
-                "Kho vectơ {}: {} điều (tính mới {}, giữ {}, lỗi {}) sau {:.0} giây.",
-                kho.display(),
-                tk.tong,
-                tk.moi,
-                tk.giu,
-                tk.loi,
-                t.elapsed().as_secs_f32()
-            );
-            if tk.loi > 0 && tk.moi == 0 {
-                bail!("không tính được vectơ nào");
-            }
+            luat::nghia::chay(&store.root, mo_hinh, index, chi_goc, luong)?;
         }
         Cmd::Thieu { top } => {
             let manifest = store.load_manifest()?;

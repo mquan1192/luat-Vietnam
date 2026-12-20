@@ -543,6 +543,44 @@ pub fn dung(
     Ok(tk)
 }
 
+/// Lệnh `luat nhung` và `luat-web --nhung`: dựng (hoặc cập nhật) kho vectơ rồi in kết quả.
+/// `mo_hinh` mặc định `<data>/mo-hinh`, `index` mặc định thư mục chỉ mục của luat-web.
+pub fn chay(
+    data_root: &Path,
+    mo_hinh: Option<PathBuf>,
+    index: Option<PathBuf>,
+    chi_goc: bool,
+    luong: usize,
+) -> Result<()> {
+    let mo_hinh = mo_hinh.unwrap_or_else(|| data_root.join(THU_MUC_MO_HINH));
+    if !co_mo_hinh(&mo_hinh) {
+        bail!(
+            "chưa có mô hình ở {} (cần {} và {}; chạy deploy/tai-mo-hinh.sh)",
+            mo_hinh.display(),
+            FILE_MO_HINH,
+            FILE_TACH_TU
+        );
+    }
+    let kho = index
+        .unwrap_or_else(|| crate::web::search::default_index_dir(data_root))
+        .join(THU_MUC);
+    let t = std::time::Instant::now();
+    let tk = dung(data_root, &mo_hinh, &kho, chi_goc, luong)?;
+    eprintln!(
+        "Kho vectơ {}: {} điều (tính mới {}, giữ {}, lỗi {}) sau {:.0} giây.",
+        kho.display(),
+        tk.tong,
+        tk.moi,
+        tk.giu,
+        tk.loi,
+        t.elapsed().as_secs_f32()
+    );
+    if tk.loi > 0 && tk.moi == 0 {
+        bail!("không tính được vectơ nào");
+    }
+    Ok(())
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

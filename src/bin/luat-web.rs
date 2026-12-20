@@ -46,6 +46,17 @@ struct Cli {
     /// Đặt 0 hoặc false để tắt tìm theo nghĩa dù có mô hình.
     #[arg(long, default_value = "1", env = "LUAT_NGHIA")]
     nghia: String,
+    /// Không chạy máy chủ: dựng hoặc cập nhật kho vectơ tìm theo nghĩa (<index>/nghia) rồi thoát,
+    /// như `luat nhung`. Có ở đây để máy chủ chỉ cần file chạy này (bản `luat` dựng tĩnh không
+    /// nạp được ONNX Runtime).
+    #[arg(long)]
+    nhung: bool,
+    /// Với --nhung: chỉ tính luật, pháp lệnh, nghị định, nghị quyết, văn bản hợp nhất.
+    #[arg(long, requires = "nhung")]
+    chi_goc: bool,
+    /// Với --nhung: số luồng tính (mỗi luồng giữ một bản mô hình, khoảng 0,5 GB RAM).
+    #[arg(long, default_value_t = 2, env = "LUAT_NHUNG_LUONG")]
+    luong: usize,
 }
 
 fn tat(v: &str) -> bool {
@@ -57,6 +68,15 @@ fn tat(v: &str) -> bool {
 
 fn main() -> Result<()> {
     let cli = Cli::parse();
+    if cli.nhung {
+        return luat::nghia::chay(
+            &cli.data,
+            cli.mo_hinh.clone(),
+            cli.index.clone(),
+            cli.chi_goc,
+            cli.luong,
+        );
+    }
     let index_dir = cli
         .index
         .clone()
