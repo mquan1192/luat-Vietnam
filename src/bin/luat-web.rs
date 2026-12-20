@@ -6,6 +6,16 @@ use luat::web::{router, search, App, Config};
 use std::path::PathBuf;
 use std::sync::Arc;
 
+/// Biến do sổ đăng ký trang của QHome đặt cho QLaw (repo qhome-network, `gen/sites.env`).
+const BIEN_QHOME_URL: &str = "QHOME_URL_QLAW";
+
+/// Địa chỉ công khai của trang: `LUAT_SITE_URL` nếu có, không thì địa chỉ trong sổ đăng ký trang.
+/// Nhờ vậy đổi tên miền chỉ cần sửa sổ đăng ký, không phải sửa unit của trang.
+fn dia_chi_trang(site_url: Option<String>, qhome: Option<String>) -> Option<String> {
+    let co = |s: &String| !s.trim().is_empty();
+    site_url.filter(co).or(qhome.filter(co))
+}
+
 #[derive(Parser)]
 #[command(
     name = "luat-web",
@@ -28,7 +38,8 @@ struct Cli {
     #[arg(long, env = "LUAT_GOC_BASE")]
     goc_base: Option<String>,
     /// Địa chỉ công khai của trang, gồm cả tiền tố, vd. https://example.com/luat
-    /// (canonical, Open Graph, sitemap.xml). Không đặt thì không có sitemap.
+    /// (canonical, Open Graph, sitemap.xml). Không đặt thì lấy QHOME_URL_QLAW (sổ đăng ký trang
+    /// của QHome, /etc/qhome/sites.env); cả hai đều trống thì không có sitemap.
     #[arg(long, env = "LUAT_SITE_URL")]
     site_url: Option<String>,
     /// Số luồng xử lý (mặc định 2: đủ cho máy nhà, RAM thấp).
@@ -86,7 +97,7 @@ fn main() -> Result<()> {
         index_dir,
         base: cli.base.clone(),
         goc_base: cli.goc_base.clone().filter(|s| !s.is_empty()),
-        site_url: cli.site_url.clone().filter(|s| !s.is_empty()),
+        site_url: dia_chi_trang(cli.site_url.clone(), std::env::var(BIEN_QHOME_URL).ok()),
         nhat_ky: !tat(&cli.nhat_ky),
         mo_hinh_dir: (!tat(&cli.nghia)).then(|| {
             cli.mo_hinh
@@ -113,4 +124,28 @@ fn main() -> Result<()> {
             .await?;
         Ok(())
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::dia_chi_trang;
+
+    #[test]
+    fn dia_chi_trang_uu_tien_bien_rieng() {
+        let s = |x: &str| Some(x.to_string());
+        assert_eq!(
+            dia_chi_trang(s("https://a.vn/luat"), s("https://qlaw.qhome.cloud/")),
+            s("https://a.vn/luat")
+        );
+        assert_eq!(
+            dia_chi_trang(None, s("https://qlaw.qhome.cloud/")),
+            s("https://qlaw.qhome.cloud/")
+        );
+        assert_eq!(
+            dia_chi_trang(s("  "), s("https://qlaw.qhome.cloud/")),
+            s("https://qlaw.qhome.cloud/")
+        );
+        assert_eq!(dia_chi_trang(s(""), s("")), None);
+        assert_eq!(dia_chi_trang(None, None), None);
+    }
 }

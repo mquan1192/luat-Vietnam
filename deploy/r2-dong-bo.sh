@@ -11,7 +11,7 @@
 # Gói free R2: 10 GB lưu trữ, 1 triệu Class A (ghi), 10 triệu Class B (đọc) mỗi tháng, không tính băng thông.
 # Phần luật hiện khoảng 2 GB: một lần đồng bộ đầy đủ dùng vài nghìn lượt ghi.
 set -euo pipefail
-REPO="${LUAT_REPO:-/opt/luat/repo}"
+REPO="${LUAT_REPO:-/var/lib/qlaw/repo}"
 REMOTE="${LUAT_R2_REMOTE:-r2:luat-goc}"
 cd "$REPO"
 # Giữ trong gói free (anh Quân chốt 13/12/2026): chỉ đẩy bản gốc của luật, bộ luật, hiến pháp,

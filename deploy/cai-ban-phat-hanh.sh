@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Cài file chạy đã build sẵn từ GitHub Releases lên máy nhà (không cần cài Rust).
+# Cài file chạy đã build sẵn từ GitHub Releases lên máy chủ (không cần cài Rust).
+# Máy mới: chạy deploy/cai-lan-dau.sh trước (tạo user, thư mục, repo dữ liệu, unit).
 #
 #   sudo deploy/cai-ban-phat-hanh.sh           # bản phát hành mới nhất
 #   sudo deploy/cai-ban-phat-hanh.sh v0.3.0    # một bản cụ thể
@@ -7,11 +8,14 @@
 #
 # Việc làm: tải gói, so SHA-256, giải nén vào $LUAT_HOME/releases/<tag>/, trỏ $LUAT_HOME/current
 # sang bản đó rồi khởi động lại luat-web. Các bản cũ được giữ để quay về.
+# Thư mục: LUAT_HOME (mặc định /opt/qlaw: releases/, current) và LUAT_VAR (mặc định /var/lib/qlaw:
+# repo/ dữ liệu, index/, mo-hinh/). Máy cài kiểu cũ: LUAT_HOME=/opt/luat LUAT_VAR=/opt/luat.
 # Yêu cầu: Linux x86_64, glibc >= 2.35 (Ubuntu 22.04, Debian 12 trở lên), curl, tar, sha256sum.
 set -euo pipefail
 
 REPO_SLUG="${LUAT_GITHUB:-mquan1192/luat-Vietnam}"
-HOME_DIR="${LUAT_HOME:-/opt/luat}"
+HOME_DIR="${LUAT_HOME:-/opt/qlaw}"
+VAR_DIR="${LUAT_VAR:-/var/lib/qlaw}"
 SERVICE="${LUAT_SERVICE:-luat-web.service}"
 ASSET="luat-x86_64-linux"
 
@@ -64,7 +68,7 @@ install -m 0644 "$TMP/$ASSET/VERSION" "$DEST/"
 
 # Dữ liệu (data/, kb/) không nằm trong gói mà ở repo $LUAT_DATA: kéo bản main mới nhất để web có
 # đủ văn bản của bản phát hành. Bỏ qua khi repo có thay đổi chưa commit; LUAT_KHONG_KEO_DU_LIEU=1 để tắt.
-DATA_REPO="${LUAT_DATA:-$HOME_DIR/repo}"
+DATA_REPO="${LUAT_DATA:-$VAR_DIR/repo}"
 if [ -z "${LUAT_KHONG_KEO_DU_LIEU:-}" ] && [ -d "$DATA_REPO/.git" ]; then
   # Chạy git bằng chủ của repo để file mới không thuộc root (dịch vụ cập nhật chạy bằng user đó).
   OWNER="$(stat -c %U "$DATA_REPO")"

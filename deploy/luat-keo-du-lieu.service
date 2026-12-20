@@ -6,6 +6,7 @@ After=network-online.target
 [Service]
 Type=oneshot
 # Chạy bằng root để khởi động lại luat-web; lệnh git chạy bằng chủ của repo dữ liệu.
-Environment=LUAT_HOME=/opt/luat
-ExecStart=/opt/luat/repo/deploy/luat-keo-du-lieu.sh
+Environment=LUAT_HOME=/opt/qlaw
+Environment=LUAT_VAR=/var/lib/qlaw
+ExecStart=/var/lib/qlaw/repo/deploy/luat-keo-du-lieu.sh
 Nice=10

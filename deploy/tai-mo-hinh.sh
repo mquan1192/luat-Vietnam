@@ -4,7 +4,7 @@
 #
 #   sudo deploy/tai-mo-hinh.sh
 #
-# Tải ba file vào $LUAT_MO_HINH (mặc định $LUAT_HOME/mo-hinh, tức /opt/luat/mo-hinh):
+# Tải ba file vào $LUAT_MO_HINH (mặc định $LUAT_VAR/mo-hinh, tức /var/lib/qlaw/mo-hinh):
 #   model_quantized.onnx  mô hình multilingual-e5-small, bản ONNX lượng tử hóa 8 bit (118 MB)
 #   tokenizer.json        bộ tách từ của mô hình (17 MB)
 #   libonnxruntime.so     ONNX Runtime 1.29.0 cho Linux x86_64 (28 MB), lấy từ gói wheel trên PyPI
@@ -16,8 +16,8 @@
 # Sau khi tải: `luat nhung` dựng kho vectơ (deploy/luat-keo-du-lieu.sh tự chạy bước này khi thấy
 # thư mục mô hình), rồi khởi động lại luat-web.
 set -euo pipefail
-HOME_DIR="${LUAT_HOME:-/opt/luat}"
-DICH="${LUAT_MO_HINH:-$HOME_DIR/mo-hinh}"
+VAR_DIR="${LUAT_VAR:-/var/lib/qlaw}"
+DICH="${LUAT_MO_HINH:-$VAR_DIR/mo-hinh}"
 HF="https://huggingface.co/Xenova/multilingual-e5-small/resolve/761b726dd34fb83930e26aab4e9ac3899aa1fa78"
 WHL="https://files.pythonhosted.org/packages/83/2c/d8eb945d2a372149df9705a8d5c8d7c6c46c987c5446dbcea9e1ea7f6556/onnxruntime-1.29.0-cp313-cp313-manylinux_2_28_x86_64.whl"
 WHL_SHA="e2128f31f449e922c62dbe5d8b6b7b079f0bcaf2d56a102fa203cb6e5bb5ab19"
@@ -82,8 +82,10 @@ fi
 
 chmod 644 "$DICH/model_quantized.onnx" "$DICH/tokenizer.json"
 chmod 755 "$DICH/libonnxruntime.so"
-# Thư mục thuộc cùng chủ với thư mục cài đặt, để dịch vụ (chạy bằng người dùng luat) đọc được.
-if [ "$(id -u)" = 0 ] && [ -d "$HOME_DIR" ]; then
-  chown -R --reference="$HOME_DIR" "$DICH" 2>/dev/null || true
+# Thư mục thuộc cùng chủ với thư mục chứa nó; quyền 644/755 ở trên để dịch vụ (người dùng luat)
+# đọc được mà không ghi được.
+if [ "$(id -u)" = 0 ]; then
+  chown -R --reference="$(dirname "$DICH")" "$DICH" 2>/dev/null || true
 fi
-echo "Xong: $DICH ($(du -sh "$DICH" | cut -f1)). Bước tiếp: luat nhung --mo-hinh $DICH (hoặc chạy deploy/luat-keo-du-lieu.sh)."
+chmod 755 "$DICH"
+echo "Xong: $DICH ($(du -sh "$DICH" | cut -f1)). Bước tiếp: chạy deploy/luat-keo-du-lieu.sh (tính kho vectơ bằng luat-web --nhung) rồi khởi động lại luat-web."

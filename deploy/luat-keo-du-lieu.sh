@@ -5,13 +5,15 @@
 #
 #   sudo deploy/luat-keo-du-lieu.sh
 #
-# Biến: LUAT_HOME (mặc định /opt/luat), LUAT_DATA (repo dữ liệu, mặc định $LUAT_HOME/repo),
-# LUAT_GITHUB (mquan1192/luat-Vietnam), LUAT_THE_GOI (du-lieu), LUAT_SERVICE (luat-web.service),
-# LUAT_MO_HINH ($LUAT_HOME/mo-hinh), LUAT_INDEX ($LUAT_HOME/index), LUAT_WEB_BIN ($LUAT_HOME/current/luat-web).
+# Biến: LUAT_HOME (mặc định /opt/qlaw), LUAT_VAR (/var/lib/qlaw), LUAT_DATA (repo dữ liệu,
+# $LUAT_VAR/repo), LUAT_GITHUB (mquan1192/luat-Vietnam), LUAT_THE_GOI (du-lieu), LUAT_SERVICE
+# (luat-web.service), LUAT_MO_HINH ($LUAT_VAR/mo-hinh), LUAT_INDEX ($LUAT_VAR/index), LUAT_WEB_BIN
+# ($LUAT_HOME/current/luat-web). Máy cài kiểu cũ: LUAT_HOME=/opt/luat LUAT_VAR=/opt/luat.
 set -euo pipefail
 REPO_SLUG="${LUAT_GITHUB:-mquan1192/luat-Vietnam}"
-HOME_DIR="${LUAT_HOME:-/opt/luat}"
-DATA_REPO="${LUAT_DATA:-$HOME_DIR/repo}"
+HOME_DIR="${LUAT_HOME:-/opt/qlaw}"
+VAR_DIR="${LUAT_VAR:-/var/lib/qlaw}"
+DATA_REPO="${LUAT_DATA:-$VAR_DIR/repo}"
 SERVICE="${LUAT_SERVICE:-luat-web.service}"
 BASE="https://github.com/$REPO_SLUG/releases/download/${LUAT_THE_GOI:-du-lieu}"
 GOI_ASSET="luat-du-lieu-goi"
@@ -66,8 +68,8 @@ fi
 # Tìm theo nghĩa: máy đã có mô hình (deploy/tai-mo-hinh.sh) thì tính vectơ cho các điều mới hoặc
 # đổi nội dung. Lần đầu tính cả kho, khoảng hai giờ với 2 luồng; các lần sau vài phút. Lỗi ở bước
 # này không chặn việc cập nhật dữ liệu: web vẫn chạy, tìm theo từ như trước.
-MO_HINH="${LUAT_MO_HINH:-$HOME_DIR/mo-hinh}"
-INDEX="${LUAT_INDEX:-$HOME_DIR/index}"
+MO_HINH="${LUAT_MO_HINH:-$VAR_DIR/mo-hinh}"
+INDEX="${LUAT_INDEX:-$VAR_DIR/index}"
 # Dùng luat-web (--nhung) vì bản `luat` trong gói cài có thể dựng tĩnh, không nạp được ONNX Runtime.
 LUAT_WEB_BIN="${LUAT_WEB_BIN:-$HOME_DIR/current/luat-web}"
 KHO="$INDEX/nghia/kho.json"

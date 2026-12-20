@@ -2,7 +2,7 @@
 # Cập nhật kho trên máy nhà: thu văn bản mới, dựng KB, commit và đẩy lên nhánh dữ liệu.
 # Yêu cầu: repo đã clone tại $LUAT_REPO, git có quyền push (deploy key / token của máy nhà).
 set -euo pipefail
-REPO="${LUAT_REPO:-/opt/luat/repo}"
+REPO="${LUAT_REPO:-/var/lib/qlaw/repo}"
 BRANCH="${LUAT_BRANCH:-du-lieu/cap-nhat}"
 cd "$REPO"
 # LUAT_KHONG_GIT=1: chỉ thu thập và dựng, không đổi nhánh, không commit (workflow cap-nhat của
@@ -12,7 +12,7 @@ if [ -z "${LUAT_KHONG_GIT:-}" ]; then
   git checkout -B "$BRANCH" origin/main
 fi
 # Ưu tiên file chạy build sẵn (deploy/cai-ban-phat-hanh.sh); không có thì build tại chỗ bằng cargo.
-LUAT_BIN="${LUAT_BIN:-/opt/luat/current/luat}"
+LUAT_BIN="${LUAT_BIN:-/opt/qlaw/current/luat}"
 if [ ! -x "$LUAT_BIN" ]; then
   cargo build --release --quiet --bin luat
   LUAT_BIN=./target/release/luat
