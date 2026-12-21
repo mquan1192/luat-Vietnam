@@ -1977,7 +1977,7 @@ fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Resul
 /// chỉ tìm theo từ. Máy chủ không bật tìm theo nghĩa thì không có dòng này.
 fn cach_tim_line(app: &App, r: &super::search::Results) -> String {
     use super::search::{CachTim, NguonNhung};
-    let dv = app.search.dich_vu().map(esc);
+    let dv = app.search.co_dich_vu();
     let so = fmt_num(app.search.so_dieu_nghia().unwrap_or(0));
     let ten_mh = crate::nghia::MO_HINH.trim_end_matches("-q8");
     let (lop, nhan, cau) = match r.cach {
@@ -1990,11 +1990,10 @@ fn cach_tim_line(app: &App, r: &super::search::Results) -> String {
         CachTim::Lui => (
             "lui",
             "Chỉ theo từ",
-            match &dv {
-                Some(d) => format!(
-                    r#"Dịch vụ AI dùng chung (<span class="num">{d}</span>) không trả lời, nên lượt này chỉ tìm theo từ đã gõ."#
-                ),
-                None => "Mô hình so nghĩa gặp lỗi, nên lượt này chỉ tìm theo từ đã gõ.".to_string(),
+            if dv {
+                "Dịch vụ AI dùng chung không trả lời, nên lượt này chỉ tìm theo từ đã gõ.".to_string()
+            } else {
+                "Mô hình so nghĩa gặp lỗi, nên lượt này chỉ tìm theo từ đã gõ.".to_string()
             },
         ),
         CachTim::Nghia { nguon, ms, nho } => {
@@ -2006,31 +2005,28 @@ fn cach_tim_line(app: &App, r: &super::search::Results) -> String {
             let sau = format!(
                 r#"rồi so nghĩa với <span class="num">{so}</span> điều trong kho. Mô hình {ten_mh}."#
             );
-            match (nguon, &dv) {
-                (NguonNhung::DichVu, d) => (
+            match (nguon, dv) {
+                (NguonNhung::DichVu, _) => (
                     "dv",
                     "AI",
                     format!(
-                        r#"Câu hỏi được đổi thành vectơ ở dịch vụ AI dùng chung{} <span class="num">{luc}</span>, {sau}"#,
-                        d.as_ref().map_or(String::new(), |d| format!(
-                            r#" (<span class="num">{d}</span>)"#
-                        ))
+                        r#"Câu hỏi được đổi thành vectơ ở dịch vụ AI dùng chung <span class="num">{luc}</span>, {sau}"#
                     ),
                 ),
-                (NguonNhung::TaiCho, Some(d)) => (
+                (NguonNhung::TaiCho, true) => (
                     "dp",
                     "AI dự phòng",
                     if nho {
                         format!(
-                            r#"Câu hỏi được đổi thành vectơ bằng mô hình dự phòng trên máy chủ này từ lần tìm trước, lúc dịch vụ AI dùng chung (<span class="num">{d}</span>) không trả lời, {sau}"#
+                            r#"Câu hỏi được đổi thành vectơ bằng mô hình dự phòng trên máy chủ này từ lần tìm trước, lúc dịch vụ AI dùng chung không trả lời, {sau}"#
                         )
                     } else {
                         format!(
-                            r#"Dịch vụ AI dùng chung (<span class="num">{d}</span>) không trả lời. Câu hỏi được đổi thành vectơ bằng mô hình dự phòng trên máy chủ này <span class="num">{luc}</span>, {sau}"#
+                            r#"Dịch vụ AI dùng chung không trả lời. Câu hỏi được đổi thành vectơ bằng mô hình dự phòng trên máy chủ này <span class="num">{luc}</span>, {sau}"#
                         )
                     },
                 ),
-                (NguonNhung::TaiCho, None) => (
+                (NguonNhung::TaiCho, false) => (
                     "dv",
                     "AI",
                     format!(

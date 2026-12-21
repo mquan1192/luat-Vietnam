@@ -1634,31 +1634,88 @@ fn tim_theo_nghia() {
         "{page}"
     );
 
-    // Máy chủ được cấu hình gọi dịch vụ dùng chung: nhúng tại chỗ là đường dự phòng, lỗi thì nêu
-    // tên dịch vụ. Câu đã nhúng ở dịch vụ vẫn ghi "AI".
-    app.search.dat_dich_vu("ai.lan".to_string());
+    // Máy chủ được cấu hình gọi dịch vụ dùng chung: nhúng tại chỗ là đường dự phòng. Câu đã nhúng
+    // ở dịch vụ vẫn ghi "AI". Trang không nêu tên máy của dịch vụ.
+    app.search.dat_co_dich_vu();
     let r = tim(&app, q, khong, Xem::VanBan);
     let page = html::results_ex(&app, q, khong, "", 0, &r, 20);
     assert!(
         page.contains(r#"<p class="aitag aitag-dp"><b>AI dự phòng</b>"#)
             && page.contains("mô hình dự phòng trên máy chủ này từ lần tìm trước")
-            && page.contains(r#"(<span class="num">ai.lan</span>) không trả lời"#),
+            && page.contains("lúc dịch vụ AI dùng chung không trả lời")
+            && page.contains("Mô hình multilingual-e5-small"),
         "{page}"
     );
     let r = tim(&app, q0, khong, Xem::VanBan);
     let page = html::results_ex(&app, q0, khong, "", 0, &r, 20);
     assert!(
         page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
-            && page.contains(r#"dịch vụ AI dùng chung (<span class="num">ai.lan</span>)"#),
+            && page.contains("ở dịch vụ AI dùng chung <span"),
         "{page}"
     );
     let r = tim(&app, "đuổi việc hỏng", khong, Xem::VanBan);
     let page = html::results_ex(&app, "đuổi việc hỏng", khong, "", 0, &r, 20);
     assert!(
-        page.contains(
-            r#"(<span class="num">ai.lan</span>) không trả lời, nên lượt này chỉ tìm theo từ"#
-        ),
+        page.contains("Dịch vụ AI dùng chung không trả lời, nên lượt này chỉ tìm theo từ"),
         "{page}"
     );
     assert!(html::huong_dan(&app).contains("AI dự phòng"));
+}
+
+/// Tên máy nội bộ của dịch vụ AI dùng chung (host trong QHOME_AI_EMBED_URL) không được lên trang
+/// người xem thấy. Dựng máy chủ qua `App::load` như `luat-web`, với một địa chỉ không tới được:
+/// dịch vụ không trả lời, trang ghi nhãn "Chỉ theo từ" mà không nêu tên máy.
+#[test]
+fn trang_tim_khong_in_ten_may_dich_vu_ai() {
+    use luat::nghia::{luong_tu, Kho, Muc, CHIEU, THU_MUC};
+    use luat::web::search::{CachTim, Filt, Xem};
+    // `.invalid` là tên miền dành riêng (RFC 6761): không bao giờ phân giải được.
+    let dia_chi = "http://qai-noi-bo.invalid:8100/embed/v1";
+    let host = url::Url::parse(dia_chi)
+        .unwrap()
+        .host_str()
+        .unwrap()
+        .to_string();
+    let root = fixture("an-ten-may");
+    let mut kho = Kho::default();
+    for (i, anchor) in ["dieu-1", "dieu-2"].into_iter().enumerate() {
+        kho.muc.push(Muc {
+            id: "congbao-1".into(),
+            anchor: anchor.into(),
+            bam: i as u64,
+        });
+        let mut v = vec![0f32; CHIEU];
+        v[i] = 1.0;
+        kho.vec.extend(luong_tu(&v));
+    }
+    kho.ghi(&root.join(".index").join(THU_MUC)).unwrap();
+    // Thư mục mô hình rỗng: không có mô hình tại chỗ, chỉ có dịch vụ.
+    let mo_hinh = root.join("mo-hinh");
+    fs::create_dir_all(&mo_hinh).unwrap();
+    let app = App::load(Config {
+        data_root: root.clone(),
+        index_dir: root.join(".index"),
+        base: "/luat".into(),
+        goc_base: None,
+        site_url: None,
+        nhat_ky: false,
+        mo_hinh_dir: Some(mo_hinh),
+        nhung_xa: luat::nghia_xa::CauHinh::tu(Some(dia_chi.into()), Some("t".into())),
+    })
+    .unwrap();
+    assert!(app.search.co_dich_vu());
+    let q = "thời hạn sử dụng đất";
+    let r = app
+        .search
+        .search_ex(q, Filt::default(), 0, 10, false, Xem::VanBan)
+        .unwrap();
+    assert_eq!(r.cach, CachTim::Lui);
+    let page = html::results_ex(&app, q, Filt::default(), "", 0, &r, 20);
+    assert!(
+        page.contains(r#"<p class="aitag aitag-lui"><b>Chỉ theo từ</b>"#)
+            && page.contains("Dịch vụ AI dùng chung không trả lời"),
+        "{page}"
+    );
+    assert!(!page.contains(&host), "trang kết quả lộ tên máy {host}");
+    assert!(!html::huong_dan(&app).contains(&host));
 }

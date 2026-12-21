@@ -240,8 +240,8 @@ struct Nghia {
     vb: Vec<u32>,
     dem: std::sync::Mutex<DemNhung>,
     da_bao_loi: std::sync::atomic::AtomicBool,
-    /// Tên dịch vụ embedding dùng chung nếu máy chủ được cấu hình gọi nó (để ghi nhãn).
-    dich_vu: Option<String>,
+    /// Máy chủ được cấu hình gọi dịch vụ embedding dùng chung (để ghi nhãn dự phòng).
+    co_dich_vu: bool,
 }
 
 impl Nghia {
@@ -838,20 +838,21 @@ impl Search {
             vb,
             dem: Default::default(),
             da_bao_loi: Default::default(),
-            dich_vu: None,
+            co_dich_vu: false,
         });
         n
     }
-    /// Ghi tên dịch vụ embedding dùng chung mà máy chủ gọi (gọi sau `bat_nghia`). Khi đã có tên,
-    /// câu hỏi nhúng tại chỗ được coi là đường dự phòng.
-    pub fn dat_dich_vu(&mut self, ten: String) {
+    /// Ghi rằng máy chủ gọi dịch vụ embedding dùng chung (gọi sau `bat_nghia`). Khi đó câu hỏi
+    /// nhúng tại chỗ được coi là đường dự phòng. Chỉ giữ cờ, không giữ địa chỉ: tên máy nội bộ
+    /// không được lên trang.
+    pub fn dat_co_dich_vu(&mut self) {
         if let Some(n) = self.nghia.as_mut() {
-            n.dich_vu = Some(ten);
+            n.co_dich_vu = true;
         }
     }
-    /// Tên dịch vụ embedding dùng chung, nếu máy chủ được cấu hình gọi nó.
-    pub fn dich_vu(&self) -> Option<&str> {
-        self.nghia.as_ref().and_then(|n| n.dich_vu.as_deref())
+    /// Máy chủ có được cấu hình gọi dịch vụ embedding dùng chung không.
+    pub fn co_dich_vu(&self) -> bool {
+        self.nghia.as_ref().is_some_and(|n| n.co_dich_vu)
     }
 
     /// Có tìm theo nghĩa không, và kho có bao nhiêu điều.
