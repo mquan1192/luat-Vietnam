@@ -178,6 +178,16 @@ pub struct Search {
 
 /// Số dòng gần nghĩa nhất lấy từ kho vectơ cho mỗi câu hỏi.
 const NGHIA_DONG: usize = 300;
+/// THỬ NGHIỆM Đợt 1: `LUAT_TN_DONG` đổi `NGHIA_DONG`.
+fn nghia_dong() -> usize {
+    static V: std::sync::OnceLock<usize> = std::sync::OnceLock::new();
+    *V.get_or_init(|| {
+        std::env::var("LUAT_TN_DONG")
+            .ok()
+            .and_then(|v| v.parse().ok())
+            .unwrap_or(NGHIA_DONG)
+    })
+}
 /// Chỉ trộn chừng này họ văn bản gần nghĩa nhất vào kết quả.
 const NGHIA_HO: usize = 20;
 /// Hằng số của phép trộn hạng (RRF): điểm = 1 / (K + hạng).
@@ -1205,7 +1215,14 @@ impl Search {
                 // Điều của văn bản đã hết hiệu lực hoặc ban hành lâu lùi xuống: độ giống nghĩa không
                 // biết văn bản nào đang áp dụng, và nghị định cũ viết gần giống nghị định thay thế nó
                 // (kho cũng chưa ghi nhận hết văn bản nào đã bị thay thế).
-                let gan_nhat = ng.kho.gan(&v, NGHIA_DONG);
+                let gan_nhat = ng.kho.gan(&v, nghia_dong());
+                if std::env::var_os("LUAT_TN_GO").is_some() {
+                    // THỬ NGHIỆM: in các dòng kho gần nhất ra stderr.
+                    for (dong, giong) in gan_nhat.iter().take(300) {
+                        let m = &ng.kho.muc[*dong];
+                        eprintln!("GO\t{q}\t{}\t{}\t{giong:.4}", m.id, m.anchor);
+                    }
+                }
                 // Điều kém điều gần nhất quá xa thì không coi là gần nghĩa (kho nhỏ, câu hỏi lạ).
                 let san = gan_nhat.first().map_or(0.0, |x| x.1) - NGHIA_KHOANG;
                 let mut gan: Vec<(f32, usize, usize)> = gan_nhat
@@ -1244,7 +1261,12 @@ impl Search {
                         }
                         ho_thay.push(h);
                     }
-                    nghia_vb.entry(vb).or_default().push((hang, dong));
+                    // Kho chia đoạn: một điều nhiều dòng, chỉ giữ dòng gần nhất.
+                    let ds = nghia_vb.entry(vb).or_default();
+                    let neo = &ng.kho.muc[dong].anchor;
+                    if !ds.iter().any(|&(_, d)| &ng.kho.muc[d].anchor == neo) {
+                        ds.push((hang, dong));
+                    }
                 }
                 for &vb in nghia_vb.keys() {
                     by_vb.entry(vb).or_insert(Acc {

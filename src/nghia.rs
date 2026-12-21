@@ -30,6 +30,44 @@ pub const REVISION: &str = "761b726dd34fb83930e26aab4e9ac3899aa1fa78";
 pub const POOLING: &str = "mean";
 /// Mô hình đọc tối đa chừng này token của mỗi đoạn (kể cả hai token đầu, cuối).
 pub const TOKEN_TOI_DA: usize = 192;
+/// Một điều chia tối đa chừng này đoạn khi chia theo khoản.
+pub const DOAN_TOI_DA: usize = 6;
+
+/// THỬ NGHIỆM Đợt 1 (21/12/2026): `LUAT_TN_TOKEN` đổi số token tối đa mỗi đoạn. Không đặt thì
+/// giữ `TOKEN_TOI_DA`.
+pub fn token_toi_da() -> usize {
+    static V: std::sync::OnceLock<usize> = std::sync::OnceLock::new();
+    *V.get_or_init(|| {
+        std::env::var("LUAT_TN_TOKEN")
+            .ok()
+            .and_then(|v| v.parse().ok())
+            .filter(|&v: &usize| v >= 16)
+            .unwrap_or(TOKEN_TOI_DA)
+    })
+}
+
+/// THỬ NGHIỆM Đợt 1: `LUAT_TN_TOI_DA` đổi `DOAN_TOI_DA` (0 = không giới hạn).
+pub fn doan_toi_da() -> usize {
+    static V: std::sync::OnceLock<usize> = std::sync::OnceLock::new();
+    *V.get_or_init(|| {
+        match std::env::var("LUAT_TN_TOI_DA").ok().and_then(|v| v.parse().ok()) {
+            Some(0) => usize::MAX,
+            Some(n) => n,
+            None => DOAN_TOI_DA,
+        }
+    })
+}
+
+/// THỬ NGHIỆM Đợt 1: `LUAT_TN_CHIA=<n>` chia điều dài thành đoạn tối đa n token theo khoản.
+pub fn chia_doan() -> Option<usize> {
+    static V: std::sync::OnceLock<Option<usize>> = std::sync::OnceLock::new();
+    *V.get_or_init(|| {
+        std::env::var("LUAT_TN_CHIA")
+            .ok()
+            .and_then(|v| v.parse().ok())
+            .filter(|&v: &usize| v >= 64)
+    })
+}
 pub const FILE_MO_HINH: &str = "model_quantized.onnx";
 pub const FILE_TACH_TU: &str = "tokenizer.json";
 pub const FILE_THU_VIEN: &str = "libonnxruntime.so";
@@ -85,6 +123,19 @@ fn cat(s: &str, n: usize) -> &str {
 /// Đoạn văn của từng điều đưa vào mô hình: tên văn bản, tên mục chứa điều, tên điều và phần đầu
 /// nội dung (mô hình chỉ đọc 192 token đầu). Trả (neo, đoạn văn).
 pub fn cac_doan(d: &VanBan, loai: &str, trich_yeu: &str) -> Vec<(String, String)> {
+    cac_doan_dem(d, loai, trich_yeu, None)
+}
+
+/// Như `cac_doan`; có `dem` (đếm token một đoạn) và `LUAT_TN_CHIA` thì điều dài chia thành nhiều
+/// đoạn theo dòng (khoản), mỗi đoạn mang lại tên văn bản, mục, điều. Một điều có thể có nhiều đoạn
+/// cùng neo.
+pub fn cac_doan_dem(
+    d: &VanBan,
+    loai: &str,
+    trich_yeu: &str,
+    dem: Option<&dyn Fn(&str) -> usize>,
+) -> Vec<(String, String)> {
+    let cat_ky_tu = if token_toi_da() > TOKEN_TOI_DA { 6000 } else { 1400 };
     let ten = trich_yeu.trim();
     let dau = if ten.to_lowercase().starts_with(&loai.to_lowercase()) {
         ten.to_string()
@@ -114,10 +165,35 @@ pub fn cac_doan(d: &VanBan, loai: &str, trich_yeu: &str) -> Vec<(String, String)
             format!("{muc}. ")
         };
         let doan = format!("{dau}. {ngu_canh}Điều {}. {ten_dieu}. {than}", n.so);
-        out.push((
-            crate::web::search::anchor_of(&n.so),
-            cat(&doan, 1400).to_string(),
-        ));
+        let anchor = crate::web::search::anchor_of(&n.so);
+        if let (Some(dem), Some(ngan)) = (dem, chia_doan()) {
+            if dem(&doan) > ngan {
+                let dau_dieu = format!("{dau}. {ngu_canh}Điều {}. {ten_dieu}.", n.so);
+                let mut cac: Vec<String> = Vec::new();
+                let mut cur = String::new();
+                for dong in &n.noi_dung {
+                    let dong = dong.trim();
+                    if dong.is_empty() {
+                        continue;
+                    }
+                    let thu = format!("{dau_dieu} {cur} {dong}");
+                    if !cur.is_empty() && cac.len() + 1 < doan_toi_da() && dem(&thu) > ngan {
+                        cac.push(format!("{dau_dieu} {}", cur.trim()));
+                        cur.clear();
+                    }
+                    cur.push(' ');
+                    cur.push_str(dong);
+                }
+                if !cur.trim().is_empty() {
+                    cac.push(format!("{dau_dieu} {}", cur.trim()));
+                }
+                for c in cac {
+                    out.push((anchor.clone(), cat(&c, cat_ky_tu).to_string()));
+                }
+                continue;
+            }
+        }
+        out.push((anchor, cat(&doan, cat_ky_tu).to_string()));
     }
     out
 }
@@ -305,8 +381,8 @@ mod chay {
                 bail!("bộ tách từ không trả kết quả");
             };
             let mut ids: Vec<i64> = ma.ids().iter().map(|&x| x as i64).collect();
-            if ids.len() > TOKEN_TOI_DA {
-                ids.truncate(TOKEN_TOI_DA - 1);
+            if ids.len() > token_toi_da() {
+                ids.truncate(token_toi_da() - 1);
                 ids.push(KET);
             }
             let n = ids.len();
@@ -352,6 +428,19 @@ mod chay {
         pub fn nhung_doan(&self, doan: &str) -> Result<Vec<f32>> {
             self.nhung(&format!("passage: {doan}"))
         }
+
+        /// Số token mô hình thấy ở một đoạn (kể cả "passage: " và hai token đầu, cuối).
+        pub fn dem_token_doan(&self, doan: &str) -> usize {
+            self.tach
+                .encode(
+                    format!("passage: {doan}").as_str(),
+                    &tokenizers::EncodeOptions::default(),
+                )
+                .wait()
+                .ok()
+                .and_then(|m| m.first().map(|x| x.ids().len()))
+                .unwrap_or(usize::MAX)
+        }
     }
 }
 
@@ -373,6 +462,10 @@ mod chay {
 
         pub fn nhung_doan(&self, _doan: &str) -> Result<Vec<f32>> {
             bail!("không có mô hình")
+        }
+
+        pub fn dem_token_doan(&self, _doan: &str) -> usize {
+            usize::MAX
         }
     }
 }
@@ -408,6 +501,16 @@ struct DongDanhMuc {
 
 /// Mọi điều cần có vectơ: (mục, đoạn văn). `chi_goc` = chỉ các loại trong `LOAI_GOC`.
 pub fn liet_ke(data_root: &Path, chi_goc: bool) -> Result<Vec<(Muc, String)>> {
+    liet_ke_dem(data_root, chi_goc, None)
+}
+
+/// Như `liet_ke`, với bộ đếm token (cần cho thử nghiệm `LUAT_TN_*`). Đoạn dài quá `TOKEN_TOI_DA`
+/// mà số token tối đa đã đổi thì băm kèm số đó, để không dùng nhầm vectơ đã cắt ở 192 token.
+pub fn liet_ke_dem(
+    data_root: &Path,
+    chi_goc: bool,
+    dem: Option<&dyn Fn(&str) -> usize>,
+) -> Result<Vec<(Muc, String)>> {
     let mut ds: Vec<DongDanhMuc> = Vec::new();
     let chinh = data_root.join("data/catalog.json");
     let dm: DanhMuc = serde_json::from_slice(
@@ -428,12 +531,18 @@ pub fn liet_ke(data_root: &Path, chi_goc: bool) -> Result<Vec<(Muc, String)>> {
             continue;
         }
         let d = crate::web::search::load_doc(data_root, &c.id)?;
-        for (anchor, doan) in cac_doan(&d, &c.loai, &c.trich_yeu) {
+        for (anchor, doan) in cac_doan_dem(&d, &c.loai, &c.trich_yeu, dem) {
+            let lim = token_toi_da();
+            let bam = if lim != TOKEN_TOI_DA && dem.is_none_or(|f| f(&doan) > TOKEN_TOI_DA) {
+                fnv(&format!("t{lim}|{doan}"))
+            } else {
+                fnv(&doan)
+            };
             out.push((
                 Muc {
                     id: c.id.clone(),
                     anchor,
-                    bam: fnv(&doan),
+                    bam,
                 },
                 doan,
             ));
@@ -451,7 +560,14 @@ pub fn dung(
     chi_goc: bool,
     luong: usize,
 ) -> Result<ThongKe> {
-    let can = liet_ke(data_root, chi_goc)?;
+    let thu_nghiem = token_toi_da() != TOKEN_TOI_DA || chia_doan().is_some();
+    let can = if thu_nghiem {
+        let mh = MoHinh::mo(mo_hinh_dir, 1)?;
+        let dem = |s: &str| mh.dem_token_doan(s);
+        liet_ke_dem(data_root, chi_goc, Some(&dem))?
+    } else {
+        liet_ke(data_root, chi_goc)?
+    };
     let cu = Kho::doc(kho_dir)?;
     let cu_theo_bam: HashMap<u64, usize> =
         cu.muc.iter().enumerate().map(|(i, m)| (m.bam, i)).collect();
