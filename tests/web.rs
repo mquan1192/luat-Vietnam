@@ -1537,15 +1537,20 @@ fn tim_theo_nghia() {
     );
     assert!(
         page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
-            && page.contains("mô hình chạy trên máy chủ này")
-            && page.contains("4</span> điều trong kho. Mô hình multilingual-e5-small."),
+            && page.contains(
+                "Sử dụng mô hình multilingual-e5-small trên máy chủ này để hiểu câu hỏi trong "
+            )
+            && page.contains(
+                " ms</span>. So nghĩa với <span class=\"num\">4</span> điều trong bộ dữ liệu."
+            ),
         "{page}"
     );
     assert_eq!(page.matches(r#"class="stt stt-ai""#).count(), 1, "{page}");
     // Tìm lại cùng câu: vectơ lấy từ bộ đệm.
     let r2 = tim(&app, q, khong, Xem::VanBan);
     assert!(matches!(r2.cach, CachTim::Nghia { nho: true, .. }));
-    assert!(html::results_ex(&app, q, khong, "", 0, &r2, 20).contains("từ lần tìm trước"));
+    assert!(html::results_ex(&app, q, khong, "", 0, &r2, 20)
+        .contains("để hiểu câu hỏi (dùng lại lần tìm trước). So nghĩa"));
     assert!(
         page.contains("gần nghĩa câu hỏi, không chứa đủ từ đã gõ"),
         "{page}"
@@ -1601,7 +1606,7 @@ fn tim_theo_nghia() {
     // Câu này được nhúng ở dịch vụ dùng chung.
     assert!(
         page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
-            && page.contains("ở dịch vụ AI dùng chung"),
+            && page.contains("<span>Sử dụng mô hình multilingual-e5-small để hiểu câu hỏi trong "),
         "{page}"
     );
     // Tìm đúng từ đã gõ, xem từng điều, sắp theo ngày, một từ: không dùng nghĩa.
@@ -1641,16 +1646,16 @@ fn tim_theo_nghia() {
     let page = html::results_ex(&app, q, khong, "", 0, &r, 20);
     assert!(
         page.contains(r#"<p class="aitag aitag-dp"><b>AI dự phòng</b>"#)
-            && page.contains("mô hình dự phòng trên máy chủ này từ lần tìm trước")
-            && page.contains("lúc dịch vụ AI dùng chung không trả lời")
-            && page.contains("Mô hình multilingual-e5-small"),
+            && page.contains(
+                "Dịch vụ AI dùng chung không trả lời. Sử dụng mô hình multilingual-e5-small dự phòng trên máy chủ này để hiểu câu hỏi (dùng lại lần tìm trước). So nghĩa"
+            ),
         "{page}"
     );
     let r = tim(&app, q0, khong, Xem::VanBan);
     let page = html::results_ex(&app, q0, khong, "", 0, &r, 20);
     assert!(
         page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
-            && page.contains("ở dịch vụ AI dùng chung <span"),
+            && page.contains("<span>Sử dụng mô hình multilingual-e5-small để hiểu câu hỏi (dùng lại lần tìm trước)"),
         "{page}"
     );
     let r = tim(&app, "đuổi việc hỏng", khong, Xem::VanBan);
