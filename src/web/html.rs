@@ -1926,6 +1926,9 @@ fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Resul
         );
     }
     let mut cau: Vec<String> = Vec::new();
+    if let Some(t) = &r.them_dau {
+        cau.push(format!("Đã thêm dấu: <b>{}</b>.", esc(t)));
+    }
     if !r.mo_rong.is_empty() {
         let ds: Vec<String> = r
             .mo_rong

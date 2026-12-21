@@ -4,6 +4,7 @@ pub mod co_quan;
 pub mod html;
 pub mod nhat_ky;
 pub mod search;
+pub mod them_dau;
 pub mod tu_dien;
 
 use crate::store::Manifest;

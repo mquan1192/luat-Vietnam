@@ -174,6 +174,9 @@ pub struct Search {
     cq: Vec<Vec<&'static str>>,
     /// Tìm theo nghĩa (kho vectơ + mô hình); không có thì chỉ tìm theo từ.
     nghia: Option<Nghia>,
+    /// Bảng thêm dấu cho câu gõ không dấu. Chưa có file thì dựng ở luồng nền (khoảng 2 phút);
+    /// trong lúc đó, hoặc khi dựng lỗi, câu không dấu tìm như cũ.
+    them_dau: std::sync::Arc<std::sync::OnceLock<super::them_dau::ThemDau>>,
 }
 
 /// Số dòng gần nghĩa nhất lấy từ kho vectơ cho mỗi câu hỏi.
@@ -416,6 +419,8 @@ pub struct Results {
     pub mo_rong: Vec<super::tu_dien::MoRong>,
     /// Cụm hỏi, từ đệm đã bỏ khi tìm ("cách", "bao nhiêu"), đúng như gõ.
     pub da_bo: Vec<String>,
+    /// Câu đã thêm dấu (khi câu gõ toàn không dấu), để trang cho biết máy đã hiểu thế nào.
+    pub them_dau: Option<String>,
     /// true = ít văn bản khớp đủ mọi từ, kết quả gồm cả mục thiếu một từ của câu hỏi.
     pub noi: bool,
     /// true = câu tìm là một câu hỏi (có cụm hỏi đã bỏ hoặc từ chỉ ý hỏi như "điều kiện", "mức").
@@ -814,6 +819,32 @@ impl Search {
             .iter()
             .map(|m| super::co_quan::chuan(&m.co_quan))
             .collect();
+        let them_dau = std::sync::Arc::new(std::sync::OnceLock::new());
+        match super::them_dau::ThemDau::doc(&index_dir.join(super::them_dau::FILE)) {
+            Ok(b) => {
+                let _ = them_dau.set(b);
+            }
+            Err(_) => {
+                let (dich, data_root, index_dir) = (
+                    them_dau.clone(),
+                    data_root.to_path_buf(),
+                    index_dir.to_path_buf(),
+                );
+                let ids: Vec<String> = meta.iter().map(|m| m.id.clone()).collect();
+                std::thread::spawn(move || {
+                    match super::them_dau::ThemDau::mo_hoac_dung(&index_dir, ids.len(), |i| {
+                        load_doc(&data_root, &ids[i]).map(|d| super::them_dau::van_cua(&d))
+                    }) {
+                        Ok(b) => {
+                            let _ = dich.set(b);
+                        }
+                        Err(e) => {
+                            eprintln!("Không dựng được bảng thêm dấu, tìm không dấu như cũ: {e:#}")
+                        }
+                    }
+                });
+            }
+        }
         Ok(Search {
             index,
             reader,
@@ -824,6 +855,7 @@ impl Search {
             goc,
             cq,
             nghia: None,
+            them_dau,
         })
     }
 
@@ -1022,6 +1054,14 @@ impl Search {
     ) -> Result<Results> {
         let f = self.f;
         let q: String = super::tu_dien::la_tinh(&q.nfc().collect::<String>()).into_owned();
+        // Câu gõ toàn không dấu: thêm dấu theo thống kê của kho rồi tìm như câu có dấu (trường
+        // không dấu vẫn khớp nên thêm sai một âm tiết không làm mất kết quả đúng).
+        let them_dau = if fl.dung {
+            None
+        } else {
+            self.them_dau.get().and_then(|t| t.them(&q))
+        };
+        let q = them_dau.clone().unwrap_or(q);
         let mut qp = QueryParser::for_index(
             &self.index,
             if fl.td {
@@ -1460,6 +1500,7 @@ impl Search {
                 cq: cq_v,
                 mo_rong,
                 da_bo,
+                them_dau: them_dau.clone(),
                 noi,
                 hoi,
                 dieu_dau: None,
@@ -1660,6 +1701,7 @@ impl Search {
             cq: cq_v,
             mo_rong,
             da_bo,
+            them_dau: them_dau.clone(),
             noi,
             hoi,
             dieu_dau: None,

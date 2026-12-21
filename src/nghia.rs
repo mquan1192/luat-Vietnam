@@ -50,7 +50,10 @@ pub fn token_toi_da() -> usize {
 pub fn doan_toi_da() -> usize {
     static V: std::sync::OnceLock<usize> = std::sync::OnceLock::new();
     *V.get_or_init(|| {
-        match std::env::var("LUAT_TN_TOI_DA").ok().and_then(|v| v.parse().ok()) {
+        match std::env::var("LUAT_TN_TOI_DA")
+            .ok()
+            .and_then(|v| v.parse().ok())
+        {
             Some(0) => usize::MAX,
             Some(n) => n,
             None => DOAN_TOI_DA,
@@ -135,7 +138,11 @@ pub fn cac_doan_dem(
     trich_yeu: &str,
     dem: Option<&dyn Fn(&str) -> usize>,
 ) -> Vec<(String, String)> {
-    let cat_ky_tu = if token_toi_da() > TOKEN_TOI_DA { 6000 } else { 1400 };
+    let cat_ky_tu = if token_toi_da() > TOKEN_TOI_DA {
+        6000
+    } else {
+        1400
+    };
     let ten = trich_yeu.trim();
     let dau = if ten.to_lowercase().starts_with(&loai.to_lowercase()) {
         ten.to_string()
