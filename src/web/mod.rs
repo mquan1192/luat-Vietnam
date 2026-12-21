@@ -236,17 +236,6 @@ fn nhung_co_duong_lui(
     })
 }
 
-/// Tên máy trong một địa chỉ http(s) (`http://ai.lan:8100/embed/v1` → `ai.lan`).
-fn ten_may(url: &str) -> String {
-    let s = url.split_once("://").map_or(url, |x| x.1);
-    let s = s.split(['/', '?', '#']).next().unwrap_or(s);
-    let s = s.rsplit_once('@').map_or(s, |x| x.1);
-    s.rsplit_once(':')
-        .filter(|x| x.1.chars().all(|c| c.is_ascii_digit()))
-        .map_or(s, |x| x.0)
-        .to_string()
-}
-
 impl App {
     pub fn load(cfg: Config) -> Result<Self> {
         let cat_path = cfg.data_root.join("data/catalog.json");
@@ -350,8 +339,8 @@ impl App {
                     ),
                     Ok(kho) => {
                         let tong = kho.len();
-                        // Tên dịch vụ để ghi nhãn trên trang kết quả: chỉ tên máy, không kèm đường dẫn.
-                        let ten_dich_vu = xa.as_ref().map(|x| ten_may(x.url()));
+                        // Trang kết quả chỉ cần biết có dịch vụ hay không; địa chỉ chỉ ghi vào nhật ký.
+                        let co_dich_vu = xa.is_some();
                         let nhung: Result<(search::NhungCauHoi, String)> = match xa {
                             Some(xa) => {
                                 let mo_ta = format!(
@@ -380,8 +369,8 @@ impl App {
                         match nhung {
                             Ok((f, mo_ta)) => {
                                 let n = search.bat_nghia(kho, f);
-                                if let Some(ten) = ten_dich_vu {
-                                    search.dat_dich_vu(ten);
+                                if co_dich_vu {
+                                    search.dat_co_dich_vu();
                                 }
                                 eprintln!(
                                     "Tìm theo nghĩa: bật, {n} điều ({tong} trong kho), {mo_ta}, nạp {:.1}s.",
@@ -1213,20 +1202,4 @@ pub fn router(app: Arc<App>) -> Router {
             header::X_FRAME_OPTIONS,
             HeaderValue::from_static("SAMEORIGIN"),
         ))
-}
-
-#[cfg(test)]
-mod kiem_ten_may {
-    #[test]
-    fn ten_may_bo_cong_va_duong_dan() {
-        for (url, ten) in [
-            ("http://ai.lan:8100/embed/v1", "ai.lan"),
-            ("https://ai.example/embed", "ai.example"),
-            ("http://127.0.0.1:8101/v1", "127.0.0.1"),
-            ("http://u:p@ai.lan/embed", "ai.lan"),
-            ("ai.lan", "ai.lan"),
-        ] {
-            assert_eq!(super::ten_may(url), ten, "{url}");
-        }
-    }
 }
