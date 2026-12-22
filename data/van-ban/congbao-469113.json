@@ -1054,5 +1054,13 @@
         "| VĂN PHÒNG QUỐC HỘI Số: 28/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 13 tháng 3 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "02/2011/QH13",
+      "id": "congbao-1007"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

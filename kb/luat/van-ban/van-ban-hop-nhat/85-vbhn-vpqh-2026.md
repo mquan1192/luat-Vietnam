@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-27
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-85-vbhn-vpqh-469260.htm
 fetched_at: 2026-12-13T05:39:39.200127723+00:00
 linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 85/VBHN-VPQH: hợp nhất Luật Phòng, chống thiên tai
@@ -21,7 +22,13 @@ linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Phòng, chống thiên tai |
 | Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 33/2013/QH13
 
 ## Nguồn
 

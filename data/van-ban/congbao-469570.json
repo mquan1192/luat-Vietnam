@@ -2913,5 +2913,13 @@
         "| VĂN PHÒNG QUỐC HỘI Số: 105/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 19 tháng 5 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "59/2024/QH15",
+      "id": "congbao-43598"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

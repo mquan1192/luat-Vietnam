@@ -807,5 +807,13 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Hình sự, an ninh, quốc phòng"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "98/2015/QH13",
+      "id": "congbao-18432"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

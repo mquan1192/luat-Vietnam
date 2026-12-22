@@ -490,5 +490,13 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "80/2025/UBTVQH15",
+      "id": "vbpl-183989"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

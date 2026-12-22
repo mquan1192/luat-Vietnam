@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-08-05
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-124-2026-vbhn-nqtv-vpqh-470320.htm
 fetched_at: 2026-12-16T06:28:04.663772453+00:00
 linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 124/2026/VBHN-NQTV-VPQH: Hợp nhất Nghị quyết Ban hành Quy chế làm việc của Ủy ban Thường vụ Quốc hội
@@ -21,7 +22,13 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Nghị quyết Ban hành Quy chế làm việc của Ủy ban Thường vụ Quốc hội |
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 29/2022/UBTVQH15
 
 ## Nguồn
 

@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-13
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-37-vbhn-vpqh-469122.htm
 fetched_at: 2026-12-13T05:41:21.215850254+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 37/VBHN-VPQH: hợp nhất Luật Thống kê
@@ -20,7 +21,13 @@ fetched_at: 2026-12-13T05:41:21.215850254+00:00
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Thống kê |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 89/2015/QH13
 
 ## Nguồn
 

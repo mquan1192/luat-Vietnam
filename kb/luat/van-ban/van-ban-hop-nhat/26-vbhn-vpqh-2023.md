@@ -8,7 +8,7 @@ ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-26-vbhn-vpqh-40490.htm
 fetched_at: 2026-12-13T05:53:35.054389362+00:00
 linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
-tinh_trang: con_hieu_luc
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 26/VBHN-VPQH: hợp nhất Luật Tổ chức Chính phủ.
@@ -23,7 +23,13 @@ tinh_trang: con_hieu_luc
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Tổ chức Chính phủ. |
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
-| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 76/2015/QH13
 
 ## Nguồn
 

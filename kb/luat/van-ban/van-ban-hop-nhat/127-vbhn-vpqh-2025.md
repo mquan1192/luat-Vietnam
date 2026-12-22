@@ -25,6 +25,12 @@ tinh_trang: con_hieu_luc
 | Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 136/2024/QH15
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-127-vbhn-vpqh-46091.htm> (tải lúc 13/12/2026 12:44 (giờ VN))

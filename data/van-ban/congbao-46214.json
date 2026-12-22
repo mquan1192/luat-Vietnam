@@ -3636,5 +3636,12 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "50/2005/QH11",
+      "id": "vanban-30015"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

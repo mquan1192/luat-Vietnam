@@ -919,5 +919,12 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "05/2007/QH12",
+      "id": "vanban-51259"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

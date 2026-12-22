@@ -968,5 +968,12 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "27/2001/QH10",
+      "id": "vanban-80179"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

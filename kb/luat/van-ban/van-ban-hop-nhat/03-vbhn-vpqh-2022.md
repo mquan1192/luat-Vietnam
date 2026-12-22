@@ -8,7 +8,7 @@ ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-38334.htm
 fetched_at: 2026-12-13T05:56:33.491929915+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
-tinh_trang: con_hieu_luc
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 03/VBHN-VPQH: hợp nhất Luật Đầu tư.
@@ -23,7 +23,13 @@ tinh_trang: con_hieu_luc
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Đầu tư. |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
-| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 61/2020/QH14
 
 ## Nguồn
 

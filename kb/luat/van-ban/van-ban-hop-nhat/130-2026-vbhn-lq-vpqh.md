@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-09-17
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-130-2026-vbhn-lq-vpqh-470533.htm
 fetched_at: 2026-12-16T06:21:52.684002446+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 130/2026/VBHN-LQ-VPQH: Hợp nhất Luật Biên phòng Việt Nam
@@ -20,7 +21,13 @@ fetched_at: 2026-12-16T06:21:52.684002446+00:00
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Biên phòng Việt Nam |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 66/2020/QH14
 
 ## Nguồn
 

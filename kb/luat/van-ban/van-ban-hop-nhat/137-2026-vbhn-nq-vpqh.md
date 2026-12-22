@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-09-21
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-137-2026-vbhn-nq-vpqh-470540.htm
 fetched_at: 2026-12-16T06:20:48.005896472+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 137/2026/VBHN-NQ-VPQH: Hợp nhất Nghị quyết về thí điểm một số cơ chế, chính sách đặc thù phát triển Thành phố Hồ Chí Minh
@@ -20,7 +21,13 @@ fetched_at: 2026-12-16T06:20:48.005896472+00:00
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Nghị quyết về thí điểm một số cơ chế, chính sách đặc thù phát triển Thành phố Hồ Chí Minh |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 98/2023/QH15
 
 ## Nguồn
 

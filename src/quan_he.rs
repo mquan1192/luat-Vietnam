@@ -533,8 +533,40 @@ fn re_tu_het() -> &'static regex::Regex {
     })
 }
 
-/// Một quan hệ đọc từ điều hiệu lực: (loại, số hiệu, năm ban hành ghi ngay sau số hiệu nếu có).
-type HieuLuc = (&'static str, String, Option<i32>);
+/// Một quan hệ đọc từ điều hiệu lực.
+struct HieuLuc {
+    loai: &'static str,
+    so: String,
+    /// Năm ban hành ghi ngay sau số hiệu, nếu có.
+    nam: Option<i32>,
+    /// Câu gọi văn bản là nghị quyết (Some(true)) hay luật (Some(false)), nếu rõ.
+    la_nq: Option<bool>,
+    /// Ngày hết hiệu lực câu ghi riêng cho văn bản này, có thể sau ngày văn bản thay thế có hiệu lực.
+    tu: Option<NaiveDate>,
+}
+
+/// "... số A ... hết hiệu lực thi hành kể từ ngày 01 tháng 4 năm 2027": ngày ghi trong cùng vế câu.
+fn ngay_het(sau: &str) -> Option<NaiveDate> {
+    static R: OnceLock<regex::Regex> = OnceLock::new();
+    let r = R.get_or_init(|| {
+        regex::Regex::new(
+            r"^[^;]*?hết hiệu lực(?: thi hành)?(?: kể)? từ ngày (\d{1,2})(?: tháng |[/-])(\d{1,2})(?: năm |[/-])(\d{4})",
+        )
+        .unwrap()
+    });
+    let sau = sau.to_lowercase();
+    let c = r.captures(&sau)?;
+    NaiveDate::from_ymd_opt(c[3].parse().ok()?, c[2].parse().ok()?, c[1].parse().ok()?)
+}
+
+/// Văn bản nhắc sau cùng trong `s` (chữ thường) là nghị quyết (Some(true)) hay luật (Some(false)).
+fn la_nghi_quyet(s: &str) -> Option<bool> {
+    match bac_nhac(s) {
+        Some(0) => Some(false),
+        Some(1) => Some(true),
+        _ => None,
+    }
+}
 
 /// Số hiệu có năm ở giữa ("43/2014/NĐ-CP") thì đủ để xác định văn bản.
 fn re_co_nam() -> &'static regex::Regex {
@@ -770,8 +802,15 @@ fn doc_hieu_luc(dong: &[String]) -> (Vec<HieuLuc>, Option<NaiveDate>) {
                 "thay_the"
             };
             let so = m.as_str().to_string();
-            if !out.iter().any(|x| x.1 == so) {
-                out.push((loai, so, nam_sau(&line[m.end()..])));
+            if !out.iter().any(|x| x.so == so) {
+                let sau = &line[m.end()..];
+                out.push(HieuLuc {
+                    loai,
+                    so,
+                    nam: nam_sau(sau),
+                    la_nq: la_nghi_quyet(&ve_l),
+                    tu: ngay_het(sau),
+                });
             }
         }
         // Câu dẫn kết thúc bằng ":" thì các dòng liệt kê sau đó thuộc về nó.
@@ -791,31 +830,48 @@ fn doc_hieu_luc(dong: &[String]) -> (Vec<HieuLuc>, Option<NaiveDate>) {
 /// Điền linh_vuc, quan_he, bi_tac_dong, tinh_trang cho `docs`.
 /// `ngoai`: văn bản ở tập khác (vd. phần trong git khi dựng gói) để nhận ra đích của quan hệ;
 /// quan hệ ngược (bi_tac_dong) chỉ tính trong `docs` để kết quả không phụ thuộc tập kia.
-pub fn dien(docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
+/// Trả về ngày hết hiệu lực muộn nhất suy được cho từng văn bản đã hết (theo id).
+pub fn dien(
+    docs: &mut [VanBan],
+    ngoai: &[VanBan],
+    moc: Option<NaiveDate>,
+) -> HashMap<String, NaiveDate> {
     // Số hiệu → các văn bản mang số đó (kèm năm ban hành). Số hiệu kiểu cũ không có năm ("61/CP")
     // lặp lại mỗi năm, nên phải có năm trong câu viện dẫn mới biết là văn bản nào.
-    let mut so_map: HashMap<String, Vec<(String, Option<i32>)>> = HashMap::new();
+    let mut so_map: HashMap<String, Vec<(String, Option<i32>, bool)>> = HashMap::new();
     for d in ngoai.iter().chain(docs.iter()) {
         if !d.so_ky_hieu.is_empty() {
             so_map
                 .entry(crate::thieu::norm(&d.so_ky_hieu))
                 .or_default()
-                .push((d.id.clone(), d.ngay_ban_hanh.map(|n| n.year())));
+                .push((
+                    d.id.clone(),
+                    d.ngay_ban_hanh.map(|n| n.year()),
+                    d.loai == "Nghị quyết",
+                ));
         }
     }
     let ten = {
         let all: Vec<&VanBan> = ngoai.iter().chain(docs.iter()).collect();
         TenLuat::new(&all)
     };
-    let tra_so = |so: &str, nam: Option<i32>| -> Option<String> {
-        let ds = so_map.get(&crate::thieu::norm(so))?;
+    // `la_nq`: câu viện dẫn gọi văn bản là nghị quyết (Some(true)), luật (Some(false)) hay không rõ. Luật
+    // và nghị quyết của Quốc hội đánh số riêng nên trùng số: 97/2015/QH13 vừa là Luật Phí và lệ phí vừa
+    // là nghị quyết về chất vấn.
+    let tra_so = |so: &str, nam: Option<i32>, la_nq: Option<bool>| -> Option<String> {
+        let mut ds = so_map
+            .get(&crate::thieu::norm(so))?
+            .iter()
+            .filter(|x| !so.contains("/QH") || la_nq.is_none_or(|n| n == x.2));
         if re_co_nam().is_match(so) {
-            return ds.first().map(|x| x.0.clone());
+            return ds.next().map(|x| x.0.clone());
         }
         let nam = nam?;
-        ds.iter().find(|x| x.1 == Some(nam)).map(|x| x.0.clone())
+        ds.find(|x| x.1 == Some(nam)).map(|x| x.0.clone())
     };
 
+    // (văn bản mới, văn bản cũ) → ngày hết hiệu lực ghi riêng cho văn bản cũ.
+    let mut het_rieng: HashMap<(String, String), NaiveDate> = HashMap::new();
     let mut tu_het_ds: Vec<Option<NaiveDate>> = Vec::with_capacity(docs.len());
     for d in docs.iter_mut() {
         d.linh_vuc = linh_vuc(&d.trich_yeu);
@@ -851,7 +907,11 @@ pub fn dien(docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
             if let Some(l) = loai_ty {
                 for m in re_so().find_iter(&d.trich_yeu) {
                     let so = m.as_str().to_string();
-                    let id = tra_so(&so, nam_sau(&d.trich_yeu[m.end()..]));
+                    let id = tra_so(
+                        &so,
+                        nam_sau(&d.trich_yeu[m.end()..]),
+                        la_nghi_quyet(&d.trich_yeu[..m.start()].to_lowercase()),
+                    );
                     them(l, so, id, &mut qh);
                 }
                 for (id, so) in ten.tim(&d.trich_yeu, d.ngay_ban_hanh, &d.id) {
@@ -867,9 +927,12 @@ pub fn dien(docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
                     continue;
                 }
                 let (ds, het) = doc_hieu_luc(&n.noi_dung);
-                for (loai, so, nam) in ds {
-                    let id = tra_so(&so, nam);
-                    them(loai, so, id, &mut qh);
+                for h in ds {
+                    let id = tra_so(&h.so, h.nam, h.la_nq);
+                    if let (Some(id), Some(tu)) = (&id, h.tu) {
+                        het_rieng.insert((d.id.clone(), id.clone()), tu);
+                    }
+                    them(h.loai, h.so, id, &mut qh);
                 }
                 if het.is_some() {
                     tu_het = het;
@@ -899,17 +962,20 @@ pub fn dien(docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
                         so_ky_hieu: d.so_ky_hieu.clone(),
                         id: Some(d.id.clone()),
                     },
-                    d.ngay_hieu_luc.or(d.ngay_ban_hanh),
+                    d.ngay_hieu_luc
+                        .or(d.ngay_ban_hanh)
+                        .max(het_rieng.get(&(d.id.clone(), docs[j].id.clone())).copied()),
                 ));
             }
         }
     }
-    let mut het: HashMap<usize, bool> = HashMap::new();
+    // Văn bản đã hết hiệu lực và ngày hết muộn nhất, nếu biết.
+    let mut het: HashMap<usize, Option<NaiveDate>> = HashMap::new();
     // Văn bản tự ghi ngày hết hiệu lực và ngày đó đã qua.
     for (i, h) in tu_het_ds.iter().enumerate() {
         if let (Some(h), Some(m)) = (h, moc) {
             if *h < m {
-                het.insert(i, true);
+                het.insert(i, Some(*h));
             }
         }
     }
@@ -924,7 +990,8 @@ pub fn dien(docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
                 }
         });
         if q.loai == "thay_the" && hop_le && (moc.is_none() || hl.is_none() || hl <= moc) {
-            het.insert(j, true);
+            let e = het.entry(j).or_default();
+            *e = hl.max(*e);
         }
         let v = &mut docs[j].bi_tac_dong;
         if !v.contains(&q) {
@@ -943,6 +1010,9 @@ pub fn dien(docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
             }
         };
     }
+    het.into_iter()
+        .filter_map(|(i, n)| Some((docs[i].id.clone(), n?)))
+        .collect()
 }
 
 /// Nhãn tiếng Việt của loại quan hệ (chiều đi, chiều về).
@@ -951,6 +1021,7 @@ pub fn nhan(loai: &str) -> (&'static str, &'static str) {
         "sua_doi" => ("Sửa đổi, bổ sung", "Được sửa đổi, bổ sung bởi"),
         "huong_dan" => ("Hướng dẫn, quy định chi tiết", "Được hướng dẫn bởi"),
         "thay_the" => ("Làm hết hiệu lực", "Bị làm hết hiệu lực bởi"),
+        "hop_nhat" => ("Hợp nhất từ", "Được hợp nhất trong"),
         "bai_bo_mot_phan" => ("Bãi bỏ một phần", "Bị bãi bỏ một phần bởi"),
         _ => ("Liên quan", "Liên quan"),
     }
@@ -1026,8 +1097,19 @@ mod tests {
         doc_hieu_luc(&v)
             .0
             .into_iter()
-            .map(|(l, s, _)| (l, s))
+            .map(|h| (h.loai, h.so))
             .collect()
+    }
+
+    #[test]
+    fn ngay_het_rieng_va_loai_van_ban() {
+        let h = &doc_hieu_luc(&["4. Nghị quyết số 98/2023/QH15 ngày 24 tháng 6 năm 2023 của Quốc hội về thí điểm một số cơ chế hết hiệu lực thi hành kể từ ngày 01 tháng 4 năm 2027, trừ khoản 9 Điều 5.".to_string()]).0[0];
+        assert_eq!(
+            (h.loai, h.la_nq, h.tu),
+            ("thay_the", Some(true), NaiveDate::from_ymd_opt(2027, 4, 1))
+        );
+        let h = &doc_hieu_luc(&["2. Luật Thanh tra số 11/2022/QH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.".to_string()]).0[0];
+        assert_eq!((h.la_nq, h.tu), (Some(false), None));
     }
 
     #[test]
@@ -1158,7 +1240,7 @@ mod tests {
     #[test]
     fn so_trong_ten_van_ban_het_hieu_luc() {
         let (ds, _) = doc_hieu_luc(&["2. Nghị quyết số 109/2015/QH13 ngày 27 tháng 11 năm 2015 của Quốc hội về việc thi hành Bộ luật Hình sự số 100/2015/QH13 và Nghị quyết số 144/2016/QH13 ngày 29 tháng 6 năm 2016 của Quốc hội về việc lùi hiệu lực thi hành của Bộ luật Hình sự số 100/2015/QH13, Bộ luật Tố tụng hình sự số 101/2015/QH13, Luật Thi hành tạm giữ, tạm giam số 94/2015/QH13 hết hiệu lực kể từ ngày Nghị quyết này có hiệu lực thi hành.".to_string()]);
-        let so: Vec<&str> = ds.iter().map(|x| x.1.as_str()).collect();
+        let so: Vec<&str> = ds.iter().map(|x| x.so.as_str()).collect();
         assert_eq!(so, ["109/2015/QH13", "144/2016/QH13"]);
         // Liệt kê các văn bản cùng loại thì mọi số đều tính.
         let (ds, _) = doc_hieu_luc(&[

@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-02-12
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-468960.htm
 fetched_at: 2026-12-13T05:42:07.240576561+00:00
 linh_vuc: ["Hình sự, an ninh, quốc phòng", "Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 16/VBHN-VPQH: hợp nhất Pháp lệnh Cảnh sát phòng, chống tội phạm về môi trường
@@ -21,7 +22,13 @@ linh_vuc: ["Hình sự, an ninh, quốc phòng", "Tài nguyên, môi trường, 
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Pháp lệnh Cảnh sát phòng, chống tội phạm về môi trường |
 | Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Tài nguyên, môi trường, nông nghiệp |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 10/2014/UBTVQH13
 
 ## Nguồn
 

@@ -1608,5 +1608,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "54/2014/QH13",
+      "id": "congbao-4248"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

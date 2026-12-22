@@ -8,7 +8,7 @@ ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-38884.htm
 fetched_at: 2026-12-13T05:55:42.630045815+00:00
 linh_vuc: ["Đất đai, xây dựng, giao thông"]
-tinh_trang: con_hieu_luc
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 18/VBHN-VPQH: hợp nhất Nghị quyết về phân loại đô thị.
@@ -23,7 +23,13 @@ tinh_trang: con_hieu_luc
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Nghị quyết về phân loại đô thị. |
 | Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
-| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 1210/2016/UBTVQH13
 
 ## Nguồn
 

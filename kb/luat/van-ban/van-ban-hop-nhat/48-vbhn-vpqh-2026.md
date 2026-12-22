@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-17
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-48-vbhn-vpqh-469133.htm
 fetched_at: 2026-12-13T05:40:59.219828259+00:00
 linh_vuc: ["Hình sự, an ninh, quốc phòng", "Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 48/VBHN-VPQH: hợp nhất Luật Giáo dục quốc phòng và an ninh
@@ -21,7 +22,13 @@ linh_vuc: ["Hình sự, an ninh, quốc phòng", "Giáo dục, khoa học, thôn
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Giáo dục quốc phòng và an ninh |
 | Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Giáo dục, khoa học, thông tin |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 30/2013/QH13
 
 ## Nguồn
 

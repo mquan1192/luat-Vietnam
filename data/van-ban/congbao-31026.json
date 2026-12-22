@@ -1152,5 +1152,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "81/2015/QH13",
+      "id": "congbao-15272"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

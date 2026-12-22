@@ -725,5 +725,12 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "1211/2016/UBTVQH13",
+      "id": "congbao-20004"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -6,6 +6,7 @@ co_quan: "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM"
 ngay_ban_hanh: 2016-07-14
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-43-vbhn-nhnn-20491.htm
 fetched_at: 2026-12-13T14:25:59.658275115+00:00
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 43/VBHN-NHNN: hợp nhất Nghị định về thanh toán không dùng tiền mặt.
@@ -20,7 +21,13 @@ fetched_at: 2026-12-13T14:25:59.658275115+00:00
 | Người ký | NGUYỄN ĐỒNG TIẾN |
 | Trích yếu | hợp nhất Nghị định về thanh toán không dùng tiền mặt. |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 101/2012/NĐ-CP
 
 ## Nguồn
 

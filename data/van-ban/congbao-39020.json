@@ -882,5 +882,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "46/2010/QH12",
+      "id": "congbao-60"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

@@ -1076,5 +1076,13 @@
         "| VĂN PHÒNG QUỐC HỘI Số: 70/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 24 tháng 3 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "27/2018/QH14",
+      "id": "congbao-26901"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

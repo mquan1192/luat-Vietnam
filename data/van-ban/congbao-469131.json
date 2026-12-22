@@ -1609,5 +1609,13 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "38/2024/QH15",
+      "id": "congbao-42563"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-02-26
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-vpqh-469051.htm
 fetched_at: 2026-12-13T05:41:49.225591326+00:00
 linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 24/VBHN-VPQH: hợp nhất Luật Người khuyết tật
@@ -21,7 +22,13 @@ linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Người khuyết tật |
 | Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 51/2010/QH12
 
 ## Nguồn
 

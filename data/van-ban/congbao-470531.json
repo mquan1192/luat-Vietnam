@@ -788,5 +788,13 @@
   ],
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "16/1999/QH10",
+      "id": "vanban-7231"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

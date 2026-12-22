@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-05-20
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-112-vbhn-vpqh-469595.htm
 fetched_at: 2026-12-13T05:38:38.823507699+00:00
 linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 112/VBHN-VPQH: hợp nhất Luật Thuế Thu nhập cá nhân
@@ -21,7 +22,13 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Thuế Thu nhập cá nhân |
 | Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 109/2025/QH15
 
 ## Nguồn
 

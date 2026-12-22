@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-08-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-120-2026-vbhn-nqtv-vpqh-470231.htm
 fetched_at: 2026-12-16T06:28:28.484297781+00:00
 linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 120/2026/VBHN-NQTV-VPQH: Hợp nhất Nghị quyết Ban hành Quy chế làm việc mẫu của Hội đồng Dân tộc và các Ủy ban của Quốc hội
@@ -21,7 +22,13 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Văn hóa, thể 
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Nghị quyết Ban hành Quy chế làm việc mẫu của Hội đồng Dân tộc và các Ủy ban của Quốc hội |
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 80/2025/UBTVQH15
 
 ## Nguồn
 

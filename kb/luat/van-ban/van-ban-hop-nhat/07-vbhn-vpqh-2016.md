@@ -7,6 +7,7 @@ ngay_ban_hanh: 2016-12-05
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-21876.htm
 fetched_at: 2026-12-13T06:04:49.163566075+00:00
 linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 07/VBHN-VPQH: hợp nhất Luật xây dựng.
@@ -21,7 +22,13 @@ linh_vuc: ["Đất đai, xây dựng, giao thông"]
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật xây dựng. |
 | Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 50/2014/QH13
 
 ## Nguồn
 
