@@ -482,6 +482,42 @@ ja: 語を減らすか、上のグループから探すか、<a>「{=1}」を全
 
 # Tra bảng
 
+Tìm trong bảng
+en: Search
+ja: 検索
+
+<a>Tra bảng</a> › {1}
+en: <a>Tables</a> › {1}
+ja: <a>表を調べる</a> › {1}
+
+Tra bảng: {1}
+en: Look up tables: {1}
+ja: 表を調べる: {1}
+
+Tra {=1} trong bảng: {2}
+en: Look up {=1} in tables: {2}
+ja: 表で{=1}を調べる: {2}
+
+Thuế xuất khẩu, nhập khẩu ưu đãi: Theo mã hàng (HS) hoặc tên hàng.
+en: Preferential export and import duties, by HS code or product name.
+ja: 輸出税・優遇輸入税をHSコードまたは品名から調べられます。
+
+Danh mục hóa chất: Theo tên chất, công thức hoặc mã CAS.
+en: Chemical lists, by substance, formula or CAS number.
+ja: 化学物質リストを物質名・化学式・CAS番号から調べられます。
+
+Phòng cháy, chữa cháy: Nhóm nguy hiểm, phí bảo hiểm theo loại cơ sở.
+en: Fire safety: hazard group and insurance fee by type of premises.
+ja: 消防: 施設の種類別の危険区分と保険料を調べられます。
+
+<a>{1}</a>, hiệu lực từ {2}: {?3}
+en: <a>{1}</a>, in force from {2}: {?3}
+ja: <a>{1}</a>、{2}施行: {?3}
+
+Không có dòng khớp trong bảng của các văn bản sửa đổi: {=1}.
+en: No matching rows in the tables of these amending documents: {=1}.
+ja: 次の改正文書の表には一致する行がありません: {=1}。
+
 Các bảng hay tra trong văn bản pháp luật: gõ tên hoặc mã là tới đúng dòng, kèm văn bản gốc để đối chiếu.
 en: Frequently used tables in legal documents: type a name or code to reach the right row, with the original document for checking.
 ja: 法令文書でよく調べる表です。名称やコードを入力すると該当行へ進み、原本と照合できます。
@@ -812,9 +848,13 @@ ja: {=1}({2}による)
 en: Applies from {1}. <a>Open the decree</a>
 ja: {1}から適用。<a>政令を開く</a>
 
-các xã, phường, đặc khu còn lại
-en: remaining communes, wards and special zones
-ja: その他の社・坊・特区
+Các xã, phường, đặc khu còn lại.
+en: Remaining communes, wards and special zones.
+ja: その他の社・坊・特区。
+
+{=1}; các xã, phường, đặc khu còn lại.
+en: {=1}; remaining communes, wards and special zones.
+ja: {=1}、その他の社・坊・特区。
 
 Nhóm còn lại<small>{=1}</small>
 en: Remaining group<small>{=1}</small>
