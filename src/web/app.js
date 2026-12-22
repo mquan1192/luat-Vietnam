@@ -82,16 +82,26 @@
   /* Khối "AI chọn": trang đã có kết quả nhanh, khối này gọi máy chủ chấm lại rồi điền vào khung giữ chỗ */
   $$('.aichon[data-ai]').forEach(box => {
     const xong = html => { box.innerHTML = html; box.removeAttribute('aria-busy'); };
-    const ngat = new AbortController();
-    const hen = setTimeout(() => ngat.abort(), 8000);
-    fetch(box.dataset.ai, { signal: ngat.signal })
-      .then(r => r.status === 200 ? r.text() : Promise.reject(r.status))
-      .then(t => { xong(t); box.classList.add('aichon-co'); })
-      .catch(() => {
-        box.classList.add('aichon-loi');
-        xong('<p class="aichon-k"><b>AI chọn</b><span>AI chưa trả lời kịp. Các kết quả bên dưới vẫn đủ.</span></p>');
-      })
-      .finally(() => clearTimeout(hen));
+    const cho = $('.aichon-cho', box), het = Date.now() + 300000;
+    const bao = t => { if (cho && t && cho.textContent !== t) cho.textContent = t; };
+    /* 202 = còn chờ (thân là câu trạng thái), hỏi lại sau Retry-After giây để giữ chỗ. Máy đông, đang khởi động lại
+       hoặc rớt mạng thì tự thử lại, tối đa 5 phút. */
+    const hoi = async () => {
+      let ma = 0, chu = '', lai = 0;
+      try {
+        const r = await fetch(box.dataset.ai, { signal: AbortSignal.timeout(15000) });
+        ma = r.status; lai = +r.headers.get('Retry-After') || 0; chu = await r.text();
+      } catch (e) { ma = 0; }
+      if (ma === 200) { xong(chu); box.classList.add('aichon-co'); return; }
+      if (Date.now() < het && [0, 202, 429, 502, 503, 504].includes(ma)) {
+        bao(ma === 202 ? chu : ma ? 'Máy chủ đang đông, trang sẽ tự thử lại…' : 'Mất kết nối, trang đang tự nối lại…');
+        setTimeout(hoi, ma === 202 ? Math.max(400, lai * 1000) : 3000 + Math.random() * 2000);
+        return;
+      }
+      box.classList.add('aichon-loi');
+      xong('<p class="aichon-k"><b>AI chọn</b><span>AI chưa trả lời được câu này. Các kết quả bên dưới vẫn đủ.</span></p>');
+    };
+    hoi();
     box.addEventListener('click', e => {
       const nut = e.target.closest('.aichon-sai');
       if (!nut || nut.disabled) return;

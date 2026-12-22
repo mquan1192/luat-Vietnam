@@ -25,7 +25,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.10"
 tantivy = "0.26.2"
-tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "net", "signal"] }
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "net", "signal", "sync", "time"] }
 tower-http = { version = "0.7.1", features = ["compression-gzip", "set-header"] }
 unicode-normalization = "0.1"
 url = "2"
