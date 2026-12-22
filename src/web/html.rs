@@ -3564,7 +3564,7 @@ pub fn huong_dan(app: &App) -> String {
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     let _ = write!(
         s,
-        r#"<section class="hd-s"><h2><b class="num">+</b>Thay đổi gì?</h2><div><p>Với luật sửa đổi, trang <a href="{b}/thay-doi">Thay đổi gì?</a> đặt chữ trước khi sửa cạnh chữ sau khi sửa: chữ bỏ đi gạch ngang, chữ thêm vào gạch chân. Cột bên trái là chữ ngay trước lần sửa đó, đã gồm các lần sửa trước. Ở trang của luật gốc, điều nào đã bị sửa có ghi chú ngay dưới tên điều. Máy tự ghép nên có thể sót hoặc nhầm; câu lệnh chưa ghép được liệt kê ở cuối mỗi luật kèm lý do. Hiện mới có luật, bộ luật, pháp lệnh, chưa có nghị định.</p></div></section>"#
+        r#"<section class="hd-s"><h2><b class="num">+</b>Thay đổi gì?</h2><div><p>Với luật sửa đổi, trang <a href="{b}/thay-doi">Thay đổi gì?</a> đặt chữ trước khi sửa cạnh chữ sau khi sửa: chữ bỏ đi gạch ngang, chữ thêm vào gạch chân. Cột bên trái là chữ ngay trước lần sửa đó, đã gồm các lần sửa trước. Ở trang của luật gốc, điều nào đã bị sửa có ghi chú ngay dưới tên điều. Máy tự ghép nên có thể sót hoặc nhầm; câu lệnh chưa ghép được liệt kê ở cuối mỗi luật kèm lý do. Với luật mới thay cả luật cũ, trang ghép từng điều mới với điều cũ gần giống nhất theo tên và nội dung; "chưa thấy" chỉ có nghĩa là máy không tìm được điều tương ứng. Hiện mới có luật, bộ luật, pháp lệnh, chưa có nghị định.</p></div></section>"#
     );
     sec(
         &mut s,
@@ -3804,7 +3804,7 @@ pub fn tong_hop(app: &App) -> String {
     s.push_str("</div>");
     let _ = write!(
         s,
-        r#"<h2 class="sec">{ICON_VB}Thay đổi gì?</h2><p class="lede"><a href="{}/thay-doi">Xem điều cũ cạnh điều mới</a> của từng luật sửa đổi, bổ sung.</p>"#,
+        r#"<h2 class="sec">{ICON_VB}Thay đổi gì?</h2><p class="lede"><a href="{}/thay-doi">Xem điều cũ cạnh điều mới</a> của từng luật sửa đổi, và luật mới so với luật cũ mà nó thay.</p>"#,
         app.base
     );
     if !app.dieu_hanh.is_empty() {

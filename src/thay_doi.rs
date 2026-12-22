@@ -7,6 +7,7 @@
 
 use crate::build::VanBan;
 use crate::sua_doi::{self, gap, BanGoc, Nhom, ThayDoi};
+use crate::thay_the;
 use chrono::NaiveDate;
 use regex::Regex;
 use std::collections::HashMap;
@@ -186,6 +187,16 @@ pub struct LanSua {
     can_cu: String,
 }
 
+/// Một luật mới thay cả một luật cũ, đã đủ dữ liệu để so.
+#[derive(Debug, Clone)]
+pub struct CapThay {
+    pub moi: String,
+    pub cu: String,
+    /// Số điều mới có điều cũ tương ứng, và tổng số điều của luật mới.
+    pub ghep: usize,
+    pub tong: usize,
+}
+
 /// Mọi lần sửa đổi trong kho.
 #[derive(Debug, Default)]
 pub struct KhoSua {
@@ -196,6 +207,8 @@ pub struct KhoSua {
     theo_id: HashMap<String, usize>,
     /// Mã văn bản gốc → các lần sửa nó, cũ trước.
     theo_goc: HashMap<String, Vec<usize>>,
+    /// Luật mới thay luật cũ, mới trước.
+    cap_thay: Vec<CapThay>,
 }
 
 /// So sánh của một văn bản sửa đổi với một văn bản gốc.
@@ -205,6 +218,14 @@ pub struct SoSanh {
     pub muc: Vec<ThayDoi>,
     /// Lần sửa trước được văn bản sửa đổi nhắc tới mà kho không có hoặc không đọc được (số hiệu).
     pub thieu_lan: Vec<String>,
+}
+
+/// Văn bản ít điều hơn thì so cả luật không có ích.
+const DIEU_TOI_THIEU: usize = 8;
+
+/// Bản trong kho thiếu nhiều điều, hoặc bị cụt đuôi: so sẽ báo nhầm "điều mới", "điều bỏ".
+fn ban_hong(b: &BanGoc) -> bool {
+    thay_the::dieu_hut(&b.dieu).len() * 20 > b.dieu.len() || thay_the::cut_duoi(&b.dieu)
 }
 
 impl KhoSua {
@@ -272,6 +293,7 @@ impl KhoSua {
             }
         }
         kho.lan = lan;
+        kho.tim_cap_thay(&mo);
         kho
     }
 
@@ -330,6 +352,67 @@ impl KhoSua {
             }
         }
         ban
+    }
+
+    /// Luật cũ `cu` với chữ ngay trước khi luật mới `moi` ra đời, và luật mới đúng như lúc ban hành.
+    pub fn hai_ban(&self, moi: &VanBan, cu: &VanBan) -> (BanGoc, BanGoc) {
+        let truoc = moi.ngay_ban_hanh.and_then(|n| n.pred_opt());
+        (self.gop_den(cu, truoc), BanGoc::tu(moi))
+    }
+
+    pub fn cap_thay(&self) -> &[CapThay] {
+        &self.cap_thay
+    }
+
+    pub fn co_cap_thay(&self, moi: &str, cu: &str) -> bool {
+        self.cap_thay.iter().any(|c| c.moi == moi && c.cu == cu)
+    }
+
+    /// Tìm các cặp luật mới thay luật cũ. Bỏ cặp mà một bên thiếu nhiều điều hoặc hai luật gần như
+    /// không chung điều nào (quan hệ thay thế trong kho cũng do máy nhận, có thể nhầm).
+    fn tim_cap_thay(&mut self, mo: &impl Fn(&str) -> Option<VanBan>) {
+        let mut ung: Vec<&Muc> = self
+            .tra
+            .thong_tin
+            .values()
+            .filter(|m| m.la_luat() && m.so_dieu >= DIEU_TOI_THIEU)
+            .collect();
+        ung.sort_by(|a, b| b.ngay.cmp(&a.ngay).then(a.id.cmp(&b.id)));
+        let mut out = Vec::new();
+        for m in ung {
+            let Some(d) = mo(&m.id) else { continue };
+            let mut da: Vec<&str> = Vec::new();
+            for q in d.quan_he.iter().filter(|q| q.loai == "thay_the") {
+                // Kho có thể giữ hai bản của một số hiệu: dùng bản mà `TraLuat` đã chọn.
+                let Some(cu) = self
+                    .tra
+                    .theo_so(&q.so_ky_hieu)
+                    .or(q.id.as_deref())
+                    .and_then(|i| self.tra.muc(i))
+                    .filter(|c| c.la_luat() && c.id != m.id && !da.contains(&c.id.as_str()))
+                    .filter(|c| c.so_dieu >= DIEU_TOI_THIEU && !gap(&c.ten).contains("sua đoi"))
+                else {
+                    continue;
+                };
+                da.push(&cu.id);
+                let Some(goc) = mo(&cu.id) else { continue };
+                let (a, b) = self.hai_ban(&d, &goc);
+                if ban_hong(&a) || ban_hong(&b) {
+                    continue;
+                }
+                let g = thay_the::ghep(&a.dieu, &b.dieu);
+                let (n, tong) = (g.so_cap(), b.dieu.len());
+                if n * 5 >= tong.min(a.dieu.len()) {
+                    out.push(CapThay {
+                        moi: m.id.clone(),
+                        cu: cu.id.clone(),
+                        ghep: n,
+                        tong,
+                    });
+                }
+            }
+        }
+        self.cap_thay = out;
     }
 
     /// Các lần sửa trước mà văn bản sửa đổi có nhắc nhưng chưa được áp.
