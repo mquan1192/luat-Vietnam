@@ -7,6 +7,7 @@ ngay_ban_hanh: 2016-07-29
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-bgtvt-20562.htm
 fetched_at: 2026-12-13T14:26:49.694943802+00:00
 linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 04/VBHN-BGTVT: hợp nhất Nghị định quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ.
@@ -21,7 +22,13 @@ linh_vuc: ["Đất đai, xây dựng, giao thông"]
 | Người ký | TRƯƠNG QUANG NGHĨA |
 | Trích yếu | hợp nhất Nghị định quy định về quản lý và bảo vệ kết cấu hạ tầng giao thông đường bộ. |
 | Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 11/2010/NĐ-CP
 
 ## Nguồn
 

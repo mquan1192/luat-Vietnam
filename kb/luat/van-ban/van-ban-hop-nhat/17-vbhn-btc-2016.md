@@ -7,6 +7,7 @@ ngay_ban_hanh: 2016-10-21
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-btc-21332.htm
 fetched_at: 2026-12-13T14:24:22.002375208+00:00
 linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 17/VBHN-BTC: hợp nhất Nghị định quy định chi tiết và hướng dẫn thi hành một số điều Luật Thuế giá trị gia tăng.
@@ -21,7 +22,13 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 | Người ký | VŨ THỊ MAI |
 | Trích yếu | hợp nhất Nghị định quy định chi tiết và hướng dẫn thi hành một số điều Luật Thuế giá trị gia tăng. |
 | Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 209/2013/NĐ-CP
 
 ## Nguồn
 

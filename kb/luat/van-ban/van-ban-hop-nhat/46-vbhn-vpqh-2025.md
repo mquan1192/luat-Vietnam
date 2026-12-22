@@ -25,6 +25,12 @@ tinh_trang: con_hieu_luc
 | Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Hình sự, an ninh, quốc phòng |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 101/2015/QH13
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-46-vbhn-vpqh-44513.htm> (tải lúc 13/12/2026 12:47 (giờ VN))

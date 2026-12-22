@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-145-2026-vbhn-lq-vpqh-470558.htm
 fetched_at: 2026-12-16T06:20:26.266703349+00:00
 linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 145/2026/VBHN-LQ-VPQH: Hợp nhất Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng
@@ -21,7 +22,13 @@ linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
 | Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 69/2020/QH14
 
 ## Nguồn
 

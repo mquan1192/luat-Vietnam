@@ -387,5 +387,12 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "14/2008/QH12",
+      "id": "vanban-70678"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

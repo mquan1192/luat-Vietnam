@@ -8,7 +8,7 @@ ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-117-vbhn-vpqh-46048.htm
 fetched_at: 2026-12-13T05:45:10.759971902+00:00
 linh_vuc: ["Hình sự, an ninh, quốc phòng"]
-tinh_trang: con_hieu_luc
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 117/VBHN-VPQH: hợp nhất Luật Phòng, chống ma túy.
@@ -23,7 +23,13 @@ tinh_trang: con_hieu_luc
 | Người ký | Lê Đức - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Phòng, chống ma túy. |
 | Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
-| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 73/2021/QH14
 
 ## Nguồn
 

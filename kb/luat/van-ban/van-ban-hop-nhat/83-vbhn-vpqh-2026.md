@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-27
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-83-vbhn-vpqh-469258.htm
 fetched_at: 2026-12-13T05:39:43.200780386+00:00
 linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 83/VBHN-VPQH: hợp nhất Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân
@@ -21,7 +22,13 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân |
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 85/2015/QH13
 
 ## Nguồn
 

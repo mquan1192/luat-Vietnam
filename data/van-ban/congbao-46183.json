@@ -641,5 +641,12 @@
     "Hình sự, an ninh, quốc phòng",
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "30/2013/QH13",
+      "id": "congbao-2524"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

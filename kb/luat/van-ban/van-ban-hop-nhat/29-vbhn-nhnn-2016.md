@@ -7,6 +7,7 @@ ngay_ban_hanh: 2016-07-08
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-29-vbhn-nhnn-20325.htm
 fetched_at: 2026-12-13T14:27:04.492512278+00:00
 linh_vuc: ["Tài chính, thuế, ngân hàng", "Giáo dục, khoa học, thông tin"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 29/VBHN-NHNN: hợp nhất Nghị định về hoạt động thông tin tín dụng.
@@ -21,7 +22,13 @@ linh_vuc: ["Tài chính, thuế, ngân hàng", "Giáo dục, khoa học, thông 
 | Người ký | NGUYỄN ĐỒNG TIẾN |
 | Trích yếu | hợp nhất Nghị định về hoạt động thông tin tín dụng. |
 | Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Giáo dục, khoa học, thông tin |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 10/2010/NĐ-CP
 
 ## Nguồn
 

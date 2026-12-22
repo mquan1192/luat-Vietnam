@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-02-06
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-468955.htm
 fetched_at: 2026-12-13T05:42:18.224288831+00:00
 linh_vuc: ["Y tế, dược, thực phẩm"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 11/VBHN-VPQH: hợp nhất Luật Phòng, chống tác hại của thuốc lá
@@ -21,7 +22,13 @@ linh_vuc: ["Y tế, dược, thực phẩm"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Phòng, chống tác hại của thuốc lá |
 | Lĩnh vực (tự phân loại) | Y tế, dược, thực phẩm |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 09/2012/QH13
 
 ## Nguồn
 

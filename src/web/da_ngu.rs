@@ -74,6 +74,7 @@ macro_rules! tu_dien {
 }
 tu_dien!(
     "chung.txt",
+    "ban-dich.txt",
     "trang-chu.txt",
     "tim.txt",
     "van-ban.txt",
@@ -1209,10 +1210,14 @@ fn nut(nn: Nn, base: &str, duong: &str) -> String {
 
 /// Trang mà phần lớn nội dung là giao diện nên bản tiếng Anh, tiếng Nhật đáng được lập chỉ mục.
 /// Trang nội dung luật chưa dịch thì trỏ canonical về bản tiếng Việt.
-fn co_ban_rieng(duong: &str) -> bool {
+fn co_ban_rieng(app: &App, duong: &str) -> bool {
+    if let Some(id) = duong.strip_prefix("/van-ban/") {
+        return app.ban_dich.contains_key(id);
+    }
     matches!(
         duong,
-        "/" | "/danh-muc"
+        "/" | "/ban-dich"
+            | "/danh-muc"
             | "/tong-hop"
             | "/huong-dan"
             | "/thay-doi"
@@ -1245,7 +1250,7 @@ fn hoan_tat(app: &App, nn: Nn, duong: &str, mut s: String) -> String {
             html::asset_v()
         );
     }
-    let rieng = can.as_ref().filter(|c| co_ban_rieng(&c.2));
+    let rieng = can.as_ref().filter(|c| co_ban_rieng(app, &c.2));
     if let Some((_, _, path)) = rieng {
         for x in Nn::HET {
             let _ = write!(
@@ -1306,6 +1311,7 @@ pub async fn lop(State(app): State<Arc<App>>, mut req: Request, next: Next) -> R
             Err(_) => return next.run(req).await,
         }
     }
+    req.extensions_mut().insert(nn);
     let r = next.run(req).await;
     let loai = r
         .headers()

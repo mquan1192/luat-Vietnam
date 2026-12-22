@@ -25,6 +25,12 @@ tinh_trang: con_hieu_luc
 | Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Tài nguyên, môi trường, nông nghiệp |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 45/2009/QH12
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-39014.htm> (tải lúc 13/12/2026 12:55 (giờ VN))

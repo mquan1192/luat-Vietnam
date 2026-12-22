@@ -4,7 +4,7 @@
 
 - Hàm dựng trang chỉ viết tiếng Việt. Yêu cầu tới `/en/...` hoặc `/ja/...` được dựng như trang gốc, rồi `src/web/da_ngu.rs` dịch HTML theo từ điển và gắn tiền tố ngôn ngữ vào liên kết trong trang.
 - Từ điển nằm ở `src/web/dich/*.txt`, tách theo phần của trang. `js.txt` dành riêng cho `app.js`.
-- Nội dung luật giữ nguyên tiếng Việt. Câu chưa có trong từ điển cũng hiện tiếng Việt, trang không hỏng.
+- Nội dung luật giữ nguyên tiếng Việt; một số điều có bản dịch tham khảo đặt cạnh, xem [BAN_DICH.md](BAN_DICH.md). Câu chưa có trong từ điển cũng hiện tiếng Việt, trang không hỏng.
 - Trang văn bản và trang kết quả tìm ở bản Anh, Nhật trỏ `canonical` về bản tiếng Việt. Các trang mà phần lớn nội dung là giao diện (trang chủ, danh mục, tổng hợp, hướng dẫn, thay đổi gì, mức phạt, biển báo) có `hreflang` riêng.
 
 ## Thêm chuỗi mới

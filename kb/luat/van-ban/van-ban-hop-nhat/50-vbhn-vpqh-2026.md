@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-50-vbhn-vpqh-469180.htm
 fetched_at: 2026-12-13T05:40:53.212205002+00:00
 linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 50/VBHN-VPQH: hợp nhất Luật Công chứng
@@ -21,7 +22,13 @@ linh_vuc: ["Dân sự, gia đình, tư pháp"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Công chứng |
 | Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 46/2024/QH15
 
 ## Nguồn
 

@@ -7,6 +7,7 @@ ngay_ban_hanh: 2013-07-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-vpqh-7112.htm
 fetched_at: 2026-12-13T06:06:50.405013787+00:00
 linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 10/VBHN-VPQH: hợp nhất Luật di sản văn hóa.
@@ -21,7 +22,7 @@ linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật di sản văn hóa. |
 | Lĩnh vực (tự phân loại) | Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
 
 ## Nguồn
 

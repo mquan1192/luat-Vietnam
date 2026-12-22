@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-05-19
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-105-vbhn-vpqh-469570.htm
 fetched_at: 2026-12-13T05:38:52.827007215+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 105/VBHN-VPQH: hợp nhất Luật Tư pháp người chưa thành niên
@@ -20,7 +21,13 @@ fetched_at: 2026-12-13T05:38:52.827007215+00:00
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Tư pháp người chưa thành niên |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 59/2024/QH15
 
 ## Nguồn
 

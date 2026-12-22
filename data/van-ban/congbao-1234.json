@@ -2028,5 +2028,13 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "56/2005/QH11",
+      "id": "vanban-29935"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

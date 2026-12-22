@@ -272,7 +272,7 @@ pub fn o_tim(app: &App, d: &VanBan) -> String {
 
 fn form(app: &App, d: &VanBan, q: &str, nhan: &str) -> String {
     format!(
-        r#"<form class="bg-f" action="{}/van-ban/{}/bang" method="get" role="search"><label for="bgQ">{nhan}</label><div><input id="bgQ" type="search" name="q" value="{}" placeholder="Tên hàng, mã số, địa danh" autocomplete="off"><button>Tra bảng</button></div></form>"#,
+        r#"<form class="bg-f" action="{}/van-ban/{}/bang" method="get" role="search"><label for="bgQ">{nhan}</label><div><input id="bgQ" type="search" name="q" value="{}" placeholder="Tên hàng, mã số, địa danh" autocomplete="off"><button>Tìm trong bảng</button></div></form>"#,
         app.base,
         esc(&d.id),
         esc(q)
@@ -292,13 +292,13 @@ fn ve<'a: 'b, 'b>(s: &mut String, vb: &str, ds: impl Iterator<Item = &'b Trung<'
             dang = b.so;
             let _ = write!(
                 s,
-                r##"<p class="bg-noi"><a href="{vb}#b{}">Bảng {} {}</a></p><table>"##,
+                r##"<p class="bg-noi"><a href="{vb}#b{}">Bảng {}</a>{}</p><table lang="vi">"##,
                 b.so,
                 b.so,
                 if b.noi.is_empty() {
                     String::new()
                 } else {
-                    format!("({})", esc(&b.noi))
+                    format!(r#" <span lang="vi">({})</span>"#, esc(&b.noi))
                 }
             );
             let dau = so_hang_dau(&b.hang, cot);

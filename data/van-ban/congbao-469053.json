@@ -2210,5 +2210,13 @@
   ],
   "linh_vuc": [
     "Y tế, dược, thực phẩm"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "15/2023/QH15",
+      "id": "congbao-38900"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

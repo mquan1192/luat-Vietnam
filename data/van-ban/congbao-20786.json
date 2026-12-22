@@ -918,5 +918,13 @@
   "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "111/2013/NĐ-CP",
+      "id": "congbao-3024"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

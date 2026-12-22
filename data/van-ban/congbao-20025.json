@@ -768,5 +768,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "79/2012/NĐ-CP",
+      "id": "congbao-2739"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

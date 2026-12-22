@@ -1653,5 +1653,12 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "23/2004/QH11",
+      "id": "vanban-29696"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

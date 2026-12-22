@@ -1394,5 +1394,13 @@
         "| 230 | 2111 | Tỷ lệ ngày trong năm có nồng độ bụi PM2,5 và PM10 trong môi trường không khí vượt quá quy chuẩn kỹ thuật môi trường cho phép tại các đô thị từ loại IV trở lên |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "89/2015/QH13",
+      "id": "congbao-18394"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

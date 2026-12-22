@@ -23,6 +23,12 @@ linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 | Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 79/2006/QH11
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-77-vbhn-vpqh-469207.htm> (tải lúc 13/12/2026 12:39 (giờ VN))

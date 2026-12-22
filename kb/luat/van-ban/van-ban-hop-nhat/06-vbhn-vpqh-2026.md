@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-02-05
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-468935.htm
 fetched_at: 2026-12-13T05:42:28.227401223+00:00
 linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 06/VBHN-VPQH: hợp nhất Luật Cư trú
@@ -21,7 +22,13 @@ linh_vuc: ["Hình sự, an ninh, quốc phòng"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Cư trú |
 | Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 68/2020/QH14
 
 ## Nguồn
 

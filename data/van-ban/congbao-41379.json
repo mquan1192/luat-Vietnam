@@ -893,5 +893,12 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "42/2009/QH12",
+      "id": "vanban-92521"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

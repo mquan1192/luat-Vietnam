@@ -23,6 +23,12 @@ linh_vuc: ["Đất đai, xây dựng, giao thông"]
 | Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 23/2004/QH11
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-vpqh-12045.htm> (tải lúc 13/12/2026 13:05 (giờ VN))

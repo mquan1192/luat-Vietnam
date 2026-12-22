@@ -247,5 +247,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "70/2025/UBTVQH15",
+      "id": "congbao-44199"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

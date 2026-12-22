@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-24
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-70-vbhn-vpqh-469200.htm
 fetched_at: 2026-12-13T05:40:10.213432850+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 70/VBHN-VPQH: hợp nhất Luật Đo đạc và bản đồ
@@ -20,7 +21,13 @@ fetched_at: 2026-12-13T05:40:10.213432850+00:00
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Đo đạc và bản đồ |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 27/2018/QH14
 
 ## Nguồn
 

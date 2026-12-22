@@ -2114,7 +2114,7 @@ fn anh_bang_du_file() {
 
 #[test]
 fn tra_bang_va_luong_toi_thieu() {
-    use luat::web::{luong_vung, tra_bang};
+    use luat::web::{da_ngu, luong_vung, tra_bang};
     let root = fixture("tra-bang");
     let app = load_app(&root);
     let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
@@ -2139,6 +2139,7 @@ fn tra_bang_va_luong_toi_thieu() {
     them("congbao-46568", "con_hieu_luc");
     them("congbao-470908", "chua_co_hieu_luc");
     them("congbao-468796", "con_hieu_luc");
+    them("congbao-44912", "con_hieu_luc");
     app.luong_vung = luong_vung::nap(&root, &app.catalog);
     assert_eq!(app.luong_vung.len(), 2);
 
@@ -2165,6 +2166,27 @@ fn tra_bang_va_luong_toi_thieu() {
     let p = tra_bang::trang(&app, n, "7664-41-7").unwrap();
     assert!(p.contains("7664-41-7</td>") && p.contains("NH3"));
     assert!(tra_bang::the_tim(&app, "7664-41-7").contains("/tra-bang/hoa-chat?q=7664-41-7"));
+    // Bản tiếng Anh, tiếng Nhật: câu giao diện dịch đủ; bảng, địa danh, tên văn bản giữ nguyên.
+    let pc = tra_bang::nhom(&app, "phong-chay").unwrap();
+    for h in [
+        tra_bang::chinh(&app).unwrap(),
+        tra_bang::trang(&app, n, "").unwrap(),
+        tra_bang::trang(&app, n, "7664-41-7").unwrap(),
+        tra_bang::trang(&app, n, "khongco").unwrap(),
+        tra_bang::trang(&app, pc, "karaoke").unwrap(),
+        luong_vung::trang(&app, "", "", nay).unwrap(),
+        luong_vung::trang(&app, "Trần Phú", "", nay).unwrap(),
+        luong_vung::trang(&app, "", "Cao Bằng", nay).unwrap(),
+        luong_vung::trang(&app, "Bảo Lạc", "Cao Bằng", nay).unwrap(),
+        luong_vung::trang(&app, "khongco", "", nay).unwrap(),
+        tra_bang::the_tim(&app, "7664-41-7"),
+        luong_vung::the_tim(&app, "lương tối thiểu Thủ Đức", nay),
+    ] {
+        for nn in [da_ngu::Nn::En, da_ngu::Nn::Ja] {
+            let thieu = da_ngu::dich_soat(nn, "/luat", &h).1;
+            assert!(thieu.is_empty(), "câu chưa dịch: {thieu:?}");
+        }
+    }
     // Kho không có biểu thuế thì không dẫn tới trang trống; số hiệu văn bản không phải mã hàng.
     assert!(tra_bang::the_tim(&app, "8703.23.61").is_empty());
     assert!(tra_bang::the_tim(&app, "31/2024/QH15").is_empty());
@@ -2517,4 +2539,75 @@ fn trang_quoc_te() {
         h.contains("Nhật Bản") && h.contains("treaty.mofa.gov.vn"),
         "{h}"
     );
+}
+
+/// Luật có bản dịch tham khảo: đoạn dịch đứng cạnh nguyên văn, bản tiếng Việt không đổi, nguyên
+/// văn đổi thì báo bản dịch cũ, và không còn câu giao diện thiếu bản dịch.
+#[test]
+fn ban_dich_tham_khao() {
+    use luat::web::ban_dich;
+    use luat::web::da_ngu::{dich_soat, Nn};
+    let root = fixture("ban-dich");
+    let p = root.join("data/ban-dich");
+    fs::create_dir_all(&p).unwrap();
+    fs::write(
+        p.join("congbao-1.txt"),
+        "= nhom doanh-nghiep\n= e Land Law\n= j 土地法\n@ 2\n#e Term of land use\n#j 土地使用期間\n\
+         !e Amended later.\n!j 後に改正。\n\
+         1e Agricultural land has a term of 50 years.\n1j 農地の期間は50年とする。\n\
+         2e | A & Co | <c> |\n2j | 甲 | <d> |\n",
+    )
+    .unwrap();
+    assert_eq!(luat::ban_dich::ghi_dau(&root).unwrap(), 1);
+    let k = luat::ban_dich::soat(&root).unwrap();
+    assert!(k.loi.is_empty() && k.cu.is_empty(), "{k:?}");
+
+    let app = load_app(&root);
+    let d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    let vi = html::van_ban(&app, &d);
+    assert!(!vi.contains("50 years") && !vi.contains(r#"class="bd""#));
+
+    let en = html::van_ban_nn(&app, &d, Nn::En);
+    for x in [
+        "Land Law",
+        "Term of land use",
+        "Amended later.",
+        "Agricultural land has a term of 50 years.",
+        "Đất nông nghiệp có thời hạn 50 năm.",
+        "A &amp; Co",
+        "&lt;c&gt;",
+        "Đã dịch 1/2 điều.",
+        "Chỉ bản tiếng Việt có giá trị pháp lý.",
+    ] {
+        assert!(en.contains(x), "thiếu {x}");
+    }
+    assert!(!en.contains("Nguyên văn đã đổi"));
+    assert!(html::van_ban_nn(&app, &d, Nn::Ja).contains("農地の期間は50年とする。"));
+
+    let mut thieu = vec![];
+    for nn in [Nn::En, Nn::Ja] {
+        for h in [ban_dich::trang(&app, nn), html::van_ban_nn(&app, &d, nn)] {
+            thieu.extend(dich_soat(nn, "/luat", &h).1);
+        }
+    }
+    assert!(thieu.is_empty(), "câu chưa dịch:\n{}", thieu.join("\n"));
+
+    let f = p.join("congbao-1.txt");
+    let s = fs::read_to_string(&f).unwrap();
+    let doi: String = s
+        .lines()
+        .map(|l| {
+            if l.starts_with("@ 2 ") {
+                "@ 2 000000000000"
+            } else {
+                l
+            }
+        })
+        .collect::<Vec<_>>()
+        .join("\n");
+    fs::write(&f, doi).unwrap();
+    let app = load_app(&root);
+    let en = html::van_ban_nn(&app, &d, Nn::En);
+    assert!(en.contains("Nguyên văn đã đổi sau khi dịch"));
+    let _ = fs::remove_dir_all(&root);
 }

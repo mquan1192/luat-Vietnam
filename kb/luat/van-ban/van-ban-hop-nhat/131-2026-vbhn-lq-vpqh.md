@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-131-2026-vbhn-lq-vpqh-470534.htm
 fetched_at: 2026-12-16T06:21:13.799389732+00:00
 linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 131/2026/VBHN-LQ-VPQH: Hợp nhất Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng
@@ -21,7 +22,13 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Hình sự, an ni
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng |
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Hình sự, an ninh, quốc phòng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 98/2015/QH13
 
 ## Nguồn
 

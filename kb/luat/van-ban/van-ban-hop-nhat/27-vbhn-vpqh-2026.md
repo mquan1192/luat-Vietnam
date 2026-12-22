@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-13
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-27-vbhn-vpqh-469112.htm
 fetched_at: 2026-12-13T05:41:42.227281585+00:00
 linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 27/VBHN-VPQH: hợp nhất Luật Tổ chức Chính phủ
@@ -21,7 +22,13 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Tổ chức Chính phủ |
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 63/2025/QH15
 
 ## Nguồn
 

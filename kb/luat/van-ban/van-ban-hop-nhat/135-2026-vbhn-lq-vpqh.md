@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-21
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-135-2026-vbhn-lq-vpqh-470538.htm
 fetched_at: 2026-12-16T06:20:52.407202049+00:00
 linh_vuc: ["Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 135/2026/VBHN-LQ-VPQH: Hợp nhất Luật Viễn thông
@@ -21,7 +22,13 @@ linh_vuc: ["Giáo dục, khoa học, thông tin"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Viễn thông |
 | Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 24/2023/QH15
 
 ## Nguồn
 

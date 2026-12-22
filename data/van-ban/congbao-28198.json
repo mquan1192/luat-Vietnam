@@ -43,5 +43,12 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "08/2012/QH13",
+      "id": "congbao-109"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1062,5 +1062,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "67/2011/QH12",
+      "id": "congbao-3623"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

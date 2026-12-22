@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-08-05
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-125-2026-vbhn-nqtv-vpqh-470321.htm
 fetched_at: 2026-12-16T06:28:02.464480527+00:00
 linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Đối ngoại, hội nhập"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 125/2026/VBHN-NQTV-VPQH: Hợp nhất Nghị quyết Quy định Danh mục nhiệm vụ, hoạt động và định mức khoán chi cho từng nhiệm vụ, hoạt động đối với nội dung thẩm tra, thông qua văn bản quy phạm pháp luật của Quốc hội, Ủy ban Thường vụ Quốc hội và thẩm tra, phê chuẩn, quyết định việc gia nhập điều ước quốc tế, tổ chức quốc tế thuộc thẩm quyền của Quốc hội
@@ -21,7 +22,13 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Đối ngoại, h
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Nghị quyết Quy định Danh mục nhiệm vụ, hoạt động và định mức khoán chi cho từng nhiệm vụ, hoạt động đối với nội dung thẩm tra, thông qua văn bản quy phạm pháp luật của Quốc hội, Ủy ban Thường vụ Quốc hội và thẩm tra, phê chuẩn, quyết định việc gia nhập điều ước quốc tế, tổ chức quốc tế thuộc thẩm quyền của Quốc hội |
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Đối ngoại, hội nhập |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 95/2025/UBTVQH15
 
 ## Nguồn
 

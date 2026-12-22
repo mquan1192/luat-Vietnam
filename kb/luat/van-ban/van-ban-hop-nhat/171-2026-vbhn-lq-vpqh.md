@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-09-30
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-171-2026-vbhn-lq-vpqh-470668.htm
 fetched_at: 2026-12-16T06:17:39.796769769+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 171/2026/VBHN-LQ-VPQH: Hợp nhất Luật Xử lý vi phạm hành chính
@@ -20,7 +21,13 @@ fetched_at: 2026-12-16T06:17:39.796769769+00:00
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Xử lý vi phạm hành chính |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 15/2012/QH13
 
 ## Nguồn
 

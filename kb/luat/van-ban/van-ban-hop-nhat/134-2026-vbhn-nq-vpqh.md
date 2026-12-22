@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-134-2026-vbhn-nq-vpqh-470537.htm
 fetched_at: 2026-12-16T06:21:05.430202524+00:00
 linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 134/2026/VBHN-NQ-VPQH: Hợp nhất Nghị quyết Về tổ chức chính quyền đô thị và thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng
@@ -21,7 +22,13 @@ linh_vuc: ["Đất đai, xây dựng, giao thông"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Nghị quyết Về tổ chức chính quyền đô thị và thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng |
 | Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 136/2024/QH15
 
 ## Nguồn
 
