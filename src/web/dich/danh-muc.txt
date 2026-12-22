@@ -1,0 +1,371 @@
+# Từ điển giao diện, phần "danh-muc". Cách viết: docs/NGON_NGU.md.
+
+Danh mục {1} văn bản pháp luật Việt Nam: lọc theo loại và năm ban hành, tìm theo tên hoặc số hiệu.
+en: Catalogue of {1} Vietnamese legal documents: filter by type and year, search by title or number.
+ja: ベトナムの法令文書{1}件の一覧。種類と公布年で絞り込み、名称や番号で検索できます。
+
+{1} văn bản khớp bộ lọc.
+en: {1} documents match the filters.
+ja: 条件に一致する文書{1}件。
+
+văn bản khớp bộ lọc, trên {1} văn bản trong kho
+en: documents match the filters, out of {1} in the collection
+ja: 件が条件に一致(全{1}件中)
+
+văn bản trong kho
+en: documents in the collection
+ja: 件を収録
+
+Không có văn bản nào khớp bộ lọc.
+en: No document matches the filters.
+ja: 条件に一致する文書はありません。
+
+Tên hoặc số hiệu, ví dụ: đất đai, {=1}
+en: Title or number, e.g. đất đai, {=1}
+ja: 名称または番号(例: đất đai、{=1})
+
+Tìm theo tên hoặc số hiệu
+en: Search by title or number
+ja: 名称または番号で検索
+
+Kiểu hiển thị
+en: View
+ja: 表示形式
+
+Thẻ
+en: Cards
+ja: カード
+
+Theo loại văn bản
+en: By document type
+ja: 文書の種類別
+
+Theo năm
+en: By year
+ja: 年別
+
+Số văn bản mỗi trang
+en: Documents per page
+ja: 1ページの文書数
+
+Số trang, từ {=1} đến {=2}
+en: Page number, {=1} to {=2}
+ja: ページ番号({=1}から{=2})
+
+{1} tháng gần đây (từ {2})<i>{=3}</i>
+en: Last {1} months (from {2})<i>{=3}</i>
+ja: 直近{1}か月({2}以降)<i>{=3}</i>
+
+{1} tháng gần đây
+en: Last {1} months
+ja: 直近{1}か月
+
+Tổng hợp kho dữ liệu
+en: Collection overview
+ja: 収録データの概況
+
+Số văn bản theo loại
+en: Documents by type
+ja: 種類別の文書数
+
+Số văn bản theo năm ban hành
+en: Documents by year of issue
+ja: 公布年別の文書数
+
+Số văn bản trong kho theo loại và năm ban hành, kèm mốc dữ liệu tổng hợp đến ngày.
+en: Number of documents by type and year of issue, with the date the data was compiled to.
+ja: 種類別・公布年別の文書数と、データの集計時点を示します。
+
+Các loại văn bản dưới đây đã được đối chiếu với nguồn tại thời điểm trên; văn bản đăng sau thời điểm này chưa có trong kho.
+en: The document types below were checked against the source at the time above; documents published later are not yet in the collection.
+ja: 以下の種類の文書は上記時点で出典と照合済みです。それ以降に掲載された文書は未収録です。
+
+Nguồn của kho
+en: Sources
+ja: 収録元
+
+Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.
+en: The source and original of each document are given in the Source record on its page.
+ja: 各文書の出典と原本は、その文書ページの出典票に記載しています。
+
+đến {1}
+en: to {1}
+ja: {1}まで
+
+{1} đến {2}
+en: {1} to {2}
+ja: {1}から{2}まで
+
+Văn bản chỉ đạo điều hành
+en: Administrative documents
+ja: 行政運営文書
+
+Số hiệu hoặc trích yếu, ví dụ: công điện bão, {=1}
+en: Number or abstract, e.g. công điện bão, {=1}
+ja: 番号または要旨(例: công điện bão、{=1})
+
+Tìm theo số hiệu hoặc trích yếu
+en: Search by number or abstract
+ja: 番号または要旨で検索
+
+{1} quyết định cá biệt, thông báo, công điện, công văn của Chính phủ, Thủ tướng Chính phủ, Văn phòng Chính phủ, ban hành đến {2}.
+en: {1} individual decisions, notices, dispatches and official letters of the Government, the Prime Minister and the Government Office, issued up to {2}.
+ja: 政府、首相、政府官房の個別決定、通知、公電、公文書{1}件({2}公布分まで)。
+
+Quyết định cá biệt, thông báo, công điện, công văn của Chính phủ, Thủ tướng Chính phủ, Văn phòng Chính phủ: số hiệu, ngày, trích yếu và liên kết về nguồn.
+en: Individual decisions, notices, dispatches and official letters of the Government, the Prime Minister and the Government Office: number, date, abstract and source link.
+ja: 政府、首相、政府官房の個別決定、通知、公電、公文書の番号、日付、要旨、出典リンク。
+
+Đây không phải văn bản quy phạm pháp luật: kho chỉ giữ số hiệu, ngày và trích yếu, nội dung đọc tại nguồn vanban.chinhphu.vn.
+en: These are not legal documents: only number, date and abstract are kept here; read the text at vanban.chinhphu.vn.
+ja: これらは法規範文書ではありません。本サイトには番号、日付、要旨のみを収録し、本文は出典のvanban.chinhphu.vnでご覧ください。
+
+# Trang hướng dẫn
+
+Cách tìm điều luật, thu hẹp kết quả, đọc văn bản, kiểm nguồn và ghi điều cần giữ vào Sổ ghi.
+en: How to find an article, narrow the results, read a document, check its source and save articles to the Notebook.
+ja: 条文の探し方、結果の絞り込み、文書の読み方、出典の確認、ノートへの保存方法。
+
+Trang này giới thiệu sáu việc chính khi tra cứu: tìm, thu hẹp, đọc, kiểm nguồn, ghi lại và xem tổng quan kho.
+en: This page covers the six main tasks: search, narrow down, read, check the source, take notes and see the collection overview.
+ja: このページでは、検索、絞り込み、閲覧、出典確認、記録、収録状況の確認という6つの基本操作を紹介します。
+
+Thu hẹp kết quả
+en: Narrow the results
+ja: 結果を絞り込む
+
+Đọc văn bản
+en: Read a document
+ja: 文書を読む
+
+Kiểm nguồn
+en: Check the source
+ja: 出典を確かめる
+
+Danh mục và Tổng hợp
+en: Catalogue and Overview
+ja: 一覧と概況
+
+Xem ví dụ và trường hợp khác
+en: See examples and other cases
+ja: 例とその他の場合を見る
+
+Gõ đúng số hiệu (ví dụ {=1}) sẽ mở thẳng văn bản.
+en: An exact number (e.g. {=1}) opens the document directly.
+ja: 正確な文書番号(例: {=1})を入力すると文書が直接開きます。
+
+Gõ "Điều {=1} Luật Đất đai" hay "điều {=2} nghị định {=3}" để mở thẳng điều đó; thêm "còn hiệu lực" vào câu để chỉ lấy văn bản còn hiệu lực.
+en: Type "Điều {=1} Luật Đất đai" or "điều {=2} nghị định {=3}" to open that article directly; add "còn hiệu lực" to get only documents in force.
+ja: 「Điều {=1} Luật Đất đai」や「điều {=2} nghị định {=3}」と入力するとその条が直接開きます。「còn hiệu lực」を加えると有効な文書だけを対象にします。
+
+Hỏi cả câu cũng được (ví dụ "cách tính lương hưu", "nghỉ thai sản được bao nhiêu tháng"): các từ để hỏi như "cách", "bao nhiêu", "như thế nào" không bắt buộc phải có trong điều luật, và luật, nghị định gốc của vấn đề xếp trên văn bản hướng dẫn riêng cho một ngành.
+en: You can ask a whole question in Vietnamese (e.g. "cách tính lương hưu", "nghỉ thai sản được bao nhiêu tháng"): question words such as "cách", "bao nhiêu", "như thế nào" need not appear in the article, and the main law or decree on the subject ranks above guidance for a single sector.
+ja: ベトナム語の文でも質問できます(例: 「cách tính lương hưu」「nghỉ thai sản được bao nhiêu tháng」)。「cách」「bao nhiêu」「như thế nào」などの疑問語は条文に含まれなくてもよく、その問題の基本となる法律や政令を、特定業種向けの細則より上位に表示します。
+
+Cách nói đời thường và viết tắt được tìm thêm theo cách viết trong văn bản (ví dụ "đăng kiểm bán tải" tìm cả "kiểm định", "ô tô tải", "pickup"; "tncn" là "thu nhập cá nhân"), dòng "Đã tìm thêm" cho biết đã hiểu thế nào và có lối tìm đúng từ đã gõ.
+en: Everyday wording and abbreviations are also searched in the form used in documents (e.g. "đăng kiểm bán tải" also finds "kiểm định", "ô tô tải", "pickup"; "tncn" means "thu nhập cá nhân"); the "Also searched" line shows how the query was understood and lets you search exactly what you typed.
+ja: 日常語や略語は、文書での表記でも検索します(例: 「đăng kiểm bán tải」は「kiểm định」「ô tô tải」「pickup」も検索、「tncn」は「thu nhập cá nhân」)。どう解釈したかは「文書での表記でも検索しました」の行に表示され、入力した語だけで検索し直すこともできます。
+
+Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó.
+en: When you search the exact title of a document (e.g. "luật bảo hiểm xã hội"), the results include a map: on the left, documents it replaces, amends or guides; on the right, later documents that affect it.
+ja: 文書名をそのまま検索すると(例: 「luật bảo hiểm xã hội」)、結果に関係図が表示されます。左はその文書が置き換え・改正・細則規定する文書、右はその文書に影響する後の文書です。
+
+Hỏi mức phạt ở ô tìm chung cũng hiện bảng này.
+en: Asking about a fine in the main search box also shows this table.
+ja: 通常の検索欄で罰金を尋ねても、この表が表示されます。
+
+Trang <a>Mức phạt giao thông</a> liệt kê từng hành vi với số tiền, số điểm bằng lái bị trừ, thời gian tước bằng và điều khoản.
+en: The <a>Traffic fines</a> page lists each offence with the amount, licence points deducted, suspension period and legal provision.
+ja: <a>交通違反の罰金</a>ページでは、違反行為ごとに金額、免許の減点、免許停止期間、根拠条文を一覧にしています。
+
+Trang <a>Biển báo và vạch kẻ đường</a> hiện hình, mã, ý nghĩa và mục quy định của từng biển.
+en: The <a>Road signs and markings</a> page shows the image, code, meaning and governing section of each sign.
+ja: <a>道路標識と路面標示</a>ページでは、標識ごとに図、記号、意味、規定箇所を表示します。
+
+Ở ô tìm chung, gõ mã biển hoặc thêm chữ "biển báo" cũng ra hình.
+en: In the main search box, typing a sign code or adding "biển báo" also shows the image.
+ja: 通常の検索欄で標識の記号を入力するか「biển báo」を加えても図が表示されます。
+
+Mặc định mỗi văn bản là một kết quả, kèm tối đa ba điều khớp nhất; từ khóa khớp được tô sáng trong đoạn trích.
+en: By default each document is one result with up to three best-matching articles; matching words are highlighted in the excerpt.
+ja: 既定では1文書が1件の結果となり、最も一致する条を最大3つ表示します。一致した語は抜粋内で強調されます。
+
+Phụ lục, phần mở đầu và văn bản không chia điều (kế hoạch, danh mục kèm theo quyết định) cũng tìm được: kết quả loại này ghi "đoạn khớp ngoài các điều" và xếp dưới điều khớp ngang nhau.
+en: Appendices, preambles and documents without articles (plans, lists attached to decisions) are searchable too: such results are marked "matching passages outside articles" and rank below equally matching articles.
+ja: 付録、前文、条に分かれていない文書(計画、決定に付属する一覧など)も検索できます。この種の結果には「条以外の一致箇所」と表示され、同程度に一致する条より下に並びます。
+
+Văn bản cùng chủ đề ban hành lại qua nhiều năm (ví dụ nghị định lương cơ sở, các lần hợp nhất một luật) gộp vào bản mới nhất, các bản trước ghi gọn bên dưới.
+en: Documents reissued on the same subject over the years (e.g. base salary decrees, successive consolidations of one law) are grouped under the newest, with earlier ones listed briefly below.
+ja: 同じ主題で何年も公布し直される文書(基礎賃金の政令、同一法律の統合版など)は最新版にまとめ、以前の版は下に簡潔に示します。
+
+Cột bên trái liệt kê loại văn bản, năm ban hành, lĩnh vực, tình trạng hiệu lực và cơ quan ban hành kèm số văn bản khớp với chính truy vấn đang xem; dòng "Chỉ văn bản còn hiệu lực" ở đầu cột lọc nhanh theo tình trạng.
+en: The left column lists document types, years, fields, validity and issuing bodies with the number of documents matching the current query; "Only documents in force" at the top filters by status in one press.
+ja: 左の列には、文書の種類、公布年、分野、効力の状態、公布機関と、現在の検索に一致する件数が表示されます。列の先頭の「有効な文書のみ」で状態をすばやく絞り込めます。
+
+Phía trên danh sách có ba cách xem: gom theo văn bản, từng điều, và ưu tiên luật trước (Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất được đẩy lên đầu khi mức khớp ngang nhau).
+en: Above the list are three views: by document, by article, and laws first (laws, codes, the Constitution and consolidated documents move up when matches are equal).
+ja: 一覧の上で3つの表示を選べます。文書ごと、条ごと、法律を優先(一致度が同じなら法律、法典、憲法、統合文書を上位に表示)です。
+
+Dòng "Sắp theo" đổi thứ tự: khớp nhất, mới nhất hoặc cũ nhất theo ngày ban hành; khi sắp theo ngày, trang chỉ xếp các kết quả khớp tốt và ghi rõ số mục khớp yếu hơn không hiện.
+en: "Sort by" changes the order: best match, newest or oldest by date of issue; when sorting by date, only good matches are listed and the number of hidden weaker matches is stated.
+ja: 「並べ替え」で関連度順、公布日の新しい順・古い順を切り替えます。日付順では一致度の高い結果だけを並べ、非表示にした件数を明記します。
+
+Dòng "Tìm trong" chọn tìm toàn văn hoặc chỉ trong tên văn bản.
+en: "Search in" chooses between full text and titles only.
+ja: 「検索範囲」で全文か文書名のみかを選びます。
+
+Trang văn bản có mục lục để nhảy tới từng chương, mục, điều.
+en: The document page has a table of contents for jumping to chapters, sections and articles.
+ja: 文書ページには、章・節・条へ移動できる目次があります。
+
+Đầu trang văn bản có huy hiệu tình trạng hiệu lực (còn hiệu lực, hết hiệu lực, chưa có hiệu lực) và các chip lĩnh vực; văn bản được ghi nhận là hết hiệu lực có thêm thanh cảnh báo.
+en: The top of the page shows a validity badge (in force, no longer in force, not yet in force) and field labels; documents recorded as no longer in force also carry a warning bar.
+ja: 文書ページの先頭に効力の状態(有効、失効、未施行)と分野のラベルを表示し、失効済みの文書には警告も表示します。
+
+Thẻ "Đọc nhanh" dẫn thẳng tới phạm vi điều chỉnh, đối tượng áp dụng, giải thích từ ngữ, hiệu lực thi hành; ô "Tìm trong văn bản này" (phím /) lọc mục lục và nhảy giữa các điều khớp.
+en: The "Quick read" card links straight to scope, subjects of application, definitions and entry into force; "Search in this document" (/ key) filters the contents and jumps between matching articles.
+ja: 「早読み」カードから適用範囲、適用対象、用語の定義、施行の効力へ直接移動できます。「この文書内を検索」(/ キー)は目次を絞り込み、一致する条の間を移動します。
+
+Khoản, điểm được tách dòng; bấm số khoản hoặc điểm để lấy liên kết và chép đúng khoản, điểm đó kèm nguồn.
+en: Clauses and points are on separate lines; press a clause or point number to get its link and copy exactly that part with its source.
+ja: 項と号は行を分けて表示します。番号を押すとリンクを取得し、その項・号だけを出典付きでコピーできます。
+
+Câu như "khoản {=1} Điều {=2}", "Điều này" và số hiệu văn bản có trong kho đều bấm được.
+en: Phrases such as "khoản {=1} Điều {=2}", "Điều này" and the numbers of documents in the collection are all links.
+ja: 「khoản {=1} Điều {=2}」「Điều này」などの表現や、収録文書の番号はすべてリンクになっています。
+
+Ba nút nhỏ cạnh tên mỗi điều: thêm vào sổ, chép trích dẫn kèm dòng nguồn, in riêng điều đó.
+en: Three small buttons next to each article title: add to notebook, copy a citation with its source, print that article only.
+ja: 各条名の横に3つのボタンがあります。ノートに追加、出典付きで引用をコピー、その条だけを印刷。
+
+Khi kho nhận ra văn bản sửa đổi, hướng dẫn, thay thế hoặc bãi bỏ một phần, cột bên phải có khối "Văn bản liên quan" (văn bản này tác động tới, và bị tác động bởi), mỗi số hiệu có trong kho đều bấm mở được.
+en: When amending, guiding, replacing or partly repealing documents are recognised, the right column shows "Related documents" (affected by this document, and affecting it); every number in the collection can be opened.
+ja: 改正、細則、代替、一部廃止の文書を検出すると、右の列に「関連文書」(この文書が影響する文書と、影響を受ける元の文書)を表示します。収録済みの番号は押すと開きます。
+
+Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang.
+en: On the document page, the map is in the collapsed "Relation map" section at the top.
+ja: 文書ページでは、上部の折りたたみ「関係図」にあります。
+
+Với luật sửa đổi, trang <a>Thay đổi gì?</a> đặt chữ trước khi sửa cạnh chữ sau khi sửa: chữ bỏ đi gạch ngang, chữ thêm vào gạch chân.
+en: For amending laws, the <a>What changed?</a> page puts the text before and after side by side: removed words are struck through, added words underlined.
+ja: 改正法については、<a>改正内容</a>ページで改正前と改正後の文を並べます。削除は取り消し線、追加は下線で示します。
+
+Với luật mới thay cả luật cũ, trang ghép từng điều mới với điều cũ gần giống nhất theo tên và nội dung; "chưa thấy" chỉ có nghĩa là máy không tìm được điều tương ứng.
+en: For a new law replacing an old one, each new article is matched with the most similar old article by title and content; "not found" only means the machine found no counterpart.
+ja: 旧法全体に代わる新法では、条名と内容から最も近い旧条を対応させます。「見当たらない」は、機械が対応する条を見つけられなかったという意味にすぎません。
+
+Ở trang của luật gốc, điều nào đã bị sửa có ghi chú ngay dưới tên điều.
+en: On the original law's page, amended articles carry a note under their title.
+ja: 元の法律のページでは、改正された条の条名の下に注記があります。
+
+Nút A−/A+ ở đầu văn bản đổi cỡ chữ (trình duyệt nhớ lựa chọn); nút In in cả văn bản kèm Phiếu nguồn.
+en: The A−/A+ buttons at the top change the text size (the browser remembers it); Print prints the whole document with its Source record.
+ja: 文書上部のA−/A+で文字サイズを変更できます(ブラウザが記憶します)。「印刷」は出典票付きで文書全体を印刷します。
+
+Mỗi văn bản giữ đường dẫn trang nguồn, ngày tải và mã đối chiếu với bản gốc.
+en: Each document keeps the source page link, the download date and a checksum for comparing with the original.
+ja: 各文書に、出典ページのリンク、取得日、原本照合用のコードを記録しています。
+
+Văn bản chuyển đổi từ bản quét hoặc nhập tay có cảnh báo riêng, hãy đối chiếu kỹ hơn với bản gốc.
+en: Documents converted from scans or typed by hand carry their own warning; check them more carefully against the original.
+ja: スキャンからの変換や手入力の文書には個別の警告があります。原本とより慎重に照合してください。
+
+Nút "Sổ ghi" trên đầu trang mở ngăn bên phải: bạn viết ghi chú cho từng mục, bỏ mục không cần, rồi chọn Markdown hoặc Prompt cho AI và chép vào bộ nhớ tạm.
+en: The "Notebook" button at the top opens a side panel: write a note for each item, remove what you do not need, then choose Markdown or Prompt for AI and copy to the clipboard.
+ja: ページ上部の「ノート」で右側のパネルが開きます。項目ごとにメモを書き、不要な項目を外し、「Markdown」または「AI用プロンプト」を選んでクリップボードにコピーします。
+
+<a>Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại, năm, lĩnh vực và tình trạng hiệu lực (hai mục sau do máy tự phân loại, nên đối chiếu văn bản gốc), tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng.
+en: The <a>Catalogue</a> lists every document, with filters by type, year, field and validity (the last two are classified by machine; check against the original), search by title or number, and card or table view.
+ja: <a>一覧</a>には全文書を掲載しています。種類、年、分野、効力の状態で絞り込み(後の2つは機械による分類なので原本と照合してください)、名称や番号で検索し、カードまたは表で表示できます。
+
+<a>Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào.
+en: The <a>Overview</a> shows how many documents there are by type and year, and the date the data was compiled to.
+ja: <a>概況</a>では、種類別・年別の文書数と、データの集計時点を確認できます。
+
+Trang chủ có mục "Theo lĩnh vực" để vào thẳng từng nhóm, và mục "Văn bản mới {=1} tháng gần đây".
+en: The home page has "By field" for going straight to a group, and "New documents in the last {=1} months".
+ja: ホームには、各グループへ直接進む「分野別」と、「直近{=1}か月の新しい文書」があります。
+
+Công điện, thông báo, quyết định cá biệt của Chính phủ, Thủ tướng Chính phủ và Văn phòng Chính phủ nằm ở trang riêng <a>Văn bản chỉ đạo điều hành</a>: kho chỉ giữ số hiệu, ngày và trích yếu, nội dung đọc tại nguồn.
+en: Dispatches, notices and individual decisions of the Government, the Prime Minister and the Government Office are on a separate page, <a>Administrative documents</a>: only number, date and abstract are kept; read the text at the source.
+ja: 政府、首相、政府官房の公電、通知、個別決定は別ページ<a>行政運営文書</a>にあります。番号、日付、要旨のみを収録し、本文は出典でご覧ください。
+
+<a>Xem điều cũ cạnh điều mới</a> của từng luật sửa đổi, và luật mới so với luật cũ mà nó thay.
+en: <a>See old and new articles side by side</a> for each amending law, and each new law against the one it replaces.
+ja: 改正法ごとに<a>旧条文と新条文を並べて表示</a>し、新法はそれが置き換える旧法と比較できます。
+
+Kho chưa thu nhóm văn bản này.
+en: This group of documents has not been collected yet.
+ja: この種類の文書は未収録です。
+
+Hỏi bằng lời thường
+en: Ask in everyday words
+ja: 日常の言葉で質問する
+
+Câu hỏi từ hai từ trở lên còn được so theo nghĩa với từng điều của các văn bản trong kho.
+en: Queries of two or more words are also compared by meaning with each article in the collection.
+ja: 2語以上の質問は、収録文書の各条と意味でも比較します。
+
+Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") vẫn ra điều luật viết bằng chữ khác.
+en: So everyday Vietnamese (e.g. "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") still finds articles worded differently.
+ja: そのため日常的なベトナム語(例: 「bị công ty đuổi việc vô cớ」「hàng xóm lấn đất」)でも、別の言葉で書かれた条文が見つかります。
+
+Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa.
+en: Documents found this way are marked "similar in meaning; does not contain every word typed"; the top card says "Article closest in meaning to the question" when it was chosen by meaning.
+ja: この方法で見つかった文書には「質問と意味が近い(入力した語をすべては含まない)」と表示し、意味で選んだ場合は先頭のカードに「質問と意味が最も近い条」と表示します。
+
+Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều.
+en: Meaning search may pick an article about something merely similar, so read the whole article.
+ja: 似た別の事柄の条を選ぶことがあるため、条全体をお読みください。
+
+Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem từng điều hoặc sắp theo ngày thì chỉ còn kết quả khớp từ.
+en: Pressing "Search exactly what I typed", using quotation marks, viewing by article or sorting by date leaves only word matches.
+ja: 「入力した語のとおりに検索」を押す、引用符で囲む、条ごとに表示する、日付順に並べる場合は、語が一致する結果だけになります。
+
+Đầu trang kết quả có một dòng nhãn: "AI" khi câu hỏi được so nghĩa (ghi tên mô hình, mô hình chạy ở dịch vụ AI dùng chung hay trên máy chủ này, hiểu câu hỏi mất bao lâu), "AI dự phòng" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ theo từ" khi không so nghĩa được, "Theo từ" khi kiểu tìm đó không dùng AI.
+en: A label at the top of the results reads "AI" when the question was compared by meaning (with the model name, whether it ran on the shared AI service or this server, and how long it took), "Backup AI" when the shared service did not respond and the model on this server took over, "Words only" when meaning search was not possible, and "By words" when that kind of search does not use AI.
+ja: 結果の先頭に表示されるラベルは、意味で比較したときは「AI」(モデル名、共用AIサービスとこのサーバーのどちらで動いたか、所要時間)、共用サービスが応答せずこのサーバーのモデルが代わったときは「予備AI」、意味検索ができなかったときは「語句検索のみ」、AIを使わない検索のときは「語句検索」です。
+
+Văn bản hoặc điều do AI đưa lên có nhãn "AI" cạnh tên.
+en: Documents or articles brought up by AI carry an "AI" label next to the title.
+ja: AIが上げた文書や条には、名称の横に「AI」と表示します。
+
+Trang kết quả hiện ngay danh sách tìm nhanh.
+en: The results page shows the quick search list right away.
+ja: 結果ページには、まず通常の検索結果がすぐに表示されます。
+
+Khi nhiều người cùng hỏi, khối này ghi còn bao nhiêu câu phía trước và tự điền khi tới lượt; tải lại trang vẫn giữ chỗ.
+en: When many people ask at once, the block shows how many questions are ahead and fills in when your turn comes; reloading keeps your place.
+ja: 質問が集中しているときは、前にある質問の数を表示し、順番が来ると自動で表示します。再読み込みしても順番は保たれます。
+
+AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời.
+en: AI only picks from existing articles; it does not write answers.
+ja: AIは既存の条から選ぶだけで、回答は作成しません。
+
+Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.
+en: If it picks wrongly, press "Is this wrong?": only the query and date are recorded, not your IP address or browser, to improve the search.
+ja: 選択が誤っている場合は「結果が違いますか?」を押してください。検索の改善のため検索語と日付だけを記録し、IPアドレスやブラウザは記録しません。
+
+Trang không cần tài khoản và không theo dõi người dùng.
+en: The site needs no account and does not track users.
+ja: 本サイトはアカウント不要で、利用者を追跡しません。
+
+Câu tìm không có kết quả được ghi lại để bổ sung từ điển và văn bản còn thiếu: chỉ ghi ngày và câu tìm, không ghi địa chỉ IP hay thông tin về người gõ; câu có thư điện tử hoặc dãy số dài thì không ghi.
+en: Queries with no results are recorded to add missing words and documents: only the date and query, not the IP address or anything about the person; queries containing an email address or a long number are not recorded.
+ja: 結果のなかった検索語は、辞書や不足文書を補うために記録します。記録するのは日付と検索語だけで、IPアドレスや入力者の情報は記録しません。メールアドレスや長い数字を含む検索語は記録しません。
+
+Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi.
+en: Meanwhile an AI model reads the first 20 articles and, after about one to two seconds, fills "AI picks" at the top with the three that best fit the question; if you are in a hurry, scroll down to the list below, whose order does not change.
+ja: その間にAIモデルが上位20か条を読み、約1~2秒後に質問に最も合う3か条を一番上の「AIの選択」に表示します。お急ぎの場合は下の一覧をご覧ください。一覧の順序は変わりません。
+
+Trong lúc đó một mô hình AI chuyên tiếng Việt đọc 20 điều đầu cùng các điều gần nghĩa nhất trong cả kho, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau vài giây.
+en: Meanwhile an AI model specialised in Vietnamese reads the first 20 articles together with the articles closest in meaning across the whole collection and, after a few seconds, fills "AI picks" at the top with the three that best fit the question.
+ja: その間にベトナム語に特化したAIモデルが、上位20か条と全収録文書の中で意味が最も近い条を読み、数秒後に質問に最も合う3か条を一番上の「AIの選択」に表示します。
+
+Nhãn "Khớp cao" nghĩa là mô hình rất chắc (khi đo thử, khoảng 8 trên 10 câu có nhãn này được chọn đúng điều); nhãn "AI chưa chắc" nghĩa là chưa thấy điều nào hợp hẳn.
+en: "Strong match" means the model is very confident (in our tests, about 8 in 10 questions with this label got the right article); "AI not sure" means no article fits well.
+ja: 「一致度が高い」はモデルの確信度が高いことを示します(試験では、この表示が付いた質問の約10問中8問で正しい条が選ばれました)。「AIの確信度が低い」は、十分に合う条が見つからなかったことを示します。
+
+Khi mô hình này bận, một mô hình nhỏ hơn làm thay và khối có ghi rõ; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi.
+en: When this model is busy, a smaller one takes over and the block says so; if you are in a hurry, scroll down to the list below, whose order does not change.
+ja: このモデルが混雑しているときは、より小さいモデルが代わり、その旨を表示します。お急ぎの場合は下の一覧をご覧ください。一覧の順序は変わりません。

@@ -171,7 +171,7 @@ fn search_and_render() {
     // Gom theo văn bản (mặc định): mỗi văn bản một nhóm, mở sẵn ba nhóm đầu.
     assert!(page.contains(r#"<details class="grp" open>"#));
     // Tiêu đề nhóm là loại + số hiệu; trích yếu là dòng phụ.
-    assert!(page.contains(r#"<strong class="num">Luật 31/2024/QH15</strong>"#));
+    assert!(page.contains(r#"<strong class="num" data-ten>Luật 31/2024/QH15</strong>"#));
     assert!(page.contains(r#"<small class="num">1 điều khớp</small>"#));
     assert!(page.contains(r#"<nav class="views""#));
     assert!(page.contains(r#"<a class="pill" href="/luat/tim?q=th%E1%BB%9Di+h%E1%BA%A1n+s%E1%BB%AD+d%E1%BB%A5ng+%C4%91%E1%BA%A5t&amp;xem=dieu">Từng điều</a>"#));
@@ -2057,6 +2057,61 @@ fn bien_bao_giao_thong() {
     let _ = fs::remove_dir_all(&root);
 }
 
+/// Bản scan: chữ thường bị đọc thành "| a | b |" trở lại là đoạn văn; bảng vỡ có lối tới ảnh trang gốc.
+#[test]
+fn anh_trang_goc_cua_bang_scan() {
+    let root = fixture("anh-bang");
+    let f = root.join("data/anh-bang.json");
+    fs::write(
+        &f,
+        r#"{"congbao-1":[{"file":0,"trang":7,"tep":"0-7.webp","rong":1500,"cao":1060}]}"#,
+    )
+    .unwrap();
+    let app = load_app(&root);
+    let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    d.ghi_chu = Some("nội dung nhận dạng chữ bằng OCR (tesseract)".into());
+    let n = d.cau_truc.last_mut().unwrap();
+    n.noi_dung = vec![
+        "| c) Đối với 02 người trở lên cùng phạm tội; | d) Có tính chất loạn luân, phạm tội nhiều lần; |".into(),
+        "Hết bảng.".into(),
+        "| 2 |Vănphòng | 47og7| - |".into(),
+        "| 3 | Tòa | 7p |".into(),
+    ];
+    let p = html::van_ban(&app, &d);
+    assert!(!p.contains("<table id=\"b1\""));
+    assert!(p.contains("Đối với 02 người trở lên cùng phạm tội"));
+    assert_eq!(p.matches("class=\"ab-v\"").count(), 1);
+    assert!(p.contains(r#"src="/luat/anh-bang/congbao-1/0-7.webp""#));
+    assert!(p.contains("Xem ảnh gốc 1 trang có bảng"));
+
+    use luat::web::anh_bang::tep;
+    assert!(tep(&app, "congbao-1", "0-7.webp").is_some());
+    assert!(tep(&app, "congbao-1", "../../catalog.json").is_none());
+    assert!(tep(&app, "../..", "0-7.webp").is_none());
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// Mọi ảnh trong danh sách đều có file, mọi mã đều là văn bản có trong kho.
+#[test]
+fn anh_bang_du_file() {
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let v: serde_json::Value =
+        serde_json::from_slice(&fs::read(repo.join("data/anh-bang.json")).unwrap()).unwrap();
+    for (id, t) in v.as_object().unwrap() {
+        assert!(
+            repo.join(format!("data/van-ban/{id}.json")).exists(),
+            "{id}"
+        );
+        for t in t.as_array().unwrap() {
+            let f = repo
+                .join("data/anh-bang")
+                .join(id)
+                .join(t["tep"].as_str().unwrap());
+            assert!(f.exists(), "{}", f.display());
+        }
+    }
+}
+
 #[test]
 fn tra_bang_va_luong_toi_thieu() {
     use luat::web::{luong_vung, tra_bang};
@@ -2326,7 +2381,7 @@ fn luat_moi_thay_luat_cu() {
     let (m, c) = (doc("congbao-11"), doc("congbao-10"));
     let t = luat::web::doi::trang_thay(&app, &m, "congbao-10").expect("có trang so sánh");
     // Điều 3 mới là Điều 2 cũ, chữ khác được tô.
-    assert!(t.contains("Luật cũ: Điều 2. Bạn đọc"), "{t}");
+    assert!(t.contains("Luật cũ: <span data-ten>Điều 2. Bạn đọc"), "{t}");
     assert!(t.contains("<del>miễn phí</del>") && t.contains("<ins>có thu tiền</ins>"));
     assert!(t.contains(r#"<details class="dt moi" id="m-dieu-1">"#));
     assert!(t.contains(r#"<details class="dt bo" id="c-dieu-8">"#));
@@ -2340,4 +2395,61 @@ fn luat_moi_thay_luat_cu() {
     assert!(html::van_ban(&app, &c).contains(lk));
     assert!(luat::web::doi::danh_sach(&app).contains(lk));
     let _ = fs::remove_dir_all(&root);
+}
+
+/// Bản tiếng Anh, tiếng Nhật: liên kết giữ ngôn ngữ, nội dung luật giữ nguyên, trang chính không
+/// còn câu giao diện nào thiếu bản dịch (thiếu thì thêm mục vào src/web/dich, xem docs/NGON_NGU.md).
+#[test]
+fn giao_dien_en_ja() {
+    use luat::web::da_ngu::{dich_soat, Nn};
+    let site = Some("https://vd.test");
+    let doc = |p: &str| get_site("/luat", p, site).text().unwrap();
+
+    let mut thieu = Vec::new();
+    for p in [
+        "/luat/",
+        "/luat/tim?q=dat+dai",
+        "/luat/tim?q=khongcotunay",
+        "/luat/danh-muc",
+        "/luat/danh-muc?kieu=bang",
+        "/luat/tong-hop",
+        "/luat/huong-dan",
+        "/luat/tra-loi",
+        "/luat/thay-doi",
+        "/luat/tra-bang",
+        "/luat/van-ban/congbao-1",
+        "/luat/khong-co-trang-nay",
+    ] {
+        let h = doc(p);
+        for nn in [Nn::En, Nn::Ja] {
+            for x in dich_soat(nn, "/luat", &h).1 {
+                thieu.push(format!("{p} {nn:?}: {x}"));
+            }
+        }
+    }
+    assert!(thieu.is_empty(), "câu chưa dịch:\n{}", thieu.join("\n"));
+
+    let en = doc("/luat/en/van-ban/congbao-1");
+    assert!(en.contains(r#"<html lang="en""#));
+    assert!(en.contains("Đất nông nghiệp có thời hạn 50 năm."));
+    assert!(en.contains(r#"href="/luat/en/danh-muc""#));
+    assert!(en.contains(r#"href="/luat/ja/van-ban/congbao-1""#));
+    // Nội dung chưa dịch nên bản tiếng Việt là bản chính của trang này.
+    assert!(en.contains(r#"<link rel="canonical" href="https://vd.test/van-ban/congbao-1">"#));
+
+    let ja = doc("/luat/ja/");
+    assert!(
+        ja.contains(r#"hreflang="en" href="https://vd.test/en/""#),
+        "{ja}"
+    );
+    assert!(ja.contains("/luat/static/dich-ja.js"));
+    let js = doc("/luat/static/dich-ja.js");
+    assert!(js.starts_with("window.QLAW_DICH={"));
+    // Gõ đúng số hiệu ở bản tiếng Anh vẫn mở bản tiếng Anh.
+    let r = get_site("/luat", "/luat/en/tim?q=31%2F2024%2FQH15", site);
+    assert!(
+        r.url().path().starts_with("/luat/en/van-ban/"),
+        "{}",
+        r.url()
+    );
 }

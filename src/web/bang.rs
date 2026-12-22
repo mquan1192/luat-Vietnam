@@ -256,7 +256,7 @@ fn tim<'a, 'b>(ds: &'b [Bang<'a>], c: &Cau) -> Vec<Trung<'a, 'b>> {
     ra
 }
 
-/// Ô tra bảng ở đầu trang văn bản; trống khi văn bản ít bảng.
+/// Ô tra bảng ở đầu trang văn bản; trống khi văn bản ít bảng hoặc bảng do OCR đọc (sai số nhiều).
 pub fn o_tim(app: &App, d: &VanBan) -> String {
     let n = d
         .cau_truc
@@ -264,7 +264,7 @@ pub fn o_tim(app: &App, d: &VanBan) -> String {
         .flat_map(|n| &n.noi_dung)
         .filter(|l| o_dong(l).is_some())
         .count();
-    if n < DU_DAI {
+    if n < DU_DAI || super::anh_bang::la_ocr(d) {
         return String::new();
     }
     form(app, d, "", &format!("Tra trong bảng ({} dòng)", fmt_num(n)))
