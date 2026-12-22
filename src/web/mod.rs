@@ -1463,7 +1463,7 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
 
 /// robots.txt: cho phép lập chỉ mục, chặn trang kết quả tìm (vô hạn tổ hợp truy vấn).
 /// Máy tìm kiếm chỉ đọc robots.txt ở gốc tên miền: khi chạy dưới tiền tố (/luat),
-/// trang nhà phải thêm các dòng này (xem README, mục "Máy tìm kiếm").
+/// trang nhà phải thêm các dòng này (xem docs/WEB.md, mục "Máy tìm kiếm và bảo mật").
 async fn robots(State(app): St) -> Response {
     let b = &app.base;
     let mut s = format!("User-agent: *\nAllow: {b}/\n");
