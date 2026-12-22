@@ -1,0 +1,31 @@
+{
+  "chu_de": [
+    {"khoa": "lao-dong", "ten": "Lao động", "mo_ta": "Hợp đồng, tiền lương, giờ làm, nghỉ phép, thôi việc, tai nạn lao động."},
+    {"khoa": "cu-tru", "ten": "Cư trú và visa", "mo_ta": "Tư cách lưu trú, thẻ cư trú, gia hạn, làm thêm, vĩnh trú, đăng ký địa chỉ."},
+    {"khoa": "bao-hiem-thue", "ten": "Bảo hiểm, lương hưu, thuế", "mo_ta": "Bảo hiểm y tế, lương hưu, tiền trợ cấp rút một lần, thuế thu nhập, thuế cư trú."},
+    {"khoa": "thuc-tap-ky-nang", "ten": "Thực tập sinh và kỹ năng đặc định", "mo_ta": "Thực tập kỹ năng, chế độ đào tạo lao động (ikusei shuro) từ 01/04/2027, kỹ năng đặc định."}
+  ],
+  "luat": [
+    {"khoa": "tieu-chuan-lao-dong", "ma": "322AC0000000049", "ten_vi": "Luật Tiêu chuẩn lao động", "chu_de": "lao-dong", "mo_ta": "Mức tối thiểu về lương, giờ làm, nghỉ phép, sa thải."},
+    {"khoa": "hop-dong-lao-dong", "ma": "419AC0000000128", "ten_vi": "Luật Hợp đồng lao động", "chu_de": "lao-dong", "mo_ta": "Giao kết, thay đổi, chấm dứt hợp đồng; chuyển sang hợp đồng không thời hạn sau 5 năm."},
+    {"khoa": "luong-toi-thieu", "ma": "334AC0000000137", "ten_vi": "Luật Tiền lương tối thiểu", "chu_de": "lao-dong", "mo_ta": "Lương tối thiểu theo vùng và theo ngành."},
+    {"khoa": "tai-nan-lao-dong", "ma": "322AC0000000050", "ten_vi": "Luật Bảo hiểm bồi thường tai nạn lao động", "chu_de": "lao-dong", "mo_ta": "Trợ cấp khi bị tai nạn, bệnh do công việc hoặc trên đường đi làm."},
+    {"khoa": "bao-hiem-viec-lam", "ma": "349AC0000000116", "ten_vi": "Luật Bảo hiểm việc làm", "chu_de": "lao-dong", "mo_ta": "Trợ cấp thất nghiệp, trợ cấp nghỉ chăm con."},
+    {"khoa": "binh-dang-viec-lam", "ma": "347AC0000000113", "ten_vi": "Luật Bình đẳng cơ hội việc làm nam nữ", "chu_de": "lao-dong", "mo_ta": "Cấm phân biệt giới tính, bảo vệ khi mang thai, chống quấy rối tình dục."},
+    {"khoa": "nghi-cham-con", "ma": "403AC0000000076", "ten_vi": "Luật Nghỉ chăm sóc con và chăm sóc gia đình", "chu_de": "lao-dong", "mo_ta": "Nghỉ chăm con, nghỉ chăm người thân, giảm giờ làm."},
+    {"khoa": "quan-ly-xuat-nhap-canh", "ma": "326CO0000000319", "ten_vi": "Luật Quản lý xuất nhập cảnh và công nhận người tị nạn", "chu_de": "cu-tru", "mo_ta": "Tư cách lưu trú, thẻ cư trú, gia hạn, trục xuất, kỹ năng đặc định."},
+    {"khoa": "so-cu-tru", "ma": "342AC0000000081", "ten_vi": "Luật Sổ đăng ký cư trú cơ bản", "chu_de": "cu-tru", "mo_ta": "Khai báo chuyển đến, chuyển đi; phần riêng cho người nước ngoài."},
+    {"khoa": "quoc-tich", "ma": "325AC0000000147", "ten_vi": "Luật Quốc tịch", "chu_de": "cu-tru", "mo_ta": "Điều kiện nhập quốc tịch Nhật, mất quốc tịch, chọn quốc tịch."},
+    {"khoa": "bao-hiem-y-te", "ma": "211AC0000000070", "ten_vi": "Luật Bảo hiểm y tế", "chu_de": "bao-hiem-thue", "mo_ta": "Bảo hiểm y tế của người đi làm: ốm đau, sinh con, chi phí cao."},
+    {"khoa": "bao-hiem-y-te-quoc-dan", "ma": "333AC0000000192", "ten_vi": "Luật Bảo hiểm y tế quốc dân", "chu_de": "bao-hiem-thue", "mo_ta": "Bảo hiểm y tế cho người không vào bảo hiểm của công ty."},
+    {"khoa": "luong-huu-quoc-dan", "ma": "334AC0000000141", "ten_vi": "Luật Lương hưu quốc dân", "chu_de": "bao-hiem-thue", "mo_ta": "Lương hưu cơ bản, miễn đóng, trợ cấp rút một lần (Phụ tắc Điều 9-3-2)."},
+    {"khoa": "luong-huu-phuc-loi", "ma": "329AC0000000115", "ten_vi": "Luật Bảo hiểm lương hưu phúc lợi", "chu_de": "bao-hiem-thue", "mo_ta": "Lương hưu của người đi làm, trợ cấp rút một lần (Phụ tắc Điều 29)."},
+    {"khoa": "thue-thu-nhap", "ma": "340AC0000000033", "ten_vi": "Luật Thuế thu nhập", "chu_de": "bao-hiem-thue", "mo_ta": "Người cư trú, người không cư trú, khấu trừ người phụ thuộc, quyết toán cuối năm.",
+     "trich": ["2", "3", "5", "7", "28", "84", "120", "122", "161", "164", "169", "170", "171", "173", "183", "190", "212", "213"]},
+    {"khoa": "thue-dia-phuong", "ma": "325AC0000000226", "ten_vi": "Luật Thuế địa phương", "chu_de": "bao-hiem-thue", "mo_ta": "Thuế cư trú: ai phải nộp, ngày chốt 01/01, công ty trừ vào lương.",
+     "trich": ["294", "295", "300", "318", "321-3", "321-4", "321-5"]},
+    {"khoa": "thuc-tap-ky-nang", "ma": "428AC0000000089", "ten_vi": "Luật Thực tập kỹ năng", "chu_de": "thuc-tap-ky-nang", "mo_ta": "Kế hoạch thực tập, đoàn thể quản lý, các hành vi bị cấm, quyền khiếu nại của thực tập sinh."},
+    {"khoa": "dao-tao-lao-dong", "ma": "428AC0000000089", "ten_vi": "Luật Đào tạo lao động (ikusei shuro)", "chu_de": "thuc-tap-ky-nang", "mo_ta": "Chế độ thay cho thực tập kỹ năng, thi hành từ 01/04/2027.", "tai_ngay": "2027-04-01"},
+    {"khoa": "ky-nang-dac-dinh", "ma": "431M60000010005", "ten_vi": "Bộ lệnh về tiêu chuẩn hợp đồng và kế hoạch hỗ trợ kỹ năng đặc định", "chu_de": "thuc-tap-ky-nang", "mo_ta": "Điều kiện hợp đồng, nơi tiếp nhận và việc phải hỗ trợ kỹ năng đặc định số 1."}
+  ]
+}

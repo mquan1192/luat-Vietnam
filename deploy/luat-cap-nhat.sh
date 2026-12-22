@@ -55,6 +55,10 @@ fi
 if la tuan dieu-uoc; then
   "$LUAT_BIN" dieu-uoc || rc=$?
 fi
+if la tuan; then
+  # Luật Nhật (e-Gov): nguyên văn đổi thì trang tự báo bản dịch cũ, xem docs/LUAT_NHAT.md.
+  "$LUAT_BIN" nhat || rc=$?
+fi
 if la tuan vbpl; then
   if python3 -c 'import duckdb' 2>/dev/null; then
     python3 tools/vbpl_nap.py || rc=$?
