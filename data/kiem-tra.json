@@ -1,7 +1,7 @@
 {
   "so_van_ban": 10026,
   "so_loi": 0,
-  "so_canh_bao": 299,
+  "so_canh_bao": 298,
   "van_de": [
     {
       "id": "congbao-19024",
@@ -1722,14 +1722,6 @@
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 21"
-    },
-    {
-      "id": "congbao-32748",
-      "so_ky_hieu": "148/2020/NĐ-CP",
-      "kb_path": "kb/luat/van-ban/nghi-dinh/148-2020-nd-cp.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 2"
     },
     {
       "id": "congbao-36535",

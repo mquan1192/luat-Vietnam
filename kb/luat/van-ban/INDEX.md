@@ -1399,6 +1399,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [67/2014/QH13](luat/67-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật đầu tư |
 | [68/2014/QH13](luat/68-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật doanh nghiệp |
 | [69/2014/QH13](luat/69-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp. |
+| [71/2014/QH13](luat/71-2014-qh13.md) | 26/11/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của các Luật về thuế. |
 | [64/2014/QH13](luat/64-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của Luật thi hành án dân sự. |
 | [65/2014/QH13](luat/65-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật nhà ở. |
 | [66/2014/QH13](luat/66-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật kinh doanh bất động sản. |
@@ -1420,7 +1421,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [48/2014/QH13](luat/48-2014-qh13.md) | 17/06/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa. |
 | [47/2014/QH13](luat/47-2014-qh13.md) | 16/06/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam. |
 | [46/2014/QH13](luat/46-2014-qh13.md) | 13/06/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế. |
-| [71/2014/QH13](luat/71-2014-qh13.md) | 09/06/2014 | 09/06/2014 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của các Luật về thuế. |
 | [70/2014/QH13](luat/70-2014-qh13.md) | 30/05/2014 | 30/05/2014 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt. |
 | [45/2013/QH13](luat/45-2013-qh13.md) | 29/11/2013 | 01/07/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật Đất đai. |
 | [43/2013/QH13](luat/43-2013-qh13.md) | 26/11/2013 | 01/07/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật đấu thầu. |
@@ -4973,7 +4973,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [297/2025/NĐ-CP](nghi-dinh/297-2025-nd-cp.md) | 17/11/2025 | 17/11/2025 | CHÍNH PHỦ | quy định thực hiện liên thông điện tử nhóm thủ tục hành chính: Đăng ký thành lập hộ kinh doanh - cấp Giấy chứng nhận đủ điều kiện về an ninh, trật tự - cấp Giấy phép đủ điều kiện kinh doanh dịch vụ karaoke. |
 | [299/2025/NĐ-CP](nghi-dinh/299-2025-nd-cp.md) | 17/11/2025 | 17/11/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều các Nghị định của Chính phủ về biên phòng, biên giới quốc gia. |
 | [300/2025/NĐ-CP](nghi-dinh/300-2025-nd-cp.md) | 17/11/2025 | 17/11/2025 | CHÍNH PHỦ | quy định khung số lượng Phó Chủ tịch Ủy ban nhân dân, số lượng và cơ cấu Ủy viên Ủy ban nhân dân; trình tự, thủ tục đề nghị phê chuẩn kết quả Hội đồng nhân dân bầu, miễn nhiệm, bãi nhiệm Chủ tịch, Phó Chủ tịch Ủy ban nhân dân; trình tự, thủ tục điều động, cách chức Chủ tịch, Phó Chủ tịch Ủy ban nhân dân và giao quyền Chủ tịch Ủy ban nhân dân. |
-| [301/2025/NĐ-CP](nghi-dinh/301-2025-nd-cp.md) | 17/11/2025 | 01/01/1900 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 38/2024/NĐ-CP ngày 05 tháng 4 năm 2024 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực thủy sản. |
+| [301/2025/NĐ-CP](nghi-dinh/301-2025-nd-cp.md) | 17/11/2025 | 17/11/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 38/2024/NĐ-CP ngày 05 tháng 4 năm 2024 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực thủy sản. |
 | [296/2025/NĐ-CP](nghi-dinh/296-2025-nd-cp.md) | 16/11/2025 | 01/01/2026 | CHÍNH PHỦ | quy định về cưỡng chế thi hành quyết định xử phạt vi phạm hành chính. |
 | [294/2025/NĐ-CP](nghi-dinh/294-2025-nd-cp.md) | 15/11/2025 | 01/01/2026 | CHÍNH PHỦ | quy định Hội đồng quốc gia về tư pháp người chưa thành niên. |
 | [295/2025/NĐ-CP](nghi-dinh/295-2025-nd-cp.md) | 15/11/2025 | 01/01/2026 | CHÍNH PHỦ | quy định chi tiết thi hành Luật Viễn thông về hoạt động viễn thông công ích và cơ chế tài chính thực hiện hoạt động viễn thông công ích. |
@@ -5695,7 +5695,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [109/2021/NĐ-CP](nghi-dinh/109-2021-nd-cp.md) | 08/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định cơ sở y tế đủ điều kiện xác định tình trạng nghiện ma túy và hồ sơ, trình tự, thủ tục xác định tình trạng nghiện ma túy. |
 | [108/2021/NĐ-CP](nghi-dinh/108-2021-nd-cp.md) | 07/12/2021 | 20/01/2022 | CHÍNH PHỦ | điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hằng tháng. |
 | [106/2021/NĐ-CP](nghi-dinh/106-2021-nd-cp.md) | 06/12/2021 | 21/01/2022 | CHÍNH PHỦ | quy định chi tiết một số điều Luật Biên phòng Việt Nam. |
-| [107/2021/NĐ-CP](nghi-dinh/107-2021-nd-cp.md) | 06/12/2021 | 06/12/2021 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 61/2018/NĐ-CP ngày 23 tháng 4 năm 2018 của Chính phủ về thực hiện cơ chế một cửa, một cửa liên thông trong giải quyết thủ tục hành chính. |
+| [107/2021/NĐ-CP](nghi-dinh/107-2021-nd-cp.md) | 06/12/2021 | 01/06/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 61/2018/NĐ-CP ngày 23 tháng 4 năm 2018 của Chính phủ về thực hiện cơ chế một cửa, một cửa liên thông trong giải quyết thủ tục hành chính. |
 | [104/2021/NĐ-CP](nghi-dinh/104-2021-nd-cp.md) | 04/12/2021 | 04/12/2021 | CHÍNH PHỦ | gia hạn thời hạn nộp thuế tiêu thụ đặc biệt đối với ô tô sản xuất hoặc lắp ráp trong nước. |
 | [105/2021/NĐ-CP](nghi-dinh/105-2021-nd-cp.md) | 04/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng, chống ma túy. |
 | [103/2021/NĐ-CP](nghi-dinh/103-2021-nd-cp.md) | 26/11/2021 | 01/12/2021 | CHÍNH PHỦ | quy định mức thu lệ phí trước bạ đối với ô tô, rơ moóc hoặc sơ mi rơ moóc được kéo bởi ô tô và các loại xe tương tự xe ô tô sản xuất, lắp ráp trong nước. |

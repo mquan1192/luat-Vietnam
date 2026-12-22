@@ -385,6 +385,13 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "147/2018/NĐ-CP",
+      "id": "congbao-27543"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

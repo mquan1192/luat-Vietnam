@@ -2,14 +2,14 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.026 văn bản: **0 lỗi**, 299 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.026 văn bản: **0 lỗi**, 298 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
 | Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 1 |
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
-| Số điều nhảy cóc | Cảnh báo | 72 |
+| Số điều nhảy cóc | Cảnh báo | 71 |
 | Không bắt đầu từ Điều 1 | Cảnh báo | 44 |
 | Không thấy câu kết "... thông qua" | Cảnh báo | 25 |
 | File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 155 |
@@ -35,7 +35,6 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [65/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/65-2020-nd-cp.md) (congbao-31485): thiếu Điều 20
 - [125/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/125-2020-nd-cp.md) (congbao-32305): thiếu Điều 29
 - [126/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/126-2020-nd-cp.md) (congbao-32310): thiếu Điều 21
-- [148/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/148-2020-nd-cp.md) (congbao-32748): thiếu Điều 2
 - [03/2022/NĐ-CP](../kb/luat/van-ban/nghi-dinh/03-2022-nd-cp.md) (congbao-36535): thiếu Điều 38
 - [04/2022/NĐ-CP](../kb/luat/van-ban/nghi-dinh/04-2022-nd-cp.md) (congbao-36540): thiếu Điều 3–4
 - [27/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/27-vbhn-vpqh-2023.md) (congbao-40485): thiếu Điều 76

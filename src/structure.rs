@@ -174,15 +174,32 @@ fn closes_quote(line: &str, last: Option<u32>, r: &Re) -> bool {
     };
     let next = matches!((last, leading_int(&c[1])), (Some(l), Some(n)) if n == l + 1);
     let rest = c.get(2).map_or("", |m| m.as_str()).to_lowercase();
-    next && [
-        "hiệu lực",
-        "chuyển tiếp",
-        "quy định chi tiết",
-        "tổ chức thực hiện",
-        "trách nhiệm thi hành",
-    ]
-    .iter()
-    .any(|k| rest.contains(k))
+    // "Điều 8. Sửa đổi, bổ sung Điều 22 như sau:" ngay sau Điều 7 là điều kế tiếp của văn bản sửa đổi.
+    let lenh = ["sửa đổi", "bổ sung", "bãi bỏ", "thay thế"]
+        .iter()
+        .any(|k| rest.starts_with(k))
+        && [
+            "điều",
+            "khoản",
+            "điểm",
+            "biểu mẫu",
+            "phụ lục",
+            "cụm từ",
+            "nghị định",
+            "luật",
+        ]
+        .iter()
+        .any(|k| rest.contains(k));
+    next && (lenh
+        || [
+            "hiệu lực",
+            "chuyển tiếp",
+            "quy định chi tiết",
+            "tổ chức thực hiện",
+            "trách nhiệm thi hành",
+        ]
+        .iter()
+        .any(|k| rest.contains(k)))
 }
 
 /// Văn bản hợp nhất bản PDF: số chú thích viết lên trên dính vào số điều ("Điều 43." = Điều 4,
@@ -1013,13 +1030,16 @@ mod tests {
             "“2. Điều kiện gồm:",
             "Điều 6. trong đoạn trích",
             "a) Có \"giấy phép\" còn hạn.\"",
-            "Điều 6. Hiệu lực",
+            "Điều 6. Bãi bỏ Điều 9",
+            "“Điều 9. ngoặc không đóng",
+            "Điều 7. Sửa đổi, bổ sung khoản 1 Điều 10 như sau:",
+            "Nội dung.",
         ]
         .iter()
         .map(|s| p(s))
         .collect();
         let n = split(&v);
-        assert_eq!(so_dieu(&n), ["3", "4", "5", "6"]);
+        assert_eq!(so_dieu(&n), ["3", "4", "5", "6", "7"]);
         assert_eq!(n[2].noi_dung.len(), 3);
     }
 

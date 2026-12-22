@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/340-2026-nd-cp.md",
-  "so_dieu": 2,
+  "so_dieu": 9,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -75,8 +75,14 @@
         "b) Kế hoạch xây dựng công trình biên giới, trong đó bao gồm các nội dung chính sau: Tên công trình; hiện trạng và sự cần thiết xây dựng công trình; vị trí và quy mô dự kiến; thời gian thực hiện;",
         "c) Dự thảo Nghị quyết của Chính phủ về việc phê duyệt kế hoạch xây dựng công trình biên giới;",
         "d) Tài liệu khác (nếu có).",
-        "4. Căn cứ Nghị quyết của Chính phủ về việc phê duyệt kế hoạch xây dựng công trình biên giới, cơ quan chủ quản triển khai trình tự, thủ tục đầu tư, xây dựng công trình biên giới theo quy định của pháp luật hiện hành.",
-        "Điều 3. Bổ sung Điều 9a, Điều 9b vào sau Điều 9",
+        "4. Căn cứ Nghị quyết của Chính phủ về việc phê duyệt kế hoạch xây dựng công trình biên giới, cơ quan chủ quản triển khai trình tự, thủ tục đầu tư, xây dựng công trình biên giới theo quy định của pháp luật hiện hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Bổ sung Điều 9a, Điều 9b vào sau Điều 9",
+      "noi_dung": [
         "“Điều 9a. Đầu tư, xây dựng công trình biên giới trong trường hợp khẩn cấp, cấp bách, đặc biệt",
         "1. Dự án đầu tư, xây dựng công trình biên giới trong trường hợp khẩn cấp, cấp bách, đặc biệt được thực hiện theo pháp luật về đầu tư công và pháp luật về xây dựng.",
         "2. Việc đánh giá tính cấp bách của công trình biên giới theo quy định tại khoản 1 Điều này được thực hiện như sau:",
@@ -84,28 +90,64 @@
         "b) Đối với công trình phục vụ hoạt động quản lý, bảo vệ biên giới quốc gia do cơ quan chủ quản chủ trì, phối hợp với Bộ Quốc phòng và các bộ, ngành liên quan thực hiện.",
         "Điều 9b. Xây dựng các dự án, công trình trong vành đai biên giới nhưng không phải công trình biên giới",
         "1. Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh có dự án, công trình trong vành đai biên giới nhưng không phải công trình biên giới phải lấy ý kiến bằng văn bản của Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao trước khi trình cấp có thẩm quyền phê duyệt. Trong thời hạn 20 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, cơ quan được lấy ý kiến phải có văn bản trả lời cơ quan gửi lấy ý kiến.",
-        "2. Khi triển khai thực hiện các dự án, công trình, chủ đầu tư phải thông báo bằng văn bản về ngày triển khai dự án, khởi công xây dựng cho Ban chỉ huy Bộ đội Biên phòng, Công an cấp tỉnh và chính quyền địa phương sở tại trước thời điểm triển khai dự án hoặc khởi công xây dựng công trình ít nhất 03 ngày làm việc.”.",
-        "Điều 4. Sửa đổi, bổ sung khoản 3 Điều 13",
-        "“3. Bộ Nông nghiệp và Môi trường chủ trì, phối hợp với các bộ, ngành liên quan và Ủy ban nhân dân cấp tỉnh nơi có biên giới quốc gia nghiên cứu, xây dựng quy hoạch, bố trí dân cư ở khu vực biên giới trình Thủ tướng Chính phủ quyết định theo quy định của pháp luật.”.",
-        "Điều 5. Sửa đổi, bổ sung một số khoản Điều 26",
+        "2. Khi triển khai thực hiện các dự án, công trình, chủ đầu tư phải thông báo bằng văn bản về ngày triển khai dự án, khởi công xây dựng cho Ban chỉ huy Bộ đội Biên phòng, Công an cấp tỉnh và chính quyền địa phương sở tại trước thời điểm triển khai dự án hoặc khởi công xây dựng công trình ít nhất 03 ngày làm việc.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Sửa đổi, bổ sung khoản 3 Điều 13",
+      "noi_dung": [
+        "“3. Bộ Nông nghiệp và Môi trường chủ trì, phối hợp với các bộ, ngành liên quan và Ủy ban nhân dân cấp tỉnh nơi có biên giới quốc gia nghiên cứu, xây dựng quy hoạch, bố trí dân cư ở khu vực biên giới trình Thủ tướng Chính phủ quyết định theo quy định của pháp luật.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Sửa đổi, bổ sung một số khoản Điều 26",
+      "noi_dung": [
         "1. Sửa đổi, bổ sung khoản 1 như sau:",
         "“1. Phối hợp với Bộ Ngoại giao, Bộ Công an hướng dẫn, chỉ đạo Ủy ban nhân dân cấp tỉnh nơi có biên giới quốc gia thực hiện quản lý nhà nước về biên giới quốc gia.”.",
         "2. Sửa đổi, bổ sung khoản 7 như sau:",
-        "“7. Nghiên cứu, ứng dụng khoa học và công nghệ phục vụ quản lý, bảo vệ biên giới quốc gia; đầu tư kinh phí, trang bị phương tiện kỹ thuật cho các lực lượng quản lý, bảo vệ biên giới quốc gia.”.",
-        "Điều 6. Sửa đổi, bổ sung khoản 3 Điều 27",
-        "“3. Chủ trì, phối hợp với Bộ Quốc phòng chỉ đạo, hướng dẫn Ủy ban nhân dân cấp tỉnh nơi có biên giới quốc gia thực hiện chức năng quản lý nhà nước về biên giới quốc gia; chủ trì thực hiện thủ tục đối ngoại và hướng dẫn Ủy ban nhân dân cấp tỉnh có liên quan thực hiện thủ tục đối ngoại theo quy định của các điều ước quốc tế, thoả thuận quốc tế có liên quan trong triển khai dự án đầu tư, xây dựng công trình biên giới.”.",
-        "Điều 7. Sửa đổi, bổ sung Điều 29",
+        "“7. Nghiên cứu, ứng dụng khoa học và công nghệ phục vụ quản lý, bảo vệ biên giới quốc gia; đầu tư kinh phí, trang bị phương tiện kỹ thuật cho các lực lượng quản lý, bảo vệ biên giới quốc gia.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Sửa đổi, bổ sung khoản 3 Điều 27",
+      "noi_dung": [
+        "“3. Chủ trì, phối hợp với Bộ Quốc phòng chỉ đạo, hướng dẫn Ủy ban nhân dân cấp tỉnh nơi có biên giới quốc gia thực hiện chức năng quản lý nhà nước về biên giới quốc gia; chủ trì thực hiện thủ tục đối ngoại và hướng dẫn Ủy ban nhân dân cấp tỉnh có liên quan thực hiện thủ tục đối ngoại theo quy định của các điều ước quốc tế, thoả thuận quốc tế có liên quan trong triển khai dự án đầu tư, xây dựng công trình biên giới.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Sửa đổi, bổ sung Điều 29",
+      "noi_dung": [
         "“Điều 29. Trách nhiệm của các bộ, cơ quan ngang bộ",
         "1. Trong phạm vi nhiệm vụ, quyền hạn của mình các bộ, cơ quan ngang bộ, có trách nhiệm thực hiện và phối hợp với Bộ Quốc phòng, Bộ Ngoại giao, Bộ Công an trong công tác quản lý nhà nước về biên giới quốc gia theo quy định của pháp luật.",
-        "2. Bộ Tài chính chủ trì, phối hợp với Bộ Quốc phòng tổng hợp nhu cầu kinh phí xây dựng các công trình phục vụ hoạt động quản lý, bảo vệ biên giới quốc gia; chủ trì, phối hợp với Bộ Quốc phòng, Bộ Ngoại giao, Ủy ban nhân dân cấp tỉnh nơi có biên giới quốc gia tổng hợp nhu cầu kinh phí xây dựng các công trình cố định đường biên giới quốc gia theo quy định của Luật Ngân sách nhà nước và các văn bản quy định chi tiết, hướng dẫn thi hành.”.",
-        "Điều 8. Hiệu lực thi hành",
+        "2. Bộ Tài chính chủ trì, phối hợp với Bộ Quốc phòng tổng hợp nhu cầu kinh phí xây dựng các công trình phục vụ hoạt động quản lý, bảo vệ biên giới quốc gia; chủ trì, phối hợp với Bộ Quốc phòng, Bộ Ngoại giao, Ủy ban nhân dân cấp tỉnh nơi có biên giới quốc gia tổng hợp nhu cầu kinh phí xây dựng các công trình cố định đường biên giới quốc gia theo quy định của Luật Ngân sách nhà nước và các văn bản quy định chi tiết, hướng dẫn thi hành.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 16 tháng 10 năm 2026.",
         "2. Thay thế cụm từ “thị trấn” bằng cụm từ “đặc khu” tại khoản 1, khoản 2 và khoản 3 Điều 8 Nghị định số 140/2004/NĐ-CP.",
         "3. Bãi bỏ một số khoản của các Nghị định sau:",
         "a) Bãi bỏ khoản 3 Điều 12 của Nghị định số 140/2004/NĐ-CP;",
         "b) Bãi bỏ khoản 2 Điều 8 của Nghị định số 34/2014/NĐ-CP ngày 29 tháng 4 năm 2014 của Chính phủ về Quy chế khu vực biên giới đất liền nước Cộng hòa xã hội chủ nghĩa Việt Nam được sửa đổi, bổ sung tại khoản 3 Điều 1 Nghị định số 299/2025/NĐ-CP ngày 17 tháng 11 năm 2025 của Chính phủ về sửa đổi, bổ sung một số điều các Nghị định của Chính phủ về biên phòng, biên giới quốc gia.",
-        "4. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh nơi có biên giới quốc gia, cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
-        "Điều 9. Điều khoản chuyển tiếp",
+        "4. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh nơi có biên giới quốc gia, cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Điều khoản chuyển tiếp",
+      "noi_dung": [
         "Việc xây dựng các dự án, công trình trong vành đai biên giới, cửa khẩu đã được cấp có thẩm quyền phê duyệt trước ngày Nghị định này có hiệu lực thì tiếp tục thực hiện theo quy định tại Nghị định số 34/2014/NĐ-CP./."
       ]
     },
@@ -121,6 +163,16 @@
     "Hình sự, an ninh, quốc phòng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2004/NĐ-CP",
+      "id": "vanban-13033"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "34/2014/NĐ-CP",
+      "id": "congbao-9715"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "06/2003/QH11",
