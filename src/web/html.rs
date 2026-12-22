@@ -1017,7 +1017,16 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
         nd = fmt_num(total_dieu),
         nl = app.loai_counts.len(),
     );
-    let s = format!("{}{}", tinh_huong(app), overview(app, today));
+    // Lối vào các luật có bản dịch; CSS chỉ hiện ở bản tiếng Anh, tiếng Nhật.
+    let ban_dich = if app.ban_dich.is_empty() {
+        String::new()
+    } else {
+        format!(
+            r#"<p class="bdd"><a class="pill" href="{b}{}">Luật Việt Nam bằng tiếng Anh, tiếng Nhật</a></p>"#,
+            super::ban_dich::DUONG
+        )
+    };
+    let s = format!("{ban_dich}{}{}", tinh_huong(app), overview(app, today));
     layout(
         app,
         Page {
@@ -3221,6 +3230,12 @@ fn rel_block(app: &App, d: &VanBan) -> String {
 }
 
 pub fn van_ban(app: &App, d: &VanBan) -> String {
+    van_ban_nn(app, d, super::da_ngu::Nn::Vi)
+}
+
+/// Trang văn bản; ở bản tiếng Anh, tiếng Nhật thì các điều đã dịch có bản dịch cạnh nguyên văn.
+pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
+    let ban_dich = super::ban_dich::Dang::moi(app, d, nn);
     let title = if d.so_ky_hieu.is_empty() {
         d.loai.clone()
     } else {
@@ -3243,6 +3258,20 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         } else {
             *so += 1;
             body.push_str(&super::bang::html(bang, &format!("b{so}")));
+        }
+        bang.clear();
+    };
+    let xa_bang_dich = |body: &mut String,
+                        dich: &Option<super::ban_dich::DieuDich>,
+                        bang: &mut Vec<Vec<&str>>,
+                        so: usize| {
+        if let (Some(x), false) = (dich, bang.is_empty()) {
+            let _ = write!(
+                body,
+                r#"<div class="bdb" lang="{}">{}</div>"#,
+                x.ma(),
+                super::bang::html(bang, &format!("bd{so}"))
+            );
         }
         bang.clear();
     };
@@ -3322,6 +3351,9 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
                     r#"<p class="dasua" data-dich>Đã được sửa, xem thay đổi: {x}</p>"#
                 );
             }
+            if let Some(x) = ban_dich.as_ref().and_then(|b| b.dieu(&n.so)) {
+                body.push_str(&x.dau(n));
+            }
             let _ = write!(
                 toc,
                 r##"<a class="lv3" href="#{}">{}</a>"##,
@@ -3356,7 +3388,12 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         ngu.khoan = None;
         ngu.trong_diem = false;
         let mut bang: Vec<Vec<&str>> = vec![];
-        for line in &n.noi_dung {
+        let dich = (n.kind == Kind::Dieu)
+            .then(|| ban_dich.as_ref().and_then(|b| b.dieu(&n.so)))
+            .flatten();
+        // Bảng đã dịch đặt ngay trên bảng nguyên văn.
+        let mut bang_dich: Vec<Vec<&str>> = vec![];
+        for (i, line) in n.noi_dung.iter().enumerate() {
             let o = if la_ocr {
                 super::anh_bang::o_vo(line)
             } else {
@@ -3364,11 +3401,23 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             };
             if let Some(o) = o {
                 bang.push(o);
+                if let Some(t) = dich.as_ref().and_then(|x| x.dong(i)) {
+                    bang_dich.extend(super::bang::o_dong(t));
+                }
                 continue;
             }
+            xa_bang_dich(&mut body, &dich, &mut bang_dich, so_bang);
             xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang);
-            ngu.dong(&mut body, line);
+            match dich.as_ref().map(|x| x.doan(i, line)) {
+                Some(t) if !t.is_empty() => {
+                    let _ = write!(body, r#"<div class="bd">{t}<div class="bdo">"#);
+                    ngu.dong(&mut body, line);
+                    body.push_str("</div></div>");
+                }
+                _ => ngu.dong(&mut body, line),
+            }
         }
+        xa_bang_dich(&mut body, &dich, &mut bang_dich, so_bang);
         xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang);
     }
     if in_art {
@@ -3556,7 +3605,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub" data-ten>{ty}</p>{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body" lang="vi">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
+        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub" {ten_la}>{ty}</p>{bd}{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body" lang="vi">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
         cite = esc(&cite),
         loai = esc(&d.loai),
         cq = esc(&or_none(&d.co_quan)),
@@ -3565,6 +3614,16 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         tt = tt_badge(&d.tinh_trang),
         hasrel = if rel.is_empty() { "" } else { " hasrel" },
         doi = dau.dau_trang,
+        bd = ban_dich
+            .as_ref()
+            .map(|b| b.dau_trang(d))
+            .unwrap_or_default(),
+        // Có tên dịch riêng ngay bên dưới thì dòng này giữ tên tiếng Việt.
+        ten_la = if ban_dich.is_some() {
+            r#"lang="vi""#
+        } else {
+            "data-ten"
+        },
         sodo = so_do(app, d, false),
     );
     layout(
