@@ -648,6 +648,7 @@ pub fn doc_dich_file(root: &Path, khoa: &str) -> Result<Dich> {
 /// trong quá nhiều từ thường (一部, 同一, 一般).
 fn so_trong_nhat(s: &str) -> Vec<u64> {
     let mut out = Vec::new();
+    let mut wari: Option<u64> = None;
     let (mut tong, mut khoi, mut so, mut co) = (0u64, 0u64, 0u64, false);
     for c in s.chars().chain(std::iter::once(' ')) {
         let don = match c {
@@ -679,12 +680,24 @@ fn so_trong_nhat(s: &str) -> Vec<u64> {
         } else if co && (c == '万' || c == '億') {
             tong += (khoi + so) * if c == '万' { 10_000 } else { 100_000_000 };
             (khoi, so) = (0, 0);
+        } else if co && c == '割' {
+            // 二割五分 là 25%, 八割 là 80%.
+            wari = Some(so);
+            (tong, khoi, so, co) = (0, 0, 0, false);
         } else if co {
-            let v = tong + khoi + so;
+            let v = match wari.take() {
+                Some(w) if c == '分' => w * 10 + so,
+                w => {
+                    out.extend(w.map(|w| w * 10));
+                    tong + khoi + so
+                }
+            };
             if v >= 2 {
                 out.push(v);
             }
             (tong, khoi, so, co) = (0, 0, 0, false);
+        } else if let Some(w) = wari.take() {
+            out.push(w * 10);
         }
     }
     out
@@ -1020,6 +1033,8 @@ mod tests {
         assert!(so_thieu("三十万円以下の罰金", "phạt tiền đến 300.000 yên").is_empty());
         assert!(so_thieu("二十歳未満", "dưới 20 tuổi").is_empty());
         assert_eq!(so_thieu("三十日前", "trước 20 ngày"), vec![30]);
+        assert!(so_thieu("二割五分以上五割以下", "từ 25% đến 50%").is_empty());
+        assert_eq!(so_thieu("八割以上", "từ 90%"), vec![80]);
         assert!(so_thieu("前二項", "hai khoản trên").is_empty());
     }
 }

@@ -52,3 +52,15 @@ Bản tiếng Việt dịch thẳng từ nguyên văn tiếng Nhật, không d�
 2. Chạy `luat nhat --ghi-dau` để ghi dấu của nguyên văn vào dòng `@`. Lần cập nhật sau, nguyên văn đổi thì dấu lệch và trang báo bản dịch đã cũ.
 3. Chạy `luat nhat --soat`. Thiếu hoặc thừa dòng, sai số ô bảng là lỗi (mã thoát 2). Số có trong nguyên văn mà không thấy ở bản dịch được liệt kê để đọc lại.
 4. Khi dịch lại một điều cũ, xóa dấu ở dòng `@` rồi làm lại bước 2.
+
+## Trang web
+
+| Đường dẫn | Nội dung |
+|---|---|
+| `/luat-nhat` | Bốn chủ đề, tình huống hay gặp, danh sách luật và số điều đã dịch |
+| `/luat-nhat/<khóa>` | Các điều đã dịch, bản dịch cạnh nguyên văn; `?xem=het` hiện cả luật. Neo của điều là `#d-<khóa điều>` |
+| `/luat-nhat/tim?q=` | Tìm riêng trong luật Nhật |
+
+Câu tiếng Việt (có dấu hoặc không dấu) tìm trong các điều đã dịch. Câu có chữ Nhật tìm trong nguyên văn của mọi điều, kể cả điều chưa dịch. Cách nói quen dùng như "tăng ca", "nenkin", "visa" được đổi sang chữ dùng trong bản dịch theo bảng `DONG_NGHIA` ở `src/web/nhat.rs`.
+
+Tình huống chỉ dẫn tới điều luật, không có câu trả lời soạn sẵn.
