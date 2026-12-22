@@ -1,6 +1,7 @@
 //! Web tra cứu: axum + Tantivy, HTML dựng ở máy chủ.
 
 pub mod ai_chon;
+pub mod anh_bang;
 pub mod bang;
 pub mod bien_bao;
 pub mod co_quan;
@@ -8,12 +9,15 @@ pub mod doi;
 pub mod giao_thong;
 pub mod hang_cho;
 pub mod html;
+pub mod luong_vung;
 pub mod moi;
+pub mod ngon_ngu;
 pub mod nhat;
 pub mod nhat_ky;
 pub mod quoc_te;
 pub mod search;
 pub mod them_dau;
+pub mod tra_bang;
 pub mod tra_loi;
 pub mod tu_dien;
 
@@ -155,6 +159,10 @@ pub struct App {
     pub muc_phat: Option<(crate::muc_phat::Bang, Vec<String>)>,
     /// Biển báo và vạch kẻ đường, tách từ quy chuẩn báo hiệu đường bộ.
     pub bien_bao: Option<bien_bao::Bo>,
+    /// Nghị định lương tối thiểu đã tách Phụ lục địa bàn, cũ trước.
+    pub luong_vung: Vec<luong_vung::Nd>,
+    /// Ảnh trang gốc của bảng trong bản scan, theo mã văn bản.
+    pub anh_bang: anh_bang::Bo,
     /// Các lần luật sửa luật, cho trang "Thay đổi gì?" (đọc ở luồng nền sau khi mở).
     pub thay_doi: Arc<doi::KhoLuoi>,
     /// Luật Nhật Bản cho người Việt (`data/nuoc-ngoai/jp`), tách khỏi luật Việt Nam; None = không có dữ liệu.
@@ -242,10 +250,69 @@ pub struct Config {
     pub mo_hinh_dir: Option<PathBuf>,
     /// Dịch vụ embedding dùng chung (xem `crate::nghia_xa`); None = nhúng câu hỏi tại chỗ.
     pub nhung_xa: Option<crate::nghia_xa::CauHinh>,
-    /// Số luồng cho mô hình xếp lại của khối "AI chọn" (`<mô hình>/xep-lai`); 0 = tắt.
+    /// Dịch vụ đọc kỹ cho khối "AI chọn" (xem `crate::xep_xa`); None = dùng mô hình ở
+    /// `<mô hình>/doc-ky` nếu có, không thì chỉ mô hình nhỏ.
+    pub doc_ky_xa: Option<crate::nghia_xa::CauHinh>,
+    /// Số luồng cho mô hình chạy tại chỗ của khối "AI chọn"; 0 = tắt khối này.
     pub ai_chon_luong: usize,
     /// Hiện cả trả lời soạn sẵn chưa duyệt (chỉ dùng ở máy thử).
     pub tra_loi_nhap: bool,
+}
+
+/// Nạp khối "AI chọn". Mô hình lớn (đọc kỹ) lấy ở dịch vụ nếu đã cấu hình, không thì ở
+/// `<mô hình>/doc-ky`; mô hình nhỏ ở `<mô hình>/xep-lai` làm dự phòng, hoặc làm chính khi không có
+/// mô hình lớn. Đây là phần thêm: không có mô hình nào thì trang không có khối này.
+fn nap_ai_chon(cfg: &Config) -> Option<ai_chon::AiChon> {
+    use crate::nghia::{co_doc_ky, co_xep_lai, XepLai, DOC_KY_TEN, XEP_LAI_TEN};
+    let dir = cfg.mo_hinh_dir.as_ref().filter(|_| cfg.ai_chon_luong > 0)?;
+    let luong = cfg.ai_chon_luong;
+    let bao_loi = |ten: &str, e: anyhow::Error| {
+        eprintln!("AI chọn: không nạp được mô hình {ten} ({e:#}).");
+    };
+    let mut mo_ta: Vec<String> = Vec::new();
+    let mut ky: Option<ai_chon::Cham> = None;
+    if let Some(c) = &cfg.doc_ky_xa {
+        match crate::xep_xa::XepXa::mo(c.clone()) {
+            Ok(x) => {
+                // Trang kết quả không ghi địa chỉ; chỉ nhật ký của máy chủ có.
+                mo_ta.push(format!("đọc kỹ {DOC_KY_TEN} qua {}", x.url()));
+                ky = Some(Box::new(move |q, d| x.cham(q, d)));
+            }
+            Err(e) => bao_loi(DOC_KY_TEN, e),
+        }
+    } else if co_doc_ky(dir) {
+        match XepLai::mo_doc_ky(dir, luong) {
+            Ok(m) => {
+                mo_ta.push(format!("đọc kỹ {DOC_KY_TEN} tại chỗ"));
+                ky = Some(Box::new(move |q, d| m.cham(q, d)));
+            }
+            Err(e) => bao_loi(DOC_KY_TEN, e),
+        }
+    }
+    let mut nhanh: Option<ai_chon::Cham> = None;
+    if co_xep_lai(dir) {
+        match XepLai::mo(dir, luong) {
+            Ok(m) => {
+                mo_ta.push(format!("đọc nhanh {XEP_LAI_TEN}"));
+                nhanh = Some(Box::new(move |q, d| m.cham(q, d)));
+            }
+            Err(e) => bao_loi(XEP_LAI_TEN, e),
+        }
+    }
+    if nhanh.is_none() && ky.is_none() {
+        eprintln!("AI chọn: tắt (chưa có mô hình ở {}).", dir.display());
+        return None;
+    }
+    match ai_chon::AiChon::voi(nhanh, ky) {
+        Ok(a) => {
+            eprintln!("AI chọn: bật, {} ({luong} luồng).", mo_ta.join(", "));
+            Some(a)
+        }
+        Err(e) => {
+            eprintln!("AI chọn: tắt ({e:#}).");
+            None
+        }
+    }
 }
 
 /// Hàm nhúng câu hỏi qua dịch vụ dùng chung, có đường lui. Dịch vụ lỗi (quá hạn chờ, đang nghỉ sau
@@ -450,34 +517,7 @@ impl App {
                 }
             }
         }
-        // Khối "AI chọn" cũng là phần thêm: thiếu mô hình xếp lại thì trang không có khối này.
-        let ai_chon = match &cfg.mo_hinh_dir {
-            Some(dir) if cfg.ai_chon_luong > 0 && crate::nghia::co_xep_lai(dir) => {
-                match ai_chon::AiChon::mo(dir, cfg.ai_chon_luong) {
-                    Ok(a) => {
-                        eprintln!(
-                            "AI chọn: bật, mô hình {} ({} luồng).",
-                            crate::nghia::XEP_LAI_TEN,
-                            cfg.ai_chon_luong
-                        );
-                        Some(a)
-                    }
-                    Err(e) => {
-                        eprintln!("AI chọn: tắt (không nạp được mô hình xếp lại: {e:#}).");
-                        None
-                    }
-                }
-            }
-            Some(dir) if cfg.ai_chon_luong > 0 => {
-                eprintln!(
-                    "AI chọn: tắt (chưa có mô hình ở {}/{}).",
-                    dir.display(),
-                    crate::nghia::THU_MUC_XEP_LAI
-                );
-                None
-            }
-            _ => None,
-        };
+        let ai_chon = nap_ai_chon(&cfg);
         let tra_loi = tra_loi::nap(&cfg.data_root);
         for t in tra_loi.iter().filter(|t| !t.can_soat.is_empty()) {
             eprintln!(
@@ -509,6 +549,15 @@ impl App {
         } else {
             None
         };
+        let anh_bang = if cfg.data_root.join(anh_bang::FILE).exists() {
+            anh_bang::nap(&cfg.data_root).unwrap_or_else(|e| {
+                eprintln!("Ảnh bảng scan: không đọc được ({e:#}).");
+                Default::default()
+            })
+        } else {
+            Default::default()
+        };
+        let luong_vung = luong_vung::nap(&cfg.data_root, &cat.van_ban);
         let base = cfg.base.trim_end_matches('/').to_string();
         let nhat_ky = if cfg.nhat_ky {
             nhat_ky::NhatKy::mo(&cfg.index_dir)
@@ -549,6 +598,8 @@ impl App {
             tra_loi_nhap: cfg.tra_loi_nhap,
             muc_phat,
             bien_bao,
+            luong_vung,
+            anh_bang,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -937,7 +988,8 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
             .any(|v| !v.is_empty());
         if page == 0 && !co_loc && !td && !dung {
             // Kết quả chỉ nhờ tìm theo nghĩa vẫn tính là "không văn bản nào chứa từ đã gõ".
-            if res.total == res.gan_nghia {
+            // Câu tiếng Anh, tiếng Nhật thì luôn vậy, nên chỉ ghi khi không có gì.
+            if res.total == res.gan_nghia && (res.tieng.is_none() || res.total == 0) {
                 app.nhat_ky.ghi(nhat_ky::Loai::Khong, &query);
             } else if res.noi {
                 app.nhat_ky.ghi(nhat_ky::Loai::Noi, &query);
@@ -1062,7 +1114,13 @@ async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
             // Câu đã thêm dấu thì mô hình đọc câu có dấu.
             let cau = r.them_dau.as_deref().unwrap_or(&qq);
             let ai = app.ai_chon.as_ref().context("AI chọn đã tắt")?;
-            Ok(Arc::new(ai.chon(&app.data_root, cau, &r)?))
+            Ok(Arc::new(ai.chon(
+                &app.data_root,
+                &app.search,
+                cau,
+                &fl,
+                &r,
+            )?))
         })
     };
     let khong_luu = (header::CACHE_CONTROL, "no-store");
@@ -1075,7 +1133,7 @@ async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
             let co_loc = [&q.loai, &q.nam, &q.lv, &q.tt, &q.cq]
                 .iter()
                 .any(|v| !v.is_empty());
-            if kq.kem && !co_loc && !dung {
+            if kq.chac == ai_chon::Chac::Kem && !co_loc && !dung {
                 app.nhat_ky.ghi(nhat_ky::Loai::Kem, &query);
             }
             return ([khong_luu], Html(html::ai_chon_khoi(&app, &query, &kq))).into_response();
@@ -1098,7 +1156,7 @@ async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
     (
         StatusCode::ACCEPTED,
         [khong_luu, (header::RETRY_AFTER, hoi_lai)],
-        html::ai_chon_dang_cho(cho),
+        html::ai_chon_dang_cho(cho, ai.doc_ky()),
     )
         .into_response()
 }
@@ -1459,6 +1517,9 @@ async fn sitemap(State(app): St) -> Response {
             s.push_str(&format!("<url><loc>{u}{d}</loc></url>\n"));
         }
     }
+    for d in tra_bang::cac_trang(&app) {
+        s.push_str(&format!("<url><loc>{u}{d}</loc></url>\n"));
+    }
     if let Some(k) = &app.nhat {
         s.push_str(&format!("<url><loc>{u}/luat-nhat</loc></url>\n"));
         for m in &k.muc {
@@ -1619,12 +1680,75 @@ async fn bien_bao_muc(State(app): St, AxPath(k): AxPath<String>) -> Response {
     }
 }
 
+async fn tra_bang_chinh(State(app): St) -> Response {
+    match tra_bang::chinh(&app) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
+#[derive(Deserialize, Default)]
+struct LuongQ {
+    #[serde(default)]
+    q: String,
+    #[serde(default)]
+    tinh: String,
+}
+
+async fn luong_vung_trang(State(app): St, Query(p): Query<LuongQ>) -> Response {
+    match luong_vung::trang(&app, p.q.trim(), &p.tinh, html::today_vn()) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
+/// Tra một nhóm bảng (thuế, hóa chất, phòng cháy): đọc cả văn bản gốc và các văn bản sửa đổi.
+async fn tra_bang_nhom(
+    State(app): St,
+    AxPath(k): AxPath<String>,
+    Query(p): Query<BangQ>,
+) -> Response {
+    let Some(n) = tra_bang::nhom(&app, &k) else {
+        return not_found(State(app)).await;
+    };
+    let Some(phep) = app.cua_van_ban.vao().await else {
+        return dang_dong(&app);
+    };
+    let app2 = app.clone();
+    let r = tokio::task::spawn_blocking(move || {
+        let _phep = phep;
+        tra_bang::trang(&app2, n, p.q.trim())
+    });
+    match r.await {
+        Ok(Ok(s)) => Html(s).into_response(),
+        r => {
+            if let Ok(Err(e)) = r {
+                eprintln!("Tra bảng: không đọc được văn bản: {e:#}");
+            }
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Html(html::server_error(&app)),
+            )
+                .into_response()
+        }
+    }
+}
+
 /// Hình biển báo; tên phải có trong dữ liệu nên không đọc được file ngoài thư mục hình.
 async fn bien_bao_hinh(State(app): St, AxPath(ten): AxPath<String>) -> Response {
     let f = app
         .bien_bao
         .as_ref()
         .and_then(|b| b.hinh(&app.data_root, &ten));
+    anh_webp(f).await
+}
+
+/// Ảnh trang scan có bảng; tên phải có trong `data/anh-bang.json`.
+async fn anh_bang_hinh(State(app): St, AxPath((id, ten)): AxPath<(String, String)>) -> Response {
+    anh_webp(anh_bang::tep(&app, &id, &ten)).await
+}
+
+async fn anh_webp(f: Option<PathBuf>) -> Response {
     let Some(f) = f else {
         return StatusCode::NOT_FOUND.into_response();
     };
@@ -1699,6 +1823,10 @@ pub fn router(app: Arc<App>) -> Router {
         .route(bien_bao::DUONG, get(bien_bao_trang))
         .route("/giao-thong/bien-bao/{khoa}", get(bien_bao_muc))
         .route("/giao-thong/hinh/{ten}", get(bien_bao_hinh))
+        .route("/anh-bang/{id}/{ten}", get(anh_bang_hinh))
+        .route(tra_bang::DUONG, get(tra_bang_chinh))
+        .route(luong_vung::DUONG, get(luong_vung_trang))
+        .route("/tra-bang/{khoa}", get(tra_bang_nhom))
         .route("/luat-nhat", get(nhat::chinh))
         .route("/luat-nhat/tim", get(nhat::tim))
         .route("/luat-nhat/{khoa}", get(nhat::luat))

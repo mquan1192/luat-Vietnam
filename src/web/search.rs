@@ -179,6 +179,9 @@ pub struct Search {
     them_dau: std::sync::Arc<std::sync::OnceLock<super::them_dau::ThemDau>>,
 }
 
+/// Loại của điều ước quốc tế trong danh mục.
+const DIEU_UOC: &str = "Điều ước quốc tế";
+
 /// Số dòng gần nghĩa nhất lấy từ kho vectơ cho mỗi câu hỏi.
 const NGHIA_DONG: usize = 300;
 /// Chỉ trộn chừng này họ văn bản gần nghĩa nhất vào kết quả.
@@ -411,6 +414,8 @@ pub struct Results {
     pub da_bo: Vec<String>,
     /// Câu đã thêm dấu (khi câu gõ toàn không dấu), để trang cho biết máy đã hiểu thế nào.
     pub them_dau: Option<String>,
+    /// Câu hỏi viết bằng tiếng Anh hoặc tiếng Nhật: kết quả tìm theo nghĩa.
+    pub tieng: Option<super::ngon_ngu::Tieng>,
     /// true = ít văn bản khớp đủ mọi từ, kết quả gồm cả mục thiếu một từ của câu hỏi.
     pub noi: bool,
     /// true = câu tìm là một câu hỏi (có cụm hỏi đã bỏ hoặc từ chỉ ý hỏi như "điều kiện", "mức").
@@ -1093,6 +1098,82 @@ impl Search {
         Ok(tac_dong)
     }
 
+    /// Lĩnh vực của văn bản; "-" = chưa xếp.
+    fn lv_of(&self, vb: usize) -> Vec<&str> {
+        let l = &self.meta[vb].linh_vuc;
+        if l.is_empty() {
+            vec!["-"]
+        } else {
+            l.iter().map(String::as_str).collect()
+        }
+    }
+
+    fn tt_of(&self, vb: usize) -> &str {
+        let t = self.meta[vb].tinh_trang.as_str();
+        if t.is_empty() {
+            "-"
+        } else {
+            t
+        }
+    }
+
+    fn cq_of(&self, vb: usize) -> Vec<&str> {
+        let c = &self.cq[vb];
+        if c.is_empty() {
+            vec!["-"]
+        } else {
+            c.to_vec()
+        }
+    }
+
+    /// Văn bản có qua từng nhóm lọc [loai, nam, lv, tt, cq] không.
+    fn qua(&self, fl: &Filt, vb: usize) -> [bool; 5] {
+        [
+            fl.loai.is_empty() || fl.loai == self.meta[vb].loai,
+            fl.nam.is_empty() || fl.nam == self.nam_of[vb],
+            fl.lv.is_empty() || self.lv_of(vb).contains(&fl.lv),
+            fl.tt.is_empty() || fl.tt == self.tt_of(vb),
+            fl.cq.is_empty() || self.cq_of(vb).contains(&fl.cq),
+        ]
+    }
+
+    /// Các điều gần nghĩa câu hỏi nhất cho "AI chọn": trong `n` điều đầu của kho vectơ, giữ điều
+    /// qua bộ lọc và chưa hết hiệu lực. Trả (mã văn bản, neo của điều, hạng từ 0). Rỗng khi không
+    /// tìm theo nghĩa được. `q` là câu đã thêm dấu. Điều ước quốc tế chỉ lấy khi người dùng lọc
+    /// đúng loại đó: chúng viết gần giống nhau và sẽ lấn chỗ luật trong nước.
+    pub fn dieu_gan(&self, q: &str, fl: &Filt, n: usize) -> Vec<(String, String, usize)> {
+        let Some(ng) = self.nghia.as_ref().filter(|_| !fl.dung && !fl.td) else {
+            return Vec::new();
+        };
+        let q = super::tu_dien::la_tinh(&q.nfc().collect::<String>()).into_owned();
+        let Some((v, _)) = ng.vec_cau_hoi(q.trim()) else {
+            return Vec::new();
+        };
+        let bo_qua = |vb: usize| {
+            let m = &self.meta[vb];
+            m.loai == DIEU_UOC && fl.loai != DIEU_UOC
+        };
+        // Lấy dư: điều ước, điều ngoài bộ lọc và văn bản không còn trong kho không chiếm hạng.
+        // Điều hết hiệu lực vẫn chiếm hạng rồi mới bị bỏ (cách đã đo).
+        ng.kho
+            .gan(&v, n * 25)
+            .into_iter()
+            .map(|(dong, _)| (dong, ng.vb[dong] as usize))
+            .filter(|&(_, vb)| {
+                vb < self.meta.len() && !bo_qua(vb) && self.qua(fl, vb).iter().all(|&x| x)
+            })
+            .take(n)
+            .enumerate()
+            .filter(|&(_, (_, vb))| {
+                fl.tt == "het_hieu_luc" || self.meta[vb].tinh_trang != "het_hieu_luc"
+            })
+            .map(|(hang, (dong, _))| {
+                let m = &ng.kho.muc[dong];
+                (m.id.clone(), m.anchor.clone(), hang)
+            })
+            .collect()
+    }
+
     /// Tìm từng điều (giữ cho mã cũ và kiểm thử).
     pub fn search(
         &self,
@@ -1125,7 +1206,13 @@ impl Search {
         let q: String = super::tu_dien::la_tinh(&q.nfc().collect::<String>()).into_owned();
         // Câu gõ toàn không dấu: thêm dấu theo thống kê của kho rồi tìm như câu có dấu (trường
         // không dấu vẫn khớp nên thêm sai một âm tiết không làm mất kết quả đúng).
-        let them_dau = if fl.dung {
+        // Câu tiếng Anh, tiếng Nhật: không khớp từ được với văn bản tiếng Việt, chỉ so theo nghĩa.
+        let tieng = if fl.dung || fl.td {
+            None
+        } else {
+            super::ngon_ngu::nhan_ra(&q)
+        };
+        let them_dau = if fl.dung || tieng.is_some() {
             None
         } else {
             self.them_dau.get().and_then(|t| t.them(&q))
@@ -1317,7 +1404,7 @@ impl Search {
                 && !fl.dung
                 && !fl.td
                 && fl.sx.is_empty()
-                && q.split_whitespace().count() >= 2
+                && super::ngon_ngu::du_dai(&q)
         });
         let mut cach = match (&self.nghia, nghia) {
             (None, _) => CachTim::Tu,
@@ -1371,6 +1458,10 @@ impl Search {
                     }
                     nghia_vb.entry(vb).or_default().push((hang, dong));
                 }
+                if tieng.is_some() && !nghia_vb.is_empty() {
+                    by_vb.clear();
+                    noi = false;
+                }
                 for &vb in nghia_vb.keys() {
                     by_vb.entry(vb).or_insert(Acc {
                         best: f32::MIN,
@@ -1383,40 +1474,10 @@ impl Search {
         }
 
         // Cột lọc: mỗi nhóm đếm văn bản theo từng giá trị, áp bộ lọc của các nhóm khác.
-        let lv_of = |vb: usize| -> Vec<&str> {
-            let l = &self.meta[vb].linh_vuc;
-            if l.is_empty() {
-                vec!["-"]
-            } else {
-                l.iter().map(String::as_str).collect()
-            }
-        };
-        let tt_of = |vb: usize| -> &str {
-            let t = self.meta[vb].tinh_trang.as_str();
-            if t.is_empty() {
-                "-"
-            } else {
-                t
-            }
-        };
-        let cq_of = |vb: usize| -> Vec<&str> {
-            let c = &self.cq[vb];
-            if c.is_empty() {
-                vec!["-"]
-            } else {
-                c.to_vec()
-            }
-        };
-        // [loai, nam, lv, tt, cq]: văn bản qua bộ lọc nhóm i không?
-        let qua = |vb: usize| -> [bool; 5] {
-            [
-                fl.loai.is_empty() || fl.loai == self.meta[vb].loai,
-                fl.nam.is_empty() || fl.nam == self.nam_of[vb],
-                fl.lv.is_empty() || lv_of(vb).contains(&fl.lv),
-                fl.tt.is_empty() || fl.tt == tt_of(vb),
-                fl.cq.is_empty() || cq_of(vb).contains(&fl.cq),
-            ]
-        };
+        let lv_of = |vb: usize| self.lv_of(vb);
+        let tt_of = |vb: usize| self.tt_of(vb);
+        let cq_of = |vb: usize| self.cq_of(vb);
+        let qua = |vb: usize| self.qua(&fl, vb);
         let tru = |q: [bool; 5], i: usize| q.iter().enumerate().all(|(j, &x)| j == i || x);
         let mut dem: [HashMap<&str, usize>; 5] = Default::default();
         for &vb in by_vb.keys() {
@@ -1564,6 +1625,7 @@ impl Search {
                 mo_rong,
                 da_bo,
                 them_dau: them_dau.clone(),
+                tieng,
                 noi,
                 hoi,
                 dieu_dau: None,
@@ -1766,6 +1828,7 @@ impl Search {
             mo_rong,
             da_bo,
             them_dau: them_dau.clone(),
+            tieng,
             noi,
             hoi,
             dieu_dau: None,

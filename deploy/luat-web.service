@@ -32,8 +32,12 @@ Environment=LUAT_THREADS=2
 # 0,55 GB RAM. Thiếu một trong hai thì chỉ tìm theo từ. Đặt LUAT_NGHIA=0 để tắt hẳn.
 Environment=LUAT_MO_HINH=/var/lib/qlaw/mo-hinh
 #Environment=LUAT_NGHIA=0
-# Khối "AI chọn" (mô hình xếp lại ở <mô hình>/xep-lai): số luồng CPU, 0 = tắt.
+# Khối "AI chọn": số luồng CPU cho mô hình nhỏ ở <mô hình>/xep-lai, 0 = tắt cả khối. Mô hình lớn
+# (đọc kỹ) chạy ở máy AI (deploy/luat-doc-ky.service), tự bật khi có QHOME_AI_RERANK_URL và
+# QHOME_AI_TOKEN; đặt LUAT_DOC_KY_XA=0 để không gọi. Không đặt mô hình lớn ở máy này: cần thêm
+# hơn 1 GB, quá MemoryMax.
 #Environment=LUAT_AI_CHON_LUONG=2
+#Environment=LUAT_DOC_KY_XA=0
 # Nhúng câu hỏi ở dịch vụ dùng chung (qai-embed): tự bật khi có QHOME_AI_EMBED_URL
 # (/etc/qhome/sites.env) và QHOME_AI_TOKEN (/etc/qhome/qlaw.env); mô hình ở LUAT_MO_HINH khi đó
 # chỉ nạp làm dự phòng lúc dịch vụ lỗi. Đặt LUAT_NHUNG_XA=0 để luôn nhúng tại chỗ.

@@ -256,7 +256,7 @@ fn tim<'a, 'b>(ds: &'b [Bang<'a>], c: &Cau) -> Vec<Trung<'a, 'b>> {
     ra
 }
 
-/// Ô tra bảng ở đầu trang văn bản; trống khi văn bản ít bảng.
+/// Ô tra bảng ở đầu trang văn bản; trống khi văn bản ít bảng hoặc bảng do OCR đọc (sai số nhiều).
 pub fn o_tim(app: &App, d: &VanBan) -> String {
     let n = d
         .cau_truc
@@ -264,7 +264,7 @@ pub fn o_tim(app: &App, d: &VanBan) -> String {
         .flat_map(|n| &n.noi_dung)
         .filter(|l| o_dong(l).is_some())
         .count();
-    if n < DU_DAI {
+    if n < DU_DAI || super::anh_bang::la_ocr(d) {
         return String::new();
     }
     form(app, d, "", &format!("Tra trong bảng ({} dòng)", fmt_num(n)))
@@ -277,6 +277,67 @@ fn form(app: &App, d: &VanBan, q: &str, nhan: &str) -> String {
         esc(&d.id),
         esc(q)
     )
+}
+
+/// Các dòng tìm được, gom theo bảng, kèm hàng tiêu đề và dòng cấp trên. `vb` là đường dẫn văn bản.
+fn ve<'a: 'b, 'b>(s: &mut String, vb: &str, ds: impl Iterator<Item = &'b Trung<'a, 'b>>) {
+    let mut dang = 0;
+    for x in ds {
+        let b = x.bang;
+        let cot = b.hang.iter().map(Vec::len).max().unwrap_or(0);
+        if b.so != dang {
+            if dang > 0 {
+                s.push_str("</tbody></table>");
+            }
+            dang = b.so;
+            let _ = write!(
+                s,
+                r##"<p class="bg-noi"><a href="{vb}#b{}">Bảng {} {}</a></p><table>"##,
+                b.so,
+                b.so,
+                if b.noi.is_empty() {
+                    String::new()
+                } else {
+                    format!("({})", esc(&b.noi))
+                }
+            );
+            let dau = so_hang_dau(&b.hang, cot);
+            if dau > 0 {
+                s.push_str("<thead>");
+                for v in &b.hang[..dau] {
+                    hang(s, v, cot, "th");
+                }
+                s.push_str("</thead>");
+            }
+            s.push_str("<tbody>");
+        }
+        if !x.tren.is_empty() {
+            let _ = write!(
+                s,
+                r#"<tr class="bg-tren"><td colspan="{cot}">{}</td></tr>"#,
+                esc(&x.tren.join(" › "))
+            );
+        }
+        hang(s, &b.hang[x.hang], cot, "td");
+    }
+    if dang > 0 {
+        s.push_str("</tbody></table>");
+    }
+}
+
+/// Dòng khớp `q` trong mọi bảng của `d`: số dòng khớp và HTML của `toi_da` dòng đầu.
+/// None khi bản trích của văn bản không có bảng dữ liệu nào.
+pub fn khop(app: &App, d: &VanBan, q: &str, toi_da: usize) -> Option<(usize, String)> {
+    let ds = cac_bang(d);
+    // Khối tiêu ngữ và khối chữ ký cũng ghi dạng bảng, một hai dòng.
+    if !ds.iter().any(|b| b.hang.len() >= 3) {
+        return None;
+    }
+    let t = tim(&ds, &Cau::moi(q));
+    let mut s = String::new();
+    let vb = format!("{}/van-ban/{}", app.base, esc(&d.id));
+    ve(&mut s, &vb, t.iter().take(toi_da));
+    Some((t.len(), s))
 }
 
 pub fn trang(app: &App, d: &VanBan, q: &str, trang: usize) -> String {
@@ -319,46 +380,8 @@ pub fn trang(app: &App, d: &VanBan, q: &str, trang: usize) -> String {
                 String::new()
             }
         );
-        let mut dang = 0;
-        for x in t.iter().skip(tr * MOI_TRANG).take(MOI_TRANG) {
-            let b = x.bang;
-            let cot = b.hang.iter().map(Vec::len).max().unwrap_or(0);
-            if b.so != dang {
-                if dang > 0 {
-                    s.push_str("</tbody></table>");
-                }
-                dang = b.so;
-                let _ = write!(
-                    s,
-                    r##"<p class="bg-noi"><a href="{vb}#b{}">Bảng {} {}</a></p><table>"##,
-                    b.so,
-                    b.so,
-                    if b.noi.is_empty() {
-                        String::new()
-                    } else {
-                        format!("({})", esc(&b.noi))
-                    }
-                );
-                let dau = so_hang_dau(&b.hang, cot);
-                if dau > 0 {
-                    s.push_str("<thead>");
-                    for v in &b.hang[..dau] {
-                        hang(&mut s, v, cot, "th");
-                    }
-                    s.push_str("</thead>");
-                }
-                s.push_str("<tbody>");
-            }
-            if !x.tren.is_empty() {
-                let _ = write!(
-                    s,
-                    r#"<tr class="bg-tren"><td colspan="{cot}">{}</td></tr>"#,
-                    esc(&x.tren.join(" › "))
-                );
-            }
-            hang(&mut s, &b.hang[x.hang], cot, "td");
-        }
-        s.push_str("</tbody></table></div>");
+        ve(&mut s, &vb, t.iter().skip(tr * MOI_TRANG).take(MOI_TRANG));
+        s.push_str("</div>");
         if cuoi > 0 {
             s.push_str(r#"<nav class="bg-tr" aria-label="Trang kết quả">"#);
             for (co, n, nhan) in [
