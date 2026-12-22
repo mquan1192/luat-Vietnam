@@ -4,9 +4,11 @@ so_ky_hieu: "73/2026/TT-BKHCN"
 loai: "Thông tư"
 co_quan: ""
 ngay_ban_hanh: 2026-11-30
+ngay_hieu_luc: 2027-01-20
 nguon: https://vanban.chinhphu.vn/?pageid=27160&docid=220506&classid=1
 fetched_at: 2026-12-19T16:40:24.683661480+00:00
 linh_vuc: ["Giáo dục, khoa học, thông tin", "Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: chua_co_hieu_luc
 ---
 
 # Thông tư số 73/2026/TT-BKHCN: Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Khoa học và Công nghệ
@@ -17,11 +19,11 @@ linh_vuc: ["Giáo dục, khoa học, thông tin", "Bộ máy nhà nước, cán 
 | Số, ký hiệu | 73/2026/TT-BKHCN |
 | Cơ quan ban hành |  |
 | Ngày ban hành | 30/11/2026 |
-| Ngày hiệu lực | không nêu |
+| Ngày hiệu lực | 20/01/2027 |
 | Người ký | không nêu |
 | Trích yếu | Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Khoa học và Công nghệ |
 | Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin; Bộ máy nhà nước, cán bộ, công chức |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Chưa có hiệu lực |
 
 ## Nguồn
 
