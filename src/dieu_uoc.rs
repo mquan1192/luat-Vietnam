@@ -64,10 +64,15 @@ pub struct DieuUoc {
     /// Ghi chú về bản dịch (chỉ có ở danh sách bổ sung).
     #[serde(default, skip_serializing_if = "String::is_empty")]
     pub ban_dich: String,
+    /// Lớp chữ trong PDF của nguồn đọc sai nhiều: bỏ qua, nhận dạng lại cả file.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub nhan_dang_lai: bool,
 }
 
 /// Nguồn trong `raw/dieuuoc/<mã>/`: toàn văn điều ước, dựng thành văn bản trong gói `goi/`.
 pub const SOURCE: &str = "dieuuoc";
+/// Thuộc tính trong `meta.json` của file phải nhận dạng lại dù có lớp chữ.
+pub const NHAN_DANG_LAI: &str = "Nhận dạng lại";
 pub const LOAI: &str = "Điều ước quốc tế";
 const TEN_NGUON: &str = "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)";
 
@@ -295,6 +300,8 @@ pub fn doc(root: &std::path::Path) -> Result<Vec<DieuUoc>> {
         files: Vec<TepTin>,
         nguon_file: String,
         ban_dich: String,
+        #[serde(default)]
+        nhan_dang_lai: bool,
         #[serde(flatten)]
         con_lai: serde_json::Map<String, serde_json::Value>,
     }
@@ -313,6 +320,7 @@ pub fn doc(root: &std::path::Path) -> Result<Vec<DieuUoc>> {
                 d.files = b.files;
                 d.nguon_file = b.nguon_file;
                 d.ban_dich = b.ban_dich;
+                d.nhan_dang_lai = b.nhan_dang_lai;
             }
             None => {
                 let mut v = b.con_lai;
@@ -322,6 +330,7 @@ pub fn doc(root: &std::path::Path) -> Result<Vec<DieuUoc>> {
                 d.files = b.files;
                 d.nguon_file = b.nguon_file;
                 d.ban_dich = b.ban_dich;
+                d.nhan_dang_lai = b.nhan_dang_lai;
                 ds.push(d);
             }
         }
@@ -424,6 +433,10 @@ fn attrs(d: &DieuUoc) -> BTreeMap<String, String> {
         ("Bên ký", d.ben_ky.clone()),
         ("Trạng thái", d.tinh_trang.clone()),
         ("Bản dịch", d.ban_dich.clone()),
+        (
+            NHAN_DANG_LAI,
+            if d.nhan_dang_lai { "có" } else { "" }.to_string(),
+        ),
         (
             "Nguồn",
             if d.nguon_file.is_empty() {

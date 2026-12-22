@@ -715,6 +715,30 @@ fn he_so_goc(m: &DocMeta, t: TacDong) -> f32 {
     loai * (1.0 + 0.03 * t.so.min(10) as f32) * het
 }
 
+fn nhac_dieu_uoc(q: &str) -> bool {
+    let q = format!(
+        " {} ",
+        super::tu_dien::gap(q)
+            .split(|c: char| !c.is_alphanumeric())
+            .filter(|w| !w.is_empty())
+            .collect::<Vec<_>>()
+            .join(" ")
+    );
+    [
+        "cong uoc",
+        "hiep dinh",
+        "hiep uoc",
+        "dieu uoc",
+        "nghi dinh thu",
+        "cptpp",
+        "evfta",
+        "rcep",
+        "trips",
+    ]
+    .iter()
+    .any(|k| q.contains(&format!(" {k} ")))
+}
+
 fn schema() -> (Schema, Fields) {
     let mut b = Schema::builder();
     let text = |tok: &str, stored: bool| {
@@ -1232,6 +1256,9 @@ impl Search {
         let (mo_rong, da_bo) = (pt.mo_rong.clone(), pt.da_bo.clone());
         let hoi = !pt.da_bo.is_empty() || !pt.tuy.is_empty();
 
+        // Câu nêu đích danh điều ước ("công ước Berne") thì điều ước lên ngang luật trong nước.
+        let hoi_dieu_uoc = nhac_dieu_uoc(&q);
+
         // Điểm từng mục sau khi cộng ưu tiên (luật trước, văn bản mới).
         let n_vb = self.meta.len();
         let diem = |vb: usize, s: Score| -> f32 {
@@ -1242,6 +1269,9 @@ impl Search {
                 s *= 0.6;
             }
             s *= self.goc[vb];
+            if hoi_dieu_uoc && m.loai == crate::dieu_uoc::LOAI {
+                s *= 1.7;
+            }
             if luat_truoc && LOAI_LUAT.contains(&m.loai.as_str()) {
                 s += 12.0;
             }

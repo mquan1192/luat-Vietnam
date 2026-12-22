@@ -1023,7 +1023,11 @@ fn build_set(
         if m.source == crate::dieu_uoc::SOURCE && !has_local_original(store, &m) {
             continue;
         }
-        docs.push(to_van_ban(store, &m).with_context(|| format!("dựng {} {}", m.source, m.id))?);
+        let d = to_van_ban(store, &m).with_context(|| format!("dựng {} {}", m.source, m.id))?;
+        if m.source == crate::dieu_uoc::SOURCE && lacks_text(&d) {
+            continue;
+        }
+        docs.push(d);
     }
     docs.iter_mut().for_each(crate::quan_he::sua_ngay_hieu_luc);
     // Cùng số hiệu từ nhiều nguồn: giữ bản có toàn văn, rồi theo thứ tự Công báo (có Word) >

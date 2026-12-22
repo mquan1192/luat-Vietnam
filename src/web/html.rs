@@ -3201,7 +3201,11 @@ fn rel_block(app: &App, d: &VanBan) -> String {
 }
 
 pub fn van_ban(app: &App, d: &VanBan) -> String {
-    let title = if d.so_ky_hieu.is_empty() {
+    // Điều ước không có số hiệu, cơ quan ban hành: gọi bằng tên.
+    let dieu_uoc = d.loai == crate::dieu_uoc::LOAI;
+    let title = if dieu_uoc {
+        d.trich_yeu.trim().to_string()
+    } else if d.so_ky_hieu.is_empty() {
         d.loai.clone()
     } else {
         format!("{} {}", d.loai, d.so_ky_hieu)
@@ -3270,7 +3274,11 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
                 "ic",
                 &n.so,
                 &n.tieu_de,
-                &format!("{title}: {}", d.trich_yeu),
+                &if dieu_uoc {
+                    title.clone()
+                } else {
+                    format!("{title}: {}", d.trich_yeu)
+                },
                 &format!("{}/van-ban/{}#{a}", app.base, d.id),
                 &snip,
                 "",
@@ -3355,6 +3363,13 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         ("Người ký", or_none(&d.nguoi_ky)),
         ("Số điều", fmt_num(d.so_dieu)),
     ] {
+        let k = match k {
+            "Số, ký hiệu" | "Cơ quan ban hành" | "Người ký" if dieu_uoc && v == "không nêu" => {
+                continue
+            }
+            "Ngày ban hành" if dieu_uoc => "Ngày ký, thông qua",
+            _ => k,
+        };
         let _ = write!(facts, "<div><dt>{k}</dt><dd>{}</dd></div>", esc(&v));
     }
     facts.push_str("</dl>");
@@ -3502,12 +3517,20 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
+        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}{cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
         cite = esc(&cite),
         loai = esc(&d.loai),
-        cq = esc(&or_none(&d.co_quan)),
+        cq = if dieu_uoc {
+            String::new()
+        } else {
+            format!(", {}", esc(&or_none(&d.co_quan)))
+        },
         t = esc(&title),
-        ty = esc(d.trich_yeu.trim().trim_end_matches('.')),
+        ty = if dieu_uoc {
+            String::new()
+        } else {
+            esc(d.trich_yeu.trim().trim_end_matches('.'))
+        },
         tt = tt_badge(&d.tinh_trang),
         hasrel = if rel.is_empty() { "" } else { " hasrel" },
         doi = dau.dau_trang,
@@ -3521,7 +3544,11 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             cur: "",
             hero: None,
             body: s,
-            desc: format!("{title}: {}", d.trich_yeu.trim().trim_end_matches('.')),
+            desc: if dieu_uoc {
+                format!("{title}. Toàn văn điều ước quốc tế Việt Nam tham gia, kèm nguồn.")
+            } else {
+                format!("{title}: {}", d.trich_yeu.trim().trim_end_matches('.'))
+            },
             canon: Some(format!("/van-ban/{}", d.id)),
         },
     )

@@ -359,7 +359,7 @@ fn ocr_anh(img: &Path) -> Result<(String, ChatLuong)> {
 /// `nguon`: chỉ một thư mục nguồn trong raw/. Trả về số file đã làm.
 pub fn run(store: &Store, dpi: u32, limit: Option<usize>, nguon: Option<&str>) -> Result<usize> {
     // File ít trang làm trước: dừng giữa chừng thì được nhiều văn bản nhất.
-    let mut cho: Vec<(usize, std::path::PathBuf, bool)> = Vec::new();
+    let mut cho: Vec<(usize, std::path::PathBuf, bool, bool)> = Vec::new();
     for m in store.all_raw()? {
         if nguon.is_some_and(|x| x != m.source) {
             continue;
@@ -372,6 +372,7 @@ pub fn run(store: &Store, dpi: u32, limit: Option<usize>, nguon: Option<&str>) -
         }) {
             continue;
         }
+        let ca_file = m.attrs.contains_key(crate::dieu_uoc::NHAN_DANG_LAI);
         for f in &m.files {
             let (pdf, anh) = (f.name.to_lowercase().ends_with(".pdf"), la_anh(&f.name));
             if !pdf && !anh {
@@ -384,17 +385,21 @@ pub fn run(store: &Store, dpi: u32, limit: Option<usize>, nguon: Option<&str>) -
                 continue;
             }
             let trang = if anh { 1 } else { pages(&p)? };
-            cho.push((trang, p, anh));
+            cho.push((trang, p, anh, ca_file));
         }
     }
     cho.sort_by_key(|x| x.0);
     let mut n = 0;
-    for (_, p, anh) in cho {
+    for (trang, p, anh, ca_file) in cho {
         let t0 = std::time::Instant::now();
         let r = if anh {
             ocr_anh(&p)
         } else {
-            let can = trang_can(&p)?;
+            let can = if ca_file {
+                (1..=trang).collect()
+            } else {
+                trang_can(&p)?
+            };
             if can.is_empty() {
                 continue;
             }
