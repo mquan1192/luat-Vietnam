@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-144-2026-vbhn-lq-vpqh-470557.htm
 fetched_at: 2026-12-16T06:20:28.468320011+00:00
 linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 144/2026/VBHN-LQ-VPQH: Hợp nhất Luật Đường bộ
@@ -21,7 +22,13 @@ linh_vuc: ["Đất đai, xây dựng, giao thông"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Đường bộ |
 | Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 35/2024/QH15
 
 ## Nguồn
 

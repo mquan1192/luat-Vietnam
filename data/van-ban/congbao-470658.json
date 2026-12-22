@@ -1278,5 +1278,13 @@
         "|  | VĂN PHÒNG QUỐC HỘI XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29 tháng 9 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "10/2017/QH14",
+      "id": "congbao-24252"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

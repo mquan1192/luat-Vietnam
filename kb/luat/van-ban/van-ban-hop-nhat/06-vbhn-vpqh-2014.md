@@ -7,6 +7,7 @@ ngay_ban_hanh: 2014-12-11
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-2973.htm
 fetched_at: 2026-12-13T06:05:48.508713314+00:00
 linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 06/VBHN-VPQH: hợp nhất Luật thuế tiêu thụ đặc biệt.
@@ -21,7 +22,13 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật thuế tiêu thụ đặc biệt. |
 | Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 27/2008/QH12
 
 ## Nguồn
 

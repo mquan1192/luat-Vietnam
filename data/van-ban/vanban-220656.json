@@ -873,12 +873,5 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
-  "bi_tac_dong": [
-    {
-      "loai": "huong_dan",
-      "so_ky_hieu": "398/2026/NĐ-CP",
-      "id": "congbao-470896"
-    }
-  ],
   "tinh_trang": "chua_co_hieu_luc"
 }

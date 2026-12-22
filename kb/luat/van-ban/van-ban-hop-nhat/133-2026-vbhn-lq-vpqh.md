@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-133-2026-vbhn-lq-vpqh-470536.htm
 fetched_at: 2026-12-16T06:21:09.069063650+00:00
 linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 133/2026/VBHN-LQ-VPQH: Hợp nhất Luật Nghĩa vụ quân sự
@@ -21,7 +22,13 @@ linh_vuc: ["Hình sự, an ninh, quốc phòng"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Nghĩa vụ quân sự |
 | Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 78/2015/QH13
 
 ## Nguồn
 

@@ -459,5 +459,13 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "45/2005/QH11",
+      "id": "vanban-93625"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

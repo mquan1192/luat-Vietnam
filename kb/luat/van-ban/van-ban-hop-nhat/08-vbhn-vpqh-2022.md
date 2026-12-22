@@ -8,7 +8,7 @@ ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-38331.htm
 fetched_at: 2026-12-13T05:56:39.489230319+00:00
 linh_vuc: ["Tài chính, thuế, ngân hàng"]
-tinh_trang: con_hieu_luc
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 08/VBHN-VPQH: hợp nhất Luật Thuế tiêu thụ đặc biệt.
@@ -23,7 +23,13 @@ tinh_trang: con_hieu_luc
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Thuế tiêu thụ đặc biệt. |
 | Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
-| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 27/2008/QH12
 
 ## Nguồn
 

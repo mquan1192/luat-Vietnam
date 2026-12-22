@@ -7,6 +7,7 @@ ngay_ban_hanh: 2015-12-31
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-18871.htm
 fetched_at: 2026-12-13T06:05:16.504596801+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 02/VBHN-VPQH: hợp nhất Luật đầu tư.
@@ -21,7 +22,13 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật đầu tư. |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 67/2014/QH13
 
 ## Nguồn
 

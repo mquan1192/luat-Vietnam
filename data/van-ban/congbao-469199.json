@@ -1250,5 +1250,13 @@
         "| VĂN PHÒNG QUỐC HỘI Số: 69/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 24 tháng 3 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "41/2013/QH13",
+      "id": "congbao-6211"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

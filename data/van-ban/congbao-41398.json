@@ -890,5 +890,12 @@
     "Lao động, việc làm, an sinh xã hội",
     "Y tế, dược, thực phẩm"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "25/2008/QH12",
+      "id": "vanban-81142"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

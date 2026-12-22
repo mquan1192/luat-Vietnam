@@ -23,6 +23,12 @@ linh_vuc: ["Giáo dục, khoa học, thông tin"]
 | Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 42/2009/QH12
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-136-2026-vbhn-lq-vpqh-470539.htm> (tải lúc 16/12/2026 13:20 (giờ VN))

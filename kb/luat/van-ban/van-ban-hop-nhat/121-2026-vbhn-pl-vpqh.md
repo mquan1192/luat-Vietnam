@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-08-04
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-121-2026-vbhn-pl-vpqh-470218.htm
 fetched_at: 2026-12-16T06:28:20.251477261+00:00
 linh_vuc: ["Dân sự, gia đình, tư pháp", "Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 121/2026/VBHN-PL-VPQH: Hợp nhất Pháp lệnh Chi phí tố tụng
@@ -21,7 +22,13 @@ linh_vuc: ["Dân sự, gia đình, tư pháp", "Tài chính, thuế, ngân hàng
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Pháp lệnh Chi phí tố tụng |
 | Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Tài chính, thuế, ngân hàng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 05/2024/UBTVQH15
 
 ## Nguồn
 

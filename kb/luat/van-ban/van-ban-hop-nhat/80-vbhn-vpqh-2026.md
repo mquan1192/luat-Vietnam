@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-26
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-80-vbhn-vpqh-469210.htm
 fetched_at: 2026-12-13T05:39:49.202651685+00:00
 linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 80/VBHN-VPQH: hợp nhất Luật Thú y
@@ -21,7 +22,13 @@ linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Thú y |
 | Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 79/2015/QH13
 
 ## Nguồn
 

@@ -672,5 +672,13 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "16/2011/UBTVQH12",
+      "id": "congbao-3731"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

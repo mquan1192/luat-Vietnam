@@ -420,5 +420,13 @@
         "| 5 | Phó Chủ tịch Ủy ban nhân dân phường thuộc Ủy ban nhân dân thành phố Thủ Đức | 0,3 |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "98/2023/QH15",
+      "id": "congbao-39889"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

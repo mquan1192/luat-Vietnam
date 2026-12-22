@@ -807,5 +807,12 @@
     "Dân sự, gia đình, tư pháp",
     "Hình sự, an ninh, quốc phòng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "01/2022/UBTVQH15",
+      "id": "congbao-37010"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -23,6 +23,12 @@ linh_vuc: ["Lao động, việc làm, an sinh xã hội", "Y tế, dược, th�
 | Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội; Y tế, dược, thực phẩm |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 25/2008/QH12
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-40-vbhn-vpqh-469125.htm> (tải lúc 13/12/2026 12:41 (giờ VN))

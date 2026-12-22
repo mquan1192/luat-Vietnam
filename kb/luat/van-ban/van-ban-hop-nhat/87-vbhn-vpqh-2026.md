@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-27
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-87-vbhn-vpqh-469262.htm
 fetched_at: 2026-12-13T05:39:34.199532380+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 87/VBHN-VPQH: hợp nhất Luật Nhà giáo
@@ -20,7 +21,13 @@ fetched_at: 2026-12-13T05:39:34.199532380+00:00
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Nhà giáo |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 73/2025/QH15
 
 ## Nguồn
 

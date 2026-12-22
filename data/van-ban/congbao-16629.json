@@ -1101,5 +1101,12 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "30/2001/QH10",
+      "id": "vanban-10440"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

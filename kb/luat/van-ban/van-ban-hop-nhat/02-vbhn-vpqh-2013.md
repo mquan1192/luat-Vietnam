@@ -7,6 +7,7 @@ ngay_ban_hanh: 2013-03-20
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-4073.htm
 fetched_at: 2026-12-13T06:07:00.408809872+00:00
 linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 02/VBHN-VPQH: hợp nhất Bộ luật tố tụng dân sự.
@@ -21,7 +22,13 @@ linh_vuc: ["Dân sự, gia đình, tư pháp"]
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Bộ luật tố tụng dân sự. |
 | Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 24/2004/QH11
 
 ## Nguồn
 

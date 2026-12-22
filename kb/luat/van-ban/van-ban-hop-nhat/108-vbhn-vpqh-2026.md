@@ -23,6 +23,12 @@ linh_vuc: ["Đối ngoại, hội nhập"]
 | Lĩnh vực (tự phân loại) | Đối ngoại, hội nhập |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 33/2009/QH12
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-108-vbhn-vpqh-469573.htm> (tải lúc 13/12/2026 12:38 (giờ VN))

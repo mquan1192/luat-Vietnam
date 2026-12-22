@@ -606,5 +606,13 @@
         "| VĂN PHÒNG QUỐC HỘI Số: 04/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 05 tháng 02 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "13/2017/QH14",
+      "id": "congbao-24273"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

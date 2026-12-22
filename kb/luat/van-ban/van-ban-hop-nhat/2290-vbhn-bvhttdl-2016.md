@@ -7,6 +7,7 @@ ngay_ban_hanh: 2016-06-17
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-2290-vbhn-bvhttdl-20025.htm
 fetched_at: 2026-12-13T14:31:12.279987961+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 2290/VBHN-BVHTTDL: hợp nhất Nghị định quy định về biểu diễn nghệ thuật, trình diễn thời trang; thi người đẹp và người mẫu; lưu hành, kinh doanh bản ghi âm, ghi hình ca múa nhạc, sân khấu.
@@ -21,7 +22,13 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Văn hóa, thể thao,
 | Người ký | NGUYỄN NGỌC THIỆN |
 | Trích yếu | hợp nhất Nghị định quy định về biểu diễn nghệ thuật, trình diễn thời trang; thi người đẹp và người mẫu; lưu hành, kinh doanh bản ghi âm, ghi hình ca múa nhạc, sân khấu. |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 79/2012/NĐ-CP
 
 ## Nguồn
 

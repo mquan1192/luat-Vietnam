@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-04-22
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-104-vbhn-vpqh-469446.htm
 fetched_at: 2026-12-13T05:38:56.826296742+00:00
 linh_vuc: ["Dân sự, gia đình, tư pháp", "Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 104/VBHN-VPQH: hợp nhất Luật Đấu giá tài sản
@@ -21,7 +22,13 @@ linh_vuc: ["Dân sự, gia đình, tư pháp", "Tài chính, thuế, ngân hàng
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Đấu giá tài sản |
 | Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Tài chính, thuế, ngân hàng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 01/2016/QH14
 
 ## Nguồn
 

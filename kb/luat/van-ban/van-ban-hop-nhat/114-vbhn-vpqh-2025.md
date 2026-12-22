@@ -7,7 +7,7 @@ ngay_ban_hanh: 2025-08-27
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-114-vbhn-vpqh-46053.htm
 fetched_at: 2026-12-13T05:45:06.760068315+00:00
-tinh_trang: con_hieu_luc
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 114/VBHN-VPQH: hợp nhất Luật Thủ đô.
@@ -22,7 +22,13 @@ tinh_trang: con_hieu_luc
 | Người ký | Vũ Mạnh Hà - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Thủ đô. |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 39/2024/QH15
 
 ## Nguồn
 

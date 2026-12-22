@@ -1598,5 +1598,13 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "67/2014/QH13",
+      "id": "congbao-6861"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

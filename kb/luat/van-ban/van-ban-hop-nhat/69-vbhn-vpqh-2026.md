@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-24
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-69-vbhn-vpqh-469199.htm
 fetched_at: 2026-12-13T05:40:13.205393829+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 69/VBHN-VPQH: hợp nhất Luật Bảo vệ và kiểm dịch thực vật
@@ -20,7 +21,13 @@ fetched_at: 2026-12-13T05:40:13.205393829+00:00
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Bảo vệ và kiểm dịch thực vật |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 41/2013/QH13
 
 ## Nguồn
 

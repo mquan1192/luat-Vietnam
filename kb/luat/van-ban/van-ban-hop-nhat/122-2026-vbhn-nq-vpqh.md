@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-08-04
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-122-2026-vbhn-nq-vpqh-470232.htm
 fetched_at: 2026-12-16T06:28:18.531892933+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 122/2026/VBHN-NQ-VPQH: Hợp nhất Nghị quyết Về một số cơ chế, chính sách đặc biệt đầu tư xây dựng Dự án điện hạt nhân Ninh Thuận
@@ -21,7 +22,13 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Đất đai, xây dự
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Nghị quyết Về một số cơ chế, chính sách đặc biệt đầu tư xây dựng Dự án điện hạt nhân Ninh Thuận |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Đất đai, xây dựng, giao thông |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 189/2025/QH15
 
 ## Nguồn
 

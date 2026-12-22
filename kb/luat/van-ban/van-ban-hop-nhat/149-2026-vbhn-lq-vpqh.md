@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-25
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-149-2026-vbhn-lq-vpqh-470646.htm
 fetched_at: 2026-12-16T06:20:15.664424507+00:00
 linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 149/2026/VBHN-LQ-VPQH: Hợp nhất Luật Địa chất và khoáng sản
@@ -21,7 +22,13 @@ linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Địa chất và khoáng sản |
 | Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 54/2024/QH15
 
 ## Nguồn
 

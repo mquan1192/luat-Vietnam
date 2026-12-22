@@ -670,5 +670,12 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "107/2016/QH13",
+      "id": "congbao-19621"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

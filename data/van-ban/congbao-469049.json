@@ -667,5 +667,13 @@
         "| VĂN PHÒNG QUỐC HỘI Số: 22/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 26 tháng 02 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "113/2025/QH15",
+      "id": "congbao-468675"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-62-vbhn-vpqh-469192.htm
 fetched_at: 2026-12-13T05:40:27.208198997+00:00
 linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 62/VBHN-VPQH: hợp nhất Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam
@@ -21,7 +22,13 @@ linh_vuc: ["Hình sự, an ninh, quốc phòng"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam |
 | Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 47/2014/QH13
 
 ## Nguồn
 

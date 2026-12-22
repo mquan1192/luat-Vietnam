@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-57-vbhn-vpqh-469187.htm
 fetched_at: 2026-12-13T05:40:38.210142175+00:00
 linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 57/VBHN-VPQH: hợp nhất Luật Lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở
@@ -21,7 +22,13 @@ linh_vuc: ["Hình sự, an ninh, quốc phòng"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở |
 | Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 30/2023/QH15
 
 ## Nguồn
 

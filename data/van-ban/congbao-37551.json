@@ -548,5 +548,12 @@
     "Tài chính, thuế, ngân hàng",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "343/2017/UBTVQH14",
+      "id": "congbao-22235"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

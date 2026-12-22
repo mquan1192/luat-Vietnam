@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-24
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-68-vbhn-vpqh-469198.htm
 fetched_at: 2026-12-13T05:40:15.206258551+00:00
 linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 68/VBHN-VPQH: hợp nhất Luật Lâm nghiệp
@@ -21,7 +22,13 @@ linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Lâm nghiệp |
 | Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 16/2017/QH14
 
 ## Nguồn
 

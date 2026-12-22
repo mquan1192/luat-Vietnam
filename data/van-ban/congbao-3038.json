@@ -237,5 +237,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "45/2009/QH12",
+      "id": "vanban-92487"
+    }
   ]
 }

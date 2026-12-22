@@ -23,6 +23,12 @@ linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
 | Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 39/2009/QH12
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-469050.htm> (tải lúc 13/12/2026 12:41 (giờ VN))
