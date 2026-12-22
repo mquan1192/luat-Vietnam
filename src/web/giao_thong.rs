@@ -166,7 +166,7 @@ impl Nhom {
     }
 }
 
-fn tu(s: &str) -> Vec<String> {
+pub(super) fn tu(s: &str) -> Vec<String> {
     s.nfc()
         .collect::<String>()
         .to_lowercase()
@@ -177,7 +177,7 @@ fn tu(s: &str) -> Vec<String> {
 }
 
 /// Các chữ và dấu của một từ, không kể thứ tự: "túy" và "tuý" như nhau.
-fn chu_dau(w: &str) -> Vec<char> {
+pub(super) fn chu_dau(w: &str) -> Vec<char> {
     let mut v: Vec<char> = w.nfd().collect();
     v.sort_unstable();
     v
@@ -510,7 +510,7 @@ fn hang(app: &App, b: &Bang, l: &Loi, neo: bool, noi: bool, nay: NaiveDate) -> S
     )
 }
 
-fn hoa_dau(s: &str) -> String {
+pub(super) fn hoa_dau(s: &str) -> String {
     let mut c = s.chars();
     c.next()
         .map(|a| a.to_uppercase().chain(c).collect())
@@ -661,7 +661,8 @@ pub fn trang(app: &App, l: Loc, nay: NaiveDate) -> Option<String> {
     let nh = k.nhom.map_or("", |n| n.id);
     let co_loc = !l.q.trim().is_empty() || !xe.is_empty() || !nh.is_empty();
     let mut s = format!(
-        r#"<h1>Mức phạt giao thông</h1><p class="lede">Tra {} hành vi vi phạm giao thông đường bộ theo lỗi và loại xe, kèm trừ điểm bằng lái và điều khoản làm căn cứ. Bảng tách từ {}.</p>"#,
+        r#"{}<h1>Mức phạt giao thông</h1><p class="lede">Tra {} hành vi vi phạm giao thông đường bộ theo lỗi và loại xe, kèm trừ điểm bằng lái và điều khoản làm căn cứ. Bảng tách từ {}.</p>"#,
+        super::bien_bao::chuyen(app, DUONG),
         b.loi.len(),
         nguon(app, b)
     );
@@ -793,7 +794,7 @@ pub fn trang(app: &App, l: Loc, nay: NaiveDate) -> Option<String> {
     ))
 }
 
-fn thuong_dau(s: &str) -> String {
+pub(super) fn thuong_dau(s: &str) -> String {
     let mut c = s.chars();
     c.next()
         .map(|a| a.to_lowercase().chain(c).collect())

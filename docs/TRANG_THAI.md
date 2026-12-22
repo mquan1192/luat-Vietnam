@@ -17,6 +17,7 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Danh mục điều ước quốc tế | | Có dữ liệu, chưa có toàn văn |
 | Luật Nhật cho người Việt | | Có trang đọc và ô tìm riêng |
 | Tra mức phạt giao thông theo lỗi và loại xe | | ✅ |
+| Tra biển báo, vạch kẻ đường bằng hình | | ✅ |
 | "Thay đổi gì?": điều cũ đặt cạnh điều mới | | ✅ |
 
 ## Số văn bản
