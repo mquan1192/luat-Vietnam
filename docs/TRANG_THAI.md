@@ -15,9 +15,10 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Văn bản mới 3 tháng theo tám nhóm | | ✅ |
 | Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | | ✅ |
 | Danh mục điều ước quốc tế | | Có dữ liệu, chưa có toàn văn |
-| Luật Nhật cho người Việt | | Có nguyên văn, chưa có trang đọc |
+| Luật Nhật cho người Việt | | Có trang đọc và ô tìm riêng, đang dịch thêm |
+| "Thay đổi gì?": điều cũ đặt cạnh điều mới | | ✅ |
 
-Đang làm, chưa gộp: trang đọc luật Nhật ([PR 29](https://github.com/mquan1192/luat-Vietnam/pull/29)), tra mức phạt giao thông ([PR 30](https://github.com/mquan1192/luat-Vietnam/pull/30)), so sánh điều cũ và mới.
+Đang làm, chưa gộp: tra mức phạt giao thông ([PR 30](https://github.com/mquan1192/luat-Vietnam/pull/30)), dịch thêm luật Nhật ([PR 33](https://github.com/mquan1192/luat-Vietnam/pull/33)).
 
 ## Số văn bản
 
@@ -33,7 +34,7 @@ Lần dựng kho trong [PR 25](https://github.com/mquan1192/luat-Vietnam/pull/25
 
 ## Số đo máy tìm
 
-Đo ngày 22/12/2026 trên `main`, kho 21.924 văn bản, máy thử 4 nhân, mô hình chạy tại chỗ. Bộ câu hỏi và lệnh đo ở [`tests/do-tim`](../tests/do-tim/README.md).
+Đo ngày 22/12/2026 trên `main` ở commit `c9ec92982`, kho 21.924 văn bản, máy thử 4 nhân, mô hình chạy tại chỗ. Bộ câu hỏi và lệnh đo ở [`tests/do-tim`](../tests/do-tim/README.md).
 
 | Phép đo | Kết quả |
 |---|---|
