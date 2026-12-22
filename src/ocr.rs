@@ -358,7 +358,8 @@ fn ocr_anh(img: &Path) -> Result<(String, ChatLuong)> {
 /// OCR mọi PDF scan, trang scan lẫn trong PDF và ảnh scan trong raw/ chưa có file `.ocr.txt`.
 /// `nguon`: chỉ một thư mục nguồn trong raw/. Trả về số file đã làm.
 pub fn run(store: &Store, dpi: u32, limit: Option<usize>, nguon: Option<&str>) -> Result<usize> {
-    let mut n = 0;
+    // File ít trang làm trước: dừng giữa chừng thì được nhiều văn bản nhất.
+    let mut cho: Vec<(usize, std::path::PathBuf, bool)> = Vec::new();
     for m in store.all_raw()? {
         if nguon.is_some_and(|x| x != m.source) {
             continue;
@@ -382,35 +383,41 @@ pub fn run(store: &Store, dpi: u32, limit: Option<usize>, nguon: Option<&str>) -
             if !p.exists() || ocr_path(&p).exists() {
                 continue;
             }
-            let t0 = std::time::Instant::now();
-            let r = if anh {
-                ocr_anh(&p)
-            } else {
-                let can = trang_can(&p)?;
-                if can.is_empty() {
-                    continue;
-                }
-                ocr_pdf(&p, dpi, &can)
-            };
-            match r {
-                Ok((t, cl)) => {
-                    std::fs::write(chat_luong_path(&p), serde_json::to_vec(&cl)?)?;
-                    std::fs::write(ocr_path(&p), t)?;
-                    n += 1;
-                    eprintln!(
-                        "  OCR {} ({}/{} trang, tin cậy {:.0}%, {:.0}s)",
-                        store.rel(&p),
-                        cl.trang_ocr,
-                        cl.trang,
-                        cl.tin_cay,
-                        t0.elapsed().as_secs_f64()
-                    );
-                }
-                Err(e) => eprintln!("  ! OCR {}: {e:#}", store.rel(&p)),
+            let trang = if anh { 1 } else { pages(&p)? };
+            cho.push((trang, p, anh));
+        }
+    }
+    cho.sort_by_key(|x| x.0);
+    let mut n = 0;
+    for (_, p, anh) in cho {
+        let t0 = std::time::Instant::now();
+        let r = if anh {
+            ocr_anh(&p)
+        } else {
+            let can = trang_can(&p)?;
+            if can.is_empty() {
+                continue;
             }
-            if limit.is_some_and(|l| n >= l) {
-                return Ok(n);
+            ocr_pdf(&p, dpi, &can)
+        };
+        match r {
+            Ok((t, cl)) => {
+                std::fs::write(chat_luong_path(&p), serde_json::to_vec(&cl)?)?;
+                std::fs::write(ocr_path(&p), t)?;
+                n += 1;
+                eprintln!(
+                    "  OCR {} ({}/{} trang, tin cậy {:.0}%, {:.0}s)",
+                    store.rel(&p),
+                    cl.trang_ocr,
+                    cl.trang,
+                    cl.tin_cay,
+                    t0.elapsed().as_secs_f64()
+                );
             }
+            Err(e) => eprintln!("  ! OCR {}: {e:#}", store.rel(&p)),
+        }
+        if limit.is_some_and(|l| n >= l) {
+            break;
         }
     }
     Ok(n)

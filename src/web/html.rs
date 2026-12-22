@@ -61,7 +61,11 @@ const ICON_BUA: &str = ic!(
     "bua",
     r#"<g class="head"><path d="m13.5 3.5 7 7M9.5 7.5l7 7M15.2 5.2l-4 4 3.6 3.6 4-4zM11.5 10.5l-8 8 2 2 8-8"/></g><path d="M13 21h8"/>"#
 );
-const ICON_TIM: &str = ic!(
+const ICON_CAU: &str = ic!(
+    "",
+    r#"<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9s1.3-6.3 3.9-9z"/>"#
+);
+pub(super) const ICON_TIM: &str = ic!(
     "",
     r#"<circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/>"#
 );
@@ -230,7 +234,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="{b}/">{DAU_TRANG}{SITE}</a>
-<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a></nav>
+<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a><a href="{b}/quoc-te"{c3}>{ICON_CAU}Quốc tế</a></nav>
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
@@ -257,6 +261,7 @@ pub fn layout(app: &App, p: Page) -> String {
         seo = seo_head(app, &p),
         v = asset_v(),
         c0 = cur("tim"),
+        c3 = cur("quoc-te"),
         c1 = cur("danh-muc"),
         c2 = cur("tong-hop"),
         hero = p.hero.as_deref().unwrap_or(""),
@@ -1474,7 +1479,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
 }
 
 /// Phân trang đánh số: trang đầu, trang cuối, hai trang kề mỗi bên, và ô nhảy tới trang khi có nhiều trang.
-fn pager(
+pub(super) fn pager(
     app: &App,
     path: &str,
     pairs: &[(&str, &str)],
@@ -3661,7 +3666,7 @@ pub fn dieu_hanh(app: &App, q: &str, nam: &str, loai: &str, page: usize) -> Stri
 }
 
 /// "2026-12-18" → "18/12/2026"; chuỗi khác giữ nguyên.
-fn ngay_dh(iso: &str) -> String {
+pub(super) fn ngay_dh(iso: &str) -> String {
     let p: Vec<&str> = iso.split('-').collect();
     match p[..] {
         [y, m, d] => format!("{d}/{m}/{y}"),

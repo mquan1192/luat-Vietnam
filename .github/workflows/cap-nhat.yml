@@ -86,7 +86,7 @@ jobs:
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q --no-install-recommends \
-            tesseract-ocr tesseract-ocr-vie poppler-utils libreoffice-writer-nogui antiword
+            tesseract-ocr tesseract-ocr-vie tesseract-ocr-eng poppler-utils libreoffice-writer-nogui antiword
       # Bộ đệm của gói: lấy bản mới hơn giữa bản phát hành "du-lieu" và bản phát hành chính thức mới
       # nhất. Thiếu bộ đệm thì văn bản trong gói mất nội dung khi dựng lại, nên không có là dừng.
       - name: Lấy gói Thông tư, Quyết định

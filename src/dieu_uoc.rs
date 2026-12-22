@@ -1,17 +1,18 @@
 //! Danh mục điều ước quốc tế từ Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao
-//! (treaty.mofa.gov.vn). Kho giữ thuộc tính và liên kết, không tải file. Dữ liệu ở
-//! `data/dieu-uoc.json`, trang KB ở `kb/luat/dieu-uoc/`.
+//! (treaty.mofa.gov.vn): thuộc tính và liên kết ở `data/dieu-uoc.json`, trang KB ở `kb/luat/dieu-uoc/`.
+//! `--tai` lấy thêm toàn văn vào `raw/dieuuoc/`; bản đã trích nằm trong gói `goi/`.
 
 use crate::docx::Block;
 use crate::http::Fetcher;
 use crate::store::{sha256_hex, write_if_changed, FileRef, Manifest, RawMeta, Store};
-use crate::structure::{self, Kind, Node};
+use crate::structure::{Kind, Node};
 use anyhow::{bail, Context, Result};
 use regex::Regex;
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 use std::fmt::Write as _;
+use std::io::Read as _;
 use std::sync::LazyLock;
 
 const BASE: &str = "https://treaty.mofa.gov.vn";
@@ -160,6 +161,11 @@ fn chu_de_cua(ten: &str) -> &'static (&'static str, bool, &'static str) {
 /// Chủ đề của điều ước, đoán theo tên.
 pub fn chu_de(ten: &str) -> &'static str {
     chu_de_cua(ten).0
+}
+
+/// Tên các chủ đề, theo thứ tự hiển thị.
+pub fn ten_chu_de() -> impl Iterator<Item = &'static str> {
+    CHU_DE.iter().map(|c| c.0)
 }
 
 impl DieuUoc {
@@ -459,14 +465,27 @@ pub fn tieng_cua(s: &str) -> Option<Tieng> {
     if chu < 40 {
         return None;
     }
-    if s.chars().filter(|c| co_dau_viet(*c)).count() * 100 >= chu * 10 {
-        return Some(Tieng::Viet);
-    }
     let tu: Vec<String> = s
         .split(|c: char| !c.is_alphabetic())
         .filter(|w| !w.is_empty())
         .map(str::to_lowercase)
         .collect();
+    // Chữ Pháp trong PDF hỏng bảng mã hiện thành "é" -> "ộ", "É" -> "ẫ": trông như có dấu tiếng Việt.
+    let phap = tu
+        .iter()
+        .filter(|w| {
+            matches!(
+                w.as_str(),
+                "la" | "le" | "les" | "des" | "du" | "de" | "et" | "une" | "dans" | "pour" | "par"
+            )
+        })
+        .count();
+    if phap * 100 >= tu.len() * 15 {
+        return Some(Tieng::Khac);
+    }
+    if s.chars().filter(|c| co_dau_viet(*c)).count() * 100 >= chu * 10 {
+        return Some(Tieng::Viet);
+    }
     let anh = tu
         .iter()
         .filter(|w| {
@@ -494,8 +513,11 @@ pub fn tach_tieng(doan: Vec<String>) -> (Vec<String>, Vec<String>, bool) {
     for (i, d) in doan.into_iter().enumerate() {
         if let Some(t) = nhan[i] {
             dang = t;
-        } else if d.chars().any(co_dau_viet) {
+        } else if d.chars().any(co_dau_viet) && dang != Tieng::Khac {
             dang = Tieng::Viet;
+        } else if dang == Tieng::Viet && d.chars().filter(|c| c.is_alphabetic()).count() >= 16 {
+            // Câu tiếng Việt dài chừng này gần như luôn có dấu: đây là dòng của bản tiếng Anh.
+            dang = Tieng::Anh;
         } else if nhan[i + 1..]
             .iter()
             .flatten()
@@ -522,8 +544,134 @@ pub fn tach_tieng(doan: Vec<String>) -> (Vec<String>, Vec<String>, bool) {
 
 const TEN_BAN_ANH: &str = "Bản tiếng Anh";
 
+struct Mau {
+    dieu: Regex,
+    chuong: Regex,
+    phu_luc: Regex,
+}
+
+/// Tiêu đề điều viết rất nhiều kiểu: "Điều 5", "Điều 5 Mục tiêu", "ĐIÊU 14" (nhận dạng nhầm dấu),
+/// "Điều l6", "Điều IV", "Article 7.". Câu viện dẫn ("Điều 4(1) bằng...", "Điều 16, 34 và 35",
+/// "Điều 103 sửa đổi)") không được nhận.
+fn mau() -> &'static Mau {
+    static M: LazyLock<Mau> = LazyLock::new(|| {
+        Mau {
+        dieu: Regex::new(r#"^[^\p{L}\p{N}"“”']{0,4}(?:(?i:đi[eềêếễể]u)|ARTICLE|Article)\s+([0-9][0-9lIO]{0,2}|[lI][0-9lI]{1,2}|[IVX]{1,6})(\s?bis|\s?ter)?\s*(?:[.:\-–—]+\s*(.*)|\s+(\p{Lu}.*|\(\p{Lu}.*|[0-9(].*)|)$"#).unwrap(),
+        chuong: Regex::new(r"^(?:Chương|CHƯƠNG|CHAPTER|Chapter|PHẦN|PART)\s+([IVXL]{1,6}|[0-9]{1,2})\b[.:\-–— ]*(.*)$").unwrap(),
+        phu_luc: Regex::new(r"^(?:Phụ lục|PHỤ LỤC|ANNEX|Annex|APPENDIX)(?:\s+([IVXL]{1,6}|[0-9]{1,2}|[A-Z]))?\s*[.:]?\s*$").unwrap(),
+    }
+    });
+    &M
+}
+
+fn la_ma(s: &str) -> Option<u32> {
+    let g = |c| match c {
+        'I' => Some(1),
+        'V' => Some(5),
+        'X' => Some(10),
+        _ => None,
+    };
+    let v: Option<Vec<u32>> = s.chars().map(g).collect();
+    let v = v?;
+    Some(
+        (0..v.len())
+            .map(|i| {
+                if v.get(i + 1).is_some_and(|n| *n > v[i]) {
+                    -(v[i] as i32)
+                } else {
+                    v[i] as i32
+                }
+            })
+            .sum::<i32>()
+            .max(0) as u32,
+    )
+}
+
+/// Tiêu đề đứng riêng một dòng ngay dưới "Điều N".
+fn giong_tieu_de(l: &str) -> bool {
+    let n = l.chars().count();
+    (3..=140).contains(&n)
+        && l.chars().next().is_some_and(char::is_uppercase)
+        && !l.ends_with(['.', ';', ':', ','])
+}
+
+/// Chia toàn văn thành mở đầu, chương, điều, phụ lục. `ten`: tiêu đề của khối mở đầu.
+fn chia(doan: Vec<String>, ten: &str) -> Vec<Node> {
+    let m = mau();
+    let mut nodes = vec![Node::new(Kind::MoDau, "", ten, "")];
+    let (mut chuong, mut truoc) = (String::new(), 0u32);
+    let mut cho_ten = false;
+    for l in doan {
+        let l = l.trim().to_string();
+        if l.is_empty() {
+            continue;
+        }
+        if let Some(c) = m.dieu.captures(&l) {
+            let mut so = c[1].to_string();
+            let n = la_ma(&so).or_else(|| {
+                so = so.replace(['l', 'I'], "1").replace('O', "0");
+                so.parse().ok()
+            });
+            // Nhận dạng sót vài tiêu đề thì số nhảy; nhảy xa là câu viện dẫn. Số 1 mở lại từ đầu khi
+            // file có thêm nghị định thư hoặc phụ lục kèm theo.
+            if n.is_some_and(|n| {
+                n > 0
+                    && (n == 1
+                        || (n > truoc && n <= truoc + 8)
+                        || (n == truoc && c.get(2).is_some()))
+            }) {
+                truoc = n.unwrap_or(0);
+                if let Some(b) = c.get(2) {
+                    so = format!("{so} {}", b.as_str().trim());
+                }
+                let con = c.get(3).or(c.get(4)).map_or("", |x| x.as_str().trim());
+                let la_ten = giong_tieu_de(con);
+                let mut nut = Node::new(Kind::Dieu, &so, if la_ten { con } else { "" }, &chuong);
+                if !la_ten && !con.is_empty() {
+                    nut.noi_dung.push(con.to_string());
+                }
+                cho_ten = con.is_empty();
+                nodes.push(nut);
+                continue;
+            }
+        }
+        if let Some(c) = m.chuong.captures(&l) {
+            let con = c[2].trim();
+            if con.is_empty() || giong_tieu_de(con) {
+                chuong = format!("Chương {}", &c[1]);
+                nodes.push(Node::new(Kind::Chuong, &c[1], con, ""));
+                cho_ten = con.is_empty();
+                continue;
+            }
+        }
+        if let Some(c) = m.phu_luc.captures(&l) {
+            chuong.clear();
+            truoc = 0;
+            nodes.push(Node::new(
+                Kind::PhuLuc,
+                c.get(1).map_or("", |x| x.as_str()),
+                "",
+                "",
+            ));
+            cho_ten = true;
+            continue;
+        }
+        let Some(cuoi) = nodes.last_mut() else {
+            continue;
+        };
+        if std::mem::take(&mut cho_ten) && giong_tieu_de(&l) {
+            cuoi.tieu_de = l;
+        } else {
+            cuoi.noi_dung.push(l);
+        }
+    }
+    nodes.retain(|n| n.kind != Kind::MoDau || !n.noi_dung.is_empty());
+    nodes
+}
+
 /// Tách cấu trúc toàn văn điều ước: bản tiếng Việt chia điều như luật, bản tiếng Anh giữ nguyên khối
-/// ở cuối. Chỉ có bản tiếng Anh thì toàn văn là một khối mở đầu.
+/// ở cuối. Bản tiếng Việt chỉ là thông báo của Bộ Ngoại giao thì bản tiếng Anh mới là toàn văn, chia
+/// điều theo "Article".
 pub fn tach(blocks: &[Block]) -> Vec<Node> {
     let doan: Vec<String> = blocks
         .iter()
@@ -534,13 +682,24 @@ pub fn tach(blocks: &[Block]) -> Vec<Node> {
         .collect();
     let so_tu = |v: &[String]| -> usize { v.iter().map(|l| l.split_whitespace().count()).sum() };
     let (viet, anh, _) = tach_tieng(doan);
-    if so_tu(&viet) < 100 && so_tu(&anh) >= 100 {
-        let mut n = Node::new(Kind::MoDau, "", TEN_BAN_ANH, "");
-        n.noi_dung = anh;
-        return vec![n];
+    let (tv, ta) = (so_tu(&viet), so_tu(&anh));
+    let mut nodes = chia(viet, "");
+    let co_dieu = nodes.iter().any(|n| n.kind == Kind::Dieu);
+    if ta >= 100 && (tv < 100 || (!co_dieu && ta >= tv * 3)) {
+        let mut a = chia(anh, TEN_BAN_ANH);
+        // Trang văn bản nhận ra bản tiếng Anh qua khối mở đầu.
+        if a.first().is_none_or(|n| n.kind != Kind::MoDau) {
+            a.insert(0, Node::new(Kind::MoDau, "", TEN_BAN_ANH, ""));
+        }
+        if tv >= 20 {
+            if let (Some(d), Some(v)) = (a.first_mut(), nodes.first_mut()) {
+                v.noi_dung.append(&mut d.noi_dung);
+                d.noi_dung = std::mem::take(&mut v.noi_dung);
+            }
+        }
+        return a;
     }
-    let mut nodes = structure::split(&viet.into_iter().map(Block::Para).collect::<Vec<_>>());
-    if so_tu(&anh) >= 150 {
+    if ta >= 150 {
         let mut n = Node::new(Kind::PhuLuc, "", TEN_BAN_ANH, "");
         n.noi_dung = anh;
         nodes.push(n);
@@ -570,14 +729,23 @@ pub fn ghi_chu(
     (!v.is_empty()).then(|| v.join(" "))
 }
 
-/// Gói `goi/` trên máy đã có toàn văn của điều ước này chưa.
+/// Gói `goi/` trên máy đã có toàn văn của điều ước này chưa. Bản còn chờ nhận dạng chữ hoặc chờ
+/// chuyển Word tính là chưa, để máy mới tải lại file rồi làm tiếp.
 fn da_trich(store: &Store, ma: &str) -> bool {
-    store
+    let p = store
         .root
         .join(crate::build::GOI_DIR)
         .join("data/van-ban")
-        .join(format!("{SOURCE}-{ma}.json"))
-        .exists()
+        .join(format!("{SOURCE}-{ma}.json"));
+    std::fs::read(p)
+        .ok()
+        .and_then(|b| serde_json::from_slice::<serde_json::Value>(&b).ok())
+        .is_some_and(|v| {
+            v["ghi_chu"]
+                .as_str()
+                .and_then(crate::tai_goc::can_tai)
+                .is_none()
+        })
 }
 
 /// Tải file toàn văn vào `raw/dieuuoc/<mã>/`, nhóm ưu tiên trước; đã có thì chỉ cập nhật thuộc tính.
@@ -619,7 +787,8 @@ pub fn tai(f: &mut Fetcher, store: &Store, tat_ca: bool, limit: Option<usize>) -
         }
         let mut files = Vec::new();
         let mut hash = Vec::new();
-        for (i, t) in d.files.iter().enumerate() {
+        let mut xong = 0;
+        for t in &d.files {
             let r = match f.get(&t.url) {
                 Ok(r) => r,
                 Err(e) => {
@@ -627,31 +796,30 @@ pub fn tai(f: &mut Fetcher, store: &Store, tat_ca: bool, limit: Option<usize>) -
                     break;
                 }
             };
-            let duoi = match &r.body[..r.body.len().min(8)] {
-                [b'%', b'P', b'D', b'F', ..] => "pdf",
-                [b'P', b'K', ..] => "docx",
-                [0xD0, 0xCF, 0x11, 0xE0, ..] => "doc",
-                _ => {
-                    st.errors
-                        .push(format!("{}: file không phải PDF hay Word", d.ma));
-                    break;
-                }
-            };
-            let name = format!("{}-{}.{duoi}", d.ma, i + 1);
-            let path = store.write_raw_file(SOURCE, &d.ma, &name, &r.body)?;
-            let sha = sha256_hex(&r.body);
-            hash.extend_from_slice(sha.as_bytes());
-            files.push(FileRef {
-                name,
-                url: t.url.clone(),
-                path: Some(path),
-                sha256: Some(sha),
-                bytes: Some(r.body.len() as u64),
-                content_type: Some(r.content_type),
-            });
+            let tep = tach_tep(r.body);
+            if tep.is_empty() {
+                st.errors
+                    .push(format!("{}: file không phải PDF hay Word", d.ma));
+                break;
+            }
+            xong += 1;
+            for (duoi, body) in tep {
+                let name = format!("{}-{}.{duoi}", d.ma, files.len() + 1);
+                let path = store.write_raw_file(SOURCE, &d.ma, &name, &body)?;
+                let sha = sha256_hex(&body);
+                hash.extend_from_slice(sha.as_bytes());
+                files.push(FileRef {
+                    name,
+                    url: t.url.clone(),
+                    path: Some(path),
+                    sha256: Some(sha),
+                    bytes: Some(body.len() as u64),
+                    content_type: Some(r.content_type.clone()),
+                });
+            }
         }
         // Thiếu file nào thì không ghi meta.json: lần sau tải lại trọn bộ.
-        if files.len() < d.files.len() {
+        if xong < d.files.len() {
             continue;
         }
         st.moi += 1;
@@ -679,6 +847,52 @@ pub fn tai(f: &mut Fetcher, store: &Store, tat_ca: bool, limit: Option<usize>) -
     Ok(st)
 }
 
+/// Đuôi file theo nội dung. Nguồn đôi khi gói nhiều PDF, Word trong một file zip: trả về từng file
+/// bên trong, theo tên. Rỗng khi không có file nào đọc được.
+fn tach_tep(body: Vec<u8>) -> Vec<(&'static str, Vec<u8>)> {
+    const TOI_DA: u64 = 200 << 20;
+    match body.get(..4) {
+        Some(b"%PDF") => return vec![("pdf", body)],
+        Some([0xD0, 0xCF, 0x11, 0xE0]) => return vec![("doc", body)],
+        Some([b'P', b'K', ..]) => {}
+        _ => return Vec::new(),
+    }
+    let Ok(mut z) = zip::ZipArchive::new(std::io::Cursor::new(&body)) else {
+        return Vec::new();
+    };
+    if z.by_name("word/document.xml").is_ok() {
+        drop(z);
+        return vec![("docx", body)];
+    }
+    let mut ra = Vec::new();
+    let mut con = TOI_DA;
+    for i in 0..z.len() {
+        let Ok(f) = z.by_index(i) else { continue };
+        if !f.is_file() {
+            continue;
+        }
+        let ten = f.name().to_string();
+        let mut b = Vec::new();
+        if f.take(con).read_to_end(&mut b).is_err() {
+            continue;
+        }
+        con -= b.len() as u64;
+        match b.get(..4) {
+            Some(b"%PDF") => ra.push((ten, "pdf", b)),
+            Some([0xD0, 0xCF, 0x11, 0xE0]) => ra.push((ten, "doc", b)),
+            Some([b'P', b'K', ..])
+                if zip::ZipArchive::new(std::io::Cursor::new(&b))
+                    .is_ok_and(|mut z| z.by_name("word/document.xml").is_ok()) =>
+            {
+                ra.push((ten, "docx", b))
+            }
+            _ => {}
+        }
+    }
+    ra.sort_by(|a, b| a.0.cmp(&b.0));
+    ra.into_iter().map(|(_, d, b)| (d, b)).collect()
+}
+
 /// Một trang KB cho mỗi nhóm và thập niên ký, cùng một trang mục lục.
 fn ghi_kb(store: &Store, ds: &[DieuUoc]) -> Result<()> {
     let mut nhom: BTreeMap<(&str, String), Vec<&DieuUoc>> = BTreeMap::new();
@@ -693,7 +907,7 @@ fn ghi_kb(store: &Store, ds: &[DieuUoc]) -> Result<()> {
     let mut muc = String::from("# Điều ước quốc tế Việt Nam ký kết, gia nhập\n\n");
     let _ = writeln!(
         muc,
-        "Danh mục {} điều ước lấy từ Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (<{BASE}>). Kho giữ thuộc tính và liên kết; toàn văn đọc tại nguồn. Sinh bởi `luat dieu-uoc`, không sửa tay.\n\n| Nhóm | Giai đoạn ký | Số điều ước | Trang |\n|---|---|---|---|",
+        "Danh mục {} điều ước lấy từ Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (<{BASE}>). Trang này giữ thuộc tính và liên kết; điều ước đã có toàn văn thì tra ở ô tìm kiếm hoặc trang Quốc tế của QLaw. Sinh bởi `luat dieu-uoc`, không sửa tay.\n\n| Nhóm | Giai đoạn ký | Số điều ước | Trang |\n|---|---|---|---|",
         crate::build::fmt_num(ds.len())
     );
     for ((n, tn), v) in &nhom {
@@ -756,6 +970,35 @@ mod tests {
     use super::*;
 
     #[test]
+    fn zip_nhieu_pdf_va_docx() {
+        use std::io::Write as _;
+        let goi = |v: &[(&str, &[u8])]| {
+            let mut z = zip::ZipWriter::new(std::io::Cursor::new(Vec::new()));
+            for (t, b) in v {
+                z.start_file(*t, zip::write::SimpleFileOptions::default())
+                    .unwrap();
+                z.write_all(b).unwrap();
+            }
+            z.finish().unwrap().into_inner()
+        };
+        let docx = goi(&[("word/document.xml", b"<w/>")]);
+        assert_eq!(tach_tep(docx.clone())[0].0, "docx");
+        let z = goi(&[
+            ("b.pdf", b"%PDF-2"),
+            ("a.pdf", b"%PDF-1"),
+            ("c.docx", &docx),
+            ("x.txt", b"abcd"),
+        ]);
+        let r = tach_tep(z);
+        assert_eq!(
+            r.iter().map(|x| x.0).collect::<Vec<_>>(),
+            ["pdf", "pdf", "docx"]
+        );
+        assert_eq!(r[0].1, b"%PDF-1");
+        assert!(tach_tep(b"<html>".to_vec()).is_empty());
+    }
+
+    #[test]
     fn tach_song_ngu() {
         let v = |s: &[&str]| s.iter().map(|x| x.to_string()).collect::<Vec<_>>();
         let (viet, anh, khac) = tach_tieng(v(&[
@@ -773,6 +1016,46 @@ mod tests {
             tieng_cua("Настоящее Соглашение применяется к лицам, которые являются резидентами"),
             Some(Tieng::Khac)
         );
+    }
+
+    #[test]
+    fn chia_dieu() {
+        let v = |s: &[&str]| s.iter().map(|x| x.to_string()).collect::<Vec<_>>();
+        let r = chia(
+            v(&[
+                "HIỆP ĐỊNH",
+                "Điều 1",
+                "Mục tiêu",
+                "Các Bên nhất trí như sau.",
+                "ĐIÊU 2 Phạm vi",
+                "Điều 4(1) bằng cách quy định giới hạn",
+                "Điều 16, 34, 35 và 37, Tổ chức có thể thiết lập",
+                "Điều 103 sửa đổi)",
+                "Điều l4 Hiệu lực",
+                "Điều 8. Theo quy định tại điều này, các Bên thông báo cho nhau.",
+                "Article IX",
+                "Phụ lục I",
+                "Điều 1 Biểu thuế",
+            ]),
+            "",
+        );
+        let k: Vec<(&str, &str)> = r
+            .iter()
+            .map(|n| (n.so.as_str(), n.tieu_de.as_str()))
+            .collect();
+        assert_eq!(
+            k,
+            [
+                ("", ""),
+                ("1", "Mục tiêu"),
+                ("2", "Phạm vi"),
+                ("8", ""),
+                ("IX", ""),
+                ("I", ""),
+                ("1", "Biểu thuế"),
+            ]
+        );
+        assert_eq!((la_ma("IV"), la_ma("XIV")), (Some(4), Some(14)));
     }
 
     #[test]

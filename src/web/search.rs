@@ -701,6 +701,8 @@ fn he_so_goc(m: &DocMeta, t: TacDong) -> f32 {
         "Nghị định" => 1.12,
         "Văn bản hợp nhất" => 1.08,
         "Thông tư" | "Thông tư liên tịch" => 1.0,
+        // Câu hỏi luật trong nước không để điều ước chen lên đầu; câu có tên điều ước vẫn khớp rõ hơn.
+        crate::dieu_uoc::LOAI => 0.8,
         _ => 0.9,
     };
     // Luật đã hết hiệu lực thì văn bản quy định chi tiết nó phần lớn cũng không còn áp dụng, dù kho

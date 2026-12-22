@@ -6,6 +6,7 @@ pub mod hang_cho;
 pub mod html;
 pub mod moi;
 pub mod nhat_ky;
+pub mod quoc_te;
 pub mod search;
 pub mod them_dau;
 pub mod tra_loi;
@@ -133,6 +134,8 @@ pub struct App {
     pub nhat_ky: nhat_ky::NhatKy,
     /// Văn bản chỉ đạo điều hành (chỉ có số hiệu, ngày, trích yếu, liên kết nguồn), mới trước.
     pub dieu_hanh: Vec<DhMuc>,
+    /// Danh mục điều ước quốc tế (trang /quoc-te).
+    pub quoc_te: quoc_te::QuocTe,
     /// Khối "AI chọn" (mô hình xếp lại); None = không có mô hình hoặc đã tắt.
     pub ai_chon: Option<ai_chon::AiChon>,
     /// Số lượt tìm chạy cùng lúc, số người đứng chờ.
@@ -483,6 +486,7 @@ impl App {
         Ok(App {
             nhat_ky,
             dieu_hanh,
+            quoc_te: quoc_te::QuocTe::doc(&cfg.data_root)?,
             ai_chon,
             cua_tim: cua_tim(LUOT_TIM),
             cua_van_ban: hang_cho::Cua::moi(LUOT_VAN_BAN, 100, CHO_LUOT),
@@ -627,6 +631,32 @@ struct DhQ {
 async fn dieu_hanh(State(app): St, Query(q): Query<DhQ>) -> Html<String> {
     let page = q.trang.unwrap_or(1).max(1) - 1;
     Html(html::dieu_hanh(&app, q.q.trim(), &q.nam, &q.loai, page))
+}
+
+#[derive(Deserialize, Default)]
+struct QtQ {
+    #[serde(default)]
+    q: String,
+    #[serde(default)]
+    cd: String,
+    #[serde(default)]
+    dt: String,
+    #[serde(default)]
+    nhom: String,
+    #[serde(default)]
+    tv: String,
+    trang: Option<usize>,
+}
+
+async fn quoc_te_trang(State(app): St, Query(q): Query<QtQ>) -> Html<String> {
+    let l = quoc_te::Loc {
+        q: q.q.trim(),
+        cd: &q.cd,
+        dt: &q.dt,
+        nhom: &q.nhom,
+        tv: &q.tv,
+    };
+    Html(quoc_te::trang(&app, l, q.trang.unwrap_or(1).max(1) - 1))
 }
 
 /// Tìm theo đúng số hiệu (vd. 45/2013/QH13) thì mở thẳng văn bản.
@@ -1253,7 +1283,7 @@ async fn sitemap(State(app): St) -> Response {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 "#,
     );
-    for p in ["/", "/danh-muc", "/tong-hop", "/huong-dan"] {
+    for p in ["/", "/danh-muc", "/tong-hop", "/quoc-te", "/huong-dan"] {
         s.push_str(&format!("<url><loc>{u}{p}</loc></url>\n"));
     }
     for c in &app.catalog {
@@ -1422,6 +1452,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/danh-muc", get(danh_muc))
         .route("/tong-hop", get(tong_hop))
         .route("/dieu-hanh", get(dieu_hanh))
+        .route("/quoc-te", get(quoc_te_trang))
         .route("/huong-dan", get(huong_dan))
         .route("/tra-loi", get(tra_loi_trang))
         .route("/van-ban/{id}", get(van_ban))
