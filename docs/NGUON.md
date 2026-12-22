@@ -12,6 +12,7 @@ Trang này liệt kê các nguồn văn bản pháp luật công khai đã thử
 | CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai [th1nhng0/vietnamese-legal-documents](https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents) | Tình trạng hiệu lực; toàn văn của văn bản trung ương mà hai nguồn trên không có | `tools/vbpl_nap.py` | Chủ nhật, khi bản sao đổi |
 | Trang án lệ của Tòa án nhân dân tối cao, <https://anle.toaan.gov.vn> | Toàn bộ án lệ, trạng thái áp dụng | `luat an-le` | Chủ nhật |
 | CSDL Điều ước quốc tế, <https://treaty.mofa.gov.vn> | Danh mục điều ước đa phương, song phương: ngày ký, ngày hiệu lực, tình trạng, liên kết toàn văn | `luat dieu-uoc` | Chủ nhật |
+| e-Gov 法令検索 (Cơ quan Số Nhật Bản), <https://laws.e-gov.go.jp> | Nguyên văn luật Nhật Bản, kho riêng, xem [LUAT_NHAT.md](LUAT_NHAT.md) | `luat nhat` | Chủ nhật |
 
 ## Nguồn vào được, chưa dùng
 

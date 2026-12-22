@@ -13,6 +13,7 @@ pub mod muc_phat;
 pub mod nghia;
 pub mod nghia_xa;
 pub mod nhap;
+pub mod nhat;
 pub mod ocr;
 pub mod quan_he;
 pub mod store;
