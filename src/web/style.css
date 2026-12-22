@@ -1322,3 +1322,10 @@ h3 .nml-moi,.tbl .nml-moi{display:inline-block;margin-left:8px;font-style:normal
 .tb-nhom+.soan-ft,.lv-b+.soan-ft,.tblw+.soan-ft{margin-top:14px}.lv-khong{max-width:80ch}.lv-noi{margin:0 0 14px}.lv-noi a,.lv-b a{color:var(--pri);text-underline-offset:3px}
 .lv-ds{max-width:90ch}.lv-ds dt{margin:12px 0 2px;font-weight:600}.lv-ds dd{margin:0;line-height:1.6}
 @media (max-width:760px){.lv-f{flex-wrap:wrap}.lv-f input[type=search]{flex:1 1 100%}.lv-f select{flex:1;max-width:none;min-width:0}}
+/* Ảnh trang scan có bảng */
+.ab{margin:36px 0 0}.ab-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;align-items:start}
+.ab-n{grid-column:span 2}.ab figure{margin:0}.ab img{display:block;width:100%;height:auto;border:1px solid var(--gline);border-radius:8px;background:#fff}
+.ab figcaption{margin:4px 0 0;color:var(--mute);font-family:var(--sans);font-size:14px}.ab a,.ab-v a,.warn.ocr a{color:var(--pri);text-underline-offset:3px}
+.ab-v{margin:10px 0;padding:8px 12px;border:1px solid var(--gline);border-radius:8px;font-family:var(--sans);font-size:14px}.ab-v summary{cursor:pointer}.ab-v p{margin:4px 0;color:var(--mute);overflow-wrap:anywhere}
+@media (max-width:760px){.ab-n{grid-column:auto}}
+@media print{.ab img{break-inside:avoid}}

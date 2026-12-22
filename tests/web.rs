@@ -2057,6 +2057,61 @@ fn bien_bao_giao_thong() {
     let _ = fs::remove_dir_all(&root);
 }
 
+/// Bản scan: chữ thường bị đọc thành "| a | b |" trở lại là đoạn văn; bảng vỡ có lối tới ảnh trang gốc.
+#[test]
+fn anh_trang_goc_cua_bang_scan() {
+    let root = fixture("anh-bang");
+    let f = root.join("data/anh-bang.json");
+    fs::write(
+        &f,
+        r#"{"congbao-1":[{"file":0,"trang":7,"tep":"0-7.webp","rong":1500,"cao":1060}]}"#,
+    )
+    .unwrap();
+    let app = load_app(&root);
+    let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    d.ghi_chu = Some("nội dung nhận dạng chữ bằng OCR (tesseract)".into());
+    let n = d.cau_truc.last_mut().unwrap();
+    n.noi_dung = vec![
+        "| c) Đối với 02 người trở lên cùng phạm tội; | d) Có tính chất loạn luân, phạm tội nhiều lần; |".into(),
+        "Hết bảng.".into(),
+        "| 2 |Vănphòng | 47og7| - |".into(),
+        "| 3 | Tòa | 7p |".into(),
+    ];
+    let p = html::van_ban(&app, &d);
+    assert!(!p.contains("<table id=\"b1\""));
+    assert!(p.contains("Đối với 02 người trở lên cùng phạm tội"));
+    assert_eq!(p.matches("class=\"ab-v\"").count(), 1);
+    assert!(p.contains(r#"src="/luat/anh-bang/congbao-1/0-7.webp""#));
+    assert!(p.contains("Xem ảnh gốc 1 trang có bảng"));
+
+    use luat::web::anh_bang::tep;
+    assert!(tep(&app, "congbao-1", "0-7.webp").is_some());
+    assert!(tep(&app, "congbao-1", "../../catalog.json").is_none());
+    assert!(tep(&app, "../..", "0-7.webp").is_none());
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// Mọi ảnh trong danh sách đều có file, mọi mã đều là văn bản có trong kho.
+#[test]
+fn anh_bang_du_file() {
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let v: serde_json::Value =
+        serde_json::from_slice(&fs::read(repo.join("data/anh-bang.json")).unwrap()).unwrap();
+    for (id, t) in v.as_object().unwrap() {
+        assert!(
+            repo.join(format!("data/van-ban/{id}.json")).exists(),
+            "{id}"
+        );
+        for t in t.as_array().unwrap() {
+            let f = repo
+                .join("data/anh-bang")
+                .join(id)
+                .join(t["tep"].as_str().unwrap());
+            assert!(f.exists(), "{}", f.display());
+        }
+    }
+}
+
 #[test]
 fn tra_bang_va_luong_toi_thieu() {
     use luat::web::{luong_vung, tra_bang};
