@@ -128,6 +128,8 @@ Nguồn chính thống thứ hai, Hệ thống văn bản Chính phủ (vanban.c
 ./target/release/luat dieu-hanh --tu-nam 2025   # danh sách văn bản chỉ đạo điều hành (--moi-nhat: chỉ 500 văn bản mới nhất mỗi năm)
 ./target/release/luat an-le                  # án lệ của Tòa án nhân dân tối cao, cập nhật trạng thái áp dụng
 ./target/release/luat dieu-uoc               # danh mục điều ước quốc tế (Bộ Ngoại giao): thuộc tính và liên kết
+./target/release/luat nhat                   # nguyên văn luật Nhật Bản từ e-Gov (docs/LUAT_NHAT.md)
+./target/release/luat nhat --soat            # soát bản dịch tiếng Việt với nguyên văn đang có
 python3 tools/vbpl_nap.py                    # tình trạng hiệu lực và văn bản thiếu, từ bản sao công khai của vbpl.vn (pip install duckdb)
 ./target/release/luat ocr                    # nhận dạng chữ cho PDF scan, trang scan lẫn trong PDF, ảnh scan (cần tesseract-ocr, tesseract-ocr-vie)
 ./target/release/luat nhung --mo-hinh mo-hinh   # kho vectơ cho tìm theo nghĩa (cần mô hình, xem mục Web tra cứu)
