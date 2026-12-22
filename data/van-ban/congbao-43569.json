@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/luat/57-2024-qh15.md",
-  "so_dieu": 4,
+  "so_dieu": 6,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -528,13 +528,25 @@
         "b) Sửa đổi, bổ sung khoản 10 như sau:",
         "“10. Hủy thầu đối với trường hợp quy định tại điểm a và điểm e khoản 1 Điều 17 của Luật này.”.",
         "20. Bãi bỏ điểm b khoản 1 Điều 79.",
-        "21. Thay thế cụm từ “vốn vay ưu đãi của nhà tài trợ nước ngoài” bằng cụm từ “vốn vay ưu đãi nước ngoài” tại tên Điều 3, điểm a khoản 7 Điều 3, điểm đ khoản 1 Điều 38 và khoản 3 Điều 39.",
-        "Điều 5. Điều khoản thi hành",
+        "21. Thay thế cụm từ “vốn vay ưu đãi của nhà tài trợ nước ngoài” bằng cụm từ “vốn vay ưu đãi nước ngoài” tại tên Điều 3, điểm a khoản 7 Điều 3, điểm đ khoản 1 Điều 38 và khoản 3 Điều 39."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Điều khoản thi hành",
+      "noi_dung": [
         "1. Bãi bỏ Điều 39 và Điều 40 của Luật Thủ đô số 39/2024/QH15.",
         "2. Luật này có hiệu lực thi hành từ ngày 15 tháng 01 năm 2025, trừ trường hợp quy định tại khoản 3 và khoản 4 Điều này.",
         "3. Việc thực hiện hợp đồng BT thanh toán bằng quỹ đất và hợp đồng BT thanh toán bằng ngân sách nhà nước quy định tại điểm b khoản 12 Điều 3 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.",
-        "4. Quy định tại điểm a khoản 19 và khoản 20 Điều 1; khoản 2 Điều 2; các điểm b, c và d khoản 11 Điều 2 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.",
-        "Điều 6. Quy định chuyển tiếp",
+        "4. Quy định tại điểm a khoản 19 và khoản 20 Điều 1; khoản 2 Điều 2; các điểm b, c và d khoản 11 Điều 2 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Quy định chuyển tiếp",
+      "noi_dung": [
         "1. Quy định chuyển tiếp các quy định sửa đổi, bổ sung Luật Quy hoạch như sau:",
         "a) Kinh phí cho hoạt động quy hoạch đã được bố trí trước ngày Luật này có hiệu lực thi hành được tiếp tục sử dụng theo quy định của pháp luật có liên quan tại thời điểm bố trí kinh phí;",
         "b) Quy hoạch đang thực hiện điều chỉnh theo Nghị quyết số 61/2022/QH15 ngày 16 tháng 6 năm 2022 của Quốc hội và đã gửi xin ý kiến của các Bộ, cơ quan ngang Bộ, cơ quan có liên quan trước ngày Luật này có hiệu lực thi hành thì tiếp tục thực hiện điều chỉnh theo quy định tại Nghị quyết số 61/2022/QH15 ngày 16 tháng 6 năm 2022 của Quốc hội;",
@@ -580,6 +592,11 @@
     "Đất đai, xây dựng, giao thông"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "39/2024/QH15",
+      "id": "congbao-42570"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "21/2017/QH14",

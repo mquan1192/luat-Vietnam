@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/92-2001-nd-cp.md",
-  "so_dieu": 9,
+  "so_dieu": 17,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -176,45 +176,116 @@
         "1. Có đủ điều kiện quy định tại Điều 5 Nghị định này;",
         "2. Khi xe hoạt động phải có hợp đồng vận tải bằng văn bản ghi rõ thời gian, điểm đi, điểm đến, số lượng khách, giá cước và tuyến đường xe chạy;",
         "3. Ô tô có niên hạn sử dụng theo quy định tại khoản 4 Điều 6 của Nghị định này;",
-        "4. Trong quá trình vận tải có biển “xe hợp đồng“ ở kính xe phía trước.",
-        "Điều 10. Điều kiện kinh doanh vận tải hàng",
+        "4. Trong quá trình vận tải có biển “xe hợp đồng“ ở kính xe phía trước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Điều kiện kinh doanh vận tải hàng",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "Tổ chức, cá nhân kinh doanh vận tải hàng bằng ôtô phải có đủ các điều kiện sau đây :",
         "1. Có đủ điều kiện quy định tại khoản 1, khoản 3 và khoản 4 Điều 5 của Nghị định này;",
         "2. Ôtô sử dụng để vận tải hàng phải bảo đảm điều kiện tham gia giao thông của xe cơ giới quy định tại Điều 48 Luật Giao thông đường bộ;",
-        "3. Có ôtô phù hợp với yêu cầu bảo quản, vận chuyển khi nhận vận chuyển hàng siêu trường, siêu trọng và hàng nguy hiểm.",
-        "Chương III",
+        "3. Có ôtô phù hợp với yêu cầu bảo quản, vận chuyển khi nhận vận chuyển hàng siêu trường, siêu trọng và hàng nguy hiểm."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "noi_dung": [
         "trách nhiệm của tổ chức, cá nhân",
-        "kinh doanh vận tải bằng ô tô",
-        "Điều 11. Trách nhiệm của tổ chức, cá nhân kinh doanh vận tải khách bằng ô tô",
+        "kinh doanh vận tải bằng ô tô"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Trách nhiệm của tổ chức, cá nhân kinh doanh vận tải khách bằng ô tô",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "Tổ chức, cá nhân kinh doanh vận tải khách bằng ô tô có trách nhiệm :",
         "1. Chấp hành thể lệ vận tải khách đường bộ và các quy định về đảm bảo trật tự an toàn giao thông vận tải đường bộ;",
         "2. Thực hiện chế độ báo cáo thống kê và các nghĩa vụ khác theo quy định của pháp luật;",
         "3. Tổ chức kinh doanh vận tải khách theo tuyến cố định còn có trách nhiệm :",
         "a) Bố trí đủ xe hoạt động vận tải và đúng tuyến đường đã đăng ký;",
         "b) Thực hiện đúng lịch trình, hành trình trên từng tuyến;",
-        "c) Đưa ô tô vào đón, trả khách tại các bến xe khách và các điểm dọc đường đã được công bố.",
-        "Điều 12. Trách nhiệm của tổ chức, cá nhân kinh doanh vận tải hàng bằng ô tô",
+        "c) Đưa ô tô vào đón, trả khách tại các bến xe khách và các điểm dọc đường đã được công bố."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Trách nhiệm của tổ chức, cá nhân kinh doanh vận tải hàng bằng ô tô",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "Tổ chức, cá nhân kinh doanh vận tải hàng bằng ô tô có trách nhiệm :",
         "1. Chấp hành thể lệ vận tải hàng hoá đường bộ và các quy định về đảm bảo trật tự an toàn giao thông vận tải đường bộ;",
         "2. Chấp hành quy định riêng về vận tải, xếp dỡ, bảo quản hàng nguy hiểm, hàng siêu trường, siêu trọng;",
-        "3. Thực hiện chế độ báo cáo, thống kê và các nghĩa vụ khác theo quy định của pháp luật.",
-        "Chương IV",
+        "3. Thực hiện chế độ báo cáo, thống kê và các nghĩa vụ khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "noi_dung": [
         "kiểm tra, thanh tra, khiếu nại, tố cáo",
-        "và xử lý vi phạm",
-        "Điều 13. Kiểm tra, thanh tra hoạt động kinh doanh vận tải bằng ô tô",
+        "và xử lý vi phạm"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Kiểm tra, thanh tra hoạt động kinh doanh vận tải bằng ô tô",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Bộ trưởng các Bộ, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch ủy ban nhân dân cấp tỉnh căn cứ chức năng, nhiệm vụ chịu trách nhiệm tổ chức kiểm tra, thanh tra và xử lý các vi phạm.",
         "2. Nội dung kiểm tra, thanh tra bao gồm việc chấp hành quy định tại Nghị định này và các quy định pháp luật khác có liên quan tới vận tải đối với các ngành nghề quy định tại Điều 3 Nghị định này.",
-        "3. Việc tiến hành kiểm tra, thanh tra tổ chức, cá nhân kinh doanh vận tải bằng ô tô phải tuân theo các quy định của pháp luật hiện hành.",
-        "Điều 14. Khiếu nại, tố cáo",
-        "Tổ chức, cá nhân kinh doanh các ngành nghề nêu tại Điều 3 Nghị định này có quyền khiếu nại, tố cáo lên cấp có thẩm quyền hoặc khởi kiện tại Toà án theo quy định của pháp luật về việc cơ quan nhà nước, cá nhân có hành vi vi phạm các quy định của Nghị định này và các quy định pháp luật khác có liên quan.",
-        "Điều 15. Xử lý vi phạm",
-        "Tổ chức, cá nhân vi phạm các quy định của Nghị định này, tuỳ theo tính chất, mức độ vi phạm sẽ bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.",
-        "Chương V",
-        "Điều khoản thi hành",
-        "Điều 16. Hiệu lực thi hành",
+        "3. Việc tiến hành kiểm tra, thanh tra tổ chức, cá nhân kinh doanh vận tải bằng ô tô phải tuân theo các quy định của pháp luật hiện hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Khiếu nại, tố cáo",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Tổ chức, cá nhân kinh doanh các ngành nghề nêu tại Điều 3 Nghị định này có quyền khiếu nại, tố cáo lên cấp có thẩm quyền hoặc khởi kiện tại Toà án theo quy định của pháp luật về việc cơ quan nhà nước, cá nhân có hành vi vi phạm các quy định của Nghị định này và các quy định pháp luật khác có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Xử lý vi phạm",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Tổ chức, cá nhân vi phạm các quy định của Nghị định này, tuỳ theo tính chất, mức độ vi phạm sẽ bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "noi_dung": [
+        "Điều khoản thi hành"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ban hành. Những quy định trước đây trái với quy định của Nghị định này đều bãi bỏ.",
-        "2. Các tổ chức, cá nhân hiện đang kinh doanh các ngành nghề nêu tại Điều 3 Nghị định này phải đảm bảo đủ điều kiện kinh doanh theo quy định trong vòng 120 ngày, kể từ ngày Nghị định này có hiệu lực.",
-        "Điều 17. Trách nhiệm thi hành",
+        "2. Các tổ chức, cá nhân hiện đang kinh doanh các ngành nghề nêu tại Điều 3 Nghị định này phải đảm bảo đủ điều kiện kinh doanh theo quy định trong vòng 120 ngày, kể từ ngày Nghị định này có hiệu lực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Bộ trưởng Bộ Giao thông vận tải nghiên cứu xây dựng cơ chế, chính sách hỗ trợ và khuyến khích các doanh nghiệp đầu tư phương tiện khai thác trên các tuyến vận tải ở miền núi, vùng sâu, vùng xa và vận tải khách bằng xe buýt để trình Thủ tướng Chính phủ quyết định.",
         "2. Bộ trưởng Bộ Giao thông vận tải hướng dẫn thi hành Nghị định này.",
         "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."

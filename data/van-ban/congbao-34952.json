@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/111-2021-nd-cp.md",
-  "so_dieu": 1,
+  "so_dieu": 4,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -119,14 +119,32 @@
         "“Điều 24. Điều khoản chuyển tiếp",
         "1. Hàng hóa có nhãn đúng quy định tại Nghị định số 43/2017/NĐ-CP đã sản xuất, nhập khẩu, lưu thông trước thời điểm Nghị định này có hiệu lực thi hành tiếp tục được lưu thông, sử dụng đến hết hạn sử dụng ghi trên nhãn hàng hóa.",
         "4. Hàng hóa có nhãn đúng quy định tại Nghị định số 43/2017/NĐ-CP đã sản xuất, nhập khẩu, lưu thông tại Việt Nam trước thời điểm Nghị định này có hiệu lực thi hành mà không bắt buộc phải ghi hạn sử dụng trên nhãn hàng hóa được tiếp tục lưu thông, sử dụng.",
-        "5. Nhãn hàng hóa, bao bì thương phẩm gắn nhãn hàng hóa đúng quy định tại Nghị định số 43/2017/NĐ-CP đã sản xuất, in ấn trước thời điểm Nghị định này có hiệu lực thi hành được tiếp tục sử dụng để sản xuất hàng hóa, nhưng không quá 02 năm kể từ ngày Nghị định này có hiệu lực thi hành.",
-        "Điều 2. Bãi bỏ và thay thế một số quy định tại Nghị định số 43/2017/NĐ-CP",
+        "5. Nhãn hàng hóa, bao bì thương phẩm gắn nhãn hàng hóa đúng quy định tại Nghị định số 43/2017/NĐ-CP đã sản xuất, in ấn trước thời điểm Nghị định này có hiệu lực thi hành được tiếp tục sử dụng để sản xuất hàng hóa, nhưng không quá 02 năm kể từ ngày Nghị định này có hiệu lực thi hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Bãi bỏ và thay thế một số quy định tại Nghị định số 43/2017/NĐ-CP",
+      "noi_dung": [
         "1. Bãi bỏ khoản 2 Điều 8; điểm b khoản 2 Điều 5 Nghị định số 43/2017/NĐ-CP.",
         "2. Bãi bỏ nội dung quy định: Đối với hàng hóa không xuất khẩu được hoặc bị trả lại, đưa ra lưu thông trên thị trường thì trên nhãn phụ phải có dòng chữ in đậm “Được sản xuất tại Việt Nam” quy định tại khoản 4 Điều 8 Nghị định số 43/2017/NĐ-CP.",
-        "3. Bãi bỏ Phụ lục I; Phụ lục IV; Phụ lục V tại Nghị định số 43/2017/NĐ-CP và thay thế bằng Phụ lục I; Phụ lục IV; Phụ lục V Nghị định này.",
-        "Điều 3. Hiệu lực thi hành",
-        "Nghị định này có hiệu lực từ ngày 15 tháng 02 năm 2022.",
-        "Điều 4. Trách nhiệm thi hành",
+        "3. Bãi bỏ Phụ lục I; Phụ lục IV; Phụ lục V tại Nghị định số 43/2017/NĐ-CP và thay thế bằng Phụ lục I; Phụ lục IV; Phụ lục V Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
+        "Nghị định này có hiệu lực từ ngày 15 tháng 02 năm 2022."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Trách nhiệm thi hành",
+      "noi_dung": [
         "1. Bộ trưởng Bộ Khoa học và Công nghệ có trách nhiệm hướng dẫn thực hiện Nghị định này.",
         "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
       ]
@@ -293,11 +311,6 @@
     "Doanh nghiệp, đầu tư, thương mại"
   ],
   "quan_he": [
-    {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "43/2017/NĐ-CP",
-      "id": "congbao-22704"
-    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "43/2017/NĐ-CP",

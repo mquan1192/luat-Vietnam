@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/128-2004-nd-cp.md",
-  "so_dieu": 43,
+  "so_dieu": 51,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -556,35 +556,71 @@
         "Căn cứ Điều 40 của Luật Kế toán, thủ tục tiêu huỷ tài liệu kế toán được quy định như sau:",
         "1. Người đại diện theo pháp luật của đơn vị kế toán quyết định thành lập “Hội đồng tiêu huỷ tài liệu kế toán hết thời hạn lưu trữ”. Thành phần Hội đồng gồm có: lãnh đạo đơn vị, kế toán trưởng và đại diện của bộ phận lưu trữ.",
         "2. Hội đồng tiêu huỷ tài liệu kế toán phải tiến hành kiểm kê, đánh giá, phân loại theo từng loại tài liệu kế toán, lập “Danh mục tài liệu kế toán tiêu huỷ” và “Biên bản tiêu huỷ tài liệu kế toán hết thời hạn lưu trữ”.",
-        "3. “Biên bản tiêu huỷ tài liệu kế toán hết thời hạn lưu trữ\" phải lập ngay sau khi tiêu huỷ tài liệu kế toán và phải ghi rõ các nội dung: loại tài liệu kế toán đã tiêu huỷ, thời hạn lưu trữ của mỗi loại tài liệu kế toán, hình thức tiêu huỷ, kết luận và chữ ký của các thành viên Hội đồng tiêu hủy.",
-        "Điều 44. Bố trí người làm kế toán",
+        "3. “Biên bản tiêu huỷ tài liệu kế toán hết thời hạn lưu trữ\" phải lập ngay sau khi tiêu huỷ tài liệu kế toán và phải ghi rõ các nội dung: loại tài liệu kế toán đã tiêu huỷ, thời hạn lưu trữ của mỗi loại tài liệu kế toán, hình thức tiêu huỷ, kết luận và chữ ký của các thành viên Hội đồng tiêu hủy."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "44",
+      "tieu_de": "Bố trí người làm kế toán",
+      "noi_dung": [
         "Căn cứ khoản 1 Điều 48 của Luật Kế toán, việc bố trí người làm kế toán được q uy định như sau:",
-        "Các đơn vị kế toán có khối lượng công việc kế toán không lớn có thể bố trí một người làm kế toán hoặc bố trí người làm kế toán kiêm nhiệm các công việc khác mà pháp luật về kế toán không nghiêm cấm. ở đơn vị kế toán phải bố trí kế toán trưởng thì người được bố trí làm kế toán hoặc kiêm nhiệm làm kế toán phải đủ tiêu chuẩn, điều kiện và được bố trí làm kế toán trưởng hoặc là người phụ trách kế toán theo quy định tại Điều 45 và Điều 47 của Nghị định này.",
-        "Điều 45. Bố trí, bãi miễn kế toán trưởng",
+        "Các đơn vị kế toán có khối lượng công việc kế toán không lớn có thể bố trí một người làm kế toán hoặc bố trí người làm kế toán kiêm nhiệm các công việc khác mà pháp luật về kế toán không nghiêm cấm. ở đơn vị kế toán phải bố trí kế toán trưởng thì người được bố trí làm kế toán hoặc kiêm nhiệm làm kế toán phải đủ tiêu chuẩn, điều kiện và được bố trí làm kế toán trưởng hoặc là người phụ trách kế toán theo quy định tại Điều 45 và Điều 47 của Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "45",
+      "tieu_de": "Bố trí, bãi miễn kế toán trưởng",
+      "noi_dung": [
         "Căn cứ khoản 2 Điều 48 của Luật Kế toán, việc bố trí, bãi miễn kế toán trưởng được quy định như sau:",
         "1. Các đơn vị kế toán phải bố trí người làm kế toán trưởng, trừ các đơn vị kế toán có khối lượng công việc kế toán không lớn theo quy định của Bộ Tài chính. Khi thành lập đơn vị kế toán phải bố trí ngay người làm kế toán trưởng.",
         "2. Việc bố trí, bãi miễn kế toán trưởng thuộc đơn vị kế toán quy định tại khoản 1 Điều 2 của Nghị định này và đơn vị sự nghiệp tự cân đối thu, chi do cơ quan nhà nước thành lập do người đại diện theo pháp luật của đơn vị kế toán đề nghị và do cấp có thẩm quyền bổ nhiệm người đại diện theo pháp luật của đơn vị kế toán đó quyết định sau khi có ý kiến thoả thuận bằng văn bản của kế toán trưởng đơn vị kế toán cấp trên trực tiếp. Các đơn vị kế toán còn lại do người đại diện theo pháp luật của đơn vị kế toán quyết định.",
-        "3. Trường hợp khuyết kế toán trưởng do kế toán trưởng cũ được đề bạt lên cương vị mới hoặc thuyên chuyển công tác hoặc bị kỷ luật thì cấp có thẩm quyền theo quy định tại khoản 2 Điều này phải bố trí ngay kế toán trưởng mới thay thế.",
-        "Điều 46. Tiêu chuẩn và điều kiện của kế toán trưởng",
+        "3. Trường hợp khuyết kế toán trưởng do kế toán trưởng cũ được đề bạt lên cương vị mới hoặc thuyên chuyển công tác hoặc bị kỷ luật thì cấp có thẩm quyền theo quy định tại khoản 2 Điều này phải bố trí ngay kế toán trưởng mới thay thế."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "46",
+      "tieu_de": "Tiêu chuẩn và điều kiện của kế toán trưởng",
+      "noi_dung": [
         "Căn cứ Điều 53 của Luật Kế toán, tiêu chuẩn và điều kiện chuyên môn của kế toán trưởng được quy định như sau:",
         "1. Kế toán trưởng đơn vị kế toán thuộc hoạt động thu, chi ngân sách nhà nước phải có chuyên môn, nghiệp vụ về kế toán từ trình độ đại học trở lên đối với đơn vị cấp Trung ương và đơn vị cấp tỉnh; đơn vị kế toán ở cấp huyện và xã, kế toán trưởng phải có trình độ chuyên môn, nghiệp vụ về kế toán từ bậc trung cấp trở lên.",
         "2. Kế toán trưởng ở các đơn vị sự nghiệp, các tổ chức có sử dụng kinh phí ngân sách nhà nước và tổ chức không sử dụng kinh phí ngân sách nhà nước ở cấp Trung ương và cấp tỉnh phải có trình độ chuyên môn, nghiệp vụ về kế toán từ trình độ đại học trở lên. Đơn vị kế toán ở cấp khác phải có trình độ chuyên môn, nghiệp vụ về kế toán từ bậc trung cấp trở lên.",
         "3. Đối với những người có trình độ chuyên môn, nghiệp vụ về kế toán từ trình độ đại học trở lên thì thời gian công tác thực tế về kế toán ít nhất là 2 năm; đối với những người có trình độ chuyên môn nghiệp vụ bậc trung cấp hoặc cao đẳng thì thời gian công tác thực tế về kế toán ít nhất là 3 năm đối với mọi cấp và mọi đơn vị.",
         "4. Người được bố trí làm kế toán trưởng phải có các điều kiện sau đây:",
         "a) Không thuộc các đối tượng không được làm kế toán quy định tại Điều 51 của Luật Kế toán;",
-        "b) Đã qua lớp bồi dưỡng kế toán trưởng và được cấp chứng chỉ bồi dưỡng kế toán trưởng theo quy định của Bộ Tài chính.",
-        "Điều 47. Người phụ trách kế toán",
+        "b) Đã qua lớp bồi dưỡng kế toán trưởng và được cấp chứng chỉ bồi dưỡng kế toán trưởng theo quy định của Bộ Tài chính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "47",
+      "tieu_de": "Người phụ trách kế toán",
+      "noi_dung": [
         "Căn cứ khoản 2 Điều 48 của Luật Kế toán, người phụ trách kế toán được quy định như sau:",
-        "Các đơn vị kế toán chưa có người đủ tiêu chuẩn, điều kiện theo quy định để bổ nhiệm kế toán trưởng thì được cử người phụ trách kế toán. Đối với đơn vị thu, chi ngân sách nhà nước, đơn vị sự nghiệp, tổ chức có sử dụng kinh phí ngân sách nhà nước được cử người phụ trách kế toán trong thời hạn tối đa là một năm tài chính, sau đó phải bố trí người làm kế toán trưởng theo quy định.",
-        "Điều 48. Tổ chức bộ máy kế toán các cấp",
+        "Các đơn vị kế toán chưa có người đủ tiêu chuẩn, điều kiện theo quy định để bổ nhiệm kế toán trưởng thì được cử người phụ trách kế toán. Đối với đơn vị thu, chi ngân sách nhà nước, đơn vị sự nghiệp, tổ chức có sử dụng kinh phí ngân sách nhà nước được cử người phụ trách kế toán trong thời hạn tối đa là một năm tài chính, sau đó phải bố trí người làm kế toán trưởng theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "48",
+      "tieu_de": "Tổ chức bộ máy kế toán các cấp",
+      "noi_dung": [
         "Căn cứ khoản 3 Điều 48 của Luật Kế toán, tổ chức bộ máy kế toán các cấp được quy định như sau:",
         "1. Đơn vị kế toán thuộc hoạt động thu, chi ngân sách nhà nước được tổ chức bộ máy kế toán theo các cấp ngân sách như quy định của Luật Ngân sách Nhà nước.",
         "2. Đơn vị sự nghiệp, tổ chức có sử dụng kinh phí ngân sách nhà nước, đơn vị dự trữ của Nhà nước, các quỹ tài chính khác của nhà nước tổ chức bộ máy kế toán theo các cấp dự toán, như sau:",
         "a) Đơn vị kế toán cấp I;",
         "b) Đơn vị kế toán cấp II;",
         "c) Đơn vị kế toán cấp III.",
-        "3. Trường hợp đơn vị kế toán cấp III cần tổ chức bộ phận kế toán trực thuộc thì việc tổ chức bộ phận kế toán trực thuộc do người đại diện theo pháp luật của đơn vị kế toán cấp trên đơn vị kế toán cấp III quyết định.",
-        "Điều 49. Thuê làm kế toán, thuê làm kế toán trưởng",
+        "3. Trường hợp đơn vị kế toán cấp III cần tổ chức bộ phận kế toán trực thuộc thì việc tổ chức bộ phận kế toán trực thuộc do người đại diện theo pháp luật của đơn vị kế toán cấp trên đơn vị kế toán cấp III quyết định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "49",
+      "tieu_de": "Thuê làm kế toán, thuê làm kế toán trưởng",
+      "noi_dung": [
         "Căn cứ khoản 1 Điều 56 của Luật Kế toán, việc thuê làm kế toán, thuê làm kế toán trưởng được quy định như sau:",
         "1. Đơn vị sự nghiệp, tổ chức không sử dụng kinh phí ngân sách nhà nước được thuê doanh nghiệp dịch vụ kế toán hoặc người có đăng ký kinh doanh dịch vụ kế toán làm kế toán hoặc làm kế toán trưởng. Đơn vị sự nghiệp có sử dụng kinh phí ngân sách nhà nước có thể thuê làm kế toán hoặc thuê làm kế toán trưởng, do người đại diện theo pháp luật của đơn vị quyết định.",
         "2. Người được thuê làm kế toán, thuê làm kế toán trưởng phải đảm bảo những tiêu chuẩn nghề nghiệp quy định tại các Điều 55, 56, 57 của Luật Kế toán và Điều 46 của Nghị định này.",
@@ -592,11 +628,23 @@
         "a) Có chứng chỉ hành nghề kế toán theo quy định tại Điều 57 của Luật Kế toán, trừ trường hợp người được thuê làm kế toán trưởng với tư cách thực hiện công việc của doanh nghiệp cung cấp dịch vụ kế toán và thực hiện theo quy định tại Điều 53 của Luật Kế toán;",
         "b) Có chứng chỉ bồi dưỡng kế toán trưởng theo quy định của Bộ Tài chính;",
         "c) Có đăng ký kinh doanh dịch vụ kế toán hoặc có đăng ký hành nghề kế toán trong doanh nghiệp dịch vụ kế toán.",
-        "4. Người đại diện theo pháp luật của đơn vị kế toán phải chịu trách nhiệm về việc thuê làm kế toán, thuê làm kế toán trưởng.",
-        "Điều 50. Hiệu lực thi hành",
+        "4. Người đại diện theo pháp luật của đơn vị kế toán phải chịu trách nhiệm về việc thuê làm kế toán, thuê làm kế toán trưởng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "50",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.",
-        "2. Các quy định về kế toán trước đây trong lĩnh vực kế toán nhà nước trái với Nghị định này đều hết hiệu lực từ ngày Nghị định này có hiệu lực.",
-        "Điều 51. Tổ chức thực hiện",
+        "2. Các quy định về kế toán trước đây trong lĩnh vực kế toán nhà nước trái với Nghị định này đều hết hiệu lực từ ngày Nghị định này có hiệu lực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "51",
+      "tieu_de": "Tổ chức thực hiện",
+      "noi_dung": [
         "1. Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn và tổ chức thi hành Nghị định này.",
         "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Hội đồng nhân dân, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức thi hành Nghị định này./."
       ]
@@ -638,6 +686,13 @@
       "loai": "huong_dan",
       "so_ky_hieu": "03/2003/QH11",
       "id": "vanban-93587"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "174/2016/NĐ-CP",
+      "id": "congbao-21879"
     }
   ],
   "tinh_trang": "het_hieu_luc",

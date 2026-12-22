@@ -2,15 +2,15 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.026 văn bản: **0 lỗi**, 299 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.026 văn bản: **0 lỗi**, 298 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
 | Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 1 |
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
-| Số điều nhảy cóc | Cảnh báo | 73 |
-| Không bắt đầu từ Điều 1 | Cảnh báo | 43 |
+| Số điều nhảy cóc | Cảnh báo | 71 |
+| Không bắt đầu từ Điều 1 | Cảnh báo | 44 |
 | Không thấy câu kết "... thông qua" | Cảnh báo | 25 |
 | File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 155 |
 | Chưa có toàn văn | Cảnh báo | 2 |
@@ -22,7 +22,6 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 ## Số điều nhảy cóc
 
 - [16/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/16-vbhn-vpqh-2013.md) (congbao-1032): thiếu Điều 62–63, thiếu Điều 80
-- [98/2011/NĐ-CP](../kb/luat/van-ban/nghi-dinh/98-2011-nd-cp.md) (congbao-1573): thiếu Điều 2, thiếu Điều 6
 - [973/2015/UBTVQH13](../kb/luat/van-ban/nghi-quyet/973-2015-ubtvqh13.md) (congbao-15901): thiếu Điều 3–4
 - [147/2013/NĐ-CP](../kb/luat/van-ban/nghi-dinh/147-2013-nd-cp.md) (congbao-1704): thiếu Điều 28
 - [83/2015/NĐ-CP](../kb/luat/van-ban/nghi-dinh/83-2015-nd-cp.md) (congbao-17613): thiếu Điều 17
@@ -36,10 +35,8 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [65/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/65-2020-nd-cp.md) (congbao-31485): thiếu Điều 20
 - [125/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/125-2020-nd-cp.md) (congbao-32305): thiếu Điều 29
 - [126/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/126-2020-nd-cp.md) (congbao-32310): thiếu Điều 21
-- [148/2020/NĐ-CP](../kb/luat/van-ban/nghi-dinh/148-2020-nd-cp.md) (congbao-32748): thiếu Điều 2
 - [03/2022/NĐ-CP](../kb/luat/van-ban/nghi-dinh/03-2022-nd-cp.md) (congbao-36535): thiếu Điều 38
 - [04/2022/NĐ-CP](../kb/luat/van-ban/nghi-dinh/04-2022-nd-cp.md) (congbao-36540): thiếu Điều 3–4
-- [07/2022/NĐ-CP](../kb/luat/van-ban/nghi-dinh/07-2022-nd-cp.md) (congbao-36624): thiếu Điều 4
 - [27/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/27-vbhn-vpqh-2023.md) (congbao-40485): thiếu Điều 76
 - [30/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/30-vbhn-vpqh-2024.md) (congbao-42972): thiếu Điều 3
 - [213/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/213-2025-nd-cp.md) (congbao-45728): thiếu Điều 15
@@ -56,6 +53,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [117/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/117-2003-nd-cp.md) (vanban-12268): thiếu Điều 34
 - [118/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/118-2003-nd-cp.md) (vanban-12281): thiếu Điều 3
 - [135/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/135-2003-nd-cp.md) (vanban-12362): thiếu Điều 2
+- [159/2004/NĐ-CP](../kb/luat/van-ban/nghi-dinh/159-2004-nd-cp.md) (vanban-13292): thiếu Điều 26
 - [93/CP](../kb/luat/van-ban/nghi-dinh/93-cp-1993.md) (vanban-14083): thiếu Điều 18
 - [106/2005/NĐ-CP](../kb/luat/van-ban/nghi-dinh/106-2005-nd-cp.md) (vanban-14834): thiếu Điều 12
 - [128/2005/NĐ-CP](../kb/luat/van-ban/nghi-dinh/128-2005-nd-cp.md) (vanban-14925): thiếu Điều 8
@@ -126,6 +124,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [132/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/132-2025-nd-cp.md) (congbao-45068): điều đầu tiên là Điều 3
 - [186/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/186-2025-nd-cp.md) (congbao-45548): điều đầu tiên là Điều 18
 - [325/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/325-2025-nd-cp.md) (congbao-46867): điều đầu tiên là Điều 2
+- [66.23/2026/NQ-CP](../kb/luat/van-ban/nghi-quyet/66-23-2026-nq-cp.md) (congbao-470173): điều đầu tiên là Điều 3
 - [1605/TTg-KGVX](../kb/luat/van-ban/cong-van/1605-ttg-kgvx-2013.md) (congbao-8680): điều đầu tiên là Điều 4
 - [30/2003/NĐ-CP](../kb/luat/van-ban/nghi-dinh/30-2003-nd-cp.md) (vanban-11744): điều đầu tiên là Điều 2
 - [100/2004/NĐ-CP](../kb/luat/van-ban/nghi-dinh/100-2004-nd-cp.md) (vanban-12674): điều đầu tiên là Điều 2

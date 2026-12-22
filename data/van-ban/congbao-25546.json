@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/08-2018-nd-cp.md",
-  "so_dieu": 6,
+  "so_dieu": 19,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -248,8 +248,15 @@
         "Hạng 1: Có 20 chuyên gia trở lên;",
         "Hạng 2: Có 15 chuyên gia trở lên;",
         "Hạng 3: Có 10 chuyên gia trở lên;",
-        "Hạng 4: Có 05 chuyên gia trở lên”.",
-        "Điều 7. Bãi bỏ một số điều, khoản của Nghị định số 137/2013/NĐ-CP",
+        "Hạng 4: Có 05 chuyên gia trở lên”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Bãi bỏ một số điều, khoản của Nghị định số 137/2013/NĐ-CP",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Bãi bỏ khoản 3 Điều 2.",
         "2. Bãi bỏ điểm a và điểm d khoản 2 Điều 3.",
         "3. Bãi bỏ Điều 28.",
@@ -262,16 +269,43 @@
         "10. Bãi bỏ khoản 1, khoản 2 và khoản 4 Điều 41.",
         "11. Bãi bỏ khoản 1, khoản 2 và khoản 4 Điều 42.",
         "12. Bãi bỏ khoản 1, khoản 2 và khoản 4 Điều 43.",
-        "13. Bãi bỏ khoản 1, khoản 2 và khoản 4 Điều 44.",
-        "Chương IV",
-        "LĨNH VỰC NHƯỢNG QUYỀN THƯƠNG MẠI",
-        "Điều 8. Sửa đổi Điều 5 Nghị định số 35/2006/NĐ-CP ngày 31 tháng 3 năm 2006 của Chính phủ quy định chi tiết Luật thương mại về hoạt động nhượng quyền thương mại",
+        "13. Bãi bỏ khoản 1, khoản 2 và khoản 4 Điều 44."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "LĨNH VỰC NHƯỢNG QUYỀN THƯƠNG MẠI"
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Sửa đổi Điều 5 Nghị định số 35/2006/NĐ-CP ngày 31 tháng 3 năm 2006 của Chính phủ quy định chi tiết Luật thương mại về hoạt động nhượng quyền thương mại",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "“Điều 5. Điều kiện đối với Bên nhượng quyền",
-        "Thương nhân được phép cấp quyền thương mại khi hệ thống kinh doanh dự định dùng để nhượng quyền đã được hoạt động ít nhất 01 năm”.",
-        "Điều 9. Bãi bỏ Điều 6 và Điều 7 Nghị định số 35/2006/NĐ-CP ngày 31 tháng 3 năm 2006 của Chính phủ quy định chi tiết Luật thương mại về hoạt động nhượng quyền thương mại.",
-        "Chương V",
-        "LĨNH VỰC THƯƠNG MẠI ĐIỆN TỬ",
-        "Điều 10. Sửa đổi một số điều của Nghị định số 52/2013/NĐ-CP ngày 16 tháng 5 năm 2013 của Chính phủ về thương mại điện tử",
+        "Thương nhân được phép cấp quyền thương mại khi hệ thống kinh doanh dự định dùng để nhượng quyền đã được hoạt động ít nhất 01 năm”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Bãi bỏ Điều 6 và Điều 7 Nghị định số 35/2006/NĐ-CP ngày 31 tháng 3 năm 2006 của Chính phủ quy định chi tiết Luật thương mại về hoạt động nhượng quyền thương mại."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "LĨNH VỰC THƯƠNG MẠI ĐIỆN TỬ"
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Sửa đổi một số điều của Nghị định số 52/2013/NĐ-CP ngày 16 tháng 5 năm 2013 của Chính phủ về thương mại điện tử",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Khoản 1 Điều 52 được sửa đổi như sau:",
         "“1. Là thương nhân, tổ chức hoặc cá nhân đã được cấp mã số thuế cá nhân”.",
         "2. Khoản 1 Điều 54 được sửa đổi như sau:",
@@ -279,30 +313,87 @@
         "3. Điểm a khoản 1 Điều 61 được sửa đổi như sau:",
         "“a) Là thương nhân, tổ chức được thành lập theo pháp luật Việt Nam”.",
         "4. Điểm đ khoản 1 Điều 62 được sửa đổi như sau:",
-        "“đ) Có tiêu chí và quy trình đánh giá chính sách bảo vệ thông tin cá nhân được công bố công khai, minh bạch, áp dụng thống nhất cho các đối tượng được đánh giá;”",
-        "Điều 11. Bãi bỏ khoản 2 Điều 52; khoản 2, điểm b khoản 3 Điều 54; điểm b, điểm c và điểm d khoản 1 Điều 62; điểm b khoản 1 Điều 63 Nghị định số 52/2013/NĐ-CP ngày 16 tháng 5 năm 2013 của Chính phủ về thương mại điện tử.",
-        "Chương VI",
-        "LĨNH VỰC HÓA CHẤT",
-        "Điều 12. Bãi bỏ một số điều, khoản của Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ về quản lý hóa chất thuộc diện kiểm soát của Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học",
+        "“đ) Có tiêu chí và quy trình đánh giá chính sách bảo vệ thông tin cá nhân được công bố công khai, minh bạch, áp dụng thống nhất cho các đối tượng được đánh giá;”"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Bãi bỏ khoản 2 Điều 52; khoản 2, điểm b khoản 3 Điều 54; điểm b, điểm c và điểm d khoản 1 Điều 62; điểm b khoản 1 Điều 63 Nghị định số 52/2013/NĐ-CP ngày 16 tháng 5 năm 2013 của Chính phủ về thương mại điện tử."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "LĨNH VỰC HÓA CHẤT"
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Bãi bỏ một số điều, khoản của Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ về quản lý hóa chất thuộc diện kiểm soát của Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
         "1. Bãi bỏ điểm c, điểm d khoản 1 Điều 15 và nội dung đã sửa đổi liên quan tại Điều 9 Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất; vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương.",
-        "2. Bãi bỏ điểm c khoản 1 Điều 16.",
-        "Điều 13. Sửa đổi điểm d khoản 1 Điều 17 Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ về quản lý hóa chất thuộc diện kiểm soát của Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học",
-        "“d) Giấy tờ, tài liệu đáp ứng các điều kiện quy định tại điểm đ, e, g, h, i khoản 1 Điều 15 Nghị định này”.",
-        "Chương VII",
-        "LĨNH VỰC VẬT LIỆU NỔ CÔNG NGHIỆP",
-        "Điều 14. Sửa đổi một số điều, khoản của Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp",
+        "2. Bãi bỏ điểm c khoản 1 Điều 16."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Sửa đổi điểm d khoản 1 Điều 17 Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ về quản lý hóa chất thuộc diện kiểm soát của Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "“d) Giấy tờ, tài liệu đáp ứng các điều kiện quy định tại điểm đ, e, g, h, i khoản 1 Điều 15 Nghị định này”."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VII",
+      "tieu_de": "LĨNH VỰC VẬT LIỆU NỔ CÔNG NGHIỆP"
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Sửa đổi một số điều, khoản của Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
         "1. Khoản 1 Điều 4 được sửa đổi như sau:",
         "“1. Nhà nước độc quyền về sản xuất, kinh doanh vật liệu nổ công nghiệp. Số lượng, phạm vi, quy mô các doanh nghiệp sản xuất, kinh doanh vật liệu nổ công nghiệp do Thủ tướng Chính phủ quyết định trên cơ sở phù hợp điều kiện kinh tế - xã hội cụ thể của từng thời kỳ, chống lạm dụng vị trí độc quyền, bảo đảm lợi ích quốc gia, quyền lợi hợp pháp của doanh nghiệp”.",
         "2. Khoản 3 Điều 17 được sửa đổi như sau:",
         "“3. Sản phẩm đã được nghiên cứu, thử nghiệm đáp ứng các tiêu chuẩn, quy chuẩn hiện hành về chất lượng và kỹ thuật an toàn”.",
         "3. Khoản 1 Điều 41 được sửa đổi như sau:",
-        "“1. Ban hành theo thẩm quyền hoặc chủ trì phối hợp với Bộ Quốc phòng, Bộ Công an và Bộ, ngành liên quan trình Chính phủ ban hành các văn bản quy phạm pháp luật, chiến lược, kế hoạch phát triển ngành vật liệu nổ công nghiệp, tiền chất thuốc nổ”.",
-        "Điều 15. Bãi bỏ điểm b khoản 1; điểm b, điểm c khoản 2 Điều 20a Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp đã được bổ sung tại Điều 13 Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương.",
-        "Điều 16. Bãi bỏ điểm b khoản 4 Điều 11 Nghị định số 76/2014/NĐ-CP ngày 29 tháng 7 năm 2014 của Chính phủ quy định chi tiết một số điều của Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ công nghiệp và công cụ hỗ trợ đã được bổ sung tại Điều 11 Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương.",
-        "Chương VIII",
-        "LĨNH VỰC KINH DOANH THỰC PHẨM THUỘC QUẢN LÝ",
-        "CHUYÊN NGÀNH CỦA BỘ CÔNG THƯƠNG",
-        "Điều 17. Sửa đổi, bổ sung một số điều, khoản của Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương",
+        "“1. Ban hành theo thẩm quyền hoặc chủ trì phối hợp với Bộ Quốc phòng, Bộ Công an và Bộ, ngành liên quan trình Chính phủ ban hành các văn bản quy phạm pháp luật, chiến lược, kế hoạch phát triển ngành vật liệu nổ công nghiệp, tiền chất thuốc nổ”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "Bãi bỏ điểm b khoản 1; điểm b, điểm c khoản 2 Điều 20a Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp đã được bổ sung tại Điều 13 Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "Bãi bỏ điểm b khoản 4 Điều 11 Nghị định số 76/2014/NĐ-CP ngày 29 tháng 7 năm 2014 của Chính phủ quy định chi tiết một số điều của Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh quản lý, sử dụng vũ khí, vật liệu nổ công nghiệp và công cụ hỗ trợ đã được bổ sung tại Điều 11 Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VIII",
+      "tieu_de": "LĨNH VỰC KINH DOANH THỰC PHẨM THUỘC QUẢN LÝ CHUYÊN NGÀNH CỦA BỘ CÔNG THƯƠNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Sửa đổi, bổ sung một số điều, khoản của Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
         "1. Khoản 1 Điều 27 được sửa đổi như sau:",
         "“1. Trang thiết bị, dụng cụ tiếp xúc trực tiếp với thực phẩm phải bảo đảm an toàn, không gây ô nhiễm thực phẩm, dễ làm sạch, khử trùng, bảo dưỡng. Trang thiết bị, dụng cụ sản xuất di động phải bền, dễ di chuyển, tháo lắp và làm vệ sinh”.",
         "2. Khoản 11 Điều 30 được sửa đổi như sau:",
@@ -312,8 +403,15 @@
         "4. Điểm g khoản 5 Điều 34 được sửa đổi như sau:",
         "“g) Nước sau khi xử lý đạt tiêu chuẩn dùng để sản xuất sữa được chứa và bảo quản trong thiết bị chuyên dụng đảm bảo không bị thôi nhiễm hoặc bị nhiễm bẩn từ các nguồn ô nhiễm khác”.",
         "5. Khoản 10 Điều 34 được sửa đổi như sau:",
-        "“10. Có hệ thống vận chuyển nội bộ đảm bảo sản phẩm sữa chế biến không được vận chuyển cùng các loại vật tư, nguyên liệu, hóa chất có thể gây nhiễm chéo ảnh hưởng đến chất lượng và an toàn thực phẩm của sản phẩm”.",
-        "Điều 18. Bãi bỏ một số điều, khoản của Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương",
+        "“10. Có hệ thống vận chuyển nội bộ đảm bảo sản phẩm sữa chế biến không được vận chuyển cùng các loại vật tư, nguyên liệu, hóa chất có thể gây nhiễm chéo ảnh hưởng đến chất lượng và an toàn thực phẩm của sản phẩm”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Bãi bỏ một số điều, khoản của Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số quy định về điều kiện đầu tư kinh doanh trong lĩnh vực mua bán hàng hóa quốc tế, hóa chất, vật liệu nổ công nghiệp, phân bón, kinh doanh khí, kinh doanh thực phẩm thuộc phạm vi quản lý nhà nước của Bộ Công Thương",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
         "1. Bãi bỏ điểm a khoản 1 Điều 24.",
         "2. Bãi bỏ điểm c, điểm d khoản 1; điểm a khoản 2; điểm a, điểm b và điểm e khoản 3; điểm a khoản 4; điểm b khoản 5; điểm b khoản 6; điểm b khoản 8 và khoản 10 Điều 26.",
         "3. Bãi bỏ điểm c khoản 2; điểm a, điểm d khoản 3; điểm b khoản 4; điểm b khoản 5 và điểm a khoản 6 Điều 27.",
@@ -352,10 +450,20 @@
         "c) Bãi bỏ các nội dung sau tại điểm c khoản 7:",
         "“Đảm bảo độ ẩm, nhiệt độ phù hợp với từng loại dầu thực vật, tránh ánh sáng mặt trời chiếu trực tiếp vào sản phẩm; Có đầy đủ các thông tin về: Tên sản phẩm, lô sản xuất, ngày sản xuất, ca sản xuất và các thông tin khác theo quy định của cơ sở”.",
         "13. Bãi bỏ khoản 1, khoản 6, khoản 8, khoản 9 và khoản 10 Điều 39.",
-        "14. Bãi bỏ Điều 40, Điều 41, Điều 42, Điều 43, Điều 44, Điều 45 và Điều 46.",
-        "Chương IX",
-        "TỔ CHỨC THỰC HIỆN",
-        "Điều 19. Hiệu lực thi hành và thực hiện",
+        "14. Bãi bỏ Điều 40, Điều 41, Điều 42, Điều 43, Điều 44, Điều 45 và Điều 46."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IX",
+      "tieu_de": "TỔ CHỨC THỰC HIỆN"
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Hiệu lực thi hành và thực hiện",
+      "vi_tri": "Chương IX",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày ký ban hành.",
         "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này./."
       ]
@@ -374,8 +482,13 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "106/2017/NĐ-CP",
-      "id": "congbao-24749"
+      "so_ky_hieu": "39/2009/NĐ-CP",
+      "id": "vanban-85970"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "76/2014/NĐ-CP",
+      "id": "congbao-3730"
     }
   ],
   "bi_tac_dong": [

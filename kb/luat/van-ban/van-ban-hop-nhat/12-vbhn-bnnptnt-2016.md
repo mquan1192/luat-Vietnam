@@ -48,8 +48,15 @@ fetched_at: 2026-12-14T11:19:51.432150003+00:00
   - Điều 10. Kiểm ngư hiệu
   - Điều 11
   - Điều 12. Quy cách các trang bị khác
+  - Điều 13. Tiêu chuẩn, niên hạn trang bị, cấp phát18
+- **Mục 2. , Phụ lục V ban hành kèm theo Thông tư này.**
+- **Chương IV. TÀU, XUỒNG KIỂM NGƯ**
+  - Điều 14. Tàu Kiểm ngư
+  - Điều 15. Xuồng Kiểm ngư
 - **Mục 3. , Phụ lục IV ban hành kèm theo Thông tư này.**
 - **Chương V. ĐIỀU KHOẢN THI HÀNH19**
+  - Điều 16. Tổ chức thực hiện
+  - Điều 17. Hiệu lực thi hành
 - **Phụ lục I**
 - **Phụ lục II**
 - **Phụ lục III**
@@ -447,19 +454,23 @@ Khoản này được bổ sung theo quy định tại khoản 10 Điều 1 Thô
 
 Khoản này được bổ sung theo quy định tại khoản 10 Điều 1 Thông tư số 16/2016/TT-BNNPTNT, ngày 10/6/2016 của Bộ Nông nghiệp và Phát triển nông thôn sửa đổi, bổ sung một số điều của Thông tư số 12/2014/TT-BNNPTNT ngày 08/4/2014, có hiệu lực thi hành kể từ ngày 29 tháng 7 năm 2016.
 
-Điều 13. Tiêu chuẩn, niên hạn trang bị, cấp phát18
+##### Điều 13. Tiêu chuẩn, niên hạn trang bị, cấp phát18
+
+_12/VBHN-BNNPTNT · Chương III_
 
 1. Trang phục thường dùng theo quy định tại Mục 1, Phụ lục V ban hành kèm theo Thông tư này.
 
 2. Trang phục tăng thêm: Ngoài trang phục thường dùng, lực lượng thường xuyên hoạt động trên tàu Kiểm ngư, đối tượng làm việc trên bờ tại các Trạm Kiểm ngư và Chi đội Kiểm ngư được hưởng trang phục tăng thêm theo quy định tại
 
-Mục 2, Phụ lục V ban hành kèm theo Thông tư này.
+#### Mục 2. , Phụ lục V ban hành kèm theo Thông tư này.
 
 3. Căn cứ vào điều kiện cụ thể, Cục trưởng Cục Kiểm ngư quyết định trang bị, cấp phát trang phục cho lực lượng Kiểm ngư.
 
-Chương IV TÀU, XUỒNG KIỂM NGƯ
+### Chương IV. TÀU, XUỒNG KIỂM NGƯ
 
-Điều 14. Tàu Kiểm ngư
+##### Điều 14. Tàu Kiểm ngư
+
+_12/VBHN-BNNPTNT · Chương IV_
 
 1. Màu sơn
 
@@ -489,7 +500,9 @@ b) Số hiệu gồm 02 (hai) bộ phận: KN-số hiệu (số hiệu gồm ba 
 
 7. Màu sơn, dấu hiệu nhận biết tàu Kiểm ngư theo quy định tại Mục 1, Phụ lục IV ban hành kèm theo Thông tư này.
 
-Điều 15. Xuồng Kiểm ngư
+##### Điều 15. Xuồng Kiểm ngư
+
+_12/VBHN-BNNPTNT · Chương IV_
 
 1. Xuồng công tác trang bị theo tàu
 
@@ -527,7 +540,9 @@ g) Màu sơn, dấu hiệu nhận biết xuồng công tác độc lập theo qu
 
 ### Chương V. ĐIỀU KHOẢN THI HÀNH19
 
-Điều 16. Tổ chức thực hiện
+##### Điều 16. Tổ chức thực hiện
+
+_12/VBHN-BNNPTNT · Chương V_
 
 1. Tổng cục Thủy sản thống nhất quản lý về biểu trưng, cờ hiệu, cờ truyền thống, trang phục, mẫu thẻ Kiểm ngư, số hiệu và màu sơn tàu, xuồng Kiểm ngư.
 
@@ -537,7 +552,9 @@ g) Màu sơn, dấu hiệu nhận biết xuồng công tác độc lập theo qu
 
 4. Trong quá trình triển khai thực hiện có vướng mắc phản ánh về Bộ Nông nghiệp và Phát triển nông thôn để xem xét giải quyết.
 
-Điều 17. Hiệu lực thi hành
+##### Điều 17. Hiệu lực thi hành
+
+_12/VBHN-BNNPTNT · Chương V_
 
 Thông tư có hiệu lực thi hành kể từ ngày 23 tháng 5 năm 2014.
 
