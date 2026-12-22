@@ -154,13 +154,47 @@ pub fn the_tim(app: &App, q: &str, nay: NaiveDate) -> String {
         return String::new();
     }
     let ds = dang_dung(&app.luong_vung, nay);
-    // Địa danh là phần cuối câu: thử từ dài tới ngắn.
+    // Địa danh đứng sau "lương tối thiểu (vùng)", bỏ chữ đệm và năm ở hai đầu.
     let tu: Vec<&str> = q.split_whitespace().collect();
-    let v = (0..tu.len())
-        .filter(|i| tu.len() - i <= 5)
-        .map(|i| tim(ds, &tu[i..].join(" "), ""))
-        .find(|v| !v.is_empty())
-        .unwrap_or_default();
+    let sau = tu
+        .iter()
+        .rposition(|w| ["thieu", "vung"].contains(&khoa(w).as_str()))
+        .map_or(0, |i| i + 1);
+    let dem = |w: &&str| {
+        let k = khoa(w);
+        k.bytes().all(|c| c.is_ascii_digit() || c == b'?')
+            || [
+                "o", "tai", "cua", "nam", "la", "bao", "nhieu", "moi", "nhat",
+            ]
+            .contains(&k.as_str())
+    };
+    let bo = |v: &[&str]| -> String {
+        let i = v.iter().take_while(|w| dem(w)).count();
+        let j = v[i..].iter().rev().take_while(|w| dem(w)).count();
+        v[i..v.len() - j].join(" ")
+    };
+    let noi = bo(&tu[sau..]);
+    if ds
+        .iter()
+        .flat_map(|n| &n.tinh)
+        .any(|t| khoa(ten_tinh(&t.ten)) == bo_loai(&noi))
+    {
+        return format!(
+            r#"<p class="lv-noi"><a href="{}{DUONG}?tinh={}">Tra lương tối thiểu theo xã, phường ở {}</a></p>"#,
+            app.base,
+            super::html::qs(&noi),
+            esc(&noi)
+        );
+    }
+    let mut v = if noi.is_empty() {
+        vec![]
+    } else {
+        tim(ds, &noi, "")
+    };
+    // "Vũng Tàu" gõ không dấu cũng là "vung tau".
+    if v.is_empty() && !noi.is_empty() && sau > 0 && khoa(tu[sau - 1]) == "vung" {
+        v = tim(ds, &bo(&tu[sau - 1..]), "");
+    }
     if v.is_empty() || v.len() > 8 {
         return format!(
             r#"<p class="lv-noi"><a href="{}{DUONG}">Tra lương tối thiểu theo xã, phường</a></p>"#,
@@ -172,7 +206,7 @@ pub fn the_tim(app: &App, q: &str, nay: NaiveDate) -> String {
         dau_bang(app, ds, nay, "Địa bàn")
     );
     for x in &v {
-        s.push_str(&dong(ds, x));
+        s.push_str(&dong(ds, x, nay));
     }
     let _ = write!(
         s,
@@ -316,12 +350,12 @@ fn tim<'a>(ds: &'a [Nd], q: &str, tinh: &str) -> Vec<Noi<'a>> {
     ra.into_iter().map(|x| x.1).collect()
 }
 
-fn o_muc(n: &Nd, v: Option<(usize, bool)>) -> String {
+fn o_muc(n: &Nd, v: Option<(usize, bool)>, khi: &str) -> String {
     let Some((i, con_lai)) = v else {
-        return "<td>Phụ lục không nêu tỉnh này</td>".into();
+        return format!(r#"<td data-c="{khi}"><span>Phụ lục không nêu tỉnh này</span></td>"#);
     };
     format!(
-        "<td><span><b>{} đồng/tháng</b><small>{} đồng/giờ, {}{}</small></span></td>",
+        "<td data-c=\"{khi}\"><span><b>{} đồng/tháng</b><small>{} đồng/giờ, {}{}</small></span></td>",
         esc(&n.muc[i].0),
         esc(&n.muc[i].1),
         VUNG[i],
@@ -333,37 +367,42 @@ fn o_muc(n: &Nd, v: Option<(usize, bool)>) -> String {
     )
 }
 
-fn dong(ds: &[Nd], x: &Noi) -> String {
+fn dong(ds: &[Nd], x: &Noi, nay: NaiveDate) -> String {
     let mut s = format!(
         "<tr><td><b>{} {}</b><small>{}</small></td>",
         super::giao_thong::hoa_dau(x.loai),
         esc(x.ten),
         esc(x.tinh)
     );
-    for n in ds {
-        s.push_str(&o_muc(n, vung(n, x.tinh, x.loai, x.ten)));
+    for (i, n) in ds.iter().enumerate() {
+        s.push_str(&o_muc(n, vung(n, x.tinh, x.loai, x.ten), &khi(ds, i, nay)));
     }
     s.push_str("</tr>");
     s
+}
+
+/// Khoảng áp dụng của nghị định thứ `i` trong `ds`.
+fn khi(ds: &[Nd], i: usize, nay: NaiveDate) -> String {
+    if ds[i].tu_ngay > nay {
+        format!("Từ {}", vn_date(&ds[i].tu_ngay))
+    } else if let Some(m) = ds.get(i + 1) {
+        format!(
+            "Đến hết {}",
+            vn_date(&m.tu_ngay.pred_opt().unwrap_or(m.tu_ngay))
+        )
+    } else {
+        "Đang áp dụng".into()
+    }
 }
 
 fn dau_bang(app: &App, ds: &[Nd], nay: NaiveDate, cot: &str) -> String {
     let mut s =
         format!(r#"<div class="tblw"><table class="soan-b lv-b"><thead><tr><th>{cot}</th>"#);
     for (i, n) in ds.iter().enumerate() {
-        let khi = if n.tu_ngay > nay {
-            format!("Từ {}", vn_date(&n.tu_ngay))
-        } else if let Some(m) = ds.get(i + 1) {
-            format!(
-                "Đến hết {}",
-                vn_date(&m.tu_ngay.pred_opt().unwrap_or(m.tu_ngay))
-            )
-        } else {
-            "Đang áp dụng".into()
-        };
         let _ = write!(
             s,
-            r#"<th>{khi}<small><a href="{}/van-ban/{}">{}</a></small></th>"#,
+            r#"<th>{}<small><a href="{}/van-ban/{}">{}</a></small></th>"#,
+            khi(ds, i, nay),
             app.base,
             esc(&n.id),
             esc(&n.so)
@@ -463,9 +502,18 @@ pub fn trang(app: &App, q: &str, tinh: &str, nay: NaiveDate) -> Option<String> {
     if !thay.is_empty() {
         s.push_str(&dau_bang(app, ds, nay, "Địa bàn"));
         for x in &thay {
-            s.push_str(&dong(ds, x));
+            s.push_str(&dong(ds, x, nay));
         }
         s.push_str("</tbody></table></div>");
+        if let Some(t) = ten.iter().find(|t| khoa(t) == bo_loai(q)) {
+            let _ = write!(
+                s,
+                r#"<p class="lv-noi"><a href="{}{DUONG}?tinh={}">Xem cả tỉnh, thành phố {}</a></p>"#,
+                app.base,
+                super::html::qs(t),
+                esc(t)
+            );
+        }
     } else if !q.is_empty() && !tinh.is_empty() {
         let _ = write!(
             s,
@@ -475,13 +523,13 @@ pub fn trang(app: &App, q: &str, tinh: &str, nay: NaiveDate) -> Option<String> {
         );
         s.push_str(&dau_bang(app, ds, nay, "Địa bàn"));
         let _ = write!(s, "<tr><td>Nhóm còn lại<small>{}</small></td>", esc(tinh));
-        for n in ds {
+        for (i, n) in ds.iter().enumerate() {
             let v = n
                 .tinh
                 .iter()
                 .find(|t| khoa(ten_tinh(&t.ten)) == khoa(tinh))
                 .and_then(|t| t.con_lai);
-            s.push_str(&o_muc(n, v.map(|v| (v, true))));
+            s.push_str(&o_muc(n, v.map(|v| (v, true)), &khi(ds, i, nay)));
         }
         s.push_str("</tr></tbody></table></div>");
     } else if !q.is_empty() {
@@ -499,10 +547,11 @@ pub fn trang(app: &App, q: &str, tinh: &str, nay: NaiveDate) -> Option<String> {
         s.push_str(&dau_bang(app, ds, nay, "Vùng"));
         for (i, v) in VUNG.iter().enumerate() {
             let _ = write!(s, "<tr><td>{v}</td>");
-            for n in ds {
+            for (j, n) in ds.iter().enumerate() {
                 let _ = write!(
                     s,
-                    "<td><b>{} đồng/tháng</b><small>{} đồng/giờ</small></td>",
+                    "<td data-c=\"{}\"><span><b>{} đồng/tháng</b><small>{} đồng/giờ</small></span></td>",
+                    khi(ds, j, nay),
                     esc(&n.muc[i].0),
                     esc(&n.muc[i].1)
                 );

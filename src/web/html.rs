@@ -2517,6 +2517,7 @@ pub fn results_ex(
     // Phần nạp sau đứng trên cùng (người đọc đi từ trên xuống); kết quả tìm nhanh ở dưới.
     if page == 0 && !f.td && f.sx.is_empty() {
         let cau = r.them_dau.as_deref().unwrap_or(q);
+        s.push_str(&super::luong_vung::the_tim(app, cau, today_vn()));
         let the = soan_san(app, cau);
         s.push_str(&the);
         s.push_str(&super::giao_thong::the_tim(
@@ -2530,11 +2531,6 @@ pub fn results_ex(
         s.push_str(&super::bien_bao::the_tim(
             app,
             r.them_dau.as_deref().unwrap_or(q),
-        ));
-        s.push_str(&super::luong_vung::the_tim(
-            app,
-            r.them_dau.as_deref().unwrap_or(q),
-            today_vn(),
         ));
         s.push_str(&super::tra_bang::the_tim(app, q));
     }

@@ -46,10 +46,10 @@ const NHOM: [Nhom; 3] = [
     Nhom {
         khoa: "phong-chay",
         ten: "Phòng cháy, chữa cháy",
-        ta: "Theo loại nhà, loại cơ sở",
+        ta: "Nhóm nguy hiểm, phí bảo hiểm theo loại cơ sở",
         goc: "congbao-44912",
         vi_du: &["chung cư", "karaoke", "nhà trẻ"],
-        luu_y: "Ngưỡng về chiều cao, diện tích ở mỗi phụ lục dùng cho một việc khác nhau (thuộc diện quản lý, thẩm định thiết kế, trang bị phương tiện, bảo hiểm bắt buộc): đọc tên phụ lục phía trên mỗi bảng.",
+        luu_y: "Ô này tra các phụ lục dạng bảng: cơ sở có nguy hiểm về cháy, nổ (Phụ lục II) và phí bảo hiểm cháy, nổ bắt buộc (Phụ lục VI). Công trình phải thẩm định thiết kế (Phụ lục III) viết bằng lời, hãy mở văn bản sửa đổi mới nhất để đọc.",
     },
 ];
 
@@ -206,14 +206,14 @@ pub fn trang(app: &App, n: &Nhom, q: &str) -> Result<String> {
             s.push_str("</ul>");
         }
     } else {
-        let (mut tong, mut khong_bang) = (0, vec![]);
+        let (mut tong, mut khong_dong) = (0, vec![]);
         let mut kq = String::new();
         let mut xem = |d: &crate::build::VanBan, la_goc: bool| {
-            let Some((so, h)) = bang::khop(app, d, q, MOI_VB) else {
-                khong_bang.push((d.id.clone(), d.so_ky_hieu.clone()));
-                return;
-            };
+            let (so, h) = bang::khop(app, d, q, MOI_VB).unwrap_or_default();
             if so == 0 {
+                if !la_goc {
+                    khong_dong.push((d.id.clone(), d.so_ky_hieu.clone()));
+                }
                 return;
             }
             tong += so;
@@ -256,8 +256,8 @@ pub fn trang(app: &App, n: &Nhom, q: &str) -> Result<String> {
             );
         }
         s.push_str(&kq);
-        if !khong_bang.is_empty() {
-            let v: Vec<String> = khong_bang
+        if !khong_dong.is_empty() {
+            let v: Vec<String> = khong_dong
                 .iter()
                 .map(|(id, so)| {
                     format!(
@@ -270,7 +270,7 @@ pub fn trang(app: &App, n: &Nhom, q: &str) -> Result<String> {
                 .collect();
             let _ = write!(
                 s,
-                r#"<p class="tb-luu">Cũng sửa văn bản này nhưng không có bảng để tra, cần mở ra đọc: {}.</p>"#,
+                r#"<p class="tb-luu">Không có dòng khớp trong bảng của các văn bản sửa đổi: {}. Các văn bản này có thể sửa bằng lời ở phần điều khoản.</p>"#,
                 v.join(", ")
             );
         }

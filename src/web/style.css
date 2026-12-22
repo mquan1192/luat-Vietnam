@@ -221,7 +221,7 @@ mark.hl{padding:0 1px;border-radius:2px;background:color-mix(in srgb,var(--goldf
 .bg-f div{display:flex;gap:8px}
 .bg-f input{flex:1;min-width:0;min-height:44px;padding:0 14px;border:1px solid var(--edge);border-radius:10px;background:var(--paper);color:var(--ink);font-size:16px}
 .bg-f button{min-height:44px;padding:0 16px;border:0;border-radius:10px;background:var(--pri);color:var(--onpri);font-weight:600;cursor:pointer}
-.bg-noi{margin:18px 0 0}.bg-noi a{color:var(--pri);text-underline-offset:3px}
+.bg-noi{margin:18px 0 0;font-family:var(--sans,inherit);font-size:15px;line-height:1.5}.bg-noi a{color:var(--pri);text-underline-offset:3px}
 .body .bg-tren td{border-bottom:0;color:var(--mute);font-size:13px}.body .bg-tren+tr td{border-top:0}
 .bg-tr{display:flex;gap:8px;margin:14px 0}
 .copy{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--mute);font:500 13px var(--sans);cursor:pointer;transition:color var(--t1),border-color var(--t1),transform var(--t1)}
@@ -1315,6 +1315,6 @@ h3 .nml-moi,.tbl .nml-moi{display:inline-block;margin-left:8px;font-style:normal
 .tb-n{color:var(--mute);font-size:14px;font-weight:400}
 .lv-f select{min-height:48px;max-width:240px;padding:0 12px;border:1px solid var(--edge);border-radius:10px;background:var(--paper);color:var(--ink);font-size:16px}
 .lv-b small{display:block;color:var(--mute);font-size:13px;font-weight:400;line-height:1.45}
-.lv-khong{max-width:80ch}.lv-noi{margin:0 0 14px}.lv-noi a,.lv-b a{color:var(--pri);text-underline-offset:3px}
+.tb-nhom+.soan-ft,.lv-b+.soan-ft,.tblw+.soan-ft{margin-top:14px}.lv-khong{max-width:80ch}.lv-noi{margin:0 0 14px}.lv-noi a,.lv-b a{color:var(--pri);text-underline-offset:3px}
 .lv-ds{max-width:90ch}.lv-ds dt{margin:12px 0 2px;font-weight:600}.lv-ds dd{margin:0;line-height:1.6}
 @media (max-width:760px){.lv-f{flex-wrap:wrap}.lv-f input[type=search]{flex:1 1 100%}.lv-f select{flex:1;max-width:none;min-width:0}}
