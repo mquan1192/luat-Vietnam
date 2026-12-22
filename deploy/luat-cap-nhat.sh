@@ -67,10 +67,8 @@ if la tuan; then
   "$LUAT_BIN" vanban-bu --nam "$(TZ=Asia/Ho_Chi_Minh date +%Y)" --limit "${LUAT_BU:-100}" || rc=$?
 fi
 if la tuan ocr; then
-  # Phần tồn đang chờ nhận dạng chữ, mỗi đợt một ít để không quá giờ. Không tải lại .doc: file còn tồn
-  # là file làm LibreOffice treo mà antiword cũng không đọc được, cần xử lý bằng tay.
-  "$LUAT_BIN" tai-goc --chi pdf --limit "${LUAT_OCR_TON:-60}" || rc=$?
-  "$LUAT_BIN" tai-goc --chi khac --limit "${LUAT_OCR_TON:-60}" || rc=$?
+  # Phần tồn đang chờ nhận dạng chữ hoặc chuyển Word, mỗi đợt một ít để không quá giờ.
+  "$LUAT_BIN" tai-goc --limit "${LUAT_OCR_TON:-60}" || rc=$?
 fi
 # Chuyển .doc/.rtf và nhận dạng chữ PDF scan nếu máy có công cụ; thiếu thì văn bản vẫn vào kho,
 # kèm ghi chú "chưa chuyển đổi" / "chưa nhận dạng chữ" (bù sau bằng `luat tai-goc`).
