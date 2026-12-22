@@ -1,11 +1,15 @@
 //! Web tra cứu: axum + Tantivy, HTML dựng ở máy chủ.
 
 pub mod ai_chon;
+pub mod bien_bao;
 pub mod co_quan;
+pub mod doi;
+pub mod giao_thong;
 pub mod hang_cho;
 pub mod html;
 pub mod moi;
 pub mod ngon_ngu;
+pub mod nhat;
 pub mod nhat_ky;
 pub mod search;
 pub mod them_dau;
@@ -144,6 +148,14 @@ pub struct App {
     pub tra_loi: Vec<tra_loi::The>,
     /// Hiện cả bản nháp chưa duyệt (máy thử).
     pub tra_loi_nhap: bool,
+    /// Bảng mức phạt giao thông và các lý do bảng có thể đã cũ; None = kho không có bảng.
+    pub muc_phat: Option<(crate::muc_phat::Bang, Vec<String>)>,
+    /// Biển báo và vạch kẻ đường, tách từ quy chuẩn báo hiệu đường bộ.
+    pub bien_bao: Option<bien_bao::Bo>,
+    /// Các lần luật sửa luật, cho trang "Thay đổi gì?" (đọc ở luồng nền sau khi mở).
+    pub thay_doi: Arc<doi::KhoLuoi>,
+    /// Luật Nhật Bản cho người Việt (`data/nuoc-ngoai/jp`), tách khỏi luật Việt Nam; None = không có dữ liệu.
+    pub nhat: Option<nhat::Kho>,
 }
 
 /// Một văn bản chỉ đạo điều hành kèm các từ đã tách sẵn để lọc theo từ khóa.
@@ -503,6 +515,29 @@ impl App {
                 t.can_soat.join("; ")
             );
         }
+        let muc_phat = if cfg.data_root.join(crate::muc_phat::FILE).exists() {
+            match crate::muc_phat::nap(&cfg.data_root) {
+                Ok(x) => {
+                    if !x.1.is_empty() {
+                        eprintln!("Bảng mức phạt giao thông có thể đã cũ: {}.", x.1.join("; "));
+                    }
+                    Some(x)
+                }
+                Err(e) => {
+                    eprintln!("Bảng mức phạt giao thông: không đọc được ({e:#}).");
+                    None
+                }
+            }
+        } else {
+            None
+        };
+        let bien_bao = if cfg.data_root.join(bien_bao::FILE).exists() {
+            bien_bao::nap(&cfg.data_root)
+                .map_err(|e| eprintln!("Biển báo giao thông: không đọc được ({e:#})."))
+                .ok()
+        } else {
+            None
+        };
         let base = cfg.base.trim_end_matches('/').to_string();
         let nhat_ky = if cfg.nhat_ky {
             nhat_ky::NhatKy::mo(&cfg.index_dir)
@@ -513,7 +548,26 @@ impl App {
             .into_iter()
             .map(DhMuc::moi)
             .collect();
+        let thay_doi = Arc::new(doi::KhoLuoi::moi(cfg.data_root.clone()));
+        {
+            let k = thay_doi.clone();
+            std::thread::spawn(move || {
+                let t = std::time::Instant::now();
+                let n = k.lay().lan_sua().len();
+                eprintln!(
+                    "Thay đổi gì: {n} luật sửa đổi, đọc {:.1}s.",
+                    t.elapsed().as_secs_f32()
+                );
+            });
+        }
+        // Phần thêm: dữ liệu luật Nhật lỗi thì trang luật Việt Nam vẫn chạy.
+        let nhat = nhat::Kho::nap(&cfg.data_root).unwrap_or_else(|e| {
+            eprintln!("Luật Nhật: tắt ({e:#}).");
+            None
+        });
         Ok(App {
+            thay_doi,
+            nhat,
             nhat_ky,
             dieu_hanh,
             ai_chon,
@@ -521,6 +575,8 @@ impl App {
             cua_van_ban: hang_cho::Cua::moi(LUOT_VAN_BAN, 100, CHO_LUOT),
             tra_loi,
             tra_loi_nhap: cfg.tra_loi_nhap,
+            muc_phat,
+            bien_bao,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -1099,7 +1155,60 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
     }
 }
 
-pub(crate) const STYLE_CSS: &str = include_str!("style.css");
+/// Danh sách luật sửa đổi có trang so sánh.
+async fn thay_doi_ds(State(app): St) -> Response {
+    let a = app.clone();
+    match tokio::task::spawn_blocking(move || doi::danh_sach(&a)).await {
+        Ok(h) => Html(h).into_response(),
+        Err(_) => (
+            StatusCode::INTERNAL_SERVER_ERROR,
+            Html(html::server_error(&app)),
+        )
+            .into_response(),
+    }
+}
+
+/// "Thay đổi gì?" của một luật sửa đổi.
+async fn thay_doi(app: St, AxPath(id): AxPath<String>) -> Response {
+    trang_doi(app, id, doi::trang).await
+}
+
+/// Luật mới so với luật cũ mà nó thay.
+async fn thay_the(app: St, AxPath((moi, cu)): AxPath<(String, String)>) -> Response {
+    trang_doi(app, moi, move |a, d| doi::trang_thay(a, d, &cu)).await
+}
+
+/// Dựng một trang so sánh ở luồng được phép chặn; không có gì để so thì 404.
+async fn trang_doi(
+    State(app): St,
+    id: String,
+    dung: impl FnOnce(&App, &crate::build::VanBan) -> Option<String> + Send + 'static,
+) -> Response {
+    if !app.ids.contains(&id) {
+        return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
+    }
+    let a = app.clone();
+    let r = tokio::task::spawn_blocking(move || {
+        search::load_doc(&a.data_root, &id).map(|d| dung(&a, &d))
+    })
+    .await;
+    match r {
+        Ok(Ok(Some(h))) => Html(h).into_response(),
+        Ok(Ok(None)) => (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response(),
+        r => {
+            if let Ok(Err(e)) = r {
+                eprintln!("Không đọc được văn bản: {e:#}");
+            }
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Html(html::server_error(&app)),
+            )
+                .into_response()
+        }
+    }
+}
+
+pub(crate) const STYLE_CSS: &str = concat!(include_str!("style.css"), include_str!("nhat.css"));
 pub(crate) const APP_JS: &str = include_str!("app.js");
 /// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
 /// Phát ở /static/logo.svg, không kèm mã phiên bản nên chỉ cache 1 ngày (không dùng CACHE_LONG).
@@ -1267,7 +1376,7 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
 /// trang nhà phải thêm các dòng này (xem README, mục "Máy tìm kiếm").
 async fn robots(State(app): St) -> Response {
     let b = &app.base;
-    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\n");
+    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\nDisallow: {b}/luat-nhat/tim\n");
     if let Some(u) = &app.site_url {
         s.push_str(&format!("Sitemap: {u}/sitemap.xml\n"));
     }
@@ -1293,8 +1402,33 @@ async fn sitemap(State(app): St) -> Response {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 "#,
     );
-    for p in ["/", "/danh-muc", "/tong-hop", "/huong-dan"] {
+    for p in ["/", "/danh-muc", "/tong-hop", "/thay-doi", "/huong-dan"] {
         s.push_str(&format!("<url><loc>{u}{p}</loc></url>\n"));
+    }
+    if app.muc_phat.is_some() {
+        s.push_str(&format!("<url><loc>{u}{}</loc></url>\n", giao_thong::DUONG));
+        for n in giao_thong::nhom() {
+            s.push_str(&format!(
+                "<url><loc>{u}{}?nhom={}</loc></url>\n",
+                giao_thong::DUONG,
+                n.id
+            ));
+        }
+    }
+    if let Some(b) = &app.bien_bao {
+        s.push_str(&format!("<url><loc>{u}{}</loc></url>\n", bien_bao::DUONG));
+        for d in b.trang_con() {
+            s.push_str(&format!("<url><loc>{u}{d}</loc></url>\n"));
+        }
+    }
+    if let Some(k) = &app.nhat {
+        s.push_str(&format!("<url><loc>{u}/luat-nhat</loc></url>\n"));
+        for m in &k.muc {
+            s.push_str(&format!(
+                "<url><loc>{u}/luat-nhat/{}</loc></url>\n",
+                m.m.khoa
+            ));
+        }
     }
     for c in &app.catalog {
         s.push_str(&format!(
@@ -1411,6 +1545,64 @@ async fn huong_dan(State(app): St) -> Response {
     Html(html::huong_dan(&app)).into_response()
 }
 
+#[derive(Deserialize, Default)]
+struct MucPhatQ {
+    #[serde(default)]
+    q: String,
+    #[serde(default)]
+    xe: String,
+    #[serde(default)]
+    nhom: String,
+}
+
+async fn muc_phat_trang(State(app): St, Query(p): Query<MucPhatQ>) -> Response {
+    let l = giao_thong::Loc {
+        q: p.q.trim(),
+        xe: &p.xe,
+        nhom: &p.nhom,
+    };
+    match giao_thong::trang(&app, l, html::today_vn()) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
+async fn bien_bao_trang(State(app): St, Query(p): Query<MucPhatQ>) -> Response {
+    match bien_bao::trang(&app, p.q.trim(), &p.nhom) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
+async fn bien_bao_muc(State(app): St, AxPath(k): AxPath<String>) -> Response {
+    match bien_bao::mot_muc(&app, &k) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
+/// Hình biển báo; tên phải có trong dữ liệu nên không đọc được file ngoài thư mục hình.
+async fn bien_bao_hinh(State(app): St, AxPath(ten): AxPath<String>) -> Response {
+    let f = app
+        .bien_bao
+        .as_ref()
+        .and_then(|b| b.hinh(&app.data_root, &ten));
+    let Some(f) = f else {
+        return StatusCode::NOT_FOUND.into_response();
+    };
+    match tokio::task::spawn_blocking(move || std::fs::read(f)).await {
+        Ok(Ok(d)) => (
+            [
+                (header::CONTENT_TYPE, "image/webp"),
+                (header::CACHE_CONTROL, "public, max-age=604800"),
+            ],
+            d,
+        )
+            .into_response(),
+        _ => StatusCode::NOT_FOUND.into_response(),
+    }
+}
+
 async fn tra_loi_trang(State(app): St) -> Response {
     Html(html::tra_loi(&app)).into_response()
 }
@@ -1464,7 +1656,17 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/dieu-hanh", get(dieu_hanh))
         .route("/huong-dan", get(huong_dan))
         .route("/tra-loi", get(tra_loi_trang))
+        .route(giao_thong::DUONG, get(muc_phat_trang))
+        .route(bien_bao::DUONG, get(bien_bao_trang))
+        .route("/giao-thong/bien-bao/{khoa}", get(bien_bao_muc))
+        .route("/giao-thong/hinh/{ten}", get(bien_bao_hinh))
+        .route("/luat-nhat", get(nhat::chinh))
+        .route("/luat-nhat/tim", get(nhat::tim))
+        .route("/luat-nhat/{khoa}", get(nhat::luat))
         .route("/van-ban/{id}", get(van_ban))
+        .route("/thay-doi", get(thay_doi_ds))
+        .route("/thay-doi/{id}", get(thay_doi))
+        .route("/thay-doi/{moi}/{cu}", get(thay_the))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
         .route("/static/logo.svg", get(logo))

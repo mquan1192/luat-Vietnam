@@ -1964,6 +1964,99 @@ fn so_do_quan_he() {
     assert!(html::so_do(&app, &d, false).starts_with(r#"<details class="sodo""#));
 }
 
+/// Trang mức phạt giao thông đọc bảng trong repo; chữ người gõ được thoát HTML; nghị định đổi thì
+/// cảnh báo và ẩn thẻ ở trang tìm.
+#[test]
+fn muc_phat_giao_thong() {
+    use luat::web::giao_thong::{the_tim, trang, Loc};
+    let root = fixture("muc-phat");
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
+    let app = load_app(&root);
+    assert!(
+        trang(&app, Loc::default(), nay).is_none(),
+        "kho không có bảng"
+    );
+    assert!(!html::home(&app).contains("/giao-thong/muc-phat"));
+
+    fs::create_dir_all(root.join("data/giao-thong")).unwrap();
+    for f in [
+        luat::muc_phat::FILE,
+        "data/van-ban/congbao-43733.json",
+        "data/van-ban/congbao-469913.json",
+    ] {
+        fs::copy(repo.join(f), root.join(f)).unwrap();
+    }
+    let app = load_app(&root);
+    let loc = |q| Loc {
+        q,
+        ..Loc::default()
+    };
+    let p = trang(&app, loc("vượt đèn đỏ xe máy"), nay).unwrap();
+    assert!(p.contains("4.000.000 đến 6.000.000 đồng") && p.contains("Trừ 4 điểm"));
+    assert!(p.contains(r#"/van-ban/congbao-43733#dieu-7-k7-c""#));
+    assert!(!p.contains("Bảng này có thể đã cũ"));
+    let p = trang(&app, loc("<script>x"), nay).unwrap();
+    assert!(!p.contains("<script>x") && p.contains("Không có hành vi nào khớp"));
+    let q = "vuot den do xe may phat bao nhieu";
+    assert!(the_tim(&app, q, false, nay).contains("4.000.000 đến 6.000.000 đồng"));
+    assert!(!the_tim(&app, q, true, nay).contains("<table"));
+
+    // Nghị định gốc đổi chữ: cảnh báo, không hiện thẻ.
+    let f = root.join("data/van-ban/congbao-43733.json");
+    let s = fs::read_to_string(&f)
+        .unwrap()
+        .replace("đèn tín hiệu giao thông", "đèn tín hiệu");
+    fs::write(&f, s).unwrap();
+    let app = load_app(&root);
+    assert!(the_tim(&app, q, false, nay).is_empty());
+    assert!(trang(&app, Loc::default(), nay)
+        .unwrap()
+        .contains("Bảng này có thể đã cũ"));
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// Trang biển báo đọc dữ liệu trong repo; chữ người gõ được thoát HTML; quy chuẩn hết hiệu lực thì
+/// cảnh báo và ẩn thẻ ở trang tìm.
+#[test]
+fn bien_bao_giao_thong() {
+    use luat::web::bien_bao::{mot_muc, the_tim, trang, FILE};
+    let root = fixture("bien-bao");
+    let app = load_app(&root);
+    assert!(trang(&app, "", "").is_none() && the_tim(&app, "P.123a").is_empty());
+    fs::create_dir_all(root.join("data/giao-thong")).unwrap();
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    fs::copy(repo.join(FILE), root.join(FILE)).unwrap();
+    let mut app = load_app(&root);
+
+    let p = trang(&app, "cấm rẽ trái", "").unwrap();
+    assert!(p.contains(r#"src="/luat/giao-thong/hinh/P-123a.webp""#));
+    let p = trang(&app, "<script>x", "").unwrap();
+    assert!(!p.contains("<script>x") && p.contains("Không có biển báo"));
+    let m = mot_muc(&app, "b-23").unwrap();
+    assert!(m.contains(r#"id="p-123b""#) && m.contains("Mục B.23 Phụ lục B"));
+    assert!(mot_muc(&app, "khong-co").is_none());
+
+    assert!(the_tim(&app, "biển 102 là gì").contains("P-102.webp"));
+    for q in [
+        "biển đông",
+        "biển số xe máy",
+        "luật biển việt nam",
+        "đường cao tốc",
+    ] {
+        assert!(the_tim(&app, q).is_empty(), "{q}");
+    }
+
+    let mut c = app.catalog[0].clone();
+    c.id = "congbao-43387".into();
+    c.tinh_trang = "het_hieu_luc".into();
+    app.by_id.insert(c.id.clone(), app.catalog.len());
+    app.catalog.push(c);
+    assert!(the_tim(&app, "P.123a").is_empty());
+    assert!(trang(&app, "", "").unwrap().contains("đã hết hiệu lực"));
+    let _ = fs::remove_dir_all(&root);
+}
+
 /// Trang tổng quan: văn bản mới 3 tháng theo nhóm; liên kết "Xem tất cả" ra đúng danh mục đã lọc.
 #[test]
 fn van_ban_moi_ba_thang() {
@@ -2021,5 +2114,171 @@ fn van_ban_moi_ba_thang() {
     // Kho cũ hơn 3 tháng: nói rõ, không để khối trống.
     let sau = chrono::NaiveDate::from_ymd_opt(2027, 6, 1).unwrap();
     assert!(html::home_at(&app, sau).contains("Kho chưa có văn bản nào ban hành từ 01/03/2027"));
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// "Thay đổi gì?": trang so sánh, dấu ở trang luật gốc và ở trang luật sửa đổi.
+#[test]
+fn thay_doi_gi() {
+    let root = fixture("thay-doi");
+    let sua = serde_json::json!({
+        "id": "congbao-2", "so_ky_hieu": "10/2026/QH16", "loai": "Luật", "co_quan": "QUỐC HỘI",
+        "ngay_ban_hanh": "2026-01-18", "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai",
+        "nguon": {"ten": "Công báo", "url": "https://congbao.chinhphu.vn/van-ban/x-2.htm",
+                  "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []},
+        "kb_path": "kb/y.md", "so_dieu": 1,
+        "cau_truc": [{"kind": "dieu", "so": "1", "tieu_de": "Sửa đổi, bổ sung một số điều của Luật Đất đai", "noi_dung": [
+            "1. Sửa đổi, bổ sung Điều 1 như sau:",
+            "“Điều 1. Phạm vi điều chỉnh",
+            "Luật này quy định về quyền sở hữu <đất đai>.”.",
+            "2. Bãi bỏ Điều 77."
+        ]}]
+    });
+    fs::write(root.join("data/van-ban/congbao-2.json"), sua.to_string()).unwrap();
+    let p = root.join("data/catalog.json");
+    let mut cat: serde_json::Value = serde_json::from_slice(&fs::read(&p).unwrap()).unwrap();
+    cat["van_ban"]
+        .as_array_mut()
+        .unwrap()
+        .push(serde_json::json!({
+        "id": "congbao-2", "so_ky_hieu": "10/2026/QH16", "loai": "Luật", "co_quan": "QUỐC HỘI",
+        "ngay_ban_hanh": "2026-01-18", "ngay_hieu_luc": null,
+        "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai", "so_dieu": 1,
+        "kb_path": "kb/y.md", "nguon": ""}));
+    fs::write(&p, cat.to_string()).unwrap();
+    let app = load_app(&root);
+    app.thay_doi.lay();
+
+    let d = luat::web::search::load_doc(&root, "congbao-2").unwrap();
+    let t = luat::web::doi::trang(&app, &d).expect("có trang so sánh");
+    assert!(t.contains(r#"id="l1-dieu-1""#), "{t}");
+    assert!(t.contains("<del>chế độ</del>") && t.contains("<ins>quyền</ins>"));
+    assert!(!t.contains("<đất đai>"), "nội dung phải được thoát HTML");
+    // Lệnh không ghép được vẫn hiện, kèm lý do.
+    assert!(t.contains("Chưa ghép được 1 câu lệnh") && t.contains("Bãi bỏ Điều 77"));
+    assert!(html::van_ban(&app, &d).contains(r#"href="/luat/thay-doi/congbao-2""#));
+
+    let goc = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    assert!(luat::web::doi::trang(&app, &goc).is_none());
+    let h = html::van_ban(&app, &goc);
+    assert!(h.contains(r#"href="/luat/thay-doi/congbao-2#l1-dieu-1""#));
+    assert!(h.contains("Đây là bản ban hành ban đầu"));
+    assert!(luat::web::doi::danh_sach(&app).contains("Luật 10/2026/QH16"));
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// Luật mới thay luật cũ: ghép điều dù đổi số, nêu điều chưa thấy ở mỗi bên, nối từ cả hai trang.
+#[test]
+fn luat_moi_thay_luat_cu() {
+    let root = fixture("thay-the");
+    let luat = |id: &str, so: &str, ngay: &str, thay: serde_json::Value, dieu: &[(&str, &str)]| {
+        let ct: Vec<_> = dieu
+            .iter()
+            .enumerate()
+            .map(|(i, (ten, dong))| {
+                serde_json::json!({"kind": "dieu", "so": (i + 1).to_string(), "tieu_de": ten, "noi_dung": [dong]})
+            })
+            .collect();
+        let muc = serde_json::json!({
+            "id": id, "so_ky_hieu": so, "loai": "Luật", "co_quan": "QUỐC HỘI",
+            "ngay_ban_hanh": ngay, "ngay_hieu_luc": null, "trich_yeu": "Luật Thư viện",
+            "so_dieu": dieu.len(), "kb_path": "kb/t.md", "nguon": ""});
+        let mut vb = muc.clone();
+        vb["nguon"] = serde_json::json!({"ten": "Công báo", "url": "https://congbao.chinhphu.vn/x.htm",
+            "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []});
+        vb["cau_truc"] = ct.into();
+        vb["quan_he"] = thay;
+        fs::write(root.join(format!("data/van-ban/{id}.json")), vb.to_string()).unwrap();
+        muc
+    };
+    let chung = [
+        (
+            "Phạm vi điều chỉnh",
+            "Luật này quy định về tổ chức và hoạt động thư viện.",
+        ),
+        (
+            "Bạn đọc",
+            "Bạn đọc được mượn sách báo và sử dụng phòng đọc miễn phí.",
+        ),
+        (
+            "Người làm công tác thư viện",
+            "Người làm công tác thư viện được đào tạo nghiệp vụ, hưởng phụ cấp độc hại.",
+        ),
+        (
+            "Kinh phí",
+            "Ngân sách nhà nước bảo đảm kinh phí mua tài liệu hằng năm.",
+        ),
+        (
+            "Kiểm kê tài liệu",
+            "Tài liệu quý hiếm phải được kiểm kê, số hóa định kỳ.",
+        ),
+        (
+            "Khen thưởng",
+            "Tổ chức có thành tích xuất sắc được khen thưởng theo quy định.",
+        ),
+        (
+            "Liên thông thư viện",
+            "Các thư viện chia sẻ mục lục và cho mượn liên thư viện.",
+        ),
+    ];
+    let mut cu = chung.to_vec();
+    cu.push((
+        "Đăng ký hoạt động",
+        "Thư viện tư nhân nộp hồ sơ xin giấy phép tại sở <văn hóa>.",
+    ));
+    cu.push((
+        "Hiệu lực thi hành",
+        "Luật này có hiệu lực từ ngày 01 tháng 7 năm 2012.",
+    ));
+    let mut moi = vec![(
+        "Chuyển đổi số",
+        "Nền tảng điện tử dùng chung kết nối dữ liệu mở toàn quốc.",
+    )];
+    moi.extend(chung);
+    moi[2].1 = "Bạn đọc được mượn sách báo và sử dụng phòng đọc có thu tiền.";
+    moi.push((
+        "Hiệu lực thi hành",
+        "Luật này có hiệu lực từ ngày 01 tháng 7 năm 2026.",
+    ));
+    let muc = [
+        luat(
+            "congbao-10",
+            "11/2011/QH13",
+            "2011-06-01",
+            serde_json::json!([]),
+            &cu,
+        ),
+        luat(
+            "congbao-11",
+            "12/2025/QH15",
+            "2025-06-01",
+            serde_json::json!([{"loai": "thay_the", "so_ky_hieu": "11/2011/QH13", "id": "congbao-10"}]),
+            &moi,
+        ),
+    ];
+    let p = root.join("data/catalog.json");
+    let mut cat: serde_json::Value = serde_json::from_slice(&fs::read(&p).unwrap()).unwrap();
+    cat["van_ban"].as_array_mut().unwrap().extend(muc);
+    fs::write(&p, cat.to_string()).unwrap();
+    let app = load_app(&root);
+    app.thay_doi.lay();
+
+    let doc = |id: &str| luat::web::search::load_doc(&root, id).unwrap();
+    let (m, c) = (doc("congbao-11"), doc("congbao-10"));
+    let t = luat::web::doi::trang_thay(&app, &m, "congbao-10").expect("có trang so sánh");
+    // Điều 3 mới là Điều 2 cũ, chữ khác được tô.
+    assert!(t.contains("Luật cũ: Điều 2. Bạn đọc"), "{t}");
+    assert!(t.contains("<del>miễn phí</del>") && t.contains("<ins>có thu tiền</ins>"));
+    assert!(t.contains(r#"<details class="dt moi" id="m-dieu-1">"#));
+    assert!(t.contains(r#"<details class="dt bo" id="c-dieu-8">"#));
+    assert!(!t.contains("<văn hóa>"), "nội dung phải được thoát HTML");
+    // Chỉ cặp thật sự thay nhau mới có trang.
+    assert!(luat::web::doi::trang_thay(&app, &c, "congbao-11").is_none());
+    assert!(luat::web::doi::trang_thay(&app, &m, "../catalog").is_none());
+
+    let lk = r#"href="/luat/thay-doi/congbao-11/congbao-10""#;
+    assert!(html::van_ban(&app, &m).contains(lk));
+    assert!(html::van_ban(&app, &c).contains(lk));
+    assert!(luat::web::doi::danh_sach(&app).contains(lk));
     let _ = fs::remove_dir_all(&root);
 }

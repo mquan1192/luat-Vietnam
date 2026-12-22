@@ -7,7 +7,7 @@ ngay_ban_hanh: 2019-07-05
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-29589.htm
 fetched_at: 2026-12-13T06:00:19.462677265+00:00
-linh_vuc: ["Tài chính, thuế, ngân hàng", "Lao động, việc làm, an sinh xã hội"]
+linh_vuc: ["Lao động, việc làm, an sinh xã hội", "Giáo dục, khoa học, thông tin"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Giáo dục nghề nghiệp. |
-| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Lao động, việc làm, an sinh xã hội |
+| Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội; Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn

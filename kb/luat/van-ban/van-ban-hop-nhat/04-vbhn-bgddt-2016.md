@@ -6,7 +6,7 @@ co_quan: "BỘ GIÁO DỤC VÀ ĐÀO TẠO"
 ngay_ban_hanh: 2016-10-07
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-bgddt-21196.htm
 fetched_at: 2026-12-14T11:40:52.731632866+00:00
-linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Giáo dục, khoa học, thông tin"]
 ---
 
 # Văn bản hợp nhất số 04/VBHN-BGDĐT: hợp nhất Thông tư quy định danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi đối với công chức, viên chức không giữ chức vụ lãnh đạo, quản lý trong ngành giáo dục.
@@ -20,7 +20,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Tài chính, thu�
 | Ngày hiệu lực | không nêu |
 | Người ký | PHẠM MẠNH HÙNG |
 | Trích yếu | hợp nhất Thông tư quy định danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi đối với công chức, viên chức không giữ chức vụ lãnh đạo, quản lý trong ngành giáo dục. |
-| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
