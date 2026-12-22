@@ -2000,6 +2000,65 @@ fn bien_bao_giao_thong() {
     let _ = fs::remove_dir_all(&root);
 }
 
+#[test]
+fn tra_bang_va_luong_toi_thieu() {
+    use luat::web::{luong_vung, tra_bang};
+    let root = fixture("tra-bang");
+    let app = load_app(&root);
+    let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
+    assert!(tra_bang::chinh(&app).is_none() && tra_bang::nhom(&app, "hoa-chat").is_none());
+    assert!(luong_vung::trang(&app, "", "", nay).is_none());
+
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let mut app = load_app(&root);
+    let mut them = |id: &str, tt: &str| {
+        let f = format!("data/van-ban/{id}.json");
+        fs::copy(repo.join(&f), root.join(&f)).unwrap();
+        let d = luat::web::search::load_doc(&root, id).unwrap();
+        let mut c = app.catalog[0].clone();
+        c.id = id.into();
+        c.so_ky_hieu = d.so_ky_hieu;
+        c.trich_yeu = d.trich_yeu;
+        c.ngay_hieu_luc = d.ngay_hieu_luc;
+        c.tinh_trang = tt.into();
+        app.by_id.insert(c.id.clone(), app.catalog.len());
+        app.catalog.push(c);
+    };
+    them("congbao-46568", "con_hieu_luc");
+    them("congbao-470908", "chua_co_hieu_luc");
+    them("congbao-468796", "con_hieu_luc");
+    app.luong_vung = luong_vung::nap(&root, &app.catalog);
+    assert_eq!(app.luong_vung.len(), 2);
+
+    let p = luong_vung::trang(&app, "Gia Lâm", "", nay).unwrap();
+    assert!(p.contains("5.310.000 đồng/tháng") && p.contains("5.700.000 đồng/tháng"));
+    assert!(p.contains("Đến hết 31/12/2026") && p.contains("Từ 01/01/2027"));
+    // Sang năm mới chỉ còn nghị định mới, dù dữ liệu chưa dựng lại.
+    let sau = chrono::NaiveDate::from_ymd_opt(2027, 1, 1).unwrap();
+    let p = luong_vung::trang(&app, "Gia Lâm", "", sau).unwrap();
+    assert!(!p.contains("5.310.000") && p.contains("Đang áp dụng"));
+    let p = luong_vung::trang(&app, "Bảo Lạc", "Cao Bằng", nay).unwrap();
+    assert!(p.contains("không nêu tên") && p.contains("4.040.000 đồng/tháng"));
+    let p = luong_vung::trang(&app, "<script>x", "", nay).unwrap();
+    assert!(!p.contains("<script>x"));
+
+    assert!(luong_vung::the_tim(&app, "lương tối thiểu Thủ Đức", nay).contains("Phường Thủ Đức"));
+    assert!(luong_vung::the_tim(&app, "lương tối thiểu vung tau", nay).contains("Vũng Tàu"));
+    assert!(luong_vung::the_tim(&app, "lương tối thiểu Hà Nội", nay).contains("?tinh="));
+    let p = luong_vung::the_tim(&app, "lương tối thiểu vùng 2026", nay);
+    assert!(p.contains("lv-noi") && !p.contains("<table"));
+    assert!(luong_vung::the_tim(&app, "Thủ Đức", nay).is_empty());
+
+    let n = tra_bang::nhom(&app, "hoa-chat").unwrap();
+    let p = tra_bang::trang(&app, n, "7664-41-7").unwrap();
+    assert!(p.contains("7664-41-7</td>") && p.contains("NH3"));
+    assert!(tra_bang::the_tim(&app, "7664-41-7").contains("/tra-bang/hoa-chat?q=7664-41-7"));
+    // Kho không có biểu thuế thì không dẫn tới trang trống; số hiệu văn bản không phải mã hàng.
+    assert!(tra_bang::the_tim(&app, "8703.23.61").is_empty());
+    assert!(tra_bang::the_tim(&app, "31/2024/QH15").is_empty());
+    let _ = fs::remove_dir_all(&root);
+}
+
 /// Trang tổng quan: văn bản mới 3 tháng theo nhóm; liên kết "Xem tất cả" ra đúng danh mục đã lọc.
 #[test]
 fn van_ban_moi_ba_thang() {

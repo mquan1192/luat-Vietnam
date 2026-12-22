@@ -19,6 +19,7 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Tra mức phạt giao thông theo lỗi và loại xe | | ✅ |
 | Tra biển báo, vạch kẻ đường bằng hình | | ✅ |
 | Tra trong bảng, tới từng dòng | | ✅ |
+| Trang Tra bảng: lương tối thiểu theo xã phường, thuế, hóa chất, phòng cháy | | ✅ |
 | "Thay đổi gì?": điều cũ đặt cạnh điều mới | | ✅ |
 
 ## Số văn bản

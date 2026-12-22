@@ -61,7 +61,7 @@ Repo này đi trước trang đang mở: tính năng gộp vào `main` rồi m�
 | Giai đoạn | Đang chạy, đang làm đợt nâng cấp lớn |
 | Trang đang mở | 18.515 văn bản, 315.705 điều, dữ liệu đến 13/12/2026 |
 | Bản phát hành v0.1.9 | 20.105 văn bản, 341.331 điều, dữ liệu đến 19/12/2026 |
-| Đã gộp, chưa phát hành | Thêm dấu, AI chọn, trả lời soạn sẵn, sơ đồ quan hệ, văn bản mới 3 tháng, so sánh điều cũ và mới, luật Nhật, tra mức phạt và biển báo giao thông, án lệ; trong git có 10.026 văn bản (v0.1.9: 8.214) |
+| Đã gộp, chưa phát hành | Thêm dấu, AI chọn, trả lời soạn sẵn, sơ đồ quan hệ, văn bản mới 3 tháng, so sánh điều cũ và mới, luật Nhật, tra mức phạt và biển báo giao thông, tra bảng, án lệ; trong git có 10.026 văn bản (v0.1.9: 8.214) |
 | Chưa có | Toàn văn điều ước quốc tế |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).
