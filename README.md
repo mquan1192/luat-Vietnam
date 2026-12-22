@@ -61,7 +61,7 @@ Repo này đi trước trang đang mở: tính năng gộp vào `main` rồi m�
 | Giai đoạn | Đang chạy, đang làm đợt nâng cấp lớn |
 | Trang đang mở | 18.515 văn bản, 315.705 điều, dữ liệu đến 13/12/2026 |
 | Bản phát hành v0.1.9 | 20.105 văn bản, 341.331 điều, dữ liệu đến 19/12/2026 |
-| Đã gộp, chưa phát hành | Thêm dấu, AI chọn, hỏi bằng tiếng Anh và tiếng Nhật, trả lời soạn sẵn, sơ đồ quan hệ, văn bản mới 3 tháng, so sánh điều cũ và mới, luật Nhật, tra mức phạt và biển báo giao thông, tra bảng, án lệ; trong git có 10.026 văn bản (v0.1.9: 8.214) |
+| Đã gộp, chưa phát hành | Thêm dấu, AI chọn, giao diện và câu hỏi tiếng Anh, tiếng Nhật, trả lời soạn sẵn, sơ đồ quan hệ, văn bản mới 3 tháng, so sánh điều cũ và mới, luật Nhật, tra mức phạt và biển báo giao thông, tra bảng, án lệ; trong git có 10.026 văn bản (v0.1.9: 8.214) |
 | Chưa có | Toàn văn điều ước quốc tế |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).
@@ -136,6 +136,7 @@ cargo run --release -- kiem-tra   # không còn văn bản bị cắt, thiếu �
 | Phát hành, cài, cấu hình | [`docs/VAN_HANH.md`](docs/VAN_HANH.md) |
 | Lệnh thu thập và dựng kho | [`docs/THU_THAP.md`](docs/THU_THAP.md) |
 | Nguồn đã thử, nguồn chặn | [`docs/NGUON.md`](docs/NGUON.md) |
+| Giao diện và bản dịch Anh, Nhật | [`docs/NGON_NGU.md`](docs/NGON_NGU.md), [`docs/BAN_DICH.md`](docs/BAN_DICH.md) |
 | Kho luật Nhật Bản | [`docs/LUAT_NHAT.md`](docs/LUAT_NHAT.md) |
 | Dữ liệu đến ngày nào, theo từng loại | [`TONG-HOP.md`](kb/luat/van-ban/TONG-HOP.md) |
 | Tra kho bằng Claude Code | `/kb-search <câu hỏi>` |

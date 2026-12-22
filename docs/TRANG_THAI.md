@@ -12,6 +12,7 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Khối "AI chọn", hàng chờ cho nhiều người dùng | | ✅ |
 | 11 thẻ trả lời soạn sẵn (công thức, bảng tổng hợp) | | ✅ |
 | AI đọc kỹ bằng mô hình lớn; hỏi bằng tiếng Anh, tiếng Nhật | | ✅ |
+| Giao diện tiếng Anh, tiếng Nhật; bản dịch tham khảo 76 điều hay tra | | ✅ |
 | Sơ đồ quan hệ giữa các văn bản | | ✅ |
 | Văn bản mới 3 tháng theo tám nhóm | | ✅ |
 | Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | | ✅ |
