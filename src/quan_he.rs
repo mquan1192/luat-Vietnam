@@ -422,6 +422,47 @@ fn bac(d: &VanBan) -> u8 {
     }
 }
 
+/// Sửa ngày hiệu lực khi thuộc tính của trang nguồn rõ ràng sai: để trống, ghi năm 1900, hoặc chép
+/// ngày ban hành trong khi điều hiệu lực của chính văn bản ghi một ngày sau đó. Các trường hợp lệch
+/// khác giữ theo nguồn (văn bản có thể có nhiều mốc hiệu lực, hoặc đã được luật khác đổi ngày).
+pub fn sua_ngay_hieu_luc(d: &mut VanBan) {
+    static R: OnceLock<regex::Regex> = OnceLock::new();
+    let re = R.get_or_init(|| {
+        regex::Regex::new(
+            r"(?i)(?:bộ luật|luật|pháp lệnh|nghị định|nghị quyết|thông tư|thông tư liên tịch|quyết định)(?: liên tịch)?(?: số \S+)? này có hiệu lực(?: thi hành)?(?: kể)? từ ngày (\d{1,2})\s?(?:tháng|/|-)\s?(\d{1,2})\s?(?:năm|/|-)\s?(\d{4})",
+        )
+        .unwrap()
+    });
+    // Không đọc được ngày nào thì giữ nguyên theo nguồn, kể cả năm 1900 (trang web đã ẩn ngày đó).
+    // Văn bản cũ để trống ngày thì giữ trống: kho chưa nhận hết quan hệ thay thế thời đó, điền ngày
+    // vào là văn bản bị ghi "Còn hiệu lực" (vd. Luật Đất đai 1993) trong khi thật ra chưa rõ.
+    let nghi_sai = match (d.ngay_hieu_luc, d.ngay_ban_hanh) {
+        (None, bh) => bh.is_some_and(|b| b.year() >= 2016),
+        (Some(h), bh) => h.year() < 1945 || Some(h) == bh,
+    };
+    if d.loai == "Văn bản hợp nhất" || !nghi_sai {
+        return;
+    }
+    let so_dieu = d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count();
+    let ngay = d
+        .cau_truc
+        .iter()
+        .filter(|n| n.kind == Kind::Dieu)
+        .enumerate()
+        .filter(|(i, n)| la_dieu_hieu_luc(&n.tieu_de, so_dieu - i - 1))
+        .flat_map(|(_, n)| n.noi_dung.iter())
+        .find_map(|l| {
+            let c = re.captures(l)?;
+            NaiveDate::from_ymd_opt(c[3].parse().ok()?, c[2].parse().ok()?, c[1].parse().ok()?)
+        });
+    if let (Some(n), Some(bh)) = (ngay, d.ngay_ban_hanh) {
+        // Quá 5 năm sau ngày ban hành thì nhiều khả năng đọc nhầm (chữ OCR).
+        if n >= bh && n.year() - bh.year() <= 5 {
+            d.ngay_hieu_luc = Some(n);
+        }
+    }
+}
+
 /// Điều nào được đọc để tìm văn bản bị thay thế, bãi bỏ. `tu_cuoi`: vị trí tính từ điều cuối (0 =
 /// điều cuối). Tên có "hiệu lực" thì luôn đọc; các tên khác (điều khoản thi hành, tổ chức thực
 /// hiện, điều không tên) chỉ đọc khi nằm ở cuối văn bản.
@@ -898,6 +939,50 @@ mod tests {
         assert!(linh_vuc("Nghị định quy định về thuế giá trị gia tăng")
             .contains(&"Tài chính, thuế, ngân hàng".to_string()));
         assert!(linh_vuc("về việc phê chuẩn kết quả").is_empty());
+    }
+
+    #[test]
+    fn sua_ngay_hieu_luc_theo_dieu_cuoi() {
+        let ngay = |s: &str| s.parse::<NaiveDate>().ok();
+        let sua = |loai: &str, bh: &str, hl: &str, cau: &str| {
+            let mut d: VanBan = serde_json::from_value(serde_json::json!({
+                "id": "x", "so_ky_hieu": "1/2024/QH15", "loai": loai, "co_quan": "QUỐC HỘI",
+                "trich_yeu": "Luật thử", "nguoi_ky": "", "kb_path": "", "so_dieu": 1,
+                "nguon": {"ten": "", "url": "", "fetched_at": "2026-01-01T00:00:00Z", "page_sha256": "", "files": []},
+                "cau_truc": [{"kind": "dieu", "so": "1", "tieu_de": "Hiệu lực thi hành", "noi_dung": [cau]}],
+            }))
+            .unwrap();
+            d.ngay_ban_hanh = ngay(bh);
+            d.ngay_hieu_luc = ngay(hl);
+            super::sua_ngay_hieu_luc(&mut d);
+            d.ngay_hieu_luc
+        };
+        let cau = "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.";
+        // Nguồn chép ngày ban hành, ghi 1900 hoặc để trống: lấy ngày trong điều hiệu lực.
+        for hl in ["2024-06-29", "1900-01-01", ""] {
+            assert_eq!(
+                sua("Luật", "2024-06-29", hl, cau),
+                ngay("2025-07-01"),
+                "{hl}"
+            );
+        }
+        // Nguồn ghi ngày khác: giữ theo nguồn. Không đọc được ngày: giữ nguyên.
+        assert_eq!(
+            sua("Luật", "2024-06-29", "2025-01-01", cau),
+            ngay("2025-01-01")
+        );
+        assert_eq!(
+            sua("Luật", "2024-06-29", "1900-01-01", "Không ghi."),
+            ngay("1900-01-01")
+        );
+        // Văn bản hợp nhất, văn bản cũ để trống ngày, ngày quá xa: không sửa.
+        assert_eq!(
+            sua("Văn bản hợp nhất", "2024-06-29", "1900-01-01", cau),
+            ngay("1900-01-01")
+        );
+        let cu = "Luật này có hiệu lực từ ngày 15 tháng 10 năm 1993.";
+        assert_eq!(sua("Luật", "1993-07-14", "", cu), None);
+        assert_eq!(sua("Luật", "2017-06-29", "", cau), None);
     }
 
     fn hl(dong: &[&str]) -> Vec<(&'static str, String)> {

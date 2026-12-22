@@ -874,6 +874,7 @@ fn build_set(
         }
         docs.push(to_van_ban(store, &m).with_context(|| format!("dựng {} {}", m.source, m.id))?);
     }
+    docs.iter_mut().for_each(crate::quan_he::sua_ngay_hieu_luc);
     // Cùng số hiệu từ nhiều nguồn: giữ bản có toàn văn, rồi theo thứ tự Công báo (có Word) >
     // vanban.chinhphu.vn (PDF) > nhập tay. Số hiệu không năm (VBHN) xét kèm năm ban hành.
     let rank = |src: &str| match src {

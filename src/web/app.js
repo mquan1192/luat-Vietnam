@@ -79,6 +79,29 @@
   /* Kết quả vào lần lượt */
   for (const r of $$('.res')) r.classList.add('in');
 
+  /* Khối "AI chọn": trang đã có kết quả nhanh, khối này gọi máy chủ chấm lại rồi điền vào khung giữ chỗ */
+  $$('.aichon[data-ai]').forEach(box => {
+    const xong = html => { box.innerHTML = html; box.removeAttribute('aria-busy'); };
+    const ngat = new AbortController();
+    const hen = setTimeout(() => ngat.abort(), 8000);
+    fetch(box.dataset.ai, { signal: ngat.signal })
+      .then(r => r.status === 200 ? r.text() : Promise.reject(r.status))
+      .then(t => { xong(t); box.classList.add('aichon-co'); })
+      .catch(() => {
+        box.classList.add('aichon-loi');
+        xong('<p class="aichon-k"><b>AI chọn</b><span>AI chưa trả lời kịp. Các kết quả bên dưới vẫn đủ.</span></p>');
+      })
+      .finally(() => clearTimeout(hen));
+    box.addEventListener('click', e => {
+      const nut = e.target.closest('.aichon-sai');
+      if (!nut || nut.disabled) return;
+      nut.disabled = true;
+      fetch(box.dataset.ai.split('/tim/ai?')[0] + '/phan-hoi', { method: 'POST', body: new URLSearchParams({ q: nut.dataset.q }) })
+        .then(r => { if (!r.ok) throw r.status; nut.textContent = 'Đã ghi, cảm ơn bạn'; })
+        .catch(() => { nut.disabled = false; nut.textContent = 'Chưa gửi được, bấm lại'; });
+    });
+  });
+
   /* Mục lục: vạch đỏ trượt tới Điều đang đọc */
   const toc = $('.toc');
   if (toc) {
