@@ -79,6 +79,9 @@ if command -v tesseract >/dev/null 2>&1 && tesseract --list-langs 2>/dev/null | 
   "$LUAT_BIN" ocr --no-build || rc=$?
 fi
 "$LUAT_BIN" build || rc=$?
+# Bảng mức phạt giao thông: lập lại khi nghị định trong kho đổi. Không đọc được thì giữ bảng cũ,
+# trang tự cảnh báo; không làm hỏng lượt cập nhật.
+"$LUAT_BIN" muc-phat || echo "Bảng mức phạt giao thông chưa lập lại được, cần soát src/muc_phat.rs." >&2
 if la tuan; then
   "$LUAT_BIN" thieu || rc=$?
 fi

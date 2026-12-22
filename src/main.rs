@@ -26,6 +26,8 @@ enum Cmd {
         #[arg(long)]
         ghi: bool,
     },
+    /// Lập bảng mức phạt giao thông (data/giao-thong/muc-phat.json) từ nghị định trong kho.
+    MucPhat,
     /// Thu thập văn bản mới từ Công báo (congbao.chinhphu.vn), rồi dựng lại KB.
     Crawl {
         /// Loại văn bản, cách nhau dấu phẩy (vd. luat,nghi-dinh,van-ban-hop-nhat) hoặc "all".
@@ -605,6 +607,10 @@ fn main() -> Result<()> {
             if soat > 0 {
                 std::process::exit(2);
             }
+        }
+        Cmd::MucPhat => {
+            let n = luat::muc_phat::ghi(&cli.root)?;
+            eprintln!("Đã ghi {n} hành vi vào {}.", luat::muc_phat::FILE);
         }
         Cmd::Loai => {
             for (slug, ten) in congbao::LOAI {

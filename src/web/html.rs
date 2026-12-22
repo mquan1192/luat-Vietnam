@@ -70,6 +70,10 @@ const ICON_COT: &str = ic!(
     r#"<path d="M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/>"#
 );
 const ICON_SO: &str = ic!("", r#"<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>"#);
+const ICON_XE: &str = ic!(
+    "",
+    r#"<path d="M4 16v-4l2-5h12l2 5v4zM4 12h16"/><path d="M7 16v2.5M17 16v2.5"/>"#
+);
 const ICON_VB: &str = ic!(
     "",
     r#"<path d="M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6"/>"#
@@ -230,7 +234,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="{b}/">{DAU_TRANG}{SITE}</a>
-<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a></nav>
+<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a>{gt}</nav>
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
@@ -259,6 +263,15 @@ pub fn layout(app: &App, p: Page) -> String {
         c0 = cur("tim"),
         c1 = cur("danh-muc"),
         c2 = cur("tong-hop"),
+        gt = if app.muc_phat.is_some() {
+            format!(
+                r#"<a href="{b}{}"{}>{ICON_XE}Giao thông</a>"#,
+                super::giao_thong::DUONG,
+                cur("giao-thong")
+            )
+        } else {
+            String::new()
+        },
         hero = p.hero.as_deref().unwrap_or(""),
         body = p.body,
     )
@@ -454,7 +467,7 @@ const THANG: [(&str, &str, Option<&str>); 9] = [
 ];
 
 /// Ngày hôm nay theo giờ Việt Nam, để tính số ngày còn lại tới mốc hiệu lực.
-fn today_vn() -> chrono::NaiveDate {
+pub fn today_vn() -> chrono::NaiveDate {
     (chrono::Utc::now() + chrono::TimeDelta::hours(7)).date_naive()
 }
 
@@ -495,6 +508,15 @@ fn tinh_huong(app: &App) -> String {
         r#"<section class="tinh" aria-labelledby="tinhT"><h2 id="tinhT">Tra theo tình huống</h2><div class="tinh-l">"#,
     );
     for (nhan, q) in TINH_HUONG {
+        if app.muc_phat.is_some() && nhan == "Phạt lỗi giao thông" {
+            let _ = write!(
+                s,
+                r#"<a href="{}{}"><b>{nhan}</b><small>theo lỗi và loại xe</small></a>"#,
+                app.base,
+                super::giao_thong::DUONG
+            );
+            continue;
+        }
         let _ = write!(
             s,
             r#"<a href="{}/tim?q={}"><b>{}</b><small>{}</small></a>"#,
@@ -2418,7 +2440,15 @@ pub fn results_ex(
     );
     // Phần nạp sau đứng trên cùng (người đọc đi từ trên xuống); kết quả tìm nhanh ở dưới.
     if page == 0 && !f.td && f.sx.is_empty() {
-        s.push_str(&soan_san(app, r.them_dau.as_deref().unwrap_or(q)));
+        let cau = r.them_dau.as_deref().unwrap_or(q);
+        let the = soan_san(app, cau);
+        s.push_str(&the);
+        s.push_str(&super::giao_thong::the_tim(
+            app,
+            cau,
+            !the.is_empty(),
+            today_vn(),
+        ));
     }
     s.push_str(&ai_chon_khung(app, q, f, xem, page, r));
     if let Some(d) = &r.so_do {
@@ -3429,6 +3459,13 @@ pub fn huong_dan(app: &App) -> String {
     }
     if app.ai_chon.is_some() {
         s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
+    }
+    if app.muc_phat.is_some() {
+        let _ = write!(
+            s,
+            r#"<section class="hd-s"><h2><b class="num">+</b>Mức phạt giao thông</h2><div><p>Trang <a href="{b}{}">Mức phạt giao thông</a> liệt kê từng hành vi với số tiền, số điểm bằng lái bị trừ, thời gian tước bằng và điều khoản. Gõ lỗi và loại xe (ví dụ "vượt đèn đỏ xe máy", "quá tốc độ 15 km/h ô tô"), hoặc chọn nhóm lỗi. Hỏi mức phạt ở ô tìm chung cũng hiện bảng này. Bảng tách tự động từ nghị định trong kho; khi nghị định đổi mà bảng chưa lập lại, trang sẽ cảnh báo và ô tìm chung ngừng hiện bảng.</p></div></section>"#,
+            super::giao_thong::DUONG
+        );
     }
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     sec(
