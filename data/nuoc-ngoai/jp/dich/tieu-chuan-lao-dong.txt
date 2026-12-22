@@ -1,0 +1,303 @@
+// Luật Tiêu chuẩn lao động (労働基準法). Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+~ 第一章　総則 = Chương I. Quy định chung
+~ 第二章　労働契約 = Chương II. Hợp đồng lao động
+~ 第三章　賃金 = Chương III. Tiền lương
+~ 第四章　労働時間、休憩、休日及び年次有給休暇 = Chương IV. Giờ làm việc, giờ nghỉ, ngày nghỉ và nghỉ phép hằng năm có lương
+~ 第五章　安全及び衛生 = Chương V. An toàn và vệ sinh
+~ 第六章　年少者 = Chương VI. Người chưa thành niên
+~ 第六章の二　妊産婦等 = Chương VI-2. Phụ nữ mang thai, sau sinh và lao động nữ
+~ 第七章　技能者の養成 = Chương VII. Đào tạo người có tay nghề
+~ 第八章　災害補償 = Chương VIII. Bồi thường tai nạn lao động
+~ 第九章　就業規則 = Chương IX. Nội quy lao động
+~ 第十章　寄宿舎 = Chương X. Ký túc xá
+~ 第十一章　監督機関 = Chương XI. Cơ quan giám sát
+~ 第十二章　雑則 = Chương XII. Quy định khác
+~ 第十三章　罰則 = Chương XIII. Hình phạt
+~ 附　則 = Phụ tắc
+
+@ 1 4256aade9b45
+# Nguyên tắc về điều kiện lao động
+1: Điều kiện lao động phải đáp ứng được nhu cầu để người lao động sống một cuộc sống xứng đáng với con người.
+2: Tiêu chuẩn về điều kiện lao động do Luật này quy định là mức tối thiểu. Vì vậy, các bên trong quan hệ lao động không được lấy tiêu chuẩn này làm lý do để hạ thấp điều kiện lao động, mà còn phải cố gắng nâng cao điều kiện đó.
+
+@ 2 94ac081e3069
+# Quyết định điều kiện lao động
+1: Điều kiện lao động phải do người lao động và người sử dụng lao động quyết định trên cơ sở bình đẳng.
+2: Người lao động và người sử dụng lao động phải tuân thủ thỏa ước lao động tập thể, nội quy lao động và hợp đồng lao động, và mỗi bên phải trung thực thực hiện nghĩa vụ của mình.
+
+@ 3 9ca0c7fa0750
+# Đối xử bình đẳng
+1: Người sử dụng lao động không được phân biệt đối xử về tiền lương, giờ làm việc và các điều kiện lao động khác vì lý do quốc tịch, tín ngưỡng hoặc địa vị xã hội của người lao động.
+
+@ 4 00c1a40fe32c
+# Nguyên tắc trả lương ngang nhau giữa nam và nữ
+1: Người sử dụng lao động không được phân biệt đối xử với nam giới về tiền lương vì lý do người lao động là nữ.
+
+@ 5 b4fb84f32f4e
+# Cấm cưỡng bức lao động
+1: Người sử dụng lao động không được dùng bạo lực, đe dọa, giam giữ hoặc các cách khác trói buộc trái lẽ tự do về tinh thần hay thân thể để ép người lao động làm việc trái với ý muốn của họ.
+
+@ 6 647ef01a8942
+# Cấm bóc lột trung gian
+1: Trừ trường hợp pháp luật cho phép, không ai được can thiệp vào việc làm của người khác như một nghề để thu lợi.
+
+@ 9 73f8ce3a74c8
+# Định nghĩa người lao động
+1: Trong Luật này, "người lao động" là người được sử dụng tại một cơ sở kinh doanh hoặc văn phòng (sau đây gọi là "cơ sở kinh doanh") và được trả lương, không phân biệt loại nghề nghiệp.
+
+@ 10 9b9f6100cc86
+# Định nghĩa người sử dụng lao động
+1: Trong Luật này, người sử dụng lao động là chủ cơ sở kinh doanh, người phụ trách điều hành cơ sở kinh doanh và mọi người khác thực hiện hành vi vì chủ cơ sở kinh doanh trong các việc liên quan đến người lao động của cơ sở đó.
+
+@ 11 30120abcce49
+# Định nghĩa tiền lương
+1: Trong Luật này, tiền lương là mọi khoản mà người sử dụng lao động trả cho người lao động để đổi lấy sức lao động, dù gọi là tiền công, lương, phụ cấp, thưởng hay bất kỳ tên nào khác.
+
+@ 13 544feac22b99
+# Hợp đồng vi phạm Luật này
+1: Hợp đồng lao động có điều kiện lao động không đạt tiêu chuẩn do Luật này quy định thì phần đó vô hiệu. Khi đó, phần bị vô hiệu áp dụng theo tiêu chuẩn do Luật này quy định.
+
+@ 14 920e2d96302f
+# Thời hạn hợp đồng và các nội dung khác
+1: Trừ hợp đồng không xác định thời hạn và hợp đồng ấn định thời gian cần thiết để hoàn thành một công việc nhất định, không được ký hợp đồng lao động có thời hạn quá 3 năm (5 năm đối với hợp đồng lao động thuộc một trong các điểm sau đây).
+1.1: Hợp đồng lao động ký với người lao động có kiến thức chuyên môn, kỹ thuật hoặc kinh nghiệm (trong điểm này và điểm 1 khoản 1 Điều 41-2 gọi là "kiến thức chuyên môn") ở trình độ cao, đạt tiêu chuẩn do Bộ trưởng Bộ Y tế, Lao động và Phúc lợi quy định (chỉ gồm người làm công việc cần kiến thức chuyên môn trình độ cao đó).
+1.2: Hợp đồng lao động ký với người lao động từ đủ 60 tuổi trở lên (trừ hợp đồng lao động nêu tại điểm trên).
+2: Để phòng ngừa tranh chấp giữa người lao động và người sử dụng lao động khi ký kết và khi hết hạn hợp đồng lao động có thời hạn, Bộ trưởng Bộ Y tế, Lao động và Phúc lợi có thể ban hành tiêu chuẩn về việc người sử dụng lao động phải thông báo khi hợp đồng sắp hết hạn và các nội dung cần thiết khác.
+3: Về tiêu chuẩn tại khoản trên, cơ quan hành chính có thể tư vấn và hướng dẫn cần thiết cho người sử dụng lao động ký hợp đồng lao động có thời hạn.
+
+@ 15 cbba45e3e796
+# Nêu rõ điều kiện lao động
+1: Khi ký kết hợp đồng lao động, người sử dụng lao động phải nêu rõ cho người lao động biết tiền lương, giờ làm việc và các điều kiện lao động khác. Khi đó, nội dung về tiền lương, giờ làm việc và các nội dung khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định phải được nêu rõ theo cách thức mà bộ lệnh đó quy định.
+2: Nếu điều kiện lao động đã được nêu rõ theo khoản trên khác với thực tế, người lao động có quyền chấm dứt hợp đồng lao động ngay lập tức.
+3: Trong trường hợp tại khoản trên, nếu người lao động đã chuyển chỗ ở để làm việc và về quê trong vòng 14 ngày kể từ ngày chấm dứt hợp đồng thì người sử dụng lao động phải chịu chi phí đi lại cần thiết.
+
+@ 16 9e26115b1f7d
+# Cấm định trước tiền bồi thường
+1: Người sử dụng lao động không được ký hợp đồng định trước tiền phạt vi phạm hoặc số tiền bồi thường thiệt hại khi người lao động không thực hiện hợp đồng lao động.
+
+@ 17 ffa1d73e4869
+# Cấm trừ tiền ứng trước vào lương
+1: Người sử dụng lao động không được bù trừ tiền lương với khoản tiền ứng trước hoặc khoản cho vay trước khác có điều kiện là phải làm việc.
+
+@ 18 b6ee9813d787
+# Tiết kiệm bắt buộc
+1: Người sử dụng lao động không được buộc người lao động ký hợp đồng gửi tiết kiệm kèm theo hợp đồng lao động, cũng không được ký hợp đồng quản lý tiền tiết kiệm của người lao động.
+2: Khi muốn nhận ủy thác quản lý tiền tiết kiệm của người lao động, người sử dụng lao động phải ký thỏa thuận bằng văn bản với công đoàn gồm quá nửa số người lao động tại nơi làm việc, hoặc với người đại diện cho quá nửa số người lao động nếu không có công đoàn như vậy, và phải nộp thỏa thuận này cho cơ quan hành chính.
+3: Khi nhận ủy thác quản lý tiền tiết kiệm của người lao động, người sử dụng lao động phải đặt quy chế quản lý tiền tiết kiệm và để sẵn quy chế tại nơi làm việc hoặc có biện pháp tương tự để người lao động biết.
+4: Khi nhận ủy thác quản lý tiền tiết kiệm của người lao động dưới hình thức nhận tiền gửi, người sử dụng lao động phải trả lãi. Nếu tiền lãi thấp hơn mức tính theo lãi suất do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định trên cơ sở lãi suất tiền gửi của các tổ chức tài chính thì coi như phải trả lãi theo lãi suất của bộ lệnh đó.
+5: Khi nhận ủy thác quản lý tiền tiết kiệm mà người lao động yêu cầu trả lại, người sử dụng lao động phải trả lại không chậm trễ.
+6: Nếu người sử dụng lao động vi phạm khoản trên và việc tiếp tục quản lý tiền tiết kiệm đó bị xét là gây hại nghiêm trọng đến lợi ích của người lao động, cơ quan hành chính có thể ra lệnh cho người sử dụng lao động dừng quản lý tiền tiết kiệm trong phạm vi cần thiết.
+7: Người sử dụng lao động bị ra lệnh dừng quản lý tiền tiết kiệm theo khoản trên phải trả lại không chậm trễ cho người lao động số tiền tiết kiệm mình đang quản lý.
+
+@ 19 c49d867f8454
+# Hạn chế sa thải
+1: Người sử dụng lao động không được sa thải người lao động trong thời gian người đó nghỉ để điều trị do bị thương hoặc mắc bệnh vì công việc và trong 30 ngày sau đó; cũng không được sa thải lao động nữ trong thời gian nghỉ trước và sau khi sinh theo Điều 65 và trong 30 ngày sau đó. Quy định này không áp dụng khi người sử dụng lao động trả tiền bồi thường chấm dứt theo Điều 81, hoặc khi không thể tiếp tục kinh doanh do thiên tai, sự cố hay lý do bất khả kháng khác.
+2: Trong trường hợp nêu ở phần sau của quy định loại trừ tại khoản trên, lý do phải được cơ quan hành chính xác nhận.
+
+@ 20 aebcbc365d29
+# Báo trước khi sa thải
+1: Khi muốn sa thải người lao động, người sử dụng lao động phải báo trước ít nhất 30 ngày. Người sử dụng lao động không báo trước 30 ngày thì phải trả tiền lương bình quân của ít nhất 30 ngày. Quy định này không áp dụng khi không thể tiếp tục kinh doanh do thiên tai, sự cố hay lý do bất khả kháng khác, hoặc khi sa thải vì lý do thuộc trách nhiệm của người lao động.
+2: Số ngày báo trước tại khoản trên được rút ngắn tương ứng với số ngày mà người sử dụng lao động đã trả tiền lương bình quân.
+3: Khoản 2 Điều 19 được áp dụng tương tự cho trường hợp loại trừ tại khoản 1.
+
+@ 21 533adc0e1f24
+# Người không áp dụng quy định báo trước khi sa thải
+1: Điều 20 không áp dụng cho người lao động thuộc một trong các điểm sau đây. Tuy nhiên, vẫn áp dụng khi người thuộc điểm 1 được tiếp tục sử dụng quá 1 tháng, người thuộc điểm 2 hoặc điểm 3 được tiếp tục sử dụng quá thời hạn đã định, hoặc người thuộc điểm 4 được tiếp tục sử dụng quá 14 ngày.
+1.1: Người được thuê theo từng ngày.
+1.2: Người được sử dụng với thời hạn không quá 2 tháng.
+1.3: Người được sử dụng cho công việc thời vụ với thời hạn không quá 4 tháng.
+1.4: Người đang trong thời gian thử việc.
+
+@ 22 0a2d25be4e35
+# Giấy chứng nhận khi thôi việc
+1: Khi thôi việc, nếu người lao động yêu cầu giấy chứng nhận về thời gian làm việc, loại công việc, vị trí trong cơ sở kinh doanh, tiền lương hoặc lý do thôi việc (nếu thôi việc do bị sa thải thì gồm cả lý do sa thải), người sử dụng lao động phải cấp không chậm trễ.
+2: Trong thời gian từ ngày được báo trước việc sa thải theo khoản 1 Điều 20 đến ngày thôi việc, nếu người lao động yêu cầu giấy chứng nhận về lý do sa thải, người sử dụng lao động phải cấp không chậm trễ. Tuy nhiên, nếu sau ngày được báo trước, người lao động thôi việc vì lý do khác với việc sa thải đó thì kể từ ngày thôi việc, người sử dụng lao động không phải cấp giấy này.
+3: Không được ghi vào giấy chứng nhận tại hai khoản trên những nội dung mà người lao động không yêu cầu.
+4: Người sử dụng lao động không được bàn tính trước với người thứ ba để trao đổi thông tin về quốc tịch, tín ngưỡng, địa vị xã hội hoặc hoạt động công đoàn của người lao động, hay ghi ký hiệu bí mật vào giấy chứng nhận tại khoản 1 và khoản 2, nhằm cản trở người lao động tìm việc.
+
+@ 23 30f7b8ce2037
+# Trả lại tiền và tài sản
+1: Khi người lao động chết hoặc thôi việc, nếu người có quyền yêu cầu, người sử dụng lao động phải trả tiền lương trong vòng 7 ngày và trả lại tiền tích lũy, tiền đặt cọc, tiền tiết kiệm cùng mọi tiền và tài sản khác thuộc quyền của người lao động, dù gọi bằng tên nào.
+2: Nếu có tranh chấp về tiền lương hoặc tiền, tài sản tại khoản trên, người sử dụng lao động phải trả phần không có tranh chấp trong thời hạn tại khoản đó.
+
+@ 24 f23ecbb195e4
+# Trả lương
+1: Tiền lương phải được trả bằng tiền tệ, trả trực tiếp cho người lao động và trả đủ toàn bộ. Tuy nhiên, có thể trả bằng thứ khác không phải tiền tệ khi pháp luật hoặc thỏa ước lao động tập thể có quy định khác, hoặc khi trả theo cách chắc chắn do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định đối với loại tiền lương mà bộ lệnh đó quy định. Có thể khấu trừ một phần tiền lương khi pháp luật có quy định khác, hoặc khi có thỏa thuận bằng văn bản với công đoàn gồm quá nửa số người lao động tại nơi làm việc, hoặc với người đại diện cho quá nửa số người lao động nếu không có công đoàn như vậy.
+2: Tiền lương phải được trả ít nhất mỗi tháng một lần vào một ngày cố định. Quy định này không áp dụng cho tiền lương trả bất thường, tiền thưởng và các khoản tương tự do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định (tại Điều 89 gọi là "tiền lương bất thường").
+
+@ 25 e50472963853
+# Trả lương trong trường hợp khẩn cấp
+1: Khi người lao động yêu cầu để chi cho việc sinh con, bệnh tật, thiên tai hoặc trường hợp khẩn cấp khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định, người sử dụng lao động phải trả tiền lương của phần việc đã làm, dù chưa đến ngày trả lương.
+
+@ 26 299f64584614
+# Trợ cấp ngừng việc
+1: Khi phải ngừng việc vì lý do thuộc trách nhiệm của người sử dụng lao động, người sử dụng lao động phải trả cho người lao động trong thời gian ngừng việc khoản trợ cấp ít nhất bằng 60% tiền lương bình quân.
+
+@ 27 195733ec034e
+# Bảo đảm lương khi trả theo sản phẩm
+1: Đối với người lao động làm theo chế độ trả lương theo sản phẩm hoặc khoán khác, người sử dụng lao động phải bảo đảm một mức tiền lương nhất định theo giờ làm việc.
+
+@ 32 571ba2e034d3
+# Giờ làm việc
+1: Người sử dụng lao động không được để người lao động làm việc quá 40 giờ một tuần, không tính giờ nghỉ.
+2: Trong mỗi ngày của tuần, người sử dụng lao động không được để người lao động làm việc quá 8 giờ một ngày, không tính giờ nghỉ.
+
+@ 34 862cf7130945
+# Giờ nghỉ
+1: Người sử dụng lao động phải cho nghỉ giữa giờ làm việc ít nhất 45 phút nếu giờ làm việc quá 6 giờ, và ít nhất 1 giờ nếu giờ làm việc quá 8 giờ.
+2: Giờ nghỉ tại khoản trên phải được cho nghỉ đồng loạt. Quy định này không áp dụng khi có thỏa thuận bằng văn bản với công đoàn gồm quá nửa số người lao động tại nơi làm việc, hoặc với người đại diện cho quá nửa số người lao động nếu không có công đoàn như vậy.
+3: Người sử dụng lao động phải để người lao động tự do sử dụng giờ nghỉ tại khoản 1.
+
+@ 35 17fa15a4cf00
+# Ngày nghỉ
+1: Người sử dụng lao động phải cho người lao động nghỉ ít nhất mỗi tuần một ngày.
+2: Khoản trên không áp dụng cho người sử dụng lao động cho nghỉ từ 4 ngày trở lên trong 4 tuần.
+
+@ 36 04d949b37960
+# Làm thêm giờ và làm việc ngày nghỉ
+1: Khi người sử dụng lao động ký thỏa thuận bằng văn bản với công đoàn gồm quá nửa số người lao động tại nơi làm việc, hoặc với người đại diện cho quá nửa số người lao động nếu không có công đoàn như vậy, và nộp thỏa thuận cho cơ quan hành chính theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi, thì được kéo dài giờ làm việc hoặc cho làm việc vào ngày nghỉ theo thỏa thuận đó, không phụ thuộc quy định về giờ làm việc từ Điều 32 đến Điều 32-5 hoặc Điều 40 (trong Điều này gọi là "giờ làm việc") và quy định về ngày nghỉ tại Điều 35 (trong Điều này gọi là "ngày nghỉ").
+2: Thỏa thuận tại khoản trên phải quy định các nội dung sau đây:
+2.1: Phạm vi người lao động có thể bị kéo dài giờ làm việc hoặc phải làm việc vào ngày nghỉ theo Điều này.
+2.2: Thời kỳ áp dụng (thời kỳ có thể kéo dài giờ làm việc hoặc cho làm việc vào ngày nghỉ theo Điều này, chỉ giới hạn là 1 năm; tại điểm 4 và điểm 3 khoản 6 cũng hiểu như vậy).
+2.3: Các trường hợp có thể kéo dài giờ làm việc hoặc cho làm việc vào ngày nghỉ.
+2.4: Số giờ được làm thêm hoặc số ngày nghỉ được cho làm việc, tính cho từng khoảng 1 ngày, 1 tháng và 1 năm trong thời kỳ áp dụng.
+2.5: Các nội dung do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là cần thiết để việc kéo dài giờ làm việc và làm việc ngày nghỉ được hợp lý.
+3: Số giờ được làm thêm tại điểm 4 khoản trên chỉ được nằm trong phạm vi làm thêm giờ dự kiến ở mức bình thường, có xét khối lượng công việc của nơi làm việc, xu hướng làm thêm giờ và các tình hình khác, và không vượt quá số giờ giới hạn.
+4: Số giờ giới hạn tại khoản trên là 45 giờ một tháng và 360 giờ một năm (nếu cho làm việc theo Điều 32-4 với thời kỳ áp dụng tại điểm 2 khoản 1 Điều đó dài hơn 3 tháng thì là 42 giờ một tháng và 320 giờ một năm).
+5: Ngoài các nội dung tại khoản 2, thỏa thuận tại khoản 1 có thể quy định số giờ làm thêm và làm việc ngày nghỉ trong một tháng (gồm cả số giờ đã thỏa thuận theo điểm 4 khoản 2, phải dưới 100 giờ) và số giờ làm thêm trong một năm (gồm cả số giờ đã thỏa thuận theo điểm đó, không quá 720 giờ) cho trường hợp tạm thời cần làm quá số giờ giới hạn tại khoản 3, do khối lượng công việc tại nơi làm việc tăng mạnh mà bình thường không dự kiến được. Khi đó, thỏa thuận tại khoản 1 còn phải quy định số tháng mà giờ làm thêm được vượt quá 45 giờ một tháng trong thời kỳ áp dụng tại điểm 2 khoản 2 (42 giờ một tháng nếu cho làm việc theo Điều 32-4 với thời kỳ áp dụng tại điểm 2 khoản 1 Điều đó dài hơn 3 tháng); số tháng này không quá 6 tháng trong một năm.
+6: Kể cả khi cho làm thêm giờ hoặc làm việc ngày nghỉ theo thỏa thuận tại khoản 1, người sử dụng lao động phải bảo đảm số giờ nêu ở mỗi điểm sau đây đáp ứng yêu cầu của điểm đó:
+6.1: Số giờ làm thêm trong một ngày đối với công việc trong hầm lò và công việc đặc biệt có hại cho sức khỏe do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định: không quá 2 giờ.
+6.2: Tổng số giờ làm thêm và làm việc ngày nghỉ trong một tháng: dưới 100 giờ.
+6.3: Số giờ trung bình mỗi tháng của giờ làm thêm và làm việc ngày nghỉ, tính cho từng khoảng gồm mỗi tháng trong thời kỳ áp dụng (chia theo từng tháng kể từ ngày đầu) cộng với 1 tháng, 2 tháng, 3 tháng, 4 tháng và 5 tháng liền trước tháng đó: không quá 80 giờ.
+7: Để việc kéo dài giờ làm việc và làm việc ngày nghỉ được hợp lý, Bộ trưởng Bộ Y tế, Lao động và Phúc lợi có thể ban hành hướng dẫn về các điểm cần lưu ý khi thỏa thuận theo khoản 1, tỷ lệ tiền lương tăng thêm cho giờ làm thêm và các nội dung cần thiết khác, có xét đến sức khỏe, phúc lợi của người lao động, xu hướng làm thêm giờ và các tình hình khác.
+8: Người sử dụng lao động và công đoàn hoặc người đại diện cho quá nửa số người lao động, khi ký thỏa thuận tại khoản 1 về kéo dài giờ làm việc và làm việc ngày nghỉ, phải bảo đảm nội dung thỏa thuận phù hợp với hướng dẫn tại khoản trên.
+9: Về hướng dẫn tại khoản 7, cơ quan hành chính có thể tư vấn và hướng dẫn cần thiết cho người sử dụng lao động và công đoàn hoặc người đại diện cho quá nửa số người lao động ký thỏa thuận tại khoản 1.
+10: Khi tư vấn và hướng dẫn theo khoản trên, phải đặc biệt chú ý bảo đảm sức khỏe của người lao động.
+11: Các khoản từ khoản 3 đến khoản 5 và khoản 6 (chỉ phần thuộc điểm 2 và điểm 3) không áp dụng cho công việc nghiên cứu, phát triển công nghệ, sản phẩm hoặc dịch vụ mới.
+
+@ 37 90ae8795b116
+# Tiền lương tăng thêm khi làm thêm giờ, làm việc ngày nghỉ và ban đêm
+1: Khi kéo dài giờ làm việc hoặc cho làm việc ngày nghỉ theo Điều 33 hoặc khoản 1 Điều 36, người sử dụng lao động phải trả tiền lương tăng thêm cho giờ hoặc ngày làm việc đó, tính trên tiền lương của giờ làm việc hoặc ngày làm việc bình thường theo tỷ lệ không thấp hơn mức do chính lệnh quy định trong khoảng từ 25% đến 50%. Tuy nhiên, nếu số giờ làm thêm vượt quá 60 giờ một tháng thì phần vượt quá phải được trả tiền lương tăng thêm với tỷ lệ từ 50% trở lên của tiền lương giờ làm việc bình thường.
+2: Chính lệnh tại khoản trên được ban hành có xét đến phúc lợi của người lao động, xu hướng làm thêm giờ hoặc làm việc ngày nghỉ và các tình hình khác.
+3: Thỏa thuận bằng văn bản giữa người sử dụng lao động với công đoàn gồm quá nửa số người lao động tại nơi làm việc, hoặc với người đại diện cho quá nửa số người lao động nếu không có công đoàn như vậy, có thể quy định cho người lao động được hưởng tiền lương tăng thêm theo phần "Tuy nhiên" của khoản 1 nghỉ có hưởng lương bình thường (trừ nghỉ phép có lương theo Điều 39) thay cho việc trả tiền lương tăng thêm đó, theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi. Khi người lao động đã nghỉ như vậy thì trong số giờ làm việc vượt quá mức nêu tại phần đó, người sử dụng lao động không phải trả tiền lương tăng thêm theo phần đó cho số giờ mà bộ lệnh quy định là tương ứng với phần đã nghỉ.
+4: Khi cho làm việc trong khoảng từ 10 giờ đêm đến 5 giờ sáng (từ 11 giờ đêm đến 6 giờ sáng đối với khu vực hoặc thời kỳ mà Bộ trưởng Bộ Y tế, Lao động và Phúc lợi thấy cần thiết và quy định), người sử dụng lao động phải trả tiền lương tăng thêm cho giờ làm việc đó với tỷ lệ từ 25% trở lên của tiền lương giờ làm việc bình thường.
+5: Phụ cấp gia đình, phụ cấp đi lại và các khoản lương khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định không được tính vào tiền lương làm căn cứ tính tiền lương tăng thêm tại khoản 1 và khoản trên.
+
+@ 39 86fb6b065a78
+# Nghỉ phép hằng năm có lương
+1: Người lao động đã làm việc liên tục 6 tháng kể từ ngày được thuê và đi làm từ 80% tổng số ngày làm việc trở lên thì người sử dụng lao động phải cho nghỉ phép có lương 10 ngày làm việc, nghỉ liền hoặc chia ra.
+2: Người lao động đã làm việc liên tục từ 1 năm 6 tháng trở lên thì với mỗi năm làm việc liên tục tính từ ngày vượt quá 6 tháng làm việc liên tục kể từ ngày được thuê (sau đây gọi là "ngày đủ 6 tháng"), người sử dụng lao động phải cho nghỉ phép có lương bằng số ngày tại khoản trên cộng thêm số ngày làm việc ghi ở cột bên phải của bảng sau, tương ứng với số năm làm việc liên tục tính từ ngày đủ 6 tháng ghi ở cột bên trái. Tuy nhiên, chia thời gian làm việc liên tục thành từng năm kể từ ngày đủ 6 tháng (phần cuối dưới 1 năm thì tính là phần đó), nếu trong khoảng chứa ngày liền trước ngày đầu của một khoảng, số ngày đi làm dưới 80% tổng số ngày làm việc thì không phải cho nghỉ phép có lương trong 1 năm kể từ ngày đầu đó.
+2.b1.1: Số năm làm việc liên tục tính từ ngày đủ 6 tháng | Số ngày làm việc cộng thêm
+2.b1.2: 1 năm | 1 ngày làm việc
+2.b1.3: 2 năm | 2 ngày làm việc
+2.b1.4: 3 năm | 4 ngày làm việc
+2.b1.5: 4 năm | 6 ngày làm việc
+2.b1.6: 5 năm | 8 ngày làm việc
+2.b1.7: Từ 6 năm trở lên | 10 ngày làm việc
+3: Đối với người lao động sau đây (trừ người có số giờ làm việc quy định trong tuần từ mức do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định trở lên), số ngày nghỉ phép có lương không theo hai khoản trên mà do bộ lệnh đó quy định, lấy số ngày tại hai khoản trên làm chuẩn và xét tỷ lệ giữa số ngày làm việc quy định trong tuần của người lao động thông thường do bộ lệnh quy định (tại điểm 1 gọi là "số ngày làm việc trong tuần của người lao động thông thường") với số ngày làm việc quy định trong tuần, hoặc số ngày trung bình mỗi tuần, của người lao động đó:
+3.1: Người lao động có số ngày làm việc quy định trong tuần không quá số ngày mà bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là ít hơn đáng kể so với số ngày làm việc trong tuần của người lao động thông thường.
+3.2: Đối với người lao động có số ngày làm việc quy định theo khoảng thời gian khác với tuần, người có số ngày làm việc quy định trong một năm không quá số ngày do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định, có xét số ngày làm việc trong một năm của người có số ngày làm việc trong tuần bằng số ngày tại điểm trên cộng thêm 1 ngày và các tình hình khác.
+4: Khi thỏa thuận bằng văn bản giữa người sử dụng lao động với công đoàn gồm quá nửa số người lao động tại nơi làm việc, hoặc với người đại diện cho quá nửa số người lao động nếu không có công đoàn như vậy, đã quy định các nội dung sau đây, và người lao động thuộc phạm vi tại điểm 1 yêu cầu nghỉ phép có lương theo giờ, thì trong số ngày nghỉ phép có lương theo ba khoản trên, người sử dụng lao động có thể cho nghỉ theo giờ đối với số ngày tại điểm 2 theo thỏa thuận đó:
+4.1: Phạm vi người lao động có thể được nghỉ phép có lương theo giờ.
+4.2: Số ngày nghỉ phép có lương có thể cho nghỉ theo giờ (không quá 5 ngày).
+4.3: Các nội dung khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+5: Người sử dụng lao động phải cho nghỉ phép có lương theo các khoản trên vào thời điểm người lao động yêu cầu. Tuy nhiên, nếu cho nghỉ vào thời điểm đó gây trở ngại cho hoạt động bình thường của cơ sở kinh doanh thì có thể cho nghỉ vào thời điểm khác.
+6: Khi thỏa thuận bằng văn bản giữa người sử dụng lao động với công đoàn gồm quá nửa số người lao động tại nơi làm việc, hoặc với người đại diện cho quá nửa số người lao động nếu không có công đoàn như vậy, đã quy định thời điểm cho nghỉ phép có lương theo các khoản từ khoản 1 đến khoản 3, người sử dụng lao động có thể cho nghỉ theo quy định đó đối với phần vượt quá 5 ngày trong số ngày nghỉ phép có lương, không phụ thuộc khoản trên.
+7: Trong số ngày nghỉ phép có lương theo các khoản từ khoản 1 đến khoản 3 (chỉ áp dụng cho người lao động được nghỉ từ 10 ngày làm việc trở lên theo các khoản đó; trong khoản này và khoản sau cũng hiểu như vậy), người sử dụng lao động phải cho nghỉ 5 ngày bằng cách ấn định thời điểm nghỉ cho từng người lao động, trong vòng 1 năm kể từ ngày chuẩn (ngày đầu của mỗi khoảng khi chia thời gian làm việc liên tục thành từng năm kể từ ngày đủ 6 tháng, phần cuối dưới 1 năm thì tính là phần đó; trong khoản này cũng hiểu như vậy). Tuy nhiên, nếu cho nghỉ phép có lương theo các khoản từ khoản 1 đến khoản 3 từ trước ngày chuẩn thì phải ấn định thời điểm nghỉ cho từng người lao động theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi.
+8: Không phụ thuộc khoản trên, nếu đã cho nghỉ phép có lương theo các khoản từ khoản 1 đến khoản 3 bằng cách nêu tại khoản 5 hoặc khoản 6 thì người sử dụng lao động không phải ấn định thời điểm nghỉ đối với số ngày đã cho nghỉ đó (nếu quá 5 ngày thì tính là 5 ngày).
+9: Đối với thời gian nghỉ phép có lương theo các khoản từ khoản 1 đến khoản 3 hoặc số giờ nghỉ phép có lương theo khoản 4, người sử dụng lao động phải trả, theo nội quy lao động hoặc văn bản tương đương, tiền lương bình quân, hoặc tiền lương thông thường được trả khi làm việc đủ giờ quy định, hoặc số tiền tính theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi trên cơ sở các mức đó. Tuy nhiên, nếu thỏa thuận bằng văn bản với công đoàn gồm quá nửa số người lao động tại nơi làm việc, hoặc với người đại diện cho quá nửa số người lao động nếu không có công đoàn như vậy, quy định trả cho thời gian nghỉ đó số tiền bằng một phần 30 mức thù lao tháng tiêu chuẩn tại khoản 1 Điều 40 Luật Bảo hiểm y tế (Luật số 70 năm Đại Chính 11, tức năm 1922), trong đó phần lẻ dưới 5 yên thì bỏ, phần lẻ từ 5 yên đến dưới 10 yên thì làm tròn lên 10 yên, hoặc số tiền tính theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi trên cơ sở số tiền đó, thì phải trả theo thỏa thuận.
+10: Khi áp dụng khoản 1 và khoản 2, được coi là có đi làm: thời gian người lao động nghỉ để điều trị do bị thương hoặc mắc bệnh vì công việc; thời gian nghỉ chăm con theo điểm 1 Điều 2 hoặc nghỉ chăm sóc gia đình theo điểm 2 Điều đó của Luật Nghỉ chăm sóc con và chăm sóc gia đình; và thời gian lao động nữ nghỉ trước và sau khi sinh theo Điều 65.
+
+@ 65 3ea44b9040d8
+# Nghỉ trước và sau khi sinh
+1: Khi lao động nữ dự kiến sinh trong vòng 6 tuần (14 tuần nếu mang đa thai) yêu cầu nghỉ, người sử dụng lao động không được để người đó làm việc.
+2: Người sử dụng lao động không được để lao động nữ chưa qua 8 tuần sau khi sinh làm việc. Tuy nhiên, nếu người đã qua 6 tuần sau khi sinh yêu cầu thì được giao công việc mà bác sĩ xác nhận là không ảnh hưởng.
+3: Khi lao động nữ đang mang thai yêu cầu, người sử dụng lao động phải chuyển người đó sang công việc khác nhẹ hơn.
+
+@ 66 08bde740753b
+# Giờ làm việc của phụ nữ mang thai, sau sinh
+1: Khi phụ nữ mang thai hoặc sau sinh yêu cầu, người sử dụng lao động không được để người đó làm việc quá giờ làm việc tại khoản 1 Điều 32 trong một tuần và khoản 2 Điều đó trong một ngày, không phụ thuộc khoản 1 Điều 32-2, khoản 1 Điều 32-4 và khoản 1 Điều 32-5.
+2: Khi phụ nữ mang thai hoặc sau sinh yêu cầu, người sử dụng lao động không được để người đó làm thêm giờ hoặc làm việc vào ngày nghỉ, không phụ thuộc khoản 1 và khoản 3 Điều 33 và khoản 1 Điều 36.
+3: Khi phụ nữ mang thai hoặc sau sinh yêu cầu, người sử dụng lao động không được để người đó làm việc ban đêm.
+
+@ 67 1c75afadd43d
+# Thời gian chăm con nhỏ
+1: Ngoài giờ nghỉ tại Điều 34, lao động nữ nuôi con chưa đủ 1 tuổi có quyền yêu cầu thời gian chăm con, mỗi ngày 2 lần, mỗi lần ít nhất 30 phút.
+2: Trong thời gian chăm con tại khoản trên, người sử dụng lao động không được yêu cầu người đó làm việc.
+
+@ 75 74f5f41b5d8b
+# Bồi thường chi phí điều trị
+1: Khi người lao động bị thương hoặc mắc bệnh vì công việc, người sử dụng lao động phải điều trị cần thiết bằng chi phí của mình hoặc chịu chi phí điều trị cần thiết.
+2: Phạm vi bệnh vì công việc và phạm vi điều trị tại khoản trên do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+
+@ 89 f9834989c5a8
+# Nghĩa vụ lập và nộp nội quy lao động
+1: Người sử dụng lao động thường xuyên sử dụng từ 10 người lao động trở lên phải lập nội quy lao động về các nội dung sau đây và nộp cho cơ quan hành chính. Khi thay đổi các nội dung này cũng phải làm như vậy.
+1.1: Giờ bắt đầu và kết thúc công việc, giờ nghỉ, ngày nghỉ, nghỉ phép, và việc đổi ca nếu chia người lao động thành từ 2 nhóm trở lên để làm luân phiên.
+1.2: Cách quyết định, tính và trả tiền lương (trừ tiền lương bất thường; trong điểm này cũng hiểu như vậy), ngày chốt lương, ngày trả lương và việc tăng lương.
+1.3: Việc thôi việc (gồm cả các lý do sa thải).
+1.3-2: Nếu có quy định trợ cấp thôi việc: phạm vi người lao động được áp dụng, cách quyết định, tính và trả trợ cấp thôi việc, thời điểm trả trợ cấp thôi việc.
+1.4: Nếu có quy định về tiền lương bất thường (trừ trợ cấp thôi việc) và mức lương tối thiểu: nội dung về các khoản đó.
+1.5: Nếu có quy định bắt người lao động chịu tiền ăn, dụng cụ làm việc hoặc khoản khác: nội dung về việc đó.
+1.6: Nếu có quy định về an toàn và vệ sinh: nội dung về việc đó.
+1.7: Nếu có quy định về đào tạo nghề: nội dung về việc đó.
+1.8: Nếu có quy định về bồi thường tai nạn lao động và hỗ trợ khi bị thương, mắc bệnh ngoài công việc: nội dung về việc đó.
+1.9: Nếu có quy định về khen thưởng và kỷ luật: loại và mức độ.
+1.10: Ngoài các điểm trên, nếu có quy định áp dụng cho toàn bộ người lao động tại nơi làm việc: nội dung về quy định đó.
+
+@ 91 413bf8228b97
+# Hạn chế kỷ luật trừ lương
+1: Khi nội quy lao động quy định hình thức kỷ luật trừ lương, mỗi lần trừ không được quá một nửa tiền lương bình quân của 1 ngày, và tổng số tiền trừ không được quá một phần 10 tổng tiền lương của 1 kỳ trả lương.
+
+@ 94 eb807b970e4e
+# Tự quản trong sinh hoạt ký túc xá
+1: Người sử dụng lao động không được xâm phạm tự do sinh hoạt riêng của người lao động ở ký túc xá thuộc cơ sở kinh doanh.
+2: Người sử dụng lao động không được can thiệp vào việc chọn trưởng ký túc xá, trưởng phòng và những người giữ nhiệm vụ cần thiết khác cho việc tự quản sinh hoạt ký túc xá.
+
+@ 95 dd437ef6c84f
+# Trật tự trong sinh hoạt ký túc xá
+1: Người sử dụng lao động cho người lao động ở ký túc xá thuộc cơ sở kinh doanh phải lập nội quy ký túc xá về các nội dung sau đây và nộp cho cơ quan hành chính. Khi thay đổi cũng phải làm như vậy.
+1.1: Giờ thức dậy, giờ ngủ, việc ra ngoài và ngủ lại bên ngoài.
+1.2: Các hoạt động chung.
+1.3: Việc ăn uống.
+1.4: An toàn và vệ sinh.
+1.5: Quản lý nhà cửa và thiết bị.
+2: Khi lập hoặc thay đổi quy định về các nội dung từ điểm 1 đến điểm 4 khoản trên, người sử dụng lao động phải được sự đồng ý của người đại diện cho quá nửa số người lao động ở ký túc xá đó.
+3: Khi nộp nội quy theo khoản 1, người sử dụng lao động phải kèm văn bản chứng minh sự đồng ý tại khoản trên.
+4: Người sử dụng lao động và người lao động ở ký túc xá phải tuân thủ nội quy ký túc xá.
+
+@ 96 8213a7b43591
+# Thiết bị và an toàn, vệ sinh của ký túc xá
+1: Đối với ký túc xá thuộc cơ sở kinh doanh, người sử dụng lao động phải có biện pháp cần thiết về thông gió, lấy ánh sáng, chiếu sáng, giữ ấm, chống ẩm, vệ sinh, thoát nạn, số người ở và việc ngủ, cùng các biện pháp cần thiết khác để giữ sức khỏe, nếp sống và tính mạng của người lao động.
+2: Tiêu chuẩn của các biện pháp mà người sử dụng lao động phải thực hiện theo khoản trên do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+
+@ 104 78329c7c7d81
+# Tố giác với cơ quan giám sát
+1: Khi nơi làm việc có việc vi phạm Luật này hoặc mệnh lệnh ban hành theo Luật này, người lao động có quyền trình báo sự việc với cơ quan hành chính hoặc thanh tra viên tiêu chuẩn lao động.
+2: Người sử dụng lao động không được sa thải hoặc đối xử bất lợi khác với người lao động vì lý do người đó đã trình báo theo khoản trên.
+
+@ 114 1a48f76bc2f9
+# Khoản tiền phải trả thêm
+1: Theo yêu cầu của người lao động, tòa án có thể ra lệnh cho người sử dụng lao động vi phạm Điều 20, Điều 26 hoặc Điều 37, hoặc không trả tiền lương theo khoản 9 Điều 39, phải trả thêm một khoản tiền bằng đúng số tiền chưa trả, ngoài số tiền chưa trả mà người sử dụng lao động phải trả theo các quy định đó. Yêu cầu này phải được đưa ra trong vòng 5 năm kể từ khi có vi phạm.
+
+@ 115 2ebc2a6fe34e
+# Thời hiệu
+1: Quyền yêu cầu tiền lương theo Luật này hết hiệu lực do thời hiệu nếu không thực hiện trong 5 năm kể từ khi có thể thực hiện; quyền yêu cầu bồi thường tai nạn lao động và các quyền yêu cầu khác theo Luật này (trừ quyền yêu cầu tiền lương) hết hiệu lực nếu không thực hiện trong 2 năm kể từ khi có thể thực hiện.
+
+@ 117 1a4b5791d0af
+# Hình phạt đối với cưỡng bức lao động
+1: Người vi phạm Điều 5 bị phạt tù từ 1 năm đến 10 năm hoặc phạt tiền từ 200.000 yên đến 3.000.000 yên.
+
+@ 119 02daa56494b3
+# Hình phạt đến 6 tháng tù hoặc 300.000 yên
+1: Người thuộc một trong các điểm sau đây bị phạt tù đến 6 tháng hoặc phạt tiền đến 300.000 yên:
+1.1: Người vi phạm Điều 3, Điều 4, Điều 7, Điều 16, Điều 17, khoản 1 Điều 18, Điều 19, Điều 20, khoản 4 Điều 22, Điều 32, Điều 34, Điều 35, khoản 6 Điều 36, Điều 37, Điều 39 (trừ khoản 7), Điều 61, Điều 62, các điều từ Điều 64-3 đến Điều 67, Điều 72, các điều từ Điều 75 đến Điều 77, Điều 79, Điều 80, khoản 2 Điều 94, Điều 96 hoặc khoản 2 Điều 104.
+1.2: Người vi phạm mệnh lệnh theo khoản 2 Điều 33, khoản 2 Điều 96-2 hoặc khoản 1 Điều 96-3.
+1.3: Người vi phạm bộ lệnh của Bộ Y tế, Lao động và Phúc lợi ban hành theo Điều 40.
+1.4: Người vi phạm bộ lệnh của Bộ Y tế, Lao động và Phúc lợi ban hành theo Điều 70 (chỉ phần liên quan đến Điều 62 hoặc Điều 64-3).
+
+@ f143 e5ffc9c29295
+# Thời hạn tạm áp dụng cho lưu giữ hồ sơ, khoản tiền phải trả thêm và thời hiệu
+1: Khi áp dụng Điều 109, trong thời gian trước mắt, cụm từ "5 năm" tại Điều đó được đọc là "3 năm".
+2: Khi áp dụng Điều 114, trong thời gian trước mắt, cụm từ "5 năm" tại câu cuối của Điều đó được đọc là "3 năm".
+3: Khi áp dụng Điều 115, trong thời gian trước mắt, đoạn "quyền yêu cầu tiền lương hết hiệu lực nếu không thực hiện trong 5 năm kể từ khi có thể thực hiện" được đọc là "quyền yêu cầu trợ cấp thôi việc hết hiệu lực nếu không thực hiện trong 5 năm kể từ khi có thể thực hiện, quyền yêu cầu tiền lương theo Luật này (trừ trợ cấp thôi việc) hết hiệu lực nếu không thực hiện trong 3 năm kể từ khi có thể thực hiện".

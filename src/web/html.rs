@@ -38,7 +38,7 @@ pub fn qs(s: &str) -> String {
 pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var h=new Date().getHours();d.dataset.pref=m;d.dataset.mode=m==='auto'?(h>=6&&h<18?'light':'dark'):m;try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}})()"#;
 
 const ICON_MODE: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg>"#;
-const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
+pub(crate) const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
 const ICON_COPY: &str = r#"<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path pathLength="1" d="M4.5 4.5v-3h8v8h-3M1.5 4.5h8v8h-8z"/></svg>"#;
 /// Biểu tượng nét mảnh 24 x 24, dùng màu chữ hiện tại.
 macro_rules! ic {
@@ -57,7 +57,7 @@ const ICON_CAN: &str = ic!(
     "can",
     r#"<path d="M12 5v15M8 20h8"/><circle cx="12" cy="4" r="1"/><g class="beam"><path d="M5 7h14"/><g class="pan l"><path d="M5 7 2.5 13h5zM2.5 13a2.5 2.5 0 0 0 5 0"/></g><g class="pan r"><path d="M19 7l-2.5 6h5zM16.5 13a2.5 2.5 0 0 0 5 0"/></g></g>"#
 );
-const ICON_BUA: &str = ic!(
+pub(crate) const ICON_BUA: &str = ic!(
     "bua",
     r#"<g class="head"><path d="m13.5 3.5 7 7M9.5 7.5l7 7M15.2 5.2l-4 4 3.6 3.6 4-4zM11.5 10.5l-8 8 2 2 8-8"/></g><path d="M13 21h8"/>"#
 );
@@ -74,9 +74,13 @@ const ICON_XE: &str = ic!(
     "",
     r#"<path d="M4 16v-4l2-5h12l2 5v4zM4 12h16"/><path d="M7 16v2.5M17 16v2.5"/>"#
 );
-const ICON_VB: &str = ic!(
+pub(crate) const ICON_VB: &str = ic!(
     "",
     r#"<path d="M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6"/>"#
+);
+const ICON_DIA_CAU: &str = ic!(
+    "",
+    r#"<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>"#
 );
 const ICON_LICH: &str = ic!(
     "",
@@ -207,6 +211,12 @@ pub fn layout(app: &App, p: Page) -> String {
     // Trang chủ đã có ô tìm lớn nên thanh đầu trang không lặp lại ô tìm.
     let search = if p.hero.is_some() {
         r#"<span class="gap"></span>"#.to_string()
+    } else if p.cur == "luat-nhat" {
+        // Trong phần luật Nhật, ô tìm đầu trang tìm luật Nhật để không lẫn với luật Việt Nam.
+        format!(
+            r#"<form class="hq" action="{b}/luat-nhat/tim" method="get" role="search" aria-label="Tìm trong luật Nhật"><input type="search" name="q" value="{qv}" placeholder="Tìm trong luật Nhật" aria-label="Từ khóa tiếng Việt hoặc tiếng Nhật" autocomplete="off"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
+            qv = esc(p.q)
+        )
     } else {
         format!(
             r#"<form class="hq" action="{b}/tim" method="get" role="search" aria-label="Tìm trong kho văn bản"><input type="search" name="q" value="{qv}" placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" list="gy" autocomplete="off"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
@@ -234,7 +244,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="{b}/">{DAU_TRANG}{SITE}</a>
-<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a>{gt}</nav>
+<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a>{gt}{quoc_te}</nav>
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
@@ -268,6 +278,15 @@ pub fn layout(app: &App, p: Page) -> String {
                 r#"<a href="{b}{}"{}>{ICON_XE}Giao thông</a>"#,
                 super::giao_thong::DUONG,
                 cur("giao-thong")
+            )
+        } else {
+            String::new()
+        },
+        // Mục "Quốc tế" tạm dẫn thẳng tới luật Nhật cho tới khi có trang điều ước quốc tế.
+        quoc_te = if app.nhat.is_some() {
+            format!(
+                r#"<a href="{b}/luat-nhat"{}>{ICON_DIA_CAU}Luật Nhật</a>"#,
+                cur("luat-nhat")
             )
         } else {
             String::new()
@@ -1730,7 +1749,15 @@ fn plain(snip_html: &str) -> String {
 }
 
 /// Nút "Thêm vào sổ": ẩn cho tới khi JavaScript chạy; mọi dữ liệu nằm trong thuộc tính data-*.
-fn so_btn(cls: &str, dieu: &str, title: &str, vb: &str, url: &str, snip: &str, q: &str) -> String {
+pub(crate) fn so_btn(
+    cls: &str,
+    dieu: &str,
+    title: &str,
+    vb: &str,
+    url: &str,
+    snip: &str,
+    q: &str,
+) -> String {
     let mut s = format!(
         r#"<button class="so-add {cls}" type="button" hidden aria-pressed="false" data-dieu="{}" data-title="{}" data-vb="{}" data-url="{}" data-snip="{}""#,
         esc(dieu),
