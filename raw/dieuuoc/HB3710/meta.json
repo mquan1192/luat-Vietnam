@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3710",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3710/cong-ham-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nhat-ban-ve-du",
+  "fetched_at": "2026-12-22T04:50:12.387093723Z",
+  "page_sha256": "6152ede89c3e4242fdeff005a7e2f158408565f9e741de25cfd8404562a2c9c9",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3710",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/03/2012",
+    "Ngày hiệu lực": "22/03/2012",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhật Bản về dự án “Xây dựng, triển khai hải quan điện tử và thực hiện cơ chế hải quan một cửa quốc gia phục vụ hiện đại hóa hải quan” [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3710-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/eccbd59d-b2ca-490a-84e8-5f9ab3df009e",
+      "path": "raw/dieuuoc/HB3710/HB3710-1.pdf",
+      "sha256": "51856576984bc2c0cae9b970b18a5978ce9c197e702455fd32ab0f8385590690",
+      "bytes": 3654396,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1665",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1665/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-ac-hen-ti-na-ve",
+  "fetched_at": "2026-12-22T05:22:18.673697446Z",
+  "page_sha256": "12f94d84ba651ee239caee3a4688decddec7259b34d79c5c971db3b4e22ef0a7",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1665",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/06/1996",
+    "Ngày hiệu lực": "10/10/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hoà Ác-hen-ti-na về hợp tác kinh tế và thương mại",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1665-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0fb193c9-fdbc-49c2-8f63-bb60f8c50a09",
+      "path": "raw/dieuuoc/HB1665/HB1665-1.pdf",
+      "sha256": "24865ac8837fb3b63fbffa63eabaa1fdbdd0e76c4fef7914e7c027b08b22c456",
+      "bytes": 5041387,
+      "content_type": "application/pdf"
+    }
+  ]
+}

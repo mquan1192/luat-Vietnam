@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB909",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB909/thoa-thuan-thua-nhan-lan-nhau-chuyen-nganh-cua-asean-ve-he-thong-giam-dinh-va-chung-nhan-an-toan",
+  "fetched_at": "2026-12-22T03:39:29.972965941Z",
+  "page_sha256": "90c9a9e20cf4f8116508a011bb3e8fcf28aa02108c7146f0f730db6449f259dc",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB909",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/04/2018",
+    "Ngày hiệu lực": "27/04/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận thừa nhận lẫn nhau chuyên ngành của ASEAN về hệ thống giám định và chứng nhận an toàn thực phẩm đối với thực phẩm đã qua chế biến [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB909-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d1d7e8b3-1abc-4cfe-9214-ae3c4f561a88",
+      "path": "raw/dieuuoc/NB909/NB909-1.pdf",
+      "sha256": "bdb3fc2e95119fb93784de7644ab3a15da8d26c61731f9006d7e2aefddb3ba1e",
+      "bytes": 5940744,
+      "content_type": "application/pdf"
+    }
+  ]
+}

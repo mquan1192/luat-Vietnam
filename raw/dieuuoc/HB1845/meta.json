@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1845",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1845/thoa-thuan-ve-mien-thi-thuc-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien",
+  "fetched_at": "2026-12-22T05:19:46.623024879Z",
+  "page_sha256": "1c0b476a893cbd820d42748b66cbd248fe93ace317fe12a972882b77e58be8ee",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1845",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/06/1998",
+    "Ngày hiệu lực": "11/08/1998",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thoả thuận về miễn thị thực giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mi-an-ma cho những người mang hộ chiếu ngoại giao, hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1845-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b10836c0-ad5c-41eb-a788-7d20412dd086",
+      "path": "raw/dieuuoc/HB1845/HB1845-1.pdf",
+      "sha256": "8e5db6b463102c1047b3cd0e4119fb94ecbe716acf330a605ea8aa6257535bef",
+      "bytes": 119535,
+      "content_type": "application/pdf"
+    }
+  ]
+}

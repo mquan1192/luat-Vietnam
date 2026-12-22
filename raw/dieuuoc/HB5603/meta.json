@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5603",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5603/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xia-lien",
+  "fetched_at": "2026-12-22T04:26:42.309198051Z",
+  "page_sha256": "1920a66d7ac9099c0cc1aa933992ad2eb8d5c2151230383faef81cb5159ed9d2",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5603",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "29/11/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xia liên quan đến Điều 18.53 (Các biện pháp liên quan tới việc lưu hành một số dược phẩm nhất định) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5603-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a15c6728-240d-449c-8f65-1c432e90f7af",
+      "path": "raw/dieuuoc/HB5603/HB5603-1.pdf",
+      "sha256": "11c40625a1424d62732063215184b6e3fff99be8efb7c51cb015139a3ac238f5",
+      "bytes": 600672,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5603-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cdcacb3e-efa3-4b4b-9b8e-d202d10eefee",
+      "path": "raw/dieuuoc/HB5603/HB5603-2.pdf",
+      "sha256": "b7f95940de820e45c99efc1d5f5aecce805dd4b61e32f7f51d4a53d949d05216",
+      "bytes": 1721080,
+      "content_type": "application/pdf"
+    }
+  ]
+}

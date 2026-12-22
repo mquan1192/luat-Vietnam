@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3890",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3890/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-sec-ve-chuyen-giao-nguoi-bi-ket-an",
+  "fetched_at": "2026-12-22T04:32:34.351567920Z",
+  "page_sha256": "b5203ad639ec6a24bb80282bda31750f1a04580c87c5057c2eedea7664eaa6d5",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3890",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/06/2017",
+    "Ngày hiệu lực": "02/07/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa Séc về chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3890-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ea3da4b1-1ed5-4e3e-9d53-7bb9049fbcb3",
+      "path": "raw/dieuuoc/HB3890/HB3890-1.pdf",
+      "sha256": "e2a6868cf89974865cd6cd7870520b41c40f0bf0381b0aa318fa45f96fdf20a9",
+      "bytes": 7884899,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1740",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1740/hiep-dinh-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc",
+  "fetched_at": "2026-12-22T05:21:36.276750478Z",
+  "page_sha256": "32687f14f68aec2e0c4dde49335d420111e2a9b599e45321e10ab59591c14917",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1740",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/03/1997",
+    "Ngày hiệu lực": "12/08/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Thương mại giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Hasimit Gióoc-đa-ni",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1740-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5e17002b-8c9a-42ad-b6a1-74e3abab6309",
+      "path": "raw/dieuuoc/HB1740/HB1740-1.pdf",
+      "sha256": "bcc200553489f6ac5466229e0cba01c6b5161f61eff1a2c3f075da5a422afc6a",
+      "bytes": 423597,
+      "content_type": "application/pdf"
+    }
+  ]
+}

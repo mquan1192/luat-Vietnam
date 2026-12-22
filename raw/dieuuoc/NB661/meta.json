@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB661",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB661/ban-ghi-nho-hiep-hoi-cac-quoc-gia-dong-nam-a-ve-hop-tac-lien-quan-den-tai-nan-tau-bay-va-dieu-tra-su",
+  "fetched_at": "2026-12-22T03:51:41.425540207Z",
+  "page_sha256": "bb0f155d0c743936cd4ea21d7c255b55cc12346d46d5003473f0e16d83a63389",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB661",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/05/2008",
+    "Ngày hiệu lực": "29/05/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ Hiệp hội các quốc gia Đông Nam Á về Hợp tác liên quan đến tai nạn tàu bay và điều tra sự cố [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB661-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e54ac72c-4402-4f76-93c3-ce4e065f2dfc",
+      "path": "raw/dieuuoc/NB661/NB661-1.pdf",
+      "sha256": "ab0456a0df95b241fc91952638909c77a99592e24960d40522eba9742fa11daf",
+      "bytes": 335430,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5810",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5810/thoa-thuan-giua-bo-thuong-mai-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-bo-thuong-mai-va-cong",
+  "fetched_at": "2026-12-22T05:12:43.887402045Z",
+  "page_sha256": "ac32d0f1216a7182385aac12d5cb0b6568cf57eb25c1e8f7cba83414a2715168",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5810",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/10/2002",
+    "Ngày hiệu lực": "25/10/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thoả thuận giữa Bộ Thương mại nước Cộng hòa xã hội chủ nghĩa Việt Nam và Bộ Thương mại và Công nghiệp nước Cộng hòa Nam-mi-bi-a về hợp tác thúc đẩy thương mại và đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5810-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c4bffb74-58d0-4ae1-8e80-13542c56325c",
+      "path": "raw/dieuuoc/HB5810/HB5810-1.pdf",
+      "sha256": "c129cfb7a7e71bbe57611bc9761effdef70c663b65ec7dcce6603bbc0c4635df",
+      "bytes": 173773,
+      "content_type": "application/pdf"
+    }
+  ]
+}

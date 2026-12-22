@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB1014",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB1014/hiep-dinh-da-phuong-ve-ho-tro-hanh-chinh-thue-lam-tai-strasbourg-ngay-25-01-1988-duoc-sua-doi-boi",
+  "fetched_at": "2026-12-22T03:35:03.849444192Z",
+  "page_sha256": "a9e0a6da2c4231825ba1a29df1583ad1f9409884b4f795360dd9b52f677058b2",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB1014",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/03/2023",
+    "Ngày hiệu lực": "01/12/2023",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định đa phương về hỗ trợ hành chính thuế, làm tại Strasbourg ngày 25/01/1988, được sửa đổi bởi Nghị định thư sửa đổi Hiệp định đa phương về hỗ trợ hành chính thuế, làm tại Pa-ri ngày 27/5/2010 (MAAC)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB1014-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0f0ac311-48d2-4497-9ddb-7969457a95c8",
+      "path": "raw/dieuuoc/NB1014/NB1014-1.pdf",
+      "sha256": "b48ff8b4e19e02d5987faa8928df5cb2e528af07043c3a5721d67bbe5570f442",
+      "bytes": 315190,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB1014-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/36d4cea4-b240-4e0a-8077-c8bc80bb225f",
+      "path": "raw/dieuuoc/NB1014/NB1014-2.pdf",
+      "sha256": "91c7a0e515b9896fb53e102b4c1d0d620e406513cf146180ded36f53797a63a8",
+      "bytes": 881911,
+      "content_type": "application/pdf"
+    }
+  ]
+}

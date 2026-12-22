@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2603",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2603/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-nam-phi",
+  "fetched_at": "2026-12-22T05:09:59.271174463Z",
+  "page_sha256": "9baa76e7363dcc9895811df4a3563e3af97e7dcdd845d85750d2d7d7cabc28f9",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2603",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/11/2004",
+    "Ngày hiệu lực": "24/11/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Nam Phi về việc thành lập Diễn đàn đối tác liên Chính phủ về hợp tác kinh tế, thương mại, khoa học, kỹ thuật và văn hóa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2603-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c3bde4eb-fbd3-471d-8896-783dd5b04b40",
+      "path": "raw/dieuuoc/HB2603/HB2603-1.pdf",
+      "sha256": "f0036faa25d555b1f5b6450aac4ae64382e541567a699b7b5b2ddcd94c796f0b",
+      "bytes": 1035665,
+      "content_type": "application/pdf"
+    }
+  ]
+}

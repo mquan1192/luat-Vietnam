@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5609",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5609/thoa-thuan-song-phuong-cua-hiep-dinh-doi-tac-toan-dien-va-tien-bo-xuyen-thai-binh-duong-cptpp-giua",
+  "fetched_at": "2026-12-22T04:27:34.184859599Z",
+  "page_sha256": "6e5df665ce6d9a584addd0c6c2287b723cd8475e71fbb98bdc608510f6cf850b",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5609",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thỏa thuận song phương của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP) giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mê-hi-cô về thương mại điện tử",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5609-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2d140edb-efab-42f8-8b76-3bd844f03920",
+      "path": "raw/dieuuoc/HB5609/HB5609-1.pdf",
+      "sha256": "8aa8b33ffa5587b7bd3816b3c9e17f87ec6bd96a0d432ceb2f97055b2d443757",
+      "bytes": 1149238,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5609-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/88a1dd09-9966-4fcb-9a9e-a444508a47a6",
+      "path": "raw/dieuuoc/HB5609/HB5609-2.pdf",
+      "sha256": "3dd35c9e9e05a0787ec59ede03673feef9286ff33c08f2f9b025c84b13f0c1a7",
+      "bytes": 3184605,
+      "content_type": "application/pdf"
+    }
+  ]
+}

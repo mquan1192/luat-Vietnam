@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB642",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB642/nghi-dinh-thu-sua-doi-cac-hiep-dinh-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:11.901154363Z",
+  "page_sha256": "fc73ea4de1d2cddc4acdfbbd3484e8a507f524dfa27520e87efcf65ef3cf8bc1",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB642",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/07/1997",
+    "Ngày hiệu lực": "23/07/1997",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi các Hiệp định ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB642-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0bc3aabe-07c2-4abd-8eb7-724d22dd1ab6",
+      "path": "raw/dieuuoc/NB642/NB642-1.pdf",
+      "sha256": "ba64ff49005580679fbeb8eeb511857880a7f813dd6fb1993a7d7285117138de",
+      "bytes": 110407,
+      "content_type": "application/pdf"
+    }
+  ]
+}

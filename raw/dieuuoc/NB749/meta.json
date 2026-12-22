@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB749",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB749/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-2-cua-hiep-dinh-ve-thuong-mai-dich-vu-thuoc-hiep-dinh-khung",
+  "fetched_at": "2026-12-22T03:48:59.941209138Z",
+  "page_sha256": "e075d7f34b9feec670e54341d3cc6209e24c5cf7d43544cfddba7b9405c4f9cf",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB749",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện Gói cam kết thứ 2 của Hiệp định về Thương mại dịch vụ thuộc Hiệp định khung về hợp tác kinh tế toàn diện giữa ASEAN và Trung Quốc",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB749-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/35d026d1-0281-4f5a-83eb-a51c08d50f9b",
+      "path": "raw/dieuuoc/NB749/NB749-1.pdf",
+      "sha256": "fb35ab5df256cc2e66ebe60e8e9e15ea593cb489a3bb378b8a19d2b222a93423",
+      "bytes": 399354,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3844",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3844/hiep-dinh-khuyen-khich-va-bao-ho-dau-tu-lan-nhau-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet",
+  "fetched_at": "2026-12-22T04:56:15.486948223Z",
+  "page_sha256": "7fdecd7aa2ef195420c4fbb5a91b1e2a0659aab3e289bcfee589eea6ebf62ab8",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3844",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/12/2009",
+    "Ngày hiệu lực": "19/03/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định khuyến khích và bảo hộ đầu tư lẫn nhau giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Hồi giáo I-ran",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3844-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/da53eabf-051e-422d-8568-da3827e68ac1",
+      "path": "raw/dieuuoc/HB3844/HB3844-1.pdf",
+      "sha256": "ddbe86861285d36c6d23dc8168488c86c77362eac9e67085c40ab22f6e01fc99",
+      "bytes": 16436245,
+      "content_type": "application/pdf"
+    }
+  ]
+}

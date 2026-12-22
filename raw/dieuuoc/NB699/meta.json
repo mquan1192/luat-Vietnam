@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB699",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB699/thoa-thuan-cong-nhan-lan-nhau-trong-thanh-tra-thuc-hanh-tot-san-xuat-thuoc-doi-voi-cac-co-so-san",
+  "fetched_at": "2026-12-22T03:50:10.870948661Z",
+  "page_sha256": "15a7f119c28806c8638b1ff32068377c3130f2a596b79ec122cd64d0c745de2e",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB699",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/04/2009",
+    "Ngày hiệu lực": "10/04/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận công nhận lẫn nhau trong thanh tra thực hành tốt sản xuất thuốc đối với các cơ sở sản xuất dược phẩm trong ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB699-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/97f2906c-f71c-49d8-9068-1424462de33d",
+      "path": "raw/dieuuoc/NB699/NB699-1.pdf",
+      "sha256": "085ab7ca7245216f4388e7dbee3c4675256b22bf72231e0974a7a7dd7e409683",
+      "bytes": 1473302,
+      "content_type": "application/pdf"
+    }
+  ]
+}

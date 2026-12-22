@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4559",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4559/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-quyen-khu-hanh-chinh-dac",
+  "fetched_at": "2026-12-22T04:22:20.564378937Z",
+  "page_sha256": "df3fbb01eb17ab20f059bc232e89f5f1da262cd5348e369f0e157ee5807cf642",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4559",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/04/2018",
+    "Ngày hiệu lực": "03/10/2018",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính quyền Khu Hành chính đặc biệt Ma-cao của nước Cộng hòa Nhân dân Trung Hoa về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4559-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9d0033fc-b473-4a4d-8db3-041ceb396955",
+      "path": "raw/dieuuoc/HB4559/HB4559-1.pdf",
+      "sha256": "2ec44a5b3d15335534c2e358e8c7f1754ae84d8faa2cc36e59e782df98c76490",
+      "bytes": 18567656,
+      "content_type": "application/pdf"
+    }
+  ]
+}

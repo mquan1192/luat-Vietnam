@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4727",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4727/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa",
+  "fetched_at": "2026-12-22T04:32:03.165084863Z",
+  "page_sha256": "914c53c21957c55541efa29ddc1386aaedbd13280c2660266858361c08964103",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4727",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/06/2017",
+    "Ngày hiệu lực": "01/06/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Ca-dắc-xtan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4727-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/773442ae-3672-4f0c-9471-82aa8eed54a0",
+      "path": "raw/dieuuoc/HB4727/HB4727-1.pdf",
+      "sha256": "19b5b06a18fa0ce0742aef004494479e089427c59d633afc44a1af601ba97302",
+      "bytes": 1911612,
+      "content_type": "application/pdf"
+    }
+  ]
+}

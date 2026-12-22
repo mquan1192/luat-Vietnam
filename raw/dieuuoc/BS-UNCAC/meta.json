@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "BS-UNCAC",
+  "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-14&chapter=18&clang=_en",
+  "fetched_at": "2026-12-22T04:03:47.334536611Z",
+  "page_sha256": "aacc3c0977ac1e6df680f5dba713708bb2471e0217a62e8a75245502a8ab708c",
+  "attrs": {
+    "Bản dịch": "Chưa tìm được bản tiếng Việt từ nguồn chính thức; nội dung là bản tiếng Anh do Liên hợp quốc công bố.",
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "BS-UNCAC",
+    "Nguồn": "Liên hợp quốc, UN Treaty Collection (treaties.un.org)",
+    "Ngày ban hành": "10/12/2003",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước của Liên hợp quốc về chống tham nhũng (UNCAC)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "BS-UNCAC-1.pdf",
+      "url": "https://treaties.un.org/doc/source/RecentTexts/Corruption_E.pdf",
+      "path": "raw/dieuuoc/BS-UNCAC/BS-UNCAC-1.pdf",
+      "sha256": "8d35add426ddd8f920f8a02c5280ed1757527b201aa14997856e33dbd47fc44a",
+      "bytes": 124577,
+      "content_type": "application/pdf"
+    }
+  ]
+}

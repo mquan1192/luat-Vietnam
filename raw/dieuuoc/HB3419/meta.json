@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3419",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3419/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-dong-u",
+  "fetched_at": "2026-12-22T05:06:54.421045318Z",
+  "page_sha256": "dea7b3491d2c8eb2a023a393e4806fa0641a96dad43472c70fc5c4432fd2d4bb",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3419",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/11/2007",
+    "Ngày hiệu lực": "15/06/2008",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Đông U-ru-goay về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3419-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ca9897e8-7473-4fd9-a858-6c702cae986b",
+      "path": "raw/dieuuoc/HB3419/HB3419-1.pdf",
+      "sha256": "f78f55393d40512b79475aba2183c4f291dafa352d549eb7a004b0302730ce47",
+      "bytes": 202027,
+      "content_type": "application/pdf"
+    }
+  ]
+}

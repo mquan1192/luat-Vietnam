@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "NB980",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB980/nghi-dinh-thu-thu-tu-sua-doi-hiep-dinh-dau-tu-toan-dien-asean",
+  "fetched_at": "2026-12-22T03:35:41.439526142Z",
+  "page_sha256": "784efc2f16a5de6ef20c29fbeb7121356405eb12edc78610c224e566a942cc3e",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB980",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/07/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thứ tư sửa đổi Hiệp định đầu tư toàn diện ASEAN",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB980-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fb2827af-c682-492f-9877-e615212197ae",
+      "path": "raw/dieuuoc/NB980/NB980-1.pdf",
+      "sha256": "89e4976f5c74d05cfadc5f866ace2dee0b5a0a95f697a3f590f546c5000c8a70",
+      "bytes": 4279290,
+      "content_type": "application/pdf"
+    }
+  ]
+}

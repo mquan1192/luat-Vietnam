@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB843",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB843/van-kien-gia-han-hiep-dinh-giua-chinh-phu-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong-nam-a",
+  "fetched_at": "2026-12-22T03:46:15.949602183Z",
+  "page_sha256": "6c04fde531b0573e8315926b580c2af38867fb4a24c9a9279b8d8e09882d450a",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB843",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/08/2014",
+    "Ngày hiệu lực": "05/08/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Văn kiện gia hạn Hiệp định giữa Chính phủ các Quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ Đại hàn Dân quốc về Hợp tác Lâm nghiệp",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB843-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9336ff56-6a0f-40d5-8d90-21a77b6ed4fb",
+      "path": "raw/dieuuoc/NB843/NB843-1.pdf",
+      "sha256": "9067dfe41d2b14c80f84093b45427f36ac99f66cec4d36d63dd7edbabe63df9b",
+      "bytes": 1045361,
+      "content_type": "application/pdf"
+    }
+  ]
+}

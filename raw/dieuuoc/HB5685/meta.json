@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5685",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5685/thu-song-phuong-giua-viet-nam-va-lien-hiep-vuong-quoc-anh-va-bac-ai-len-ve-dieu-18-47-bao-ho-du-lieu",
+  "fetched_at": "2026-12-22T04:13:19.502282466Z",
+  "page_sha256": "6664c24aa594b99071091132ed72cb9892b6d7f4c73ec2ba3bed9c71ab97368e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5685",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/07/2023",
+    "Ngày hiệu lực": "15/12/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư song phương giữa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len về Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) liên quan đến việc ký Nghị định thư gia nhập Hiệp định Đối tác toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP) của Liên hiệp Vương quốc Anh và Bắc Ai-len",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5685-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/27941752-982a-41d6-95a3-36a5d52689a3",
+      "path": "raw/dieuuoc/HB5685/HB5685-1.pdf",
+      "sha256": "3d6bfbd811c186e28765d92280d9e31f3757e0a1ae896b4d74706198eb1c96d1",
+      "bytes": 1233604,
+      "content_type": "application/pdf"
+    }
+  ]
+}

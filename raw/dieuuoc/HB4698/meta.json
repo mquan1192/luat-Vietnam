@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4698",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4698/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-bo-bien",
+  "fetched_at": "2026-12-22T04:32:50.343099387Z",
+  "page_sha256": "83d11e0e4ea6b6e2120e6e1c235ebc484c317cd1394cdd9808fc1d350e8e07ba",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4698",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/04/2017",
+    "Ngày hiệu lực": "18/06/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Bờ Biển Ngà về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4698-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1b2941ae-4757-4dd6-b0f4-ae8676a61a8c",
+      "path": "raw/dieuuoc/HB4698/HB4698-1.pdf",
+      "sha256": "cbb3e19213153758add324a1666623c330274e3973a5562447b23f3d770acca0",
+      "bytes": 446474,
+      "content_type": "application/pdf"
+    }
+  ]
+}

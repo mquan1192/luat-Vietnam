@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1335",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1335/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-thuy-dien-ve",
+  "fetched_at": "2026-12-22T05:29:31.970758803Z",
+  "page_sha256": "85a924fa2cbdbb94b1e2fe1d10ac74a7822f5f1e2147e1c34911e31b70ca22db",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1335",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/09/1993",
+    "Ngày hiệu lực": "01/08/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Thụy Điển về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1335-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a0e76848-2f4c-4e4e-a3c0-f242052315ed",
+      "path": "raw/dieuuoc/HB1335/HB1335-1.pdf",
+      "sha256": "d27aa1f5edf77deeab489d86b32bb1e94085d8b6fb25e2f6fd1fb76a20dc3ca7",
+      "bytes": 10651559,
+      "content_type": "application/pdf"
+    }
+  ]
+}

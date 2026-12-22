@@ -16,7 +16,7 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Sơ đồ quan hệ giữa các văn bản | | ✅ |
 | Văn bản mới 3 tháng theo tám nhóm | | ✅ |
 | Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | | ✅ |
-| Danh mục điều ước quốc tế | | Có dữ liệu, chưa có toàn văn |
+| Mục Quốc tế: danh mục 1.923 điều ước, đọc và tìm trong toàn văn | | Có trang; toàn văn mới có ở một phần nhóm ưu tiên |
 | Luật Nhật cho người Việt | | Có trang đọc và ô tìm riêng |
 | Tra mức phạt giao thông theo lỗi và loại xe | | ✅ |
 | Tra biển báo, vạch kẻ đường bằng hình | | ✅ |

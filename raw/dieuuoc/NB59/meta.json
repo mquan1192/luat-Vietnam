@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB59",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB59/doi-tac-asean-an-do-vi-hoa-binh-tien-do-va-thinh-vuong-chung-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:54:53.436604685Z",
+  "page_sha256": "a5be3b600e64310d9698414ac6f4ef3101ebe251fba95f7e768e83df5e20fdcb",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB59",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/11/2004",
+    "Ngày hiệu lực": "30/11/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Đối tác ASEAN - Ấn Độ vì hòa bình, tiến độ và thịnh vượng chung [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB59-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/42ca056d-8310-4708-9ac5-c7f636a9a257",
+      "path": "raw/dieuuoc/NB59/NB59-1.pdf",
+      "sha256": "afd4be21c6245364f7a8e6f3c5cdccdbd541aeff07b06fdbc769936405336b02",
+      "bytes": 663921,
+      "content_type": "application/pdf"
+    }
+  ]
+}

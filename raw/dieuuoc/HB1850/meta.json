@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1850",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1850/hiep-dinh-hop-tac-kinh-te-va-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T05:19:45.477325870Z",
+  "page_sha256": "10f66e053adba46fdfb00d5793a8cf15d8606857c4bc3b7b5966893f3917efe8",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1850",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/07/1998",
+    "Ngày hiệu lực": "16/06/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác kinh tế và thương mại giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Pê-ru",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1850-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/50531de6-73b7-4afc-8144-7d2fda27a506",
+      "path": "raw/dieuuoc/HB1850/HB1850-1.pdf",
+      "sha256": "9c2edc97e12aa6d05d3b31fa4b9a503dfe6487399f137b3933a0eca2fd93c36b",
+      "bytes": 179939,
+      "content_type": "application/pdf"
+    }
+  ]
+}

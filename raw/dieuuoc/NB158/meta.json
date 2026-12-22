@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB158",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB158/tuyen-bo-ve-viec-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-gia-nhap-hiep-hoi-cac-quoc-gia-dong-nam-a",
+  "fetched_at": "2026-12-22T04:05:26.594057205Z",
+  "page_sha256": "759b21b287a6cb3d0a2126b979ddc631e16bb67475d40e4885c903e9d38f8147",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB158",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "28/07/1995",
+    "Ngày hiệu lực": "28/07/1995",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố về việc nước Cộng hòa xã hội chủ nghĩa Việt Nam gia nhập Hiệp hội các quốc gia Đông Nam Á (ASEAN) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB158-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/29e4f03f-56d7-43f8-b339-c136a3702c2f",
+      "path": "raw/dieuuoc/NB158/NB158-1.pdf",
+      "sha256": "71beaddec40e165ae8a6bf273dd2f59d8ce54e7323eea6a43d95ffd1223155db",
+      "bytes": 1911570,
+      "content_type": "application/pdf"
+    }
+  ]
+}

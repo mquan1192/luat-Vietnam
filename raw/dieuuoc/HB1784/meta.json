@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1784",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1784/hiep-dinh-hop-tac-thuong-mai-kinh-te-va-ky-thuat-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam",
+  "fetched_at": "2026-12-22T05:21:14.086775500Z",
+  "page_sha256": "6c473e68302743fe47459b743b95f3068406799e9e35f9973a323dcd786fb965",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1784",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/08/1997",
+    "Ngày hiệu lực": "22/10/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác thương mại, kinh tế và kỹ thuật giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Thổ Nhĩ Kỳ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1784-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4469440f-ae1c-4ba5-a6d7-74b2ddadeac5",
+      "path": "raw/dieuuoc/HB1784/HB1784-1.pdf",
+      "sha256": "389daabdc4262642380da57c0d747a77ed156b7b8f57c429223ccb1f54035a08",
+      "bytes": 689186,
+      "content_type": "application/pdf"
+    }
+  ]
+}

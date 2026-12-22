@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2033",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2033/hiep-dinh-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-nam-phi",
+  "fetched_at": "2026-12-22T05:16:33.362253554Z",
+  "page_sha256": "c6b7d0675a658b0e1ddd68e61a0e8a87b5880d60511277092f45c1c518602c8b",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2033",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/04/2000",
+    "Ngày hiệu lực": "12/06/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hoà Nam Phi",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2033-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/810e7c33-415a-4cbe-8d58-dd7967d990b6",
+      "path": "raw/dieuuoc/HB2033/HB2033-1.pdf",
+      "sha256": "7755d23d561d36f5f61dbdd061c73737cf6d07da604db5f0e88d96eb8b3c2550",
+      "bytes": 901478,
+      "content_type": "application/pdf"
+    }
+  ]
+}

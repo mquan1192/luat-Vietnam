@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4699",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4699/hiep-dinh-ve-chuyen-giao-nguoi-bi-ket-an-phat-tu-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong",
+  "fetched_at": "2026-12-22T04:33:26.475127027Z",
+  "page_sha256": "64fd9e9dfccb86cdd6f65eb2f3e5e2691998eca744f1e529b984c2b787cb1c63",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4699",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/12/2016",
+    "Ngày hiệu lực": "01/10/2020",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về chuyển giao người bị kết án phạt tù giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Cam-pu-chia",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4699-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/253ebb40-91db-4128-b2ff-a663b3c7c81c",
+      "path": "raw/dieuuoc/HB4699/HB4699-1.pdf",
+      "sha256": "0344809e029f50b927e36cfbe1f8187792440ab1ef3f56421ea9df99666d614f",
+      "bytes": 7333427,
+      "content_type": "application/pdf"
+    }
+  ]
+}

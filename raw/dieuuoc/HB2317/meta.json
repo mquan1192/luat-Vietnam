@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2317",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2317/hiep-dinh-van-tai-bien-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T05:12:48.871454263Z",
+  "page_sha256": "b70a92c4da5f1259486a6fece143ee6054a83a45c49d7dc57c680093d6f2f469",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2317",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/10/2002",
+    "Ngày hiệu lực": "24/05/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định vận tải biển thương mại giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Hồi giáo I-ran",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2317-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a6ac9369-90bf-4c58-afd1-be510a89d4fb",
+      "path": "raw/dieuuoc/HB2317/HB2317-1.pdf",
+      "sha256": "54ec60f49c43b49bd52b9b93658f67dc3eced2f5bd66a62ba4e37fad6e6e5f58",
+      "bytes": 1424054,
+      "content_type": "application/pdf"
+    }
+  ]
+}

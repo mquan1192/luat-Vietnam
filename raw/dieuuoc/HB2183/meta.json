@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2183",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2183/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xi-a-ve-mien",
+  "fetched_at": "2026-12-22T05:14:16.793289656Z",
+  "page_sha256": "f8fe5a9fe75b6ca5b37fcebac86648042c4d1c6c3dccc1c8ca5b39d817600405",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2183",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/09/2001",
+    "Ngày hiệu lực": "25/11/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xi-a về miễn thị thực đối với những người mang hộ chiếu ngoại giao, hộ chiếu công vụ, phổ thông của Cộng hoà xã hội chủ nghĩa Việt Nam và những người mang hội chiếu ngoại giao, công vụ, phổ thông của Ma-lai-xi-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2183-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1b85ca0a-e3a5-405d-abc2-d8d05125aaad",
+      "path": "raw/dieuuoc/HB2183/HB2183-1.pdf",
+      "sha256": "2a67ec00fe28e03f460c282c19924c264c633082d189395d0e3a5298738e32e2",
+      "bytes": 2508526,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB2183-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/945eddd5-ee9f-4cff-b776-fc4a838a1941",
+      "path": "raw/dieuuoc/HB2183/HB2183-2.pdf",
+      "sha256": "388bcbbb3158650bd075423332c4fb04522575b4cf1cdd76bda5330f96204767",
+      "bytes": 642300,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5587",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5587/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-chi",
+  "fetched_at": "2026-12-22T04:24:12.365463260Z",
+  "page_sha256": "9bb15682646e944e7d6b71a763bacb8abb5ee1d093a6e9915a36b2adf61507e7",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5587",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "21/02/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Chi-lê về hệ thống thanh toán điện tử của Việt Nam liên quan đến Mục D (Dịch vụ Thẻ Thanh toán Điện tử) của Phụ lục 11-B (Các Cam kết cụ thể) tại Chương 11 (Dịch vụ Tài chính) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5587-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0960c7c9-4b84-4f10-af1a-8256ef26737b",
+      "path": "raw/dieuuoc/HB5587/HB5587-1.pdf",
+      "sha256": "f9156390e645d7104b27eb634eb234a7ba7096ad4fdbc89c0293dc6df6c94ce6",
+      "bytes": 2701262,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5587-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cb3458f2-48f1-4b1d-832d-d25464a4307e",
+      "path": "raw/dieuuoc/HB5587/HB5587-2.pdf",
+      "sha256": "794f5bd54d41b60d72fc1e953ccb310e0b89bf5aa8d7549f3c1b03c75431e42b",
+      "bytes": 1037607,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB975",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB975/hiep-dinh-thanh-lap-trung-tam-tuoi-gia-nang-dong-va-sang-tao-asean-acai",
+  "fetched_at": "2026-12-22T03:35:50.387314163Z",
+  "page_sha256": "dc68cc877cf6e359caac9c4a5e54ef8b7a7ae89bf700ed6b219765b6560eb304",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB975",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/05/2020",
+    "Ngày hiệu lực": "20/05/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định thành lập Trung tâm Tuổi già Năng động và Sáng tạo ASEAN (ACAI)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB975-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7ff78388-88be-4700-b300-0cf08503f75c",
+      "path": "raw/dieuuoc/NB975/NB975-1.pdf",
+      "sha256": "90d97150ab6fd1e8ef9f3a695f817292b64edfbfbe69cd531b4395255fb3f84d",
+      "bytes": 2876878,
+      "content_type": "application/pdf"
+    }
+  ]
+}

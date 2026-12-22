@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB485",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB485/hiep-dinh-ve-quy-che-quan-ly-hai-hoa-cac-thiet-bi-dien-va-dien-tu-cua-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:54:19.875063271Z",
+  "page_sha256": "5562b94b5dd2b3d43db800f5e4793715f07a912d134bfab3d9edc138a9b420d2",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB485",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/12/2005",
+    "Ngày hiệu lực": "17/10/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về Quy chế quản lý hài hòa các thiết bị điện và điện tử của ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB485-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9af5a827-8308-449f-9eae-9db5a1258e5a",
+      "path": "raw/dieuuoc/NB485/NB485-1.pdf",
+      "sha256": "55c1ad223ac4a574952e6be11dbe5b9e70e6c034bc27727547bd7a03ca74c6e9",
+      "bytes": 1518974,
+      "content_type": "application/pdf"
+    }
+  ]
+}

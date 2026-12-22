@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB275",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB275/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-2-trong-khuon-kho-hiep-dinh-khung-asean-ve-dich-vu-dich",
+  "fetched_at": "2026-12-22T04:04:49.722406483Z",
+  "page_sha256": "25e8327c8d745ef5fd7d087d5f8a903794701080af2b7721919b2fd1ffe34f94",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB275",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/12/1998",
+    "Ngày hiệu lực": "08/11/1999",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện Gói cam kết thứ 2 trong khuôn khổ Hiệp định khung ASEAN về Dịch vụ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB275-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7b059e71-837a-4ecc-acb4-b071d547c6a4",
+      "path": "raw/dieuuoc/NB275/NB275-1.pdf",
+      "sha256": "0e9b670c315529b0ffc71a2e6fabe09049040353765fa6812f0fc0a80f787bc1",
+      "bytes": 147328,
+      "content_type": "application/pdf"
+    }
+  ]
+}

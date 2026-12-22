@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2419",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2419/hiep-dinh-lanh-su-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-o-xto-ray-li-a",
+  "fetched_at": "2026-12-22T05:12:19.105457905Z",
+  "page_sha256": "e1d405d6133436057a290d4f5888234b74019c07cae6b9911a356d37d5f7a568",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2419",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/07/2003",
+    "Ngày hiệu lực": "06/08/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định lãnh sự giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Ô-xtơ-rây-li-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2419-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0184ea24-e754-4a38-896f-e087513a0eeb",
+      "path": "raw/dieuuoc/HB2419/HB2419-1.pdf",
+      "sha256": "53644b05a8beb69345091c03342c271e443bf89228984c6264d519d1108b1b33",
+      "bytes": 1671078,
+      "content_type": "application/pdf"
+    }
+  ]
+}

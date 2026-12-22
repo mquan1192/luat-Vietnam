@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB543",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB543/nghi-dinh-thu-sua-doi-ve-hoi-nhap-cac-nganh-uu-tien-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:53:47.203388462Z",
+  "page_sha256": "4c9c701169106636008e19fa1f16544fc24b6b0b058b550b857f9175f8db183b",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB543",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/12/2006",
+    "Ngày hiệu lực": "22/06/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư (sửa đổi) về hội nhập các ngành ưu tiên ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB543-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a888cbc7-1189-49c0-a7cf-1b5165a89c9a",
+      "path": "raw/dieuuoc/NB543/NB543-1.pdf",
+      "sha256": "5485766ce57d3cd0728349dfe4e4471510db9e9ec8c074218768928053f94f3c",
+      "bytes": 135269,
+      "content_type": "application/pdf"
+    }
+  ]
+}

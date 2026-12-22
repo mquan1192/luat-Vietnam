@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB36",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB36/nghi-dinh-thu-khong-bat-buoc-cua-cong-uoc-ve-cac-quyen-tre-em-lien-quan-den-viec-su-dung-tre-em",
+  "fetched_at": "2026-12-22T04:04:39.343739453Z",
+  "page_sha256": "5e619f60ff00c3a8779f394fcf5f8073b8bfe6fdaab3b285f632be44927f9b95",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB36",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/09/2000",
+    "Ngày hiệu lực": "12/02/2002",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư không bắt buộc của Công ước về các quyền trẻ em liên quan đến việc sử dụng trẻ em trong xung đột vũ trang",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB36-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8b7171f1-9880-4fd2-bf5d-f4ee5a9ced5b",
+      "path": "raw/dieuuoc/NB36/NB36-1.pdf",
+      "sha256": "54d620dcfdba1f9f34a1161e0402115207c62b50d05b4cce9c94257bd15aed57",
+      "bytes": 714749,
+      "content_type": "application/pdf"
+    }
+  ]
+}

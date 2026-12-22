@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5621",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5621/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-niu-di-lan-ve-hiep",
+  "fetched_at": "2026-12-22T04:30:25.837266226Z",
+  "page_sha256": "df193a2a845ff67f6ca1e5a02e7bbc6a8c6afab6aea56cf859d5e868f599a215",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5621",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Niu-di-lân về Hiệp định Thành lập Khu vực Thương mại Tự do ASEAN - Australia - Niu-di-lân và Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5621-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/86b97e26-dc3a-4d2f-aae2-433936c6406f",
+      "path": "raw/dieuuoc/HB5621/HB5621-1.pdf",
+      "sha256": "620db7a891d87a7afce0cc39455e3e2fd7f74e7c5433f85bfb24c124a450cd8f",
+      "bytes": 664049,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5621-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/63c78eb1-55b0-48f4-9703-f6e8ef330ced",
+      "path": "raw/dieuuoc/HB5621/HB5621-2.pdf",
+      "sha256": "50c3dd454a5dc63c443e6a22f6a17436bef487414ab64d70e0f9abc744abd4c3",
+      "bytes": 1329545,
+      "content_type": "application/pdf"
+    }
+  ]
+}

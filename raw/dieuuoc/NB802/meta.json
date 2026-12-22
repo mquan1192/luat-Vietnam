@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB802",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB802/hiep-dinh-asean-ve-di-chuyen-the-nhan-va-bieu-cam-ket-cu-the-kem-theo-hiep-dinh-hiep-dinh-mnp",
+  "fetched_at": "2026-12-22T03:47:51.818736912Z",
+  "page_sha256": "97e35597585495a11f53fd07cbfab739fae9576f9f2b951af536e1e6c4d97da2",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB802",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/11/2012",
+    "Ngày hiệu lực": "14/06/2016",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định ASEAN về di chuyển thể nhân và Biểu cam kết cụ thể kèm theo Hiệp định (Hiệp định MNP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB802-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3c785087-1b37-44ce-88e7-28f56507dc3b",
+      "path": "raw/dieuuoc/NB802/NB802-1.pdf",
+      "sha256": "613207ceac40fa86a00d4dfd59292b26522b3ec032cbb36297e2b242dfb6fbb4",
+      "bytes": 4393475,
+      "content_type": "application/pdf"
+    }
+  ]
+}

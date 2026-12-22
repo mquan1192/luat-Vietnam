@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1547",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1547/hiep-dinh-lanh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-ru-ma-ni",
+  "fetched_at": "2026-12-22T05:25:34.909586906Z",
+  "page_sha256": "a8736d7e4e1c7396113ced08959850825b8e886c2d3f97384e78ebaacc9d4764",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1547",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/07/1995",
+    "Ngày hiệu lực": "30/10/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định lãnh sự giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và nước Ru-ma-ni",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1547-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fece4ccc-aae6-4272-bea6-500018579471",
+      "path": "raw/dieuuoc/HB1547/HB1547-1.pdf",
+      "sha256": "5e47d235496d3d6ed0658c7d4a7f7cbcdb3de4e875256563c7458615f8beffe3",
+      "bytes": 4423629,
+      "content_type": "application/pdf"
+    }
+  ]
+}

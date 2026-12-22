@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1482",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1482/hiep-dinh-ve-viec-thanh-lap-uy-ban-hop-tac-kinh-te-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi",
+  "fetched_at": "2026-12-22T05:26:08.791242570Z",
+  "page_sha256": "1e8365c3476355d02792eb38ef18badc1632400202ad1b5bb5b16c1e07c81baa",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1482",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/11/1994",
+    "Ngày hiệu lực": "22/11/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về việc thành lập Ủy ban hợp tác kinh tế - thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1482-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fdb98279-10af-461b-8850-3414cf880272",
+      "path": "raw/dieuuoc/HB1482/HB1482-1.pdf",
+      "sha256": "1253757b5cc3cc6d0729d32fae874afd1c878a44129ffa8f31f1d390d532c9a6",
+      "bytes": 239489,
+      "content_type": "application/pdf"
+    }
+  ]
+}

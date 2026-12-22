@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "BS-ICCPR",
+  "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-4&chapter=4&clang=_en",
+  "fetched_at": "2026-12-22T04:06:44.089055321Z",
+  "page_sha256": "a7dd61f9744fca135ebb025971a3a7b054dd42b6ac3e83195bb8cc02c15fcf52",
+  "attrs": {
+    "Bản dịch": "Chưa tìm được bản tiếng Việt từ nguồn chính thức; nội dung là bản tiếng Anh do Liên hợp quốc công bố.",
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "BS-ICCPR",
+    "Nguồn": "Liên hợp quốc, UN Treaty Collection (treaties.un.org)",
+    "Ngày ban hành": "16/12/1966",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước quốc tế về các quyền dân sự và chính trị (ICCPR) (gia nhập 1982)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "BS-ICCPR-1.pdf",
+      "url": "https://treaties.un.org/doc/Treaties/1976/03/19760323%2006-17%20AM/Ch_IV_04.pdf",
+      "path": "raw/dieuuoc/BS-ICCPR/BS-ICCPR-1.pdf",
+      "sha256": "086b88e8e4bd08994b0c53986eaca24ecbaab8c3b32409656ed2bedd63b3d519",
+      "bytes": 4552952,
+      "content_type": "application/pdf"
+    }
+  ]
+}

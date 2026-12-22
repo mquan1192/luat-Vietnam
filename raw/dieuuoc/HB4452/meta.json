@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4452",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4452/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-ma-xe-do-ni-a",
+  "fetched_at": "2026-12-22T04:38:15.418128138Z",
+  "page_sha256": "07893c3792590b522aba753225c9ad233ffa7c87b7421ba0a41061b13be6dcbc",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4452",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/10/2014",
+    "Ngày hiệu lực": "11/01/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Ma-xê-đô-ni-a về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4452-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9cf86d68-e7bb-4c72-a8d7-5958e85e6ff4",
+      "path": "raw/dieuuoc/HB4452/HB4452-1.pdf",
+      "sha256": "f523c227cbd0e48b2dbe950bb3e33e500ceca30ee272298bf8c012f3ea9c15c1",
+      "bytes": 18206,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4452-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ce972bb8-e444-4462-a303-63ce14c28859",
+      "path": "raw/dieuuoc/HB4452/HB4452-2.pdf",
+      "sha256": "d4ca0d248c0c1f51435a9110846392b210839491434d7bffc7067490b2ceda32",
+      "bytes": 1365062,
+      "content_type": "application/pdf"
+    }
+  ]
+}

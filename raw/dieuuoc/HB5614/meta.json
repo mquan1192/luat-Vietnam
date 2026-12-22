@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5614",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5614/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-me-hi-co",
+  "fetched_at": "2026-12-22T04:29:35.567681098Z",
+  "page_sha256": "069fb798e27bc532549e9b2114514bc1e7c29fad74349f7bb1c5127756c1899a",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5614",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mê-hi-cô về thương mại giữa Việt Nam và Mê-hi-cô đối với một số mặt hàng dệt may sử dụng nguồn cung thiếu hụt và đối với quần áo trẻ em theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5614-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ea410adb-e689-41fa-92fb-6f96d1d3107f",
+      "path": "raw/dieuuoc/HB5614/HB5614-1.pdf",
+      "sha256": "e0d6dd40c1c3099368f04dfea3f6fee624841029fcddde50ee17d2bb8fb28be9",
+      "bytes": 8341743,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5614-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3908a155-4190-4afe-b873-d0372933ea82",
+      "path": "raw/dieuuoc/HB5614/HB5614-2.pdf",
+      "sha256": "5208bfec9f35e503782c084f094bff47c291048f2949d2e73e8cc20127185a67",
+      "bytes": 18668202,
+      "content_type": "application/pdf"
+    }
+  ]
+}

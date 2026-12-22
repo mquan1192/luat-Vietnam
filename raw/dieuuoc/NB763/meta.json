@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB763",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB763/tuyen-bo-chung-asean-nhat-ban-ve-hop-tac-chong-chu-nghia-khung-bo-quoc-te-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:54:54.999677008Z",
+  "page_sha256": "12df9eea9d44067a658c01bda491d8f9ee3ad36367bce641300c5b91ef13d6c9",
+  "attrs": {
+    "Chủ đề": "An ninh, quốc phòng, phòng chống tội phạm",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB763",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/11/2004",
+    "Ngày hiệu lực": "30/11/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố chung ASEAN - Nhật Bản về hợp tác chống chủ nghĩa khủng bố quốc tế [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB763-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d6c27fee-5172-4ed1-b649-fdf873feb306",
+      "path": "raw/dieuuoc/NB763/NB763-1.pdf",
+      "sha256": "33722654d1649b4538ba3804098bb0323fd5659bfe8fe44135c999c423a040a5",
+      "bytes": 171135,
+      "content_type": "application/pdf"
+    }
+  ]
+}

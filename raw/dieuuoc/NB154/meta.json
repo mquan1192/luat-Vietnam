@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB154",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB154/hiep-dinh-ba-ben-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-chinh-phu-nuoc-cong-hoa-dan",
+  "fetched_at": "2026-12-22T04:04:19.849779343Z",
+  "page_sha256": "d62b0942e54c34e528022f6035f3b42fc8d389e307a9738e66e5305bd696ad54",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB154",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/11/2001",
+    "Ngày hiệu lực": "12/11/2001",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định ba bên giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam, Chính phủ nước Cộng hòa dân chủ nhân dân Lào và Tổ chức lương thực và nông nghiệp Liên hợp quốc (FAO) về Chương trình an ninh lương thực tại Cộng hòa dân chủ nhân dân Lào [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB154-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3e3226a3-399c-4bec-a6dc-b7389d3d1716",
+      "path": "raw/dieuuoc/NB154/NB154-1.pdf",
+      "sha256": "61459a22c380f11137907426359aa32abaf62e9d27fd19e76711107490df2abc",
+      "bytes": 1713757,
+      "content_type": "application/pdf"
+    }
+  ]
+}

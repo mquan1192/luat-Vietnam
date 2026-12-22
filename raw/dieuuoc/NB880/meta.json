@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB880",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB880/nghi-dinh-thu-sua-doi-ban-ghi-nho-sua-doi-ve-thanh-lap-quy-asean",
+  "fetched_at": "2026-12-22T03:44:49.766137448Z",
+  "page_sha256": "ea5cd8f0eac868475130f1207934711c12ef6858cda71c71d1562e49119a9f98",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB880",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/10/2015",
+    "Ngày hiệu lực": "02/10/2015",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Bản ghi nhớ sửa đổi về thành lập Quỹ ASEAN",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB880-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/acdd1713-f90c-4477-9663-765ac76c1eb0",
+      "path": "raw/dieuuoc/NB880/NB880-1.pdf",
+      "sha256": "0d23daa43b13b12198fb0f82a97c033fa8f2670dcce8a44443c8ca589b7d8340",
+      "bytes": 77241,
+      "content_type": "application/pdf"
+    }
+  ]
+}

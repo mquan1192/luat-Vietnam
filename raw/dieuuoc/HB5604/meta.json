@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5604",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5604/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xia-lien",
+  "fetched_at": "2026-12-22T04:26:51.108297577Z",
+  "page_sha256": "5216561ace1dc975ffe61cf5446f64024187a5caea5f7d620ff854e496e86d1a",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5604",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "29/11/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xia liên quan đến nghĩa vụ của Ma-lai-xia theo Chương 19 (Lao động) và Chương 28 (Giải quyết tranh chấp) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5604-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b6503b87-3824-41cb-ad87-7a04af5c8944",
+      "path": "raw/dieuuoc/HB5604/HB5604-1.pdf",
+      "sha256": "66348c6e15f74e0ba727b4791aa218ee58f02db145063041fda3983d6d5ff4a4",
+      "bytes": 1012337,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5604-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d0e0d0b0-6a01-4d3a-8c6f-a85f7126ca74",
+      "path": "raw/dieuuoc/HB5604/HB5604-2.pdf",
+      "sha256": "382643d07d5af0ca0f3b0f8b8666eb7afa16f3fce96ffb2d6b714e13c848fb86",
+      "bytes": 2451296,
+      "content_type": "application/pdf"
+    }
+  ]
+}

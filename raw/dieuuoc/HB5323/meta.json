@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5323",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5323/cong-ham-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-dai-han",
+  "fetched_at": "2026-12-22T04:17:25.879673782Z",
+  "page_sha256": "5b6da7089efb27ffb6ca9fb6aafb9cc649b21db12727ca0908c84de1f5cd4157",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5323",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/12/2020",
+    "Ngày hiệu lực": "01/03/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Đại Hàn Dân quốc để triển khai nguyên tắc cộng gộp tại Hiệp định thương mại tự do giữa Việt Nam và Liên minh châu Âu",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5323-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1e230de7-98b9-427f-8fef-e1bd90072b15",
+      "path": "raw/dieuuoc/HB5323/HB5323-1.pdf",
+      "sha256": "c217d8fec535c47b7b63121abcd46264619764c60cf946f575dacaba8cbf4d1c",
+      "bytes": 275405,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5323-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3ed673e6-1357-4e17-ba35-6624219ce37c",
+      "path": "raw/dieuuoc/HB5323/HB5323-2.pdf",
+      "sha256": "3ffe82c340174cb6158a00ed770c3ec7b6ca20e0a00e8cf533d46cba02592ded",
+      "bytes": 215782,
+      "content_type": "application/pdf"
+    }
+  ]
+}

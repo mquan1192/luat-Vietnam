@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4221",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4221/nghi-dinh-thu-thu-hai-dieu-chinh-hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:48:28.163973979Z",
+  "page_sha256": "5a56df5b0eb40d598f0a4342d881a56917df135e00ba03dc50fc47416f338e0e",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4221",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/09/2012",
+    "Ngày hiệu lực": "11/01/2013",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư thứ hai điều chỉnh Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Xinh-ga-po về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập ký tại Hà Nội ngày 02 tháng 3 năm 1994",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4221-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a9e0ba56-7c74-453a-b952-da25d511211a",
+      "path": "raw/dieuuoc/HB4221/HB4221-1.pdf",
+      "sha256": "e5a7e9ece5d7bcee84e4b5529960b54e4f6956ea75d332ee991b070b48de917a",
+      "bytes": 9082869,
+      "content_type": "application/pdf"
+    }
+  ]
+}

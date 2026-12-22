@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3487",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3487/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-ang-go",
+  "fetched_at": "2026-12-22T05:05:45.405644582Z",
+  "page_sha256": "62a1eed527d2b184868e7d1f2fe6b02de0110ef7d236598c1c388f161e491f8a",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3487",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/04/2008",
+    "Ngày hiệu lực": "08/06/2012",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Ăng-gô-la về miễn thị thực cho người mang hộ chiếu ngoại giao, hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3487-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/88ffa4db-1fbf-4078-bc1d-fdd681a5d503",
+      "path": "raw/dieuuoc/HB3487/HB3487-1.pdf",
+      "sha256": "a27887bd83653100dd36be379155aac459ee3a9811146438ee81cbf346eb68ed",
+      "bytes": 3293866,
+      "content_type": "application/pdf"
+    }
+  ]
+}

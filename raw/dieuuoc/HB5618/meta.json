@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5618",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5618/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-niu-di-lan-lien",
+  "fetched_at": "2026-12-22T04:30:01.004962863Z",
+  "page_sha256": "3e2478d48050a1619d784c121f86282be08ecff7c98cd0fb0e924fadbb9f9a63",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5618",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Niu Di-lân liên quan đến Điều 18.53 (Các biện pháp liên quan tới việc lưu hành một số dược phẩm nhất định) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5618-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/061f0d45-29ed-42c5-a0d8-4c0764a5167f",
+      "path": "raw/dieuuoc/HB5618/HB5618-1.pdf",
+      "sha256": "ccb2b83c9375e3dc40dacc17190922344ee38d71a77f61c7e066de917a2d9253",
+      "bytes": 633687,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5618-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/41110928-2c2b-425b-be51-e489ad4bddf7",
+      "path": "raw/dieuuoc/HB5618/HB5618-2.pdf",
+      "sha256": "f9bb0adb16cfe9c2405935b7c3cca8e177e0966a9a7010a8d6c69fc5d0d34c52",
+      "bytes": 1326181,
+      "content_type": "application/pdf"
+    }
+  ]
+}

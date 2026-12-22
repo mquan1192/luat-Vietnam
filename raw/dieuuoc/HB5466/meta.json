@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5466",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5466/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-u-gan-da",
+  "fetched_at": "2026-12-22T04:15:27.134703312Z",
+  "page_sha256": "333a5dd670e499f43b1d8c25e381edc92f21ed066c1890f31c15293ebe175c70",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5466",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/11/2022",
+    "Ngày hiệu lực": "01/12/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa U-gan-đa về miễn thị thực cho người mang hộ chiếu ngoại giao, hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5466-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/17fad98b-532c-413d-8c6f-b1069b3f0863",
+      "path": "raw/dieuuoc/HB5466/HB5466-1.pdf",
+      "sha256": "bf8f67dcd96e10787805c7a0beee8c273e83302b98d511767c3d47e57b031c01",
+      "bytes": 853392,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB251",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB251/nghi-dinh-thu-hoi-nhap-nganh-o-to-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:55:49.090051239Z",
+  "page_sha256": "26775b2497e0e8d4f69b10077a0b1755b3267a9f4604d0a2e90e3a55a20b0283",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB251",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "31/08/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Hội nhập ngành ô tô ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB251-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/63df487f-6d24-4e0d-bc94-6926ad64bd40",
+      "path": "raw/dieuuoc/NB251/NB251-1.pdf",
+      "sha256": "16cb4f1f27bbba79145fd985c2b66d5546cc6cd5f88f07be47ca2824b57f1c37",
+      "bytes": 7345753,
+      "content_type": "application/pdf"
+    }
+  ]
+}

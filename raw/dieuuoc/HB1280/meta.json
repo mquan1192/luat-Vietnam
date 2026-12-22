@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1280",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1280/hiep-dinh-tuong-tro-tu-phap-ve-cac-van-de-dan-su-gia-dinh-va-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu",
+  "fetched_at": "2026-12-22T05:29:59.811711516Z",
+  "page_sha256": "f03b17f30cb2e340634b347c1e88fffa937995d9f1e2f6fb03cde7a31b0c0e78",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1280",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/03/1993",
+    "Ngày hiệu lực": "18/01/1995",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Tương trợ tư pháp về các vấn đề dân sự, gia đình và hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Ba Lan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1280-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4325c877-02e7-42db-8947-22817d2271b1",
+      "path": "raw/dieuuoc/HB1280/HB1280-1.pdf",
+      "sha256": "92a234f0a600b7d0af93667393308a2e85b494ee3e1fa49755e18df293c55657",
+      "bytes": 1441250,
+      "content_type": "application/pdf"
+    }
+  ]
+}

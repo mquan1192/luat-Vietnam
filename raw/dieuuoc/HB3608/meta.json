@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3608",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3608/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-xlo-va",
+  "fetched_at": "2026-12-22T05:02:55.714274921Z",
+  "page_sha256": "021cd751c87cadac776ddf30c54c612ab7dc750445447daafc6bc12b4b9a01fa",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3608",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/10/2008",
+    "Ngày hiệu lực": "29/07/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Xlô-va-ki-a về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3608-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5e4c6a21-7120-485e-beb6-b2866ac7d3e9",
+      "path": "raw/dieuuoc/HB3608/HB3608-1.pdf",
+      "sha256": "2858236242a2e50cb50cfff842fc404790743f1d4e31ad5c61d35169dadade6b",
+      "bytes": 6403570,
+      "content_type": "application/pdf"
+    }
+  ]
+}

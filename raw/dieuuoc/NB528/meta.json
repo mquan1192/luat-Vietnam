@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB528",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB528/cong-uoc-la-hay-nam-1993-ve-bao-ve-tre-em-va-hop-tac-trong-linh-vuc-con-nuoi-quoc-te",
+  "fetched_at": "2026-12-22T03:49:21.264492642Z",
+  "page_sha256": "0e9384f536e1e4903a577633b0b2ea6b382157a36b652c4a8e4ada9adfe1b043",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB528",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/12/2010",
+    "Ngày hiệu lực": "01/02/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước La-hay năm 1993 về bảo vệ trẻ em và hợp tác trong lĩnh vực con nuôi quốc tế",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB528-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5d992ae3-1d67-4d67-81fd-a7b6d4ef8c30",
+      "path": "raw/dieuuoc/NB528/NB528-1.pdf",
+      "sha256": "cdec6a0a04adf1ba1265fd8840c8228d62bb6609c7e32ed08c1612aed51ace4c",
+      "bytes": 589776,
+      "content_type": "application/pdf"
+    }
+  ]
+}

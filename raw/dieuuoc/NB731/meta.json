@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB731",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB731/ban-ghi-nho-asean-ve-hop-tac-lien-quan-den-thuong-vong-trong-linh-vuc-hang-hai-va-cac-cuoc-dieu-tra",
+  "fetched_at": "2026-12-22T03:49:47.211896138Z",
+  "page_sha256": "64ce950eac9b0a33dcc601b5fc3714aeac34b37e52b2e77809780c67620bdc67",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB731",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/12/2009",
+    "Ngày hiệu lực": "10/12/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ ASEAN về hợp tác liên quan đến thương vong trong lĩnh vực hàng hải và các cuộc điều tra về an toàn trong các sự cố hàng hải",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB731-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d092bd44-1ae5-4383-8949-e4e2acd12bc3",
+      "path": "raw/dieuuoc/NB731/NB731-1.pdf",
+      "sha256": "8abf9299b3dc178bdbeb6893fee38f8e109ef5d4dac895637621c6fd12ad7ca0",
+      "bytes": 503583,
+      "content_type": "application/pdf"
+    }
+  ]
+}

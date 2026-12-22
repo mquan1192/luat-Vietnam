@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB960",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB960/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-8-ve-dich-vu-tai-chinh-trong-khuon-kho-hiep-dinh-khung-asean",
+  "fetched_at": "2026-12-22T03:37:52.242410014Z",
+  "page_sha256": "bba32ccd6555609f9e9a7fbcbc78d5a58efce9f611919eab780946ae477ca9a0",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB960",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/04/2019",
+    "Ngày hiệu lực": "01/11/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện Gói cam kết thứ 8 về dịch vụ tài chính trong khuôn khổ Hiệp định khung ASEAN về dịch vụ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB960-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/23956170-3c85-4c8b-8d1b-2fcd743909b3",
+      "path": "raw/dieuuoc/NB960/NB960-1.pdf",
+      "sha256": "1b72885d93f54be39af4e923e128da8c88fff36c6b46e9fe403019d8203866ad",
+      "bytes": 6587225,
+      "content_type": "application/pdf"
+    }
+  ]
+}

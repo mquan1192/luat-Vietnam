@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB517",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB517/nghi-dinh-thu-sua-doi-hiep-dinh-ve-thuong-mai-hang-hoa-thuoc-hiep-dinh-khung-ve-hop-tac-kinh-te-toan",
+  "fetched_at": "2026-12-22T03:53:43.872311136Z",
+  "page_sha256": "106fe413e80fff0e57a07ed94f84ff5d817af7e3ff7897582f0b43736b26e0cf",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB517",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/12/2006",
+    "Ngày hiệu lực": "08/12/2006",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định về Thương mại Hàng hóa thuộc Hiệp định khung về Hợp tác Kinh tế Toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và Cộng hòa Nhân dân Trung Hoa [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB517-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/157914e7-33e2-425b-9888-c56104146f51",
+      "path": "raw/dieuuoc/NB517/NB517-1.pdf",
+      "sha256": "e3162f0eb280ee37597041b28b728fed7caeef8492fead540a4a365935a593e3",
+      "bytes": 667591,
+      "content_type": "application/pdf"
+    }
+  ]
+}

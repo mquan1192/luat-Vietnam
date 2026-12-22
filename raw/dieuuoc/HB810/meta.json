@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB810",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB810/hiep-uoc-ve-nguyen-tac-giai-quyet-van-de-bien-gioi-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T05:32:31.485133468Z",
+  "page_sha256": "3ae3dc6e1fffd6e8487d1ddf7e553f529103152eacd4af39409291116a3e7b32",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB810",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/07/1983",
+    "Ngày hiệu lực": "27/09/1983",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp ước về nguyên tắc giải quyết vấn đề biên giới giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa nhân dân Cam-pu-chia",
+    "Trạng thái": "Hết hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB810-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7adb26d4-7072-4ef3-a023-9cdaaba5dc7a",
+      "path": "raw/dieuuoc/HB810/HB810-1.pdf",
+      "sha256": "346a1aa5dadd67723e7bc5bf1afa371599bdf4aad3d12e6c6260ae96c50e88e7",
+      "bytes": 84745,
+      "content_type": "application/pdf"
+    }
+  ]
+}

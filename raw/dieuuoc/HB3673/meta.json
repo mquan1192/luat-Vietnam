@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3673",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3673/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-hoi-dong-lien-bang-thuy-sy-ve",
+  "fetched_at": "2026-12-22T04:58:38.974823010Z",
+  "page_sha256": "eb222e55e50878460c4047fef3e223405753e1fd3ef31a21fe5ae9292f7d7e71",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3673",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/05/2009",
+    "Ngày hiệu lực": "16/08/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Hội đồng Liên bang Thụy Sỹ về miễn thị thực cho người mang hộ chiếu ngoại giao",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3673-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/78332fd1-b734-4be4-944d-88076cd0324a",
+      "path": "raw/dieuuoc/HB3673/HB3673-1.pdf",
+      "sha256": "19a185bb8f1644f91d09786fd2f4d48869b82c0553826d2e047bfffcce0fec71",
+      "bytes": 774188,
+      "content_type": "application/pdf"
+    }
+  ]
+}

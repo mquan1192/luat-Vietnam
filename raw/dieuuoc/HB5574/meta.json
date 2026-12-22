@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5574",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5574/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-bru-nay-da-rut-xa",
+  "fetched_at": "2026-12-22T04:23:22.643977985Z",
+  "page_sha256": "ee1b727099d6047d2476990feec1f1162e573f28d1a06619c8f2d03f4ba025e3",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5574",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "12/07/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Bru-nây Đa-rút-xa-lam liên quan đến Điều 18.53 (Các biện pháp liên quan tới việc lưu hành một số dược phẩm nhất định) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5574-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/71a84228-9df3-444b-8ef8-76eae49c25c3",
+      "path": "raw/dieuuoc/HB5574/HB5574-1.pdf",
+      "sha256": "e42b2a5b4c8494919c0f1de81cc0e41e6f725d3879179595a8b057022a0cba32",
+      "bytes": 655890,
+      "content_type": "application/pdf"
+    }
+  ]
+}

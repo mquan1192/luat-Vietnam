@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB267",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB267/nghi-dinh-thu-mo-rong-hiep-dinh-hop-tac-giua-cac-nuoc-thanh-vien-asean-va-cong-dong-chau-au-cho-cong",
+  "fetched_at": "2026-12-22T04:05:12.927501497Z",
+  "page_sha256": "9aa6fdc158504422bd2a85ae878d22500d329bbf0494dcdc5353b7caf5631dcb",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB267",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/02/1997",
+    "Ngày hiệu lực": "01/05/1999",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư mở rộng Hiệp định hợp tác giữa các nước thành viên ASEAN và Cộng đồng Châu Âu cho Cộng hòa xã hội chủ nghĩa Việt Nam [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB267-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bed855ab-08b8-4b68-ae38-f4edf5b35986",
+      "path": "raw/dieuuoc/NB267/NB267-1.pdf",
+      "sha256": "8cb72c25143fcef643113b06cd3648b5fae6b81d0c3e321eadd265012fe7b68a",
+      "bytes": 103341,
+      "content_type": "application/pdf"
+    }
+  ]
+}

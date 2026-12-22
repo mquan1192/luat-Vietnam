@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB954",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB954/nghi-dinh-thu-thuc-hien-goi-cam-ket-dich-vu-thu-10-trong-khuon-kho-hiep-dinh-khung-asean-ve-dich-vu",
+  "fetched_at": "2026-12-22T03:38:17.957198465Z",
+  "page_sha256": "0ba188f08da1f7e015eaee3e07e04cc01a46c5a30abe4193f3f09a0836e9b375",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB954",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/11/2018",
+    "Ngày hiệu lực": "22/01/2021",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện Gói cam kết dịch vụ thứ 10 trong khuôn khổ Hiệp định khung ASEAN về dịch vụ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB954-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b7c8ca99-3b64-47e5-a395-4bfc66a55ea5",
+      "path": "raw/dieuuoc/NB954/NB954-1.pdf",
+      "sha256": "526c6385384f2a73aee666df899f0092b21b659b0c6704aaa4a640cc06d73049",
+      "bytes": 2011317,
+      "content_type": "application/pdf"
+    }
+  ]
+}

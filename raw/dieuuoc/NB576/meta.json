@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB576",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB576/hien-chuong-hiep-hoi-cac-quoc-gia-dong-nam-a-hien-chuong-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:52:27.397911868Z",
+  "page_sha256": "269dc9c1b9a369c0eb11e44a485a3f79e19c0dc8e01eb4bbdb24d04eaaa40ed1",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB576",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/11/2007",
+    "Ngày hiệu lực": "15/12/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiến chương Hiệp hội các quốc gia Đông Nam Á (Hiến chương ASEAN) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB576-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/69ef4824-f134-44c0-85e1-a7663400779c",
+      "path": "raw/dieuuoc/NB576/NB576-1.pdf",
+      "sha256": "46032b203bd8d31907968dd35ae8f73b12c9ed41c2f4c5f8110b9a17a5670054",
+      "bytes": 2309936,
+      "content_type": "application/pdf"
+    }
+  ]
+}

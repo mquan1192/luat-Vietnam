@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1649",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1649/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-cuba-ve-trao-doi",
+  "fetched_at": "2026-12-22T05:22:37.772585856Z",
+  "page_sha256": "9af2e9dfa77b18229e945b1544fd7cae2169dea9eb064b54eef4da7fd520e960",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1649",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/04/1996",
+    "Ngày hiệu lực": "22/06/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hoà Cuba về trao đổi thương mại và các hình thức hợp tác kinh tế khác",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1649-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/440eb5a8-8c38-46b0-a5ba-0ce65807cc16",
+      "path": "raw/dieuuoc/HB1649/HB1649-1.pdf",
+      "sha256": "cf9e5ef4c2bfb3b5737b3a19a1dfea5eba3bbf077859a36d3451398b9a592a61",
+      "bytes": 953207,
+      "content_type": "application/pdf"
+    }
+  ]
+}

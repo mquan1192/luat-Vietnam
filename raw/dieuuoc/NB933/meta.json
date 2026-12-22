@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB933",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB933/nghi-dinh-thu-thu-ba-sua-doi-hiep-dinh-dau-tu-toan-dien-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:40:56.726114008Z",
+  "page_sha256": "b0060f7bb38cf34c2c06ddc5ee29a6c6cbd9cfa3748251f489a7bc978a5c4fc8",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB933",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/12/2017",
+    "Ngày hiệu lực": "18/06/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thứ ba sửa đổi Hiệp định đầu tư toàn diện ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB933-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bf978e3d-6db6-4ca8-8e80-2205190c1d31",
+      "path": "raw/dieuuoc/NB933/NB933-1.pdf",
+      "sha256": "cd7b474a254c95107710802eb8b7ba48adcda80044881d0d3d421fd526a4a79a",
+      "bytes": 1938650,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -463,7 +463,8 @@ pub fn trang_chinh(app: &App, kho: &Kho) -> String {
     let da_dich: usize = kho.muc.iter().map(Muc::so_da_dich).sum();
     let tong: usize = kho.muc.iter().map(|m| m.luat.dieu().count()).sum();
     let mut s = format!(
-        r#"<h1>Luật Nhật cho người Việt</h1><p class="lede">{nl} luật Nhật Bản hay cần khi sống và làm việc ở Nhật, nguyên văn tiếng Nhật kèm bản dịch tham khảo. Đã dịch {dd} trên {t} điều. Phần này tách riêng với luật Việt Nam.</p>{tim}{luu_y}"#,
+        r#"{tab}<h1>Luật Nhật cho người Việt</h1><p class="lede">{nl} luật Nhật Bản hay cần khi sống và làm việc ở Nhật, nguyên văn tiếng Nhật kèm bản dịch tham khảo. Đã dịch {dd} trên {t} điều. Phần này tách riêng với luật Việt Nam.</p>{tim}{luu_y}"#,
+        tab = super::html::tab_quoc_te(app, "luat-nhat"),
         nl = kho.muc.len(),
         dd = fmt_num(da_dich),
         t = fmt_num(tong),

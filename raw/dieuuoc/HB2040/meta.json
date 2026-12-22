@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2040",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2040/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-mi-an-ma-ve",
+  "fetched_at": "2026-12-22T05:16:22.908651530Z",
+  "page_sha256": "3e881edafcbfa99c7975dbea3fa938d3b55bc71d4109c701eb0562710a035b40",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2040",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/05/2000",
+    "Ngày hiệu lực": "26/12/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mi-an-ma về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2040-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/51bd83c9-7ced-4048-bc17-62ee67b04170",
+      "path": "raw/dieuuoc/HB2040/HB2040-1.pdf",
+      "sha256": "b34e171e4895adfa144b8d90a024490c4ed91e0c8b01cca264256280b864031a",
+      "bytes": 745029,
+      "content_type": "application/pdf"
+    }
+  ]
+}

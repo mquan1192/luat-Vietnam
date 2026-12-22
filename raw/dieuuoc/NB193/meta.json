@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB193",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB193/cong-uoc-ve-da-dang-sinh-hoc-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:38.968351349Z",
+  "page_sha256": "2ad62d9c461de358b2328d73a86bf2605fccdbd1c4029f7662a19fb95be6a6ca",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB193",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "28/05/1993",
+    "Ngày hiệu lực": "14/02/1995",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước về đa dạng sinh học [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB193-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7a18fbcd-79a9-459a-970d-d78dde4a5713",
+      "path": "raw/dieuuoc/NB193/NB193-1.pdf",
+      "sha256": "70f0f265f14b81dceb0a463a10c751be5f8c8012fb1f0730cc237e9190079125",
+      "bytes": 1421632,
+      "content_type": "application/pdf"
+    }
+  ]
+}

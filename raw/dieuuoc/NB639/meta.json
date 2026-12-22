@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB639",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB639/nghi-dinh-thu-thuc-hien-danh-muc-thue-quan-hai-hoa-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:03:59.060036110Z",
+  "page_sha256": "4d6a48491f393b09db4fc815796a02a0bc145bd3d013af81bfc617c954c58d8b",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB639",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/08/2003",
+    "Ngày hiệu lực": "07/08/2003",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện danh mục thuế quan hài hòa ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB639-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b87f2a1e-a12f-4a88-a241-a0956a93104c",
+      "path": "raw/dieuuoc/NB639/NB639-1.pdf",
+      "sha256": "fa11038d0102cf2a629cc0ed2ead6bd87361c263d7cc06790ccf9bca6e6d54e7",
+      "bytes": 415772,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1701",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1701/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-i-ta-li",
+  "fetched_at": "2026-12-22T05:22:02.196070463Z",
+  "page_sha256": "1cfe9b440ba050d453dd7808f3340809a77161b7ce20a253a8a0c7512e974b32",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1701",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/11/1996",
+    "Ngày hiệu lực": "20/02/1999",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà I-ta-li-a về tránh đánh thuế hai lần đối với các loại thuế đánh vào thu nhập và ngăn ngừa việc trốn lậu thuế",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1701-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/53059512-0303-4a5c-b581-57960705e9bb",
+      "path": "raw/dieuuoc/HB1701/HB1701-1.pdf",
+      "sha256": "511263f9c1d880c375478d91219c252546ce7f73d7300dcefda1f53315bc14d1",
+      "bytes": 2897497,
+      "content_type": "application/pdf"
+    }
+  ]
+}

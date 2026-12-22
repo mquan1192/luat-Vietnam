@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB896",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB896/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-9-ve-dich-vu-van-tai-hang-khong-trong-khuon-kho-hiep-dinh",
+  "fetched_at": "2026-12-22T03:44:48.876654751Z",
+  "page_sha256": "885a3548e61cf37148a768b9ad6ead6585aff145e327a81ba166270ec45b1d46",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB896",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/11/2015",
+    "Ngày hiệu lực": "19/01/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện gói cam kết thứ 9 về dịch vụ vận tải hàng không trong khuôn khổ Hiệp định khung ASEAN về dịch vụ (AFAS) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB896-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a0d542c1-8795-4873-a143-17891870592c",
+      "path": "raw/dieuuoc/NB896/NB896-1.pdf",
+      "sha256": "fcd4b8f1a58fee6f627d6d2dc79c08ae4e6fddc65ddb263031af40e3b085b4a5",
+      "bytes": 12518417,
+      "content_type": "application/pdf"
+    }
+  ]
+}

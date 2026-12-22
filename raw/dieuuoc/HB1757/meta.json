@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1757",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1757/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-be-la-rut-ve-tranh",
+  "fetched_at": "2026-12-22T05:21:22.673143518Z",
+  "page_sha256": "c2f8ef947443ee573e2d977748df24e4db825a85ac71ccdf32ccbb30d99b71ec",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1757",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/04/1997",
+    "Ngày hiệu lực": "26/12/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Bê-la-rút về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với thuế đánh vào thu nhập và tài sản [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1757-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f46efe63-d496-418d-a597-a9392968e3b1",
+      "path": "raw/dieuuoc/HB1757/HB1757-1.pdf",
+      "sha256": "b8e2661588760254b4699fadf3b51fa5500859d4ee909ef87ec9338049c41f0b",
+      "bytes": 647803,
+      "content_type": "application/pdf"
+    }
+  ]
+}

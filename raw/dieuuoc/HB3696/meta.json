@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3696",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3696/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-ca-ta-ve",
+  "fetched_at": "2026-12-22T05:00:37.061253482Z",
+  "page_sha256": "9a4cd52ee18cee44d97b34351cec538d1081f6c97dc1417783d7576d26d546de",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3696",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2009",
+    "Ngày hiệu lực": "08/12/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Ca-ta về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3696-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8ce3eb4e-d03e-4e1d-b646-beddc765d6b8",
+      "path": "raw/dieuuoc/HB3696/HB3696-1.pdf",
+      "sha256": "546fe9652282f6fc3f77b5301e60f3601e11d277da7aa1149ad32ff84db075b4",
+      "bytes": 18150524,
+      "content_type": "application/pdf"
+    }
+  ]
+}

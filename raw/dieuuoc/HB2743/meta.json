@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2743",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2743/hop-dong-tai-tro-ve-han-muc-tin-dung-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-ngan",
+  "fetched_at": "2026-12-22T05:08:34.765168443Z",
+  "page_sha256": "683cc63dbe410cead891a0591c037354ae2d41bdcbec0de4ba6ddae39527867f",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2743",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/12/2005",
+    "Ngày hiệu lực": "08/12/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hợp đồng tài trợ về Hạn mức tín dụng giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Ngân hàng đầu tư Châu Âu (EIB), Ngân hàng Ngoại thương Việt Nam (Vietcombank), Ngân hàng Đầu tư và Phát triển Việt Nam (Vietindebank) và ngân hàng Nông nghiệp và Phát triển nông thôn Việt Nam (AGRIBANK) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2743-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/897a9750-9560-4c4f-bee3-af718e4876a5",
+      "path": "raw/dieuuoc/HB2743/HB2743-1.pdf",
+      "sha256": "06b1043d2312a54dca9e2059ff7c845518505855513655de5b4730c7155e0576",
+      "bytes": 1185943,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2278",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2278/ban-ghi-nho-ve-thanh-lap-uy-ban-hon-hop-ve-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet",
+  "fetched_at": "2026-12-22T05:13:34.696214012Z",
+  "page_sha256": "345dc81634319d29bf0e35a7b9e1402c1398465a0e10e4b3b6575cded51ad309",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2278",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/05/2002",
+    "Ngày hiệu lực": "06/05/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ về thành lập Ủy ban hỗn hợp về thương mại giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên Bang Mi-an-ma (Dịch không chính thức)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2278-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c4e377bd-e65a-458f-abde-1888de1f2cc9",
+      "path": "raw/dieuuoc/HB2278/HB2278-1.pdf",
+      "sha256": "da2d3656717c6be14ec4b216e754fbfbbdd772ac8039c3cb2504a65d66c7ce8c",
+      "bytes": 1867862,
+      "content_type": "application/pdf"
+    }
+  ]
+}

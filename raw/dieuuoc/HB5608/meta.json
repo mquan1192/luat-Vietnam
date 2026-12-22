@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5608",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5608/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-me-hi-co-ve-he",
+  "fetched_at": "2026-12-22T04:27:21.859586154Z",
+  "page_sha256": "8e9d1d4173901908141ec6b4297a723e8be5025120115c6a7978775acfba0974",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5608",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Mê-hi-cô về hệ thống thanh toán điện tử theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5608-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8d9eb3f2-e0b3-4adf-8c4d-90d73ab0a8e7",
+      "path": "raw/dieuuoc/HB5608/HB5608-1.pdf",
+      "sha256": "8747f13d978a7f731f5a4326afa68367db09dbd1bd40741f58dc69b6f03a1afd",
+      "bytes": 3374391,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5608-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/315b54a7-e949-4e40-841d-dd98a0bb1dac",
+      "path": "raw/dieuuoc/HB5608/HB5608-2.pdf",
+      "sha256": "0d177529a79736731fbaaf02adc65c5a98bf26278a36971aae80b091b7a24423",
+      "bytes": 1377346,
+      "content_type": "application/pdf"
+    }
+  ]
+}

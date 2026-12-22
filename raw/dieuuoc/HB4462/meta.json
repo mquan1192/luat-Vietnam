@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4462",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4462/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-an-do-ve-hop-tac",
+  "fetched_at": "2026-12-22T04:39:29.844000908Z",
+  "page_sha256": "d71a55f7b2542fe096e82084367fcf272239c9f2e6e5b404eddbe4c223212ca4",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4462",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/09/2014",
+    "Ngày hiệu lực": "01/04/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Ấn Độ về hợp tác và trợ giúp lẫn nhau trong các vấn đề về hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4462-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1b2bddd7-65dd-4ba0-9be2-95bb4050c96d",
+      "path": "raw/dieuuoc/HB4462/HB4462-1.pdf",
+      "sha256": "618af1b7056fa8bf5263669494fc444899e12a08bf6c42fe8a7a907223f0698e",
+      "bytes": 25709533,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4229",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4229/hiep-dinh-ve-dan-do-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-in-do-ne-xi-a",
+  "fetched_at": "2026-12-22T04:44:19.211436020Z",
+  "page_sha256": "bbbc93fdc83e6b91eb357975bd5361c2d1086a0a8474c00ba4198623f88e57e8",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4229",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/06/2013",
+    "Ngày hiệu lực": "26/04/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa In-đô-nê-xi-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4229-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f09fd1b1-03ae-4a35-bf54-42ae22b129f4",
+      "path": "raw/dieuuoc/HB4229/HB4229-1.pdf",
+      "sha256": "329c3575aab5addef0b062cd5bc40eff235bc42a0cb8be7e4e8372273daf2bd8",
+      "bytes": 15877,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4229-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4749209e-2e3a-4cc6-bfa3-8ef02eb0d7b8",
+      "path": "raw/dieuuoc/HB4229/HB4229-2.pdf",
+      "sha256": "0101b9ef95d8fa99b56e6c8697ddb6d11e4bfaa4c21fd3a79fe9abcd906a128e",
+      "bytes": 6797834,
+      "content_type": "application/pdf"
+    }
+  ]
+}

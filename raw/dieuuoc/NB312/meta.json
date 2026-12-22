@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB312",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB312/thoa-thuan-giua-cac-bo-truong-asean-trong-linh-vuc-du-lich",
+  "fetched_at": "2026-12-22T04:05:06.713603395Z",
+  "page_sha256": "4c7a31944458adafad3fdcc323048fd3f9b094b2b398b493489cd437fdcd9e39",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB312",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/01/1998",
+    "Ngày hiệu lực": "10/01/1998",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận giữa các Bộ trưởng ASEAN trong lĩnh vực du lịch",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB312-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5677a49f-a1d1-4474-a18f-921b6cdd79f1",
+      "path": "raw/dieuuoc/NB312/NB312-1.pdf",
+      "sha256": "4360c5797c3f8d0a1be2f978f0a14dd159cef98fdb1c1e543ee426be2210014f",
+      "bytes": 257429,
+      "content_type": "application/pdf"
+    }
+  ]
+}

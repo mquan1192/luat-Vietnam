@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4941",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4941/hiep-dinh-va-nghi-dinh-thu-cua-hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:31:58.677464920Z",
+  "page_sha256": "79aa5e7de5a935c876de1ca1bbc758143ab9cbc7c7849ea2d1b4bc036ccb8416",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4941",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/10/2017",
+    "Ngày hiệu lực": "06/08/2018",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định và Nghị định thư của Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Lát-vi-a về Tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4941-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/246a4917-c45d-4727-a601-311a02248768",
+      "path": "raw/dieuuoc/HB4941/HB4941-1.pdf",
+      "sha256": "d3e69cb1ab561e2b65ae337aa8e0a0ff3312effd1d20ab531e5a886effe6c63c",
+      "bytes": 5096794,
+      "content_type": "application/pdf"
+    }
+  ]
+}

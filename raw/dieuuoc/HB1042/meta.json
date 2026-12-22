@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1042",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1042/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-i-ta-li-a-ve-khuyen-khich-va",
+  "fetched_at": "2026-12-22T05:32:24.288381927Z",
+  "page_sha256": "75f86767e49bad7ba0b9d973d39a355363c2bef6e92bd375213a29a146ef41db",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1042",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/05/1990",
+    "Ngày hiệu lực": "06/05/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa I-ta-li-a về khuyến khích và bảo hộ đầu tư [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1042-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5b7cdebd-0688-423a-aaa3-f0a8e1adeaa2",
+      "path": "raw/dieuuoc/HB1042/HB1042-1.pdf",
+      "sha256": "10e78709446ffb0a8f470982fd73a889e419c52cfcf1b33a2987761366189304",
+      "bytes": 1108800,
+      "content_type": "application/pdf"
+    }
+  ]
+}

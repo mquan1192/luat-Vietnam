@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4330",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4330/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-an-do-ve-chuyen-giao-nguoi-bi-ket-an",
+  "fetched_at": "2026-12-22T04:42:08.265108516Z",
+  "page_sha256": "3535d7258d09f1e19447bd82a5a5bed93ae84cd85cbcae313d63c1d92f450d91",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4330",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/11/2013",
+    "Ngày hiệu lực": "01/12/2020",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa Ấn Độ về Chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4330-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4c3c8b46-df56-454d-8ec2-323fe2b08f9f",
+      "path": "raw/dieuuoc/HB4330/HB4330-1.pdf",
+      "sha256": "ee78fa69c0505150c672f61403f7dddfee9837f1f9a1ee0a57887794402cd7dd",
+      "bytes": 127123,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4330-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b5d81998-a0f9-4dde-b53b-bb9efb633f06",
+      "path": "raw/dieuuoc/HB4330/HB4330-2.pdf",
+      "sha256": "58122d9ec78c0dfa53f339b680a0dce372ea29c8e3fbfc19da8672748a3ce66f",
+      "bytes": 949173,
+      "content_type": "application/pdf"
+    }
+  ]
+}

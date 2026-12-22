@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB278",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB278/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-4-ve-van-tai-hang-khong-trong-khuon-kho-hiep-dinh-khung",
+  "fetched_at": "2026-12-22T03:57:10.267536285Z",
+  "page_sha256": "4a48beb866aecec41b8dd2ef937bddb88a39d447dbfa8d3c7355b6c7c8d8b366",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB278",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/11/2004",
+    "Ngày hiệu lực": "13/11/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện Gói cam kết thứ 4 về vận tải hàng không trong khuôn khổ Hiệp định khung ASEAN về Dịch vụ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB278-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e7c2d079-696b-45b0-ba0e-695c44b9b7c2",
+      "path": "raw/dieuuoc/NB278/NB278-1.pdf",
+      "sha256": "b784c195f9084c07489baa7f0eb3274360a789bf2c3026013257d72420126eab",
+      "bytes": 316188,
+      "content_type": "application/pdf"
+    }
+  ]
+}

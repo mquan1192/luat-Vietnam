@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3649",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3649/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-ix-ra-en-ve",
+  "fetched_at": "2026-12-22T04:58:33.533106599Z",
+  "page_sha256": "084ce4f8f5a1a895dc17e3165c5c22f0c829a42719c04de81a4a094928825064",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3649",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/08/2009",
+    "Ngày hiệu lực": "24/12/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Ix-ra-en về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3649-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/797a191c-c15a-4035-a6e8-a7458f49ec16",
+      "path": "raw/dieuuoc/HB3649/HB3649-1.pdf",
+      "sha256": "25f438e21e071b756a90b549751ff815cd8a1c82d46feba44d367f946647310e",
+      "bytes": 3430843,
+      "content_type": "application/pdf"
+    }
+  ]
+}

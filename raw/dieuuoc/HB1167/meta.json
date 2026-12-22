@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1167",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1167/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xi-a-ve-khuyen-khich",
+  "fetched_at": "2026-12-22T05:31:17.321216564Z",
+  "page_sha256": "6e378561cf4afbae6e247ad9542c08482459f63b5c0eac117affffc93eaa61f4",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1167",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/01/1992",
+    "Ngày hiệu lực": "02/12/1992",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xi-a về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1167-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/367e049c-e912-424b-8adc-43342a88388f",
+      "path": "raw/dieuuoc/HB1167/HB1167-1.pdf",
+      "sha256": "8e03b7849f999d08ef66047582c35dc132ea7e8142ea8299fee716fec87d7e66",
+      "bytes": 1504169,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB200",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB200/cong-uoc-stockholm-ve-cac-chat-o-nhiem-huu-co-kho-phan-huy",
+  "fetched_at": "2026-12-22T04:04:25.440828638Z",
+  "page_sha256": "7a3d9b60a33d17f1b4851e8aa248cf1287c1effd693c826313f9aefbf9ab2d2f",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB200",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/05/2001",
+    "Ngày hiệu lực": "17/05/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước Stockholm về các chất ô nhiễm hữu cơ khó phân huỷ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB200-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e70eb8e9-5a82-411e-ba6e-d8374a7676e4",
+      "path": "raw/dieuuoc/NB200/NB200-1.pdf",
+      "sha256": "260c5a9886230776ad448c8975c4b9c7b927cfb542c8d029dd2a86b33bd3f914",
+      "bytes": 1779568,
+      "content_type": "application/pdf"
+    }
+  ]
+}

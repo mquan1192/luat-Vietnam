@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1255",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1255/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-nhan-dan-trung-hoa",
+  "fetched_at": "2026-12-22T05:30:44.680028999Z",
+  "page_sha256": "faaeedba01ea0055798fdd6b15ffd6b8c6954a9238703d60ec9a34e89a048ae5",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1255",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/12/1992",
+    "Ngày hiệu lực": "01/09/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa nhân dân Trung Hoa về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1255-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/91e27a87-eb2a-46fa-ab62-13ffef3b23c9",
+      "path": "raw/dieuuoc/HB1255/HB1255-1.pdf",
+      "sha256": "774ef180711f3880d6416246483e566cfa73d2517e26a51a4ac14bee4b48a226",
+      "bytes": 1474702,
+      "content_type": "application/pdf"
+    }
+  ]
+}

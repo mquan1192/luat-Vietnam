@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1722",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1722/ban-ghi-nho-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-phi",
+  "fetched_at": "2026-12-22T05:21:53.392242863Z",
+  "page_sha256": "bb62ec458a54c4c0022fb8819dd42d4beacf148169fb4b6762d1bc054516f3ab",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1722",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/01/1997",
+    "Ngày hiệu lực": "19/02/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Phi-líp-pin về việc miễn thị thực cho người mang hộ chiếu ngoại giao [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1722-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/54fdaa02-b1f7-4abb-b0d6-d0c7278a76b2",
+      "path": "raw/dieuuoc/HB1722/HB1722-1.pdf",
+      "sha256": "d9a8113dcaafbbc8301c5e8b330024c87050b7f131ad8021a19ac60401f88c27",
+      "bytes": 108365,
+      "content_type": "application/pdf"
+    }
+  ]
+}

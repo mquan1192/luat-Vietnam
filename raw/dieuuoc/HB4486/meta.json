@@ -1,0 +1,60 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4486",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4486/hiep-dinh-ve-dan-do-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-nhan-dan-trung-hoa",
+  "fetched_at": "2026-12-22T04:37:52.677632789Z",
+  "page_sha256": "110ef1baaf215e29cc74657b5e329a9c5bfb48719899360241d3204a74a3fe44",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4486",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/04/2015",
+    "Ngày hiệu lực": "12/12/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4486-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fb3a3d7c-c63f-41e5-b3fb-435fc7b4c094",
+      "path": "raw/dieuuoc/HB4486/HB4486-1.pdf",
+      "sha256": "06530d71fab982e47d73cedd6ba9fad32f4d0c58c3261f875be1e8988a12a2b9",
+      "bytes": 147614,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4486-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8f52a35a-4c03-435c-bde2-62c87fa11774",
+      "path": "raw/dieuuoc/HB4486/HB4486-2.pdf",
+      "sha256": "2d5f8db44e579cde45f98933533dc4b578e735593bf59896bdd5317b7a0aff4f",
+      "bytes": 496013,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4486-3.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a47f3ccd-9ba0-45b2-95b4-6d78810f4b59",
+      "path": "raw/dieuuoc/HB4486/HB4486-3.pdf",
+      "sha256": "62d65eda357385312ea386992ffb762b2e62d5485fcbccc58f01b73091b0314c",
+      "bytes": 153356,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4486-4.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/685e8f5c-732d-48dd-887b-bcab07c9cce9",
+      "path": "raw/dieuuoc/HB4486/HB4486-4.pdf",
+      "sha256": "219797d57045df7cf4870133db1afc86ede9ffd2cc1dd87cb07aa3432529901e",
+      "bytes": 172723,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4486-5.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/74fac98d-4947-4b15-8631-cc0373dbe52b",
+      "path": "raw/dieuuoc/HB4486/HB4486-5.pdf",
+      "sha256": "a98fc47b611bfa3d823326c6b7d276df132aa868a6e7ddc09035a0ec845cd28f",
+      "bytes": 169331,
+      "content_type": "application/pdf"
+    }
+  ]
+}

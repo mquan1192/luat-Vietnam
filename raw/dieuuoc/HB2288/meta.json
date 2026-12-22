@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2288",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2288/hiep-dinh-hop-tac-kinh-te-thuong-mai-van-hoa-va-khoa-hoc-ky-thuat-giua-chinh-phu-nuoc-cong-hoa-xa",
+  "fetched_at": "2026-12-22T05:13:28.137664256Z",
+  "page_sha256": "a40a855376abfd387982c1126c09c4e90ee0aea90fdf0e1b3b3c76885c989677",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2288",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/07/2002",
+    "Ngày hiệu lực": "27/07/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác kinh tế-thương mại, văn hóa và khoa học kỹ thuật giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Na-mi-bi-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2288-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/723f1a90-88e0-4abe-9457-1d436b1213a8",
+      "path": "raw/dieuuoc/HB2288/HB2288-1.pdf",
+      "sha256": "a6cba822338a988410aaccc4abdcc6f21326c159d77f1c55c1aa76f09792ce17",
+      "bytes": 105173,
+      "content_type": "application/pdf"
+    }
+  ]
+}

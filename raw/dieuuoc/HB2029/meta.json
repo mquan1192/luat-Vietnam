@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2029",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2029/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-mong-co-ve-khuyen-khich-va",
+  "fetched_at": "2026-12-22T05:17:25.408735343Z",
+  "page_sha256": "34856b8c48592c9505ad16d812ea1633a1a4b158cb7dad8a000c816050de26cc",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2029",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/04/2000",
+    "Ngày hiệu lực": "13/02/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Mông Cổ về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2029-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f0b149a8-51b8-4cd1-a41d-47bb0339ae7a",
+      "path": "raw/dieuuoc/HB2029/HB2029-1.pdf",
+      "sha256": "fc15e8a27a00adf8acba03f03c6012226ca6932061ea8a7a0565d0e66c7f8ae8",
+      "bytes": 19159396,
+      "content_type": "application/pdf"
+    }
+  ]
+}

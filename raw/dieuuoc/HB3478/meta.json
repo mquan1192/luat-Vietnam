@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3478",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3478/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ai-len-ve-tranh-danh",
+  "fetched_at": "2026-12-22T05:06:32.670189435Z",
+  "page_sha256": "214ee9dc42f01e0841a24c448b4d871b530357231606f17fcf5ee12449e53479",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3478",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/03/2008",
+    "Ngày hiệu lực": "01/01/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ai-len về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3478-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9b57e159-3895-442d-8670-c7fafaa10fbc",
+      "path": "raw/dieuuoc/HB3478/HB3478-1.pdf",
+      "sha256": "5cb6d3823eca195775d818faa4bc2d4accc9b32ee08f6d795a84236e9ec67c18",
+      "bytes": 12913231,
+      "content_type": "application/pdf"
+    }
+  ]
+}

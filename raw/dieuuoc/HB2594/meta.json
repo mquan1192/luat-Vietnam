@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2594",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2594/tuyen-bo-chung-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-chi",
+  "fetched_at": "2026-12-22T05:10:00.762926896Z",
+  "page_sha256": "1cfff4b4794e0e1aaf2c4f424b365dbf3c33bafa8bfec1cc601a14b41f92b38d",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2594",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/11/2004",
+    "Ngày hiệu lực": "18/11/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Tuyên bố chung giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Chi-lê về việc kết thúc đàm phán song phương về việc Việt Nam gia nhập Tổ chức Thương mại Thế giới (WTO)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2594-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d043dd4d-33a4-4a1d-a3d4-c6b82a482608",
+      "path": "raw/dieuuoc/HB2594/HB2594-1.pdf",
+      "sha256": "8014db3818987584a84bdfa3de0e6a3f41b539714848251c6dacb86cddce32f2",
+      "bytes": 307974,
+      "content_type": "application/pdf"
+    }
+  ]
+}

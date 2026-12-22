@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5586",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5586/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ca-na-da-ve-san",
+  "fetched_at": "2026-12-22T04:24:03.057043133Z",
+  "page_sha256": "6ab49c377a55746e54e60d2634309f24b4fb89fc4393cd9d6598cd1de3af4d7a",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5586",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ca-na-đa về sản phẩm đặc thù Canadian Whiskey và Canadian Rye Whiskey liên quan đến việc ký Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5586-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e45311d2-2ab6-4eb7-b7a8-9f1568261821",
+      "path": "raw/dieuuoc/HB5586/HB5586-1.pdf",
+      "sha256": "fc320156f4dc65c720ab45726f0d6c8373d9ac0616fa3c91a67d7ea38e94578e",
+      "bytes": 998884,
+      "content_type": "application/pdf"
+    }
+  ]
+}

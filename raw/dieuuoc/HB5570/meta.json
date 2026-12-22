@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5570",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5570/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-bru-nay-da-rut-xa",
+  "fetched_at": "2026-12-22T04:23:05.554748124Z",
+  "page_sha256": "ffad3e90b9dc418ae64302657cd284f391d7e4bcc25f9e18239f0c8f6ae6490b",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5570",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "12/07/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Bru-nây Đa-rút-xa-lam liên quan đến cách hiểu về thương mại điện tử của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5570-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/06995729-6943-4a1e-a2b8-f164603a0163",
+      "path": "raw/dieuuoc/HB5570/HB5570-1.pdf",
+      "sha256": "1a5da8c29fb530662d6b5a74a500825f9465887f3b921e8474bb0055a5b489f0",
+      "bytes": 2337419,
+      "content_type": "application/pdf"
+    }
+  ]
+}

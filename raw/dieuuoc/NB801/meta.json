@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB801",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB801/hiep-dinh-thanh-lap-trung-tam-dieu-phoi-asean-ve-ho-tro-nhan-dao-va-quan-ly-tham-hoa",
+  "fetched_at": "2026-12-22T03:48:58.153955851Z",
+  "page_sha256": "ba591a0e28ba239e31c270a1c50e837ac6c12e6851924d964fd0bba6149e440c",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB801",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/11/2011",
+    "Ngày hiệu lực": "07/04/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định thành lập Trung tâm điều phối ASEAN về hỗ trợ nhân đạo và quản lý thảm họa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB801-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e719717d-fea8-4777-b319-cc30fdc60ed8",
+      "path": "raw/dieuuoc/NB801/NB801-1.pdf",
+      "sha256": "42614b68ad9eecf0c66c83889e57a2ed69ca33c3a44a0c2ab9166426ed223740",
+      "bytes": 1155503,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB754",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB754/hiep-dinh-ve-vung-nuoc-lich-su-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T05:32:35.584430930Z",
+  "page_sha256": "32be638d9360b458ad0094f484aae854d9a65134fd9cceca05001d370464e062",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB754",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/07/1982",
+    "Ngày hiệu lực": "07/07/1982",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về vùng nước Lịch sử giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa nhân dân Cam-pu-chia",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB754-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b2813ddb-87b7-4c89-a951-3a9d5dbe34e0",
+      "path": "raw/dieuuoc/HB754/HB754-1.pdf",
+      "sha256": "1ae90ce971ae719e9434bb1e1c114177672bf73a4ea6a9c6bf3954557a481225",
+      "bytes": 198831,
+      "content_type": "application/pdf"
+    }
+  ]
+}

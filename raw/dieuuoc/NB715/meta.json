@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB715",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB715/hiep-dinh-ve-uu-dai-va-mien-tru-cua-hiep-hoi-cac-quoc-gia-dong-nam-a-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:49:52.097324173Z",
+  "page_sha256": "288b4369ac35c1b2bd730ac9e1ef2bd6ddcfbc66763459e4919364046d39e351",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB715",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/10/2009",
+    "Ngày hiệu lực": "20/04/2017",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về ưu đãi và miễn trừ của Hiệp hội các quốc gia Đông Nam Á [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB715-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e4b15378-0d08-4283-b23f-c29df47da658",
+      "path": "raw/dieuuoc/NB715/NB715-1.pdf",
+      "sha256": "6cc1ac9ea60932e6e0f2224416cdaa34510531bb95bfd2031e5b06cc7531ed79",
+      "bytes": 774808,
+      "content_type": "application/pdf"
+    }
+  ]
+}

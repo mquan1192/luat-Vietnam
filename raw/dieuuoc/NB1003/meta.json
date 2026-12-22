@@ -1,0 +1,35 @@
+{
+  "source": "dieuuoc",
+  "id": "NB1003",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB1003/hiep-dinh-van-tai-hang-khong-toan-dien-giua-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong-nam-a",
+  "fetched_at": "2026-12-22T03:35:25.133131608Z",
+  "page_sha256": "cdb904d5f8487944ba08e5bfb53dbfb225be5dd0378f869c5cf8ff078445a42a",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB1003",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/10/2022",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định vận tải hàng không toàn diện giữa các Quốc gia thành viên Hiệp hội các Quốc gia Đông Nam Á, và Liên minh châu Âu và các Quốc gia thành viên của Liên minh châu Âu",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB1003-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9951c601-f582-45bd-8bf4-5a307ae5275c",
+      "path": "raw/dieuuoc/NB1003/NB1003-1.pdf",
+      "sha256": "4ff0bfb7ad79cc742ed259c7bf225a4ae8f7b150bd5ee9c72cfae0da1f185bc2",
+      "bytes": 4117017,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB1003-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0fee1d44-e19e-4933-bb85-afc320ed83ad",
+      "path": "raw/dieuuoc/NB1003/NB1003-2.pdf",
+      "sha256": "e1fdc7669e0fbde02f9703b7776e1c2df95728f1e090821b276cd25bdaa503e7",
+      "bytes": 2549336,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1086",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1086/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-u-crai-na-ve-dieu-kien",
+  "fetched_at": "2026-12-22T05:28:50.165799428Z",
+  "page_sha256": "40688395f47c7668915bb59150a5f3d401133b0e9749826528c1ac7d57a60614",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1086",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/10/1993",
+    "Ngày hiệu lực": "05/12/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ U-crai-na về điều kiện đi lại miễn thị thực lẫn nhau của công dân",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1086-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3af11518-6464-4674-aac1-2dac8c27e76e",
+      "path": "raw/dieuuoc/HB1086/HB1086-1.pdf",
+      "sha256": "5e5d97ba56018be9ffa8e580e45d219b0ee431079a7ab2d1b15e0d1a39bef549",
+      "bytes": 6216044,
+      "content_type": "application/pdf"
+    }
+  ]
+}

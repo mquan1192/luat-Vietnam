@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1088",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1088/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-be-la",
+  "fetched_at": "2026-12-22T05:28:36.541374640Z",
+  "page_sha256": "8876421fff0cc77aca30c68d47f87fdab87a4ee39a586e205ae935ed110ef607",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1088",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/10/1993",
+    "Ngày hiệu lực": "23/11/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Bê-la-rút về việc đi lại lẫn nhau miễn thị thực vì việc công",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1088-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/92218165-0491-4139-955b-ab18c9e748e7",
+      "path": "raw/dieuuoc/HB1088/HB1088-1.pdf",
+      "sha256": "32079af331be72949e6d3a5017275b63a40be2dabab847cd6c202d902a2d0289",
+      "bytes": 148540,
+      "content_type": "application/pdf"
+    }
+  ]
+}

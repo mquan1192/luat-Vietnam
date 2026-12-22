@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB820",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB820/cong-uoc-cua-lien-hop-quoc-ve-chong-tra-tan-va-cac-hinh-thuc-doi-xu-hoac-trung-phat-tan-bao-vo-nhan",
+  "fetched_at": "2026-12-22T03:46:56.536689839Z",
+  "page_sha256": "300626029b2edec524f6790f3621340f49adcda3a3a6589f458d3eec67d429e5",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB820",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/11/2013",
+    "Ngày hiệu lực": "07/03/2015",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước của Liên hợp quốc về chống tra tấn và các hình thức đối xử hoặc trừng phạt tàn bạo, vô nhân đạo hoặc hạ nhục con người",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB820-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cad5e95b-dcdb-4c5c-a134-09c316fff494",
+      "path": "raw/dieuuoc/NB820/NB820-1.pdf",
+      "sha256": "44d610150e3ee03148995042d27dd5b7052b36dc3542492cf2845021032d5853",
+      "bytes": 1434114,
+      "content_type": "application/pdf"
+    }
+  ]
+}

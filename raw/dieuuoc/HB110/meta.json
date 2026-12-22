@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB110",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB110/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong",
+  "fetched_at": "2026-12-22T05:33:02.910699775Z",
+  "page_sha256": "888f1eab9a15e20a4ce5d428604a4cb145f60f6bac8568852ccec6024d8b4c5b",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB110",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/03/1978",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "HIệp định Thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Xri Lan-ca",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB110-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4e6d4f2e-6023-4f68-9dde-5d25801f3690",
+      "path": "raw/dieuuoc/HB110/HB110-1.pdf",
+      "sha256": "f2ea9ae1203dbcd4a671930d8d6c44b1975ce04707f7bb534d2bd5fb44c41c86",
+      "bytes": 9397575,
+      "content_type": "application/pdf"
+    }
+  ]
+}

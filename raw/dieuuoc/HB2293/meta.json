@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2293",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2293/thoa-thuan-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-dan-chu",
+  "fetched_at": "2026-12-22T05:13:27.167641299Z",
+  "page_sha256": "2b9a15eead5b5ce67c2c1246445673a26568d7aa13dba3381a78d9a0064ffcde",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2293",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/08/2002",
+    "Ngày hiệu lực": "12/09/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào về việc tạo điều kiện thuận lợi cho người, phương tiện, hàng hóa qua lại biên giới và khuyến khích phát triển hợp tác thương mại, đầu tư giữa Việt Nam và Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2293-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/35732120-3c97-421d-99ae-28f58786ae17",
+      "path": "raw/dieuuoc/HB2293/HB2293-1.pdf",
+      "sha256": "c1158d6973a1d355ccf92c7138b900281e6b3a8f3f145f5b77b98b61f36230e2",
+      "bytes": 178647,
+      "content_type": "application/pdf"
+    }
+  ]
+}

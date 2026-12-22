@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2041",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2041/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-mi-an-ma-ve-tranh",
+  "fetched_at": "2026-12-22T05:16:27.935593535Z",
+  "page_sha256": "e068c2bbc63e33ee50ca1a5f76405f438324162b61d253dc697b979f79506732",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2041",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/05/2000",
+    "Ngày hiệu lực": "12/08/2003",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mi-an-ma về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2041-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f4e32d79-5363-45c3-a6ad-8c9152bd798b",
+      "path": "raw/dieuuoc/HB2041/HB2041-1.pdf",
+      "sha256": "f7a4a8b8c4552a4a6b5d8b83ef55777fe90a41568bc1f007217166d55f98cc4b",
+      "bytes": 1542340,
+      "content_type": "application/pdf"
+    }
+  ]
+}

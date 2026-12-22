@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5663",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5663/hiep-dinh-giua-chinh-phu-nuoc-chxhcn-viet-nam-va-chinh-phu-nuoc-cong-hoa-be-la-rut-ve-mien-thi-thuc",
+  "fetched_at": "2026-12-22T04:11:49.022537Z",
+  "page_sha256": "9cba57c06710e86993559e64425b20faaa15be291767c14ff30198e6c5a1577d",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5663",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/12/2023",
+    "Ngày hiệu lực": "30/01/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước CHXHCN Việt Nam và Chính phủ nước Cộng hòa Bê-la-rút về miễn thị thực cho người mang hộ chiếu phổ thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5663-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cd95389f-5576-486f-a732-529af179bad5",
+      "path": "raw/dieuuoc/HB5663/HB5663-1.pdf",
+      "sha256": "02fb048e91cebe9c690718bda5ba8a649a11b837b2981454d46013bb113271a2",
+      "bytes": 2381077,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3304",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3304/hiep-dinh-khung-ve-thuong-mai-va-dau-tu-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T05:07:29.861885557Z",
+  "page_sha256": "1242b20bc166c3a2b3b45466c85030ffb2573a554c56078ad26f7f973ab9d73e",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3304",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/06/2007",
+    "Ngày hiệu lực": "21/06/2007",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định khung về thương mại và đầu tư giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Hợp chúng quốc Hoa Kỳ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3304-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a921b33f-a5d0-4466-b7fa-a81df6db1a47",
+      "path": "raw/dieuuoc/HB3304/HB3304-1.pdf",
+      "sha256": "ebfc7dec10840155318aafc74b26b9483d1d14103ccb4267b69220edd2791165",
+      "bytes": 1277486,
+      "content_type": "application/pdf"
+    }
+  ]
+}

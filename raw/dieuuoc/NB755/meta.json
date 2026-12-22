@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB755",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB755/nghi-dinh-thu-bo-sung-lan-thu-muoi-doi-voi-hien-chuong-lien-minh-buu-chinh-the-gioi-2018-dich-khong",
+  "fetched_at": "2026-12-22T03:38:27.346998352Z",
+  "page_sha256": "87abafc13c31c1ba9808cb6478a86f746d3c9ac12e1538e228f4c184d7b6cea2",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB755",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/09/2018",
+    "Ngày hiệu lực": "12/09/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Bổ sung lần thứ Mười đối với Hiến chương Liên minh Bưu chính Thế giới 2018 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB755-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/39ca468d-72d5-4275-a263-dd33df319e5f",
+      "path": "raw/dieuuoc/NB755/NB755-1.pdf",
+      "sha256": "023d4980611f40dc1d79c036f76aae7361bca384bfc6258b780db741a9253b42",
+      "bytes": 161260,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB979",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB979/nghi-dinh-thu-bo-sung-lan-thu-2-cong-uoc-buu-chinh-the-gioi-2019-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:36:48.307530035Z",
+  "page_sha256": "b7be35aa0a117d6a78d32ba0a0366b01266d7650a01a6dd995a531ce533d6490",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB979",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/09/2019",
+    "Ngày hiệu lực": "23/01/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư bổ sung lần thứ 2 Công ước Bưu chính Thế giới [2019] [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB979-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7497b929-0bfa-43c0-8bf8-76c5be4e49cd",
+      "path": "raw/dieuuoc/NB979/NB979-1.pdf",
+      "sha256": "189e388f4514023072462fae11cbb84570ef5769f21b8303d40ab6662c85a6db",
+      "bytes": 13747577,
+      "content_type": "application/pdf"
+    }
+  ]
+}

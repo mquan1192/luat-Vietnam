@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4969",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4969/ban-ghi-nho-ve-hop-tac-kinh-te-thuong-mai-va-dau-tu-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia",
+  "fetched_at": "2026-12-22T04:32:39.545010104Z",
+  "page_sha256": "e98e793ea4cbda86bd85b2d53983e3e76b2c8feb49f8ad62119fad4620405238",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4969",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/05/2017",
+    "Ngày hiệu lực": "06/11/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ về hợp tác kinh tế, thương mại và đầu tư giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Tây Ban Nha",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4969-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0284dd54-782f-4f73-9edb-88aaa2b1d0aa",
+      "path": "raw/dieuuoc/HB4969/HB4969-1.pdf",
+      "sha256": "b39f0afd63bde9047d99d2576dd850e0d09a1bbe327d25fa0c75a8d1bafe8a46",
+      "bytes": 867526,
+      "content_type": "application/pdf"
+    }
+  ]
+}

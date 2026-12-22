@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB934",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB934/ban-ghi-nho-ve-viec-thuc-hien-thu-hoach-som-hiep-dinh-tao-thuan-loi-van-chuyen-qua-lai-bien-gioi",
+  "fetched_at": "2026-12-22T03:40:51.330789383Z",
+  "page_sha256": "1ba1a6ea51986cd63f2d5c94bc8d1ef60f1c17dc0df78f9b35d77b848c431101",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB934",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/03/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ về việc thực hiện Thu hoạch sớm Hiệp định tạo thuận lợi vận chuyển qua lại biên giới giữa các nước tiểu vùng Mê Công mở rộng [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB934-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/266aa352-4d46-4f65-9745-83055f30317d",
+      "path": "raw/dieuuoc/NB934/NB934-1.pdf",
+      "sha256": "cd90f3e05034a3bc19382536f973d07dca87096bdc09988604c39d24f294f39c",
+      "bytes": 402862,
+      "content_type": "application/pdf"
+    }
+  ]
+}

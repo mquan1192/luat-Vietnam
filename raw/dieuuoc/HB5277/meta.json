@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5277",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5277/cong-ham-sua-doi-hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc",
+  "fetched_at": "2026-12-22T04:18:38.241487557Z",
+  "page_sha256": "28a7b7d5d6967dba0ffbc6fab0774ece9248ca222e29160838d7443b1aafcf9e",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5277",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm sửa đổi Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Liên bang Mi-an-ma về miễn thị thực cho người mang hộ chiếu phổ thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5277-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/45f88b42-32e5-4a39-bd01-f3c9cbd13917",
+      "path": "raw/dieuuoc/HB5277/HB5277-1.pdf",
+      "sha256": "9ffa56bf4a749e7d9aa8c9e733025b5566c0036e8bc545394d8061db738ca92f",
+      "bytes": 70680,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB5277-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/45f88b42-32e5-4a39-bd01-f3c9cbd13917",
+      "path": "raw/dieuuoc/HB5277/HB5277-2.pdf",
+      "sha256": "851adb4c4fefc32340564c09e7ede8e15f76ce52e412f547b3ae1d0c7e2b27c1",
+      "bytes": 1779844,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

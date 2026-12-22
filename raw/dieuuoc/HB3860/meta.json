@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3860",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3860/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-u-crai-na-ve-hop",
+  "fetched_at": "2026-12-22T04:55:37.477135273Z",
+  "page_sha256": "91d99d37be7301319d0fac29efb4763e16ab7d75abf52311fba59b10a07a6776",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3860",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/03/2010",
+    "Ngày hiệu lực": "14/01/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước U-crai-na về hợp tác và tương trợ hành chính trong lĩnh vực hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3860-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e01219e8-b3a2-44c4-87c8-3a6e37628ed5",
+      "path": "raw/dieuuoc/HB3860/HB3860-1.pdf",
+      "sha256": "6db63c16cc08360796526f8f86be0b107d70f3472474507952fd91040bf34e6c",
+      "bytes": 1793720,
+      "content_type": "application/pdf"
+    }
+  ]
+}

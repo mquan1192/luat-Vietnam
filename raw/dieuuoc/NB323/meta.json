@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB323",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB323/hiep-dinh-khung-asean-ve-cac-thoa-thuan-thua-nhan-lan-nhau",
+  "fetched_at": "2026-12-22T04:04:55.752766576Z",
+  "page_sha256": "4d8425ea130ebf84386dc01ec0101dec2e6eccb589a50e463d2ac1bd7cc5cf90",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB323",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/12/1998",
+    "Ngày hiệu lực": "06/02/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định khung ASEAN về các thỏa thuận thừa nhận lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB323-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cea6de9b-e6b0-4894-930c-58f46a70ddef",
+      "path": "raw/dieuuoc/NB323/NB323-1.pdf",
+      "sha256": "0d56ec650b8defc54e34fa6e6e447b6cd1a7d69637f8b447eea8246f17d0f192",
+      "bytes": 735576,
+      "content_type": "application/pdf"
+    }
+  ]
+}

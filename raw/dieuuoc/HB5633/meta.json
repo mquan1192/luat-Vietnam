@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5633",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5633/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-mong-co-ve-mien",
+  "fetched_at": "2026-12-22T04:12:37.452173950Z",
+  "page_sha256": "2f7321e9c49fd07ee37cb7ac5e35270d5013ff57c398975ab47db8a3ced66f4e",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5633",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/11/2023",
+    "Ngày hiệu lực": "06/03/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Mông Cổ về miễn thị thực cho người mang hộ chiếu ngoại giao, hộ chiếu công vụ, hộ chiếu phổ thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5633-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e60fe291-b19f-41a5-98a5-f37274281e1f",
+      "path": "raw/dieuuoc/HB5633/HB5633-1.pdf",
+      "sha256": "13ea221c2e48cb9fee13a6cf7ccf723a2d706ba1a3dc1329f937cfdae33e9fef",
+      "bytes": 2318325,
+      "content_type": "application/pdf"
+    }
+  ]
+}

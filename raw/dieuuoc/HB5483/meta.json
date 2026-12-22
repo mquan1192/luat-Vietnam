@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5483",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5483/hiep-dinh-ve-dan-do-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-hoi-giao-i-ran",
+  "fetched_at": "2026-12-22T04:13:45.247950117Z",
+  "page_sha256": "3489a175b93805b016f6d9491f29eb8d93d53db62e44e2537386a512954a35a3",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5483",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/05/2023",
+    "Ngày hiệu lực": "29/09/2026",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Hồi giáo I-ran",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5483-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b46481cb-6e5d-4262-87ba-99a82d9c2edb",
+      "path": "raw/dieuuoc/HB5483/HB5483-1.pdf",
+      "sha256": "8e3214746177e03a29d2a8ae16423b20ad799a6d71aa4903856bef0b1561a052",
+      "bytes": 4615910,
+      "content_type": "application/pdf"
+    }
+  ]
+}

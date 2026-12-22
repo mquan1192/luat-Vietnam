@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4064",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4064/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-o-xtray-li-a-ve-dan-do",
+  "fetched_at": "2026-12-22T04:50:04.263397471Z",
+  "page_sha256": "f4c8f09fe204bdd3c00adaffbaa4576cc83cbb72e4d9496fecaa5e335529c4a3",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4064",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/04/2012",
+    "Ngày hiệu lực": "07/04/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Ô-xtrây-li-a về dẫn độ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4064-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/03b0223d-a982-4a4e-bef5-5481b4c6b388",
+      "path": "raw/dieuuoc/HB4064/HB4064-1.pdf",
+      "sha256": "c2fc87779cb2240c3843834974fd06c73cc5bcdc75033b06b7cd2d02a5da62e8",
+      "bytes": 16514289,
+      "content_type": "application/pdf"
+    }
+  ]
+}

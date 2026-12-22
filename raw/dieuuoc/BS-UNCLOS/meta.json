@@ -1,0 +1,29 @@
+{
+  "source": "dieuuoc",
+  "id": "BS-UNCLOS",
+  "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXI-6&chapter=21&clang=_en",
+  "fetched_at": "2026-12-22T04:06:04.127012520Z",
+  "page_sha256": "0d53736b666a03af1272d005eaf49505c9e0ef8c7dd7b88bba7c29993fa19a98",
+  "attrs": {
+    "Bản dịch": "Bản dịch tiếng Việt tham khảo do Trường Đại học Công nghiệp Quảng Ninh đăng, không phải bản dịch chính thức.",
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "BS-UNCLOS",
+    "Nguồn": "Trường Đại học Công nghiệp Quảng Ninh (qui.edu.vn)",
+    "Ngày ban hành": "10/12/1982",
+    "Ngày hiệu lực": "16/11/1994",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "BS-UNCLOS-1.doc",
+      "url": "https://www.qui.edu.vn/uploads/news/2014_07/toanvanconguoccualhqveluatbien-1982.doc",
+      "path": "raw/dieuuoc/BS-UNCLOS/BS-UNCLOS-1.doc",
+      "sha256": "7e873003dccb873340baae55997f06502740a82e9c48a0b2bb74d27ac7085742",
+      "bytes": 727040,
+      "content_type": "application/msword"
+    }
+  ]
+}

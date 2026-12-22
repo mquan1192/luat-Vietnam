@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5652",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5652/ban-ghi-nho-ve-phat-trien-va-ket-noi-ha-tang-thuong-mai-bien-gioi-giua-chinh-phu-nuoc-chxhcn-viet",
+  "fetched_at": "2026-12-22T04:11:26.013015984Z",
+  "page_sha256": "ad90609be1d3e90eb0cde959818ef35277010028e1eb38c42c0c2a30b85dd109",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5652",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/01/2024",
+    "Ngày hiệu lực": "06/01/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ về phát triển và kết nối hạ tầng thương mại biên giới giữa Chính phủ nước CHXHCN Việt Nam và Chính phủ nước CHDCND Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5652-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5968e440-72c7-42bf-80dd-aec38eb20ae8",
+      "path": "raw/dieuuoc/HB5652/HB5652-1.pdf",
+      "sha256": "1487eb243872987efaedec194d4d9a533c265648ea05a93a39b18d7ff21e114e",
+      "bytes": 2768697,
+      "content_type": "application/pdf"
+    }
+  ]
+}

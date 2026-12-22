@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB301",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB301/hiep-dinh-ve-an-toan-luong-thuc-asean-gia-nhap-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:06:17.182534360Z",
+  "page_sha256": "f6ed7b4d504ff902c202aa57e58e63dace3e071497f5903d1533cdf6dda439e9",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB301",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/10/1979",
+    "Ngày hiệu lực": "17/06/1996",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về an toàn lương thực ASEAN (Gia nhập) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB301-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1d11ec10-ca70-4173-864e-43560ef7d4cc",
+      "path": "raw/dieuuoc/NB301/NB301-1.pdf",
+      "sha256": "bccc62d559f9e428aea39015abd5ea91babdd552127051ff0f5b2d1aad23db83",
+      "bytes": 405678,
+      "content_type": "application/pdf"
+    }
+  ]
+}

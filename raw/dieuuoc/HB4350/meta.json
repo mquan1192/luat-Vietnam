@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4350",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4350/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-niu-di-lan-ve",
+  "fetched_at": "2026-12-22T04:43:53.281139999Z",
+  "page_sha256": "e4ae5b880cc1cf2fb16d2552651e04b39406775a44c71d1e7c4b5f351e169811",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4350",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/08/2013",
+    "Ngày hiệu lực": "05/05/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Niu Di-lân về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4350-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fcf22ffb-4deb-4467-a494-f2f7ff9bb43e",
+      "path": "raw/dieuuoc/HB4350/HB4350-1.pdf",
+      "sha256": "e7ae3d28a093db1b9bbea396884fd484afcb6ed54f250862dd3483fb0b6c8607",
+      "bytes": 30133497,
+      "content_type": "application/pdf"
+    }
+  ]
+}

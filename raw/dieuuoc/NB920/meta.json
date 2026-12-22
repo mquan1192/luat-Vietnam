@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB920",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB920/nghi-dinh-thu-sua-doi-hiep-dinh-ve-cac-khia-canh-lien-quan-den-thuong-mai-cua-quyen-so-huu-tri-tue",
+  "fetched_at": "2026-12-22T03:41:47.282408668Z",
+  "page_sha256": "a6cc9d93b7eb6c5d750a2266327dd0db566de56a63ad12fe4879a537bc0ca1a7",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB920",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/01/2017",
+    "Ngày hiệu lực": "23/01/2017",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định về các khía cạnh liên quan đến thương mại của quyền sở hữu trí tuệ (TRIPS) (Gia nhập 2017)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB920-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f9ffb97b-4264-4730-8f2d-4cae98e96e18",
+      "path": "raw/dieuuoc/NB920/NB920-1.pdf",
+      "sha256": "46361198b7349f48faa62560448000ac63416cf223eb1a164b89cd80fef19b51",
+      "bytes": 33810,
+      "content_type": "application/pdf"
+    }
+  ]
+}

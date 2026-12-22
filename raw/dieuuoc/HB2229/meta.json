@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2229",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2229/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-me-hi-co-ve-mien",
+  "fetched_at": "2026-12-22T05:13:59.834368879Z",
+  "page_sha256": "c40af2fbf7d11a7ed5edbdb8a6a6a8d7ddca5180b4a83d13b1b40a197a79a99b",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2229",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/12/2001",
+    "Ngày hiệu lực": "04/02/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mê-hi-cô về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2229-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1a9d1766-83b6-470f-9c2a-fd1defc29a7f",
+      "path": "raw/dieuuoc/HB2229/HB2229-1.pdf",
+      "sha256": "f286af639d4796f017f624fbdf2e58013eb0a13f8a8645a2113db68fa2b0c0c0",
+      "bytes": 123688,
+      "content_type": "application/pdf"
+    }
+  ]
+}

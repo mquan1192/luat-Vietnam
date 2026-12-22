@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1662",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1662/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-bun-ga",
+  "fetched_at": "2026-12-22T05:22:20.843587980Z",
+  "page_sha256": "3641df909e22e95327d1d5e0bf35495efa9e81c35e953cc32a66ea363776eeca",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1662",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/05/1996",
+    "Ngày hiệu lực": "04/10/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Bun-ga-ri về tránh đánh thuế hai lần đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1662-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6a44bda5-e5c3-47b2-b457-00c856bcfc7b",
+      "path": "raw/dieuuoc/HB1662/HB1662-1.pdf",
+      "sha256": "7e11116cbccafb49170622255d058a8423539aa2ac0e53acfe6fa1b283f01a5f",
+      "bytes": 529214,
+      "content_type": "application/pdf"
+    }
+  ]
+}

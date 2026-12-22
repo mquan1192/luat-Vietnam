@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB768",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB768/nghi-dinh-thu-so-1-ve-khong-han-che-quyen-van-chuyen-3-va-4-giua-bat-ky-cac-diem-nao-tai-cac-ben-ky",
+  "fetched_at": "2026-12-22T03:49:35.350441101Z",
+  "page_sha256": "d695e48ac853c64dd5eeccf0b02dd2d52f97fc6f9b7c716769b28702974301c3",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB768",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/11/2010",
+    "Ngày hiệu lực": "09/11/2011",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư số 1 về không hạn chế quyền vận chuyển 3 và 4 giữa bất kỳ các điểm nào tại các bên ký kết (thuộc Hiệp định vận chuyển hàng không giữa Chính phủ các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ Cộng hòa nhân dân Trung Hoa)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB768-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7d86d790-51b8-4d5d-9273-09798e495827",
+      "path": "raw/dieuuoc/NB768/NB768-1.pdf",
+      "sha256": "f97f0f863eb1ec201165f283eefcaab217d0a6119face33e7384e7a2414c9b5b",
+      "bytes": 169763,
+      "content_type": "application/pdf"
+    }
+  ]
+}

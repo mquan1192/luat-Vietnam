@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1401",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1401/hiep-dinh-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-hoi",
+  "fetched_at": "2026-12-22T05:27:31.808241690Z",
+  "page_sha256": "9abef8315ee573dfab5e4628863740fa527c587c712379ec982a6e3ce7f10e11",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1401",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/05/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Hồi giáo I-ran",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1401-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/57034ade-e926-49ea-a1e5-5940991f1bc2",
+      "path": "raw/dieuuoc/HB1401/HB1401-1.pdf",
+      "sha256": "b3dbfa0cb655ae43744ba304c8b17adfc6c9758b9b4e6040dce78edda8eae557",
+      "bytes": 393861,
+      "content_type": "application/pdf"
+    }
+  ]
+}

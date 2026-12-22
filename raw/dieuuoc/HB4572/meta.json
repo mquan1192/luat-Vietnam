@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4572",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4572/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc",
+  "fetched_at": "2026-12-22T04:33:11.292347289Z",
+  "page_sha256": "845718c684a256dbf96c0c7ccac1669e94c33e0d3d2292c519c94211f874476b",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4572",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/12/2016",
+    "Ngày hiệu lực": "02/10/2020",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Cam-pu-chia",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4572-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/13c81d96-6472-4015-ab68-8806a0deb511",
+      "path": "raw/dieuuoc/HB4572/HB4572-1.pdf",
+      "sha256": "8aeb0a780fa508872c8aef2dd8be0e15e03cb0ecde35e48d1381950af8da73b7",
+      "bytes": 11351986,
+      "content_type": "application/pdf"
+    }
+  ]
+}

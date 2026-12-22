@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB600",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB600/thoa-thuan-cong-nhan-lan-nhau-cua-asean-ve-dich-vu-ky-thuat-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:54:23.384467491Z",
+  "page_sha256": "ebf10189aa7331a98437e540c1f105aad22a978549e9cbb52dbea1d55a590064",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB600",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/12/2005",
+    "Ngày hiệu lực": "20/05/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận công nhận lẫn nhau của ASEAN về dịch vụ kỹ thuật [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB600-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/30c4cc24-9940-4cae-954c-cf13d3a3f251",
+      "path": "raw/dieuuoc/NB600/NB600-1.pdf",
+      "sha256": "8158c2d280ad39d1023bd628f9bd1cc60680485d6fdebeb74e72a7d1b7692f54",
+      "bytes": 1153545,
+      "content_type": "application/pdf"
+    }
+  ]
+}

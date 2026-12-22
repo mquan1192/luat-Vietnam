@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1242",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1242/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xi-a",
+  "fetched_at": "2026-12-22T05:30:51.511589825Z",
+  "page_sha256": "24927b0f61c59de7b64b07d6b7cef730253fcbc39891425f74ce234035781203",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1242",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/08/1992",
+    "Ngày hiệu lực": "28/01/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xi-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1242-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8105c249-ded5-4740-91d5-7920c85d02a6",
+      "path": "raw/dieuuoc/HB1242/HB1242-1.pdf",
+      "sha256": "c29badd5f20d61c0f04a9f0751caf842ed9e4884f6ae55717dc4ddc7c12d6b44",
+      "bytes": 225898,
+      "content_type": "application/pdf"
+    }
+  ]
+}

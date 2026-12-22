@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2552",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2552/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-phap-ve-mien",
+  "fetched_at": "2026-12-22T05:10:25.593341704Z",
+  "page_sha256": "4ac412674dd4da1e333e6ac4deb5ccf3b80794d741fb92b87195407fcc2127ce",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2552",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/10/2004",
+    "Ngày hiệu lực": "01/07/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Pháp về miễn thị thực lưu trú ngắn hạn trên cơ sở có đi có lại đối với người mang hộ chiếu ngoại giao",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2552-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f9c22b96-b7b7-463f-ac68-a21f3f1498fd",
+      "path": "raw/dieuuoc/HB2552/HB2552-1.pdf",
+      "sha256": "e3bf271040311d0276630e71915b50d50c049e880c87056310961a6afbb807a1",
+      "bytes": 405886,
+      "content_type": "application/pdf"
+    }
+  ]
+}

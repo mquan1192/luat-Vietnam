@@ -53,7 +53,8 @@ if la tuan an-le; then
   "$LUAT_BIN" an-le || rc=$?
 fi
 if la tuan dieu-uoc; then
-  "$LUAT_BIN" dieu-uoc || rc=$?
+  # Danh mục mới, rồi tải toàn văn những điều ước kho chưa có, mỗi đợt một ít (máy chủ nguồn chậm).
+  "$LUAT_BIN" dieu-uoc --tai --limit "${LUAT_DIEU_UOC:-40}" || rc=$?
 fi
 if la tuan; then
   # Luật Nhật (e-Gov): nguyên văn đổi thì trang tự báo bản dịch cũ, xem docs/LUAT_NHAT.md.

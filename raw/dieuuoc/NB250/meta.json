@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB250",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB250/nghi-dinh-thu-hoi-nhap-nganh-thuy-san-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:55:08.660929003Z",
+  "page_sha256": "2d07f9eff0acb13eaf0fad71b768bf07eeaa750347e0fbf4e4fb211f4f9800ef",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB250",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "31/08/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Hội nhập ngành thủy sản ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB250-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a5b377b6-1032-4951-a909-fe2df03c5d64",
+      "path": "raw/dieuuoc/NB250/NB250-1.pdf",
+      "sha256": "3f6153c47af28c73460cd33daf3e2cc09dd4e49d2f7665ff3f9e85d3575e6951",
+      "bytes": 1030281,
+      "content_type": "application/pdf"
+    }
+  ]
+}

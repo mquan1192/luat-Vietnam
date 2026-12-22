@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5418",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5418/hiep-dinh-tuong-tro-tu-phap-trong-linh-vuc-dan-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:15:12.892074555Z",
+  "page_sha256": "cb786930ec246afac71e6a67d7b6c690352f0711f93af0037b827c8d7a9d9588",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5418",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/01/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp trong lĩnh vực dân sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa dân chủ nhân dân Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5418-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6dbe5f8c-6adf-4475-9a98-519dc0fbed94",
+      "path": "raw/dieuuoc/HB5418/HB5418-1.pdf",
+      "sha256": "51ea25351261e576c76aca1874a66f1c0b1383f1cc1d7281b5088a0e3a138c88",
+      "bytes": 17486122,
+      "content_type": "application/pdf"
+    }
+  ]
+}

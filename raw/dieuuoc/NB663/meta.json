@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB663",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB663/hiep-dinh-thuong-mai-hang-hoa-hiep-hoi-cac-quoc-gia-dong-nam-a-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:50:53.613924668Z",
+  "page_sha256": "894bdaa34fc28a8594388c3b578e0c57133307b4d8345382e09ee308e8f8ff06",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB663",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/02/2009",
+    "Ngày hiệu lực": "17/05/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Thương mại Hàng hóa Hiệp hội các quốc gia Đông Nam Á [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB663-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/097c911f-dd64-4613-986f-e8d4c15e9c29",
+      "path": "raw/dieuuoc/NB663/NB663-1.pdf",
+      "sha256": "1631e97ba3ac19bd692000f01ea5d070be4d04d22882f8e05847d7dc0c7f17bc",
+      "bytes": 2457402,
+      "content_type": "application/pdf"
+    }
+  ]
+}

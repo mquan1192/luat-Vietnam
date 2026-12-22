@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB879",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB879/hiep-uoc-hoach-dinh-bien-gioi-quoc-gia-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa",
+  "fetched_at": "2026-12-22T05:32:30.593493865Z",
+  "page_sha256": "9149b1bf3012c5497891b3faf28e17908d3692556fc0dd7e95c10dfc61f5cb6e",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB879",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/12/1985",
+    "Ngày hiệu lực": "22/02/1986",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp ước hoạch định biên giới quốc gia giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Nhân dân Cam-pu-chia",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB879-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bc5fe07a-55c3-4a78-b45e-2fe3effcebe9",
+      "path": "raw/dieuuoc/HB879/HB879-1.pdf",
+      "sha256": "551b37125abe75785e55e85aaa67242541e0961128555aacabc60e8a3f5aa3c9",
+      "bytes": 576068,
+      "content_type": "application/pdf"
+    }
+  ]
+}

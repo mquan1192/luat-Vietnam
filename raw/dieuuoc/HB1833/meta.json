@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1833",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1833/hiep-dinh-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-hoang-gia-cam-pu",
+  "fetched_at": "2026-12-22T05:19:49.991328133Z",
+  "page_sha256": "d65b7cb9484b1e2122e6d599899128aa5f16d8f6e09323aa750c3bce89bc5d92",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1833",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/03/1998",
+    "Ngày hiệu lực": "24/03/1998",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Hoàng gia Cam-pu-chia",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1833-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8d556242-48fc-4a2a-b18a-6882ce707d7e",
+      "path": "raw/dieuuoc/HB1833/HB1833-1.pdf",
+      "sha256": "a1e8da73f8552682ae960f1ba2d8e037247ea4abe322702e2681630335a017d9",
+      "bytes": 155196,
+      "content_type": "application/pdf"
+    }
+  ]
+}

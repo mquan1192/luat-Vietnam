@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1894",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1894/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-dai-han-dan-quoc-ve-mien",
+  "fetched_at": "2026-12-22T05:18:42.435349825Z",
+  "page_sha256": "2e40c7f7e4b8dc8d89a4decdbb9d61a02bd9fde4f574ecc8711077fb951fba6e",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1894",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/12/1998",
+    "Ngày hiệu lực": "13/01/1999",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Đại hàn Dân quốc về miễn thị thực cho hộ chiếu ngoại giao, hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1894-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fda08dbb-c87b-4d75-b360-3fe2e29ac5a9",
+      "path": "raw/dieuuoc/HB1894/HB1894-1.pdf",
+      "sha256": "ace0fd1e7c8774fbab8c841a152d50ad7a41ae9e917e76e7479abd6469801b69",
+      "bytes": 232087,
+      "content_type": "application/pdf"
+    }
+  ]
+}

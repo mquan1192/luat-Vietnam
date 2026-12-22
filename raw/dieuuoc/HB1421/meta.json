@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1421",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1421/hiep-dinh-lanh-su-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-u-crai-na",
+  "fetched_at": "2026-12-22T05:27:09.439815510Z",
+  "page_sha256": "3186ffe79a43b2c74dc5e9cb99b00557357028dda19abf1188bd25d588f0f3ac",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1421",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/06/1994",
+    "Ngày hiệu lực": "23/03/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp đinh lãnh sự giữa Cộng hoà xã hội chủ nghĩa Việt Nam và U-crai-na",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1421-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/52c9661d-0ef9-4603-aca2-0cc73e1fa02c",
+      "path": "raw/dieuuoc/HB1421/HB1421-1.pdf",
+      "sha256": "ee521224210c2dcfc54d2aef016a1a7e3e620a9f981cc83b60298d93c2bc5930",
+      "bytes": 11414971,
+      "content_type": "application/pdf"
+    }
+  ]
+}

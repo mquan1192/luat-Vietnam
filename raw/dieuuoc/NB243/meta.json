@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB243",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB243/khung-hop-tac-kinh-te-toan-dien-giua-hiep-hoi-cac-quoc-gia-dong-nam-a-va-nhat-ban-dich-khong-chinh",
+  "fetched_at": "2026-12-22T04:03:56.456013408Z",
+  "page_sha256": "93632abbe820bb223520ed23d99d2f232f096c69ef76eeb37dc0bd90271f2898",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB243",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/10/2003",
+    "Ngày hiệu lực": "08/10/2003",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Khung hợp tác kinh tế toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và Nhật Bản [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB243-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/703faf79-6200-4d85-8ac2-81bc7b2345d4",
+      "path": "raw/dieuuoc/NB243/NB243-1.pdf",
+      "sha256": "45028d00861e64255ceb0c58b522d2c376f8a59da930892bc3914c08130fc456",
+      "bytes": 443437,
+      "content_type": "application/pdf"
+    }
+  ]
+}

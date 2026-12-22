@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB991",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB991/nghi-dinh-thu-gia-nhap-hiep-dinh-doi-tac-toan-dien-va-tien-bo-xuyen-thai-binh-duong-cptpp-cua-lien",
+  "fetched_at": "2026-12-22T03:34:58.849280409Z",
+  "page_sha256": "a8ddc814cffcab5022ebf49dccdcf32f675373243e78d0794236a35381d6c3ea",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB991",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/07/2023",
+    "Ngày hiệu lực": "15/12/2024",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư gia nhập Hiệp định Đối tác toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP) của Liên hiệp Vương quốc Anh và Bắc Ai-len",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB991-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d14ac10a-0e95-45c3-b16a-ccb4e2070ada",
+      "path": "raw/dieuuoc/NB991/NB991-1.pdf",
+      "sha256": "2ae8cb2212a927d7414e02122cafebf28789b576cd9292fee174270563e2c403",
+      "bytes": 5766638,
+      "content_type": "application/pdf"
+    }
+  ]
+}

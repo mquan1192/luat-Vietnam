@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4716",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4716/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-dai-dien-boi-bo-ke-hoach-va-dau-tu",
+  "fetched_at": "2026-12-22T04:35:05.551179672Z",
+  "page_sha256": "1069c9aaa638b61dcf89d8d0f6055ffffd11d8838ca81ede8036bbc66f104b76",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4716",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/07/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam đại diện bởi Bộ Kế hoạch và Đầu tư và Chính phủ Cộng hòa Áo đại diện bởi Bộ Tài chính Liên bang về hợp tác tài chính [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4716-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8c83806b-d948-4e88-ac2c-3f6b4ecfedfa",
+      "path": "raw/dieuuoc/HB4716/HB4716-1.pdf",
+      "sha256": "418eeddb146150fd7fdab8ab262647fbae4a81629bf4050fe5f29d51d6cc2ccb",
+      "bytes": 90579,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4716-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/443379c5-5546-4d93-9a7b-b4a986af14a0",
+      "path": "raw/dieuuoc/HB4716/HB4716-2.pdf",
+      "sha256": "d218be33a60da3697cda722de212654561a259797b2e6ed86460ff37ee5e4302",
+      "bytes": 17785,
+      "content_type": "application/pdf"
+    }
+  ]
+}

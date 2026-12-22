@@ -61,7 +61,7 @@ pub(crate) const ICON_BUA: &str = ic!(
     "bua",
     r#"<g class="head"><path d="m13.5 3.5 7 7M9.5 7.5l7 7M15.2 5.2l-4 4 3.6 3.6 4-4zM11.5 10.5l-8 8 2 2 8-8"/></g><path d="M13 21h8"/>"#
 );
-const ICON_TIM: &str = ic!(
+pub(super) const ICON_TIM: &str = ic!(
     "",
     r#"<circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/>"#
 );
@@ -248,7 +248,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="{b}/">{DAU_TRANG}{SITE}</a>
-<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a>{gt}{quoc_te}</nav>
+<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a>{gt}<a href="{b}/quoc-te"{qt}>{ICON_DIA_CAU}Quốc tế</a></nav>
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
@@ -289,17 +289,33 @@ pub fn layout(app: &App, p: Page) -> String {
         } else {
             String::new()
         },
-        // Mục "Quốc tế" tạm dẫn thẳng tới luật Nhật cho tới khi có trang điều ước quốc tế.
-        quoc_te = if app.nhat.is_some() {
-            format!(
-                r#"<a href="{b}/luat-nhat"{}>{ICON_DIA_CAU}Luật Nhật</a>"#,
-                cur("luat-nhat")
-            )
+        qt = if p.cur == "luat-nhat" {
+            cur("luat-nhat")
         } else {
-            String::new()
+            cur("quoc-te")
         },
         hero = p.hero.as_deref().unwrap_or(""),
         body = p.body,
+    )
+}
+
+/// Hai phần của mục "Quốc tế": điều ước Việt Nam tham gia và luật Nhật cho người Việt.
+pub(super) fn tab_quoc_te(app: &App, cur: &str) -> String {
+    if app.nhat.is_none() {
+        return String::new();
+    }
+    let b = &app.base;
+    let on = |k: &str| {
+        if cur == k {
+            r#" aria-current="true""#
+        } else {
+            ""
+        }
+    };
+    format!(
+        r#"<nav class="chips facet" aria-label="Mục Quốc tế"><a class="chip" href="{b}/quoc-te"{}>Điều ước quốc tế</a><a class="chip" href="{b}/luat-nhat"{}>Luật Nhật cho người Việt</a></nav>"#,
+        on("quoc-te"),
+        on("luat-nhat")
     )
 }
 
@@ -1539,7 +1555,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
 }
 
 /// Phân trang đánh số: trang đầu, trang cuối, hai trang kề mỗi bên, và ô nhảy tới trang khi có nhiều trang.
-fn pager(
+pub(super) fn pager(
     app: &App,
     path: &str,
     pairs: &[(&str, &str)],
@@ -3236,7 +3252,11 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
 /// Trang văn bản; ở bản tiếng Anh, tiếng Nhật thì các điều đã dịch có bản dịch cạnh nguyên văn.
 pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
     let ban_dich = super::ban_dich::Dang::moi(app, d, nn);
-    let title = if d.so_ky_hieu.is_empty() {
+    // Điều ước không có số hiệu, cơ quan ban hành: gọi bằng tên.
+    let dieu_uoc = d.loai == crate::dieu_uoc::LOAI;
+    let title = if dieu_uoc {
+        d.trich_yeu.trim().to_string()
+    } else if d.so_ky_hieu.is_empty() {
         d.loai.clone()
     } else {
         format!("{} {}", d.loai, d.so_ky_hieu)
@@ -3332,7 +3352,11 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
                 "ic",
                 &n.so,
                 &n.tieu_de,
-                &format!("{title}: {}", d.trich_yeu),
+                &if dieu_uoc {
+                    title.clone()
+                } else {
+                    format!("{title}: {}", d.trich_yeu)
+                },
                 &format!("{}/van-ban/{}#{a}", app.base, d.id),
                 &snip,
                 "",
@@ -3447,6 +3471,13 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
         ("Người ký", or_none(&d.nguoi_ky)),
         ("Số điều", fmt_num(d.so_dieu)),
     ] {
+        let k = match k {
+            "Số, ký hiệu" | "Cơ quan ban hành" | "Người ký" if dieu_uoc && v == "không nêu" => {
+                continue
+            }
+            "Ngày ban hành" if dieu_uoc => "Ngày ký, thông qua",
+            _ => k,
+        };
         // Tên người ký giữ nguyên chữ Việt.
         let nn = if k == "Người ký" && !d.nguoi_ky.is_empty() {
             r#" lang="vi""#
@@ -3605,12 +3636,24 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub" {ten_la}>{ty}</p>{bd}{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body" lang="vi">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
+        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}{cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub" {ten_la}>{ty}</p>{bd}{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body" lang="vi">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
         cite = esc(&cite),
         loai = esc(&d.loai),
-        cq = esc(&or_none(&d.co_quan)),
-        t = esc(&title),
-        ty = esc(d.trich_yeu.trim().trim_end_matches('.')),
+        cq = if dieu_uoc {
+            String::new()
+        } else {
+            format!(", {}", esc(&or_none(&d.co_quan)))
+        },
+        t = if dieu_uoc {
+            format!("<span data-ten>{}</span>", esc(&title))
+        } else {
+            esc(&title)
+        },
+        ty = if dieu_uoc {
+            String::new()
+        } else {
+            esc(d.trich_yeu.trim().trim_end_matches('.'))
+        },
         tt = tt_badge(&d.tinh_trang),
         hasrel = if rel.is_empty() { "" } else { " hasrel" },
         doi = dau.dau_trang,
@@ -3634,7 +3677,11 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
             cur: "",
             hero: None,
             body: s,
-            desc: format!("{title}: {}", d.trich_yeu.trim().trim_end_matches('.')),
+            desc: if dieu_uoc {
+                format!("{title}. Toàn văn điều ước quốc tế Việt Nam tham gia, kèm nguồn.")
+            } else {
+                format!("{title}: {}", d.trich_yeu.trim().trim_end_matches('.'))
+            },
             canon: Some(format!("/van-ban/{}", d.id)),
         },
     )
@@ -3886,7 +3933,7 @@ pub fn dieu_hanh(app: &App, q: &str, nam: &str, loai: &str, page: usize) -> Stri
 }
 
 /// "2026-12-18" → "18/12/2026"; chuỗi khác giữ nguyên.
-fn ngay_dh(iso: &str) -> String {
+pub(super) fn ngay_dh(iso: &str) -> String {
     let p: Vec<&str> = iso.split('-').collect();
     match p[..] {
         [y, m, d] => format!("{d}/{m}/{y}"),

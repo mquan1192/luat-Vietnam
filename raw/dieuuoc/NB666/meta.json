@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB666",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB666/nghi-dinh-thu-sua-doi-hiep-dinh-khung-ve-hop-tac-kinh-te-hoan-dien-giua-hiep-hoi-cac-quoc-gia-dong",
+  "fetched_at": "2026-12-22T03:49:52.775538733Z",
+  "page_sha256": "ee0dd0a903b7e3d6b50ef618daaf0351a80bea79af6cf01c78ac0dc41658f8ac",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB666",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/08/2009",
+    "Ngày hiệu lực": "01/06/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định khung về hợp tác kinh tế hoàn diện giữa Hiệp hội các quốc gia Đông Nam Á và nước Cộng hòa Ấn Độ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB666-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1cb07351-69ac-4c56-8847-c9d28c2a43f1",
+      "path": "raw/dieuuoc/NB666/NB666-1.pdf",
+      "sha256": "8b255b6db60d260900024b8ea16af444deae05111c0f78ee26173b2fbb8e7dd1",
+      "bytes": 29437,
+      "content_type": "application/pdf"
+    }
+  ]
+}

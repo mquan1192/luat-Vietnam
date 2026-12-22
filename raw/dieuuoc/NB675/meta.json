@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB675",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB675/cong-ham-trao-doi-giua-cac-bo-truong-kinh-te-asean-va-bo-truong-kinh-te-dai-han-dan-quoc-ve-dien",
+  "fetched_at": "2026-12-22T03:50:42.657471295Z",
+  "page_sha256": "380179a9a90e88b37c10c918da49edfb0e8dcc79987b0da410f63ea3bc816a04",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB675",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/02/2009",
+    "Ngày hiệu lực": "27/02/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công hàm trao đổi giữa các Bộ trưởng Kinh tế ASEAN và Bộ trưởng Kinh tế Đại Hàn Dân quốc về diễn giải Quy tắc 6, Phụ lục 3 Hiệp định thương mại hàng hoá trong khuôn khổ Hiệp định khung về hợp tác kinh tế toàn diện giữa Đại Hàn Dân quốc và các nước thành viên ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB675-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a295bc23-8a48-44d8-af02-b6c36116f0b6",
+      "path": "raw/dieuuoc/NB675/NB675-1.pdf",
+      "sha256": "9a75ceba938397148b512cc9f590f00ec40316eae2098488975db022f8643629",
+      "bytes": 5549240,
+      "content_type": "application/pdf"
+    }
+  ]
+}

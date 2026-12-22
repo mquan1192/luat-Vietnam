@@ -1,0 +1,44 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4732",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4732/hiep-dinh-doi-tac-tu-nguyen-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-lien-minh-chau-au-ve",
+  "fetched_at": "2026-12-22T04:21:06.654038972Z",
+  "page_sha256": "7aa97fa4bd3a685824bd66a24566645911d0fee92b0df2ef942d77375fc5678e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4732",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/10/2018",
+    "Ngày hiệu lực": "01/06/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định đối tác tự nguyện giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Châu Âu về thực thi luật lâm nghiệp, quản trị rừng và thương mại lâm sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4732-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/01c97a8f-94c1-4195-a7b4-26daeee12d22",
+      "path": "raw/dieuuoc/HB4732/HB4732-1.pdf",
+      "sha256": "d96db9a49ee9b6078b4d1b5c60f6bc100d6677e7d407a0cb64b691b203be9877",
+      "bytes": 2224603,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB4732-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/01c97a8f-94c1-4195-a7b4-26daeee12d22",
+      "path": "raw/dieuuoc/HB4732/HB4732-2.pdf",
+      "sha256": "c4d3a844ed8780db7010a7cdf8f9d1aa6db2addfefb894b99246d14f142a9a2a",
+      "bytes": 2678679,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB4732-3.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/01c97a8f-94c1-4195-a7b4-26daeee12d22",
+      "path": "raw/dieuuoc/HB4732/HB4732-3.pdf",
+      "sha256": "10a0841790cc8e60b3536b18627af4954bf4d2b4f299b34e614036f0003e637f",
+      "bytes": 39927,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB656",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB656/tuyen-bo-chung-cua-hoi-nghi-thuong-dinh-lan-thu-tu-giua-cam-pu-chia-lao-my-an-ma-va-viet-nam-dich",
+  "fetched_at": "2026-12-22T03:51:15.151726709Z",
+  "page_sha256": "86f7f262c0fc5468c9057894e64faa2dc504c41e72905b09e5bf97d34e747164",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB656",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/11/2008",
+    "Ngày hiệu lực": "06/11/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố chung của Hội nghị thượng đỉnh lần thứ tư giữa Cam-pu-chia, Lào, My-an-ma và Việt Nam [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB656-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ad92b6f4-70b1-4aec-8ce1-97e38e4d97a5",
+      "path": "raw/dieuuoc/NB656/NB656-1.pdf",
+      "sha256": "9b9c9c6b42d2504136bbdf70635d3e2bb592e17776f5014a63e2752293915d7a",
+      "bytes": 282493,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB908",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB908/cong-uoc-quoc-te-ve-ngan-chan-cac-hanh-dong-khung-bo-hat-nhan-gia-nhap-2016-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:02:34.878928436Z",
+  "page_sha256": "a085395531bf1cfdff0d94258cbcd607a894173308c8823703b6a44fb41bd6f8",
+  "attrs": {
+    "Chủ đề": "An ninh, quốc phòng, phòng chống tội phạm",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB908",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/09/2016",
+    "Ngày hiệu lực": "23/10/2016",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước quốc tế về ngăn chặn các hành động khủng bố hạt nhân (Gia nhập 2016) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB908-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/533377c0-8ad1-466e-92e6-1add96cbd9e9",
+      "path": "raw/dieuuoc/NB908/NB908-1.pdf",
+      "sha256": "fa58fb8de56419bc4baf9db5212662670d4e115eeb7b582b5f67c4fb89fa9277",
+      "bytes": 4848964,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "NB908-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/533377c0-8ad1-466e-92e6-1add96cbd9e9",
+      "path": "raw/dieuuoc/NB908/NB908-2.pdf",
+      "sha256": "bfbb3b759d5a006c0a89a70e2cd7195123412bbc288605ae08e2d1445a505ad9",
+      "bytes": 28966,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

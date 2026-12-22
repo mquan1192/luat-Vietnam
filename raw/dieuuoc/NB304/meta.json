@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB304",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB304/nghi-dinh-thu-sua-doi-hiep-dinh-ve-hop-tac-nang-luong-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:27.910135764Z",
+  "page_sha256": "3d55afdae47400a4a78f9531fe6db36e94e8310e17ad2c0aba45e7942f03fec3",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB304",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/07/1995",
+    "Ngày hiệu lực": "15/12/1995",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định về hợp tác năng lượng ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB304-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/40c6f518-01fe-4302-9291-3ee5d34636ab",
+      "path": "raw/dieuuoc/NB304/NB304-1.pdf",
+      "sha256": "29f3d3d73b88c8c683b35c81dfc9e2cae1a5033aa164da6fce1b4063821ea6a1",
+      "bytes": 153035,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB503",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB503/phu-luc-13a-che-do-trach-nhiem-cua-nguoi-kinh-doanh-van-tai-da-phuong-thuc-cua-hiep-dinh-giua-cac",
+  "fetched_at": "2026-12-22T03:57:33.284074375Z",
+  "page_sha256": "3059991df996bfef39e4a62f85c2c8468fb92be5ede71d6a3bcd42ac9aeddad8",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB503",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/04/2004",
+    "Ngày hiệu lực": "17/01/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Phụ lục 13a \"Chế độ trách nhiệm của người kinh doanh vận tải đa phương thức\" của Hiệp định giữa các Chính phủ Vương quốc Cam-pu-chia, Cộng hòa nhân dân Trung Hoa, Cộng hòa dân chủ nhân dân Lào, Liên bang Mi-an-ma, Vương quốc Thái Lan và Cộng hòa xã hội chủ nghĩa Việt Nam về tạo thuận lợi cho vận chuyển hàng hóa và người qua lại biên giới (Hiệp định GMS) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB503-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cf226700-8bad-4ed2-9396-a837c8d97ddd",
+      "path": "raw/dieuuoc/NB503/NB503-1.pdf",
+      "sha256": "7559c0568682a3017be646c172e080f2b5cd6329301046bc97f4739d55a61673",
+      "bytes": 615224,
+      "content_type": "application/pdf"
+    }
+  ]
+}

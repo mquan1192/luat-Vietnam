@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB870",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB870/cong-uoc-minamata-ve-thuy-ngan",
+  "fetched_at": "2026-12-22T03:47:12.694789122Z",
+  "page_sha256": "d39f208da3cd0c371d0d3ac41aedbaa8d1ce8cbd49d8b5a3f16edb1c9cab897a",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB870",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/10/2013",
+    "Ngày hiệu lực": "23/06/2017",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước Minamata về Thủy ngân",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB870-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/92c7fe50-0ad6-4aa6-958e-923ccd11ac20",
+      "path": "raw/dieuuoc/NB870/NB870-1.pdf",
+      "sha256": "fb0fccef33fbabb352a864641016ecc58338a98b427a14aff3d1cfe10cf6b760",
+      "bytes": 6585490,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4491",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4491/hiep-dinh-ve-dan-do-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-xa-hoi-chu-nghia-dan-chu-xri",
+  "fetched_at": "2026-12-22T04:40:03.682736357Z",
+  "page_sha256": "6039f7a0e1f5acf058acf65a4f71e5826809fe7918dd5254d2a17567cb24ba62",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4491",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/04/2014",
+    "Ngày hiệu lực": "01/12/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa xã hội chủ nghĩa dân chủ Xri Lan-ca",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4491-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7727b78c-969f-4912-95a9-64618ff4bea1",
+      "path": "raw/dieuuoc/HB4491/HB4491-1.pdf",
+      "sha256": "84ff590b203bc66817ff97bce8bf4a5f97f2d4586b9b7904903128a15c513abb",
+      "bytes": 1121036,
+      "content_type": "application/pdf"
+    }
+  ]
+}

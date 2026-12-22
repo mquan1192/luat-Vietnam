@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4672",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4672/hiep-dinh-thuong-mai-bien-gioi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T04:35:22.080191569Z",
+  "page_sha256": "cabfae6afd05cdc698066f03e0e5e62f74f6ed676df46526d29bbb8229b43192",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4672",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/06/2015",
+    "Ngày hiệu lực": "02/01/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Thương mại biên giới giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4672-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/18cad64a-73d2-4e63-bcb1-c1a71d857caa",
+      "path": "raw/dieuuoc/HB4672/HB4672-1.pdf",
+      "sha256": "9158d45dd9ff5dc254bb160b34e54a2c19f81a5edbbda3684dbb09c6d7ca85da",
+      "bytes": 18825,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4672-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5ddaa363-813b-47af-b4e2-4a7a202fbfa5",
+      "path": "raw/dieuuoc/HB4672/HB4672-2.pdf",
+      "sha256": "86069bbe29364fce8193cdded25a67d17c4ff73b42bc3affb0155577e9f80ddf",
+      "bytes": 2755329,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3724",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3724/hiep-dinh-tao-dieu-kien-thuan-loi-cho-phuong-tien-co-gioi-duong-bo-qua-lai-bien-gioi-giua-chinh-phu",
+  "fetched_at": "2026-12-22T04:59:34.557411733Z",
+  "page_sha256": "9c022e5906b49b06722e51e9431186a7ae4f90f40fa03d26f054ba87e59ccc37",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3724",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/04/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tạo điều kiện thuận lợi cho phương tiện cơ giới đường bộ qua lại biên giới giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3724-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6d004e9d-c729-4396-b82c-edfa260fcab0",
+      "path": "raw/dieuuoc/HB3724/HB3724-1.pdf",
+      "sha256": "07ac3fb1151d640e9b12e8309c8af36e1f2e6bc8d997d5dddde3f1763f868acd",
+      "bytes": 466082,
+      "content_type": "application/pdf"
+    }
+  ]
+}

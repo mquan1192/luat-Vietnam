@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB246",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB246/hiep-dinh-khung-ve-hop-tac-kinh-te-toan-dien-giua-chinh-phu-cac-quoc-gia-thanh-vien-hiep-hoi-cac",
+  "fetched_at": "2026-12-22T03:54:10.358289615Z",
+  "page_sha256": "7d2c843aa73944941d7163104038735b41ef8470885fc4efc0cd4c96260320c2",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB246",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/12/2005",
+    "Ngày hiệu lực": "01/06/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định khung về hợp tác kinh tế toàn diện giữa Chính phủ các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Đại Hàn Dân Quốc",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB246-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5b3fa5d6-55da-466f-8bd5-68aabdf0d299",
+      "path": "raw/dieuuoc/NB246/NB246-1.pdf",
+      "sha256": "9f6bf36616ee1f054d55ae3bb623b755319219f9ce23952f6b54ed5861b716ba",
+      "bytes": 595622,
+      "content_type": "application/pdf"
+    }
+  ]
+}

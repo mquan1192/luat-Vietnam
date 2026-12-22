@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB796",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB796/hiep-dinh-giua-chinh-phu-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong-nam-a-va-chinh-phu-dai",
+  "fetched_at": "2026-12-22T03:48:46.631407522Z",
+  "page_sha256": "b701d7504aea8eb6576b999b65b43ca1b2a38feee634a9c4ce776485c3c19ce0",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB796",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/11/2011",
+    "Ngày hiệu lực": "05/08/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ các Quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ Đại Hàn Dân Quốc về Hợp tác Lâm nghiệp",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB796-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/05642563-0160-4699-9136-4bdd9c3634e6",
+      "path": "raw/dieuuoc/NB796/NB796-1.pdf",
+      "sha256": "2be1029c9911bd48556af472804aa32775bb40d93aaa02d1055d51cade8da318",
+      "bytes": 1139941,
+      "content_type": "application/pdf"
+    }
+  ]
+}

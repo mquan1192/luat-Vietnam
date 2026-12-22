@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1064",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1064/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-lien-minh-kinh-te-bi-luc-xam-bua-ve-khuyen",
+  "fetched_at": "2026-12-22T05:32:18.585592287Z",
+  "page_sha256": "b3b0b95d2109d97d7c542226339e54ca5f4ac06415ea934ab4986c212afe6ebe",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1064",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/01/1991",
+    "Ngày hiệu lực": "11/06/1999",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh kinh tế Bỉ - Lúc-xăm-bua về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1064-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d05b44cc-5430-421c-9f79-b43414c3b7d1",
+      "path": "raw/dieuuoc/HB1064/HB1064-1.pdf",
+      "sha256": "24ceadbf4249900948df86e9c11cc7c480661d247323226ee3dafa750bbe1d6a",
+      "bytes": 1299969,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1940",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1940/nghi-dinh-thu-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-nhan-dan-trung",
+  "fetched_at": "2026-12-22T05:18:21.288508687Z",
+  "page_sha256": "cc8242d399f4d3aa23d72fde65a6e3ee6517547aae62222b2a55ca4bad0617d7",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1940",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "31/05/1999",
+    "Ngày hiệu lực": "31/05/1999",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa nhân dân Trung Hoa về việc đơn giản hóa thủ tục qua lại cho nhân viên, thiết bị, vật liệu, phương tiện thi công để cùng xây dựng cầu đường bộ qua sông Nậm Thi tại cửa khẩu Lào Cai - Hà Khẩu trên biên giới Việt Trung",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1940-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1a2e8ca8-0510-4edd-94a2-8898e21dc0f5",
+      "path": "raw/dieuuoc/HB1940/HB1940-1.pdf",
+      "sha256": "1af31422af00317d987fb6198288731779f53d38e7851e4a43374b92dc418d54",
+      "bytes": 6189001,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1498",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1498/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-dai-han-dan-quoc-ve-hop-tac",
+  "fetched_at": "2026-12-22T05:26:03.797326673Z",
+  "page_sha256": "d23d38f808fec69a9b7de0113f41dd706192b97319c604c931e5ec8d86beb61c",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1498",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/03/1995",
+    "Ngày hiệu lực": "09/04/1995",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Đại hàn Dân quốc về hợp tác và hỗ trợ lẫn nhau trong lĩnh vực hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1498-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3d31c4b4-9d38-43f1-b5a5-11c9d3f2bd80",
+      "path": "raw/dieuuoc/HB1498/HB1498-1.pdf",
+      "sha256": "f67ceefce3ecdc165b0b647e5f440a5c58dc09bb7687ed5097f3ced7381024a6",
+      "bytes": 542294,
+      "content_type": "application/pdf"
+    }
+  ]
+}

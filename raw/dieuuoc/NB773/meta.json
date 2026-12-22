@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB773",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB773/tuyen-bo-chung-ve-doi-tac-hop-tac-toan-dien-giua-hiep-hoi-cac-quoc-gia-dong-nam-a-va-dai-han-dan",
+  "fetched_at": "2026-12-22T03:54:57.446737659Z",
+  "page_sha256": "d1dee55a908c6e135f44af964210d0907b04e51ff13c71acf83e7797647fc825",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB773",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/11/2004",
+    "Ngày hiệu lực": "30/11/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố chung về đối tác hợp tác toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và Đại hàn Dân quốc [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB773-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/dd909b1d-30f5-47f7-9f52-1ab238412eea",
+      "path": "raw/dieuuoc/NB773/NB773-1.pdf",
+      "sha256": "e2caac7622b1c6e85131f70cb3a0572a04a168eae166c599165d38572f3da267",
+      "bytes": 471308,
+      "content_type": "application/pdf"
+    }
+  ]
+}

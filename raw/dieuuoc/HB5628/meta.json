@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5628",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5628/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-xinh-ga-po-lien",
+  "fetched_at": "2026-12-22T04:31:11.523076917Z",
+  "page_sha256": "cad59ca0f67fe9e66663a993c153775fe194c85ba212eb4786adb13f2613cb18",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5628",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Xinh-ga-po liên quan Mục D (Dịch vụ thẻ thanh toán điện tử) của Phụ lục 11-B (Các cam kết cụ thể) tại Chương 11 (Dịch vụ tài chính) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5628-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c83c2f47-c1ca-4795-a5bb-c1b6028c6a45",
+      "path": "raw/dieuuoc/HB5628/HB5628-1.pdf",
+      "sha256": "66bf08ca355b3734c9c72a761c3464f2c2b948717bd19ce713eda4541b809cd7",
+      "bytes": 1758170,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5628-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/969bd558-8697-4072-8336-f393ada36e16",
+      "path": "raw/dieuuoc/HB5628/HB5628-2.pdf",
+      "sha256": "8b487a5a5877dc34962bd10bdd63318db38b6ec151f751fd3d1b63abb70dc9ff",
+      "bytes": 1276183,
+      "content_type": "application/pdf"
+    }
+  ]
+}

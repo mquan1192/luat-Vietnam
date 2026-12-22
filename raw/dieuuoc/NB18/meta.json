@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB18",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB18/cong-uoc-cua-lien-hop-quoc-ve-chong-toi-pham-co-to-chuc-xuyen-quoc-gia-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:04:35.205366566Z",
+  "page_sha256": "b95b781e575ffc09516e284189cdcbb85d9670323cb078ba559e1e893ea59b80",
+  "attrs": {
+    "Chủ đề": "An ninh, quốc phòng, phòng chống tội phạm",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB18",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/12/2000",
+    "Ngày hiệu lực": "08/07/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước của Liên hợp quốc về chống tội phạm có tổ chức xuyên quốc gia [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB18-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b20b4831-0979-423b-a9c3-e015d31091e6",
+      "path": "raw/dieuuoc/NB18/NB18-1.pdf",
+      "sha256": "63d9925bfe72f6ae360862dae859da15de43a1db3b92c060f87578feb8d99785",
+      "bytes": 4050422,
+      "content_type": "application/pdf"
+    }
+  ]
+}

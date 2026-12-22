@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1853",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1853/hiep-dinh-tuong-tro-tu-phap-ve-dan-su-va-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T05:19:44.102549460Z",
+  "page_sha256": "c85650924a941427924bacd2f171f2eb3fee232f64a91709a360d6ab9c3470cd",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1853",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/07/1998",
+    "Ngày hiệu lực": "19/02/2000",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về dân sự và hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa dân chủ nhân dân Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1853-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/59498ea4-b07b-42e1-9977-3d025f11d403",
+      "path": "raw/dieuuoc/HB1853/HB1853-1.pdf",
+      "sha256": "b6a2821d06fed11f07580197241e9d4bbd6a298582194fede5af33f1fbd6bf85",
+      "bytes": 13094035,
+      "content_type": "application/pdf"
+    }
+  ]
+}

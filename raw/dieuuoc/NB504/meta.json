@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB504",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB504/phu-luc-15-he-thong-phan-loai-hang-hoa-cua-hiep-dinh-giua-cac-chinh-phu-vuong-quoc-cam-pu-chia-cong",
+  "fetched_at": "2026-12-22T04:03:44.425100262Z",
+  "page_sha256": "ee11eb4253c11766cee0155cbe19b2abbc5097e78fd4d6b6eb563f9bbe6f5e62",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB504",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/04/2004",
+    "Ngày hiệu lực": "17/01/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Phụ lục 15 \"Hệ thống phân loại hàng hóa\" của Hiệp định giữa các Chính phủ Vương quốc Cam-pu-chia, Cộng hòa nhân dân Trung Hoa, Cộng hòa dân chủ nhân dân Lào, Liên bang Mi-an-ma, Vương quốc Thái Lan và Cộng hòa xã hội chủ nghĩa Việt Nam về tạo thuận lợi cho vận chuyển hàng hóa và người qua lại biên giới (Hiệp định GMS) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB504-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/094f3767-3942-432c-91aa-f0f1bb1ab94e",
+      "path": "raw/dieuuoc/NB504/NB504-1.pdf",
+      "sha256": "41c737f58af5ecd0db5fe421a7b570c1533895185aa9466f23bf15d53ffd52e0",
+      "bytes": 167925,
+      "content_type": "application/pdf"
+    }
+  ]
+}

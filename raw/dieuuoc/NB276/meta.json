@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB276",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB276/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-3-ve-dich-vu-trong-khuon-kho-hiep-dinh-khung-asean-ve-dich",
+  "fetched_at": "2026-12-22T04:04:16.036142509Z",
+  "page_sha256": "c71b5814f3ece3b4bbd77ba92b331dbde898a9f79e367a14238031b5240b9ebb",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB276",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "31/12/2001",
+    "Ngày hiệu lực": "31/12/2003",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện gói cam kết thứ 3 về dịch vụ trong khuôn khổ Hiệp định khung ASEAN về Dịch vụ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB276-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/608a890d-0222-4abe-b5e1-d2d50bc2495c",
+      "path": "raw/dieuuoc/NB276/NB276-1.pdf",
+      "sha256": "be02cec23c2cb5adca3233fd5491c5c555f65009ed50d0e014428c4e40f71919",
+      "bytes": 145798,
+      "content_type": "application/pdf"
+    }
+  ]
+}

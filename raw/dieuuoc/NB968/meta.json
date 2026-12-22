@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB968",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB968/cong-uoc-buu-chinh-the-gioi-2019-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:36:16.681221766Z",
+  "page_sha256": "ce79e97749cf472886329475013f008ae4aa1487b89e82000e3bb459e46619f4",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB968",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/09/2019",
+    "Ngày hiệu lực": "23/01/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước Bưu chính Thế giới [2019] [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB968-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/74e363ba-e98b-416e-95d8-bdcf58aa47f7",
+      "path": "raw/dieuuoc/NB968/NB968-1.pdf",
+      "sha256": "ec62fd04b6e5a63a8c882fa13c14cd5955f2e8b4fafbd04cdc7508b3e240ee92",
+      "bytes": 792604,
+      "content_type": "application/pdf"
+    }
+  ]
+}

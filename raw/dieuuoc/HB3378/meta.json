@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3378",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3378/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-do-mi-ni",
+  "fetched_at": "2026-12-22T05:07:20.577360813Z",
+  "page_sha256": "42fa60c2546c878393dde0bd681b94c6e9de72794daf689b56d12f2f16684b77",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3378",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/08/2007",
+    "Ngày hiệu lực": "29/09/2007",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Đô-mi-ni-ca về miễn thị thực cho người mang hộ chiếu ngoại giao và người mang hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3378-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4966406a-25e9-4964-916c-55cf5ac06eee",
+      "path": "raw/dieuuoc/HB3378/HB3378-1.pdf",
+      "sha256": "8551a40d5b4d914ee94fcf8e2062c5cf5ff21109344a38cd9fc5f2bf59ad7761",
+      "bytes": 1259465,
+      "content_type": "application/pdf"
+    }
+  ]
+}

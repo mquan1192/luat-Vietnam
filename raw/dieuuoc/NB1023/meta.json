@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "NB1023",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB1023/nghi-dinh-thu-5-ve-quyen-van-chuyen-tam-dung-giua-cac-diem-trong-lanh-tho-cua-bat-ky-quoc-gia-thanh",
+  "fetched_at": "2026-12-22T03:34:21.181293750Z",
+  "page_sha256": "18f14acfa402ea8c81b717946bdea215e9d1c3eb3db3f55e8a60111efdb19d6f",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB1023",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/02/2025",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư 5 về Quyền vận chuyển tạm dừng giữa các điểm trong lãnh thổ của bất kỳ Quốc gia thành viên ASEAN khác",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB1023-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/eb77571c-fde4-4a42-9dc7-fd9f659af713",
+      "path": "raw/dieuuoc/NB1023/NB1023-1.pdf",
+      "sha256": "66b0e69135a08db8e9768c8e028f38d443fbe4595837e1cb6b8cb6dfede9b565",
+      "bytes": 1252837,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB723",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB723/nghi-dinh-thu-cuoi-cung-hiep-dinh-cac-dich-vu-thanh-toan-qua-buu-chinh-2016-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:41:55.424485468Z",
+  "page_sha256": "cbefe6e59985d30bb0d06ec12e1f5b98220ff0799519a6ace7ee4dad93e3df9c",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB723",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/10/2016",
+    "Ngày hiệu lực": "01/01/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư cuối cùng Hiệp định các dịch vụ thanh toán qua Bưu chính 2016 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB723-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ba82c2b9-2c6a-49cf-9ab1-ea3f695a160c",
+      "path": "raw/dieuuoc/NB723/NB723-1.pdf",
+      "sha256": "6a9b922a2cf6ff857b52d2c8b6b4fb2a607de6d6eefdcce65961dc050a49e5a1",
+      "bytes": 146791,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB1015",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB1015/hiep-dinh-ve-viec-chap-nhan-cac-quy-dinh-ky-thuat-hai-hoa-cua-lien-hop-quoc-doi-voi-phuong-tien-giao",
+  "fetched_at": "2026-12-22T03:34:43.636290232Z",
+  "page_sha256": "1fc503c007c8584e675eca261dc0515121f6f7eba44fa354398b9e4c41a9f3b1",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB1015",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/07/2023",
+    "Ngày hiệu lực": "24/09/2023",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về việc chấp nhận các quy định kỹ thuật hài hòa của Liên hợp quốc đối với phương tiện giao thông đường bộ, phụ tùng và thiết bị được lắp, sử dụng trên phương tiện và điều kiện thừa nhận lẫn nhau đối với phê duyệt kiểu loại được cấp trên cơ sở các quy định này của Liên hợp quốc (Gia nhập 2024)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB1015-1.docx",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cac21b8d-6810-494d-8e13-86bd43212481",
+      "path": "raw/dieuuoc/NB1015/NB1015-1.docx",
+      "sha256": "a799d2af66eb232ab565dd65120ac198ada7e7c2cd9bb84ece84f4f7b8a00f4c",
+      "bytes": 107364,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "NB1015-2.docx",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/46d58f1f-7f21-4eb6-be8c-142cee0bffdb",
+      "path": "raw/dieuuoc/NB1015/NB1015-2.docx",
+      "sha256": "1f4e0273408c07d89d2f52f7d2ea09c2b418366f88e9953d74408c13549d809b",
+      "bytes": 130261,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

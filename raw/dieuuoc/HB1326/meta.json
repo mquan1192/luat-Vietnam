@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1326",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1326/cong-ham-trao-doi-giua-bo-ngoai-giao-viet-nam-va-bo-ngoai-giao-lao-ve-viec-sua-doi-va-bo-sung-dieu-1",
+  "fetched_at": "2026-12-22T05:29:45.475060347Z",
+  "page_sha256": "3e70e9105bea45bb23a0d5277a4e86dd567a0824d0e649845c0cf69b241271da",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1326",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/08/1993",
+    "Ngày hiệu lực": "05/08/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm trao đổi giữa Bộ Ngoại giao Việt Nam và Bộ Ngoại giao Lào về việc sửa đổi và bổ sung Điều 1 và Điều 4 của Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Dân chủ nhân dân Lào về việc miễn thị thực xuất cảnh, nhập cảnh và quá cảnh cho công dân hai nước mang hộ chiếu ngoại giao và công vụ ký ngày 17/7/1977",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1326-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1dd91030-5df4-4652-a5c5-cf402b88bfb8",
+      "path": "raw/dieuuoc/HB1326/HB1326-1.pdf",
+      "sha256": "a1e9009248c4869c5a39cb0d390f724de50a0cfa4d74d1e739b9b9f22732545d",
+      "bytes": 161209,
+      "content_type": "application/pdf"
+    }
+  ]
+}

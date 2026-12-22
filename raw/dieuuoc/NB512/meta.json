@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB512",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB512/nghi-dinh-thu-ve-viec-gia-nhap-hiep-dinh-thanh-lap-to-chuc-thuong-mai-the-gioi-cua-nuoc-cong-hoa-xa",
+  "fetched_at": "2026-12-22T03:53:55.160950097Z",
+  "page_sha256": "27230dc89bc9611d1cc729af8037edf11fdbbe13ddf000e1ff86e0b6002f3eb9",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB512",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/11/2006",
+    "Ngày hiệu lực": "11/01/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư về việc gia nhập Hiệp định thành lập Tổ chức thương mại thế giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB512-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/50e01d22-4336-476d-8d09-b2d9a85609ec",
+      "path": "raw/dieuuoc/NB512/NB512-1.pdf",
+      "sha256": "7277611ed3b2c550b01ce3621eafb3249792ad9b0854d98e5fe696577cdc59e5",
+      "bytes": 239141,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB512-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b62cc1a0-a9e2-4ad0-8ab9-fc2d69b09b18",
+      "path": "raw/dieuuoc/NB512/NB512-2.pdf",
+      "sha256": "1244af0c3f47f9393252baef2daa63a23f28508ccf5ef6772de9a2d4a798fafd",
+      "bytes": 37008,
+      "content_type": "application/pdf"
+    }
+  ]
+}

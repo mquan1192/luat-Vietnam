@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5203",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5203/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nhat-ban-ve-chuyen-giao-nguoi-bi-ket-an-phat-tu",
+  "fetched_at": "2026-12-22T04:19:07.157058801Z",
+  "page_sha256": "7a6a2bdf78c91e1b2e743fdd92e52f8a85fd42ed74024aa36e95a2cab737b5e5",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5203",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/07/2019",
+    "Ngày hiệu lực": "19/08/2020",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Nhật Bản về chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5203-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a3c69527-017c-43ba-9e78-eed738bf8cc7",
+      "path": "raw/dieuuoc/HB5203/HB5203-1.pdf",
+      "sha256": "1b87e6b33ff3387a24907a4839c79238bd6bd1afc163d50128c1e6e77953d144",
+      "bytes": 1235863,
+      "content_type": "application/pdf"
+    }
+  ]
+}

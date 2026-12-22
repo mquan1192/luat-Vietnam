@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5595",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5595/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nhat-ban-lien-quan",
+  "fetched_at": "2026-12-22T04:25:49.126816222Z",
+  "page_sha256": "ce8d49382dbabc2e52d9113d3d8610ca89b7629373dd79c93029b3679b2ad116",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5595",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhật Bản liên quan đến Chương 14 (Thương mại điện tử) và Chương 28 (Giải quyết tranh chấp) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5595-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fe7eb347-1860-48ae-9a1a-2beebbac4e4e",
+      "path": "raw/dieuuoc/HB5595/HB5595-1.pdf",
+      "sha256": "3baccb18556b0345e4c71507ed420a85740e72027edb29fcdee6e05a4ec5cb32",
+      "bytes": 1012545,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5595-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/24848312-8c35-43b8-be48-bcefcad6ad99",
+      "path": "raw/dieuuoc/HB5595/HB5595-2.pdf",
+      "sha256": "b3ac96f61981bd2d8ae9789228cd9fba678612f020e656761a1b621eee24212e",
+      "bytes": 742273,
+      "content_type": "application/pdf"
+    }
+  ]
+}

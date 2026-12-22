@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5818",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5818/cong-ham-trao-doi-giua-chinh-phu-nuoc-chxhcn-viet-nam-va-chinh-phu-nhat-ban-cho-khoan-vay-cua-du-an",
+  "fetched_at": "2026-12-22T03:28:37.312353029Z",
+  "page_sha256": "78d3e3c1a741960926f4837b475159051283121021f703782a7f6befd841dd79",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5818",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/11/2026",
+    "Ngày hiệu lực": "09/11/2026",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm trao đổi giữa Chính phủ nước CHXHCN Việt Nam và Chính phủ Nhật Bản cho khoản vay của Dự án \"Đầu tư xây dựng Trường Đại học Việt Nhật\"",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5818-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/79179818-50c2-4346-8789-e84d336c89b4",
+      "path": "raw/dieuuoc/HB5818/HB5818-1.pdf",
+      "sha256": "e27396e4e4f4aad7c97c9e3dec3f9b99fef1444474a6ec170d7860fac055e9bc",
+      "bytes": 2396384,
+      "content_type": "application/pdf"
+    }
+  ]
+}

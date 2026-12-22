@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB194",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB194/cong-uoc-khung-cua-lien-hop-quoc-ve-bien-doi-khi-hau-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:43.123538999Z",
+  "page_sha256": "396e7a3d2ff4084d1f973d5d5be995464e6dfa5a224c16a3ffc4a9810951905e",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB194",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/06/1992",
+    "Ngày hiệu lực": "14/02/1995",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước khung của Liên hợp quốc về biến đổi khí hậu [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB194-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/174931c7-b529-4761-8536-3c3d697bad7d",
+      "path": "raw/dieuuoc/NB194/NB194-1.pdf",
+      "sha256": "b0ddc63064a58635c40b1eb0ab01d72a39ed21d211839b5ef10f1dfde021b9d1",
+      "bytes": 1245330,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB595",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB595/tuyen-bo-kua-la-lam-pua-ve-cap-cao-asean-3-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:54:15.148281141Z",
+  "page_sha256": "b1f8b206697c0e1ea8e67859fdb312dcda8359ed4d0b95c12a530c2ab74736ce",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB595",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/12/2005",
+    "Ngày hiệu lực": "12/12/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố Kua-la Lam-pua về Cấp cao ASEAN + 3 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB595-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/39662533-09e4-4088-8a9e-943f75fe4159",
+      "path": "raw/dieuuoc/NB595/NB595-1.pdf",
+      "sha256": "801e0769b7634b57b7df351cc82cd99272cbff19dc7f2678b4d889d9415ce760",
+      "bytes": 179692,
+      "content_type": "application/pdf"
+    }
+  ]
+}

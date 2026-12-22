@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1635",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1635/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-u-do-be-ki-xtan-ve",
+  "fetched_at": "2026-12-22T05:24:15.983491776Z",
+  "page_sha256": "bf40dd3eb7cd34d8b4c00700b83ea065f315c6247b9b48032b1491f21c2ea569",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1635",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "28/03/1996",
+    "Ngày hiệu lực": "28/03/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hoà U-dơ-bê-ki-xtan về việc thành lập Uỷ ban liên chính phủ Việt Nam - U-dơ-bê-ki-xtan về hợp tác kinh tế - thương mại và khoa học kỹ thuật",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1635-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bcab1980-bfbe-4b92-a041-d96d0e2827f7",
+      "path": "raw/dieuuoc/HB1635/HB1635-1.pdf",
+      "sha256": "ce7d64b90a7bfab3dfea68f04188648fe762336a60578a862baf527dd0f90e69",
+      "bytes": 281929,
+      "content_type": "application/pdf"
+    }
+  ]
+}

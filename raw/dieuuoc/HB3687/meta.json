@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3687",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3687/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cac-tieu-vuong-quoc-a",
+  "fetched_at": "2026-12-22T05:00:50.402053158Z",
+  "page_sha256": "7ab523eb17f8914ef4ff4ebe7c5165aa55c4e2a27d41a14ee656ec158badc83b",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3687",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/02/2009",
+    "Ngày hiệu lực": "11/05/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Các Tiểu vương quốc Ả-rập Thống nhất về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3687-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c54bcb3c-0a90-4930-a8f0-f7f12d2be9dc",
+      "path": "raw/dieuuoc/HB3687/HB3687-1.pdf",
+      "sha256": "7111cbe74815fa94532ba0da90499a7e5fdcf2972be20e5016c46d786950592c",
+      "bytes": 541169,
+      "content_type": "application/pdf"
+    }
+  ]
+}

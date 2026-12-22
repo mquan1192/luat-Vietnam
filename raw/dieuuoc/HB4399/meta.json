@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4399",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4399/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-lien-bang-nga-ve-chuyen-giao-nguoi-bi-ket-an",
+  "fetched_at": "2026-12-22T04:41:58.815760246Z",
+  "page_sha256": "1e387a9fdb6c0a9eb8020796ee0642f3a1c2e9e3c8db749dfa07be144d506fab",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4399",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/11/2013",
+    "Ngày hiệu lực": "15/05/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên bang Nga về chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4399-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d7f6e621-d060-4ab3-9174-dd0770178450",
+      "path": "raw/dieuuoc/HB4399/HB4399-1.pdf",
+      "sha256": "615cc723c6062e16149fa4fee7bae4d8225c58e525fe744dff34de49e8cfa257",
+      "bytes": 260185,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4399-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/857dd4b8-ce1e-421c-abf2-fa71eb5d4f0a",
+      "path": "raw/dieuuoc/HB4399/HB4399-2.pdf",
+      "sha256": "15ea6d87e49808e76b1fd13168e365355eb564f5c535e02eb835c7e8ce220d93",
+      "bytes": 1009084,
+      "content_type": "application/pdf"
+    }
+  ]
+}

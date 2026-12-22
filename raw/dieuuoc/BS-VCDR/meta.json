@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "BS-VCDR",
+  "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=III-3&chapter=3&clang=_en",
+  "fetched_at": "2026-12-22T04:07:05.592445036Z",
+  "page_sha256": "2b074a64bb7cce78c6ba3aa4bbec9304256c43b37a1440cc5d4ba7c5f013344d",
+  "attrs": {
+    "Bản dịch": "Bản dịch tiếng Việt tham khảo do Sở Ngoại vụ tỉnh Lạng Sơn đăng, không phải bản dịch chính thức.",
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "BS-VCDR",
+    "Nguồn": "Sở Ngoại vụ tỉnh Lạng Sơn",
+    "Ngày ban hành": "18/04/1961",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước Viên năm 1961 về quan hệ ngoại giao (gia nhập 1980)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "BS-VCDR-1.pdf",
+      "url": "https://songv.langson.gov.vn/upload/105396/20250821/ConguocVien_1961_ve_quan_he_ngoai_giao_bbbc6.pdf",
+      "path": "raw/dieuuoc/BS-VCDR/BS-VCDR-1.pdf",
+      "sha256": "db1f2fd61214d4d914ba39f908f1246eda570e41089174dc182732f18772f2ad",
+      "bytes": 154540,
+      "content_type": "application/pdf"
+    }
+  ]
+}

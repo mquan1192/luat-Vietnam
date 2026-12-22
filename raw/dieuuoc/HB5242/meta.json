@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5242",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5242/hiep-dinh-ve-chuyen-giao-nguoi-bi-ket-an-phat-tu-giua-nuoc-chxhcn-viet-nam-va-cac-tieu-vuong-quoc-a",
+  "fetched_at": "2026-12-22T04:12:18.816592279Z",
+  "page_sha256": "2fa4c9e4ecf05faa657e8c54ad52ebf24873dfa53ebdfb9f5234198587b88ee9",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5242",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/12/2023",
+    "Ngày hiệu lực": "24/11/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về chuyển giao người bị kết án phạt tù giữa nước CHXHCN Việt Nam và Các Tiểu Vương quốc Ả-rập thống nhất",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5242-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/75807a31-ea57-471f-b8f3-715d29f8a890",
+      "path": "raw/dieuuoc/HB5242/HB5242-1.pdf",
+      "sha256": "07086849d9869b7977fe3e95905f1feb87090704706f52e5e738501877141af9",
+      "bytes": 6296139,
+      "content_type": "application/pdf"
+    }
+  ]
+}

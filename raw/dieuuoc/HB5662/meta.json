@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5662",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5662/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-be-la-rut-ve-chuyen-giao",
+  "fetched_at": "2026-12-22T04:11:41.915476371Z",
+  "page_sha256": "07a2bb5911cba3fad6e9ee0cfa96bbd78c36d475475b0447242d77bf01bcfeff",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5662",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/12/2023",
+    "Ngày hiệu lực": "15/07/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Bê-la-rút về Chuyển giao người bị kết án phạt tù để tiếp tục thi hành án",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5662-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bbdd0f71-650f-4ce8-a2fb-22f22f830136",
+      "path": "raw/dieuuoc/HB5662/HB5662-1.pdf",
+      "sha256": "d58a32580cb0e93d16814180aab895134727e6c27a22d311fc736df19adc096b",
+      "bytes": 7533866,
+      "content_type": "application/pdf"
+    }
+  ]
+}

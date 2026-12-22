@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB491",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB491/the-le-chung-cua-lien-minh-buu-chinh-the-gioi-2004-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:57:14.890234463Z",
+  "page_sha256": "878b434b2d0c5a78fa4251d523a786d9f39b2324b34e37397c727931b6aab3c0",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB491",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/10/2004",
+    "Ngày hiệu lực": "01/01/2006",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thể lệ chung của Liên minh Bưu chính thế giới 2004 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB491-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/728d54ef-385a-47e2-b29b-ccfbc8f0ecb5",
+      "path": "raw/dieuuoc/NB491/NB491-1.pdf",
+      "sha256": "d9e294b3501ced09bcc73dc05c86d8081f11d03da92281c058e59b7312b48f2d",
+      "bytes": 1427037,
+      "content_type": "application/pdf"
+    }
+  ]
+}

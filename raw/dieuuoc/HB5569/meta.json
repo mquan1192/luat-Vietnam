@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5569",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5569/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ca-na-da-lien-quan",
+  "fetched_at": "2026-12-22T04:22:58.056818821Z",
+  "page_sha256": "0cd06d7dc794125d79a5fdfe0ebd772f7bfaf6ebf777ea00c03d04d7ab67b180",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5569",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ca-na-đa liên quan Mục D (Thẻ thanh toán điện tử) của Phụ lục 11-B (Các cam kết cụ thể) của Chương 11 (Dịch vụ tài chính) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5569-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b4ae9143-027d-49f6-92f5-2e8ab597d3ba",
+      "path": "raw/dieuuoc/HB5569/HB5569-1.pdf",
+      "sha256": "20a763e2f163ba007d05f6fe5ecac1de42027bd22e643bfe0aab8c5e90b72323",
+      "bytes": 1638511,
+      "content_type": "application/pdf"
+    }
+  ]
+}

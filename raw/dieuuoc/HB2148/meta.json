@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2148",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2148/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-i-rac-ve-mien-thi",
+  "fetched_at": "2026-12-22T05:14:28.843886053Z",
+  "page_sha256": "db3cba672ea275c10091ce72bc384943fcf76fc5289fbd9b750f69b31a6262ec",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2148",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/06/2001",
+    "Ngày hiệu lực": "01/12/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Công hoà I-rắc về miễn thị thực",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2148-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1cfb0c6c-4d14-4d7e-aefd-738108fa9b16",
+      "path": "raw/dieuuoc/HB2148/HB2148-1.pdf",
+      "sha256": "ce83db4d9c8b8c95f1af6af681b78589f7d102bc55512b41b507661733cb1b5c",
+      "bytes": 334875,
+      "content_type": "application/pdf"
+    }
+  ]
+}

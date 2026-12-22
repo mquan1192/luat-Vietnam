@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5303",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5303/hiep-dinh-tuong-tro-tu-phap-trong-linh-vuc-dan-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:15:43.206517260Z",
+  "page_sha256": "99f968c6d66b5538dccf5dd203e7d783188fdeaf2ba66f9039443e720cbd5e88",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5303",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/11/2022",
+    "Ngày hiệu lực": "12/07/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp trong lĩnh vực dân sự giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và Vương quốc Thái Lan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5303-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3deb00a6-0ef7-4790-9189-b6b41888bc74",
+      "path": "raw/dieuuoc/HB5303/HB5303-1.pdf",
+      "sha256": "9452d0da12f4361d1c130acaaaae605821606e1df4e7ab650b3e3602d7bbe786",
+      "bytes": 8591739,
+      "content_type": "application/pdf"
+    }
+  ]
+}

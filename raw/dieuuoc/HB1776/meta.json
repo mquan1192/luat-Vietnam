@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1776",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1776/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-hop-chung-quoc-hoa-ky-ve",
+  "fetched_at": "2026-12-22T05:21:17.653263402Z",
+  "page_sha256": "0e100c4329e129445571ec1273dd6df7f64ce457dab0ae056e860c0feb616b2d",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1776",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/06/1997",
+    "Ngày hiệu lực": "23/12/1998",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Hợp chủng quốc Hoa kỳ về thiết lập quan hệ quyền tác giả",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1776-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3a5c27c3-cf7d-4117-824a-fa69667e4d02",
+      "path": "raw/dieuuoc/HB1776/HB1776-1.pdf",
+      "sha256": "81fe2c4c048bfd7f1d359b1254781b81af59ba9f9bf2082a83d946663086a924",
+      "bytes": 216973,
+      "content_type": "application/pdf"
+    }
+  ]
+}

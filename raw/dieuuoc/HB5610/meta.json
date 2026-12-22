@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5610",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5610/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-me-hi-co",
+  "fetched_at": "2026-12-22T04:27:42.969123683Z",
+  "page_sha256": "8dcfcaca7fe3be670bb0c2e950e7933efa96d2b9a65dfc7c5e07faf06bb5430e",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5610",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mê-hi-cô về Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5610-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/919d1597-f697-45a2-b60d-b0b922bdd3c0",
+      "path": "raw/dieuuoc/HB5610/HB5610-1.pdf",
+      "sha256": "7d6f7aeb9219fe4978bfba472205a9afddbbfdd3bdadedf67722b92c00d59e59",
+      "bytes": 2376967,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5610-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4aead664-6138-4dcb-9b1b-d9b66bfd63c3",
+      "path": "raw/dieuuoc/HB5610/HB5610-2.pdf",
+      "sha256": "742c3bb496b55c563a023219111adecdbef59dd74b1bbc94a36f091d0b32ddb1",
+      "bytes": 920475,
+      "content_type": "application/pdf"
+    }
+  ]
+}

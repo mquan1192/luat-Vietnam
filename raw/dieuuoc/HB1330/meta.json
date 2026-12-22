@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1330",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1330/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-dan-mach-ve",
+  "fetched_at": "2026-12-22T05:29:44.155725215Z",
+  "page_sha256": "b405efbe7c7ba2f3c3b05a4d74d4d3bcf5bd72cf59206f15cb14b574f524dab8",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1330",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/08/1993",
+    "Ngày hiệu lực": "07/08/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Đan Mạch về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1330-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a71cf801-b1b5-49f2-a561-a301b394ea15",
+      "path": "raw/dieuuoc/HB1330/HB1330-1.pdf",
+      "sha256": "650c3f8bd692a259b7937002fe516c7204788e051cc54a67e5d7265f72d8d032",
+      "bytes": 5599251,
+      "content_type": "application/pdf"
+    }
+  ]
+}

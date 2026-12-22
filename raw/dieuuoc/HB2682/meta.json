@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2682",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2682/hiep-dinh-hop-tac-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-ca-na-da-ve-nuoi-con-nuoi",
+  "fetched_at": "2026-12-22T05:09:20.057074726Z",
+  "page_sha256": "de66c490213218ac48f1914d96a325594d68a7c979a064a340f1f7ce54c2fa56",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2682",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/06/2005",
+    "Ngày hiệu lực": "15/12/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Ca-na-đa về nuôi con nuôi",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2682-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/56c7e48b-afa5-45c5-a387-e115da79fa97",
+      "path": "raw/dieuuoc/HB2682/HB2682-1.pdf",
+      "sha256": "30a439a2662a00d8fc03957e254f6f31929a0a2e577b312f4399cdcc0c991bdc",
+      "bytes": 9460293,
+      "content_type": "application/pdf"
+    }
+  ]
+}

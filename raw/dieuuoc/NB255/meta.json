@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB255",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB255/nghi-dinh-thu-hoi-nhap-nganh-e-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:56:39.492717635Z",
+  "page_sha256": "832510407d3ff3ee4152cb2d476aaf40f7fd127deea5485cc1dfdc23b7f1dd9c",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB255",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "31/08/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Hội nhập ngành e-ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB255-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e7b687f6-4e18-4824-9ceb-fdd107daa861",
+      "path": "raw/dieuuoc/NB255/NB255-1.pdf",
+      "sha256": "af51af19940aa65966893d12b67b72533104852e857b078642b012ef098eda7a",
+      "bytes": 3496820,
+      "content_type": "application/pdf"
+    }
+  ]
+}

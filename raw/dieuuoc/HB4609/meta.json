@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4609",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4609/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-ca-ta-ve-mien",
+  "fetched_at": "2026-12-22T04:16:04.233319609Z",
+  "page_sha256": "4fd7b40b6f7d2142973fd1bf3a19605e67f7993b42059ede611c49f2be630787",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4609",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/08/2022",
+    "Ngày hiệu lực": "29/03/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Ca-ta về miễn thị thực cho người mang hộ chiếu ngoại giao,hộ chiếu công vụ và hộ chiếu đặc biệt",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4609-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e98890dd-89aa-4082-a508-751b6596a1d9",
+      "path": "raw/dieuuoc/HB4609/HB4609-1.pdf",
+      "sha256": "23b78f340f27aec06423b46af112d914bd214b785da0eba9cb1df172c9fecb9d",
+      "bytes": 1716972,
+      "content_type": "application/pdf"
+    }
+  ]
+}

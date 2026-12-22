@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2607",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2607/hiep-dinh-hop-tac-kinh-te-thuong-mai-van-hoa-khoa-hoc-va-cong-nghe-giua-chinh-phu-nuoc-cong-hoa-xa",
+  "fetched_at": "2026-12-22T05:09:55.431549837Z",
+  "page_sha256": "94a9cd7e40ec2faaed34b1389b0d71881a1d87547cb5ba062485a3aa0f24bb86",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2607",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/12/2004",
+    "Ngày hiệu lực": "01/12/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác kinh tế, thương mại, văn hóa, khoa học và công nghệ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa thống nhất Tan-da-ni-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2607-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/57777021-159a-4c1d-bfc8-bd3398be43d9",
+      "path": "raw/dieuuoc/HB2607/HB2607-1.pdf",
+      "sha256": "7b21b9f69f7c5645b538ad0985a1739493537c981e6bed8c4f559545a7af036a",
+      "bytes": 2048407,
+      "content_type": "application/pdf"
+    }
+  ]
+}

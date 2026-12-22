@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5596",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5596/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nhat-ban-ve-dieu-18",
+  "fetched_at": "2026-12-22T04:25:54.798903137Z",
+  "page_sha256": "3568b33077fa47f6114b128b779db06d0c807c032e6e3d0db06a7bb691cdc451",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5596",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhật Bản về Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5596-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/55e32f52-a4cc-4da1-bf1f-c60d77c924e9",
+      "path": "raw/dieuuoc/HB5596/HB5596-1.pdf",
+      "sha256": "93f899ea877b4f8d44fdc4a7030630a03173ee276d2d790e292f54f61160f0ed",
+      "bytes": 568567,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5596-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f4aba192-2818-4d4f-8ba8-c787ba003984",
+      "path": "raw/dieuuoc/HB5596/HB5596-2.pdf",
+      "sha256": "6fbef7377de57cdc5df1d795d544c64b16e3275e06ac0184acd81b9c7f62696b",
+      "bytes": 796741,
+      "content_type": "application/pdf"
+    }
+  ]
+}

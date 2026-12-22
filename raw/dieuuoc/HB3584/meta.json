@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3584",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3584/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-o-xto-ray-li-a-ve-chuyen-giao-nguoi-bi-ket-an",
+  "fetched_at": "2026-12-22T05:03:51.843496516Z",
+  "page_sha256": "ea6254401ab41bba2f34f23fe1e7182a66e0ca600905021da2a5ac93594be2a6",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3584",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/10/2008",
+    "Ngày hiệu lực": "11/12/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Ô-xtơ-rây-li-a về chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3584-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/037be540-be55-4c3e-b400-2eb3dd576b88",
+      "path": "raw/dieuuoc/HB3584/HB3584-1.pdf",
+      "sha256": "23fa10505041e304e14d3d284224e1507c025a68769c739952eb5698a17fcd4e",
+      "bytes": 11204988,
+      "content_type": "application/pdf"
+    }
+  ]
+}

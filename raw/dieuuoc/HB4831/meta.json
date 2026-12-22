@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4831",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4831/cong-ham-trao-doi-ve-viec-ap-dung-hiep-dinh-tranh-danh-thue-hai-lan-giua-chinh-phu-viet-nam-va-chinh",
+  "fetched_at": "2026-12-22T04:34:25.621059064Z",
+  "page_sha256": "5ae5282ff70b86a0b5638d869eedd9241a11ff8f740c02ced0cc5e7ab0f7e831",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4831",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/11/2015",
+    "Ngày hiệu lực": "26/11/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm trao đổi về việc áp dụng Hiệp định tránh đánh thuế hai lần giữa Chính phủ Việt Nam và Chính phủ Nhật Bản đối với Cơ quan Bảo hiểm Xuất khẩu và Đầu tư Nhật Bản [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4831-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/18bb48ca-4155-4c71-8f8e-29d0839e725d",
+      "path": "raw/dieuuoc/HB4831/HB4831-1.pdf",
+      "sha256": "5c40df32e82430e71101e59503f9d1d99f182a304ef19fe0916c806e6e589d96",
+      "bytes": 92334,
+      "content_type": "application/pdf"
+    }
+  ]
+}

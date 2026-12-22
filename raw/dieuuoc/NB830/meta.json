@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB830",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB830/nghi-dinh-thu-cuoi-cung-cua-cong-uoc-buu-chinh-the-gioi-2012",
+  "fetched_at": "2026-12-22T03:48:17.329059191Z",
+  "page_sha256": "47be58870e2f6efc6b89a414f25301b0223eaa6631fe77675bd7f1205b1483e1",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB830",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/10/2012",
+    "Ngày hiệu lực": "01/01/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Cuối cùng của Công ước Bưu chính thế giới [2012]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB830-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9c2d546a-40f7-4348-9375-4685c20d0d54",
+      "path": "raw/dieuuoc/NB830/NB830-1.pdf",
+      "sha256": "d01d61cf142bc9983b5fcb70c3a8f6eef91231fccf0db0bd34acd5477c2b559f",
+      "bytes": 1283389,
+      "content_type": "application/pdf"
+    }
+  ]
+}

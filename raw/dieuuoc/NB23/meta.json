@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB23",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB23/hiep-dinh-hop-tac-khu-vuc-ve-chong-cuop-bien-va-cuop-co-vu-trang-chong-lai-tau-thuyen-tai-chau-a",
+  "fetched_at": "2026-12-22T03:54:06.533750574Z",
+  "page_sha256": "2aedda19460946f61ed75f1e050067b3ba6a45980be50f72737922a17a6280c4",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB23",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/05/2006",
+    "Ngày hiệu lực": "04/09/2006",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định hợp tác khu vực về chống cướp biển và cướp có vũ trang chống lại tàu thuyền tại Châu Á",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB23-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b091201d-b0b8-443f-821a-69b6dae4ea27",
+      "path": "raw/dieuuoc/NB23/NB23-1.pdf",
+      "sha256": "32ef468e4c12abb17be1aad2134b8887a29904f7371d4856d8e0dff7196286c9",
+      "bytes": 475877,
+      "content_type": "application/pdf"
+    }
+  ]
+}

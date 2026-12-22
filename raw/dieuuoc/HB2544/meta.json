@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2544",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2544/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-i-xra-en-ve",
+  "fetched_at": "2026-12-22T05:10:29.354051394Z",
+  "page_sha256": "a44b1f44b14781a0b706a244b9695b68030c6539d45bb7f1f82e3352eaab4ecc",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2544",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/08/2004",
+    "Ngày hiệu lực": "01/02/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước I-xra-en về hợp tác kinh tế và thương mại",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2544-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b2a87a29-ee3a-4832-bf42-9a1a913d541d",
+      "path": "raw/dieuuoc/HB2544/HB2544-1.pdf",
+      "sha256": "0a1748f1c00af215300dd3946933232e73fd9615c2989c8572aa7e877cbc9d37",
+      "bytes": 512134,
+      "content_type": "application/pdf"
+    }
+  ]
+}

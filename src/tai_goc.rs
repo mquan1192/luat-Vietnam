@@ -102,6 +102,10 @@ pub fn run(
     let mut st = Stats::default();
     let dang_dung = trong_danh_muc(store);
     for mut m in store.all_raw()? {
+        // Điều ước tải lại bằng `luat dieu-uoc --tai`: file có thể nằm trong zip của nguồn.
+        if m.source == crate::dieu_uoc::SOURCE {
+            continue;
+        }
         if dang_dung
             .as_ref()
             .is_some_and(|s| !s.contains(&format!("{}-{}", m.source, m.id)))

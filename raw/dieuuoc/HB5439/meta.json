@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5439",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5439/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-ang-go-la-ve-chuyen-giao",
+  "fetched_at": "2026-12-22T04:10:13.950817681Z",
+  "page_sha256": "85ce814699151e4c8210b3594aea2d07b1751ba082da38d5fe81e55f195e8b49",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5439",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/08/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Ăng-gô-la về chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5439-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f1045cb6-59c8-4749-bb35-33fbfc043e16",
+      "path": "raw/dieuuoc/HB5439/HB5439-1.pdf",
+      "sha256": "e99496c31db264defdda55e8df0b9801b741bb90ba70c0a625952c5d85b3f7e1",
+      "bytes": 7788311,
+      "content_type": "application/pdf"
+    }
+  ]
+}
