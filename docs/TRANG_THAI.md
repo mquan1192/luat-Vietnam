@@ -21,6 +21,7 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Tra biển báo, vạch kẻ đường bằng hình | | ✅ |
 | Tra trong bảng, tới từng dòng | | ✅ |
 | Trang Tra bảng: lương tối thiểu theo xã phường, thuế, hóa chất, phòng cháy | | ✅ |
+| Ảnh trang gốc cho bảng trong bản scan | | ✅ |
 | "Thay đổi gì?": điều cũ đặt cạnh điều mới | | ✅ |
 
 ## Số văn bản

@@ -1,6 +1,7 @@
 //! Web tra cứu: axum + Tantivy, HTML dựng ở máy chủ.
 
 pub mod ai_chon;
+pub mod anh_bang;
 pub mod bang;
 pub mod bien_bao;
 pub mod co_quan;
@@ -157,6 +158,8 @@ pub struct App {
     pub bien_bao: Option<bien_bao::Bo>,
     /// Nghị định lương tối thiểu đã tách Phụ lục địa bàn, cũ trước.
     pub luong_vung: Vec<luong_vung::Nd>,
+    /// Ảnh trang gốc của bảng trong bản scan, theo mã văn bản.
+    pub anh_bang: anh_bang::Bo,
     /// Các lần luật sửa luật, cho trang "Thay đổi gì?" (đọc ở luồng nền sau khi mở).
     pub thay_doi: Arc<doi::KhoLuoi>,
     /// Luật Nhật Bản cho người Việt (`data/nuoc-ngoai/jp`), tách khỏi luật Việt Nam; None = không có dữ liệu.
@@ -543,6 +546,14 @@ impl App {
         } else {
             None
         };
+        let anh_bang = if cfg.data_root.join(anh_bang::FILE).exists() {
+            anh_bang::nap(&cfg.data_root).unwrap_or_else(|e| {
+                eprintln!("Ảnh bảng scan: không đọc được ({e:#}).");
+                Default::default()
+            })
+        } else {
+            Default::default()
+        };
         let luong_vung = luong_vung::nap(&cfg.data_root, &cat.van_ban);
         let base = cfg.base.trim_end_matches('/').to_string();
         let nhat_ky = if cfg.nhat_ky {
@@ -584,6 +595,7 @@ impl App {
             muc_phat,
             bien_bao,
             luong_vung,
+            anh_bang,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -1691,6 +1703,15 @@ async fn bien_bao_hinh(State(app): St, AxPath(ten): AxPath<String>) -> Response 
         .bien_bao
         .as_ref()
         .and_then(|b| b.hinh(&app.data_root, &ten));
+    anh_webp(f).await
+}
+
+/// Ảnh trang scan có bảng; tên phải có trong `data/anh-bang.json`.
+async fn anh_bang_hinh(State(app): St, AxPath((id, ten)): AxPath<(String, String)>) -> Response {
+    anh_webp(anh_bang::tep(&app, &id, &ten)).await
+}
+
+async fn anh_webp(f: Option<PathBuf>) -> Response {
     let Some(f) = f else {
         return StatusCode::NOT_FOUND.into_response();
     };
@@ -1764,6 +1785,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route(bien_bao::DUONG, get(bien_bao_trang))
         .route("/giao-thong/bien-bao/{khoa}", get(bien_bao_muc))
         .route("/giao-thong/hinh/{ten}", get(bien_bao_hinh))
+        .route("/anh-bang/{id}/{ten}", get(anh_bang_hinh))
         .route(tra_bang::DUONG, get(tra_bang_chinh))
         .route(luong_vung::DUONG, get(luong_vung_trang))
         .route("/tra-bang/{khoa}", get(tra_bang_nhom))
