@@ -1260,9 +1260,32 @@ h3 .nml-moi,.tbl .nml-moi{display:inline-block;margin-left:8px;font-style:normal
 .hong ul{margin:8px 0 0;padding-left:20px;display:grid;gap:10px}
 .hong li{overflow-wrap:anywhere}
 .hong small{display:block;color:var(--mute);font-size:14px}
+/* Luật mới thay luật cũ: mỗi điều một dòng gập */
+.dt-ch{margin:36px 0 8px;font-size:clamp(19px,1.6vw,23px);line-height:1.3;scroll-margin-top:calc(var(--topH) + 12px)}
+.dt{border-bottom:1px solid var(--line);scroll-margin-top:calc(var(--topH) + 12px)}
+.dt summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:baseline;padding:12px 8px;cursor:pointer;list-style:none}
+.dt summary::-webkit-details-marker{display:none}
+.dt summary:hover,.dt[open]>summary{background:var(--wash)}
+.dt-t{padding-left:21px;font:600 17px/1.45 var(--sans)}
+.dt-t::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 2px -19px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform var(--t2)}
+.dt[open]>summary .dt-t::before{transform:rotate(45deg)}
+.dt summary small{grid-column:1;padding-left:21px;color:var(--mute);font-size:14px;line-height:1.5}
+.dt summary small:empty{display:none}
+.dt-n{font:600 13.5px/1.5 var(--sans);white-space:nowrap}
+.dt.giu .dt-n,.dt.sua .dt-n{color:var(--mute);font-weight:500}
+.dt.nhieu .dt-n{color:var(--ink);font-weight:600}
+.dt.moi .dt-n,.dt-so .moi b{color:var(--moi)}
+.dt.bo .dt-n,.dt-so .bo b{color:var(--pri)}
+.dt-c{padding:8px 8px 20px}
+.dt-c .lenh{margin:0}
+.dt-c .hai .hg-gap{margin:0}
+.dt-c span[id]{scroll-margin-top:calc(var(--topH) + 90px)}
+.dt-so{display:flex;flex-wrap:wrap;gap:8px 32px;margin:16px 0;padding:0;list-style:none;font-size:15px}
+.dt-so b{margin-right:4px;font:800 24px/1.2 var(--serif)}
+@media(max-width:760px){.dt summary{grid-template-columns:minmax(0,1fr)}.dt-n{grid-row:3;padding-left:21px}}
 .td-vao{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 20px}
 .td-vao span{color:var(--mute);font-size:15px}
-.td-vao a{text-decoration:none}
+.td-vao a{display:inline-flex;align-items:center;text-decoration:none}
 .warn.sua{border:1.5px solid var(--gold);border-left-width:6px;font-size:15px}
 .dasua{margin:0 0 10px;font-size:14px;color:var(--mute)}
 .td-nam{margin:0 0 20px}
