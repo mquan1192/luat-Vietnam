@@ -579,7 +579,7 @@
       "so": "4",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "THẨM QUYỀN, TRÈNH TỰ XỬ Lí KỶ LUẬT ĐỐI VỚI VIẤN CHỨC"
+        "THẨM QUYỀN, TRÌNH TỰ XỬ LÝ KỶ LUẬT ĐỐI VỚI VIÊN CHỨC"
       ]
     },
     {
@@ -730,7 +730,7 @@
       "kind": "chuong",
       "so": "IV",
       "noi_dung": [
-        "QUY ĐỊNH KHÁC Cể LIẤN QUAN ĐẾN XỬ Lí KỶ LUẬT"
+        "QUY ĐỊNH KHÁC CÓ LIÊN QUAN ĐẾN XỬ LÝ KỶ LUẬT"
       ]
     },
     {
@@ -844,7 +844,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

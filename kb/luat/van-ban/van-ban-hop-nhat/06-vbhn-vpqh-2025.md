@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_493 + 494_06-VBHN-VPQH.doc`: lưu tại `raw/congbao/44399/2025_493---494_06-VBHN-VPQH.doc`, sha256 `976e95eff8a63e9ecb79179a547d8071c17ff37551a521973534f9072ef99875`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -425,7 +425,7 @@ _06/VBHN-VPQH · Chương I_
 
 ### Chương II
 
-KINH DOANH NHÀ Ở, CỄNG TRÈNH XÂY DỰNG Cể SẴN
+KINH DOANH NHÀ Ở, CÔNG TRÌNH XÂY DỰNG CÓ SẴN
 
 ##### Điều 12. Nhà ở, công trình xây dựng có sẵn được đưa vào kinh doanh
 

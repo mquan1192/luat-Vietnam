@@ -127,7 +127,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TRÈNH TỰ, THỦ TỤC TRÈNH CHỦ TỊCH NƯỚC BAN HÀNH, CỄNG BỐ QUYẾT ĐỊNH VỀ ĐẶC XÁ; THÀNH LẬP HỘI ĐỒNG TƯ VẤN ĐẶC XÁ, TỔ THẨM ĐỊNH LIÊN NGÀNH",
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC TRÌNH CHỦ TỊCH NƯỚC BAN HÀNH, CÔNG BỐ QUYẾT ĐỊNH VỀ ĐẶC XÁ; THÀNH LẬP HỘI ĐỒNG TƯ VẤN ĐẶC XÁ, TỔ THẨM ĐỊNH LIÊN NGÀNH",
       "vi_tri": "Chương II"
     },
     {
@@ -597,5 +597,5 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn."
 }

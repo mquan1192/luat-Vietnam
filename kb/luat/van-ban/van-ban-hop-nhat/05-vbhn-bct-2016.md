@@ -30,7 +30,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Doanh nghiệp, �
 - Bản gốc `05_VBHN-BCT(14449).pdf`: lưu tại `raw/congbao/19972/05_VBHN-BCT-14449-.pdf`, sha256 `fc083a1bc92016e74df4e6af392ef140b67e65537b69288e6ccaff39ec893fd4`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -43,7 +43,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Doanh nghiệp, �
   - Điều 5. Điều kiện về nhà xưởng, kho tàng
   - Điều 6. Điều kiện về trang thiết bị
   - Điều 7. Điều kiện về phương tiện vận chuyển và vận hành an toàn
-- **Chương III. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN, GIẤY PHẪP SẢN XUẤT, KINH DOANH HỂA CHẤT TRONG NGÀNH CỄNG NGHIỆP MỤC 1. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, KINH DOANH HỂA CHẤT THUỘC DANH MỤC HỂA CHẤT SẢN XUẤT, KINH DOANH Cể ĐIỀU KIỆN TRONG NGÀNH CỄNG NGHIỆP**
+- **Chương III. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN, GIẤY PHÉP SẢN XUẤT, KINH DOANH HÓA CHẤT TRONG NGÀNH CÔNG NGHIỆP MỤC 1. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, KINH DOANH HÓA CHẤT THUỘC DANH MỤC HÓA CHẤT SẢN XUẤT, KINH DOANH CÓ ĐIỀU KIỆN TRONG NGÀNH CÔNG NGHIỆP**
   - Điều 8. Tổ chức cấp Giấy chứng nhận đủ điều kiện sản xuất, kinh doanh hóa chất
   - Điều 9. Hồ sơ đề nghị cấp mới Giấy chứng nhận đối với tổ chức, cá nhân sản xuất hóa chất thuộc Danh mục hóa chất sản xuất, kinh doanh có điều kiện
   - Điều 10. Hồ sơ đề nghị cấp mới Giấy chứng nhận đối với tổ chức, cá nhân kinh doanh hóa chất thuộc Danh mục hóa chất sản xuất, kinh doanh có điều kiện
@@ -60,14 +60,14 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Doanh nghiệp, �
   - Điều 21. Trường hợp cấp lại
   - Điều 22. Thủ tục cấp Giấy phép
   - Điều 23. Thời hạn của Giấy phép
-- **Chương IV. LẬP, THẨM ĐỊNH HỒ SƠ CHO PHẪP SẢN XUẤT, NHẬP KHẨU, SỬ DỤNG HỂA CHẤT CẤM TRONG NGÀNH CỄNG NGHIỆP**
+- **Chương IV. LẬP, THẨM ĐỊNH HỒ SƠ CHO PHÉP SẢN XUẤT, NHẬP KHẨU, SỬ DỤNG HÓA CHẤT CẤM TRONG NGÀNH CÔNG NGHIỆP**
   - Điều 24. Danh mục hóa chất cấm
   - Điều 25. Hồ sơ đề nghị cho phép sản xuất hóa chất cấm
   - Điều 26. Hồ sơ đề nghị cho phép nhập khẩu hóa chất cấm
   - Điều 27. Hồ sơ đề nghị cho phép sử dụng hóa chất cấm
   - Điều 28. Thẩm định hồ sơ cho phép sản xuất, nhập khẩu, sử dụng hóa chất cấm
   - Điều 29. Quản lý sản xuất, nhập khẩu, sử dụng hóa chất cấm
-- **Chương V. BIỆN PHÁP VÀ KẾ HOẠCH PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT TRONG NGÀNH CỄNG NGHIỆP**
+- **Chương V. BIỆN PHÁP VÀ KẾ HOẠCH PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT TRONG NGÀNH CÔNG NGHIỆP**
   - Điều 30. Biện pháp phòng ngừa, ứng phó sự cố hóa chất
   - Điều 31. Xây dựng Kế hoạch phòng ngừa, ứng phó sự cố hóa chất
   - Điều 32. Nội dung Kế hoạch phòng ngừa, ứng phó sự cố hóa chất
@@ -77,7 +77,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Doanh nghiệp, �
   - Điều 36. Cuộc họp của Hội đồng thẩm định
   - Điều 37. Phí thẩm định
   - Điều 38. Quản lý Biện pháp hoặc Kế hoạch phòng ngừa, ứng phó sự cố hóa chất
-- **Chương VI. PHIẾU KIỂM SOÁT MUA, BÁN HỂA CHẤT ĐỘC; XÂY DỰNG PHIẾU AN TOÀN HỂA CHẤT; HỒ SƠ ĐĂNG Kí VÀ ĐÁNH GIÁ HỂA CHẤT MỚI; BẢO MẬT THỄNG TIN**
+- **Chương VI. PHIẾU KIỂM SOÁT MUA, BÁN HÓA CHẤT ĐỘC; XÂY DỰNG PHIẾU AN TOÀN HÓA CHẤT; HỒ SƠ ĐĂNG KÝ VÀ ĐÁNH GIÁ HÓA CHẤT MỚI; BẢO MẬT THÔNG TIN**
   - Điều 39. Phiếu kiểm soát, mua bán hóa chất độc
   - Điều 40. Xây dựng Phiếu an toàn hóa chất
   - Điều 41. Hồ sơ đăng ký và tổ chức đánh giá hóa chất mới
@@ -301,7 +301,7 @@ d) Nhân viên phụ trách kho phải áp dụng các chỉ dẫn về Phiếu 
 
 đ) Bố trí hóa chất trong kho phải tách biệt chất nguy hại với khu vực có người ra vào thường xuyên; có khoảng trống giữa tường với các kiện hóa chất lưu trữ gần tường nhất và phải có lối đi lại bên trong thoáng gió, không cản trở thiết bị ứng cứu khi thực hiện việc kiểm tra và chữa cháy.
 
-### Chương III. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN, GIẤY PHẪP SẢN XUẤT, KINH DOANH HỂA CHẤT TRONG NGÀNH CỄNG NGHIỆP MỤC 1. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, KINH DOANH HỂA CHẤT THUỘC DANH MỤC HỂA CHẤT SẢN XUẤT, KINH DOANH Cể ĐIỀU KIỆN TRONG NGÀNH CỄNG NGHIỆP
+### Chương III. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN, GIẤY PHÉP SẢN XUẤT, KINH DOANH HÓA CHẤT TRONG NGÀNH CÔNG NGHIỆP MỤC 1. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, KINH DOANH HÓA CHẤT THUỘC DANH MỤC HÓA CHẤT SẢN XUẤT, KINH DOANH CÓ ĐIỀU KIỆN TRONG NGÀNH CÔNG NGHIỆP
 
 ##### Điều 8. Tổ chức cấp Giấy chứng nhận đủ điều kiện sản xuất, kinh doanh hóa chất
 
@@ -467,7 +467,7 @@ _05/VBHN-BCT · Chương III_
 
 Giấy chứng nhận có thời hạn 05 (năm) năm, kể từ ngày cấp. Đối với tổ chức, cá nhân có nhiều điểm kinh doanh hàng hóa thì tại Giấy chứng nhận phải ghi rõ từng điểm kinh doanh đã được xác định đủ điều kiện.
 
-MỤC 2. HỒ SƠ, THỦ TỤC CẤP GIẤY PHẪP SẢN XUẤT, KINH DOANH HỂA CHẤT THUỘC DANH MỤC HỂA CHẤT HẠN CHẾ SẢN XUẤT, KINH DOANH TRONG NGÀNH CỄNG NGHIỆP
+MỤC 2. HỒ SƠ, THỦ TỤC CẤP GIẤY PHÉP SẢN XUẤT, KINH DOANH HÓA CHẤT THUỘC DANH MỤC HÓA CHẤT HẠN CHẾ SẢN XUẤT, KINH DOANH TRONG NGÀNH CÔNG NGHIỆP
 
 ##### Điều 16. Tổ chức cấp Giấy phép sản xuất, kinh doanh hóa chất hạn chế sản xuất, kinh doanh
 
@@ -649,7 +649,7 @@ _05/VBHN-BCT · Chương III_
 
 Giấy phép có thời hạn 03 (ba) năm, kể từ ngày cấp. Đối với tổ chức, cá nhân có nhiều điểm kinh doanh hàng hóa thì tại Giấy phép phải ghi rõ từng điểm kinh doanh đã được xác định đủ điều kiện.
 
-### Chương IV. LẬP, THẨM ĐỊNH HỒ SƠ CHO PHẪP SẢN XUẤT, NHẬP KHẨU, SỬ DỤNG HỂA CHẤT CẤM TRONG NGÀNH CỄNG NGHIỆP
+### Chương IV. LẬP, THẨM ĐỊNH HỒ SƠ CHO PHÉP SẢN XUẤT, NHẬP KHẨU, SỬ DỤNG HÓA CHẤT CẤM TRONG NGÀNH CÔNG NGHIỆP
 
 ##### Điều 24. Danh mục hóa chất cấm
 
@@ -733,7 +733,7 @@ _05/VBHN-BCT · Chương IV_
 
 Nội dung báo cáo tình hình sản xuất, nhập khẩu, sử dụng hóa chất thuộc Danh mục hóa chất cấm thực hiện theo quy định tại khoản 2 Điều 52 Luật Hóa chất.
 
-### Chương V. BIỆN PHÁP VÀ KẾ HOẠCH PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT TRONG NGÀNH CỄNG NGHIỆP
+### Chương V. BIỆN PHÁP VÀ KẾ HOẠCH PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT TRONG NGÀNH CÔNG NGHIỆP
 
 ##### Điều 30. Biện pháp phòng ngừa, ứng phó sự cố hóa chất
 
@@ -847,7 +847,7 @@ _05/VBHN-BCT · Chương V_
 
 4. Hàng năm chủ đầu tư dự án sản xuất, kinh doanh, sử dụng, cất giữ và bảo quản hóa chất nguy hiểm phải xây dựng kế hoạch và tổ chức diễn tập phương án phòng ngừa, ứng phó sự cố hóa chất đã được xây dựng trong Biện pháp hoặc Kế hoạch phòng ngừa, ứng phó sự cố hóa chất.
 
-### Chương VI. PHIẾU KIỂM SOÁT MUA, BÁN HỂA CHẤT ĐỘC; XÂY DỰNG PHIẾU AN TOÀN HỂA CHẤT; HỒ SƠ ĐĂNG Kí VÀ ĐÁNH GIÁ HỂA CHẤT MỚI; BẢO MẬT THỄNG TIN
+### Chương VI. PHIẾU KIỂM SOÁT MUA, BÁN HÓA CHẤT ĐỘC; XÂY DỰNG PHIẾU AN TOÀN HÓA CHẤT; HỒ SƠ ĐĂNG KÝ VÀ ĐÁNH GIÁ HÓA CHẤT MỚI; BẢO MẬT THÔNG TIN
 
 ##### Điều 39. Phiếu kiểm soát, mua bán hóa chất độc
 

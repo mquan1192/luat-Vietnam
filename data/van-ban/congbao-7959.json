@@ -1796,7 +1796,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "XỬ Lí VI PHẠM PHÁP LUẬT VỀ ĐẤT ĐAI ĐỐI VỚI NGƯỜI Cể HÀNH VI VI PHẠM PHÁP LUẬT VỀ ĐẤT ĐAI KHI THI HÀNH CỄNG VỤ TRONG LĨNH VỰC ĐẤT ĐAI"
+      "tieu_de": "XỬ LÝ VI PHẠM PHÁP LUẬT VỀ ĐẤT ĐAI ĐỐI VỚI NGƯỜI CÓ HÀNH VI VI PHẠM PHÁP LUẬT VỀ ĐẤT ĐAI KHI THI HÀNH CÔNG VỤ TRONG LĨNH VỰC ĐẤT ĐAI"
     },
     {
       "kind": "dieu",
@@ -1931,7 +1931,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

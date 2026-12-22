@@ -728,7 +728,7 @@
         "Mẫu số 01",
         "| TÊN CQ, TC CHỦ QUẢN TÊN CƠ QUAN, TỔ CHỨC ____________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________________________ ......, ngày... tháng... năm... |",
         "ĐƠN ĐỀ NGHỊ",
-        "HÈNH THÀNH CỤM CỄNG NGHIỆP SÁNG TẠO VĂN HỂA/KHU CỄNG NGHIỆP SÁNG TẠO VĂN HÓA/TỔ HỢP SÁNG TẠO VĂN HỂA",
+        "HÌNH THÀNH CỤM CÔNG NGHIỆP SÁNG TẠO VĂN HÓA/KHU CÔNG NGHIỆP SÁNG TẠO VĂN HÓA/TỔ HỢP SÁNG TẠO VĂN HÓA",
         "Kính gửi: Ủy ban nhân dân tỉnh/thành phố ......................",
         "I. THÔNG TIN TỔ CHỨC ĐỀ NGHỊ",
         "1. Tên tổ chức: .................................................................................................",
@@ -803,7 +803,7 @@
         "Mẫu số 02",
         "| TÊN CQ, TC CHỦ QUẢN TÊN CƠ QUAN, TỔ CHỨC ______________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ________________________________________ ......, ngày... tháng... năm... |",
         "ĐỀ ÁN",
-        "HÈNH THÀNH CỤM CỄNG NGHIỆP SÁNG TẠO VĂN HỂA/KHU CỄNG NGHIỆP SÁNG TẠO VĂN HÓA/TỔ HỢP SÁNG TẠO VĂN HỂA",
+        "HÌNH THÀNH CỤM CÔNG NGHIỆP SÁNG TẠO VĂN HÓA/KHU CÔNG NGHIỆP SÁNG TẠO VĂN HÓA/TỔ HỢP SÁNG TẠO VĂN HÓA",
         "_________",
         "Kính gửi: Ủy ban nhân dân tỉnh/thành phố1.........",
         "I. CĂN CỨ PHÁP LÝ:",
@@ -890,7 +890,7 @@
         "Mẫu số 03",
         "| TÊN CQ, TC CHỦ QUẢN TÊN CƠ QUAN, TỔ CHỨC ___________________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ____________________________________________ ......, ngày... tháng... năm... |",
         "ĐƠN ĐỀ NGHỊ",
-        "ĐIỀU CHỈNH QUYẾT ĐỊNH HÈNH THÀNH CỤM CỄNG NGHIỆP SÁNG TẠO VĂN HỂA/KHU CỄNG NGHIỆP SÁNG TẠO VĂN HỂA/",
+        "ĐIỀU CHỈNH QUYẾT ĐỊNH HÌNH THÀNH CỤM CÔNG NGHIỆP SÁNG TẠO VĂN HÓA/KHU CÔNG NGHIỆP SÁNG TẠO VĂN HÓA/",
         "TỔ HỢP SÁNG TẠO VĂN HÓA",
         "Kính gửi: Ủy ban nhân dân tỉnh/thành phố1 ....................",
         "I. THÔNG TIN TỔ CHỨC ĐỀ NGHỊ",
@@ -1027,6 +1027,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"

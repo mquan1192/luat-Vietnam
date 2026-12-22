@@ -479,7 +479,7 @@
       "tieu_de": "IB",
       "noi_dung": [
         "KẾ HOẠCH SỐ LƯỢNG NGƯỜI LÀM VIỆC TRONG ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP TỰ BẢO ĐẢM",
-        "MỘT PHẦN CHI THƯỜNG XUYẤN VÀ ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP DO NGÂN SÁCH NHÀ NƯỚC BẢO ĐẢM CHI THƯỜNG XUYẤN",
+        "MỘT PHẦN CHI THƯỜNG XUYÊN VÀ ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP DO NGÂN SÁCH NHÀ NƯỚC BẢO ĐẢM CHI THƯỜNG XUYÊN",
         "(Ban hành kèm theo Nghị định số 106/2020/NĐ-CP ngày 10 tháng 9 năm 2020 của Chính phủ)",
         "| TT | Loại hình | Số lượng đơn vị sự nghiệp công lập | Số lượng người làm việc được giao của năm... (năm trước liền kề với năm kế hoạch) | Số có mặt đến thời điểm 31/3/.... (năm trước liền kề với năm kế hoạch) | Kế hoạch số lượng người làm việc năm... (năm kế hoạch) |",
         "|  |  | Tổng số | Chia theo cơ quan quản lý trực tiếp | Tổng số | Chia ra | Tổng số | Chia ra | Tổng số | Chia ra |",
@@ -584,7 +584,7 @@
       "kind": "phu_luc",
       "tieu_de": "IIA",
       "noi_dung": [
-        "TỔNG HỢP CÁC ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP TỰ BẢO ĐẢM CHI THƯỜNG XUYẤN VÀ CHI ĐẦU TƯ VÀ ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP TỰ BẢO ĐẢM CHI THƯỜNG XUYẤN",
+        "TỔNG HỢP CÁC ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP TỰ BẢO ĐẢM CHI THƯỜNG XUYÊN VÀ CHI ĐẦU TƯ VÀ ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP TỰ BẢO ĐẢM CHI THƯỜNG XUYÊN",
         "(Ban hành kèm theo Nghị định số 106/2020/NĐ-CP ngày 10 tháng 9 năm 2020 của Chính phủ)",
         "| TT | Tên cơ quan/đơn vị | Số lượng đơn vị sự nghiệp công lập | Năm trước liền kề năm kế hoạch | Dự kiến năm kế hoạch |",
         "|  |  | Tổng số | Chia theo cơ quan quản lý trực tiếp | Tổng số | Chia ra | Tổng số | Chia ra |",
@@ -852,7 +852,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

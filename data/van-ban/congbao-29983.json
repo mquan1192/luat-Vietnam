@@ -828,8 +828,8 @@
         "| Mẫu số 01 | Chỉ tiêu đăng ký thông tin đối với người khai đã có tài khoản tại các hệ thống xử lý chuyên ngành |",
         "| Mẫu số 02 | Chỉ tiêu đăng ký thông tin đối với người khai cấp tài khoản mới |",
         "Mẫu số 01",
-        "CHỈ TIẤU ĐĂNG Kí THỄNG TIN ĐỐI VỚI NGƯỜI KHAI",
-        "ĐÃ Cể TÀI KHOẢN TẠI CÁC HỆ THỐNG XỬ Lí CHUYẤN NGÀNH",
+        "CHỈ TIÊU ĐĂNG KÝ THÔNG TIN ĐỐI VỚI NGƯỜI KHAI",
+        "ĐÃ CÓ TÀI KHOẢN TẠI CÁC HỆ THỐNG XỬ LÝ CHUYÊN NGÀNH",
         "| STT | Tên tiêu chí | Bắt buộc | Lặp lại |",
         "| I | Thông tin chung |  |  |",
         "| 1 | Tên tổ chức bằng tiếng Việt và tiếng Anh (nếu có) | X |  |",
@@ -849,7 +849,7 @@
         "| 5 | Ngày hết hiệu lực |  | X |",
         "| 6 | Khóa công khai |  | X |",
         "Mẫu số 02",
-        "CHỈ TIẤU ĐĂNG Kí THỄNG TIN",
+        "CHỈ TIÊU ĐĂNG KÝ THÔNG TIN",
         "ĐỐI VỚI NGƯỜI KHAI CẤP TÀI KHOẢN MỚI",
         "| STT | Tên tiêu chí | Bắt buộc | Lặp lại |",
         "| I | Thông tin chung |  |  |",
@@ -880,7 +880,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

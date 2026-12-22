@@ -32,7 +32,7 @@ tinh_trang: het_hieu_luc
 - Bản gốc `2012_779 + 780-11_VBHN-VPQH.pdf`: lưu tại `raw/congbao/17539/2012_779---780-11_VBHN-VPQH.pdf`, sha256 `aa1a5c5da622194001807d814a2a5b5ef33da23f63684cbdc8e6122f98e1d778`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -110,7 +110,7 @@ tinh_trang: het_hieu_luc
   - Điều 60
   - Điều 61
   - Điều 62
-- **Chương IX. VIỆC NHẬP NGŨ THEO LỆNH TỔNG ĐỘNG VIẤN HOẶC LỆNH ĐỘNG VIẤN CỤC BỘ, VIỆC XUẤT NGŨ THEO LỆNH PHỤC VIẤN**
+- **Chương IX. VIỆC NHẬP NGŨ THEO LỆNH TỔNG ĐỘNG VIÊN HOẶC LỆNH ĐỘNG VIÊN CỤC BỘ, VIỆC XUẤT NGŨ THEO LỆNH PHỤC VIÊN**
   - Điều 63. Từ “người” được thay bằng từ “công dân” theo quy định tại khoản 2 Điều 2 của
   - Điều 64
   - Điều 65
@@ -1011,7 +1011,7 @@ _11/VBHN-VPQH · Chương VIII_
 
 Tòa án nhân dân, Viện kiểm sát nhân dân, cơ quan Công an và các cơ quan hữu quan khác, trong phạm vi chức năng của mình, có trách nhiệm phối hợp với cơ quan quân sự cùng cấp trong việc thực hiện các quy định về quản lý công dân81 sẵn sàng nhập ngũ và quân nhân dự bị.
 
-### Chương IX. VIỆC NHẬP NGŨ THEO LỆNH TỔNG ĐỘNG VIẤN HOẶC LỆNH ĐỘNG VIẤN CỤC BỘ, VIỆC XUẤT NGŨ THEO LỆNH PHỤC VIẤN
+### Chương IX. VIỆC NHẬP NGŨ THEO LỆNH TỔNG ĐỘNG VIÊN HOẶC LỆNH ĐỘNG VIÊN CỤC BỘ, VIỆC XUẤT NGŨ THEO LỆNH PHỤC VIÊN
 
 ##### Điều 63. Từ “người” được thay bằng từ “công dân” theo quy định tại khoản 2 Điều 2 của
 

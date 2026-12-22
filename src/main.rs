@@ -215,6 +215,10 @@ enum Cmd {
         /// Chỉ tải một loại: pdf (chờ OCR), word (.doc/.rtf chờ chuyển) hoặc khac (ảnh scan, HTML). Mặc định tất cả.
         #[arg(long)]
         chi: Option<String>,
+        /// Tải mọi file của đúng các mã này (vd. congbao-30258,vanban-7231), kể cả bản đã trích xong,
+        /// để trích lại từ file gốc.
+        #[arg(long, value_delimiter = ',')]
+        ma: Vec<String>,
         #[arg(long)]
         limit: Option<usize>,
         #[arg(long, default_value_t = 1000)]
@@ -633,6 +637,7 @@ fn main() -> Result<()> {
         }
         Cmd::TaiGoc {
             chi,
+            ma,
             limit,
             delay_ms,
         } => {
@@ -647,7 +652,7 @@ fn main() -> Result<()> {
                 Some(x) => bail!("--chi chỉ nhận pdf, word hoặc khac, không phải '{x}'"),
             };
             let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
-            let st = luat::tai_goc::run(&mut f, &store, chi, limit)?;
+            let st = luat::tai_goc::run(&mut f, &store, chi, &ma, limit)?;
             eprintln!(
                 "Đã tải lại {} file của {} văn bản, {} file khác bản đã ghi, {} lỗi.",
                 st.files,

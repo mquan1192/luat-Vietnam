@@ -1047,7 +1047,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "MỐI QUAN HỆ CỦA VIETTEL VỚI CÁC ĐƠN VỊ PHỤ THUỘC, CỄNG TY CON, CỄNG TY LIẤN KẾT"
+      "tieu_de": "MỐI QUAN HỆ CỦA VIETTEL VỚI CÁC ĐƠN VỊ PHỤ THUỘC, CÔNG TY CON, CÔNG TY LIÊN KẾT"
     },
     {
       "kind": "muc",
@@ -1219,7 +1219,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUAN HỆ CỦA VIETTEL VỚI CÁC ĐƠN VỊ PHỤ THUỘC, CỄNG TY CON, CỄNG TY LIẤN KẾT",
+      "tieu_de": "QUAN HỆ CỦA VIETTEL VỚI CÁC ĐƠN VỊ PHỤ THUỘC, CÔNG TY CON, CÔNG TY LIÊN KẾT",
       "vi_tri": "Chương V"
     },
     {
@@ -1578,7 +1578,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"

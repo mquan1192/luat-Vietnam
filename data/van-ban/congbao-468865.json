@@ -1241,7 +1241,7 @@
       "tieu_de": "Bảo đảm chất lượng sản phẩm trong sản xuất trước khi đưa ra thị trường trong nước",
       "vi_tri": "Chương VI > Mục 1",
       "noi_dung": [
-        "1. Tổ chức, cỏ nhõn sản xuất phải thực hiện cỏc yờu cầu về quản lý chất lượng sản phẩm theo quy định tại Điều 28 của Luật Chất lượng sản phẩm, hàng húa, được sửa đổi, bổ sung tại khoản 17 Điều 1 Luật sụ́ 78/2025/QH15 trước khi đưa sản phẩm ra lưu thụng trờn thị trường, đồng thời cú trỏch nhiệm:",
+        "1. Tổ chức, cỏ nhân sản xuất phải thực hiện các yêu cầu về quản lý chất lượng sản phẩm theo quy định tại Điều 28 của Luật Chất lượng sản phẩm, hàng hóa, được sửa đổi, bổ sung tại khoản 17 Điều 1 Luật số 78/2025/QH15 trước khi đưa sản phẩm ra lưu thông trên thị trường, đồng thời có trách nhiệm:",
         "a) Bảo đảm sản phẩm an toàn cho tổ chức, cá nhân, động vật, thực vật, tài sản, môi trường;",
         "b) Tự xác định và thể hiện thông tin để cảnh báo về mức độ rủi ro của sản phẩm;",
         "c) Trường hợp sử dụng mã số, mã vạch, nhãn điện tử trên sản phẩm, hàng hóa hoặc bao bì sản phẩm, hàng hóa, phải tuân thủ theo quy định tại Điều 28 và Chương IV Nghị định này.",
@@ -1960,7 +1960,7 @@
     {
       "kind": "phu_luc",
       "so": "I",
-      "tieu_de": "CÁC NỘI DUNG BẮT BUỘC KHÁC PHẢI THỂ HIỆN TRẤN NHÃN HÀNG HỂA THEO TÍNH CHẤT CỦA MỖI LOẠI HÀNG HỂA",
+      "tieu_de": "CÁC NỘI DUNG BẮT BUỘC KHÁC PHẢI THỂ HIỆN TRÊN NHÃN HÀNG HÓA THEO TÍNH CHẤT CỦA MỖI LOẠI HÀNG HÓA",
       "noi_dung": [
         "(Kèm theo Nghị định số 37/2026/NĐ-CP",
         "Ngày 23 tháng 01 năm 2026 của Chính phủ)",
@@ -2404,7 +2404,7 @@
         "| - Như Điều 3; - Lưu: VT, ...... |  |",
         "Mẫu số 7",
         "TÊN TỔ CHỨC:.......",
-        "DANH SÁCH THỬ NGHIỆM VIẤN/CHUYẤN GIA ĐÁNH GIÁ/GIÁM ĐỊNH VIẤN1",
+        "DANH SÁCH THỬ NGHIỆM VIÊN/CHUYÊN GIA ĐÁNH GIÁ/GIÁM ĐỊNH VIÊN1",
         "| STT | Họ và tên | Chứng chỉ đào tạo chuyên môn | Chứng chỉ đào tạo hệ thống quản lý | Kinh nghiệm công tác (ghi số năm) | Kinh nghiệm đánh giá sự phù hợp (ghi số ngày công) | Loại hợp đồng lao động đã ký | Ghi chú |",
         "| 1 |  |  |  |  |  |  |  |",
         "| 2 |  |  |  |  |  |  |  |",
@@ -2452,7 +2452,7 @@
         "........., ngày........tháng......năm.....",
         "LÃNH ĐẠO TỔ CHỨC",
         "Mẫu số 10",
-        "| (TẤN BỘ QUẢN Lí NGÀNH, LĨNH VỰC/ UBND TỈNH, THÀNH PHỐ) (TẤN CƠ QUAN ĐẦU MỐI DO BỘ QUẢN Lí NGÀNH, LĨNH VỰC/ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ GIAO NHIỆM VỤ) | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _______________________________________ .........., ngày.........tháng........năm....... |",
+        "| (TÊN BỘ QUẢN LÝ NGÀNH, LĨNH VỰC/ UBND TỈNH, THÀNH PHỐ) (TÊN CƠ QUAN ĐẦU MỐI DO BỘ QUẢN LÝ NGÀNH, LĨNH VỰC/ỦY BAN NHÂN DÂN TỈNH, THÀNH PHỐ GIAO NHIỆM VỤ) | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _______________________________________ .........., ngày.........tháng........năm....... |",
         "| ____________ ....(Số quyết định)..... |  |",
         "QUYẾT ĐỊNH",
         "Về việc chỉ định tổ chức thử nghiệm/giám định/chứng nhận/kiểm tra",
@@ -2579,6 +2579,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Giáo dục, khoa học, thông tin"

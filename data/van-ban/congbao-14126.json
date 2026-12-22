@@ -284,7 +284,7 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "BIẤN BẢN GIAO NHẬN QUYẾT ĐỊNH THỰC HIỆN VIỆC BẮT GIỮ TÀU BAY (Ban hành kốm theo Nghị định số 02/2012/NĐ-CP ngày 11 thỏng 01 năm 2012 của Chớnh phủ) CỤC HÀNG KHỄNG VIỆT NAM CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM CẢNG VỤ HÀNG KHỄNG … Độc lập - Tự do - Hạnh phỳc ………, ngày … thỏng … năm …",
+      "tieu_de": "BIÊN BẢN GIAO NHẬN QUYẾT ĐỊNH THỰC HIỆN VIỆC BẮT GIỮ TÀU BAY (Ban hành kèm theo Nghị định số 02/2012/NĐ-CP ngày 11 tháng 01 năm 2012 của Chính phủ) CỤC HÀNG KHÔNG VIỆT NAM CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM CẢNG VỤ HÀNG KHÔNG … Độc lập - Tự do - Hạnh phúc ………, ngày … tháng … năm …",
       "noi_dung": [
         "BIÊN BẢN GIAO NHẬN",
         "Quyết định thực hiện việc bắt giữ tàu bay Hôm nay, vào hồi ……. giờ …… phút, ngày … tháng … năm … 20.................",
@@ -344,7 +344,7 @@
     {
       "kind": "phu_luc",
       "so": "IV",
-      "tieu_de": "BIẤN BẢN GIAO NHẬN QUYẾT ĐỊNH HỦY QUYẾT ĐỊNH THỰC HIỆN VIỆC BẮT GIỮ TÀU BAY (Ban hành kốm theo Nghị định số 02/2012/NĐ-CP ngày 11 thỏng 01 năm 2012 của Chớnh phủ) CỤC HÀNG KHỄNG VIỆT NAM CẢNG VỤ HÀNG KHỄNG …",
+      "tieu_de": "BIÊN BẢN GIAO NHẬN QUYẾT ĐỊNH HỦY QUYẾT ĐỊNH THỰC HIỆN VIỆC BẮT GIỮ TÀU BAY (Ban hành kèm theo Nghị định số 02/2012/NĐ-CP ngày 11 tháng 01 năm 2012 của Chính phủ) CỤC HÀNG KHÔNG VIỆT NAM CẢNG VỤ HÀNG KHÔNG …",
       "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ………, ngày … tháng … năm …",
@@ -368,7 +368,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

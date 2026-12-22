@@ -38,7 +38,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1259 + 1260_98-VBHN-VPQH.doc`: lưu tại `raw/congbao/46008/2025_1259---1260_98-VBHN-VPQH.doc`, sha256 `704a336192f9070ef13fce8c534210f351eabfa2e1bd22693ffdec9b72ca4f45`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -973,7 +973,7 @@ d) Trường hợp có sự ủy quyền hoặc ủy thác thực hiện công v
 
 #### Mục 1
 
-GIẢI QUYẾT YẤU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN Lí NGƯỜI THI HÀNH CỄNG VỤ
+GIẢI QUYẾT YÊU CẦU BỒI THƯỜNG TẠI CƠ QUAN TRỰC TIẾP QUẢN LÝ NGƯỜI THI HÀNH CÔNG VỤ
 
 GÂY THIỆT HẠI
 

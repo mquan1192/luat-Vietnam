@@ -35,7 +35,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 171 ngày 31/03/2026](https://congbao.chinhphu.vn/cong-bao/171-47086.htm)
 - Bản gốc `2026_171_37/VBHN-VPQH.docx`: lưu tại `raw/congbao/469122/2026_171_37-VBHN-VPQH.docx`, sha256 `0e2aa70fcfcaa2035fecb5d3435c5119dbdbfe3e0a4863e8e4da5bee1ce417aa`
 - Bản gốc `2026_171_37/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -939,7 +941,7 @@ d) Chịu sự kiểm tra về nghiệp vụ của cơ quan nhận báo cáo;
 
 ### Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ,
 
-CỄNG BỐ VÀ PHỔ BIẾN THỄNG TIN THỐNG Kấ NHÀ NƯỚC
+CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 45. Phân tích và dự báo thống kê
 
@@ -1027,7 +1029,7 @@ d) Xuất bản ấn phẩm, các hình thức lưu giữ thông tin điện t�
 
 ### Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ,
 
-CỄNG NGHỆ THỄNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG Kấ NHÀ NƯỚC
+CÔNG NGHỆ THÔNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 50. Nghiên cứu, ứng dụng phương pháp thống kê tiên tiến
 
@@ -1273,7 +1275,7 @@ b) Có trình độ chuyên môn, nghiệp vụ thống kê.
 
 ### Chương VIII
 
-HOẠT ĐỘNG THỐNG Kấ, SỬ DỤNG THỄNG TIN THỐNG Kấ
+HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ
 
 NGOÀI THỐNG KÊ NHÀ NƯỚC
 

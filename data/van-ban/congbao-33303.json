@@ -311,7 +311,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CÁC HÀNH VI VI PHẠM QUY ĐỊNH VỀ NỘI DUNG, CHƯƠNG TRÈNH, ĐÀO TẠO LIẤN THỄNG, LIẤN KẾT",
+      "tieu_de": "CÁC HÀNH VI VI PHẠM QUY ĐỊNH VỀ NỘI DUNG, CHƯƠNG TRÌNH, ĐÀO TẠO LIÊN THÔNG, LIÊN KẾT",
       "vi_tri": "Chương II"
     },
     {
@@ -900,7 +900,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

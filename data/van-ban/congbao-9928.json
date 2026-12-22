@@ -231,7 +231,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUẢNG CÁO TRẤN TRANG THỄNG TIN ĐIỆN TỬ CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI KINH DOANH DỊCH VỤ QUẢNG CÁO XUYẤN BIẤN GIỚI Cể PHÁT SINH DOANH THU QUẢNG CÁO TẠI VIỆT NAM"
+      "tieu_de": "QUẢNG CÁO TRÊN TRANG THÔNG TIN ĐIỆN TỬ CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI KINH DOANH DỊCH VỤ QUẢNG CÁO XUYÊN BIÊN GIỚI CÓ PHÁT SINH DOANH THU QUẢNG CÁO TẠI VIỆT NAM"
     },
     {
       "kind": "dieu",
@@ -518,7 +518,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],

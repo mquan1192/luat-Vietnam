@@ -536,7 +536,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THANH TRA VIẤN, CỘNG TÁC VIẤN THANH TRA QUỐC PHỀNG"
+      "tieu_de": "THANH TRA VIÊN, CỘNG TÁC VIÊN THANH TRA QUỐC PHÒNG"
     },
     {
       "kind": "dieu",
@@ -741,7 +741,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],

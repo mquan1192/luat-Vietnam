@@ -290,7 +290,7 @@
         "- Ngày, tháng, năm tham gia công tác:",
         "- Ngày, tháng, năm vào Đảng chính thức (hoặc ngày tham gia các đoàn thể):",
         "- Năm nghỉ hưu (hoặc từ trần):",
-        "II. TỂM TẮT QUÁ TRÈNH CỄNG TÁC",
+        "II. TÓM TẮT QUÁ TRÌNH CÔNG TÁC",
         "Nêu quá trình tham gia cách mạng, các chức vụ đã đảm nhận, thời gian giữ từng chức vụ từ khi tham gia công tác đến khi đề nghị khen thưởng và đánh giá tóm tắt thành tích quá trình công tác4.",
         "Từ tháng, năm đến tháng, năm Chức vụ (đảng, chính quyền, đoàn thể) Đơn vị công tác Số năm, tháng giữ chức vụ",
         "_______________",
@@ -533,7 +533,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

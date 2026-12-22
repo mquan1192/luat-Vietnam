@@ -799,7 +799,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "TRÈNH, THẨM ĐỊNH, PHẤ DUYỆT VÀ CỄNG KHAI KẾT QUẢ LỰA CHỌN NHÀ ĐẦU TƯ",
+      "tieu_de": "TRÌNH, THẨM ĐỊNH, PHÊ DUYỆT VÀ CÔNG KHAI KẾT QUẢ LỰA CHỌN NHÀ ĐẦU TƯ",
       "vi_tri": "Chương III"
     },
     {
@@ -1282,7 +1282,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "TRÈNH, THẨM ĐỊNH, PHẤ DUYỆT VÀ CỄNG KHAI KẾT QUẢ LỰA CHỌN NHÀ ĐẦU TƯ; ĐÀM PHÁN, HOÀN THIỆN VÀ KÝ KẾT HỢP ĐỒNG",
+      "tieu_de": "TRÌNH, THẨM ĐỊNH, PHÊ DUYỆT VÀ CÔNG KHAI KẾT QUẢ LỰA CHỌN NHÀ ĐẦU TƯ; ĐÀM PHÁN, HOÀN THIỆN VÀ KÝ KẾT HỢP ĐỒNG",
       "vi_tri": "Chương III"
     },
     {
@@ -1895,7 +1895,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

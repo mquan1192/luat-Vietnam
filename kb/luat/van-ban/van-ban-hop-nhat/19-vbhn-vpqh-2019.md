@@ -41,7 +41,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2020_331 + 332_19-VBHN-VPQH.doc`: lưu tại `raw/congbao/30971/2020_331---332_19-VBHN-VPQH.doc`, sha256 `2482815501c2f96ef3e98eaa13dd749381fa859c4b20dbd2ac9f879999cb9587`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -531,7 +531,7 @@ d) Đang hưởng trợ cấp ốm đau đối với người lao động mắc 
 
 5. Được chủ động đi khám giám định mức suy giảm khả năng lao động nếu thuộc trường hợp quy định tại điểm b khoản 1 Điều 45 của Luật này và đang bảo lưu thời gian đóng bảo hiểm xã hội; được thanh toán phí giám định y khoa nếu đủ điều kiện để hưởng bảo hiểm xã hội.
 
-6. Ủy quyền cho người khỏc nhận lương hưu, trợ cấp bảo hiểm xó hội.
+6. Ủy quyền cho người khác nhận lương hưu, trợ cấp bảo hiểm xã hội.
 
 7. Định kỳ 06 tháng được người sử dụng lao động cung cấp thông tin về đóng bảo hiểm xã hội; định kỳ hằng năm được cơ quan bảo hiểm xã hội xác nhận về việc đóng bảo hiểm xã hội; được yêu cầu người sử dụng lao động và cơ quan bảo hiểm xã hội cung cấp thông tin về việc đóng, hưởng bảo hiểm xã hội.
 

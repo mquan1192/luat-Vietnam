@@ -614,7 +614,7 @@
         "|  | ĐẠI DIỆN TỔ CHỨC ĐỀ NGHỊ (Ký tên, đóng dấu) |",
         "Mẫu 03",
         "| CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm... |",
-        "BẢN KHAI QUÁ TRÈNH CỄNG TÁC CHUYẤN MỄN",
+        "BẢN KHAI QUÁ TRÌNH CÔNG TÁC CHUYÊN MÔN",
         "(Áp dụng đối với người quản lý kỹ thuật, quản lý kinh doanh)",
         "I. Thông tin cá nhân",
         "- ............................................................................................................................",
@@ -885,7 +885,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

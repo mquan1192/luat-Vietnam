@@ -30,7 +30,7 @@ linh_vuc: ["Dân sự, gia đình, tư pháp", "Bộ máy nhà nước, cán b�
 - Bản gốc `98326_nqlt15tandtc.pdf`: lưu tại `raw/vanban/94013/98326_nqlt15tandtc.pdf`, sha256 `9b087b9218e963c214e0b94b3e19b98aa1a93b01ca4229af8fc5f54c672722fc`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.
+> Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -59,7 +59,7 @@ linh_vuc: ["Dân sự, gia đình, tư pháp", "Bộ máy nhà nước, cán b�
 
 CHÍNH PHỦ - TOÀ ÁN NHÂN DÂN _ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
-TỂI CAO - VIỆN KIỂM SÁT Độc lập - Tự do - Hạnh phỳc NHÂN DẦN TỂI CAO —e Số: 15NQLT/CP-TANDTC- 1c Hà Nội, ngày 31 thỏng 3 năm 2010 . CỄNG THỄNG TIN ĐIỆN TỬ CHÍNH PHỦ | CỄNG VĂN ĐẾN tà 22 ơ- Ngày... Ì„tháng...k(năm .\ˆ+⁄ „ N KÍnh chuyểh:............. + | NGHỊ QUYẾT LIẤN TỊCH Ban hành Quy chế phối hợp cụng tỏc giữa Chớnh phủ " với Toà ỏn nhõn đân tối cao, Viện Kiểm sỏt nhõn dõn tụi 'cao " | _ : T SÀN ÿ FÁ tủ * ¿ LÃ ủ * ! ` tạ ˆ ˆ R n | F 2 z ˆ " ˆ ` :
+TÓI CAO - VIỆN KIỂM SÁT Độc lập - Tự do - Hạnh phúc NHÂN DẦN TÓI CAO —e Số: 15NQLT/CP-TANDTC- 1c Hà Nội, ngày 31 tháng 3 năm 2010 . CÔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ | CÔNG VĂN ĐẾN tà 22 ơ- Ngày... Ì„tháng...k(năm .\ˆ+⁄ „ N KÍnh chuyểh:............. + | NGHỊ QUYẾT LIÊN TỊCH Ban hành Quy chế phối hợp công tác giữa Chính phủ " với Toà án nhân đân tối cao, Viện Kiểm sát nhân dân tôi 'cao " | _ : T SÀN ÿ FÁ tủ * ¿ LÃ ủ * ! ` tạ ˆ ˆ R n | F 2 z ˆ " ˆ ` :
 
 CHÍNHPHI(z{OÀ ÁN NHÂN DÂN TÔI CAO- VIỆN KIỂM SÁT NHÂN BẠN TÔI CA .
 
@@ -87,7 +87,7 @@ Thủ trưởng các đơn vị thuộc Viện Kiểm sát nhân dân tối cao 
 
 CHÁNH ÁN _ TM. CHÍNH PHỦ VIỆNTRƯỞNG - TOA.„ẬN NHÂN DÁN „„ƑHU TƯỜNG VIỆN KIÊM SÁT
 
-Z TICAO " cũng _ể, NHAN DÁN TỎI CAO "s` <Ê 33s Asy;: 2. NNN À 429% J/SÙ& VÀ ƒ -Š' ƒ2/đƑ và Và \y qUẦN ý 'l (ý 7^ "SA \Ê _ .Wủ 0ằ G). P b(ldy. „12 (2| WẾ - ĐỘ | z _ 4% cằ hy c77., Đ D te ca VI „. : ⁄⁄ (AP TS / ẹằ Z2, ị À 0ơ 5/2 ỏo PA # v xả ~X k: ;
+Z TICAO " cũng _ể, NHAN DÁN TỎI CAO "s` <Ê 33s Asy;: 2. NNN À 429% J/SÙ& VÀ ƒ -Š' ƒ2/đƑ và Và \y qUẦN ý 'l (ý 7^ "SA \Ê _ .Wủ 0ằ G). P b(ldy. „12 (2| WẾ - ĐỘ | z _ 4% cằ hy c77., Đ D te ca VI „. : ⁄⁄ (AP TS / ẹằ Z2, ị À 0ơ 5/2 áo PA # v xả ~X k: ;
 
 x `? 2/ Nhà: xiEcC27 /29 =HI v4 D J ` ` —~ ¬ P tr \ N DI À + „
 

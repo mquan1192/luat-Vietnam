@@ -30,7 +30,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 - Bản gốc `30_VBHN-NHNN(14871).pdf`: lưu tại `raw/congbao/20330/30_VBHN-NHNN-14871-.pdf`, sha256 `f4d159ac22c8f355186a21c63dcf2a3fb016f5f3b09ed01e799aae273e74628b`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -53,7 +53,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 17. Điều khoản thi hành17
   - Điều 18. Tổ chức thực hiện
 - **Phụ lục 01. TÊN TỔ CHỨC TÍN DỤNG**
-- **Phần NHẤT:. THỄNG TIN VỀ CÁC BẤN LIẤN QUAN**
+- **Phần NHẤT:. THÔNG TIN VỀ CÁC BÊN LIÊN QUAN**
 - **Phần HAI:. THÔNG TIN VỀ KHOẢN CHO VAY**
 - **Phần BA:. CAM KẾT**
 - **Phần NHẤT:. CÁC NỘI DUNG THAY ĐỔI**
@@ -362,7 +362,7 @@ Căn cứ vào Thỏa thuận cho vay, thu hồi nợ nước ngoài đã ký v�
 
 Căn cứ Thư bảo lãnh (hoặc Hợp đồng bảo lãnh) ngày.../.../...... (nếu có) [Tên tổ chức tín dụng] đăng ký với Ngân hàng Nhà nước Việt Nam về khoản cho vay, thu hồi nợ nước ngoài như sau:
 
-### Phần NHẤT:. THỄNG TIN VỀ CÁC BẤN LIẤN QUAN
+### Phần NHẤT:. THÔNG TIN VỀ CÁC BÊN LIÊN QUAN
 
 I. Thông tin về Bên cho vay (hoặc các Bên cho vay là tổ chức tín dụng trong nước trong trường hợp đồng tài trợ):
 

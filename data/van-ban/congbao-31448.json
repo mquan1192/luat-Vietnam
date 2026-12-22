@@ -399,7 +399,7 @@
         "|  | - Vụ |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "|  | - Cục thuộc Tổng cục (nếu có) |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "| ... | Tổng cục... |  |  |  |  |  |  |  |  |  |  |  |  |  |",
-        "| IV | CÁC TỔ CHỨC KHÁC Cể SỬ DỤNG BIẤN CHẾ CỄNG CHỨC |  |  |  |  |  |  |  |  |  |  |  |  |  |",
+        "| IV | CÁC TỔ CHỨC KHÁC CÓ SỬ DỤNG BIÊN CHẾ CÔNG CHỨC |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "| 1 | Tổ chức A |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "|  | Phòng |  |  |  |  |  |  |  |  |  |  |  |  |  |",
         "| 2 | Tổ chức B |  |  |  |  |  |  |  |  |  |  |  |  |  |",
@@ -449,7 +449,7 @@
       "kind": "phu_luc",
       "tieu_de": "IIA",
       "noi_dung": [
-        "THỐNG Kấ, TỔNG HỢP VIỆC SỬ DỤNG BIẤN CHẾ CỄNG CHỨC TRONG CƠ QUAN,",
+        "THỐNG KÊ, TỔNG HỢP VIỆC SỬ DỤNG BIÊN CHẾ CÔNG CHỨC TRONG CƠ QUAN,",
         "TỔ CHỨC HÀNH CHÍNH NĂM BÁO CÁO",
         "(Kèm theo Nghị định số 62/2020/NĐ-CP ngày 01 tháng 6 năm 2020 của Chính phủ)",
         "| TT | Loại hình tổ chức | Số lượng tổ chức | Biên chế được giao năm... | Có mặt đến 31/12/... | Biên chế chưa thực hiện năm... |",
@@ -483,7 +483,7 @@
         "|  | - Vụ |  |  |  |  |  |  |  |  |  |  |",
         "|  | - Cục thuộc Tổng cục (nếu có) |  |  |  |  |  |  |  |  |  |  |",
         "| ... | Tổng cục... |  |  |  |  |  |  |  |  |  |  |",
-        "| IV | CÁC TỔ CHỨC KHÁC Cể SỬ DỤNG BIẤN CHẾ CỄNG CHỨC |  |  |  |  |  |  |  |  |  |  |",
+        "| IV | CÁC TỔ CHỨC KHÁC CÓ SỬ DỤNG BIÊN CHẾ CÔNG CHỨC |  |  |  |  |  |  |  |  |  |  |",
         "| 1 | Tổ chức A |  |  |  |  |  |  |  |  |  |  |",
         "|  | Phòng |  |  |  |  |  |  |  |  |  |  |",
         "| 2 | Tổ chức B |  |  |  |  |  |  |  |  |  |  |",
@@ -497,7 +497,7 @@
       "kind": "phu_luc",
       "tieu_de": "IIB",
       "noi_dung": [
-        "THỐNG Kấ, TỔNG HỢP VIỆC SỬ DỤNG BIẤN CHẾ CỄNG CHỨC TRONG CƠ QUAN,",
+        "THỐNG KÊ, TỔNG HỢP VIỆC SỬ DỤNG BIÊN CHẾ CÔNG CHỨC TRONG CƠ QUAN,",
         "TỔ CHỨC HÀNH CHÍNH NĂM BÁO CÁO",
         "(Kèm theo Nghị định số 62/2020/NĐ-CP ngày 01 tháng 6 năm 2020 của Chính phủ)",
         "| TT | Loại hình tổ chức | Số lượng tổ chức | Biên chế được giao năm... | Có mặt đến 31/12/... | Biên chế chưa thực hiện năm... |",
@@ -560,7 +560,7 @@
         "| … | Cục (thuộc Tổng cục) |  |  |  |  |  |  |",
         "| 2 | Tổng cục B |  |  |  |  |  |  |",
         "| … | … |  |  |  |  |  |  |",
-        "| V | CÁC TỔ CHỨC KHÁC Cể SỬ DỤNG BIẤN CHẾ CỄNG CHỨC |  |  |  |  |  |  |",
+        "| V | CÁC TỔ CHỨC KHÁC CÓ SỬ DỤNG BIÊN CHẾ CÔNG CHỨC |  |  |  |  |  |  |",
         "| 1 | Tổ chức A |  |  |  |  |  |  |",
         "| 2 | Tổ chức B |  |  |  |  |  |  |",
         "| … | …. |  |  |  |  |  |  |",
@@ -588,7 +588,7 @@
         "| ... | ... |  |  |  |  |  |  |",
         "| ... | Văn phòng... |  |  |  |  |  |  |",
         "| ... | Thanh tra tỉnh |  |  |  |  |  |  |",
-        "| III | CÁC TỔ CHỨC KHÁC Cể SỬ DỤNG BIẤN CHẾ CỄNG CHỨC |  |  |  |  |  |  |",
+        "| III | CÁC TỔ CHỨC KHÁC CÓ SỬ DỤNG BIÊN CHẾ CÔNG CHỨC |  |  |  |  |  |  |",
         "| 1 | Văn phòng... |  |  |  |  |  |  |",
         "| ... | … |  |  |  |  |  |  |",
         "| … | Ban Quản lý... |  |  |  |  |  |  |",
@@ -600,7 +600,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Lao động, việc làm, an sinh xã hội"

@@ -207,7 +207,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM PHÁP LUẬT CỦA CÁN BỘ, CỄNG CHỨC, VIẤN CHỨC TRONG VIỆC THỰC HIỆN NHIỆM VỤ, CỄNG VỤ"
+      "tieu_de": "GIẢI QUYẾT TỐ CÁO ĐỐI VỚI HÀNH VI VI PHẠM PHÁP LUẬT CỦA CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC TRONG VIỆC THỰC HIỆN NHIỆM VỤ, CÔNG VỤ"
     },
     {
       "kind": "muc",
@@ -740,7 +740,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

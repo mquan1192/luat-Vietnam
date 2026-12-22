@@ -77,7 +77,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "QUAN TRẮC KHÍ TƯỢNG THỦY VĂN CỦA CHỦ CỄNG TRÈNH VÀ VIỆC CUNG CẤP THỄNG TIN, DỮ LIỆU QUAN TRẮC KHÍ TƯỢNG THỦY VĂN",
+      "tieu_de": "QUAN TRẮC KHÍ TƯỢNG THỦY VĂN CỦA CHỦ CÔNG TRÌNH VÀ VIỆC CUNG CẤP THÔNG TIN, DỮ LIỆU QUAN TRẮC KHÍ TƯỢNG THỦY VĂN",
       "vi_tri": "Chương II"
     },
     {
@@ -515,7 +515,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "TRAO ĐỔI THỄNG TIN, DỮ LIỆU KHÍ TƯỢNG THỦY VĂN, GIÁM SÁT BIẾN ĐỔI KHÍ HẬU VỚI TỔ CHỨC QUỐC TẾ, TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI KHỄNG THUỘC ĐIỀU ƯỚC QUỐC TẾ MÀ CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM LÀ THÀNH VIẤN",
+      "tieu_de": "TRAO ĐỔI THÔNG TIN, DỮ LIỆU KHÍ TƯỢNG THỦY VĂN, GIÁM SÁT BIẾN ĐỔI KHÍ HẬU VỚI TỔ CHỨC QUỐC TẾ, TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI KHÔNG THUỘC ĐIỀU ƯỚC QUỐC TẾ MÀ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM LÀ THÀNH VIÊN",
       "vi_tri": "Chương II"
     },
     {
@@ -671,7 +671,7 @@
         "3. Các hoạt động dự báo, cảnh báo khí tượng thủy văn đã thực hiện:",
         "TT",
         "Tên các hoạt động Chủ đầu tư Giá trị đã thực hiện Thời gian thực hiện Ghi chú Tôi xin chịu trách nhiệm về toàn bộ nội dung báo cáo này./.",
-        "Người đứng đầu tổ chức/cá nhõn xin phộp (Ký tên/đóng dấu) Mẫu số 04 MẪU PHIẾU/VĂN BẢN YẤU CẦU CUNG CẤP THỄNG TIN, DỮ LIỆU KHÍ TƯỢNG THỦY VĂN CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc .............., ngày..... thỏng...... năm....",
+        "Người đứng đầu tổ chức/cá nhân xin phép (Ký tên/đóng dấu) Mẫu số 04 MẪU PHIẾU/VĂN BẢN YÊU CẦU CUNG CẤP THÔNG TIN, DỮ LIỆU KHÍ TƯỢNG THỦY VĂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .............., ngày..... tháng...... năm....",
         "Kính gửi:....................................................................",
         "1. Tên cơ quan, tổ chức, cá nhân yêu cầu cung cấp thông tin, dữ liệu:",
         ".....................................................................................................................................",
@@ -694,7 +694,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

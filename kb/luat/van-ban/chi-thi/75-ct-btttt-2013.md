@@ -30,13 +30,13 @@ linh_vuc: ["Giáo dục, khoa học, thông tin"]
 - Bản gốc `2013_795 + 796-75_CT-BTTTT.pdf`: lưu tại `raw/congbao/9489/2013_795---796-75_CT-BTTTT.pdf`, sha256 `01f2da022f75ed877603fcb049cbc0c313a716624ca0e6103d82463689886242`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
 ### Phần mở đầu
 
-PHẦN VĂN BẢN KHÁC BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
+PHẦN VĂN BẢN KHÁC BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

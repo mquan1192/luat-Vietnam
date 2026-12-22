@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 194 ngày 09/04/2026](https://congbao.chinhphu.vn/cong-bao/194-47110.htm)
 - Bản gốc `2026_194_59/VBHN-VPQH.docx`: lưu tại `raw/congbao/469189/2026_194_59-VBHN-VPQH.docx`, sha256 `1afdba4be9e2de98a24a10a3fe17c7dca8b7773aa1b2c50fb45cbc382cfb4ae4`
 - Bản gốc `2026_194_59/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -62,7 +64,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 18. Nhiệm vụ, quyền hạn của Kiểm toán nhà nước
   - Điều 19. Trách nhiệm của cơ quan, tổ chức, cá nhân tiếp nhận, sử dụng vốn vay hoặc được bảo lãnh vay vốn
   - Điều 20. Trách nhiệm của cơ quan, tổ chức, cá nhân trong quản lý nợ công
-- **Chương III. CHỈ TIẤU AN TOÀN NỢ CỄNG, KẾ HOẠCH VAY, TRẢ NỢ CỄNG**
+- **Chương III. CHỈ TIÊU AN TOÀN NỢ CÔNG, KẾ HOẠCH VAY, TRẢ NỢ CÔNG**
   - Điều 21. Chỉ tiêu an toàn nợ công
   - Điều 22. Kế hoạch vay, trả nợ công 05 năm
   - Điều 23. (được bãi bỏ)
@@ -104,7 +106,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 54. Bảo đảm khả năng trả nợ công
   - Điều 55. Quản lý rủi ro đối với nợ công
   - Điều 56. Quỹ tích luỹ trả nợ
-- **Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CỄNG BỐ THỄNG TIN VỀ NỢ CỄNG**
+- **Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG**
   - Điều 57. Kế toán về nợ công
   - Điều 58. Kiểm toán nợ công
   - Điều 59. Thống kê, xây dựng cơ sở dữ liệu về nợ công
@@ -470,9 +472,9 @@ _59/VBHN-VPQH · Chương II_
 
 3. Cơ quan, tổ chức, cá nhân có liên quan đến quản lý nợ công có trách nhiệm giải trình, báo cáo cấp có thẩm quyền việc đề xuất, thẩm định và phê duyệt chủ trương vay; đàm phán, ký kết thỏa thuận vay và phát hành công cụ nợ; phân bổ và sử dụng vốn vay; trả nợ và thực hiện các nghiệp vụ quản lý nợ công.
 
-### Chương III. CHỈ TIẤU AN TOÀN NỢ CỄNG, KẾ HOẠCH VAY, TRẢ NỢ CỄNG
+### Chương III. CHỈ TIÊU AN TOÀN NỢ CÔNG, KẾ HOẠCH VAY, TRẢ NỢ CÔNG
 
-05 NĂM, CHƯƠNG TRÈNH QUẢN Lí NỢ CỄNG 03 NĂM,
+05 NĂM, CHƯƠNG TRÌNH QUẢN LÝ NỢ CÔNG 03 NĂM,
 
 KẾ HOẠCH VAY, TRẢ NỢ CÔNG HẰNG NĂM
 
@@ -1250,7 +1252,7 @@ b) Trường hợp nguồn thu bằng ngoại tệ của Quỹ tích lũy trả 
 
 9. Chính phủ quy định chi tiết về cơ chế quản lý Quỹ tích luỹ trả nợ.
 
-### Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CỄNG BỐ THỄNG TIN VỀ NỢ CỄNG
+### Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG
 
 ##### Điều 57. Kế toán về nợ công
 

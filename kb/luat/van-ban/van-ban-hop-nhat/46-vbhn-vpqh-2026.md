@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 175 ngày 01/04/2026](https://congbao.chinhphu.vn/cong-bao/175-47091.htm)
 - Bản gốc `2026_175_46/VBHN-VPQH.docx`: lưu tại `raw/congbao/469131/2026_175_46-VBHN-VPQH.docx`, sha256 `9b100d4e2cb3b03bb64b7d5cc38f0838cf0a6a772e16f388e9dec636d594bb50`
 - Bản gốc `2026_175_46/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -119,12 +121,12 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 59. Nhiệm vụ chi cho động viên công nghiệp
   - Điều 60. Dự trữ vật tư cho động viên công nghiệp
 - **Chương IV. CHẾ ĐỘ, CHÍNH SÁCH TRONG CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP**
-- **Mục 1. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG, CƠ SỞ CỄNG NGHIỆP AN NINH, CƠ SỞ CỄNG NGHIỆP ĐỘNG VIẤN**
+- **Mục 1. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG, CƠ SỞ CÔNG NGHIỆP AN NINH, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN**
   - Điều 61. Chính sách đối với cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
   - Điều 62. Chính sách đối với cơ sở công nghiệp quốc phòng khác, cơ sở công nghiệp an ninh khác
   - Điều 63. Chính sách đối với cơ sở công nghiệp quốc phòng nòng cốt nghiên cứu, sản xuất vũ khí trang bị kỹ thuật có ý nghĩa chiến lược, cơ sở công nghiệp an ninh nòng cốt nghiên cứu, sản xuất phương tiện kỹ thuật nghiệp vụ đặc biệt
   - Điều 64. Chính sách đối với cơ sở công nghiệp động viên trong chuẩn bị, thực hành và kết thúc thực hành động viên công nghiệp
-- **Mục 2. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CỄNG NGHIỆP QUỐC PHỀNG NỀNG CỐT, CƠ SỞ CỄNG NGHIỆP AN NINH NỀNG CỐT, CƠ SỞ CỄNG NGHIỆP ĐỘNG VIẤN**
+- **Mục 2. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP AN NINH NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN**
   - Điều 65. Chế độ, chính sách đối với người lao động trong cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
   - Điều 66. Chế độ, chính sách đối với chuyên gia, nhà khoa học đầu ngành, tổng công trình sư tham gia hoạt động công nghiệp quốc phòng, an ninh tại cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
   - Điều 67. Chế độ, chính sách đối với người lao động trực tiếp thực hiện nhiệm vụ động viên công nghiệp
@@ -139,7 +141,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 74. Xuất khẩu sản phẩm, dịch vụ công nghiệp quốc phòng, an ninh
   - Điều 75. Hợp tác quốc tế về chuyển giao công nghệ
   - Điều 76. Hoạt động xúc tiến thương mại sản phẩm quốc phòng, an ninh
-- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP QUỐC PHỀNG, AN NINH VÀ ĐỘNG VIẤN CỄNG NGHIỆP**
+- **Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP**
   - Điều 77. Quản lý nhà nước về công nghiệp quốc phòng, an ninh và động viên công nghiệp
   - Điều 78. Trách nhiệm của Bộ Quốc phòng
   - Điều 79. Trách nhiệm của Bộ Công an
@@ -1059,7 +1061,7 @@ _46/VBHN-VPQH · Chương II > Mục 7_
 
 #### Mục 8
 
-Tễ̉ HỢP CỄNG NGHIẬ́P AN NINH QUỄ́C GIA
+TỔ HỢP CÔNG NGHIẬ́P AN NINH QUỄ́C GIA
 
 ##### Điều 45a. Chức năng, nhiệm vụ, thành phần của tổ hợp công nghiệp an ninh quốc gia
 
@@ -1433,7 +1435,7 @@ _46/VBHN-VPQH · Chương III > Mục 3_
 
 ### Chương IV. CHẾ ĐỘ, CHÍNH SÁCH TRONG CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP
 
-#### Mục 1. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG, CƠ SỞ CỄNG NGHIỆP AN NINH, CƠ SỞ CỄNG NGHIỆP ĐỘNG VIẤN
+#### Mục 1. CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG, CƠ SỞ CÔNG NGHIỆP AN NINH, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN
 
 ##### Điều 61. Chính sách đối với cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
 
@@ -1527,7 +1529,7 @@ a) Bảo đảm phương tiện còn thiếu khi di chuyển dây chuyền độ
 
 b) Hỗ trợ kinh phí theo quy định của pháp luật.
 
-#### Mục 2. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CỄNG NGHIỆP QUỐC PHỀNG NỀNG CỐT, CƠ SỞ CỄNG NGHIỆP AN NINH NỀNG CỐT, CƠ SỞ CỄNG NGHIỆP ĐỘNG VIẤN
+#### Mục 2. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP AN NINH NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN
 
 ##### Điều 65. Chế độ, chính sách đối với người lao động trong cơ sở công nghiệp quốc phòng nòng cốt, cơ sở công nghiệp an ninh nòng cốt
 
@@ -1845,7 +1847,7 @@ _46/VBHN-VPQH · Chương V_
 
 5. Cơ quan đại diện Việt Nam ở nước ngoài tham gia hỗ trợ hoạt động xúc tiến thương mại sản phẩm quốc phòng, an ninh.
 
-### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP QUỐC PHỀNG, AN NINH VÀ ĐỘNG VIẤN CỄNG NGHIỆP
+### Chương VI. TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP
 
 ##### Điều 77. Quản lý nhà nước về công nghiệp quốc phòng, an ninh và động viên công nghiệp
 

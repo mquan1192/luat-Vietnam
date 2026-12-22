@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2012_653 + 654-55_2012_TT-BNNPTNT.pdf`: lưu tại `raw/congbao/1579/2012_653---654-55_2012_TT-BNNPTNT.pdf`, sha256 `ac3da9baafebb0e0848c4e061967ac5746d51f036ef3c2049e470af6e49fc3ac`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -77,7 +77,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Chương V. ĐIỀU KHOẢN THI HÀNH**
   - Điều 28. Hiệu lực thi hành
 - **Phụ lục 1. HÌNH DẠNG, KÍCH THƯỚC CỦA DẤU HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) HÌNH DẠNG, KÍCH THƯỚC CỦA DẤU HỢP QUY**
-- **Phụ lục 2. NỘI DUNG, TRÈNH TỰ VÀ NGUYẤN TẮC SỬ DỤNG CÁC PHƯƠNG THỨC ĐÁNH GIÁ SỰ PHÙ HỢP (Ban hành kốm theo Thụng tư số 55/2012/TT-BNNPTNT ngày 31 thỏng 10 năm 2012 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) NỘI DUNG, TRÈNH TỰ VÀ NGUYẤN TẮC SỬ DỤNG CÁC PHƯƠNG THỨC ĐÁNH GIÁ SỰ PHÙ HỢP I. Phương thức 1: thử nghiệm mẫu điển hỡnh Phương thức 1 thử nghiệm mẫu điển hỡnh của sản phẩm, hàng húa để kết luận về sự phự hợp. Kết luận về sự phự hợp cú giỏ trị đối với kiểu, loại sản phẩm, hàng húa đã được lấy mẫu thử nghiệm.**
+- **Phụ lục 2. NỘI DUNG, TRÌNH TỰ VÀ NGUYÊN TẮC SỬ DỤNG CÁC PHƯƠNG THỨC ĐÁNH GIÁ SỰ PHÙ HỢP (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) NỘI DUNG, TRÌNH TỰ VÀ NGUYÊN TẮC SỬ DỤNG CÁC PHƯƠNG THỨC ĐÁNH GIÁ SỰ PHÙ HỢP I. Phương thức 1: thử nghiệm mẫu điển hình Phương thức 1 thử nghiệm mẫu điển hình của sản phẩm, hàng hóa để kết luận về sự phù hợp. Kết luận về sự phù hợp có giá trị đối với kiểu, loại sản phẩm, hàng hóa đã được lấy mẫu thử nghiệm.**
 - **Phụ lục 3. QUY ĐỊNH VỀ MÃ SỐ CẤP CHO TỔ CHỨC CHỨNG NHẬN HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) MÃ SỐ CẤP CHO TỔ CHỨC CHỨNG NHẬN HỢP QUY Tổ chức chứng nhận hợp quy được cấp mã số như sau: xx-yyyy-BNN, trong đó:**
 - **Phụ lục 4. MẪU GIẤY ĐĂNG KÝ HOẠT ĐỘNG CHỨNG NHẬN HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..........., ngày...... tháng....... năm 200.....**
 - **Phụ lục 5. MẪU BÁO CÁO NĂNG LỰC CỦA TỔ CHỨC CHỨNG NHẬN (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..........., ngày...... tháng....... năm 20.....**
@@ -85,10 +85,10 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Phụ lục 7. MẪU DANH MỤC TÀI LIỆU PHỤC VỤ HOẠT ĐỘNG CHỨNG NHẬN (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) TÊN TỔ CHỨC:...............**
 - **Phụ lục 8. TRÁCH NHIỆM CỦA TRƯỞNG ĐOÀN VÀ ĐÁNH GIÁ VIÊN (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) TRÁCH NHIỆM CỦA TRƯỞNG ĐOÀN VÀ ĐÁNH GIÁ VIÊN**
 - **Phụ lục 9. HƯỚNG DẪN XÁC ĐỊNH MỨC SAI LỖI (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) HƯỚNG DẪN XÁC ĐỊNH MỨC SAI LỖI TRONG QUÁ TRÌNH ĐÁNH GIÁ TỔ CHỨC CHỨNG NHẬN HỢP QUY**
-- **Phụ lục 10. MẪU QUYẾT ĐỊNH CHỈ ĐỊNH TỔ CHỨC CHỨNG NHẬN HỢP QUY (Ban hành kốm theo Thụng tư số 55/2012/TT-BNNPTNT ngày 31 thỏng 10 năm 2012 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN (Tờn Tổng cục/Cục.....)**
-- **Phụ lục 11. MẪU QUYẾT ĐỊNH THAY ĐỔI, BỔ SUNG LĨNH VỰC, ĐỐI TƯỢNG CHỨNG NHẬN HỢP QUY (Ban hành kốm theo Thụng tư số 55/2012/TT-BNNPTNT ngày 31 thỏng 10 năm 2012 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN (Tờn Tổng cục/Cục.....) ... (Số Quyết định)......**
+- **Phụ lục 10. MẪU QUYẾT ĐỊNH CHỈ ĐỊNH TỔ CHỨC CHỨNG NHẬN HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN (Tên Tổng cục/Cục.....)**
+- **Phụ lục 11. MẪU QUYẾT ĐỊNH THAY ĐỔI, BỔ SUNG LĨNH VỰC, ĐỐI TƯỢNG CHỨNG NHẬN HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN (Tên Tổng cục/Cục.....) ... (Số Quyết định)......**
 - **Phụ lục 12. MẪU BÁO CÁO TÌNH HÌNH HOẠT ĐỘNG CHỨNG NHẬN HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn)**
-- **Phụ lục 13. MẪU BẢN CỄNG BỐ HỢP QUY (Ban hành kốm theo Thụng tư số 55/2012/TT-BNNPTNT ngày 31 thỏng 10 năm 2012 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN CỄNG BỐ HỢP QUY Số.............**
+- **Phụ lục 13. MẪU BẢN CÔNG BỐ HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN CÔNG BỐ HỢP QUY Số.............**
 - **Phụ lục 14. MẪU KẾ HOẠCH KIỂM SOÁT CHẤT LƯỢNG (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) KẾ HOẠCH KIỂM SOÁT CHẤT LƯỢNG Sản phẩm, hàng hóa, quá trình, dịch vụ, môi trường:....................................................**
 - **Phụ lục 15. MẪU THÔNG BÁO TIẾP NHẬN CÔNG BỐ HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) "Tên cơ quan chủ quản" "Tên cơ quan tiếp nhận công bố”**
 
@@ -668,7 +668,7 @@ Hình 1. Hình dạng của dấu hợp quy
 
 Hình 2. Kích thước cơ bản của dấu hợp quy Chú thích: H = 1,5 a; h = 0,5 H; C = 7,5 H
 
-### Phụ lục 2. NỘI DUNG, TRÈNH TỰ VÀ NGUYẤN TẮC SỬ DỤNG CÁC PHƯƠNG THỨC ĐÁNH GIÁ SỰ PHÙ HỢP (Ban hành kốm theo Thụng tư số 55/2012/TT-BNNPTNT ngày 31 thỏng 10 năm 2012 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) NỘI DUNG, TRÈNH TỰ VÀ NGUYẤN TẮC SỬ DỤNG CÁC PHƯƠNG THỨC ĐÁNH GIÁ SỰ PHÙ HỢP I. Phương thức 1: thử nghiệm mẫu điển hỡnh Phương thức 1 thử nghiệm mẫu điển hỡnh của sản phẩm, hàng húa để kết luận về sự phự hợp. Kết luận về sự phự hợp cú giỏ trị đối với kiểu, loại sản phẩm, hàng húa đã được lấy mẫu thử nghiệm.
+### Phụ lục 2. NỘI DUNG, TRÌNH TỰ VÀ NGUYÊN TẮC SỬ DỤNG CÁC PHƯƠNG THỨC ĐÁNH GIÁ SỰ PHÙ HỢP (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) NỘI DUNG, TRÌNH TỰ VÀ NGUYÊN TẮC SỬ DỤNG CÁC PHƯƠNG THỨC ĐÁNH GIÁ SỰ PHÙ HỢP I. Phương thức 1: thử nghiệm mẫu điển hình Phương thức 1 thử nghiệm mẫu điển hình của sản phẩm, hàng hóa để kết luận về sự phù hợp. Kết luận về sự phù hợp có giá trị đối với kiểu, loại sản phẩm, hàng hóa đã được lấy mẫu thử nghiệm.
 
 1. Nội dung và trình tự thực hiện các hoạt động chính trong Phương thức 1 bao gồm:
 
@@ -1054,7 +1054,7 @@ e) Không thực hiện dịch vụ tư vấn về phạm vi đánh giá, chỉ 
 
 2. Cơ quan đánh giá và chỉ định xây dựng biểu mẫu hướng dẫn cụ thể phương pháp đánh giá các tổ chức chứng nhận hợp quy theo lĩnh vực phân công tại Điều 10 Thông tư này.
 
-### Phụ lục 10. MẪU QUYẾT ĐỊNH CHỈ ĐỊNH TỔ CHỨC CHỨNG NHẬN HỢP QUY (Ban hành kốm theo Thụng tư số 55/2012/TT-BNNPTNT ngày 31 thỏng 10 năm 2012 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN (Tờn Tổng cục/Cục.....)
+### Phụ lục 10. MẪU QUYẾT ĐỊNH CHỈ ĐỊNH TỔ CHỨC CHỨNG NHẬN HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN (Tên Tổng cục/Cục.....)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1098,7 +1098,7 @@ TỔNG CỤC TRƯỞNG, CỤC TRƯỞNG
 
 (Ký tên và đóng dấu)
 
-### Phụ lục 11. MẪU QUYẾT ĐỊNH THAY ĐỔI, BỔ SUNG LĨNH VỰC, ĐỐI TƯỢNG CHỨNG NHẬN HỢP QUY (Ban hành kốm theo Thụng tư số 55/2012/TT-BNNPTNT ngày 31 thỏng 10 năm 2012 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN (Tờn Tổng cục/Cục.....) ... (Số Quyết định)......
+### Phụ lục 11. MẪU QUYẾT ĐỊNH THAY ĐỔI, BỔ SUNG LĨNH VỰC, ĐỐI TƯỢNG CHỨNG NHẬN HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN (Tên Tổng cục/Cục.....) ... (Số Quyết định)......
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1174,7 +1174,7 @@ b) Đơn vị có chứng chỉ đã bị hủy bỏ hoặc hết hạn (nếu c
 
 Tổ chức chứng nhận được chỉ định (Đại diện có thẩm quyền ký tên, đóng dấu)
 
-### Phụ lục 13. MẪU BẢN CỄNG BỐ HỢP QUY (Ban hành kốm theo Thụng tư số 55/2012/TT-BNNPTNT ngày 31 thỏng 10 năm 2012 của Bộ trưởng Bộ Nụng nghiệp và Phỏt triển nụng thụn) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN CỄNG BỐ HỢP QUY Số.............
+### Phụ lục 13. MẪU BẢN CÔNG BỐ HỢP QUY (Ban hành kèm theo Thông tư số 55/2012/TT-BNNPTNT ngày 31 tháng 10 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN CÔNG BỐ HỢP QUY Số.............
 
 Tên tổ chức, cá nhân:.....................................................................................
 

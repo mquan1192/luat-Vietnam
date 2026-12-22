@@ -41,7 +41,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_525 + 526_14-VBHN-VPQH.doc`: lưu tại `raw/congbao/44438/2025_525---526_14-VBHN-VPQH.doc`, sha256 `582136df52bf4bfa8733f5a1123ee37321da14b3b8e7373dfe6e0e4ddb3b3020`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -3443,7 +3443,7 @@ b) Đối với phần kinh phí bảo trì của khu kinh doanh dịch vụ th�
 
 #### Mục 5
 
-QUẢN Lí, SỬ DỤNG CỄNG TRÈNH HẠ TẦNG
+QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG
 
 KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ
 

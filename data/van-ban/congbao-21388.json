@@ -366,7 +366,7 @@
         "(Thủ trưởng đơn vị khai, nộp phí) (Ký, ghi rõ họ tên và đóng dấu) Mẫu số 03 SỞ TÀI NGUYÊN VÀ MÔI TRƯỜNG....",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc Số:......./.......",
-        "THỄNG BÁO NỘP PHÍ BẢO VỆ MỄI TRƯỜNG ĐỐI VỚI NƯỚC THẢI CỄNG NGHIỆP",
+        "THÔNG BÁO NỘP PHÍ BẢO VỆ MÔI TRƯỜNG ĐỐI VỚI NƯỚC THẢI CÔNG NGHIỆP",
         "Quý........... năm.............",
         "(Thông báo lần...........)",
         "- Tên người nộp phí:.............................................................................................",
@@ -403,7 +403,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Tài nguyên, môi trường, nông nghiệp"

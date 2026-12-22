@@ -309,7 +309,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "NUỄI CON NUỄI Cể YẾU TỐ NƯỚC NGOÀI Ở KHU VỰC BIẤN GIỚI",
+      "tieu_de": "NUÔI CON NUÔI CÓ YẾU TỐ NƯỚC NGOÀI Ở KHU VỰC BIÊN GIỚI",
       "vi_tri": "Chương II"
     },
     {
@@ -348,7 +348,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "NUỄI CON NUỄI TRẤN THỰC TẾ MÀ CHƯA ĐĂNG Kí",
+      "tieu_de": "NUÔI CON NUÔI TRÊN THỰC TẾ MÀ CHƯA ĐĂNG KÝ",
       "vi_tri": "Chương II"
     },
     {
@@ -388,7 +388,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "NUỄI CON NUỄI GIỮA CỄNG DÂN VIỆT NAM VỚI NHAU TẠM TRÚ Ở NƯỚC NGOÀI",
+      "tieu_de": "NUÔI CON NUÔI GIỮA CÔNG DÂN VIỆT NAM VỚI NHAU TẠM TRÚ Ở NƯỚC NGOÀI",
       "vi_tri": "Chương II"
     },
     {
@@ -430,7 +430,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "ĐĂNG Kí LẠI VIỆC NUỄI CON NUỄI, CỄNG NHẬN VIỆC NUỄI CON NUỄI ĐÃ ĐĂNG Kí TẠI CƠ QUAN Cể THẨM QUYỀN CỦA NƯỚC NGOÀI",
+      "tieu_de": "ĐĂNG KÝ LẠI VIỆC NUÔI CON NUÔI, CÔNG NHẬN VIỆC NUÔI CON NUÔI ĐÃ ĐĂNG KÝ TẠI CƠ QUAN CÓ THẨM QUYỀN CỦA NƯỚC NGOÀI",
       "vi_tri": "Chương II"
     },
     {
@@ -564,7 +564,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "LỆ PHÍ ĐĂNG Kí NUỄI CON NUỄI, LỆ PHÍ CẤP, GIA HẠN, SỬA ĐỔI GIẤY PHẪP CỦA TỔ CHỨC CON NUỄI NƯỚC NGOÀI, CHI PHÍ GIẢI QUYẾT NUỄI CON NUỄI NƯỚC NGOÀI"
+      "tieu_de": "LỆ PHÍ ĐĂNG KÝ NUÔI CON NUÔI, LỆ PHÍ CẤP, GIA HẠN, SỬA ĐỔI GIẤY PHÉP CỦA TỔ CHỨC CON NUÔI NƯỚC NGOÀI, CHI PHÍ GIẢI QUYẾT NUÔI CON NUÔI NƯỚC NGOÀI"
     },
     {
       "kind": "dieu",
@@ -581,7 +581,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "LỆ PHÍ ĐĂNG Kí NUỄI CON NUỄI, LỆ PHÍ CẤP, GIA HẠN, SỬA ĐỔI GIẤY PHẪP CỦA TỔ CHỨC CON NUỄI NƯỚC NGOÀI",
+      "tieu_de": "LỆ PHÍ ĐĂNG KÝ NUÔI CON NUÔI, LỆ PHÍ CẤP, GIA HẠN, SỬA ĐỔI GIẤY PHÉP CỦA TỔ CHỨC CON NUÔI NƯỚC NGOÀI",
       "vi_tri": "Chương IV"
     },
     {
@@ -782,7 +782,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "huong_dan",

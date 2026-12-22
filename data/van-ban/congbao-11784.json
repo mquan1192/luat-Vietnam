@@ -72,7 +72,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TRÁCH NHIỆM TRUYỀN TIN; TẦN SUẤT, THỜI LƯỢNG PHÁT TIN; MẠNG LƯỚI THỄNG TIN, TRANG THIẾT BỊ PHỤC VỤ HOẠT ĐỘNG CHỈ ĐẠO, CHỈ HUY ỨNG PHỂ THIẤN TAI",
+      "tieu_de": "TRÁCH NHIỆM TRUYỀN TIN; TẦN SUẤT, THỜI LƯỢNG PHÁT TIN; MẠNG LƯỚI THÔNG TIN, TRANG THIẾT BỊ PHỤC VỤ HOẠT ĐỘNG CHỈ ĐẠO, CHỈ HUY ỨNG PHÓ THIÊN TAI",
       "vi_tri": "Chương II"
     },
     {
@@ -130,7 +130,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHÂN CỄNG, PHÂN CẤP TRÁCH NHIỆM VÀ PHỐI HỢP TRONG ỨNG PHỂ THIẤN TAI",
+      "tieu_de": "PHÂN CÔNG, PHÂN CẤP TRÁCH NHIỆM VÀ PHỐI HỢP TRONG ỨNG PHÓ THIÊN TAI",
       "vi_tri": "Chương II"
     },
     {
@@ -217,7 +217,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HUY ĐỘNG, QUYẤN GỂP VÀ PHÂN BỔ NGUỒN LỰC CỨU TRỢ, HỖ TRỢ KHẮC PHỤC HẬU QUẢ THIẤN TAI",
+      "tieu_de": "HUY ĐỘNG, QUYÊN GÓP VÀ PHÂN BỔ NGUỒN LỰC CỨU TRỢ, HỖ TRỢ KHẮC PHỤC HẬU QUẢ THIÊN TAI",
       "vi_tri": "Chương II"
     },
     {
@@ -293,7 +293,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CƠ CẤU TỔ CHỨC, NHIỆM VỤ CỦA CƠ QUAN CHỈ ĐẠO, CHỈ HUY VỀ PHỀNG, CHỐNG THIẤN TAI VÀ CƠ CHẾ PHỐI HỢP GIỮA BAN CHỈ ĐẠO TRUNG ƯƠNG VỀ PHỀNG, CHỐNG THIẤN TAI VÀ ỦY BAN QUỐC GIA TÈM KIẾM CỨU NẠN",
+      "tieu_de": "CƠ CẤU TỔ CHỨC, NHIỆM VỤ CỦA CƠ QUAN CHỈ ĐẠO, CHỈ HUY VỀ PHÒNG, CHỐNG THIÊN TAI VÀ CƠ CHẾ PHỐI HỢP GIỮA BAN CHỈ ĐẠO TRUNG ƯƠNG VỀ PHÒNG, CHỐNG THIÊN TAI VÀ ỦY BAN QUỐC GIA TÌM KIẾM CỨU NẠN",
       "vi_tri": "Chương II"
     },
     {
@@ -445,7 +445,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

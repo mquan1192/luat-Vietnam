@@ -343,9 +343,9 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CHỈ TIẤU AN TOÀN NỢ CỄNG, KẾ HOẠCH VAY, TRẢ NỢ CỄNG",
+      "tieu_de": "CHỈ TIÊU AN TOÀN NỢ CÔNG, KẾ HOẠCH VAY, TRẢ NỢ CÔNG",
       "noi_dung": [
-        "05 NĂM, CHƯƠNG TRÈNH QUẢN Lí NỢ CỄNG 03 NĂM,",
+        "05 NĂM, CHƯƠNG TRÌNH QUẢN LÝ NỢ CÔNG 03 NĂM,",
         "KẾ HOẠCH VAY, TRẢ NỢ CÔNG HẰNG NĂM"
       ]
     },
@@ -973,7 +973,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CỄNG BỐ THỄNG TIN VỀ NỢ CỄNG"
+      "tieu_de": "KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG"
     },
     {
       "kind": "dieu",
@@ -1079,6 +1079,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

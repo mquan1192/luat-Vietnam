@@ -67,7 +67,7 @@
       "so": "II",
       "tieu_de": "TÌM KIẾM, QUY TẬP HÀI CỐT LIỆT SĨ;",
       "noi_dung": [
-        "QUẢN Lí, CHĂM SỂC, GIỮ GÈN VÀ THĂM VIẾNG MỘ LIỆT SĨ"
+        "QUẢN LÝ, CHĂM SÓC, GIỮ GÌN VÀ THĂM VIẾNG MỘ LIỆT SĨ"
       ]
     },
     {
@@ -119,7 +119,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "XÂY DỰNG, SỬA CHỮA, QUẢN LÝ CÁC CỄNG TRÈNH GHI CỄNG LIỆT SĨ"
+      "tieu_de": "XÂY DỰNG, SỬA CHỮA, QUẢN LÝ CÁC CÔNG TRÌNH GHI CÔNG LIỆT SĨ"
     },
     {
       "kind": "dieu",
@@ -157,7 +157,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "KINH PHÍ BẢO ĐẢM CÔNG TÁC MỘ VÀ CÁC CỄNG TRÈNH GHI CỄNG LIỆT SĨ"
+      "tieu_de": "KINH PHÍ BẢO ĐẢM CÔNG TÁC MỘ VÀ CÁC CÔNG TRÌNH GHI CÔNG LIỆT SĨ"
     },
     {
       "kind": "dieu",
@@ -236,7 +236,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

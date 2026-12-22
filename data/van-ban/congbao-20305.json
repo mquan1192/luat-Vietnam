@@ -436,7 +436,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "LĨNH VỰC KINH DOANH THỰC PHẨM THUỘC QUẢN Lí CHUYẤN NGÀNH CỦA BỘ CỄNG THƯƠNG"
+      "tieu_de": "LĨNH VỰC KINH DOANH THỰC PHẨM THUỘC QUẢN LÝ CHUYÊN NGÀNH CỦA BỘ CÔNG THƯƠNG"
     },
     {
       "kind": "muc",
@@ -1143,7 +1143,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

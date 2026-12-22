@@ -765,7 +765,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "SỬ DỤNG VỐN ĐẦU TƯ PHÁT TRIỂN CỦA NGÂN SÁCH ĐỊA PHƯƠNG CHO CÁC DỰ ÁN ĐẦU TƯ XÂY DỰNG KẾT CẤU HẠ TẦNG TRÊN ĐỊA BÀN THUỘC NHIỆM VỤ CHI CỦA NGÂN SÁCH CẤP TRÊN TRỰC TIẾP; HỖ TRỢ ĐỊA PHƯƠNG KHÁC ĐẦU TƯ XÂY DỰNG DỰ ÁN, CỄNG TRÈNH TRỌNG ĐIỂM, LIẤN KẾT VÙNG, LIẤN KẾT QUỐC GIA, LIẤN KẾT QUỐC TẾ, CÓ SỨC LAN TỎA, TẠO ĐỘNG LỰC PHÁT TRIỂN KINH TẾ -",
+      "tieu_de": "SỬ DỤNG VỐN ĐẦU TƯ PHÁT TRIỂN CỦA NGÂN SÁCH ĐỊA PHƯƠNG CHO CÁC DỰ ÁN ĐẦU TƯ XÂY DỰNG KẾT CẤU HẠ TẦNG TRÊN ĐỊA BÀN THUỘC NHIỆM VỤ CHI CỦA NGÂN SÁCH CẤP TRÊN TRỰC TIẾP; HỖ TRỢ ĐỊA PHƯƠNG KHÁC ĐẦU TƯ XÂY DỰNG DỰ ÁN, CÔNG TRÌNH TRỌNG ĐIỂM, LIÊN KẾT VÙNG, LIÊN KẾT QUỐC GIA, LIÊN KẾT QUỐC TẾ, CÓ SỨC LAN TỎA, TẠO ĐỘNG LỰC PHÁT TRIỂN KINH TẾ -",
       "noi_dung": [
         "XÃ HỘI VÀ NHIỆM VỤ QUAN TRỌNG KHÁC"
       ]
@@ -960,6 +960,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

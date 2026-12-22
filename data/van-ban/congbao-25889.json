@@ -1229,8 +1229,8 @@
       "kind": "chuong",
       "so": "V",
       "noi_dung": [
-        "TỔ CHỨC QUẢN Lí, ĐIỀU HÀNH CỦA TẬP ĐOÀN CỄNG NGHIỆP HỂA CHẤT VIỆT NAM VÀ QUAN HỆ CỦA TẬP ĐOÀN",
-        "VỚI CÁC CỄNG TY CON, CỄNG TY LIẤN KẾT VÀ CỄNG TY",
+        "TỔ CHỨC QUẢN LÝ, ĐIỀU HÀNH CỦA TẬP ĐOÀN CÔNG NGHIỆP HÓA CHẤT VIỆT NAM VÀ QUAN HỆ CỦA TẬP ĐOÀN",
+        "VỚI CÁC CÔNG TY CON, CÔNG TY LIÊN KẾT VÀ CÔNG TY",
         "TỰ NGUYỆN THAM GIA LIÊN KẾT"
       ]
     },
@@ -1358,7 +1358,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUAN HỆ CỦA TẬP ĐOÀN HÓA CHẤT VIỆT NAM VỚI CÁC CỄNG TY CON, CỄNG TY LIẤN KẾT VÀ CỄNG TY TỰ NGUYỆN THAM GIA LIÊN KẾT",
+      "tieu_de": "QUAN HỆ CỦA TẬP ĐOÀN HÓA CHẤT VIỆT NAM VỚI CÁC CÔNG TY CON, CÔNG TY LIÊN KẾT VÀ CÔNG TY TỰ NGUYỆN THAM GIA LIÊN KẾT",
       "vi_tri": "Chương V"
     },
     {
@@ -1759,7 +1759,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

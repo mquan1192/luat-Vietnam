@@ -264,7 +264,7 @@
         "(Ký tên, đóng dấu)",
         "Mẫu số 02",
         "TÊN TỔ CHỨC:............",
-        "DANH SÁCH CHUYẤN GIA ĐÁNH GIÁ/THỬ NGHIỆM VIẤN/GIÁM ĐỊNH VIÊN/KIỂM ĐỊNH VIẤN CỦA TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP",
+        "DANH SÁCH CHUYÊN GIA ĐÁNH GIÁ/THỬ NGHIỆM VIÊN/GIÁM ĐỊNH VIÊN/KIỂM ĐỊNH VIÊN CỦA TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP",
         "ĐĂNG KÝ LĨNH VỰC HOẠT ĐỘNG1",
         "Danh sách chuyên gia đánh giá/giám định viên/kiểm định viên (đối với tổ chức chứng nhận, tổ chức giám định, tổ chức kiểm định):",
         "| STT | Họ và tên | Chuyên môn được đào tạo | Hệ thống quản lý được đào tạo | Kinh nghiệm đánh giá sự phù hợp2 | Loại hợp đồng lao động đã ký | Ghi chú |",
@@ -436,7 +436,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Giáo dục, khoa học, thông tin"

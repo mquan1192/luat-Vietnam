@@ -173,7 +173,7 @@
       "so": "II",
       "tieu_de": "THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ, THI HÀNH;",
       "noi_dung": [
-        "CHẾ ĐỘ QUẢN Lí, GIÁO DỤC; CHẾ ĐỘ ĂN, MẶC, Ở, HỌC TẬP, SINH HOẠT, LAO ĐỘNG, PHỀNG BỆNH, KHÁM, CHỮA BỆNH VÀ CHẾ ĐỘ KHÁC ĐỐI VỚI HỌC SINH, TRẠI VIẤN"
+        "CHẾ ĐỘ QUẢN LÝ, GIÁO DỤC; CHẾ ĐỘ ĂN, MẶC, Ở, HỌC TẬP, SINH HOẠT, LAO ĐỘNG, PHÒNG BỆNH, KHÁM, CHỮA BỆNH VÀ CHẾ ĐỘ KHÁC ĐỐI VỚI HỌC SINH, TRẠI VIÊN"
       ]
     },
     {
@@ -417,7 +417,7 @@
       "tieu_de": "THỦ TỤC LẬP HỒ SƠ ĐỀ NGHỊ, THI HÀNH;",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "CHẾ ĐỘ QUẢN Lí, GIÁO DỤC; CHẾ ĐỘ ĂN, MẶC, Ở, HỌC TẬP, SINH HOẠT, LAO ĐỘNG, PHỀNG BỆNH, KHÁM, CHỮA BỆNH VÀ CHẾ ĐỘ KHÁC ĐỐI VỚI TRẠI VIẤN"
+        "CHẾ ĐỘ QUẢN LÝ, GIÁO DỤC; CHẾ ĐỘ ĂN, MẶC, Ở, HỌC TẬP, SINH HOẠT, LAO ĐỘNG, PHÒNG BỆNH, KHÁM, CHỮA BỆNH VÀ CHẾ ĐỘ KHÁC ĐỐI VỚI TRẠI VIÊN"
       ]
     },
     {
@@ -791,7 +791,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

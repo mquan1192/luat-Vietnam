@@ -573,7 +573,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THẺ, CÔNG CỤ HỖ TRỢ, TRANG PHỤC, PHÙ HIỆU, CẤP HIỆU VÀ CHẾ ĐỘ ĐỐI VỚI CHẤP HÀNH VIẤN, THẨM TRA VIẤN, CỄNG CHỨC LÀM CỄNG TÁC THI HÀNH ÁN DÂN SỰ"
+      "tieu_de": "THẺ, CÔNG CỤ HỖ TRỢ, TRANG PHỤC, PHÙ HIỆU, CẤP HIỆU VÀ CHẾ ĐỘ ĐỐI VỚI CHẤP HÀNH VIÊN, THẨM TRA VIÊN, CÔNG CHỨC LÀM CÔNG TÁC THI HÀNH ÁN DÂN SỰ"
     },
     {
       "kind": "dieu",
@@ -946,7 +946,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Bộ máy nhà nước, cán bộ, công chức"

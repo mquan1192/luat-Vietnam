@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2021_471 + 472_30-VBHN-VPQH.doc`: lưu tại `raw/congbao/33451/2021_471---472_30-VBHN-VPQH.doc`, sha256 `21577c821f5da1e60cf818bc72382b6847bfcf6adefb08e673ac6c78285e2c93`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -333,7 +333,7 @@ Chính phủ quy định cụ thể việc bảo vệ và lưu trữ cơ sở d�
 
 ### Chương III. CUNG CẤP, TIẾP NHẬN, CẬP NHẬT, XỬ LÝ
 
-THỄNG TIN Lí LỊCH TƯ PHÁP VÀ LẬP Lí LỊCH TƯ PHÁP
+THÔNG TIN LÝ LỊCH TƯ PHÁP VÀ LẬP LÝ LỊCH TƯ PHÁP
 
 #### Mục 1. CUNG CẤP, TIẾP NHẬN THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH
 

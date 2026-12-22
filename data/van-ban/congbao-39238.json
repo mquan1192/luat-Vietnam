@@ -399,7 +399,7 @@
         "| Lý do |  |",
         "Ghi chú:...",
         "|  |  | ..., ngày... tháng... năm... |",
-        "| CHUYẤN VIẤN KIỂM SOÁT CHI/ GIAO DỊCH VIẤN (Ký, ghi rừ họ tờn) | LÃNH ĐẠO PHÒNG (Ký, ghi rõ họ tên) | LÃNH ĐẠO CƠ QUAN KHO BẠC NHÀ NƯỚC (Ký, ghi rõ họ tên, chức vụ và đóng dấu) |",
+        "| CHUYÊN VIÊN KIỂM SOÁT CHI/ GIAO DỊCH VIÊN (Ký, ghi rõ họ tên) | LÃNH ĐẠO PHÒNG (Ký, ghi rõ họ tên) | LÃNH ĐẠO CƠ QUAN KHO BẠC NHÀ NƯỚC (Ký, ghi rõ họ tên, chức vụ và đóng dấu) |",
         "Mẫu số 07",
         "GIẤY RÚT VỐN",
         "(Thực chi)",
@@ -423,7 +423,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

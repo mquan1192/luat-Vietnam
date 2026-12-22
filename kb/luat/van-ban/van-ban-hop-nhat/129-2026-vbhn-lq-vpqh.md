@@ -35,7 +35,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 523-VBHN ngày 24/09/2026](https://congbao.chinhphu.vn/cong-bao/523-vbhn-47488.htm)
 - Bản gốc `2026_523-VBHN_129/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470532/2026_523-VBHN_129-2026-VBHN-LQ-VPQH.docx`, sha256 `b55e0e1d5c24e63229a8ab1cf19ed9eba7686a842ed91de2d5f74f2a73350f11`
 - Bản gốc `2026_523-VBHN_129/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -606,7 +608,7 @@ d) Hoạt động hợp tác quốc tế khác về phòng không nhân dân.
 
 ### Chương IV
 
-QUẢN Lí TÀU BAY KHỄNG NGƯỜI LÁI, PHƯƠNG TIỆN BAY KHÁC VÀ BẢO ĐẢM AN TOÀN PHỀNG KHỄNG
+QUẢN LÝ TÀU BAY KHÔNG NGƯỜI LÁI, PHƯƠNG TIỆN BAY KHÁC VÀ BẢO ĐẢM AN TOÀN PHÒNG KHÔNG
 
 #### Mục 1. QUẢN LÝ TÀU BAY KHÔNG NGƯỜI LÁI, PHƯƠNG TIỆN BAY KHÁC
 

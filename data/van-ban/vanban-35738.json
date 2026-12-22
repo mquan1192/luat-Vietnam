@@ -239,7 +239,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CỬ ĐẠI DIỆN TẬP THỂ LAO ĐỘNG, XÁC ĐỊNH NGƯỜI LAO ĐỘNG KHỄNG THAM GIA ĐÌNH CỄNG, GIẢI QUYẾT CÁC VỤ NGỪNG VIỆC CỦA TẬP THỂ LAO ĐỘNG KHI TRANH CHẤP LAO ĐỘNG TẬP THỂ VỀ QUYỀN"
+      "tieu_de": "CỬ ĐẠI DIỆN TẬP THỂ LAO ĐỘNG, XÁC ĐỊNH NGƯỜI LAO ĐỘNG KHÔNG THAM GIA ĐÌNH CÔNG, GIẢI QUYẾT CÁC VỤ NGỪNG VIỆC CỦA TẬP THỂ LAO ĐỘNG KHI TRANH CHẤP LAO ĐỘNG TẬP THỂ VỀ QUYỀN"
     },
     {
       "kind": "dieu",
@@ -333,7 +333,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

@@ -30,7 +30,7 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 - Bản gốc `06_VBHN-BCT(14450).pdf`: lưu tại `raw/congbao/19973/06_VBHN-BCT-14450-.pdf`, sha256 `66f787ff29fb922ae0773c2c0a9fb10e76986e6d9e424578c59f3484a03e4948`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -66,7 +66,7 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
   - Điều 25. Sửa đổi, bổ sung thông tin đã đăng ký
   - Điều 26. Hủy bỏ, chấm dứt đăng ký
   - Điều 27. Nghĩa vụ báo cáo định kỳ của thương nhân, tổ chức đánh giá tín nhiệm website thương mại điện tử
-- **Chương IV. CỄNG BỐ THỄNG TIN TRẤN CỔNG THỄNG TIN QUẢN Lí HOẠT ĐỘNG THƯƠNG MẠI ĐIỆN TỬ**
+- **Chương IV. CÔNG BỐ THÔNG TIN TRÊN CỔNG THÔNG TIN QUẢN LÝ HOẠT ĐỘNG THƯƠNG MẠI ĐIỆN TỬ**
   - Điều 28. Công bố danh sách các website thương mại điện tử đã thực hiện thủ tục thông báo và đăng ký
   - Điều 29. Công bố danh sách các thương nhân, tổ chức đánh giá tín nhiệm website thương mại điện tử đã thực hiện thủ tục đăng ký
   - Điều 30. Công bố danh sách các website thương mại điện tử vi phạm quy định của pháp luật
@@ -571,7 +571,7 @@ _06/VBHN-BCT · Chương III_
 
 3. Để phục vụ công tác thanh tra, kiểm tra của cơ quan quản lý nhà nước hoặc làm rõ thông tin phản ánh của tổ chức, cá nhân theo quy định tại Điều 31 Thông tư này, thương nhân, tổ chức đánh giá tín nhiệm website thương mại điện tử có nghĩa vụ báo cáo, cung cấp thông tin về các website do mình gắn biểu tượng tín nhiệm khi được Bộ Công Thương yêu cầu.
 
-### Chương IV. CỄNG BỐ THỄNG TIN TRẤN CỔNG THỄNG TIN QUẢN Lí HOẠT ĐỘNG THƯƠNG MẠI ĐIỆN TỬ
+### Chương IV. CÔNG BỐ THÔNG TIN TRÊN CỔNG THÔNG TIN QUẢN LÝ HOẠT ĐỘNG THƯƠNG MẠI ĐIỆN TỬ
 
 ##### Điều 28. Công bố danh sách các website thương mại điện tử đã thực hiện thủ tục thông báo và đăng ký
 

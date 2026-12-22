@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2018_355 + 356_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/25822/2018_355---356_13-VBHN-VPQH.doc`, sha256 `668e46a1be0013274085b4c557fbc39790bf73c845bdeac6705ea1cce0cc062d`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -80,7 +80,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 30. Mua sắm, trang bị, quản lý, sử dụng phương tiện, thiết bị làm việc
   - Điều 31. Mua sắm, trang bị, quản lý, sử dụng phương tiện thông tin, liên lạc
   - Điều 32. Hành vi gây lãng phí trong mua sắm, trang bị, quản lý, sử dụng phương tiện đi lại, phương tiện, thiết bị làm việc và phương tiện thông tin, liên lạc
-- **Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CỄNG VỤ VÀ CỄNG TRÈNH PHÚC LỢI CỄNG CỘNG**
+- **Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CÔNG VỤ VÀ CÔNG TRÌNH PHÚC LỢI CÔNG CỘNG**
   - Điều 33. Lập, thẩm định, phê duyệt quy hoạch, kế hoạch và danh mục dự án đầu tư
   - Điều 34. Lập, thẩm định, phê duyệt dự án đầu tư
   - Điều 35. Khảo sát, thiết kế xây dựng công trình
@@ -699,7 +699,7 @@ _13/VBHN-VPQH · Chương II > Mục 3_
 
 6. Không xây dựng biện pháp để thực hiện mục tiêu, chỉ tiêu tiết kiệm và yêu cầu chống lãng phí trong cơ quan, tổ chức.
 
-#### Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CỄNG VỤ VÀ CỄNG TRÈNH PHÚC LỢI CỄNG CỘNG
+#### Mục 4. THỰC HÀNH TIẾT KIỆM, CHỐNG LÃNG PHÍ TRONG ĐẦU TƯ XÂY DỰNG; QUẢN LÝ, SỬ DỤNG TRỤ SỞ LÀM VIỆC, NHÀ Ở CÔNG VỤ VÀ CÔNG TRÌNH PHÚC LỢI CÔNG CỘNG
 
 ##### Điều 33. Lập, thẩm định, phê duyệt quy hoạch, kế hoạch và danh mục dự án đầu tư
 

@@ -511,9 +511,9 @@
     {
       "kind": "phu_luc",
       "so": "I",
-      "tieu_de": "MẪU Lí LỊCH CHUYẤN MỄN (Kốm theo Nghị định số 63/2016/NĐ-CP ngày 01 thỏng 7 năm 2016) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc",
+      "tieu_de": "MẪU LÝ LỊCH CHUYÊN MÔN (Kèm theo Nghị định số 63/2016/NĐ-CP ngày 01 tháng 7 năm 2016) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc",
       "noi_dung": [
-        "Lí LỊCH CHUYẤN MỄN",
+        "LÝ LỊCH CHUYÊN MÔN",
         "(Sử dụng đối với trường hợp đề nghị cấp giấy chứng nhận đăng kiểm viên lần đầu và cấp lại giấy chứng nhận đăng kiểm viên sau khi bị thu hồi) Phần I TỰ THUẬT VỀ BẢN THÂN",
         "1. Họ và tên:",
         "Ngày, tháng, năm sinh:",
@@ -645,7 +645,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

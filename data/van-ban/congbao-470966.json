@@ -520,7 +520,7 @@
       "kind": "phu_luc",
       "tieu_de": "IIA",
       "noi_dung": [
-        "TÈNH HÈNH QUẢN Lí, SỬ DỤNG SỐ LƯỢNG NGƯỜI LÀM VIỆC TRONG ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP NĂM...",
+        "TÌNH HÌNH QUẢN LÝ, SỬ DỤNG SỐ LƯỢNG NGƯỜI LÀM VIỆC TRONG ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP NĂM...",
         "(Kèm theo Nghị định số 406/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ)",
         "| STT | Loại hình | Số lượng đơn vị sự nghiệp công lập | Mức độ tự chủ về tài chính của đơn vị sự nghiệp công lập (%) | Số lượng người làm việc theo quy định định mức | Số lượng người làm việc được cơ quan có thẩm quyền giao | Số viên chức có mặt tính đến thời điểm 30/10 năm ... | Số lượng người làm việc chưa thực hiện | Lý do chưa sử dụng hết số lượng người làm việc được giao |",
         "|  |  | Tổng số | Chia theo cơ quan quản lý trực tiếp |  |  | Tổng số | Chia ra | Tổng số | Chia ra | Tổng số | Chia ra |  |",
@@ -611,7 +611,7 @@
       "kind": "phu_luc",
       "tieu_de": "IIB",
       "noi_dung": [
-        "TÈNH HÈNH QUẢN Lí, SỬ DỤNG SỐ LƯỢNG NGƯỜI LÀM VIỆC TRONG ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP NĂM...",
+        "TÌNH HÌNH QUẢN LÝ, SỬ DỤNG SỐ LƯỢNG NGƯỜI LÀM VIỆC TRONG ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP NĂM...",
         "(Kèm theo Nghị định số 406/2026/NĐ-CP ngày 11 tháng 11 năm 2026 của Chính phủ)",
         "| STT | Loại hình | Số lượng đơn vị sự nghiệp công lập | Mức độ tự chủ về tài chính của đơn vị sự nghiệp công lập (%) | Số lượng người làm việc theo quy định định mức | Số lượng người làm việc được cơ quan có thẩm quyền giao | Số viên chức có mặt tính đến thời điểm 30/10 năm ... | Số lượng người làm việc chưa thực hiện | Lý do chưa sử dụng hết số lượng người làm việc được giao |",
         "|  |  | Tổng số | Chia theo cơ quan quản lý trực tiếp |  |  | Tổng số | Chia ra | Tổng số | Chia ra | Tổng số | Chia ra |  |",
@@ -706,6 +706,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

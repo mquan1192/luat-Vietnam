@@ -119,7 +119,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TRÈNH TỰ, THỦ TỤC TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH Lí, TIẤU HỦY VŨ KHÍ, VẬT LIỆU NỔ VÀ CỄNG CỤ HỖ TRỢ"
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH LÝ, TIÊU HỦY VŨ KHÍ, VẬT LIỆU NỔ VÀ CÔNG CỤ HỖ TRỢ"
     },
     {
       "kind": "dieu",
@@ -219,7 +219,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÁCH NHIỆM TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH Lí, TIẤU HỦY VŨ KHÍ, VẬT LIỆU NỔ VÀ CỄNG CỤ HỖ TRỢ"
+      "tieu_de": "TRÁCH NHIỆM TIẾP NHẬN, THU GOM, PHÂN LOẠI, BẢO QUẢN, THANH LÝ, TIÊU HỦY VŨ KHÍ, VẬT LIỆU NỔ VÀ CÔNG CỤ HỖ TRỢ"
     },
     {
       "kind": "dieu",
@@ -281,7 +281,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "KINH PHÍ PHỤC VỤ CHO VIỆC TIẾP NHẬN, THU GOM, BẢO QUẢN, THANH Lí, TIẤU HỦY VŨ KHÍ, VẬT LIỆU NỔ VÀ CỄNG CỤ HỖ TRỢ"
+      "tieu_de": "KINH PHÍ PHỤC VỤ CHO VIỆC TIẾP NHẬN, THU GOM, BẢO QUẢN, THANH LÝ, TIÊU HỦY VŨ KHÍ, VẬT LIỆU NỔ VÀ CÔNG CỤ HỖ TRỢ"
     },
     {
       "kind": "dieu",
@@ -339,7 +339,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Tài chính, thuế, ngân hàng"

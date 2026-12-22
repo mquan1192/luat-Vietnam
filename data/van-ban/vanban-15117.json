@@ -53,7 +53,7 @@
       "tieu_de": "Vị trí, chức năng",
       "vi_tri": "Chương I",
       "noi_dung": [
-        "1. Thanh tra công tác dân tộc là cơ quan thanh tra nhà nước thuộc ñy ban Dân tộc (sau đây gọi tắt là Thanh tra Ủy ban); ở tỉnh, thành phố trực thuộc Trung ương thuộc Ban Dân tộc hoặc cơ quan có chức năng giúp ñy ban nhân dân tỉnh, thành phố trực thuộc Trung ương quản lý nhà nước về lĩnh vực dân tộc (sau đây gọi tắt là Thanh tra Ban).",
+        "1. Thanh tra công tác dân tộc là cơ quan thanh tra nhà nước thuộc ủy ban Dân tộc (sau đây gọi tắt là Thanh tra Ủy ban); ở tỉnh, thành phố trực thuộc Trung ương thuộc Ban Dân tộc hoặc cơ quan có chức năng giúp ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương quản lý nhà nước về lĩnh vực dân tộc (sau đây gọi tắt là Thanh tra Ban).",
         "2. Thanh tra công tác dân tộc thực hiện chức năng thanh tra hành chính và thanh tra chuyên ngành trong phạm vi quản lý nhà nước về lĩnh vực công tác dân tộc theo quy định của pháp luật."
       ]
     },
@@ -342,8 +342,8 @@
     {
       "kind": "cuoi",
       "noi_dung": [
-        "tm. chÝnh phñ",
-        "thñ tíng",
+        "tm. chÝnh phủ",
+        "thủ tíng",
         "N¬i nhËn:",
         "- Ban Bí thư Trung ương Đảng;",
         "- Thủ tướng, các Phó Thủ tướng Chính phủ;",
@@ -367,7 +367,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],

@@ -165,7 +165,7 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "DANH MỤC HÀNG HỂA NHẬP KHẨU Cể XUẤT XỨ TỪ CHDCND LÀO KHI NHẬP KHẨU VÀO VIỆT NAM KHỄNG ĐƯỢC HƯỞNG ƯU ĐÃI THUẾ QUAN (Kốm theo Nghị định số 124/2016/NĐ-CP ngày 01 thỏng 9 năm 2016 của Chớnh phủ) Mó hàng Mụ tả hàng húa",
+      "tieu_de": "DANH MỤC HÀNG HÓA NHẬP KHẨU CÓ XUẤT XỨ TỪ CHDCND LÀO KHI NHẬP KHẨU VÀO VIỆT NAM KHÔNG ĐƯỢC HƯỞNG ƯU ĐÃI THUẾ QUAN (Kèm theo Nghị định số 124/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ) Mã hàng Mô tả hàng hóa",
       "noi_dung": [
         "12.07 1207.91.00",
         "Quả và hạt có dầu khác, đã hoặc chưa vỡ mảnh",
@@ -529,7 +529,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Bộ máy nhà nước, cán bộ, công chức"

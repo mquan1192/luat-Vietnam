@@ -1004,7 +1004,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "ĐĂNG Kí, LƯU HÀNH, THU HỀI THUỐC VÀ NGUYEN LIỆU LÁM THUOỄOC"
+      "tieu_de": "ĐĂNG KÝ, LƯU HÀNH, THU HỀI THUỐC VÀ NGUYEN LIỆU LÁM THUOỄOC"
     },
     {
       "kind": "muc",
@@ -1205,7 +1205,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THU HỀI THUỂC, NGUYẤN LIỆU LÀM THUỎC",
+      "tieu_de": "THU HỀI THUỂC, NGUYÊN LIỆU LÀM THUỎC",
       "vi_tri": "Chương V"
     },
     {
@@ -1447,7 +1447,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "THỄNG TIN THUỂC, CẢNH GIÁC DƯỢC VÀ QUẢNG CÁO THUỂC"
+      "tieu_de": "THÔNG TIN THUỂC, CẢNH GIÁC DƯỢC VÀ QUẢNG CÁO THUỂC"
     },
     {
       "kind": "dieu",
@@ -2111,7 +2111,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Y tế, dược, thực phẩm"
   ],

@@ -760,7 +760,7 @@
       "kind": "chuong",
       "so": "IV",
       "noi_dung": [
-        "CỄNG Bễ́, CUNG CẤP THỄNG TIN VÀ THỰC HIỆN QUY HOẠCH"
+        "CÔNG BỐ, CUNG CẤP THÔNG TIN VÀ THỰC HIỆN QUY HOẠCH"
       ]
     },
     {
@@ -768,7 +768,7 @@
       "so": "1",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "CỄNG Bễ́, CUNG CẤP THỄNG TIN QUY HOẠCH"
+        "CÔNG BỐ, CUNG CẤP THÔNG TIN QUY HOẠCH"
       ]
     },
     {
@@ -1311,6 +1311,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

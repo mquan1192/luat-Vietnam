@@ -143,7 +143,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TIẾP NHẬN, XỬ Lí THỄNG TIN, THỄNG BÁO CHO CHỦ TÀI SẢN CHÈM ĐẮM"
+      "tieu_de": "TIẾP NHẬN, XỬ LÝ THÔNG TIN, THÔNG BÁO CHO CHỦ TÀI SẢN CHÌM ĐẮM"
     },
     {
       "kind": "dieu",
@@ -574,7 +574,7 @@
     },
     {
       "kind": "phu_luc",
-      "tieu_de": "MẪU CÁC VĂN BẢN SỬ DỤNG TRONG XỬ Lí TÀI SẢN CHÈM ĐẮM (Ban hành kốm theo Nghị định số 128/2013/NĐ-CP ngày 15 thỏng 10 năm 2013 của Chớnh phủ) Mẫu số 01: Thụng bỏo về việc xử lý tài sản bị chỡm đắm Mẫu số 02: Thụng bỏo tỡm chủ tài sản chỡm đắm Mẫu số 01 CƠ QUAN Cể THẨM QUYỀN THỄNG BÁO1",
+      "tieu_de": "MẪU CÁC VĂN BẢN SỬ DỤNG TRONG XỬ LÝ TÀI SẢN CHÌM ĐẮM (Ban hành kèm theo Nghị định số 128/2013/NĐ-CP ngày 15 tháng 10 năm 2013 của Chính phủ) Mẫu số 01: Thông báo về việc xử lý tài sản bị chìm đắm Mẫu số 02: Thông báo tìm chủ tài sản chìm đắm Mẫu số 01 CƠ QUAN CÓ THẨM QUYỀN THÔNG BÁO1",
       "noi_dung": [
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Số:....../TB-1 ..........., ngày..... tháng..... năm...",
@@ -619,7 +619,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Tài nguyên, môi trường, nông nghiệp"

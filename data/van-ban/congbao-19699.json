@@ -1835,7 +1835,7 @@
         "1. Trong thời hạn 30 ngày, kể từ ngày nhận được kết luận kiểm tra về văn bản trái pháp luật, cơ quan, người đã ban hành văn bản phải tổ chức xem xét, xử lý văn bản đó và thông báo kết quả xử lý cho cơ quan kiểm tra văn bản.",
         "2. Trường hợp cơ quan, người đã ban hành văn bản trái pháp luật không xử lý theo quy định tại khoản 1 Điều này hoặc cơ quan, người có thẩm quyền kiểm tra, xử lý văn bản không nhất trí với kết quả xử lý văn bản thì trong thời hạn 15 ngày kể từ ngày hết thời hạn xử lý, cơ quan, người có thẩm quyền kiểm tra, xử lý báo cáo cơ quan, người có thẩm quyền xem xét, xử lý theo quy định.",
         "3. Việc xử lý nghị quyết trái pháp luật của Hội đồng nhân dân phải được tiến hành tại kỳ họp gần nhất của Hội đồng nhân dân.",
-        "Tiểu mục 4 KIỂM TRA, XỬ Lí VĂN BẢN Cể CHỨA QUY PHẠM PHÁP LUẬT BAN HÀNH KHỄNG ĐÚNG HÈNH THỨC, THẨM QUYỀN"
+        "Tiểu mục 4 KIỂM TRA, XỬ LÝ VĂN BẢN CÓ CHỨA QUY PHẠM PHÁP LUẬT BAN HÀNH KHÔNG ĐÚNG HÌNH THỨC, THẨM QUYỀN"
       ]
     },
     {
@@ -1974,7 +1974,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CHẾ ĐỘ BÁO CÁO, ĐÔN ĐỐC, CHỈ ĐẠO, KIỂM TRA CỄNG TÁC KIỂM TRA, XỬ Lí VĂN BẢN",
+      "tieu_de": "CHẾ ĐỘ BÁO CÁO, ĐÔN ĐỐC, CHỈ ĐẠO, KIỂM TRA CÔNG TÁC KIỂM TRA, XỬ LÝ VĂN BẢN",
       "vi_tri": "Chương VIII"
     },
     {
@@ -2073,7 +2073,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "KIẾN NGHỊ RÀ SOÁT VĂN BẢN QUY PHẠM PHÁP LUẬT, NGUỒN VĂN BẢN RÀ SOÁT, HỆ THỐNG HỂA, CĂN CỨ RÀ SOÁT, CÁC HÈNH THỨC XỬ Lí VĂN BẢN QUY PHẠM PHÁP LUẬT ĐƯỢC RÀ SOÁT, SỬ DỤNG KẾT QUẢ RÀ SOÁT",
+      "tieu_de": "KIẾN NGHỊ RÀ SOÁT VĂN BẢN QUY PHẠM PHÁP LUẬT, NGUỒN VĂN BẢN RÀ SOÁT, HỆ THỐNG HÓA, CĂN CỨ RÀ SOÁT, CÁC HÌNH THỨC XỬ LÝ VĂN BẢN QUY PHẠM PHÁP LUẬT ĐƯỢC RÀ SOÁT, SỬ DỤNG KẾT QUẢ RÀ SOÁT",
       "vi_tri": "Chương IX"
     },
     {
@@ -4506,7 +4506,7 @@
         "- Mục tiêu của chính sách",
         "- Nội dung của chính sách",
         "- Giải pháp thực hiện chính sách đã được lựa chọn và lý do lựa chọn .....",
-        "V. DỰ KIẾN NGUỒN LỰC, ĐIỀU KIỆN BẢO ĐẢM CHO VIỆC THI HÀNH VĂN BẢN SAU KHI ĐƯỢC THỄNG QUA VI. THỜI GIAN DỰ KIẾN TRÈNH THỄNG QUA VĂN BẢN",
+        "V. DỰ KIẾN NGUỒN LỰC, ĐIỀU KIỆN BẢO ĐẢM CHO VIỆC THI HÀNH VĂN BẢN SAU KHI ĐƯỢC THÔNG QUA VI. THỜI GIAN DỰ KIẾN TRÌNH THÔNG QUA VĂN BẢN",
         "Trên đây là Tờ trình đề nghị xây dựng.....(4)...., ...(1)... xin kính trình....(5)....",
         "xem xét, quyết định./.",
         "(Xin gửi kèm theo: (1)......; (2)........;...) (6).",
@@ -4561,7 +4561,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

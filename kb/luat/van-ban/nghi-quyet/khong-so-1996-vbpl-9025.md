@@ -32,7 +32,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `noi-dung.html`: lưu tại `raw/vbpl/9025/noi-dung.html`, sha256 `5740d8a7e6cfeb4ad2a84210ca9a23ab416c008aff1a72ee8d20decff19cc469`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.
+> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
@@ -97,7 +97,7 @@ CHƯƠNG TRÌNH XÂY DỰNG PHÁP LUẬT ĐẾN HẾT NHIỆM KỲ QUỐC HỘI 
 
 (Phụ lục kèm theo Nghị quyết về công tác xây dựng pháp luật đến hết nhiệm kỳ Quốc hội khoá IX)
 
-A- CÁC DỰ ÁN CỀN LẠI CỦA CHƯƠNG TRÈNH ĐƯỢC QUỐC HỘI THỄNG QUA TẠI KỲ HỌP THỨ 8:
+A- CÁC DỰ ÁN CÒN LẠI CỦA CHƯƠNG TRÌNH ĐƯỢC QUỐC HỘI THÔNG QUA TẠI KỲ HỌP THỨ 8:
 
 I- CÁC DỰ ÁN LUẬT:
 

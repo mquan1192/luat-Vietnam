@@ -229,7 +229,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "HẠ TẦNG THỄNG TIN, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ KHOA HỌC VÀ CỄNG NGHỆ, CÁC BIỆN PHÁP BẢO ĐẢM PHÁT TRIỂN THỄNG TIN KHOA HỌC VÀ CỄNG NGHỆ"
+      "tieu_de": "HẠ TẦNG THÔNG TIN, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ KHOA HỌC VÀ CÔNG NGHỆ, CÁC BIỆN PHÁP BẢO ĐẢM PHÁT TRIỂN THÔNG TIN KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "dieu",
@@ -518,7 +518,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "QUẢN Lí NHÀ NƯỚC VỀ HOẠT ĐỘNG THỄNG TIN KHOA HỌC VÀ CỄNG NGHỆ"
+      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG THÔNG TIN KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "dieu",
@@ -625,7 +625,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

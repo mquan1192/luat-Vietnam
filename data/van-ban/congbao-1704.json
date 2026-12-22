@@ -26,7 +26,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/147-2013-nd-cp.md",
-  "so_dieu": 33,
+  "so_dieu": 34,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -379,7 +379,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ NHÂN VIẤN HÀNG KHỄNG, ĐÀO TẠO, HUẤN LUYỆN NGHIỆP VỤ, SỬ DỤNG NHÂN VIẤN HÀNG KHỄNG VÀ GIÁM ĐỊNH SỨC KHỎE CHO NHÂN VIẤN HÀNG KHỄNG",
+      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ NHÂN VIÊN HÀNG KHÔNG, ĐÀO TẠO, HUẤN LUYỆN NGHIỆP VỤ, SỬ DỤNG NHÂN VIÊN HÀNG KHÔNG VÀ GIÁM ĐỊNH SỨC KHỎE CHO NHÂN VIÊN HÀNG KHÔNG",
       "vi_tri": "Chương II"
     },
     {
@@ -732,8 +732,15 @@
         "b) Phạt tiền đến 25.000.000 đồng;",
         "c) Tước quyền sử dụng giấy phép, chứng chỉ chuyên môn có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
         "d) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá mức tiền phạt được quy định tại Điểm b Khoản này;",
-        "đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các Điểm a, b, c, đ, i và k Khoản 1 Điều 28 Luật xử lý vi phạm hành chính.",
-        "Điều 28 Thẩm quyền của Chủ tịch Ủy ban nhân dân các cấp",
+        "đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các Điểm a, b, c, đ, i và k Khoản 1 Điều 28 Luật xử lý vi phạm hành chính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "tieu_de": "Thẩm quyền của Chủ tịch Ủy ban nhân dân các cấp",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Chủ tịch Ủy ban nhân dân cấp xã có quyền:",
         "a) Phạt cảnh cáo;",
         "b) Phạt tiền đến 5.000.000 đồng;",
@@ -836,7 +843,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

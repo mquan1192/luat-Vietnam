@@ -936,12 +936,12 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUẢN Lí MỘ VÀ CỄNG TRÈNH GHI CỄNG LIỆT SĨ"
+      "tieu_de": "QUẢN LÝ MỘ VÀ CÔNG TRÌNH GHI CÔNG LIỆT SĨ"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TÈM KIẾM, QUY TẬP VÀ XÁC ĐỊNH HÀI CỐT LIỆT SĨ CỀN THIẾU THỄNG TIN",
+      "tieu_de": "TÌM KIẾM, QUY TẬP VÀ XÁC ĐỊNH HÀI CỐT LIỆT SĨ CÒN THIẾU THÔNG TIN",
       "vi_tri": "Chương IV"
     },
     {
@@ -1004,7 +1004,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XÂY DỰNG, QUẢN Lí CÁC CỄNG TRÈNH GHI CỄNG LIỆT SĨ",
+      "tieu_de": "XÂY DỰNG, QUẢN LÝ CÁC CÔNG TRÌNH GHI CÔNG LIỆT SĨ",
       "vi_tri": "Chương IV"
     },
     {
@@ -1314,7 +1314,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

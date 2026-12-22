@@ -531,7 +531,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CẤP, SỬA ĐỔI, CẤP LẠI, GIA HẠN GIẤY PHÉP THÀNH LẬP VĂN PHỀNG ĐẠI DIỆN; THỄNG BÁO HOẠT ĐỘNG, MỞ TÀI KHOẢN, BÁO CÁO, CHẤM DỨT HOẠT ĐỘNG CỦA VĂN PHỀNG ĐẠI DIỆN CỦA TỔ CHỨC XÚC TIẾN THƯƠNG MẠI NƯỚC NGOÀI",
+      "tieu_de": "CẤP, SỬA ĐỔI, CẤP LẠI, GIA HẠN GIẤY PHÉP THÀNH LẬP VĂN PHÒNG ĐẠI DIỆN; THÔNG BÁO HOẠT ĐỘNG, MỞ TÀI KHOẢN, BÁO CÁO, CHẤM DỨT HOẠT ĐỘNG CỦA VĂN PHÒNG ĐẠI DIỆN CỦA TỔ CHỨC XÚC TIẾN THƯƠNG MẠI NƯỚC NGOÀI",
       "vi_tri": "Chương IV"
     },
     {
@@ -1013,7 +1013,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "huong_dan",

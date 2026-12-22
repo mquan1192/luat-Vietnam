@@ -216,7 +216,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG VIỆC QUẢN Lí VÀ BẢO VỆ CỄNG TRÈNH HÀNG HẢI"
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG VIỆC QUẢN LÝ VÀ BẢO VỆ CÔNG TRÌNH HÀNG HẢI"
     },
     {
       "kind": "dieu",
@@ -321,7 +321,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Tài nguyên, môi trường, nông nghiệp"

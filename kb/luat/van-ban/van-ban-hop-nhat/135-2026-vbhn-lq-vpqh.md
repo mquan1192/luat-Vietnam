@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 524-VBHN ngày 24/09/2026](https://congbao.chinhphu.vn/cong-bao/524-vbhn-47493.htm)
 - Bản gốc `2026_524-VBHN_135/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470538/2026_524-VBHN_135-2026-VBHN-LQ-VPQH.docx`, sha256 `3a507117a8651c5669ac70a959582506a2e3916575bd348daf1f035cdf51501e`
 - Bản gốc `2026_524-VBHN_135/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -112,7 +114,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 60. Lập hóa đơn và thanh toán tiền sử dụng dịch vụ viễn thông
   - Điều 61. Quản lý thẻ trả trước dịch vụ viễn thông di động và tài khoản SIM di động
   - Điều 62. Hoàn trả tiền sử dụng dịch vụ viễn thông và bồi thường thiệt hại
-- **Chương VIII. CỄNG TRÈNH VIỄN THỄNG**
+- **Chương VIII. CÔNG TRÌNH VIỄN THÔNG**
   - Điều 63. Phương hướng phát triển hạ tầng kỹ thuật viễn thông thụ động trong quy hoạch tỉnh
   - Điều 64. Đất sử dụng cho công trình viễn thông
   - Điều 65. Thiết kế, xây dựng, lắp đặt công trình viễn thông
@@ -1498,7 +1500,7 @@ _135/2026/VBHN-LQ-VPQH · Chương VII_
 
 3. Trong việc cung cấp, sử dụng dịch vụ viễn thông, các bên giao kết hợp đồng cung cấp và sử dụng dịch vụ viễn thông có trách nhiệm bồi thường thiệt hại vật chất trực tiếp do lỗi của mình gây ra cho phía bên kia, trừ trường hợp bất khả kháng.
 
-### Chương VIII. CỄNG TRÈNH VIỄN THỄNG
+### Chương VIII. CÔNG TRÌNH VIỄN THÔNG
 
 ##### Điều 63. Phương hướng phát triển hạ tầng kỹ thuật viễn thông thụ động trong quy hoạch tỉnh
 

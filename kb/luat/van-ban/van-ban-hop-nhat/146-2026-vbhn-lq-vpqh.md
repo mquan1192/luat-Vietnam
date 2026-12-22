@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 528-VBHN ngày 25/09/2026](https://congbao.chinhphu.vn/cong-bao/528-vbhn-47497.htm)
 - Bản gốc `2026_528-VBHN_146/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470559/2026_528-VBHN_146-2026-VBHN-LQ-VPQH.docx`, sha256 `734b065805c9c9c6b35212263f0d02b989daef41cd7871fb616390b64b495c62`
 - Bản gốc `2026_528-VBHN_146/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -99,7 +101,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Mục 1. CHUẨN BỊ XÂY DỰNG CÔNG TRÌNH**
   - Điều 48. Điều kiện khởi công xây dựng công trình
   - Điều 49. Yêu cầu đối với công trường xây dựng
-- **Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH**
+- **Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH**
   - Điều 50. Yêu cầu đối với thi công xây dựng công trình
   - Điều 51. An toàn trong thi công xây dựng công trình
   - Điều 52. Bảo vệ môi trường trong thi công xây dựng công trình
@@ -1162,7 +1164,7 @@ _146/2026/VBHN-LQ-VPQH · Chương IV > Mục 1_
 
 3. Nhà thầu thi công xây dựng phải có các biện pháp bảo đảm an toàn, vệ sinh lao động; an toàn cho người và phương tiện ra vào công trường, tập kết và xử lý chất thải xây dựng phù hợp, không gây ảnh hưởng xấu đến môi trường xung quanh khu vực công trường xây dựng.
 
-#### Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH
+#### Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH
 
 ##### Điều 50. Yêu cầu đối với thi công xây dựng công trình
 

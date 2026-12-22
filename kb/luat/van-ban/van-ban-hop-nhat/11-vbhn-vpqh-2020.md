@@ -38,7 +38,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2020_1063 + 1064_11-VBHN-VPQH.doc`: lưu tại `raw/congbao/32391/2020_1063---1064_11-VBHN-VPQH.doc`, sha256 `e8845dac57e47ceb60e4a39c6c041bacf444d4c2153a9a31c197d9c22bd8cfa2`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -602,7 +602,7 @@ _11/VBHN-VPQH · Chương II > Mục 4_
 
 #### Mục 5
 
-CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CỄNG NGHỆ TRONG QUẢN Lí VÀ THANH TOÁN KHỄNG DÙNG TIỀN MẶT
+CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CÔNG NGHỆ TRONG QUẢN LÝ VÀ THANH TOÁN KHÔNG DÙNG TIỀN MẶT
 
 ##### Điều 27. Cải cách hành chính
 

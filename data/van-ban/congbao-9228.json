@@ -276,7 +276,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THANH TRA VIẤN, CỄNG CHỨC THANH TRA CHUYẤN NGÀNH VÀ CỘNG TÁC VIẤN THANH TRA THỄNG TIN VÀ TRUYỀN THỄNG"
+      "tieu_de": "THANH TRA VIÊN, CÔNG CHỨC THANH TRA CHUYÊN NGÀNH VÀ CỘNG TÁC VIÊN THANH TRA THÔNG TIN VÀ TRUYỀN THÔNG"
     },
     {
       "kind": "dieu",
@@ -419,7 +419,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

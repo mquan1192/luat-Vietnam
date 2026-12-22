@@ -466,7 +466,7 @@
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "TỜ KHAI ĐIỆN TỬ",
-        "ĐĂNG Kí, ĐIỀU CHỈNH THỄNG TIN ĐĂNG Kí LAO ĐỘNG",
+        "ĐĂNG KÝ, ĐIỀU CHỈNH THÔNG TIN ĐĂNG KÝ LAO ĐỘNG",
         "1. Họ, chữ đệm và tên khai sinh:..........................................................................",
         "2. Ngày, tháng, năm sinh:....../....../......... 3. Giới tính: ◻ Nam ◻ Nữ",
         "4. Số định danh cá nhân:....................................... 5. Mã số BHXH.....................",
@@ -601,7 +601,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội",
     "Giáo dục, khoa học, thông tin"

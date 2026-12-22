@@ -706,7 +706,7 @@
     {
       "kind": "phu_luc",
       "noi_dung": [
-        "MẪU BẢN Kấ KHAI VÀ HƯỚNG DẪN VIỆC Kấ KHAI TÀI SẢN, THU NHẬP LẦN ĐẦU, Kấ KHAI HẰNG NĂM, Kấ khai bổ sung, Kấ KHAI PHỤC VỤ CỄNG TÁC CÁN BỘ",
+        "MẪU BẢN KÊ KHAI VÀ HƯỚNG DẪN VIỆC KÊ KHAI TÀI SẢN, THU NHẬP LẦN ĐẦU, KÊ KHAI HẰNG NĂM, KÊ khai bổ sung, KÊ KHAI PHỤC VỤ CÔNG TÁC CÁN BỘ",
         "(Kèm theo Nghị định số 164/2026/NĐ-CP ngày 15 tháng 5 năm 2026 của Chính phủ)",
         "| TÊN CƠ QUAN, ĐƠN VỊ -------- | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM(*) Độc lập - Tự do - Hạnh phúc --------------- |",
         "BẢN KÊ KHAI TÀI SẢN, THU NHẬP...",
@@ -887,6 +887,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

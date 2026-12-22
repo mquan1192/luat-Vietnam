@@ -328,7 +328,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRA CỨU THỄNG TIN Lí LỊCH TƯ PHÁP VỀ ÁN TÍCH Cể TRƯỚC NGÀY 01 THÁNG 7 NĂM 2010 ĐỂ CẤP PHIẾU Lí LỊCH TƯ PHÁP"
+      "tieu_de": "TRA CỨU THÔNG TIN LÝ LỊCH TƯ PHÁP VỀ ÁN TÍCH CÓ TRƯỚC NGÀY 01 THÁNG 7 NĂM 2010 ĐỂ CẤP PHIẾU LÝ LỊCH TƯ PHÁP"
     },
     {
       "kind": "dieu",
@@ -418,7 +418,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],

@@ -33,7 +33,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `noi-dung.html`: lưu tại `raw/vbpl/13876/noi-dung.html`, sha256 `8cf88a676ef7f929135ec194f956dcf392a2a8390b0bfc855a24d2442bde8d28`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.
+> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
@@ -44,7 +44,7 @@ tinh_trang: con_hieu_luc
 
 CHỈ THỊ
 
-VỀ VIỆC TĂNG CƯỜNG CỄNG TÁC THANH TRA, KIỂM TRA, XỬ Lí SAU THANH TRA VỀ QUẢN Lí ĐẦU TƯ XÂY DỰNG TRONG NGÀNH GIAO THỄNG VẬN TẢI.
+VỀ VIỆC TĂNG CƯỜNG CÔNG TÁC THANH TRA, KIỂM TRA, XỬ LÝ SAU THANH TRA VỀ QUẢN LÝ ĐẦU TƯ XÂY DỰNG TRONG NGÀNH GIAO THÔNG VẬN TẢI.
 
 Công tác quản lý đầu tư xây dựng cơ bản trong ngành Giao thông vận tải trong những năm qua các đơn vị trong toàn ngành cơ bản đã thực hiện theo các văn bản quy phạm pháp luật về quản lý đầu tư xây dựng, các văn bản hướng dẫn, chỉ đạo thực hiện của Bộ Giao thông vận tải. Tuy nhiên, qua công tác thanh tra, kiểm tra các dự án đầu tư xây dựng trong ngành Giao thông vận tải cho thấy vẫn còn nhiều sai sót, tồn tại ở các khâu như:
 

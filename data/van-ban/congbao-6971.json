@@ -178,7 +178,7 @@
         "1. Mẫu số 01: Mẫu bản kê khai tài sản, thu nhập áp dụng cho kê khai tài sản, thu nhập lần đầu.",
         "2. Mẫu số 02: Mẫu bản kê khai tài sản, thu nhập bổ sung áp dụng cho kê khai tài sản, thu nhập từ lần thứ hai trở đi.",
         "3. Mẫu số 03: Mẫu bản kê khai tài sản, thu nhập áp dụng cho kê khai tài sản, thu nhập phục vụ bổ nhiệm, miễn nhiệm, cách chức; ứng cử đại biểu Quốc hội, Hội đồng nhân dân; bầu, phê chuẩn tại Quốc hội, Hội đồng nhân dân.",
-        "Mẫu số 01 MẪU BẢN Kấ KHAI TÀI SẢN, THU NHẬP ÁP DỤNG CHO Kấ KHAI TÀI SẢN, THU NHẬP LẦN ĐẦU (Bao gồm tài sản của bản thõn, của vợ hoặc chồng và con chưa thành niờn) I. THỄNG TIN CHUNG",
+        "Mẫu số 01 MẪU BẢN KÊ KHAI TÀI SẢN, THU NHẬP ÁP DỤNG CHO KÊ KHAI TÀI SẢN, THU NHẬP LẦN ĐẦU (Bao gồm tài sản của bản thân, của vợ hoặc chồng và con chưa thành niên) I. THÔNG TIN CHUNG",
         "1. Người kê khai tài sản, thu nhập",
         "- Họ và tên người kê khai tài sản, thu nhập:",
         "- Chức vụ/chức danh công tác:",
@@ -351,7 +351,7 @@
         "…………………………………………………………………………………....",
         "…………………………………………………………………………………....",
         "…, ngày … tháng … năm ....",
-        "Người kờ khai tài sản, thu nhập (Ký, ghi rừ họ tờn trờn từng trang của bản kờ khai) Mẫu số 02 MẪU BẢN Kấ KHAI TÀI SẢN, THU NHẬP BỔ SUNG ÁP DỤNG CHO Kấ KHAI TÀI SẢN, THU NHẬP TỪ LẦN THỨ HAI TRỞ ĐI (Bao gồm tài sản của bản thõn, của vợ hoặc chồng và con chưa thành niờn) I. THỄNG TIN CHUNG",
+        "Người kê khai tài sản, thu nhập (Ký, ghi rõ họ tên trên từng trang của bản kê khai) Mẫu số 02 MẪU BẢN KÊ KHAI TÀI SẢN, THU NHẬP BỔ SUNG ÁP DỤNG CHO KÊ KHAI TÀI SẢN, THU NHẬP TỪ LẦN THỨ HAI TRỞ ĐI (Bao gồm tài sản của bản thân, của vợ hoặc chồng và con chưa thành niên) I. THÔNG TIN CHUNG",
         "1. Người kê khai tài sản, thu nhập",
         "- Họ và tên người kê khai tài sản, thu nhập:",
         "- Chức vụ/chức danh công tác:",
@@ -687,7 +687,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

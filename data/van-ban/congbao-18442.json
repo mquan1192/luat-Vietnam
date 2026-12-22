@@ -1487,7 +1487,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "QUYẾT ĐỊNH HÈNH PHẠT, TỔNG HỢP HÈNH PHẠT, MIỄN GIẢM HÈNH PHẠT, XỂA ÁN TÍCH",
+      "tieu_de": "QUYẾT ĐỊNH HÌNH PHẠT, TỔNG HỢP HÌNH PHẠT, MIỄN GIẢM HÌNH PHẠT, XÓA ÁN TÍCH",
       "vi_tri": "Phần thứ nhất > Chương XII"
     },
     {
@@ -5567,7 +5567,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "TỘI PHẠM TRONG LĨNH VỰC CỄNG NGHỆ THỄNG TIN, MẠNG VIỄN THỄNG",
+      "tieu_de": "TỘI PHẠM TRONG LĨNH VỰC CÔNG NGHỆ THÔNG TIN, MẠNG VIỄN THÔNG",
       "vi_tri": "Phần thứ hai > Chương XXI"
     },
     {
@@ -8246,7 +8246,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],

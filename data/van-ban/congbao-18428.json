@@ -436,7 +436,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "THỄNG TIN, TUYẤN TRUYỀN VỀ TRƯNG CẦU í DÂN"
+      "tieu_de": "THÔNG TIN, TUYÊN TRUYỀN VỀ TRƯNG CẦU Ý DÂN"
     },
     {
       "kind": "dieu",
@@ -487,7 +487,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TRÈNH TỰ, THỦ TỤC BỎ PHIẾU TRƯNG CẦU í DÂN; QUYỀN, NGHĨA VỤ CỦA CỬ TRI TRONG TRƯNG CẦU í DÂN"
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC BỎ PHIẾU TRƯNG CẦU Ý DÂN; QUYỀN, NGHĨA VỤ CỦA CỬ TRI TRONG TRƯNG CẦU Ý DÂN"
     },
     {
       "kind": "dieu",
@@ -749,7 +749,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

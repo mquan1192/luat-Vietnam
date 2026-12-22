@@ -118,7 +118,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "ĐỊNH HƯỚNG, ĐỀ ÁN, KẾ HOẠCH PHÁT TRIỂN ĐÔ THỊ THỄNG MINH VÀ QUY HOẠCH ĐÔ THỊ THỄNG MINH"
+      "tieu_de": "ĐỊNH HƯỚNG, ĐỀ ÁN, KẾ HOẠCH PHÁT TRIỂN ĐÔ THỊ THÔNG MINH VÀ QUY HOẠCH ĐÔ THỊ THÔNG MINH"
     },
     {
       "kind": "muc",
@@ -245,7 +245,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TIÊU CHUẨN, QUY CHUẨN, KHẢ NĂNG TƯƠNG TÁC VÀ AN TOÀN, AN NINH THỄNG TIN ĐÔ THỊ THỄNG MINH"
+      "tieu_de": "TIÊU CHUẨN, QUY CHUẨN, KHẢ NĂNG TƯƠNG TÁC VÀ AN TOÀN, AN NINH THÔNG TIN ĐÔ THỊ THÔNG MINH"
     },
     {
       "kind": "muc",
@@ -793,7 +793,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

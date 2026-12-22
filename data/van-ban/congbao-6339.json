@@ -344,7 +344,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "BỒI THƯỜNG, HỖ TRỢ NHÀ Ở, CỄNG TRÈNH, ĐẤT VÀ CÂY TRONG HÀNH LANG BẢO VỆ AN TOÀN ĐƯỜNG DÂY DẪN ĐIỆN TRẤN KHỄNG"
+      "tieu_de": "BỒI THƯỜNG, HỖ TRỢ NHÀ Ở, CÔNG TRÌNH, ĐẤT VÀ CÂY TRONG HÀNH LANG BẢO VỆ AN TOÀN ĐƯỜNG DÂY DẪN ĐIỆN TRÊN KHÔNG"
     },
     {
       "kind": "dieu",
@@ -492,7 +492,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

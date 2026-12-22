@@ -133,7 +133,7 @@
         "| Phụ lục I.7 | Cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý của Ngân hàng Nhà nước Việt Nam |",
         "| Phụ lục II | Danh mục văn bản được đề xuất sửa đổi, bổ sung để đảm bảo tính thống nhất, đồng bộ |",
         "Phụ lục I.1",
-        "CẮT GIẢM, ĐƠN GIẢN HỂA THỦ TỤC HÀNH CHÍNH, ĐIỀU KIỆN KINH DOANH THUỘC PHẠM VI QUẢN Lí CỦA BỘ QUỐC PHỀNG",
+        "CẮT GIẢM, ĐƠN GIẢN HÓA THỦ TỤC HÀNH CHÍNH, ĐIỀU KIỆN KINH DOANH THUỘC PHẠM VI QUẢN LÝ CỦA BỘ QUỐC PHÒNG",
         "(Kèm theo Nghị quyết số 24/2026/NQ-CP",
         "ngày 29 tháng 4 năm 2026 của Chính phủ)",
         "Mục 1",
@@ -1206,7 +1206,7 @@
         "- Chức vụ: ........................................",
         "Lưu ý: Trường hợp hồ sơ đăng ký hành nghề kèm theo hồ sơ Thủ tục hành chính cấp giấy chứng nhận đủ điều kiện kinh doanh dịch vụ thẩm định giá, cần kê khai thông tin của người có thẻ thẩm định viên là người đại diện theo pháp luật của doanh nghiệp giá đăng ký hành nghề thẩm định giá và sẽ có tên trên Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ thẩm định giá",
         "Nay ...................<tên doanh nghiệp>.................. gửi hồ sơ đăng ký hành nghề thẩm định giá cho người có thẻ thẩm định viên về giá tại Mục II Đơn đăng ký này.",
-        "II. THỄNG TIN VỀ NGƯỜI Cể THẺ THẨM ĐỊNH VIẤN VỀ GIÁ ĐĂNG Kí HÀNH NGHỀ",
+        "II. THÔNG TIN VỀ NGƯỜI CÓ THẺ THẨM ĐỊNH VIÊN VỀ GIÁ ĐĂNG KÝ HÀNH NGHỀ",
         "Họ và tên (chữ in hoa): ...............................................................................",
         "Giới tính: ....................................................................................................",
         "Ngày tháng năm sinh: ........./........./..........",
@@ -1944,6 +1944,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Hình sự, an ninh, quốc phòng"

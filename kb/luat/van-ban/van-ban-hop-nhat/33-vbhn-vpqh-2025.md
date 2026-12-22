@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_551 + 552_33-VBHN-VPQH.doc`: lưu tại `raw/congbao/44482/2025_551---552_33-VBHN-VPQH.doc`, sha256 `23f075bbde96771986469036c84542979e40b8dd076d37c9b9190d997ec2c944`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -115,7 +115,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 60. Lập hóa đơn và thanh toán tiền sử dụng dịch vụ viễn thông
   - Điều 61. Quản lý thẻ trả trước dịch vụ viễn thông di động và tài khoản SIM di động
   - Điều 62. Hoàn trả tiền sử dụng dịch vụ viễn thông và bồi thường thiệt hại
-- **Chương VIII. CỄNG TRÈNH VIỄN THỄNG**
+- **Chương VIII. CÔNG TRÌNH VIỄN THÔNG**
   - Điều 63. Quy hoạch hạ tầng kỹ thuật viễn thông thụ động
   - Điều 64. Đất sử dụng cho công trình viễn thông
   - Điều 65. Thiết kế, xây dựng, lắp đặt công trình viễn thông
@@ -1512,7 +1512,7 @@ _33/VBHN-VPQH · Chương VII_
 
 3. Trong việc cung cấp, sử dụng dịch vụ viễn thông, các bên giao kết hợp đồng cung cấp và sử dụng dịch vụ viễn thông có trách nhiệm bồi thường thiệt hại vật chất trực tiếp do lỗi của mình gây ra cho phía bên kia, trừ trường hợp bất khả kháng.
 
-### Chương VIII. CỄNG TRÈNH VIỄN THỄNG
+### Chương VIII. CÔNG TRÌNH VIỄN THÔNG
 
 ##### Điều 63. Quy hoạch hạ tầng kỹ thuật viễn thông thụ động
 

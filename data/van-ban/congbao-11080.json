@@ -392,7 +392,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHỨC NĂNG, QUYỀN, NGHĨA VỤ, TỔ CHỨC QUẢN Lí CỄNG TY MẸ LÀ CỄNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIẤN DO NHÀ NƯỚC LÀM CHỦ SỞ HỮU",
+      "tieu_de": "CHỨC NĂNG, QUYỀN, NGHĨA VỤ, TỔ CHỨC QUẢN LÝ CÔNG TY MẸ LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN DO NHÀ NƯỚC LÀM CHỦ SỞ HỮU",
       "vi_tri": "Chương III"
     },
     {
@@ -636,7 +636,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "CHỨC NĂNG, QUYỀN, NGHĨA VỤ, TỔ CHỨC QUẢN Lí CỄNG TY MẸ LÀ DOANH NGHIỆP Cể CỔ PHẦN, VỐN GỂP CHI PHỐI CỦA NHÀ NƯỚC",
+      "tieu_de": "CHỨC NĂNG, QUYỀN, NGHĨA VỤ, TỔ CHỨC QUẢN LÝ CÔNG TY MẸ LÀ DOANH NGHIỆP CÓ CỔ PHẦN, VỐN GÓP CHI PHỐI CỦA NHÀ NƯỚC",
       "vi_tri": "Chương III"
     },
     {
@@ -831,7 +831,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

@@ -714,7 +714,7 @@
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "",
-        "ưưưưưưưưưưưưưưưưư........, ngày....... thỏng........ năm........",
+        "ưưưưưưưưưưưưưưưưư........, ngày....... tháng........ năm........",
         "BIÊN BẢN",
         "Rà soát, xác định nhu cầu khai thác nhà, đất là tài sản công",
         "không sử dụng vào mục đích để ở giao cho tổ chức quản lý,",
@@ -753,7 +753,7 @@
         "| STT | Địa chỉ nhà, đất | Số thứ tự thửa đất, tờ bản đồ | Diện tích (m2) | Hiện trạng | Phương án xử lý đề xuất (**) | Ghi chú |",
         "|  |  |  | Đất | Sàn xây dựng nhà | Sàn sử dụng nhà | Cơ quan, tổ chức, đơn vị, doanh nghiệp đang được giao quản lý, sử dụng và khai thác | Hiện trạng sử dụng | Thời hạn khai thác (nếu có) |  |  |",
         "(**) Phương án xử lý đề xuất phải phù hợp với quy định của pháp luật về sắp xếp lại, xử lý nhà, đất hoặc pháp luật có liên quan khác.",
-        "III. í KIẾN CỦA CÁC CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, DOANH NGHIỆP Cể LIẤN QUAN",
+        "III. Ý KIẾN CỦA CÁC CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, DOANH NGHIỆP CÓ LIÊN QUAN",
         "1. Ý kiến của cơ quan, tổ chức, đơn vị, doanh nghiệp đang quản lý, sử dụng và khai thác nhà, đất:…………………………………………………………………....",
         "2. Ý kiến của tổ chức quản lý, kinh doanh nhà:…………………………………",
         "3. Ý kiến của sở, ngành, cơ quan, đơn vị có liên quan, Ủy ban nhân dân cấp huyện:………………………………………………………………………………..",
@@ -976,7 +976,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"

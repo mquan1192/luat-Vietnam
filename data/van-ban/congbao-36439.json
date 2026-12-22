@@ -1242,7 +1242,7 @@
       "so": "IV",
       "tieu_de": "QUY ĐỊNH VỀ TẠM GIỮ PHƯƠNG TIỆN, GIẤY TỜ, CÁCH XÁC ĐỊNH TRỌNG TẢI, CÔNG SUẤT PHƯƠNG TIỆN",
       "noi_dung": [
-        "KHỄNG ĐĂNG Kí, ĐĂNG KIỂM, CHẾ ĐỘ THỄNG TIN",
+        "KHÔNG ĐĂNG KÝ, ĐĂNG KIỂM, CHẾ ĐỘ THÔNG TIN",
         "TRONG XỬ PHẠT VI PHẠM HÀNH CHÍNH"
       ]
     },
@@ -1380,7 +1380,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

@@ -110,7 +110,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ CHÀO BÁN CỔ PHIẾU RIẤNG LẺ TẠI VIỆT NAM CỦA CỄNG TY ĐẠI CHÚNG VÀ HÀNH VI VI PHẠM QUY ĐỊNH VỀ PHÁT HÀNH TRÁI PHIẾU RIẤNG LẺ TẠI VIỆT NAM",
+      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ CHÀO BÁN CỔ PHIẾU RIÊNG LẺ TẠI VIỆT NAM CỦA CÔNG TY ĐẠI CHÚNG VÀ HÀNH VI VI PHẠM QUY ĐỊNH VỀ PHÁT HÀNH TRÁI PHIẾU RIÊNG LẺ TẠI VIỆT NAM",
       "vi_tri": "Chương II"
     },
     {
@@ -186,7 +186,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ PHÁT HÀNH TRÁI PHIẾU RA THỊ TRƯỜNG QUỐC TẾ, CHÀO BÁN CHỨNG KHOÁN TẠI NƯỚC NGOÀI VÀ PHÁT HÀNH CHỨNG KHOÁN MỚI LÀM CƠ SỞ CHÀO BÁN CHỨNG CHỈ LƯU Kí CHỨNG KHOÁN TẠI NƯỚC NGOÀI HOẶC HỖ TRỢ PHÁT HÀNH CHỨNG CHỈ LƯU Kí CHỨNG KHOÁN TẠI NƯỚC NGOÀI TRẤN CƠ SỞ CỔ PHIẾU ĐÃ PHÁT HÀNH TẠI VIỆT NAM",
+      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ PHÁT HÀNH TRÁI PHIẾU RA THỊ TRƯỜNG QUỐC TẾ, CHÀO BÁN CHỨNG KHOÁN TẠI NƯỚC NGOÀI VÀ PHÁT HÀNH CHỨNG KHOÁN MỚI LÀM CƠ SỞ CHÀO BÁN CHỨNG CHỈ LƯU KÝ CHỨNG KHOÁN TẠI NƯỚC NGOÀI HOẶC HỖ TRỢ PHÁT HÀNH CHỨNG CHỈ LƯU KÝ CHỨNG KHOÁN TẠI NƯỚC NGOÀI TRÊN CƠ SỞ CỔ PHIẾU ĐÃ PHÁT HÀNH TẠI VIỆT NAM",
       "vi_tri": "Chương II"
     },
     {
@@ -339,7 +339,7 @@
     {
       "kind": "muc",
       "so": "8",
-      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ NIẤM YẾT CHỨNG KHOÁN, ĐĂNG Kí GIAO DỊCH CHỨNG KHOÁN CỦA TỔ CHỨC NIẤM YẾT, TỔ CHỨC ĐĂNG Kí GIAO DỊCH",
+      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ NIÊM YẾT CHỨNG KHOÁN, ĐĂNG KÝ GIAO DỊCH CHỨNG KHOÁN CỦA TỔ CHỨC NIÊM YẾT, TỔ CHỨC ĐĂNG KÝ GIAO DỊCH",
       "vi_tri": "Chương II"
     },
     {
@@ -708,7 +708,7 @@
     {
       "kind": "muc",
       "so": "12",
-      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ ĐĂNG Kí, LƯU Kí, BÙ TRỪ VÀ THANH TOÁN CHỨNG KHOÁN, NGÂN HÀNG GIÁM SÁT, NGÂN HÀNG LƯU Kí",
+      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ ĐĂNG KÝ, LƯU KÝ, BÙ TRỪ VÀ THANH TOÁN CHỨNG KHOÁN, NGÂN HÀNG GIÁM SÁT, NGÂN HÀNG LƯU KÝ",
       "vi_tri": "Chương II"
     },
     {
@@ -841,7 +841,7 @@
     {
       "kind": "muc",
       "so": "14",
-      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ KIỂM TOÁN CỄNG TY ĐẠI CHÚNG QUY Mễ LỚN, TỔ CHỨC NIẤM YẾT, TỔ CHỨC THỰC HIỆN CHÀO BÁN CHỨNG KHOÁN RA CỄNG CHÚNG, CỄNG TY CHỨNG KHOÁN, CỄNG TY ĐẦU TƯ CHỨNG KHOÁN, QUỸ VÀ CỄNG TY QUẢN Lí QUỸ",
+      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ KIỂM TOÁN CÔNG TY ĐẠI CHÚNG QUY MÔ LỚN, TỔ CHỨC NIÊM YẾT, TỔ CHỨC THỰC HIỆN CHÀO BÁN CHỨNG KHOÁN RA CÔNG CHÚNG, CÔNG TY CHỨNG KHOÁN, CÔNG TY ĐẦU TƯ CHỨNG KHOÁN, QUỸ VÀ CÔNG TY QUẢN LÝ QUỸ",
       "vi_tri": "Chương II"
     },
     {
@@ -1010,7 +1010,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

@@ -76,7 +76,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CÁC CỄNG CỤ QUẢN Lí NỢ CỄNG"
+      "tieu_de": "CÁC CÔNG CỤ QUẢN LÝ NỢ CÔNG"
     },
     {
       "kind": "dieu",
@@ -429,7 +429,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TỔ CHỨC THỄNG TIN, BÁO CÁO VÀ CỄNG KHAI VỀ NỢ CỄNG"
+      "tieu_de": "TỔ CHỨC THÔNG TIN, BÁO CÁO VÀ CÔNG KHAI VỀ NỢ CÔNG"
     },
     {
       "kind": "dieu",
@@ -527,7 +527,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

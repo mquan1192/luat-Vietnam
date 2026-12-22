@@ -30,7 +30,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Doanh nghiệp, �
 - Bản gốc `14_VBHN-BCT(15454).pdf`: lưu tại `raw/congbao/20946/14_VBHN-BCT-15454-.pdf`, sha256 `b9135d54456941d1770f6f20628a94c47d0045d55e92d7c8524b5afab7f50bb7`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -50,8 +50,8 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Doanh nghiệp, �
   - Điều 11. Hiệu lực thi hành4
   - Điều 12. Trách nhiệm thi hành
 - **Phụ lục. UBND TỈNH……...........**
-- **Phụ lục 1. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH LỚN HƠN 75 HA**
-- **Phụ lục 2. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH KHỄNG QUÁ 75 HA**
+- **Phụ lục 1. DANH MỤC CỤM CÔNG NGHIỆP (CCN) HÌNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN LÝ CCN CÓ HIỆU LỰC, CÓ DIỆN TÍCH LỚN HƠN 75 HA**
+- **Phụ lục 2. DANH MỤC CỤM CÔNG NGHIỆP (CCN) HÌNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN LÝ CCN CÓ HIỆU LỰC, CÓ DIỆN TÍCH KHÔNG QUÁ 75 HA**
 
 ## Toàn văn
 
@@ -371,7 +371,7 @@ SỞ CÔNG THƯƠNG TỈNH...........
 
 Tên Diện tích (ha) Tỉnh/thành phố: ………………...
 
-### Phụ lục 1. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH LỚN HƠN 75 HA
+### Phụ lục 1. DANH MỤC CỤM CÔNG NGHIỆP (CCN) HÌNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN LÝ CCN CÓ HIỆU LỰC, CÓ DIỆN TÍCH LỚN HƠN 75 HA
 
 TT
 
@@ -397,4 +397,4 @@ TT
 
 Diện tích (ha) Tỉnh/thành phố:………………...
 
-### Phụ lục 2. DANH MỤC CỤM CỄNG NGHIỆP (CCN) HÈNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN Lí CCN Cể HIỆU LỰC, Cể DIỆN TÍCH KHỄNG QUÁ 75 HA
+### Phụ lục 2. DANH MỤC CỤM CÔNG NGHIỆP (CCN) HÌNH THÀNH TRƯỚC KHI QUY CHẾ QUẢN LÝ CCN CÓ HIỆU LỰC, CÓ DIỆN TÍCH KHÔNG QUÁ 75 HA

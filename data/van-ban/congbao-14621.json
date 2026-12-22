@@ -271,7 +271,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TRÁCH NHIỆM CỦA ỦY BAN NHÂN DÂN, CƠ QUAN THI HÀNH ÁN HÈNH SỰ CỄNG AN CÁC CẤP TRONG TỔ CHỨC THI HÀNH BIỆN PHÁP GIÁO DỤC TẠI XÃ, PHƯỜNG, THỊ TRẤN ĐỐI VỚI NGƯỜI CHƯA THÀNH NIẤN PHẠM TỘI",
+      "tieu_de": "TRÁCH NHIỆM CỦA ỦY BAN NHÂN DÂN, CƠ QUAN THI HÀNH ÁN HÌNH SỰ CÔNG AN CÁC CẤP TRONG TỔ CHỨC THI HÀNH BIỆN PHÁP GIÁO DỤC TẠI XÃ, PHƯỜNG, THỊ TRẤN ĐỐI VỚI NGƯỜI CHƯA THÀNH NIÊN PHẠM TỘI",
       "vi_tri": "Chương IV"
     },
     {
@@ -430,7 +430,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

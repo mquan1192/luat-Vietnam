@@ -71,7 +71,7 @@
       "vi_tri": "Chương I",
       "noi_dung": [
         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:",
-        "1. Sản phẩm phần mềm là phần mềm và tài liệu kốm theo được sản xuất và được thể hiện hay lưu trữ ở bất kỳ một dạng vật thể nào, cú thể được mua bỏn hoặc chuyển giao cho đối tượng khỏc khai thỏc, sử dụng.",
+        "1. Sản phẩm phần mềm là phần mềm và tài liệu kèm theo được sản xuất và được thể hiện hay lưu trữ ở bất kỳ một dạng vật thể nào, có thể được mua bán hoặc chuyển giao cho đối tượng khác khai thác, sử dụng.",
         "2. Phần mềm hệ thống là phần mềm dùng để tổ chức và duy trì hoạt động của một hệ thống hoặc một thiết bị số (sau đây gọi chung là thiết bị số). Phần mềm hệ thống có thể tạo môi trường cho các phần mềm ứng dụng làm việc trên đó và luôn ở trạng thái làm việc khi thiết bị số hoạt động.",
         "3. Phần mềm ứng dụng là phần mềm được phát triển và cài đặt trên một môi trường nhất định, nhằm thực hiện những công việc, những tác nghiệp cụ thể.",
         "4. Phần mềm tiện ích là phần mềm nhằm trợ giúp cho người dùng tổ chức, quản lý và duy trì hoạt động của thiết bị số.",
@@ -147,12 +147,12 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HOẠT ĐỘNG CỄNG NGHIỆP CỄNG NGHỆ THỄNG TIN"
+      "tieu_de": "HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ THÔNG TIN"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "LOẠI HÈNH CỄNG NGHIỆP CỄNG NGHỆ THỄNG TIN",
+      "tieu_de": "LOẠI HÌNH CÔNG NGHIỆP CÔNG NGHỆ THÔNG TIN",
       "vi_tri": "Chương II"
     },
     {
@@ -286,7 +286,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN THAM GIA HOẠT ĐỘNG CỄNG NGHIỆP CỄNG NGHỆ THỄNG TIN",
+      "tieu_de": "QUYỀN VÀ TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN THAM GIA HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ THÔNG TIN",
       "vi_tri": "Chương II"
     },
     {
@@ -456,7 +456,7 @@
         "1. Nhà nước áp dụng mức ưu đãi cao nhất cho các tổ chức, cá nhân tham gia hoạt động công nghiệp phần mềm, công nghiệp nội dung theo quy định của pháp luật, bao gồm:",
         "a) Các tổ chức, cá nhân đầu tư sản xuất, kinh doanh phần mềm; sản xuất sản phẩm nội dung thông tin số được hưởng chế độ ưu đãi về thuế theo quy định của pháp luật thuế và ưu đãi trong việc sử dụng đất;",
         "b) Các sản phẩm phần mềm và nội dung thông tin số được sản xuất tại Việt Nam và các dịch vụ phần mềm do các tổ chức, doanh nghiệp thuộc mọi thành phần kinh tế hoạt động tại Việt Nam cung cấp được áp dụng mức ưu đãi cao nhất về thuế giá trị gia tăng và thuế xuất khẩu.",
-        "2. Trong trường hợp tổ chức, doanh nghiệp ngoài việc tham gia hoạt động cụng nghiệp phần mềm, cụng nghiệp nội dung cũn tham gia nhiều loại hỡnh hoạt động khỏc thỡ chỉ được hưởng cỏc chớnh sỏch ưu đãi quy định tại Điều này đối với cỏc hoạt động sản xuất, cung cấp sản phẩm, dịch vụ phần mềm; sản xuất sản phẩm nội dung thụng tin số."
+        "2. Trong trường hợp tổ chức, doanh nghiệp ngoài việc tham gia hoạt động công nghiệp phần mềm, công nghiệp nội dung còn tham gia nhiều loại hình hoạt động khác thì chỉ được hưởng các chính sách ưu đãi quy định tại Điều này đối với các hoạt động sản xuất, cung cấp sản phẩm, dịch vụ phần mềm; sản xuất sản phẩm nội dung thông tin số."
       ]
     },
     {
@@ -570,7 +570,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Doanh nghiệp, đầu tư, thương mại"

@@ -41,7 +41,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1361 + 1362_136-VBHN-VPQH.doc`: lưu tại `raw/congbao/46170/2025_1361---1362_136-VBHN-VPQH.doc`, sha256 `84c4fd4a45c944b8ffa1bfc362d0700de66c711e39d6b84e5a430f8eaa96a2d1`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -3238,7 +3238,7 @@ h) Viện trưởng Viện kiểm sát có thẩm quyền giải quyết tố c�
 
 ### Chương XV. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN NHÀ NƯỚC
 
-TRONG QUẢN Lí CỄNG TÁC THI HÀNH ÁN HÈNH SỰ
+TRONG QUẢN LÝ CÔNG TÁC THI HÀNH ÁN HÌNH SỰ
 
 Điều 194. Nhiệm vụ, quyền hạn của Chính phủ trong quản lý nhà nước về thi hành án hình sự
 

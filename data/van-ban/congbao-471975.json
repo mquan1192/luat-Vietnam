@@ -1307,7 +1307,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THẨM QUYỀN LẬP BIẤN BẢN, XỬ PHẠT VI PHẠM HÀNH CHÍNH VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC KHOA HỌC VÀ CỄNG NGHỆ, CHUYỂN GIAO CỄNG NGHỆ"
+      "tieu_de": "THẨM QUYỀN LẬP BIÊN BẢN, XỬ PHẠT VI PHẠM HÀNH CHÍNH VÀ ÁP DỤNG BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC KHOA HỌC VÀ CÔNG NGHỆ, CHUYỂN GIAO CÔNG NGHỆ"
     },
     {
       "kind": "dieu",
@@ -1543,6 +1543,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

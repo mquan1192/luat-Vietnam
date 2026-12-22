@@ -100,7 +100,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "THUỐC TIẤM, TRANG BỊ, PHƯƠNG TIỆN SỬ DỤNG CHO THI HÀNH ÁN TỬ HÈNH VÀ QUY TRÈNH THỰC HIỆN TIẤM THUỐC"
+      "tieu_de": "THUỐC TIÊM, TRANG BỊ, PHƯƠNG TIỆN SỬ DỤNG CHO THI HÀNH ÁN TỬ HÌNH VÀ QUY TRÌNH THỰC HIỆN TIÊM THUỐC"
     },
     {
       "kind": "dieu",
@@ -149,11 +149,11 @@
         "Sau mũi tiêm gây mê này, cán bộ chuyên môn thực hiện thi hành án tử hình phải tiến hành kiểm tra, nếu chưa bị mê thì tiếp tục thực hiện tiêm gây mê cho đến khi mê.",
         "- Bước 2: Tiêm 100 miligrams Pancuronium bromide.",
         "- Bước 3: Tiêm 100 grams Potassium chloride.",
-        "d) Kiểm tra hoạt động tim của người bị thi hành án tử hình qua máy điện tâm đồ. Trường hợp sau mười phút mà người bị thi hành án tử hình chưa chết, cán bộ kiểm tra phải báo cáo Chñ tÞch Hội đồng thi hành án để ra lệnh sử dụng thuốc dự phòng, tiếp tục thực hiện tiêm lần thứ hai.",
+        "d) Kiểm tra hoạt động tim của người bị thi hành án tử hình qua máy điện tâm đồ. Trường hợp sau mười phút mà người bị thi hành án tử hình chưa chết, cán bộ kiểm tra phải báo cáo Chủ tÞch Hội đồng thi hành án để ra lệnh sử dụng thuốc dự phòng, tiếp tục thực hiện tiêm lần thứ hai.",
         "Trường hợp đã tiêm hết hai liều thuốc mà người bị thi hành án vẫn chưa chết, thì Đội trưởng Đội thi hành án phải báo cáo Chủ tịch Hội đồng thi hành án ra lÖnh tiêm lần thứ ba.",
         "5. Việc thực hiện các bước theo quy định tại các điểm b, c, d khoản 4 Điều này có thể được tiến hành theo phương pháp tự động hoặc trực tiếp.",
-        "6. Theo lệnh của Chñ tÞch Hội đồng thi hành án, bác sĩ pháp y tiến hành kiểm tra, xác định tình trạng của người bị thi hành án tử hình và báo cáo kết quả cho Hội đồng.",
-        "7. Sau khi bác sĩ pháp y kết luận người bị thi hành án tử hình đã chết, theo lÖnh cña Chủ tịch Hội đồng thi hành án, cán bộ thi hành án tử hình ngừng truyền và đưa kim tiêm, đường ống dẫn ra khái ng−êi bị thi hành án tử hình.",
+        "6. Theo lệnh của Chủ tÞch Hội đồng thi hành án, bác sĩ pháp y tiến hành kiểm tra, xác định tình trạng của người bị thi hành án tử hình và báo cáo kết quả cho Hội đồng.",
+        "7. Sau khi bác sĩ pháp y kết luận người bị thi hành án tử hình đã chết, theo lÖnh của Chủ tịch Hội đồng thi hành án, cán bộ thi hành án tử hình ngừng truyền và đưa kim tiêm, đường ống dẫn ra khái ng−êi bị thi hành án tử hình.",
         "8. Hội đồng thi hành án tử hình lập biên bản theo quy định về việc người bị thi hành án đã chết.",
         "9. Việc giải quyết các thủ tục sau khi người bị thi hành án đã chết thực hiện theo quy định tại các điểm e, g, h, khoản 4 Điều 59 và Điều 60 Luật Thi hành án hình sự."
       ]
@@ -176,7 +176,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN Cể THẨM QUYỀN THUỘC CỄNG AN NHÂN DÂN TRONG THI HÀNH ÁN TỬ HÈNH",
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN CÓ THẨM QUYỀN THUỘC CÔNG AN NHÂN DÂN TRONG THI HÀNH ÁN TỬ HÌNH",
       "vi_tri": "Chương III"
     },
     {
@@ -398,7 +398,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Y tế, dược, thực phẩm"

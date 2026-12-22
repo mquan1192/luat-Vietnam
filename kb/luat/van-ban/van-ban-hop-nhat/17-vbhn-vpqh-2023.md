@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2023_1227 + 1228_17-VBHN-VPQH.doc`: lưu tại `raw/congbao/40477/2023_1227---1228_17-VBHN-VPQH.doc`, sha256 `d38ddbc596cedc3dcc3e0aa655564ea6b9b4bf7e943a8d776d5648acbee3dc72`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -645,7 +645,7 @@ B. DANH MỤC LỆ PHÍ
 
 | STT | TÊN LỆ PHÍ | CƠ QUAN QUY ĐỊNH |
 |---|---|---|
-| I | LỆ PHÍ QUẢN Lí NHÀ NƯỚC LIẤN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CỄNG DÂN |
+| I | LỆ PHÍ QUẢN LÝ NHÀ NƯỚC LIÊN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN |
 | 1 | Lệ phí quốc tịch | Bộ Tài chính |
 | 2 | Lệ phí đăng ký cư trú | * Bộ Tài chính quy định đối với hoạt động do cơ quan trung ương cấp; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động do cơ quan địa phương thực hiện. |
 | 3 | Lệ phí cấp chứng minh nhân dân, căn cước công dân | * Bộ Tài chính quy định đối với hoạt động do cơ quan trung ương cấp; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động do cơ quan địa phương thực hiện. |

@@ -1317,7 +1317,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "THƯ Kí TỀA ÁN, THẨM TRA VIẤN"
+      "tieu_de": "THƯ KÝ TÒA ÁN, THẨM TRA VIÊN"
     },
     {
       "kind": "dieu",
@@ -1453,7 +1453,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],

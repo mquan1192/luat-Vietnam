@@ -35,7 +35,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 152 ngày 19/03/2026](https://congbao.chinhphu.vn/cong-bao/152-47065.htm)
 - Bản gốc `2026_152_23/VBHN-VPQH.docx`: lưu tại `raw/congbao/469050/2026_152_23-VBHN-VPQH.docx`, sha256 `f1db3e2424302588fb0270eedff375380228bc0034a58b4b4dd0a0bf7afb5bae`
 - Bản gốc `2026_152_23/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -56,7 +58,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Mục 2. CHĂM SÓC SỨC KHOẺ NGƯỜI CAO TUỔI**
   - Điều 12. Khám bệnh, chữa bệnh
   - Điều 13. Chăm sóc sức khoẻ ban đầu tại nơi cư trú
-- **Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HỂA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CỄNG TRÈNH CỄNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG**
+- **Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HÓA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CÔNG TRÌNH CÔNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG**
   - Điều 14. Hoạt động văn hóa, giáo dục, thể dục, thể thao, giải trí và du lịch
   - Điều 15. Công trình công cộng, giao thông công cộng
   - Điều 16. Giảm giá vé, giá dịch vụ
@@ -309,7 +311,7 @@ d) Phối hợp với cơ sở khám bệnh, chữa bệnh tuyến trên tổ ch
 
 4. Kinh phí để thực hiện các quy định tại điểm a, b và d khoản 1 và khoản 2 Điều này do ngân sách nhà nước bảo đảm.
 
-#### Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HỂA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CỄNG TRÈNH CỄNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG
+#### Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HÓA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CÔNG TRÌNH CÔNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG
 
 ##### Điều 14. Hoạt động văn hóa, giáo dục, thể dục, thể thao, giải trí và du lịch
 

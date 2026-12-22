@@ -1257,7 +1257,7 @@
         "(Ký tên, đóng dấu, ghi rõ họ tên)",
         "Mẫu số 33. Biểu số liệu báo cáo về việc thực hiện liên kết giáo dục",
         "TÊN CƠ SỞ GIÁO DỤC",
-        "THỐNG Kấ DỮ LIỆU CÁC CHƯƠNG TRÈNH LIẤN KẾT GIÁO DỤC",
+        "THỐNG KÊ DỮ LIỆU CÁC CHƯƠNG TRÌNH LIÊN KẾT GIÁO DỤC",
         "| TT | Tên cơ sở giáo dục Việt Nam | Tên cơ sở giáo dục nước ngoài | Quốc gia | Quyết định phê duyệt chương trình tích hợp | Quyết định phê duyệt liên kết giáo dục | Tên chương trình giáo dục tham gia liên kết | Ngôn ngữ giảng dạy | Số lượng giáo viên Việt Nam | Số lượng giáo viên nước ngoài | Tổng học phí cả chương trình (triệu VNĐ) | Học phí chi tiết theo từng năm học (triệu VNĐ) | Quy mô tuyển sinh | Thời hạn được phép liên kết | Tổng số người học đã tuyển | Tổng số người học đã tốt nghiệp | Tình trạng hoạt động | Thông tin liên hệ | Ghi chú |",
         "| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |",
         "| 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
@@ -1292,7 +1292,7 @@
         "(Ký tên, đóng dấu)",
         "Mẫu số 35. Biểu số liệu Báo cáo về việc liên kết đào tạo",
         "TÊN CƠ SỞ GIÁO DỤC",
-        "THỐNG Kấ DỮ LIỆU CÁC CHƯƠNG TRÈNH LIẤN KẾT ĐÀO TẠO",
+        "THỐNG KÊ DỮ LIỆU CÁC CHƯƠNG TRÌNH LIÊN KẾT ĐÀO TẠO",
         "| TT | Tên cơ sở giáo dục Việt Nam | Tên cơ sở giáo dục nước ngoài | Quốc gia | Trình độ đào tạo | Chuyên ngành đào tạo | Quyết định phê duyệt | Mô hình liên kết | Cơ sở cung cấp chương trình | Ngôn ngữ giảng dạy | Trình độ ngoại ngữ đầu vào | Cơ sở cấp bằng | Số lượng giáo viên Việt Nam | Số lượng giáo viên nước ngoài | Tổng học phí cả chương trình (triệu VNĐ) | Học phí chi tiết theo từng năm học (triệu VNĐ) | Quy mô tuyển sinh | Thời hạn được phép liên kết | Tổng số người học đã tuyển | Tổng số người học đang theo học | Tổng số người học đã tốt nghiệp | Tình trạng hoạt động | Thông tin liên hệ |",
         "|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Tổng | Tại Việt Nam | Tại nước ngoài | Tổng | Tại Việt Nam | Tại nước ngoài |  |  |",
         "| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |",
@@ -1391,7 +1391,7 @@
         "(2). Tên tỉnh, thành phố trực thuộc Trung ương nơi Văn phòng đại diện đặt trụ sở.",
         "| Mẫu số 41. Biểu số liệu Báo cáo về hoạt động của Văn phòng đại diện giáo dục nước ngoài tại Việt Nam |",
         "| TÊN CƠ QUAN GỬI BÁO CÁO |  |",
-        "TÈNH HÈNH HOẠT ĐỘNG CỦA VĂN PHỀNG ĐẠI DIỆN GIÁO DỤC NƯỚC NGOÀI NĂM...",
+        "TÌNH HÌNH HOẠT ĐỘNG CỦA VĂN PHÒNG ĐẠI DIỆN GIÁO DỤC NƯỚC NGOÀI NĂM...",
         "(Kèm theo Báo cáo số.../... ngày... tháng... năm... của....)",
         "| TT | Tên hoạt động | Thời gian thực hiện | Văn bản cho phép thực hiện (Đối với hội nghị, hội thảo) | Địa điểm thực hiện | Đối tượng hỗ trợ thông tin | Số lượng đối tượng được hỗ trợ, cung cấp thông tin | Ghi chú |",
         "| 1 |  |  |  |  |  |  |  |",
@@ -2017,7 +2017,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Doanh nghiệp, đầu tư, thương mại"

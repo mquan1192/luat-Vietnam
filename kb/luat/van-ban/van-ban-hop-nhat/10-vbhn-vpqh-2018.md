@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2018_833 + 834_10-VBHN-VPQH.doc`: lưu tại `raw/congbao/27014/2018_833---834_10-VBHN-VPQH.doc`, sha256 `d801461561571e5cb27387a6844c5d33bbe7625eaff2843769fe458f3b18b0db`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -83,7 +83,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 33. Sử dụng hóa chất cho thí nghiệm, nghiên cứu khoa học
   - Điều 34. Cất giữ, bảo quản hóa chất nguy hiểm trong sử dụng
   - Điều 35. Xử lý hóa chất bị thải bỏ trong sử dụng
-- **Chương VI. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT**
+- **Chương VI. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT**
   - Điều 36. Phòng ngừa sự cố hóa chất
   - Điều 37. Trang thiết bị, lực lượng ứng phó sự cố hóa chất
   - Điều 38. Danh mục hóa chất nguy hiểm phải xây dựng Kế hoạch phòng ngừa, ứng phó sự cố hóa chất
@@ -655,7 +655,7 @@ _10/VBHN-VPQH · Chương V_
 
 3. Hóa chất được sử dụng cho mục đích tiêu dùng trong hộ gia đình, cá nhân phải được thải bỏ theo khuyến nghị của nhà sản xuất, quy định pháp luật về bảo vệ môi trường, bảo đảm an toàn cho người và môi trường.
 
-### Chương VI. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT
+### Chương VI. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT
 
 ##### Điều 36. Phòng ngừa sự cố hóa chất
 
@@ -753,7 +753,7 @@ e) Chủ tịch Ủy ban nhân dân cấp tỉnh nơi xảy ra sự cố phải 
 
 ### Chương VII
 
-KHAI BÁO, ĐĂNG Kí VÀ CUNG CẤP THỄNG TIN HỂA CHẤT
+KHAI BÁO, ĐĂNG KÝ VÀ CUNG CẤP THÔNG TIN HÓA CHẤT
 
 ##### Điều 43. Khai báo hóa chất
 

@@ -644,7 +644,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CỄNG NHẬN PHÂN BỂN LƯU HÀNH VÀ KHẢO NGHIỆM PHÂN BỂN",
+      "tieu_de": "CÔNG NHẬN PHÂN BÓN LƯU HÀNH VÀ KHẢO NGHIỆM PHÂN BÓN",
       "vi_tri": "Chương III"
     },
     {
@@ -800,7 +800,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUẢN Lí CHẤT LƯỢNG, TẤN, NHÃN, QUẢNG CÁO PHÂN BỂN",
+      "tieu_de": "QUẢN LÝ CHẤT LƯỢNG, TÊN, NHÃN, QUẢNG CÁO PHÂN BÓN",
       "vi_tri": "Chương III"
     },
     {
@@ -1110,7 +1110,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUY TRÈNH SẢN XUẤT, ỨNG DỤNG CỄNG NGHỆ CAO VÀ CƠ GIỚI HỂA TRONG CANH TÁC",
+      "tieu_de": "QUY TRÌNH SẢN XUẤT, ỨNG DỤNG CÔNG NGHỆ CAO VÀ CƠ GIỚI HÓA TRONG CANH TÁC",
       "vi_tri": "Chương IV"
     },
     {
@@ -1432,5 +1432,5 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn."
 }

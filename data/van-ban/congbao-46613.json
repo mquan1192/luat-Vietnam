@@ -96,7 +96,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "HỖ TRỢ CHO DOANH NGHIỆP VIỄN THỄNG ĐỂ THỰC HIỆN CUNG CẤP DỊCH VỤ VIỄN THỄNG CỄNG ÍCH THEO CÁC PHƯƠNG THỨC GIAO NHIỆM VỤ, ĐẶT HÀNG HOẶC ĐẤU THẦU",
+      "tieu_de": "HỖ TRỢ CHO DOANH NGHIỆP VIỄN THÔNG ĐỂ THỰC HIỆN CUNG CẤP DỊCH VỤ VIỄN THÔNG CÔNG ÍCH THEO CÁC PHƯƠNG THỨC GIAO NHIỆM VỤ, ĐẶT HÀNG HOẶC ĐẤU THẦU",
       "vi_tri": "Chương II"
     },
     {
@@ -326,7 +326,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HỖ TRỢ SỬ DỤNG DỊCH VỤ VIỄN THỄNG CỄNG ÍCH CHO ĐỐI TƯỢNG ĐƯỢC HỖ TRỢ THỄNG QUA DOANH NGHIỆP VIỄN THỄNG THEO CÁC PHƯƠNG THỨC ĐẶT HÀNG, GIAO NHIỆM VỤ HOẶC HỖ TRỢ TRỰC TIẾP CHO NGƯỜI SỬ DỤNG DỊCH VỤ VIỄN THỄNG",
+      "tieu_de": "HỖ TRỢ SỬ DỤNG DỊCH VỤ VIỄN THÔNG CÔNG ÍCH CHO ĐỐI TƯỢNG ĐƯỢC HỖ TRỢ THÔNG QUA DOANH NGHIỆP VIỄN THÔNG THEO CÁC PHƯƠNG THỨC ĐẶT HÀNG, GIAO NHIỆM VỤ HOẶC HỖ TRỢ TRỰC TIẾP CHO NGƯỜI SỬ DỤNG DỊCH VỤ VIỄN THÔNG",
       "vi_tri": "Chương II"
     },
     {
@@ -618,7 +618,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "ĐÓNG GỂP CỦA CÁC DOANH NGHIỆP VIỄN THỄNG VÀO QUỸ DỊCH VỤ VIỄN THÔNG CÔNG ÍCH VIỆT NAM",
+      "tieu_de": "ĐÓNG GÓP CỦA CÁC DOANH NGHIỆP VIỄN THÔNG VÀO QUỸ DỊCH VỤ VIỄN THÔNG CÔNG ÍCH VIỆT NAM",
       "vi_tri": "Chương III"
     },
     {
@@ -1089,7 +1089,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Giáo dục, khoa học, thông tin"

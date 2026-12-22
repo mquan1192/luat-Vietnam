@@ -814,7 +814,7 @@
     {
       "kind": "phu_luc",
       "so": "IV",
-      "tieu_de": "CÁC YẤU CẦU ĐỐI VỚI BÁO CÁO ĐÁNH GIÁ RỦI RO CỦA SINH VẬT BIẾN ĐỔI GEN ĐỐI VỚI MỄI TRƯỜNG VÀ ĐA DẠNG SINH HỌC (Ban hành kốm theo Nghị định số 69/2010/NĐ-CP ngày 21 thỏng 6 năm 2010 của Chớnh phủ) I. THỄNG TIN CHUNG",
+      "tieu_de": "CÁC YÊU CẦU ĐỐI VỚI BÁO CÁO ĐÁNH GIÁ RỦI RO CỦA SINH VẬT BIẾN ĐỔI GEN ĐỐI VỚI MÔI TRƯỜNG VÀ ĐA DẠNG SINH HỌC (Ban hành kèm theo Nghị định số 69/2010/NĐ-CP ngày 21 tháng 6 năm 2010 của Chính phủ) I. THÔNG TIN CHUNG",
       "noi_dung": [
         "1. Tên, địa chỉ liên lạc của tổ chức đăng ký, người đứng đầu và người đầu mối liên lạc.",
         "2. Tên sinh vật biến đổi gen: tên khoa học, tên thông thường, mã sự kiện chuyển gen và mã nhận dạng duy nhất, nếu có.",
@@ -877,7 +877,7 @@
     {
       "kind": "phu_luc",
       "so": "VI",
-      "tieu_de": "CÁC YẤU CẦU ĐỐI VỚI BÁO CÁO ĐÁNH GIÁ RỦI RO SINH VẬT BIẾN ĐỔI GEN ĐỐI VỚI VẬT NUỄI (Ban hành kốm theo Nghị định số 69/2010/NĐ-CP ngày 21 thỏng 6 năm 2010 của Chớnh phủ) I. THỄNG TIN CHUNG",
+      "tieu_de": "CÁC YÊU CẦU ĐỐI VỚI BÁO CÁO ĐÁNH GIÁ RỦI RO SINH VẬT BIẾN ĐỔI GEN ĐỐI VỚI VẬT NUÔI (Ban hành kèm theo Nghị định số 69/2010/NĐ-CP ngày 21 tháng 6 năm 2010 của Chính phủ) I. THÔNG TIN CHUNG",
       "noi_dung": [
         "1. Tên, địa chỉ liên lạc của tổ chức đăng ký và người đầu mối liên lạc.",
         "2. Tên sinh vật biến đổi gen: tên khoa học, tên thông thường, mã sự kiện chuyển gen và mã nhận dạng duy nhất, nếu có.",
@@ -896,14 +896,14 @@
         "1. So sánh sự khác biệt về thành phần dinh dưỡng giữa sinh vật biến đổi gen và sinh vật nhận.",
         "2. Đánh giá khả năng chuyển hóa các thành phần của sinh vật biến đổi gen trong cơ thể vật nuôi.",
         "3. Ảnh hưởng bất lợi của sinh vật biến đổi gen đến vật nuôi.",
-        "V. THỄNG TIN VỀ NGUY CƠ ẢNH HƯỞNG CỦA SINH VẬT BIẾN ĐỔI GEN ĐỐI VỚI SỨC KHỎE CON NGƯỜI NẾU Vễ TÈNH BỊ SỬ DỤNG LÀM THỰC PHẨM",
+        "V. THÔNG TIN VỀ NGUY CƠ ẢNH HƯỞNG CỦA SINH VẬT BIẾN ĐỔI GEN ĐỐI VỚI SỨC KHỎE CON NGƯỜI NẾU VÔ TÌNH BỊ SỬ DỤNG LÀM THỰC PHẨM",
         "1. Khả năng gây ngộ độc hoặc gây dị ứng của sinh vật biến đổi gen đối với con người.",
         "2. Khả năng sinh vật biến đổi gen có thể gây bệnh hoặc các tác động bất lợi khác cho con người.",
         "VI. ĐỀ XUẤT CÁC BIỆN PHÁP QUẢN LÝ RỦI RO CỦA SINH VẬT BIẾN ĐỔI GEN ĐỐI VỚI VẬT NUÔI VÀ SỨC KHỎE CON NGƯỜI VII. KẾT LUẬN VÀ KIẾN NGHỊ."
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "sua_doi",

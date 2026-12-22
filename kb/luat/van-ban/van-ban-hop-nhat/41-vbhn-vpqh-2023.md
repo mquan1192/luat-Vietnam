@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2024_399 + 400_41-VBHN-VPQH.doc`: lưu tại `raw/congbao/41407/2024_399---400_41-VBHN-VPQH.doc`, sha256 `d65e21bda9ffce2a56ac194c8951dc21ac294d574651af3076d208348445034e`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -113,7 +113,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 61. Trình, phê duyệt và giao kế hoạch đầu tư công hằng năm vốn ngân sách nhà nước
   - Điều 62. Trình, phê duyệt và giao kế hoạch đầu tư công trung hạn vốn ngân sách địa phương
   - Điều 63. Trình, phê duyệt và giao kế hoạch đầu tư công hằng năm vốn ngân sách địa phương
-- **Chương IV. THỰC HIỆN VÀ THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG**
+- **Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
 - **Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG**
   - Điều 64. Tổ chức điều hành kế hoạch đầu tư công
   - Điều 65. Chấp hành kế hoạch đầu tư công
@@ -1535,7 +1535,7 @@ _41/VBHN-VPQH · Chương III > Mục 2_
 
 4. Trước ngày 31 tháng 12 hằng năm, Ủy ban nhân dân các cấp giao kế hoạch đầu tư công năm sau cho các đơn vị thực hiện.
 
-### Chương IV. THỰC HIỆN VÀ THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG
+### Chương IV. THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 #### Mục 1. TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG
 

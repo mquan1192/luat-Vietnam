@@ -29,7 +29,7 @@ fetched_at: 2026-12-14T13:37:42.684933435+00:00
 - Bản gốc `2640_VBHN-BVHTTDL(15342).pdf`: lưu tại `raw/congbao/20833/2640_VBHN-BVHTTDL-15342-.pdf`, sha256 `01c6532586e388f27284ba2c824cec7549d4d47d19eb0697c8e3ffb1477a9854`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -58,10 +58,10 @@ fetched_at: 2026-12-14T13:37:42.684933435+00:00
   - Điều 18. Khiếu nại, tố cáo và xử lý vi phạm
   - Điều 19. Hiệu lực thi hành4
 - **Phụ lục**
-- **Phụ lục 1. MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) Ảnh (3 x 4cm) 1 THỄNG TIN NGƯỜI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả Họ và Tờn:**
-- **Phụ lục 2. MẪU THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Số:............/TGĐV Họ và tờn:.....................................................................................................**
+- **Phụ lục 1. MẪU TỜ KHAI YÊU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) Ảnh (3 x 4cm) 1 THÔNG TIN NGƯỜI YÊU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Kính gửi: Cục Bản quyền tác giả Họ và Tên:**
+- **Phụ lục 2. MẪU THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Số:............/TGĐV Họ và tên:.....................................................................................................**
 - **Phụ lục 3. MẪU TỜ KHAI ĐĂNG KÝ KIỂM TRA NGHIỆP VỤ GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) Kính gửi: Cục Bản quyền tác giả Ảnh (3 x 4cm)**
-- **Phụ lục 445. MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả THỄNG TIN TỔ CHỨC YẤU CẦU CẤP GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH Tờn tổ chức:**
+- **Phụ lục 445. MẪU TỜ KHAI YÊU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) MẪU TỜ KHAI YÊU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Kính gửi: Cục Bản quyền tác giả THÔNG TIN TỔ CHỨC YÊU CẦU CẤP GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH Tên tổ chức:**
 - **Phụ lục 5. MẪU GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH CỤC BẢN QUYỀN TÁC GIẢ Số:**
 
 ## Toàn văn
@@ -456,7 +456,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-### Phụ lục 1. MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) Ảnh (3 x 4cm) 1 THỄNG TIN NGƯỜI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả Họ và Tờn:
+### Phụ lục 1. MẪU TỜ KHAI YÊU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) Ảnh (3 x 4cm) 1 THÔNG TIN NGƯỜI YÊU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Kính gửi: Cục Bản quyền tác giả Họ và Tên:
 
 Năm sinh:
 
@@ -474,7 +474,7 @@ NỘI DUNG YÊU CẦU
 
 Yêu cầu cấp Thẻ lần đầu Yêu cầu cấp lại Thẻ Số Thẻ đã cấp:
 
-Lý do cấp lại: Thẻ bị mất Thẻ bị hư hỏng CHUYẤN NGÀNH GIÁM ĐỊNH Quyền tỏc giả Quyền liờn quan CÁC TÀI LIỆU Cể TRONG HỒ SƠ HỒ SƠ GỒM CÁC TÀI LIỆU Tờ khai theo mẫu (Dành cho cỏn bộ nhận hồ sơ) Bản sao kết quả đạt yờu cầu kiểm tra nghiệp vụ giỏm định quyền tỏc giả, quyền liờn quan Cỏn bộ nhận hồ sơ Bản sao Giấy chứng minh thư nhõn dõn (ký và ghi rừ họ tờn) 02 ảnh màu cỡ 3 x 4 cm Thẻ đã cấp (nếu yờu cầu cấp lại, trừ trường hợp bị mất) Văn bản chấp nhận được miễn kiểm tra nghiệp vụ giỏm định Văn bản yờu cầu cấp lại g CAM KẾT CỦA NGƯỜI YẤU CẦU Tụi xin cam đoan cỏc thụng tin, tài liệu trong hồ sơ là đúng sự thật và hoàn toàn chịu trỏch nhiệm trước phỏp luật.
+Lý do cấp lại: Thẻ bị mất Thẻ bị hư hỏng CHUYÊN NGÀNH GIÁM ĐỊNH Quyền tác giả Quyền liên quan CÁC TÀI LIỆU CÓ TRONG HỒ SƠ HỒ SƠ GỒM CÁC TÀI LIỆU Tờ khai theo mẫu (Dành cho cán bộ nhận hồ sơ) Bản sao kết quả đạt yêu cầu kiểm tra nghiệp vụ giám định quyền tác giả, quyền liên quan Cán bộ nhận hồ sơ Bản sao Giấy chứng minh thư nhân dân (ký và ghi rõ họ tên) 02 ảnh màu cỡ 3 x 4 cm Thẻ đã cấp (nếu yêu cầu cấp lại, trừ trường hợp bị mất) Văn bản chấp nhận được miễn kiểm tra nghiệp vụ giám định Văn bản yêu cầu cấp lại g CAM KẾT CỦA NGƯỜI YÊU CẦU Tôi xin cam đoan các thông tin, tài liệu trong hồ sơ là đúng sự thật và hoàn toàn chịu trách nhiệm trước pháp luật.
 
 Làm tại:….. ngày… tháng… năm… Người yêu cầu (Ký, ghi rõ họ tên)
 
@@ -484,7 +484,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-### Phụ lục 2. MẪU THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Số:............/TGĐV Họ và tờn:.....................................................................................................
+### Phụ lục 2. MẪU THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Số:............/TGĐV Họ và tên:.....................................................................................................
 
 Sinh ngày:....................................................................................................
 
@@ -538,7 +538,7 @@ Cấp ngày:
 
 2 NỘI DUNG ĐĂNG KÝ KIỂM TRA 3 NỘI DUNG ĐƯỢC MIỄN KIỂM TRA
 
-Kiến thức phỏp luật, giỏm định quyền tỏc giả, quyền liờn quan Kiến thức chuyờn ngành quyền tỏc giả Kiến thức chuyờn ngành quyền liờn quan 4 CÁC TÀI LIỆU Cể TRONG HỒ SƠ ĐĂNG Kí KIỂM TRA HỒ SƠ GỒM CÁC TÀI LIỆU Tờ khai (Dành cho cỏn bộ nhận hồ sơ) Bản sao (cú chứng thực) bằng tốt nghiệp đại học hoặc sau Cỏn bộ nhận hồ sơ đại học (ký và ghi rừ họ tờn) Giấy xỏc nhận quỏ trỡnh cụng tỏc Giấy xỏc nhận tỡnh trạng sức khỏe Sơ yếu lý lịch 02 ảnh màu cỡ 3 x 4 cm Văn bản yờu cầu được miễn kiểm tra nghiệp vụ giỏm định g CAM KẾT CỦA NGƯỜI ĐĂNG Kí Tụi xin cam đoan cỏc thụng tin, tài liệu trong hồ sơ là đúng sự thật và hoàn toàn chịu trỏch nhiệm trước phỏp luật.
+Kiến thức pháp luật, giám định quyền tác giả, quyền liên quan Kiến thức chuyên ngành quyền tác giả Kiến thức chuyên ngành quyền liên quan 4 CÁC TÀI LIỆU CÓ TRONG HỒ SƠ ĐĂNG KÝ KIỂM TRA HỒ SƠ GỒM CÁC TÀI LIỆU Tờ khai (Dành cho cán bộ nhận hồ sơ) Bản sao (có chứng thực) bằng tốt nghiệp đại học hoặc sau Cán bộ nhận hồ sơ đại học (ký và ghi rõ họ tên) Giấy xác nhận quá trình công tác Giấy xác nhận tình trạng sức khỏe Sơ yếu lý lịch 02 ảnh màu cỡ 3 x 4 cm Văn bản yêu cầu được miễn kiểm tra nghiệp vụ giám định g CAM KẾT CỦA NGƯỜI ĐĂNG KÝ Tôi xin cam đoan các thông tin, tài liệu trong hồ sơ là đúng sự thật và hoàn toàn chịu trách nhiệm trước pháp luật.
 
 Làm tại:………….. ngày… tháng... năm… Người đăng ký (Ký và ghi rõ họ tên)
 
@@ -548,7 +548,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-### Phụ lục 445. MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN (Ban hành kốm theo Thụng tư số 15/2012/TT-BVHTTDL ngày 13 thỏng 12 năm 2012 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) MẪU TỜ KHAI YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Kớnh gửi: Cục Bản quyền tỏc giả THỄNG TIN TỔ CHỨC YẤU CẦU CẤP GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH Tờn tổ chức:
+### Phụ lục 445. MẪU TỜ KHAI YÊU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 15/2012/TT-BVHTTDL ngày 13 tháng 12 năm 2012 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) MẪU TỜ KHAI YÊU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Kính gửi: Cục Bản quyền tác giả THÔNG TIN TỔ CHỨC YÊU CẦU CẤP GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH Tên tổ chức:
 
 Quyết định thành lập/Giấy đăng ký hoạt động số:
 

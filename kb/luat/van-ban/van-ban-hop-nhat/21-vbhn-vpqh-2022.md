@@ -41,7 +41,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2023_493 + 494_21-VBHN-VPQH.doc`: lưu tại `raw/congbao/38903/2023_493---494_21-VBHN-VPQH.doc`, sha256 `1020fbf37d80bff86401a8a95f85a3ca89f4115eff2a6924850667fdfcf31699`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -69,7 +69,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 17. Quản lý chất lượng môi trường đất
   - Điều 18. Xử lý, cải tạo và phục hồi môi trường đất
   - Điều 19. Trách nhiệm bảo vệ môi trường đất
-- **Mục 4. BẢO VỆ MỄI TRƯỜNG DI SẢN THIẤN NHIẤN**
+- **Mục 4. BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN**
   - Điều 20. Di sản thiên nhiên
   - Điều 21. Nội dung bảo vệ môi trường di sản thiên nhiên
 - **Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG, QUY HOẠCH TỈNH**
@@ -115,7 +115,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 54. Trách nhiệm tái chế của tổ chức, cá nhân sản xuất, nhập khẩu
   - Điều 55. Trách nhiệm thu gom, xử lý chất thải của tổ chức, cá nhân sản xuất, nhập khẩu
   - Điều 56. Bảo vệ môi trường làng nghề
-- **Mục 2. BẢO VỆ MỄI TRƯỜNG ĐÔ THỊ VÀ NỄNG THỄN**
+- **Mục 2. BẢO VỆ MÔI TRƯỜNG ĐÔ THỊ VÀ NÔNG THÔN**
   - Điều 57. Bảo vệ môi trường khu đô thị, khu dân cư
   - Điều 58. Bảo vệ môi trường nông thôn
   - Điều 59. Bảo vệ môi trường nơi công cộng
@@ -194,8 +194,8 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 118. Báo cáo công tác bảo vệ môi trường
   - Điều 119. Báo cáo công tác bảo vệ môi trường trong hoạt động sản xuất, kinh doanh, dịch vụ
   - Điều 120. Báo cáo hiện trạng môi trường
-- **Chương X. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG**
-- **Mục 1. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG**
+- **Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG**
+- **Mục 1. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG**
   - Điều 121. Quy định chung về phòng ngừa, ứng phó sự cố môi trường
   - Điều 122. Trách nhiệm phòng ngừa sự cố môi trường
   - Điều 123. Phân cấp sự cố môi trường và các giai đoạn ứng phó sự cố môi trường
@@ -721,7 +721,7 @@ c) Báo cáo Bộ Tài nguyên và Môi trường về các khu vực có dấu 
 
 d) Cập nhật thông tin về khu vực ô nhiễm môi trường đất trên địa bàn vào hệ thống thông tin, cơ sở dữ liệu môi trường theo quy định.
 
-#### Mục 4. BẢO VỆ MỄI TRƯỜNG DI SẢN THIẤN NHIẤN
+#### Mục 4. BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN
 
 ##### Điều 20. Di sản thiên nhiên
 
@@ -1799,7 +1799,7 @@ d) Chỉ đạo xây dựng hệ thống thu gom, xử lý nước thải; khu t
 
 7. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. BẢO VỆ MỄI TRƯỜNG ĐÔ THỊ VÀ NỄNG THỄN
+#### Mục 2. BẢO VỆ MÔI TRƯỜNG ĐÔ THỊ VÀ NÔNG THÔN
 
 ##### Điều 57. Bảo vệ môi trường khu đô thị, khu dân cư
 
@@ -2373,7 +2373,7 @@ c) Hoàn thành việc xử lý ô nhiễm, cải tạo môi trường, lập h�
 
 #### Mục 3
 
-QUẢN Lí CHẤT THẢI RẮN CỄNG NGHIỆP THỄNG THƯỜNG
+QUẢN LÝ CHẤT THẢI RẮN CÔNG NGHIỆP THÔNG THƯỜNG
 
 ##### Điều 81. Phân loại, lưu giữ, vận chuyển chất thải rắn công nghiệp thông thường
 
@@ -3379,9 +3379,9 @@ b) Báo cáo chuyên đề về hiện trạng môi trường quốc gia đượ
 
 5. Bộ trưởng Bộ Tài nguyên và Môi trường hướng dẫn việc lập báo cáo hiện trạng môi trường; hướng dẫn việc triển khai thực hiện, lập báo cáo hiện trạng môi trường của các Bộ, cơ quan ngang Bộ và Ủy ban nhân dân cấp tỉnh.
 
-### Chương X. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG
+### Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG
 
-#### Mục 1. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG
+#### Mục 1. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG
 
 ##### Điều 121. Quy định chung về phòng ngừa, ứng phó sự cố môi trường
 

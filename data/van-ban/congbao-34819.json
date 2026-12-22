@@ -2141,7 +2141,7 @@
         "| Lý do: |  |",
         "Ghi chú:...",
         "|  |  | ..., ngày... tháng... năm... |",
-        "| CHUYẤN VIẤN KIỂM SOÁT CHI/ GIAO DỊCH VIẤN (Ký, ghi rừ họ tờn) | LÃNH ĐẠO PHÒNG (Ký, ghi rõ họ tên) | LÃNH ĐẠO CƠ QUAN KIỂM SOÁT, THANH TOÁN (Ký, ghi rõ họ tên, chức vụ và đóng dấu) |",
+        "| CHUYÊN VIÊN KIỂM SOÁT CHI/ GIAO DỊCH VIÊN (Ký, ghi rõ họ tên) | LÃNH ĐẠO PHÒNG (Ký, ghi rõ họ tên) | LÃNH ĐẠO CƠ QUAN KIỂM SOÁT, THANH TOÁN (Ký, ghi rõ họ tên, chức vụ và đóng dấu) |",
         "Mẫu số 11/QLDA",
         "| CHỦ ĐẦU TƯ/ BAN QUẢN LÝ DỰ ÁN... Số:... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ ..., ngày... tháng... năm... |",
         "BẢNG PHÂN BỔ CHI PHÍ QUẢN LÝ DỰ ÁN ĐỀ NGHỊ THANH TOÁN HOÀN TẠM ỨNG CHI PHÍ QUẢN LÝ DỰ ÁN",
@@ -2195,7 +2195,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

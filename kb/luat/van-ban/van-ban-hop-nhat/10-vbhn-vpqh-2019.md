@@ -41,7 +41,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2019_705 + 706_10-VBHN-VPQH.doc`: lưu tại `raw/congbao/29535/2019_705---706_10-VBHN-VPQH.doc`, sha256 `4a554e13119621e0bc0491eb5b6e677678d794ac903cd03845e6c2277b358eb3`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -176,7 +176,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 108. Chuẩn bị mặt bằng xây dựng
   - Điều 109. Yêu cầu đối với công trường xây dựng
   - Điều 110. Yêu cầu về sử dụng vật liệu xây dựng
-- **Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH**
+- **Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH**
   - Điều 111. Yêu cầu đối với thi công xây dựng công trình
   - Điều 112. Quyền và nghĩa vụ của chủ đầu tư trong việc thi công xây dựng công trình
   - Điều 113. Quyền và nghĩa vụ của nhà thầu thi công xây dựng
@@ -192,7 +192,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 122. Quyền và nghĩa vụ của nhà thầu giám sát thi công xây dựng công trình
   - Điều 123. Nghiệm thu công trình xây dựng
   - Điều 124. Bàn giao công trình xây dựng
-- **Mục 4. BẢO HÀNH, BẢO TRÈ CỄNG TRÈNH XÂY DỰNG**
+- **Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG**
   - Điều 125. Bảo hành công trình xây dựng
   - Điều 126. Bảo trì công trình xây dựng
   - Điều 127. Dừng khai thác sử dụng công trình xây dựng
@@ -2395,7 +2395,7 @@ _10/VBHN-VPQH · Chương VI > Mục 1_
 
 4. Ưu tiên sử dụng vật liệu tại chỗ, vật liệu trong nước. Đối với dự án sử dụng vốn nhà nước, việc sử dụng vật liệu nhập khẩu phải được quy định trong nội dung hồ sơ mời thầu, hồ sơ yêu cầu phù hợp với thiết kế xây dựng và chỉ dẫn kỹ thuật (nếu có) do người quyết định đầu tư quyết định.
 
-#### Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH
+#### Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH
 
 ##### Điều 111. Yêu cầu đối với thi công xây dựng công trình
 
@@ -2737,7 +2737,7 @@ b) Bảo đảm an toàn trong vận hành, khai thác khi đưa công trình v�
 
 4. Trường hợp chưa bàn giao được công trình cho chủ quản lý sử dụng thì chủ đầu tư có trách nhiệm tạm thời quản lý, vận hành công trình xây dựng.
 
-#### Mục 4. BẢO HÀNH, BẢO TRÈ CỄNG TRÈNH XÂY DỰNG
+#### Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG
 
 ##### Điều 125. Bảo hành công trình xây dựng
 

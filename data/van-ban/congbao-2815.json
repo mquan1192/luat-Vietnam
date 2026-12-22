@@ -304,7 +304,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA CÁC TỔ CHỨC, CÁ NHÂN TRONG VIỆC QUẢN Lí SỬ DỤNG CHUNG CỄNG TRÈNH HẠ TẦNG KỸ THUẬT"
+      "tieu_de": "TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA CÁC TỔ CHỨC, CÁ NHÂN TRONG VIỆC QUẢN LÝ SỬ DỤNG CHUNG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT"
     },
     {
       "kind": "dieu",
@@ -420,7 +420,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

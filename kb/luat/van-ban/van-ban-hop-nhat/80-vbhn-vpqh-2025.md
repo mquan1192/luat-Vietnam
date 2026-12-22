@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1119 + 1120_80-VBHN-VPQH.doc`: lưu tại `raw/congbao/45896/2025_1119---1120_80-VBHN-VPQH.doc`, sha256 `6f4f6ac6c3570d3668bb46dd11bd714a35285d6ff890c21bcef23ce695e4357c`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -296,7 +296,7 @@ _80/VBHN-VPQH · Chương I_
 
 ### Chương II
 
-ĐĂNG Kí NGHĨA VỤ QUÂN SỰ VÀ QUẢN Lí CỄNG DÂN
+ĐĂNG KÝ NGHĨA VỤ QUÂN SỰ VÀ QUẢN LÝ CÔNG DÂN
 
 TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ
 

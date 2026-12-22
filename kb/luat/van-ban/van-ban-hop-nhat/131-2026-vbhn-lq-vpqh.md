@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 524-VBHN ngày 24/09/2026](https://congbao.chinhphu.vn/cong-bao/524-vbhn-47493.htm)
 - Bản gốc `2026_524-VBHN_131/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470534/2026_524-VBHN_131-2026-VBHN-LQ-VPQH.docx`, sha256 `34f3f20954a9ef6e64f858000f70179f358306a82d1bcab03202e6877c2b2a0d`
 - Bản gốc `2026_524-VBHN_131/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -78,12 +80,12 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 28. Tuyển chọn, tuyển dụng công nhân và viên chức quốc phòng
   - Điều 29. Xếp loại, nâng loại, nâng bậc công nhân quốc phòng
   - Điều 30. Chức danh nghề nghiệp, bổ nhiệm, thay đổi chức danh nghề nghiệp của viên chức quốc phòng
-- **Mục 2. PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI CỦA CỄNG NHÂN VÀ VIẤN CHỨC QUỐC PHỀNG**
+- **Mục 2. PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI CỦA CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG**
   - Điều 31. Hạn tuổi phục vụ cao nhất của công nhân và viên chức quốc phòng
   - Điều 32. Trường hợp thôi phục vụ trong quân đội của công nhân và viên chức quốc phòng
   - Điều 33. Hình thức thôi phục vụ trong quân đội của công nhân và viên chức quốc phòng
   - Điều 34. Điều kiện thôi phục vụ trong quân đội của công nhân và viên chức quốc phòng
-- **Chương IV. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI QUÂN NHÂN CHUYẤN NGHIỆP, CỄNG NHÂN VÀ VIẤN CHỨC QUỐC PHỀNG**
+- **Chương IV. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI QUÂN NHÂN CHUYÊN NGHIỆP, CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG**
   - Điều 35. Chế độ đào tạo, bồi dưỡng
   - Điều 36. Tiền lương, phụ cấp, nhà ở, điều kiện thực hiện nhiệm vụ đối với quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng
   - Điều 37. Nâng lương đối với quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng
@@ -569,7 +571,7 @@ Bộ trưởng Bộ Quốc phòng quy định danh mục, tiêu chuẩn và mã 
 
 2. Việc bổ nhiệm, thay đổi chức danh nghề nghiệp của viên chức quốc phòng thực hiện theo yêu cầu, nhiệm vụ của quân đội và quy định của pháp luật về viên chức.
 
-#### Mục 2. PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI CỦA CỄNG NHÂN VÀ VIẤN CHỨC QUỐC PHỀNG
+#### Mục 2. PHỤC VỤ, THÔI PHỤC VỤ TRONG QUÂN ĐỘI CỦA CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG
 
 ##### Điều 31. Hạn tuổi phục vụ cao nhất của công nhân và viên chức quốc phòng
 
@@ -629,7 +631,7 @@ c) Trường hợp quy định tại khoản 3 và khoản 4 Điều 32 của Lu
 
 d) Hết hạn tuổi phục vụ cao nhất quy định tại Điều 31 của Luật này mà chưa đủ điều kiện nghỉ hưu.
 
-### Chương IV. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI QUÂN NHÂN CHUYẤN NGHIỆP, CỄNG NHÂN VÀ VIẤN CHỨC QUỐC PHỀNG
+### Chương IV. CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI QUÂN NHÂN CHUYÊN NGHIỆP, CÔNG NHÂN VÀ VIÊN CHỨC QUỐC PHÒNG
 
 ##### Điều 35. Chế độ đào tạo, bồi dưỡng
 

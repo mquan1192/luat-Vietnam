@@ -30,7 +30,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 - Bản gốc `28_VBHN-NHNN(15008).pdf`: lưu tại `raw/congbao/20479/28_VBHN-NHNN-15008-.pdf`, sha256 `f38963284112cd36666eff8a5db1d46c9b7480b6610bd766c9de426f0dbf04e2`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -69,7 +69,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 24. Phương án mua nợ theo giá trị thị trường
   - Điều 25. Thủ tục đề nghị chấp thuận Phương án mua nợ theo giá trị thị trường
   - Điều 26. Thực hiện mua nợ xấu theo giá trị thị trường23
-- **Chương III. XỬ Lí NỢ XẤU VÀ TÀI SẢN BẢO ĐẢM CỦA CỄNG TY QUẢN Lí TÀI SẢN**
+- **Chương III. XỬ LÝ NỢ XẤU VÀ TÀI SẢN BẢO ĐẢM CỦA CÔNG TY QUẢN LÝ TÀI SẢN**
 - **Mục 1. CƠ CẤU LẠI NỢ VÀ HỖ TRỢ KHÁCH HÀNG VAY**
   - Điều 27. Nguyên tắc cơ cấu lại khoản nợ xấu đã mua24
   - Điều 28. Điều chỉnh lãi suất của khoản nợ xấu đã mua bằng trái phiếu đặc biệt25
@@ -802,7 +802,7 @@ d) Phân tích, đánh giá thực trạng và triển vọng khoản nợ xấu
 
 đ) Dự kiến các biện pháp khả thi xử lý nợ, tài sản bảo đảm của khoản nợ xấu.
 
-### Chương III. XỬ Lí NỢ XẤU VÀ TÀI SẢN BẢO ĐẢM CỦA CỄNG TY QUẢN Lí TÀI SẢN
+### Chương III. XỬ LÝ NỢ XẤU VÀ TÀI SẢN BẢO ĐẢM CỦA CÔNG TY QUẢN LÝ TÀI SẢN
 
 #### Mục 1. CƠ CẤU LẠI NỢ VÀ HỖ TRỢ KHÁCH HÀNG VAY
 

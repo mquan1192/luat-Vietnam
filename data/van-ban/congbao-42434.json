@@ -1688,7 +1688,7 @@
         "| 5. Đề nghị cấp Giấy chứng nhận:.……………………………………………….. (ghi có hoặc không thay đổi người sử dụng đất) |",
         "Tôi cam đoan nội dung kê khai trên đơn là đúng.",
         "|  | ……, ngày...... tháng….. năm.......... Người viết đơn(4) (Ký và ghi rõ họ tên, đóng dấu nếu có) |",
-        "| II. í KIẾN CỦA VĂN PHỀNG ĐĂNG Kí ĐẤT ĐAI/CHI NHÁNH VĂN PHỀNG ĐĂNG Kí ĐẤT ĐAI(5) |",
+        "| II. Ý KIẾN CỦA VĂN PHÒNG ĐĂNG KÝ ĐẤT ĐAI/CHI NHÁNH VĂN PHÒNG ĐĂNG KÝ ĐẤT ĐAI(5) |",
         "| ................................................................................................................................................................... ................................................................................................................................................................... ................................................................................................................................................................... ................................................................................................................................................................... |",
         "| Ngày……. tháng…… năm…... Người kiểm tra (Ký, ghi rõ họ tên, chức vụ) | Ngày……. tháng…… năm…... Văn phòng đăng ký đất đai/Chi nhánh Văn phòng đăng ký đất đai (Ký, ghi rõ họ tên, chức vụ, đóng dấu) |",
         "Hướng dẫn viết đơn:",
@@ -1929,7 +1929,7 @@
         "(4) Ghi một trong các hình thức như: giao đất có thu tiền, thuê đất trả tiền một lần, thuê đất trả tiền hằng năm.",
         "(5) Ghi cụ thể diện tích, lý do bàn giao đất cho địa phương (nếu có).",
         "Mẫu số 05b/ĐK",
-        "| TẤN NGƯỜI ĐƯỢC GIAO QUẢN Lí ĐẤT/NGƯỜI ĐƯỢC QUẢN Lí ĐẤT ……………..(1) Số:… /BC-… | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .....…, ngày.... tháng.... năm.... |",
+        "| TÊN NGƯỜI ĐƯỢC GIAO QUẢN LÝ ĐẤT/NGƯỜI ĐƯỢC QUẢN LÝ ĐẤT ……………..(1) Số:… /BC-… | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .....…, ngày.... tháng.... năm.... |",
         "BÁO CÁO",
         "Kết quả rà soát hiện trạng sử dụng đất",
         "của người được giao quản lý đất/người được quản lý đất",
@@ -2326,7 +2326,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Giáo dục, khoa học, thông tin"

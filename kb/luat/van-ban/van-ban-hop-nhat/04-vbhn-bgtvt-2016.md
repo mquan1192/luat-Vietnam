@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `04_VBHN-BGTVT(15095).pdf`: lưu tại `raw/congbao/20562/04_VBHN-BGTVT-15095-.pdf`, sha256 `7bb7980a3d2247d38ab88c48d181afae0d9ff79712390d78a276c880569d0f72`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -107,10 +107,10 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Chương VIII. ĐIỀU KHOẢN THI HÀNH18**
   - Điều 46. Hiệu lực thi hành và hướng dẫn thực hiện
 - **Phụ lục**
-- **Phụ lục 119. (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ BỘ GIAO THỄNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM Số:**
+- **Phụ lục 119. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ BỘ GIAO THÔNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM Số:**
 - **Phụ lục 220. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ Hình thức chứng chỉ:**
 - **Phụ lục 321. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU TỜ TRÌNH CẤP CHỨNG CHỈ THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................**
-- **Phụ lục 422. (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ Kớnh gửi: Tổng cục Đường bộ Việt Nam Tụi là:........................................................ Quốc tịch:....................................;**
+- **Phụ lục 422. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ Kính gửi: Tổng cục Đường bộ Việt Nam Tôi là:........................................................ Quốc tịch:....................................;**
 - **Phụ lục 523. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU BẢN KHAI KINH NGHIỆM CÔNG TÁC (Xin cấp đổi chứng chỉ thẩm tra viên an toàn giao thông đường bộ) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......, ngày..... tháng..... năm......**
 - **Phụ lục 624. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CÔNG VĂN ĐỀ NGHỊ CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................**
 - **Phụ lục 725. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU CÔNG VĂN ĐỀ NGHỊ CẤP LẠI GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN ATGT ĐƯỜNG BỘ ............... (2).................**
@@ -1291,7 +1291,7 @@ NĐ-CP ngày 24 tháng 02 năm 2010 của Chính phủ quy định về quản l
 
 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.”
 
-### Phụ lục 119. (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ BỘ GIAO THỄNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM Số:
+### Phụ lục 119. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU GIẤY CHẤP THUẬN CƠ SỞ ĐÀO TẠO THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ BỘ GIAO THÔNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM Số:
 
 /GCT-TCĐBVN
 
@@ -1409,7 +1409,7 @@ Ghi chú:
 
 (2): Tên cơ quan cấp trên trực tiếp của cơ sở đào tạo (nếu có).
 
-### Phụ lục 422. (Ban hành kốm theo Nghị định số 64/2016/NĐ-CP ngày 01 thỏng 7 năm 2016 của Chớnh phủ) MẪU ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIẤN AN TOÀN GIAO THỄNG ĐƯỜNG BỘ Kớnh gửi: Tổng cục Đường bộ Việt Nam Tụi là:........................................................ Quốc tịch:....................................;
+### Phụ lục 422. (Ban hành kèm theo Nghị định số 64/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ) MẪU ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CẤP ĐỔI, CẤP LẠI CHỨNG CHỈ THẨM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ Kính gửi: Tổng cục Đường bộ Việt Nam Tôi là:........................................................ Quốc tịch:....................................;
 
 Ảnh màu Sinh ngày:............. tháng......... năm........;
 

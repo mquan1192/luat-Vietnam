@@ -35,7 +35,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 197 ngày 10/04/2026](https://congbao.chinhphu.vn/cong-bao/197-47113.htm)
 - Bản gốc `2026_197_67/VBHN-VPQH.docx`: lưu tại `raw/congbao/469197/2026_197_67-VBHN-VPQH.docx`, sha256 `1462a779b67fdbec6e03ab040ed7d810a0d3393ee602c6c5d93c27f646456df1`
 - Bản gốc `2026_197_67/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -469,7 +471,7 @@ _67/VBHN-VPQH · Phần thứ nhất_
 
 _67/VBHN-VPQH · Phần thứ nhất_
 
-1. Quyền tỏc giả phỏt sinh kể từ khi tỏc phẩm được sỏng tạo và được thể hiện dưới một hỡnh thức vật chất nhất định, khụng phõn biệt nội dung, chất lượng, hỡnh thức, phương tiện, ngụn ngữ, đã cụng bố hay chưa cụng bố, đã đăng ký hay chưa đăng ký.
+1. Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất nhất định, không phân biệt nội dung, chất lượng, hình thức, phương tiện, ngôn ngữ, đã công bố hay chưa công bố, đã đăng ký hay chưa đăng ký.
 
 2. Quyền liên quan phát sinh kể từ khi cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng, tín hiệu cáp mang chương trình được mã hóa, tín hiệu vệ tinh mang chương trình được mã hóa được định hình hoặc thực hiện mà không gây phương hại đến quyền tác giả.
 
@@ -2163,7 +2165,7 @@ d) Ngày lập ủy quyền;
 
 #### Mục 3
 
-THỦ TỤC XỬ Lí ĐƠN ĐĂNG Kí SỞ HỮU CỄNG NGHIỆP
+THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP
 
 VÀ CẤP VĂN BẰNG BẢO HỘ
 
@@ -3631,11 +3633,11 @@ _67/VBHN-VPQH · Phần thứ tư > Chương XV_
 
 _67/VBHN-VPQH · Phần thứ tư > Chương XV_
 
-1. Trong cỏc trường hợp sau đây, quyền sử dụng giống cõy trồng được chuyển giao cho tổ chức, cỏ nhõn khỏc theo quyết định của cơ quan nhà nước cú thẩm quyền quy định tại khoản 1 Điều 196 của Luật này mà khụng cần được sự đồng ý của chủ bằng bảo hộ hoặc người được chủ bằng bảo hộ chuyển giao quyền sử dụng độc quyền (sau đây gọi là người nắm độc quyền sử dụng giống cõy trồng):
+1. Trong các trường hợp sau đây, quyền sử dụng giống cây trồng được chuyển giao cho tổ chức, cá nhân khác theo quyết định của cơ quan nhà nước có thẩm quyền quy định tại khoản 1 Điều 196 của Luật này mà không cần được sự đồng ý của chủ bằng bảo hộ hoặc người được chủ bằng bảo hộ chuyển giao quyền sử dụng độc quyền (sau đây gọi là người nắm độc quyền sử dụng giống cây trồng):
 
 a) Việc sử dụng giống cây trồng nhằm mục đích công cộng, phi thương mại, phục vụ nhu cầu quốc phòng, an ninh, an ninh lương thực và dinh dưỡng cho Nhân dân hoặc đáp ứng các nhu cầu cấp thiết của xã hội;
 
-b) Người cú nhu cầu và năng lực sử dụng giống cõy trồng khụng đạt được thoả thuận với người nắm độc quyền sử dụng giống cõy trồng về việc ký kết hợp đồng sử dụng giống cõy trồng mặc dự trong một thời gian hợp lý đã cố gắng thương lượng với mức giỏ và cỏc điều kiện thương mại thoả đáng;
+b) Người có nhu cầu và năng lực sử dụng giống cây trồng không đạt được thoả thuận với người nắm độc quyền sử dụng giống cây trồng về việc ký kết hợp đồng sử dụng giống cây trồng mặc dự trong một thời gian hợp lý đã cố gắng thương lượng với mức giá và các điều kiện thương mại thoả đáng;
 
 c) Người nắm độc quyền sử dụng giống cây trồng bị coi là thực hiện hành vi hạn chế cạnh tranh bị cấm theo quy định của pháp luật về cạnh tranh.
 
@@ -3647,7 +3649,7 @@ a) Quyền sử dụng được chuyển giao không phải là quyền độc q
 
 b) Quyền sử dụng được chuyển giao chỉ được giới hạn trong phạm vi và thời hạn đủ để đáp ứng mục đích chuyển giao và chủ yếu để cung cấp cho thị trường trong nước, trừ trường hợp quy định tại điểm c khoản 1 Điều này;
 
-c) Người được chuyển giao quyền sử dụng khụng được chuyển nhượng quyền đó cho người khỏc, trừ trường hợp chuyển nhượng cựng với cơ sở kinh doanh của mỡnh và khụng được chuyển giao quyền sử dụng thứ cấp cho người khỏc;
+c) Người được chuyển giao quyền sử dụng không được chuyển nhượng quyền đó cho người khác, trừ trường hợp chuyển nhượng cùng với cơ sở kinh doanh của mình và không được chuyển giao quyền sử dụng thứ cấp cho người khác;
 
 d) Người được chuyển giao quyền sử dụng phải đền bù thoả đáng cho người nắm độc quyền sử dụng giống cây trồng tuỳ thuộc vào giá trị kinh tế của quyền sử dụng đó trong từng trường hợp cụ thể, phù hợp với khung giá đền bù do Chính phủ quy định.
 

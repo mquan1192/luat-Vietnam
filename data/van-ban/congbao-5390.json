@@ -650,7 +650,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU ĐỂ GIA CỄNG; HÀNG HỂA NHẬP KHẨU ĐỂ SẢN XUẤT HÀNG HỂA XUẤT KHẨU",
+      "tieu_de": "THỦ TỤC HẢI QUAN, KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU ĐỂ GIA CÔNG; HÀNG HÓA NHẬP KHẨU ĐỂ SẢN XUẤT HÀNG HÓA XUẤT KHẨU",
       "vi_tri": "Chương III"
     },
     {
@@ -2103,7 +2103,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

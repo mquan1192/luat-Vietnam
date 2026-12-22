@@ -736,7 +736,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "CỄNG KHAI KẾT LUẬN THANH TRA, THEO DẾI, ĐÔN ĐỐC, KIỂM TRA VIỆC THỰC HIỆN KẾT LUẬN THANH TRA, QUYẾT ĐỊNH XỬ LÝ VỀ THANH TRA"
+      "tieu_de": "CÔNG KHAI KẾT LUẬN THANH TRA, THEO DÕI, ĐÔN ĐỐC, KIỂM TRA VIỆC THỰC HIỆN KẾT LUẬN THANH TRA, QUYẾT ĐỊNH XỬ LÝ VỀ THANH TRA"
     },
     {
       "kind": "muc",
@@ -1061,7 +1061,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "huong_dan",

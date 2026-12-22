@@ -29,13 +29,13 @@ fetched_at: 2026-12-14T09:34:48.227100064+00:00
 - Bản gốc `47_VBHN-NHNN(15879).pdf`: lưu tại `raw/congbao/21369/47_VBHN-NHNN-15879-.pdf`, sha256 `0f7075fa412744f980d69d419fe21b515b3b7a3cb9586c7934cd72d56cf8ac07`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
   - Điều 4. Ký phát, thanh toán séc ghi số tiền bằng ngoại tệ
   - Điều 5. Truy đòi do séc không được thanh toán
-- **Chương II. CÁC NỘI DUNG CỦA SẪC VÀ Kí PHÁT SẪC**
+- **Chương II. CÁC NỘI DUNG CỦA SẪC VÀ KÝ PHÁT SÉC**
   - Điều 6. Nội dung trên séc
   - Điều 7. Lập và ký phát séc
   - Điều 8. Quyền và nghĩa vụ của người ký phát
@@ -189,7 +189,7 @@ b) Séc được ghi trả bằng ngoại tệ nhưng người thụ hưởng cu
 
 2. Người chuyển nhượng đã trả tiền cho người thụ hưởng được quyền truy đòi đối với người ký phát hoặc người chuyển nhượng trước mình.
 
-### Chương II. CÁC NỘI DUNG CỦA SẪC VÀ Kí PHÁT SẪC
+### Chương II. CÁC NỘI DUNG CỦA SẪC VÀ KÝ PHÁT SÉC
 
 ##### Điều 6. Nội dung trên séc
 
@@ -883,7 +883,7 @@ NGƯỜI ĐẠI DIỆN HỢP PHÁP
 
 Số hiệu:.......................
 
-THỄNG TIN SẪC KHỄNG ĐỦ KHẢ NĂNG THANH TOÁN
+THÔNG TIN SÉC KHÔNG ĐỦ KHẢ NĂNG THANH TOÁN
 
 Kính gửi:
 

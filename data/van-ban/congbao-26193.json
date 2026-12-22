@@ -862,7 +862,7 @@
         "Mẫu số 03",
         "BỘ GIAO THÔNG VẬN TẢI",
         "TÊN CƠ QUAN ĐƯỢC GIAO QUẢN LÝ TÀI SẢN",
-        "BÁO CÁO TÈNH HÈNH QUẢN Lí TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG HẢI",
+        "BÁO CÁO TÌNH HÌNH QUẢN LÝ TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG HẢI",
         "Kỳ báo cáo:......",
         "| STT | Danh mục tài sản | Đơn vị tính | Số lượng | Năm xây dựng | Năm sử dụng | Diện tích (m2) | Nguyên giá (nghìn đồng) | Giá trị còn lại (nghìn đồng) | Tình trạng tài sản | Ghi chú |",
         "|  |  |  |  |  |  | Diện tích đất | Sàn sử dụng |  |  |  |  |",
@@ -884,7 +884,7 @@
         "Mẫu số 04",
         "BỘ GIAO THÔNG VẬN TẢI",
         "TÊN CƠ QUAN ĐƯỢC GIAO QUẢN LÝ TÀI SẢN",
-        "BÁO CÁO TÈNH HÈNH XỬ Lí TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG HẢI",
+        "BÁO CÁO TÌNH HÌNH XỬ LÝ TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG HẢI",
         "Kỳ báo cáo:....",
         "| STT | Danh mục tài sản | Đơn vị tính | Số lượng | Năm xây dựng | Năm sử dụng | Diện tích (m2) | Nguyên giá (nghìn đồng) | Giá trị còn lại (nghìn đồng) | Tình trạng tài sản | Hình thức xử lý | Quản lý, sử dụng số tiền (nghìn đồng) | Ghi chú |",
         "|  |  |  |  |  |  | Diện tích đất | Sàn sử dụng |  |  |  |  | Tổng số tiền thu được | Chi phí có liên quan | Nộp NSNN |  |",
@@ -956,7 +956,7 @@
         "- Tình trạng tài sản tại cột 11 ghi: Đang sử dụng, hỏng không sử dụng.",
         "| NGƯỜI LẬP BIỂU (Ký, ghi rõ họ tên) | ............, ngày..... tháng..... năm...... THỦ TRƯỞNG CƠ QUAN ĐƯỢC GIAO QUẢN LÝ TÀI SẢN (Ký, ghi rõ họ tên và đóng dấu) |",
         "Mẫu số 07",
-        "| BỘ GIAO THỄNG VẬN TẢI TẤN CƠ QUAN ĐƯỢC GIAO QUẢN Lí TÀI SẢN Sụ́: /TSHH-ĐA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày... tháng.... năm..... |",
+        "| BỘ GIAO THÔNG VẬN TẢI TÊN CƠ QUAN ĐƯỢC GIAO QUẢN LÝ TÀI SẢN Số: /TSHH-ĐA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày... tháng.... năm..... |",
         "ĐỀ ÁN",
         "Khai thác tài sản kết cấu hạ tầng hàng hải",
         "Phương thức khai thác:.....",
@@ -992,7 +992,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

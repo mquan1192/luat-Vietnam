@@ -1197,7 +1197,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÈNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC QUẢNG CÁO TRẤN BÁO CHÍ, SẢN PHẨM IN, PHƯƠNG TIỆN ĐIỆN TỬ, THIẾT BỊ ĐẦU CUỐI VÀ CÁC THIẾT BỊ VIỄN THỄNG KHÁC",
+      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC QUẢNG CÁO TRÊN BÁO CHÍ, SẢN PHẨM IN, PHƯƠNG TIỆN ĐIỆN TỬ, THIẾT BỊ ĐẦU CUỐI VÀ CÁC THIẾT BỊ VIỄN THÔNG KHÁC",
       "vi_tri": "Chương III"
     },
     {
@@ -1833,7 +1833,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],

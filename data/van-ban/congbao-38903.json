@@ -418,7 +418,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "BẢO VỆ MỄI TRƯỜNG DI SẢN THIẤN NHIẤN",
+      "tieu_de": "BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN",
       "vi_tri": "Chương II"
     },
     {
@@ -1221,7 +1221,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "BẢO VỆ MỄI TRƯỜNG ĐÔ THỊ VÀ NỄNG THỄN",
+      "tieu_de": "BẢO VỆ MÔI TRƯỜNG ĐÔ THỊ VÀ NÔNG THÔN",
       "vi_tri": "Chương V"
     },
     {
@@ -1677,7 +1677,7 @@
       "so": "3",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "QUẢN Lí CHẤT THẢI RẮN CỄNG NGHIỆP THỄNG THƯỜNG"
+        "QUẢN LÝ CHẤT THẢI RẮN CÔNG NGHIỆP THÔNG THƯỜNG"
       ]
     },
     {
@@ -2467,12 +2467,12 @@
     {
       "kind": "chuong",
       "so": "X",
-      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG"
+      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG",
+      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG",
       "vi_tri": "Chương X"
     },
     {
@@ -3396,7 +3396,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

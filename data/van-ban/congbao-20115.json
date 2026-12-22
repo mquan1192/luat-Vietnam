@@ -490,7 +490,7 @@
         "...............................................................................................................................",
         "ĐẠI DIỆN TỔ CHỨC",
         "(Hoặc cá nhân) (Ký, ghi rõ họ, tên) Mẫu số 02 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày..... tháng...... năm......",
-        "ĐƠN ĐỀ NGHỊ ĐÓNG SÂN BAY CHUYẤN DÙNG TRẤN MẶT ĐẤT, MẶT NƯỚC",
+        "ĐƠN ĐỀ NGHỊ ĐÓNG SÂN BAY CHUYÊN DÙNG TRÊN MẶT ĐẤT, MẶT NƯỚC",
         "Kính gửi: Bộ Tổng Tham mưu/Quân đội nhân dân Việt Nam Căn cứ Nghị định:................................................................................................",
         "Tên tổ chức:.........................................................................................................",
         "Tên chủ sở hữu sân bay:......................................................................................",
@@ -510,7 +510,7 @@
         ".....................................................................................................................................",
         "ĐẠI DIỆN TỔ CHỨC",
         "(Ký tên, đóng dấu) Mẫu số 03 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày...... tháng...... năm......",
-        "ĐƠN ĐỀ NGHỊ MỞ BÃI CẤT, HẠ CÁNH TRẤN MẶT ĐẤT, CÁC TỀA NHÀ, CỄNG TRÈNH NHÂN TẠO, NHÀ GIÀN, GIÀN KHOAN DẦU KHÍ",
+        "ĐƠN ĐỀ NGHỊ MỞ BÃI CẤT, HẠ CÁNH TRÊN MẶT ĐẤT, CÁC TÒA NHÀ, CÔNG TRÌNH NHÂN TẠO, NHÀ GIÀN, GIÀN KHOAN DẦU KHÍ",
         "Kính gửi: Bộ Tổng Tham mưu/Quân đội nhân dân Việt Nam Căn cứ Luật hàng không dân dụng Việt Nam ngày 29 tháng 6 năm 2006; Luật sửa đổi, bổ sung một số điều của Luật hàng không dân dụng Việt Nam ngày 21 tháng 11 năm 2014;",
         "Căn cứ Luật quy hoạch đô thị ngày 17 tháng 6 năm 2009;",
         "Căn cứ Luật đất đai ngày 29 tháng 11 năm 2013;",
@@ -536,7 +536,7 @@
         ".....................................................................................................................................",
         "ĐẠI DIỆN TỔ CHỨC",
         "(Hoặc cá nhân) (Ký, ghi rõ họ, tên) Mẫu số 04 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ............, ngày........ tháng..... năm.......",
-        "ĐƠN ĐỀ NGHỊ ĐÓNG BÃI CẤT, HẠ CÁNH TRẤN MẶT ĐẤT, CÁC TỀA NHÀ, CỄNG TRÈNH NHÂN TẠO, NHÀ GIÀN, GIÀN KHOAN DẦU KHÍ",
+        "ĐƠN ĐỀ NGHỊ ĐÓNG BÃI CẤT, HẠ CÁNH TRÊN MẶT ĐẤT, CÁC TÒA NHÀ, CÔNG TRÌNH NHÂN TẠO, NHÀ GIÀN, GIÀN KHOAN DẦU KHÍ",
         "Kính gửi: Bộ Tổng Tham mưu/Quân đội nhân dân Việt Nam Căn cứ Nghị định:................................................................................................",
         "Tên tổ chức:.........................................................................................................",
         "Tên chủ sở hữu sân bay:......................................................................................",
@@ -649,7 +649,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "sua_doi",

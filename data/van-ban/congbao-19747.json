@@ -1345,7 +1345,7 @@
         "b) Vượt quá tốc độ dồn cho phép;",
         "c) Dồn phóng, thả trôi từ dốc gù toa xe có ghi “cấm phóng”, toa xe khác theo quy định không được dồn phóng hoặc tại ga có quy định cấm dồn phóng;",
         "d) Dồn phóng vào đường có toa xe đang tác nghiệp kỹ thuật, đang sửa chữa, đang xếp, dỡ hàng; dồn phóng vào đường nhánh trong khu gian, vào đường chưa được chiếu sáng đầy đủ hoặc khi có sương mù, mưa to, gió lớn;",
-        "đ) Để toa xe ngoài mốc tránh va chạm sau mỗi cú dồn, trừ các trường hợp đặc biệt theo quy định;",
+        "đ) Để toa xe ngoài mốc tránh va chạm sau mỗi có dồn, trừ các trường hợp đặc biệt theo quy định;",
         "e) Để đầu máy, toa xe đỗ trên đường an toàn, đường lánh nạn khi không có lệnh của người có thẩm quyền;",
         "g) Đặt chèn trên đường sắt tại các vị trí cấm đặt chèn;",
         "h) Tiến hành dồn khi các toa xe trong đoàn dồn chưa treo hàm nối ống mềm vào chỗ quy định;",
@@ -1908,7 +1908,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "VI PHẠM KHÁC Cể LIẤN QUAN ĐẾN GIAO THỄNG ĐƯỜNG SẮT",
+      "tieu_de": "VI PHẠM KHÁC CÓ LIÊN QUAN ĐẾN GIAO THÔNG ĐƯỜNG SẮT",
       "vi_tri": "Chương III"
     },
     {
@@ -2301,7 +2301,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

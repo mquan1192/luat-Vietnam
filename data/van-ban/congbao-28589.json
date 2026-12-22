@@ -320,7 +320,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "GIÁO VIẤN, GIẢNG VIẤN, BÁO CÁO VIẤN, TUYẤN TRUYỀN VIẤN GIÁO DỤC QUỐC PHỀNG VÀ AN NINH"
+      "tieu_de": "GIÁO VIÊN, GIẢNG VIÊN, BÁO CÁO VIÊN, TUYÊN TRUYỀN VIÊN GIÁO DỤC QUỐC PHÒNG VÀ AN NINH"
     },
     {
       "kind": "dieu",
@@ -634,7 +634,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Giáo dục, khoa học, thông tin"

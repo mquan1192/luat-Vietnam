@@ -301,7 +301,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TIẤU CHUẨN NHÂN VIẤN HÀNG KHỄNG"
+      "tieu_de": "TIÊU CHUẨN NHÂN VIÊN HÀNG KHÔNG"
     },
     {
       "kind": "dieu",
@@ -496,7 +496,7 @@
       "kind": "chuong",
       "so": "VIII",
       "noi_dung": [
-        "QUY TRÈNH QUẢN Lí, ĐIỀU HÀNH HOẠT ĐỘNG CỦA TÀU BAY THỰC HIỆN CHUYẾN BAY CHUYẤN CƠ, CHUYẤN KHOANG"
+        "QUY TRÌNH QUẢN LÝ, ĐIỀU HÀNH HOẠT ĐỘNG CỦA TÀU BAY THỰC HIỆN CHUYẾN BAY CHUYÊN CƠ, CHUYÊN KHOANG"
       ]
     },
     {
@@ -532,7 +532,7 @@
     {
       "kind": "chuong",
       "so": "IX",
-      "tieu_de": "QUY TRÈNH KHAI THÁC CẢNG HÀNG KHỄNG PHỤC VỤ CHUYẾN BAY CHUYẤN CƠ, CHUYẤN KHOANG"
+      "tieu_de": "QUY TRÌNH KHAI THÁC CẢNG HÀNG KHÔNG PHỤC VỤ CHUYẾN BAY CHUYÊN CƠ, CHUYÊN KHOANG"
     },
     {
       "kind": "dieu",
@@ -727,6 +727,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",

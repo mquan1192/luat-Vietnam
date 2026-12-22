@@ -529,7 +529,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN LIẤN QUAN TRONG CỄNG TÁC BẢO ĐẢM AN NINH HÀNG KHỄNG"
+      "tieu_de": "TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN LIÊN QUAN TRONG CÔNG TÁC BẢO ĐẢM AN NINH HÀNG KHÔNG"
     },
     {
       "kind": "dieu",
@@ -645,7 +645,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Đất đai, xây dựng, giao thông"

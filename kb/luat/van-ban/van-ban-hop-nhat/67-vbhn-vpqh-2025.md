@@ -41,7 +41,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1107 + 1108_67-VBHN-VPQH.doc`: lưu tại `raw/congbao/45865/2025_1107---1108_67-VBHN-VPQH.doc`, sha256 `b91b62cf1c15cf25bf7649fd17c6766a217f3267cc3c6d56c3728cfa21fbb3c7`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -93,7 +93,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 44. Chi nhánh, văn phòng đại diện và địa điểm kinh doanh của doanh nghiệp
   - Điều 45. Đăng ký hoạt động chi nhánh, văn phòng đại diện của doanh nghiệp; thông báo địa điểm kinh doanh
 - **Chương III. CÔNG TY TRÁCH NHIỆM HỮU HẠN**
-- **Mục 1. CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN**
+- **Mục 1. CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN**
   - Điều 46. Công ty trách nhiệm hữu hạn hai thành viên trở lên
   - Điều 47. Góp vốn thành lập công ty và cấp giấy chứng nhận phần vốn góp
   - Điều 48. Sổ đăng ký thành viên
@@ -1160,7 +1160,7 @@ b) Bản sao quyết định thành lập và bản sao biên bản họp về v
 
 ### Chương III. CÔNG TY TRÁCH NHIỆM HỮU HẠN
 
-#### Mục 1. CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN
+#### Mục 1. CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN
 
 ##### Điều 46. Công ty trách nhiệm hữu hạn hai thành viên trở lên
 

@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 475-VBHN ngày 20/08/2026](https://congbao.chinhphu.vn/cong-bao/475-vbhn-47427.htm)
 - Bản gốc `2026_475-VBHN_125/2026/VBHN-NQTV-VPQH.docx`: lưu tại `raw/congbao/470321/2026_475-VBHN_125-2026-VBHN-NQTV-VPQH.docx`, sha256 `3f604a2559a89df8bdb1dd7f123c0b024e8e12ec961b6ef4437da541a85600d7`
 - Bản gốc `2026_475-VBHN_125/2026/VBHN-NQTV-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -48,7 +50,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 6. Quy định chuyển tiếp
 - **Phụ lục 1. DANH MỤC NHIỆM VỤ, HOẠT ĐỘNG VÀ ĐỊNH MỨC KHOÁN CHI TRONG THẨM TRA, THÔNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA QUỐC HỘI; THẨM TRA, PHÊ CHUẨN, QUYẾT ĐỊNH GIA NHẬP ĐIỀU ƯỚC QUỐC TẾ, TỔ CHỨC QUỐC TẾ**
 - **Phụ lục 2. DANH MỤC NHIỆM VỤ, HOẠT ĐỘNG VÀ ĐỊNH MỨC KHOÁN CHI TRONG THẨM TRA, THÔNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI**
-- **Phụ lục 3. MỨC CHI TỐI ĐA ĐỐI VỚI SẢN PHẨM, CỄNG VIỆC GẮN VỚI NGƯỜI THỰC HIỆN CÁC NHIỆM VỤ, HOẠT ĐỘNG TRONG THẨM TRA, THỄNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT; THẨM TRA, PHẤ CHUẨN, QUYẾT ĐỊNH GIA NHẬP ĐIỀU ƯỚC QUỐC TẾ, TỔ CHỨC QUỐC TẾ**
+- **Phụ lục 3. MỨC CHI TỐI ĐA ĐỐI VỚI SẢN PHẨM, CÔNG VIỆC GẮN VỚI NGƯỜI THỰC HIỆN CÁC NHIỆM VỤ, HOẠT ĐỘNG TRONG THẨM TRA, THÔNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT; THẨM TRA, PHÊ CHUẨN, QUYẾT ĐỊNH GIA NHẬP ĐIỀU ƯỚC QUỐC TẾ, TỔ CHỨC QUỐC TẾ**
 - **Phụ lục 4. DANH MỤC PHÂN BỔ KINH PHÍ THẨM TRA, THÔNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA QUỐC HỘI; THẨM TRA, PHÊ CHUẨN, QUYẾT ĐỊNH GIA NHẬP ĐIỀU ƯỚC QUỐC TẾ, TỔ CHỨC QUỐC TẾ**
 - **Phụ lục 5. DANH MỤC PHÂN BỔ KINH PHÍ THẨM TRA, THÔNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI**
 
@@ -286,7 +288,7 @@ Trường hợp nhiệm vụ, hoạt động thẩm tra, thông qua văn bản q
 | IV.2 | Đối với Văn phòng Quốc hội và cơ quan tham mưu, giúp việc Đảng ủy Quốc hội (gồm cả nhiệm vụ công bố nghị quyết và nội dung khác) | 346.0 | 146.0 | 146.0 |
 | Tổng cộng | 1,200.0 | 600.0 | 600.0 |
 
-### Phụ lục 3. MỨC CHI TỐI ĐA ĐỐI VỚI SẢN PHẨM, CỄNG VIỆC GẮN VỚI NGƯỜI THỰC HIỆN CÁC NHIỆM VỤ, HOẠT ĐỘNG TRONG THẨM TRA, THỄNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT; THẨM TRA, PHẤ CHUẨN, QUYẾT ĐỊNH GIA NHẬP ĐIỀU ƯỚC QUỐC TẾ, TỔ CHỨC QUỐC TẾ
+### Phụ lục 3. MỨC CHI TỐI ĐA ĐỐI VỚI SẢN PHẨM, CÔNG VIỆC GẮN VỚI NGƯỜI THỰC HIỆN CÁC NHIỆM VỤ, HOẠT ĐỘNG TRONG THẨM TRA, THÔNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT; THẨM TRA, PHÊ CHUẨN, QUYẾT ĐỊNH GIA NHẬP ĐIỀU ƯỚC QUỐC TẾ, TỔ CHỨC QUỐC TẾ
 
 (Ban hành kèm theo Nghị quyết số 15/2026/UBTVQH16 ngày 03/8/2026 của Ủy ban Thường vụ Quốc hội)
 

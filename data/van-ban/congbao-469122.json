@@ -741,7 +741,7 @@
       "so": "IV",
       "tieu_de": "PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ,",
       "noi_dung": [
-        "CỄNG BỐ VÀ PHỔ BIẾN THỄNG TIN THỐNG Kấ NHÀ NƯỚC"
+        "CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC"
       ]
     },
     {
@@ -821,7 +821,7 @@
       "so": "V",
       "tieu_de": "NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ,",
       "noi_dung": [
-        "CỄNG NGHỆ THỄNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG Kấ NHÀ NƯỚC"
+        "CÔNG NGHỆ THÔNG TIN, CHUYỂN ĐỔI SỐ VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC"
       ]
     },
     {
@@ -1065,7 +1065,7 @@
       "kind": "chuong",
       "so": "VIII",
       "noi_dung": [
-        "HOẠT ĐỘNG THỐNG Kấ, SỬ DỤNG THỄNG TIN THỐNG Kấ",
+        "HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ",
         "NGOÀI THỐNG KÊ NHÀ NƯỚC"
       ]
     },
@@ -1395,6 +1395,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "hop_nhat",

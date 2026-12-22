@@ -30,7 +30,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
 - Bản gốc `07_VBHN-BCT(14453).pdf`: lưu tại `raw/congbao/19976/07_VBHN-BCT-14453-.pdf`, sha256 `dcdec159be1b44ea846f76094140f71947be5f26330eb754039e40d4b0784fb8`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -53,13 +53,13 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
   - Điều 13. Hướng dẫn thực hiện điều kiện kinh doanh phân bón vô cơ
   - Điều 14. Giấy tờ, tài liệu xuất khẩu phân bón vô cơ
   - Điều 15. Giấy tờ, tài liệu nhập khẩu phân bón vô cơ
-- **Chương III. QUẢN Lí CHẤT LƯỢNG PHÂN BỂN Vễ CƠ**
-- **Mục 1. TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP, TRÈNH TỰ, THỦ TỤC CHỈ ĐỊNH TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP PHÂN BỂN Vễ CƠ**
+- **Chương III. QUẢN LÝ CHẤT LƯỢNG PHÂN BÓN VÔ CƠ**
+- **Mục 1. TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP, TRÌNH TỰ, THỦ TỤC CHỈ ĐỊNH TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP PHÂN BÓN VÔ CƠ**
   - Điều 16. Tổ chức đánh giá sự phù hợp phân bón vô cơ
   - Điều 17. Trình tự, thủ tục chỉ định tổ chức đánh giá sự phù hợp phân bón vô cơ
   - Điều 18. Quản lý hoạt động của tổ chức đánh giá sự phù hợp phân bón vô cơ được chỉ định
   - Điều 19. Đình chỉ hoặc hủy bỏ Quyết định chỉ định
-- **Mục 2. THỬ NGHIỆM, CHỨNG NHẬN, CỄNG BỐ HỢP QUY KIỂM TRA CHẤT LƯỢNG PHÂN BỂN Vễ CƠ**
+- **Mục 2. THỬ NGHIỆM, CHỨNG NHẬN, CÔNG BỐ HỢP QUY KIỂM TRA CHẤT LƯỢNG PHÂN BÓN VÔ CƠ**
   - Điều 20. Thử nghiệm, chứng nhận hợp quy phân bón vô cơ
   - Điều 21. Công bố hợp quy, công bố tiêu chuẩn áp dụng
   - Điều 22. Hồ sơ công bố hợp quy phân bón vô cơ
@@ -76,10 +76,10 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
   - Điều 32. Quy định chuyển tiếp
   - Điều 33. Hiệu lực thi hành4
 - **Phụ lục**
-- **Phụ lục 4. MẪU GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương)**
-- **Phụ lục 7. MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Số:**
+- **Phụ lục 4. MẪU GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ (Ban hành kèm theo Thông tư số 29/2014/TT-BCT ngày 30 tháng 9 năm 2014 của Bộ trưởng Bộ Công Thương)**
+- **Phụ lục 7. MẪU ĐIỀU CHỈNH GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ (Ban hành kèm theo Thông tư số 29/2014/TT-BCT ngày 30 tháng 9 năm 2014 của Bộ trưởng Bộ Công Thương) Số:**
 - **Phụ lục 9. Hà Nội, ngày tháng**
-- **Phụ lục 12. MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Hà Nội, ngày thỏng**
+- **Phụ lục 12. MẪU ĐIỀU CHỈNH GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC (Ban hành kèm theo Thông tư số 29/2014/TT-BCT ngày 30 tháng 9 năm 2014 của Bộ trưởng Bộ Công Thương) Hà Nội, ngày tháng**
 
 ## Toàn văn
 
@@ -409,9 +409,9 @@ b) Bản sao Giấy chứng nhận hợp quy lô phân bón nhập khẩu do t�
 
 2. Trường hợp khác Trường hợp phân bón ngoài Danh mục được phép sản xuất, kinh doanh và sử dụng tại Việt Nam thì thực hiện theo quy định tại Nghị định số 187/2013/NĐ-CP ngày 20 tháng 11 năm 2013 của Chính phủ quy định chi tiết thi hành Luật Thương mại về hoạt động mua bán hàng hóa quốc tế và các hoạt động đại lý mua, bán, gia công và quá cảnh hàng hóa với nước ngoài.
 
-### Chương III. QUẢN Lí CHẤT LƯỢNG PHÂN BỂN Vễ CƠ
+### Chương III. QUẢN LÝ CHẤT LƯỢNG PHÂN BÓN VÔ CƠ
 
-#### Mục 1. TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP, TRÈNH TỰ, THỦ TỤC CHỈ ĐỊNH TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP PHÂN BỂN Vễ CƠ
+#### Mục 1. TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP, TRÌNH TỰ, THỦ TỤC CHỈ ĐỊNH TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP PHÂN BÓN VÔ CƠ
 
 ##### Điều 16. Tổ chức đánh giá sự phù hợp phân bón vô cơ
 
@@ -471,7 +471,7 @@ d) Tổ chức đánh giá sự phù hợp giải thể hoặc không còn hoạ
 
 4. Bộ Công Thương phải thông báo cho các cơ quan, tổ chức, cá nhân có liên quan về tổ chức đánh giá sự phù hợp bị đình chỉ hoặc hủy bỏ hiệu lực quyết định chỉ định ngay sau khi ban hành Quyết định đình chỉ hoặc hủy bỏ.
 
-#### Mục 2. THỬ NGHIỆM, CHỨNG NHẬN, CỄNG BỐ HỢP QUY KIỂM TRA CHẤT LƯỢNG PHÂN BỂN Vễ CƠ
+#### Mục 2. THỬ NGHIỆM, CHỨNG NHẬN, CÔNG BỐ HỢP QUY KIỂM TRA CHẤT LƯỢNG PHÂN BÓN VÔ CƠ
 
 ##### Điều 20. Thử nghiệm, chứng nhận hợp quy phân bón vô cơ
 
@@ -715,7 +715,7 @@ Trong quá trình thực hiện, nếu có vướng mắc, tổ chức, cá nhâ
 
 Số: /GP-CHC Ngày tháng năm 20
 
-GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ
+GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ
 
 BỘ CÔNG THƯƠNG CỤC HÓA CHẤT
 
@@ -723,7 +723,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-### Phụ lục 4. MẪU GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương)
+### Phụ lục 4. MẪU GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ (Ban hành kèm theo Thông tư số 29/2014/TT-BCT ngày 30 tháng 9 năm 2014 của Bộ trưởng Bộ Công Thương)
 
 GIẤY PHÉP
 
@@ -821,7 +821,7 @@ Số:
 
 Ngày tháng năm 20
 
-GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ
+GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ
 
 BỘ CÔNG THƯƠNG CỤC HÓA CHẤT
 
@@ -829,7 +829,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-### Phụ lục 7. MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Số:
+### Phụ lục 7. MẪU ĐIỀU CHỈNH GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ (Ban hành kèm theo Thông tư số 29/2014/TT-BCT ngày 30 tháng 9 năm 2014 của Bộ trưởng Bộ Công Thương) Số:
 
 GIẤY PHÉP
 
@@ -921,7 +921,7 @@ Số:
 
 Ngày tháng năm 20
 
-GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC
+GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC
 
 BỘ CÔNG THƯƠNG
 
@@ -929,7 +929,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc (Ban hành kèm theo Thông tư số 29/2014/TT-BCT ngày 30 tháng 9 năm 2014 của Bộ trưởng Bộ Công Thương)
 
-MẪU GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC
+MẪU GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC
 
 ### Phụ lục 9. Hà Nội, ngày tháng
 
@@ -1013,7 +1013,7 @@ Trên cơ sở thống nhất với Bộ Nông nghiệp và Phát triển nông 
 
 Theo đề nghị của Cục trưởng Cục Hóa chất, Vào sổ lưu ngày tháng năm 20 Số: /GP-BCT Ngày tháng năm 20
 
-GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC
+GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC
 
 5. Báo cáo Bộ Công Thương khi chấm dứt hoạt động sản xuất phân bón vô cơ hoặc khi bị mất, hỏng Giấy phép.
 
@@ -1035,7 +1035,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-### Phụ lục 12. MẪU ĐIỀU CHỈNH GIẤY PHẪP SẢN XUẤT PHÂN BỂN Vễ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BỂN HỮU CƠ VÀ PHÂN BỂN KHÁC (Ban hành kốm theo Thụng tư số 29/2014/TT-BCT ngày 30 thỏng 9 năm 2014 của Bộ trưởng Bộ Cụng Thương) Hà Nội, ngày thỏng
+### Phụ lục 12. MẪU ĐIỀU CHỈNH GIẤY PHÉP SẢN XUẤT PHÂN BÓN VÔ CƠ ĐỒNG THỜI SẢN XUẤT PHÂN BÓN HỮU CƠ VÀ PHÂN BÓN KHÁC (Ban hành kèm theo Thông tư số 29/2014/TT-BCT ngày 30 tháng 9 năm 2014 của Bộ trưởng Bộ Công Thương) Hà Nội, ngày tháng
 
 CỤC TRƯỞNG CỤC HÓA CHẤT
 

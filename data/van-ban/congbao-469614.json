@@ -438,7 +438,7 @@
       "kind": "chuong",
       "so": "VI",
       "noi_dung": [
-        "TRÁCH NHIỆM TRỰC TIẾP TIẾP CỄNG DÂN CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, ĐƠN VỊ VÀ QUẢN Lí, THEO DẾI VIỆC TIẾP CỄNG DÂN CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, ĐƠN VỊ"
+        "TRÁCH NHIỆM TRỰC TIẾP TIẾP CÔNG DÂN CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, ĐƠN VỊ VÀ QUẢN LÝ, THEO DÕI VIỆC TIẾP CÔNG DÂN CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, ĐƠN VỊ"
       ]
     },
     {
@@ -844,6 +844,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "huong_dan",

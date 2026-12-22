@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 542-VBHN ngày 06/10/2026](https://congbao.chinhphu.vn/cong-bao/542-vbhn-47529.htm)
 - Bản gốc `2026_542-VBHN_168/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470665/2026_542-VBHN_168-2026-VBHN-LQ-VPQH.docx`, sha256 `5324306ae763582207c1ca28c5a2921c822479e36895924414be041245fff788`
 - Bản gốc `2026_542-VBHN_168/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -673,7 +675,7 @@ B. DANH MỤC LỆ PHÍ
 
 | STT | TÊN LỆ PHÍ | CƠ QUAN QUY ĐỊNH |
 |---|---|---|
-| I | LỆ PHÍ QUẢN Lí NHÀ NƯỚC LIẤN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CỄNG DÂN |
+| I | LỆ PHÍ QUẢN LÝ NHÀ NƯỚC LIÊN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN |
 | 1 | Lệ phí quốc tịch | Bộ Tài chính |
 | 2 | Lệ phí đăng ký cư trú | * Bộ Tài chính quy định đối với hoạt động do cơ quan trung ương cấp; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động do cơ quan địa phương thực hiện. |
 | 3 | Lệ phí cấp chứng minh nhân dân, căn cước công dân | * Bộ Tài chính quy định đối với hoạt động do cơ quan trung ương cấp; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động do cơ quan địa phương thực hiện. |

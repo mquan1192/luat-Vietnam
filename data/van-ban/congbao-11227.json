@@ -903,7 +903,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUẢN Lí CỦA SCIC ĐỐI VỚI CÁC DOANH NGHIỆP Cể VỐN GỂP CỦA SCIC",
+      "tieu_de": "QUẢN LÝ CỦA SCIC ĐỐI VỚI CÁC DOANH NGHIỆP CÓ VỐN GÓP CỦA SCIC",
       "vi_tri": "Chương V"
     },
     {
@@ -1067,7 +1067,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "QUAN HỆ CỦA SCIC VỚI CÁC CỄNG TY CON, CỄNG TY LIẤN KẾT",
+      "tieu_de": "QUAN HỆ CỦA SCIC VỚI CÁC CÔNG TY CON, CÔNG TY LIÊN KẾT",
       "vi_tri": "Chương V"
     },
     {
@@ -1329,7 +1329,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

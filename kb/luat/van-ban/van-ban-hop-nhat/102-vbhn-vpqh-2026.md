@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 269 ngày 12/05/2026](https://congbao.chinhphu.vn/cong-bao/269-47187.htm)
 - Bản gốc `2026_269_102/VBHN-VPQH.docx`: lưu tại `raw/congbao/469444/2026_269_102-VBHN-VPQH.docx`, sha256 `fb50333cdc3aeff32650d700cb496e3f61f73952a5b2548c2ef377069ce51880`
 - Bản gốc `2026_269_102/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -1915,7 +1917,7 @@ c) Ngân hàng thương mại được lựa chọn là ngân hàng thanh toán 
 
 ### Chương VI
 
-CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí
+CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ
 
 QUỸ ĐẦU TƯ CHỨNG KHOÁN
 

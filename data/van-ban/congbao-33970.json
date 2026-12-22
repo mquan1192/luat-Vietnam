@@ -80,7 +80,7 @@
       "kind": "chuong",
       "so": "II",
       "noi_dung": [
-        "QUẢN Lí, TUYẤN TRUYỀN, TƯ VẤN, XẪT NGHIỆM, CHĂM SỂC, ĐIỀU TRỊ CHO NGƯỜI NHIỄM HIV VÀ DỰ PHỀNG LÂY NHIỄM HIV TRONG CƠ SỞ QUẢN Lí"
+        "QUẢN LÝ, TUYÊN TRUYỀN, TƯ VẤN, XÉT NGHIỆM, CHĂM SÓC, ĐIỀU TRỊ CHO NGƯỜI NHIỄM HIV VÀ DỰ PHÒNG LÂY NHIỄM HIV TRONG CƠ SỞ QUẢN LÝ"
       ]
     },
     {
@@ -221,7 +221,7 @@
       "so": "IV",
       "tieu_de": "NGUỒN NGÂN SÁCH NHÀ NƯỚC VÀ PHƯƠNG THỨC CHI TRẢ",
       "noi_dung": [
-        "ĐỐI VỚI CHI PHÍ XẪT NGHIỆM HIV CHO PHỤ NỮ MANG THAI KHỄNG Cể THẺ BẢO HIỂM Y TẾ VÀ PHẦN CHI PHÍ XẪT NGHIỆM HIV QUỸ BẢO HIỂM Y TẾ KHỄNG CHI TRẢ ĐỐI VỚI PHỤ NỮ",
+        "ĐỐI VỚI CHI PHÍ XÉT NGHIỆM HIV CHO PHỤ NỮ MANG THAI KHÔNG CÓ THẺ BẢO HIỂM Y TẾ VÀ PHẦN CHI PHÍ XÉT NGHIỆM HIV QUỸ BẢO HIỂM Y TẾ KHÔNG CHI TRẢ ĐỐI VỚI PHỤ NỮ",
         "MANG THAI CÓ THẺ BẢO HIỂM Y TẾ"
       ]
     },
@@ -355,7 +355,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

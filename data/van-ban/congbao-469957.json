@@ -943,7 +943,7 @@
         "(Kèm theo Nghị định số 254/2026/NĐ-CP",
         "Ngày 30 tháng 6 năm 2026 của Chính phủ)",
         "1. Tên hóa đơn, ký hiệu hóa đơn, ký hiệu mẫu số hóa đơn.",
-        "a) Tờn húa đơn là tờn của từng loại húa đơn quy định tại Điều 8 Nghị định này được thể hiện trờn mỗi húa đơn, như: HỂA ĐƠN GIÁ TRỊ GIA TĂNG, HỂA ĐƠN GIÁ TRỊ GIA TĂNG KIẤM TỜ KHAI HOÀN THUẾ, HỂA ĐƠN GIÁ TRỊ GIA TĂNG KIẤM PHIẾU THU, HỂA ĐƠN BÁN HÀNG, HỂA ĐƠN BÁN TÀI SẢN CỄNG, TEM, Vẫ, THẺ, HỂA ĐƠN BÁN HÀNG DỰ TRỮ QUỐC GIA;",
+        "a) Tên hóa đơn là tên của từng loại hóa đơn quy định tại Điều 8 Nghị định này được thể hiện trên mỗi hóa đơn, như: HÓA ĐƠN GIÁ TRỊ GIA TĂNG, HÓA ĐƠN GIÁ TRỊ GIA TĂNG KIÊM TỜ KHAI HOÀN THUẾ, HÓA ĐƠN GIÁ TRỊ GIA TĂNG KIÊM PHIẾU THU, HÓA ĐƠN BÁN HÀNG, HÓA ĐƠN BÁN TÀI SẢN CÔNG, TEM, VÉ, THẺ, HÓA ĐƠN BÁN HÀNG DỰ TRỮ QUỐC GIA;",
         "b) Ký hiệu mẫu số hóa đơn, ký hiệu hóa đơn thực hiện theo quy định của Bộ trưởng Bộ Tài chính.",
         "2. Số hóa đơn",
         "a) Số hóa đơn là số thứ tự được thể hiện trên hóa đơn khi người bán lập hóa đơn. Số hóa đơn được ghi bằng chữ số Ả-rập có tối đa 8 chữ số, bắt đầu từ số 1 vào ngày 01/01 hoặc ngày bắt đầu sử dụng hóa đơn và kết thúc vào ngày 31/12 hàng năm có tối đa đến số 99 999 999. Hóa đơn được lập theo thứ tự liên tục từ số nhỏ đến số lớn trong cùng một ký hiệu hóa đơn và ký hiệu mẫu số hóa đơn.",
@@ -1010,6 +1010,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

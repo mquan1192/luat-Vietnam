@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 538-VBHN ngày 06/10/2026](https://congbao.chinhphu.vn/cong-bao/538-vbhn-47523.htm)
 - Bản gốc `2026_538-VBHN_155/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470652/2026_538-VBHN_155-2026-VBHN-LQ-VPQH.docx`, sha256 `96c617ab32514d4a0341e203437cdd60b5443f127f4d44a8ee6390ef3f361d1d`
 - Bản gốc `2026_538-VBHN_155/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -420,13 +422,13 @@ d) Đối với đập, hồ chứa nước lớn có tràn tự do phải lắp
 
 ### Chương IV
 
-QUẢN Lí, KHAI THÁC CỄNG TRÈNH THỦY LỢI VÀ
+QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THỦY LỢI VÀ
 
 VẬN HÀNH HỒ CHỨA THỦY ĐIỆN PHỤC VỤ THỦY LỢI
 
 #### Mục 1
 
-QUẢN Lí, KHAI THÁC CỄNG TRÈNH THUỶ LỢI
+QUẢN LÝ, KHAI THÁC CÔNG TRÌNH THUỶ LỢI
 
 ##### Điều 19. Nguyên tắc quản lý, khai thác công trình thủy lợi
 

@@ -88,7 +88,7 @@
         "b) Sách in nguyên văn từng văn bản kinh, giáo luật của các tôn giáo đang hoạt động hợp pháp tại Việt Nam.",
         "3. Đối với bìa một của sách có hình ảnh Quốc kỳ, Quốc huy, Đảng kỳ, bản đồ Việt Nam, chân dung lãnh tụ, người đứng đầu Đảng và Nhà nước thì không ghi tên tác giả, tên người dịch, tên người phiên âm, tên tổ chức, cá nhân liên kết xuất bản trên nền hình ảnh, chân dung đó.",
         "4. Trang cuối sách ghi các thông tin sau:",
-        "a) Tờn người chịu trỏch nhiệm xuất bản, tờn nguời biờn tập nội dung, tờn người trỡnh bày, minh họa, tờn người biờn tập kỹ thuật, tờn người sửa bản in;",
+        "a) Tên người chịu trách nhiệm xuất bản, tên nguời biên tập nội dung, tên người trình bày, minh họa, tên người biên tập kỹ thuật, tên người sửa bản in;",
         "b) Số đăng ký kế hoạch xuất bản, số quyết định xuất bản của Giám đốc nhà xuất bản hoặc số giấy phép xuất bản của cơ quan quản lý nhà nước về hoạt động xuất bản, khuôn khổ sách, số lượng in, tên cơ sở in, thời gian nộp lưu chiểu.",
         "Trường hợp vì lý do kỹ thuật in mà không thể ghi các thông tin quy định tại điểm a và điểm b khoản này ở trang cuối sách thì ghi ở trang liền sau trang tên sách.\"",
         "2. Bổ sung Điều 11b như sau:",
@@ -183,7 +183,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Giáo dục, khoa học, thông tin"

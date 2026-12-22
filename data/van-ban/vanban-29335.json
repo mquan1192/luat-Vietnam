@@ -492,7 +492,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUY TẮC ỨNG XỬ, QUY TẮC ĐẠO ĐỨC NGHỀ NGHIỆP VIỆC CHUYỂN ĐỔI VỊ TRÍ CỄNG TÁC CỦA CÁN BỘ, CỄNG CHỨC, VIẤN CHỨC",
+      "tieu_de": "QUY TẮC ỨNG XỬ, QUY TẮC ĐẠO ĐỨC NGHỀ NGHIỆP VIỆC CHUYỂN ĐỔI VỊ TRÍ CÔNG TÁC CỦA CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC",
       "vi_tri": "Chương II"
     },
     {
@@ -909,7 +909,7 @@
       "so": "1",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "XỬ Lí KỶ LUẬT, XỬ Lí HÈNH SỰ"
+        "XỬ LÝ KỶ LUẬT, XỬ LÝ HÌNH SỰ"
       ]
     },
     {
@@ -1226,7 +1226,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "huong_dan",

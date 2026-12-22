@@ -570,7 +570,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THẨM QUYỀN XỬ PHẠT VÀ THẨM QUYỀN LẬP BIẤN BẢN VI PHẠM HÀNH CHÍNH TRẤN CÁC VÙNG BIỂN, ĐẢO VÀ THỀM LỤC ĐỊA CỦA NƯỚC CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+      "tieu_de": "THẨM QUYỀN XỬ PHẠT VÀ THẨM QUYỀN LẬP BIÊN BẢN VI PHẠM HÀNH CHÍNH TRÊN CÁC VÙNG BIỂN, ĐẢO VÀ THỀM LỤC ĐỊA CỦA NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
     },
     {
       "kind": "dieu",
@@ -792,7 +792,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

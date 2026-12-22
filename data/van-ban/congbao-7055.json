@@ -226,7 +226,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "QUẢN Lí CỄNG TÁC GIẢI QUYẾT TỐ CÁO TRONG CỄNG AN NHÂN DÂN"
+      "tieu_de": "QUẢN LÝ CÔNG TÁC GIẢI QUYẾT TỐ CÁO TRONG CÔNG AN NHÂN DÂN"
     },
     {
       "kind": "dieu",
@@ -292,7 +292,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],

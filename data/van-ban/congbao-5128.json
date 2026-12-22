@@ -145,7 +145,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "NHỮNG VIỆC PHẢI CỄNG KHAI ĐỂ CÁN BỘ, CỄNG CHỨC, VIẤN CHỨC BIẾT",
+      "tieu_de": "NHỮNG VIỆC PHẢI CÔNG KHAI ĐỂ CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC BIẾT",
       "vi_tri": "Chương II"
     },
     {
@@ -185,7 +185,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "NHỮNG VIỆC CÁN BỘ, CỄNG CHỨC, VIẤN CHỨC THAM GIA í KIẾN, NGƯỜI ĐỨNG ĐẦU CƠ QUAN, ĐƠN VỊ QUYẾT ĐỊNH",
+      "tieu_de": "NHỮNG VIỆC CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC THAM GIA Ý KIẾN, NGƯỜI ĐỨNG ĐẦU CƠ QUAN, ĐƠN VỊ QUYẾT ĐỊNH",
       "vi_tri": "Chương II"
     },
     {
@@ -250,7 +250,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "DÂN CHỦ TRONG QUAN HỆ VÀ GIẢI QUYẾT CỄNG VIỆC VỚI CỄNG DÂN, CƠ QUAN, ĐƠN VỊ, TỔ CHỨC Cể LIẤN QUAN"
+      "tieu_de": "DÂN CHỦ TRONG QUAN HỆ VÀ GIẢI QUYẾT CÔNG VIỆC VỚI CÔNG DÂN, CƠ QUAN, ĐƠN VỊ, TỔ CHỨC CÓ LIÊN QUAN"
     },
     {
       "kind": "dieu",
@@ -339,7 +339,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

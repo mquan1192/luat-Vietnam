@@ -377,7 +377,7 @@
       "so": "V",
       "tieu_de": "QUY ĐỊNH VỀ CẤP, THU HỒI GIẤY PHÉP KINH DOANH VẬN TẢI",
       "noi_dung": [
-        "BẰNG XE ễ Tễ, PHÙ HIỆU, BIỂN HIỆU; CỄNG BỐ BẾN XE;",
+        "BẰNG XE Ô TÔ, PHÙ HIỆU, BIỂN HIỆU; CÔNG BỐ BẾN XE;",
         "ĐĂNG KÝ KHAI THÁC, NGỪNG HOẠT ĐỘNG, ĐÌNH CHỈ",
         "KHAI THÁC TUYẾN VẬN TẢI HÀNH KHÁCH CỐ ĐỊNH"
       ]
@@ -785,11 +785,11 @@
       "so": "I",
       "tieu_de": "MẪU GIẤY ĐỀ NGHỊ CẤP (CẤP LẠI)",
       "noi_dung": [
-        "GIẤY PHẪP KINH DOANH VẬN TẢI BẰNG XE ễ Tễ",
+        "GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE Ô Tễ",
         "(Kèm theo Nghị định số 10/2020/NĐ-CP ngày 17 tháng 01 năm 2020 của Chính phủ)",
         "| TÊN ĐƠN VỊ KDVT:........... Số:........../........ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ....., ngày ... tháng ... năm ... |",
         "GIẤY ĐỀ NGHỊ CẤP (CẤP LẠI)",
-        "GIẤY PHẪP KINH DOANH VẬN TẢI BẰNG XE ễ Tễ",
+        "GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE Ô Tễ",
         "Kính gửi: Sở GTVT...............................................",
         "1. Tên đơn vị kinh doanh vận tải:.........................................................................",
         "2. Tên giao dịch quốc tế (nếu có):........................................................................",
@@ -815,15 +815,15 @@
       "kind": "phu_luc",
       "so": "II",
       "noi_dung": [
-        "MẪU GIẤY PHẪP KINH DOANH VẬN TẢI BẰNG XE ễ Tễ",
+        "MẪU GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE Ô Tễ",
         "(Kèm theo Nghị định số 10/2020/NĐ-CP ngày 17 tháng 01 năm 2020 của Chính phủ)",
         "| CƠ QUAN CẤP PHÉP (1) | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "| GIẤY PHẪP KINH DOANH VẬN TẢI BẰNG XE ễ Tễ Số:......... Cấp lần thứ:............. (Cấp lần đầu: Số ngày.... thỏng.... năm .. nơi cấp ) Cấp cho đơn vị: Địa chỉ: Số điện thoại: Giấy chứng nhận đăng ký kinh doanh (hoặc đăng ký doanh nghiệp) số......... ngày... thỏng... năm... cơ quan cấp.................................................................. Người đại diện theo phỏp luật: Được phộp kinh doanh cỏc loại hỡnh vận tải bằng xe ụ tụ: - .......................................................................................................................... - .......................................................................................................................... - .......................................................................................................................... |",
+        "| GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE ễ Tễ Số:......... Cấp lần thứ:............. (Cấp lần đầu: Số ngày.... tháng.... năm .. nơi cấp ) Cấp cho đơn vị: Địa chỉ: Số điện thoại: Giấy chứng nhận đăng ký kinh doanh (hoặc đăng ký doanh nghiệp) số......... ngày... tháng... năm... cơ quan cấp.................................................................. Người đại diện theo pháp luật: Được phép kinh doanh các loại hình vận tải bằng xe ụ tụ: - .......................................................................................................................... - .......................................................................................................................... - .......................................................................................................................... |",
         "|  | ........, ngày.... tháng... năm... Cơ quan cấp phép (Ký tên, đóng dấu) |",
         "Hướng dẫn: Kích thước, kiểu chữ, cỡ chữ và màu sắc:",
         "- Giấy phép kinh doanh vận tải được in trên khổ giấy A4, nền màu hồng có vân hoa.",
         "- Kiểu chữ, cỡ chữ và màu chữ:",
-        "+ Dũng \"GIẤY PHẪP\" và dũng “KINH DOANH VẬN TẢI BẰNG XE ễ Tễ” in phụng chữ Times New Roman, chữ in hoa, cỡ chữ từ 14 -18, màu đỏ đậm;",
+        "+ Dòng \"GIẤY PHÉP\" và dòng “KINH DOANH VẬN TẢI BẰNG XE Ô Tễ” in phông chữ Times New Roman, chữ in hoa, cỡ chữ từ 14 -18, màu đỏ đậm;",
         "+ Các dòng chữ khác in phông chữ Times New Roman, cỡ chữ 14-16, màu xanh đen.",
         "- Các loại hình ghi trên Giấy phép: kinh doanh vận tải hành khách theo tuyến cố định; kinh doanh vận tải hành khách bằng xe buýt; kinh doanh vận tải hành khách bằng xe taxi; kinh doanh vận tải hành khách theo hợp đồng; kinh doanh vận chuyển khách du lịch; kinh doanh vận tải hàng hóa bằng công-ten-nơ; kinh doanh vận tải hàng hóa bằng xe ô tô."
       ]
@@ -940,7 +940,7 @@
       "kind": "phu_luc",
       "so": "IV",
       "noi_dung": [
-        "MẪU THỄNG BÁO ĐƠN VỊ ĐĂNG Kí KHAI THÁC TUYẾN THÀNH CỄNG",
+        "MẪU THÔNG BÁO ĐƠN VỊ ĐĂNG KÝ KHAI THÁC TUYẾN THÀNH CÔNG",
         "(Kèm theo Nghị định số 10/2020/NĐ-CP ngày 17 tháng 01 năm 2020 của Chính phủ)",
         "| SỞ GIAO THÔNG VẬN TẢI.... Số:......../.......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ....., ngày ... tháng... năm... |",
         "THÔNG BÁO",
@@ -994,7 +994,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"

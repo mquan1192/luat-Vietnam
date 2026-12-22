@@ -416,7 +416,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "MIỄN HỢP PHÁP HỂA LÃNH SỰ VÀ SỬ DỤNG TẠI VIỆT NAM ĐỐI VỚI GIẤY TỜ CỄNG CỦA QUỐC GIA THÀNH VIẤN CỄNG ƯỚC"
+      "tieu_de": "MIỄN HỢP PHÁP HÓA LÃNH SỰ VÀ SỬ DỤNG TẠI VIỆT NAM ĐỐI VỚI GIẤY TỜ CÔNG CỦA QUỐC GIA THÀNH VIÊN CÔNG ƯỚC"
     },
     {
       "kind": "dieu",
@@ -603,5 +603,6 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "tinh_trang": "con_hieu_luc"
 }

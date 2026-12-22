@@ -542,7 +542,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "NHIỆM VỤ KHOA HỌC VÀ CỄNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO ĐẶC BIỆT; CHƯƠNG TRÈNH KHOA HỌC, CỄNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO QUỐC GIA ĐẶC BIỆT"
+      "tieu_de": "NHIỆM VỤ KHOA HỌC VÀ CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO ĐẶC BIỆT; CHƯƠNG TRÌNH KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO QUỐC GIA ĐẶC BIỆT"
     },
     {
       "kind": "dieu",
@@ -650,7 +650,7 @@
       "kind": "chuong",
       "so": "IV",
       "noi_dung": [
-        "XỬ Lí TÀI SẢN, QUẢN Lí VÀ THƯƠNG MẠI HỂA KẾT QUẢ",
+        "XỬ LÝ TÀI SẢN, QUẢN LÝ VÀ THƯƠNG MẠI HÓA KẾT QUẢ",
         "CỦA NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ",
         "VÀ ĐỔI MỚI SÁNG TẠO"
       ]
@@ -1195,7 +1195,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

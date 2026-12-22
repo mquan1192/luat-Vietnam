@@ -214,7 +214,7 @@
         "- Số Căn cước công dân (của người đại diện đề nghị cấp mã số)……... ngày cấp ….. cơ quan cấp …………………………….",
         "- Điện thoại: ……………………………….. Email: ………………………",
         "- Địa chỉ: ……………………………………………………………………",
-        "II. Mễ TẢ VỀ CƠ SỞ ĐÓNG GỂI",
+        "II. MÔ TẢ VỀ CƠ SỞ ĐÓNG GÓI",
         "1. Tên cơ sở đóng gói đề nghị cấp mã số:…………………………………….",
         "2. Địa chỉ cơ sở đóng gói: …………………………………………………..",
         "3. Tổng diện tích cơ sở đóng gói (m2): ………………………………………",
@@ -246,7 +246,7 @@
     {
       "kind": "phu_luc",
       "so": "IV",
-      "tieu_de": "THỄNG BÁO CẤP/CẤP LẠI MÃ SỐ CƠ SỞ ĐÓNG GỂI",
+      "tieu_de": "THÔNG BÁO CẤP/CẤP LẠI MÃ SỐ CƠ SỞ ĐÓNG GÓI",
       "noi_dung": [
         "(Kèm theo Nghị quyết số 36/2026/NQ-CP",
         "ngày 31 tháng 7 năm 2026 của Chính phủ)",
@@ -358,13 +358,13 @@
     {
       "kind": "phu_luc",
       "so": "VII",
-      "tieu_de": "BIẤN BẢN KIỂM TRA CƠ SỞ ĐÓNG GỂI",
+      "tieu_de": "BIÊN BẢN KIỂM TRA CƠ SỞ ĐÓNG GÓI",
       "noi_dung": [
         "(Kèm theo Nghị quyết số 36/2026/NQ-CP",
         "ngày 31 tháng 7 năm 2026 của Chính phủ)",
         "| TÊN CƠ QUAN, ĐƠN VỊ KIỂM TRA __________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ |",
         "|  | ……., ngày … tháng … năm …… |",
-        "BIẤN BẢN KIỂM TRA CƠ SỞ ĐÓNG GỂI",
+        "BIÊN BẢN KIỂM TRA CƠ SỞ ĐÓNG GÓI",
         "I. THÔNG TIN CHUNG:",
         "1. Đối với trường hợp tổ chức đề nghị cấp mã số:",
         "- Tên tổ chức đề nghị cấp mã số: …………………………………………….",
@@ -424,23 +424,24 @@
     {
       "kind": "phu_luc",
       "so": "VIII",
-      "tieu_de": "THỄNG BÁO TẠM DỪNG MÃ SỐ VÙNG TRỒNG/MÃ SỐ CƠ SỞ ĐÓNG GỂI",
+      "tieu_de": "THÔNG BÁO TẠM DỪNG MÃ SỐ VÙNG TRỒNG/MÃ SỐ CƠ SỞ ĐÓNG GÓI",
       "noi_dung": [
         "(Kèm theo Nghị quyết số 36/2026/NQ-CP",
         "ngày 31 tháng 7 năm 2026 của Chính phủ)",
-        "| ỦY BAN NHÂN DÂN CẤP XÃ ___________ Số: …./TB-… CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc _____________________________________ ……., ngày … thỏng … năm …… THỄNG BÁO Về việc tạm dừng hoạt động của mó số vựng trồng/mã số cơ sở đóng gúi Căn cứ Nghị quyết số /2026/NQ-CP ngày thỏng năm của Chớnh phủ quy định …..; Theo đề nghị của ............................(1). THỄNG BÁO: 1. Tạm dừng hoạt động của mó số vựng trồng/mã số cơ sở đóng gúi ……. được cấp theo Quyết định/Thông bỏo số .... ngày ... của ... kể từ ngày ... thỏng ... năm ... đến ngày ... thỏng ... năm ... đối với thị trường ... (nếu cú). Lý do tạm dừng (nờu rừ) ………………………. 2. (Tờn tổ chức/cá nhõn) ... cú trỏch nhiệm điều tra xỏc định nguyờn nhõn và bỏo cỏo cỏc biện phỏp khắc phục với (Tờn Uỷ ban nhõn dõn cấp xó) (nếu vi phạm an toàn thực phẩm hoặc kiểm dịch thực vật của nước nhập khẩu hoặc vi phạm quy định khỏc về an toàn thực phẩm của Việt Nam). Thời gian thực hiện khụng quỏ 60 ngày kể từ ngày nhận được thụng bỏo này. Trường hợp khụng thực hiện được cỏc biện phỏp khắc phục hiệu quả hoặc khụng khắc phục thỡ mó số vựng trồng/mã số cơ sở đóng gúi đã cấp sẽ bị thu hồi. Vậy, (Tờn Uỷ ban nhõn dõn cấp xó) thụng bỏo cho tổ chức, cỏ nhõn cú liờn quan biết, thực hiện./. Nơi nhận: - …………….; - ……………; - Lưu: VT, …… THỦ TRƯỞNG CƠ QUAN (Ký, đóng dấu) (1) Tổ chức, cỏ nhõn đề nghị cấp mó số cơ sở đóng gúi. |"
+        "| ỦY BAN NHÂN DÂN CẤP XÃ ___________ Số: …./TB-… CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ ……., ngày … tháng … năm …… THÔNG BÁO Về việc tạm dừng hoạt động của mã số vựng trồng/mã số cơ sở đóng gói Căn cứ Nghị quyết số /2026/NQ-CP ngày tháng năm của Chính phủ quy định …..; Theo đề nghị của ............................(1). THÔNG BÁO: 1. Tạm dừng hoạt động của mã số vựng trồng/mã số cơ sở đóng gói ……. được cấp theo Quyết định/Thông báo số .... ngày ... của ... kể từ ngày ... tháng ... năm ... đến ngày ... tháng ... năm ... đối với thị trường ... (nếu có). Lý do tạm dừng (nêu rõ) ………………………. 2. (Tên tổ chức/cá nhân) ... có trách nhiệm điều tra xác định nguyên nhân và báo cáo các biện pháp khắc phục với (Tên Uỷ ban nhân dân cấp xã) (nếu vi phạm an toàn thực phẩm hoặc kiểm dịch thực vật của nước nhập khẩu hoặc vi phạm quy định khác về an toàn thực phẩm của Việt Nam). Thời gian thực hiện không quá 60 ngày kể từ ngày nhận được thông báo này. Trường hợp không thực hiện được các biện pháp khắc phục hiệu quả hoặc không khắc phục thì mã số vựng trồng/mã số cơ sở đóng gói đã cấp sẽ bị thu hồi. Vậy, (Tên Uỷ ban nhân dân cấp xã) thông báo cho tổ chức, cỏ nhân có liên quan biết, thực hiện./. Nơi nhận: - …………….; - ……………; - Lưu: VT, …… THỦ TRƯỞNG CƠ QUAN (Ký, đóng dấu) (1) Tổ chức, cỏ nhân đề nghị cấp mã số cơ sở đóng gói. |"
       ]
     },
     {
       "kind": "phu_luc",
       "so": "IX",
-      "tieu_de": "THỄNG BÁO THU HỒI MÃ SỐ VÙNG TRỒNG/ MÃ SỐ CƠ SỞ ĐÓNG GỂI",
+      "tieu_de": "THÔNG BÁO THU HỒI MÃ SỐ VÙNG TRỒNG/ MÃ SỐ CƠ SỞ ĐÓNG GÓI",
       "noi_dung": [
         "(Kèm theo Nghị quyết số 36/2026/NQ-CP",
         "ngày 31 tháng 7 năm 2026 của Chính phủ)",
-        "| ỦY BAN NHÂN DÂN CẤP XÃ ___________ Số: …./TB-… CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc _____________________________________ ……., ngày … thỏng … năm …… THỄNG BÁO Về việc thu hồi mó số vựng trồng/mã số cơ sở đóng gúi Căn cứ Nghị quyết số /2026/NQ-CP ngày thỏng năm của Chớnh phủ quy định …..; Theo đề nghị của ............................(1). THỄNG BÁO: 1. Thu hồi Quyết định/Thông bỏo số ……. về việc cấp mó số vựng trồng/mã số cơ sở đóng gúi đối với (Tờn tổ chức/cá nhõn), địa chỉ, mó số vựng trồng/mã số cơ sở đóng gúi ………… đối với thị trường ………. (nếu cú). Lý do: …………………………….. 2. Thụng bỏo này cú hiệu lực kể từ ngày ký. Vậy, (Tờn Uỷ ban nhõn dõn cấp xó) thụng bỏo cho tổ chức, cỏ nhõn cú liờn quan biết, thực hiện./. Nơi nhận: - …………….; - ……………; - Lưu: VT, …… THỦ TRƯỞNG CƠ QUAN (Ký, đóng dấu) (1) Tổ chức, cỏ nhõn đề nghị cấp mó số cơ sở đóng gúi. |"
+        "| ỦY BAN NHÂN DÂN CẤP XÃ ___________ Số: …./TB-… CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ ……., ngày … tháng … năm …… THÔNG BÁO Về việc thu hồi mã số vựng trồng/mã số cơ sở đóng gói Căn cứ Nghị quyết số /2026/NQ-CP ngày tháng năm của Chính phủ quy định …..; Theo đề nghị của ............................(1). THÔNG BÁO: 1. Thu hồi Quyết định/Thông báo số ……. về việc cấp mã số vựng trồng/mã số cơ sở đóng gói đối với (Tên tổ chức/cá nhân), địa chỉ, mã số vựng trồng/mã số cơ sở đóng gói ………… đối với thị trường ………. (nếu có). Lý do: …………………………….. 2. Thông báo này có hiệu lực kể từ ngày ký. Vậy, (Tên Uỷ ban nhân dân cấp xã) thông báo cho tổ chức, cỏ nhân có liên quan biết, thực hiện./. Nơi nhận: - …………….; - ……………; - Lưu: VT, …… THỦ TRƯỞNG CƠ QUAN (Ký, đóng dấu) (1) Tổ chức, cỏ nhân đề nghị cấp mã số cơ sở đóng gói. |"
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "tinh_trang": "con_hieu_luc"
 }

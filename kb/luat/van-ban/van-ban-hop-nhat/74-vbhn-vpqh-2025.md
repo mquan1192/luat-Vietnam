@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1109 + 1110_74-VBHN-VPQH.doc`: lưu tại `raw/congbao/45870/2025_1109---1110_74-VBHN-VPQH.doc`, sha256 `4490681695d15f1daa833b6aae2102227abfa25abdbe4c4e9111ee60202256e1`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -80,7 +80,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 29. Trình tự, thủ tục, thẩm quyền chấp thuận thành lập, chia, tách, sáp nhập, hợp nhất tổ chức tôn giáo trực thuộc
   - Điều 30. Tư cách pháp nhân của tổ chức tôn giáo, tổ chức tôn giáo trực thuộc
   - Điều 31. Giải thể tổ chức tôn giáo, tổ chức tôn giáo trực thuộc
-- **Mục 2. PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ, THUYẤN CHUYẤ̉N, CÁCH CHỨC, BÃI NHIẬ́M CHỨC SẮC, CHỨC VIỆC, NHÀ TU HÀNH**
+- **Mục 2. PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ, THUYÊN CHUYẤ̉N, CÁCH CHỨC, BÃI NHIẬ́M CHỨC SẮC, CHỨC VIỆC, NHÀ TU HÀNH**
   - Điều 32. Phong phẩm, bổ nhiệm, bầu cử, suy cử chức sắc, chức việc
   - Điều 33. Thông báo người được phong phẩm hoặc suy cử làm chức sắc
   - Điều 34. Đăng ký người được bổ nhiệm, bầu cử, suy cử làm chức việc
@@ -483,9 +483,9 @@ d) Tham gia hoạt động từ thiện, nhân đạo;
 
 #### Mục 1
 
-CỄNG NHẬN Tễ̉ CHỨC TỄN GIÁO; THÀNH LẬP, CHIA, TÁCH,
+CÔNG NHẬN TỔ CHỨC TÔN GIÁO; THÀNH LẬP, CHIA, TÁCH,
 
-SÁP NHẬP, HỢP NHẤT Tễ̉ CHỨC TỄN GIÁO TRỰC THUỆ̃C
+SÁP NHẬP, HỢP NHẤT TỔ CHỨC TÔN GIÁO TRỰC THUỆ̃C
 
 ##### Điều 21. Điều kiện công nhận tổ chức tôn giáo
 
@@ -683,7 +683,7 @@ Tổ chức tôn giáo, tổ chức tôn giáo trực thuộc có trách nhiệm
 
 4. Chính phủ quy định chi tiết trình tự, thủ tục giải thể tổ chức tôn giáo, tổ chức tôn giáo trực thuộc.
 
-#### Mục 2. PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ, THUYẤN CHUYẤ̉N, CÁCH CHỨC, BÃI NHIẬ́M CHỨC SẮC, CHỨC VIỆC, NHÀ TU HÀNH
+#### Mục 2. PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ, THUYÊN CHUYẤ̉N, CÁCH CHỨC, BÃI NHIẬ́M CHỨC SẮC, CHỨC VIỆC, NHÀ TU HÀNH
 
 ##### Điều 32. Phong phẩm, bổ nhiệm, bầu cử, suy cử chức sắc, chức việc
 

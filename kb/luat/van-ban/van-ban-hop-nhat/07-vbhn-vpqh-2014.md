@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2015_25 + 26-07_VBHN-VPQH.pdf`: lưu tại `raw/congbao/2974/2015_25---26-07_VBHN-VPQH.pdf`, sha256 `da4358f0fad11a4032fa3a168a548d1a631ca666e1d8b2cf4d8f70b2bf1a13ce`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -105,7 +105,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 56. Kiểm tra, giám sát hải quan đối với hàng hóa trên phương tiện vận tải
   - Điều 57. Kiểm tra, giám sát hải quan đối với túi ngoại giao, túi lãnh sự, hành lý, phương tiện vận tải của cơ quan, tổ chức, cá nhân được hưởng quyền ưu đãi, miễn trừ
   - Điều 58. Kiểm tra, giám sát hải quan, xử lý hàng hóa tồn đọng
-- **Mục 4. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HỂA NHẬP KHẨU ĐỂ GIA CỄNG, SẢN XUẤT HÀNG HỂA XUẤT KHẨU**
+- **Mục 4. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU ĐỂ GIA CÔNG, SẢN XUẤT HÀNG HÓA XUẤT KHẨU**
   - Điều 59. Trách nhiệm của cơ quan hải quan trong kiểm tra, giám sát hải quan đối với hàng hóa nhập khẩu để gia công, sản xuất hàng hóa xuất khẩu
   - Điều 60. Trách nhiệm của tổ chức, cá nhân gia công, sản xuất hàng hóa xuất khẩu
 - **Mục 5. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA TẠI KHO NGOẠI QUAN, KHO BẢO THUẾ, ĐỊA ĐIỂM THU GOM HÀNG LẺ**
@@ -123,7 +123,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 70. Chuyển tải, sang toa, cắt toa, xếp dỡ hàng hóa, hành lý trên phương tiện vận tải
   - Điều 71. Vận chuyển quốc tế kết hợp vận chuyển nội địa, vận chuyển nội địa kết hợp vận chuyển hàng hóa xuất khẩu, nhập khẩu
   - Điều 72. Trách nhiệm của người đứng đầu tại sân bay, cảng biển, ga đường sắt liên vận quốc tế
-- **Mục 8. KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HỂA NHẬP KHẨU, XUẤT KHẨU Cể YẤU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ**
+- **Mục 8. KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU, XUẤT KHẨU CÓ YÊU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ**
   - Điều 73. Nguyên tắc kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
   - Điều 74. Thủ tục đề nghị kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
   - Điều 75. Tiếp nhận, xử lý đơn đề nghị kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
@@ -140,14 +140,14 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 84. Trách nhiệm của cơ quan hải quan trong việc tổ chức thu thuế và các khoản thu khác
   - Điều 85. Xác định mức thuế, thời điểm tính thuế, thời hạn nộp thuế đối với hàng hóa xuất khẩu, nhập khẩu
   - Điều 86. Trị giá hải quan
-- **Chương V. PHỀNG, CHỐNG BUỄN LẬU, VẬN CHUYỂN TRÁI PHẪP HÀNG HỂA QUA BIẤN GIỚI**
+- **Chương V. PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHÉP HÀNG HÓA QUA BIÊN GIỚI**
   - Điều 87. Nhiệm vụ của Hải quan trong phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
   - Điều 88. Phạm vi trách nhiệm phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
   - Điều 89. Thẩm quyền của cơ quan hải quan trong việc áp dụng các biện pháp phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
   - Điều 90. Thẩm quyền của cơ quan hải quan, công chức hải quan trong việc xử lý hành vi buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
   - Điều 91. Quyền và nghĩa vụ của tổ chức và cá nhân liên quan trong phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
   - Điều 92. Trang bị và sử dụng trang thiết bị kỹ thuật, phương tiện phục vụ phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
-- **Chương VI. THỄNG TIN HẢI QUAN VÀ THỐNG Kấ HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU**
+- **Chương VI. THÔNG TIN HẢI QUAN VÀ THỐNG KÊ HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU**
 - **Mục 1. THÔNG TIN HẢI QUAN**
   - Điều 93. Thông tin hải quan
   - Điều 94. Hệ thống thông tin hải quan
@@ -1155,7 +1155,7 @@ a) Đối với hàng hóa tồn đọng, cơ quan hải quan xử lý theo quy 
 
 b) Đối với hàng hóa gây ô nhiễm môi trường, chủ phương tiện vận tải, người điều khiển phương tiện vận tải hoặc người được chủ phương tiện vận tải ủy quyền có trách nhiệm vận chuyển hàng hóa đó ra khỏi lãnh thổ Việt Nam. Trường hợp không xác định được chủ phương tiện vận tải, người điều khiển phương tiện vận tải hoặc người được chủ phương tiện vận tải ủy quyền, cơ quan hải quan chủ trì, phối hợp với doanh nghiệp kinh doanh cảng, kho, bãi, chính quyền địa phương và cơ quan liên quan thực hiện tiêu hủy.
 
-#### Mục 4. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HỂA NHẬP KHẨU ĐỂ GIA CỄNG, SẢN XUẤT HÀNG HỂA XUẤT KHẨU
+#### Mục 4. KIỂM TRA, GIÁM SÁT HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU ĐỂ GIA CÔNG, SẢN XUẤT HÀNG HÓA XUẤT KHẨU
 
 ##### Điều 59. Trách nhiệm của cơ quan hải quan trong kiểm tra, giám sát hải quan đối với hàng hóa nhập khẩu để gia công, sản xuất hàng hóa xuất khẩu
 
@@ -1353,7 +1353,7 @@ _07/VBHN-VPQH · Chương III > Mục 7_
 
 Người đứng đầu cơ quan, tổ chức có thẩm quyền tại sân bay, cảng biển, ga đường sắt liên vận quốc tế có trách nhiệm thông báo với cơ quan hải quan thông tin liên quan đến thời gian đến và đi, địa điểm đỗ của tàu biển, tàu bay, tàu hỏa liên vận quốc tế; thời gian xếp dỡ hàng hóa lên, xuống tàu biển, tàu bay, tàu hỏa liên vận quốc tế.
 
-#### Mục 8. KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HỂA NHẬP KHẨU, XUẤT KHẨU Cể YẤU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ
+#### Mục 8. KIỂM TRA, GIÁM SÁT, TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU, XUẤT KHẨU CÓ YÊU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ
 
 ##### Điều 73. Nguyên tắc kiểm tra, giám sát, tạm dừng làm thủ tục hải quan
 
@@ -1617,7 +1617,7 @@ Trường hợp tại thời điểm tính thuế mà Ngân hàng Nhà nước V
 
 5. Chính phủ quy định chi tiết Điều này.
 
-### Chương V. PHỀNG, CHỐNG BUỄN LẬU, VẬN CHUYỂN TRÁI PHẪP HÀNG HỂA QUA BIẤN GIỚI
+### Chương V. PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHÉP HÀNG HÓA QUA BIÊN GIỚI
 
 ##### Điều 87. Nhiệm vụ của Hải quan trong phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
 
@@ -1705,7 +1705,7 @@ _07/VBHN-VPQH · Chương V_
 
 2. Trong trường hợp cần thiết, cơ quan hải quan, công chức hải quan trực tiếp làm nhiệm vụ chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới được yêu cầu cơ quan, tổ chức, cá nhân phối hợp lực lượng, hỗ trợ phương tiện, cung cấp thông tin; nếu phương tiện được hỗ trợ bị thiệt hại thì cơ quan hải quan phải bồi thường theo quy định của pháp luật.
 
-### Chương VI. THỄNG TIN HẢI QUAN VÀ THỐNG Kấ HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU
+### Chương VI. THÔNG TIN HẢI QUAN VÀ THỐNG KÊ HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU
 
 #### Mục 1. THÔNG TIN HẢI QUAN
 

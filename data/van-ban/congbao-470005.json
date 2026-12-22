@@ -525,7 +525,7 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "CHỈ TIẤU THỄNG TIN LIẤN QUAN ĐẾN THỦ TỤC HẢI QUAN VỀ KINH DOANH HÀNG MIỄN THUẾ",
+      "tieu_de": "CHỈ TIÊU THÔNG TIN LIÊN QUAN ĐẾN THỦ TỤC HẢI QUAN VỀ KINH DOANH HÀNG MIỄN THUẾ",
       "noi_dung": [
         "(Kèm theo Nghị định số 273/2026/NĐ-CP",
         "ngày 07 tháng 7 năm 2026 của Chính phủ)",
@@ -719,7 +719,7 @@
         "| 8.6 | Mã HS | Nhập mã HS của hàng hóa. |",
         "| 8.7 | Mã hàng | Nhập mã theo dõi hàng hóa của doanh nghiệp. |",
         "| 8.8 | Tên hàng | Nhập tên hàng hóa. |",
-        "| 8.9 | Đơn vị tính | ễ 1: Nhập đơn vị tớnh theo đơn vị tớnh nhập kho, cửa hàng. ễ 2: Nhập đơn vị tớnh theo đơn vị tớnh bỏn cho khỏch mua hàng miễn thuế. ễ 3: Nhập giỏ trị quy đổi từ đơn vị tớnh nhập kho, cửa hàng sang đơn vị tớnh bỏn cho khỏch mua hàng miễn thuế. Vớ dụ: Đơn vị tớnh nhập kho, cửa hàng là UND (tỳt) thuốc lỏ; đơn vị tớnh bỏn cho khỏch mua hàng miễn thuế là UNK (bao) thuốc lỏ. 1 tỳt thuốc lỏ gồm 10 bao. Giỏ trị quy đổi là 10. |",
+        "| 8.9 | Đơn vị tính | ễ 1: Nhập đơn vị tính theo đơn vị tính nhập kho, cửa hàng. ễ 2: Nhập đơn vị tính theo đơn vị tính bán cho khách mua hàng miễn thuế. ễ 3: Nhập giá trị quy đổi từ đơn vị tính nhập kho, cửa hàng sang đơn vị tính bán cho khách mua hàng miễn thuế. Ví dụ: Đơn vị tính nhập kho, cửa hàng là UND (tút) thuốc lá; đơn vị tính bán cho khách mua hàng miễn thuế là UNK (bao) thuốc lá. 1 tút thuốc lá gồm 10 bao. Giá trị quy đổi là 10. |",
         "| 8.10 | Số lượng | Ô 1: Nhập số lượng theo đơn vị tính bán cho khách mua hàng miễn thuế. Ô 2: Nhập “10” nếu là hàng mẫu, hàng thử, túi, bao bì, nhập “0” nếu là hàng hóa bán cho khách mua hàng miễn thuế. |",
         "| 8.11 | Đơn giá | Nhập đơn giá theo đơn vị tính bán cho khách mua hàng miễn thuế. |",
         "| 8.12 | Trị giá | Nhập trị giá theo đơn vị tính bán cho khách mua hàng miễn thuế. |",
@@ -1127,6 +1127,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"

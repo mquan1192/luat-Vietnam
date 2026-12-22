@@ -465,7 +465,7 @@
         "5. Số Giấy chứng nhận đủ điều kiện kinh doanh dược:......................................................................................................",
         "II. Nội dung đề nghị:",
         "Cơ sở.............(1).................. đề nghị được chuyển đổi mục đích sử dụng của dược chất, cụ thể như sau:",
-        "| STT | DƯỢC CHẤT | MỤC ĐÍCH SỬ DỤNG NẤU TRẤN ĐƠN HÀNG ĐÃ ĐƯỢC PHẤ DUYỆT:.... | MỤC ĐÍCH SỬ DỤNG ĐỀ NGHỊ ĐƯỢC CHUYỂN ĐỔI: Được sử dụng để sản xuất thuốc đã được cấp Giấy đăng ký lưu hành tại Việt Nam | SỐ LƯỢNG CHUYỂN ĐỔI | GHI CHÚ |",
+        "| STT | DƯỢC CHẤT | MỤC ĐÍCH SỬ DỤNG NÊU TRÊN ĐƠN HÀNG ĐÃ ĐƯỢC PHÊ DUYỆT:.... | MỤC ĐÍCH SỬ DỤNG ĐỀ NGHỊ ĐƯỢC CHUYỂN ĐỔI: Được sử dụng để sản xuất thuốc đã được cấp Giấy đăng ký lưu hành tại Việt Nam | SỐ LƯỢNG CHUYỂN ĐỔI | GHI CHÚ |",
         "|  |  | Số giấy phép nhập khẩu, ngày cấp | Tiêu chuẩn chất lượng | Tên cơ sở sản xuất - Tên nước sản xuất | Tên thuốc | Hoạt chất; Số công văn công bố nguyên liệu làm thuốc sử dụng để sản xuất thuốc trong nước đã được cấp giấy đăng ký lưu hành tại Việt Nam hoặc thông tin về việc công bố nguyên liệu trực tuyến | Số Giấy đăng ký lưu hành: |  |  |",
         "| 1 |  |  |  |  |  |  |  |",
         "| 2 |  |  |  |  |  |  |  |",
@@ -490,7 +490,7 @@
       "noi_dung": [
         "(Kèm theo Nghị định số 29/2022/NĐ-CP ngày 29 tháng 4 năm 2022 của Chính phủ)",
         "| TÊN CƠ SỞ SẢN XUẤT THUỐC Số................. | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "DANH MỤC THUỐC SẢN XUẤT TRONG NƯỚC THUỘC Lễ THUỐC ĐƯỢC SẢN XUẤT ĐỂ PHỤC VỤ CẤP GIẤY ĐĂNG Kí LƯU HÀNH THUỐC Cể CHỈ ĐỊNH SỬ DỤNG PHỀNG VÀ ĐIỀU TRỊ COVID-19",
+        "DANH MỤC THUỐC SẢN XUẤT TRONG NƯỚC THUỘC LÔ THUỐC ĐƯỢC SẢN XUẤT ĐỂ PHỤC VỤ CẤP GIẤY ĐĂNG KÝ LƯU HÀNH THUỐC CÓ CHỈ ĐỊNH SỬ DỤNG PHÒNG VÀ ĐIỀU TRỊ COVID-19",
         "Kính gửi: Bộ Y tế.",
         "Tên cơ sở sản xuất thuốc:...................................................................................................................................................",
         "Địa chỉ:................................................................................................................................................................................",
@@ -503,7 +503,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Y tế, dược, thực phẩm"

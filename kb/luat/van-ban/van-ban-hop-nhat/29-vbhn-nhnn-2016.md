@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `29_VBHN-NHNN(14881).pdf`: lưu tại `raw/congbao/20325/29_VBHN-NHNN-14881-.pdf`, sha256 `96bd58c44edeeb4d2675392e3976393d4dea5d0dd5bb3656a028e6b23dd0c8c0`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -58,7 +58,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 12. Xử lý thông tin tín dụng
   - Điều 13. Lưu giữ thông tin tín dụng
   - Điều 14. Cung cấp sản phẩm thông tin tín dụng
-- **Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIẤN QUAN ĐẾN HOẠT ĐỘNG CỦA CỄNG TY THỄNG TIN TÍN DỤNG**
+- **Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIÊN QUAN ĐẾN HOẠT ĐỘNG CỦA CÔNG TY THÔNG TIN TÍN DỤNG**
   - Điều 15. Quyền và nghĩa vụ của tổ chức cấp tín dụng
   - Điều 16. Quyền và nghĩa vụ của khách hàng vay
 - **Chương V. QUẢN LÝ NHÀ NƯỚC VỀ HOẠT ĐỘNG THÔNG TIN TÍN DỤNG**
@@ -370,7 +370,7 @@ Công ty thông tin tín dụng cung cấp sản phẩm thông tin tín dụng c
 
 4. Cơ quan Nhà nước có thẩm quyền theo quy định của pháp luật.
 
-### Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIẤN QUAN ĐẾN HOẠT ĐỘNG CỦA CỄNG TY THỄNG TIN TÍN DỤNG
+### Chương IV. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIÊN QUAN ĐẾN HOẠT ĐỘNG CỦA CÔNG TY THÔNG TIN TÍN DỤNG
 
 ##### Điều 15. Quyền và nghĩa vụ của tổ chức cấp tín dụng
 

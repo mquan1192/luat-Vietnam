@@ -414,7 +414,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "HOẠT ĐỘNG THANH TRA CỦA THANH TRA VIẤN, CỄNG CHỨC THANH TRA CHUYẤN NGÀNH TIẾN HÀNH THANH TRA ĐỘC LẬP",
+      "tieu_de": "HOẠT ĐỘNG THANH TRA CỦA THANH TRA VIÊN, CÔNG CHỨC THANH TRA CHUYÊN NGÀNH TIẾN HÀNH THANH TRA ĐỘC LẬP",
       "vi_tri": "Chương III"
     },
     {
@@ -620,7 +620,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

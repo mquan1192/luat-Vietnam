@@ -76,7 +76,7 @@
         "TRÌNH TỰ, THỦ TỤC MUA SẮM, SỬA CHỮA, CẢI TẠO, NÂNG CẤP",
         "TÀI SẢN, TRANG THIẾT BỊ; CHI THUÊ, MUA SẮM HÀNG HÓA,",
         "DỊCH VỤ; SỬA CHỮA, CẢI TẠO, NÂNG CẤP, MỞ RỘNG,",
-        "XÂY DỰNG MỚI HẠNG MỤC CỄNG TRÈNH TRONG CÁC DỰ ÁN ĐÃ ĐẦU TƯ XÂY DỰNG VÀ CÁC NHIỆM VỤ CẦN THIẾT KHÁC TẠI CƠ QUAN ĐẠI DIỆN SAU KHI CẤP Cể THẨM QUYỀN",
+        "XÂY DỰNG MỚI HẠNG MỤC CÔNG TRÌNH TRONG CÁC DỰ ÁN ĐÃ ĐẦU TƯ XÂY DỰNG VÀ CÁC NHIỆM VỤ CẦN THIẾT KHÁC TẠI CƠ QUAN ĐẠI DIỆN SAU KHI CẤP CÓ THẨM QUYỀN",
         "GIAO DỰ TOÁN NGÂN SÁCH NHÀ NƯỚC”"
       ]
     },
@@ -387,6 +387,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"

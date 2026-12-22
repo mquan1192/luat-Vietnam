@@ -156,7 +156,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG NHÀ LÀM VIỆC, CỄNG TRÌNH SỰ NGHIẬ́P THUỆ̃C CƠ SỞ HOẠT ĐỘNG SỰ NGHIỆP"
+      "tieu_de": "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG NHÀ LÀM VIỆC, CÔNG TRÌNH SỰ NGHIẬ́P THUỆ̃C CƠ SỞ HOẠT ĐỘNG SỰ NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -305,7 +305,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

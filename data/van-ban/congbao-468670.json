@@ -721,7 +721,7 @@
       "kind": "chuong",
       "so": "V",
       "noi_dung": [
-        "QUẢN Lí RỦI RO, QUẢN Lí TUÂN THỦ, ỨNG DỤNG CỄNG NGHỆ, DỮ LIỆU VÀ CHUYỂN ĐỔI SỐ TRONG QUẢN Lí THUẾ"
+        "QUẢN LÝ RỦI RO, QUẢN LÝ TUÂN THỦ, ỨNG DỤNG CÔNG NGHỆ, DỮ LIỆU VÀ CHUYỂN ĐỔI SỐ TRONG QUẢN LÝ THUẾ"
       ]
     },
     {
@@ -804,7 +804,7 @@
       "kind": "chuong",
       "so": "VI",
       "noi_dung": [
-        "QUYỀN, NGHĨA VỤ; NHIỆM VỤ, QUYỀN HẠN CỦA BẤN LIẤN QUAN TRONG QUẢN Lí THUẾ"
+        "QUYỀN, NGHĨA VỤ; NHIỆM VỤ, QUYỀN HẠN CỦA BÊN LIÊN QUAN TRONG QUẢN LÝ THUẾ"
       ]
     },
     {
@@ -1023,7 +1023,7 @@
       "kind": "chuong",
       "so": "VIII",
       "noi_dung": [
-        "XỬ Lí VI PHẠM HÀNH CHÍNH VỀ QUẢN Lí THUẾ VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH VỀ QUẢN Lí THUẾ"
+        "XỬ LÝ VI PHẠM HÀNH CHÍNH VỀ QUẢN LÝ THUẾ VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH VỀ QUẢN LÝ THUẾ"
       ]
     },
     {
@@ -1216,6 +1216,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

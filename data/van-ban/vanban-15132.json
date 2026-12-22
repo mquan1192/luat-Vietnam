@@ -47,7 +47,7 @@
       "noi_dung": [
         "Nay điều chỉnh địa giới hành chính một số xã, thị trấn thuộc huyện Na Hang, tỉnh Tuyên Quang như sau:",
         "1. Điều chỉnh địa giới hành chính một số xã, thị trấn thuộc huyện Na Hang, tỉnh Tuyên Quang:",
-        "a) Giải thể cỏc xã thuộc huyện Na Hang sau đây: xã Thúy Loa, xã Xuân Tân, xã Xuân Tiến, xã Trùng Khánh và xã Vĩnh Yên.",
+        "a) Giải thể các xã thuộc huyện Na Hang sau đây: xã Thúy Loa, xã Xuân Tân, xã Xuân Tiến, xã Trùng Khánh và xã Vĩnh Yên.",
         "b) Điều chỉnh địa giới hành chính các xã giải thể như sau:",
         "- Điều chỉnh 8.736 ha diện tích tự nhiên của xã Thúy Loa về xã Phúc Yên quản lý.",
         "- Điều chỉnh 3.222 ha diện tích tự nhiên của xã Thúy Loa, 6.950 ha diện tích tự nhiên của xã Xuân Tân, 165 ha diện tích tự nhiên của xã Xuân Tiến về xã Khuôn Hà quản lý.",
@@ -105,7 +105,7 @@
         "Địa giới hành chính xã Năng Khả: Đông giáp thị trấn Na Hang; Tây giáp xã Phúc Sơn, huyện Chiêm Hóa; Nam giáp xã Thanh Tương; Bắc giáp xã Thượng Lâm.",
         "- Thị trấn Na Hang có 4.363 ha diện tích tự nhiên và 6.784 nhân khẩu.",
         "Địa giới hành chính thị trấn Na Hang: Đông giáp xã Sơn Phú; Tây giáp xã Năng Khả; Nam giáp xã Thanh Tương; Bắc giáp xã Khâu Tinh.",
-        "b) Sau khi tiếp nhận số nhõn khẩu của huyện Na Hang chuyển về:",
+        "b) Sau khi tiếp nhận số nhân khẩu của huyện Na Hang chuyển về:",
         "- Huyện Yên Sơn có 187.385 nhân khẩu.",
         "- Huyện Chiêm Hóa có 139.324 nhân khẩu.",
         "- Huyện Hàm Yên có 109.537 nhân khẩu."
@@ -147,7 +147,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

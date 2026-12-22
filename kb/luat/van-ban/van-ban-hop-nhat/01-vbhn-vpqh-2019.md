@@ -33,7 +33,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `2019_303 + 304_01-VBHN-VPQH.doc`: lưu tại `raw/congbao/28605/2019_303---304_01-VBHN-VPQH.doc`, sha256 `0b97861a1f558858eb8c910092429c298e7b156248106d03c3faf6b49f27069d`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -382,7 +382,7 @@ _01/VBHN-VPQH · Chương V_
 
 ### Chương VI
 
-QUẢN Lí NHÀ NƯỚC VỀ CỄNG NGHIỆP QUỐC PHỀNG
+QUẢN LÝ NHÀ NƯỚC VỀ CÔNG NGHIỆP QUỐC PHÒNG
 
 ##### Điều 24. Nội dung quản lý nhà nước về công nghiệp quốc phòng
 

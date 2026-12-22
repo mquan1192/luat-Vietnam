@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/27-vbhn-vpqh-2023.md",
-  "so_dieu": 78,
+  "so_dieu": 79,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -612,7 +612,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "NGHIẤN CỨU - PHÁT TRIỂN CỄNG NGHỆ THỄNG TIN",
+      "tieu_de": "NGHIÊN CỨU - PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN",
       "vi_tri": "Chương III"
     },
     {
@@ -725,7 +725,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "PHÁT TRIỂN CỄNG NGHIỆP CỄNG NGHỆ THỄNG TIN",
+      "tieu_de": "PHÁT TRIỂN CÔNG NGHIỆP CÔNG NGHỆ THÔNG TIN",
       "vi_tri": "Chương III"
     },
     {
@@ -1117,8 +1117,15 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Tranh chấp về công nghệ thông tin là tranh chấp phát sinh trong hoạt động ứng dụng và phát triển công nghệ thông tin.",
-        "2. Khuyến khích các bên giải quyết tranh chấp về công nghệ thông tin thông qua hòa giải; trong trường hợp các bên không hòa giải được thì giải quyết theo quy định của pháp luật.",
-        "Điều 76 Hình thức giải quyết tranh chấp về đăng ký, sử dụng tên miền quốc gia Việt Nam “.vn”",
+        "2. Khuyến khích các bên giải quyết tranh chấp về công nghệ thông tin thông qua hòa giải; trong trường hợp các bên không hòa giải được thì giải quyết theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "76",
+      "tieu_de": "Hình thức giải quyết tranh chấp về đăng ký, sử dụng tên miền quốc gia Việt Nam “.vn”",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "Tranh chấp về đăng ký, sử dụng tên miền quốc gia Việt Nam “.vn” được giải quyết theo các hình thức sau đây:",
         "1. Thông qua thương lượng, hòa giải;",
         "2. Thông qua trọng tài;",
@@ -1165,7 +1172,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

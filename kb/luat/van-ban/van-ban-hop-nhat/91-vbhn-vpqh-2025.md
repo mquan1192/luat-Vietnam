@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1247 + 1248_91-VBHN-VPQH.doc`: lưu tại `raw/congbao/45985/2025_1247---1248_91-VBHN-VPQH.doc`, sha256 `1173e998ba3c34330312296910fe682bc88fa15465013335348de36e184f123f`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -107,7 +107,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 54. Bảo đảm khả năng trả nợ công
   - Điều 55. Quản lý rủi ro đối với nợ công
   - Điều 56. Quỹ tích luỹ trả nợ
-- **Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CỄNG BỐ THỄNG TIN VỀ NỢ CỄNG**
+- **Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG**
   - Điều 57. Kế toán về nợ công
   - Điều 58. Kiểm toán nợ công
   - Điều 59. Thống kê, xây dựng cơ sở dữ liệu về nợ công
@@ -457,7 +457,7 @@ _91/VBHN-VPQH · Chương II_
 
 ### Chương III. CHỈ TIÊU AN TOÀN NỢ CÔNG, KẾ HOẠCH VAY,
 
-TRẢ NỢ CỄNG 05 NĂM, CHƯƠNG TRÈNH QUẢN Lí NỢ CỄNG 03 NĂM,
+TRẢ NỢ CÔNG 05 NĂM, CHƯƠNG TRÌNH QUẢN LÝ NỢ CÔNG 03 NĂM,
 
 KẾ HOẠCH VAY, TRẢ NỢ CÔNG HẰNG NĂM
 
@@ -1223,7 +1223,7 @@ b) Trường hợp nguồn thu bằng ngoại tệ của Quỹ tích lũy trả 
 
 9. Chính phủ quy định chi tiết về cơ chế quản lý Quỹ tích luỹ trả nợ.
 
-### Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CỄNG BỐ THỄNG TIN VỀ NỢ CỄNG
+### Chương IX. KẾ TOÁN, KIỂM TOÁN, THỐNG KÊ, BÁO CÁO VÀ CÔNG BỐ THÔNG TIN VỀ NỢ CÔNG
 
 ##### Điều 57. Kế toán về nợ công
 

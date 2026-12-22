@@ -107,7 +107,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUY ĐỊNH VỀ VIỆC CẤP, CẤP LẠI, ĐIỀU CHỈNH, GIA HẠN GIẤY PHẪP THÀNH LẬP VĂN PHỀNG ĐẠI DIỆN, GIẤY PHẪP THÀNH LẬP CHI NHÁNH"
+      "tieu_de": "QUY ĐỊNH VỀ VIỆC CẤP, CẤP LẠI, ĐIỀU CHỈNH, GIA HẠN GIẤY PHÉP THÀNH LẬP VĂN PHÒNG ĐẠI DIỆN, GIẤY PHÉP THÀNH LẬP CHI NHÁNH"
     },
     {
       "kind": "dieu",
@@ -655,7 +655,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

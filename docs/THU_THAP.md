@@ -73,6 +73,7 @@ Máy mới clone không có file gốc, nên văn bản còn ghi chú "chưa nh�
 
 ```bash
 ./target/release/luat tai-goc                # tải lại đúng các file đang chờ OCR / chờ chuyển, đối chiếu sha256
+./target/release/luat tai-goc --ma congbao-30258   # tải mọi file của vài mã (cách nhau dấu phẩy) để dựng lại từ bản gốc
 ./target/release/luat chuyen-doc --no-build
 ./target/release/luat ocr                    # OCR xong thì dựng lại KB
 ```
@@ -125,6 +126,7 @@ Quy tắc thu thập:
 
 - Văn bản dài bị Công báo chia qua nhiều số ("Xem tiếp Công báo số ..."), mỗi số một file. `luat` tải và ghép mọi phần theo thứ tự trên trang nguồn, bỏ đoạn nối giữa hai số (chữ ký số, đầu trang). Kho cũ thiếu phần thì chạy `luat bo-sung-pdf`.
 - Văn bản cũ gõ phông TCVN3 (.VnTime) được chuyển sang Unicode khi dựng (`src/tcvn3.rs`). File .rtf của nguồn thiếu ngoặc đóng được sửa trên bản sao trước khi LibreOffice chuyển.
+- Bản chuyển phông trước 22/12/2026 làm hỏng dấu ở đoạn có chữ hoa Unicode ("không" thành "khụng"). Lỗi đã sửa trong `src/tcvn3.rs`; văn bản đã dựng mà không còn file gốc thì `tools/sua_dau.py` khôi phục dấu theo tần suất từ trong kho (`--do` để đo, `--ghi` để ghi) và ghi chú ở văn bản. Đoạn không đủ chứng cứ là hỏng thì để nguyên, nên vài bảng danh mục thiết bị vẫn còn chữ như "Dựng cho" (đúng là "Dùng cho"). Sau khi chạy phải chạy lại `luat muc-phat`, `luat ban-dich`, `luat tra-loi`.
 - Mỗi lần `luat build` sinh `docs/KIEM_TRA.md` và `data/kiem-tra.json`: văn bản thiếu phần, còn dòng "Xem tiếp", luật không tách được điều là **lỗi**; điều nhảy cóc, không bắt đầu từ Điều 1, thiếu câu "... thông qua", nguồn chỉ có trang bìa là **cảnh báo** để rà tay (phần lớn đến từ bản PDF scan đọc bằng OCR).
 - `luat kiem-tra` thoát mã 1 khi còn lỗi; CI chạy lệnh này.
 

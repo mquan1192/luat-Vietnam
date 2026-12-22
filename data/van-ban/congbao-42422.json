@@ -553,7 +553,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "BỒI THƯỜNG, HỖ TRỢ, TÁI ĐỊNH CƯ ĐỐI VỚI NHÀ Ở, CỄNG TRÈNH XÂY DỰNG KHỄNG THUỘC TÀI SẢN CỄNG",
+      "tieu_de": "BỒI THƯỜNG, HỖ TRỢ, TÁI ĐỊNH CƯ ĐỐI VỚI NHÀ Ở, CÔNG TRÌNH XÂY DỰNG KHÔNG THUỘC TÀI SẢN CÔNG",
       "vi_tri": "Chương IV"
     },
     {
@@ -631,7 +631,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "BỒI THƯỜNG, TÁI ĐỊNH CƯ ĐỐI VỚI NHÀ Ở, CỄNG TRÈNH XÂY DỰNG THUỘC TÀI SẢN CỄNG",
+      "tieu_de": "BỒI THƯỜNG, TÁI ĐỊNH CƯ ĐỐI VỚI NHÀ Ở, CÔNG TRÌNH XÂY DỰNG THUỘC TÀI SẢN CÔNG",
       "vi_tri": "Chương IV"
     },
     {
@@ -1232,7 +1232,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

@@ -1399,7 +1399,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "PHỀNG, CHỐNG CHÁY, NỔ VÀ PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG",
+      "tieu_de": "PHÒNG, CHỐNG CHÁY, NỔ VÀ PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG",
       "vi_tri": "Chương III"
     },
     {
@@ -1776,7 +1776,7 @@
         "8. Tên vật phẩm 9. Số lượng 10. Vị trí trên tàu",
         "11. Sử dụng ở trên tàu Name of article Quantity Location on board Official use ........, ngày...... tháng....... năm 20...",
         "Date......................",
-        "Thuyền trưởng (Đại lý hoặc sỹ quan được ủy quyền) Master (Authorized agent or officer) Mẫu số 09 CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc Socialist Republic of Vietnam Independence - Freedom - Happiness BẢN KHAI HÀNH Lí THUYỀN VIẤN CREW’S EFFECTS DECLARATION Trang số:",
+        "Thuyền trưởng (Đại lý hoặc sỹ quan được ủy quyền) Master (Authorized agent or officer) Mẫu số 09 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Socialist Republic of Vietnam Independence - Freedom - Happiness BẢN KHAI HÀNH LÝ THUYỀN VIÊN CREW’S EFFECTS DECLARATION Trang số:",
         "Page No:",
         "1.1. Tên tàu:",
         "Name of ship 1.2. Số IMO:",
@@ -2409,7 +2409,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Tài nguyên, môi trường, nông nghiệp"

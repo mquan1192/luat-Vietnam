@@ -333,7 +333,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "TRÈNH TỰ, THỦ TỤC THI TUYỂN, XẪT TUYỂN CỄNG CHỨC",
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC THI TUYỂN, XÉT TUYỂN CÔNG CHỨC",
       "vi_tri": "Chương II"
     },
     {
@@ -997,7 +997,7 @@
       "tieu_de": "TỪ CHỨC, MIỄN NHIỆM ĐỐI VỚI CÔNG CHỨC LÃNH ĐẠO,",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "QUẢN Lí VÀ TẠM ĐÌNH CHỈ CỄNG TÁC ĐỐI VỚI CỄNG CHỨC"
+        "QUẢN LÝ VÀ TẠM ĐÌNH CHỈ CÔNG TÁC ĐỐI VỚI CÔNG CHỨC"
       ]
     },
     {
@@ -1413,7 +1413,7 @@
         "| Trình độ chuyên môn: |",
         "II. VĂN BẰNG, CHỨNG CHỈ THEO YÊU CẦU CỦA VỊ TRÍ VIỆC LÀM TUYỂN DỤNGiii",
         "| Tên trường, cơ sở đào tạo | Ngày, tháng, năm cấp văn bằng, chứng chỉ | Trình độ văn bằng, chứng chỉ | Số hiệu của văn bằng, chứng chỉ | Chuyên ngành đào tạo (ghi theo bảng điểm) | Ngành đào tạo | Hình thức đào tạo | Xếp loại bằng, chứng chỉ |",
-        "III. THỄNG TIN VỀ QUÁ TRÈNH CỄNG TÁC (nếu cú)",
+        "III. THÔNG TIN VỀ QUÁ TRÌNH CÔNG TÁC (nếu có)",
         "| Từ ngày, tháng, năm đến ngày, tháng, năm | Cơ quan, tổ chức, đơn vị công tác |",
         "IV. THÔNG TIN ĐĂNG KÝ DỰ TUYỂN",
         "| 1. Ngoại ngữ thi theo yêu cầu của cơ quan có thẩm quyền tuyển dụng (nếu có) ……………………………………………………………………………………. |",
@@ -1486,7 +1486,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

@@ -17,7 +17,11 @@
     "files": [
       {
         "name": "2024_675 + 676_53-2024-NĐ-CP.pdf",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4Krr_L3-c6WGcoAEiQT5sSEsT2um8aFG7JE1AJ3H2nyco-uoiTVCcUASlR7cPacIhAgJd2t1_xAG9kpBG6dWGA~~&file_name=2024_675+%2b+676_53-2024-N%c4%90-CP.pdf"
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4Krr_L3-c6WGcoAEiQT5sSEsT2um8aFG7JE1AJ3H2nyco-uoiTVCcUASlR7cPacIhAgJd2t1_xAG9kpBG6dWGA~~&file_name=2024_675+%2b+676_53-2024-N%c4%90-CP.pdf",
+        "path": "raw/congbao/41920/2024_675---676_53-2024-NĐ-CP.pdf",
+        "sha256": "a44f39b7296491a852c20bd78af6345d2a1cb94eb5ec253bac1aaf2dbb70c873",
+        "bytes": 1525049,
+        "content_type": "application/pdf"
       },
       {
         "name": "2024_675 + 676_53-2024-NĐ-CP.doc",
@@ -29,7 +33,11 @@
       },
       {
         "name": "2024_677 + 678_53-2024-NĐ-CP.pdf",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp-axIA2va2VXWK33r7JghkrrSb1V7_pe5ysQcTodnJyeOJGmx-2MVquCtRfuwuyNyaz5C7kcfhUSKnosgsN9Pg~~&file_name=2024_677+%2b+678_53-2024-N%c4%90-CP.pdf"
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp-axIA2va2VXWK33r7JghkrrSb1V7_pe5ysQcTodnJyeOJGmx-2MVquCtRfuwuyNyaz5C7kcfhUSKnosgsN9Pg~~&file_name=2024_677+%2b+678_53-2024-N%c4%90-CP.pdf",
+        "path": "raw/congbao/41920/2024_677---678_53-2024-NĐ-CP.pdf",
+        "sha256": "08dcf3b43ee05409f49cd01cd8849c8eb13d861d04a9af2bf9a04f267b237dfe",
+        "bytes": 516207,
+        "content_type": "application/pdf"
       },
       {
         "name": "2024_677 + 678_53-2024-NĐ-CP.doc",
@@ -101,9 +109,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "noi_dung": [
-        "ĐIỀU TRA CƠ BẢN TÀI NGUYẤN NƯỚC VÀ LẬP, THẨM ĐỊNH, PHẤ DUYỆT, ĐIỀU CHỈNH QUY HOẠCH Cể TÍNH CHẤT KỸ THUẬT CHUYẤN NGÀNH VỀ TÀI NGUYẤN NƯỚC"
-      ]
+      "tieu_de": "ĐIỀU TRA CƠ BẢN TÀI NGUYÊN NƯỚC VÀ LẬP, THẨM ĐỊNH, PHÊ DUYỆT, ĐIỀU CHỈNH QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT CHUYÊN NGÀNH VỀ TÀI NGUYÊN NƯỚC"
     },
     {
       "kind": "muc",
@@ -247,10 +253,8 @@
     {
       "kind": "muc",
       "so": "2",
-      "vi_tri": "Chương II",
-      "noi_dung": [
-        "LẬP, THẨM ĐỊNH, PHẤ DUYỆT, ĐIỀU CHỈNH QUY HOẠCH Cể TÍNH CHẤT KỸ THUẬT CHUYẤN NGÀNH VỀ TÀI NGUYẤN NƯỚC"
-      ]
+      "tieu_de": "LẬP, THẨM ĐỊNH, PHÊ DUYỆT, ĐIỀU CHỈNH QUY HOẠCH CÓ TÍNH CHẤT KỸ THUẬT CHUYÊN NGÀNH VỀ TÀI NGUYÊN NƯỚC",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -1061,7 +1065,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUY TRÈNH VẬN HÀNH LIẤN HỒ CHỨA VÀ QUY CHẾ PHỐI HỢP VẬN HÀNH GIỮA ĐẬP, HỒ CHỨA TRẤN SỄNG, SUỐI",
+      "tieu_de": "QUY TRÌNH VẬN HÀNH LIÊN HỒ CHỨA VÀ QUY CHẾ PHỐI HỢP VẬN HÀNH GIỮA ĐẬP, HỒ CHỨA TRÊN SÔNG, SUỐI",
       "vi_tri": "Chương IV"
     },
     {
@@ -1273,7 +1277,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "BẢO VỆ, PHỀNG, CHỐNG SẠT LỞ LỀNG, BỜ, BÃI SỄNG, HỒ",
+      "tieu_de": "BẢO VỆ, PHÒNG, CHỐNG SẠT LỞ LÒNG, BỜ, BÃI SÔNG, HỒ",
       "vi_tri": "Chương V"
     },
     {
@@ -1381,7 +1385,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "ĐIỀU PHỐI, GIÁM SÁT HOẠT ĐỘNG KHAI THÁC, SỬ DỤNG, BẢO VỆ TÀI NGUYẤN NƯỚC, PHỀNG, CHỐNG VÀ KHẮC PHỤC TÁC HẠI DO NƯỚC GÂY RA, TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TỔ CHỨC LƯU VỰC SỄNG",
+      "tieu_de": "ĐIỀU PHỐI, GIÁM SÁT HOẠT ĐỘNG KHAI THÁC, SỬ DỤNG, BẢO VỆ TÀI NGUYÊN NƯỚC, PHÒNG, CHỐNG VÀ KHẮC PHỤC TÁC HẠI DO NƯỚC GÂY RA, TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TỔ CHỨC LƯU VỰC SÔNG",
       "vi_tri": "Chương V"
     },
     {
@@ -1540,7 +1544,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "HỆ THỐNG THỄNG TIN, CƠ SỞ DỮ LIỆU TÀI NGUYẤN NƯỚC QUỐC GIA VÀ QUY ĐỊNH VỀ QUAN TRẮC, GIÁM SÁT KHAI THÁC TÀI NGUYẤN NƯỚC, CHẤT LƯỢNG NƯỚC"
+      "tieu_de": "HỆ THỐNG THÔNG TIN, CƠ SỞ DỮ LIỆU TÀI NGUYÊN NƯỚC QUỐC GIA VÀ QUY ĐỊNH VỀ QUAN TRẮC, GIÁM SÁT KHAI THÁC TÀI NGUYÊN NƯỚC, CHẤT LƯỢNG NƯỚC"
     },
     {
       "kind": "muc",

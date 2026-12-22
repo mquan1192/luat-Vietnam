@@ -79,7 +79,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC, NHIỆM VỤ, QUYỀN HẠN CỦA THANH TRA BƯU CHÍNH, VIỄN THỄNG VÀ CỄNG NGHỆ THỄNG TIN"
+      "tieu_de": "TỔ CHỨC, NHIỆM VỤ, QUYỀN HẠN CỦA THANH TRA BƯU CHÍNH, VIỄN THÔNG VÀ CÔNG NGHỆ THÔNG TIN"
     },
     {
       "kind": "dieu",
@@ -269,7 +269,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "HOẠT ĐỘNG CỦA THANH TRA BƯU CHÍNH, VIỄN THỄNG VÀ CỄNG NGHỆ THỄNG TIN"
+      "tieu_de": "HOẠT ĐỘNG CỦA THANH TRA BƯU CHÍNH, VIỄN THÔNG VÀ CÔNG NGHỆ THÔNG TIN"
     },
     {
       "kind": "dieu",
@@ -454,7 +454,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

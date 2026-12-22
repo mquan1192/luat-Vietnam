@@ -644,7 +644,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "DỰ ÁN ĐẦU TƯ XÂY DỰNG CỄNG TRÈNH TRONG ĐÔ THỊ",
+      "tieu_de": "DỰ ÁN ĐẦU TƯ XÂY DỰNG CÔNG TRÌNH TRONG ĐÔ THỊ",
       "vi_tri": "Chương III"
     },
     {
@@ -878,7 +878,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"

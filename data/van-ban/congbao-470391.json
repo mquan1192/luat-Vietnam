@@ -127,7 +127,7 @@
       "kind": "chuong",
       "so": "II",
       "noi_dung": [
-        "BẢO VỆ AN NINH MẠNG, PHỀNG NGỪA, XỬ Lí THỄNG TIN, HÀNH VI XÂM PHẠM AN NINH MẠNG, BẢO ĐẢM AN NINH THỄNG TIN MẠNG VÀ BẢO ĐẢM AN NINH DỮ LIỆU",
+        "BẢO VỆ AN NINH MẠNG, PHÒNG NGỪA, XỬ LÝ THÔNG TIN, HÀNH VI XÂM PHẠM AN NINH MẠNG, BẢO ĐẢM AN NINH THÔNG TIN MẠNG VÀ BẢO ĐẢM AN NINH DỮ LIỆU",
         "THUỘC PHẠM VI QUẢN LÝ CỦA BỘ QUỐC PHÒNG"
       ]
     },
@@ -426,9 +426,9 @@
       "so": "3",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "PHỀNG NGỪA, XỬ Lí THỄNG TIN VÀ HÀNH VI SỬ DỤNG",
+        "PHÒNG NGỪA, XỬ LÝ THÔNG TIN VÀ HÀNH VI SỬ DỤNG",
         "CÔNG NGHỆ THÔNG TIN, PHƯƠNG TIỆN ĐIỆN TỬ XÂM PHẠM",
-        "AN NINH QUỐC GIA, TRẬT TỰ, AN TOÀN XÃ HỘI TRẤN KHỄNG GIAN MẠNG, BẢO ĐẢM AN NINH THỄNG TIN MẠNG"
+        "AN NINH QUỐC GIA, TRẬT TỰ, AN TOÀN XÃ HỘI TRÊN KHÔNG GIAN MẠNG, BẢO ĐẢM AN NINH THÔNG TIN MẠNG"
       ]
     },
     {
@@ -532,7 +532,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "GIÁM SÁT, PHÁT HIỆN, CẢNH BÁO XUNG ĐỘT THỄNG TIN TRẤN KHỄNG GIAN MẠNG",
+      "tieu_de": "GIÁM SÁT, PHÁT HIỆN, CẢNH BÁO XUNG ĐỘT THÔNG TIN TRÊN KHÔNG GIAN MẠNG",
       "vi_tri": "Chương IV"
     },
     {
@@ -562,7 +562,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XÁC ĐỊNH NGUỒN GỐC THỄNG TIN TRẤN KHỄNG GIAN MẠNG",
+      "tieu_de": "XÁC ĐỊNH NGUỒN GỐC THÔNG TIN TRÊN KHÔNG GIAN MẠNG",
       "vi_tri": "Chương IV"
     },
     {
@@ -601,7 +601,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHẶN LỌC, KHẮC PHỤC VÀ LOẠI TRỪ XUNG ĐỘT THỄNG TIN TRẤN KHỄNG GIAN MẠNG",
+      "tieu_de": "CHẶN LỌC, KHẮC PHỤC VÀ LOẠI TRỪ XUNG ĐỘT THÔNG TIN TRÊN KHÔNG GIAN MẠNG",
       "vi_tri": "Chương IV"
     },
     {
@@ -663,7 +663,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "THỄNG TIN, TUYẤN TRUYỀN, GIÁO DỤC, ĐỊNH HƯỚNG DƯ LUẬN VÀ HỢP TÁC QUỐC TẾ VỀ NGĂN CHẶN XUNG ĐỘT THỄNG TIN TRÊN KHÔNG GIAN MẠNG",
+      "tieu_de": "THÔNG TIN, TUYÊN TRUYỀN, GIÁO DỤC, ĐỊNH HƯỚNG DƯ LUẬN VÀ HỢP TÁC QUỐC TẾ VỀ NGĂN CHẶN XUNG ĐỘT THÔNG TIN TRÊN KHÔNG GIAN MẠNG",
       "vi_tri": "Chương IV"
     },
     {
@@ -713,7 +713,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VÀ DOANH NGHIỆP CUNG CẤP DỊCH VỤ VIỄN THÔNG, INTERNET TRONG NGĂN CHẶN XUNG ĐỘT THỄNG TIN TRẤN KHỄNG GIAN MẠNG",
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VÀ DOANH NGHIỆP CUNG CẤP DỊCH VỤ VIỄN THÔNG, INTERNET TRONG NGĂN CHẶN XUNG ĐỘT THÔNG TIN TRẤN KHÔNG GIAN MẠNG",
       "vi_tri": "Chương IV"
     },
     {
@@ -840,6 +840,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Giáo dục, khoa học, thông tin"

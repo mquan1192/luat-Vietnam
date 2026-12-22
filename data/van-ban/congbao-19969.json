@@ -226,7 +226,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CẤP SỬA ĐỔI, BỔ SUNG, CẤP LẠI GIẤY PHẪP SẢN XUẤT RƯỢU, GIẤY PHẪP SẢN XUẤT RƯỢU THỦ CỄNG NHẰM MỤC ĐÍCH KINH DOANH, GIẤY XÁC NHẬN ĐĂNG Kí SẢN XUẤT RƯỢU THỦ CỄNG ĐỂ BÁN CHO CÁC DOANH NGHIỆP Cể GIẤY PHẪP SẢN XUẤT RƯỢU ĐỂ CHẾ BIẾN LẠI, GIẤY PHẪP KINH DOANH SẢN PHẨM RƯỢU"
+      "tieu_de": "CẤP SỬA ĐỔI, BỔ SUNG, CẤP LẠI GIẤY PHÉP SẢN XUẤT RƯỢU, GIẤY PHÉP SẢN XUẤT RƯỢU THỦ CÔNG NHẰM MỤC ĐÍCH KINH DOANH, GIẤY XÁC NHẬN ĐĂNG KÝ SẢN XUẤT RƯỢU THỦ CÔNG ĐỂ BÁN CHO CÁC DOANH NGHIỆP CÓ GIẤY PHÉP SẢN XUẤT RƯỢU ĐỂ CHẾ BIẾN LẠI, GIẤY PHÉP KINH DOANH SẢN PHẨM RƯỢU"
     },
     {
       "kind": "dieu",
@@ -328,7 +328,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Doanh nghiệp, đầu tư, thương mại"

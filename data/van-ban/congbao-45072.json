@@ -371,8 +371,8 @@
       "so": "5",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "SẮP XẾP LẠI, XỬ Lí NHÀ, ĐẤT; QUẢN Lí, SỬ DỤNG VÀ KHAI THÁC NHÀ, ĐẤT LÀ TÀI SẢN CỄNG KHỄNG SỬ DỤNG VÀO MỤC ĐÍCH",
-        "ĐỂ Ở GIAO CHO TỔ CHỨC Cể CHỨC NĂNG QUẢN Lí, KINH DOANH NHÀ ĐỊA PHƯƠNG QUẢN Lí, KHAI THÁC"
+        "SẮP XẾP LẠI, XỬ LÝ NHÀ, ĐẤT; QUẢN LÝ, SỬ DỤNG VÀ KHAI THÁC NHÀ, ĐẤT LÀ TÀI SẢN CÔNG KHÔNG SỬ DỤNG VÀO MỤC ĐÍCH",
+        "ĐỂ Ở GIAO CHO TỔ CHỨC CÓ CHỨC NĂNG QUẢN LÝ, KINH DOANH NHÀ ĐỊA PHƯƠNG QUẢN LÝ, KHAI THÁC"
       ]
     },
     {
@@ -710,7 +710,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài chính, thuế, ngân hàng"

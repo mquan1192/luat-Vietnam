@@ -42,7 +42,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/125-2020-nd-cp.md",
-  "so_dieu": 46,
+  "so_dieu": 47,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -609,8 +609,15 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "1. Phạt tiền từ 20.000.000 đồng đến 50.000.000 đồng đối với hành vi sử dụng hóa đơn không hợp pháp, sử dụng không hợp pháp hóa đơn quy định tại Điều 4 Nghị định này, trừ trường hợp được quy định tại điểm đ khoản 1 Điều 16 và điểm d khoản 1 Điều 17 Nghị định này.",
-        "2. Biện pháp khắc phục hậu quả: Buộc hủy hóa đơn đã sử dụng.",
-        "Điều 29 Xử phạt hành vi vi phạm quy định về lập, gửi thông báo. báo cáo về hóa đơn",
+        "2. Biện pháp khắc phục hậu quả: Buộc hủy hóa đơn đã sử dụng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "tieu_de": "Xử phạt hành vi vi phạm quy định về lập, gửi thông báo. báo cáo về hóa đơn",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Phạt cảnh cáo đối với hành vi nộp thông báo, báo cáo về hóa đơn quá thời hạn quy định từ 01 ngày đến 05 ngày, kể từ ngày hết thời hạn theo quy định mà có tình tiết giảm nhẹ.",
         "2. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với một trong các hành vi sau đây:",
         "a) Nộp thông báo, báo cáo về hóa đơn quá thời hạn quy định từ 01 ngày đến 10 ngày, kể từ ngày hết thời hạn theo quy định, trừ trường hợp quy định tại khoản 1 Điều này;",
@@ -1484,7 +1491,7 @@
         "[1] Ghi tên theo hướng dẫn về thể thức và kỹ thuật trình bày văn bản hành chính quy định tại Nghị định số 30/2020/NĐ-CP;",
         "[2] Ghi chữ viết tắt tên cơ quan của người có thẩm quyền ban hành quyết định;",
         "[3] Ghi địa danh theo hướng dẫn về thể thức và kỹ thuật trình bày văn bản hành chính quy định tại Nghị định số 30/2020/NĐ-CP;",
-        "[4] Ghi theo từng trường hợp cụ thể: Nếu miễn phần cũn lại tiền phạt, thỡ ghi «miễn phần cũn lại»; nếu miễn toàn bộ tiền phạt, thỡ ghi «miễn toàn bộ»;",
+        "[4] Ghi theo từng trường hợp cụ thể: Nếu miễn phần còn lại tiền phạt, thì ghi «miễn phần còn lại»; nếu miễn toàn bộ tiền phạt, thì ghi «miễn toàn bộ»;",
         "[5] Ghi rõ vi phạm hành chính về lĩnh vực thuế hay hóa đơn;",
         "[6] Ghi thẩm quyền ban hành quyết định xử phạt;",
         "[7] Ghi chức danh và cơ quan của người ra quyết định xử phạt vi phạm hành chính;",
@@ -1889,7 +1896,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

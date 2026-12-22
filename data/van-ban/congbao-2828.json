@@ -467,7 +467,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THỄNG BÁO PHÁT HÀNH, CỄNG BỐ THỄNG TIN CHẾ ĐỘ BÁO CÁO VÀ XỬ Lí VI PHẠM"
+      "tieu_de": "THÔNG BÁO PHÁT HÀNH, CÔNG BỐ THÔNG TIN CHẾ ĐỘ BÁO CÁO VÀ XỬ LÝ VI PHẠM"
     },
     {
       "kind": "dieu",
@@ -623,7 +623,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

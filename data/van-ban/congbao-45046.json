@@ -1131,7 +1131,7 @@
         "| Đơn vị công tác: |",
         "| Di động: | Điện thoại cơ quan.: |",
         "| Địa chỉ thư điện tử: | Fax: |",
-        "| CHỈ ÁP DỤNG CHO TRƯỜNG HỢP YẤU CẦU THAY ĐỔI THỄNG TIN SAU KHI ĐĂNG Kí | Tên cơ quan có thay đổi không? | Có (Tên cũ: ) Không |",
+        "| CHỈ ÁP DỤNG CHO TRƯỜNG HỢP YÊU CẦU THAY ĐỔI THÔNG TIN SAU KHI ĐĂNG KÝ | Tên cơ quan có thay đổi không? | Có (Tên cũ: ) Không |",
         "|  | Cơ quan đại diện có là bên tham gia dự án không? | Có Không |",
         "|  | Trong trường hợp cơ quan đại diện là bên tham gia dự án, cơ quan có sử dụng chữ ký đại diện giống chữ ký sử dụng trong vai trò bên tham gia dự án không? | Có Không |",
         "| Phần 3: Bên thứ ba |",
@@ -1172,7 +1172,7 @@
         "| Đơn vị công tác: |",
         "| Di động: | Điện thoại cơ quan: |",
         "| Địa chỉ thư điện tử: | Fax: |",
-        "| CHỈ ÁP DỤNG CHO TRƯỜNG HỢP YẤU CẦU THAY ĐỔI THỄNG TIN SAU KHI ĐĂNG Kí | Tên bên tham gia dự án có thay đổi không? | Có (Tên cũ: ) Không |",
+        "| CHỈ ÁP DỤNG CHO TRƯỜNG HỢP YÊU CẦU THAY ĐỔI THÔNG TIN SAU KHI ĐĂNG KÝ | Tên bên tham gia dự án có thay đổi không? | Có (Tên cũ: ) Không |",
         "*Có thể chèn thêm thông tin vào Bảng, nếu cần thiết.",
         "| Phần 6: Xác nhận |",
         "| Xác nhận của cơ quan/tổ chức đại diện và các bên tham gia dự án. |",
@@ -2196,7 +2196,7 @@
         "| 32. |  |  | Thiết bị phòng cháy, chữa cháy sử dụng chất HFC-23 | - Bình dập lửa, đã hoặc chưa nạp |  |  |  |  |  |",
         "|  |  |  |  | -- Loại khác |  |  | 8424.10.90 |  |  |",
         "Biểu số 01",
-        "LỘ TRÈNH QUẢN Lí, LOẠI TRỪ CÁC CHẤT ĐƯỢC KIỂM SOÁT Cể CHỨA TRONG THIẾT BỊ, SẢN PHẨM",
+        "LỘ TRÌNH QUẢN LÝ, LOẠI TRỪ CÁC CHẤT ĐƯỢC KIỂM SOÁT CÓ CHỨA TRONG THIẾT BỊ, SẢN PHẨM",
         "HOẶC CHẤT ĐƯỢC KIỂM SOÁT SỬ DỤNG ĐỂ SẢN XUẤT THIẾT BỊ,",
         "SẢN PHẨM THEO GIÁ TRỊ TIỀM NĂNG LÀM NÓNG LÊN TOÀN CẦU",
         "| STT | Thiết bị, sản phẩm | Thời điểm áp dụng giá trị tiềm năng làm nóng lên toàn cầu cao nhất của chất được kiểm soát đối với hoạt động sản xuất, nhập khẩu thiết bị, sản phẩm sử dụng chất được kiểm soát |",
@@ -2215,7 +2215,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

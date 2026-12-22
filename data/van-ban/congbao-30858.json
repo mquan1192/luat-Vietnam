@@ -541,7 +541,7 @@
       "kind": "chuong",
       "so": "V",
       "noi_dung": [
-        "QUẢN Lí, SỬ DỤNG CON DẤU VÀ THIẾT BỊ LƯU KHỂA BÍ MẬT TRONG CỄNG TÁC VĂN THƯ"
+        "QUẢN LÝ, SỬ DỤNG CON DẤU VÀ THIẾT BỊ LƯU KHÓA BÍ MẬT TRONG CÔNG TÁC VĂN THƯ"
       ]
     },
     {
@@ -1351,7 +1351,7 @@
         "ngày 05 tháng 3 năm 2020 của Chính phủ)",
         "I. MẪU SỔ ĐĂNG KÝ VĂN BẢN ĐI",
         "1. Bìa và trang đầu",
-        "| TẤN CƠ QUAN CHỦ QUẢN TRỰC TIẾP TẤN CƠ QUAN/ĐƠN VỊ SỔ ĐĂNG Kí VĂN BẢN ĐI Năm:.......... Từ ngày......... đến ngày........... Từ số............. đến số................ Quyển số:.... |",
+        "| TÊN CƠ QUAN CHỦ QUẢN TRỰC TIẾP TÊN CƠ QUAN/ĐƠN VỊ SỔ ĐĂNG KÝ VĂN BẢN ĐI Năm:.......... Từ ngày......... đến ngày........... Từ số............. đến số................ Quyển số:.... |",
         "2. Nội dung đăng ký văn bản đi",
         "Tối thiểu gồm 10 nội dung:",
         "| Số, ký hiệu văn bản | Ngày tháng văn bản | Tên loại và trích yếu nội dung văn bản | Người ký | Nơi nhận văn bản | Đơn vị, người nhận bản lưu | Số lượng bản | Ngày chuyển | Ký nhận | Ghi chú |",
@@ -1383,7 +1383,7 @@
         "|  | Số và ký hiệu HS:.................. |",
         "VI. MẪU SỔ ĐĂNG KÝ VĂN BẢN ĐẾN",
         "1. Bìa và trang đầu",
-        "| TẤN CƠ QUAN CHỦ QUẢN TRỰC TIẾP TẤN CƠ QUAN/ĐƠN VỊ SỔ ĐĂNG Kí VĂN BẢN ĐẾN Năm:....... Từ ngày................. đến ngày................. Từ số..................... đến số...................... Quyển số:.... |",
+        "| TÊN CƠ QUAN CHỦ QUẢN TRỰC TIẾP TÊN CƠ QUAN/ĐƠN VỊ SỔ ĐĂNG KÝ VĂN BẢN ĐẾN Năm:....... Từ ngày................. đến ngày................. Từ số..................... đến số...................... Quyển số:.... |",
         "2. Nội dung đăng ký văn bản đến",
         "Tối thiểu gồm 10 nội dung:",
         "| Ngày đến | Số đến | Tác giả | Số, ký hiệu văn bản | Ngày tháng văn bản | Tên loại và trích yếu nội dung văn bản | Đơn vị hoặc người nhận | Ngày chuyển | Ký nhận | Ghi chú |",
@@ -1406,7 +1406,7 @@
         "- Ngày, tháng, năm đề xuất ý kiến.",
         "VIII. MẪU SỔ THEO DÕI GIẢI QUYẾT VĂN BẢN ĐẾN",
         "1. Bìa và trang đầu",
-        "| TẤN CƠ QUAN CHỦ QUẢN TRỰC TIẾP TẤN CƠ QUAN/ĐƠN VỊ SỔ THEO DẾI GIẢI QUYẾT VĂN BẢN ĐẾN Năm:....... Từ ngày........... đến ngày............... Quyển số:.... |",
+        "| TÊN CƠ QUAN CHỦ QUẢN TRỰC TIẾP TÊN CƠ QUAN/ĐƠN VỊ SỔ THEO DÕI GIẢI QUYẾT VĂN BẢN ĐẾN Năm:....... Từ ngày........... đến ngày............... Quyển số:.... |",
         "2. Nội dung đăng ký theo dõi giải quyết văn bản đến",
         "Tối thiểu gồm 07 nội dung:",
         "| Số đến | Tên loại, số, ký hiệu, ngày, tháng và tên cơ quan, tổ chức ban hành văn bản | Đơn vị hoặc người nhận | Thời hạn giải quyết | Tiến độ giải quyết | Số, ký hiệu văn bản trả lời | Ghi chú |",
@@ -1672,7 +1672,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

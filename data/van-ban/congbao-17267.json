@@ -209,7 +209,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐĂNG Kí KINH DOANH VÀ QUẢN Lí NHÀ NƯỚC VỀ ĐĂNG Kí DOANH NGHIỆP"
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐĂNG KÝ KINH DOANH VÀ QUẢN LÝ NHÀ NƯỚC VỀ ĐĂNG KÝ DOANH NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -348,7 +348,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "HỒ SƠ, TRÈNH TỰ, THỦ TỤC ĐĂNG Kí DOANH NGHIỆP ĐĂNG Kí HOẠT ĐỘNG CHI NHÁNH, VĂN PHỀNG ĐẠI DIỆN, ĐỊA ĐIỂM KINH DOANH"
+      "tieu_de": "HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ DOANH NGHIỆP ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH, VĂN PHÒNG ĐẠI DIỆN, ĐỊA ĐIỂM KINH DOANH"
     },
     {
       "kind": "dieu",
@@ -650,7 +650,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "HỒ SƠ, TRÈNH TỰ, THỦ TỤC ĐĂNG Kí THAY ĐỔI NỘI DUNG ĐĂNG Kí DOANH NGHIỆP"
+      "tieu_de": "HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ THAY ĐỔI NỘI DUNG ĐĂNG KÝ DOANH NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -988,7 +988,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "TRÈNH TỰ, THỦ TỤC ĐĂNG Kí TẠM NGỪNG KINH DOANH, CẤP LẠI GIẤY CHỨNG NHẬN ĐĂNG Kí DOANH NGHIỆP, GIẢI THỂ DOANH NGHIỆP, THU HỒI GIẤY CHỨNG NHẬN ĐĂNG Kí DOANH NGHIỆP"
+      "tieu_de": "TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ TẠM NGỪNG KINH DOANH, CẤP LẠI GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP, GIẢI THỂ DOANH NGHIỆP, THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -1345,7 +1345,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

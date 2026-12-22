@@ -360,7 +360,7 @@
       "kind": "chuong",
       "so": "II",
       "noi_dung": [
-        "NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐĂNG Kí KINH DOANH VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN QUẢN Lí NHÀ NƯỚC TRONG ĐĂNG Kí DOANH NGHIỆP, ĐĂNG Kí HỘ KINH DOANH"
+        "NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN ĐĂNG KÝ KINH DOANH VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN QUẢN LÝ NHÀ NƯỚC TRONG ĐĂNG KÝ DOANH NGHIỆP, ĐĂNG KÝ HỘ KINH DOANH"
       ]
     },
     {
@@ -1089,7 +1089,7 @@
       "kind": "chuong",
       "so": "VI",
       "noi_dung": [
-        "HỒ SƠ, TRÈNH TỰ, THỦ TỤC THỄNG BÁO TẠM NGỪNG KINH DOANH, CẤP LẠI GIẤY CHỨNG NHẬN ĐĂNG Kí DOANH NGHIỆP, GIẢI THỂ DOANH NGHIỆP, THU HỒI GIẤY CHỨNG NHẬN",
+        "HỒ SƠ, TRÌNH TỰ, THỦ TỤC THÔNG BÁO TẠM NGỪNG KINH DOANH, CẤP LẠI GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP, GIẢI THỂ DOANH NGHIỆP, THU HỒI GIẤY CHỨNG NHẬN",
         "ĐĂNG KÝ DOANH NGHIỆP"
       ]
     },
@@ -1310,8 +1310,8 @@
       "kind": "chuong",
       "so": "VII",
       "noi_dung": [
-        "CỄNG BỐ, CUNG CẤP THỄNG TIN ĐĂNG Kí DOANH NGHIỆP,",
-        "LIẤN THỄNG, KẾT NỐI VÀ CHIA SẺ THỄNG TIN"
+        "CÔNG BỐ, CUNG CẤP THÔNG TIN ĐĂNG KÝ DOANH NGHIỆP,",
+        "LIÊN THÔNG, KẾT NỐI VÀ CHIA SẺ THÔNG TIN"
       ]
     },
     {
@@ -2069,7 +2069,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

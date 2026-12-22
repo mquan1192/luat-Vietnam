@@ -32,7 +32,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `2012_577 + 578-01_VBHN-VPQH.pdf`: lưu tại `raw/congbao/16628/2012_577---578-01_VBHN-VPQH.pdf`, sha256 `5d16f43b230d89e8dd361ea79bec95da9889a56cae53019040054b96387a858b`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -82,7 +82,7 @@ tinh_trang: con_hieu_luc
 - **Mục 11. NGƯỜI CÓ CÔNG GIÚP ĐỠ CÁCH MẠNG**
   - Điều 32
   - Điều 33
-- **Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN Lí NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI Cể CỄNG VỚI CÁCH MẠNG**
+- **Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG**
   - Điều 34
   - Điều 35
   - Điều 36
@@ -785,7 +785,7 @@ _01/VBHN-VPQH · Chương II > Mục 11_
 
 Điều 10 hoặc Điều 30 thì không thuộc đối tượng áp dụng của Điều này.
 
-### Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN Lí NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI Cể CỄNG VỚI CÁCH MẠNG
+### Chương III. TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VỀ ƯU ĐÃI NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG
 
 ##### Điều 34
 

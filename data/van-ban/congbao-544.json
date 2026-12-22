@@ -119,7 +119,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUY TRÈNH BẢO TRÈ CỄNG TRÈNH"
+      "tieu_de": "QUY TRÌNH BẢO TRÌ CÔNG TRÌNH"
     },
     {
       "kind": "dieu",
@@ -190,7 +190,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TỔ CHỨC THỰC HIỆN BẢO TRÈ CỄNG TRÈNH"
+      "tieu_de": "TỔ CHỨC THỰC HIỆN BẢO TRÌ CÔNG TRÌNH"
     },
     {
       "kind": "dieu",
@@ -347,7 +347,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CHI PHÍ BẢO TRÈ CỄNG TRÈNH"
+      "tieu_de": "CHI PHÍ BẢO TRÌ CÔNG TRÌNH"
     },
     {
       "kind": "dieu",
@@ -428,7 +428,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "QUẢN Lí NHÀ NƯỚC VÀ TRÁCH NHIỆM HƯỚNG DẪN THỰC HIỆN CỄNG TÁC BẢO TRÈ"
+      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VÀ TRÁCH NHIỆM HƯỚNG DẪN THỰC HIỆN CÔNG TÁC BẢO TRÌ"
     },
     {
       "kind": "dieu",
@@ -499,7 +499,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

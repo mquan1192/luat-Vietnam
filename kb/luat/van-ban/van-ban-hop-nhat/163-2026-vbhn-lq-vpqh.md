@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 541-VBHN ngày 06/10/2026](https://congbao.chinhphu.vn/cong-bao/541-vbhn-47528.htm)
 - Bản gốc `2026_541-VBHN_163/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470660/2026_541-VBHN_163-2026-VBHN-LQ-VPQH.docx`, sha256 `64508ad2c36dc64abb4aedf5cefdaa58dd10dbb76c14df8a71a71c9320cb997d`
 - Bản gốc `2026_541-VBHN_163/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -805,7 +807,7 @@ _163/2026/VBHN-LQ-VPQH · Chương VI_
 
 ### Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN
 
-ĐIỀU TRA, ĐIỀU TRA VIẤN VÀ CÁN Bệ̃ ĐIỀU TRA
+ĐIỀU TRA, ĐIỀU TRA VIÊN VÀ CÁN Bệ̃ ĐIỀU TRA
 
 ##### Điều 45. Điều tra viên
 

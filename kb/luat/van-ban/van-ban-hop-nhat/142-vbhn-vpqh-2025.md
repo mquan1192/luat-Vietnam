@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1365 + 1366_142-VBHN-VPQH.doc`: lưu tại `raw/congbao/46180/2025_1365---1366_142-VBHN-VPQH.doc`, sha256 `c4fdf43c07f43a4c7a3aff9861aad787cb5ceb602f50799d7e120ff58f9e41fe`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -60,7 +60,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 13. Phá dỡ công trình quốc phòng, di dời khu quân sự
   - Điều 14. Thống kê, kiểm kê công trình quốc phòng và khu quân sự
   - Điều 15. Trách nhiệm quản lý công trình quốc phòng và khu quân sự
-- **Chương III. BẢO VỆ CỄNG TRÈNH QUỐC PHỀNG VÀ KHU QUÂN SỰ**
+- **Chương III. BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ**
   - Điều 16. Nội dung bảo vệ công trình quốc phòng và khu quân sự
   - Điều 17. Xác định phạm vi bảo vệ của công trình quốc phòng và khu quân sự
   - Điều 18. Chế độ bảo vệ đối với khu vực cấm, khu vực bảo vệ, vành đai an toàn công trình quốc phòng và khu quân sự; vành đai an toàn kho đạn dược, hành lang an toàn kỹ thuật hệ thống ăng-ten quân sự
@@ -94,7 +94,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 LUẬT
 
-QUẢN Lí, BẢO VỆ CỄNG TRÈNH QUỐC PHỀNG
+QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG
 
 VÀ KHU QUÂN SỰ
 
@@ -300,7 +300,7 @@ _142/VBHN-VPQH · Chương I_
 
 ### Chương II
 
-QUẢN Lí CỄNG TRÈNH QUỐC PHỀNG VÀ KHU QUÂN SỰ
+QUẢN LÝ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ
 
 ##### Điều 9. Nội dung quản lý công trình quốc phòng và khu quân sự
 
@@ -448,7 +448,7 @@ _142/VBHN-VPQH · Chương II_
 
 4. Trong phạm vi chức năng, nhiệm vụ, Ủy ban nhân dân các cấp phối hợp với Bộ Quốc phòng, Ban, Bộ, ngành trung ương, các đơn vị quân đội đóng quân trên địa bàn thực hiện nội dung quản lý quy định tại Điều 9 của Luật này đối với công trình quốc phòng và khu quân sự tại địa phương.
 
-### Chương III. BẢO VỆ CỄNG TRÈNH QUỐC PHỀNG VÀ KHU QUÂN SỰ
+### Chương III. BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ
 
 ##### Điều 16. Nội dung bảo vệ công trình quốc phòng và khu quân sự
 
@@ -706,7 +706,7 @@ d) Ngăn chặn người, phương tiện ra, vào khu vực cấm, khu vực b�
 
 ### Chương IV. QUYỀN, NGHĨA VỤ CỦA TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN VÀ CHẾ ĐỘ, CHÍNH SÁCH, NGÂN SÁCH BẢO ĐẢM TRONG
 
-HOẠT ĐỘNG QUẢN Lí, BẢO VỆ CỄNG TRÈNH QUỐC PHỀNG
+HOẠT ĐỘNG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG
 
 VÀ KHU QUÂN SỰ
 
@@ -760,7 +760,7 @@ Ngân sách nhà nước bảo đảm cho hoạt động quản lý, bảo vệ 
 
 ### Chương V
 
-TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG QUẢN Lí, BẢO VỆ CỄNG TRÈNH QUỐC PHỀNG VÀ KHU QUÂN SỰ
+TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC TRONG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ
 
 ##### Điều 28. Nội dung, trách nhiệm quản lý nhà nước về quản lý, bảo vệ công trình quốc phòng và khu quân sự
 
