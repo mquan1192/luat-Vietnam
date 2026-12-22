@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB964",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB964/cong-uoc-so-159-ve-phuc-hoi-chuc-nang-lao-dong-va-viec-lam-cho-nguoi-khuyet-tat-gia-nhap-2019-dich",
+  "fetched_at": "2026-12-22T03:37:54.299644660Z",
+  "page_sha256": "0901daf98c8422491141369c8a2a69bc72bc3f2f2962dcf3b8fcb8166b6c6fbb",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB964",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/03/2019",
+    "Ngày hiệu lực": "25/03/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước số 159 về Phục hồi chức năng lao động và việc làm cho người khuyết tật (Gia nhập 2019) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB964-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2f659ca8-c488-405e-8b84-adf46766870a",
+      "path": "raw/dieuuoc/NB964/NB964-1.pdf",
+      "sha256": "c6ad0c82deaf8a1748cc3318c407338e523698050afc6e85cf6c8f9d0954f367",
+      "bytes": 493802,
+      "content_type": "application/pdf"
+    }
+  ]
+}

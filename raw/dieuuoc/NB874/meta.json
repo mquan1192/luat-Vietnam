@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB874",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB874/hiep-dinh-ve-viec-thanh-lap-ban-thu-ky-khu-vuc-de-trien-khai-thoa-thuan-thua-nhan-lan-nhau-ve-nghe",
+  "fetched_at": "2026-12-22T03:42:52.351523250Z",
+  "page_sha256": "7846b88c4d5593b0033a68811ac50f446017203710d6cc2ba565c29e1a558563",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB874",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/12/2015",
+    "Ngày hiệu lực": "13/08/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về việc thành lập Ban thư ký khu vực để triển khai Thỏa thuận thừa nhận lẫn nhau về nghề du lịch trong ASEAN",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB874-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b9125f09-7276-4dce-9d01-fa51ffb688ed",
+      "path": "raw/dieuuoc/NB874/NB874-1.pdf",
+      "sha256": "cc5975000b670700d564e222a4f41d47201b78c746983b648f8a9f7750980114",
+      "bytes": 246696,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB757",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB757/hiep-dinh-van-chuyen-hang-khong-giua-chinh-phu-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong",
+  "fetched_at": "2026-12-22T03:49:30.576155372Z",
+  "page_sha256": "7a3c3b14cee7ee5545df76115494d868a25685bced5f4256d4aca7551efca767",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB757",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/11/2010",
+    "Ngày hiệu lực": "09/11/2011",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định vận chuyển hàng không giữa Chính phủ các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ Cộng hòa nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB757-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/42886bcd-7acb-4cf7-9808-236560d3b505",
+      "path": "raw/dieuuoc/NB757/NB757-1.pdf",
+      "sha256": "8ee72056a294bc00d5ca4618230305eb39b010d98674494ffabdd42c4d5fc311",
+      "bytes": 1232368,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB201",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB201/cong-uoc-ba-sen-ve-kiem-soat-van-chuyen-qua-bien-gioi-cac-chat-thai-nguy-hiem-va-viec-tieu-huy-chung",
+  "fetched_at": "2026-12-22T04:05:52.907160929Z",
+  "page_sha256": "406899ca35cd3ed94369d6ba6dcd2d7d635807c7638996ee327389a2911efbe1",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB201",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/03/1989",
+    "Ngày hiệu lực": "11/06/1995",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước Ba-sen về kiểm soát vận chuyển qua biên giới các chất thải nguy hiểm và việc tiêu huỷ chúng (Gia nhập 1995) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB201-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/14322d96-b2a8-4e42-9a2c-9e61d3572afc",
+      "path": "raw/dieuuoc/NB201/NB201-1.pdf",
+      "sha256": "b2aeb40ff4f8a50fdce6afb227ecda448a37183aaccccb56a5f54a7f4dde357c",
+      "bytes": 1206819,
+      "content_type": "application/pdf"
+    }
+  ]
+}

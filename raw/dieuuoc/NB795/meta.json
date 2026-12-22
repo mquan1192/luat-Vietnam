@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB795",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB795/ban-ghi-nho-giua-chinh-phu-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong-nam-a-va-chinh-phu",
+  "fetched_at": "2026-12-22T03:48:36.440221577Z",
+  "page_sha256": "fda778d818d250da5708cfb21c12772ad688d5e57fcf2b49631fbb837b64bae0",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB795",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/01/2012",
+    "Ngày hiệu lực": "12/01/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ nước Cộng hòa Ấn Độ về Tăng cường hợp tác du lịch",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB795-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d432ac3d-8b60-49f0-9702-ccbe029d6a1a",
+      "path": "raw/dieuuoc/NB795/NB795-1.pdf",
+      "sha256": "85986273ef6a8f4f642c5cb77451a6b8838e6f01a56e30b4a84a6c6870aadcb2",
+      "bytes": 414816,
+      "content_type": "application/pdf"
+    }
+  ]
+}

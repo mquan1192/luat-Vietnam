@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4766",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4766/hiep-dinh-tranh-danh-thue-hai-lan-va-ngan-ngua-viec-tron-lau-thue-doi-voi-cac-loai-thue-danh-vao-thu",
+  "fetched_at": "2026-12-22T04:34:56.717478603Z",
+  "page_sha256": "eafd9e3d1c8fa18a770163fa9b92c967bb7e340e8f641e6cbc06df762d916292",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4766",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/09/2015",
+    "Ngày hiệu lực": "14/11/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa E-xtô-ni-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4766-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1950d1b9-0709-437f-9284-19a3d4392494",
+      "path": "raw/dieuuoc/HB4766/HB4766-1.pdf",
+      "sha256": "6ef529399ecb1798c143170ea658960c884ff8a2fcb8369a2a0f6492062d2702",
+      "bytes": 328859,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4766-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/865e31ed-aeef-426a-a113-633fdca6bca4",
+      "path": "raw/dieuuoc/HB4766/HB4766-2.pdf",
+      "sha256": "3d960a54824d6bac0df4e8411473d94896ccbb1b6f9c4e84c73a780d764e9b60",
+      "bytes": 13262693,
+      "content_type": "application/pdf"
+    }
+  ]
+}

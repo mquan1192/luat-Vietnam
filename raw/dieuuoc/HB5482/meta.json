@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5482",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5482/hiep-dinh-ve-chuyen-giao-nguoi-bi-ket-an-phat-tu-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:13:35.022397276Z",
+  "page_sha256": "5ecffb7a39b4484000ecb97016d1f96ecb1b5ce429d19bc99acf0dd197e87439",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5482",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/05/2023",
+    "Ngày hiệu lực": "23/09/2026",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về chuyển giao người bị kết án phạt tù giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Hồi giao I-ran",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5482-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/454325a2-5e84-4166-b5c5-b4294d272099",
+      "path": "raw/dieuuoc/HB5482/HB5482-1.pdf",
+      "sha256": "e414f447362c74175a693eb22a6b09da41a09e57dc066b15aef6776a0275c756",
+      "bytes": 3526365,
+      "content_type": "application/pdf"
+    }
+  ]
+}

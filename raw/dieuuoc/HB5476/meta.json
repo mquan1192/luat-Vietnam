@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5476",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5476/cong-ham-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-hoi",
+  "fetched_at": "2026-12-22T04:14:37.269584602Z",
+  "page_sha256": "3e24febae81422ca0648ac79f24f6b4307a61f19639748eed7d1477a82befcd7",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5476",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/02/2023",
+    "Ngày hiệu lực": "14/03/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Hồi giáo Bru-nây Đa-rút-xa-lam về miễn thị thực cho người mang hộ chiếu ngoại giao, hộ chiếu công vụ [2023]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5476-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/720ebc59-766c-4a58-a75f-e8242b8e5e40",
+      "path": "raw/dieuuoc/HB5476/HB5476-1.pdf",
+      "sha256": "f9500f969858f9869fa01bae7bcfa7ce4cef72a9aaaf0505b297935595bc3f50",
+      "bytes": 1403216,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5476-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/69cf5df2-51fb-4c76-9f06-1ec790f75985",
+      "path": "raw/dieuuoc/HB5476/HB5476-2.pdf",
+      "sha256": "d8eeb71c0522116f65caae770d2105b380f66aba5231bd7decfff9cfe91bd536",
+      "bytes": 1289578,
+      "content_type": "application/pdf"
+    }
+  ]
+}

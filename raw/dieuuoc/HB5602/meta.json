@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5602",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5602/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xia-lien",
+  "fetched_at": "2026-12-22T04:26:35.351632603Z",
+  "page_sha256": "78dbd7aa9b3e83a5c9fffb1d715a6ed8f86135e76e3da4dc582bc5482e65e198",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5602",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "29/11/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xia liên quan đến Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5602-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/81714e9e-fd0a-4718-91f0-151180e72bec",
+      "path": "raw/dieuuoc/HB5602/HB5602-1.pdf",
+      "sha256": "16dfc7a0165559ae3e250a78683e1e9cab1aa4f6a1098e6bf5a407e30b9dafea",
+      "bytes": 704104,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5602-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7fcc305d-cec5-48d5-a59b-feae2e4fbf2e",
+      "path": "raw/dieuuoc/HB5602/HB5602-2.pdf",
+      "sha256": "77ba87f40cfc9d5d2f9dd52167a22535dab2dc36b2e5e889cc36618f33505812",
+      "bytes": 1738815,
+      "content_type": "application/pdf"
+    }
+  ]
+}

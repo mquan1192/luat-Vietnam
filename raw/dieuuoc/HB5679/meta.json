@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5679",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5679/thu-cua-lien-hiep-vuong-quoc-anh-va-bac-ai-len-ve-van-de-kinh-te-thi-truong-lien-quan-den-viec-ky",
+  "fetched_at": "2026-12-22T04:13:02.595396220Z",
+  "page_sha256": "0dd01cea26590d25dd0a647923846e18b91e1c68743268d83a7f521df86a2083",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5679",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/07/2023",
+    "Ngày hiệu lực": "15/12/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư của Liên hiệp Vương quốc Anh và Bắc Ai-len về vấn đề kinh tế thị trường liên quan đến việc ký Nghị định thư gia nhập Hiệp định Đối tác toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP) của Liên hiệp Vương quốc Anh và Bắc Ai-len",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5679-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/67393e4c-e02d-4455-a95c-44232a01a94a",
+      "path": "raw/dieuuoc/HB5679/HB5679-1.pdf",
+      "sha256": "9792de0d2c4cd0b23d8515ca084d2ab627c2a7f5ef00d2c7366c865666b76c32",
+      "bytes": 414757,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5679-2.docx",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d97cf448-7ffc-4e77-bfe4-256225f1081a",
+      "path": "raw/dieuuoc/HB5679/HB5679-2.docx",
+      "sha256": "a5f78fc57dfe9e57128da741e306cfb51258f1fa4ac0a3319f7ee5ea7460c5e4",
+      "bytes": 32091,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

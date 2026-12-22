@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5616",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5616/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-niu-di-lan-ve",
+  "fetched_at": "2026-12-22T04:29:49.053287328Z",
+  "page_sha256": "a9401e07bafd6e8a7e984d02fc0b2b895783e7b155f0976744c77e7e9e848cab",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5616",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Niu Di-lân về thương mại điện tử theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5616-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/975898ab-2ec9-4f85-b2a8-0b6a62f79089",
+      "path": "raw/dieuuoc/HB5616/HB5616-1.pdf",
+      "sha256": "97ecc45c4cfa5b7edf08193e25d152b232d00846c26aab5f43b896470f822ea1",
+      "bytes": 1205923,
+      "content_type": "application/pdf"
+    }
+  ]
+}

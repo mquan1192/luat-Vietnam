@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3182",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3182/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-mo-dam",
+  "fetched_at": "2026-12-22T05:05:37.963562558Z",
+  "page_sha256": "9386aa75465f9db66979f302d659e7d95f4ca60d52fcb5c5b4305aa6457c9e36",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3182",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/04/2008",
+    "Ngày hiệu lực": "09/02/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Mô-dăm-bích về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3182-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/aac58d87-f335-42f4-91d1-07c23ced9cc0",
+      "path": "raw/dieuuoc/HB3182/HB3182-1.pdf",
+      "sha256": "f3074a3508760077dc48f0220a629674e53614c3fac715ad54fb9a53be4bc98e",
+      "bytes": 596646,
+      "content_type": "application/pdf"
+    }
+  ]
+}

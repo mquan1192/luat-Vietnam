@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB950",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB950/the-le-chung-lien-minh-buu-chinh-the-gioi-2018-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:38:41.453869396Z",
+  "page_sha256": "0cdbe7b39186bc20654c6dbfdbded38d2ea13ad1ac8d57e3d4cdad3a9a844d7e",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB950",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/09/2018",
+    "Ngày hiệu lực": "05/09/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thể lệ chung Liên minh Bưu chính Thế giới 2018 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB950-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/70f9fce9-7a44-4d16-9fef-a67e4a94ddc9",
+      "path": "raw/dieuuoc/NB950/NB950-1.pdf",
+      "sha256": "28486f4e5bffd849eb7249df91b40b1d724b190fbbaf9a86717d18a89c5db54a",
+      "bytes": 4152551,
+      "content_type": "application/pdf"
+    }
+  ]
+}

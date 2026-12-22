@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5624",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5624/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-pe-ru",
+  "fetched_at": "2026-12-22T04:30:41.662920683Z",
+  "page_sha256": "ac7a57fe1fc285f947cdf1981bf562802bcca4a69310cd942d4092d8582ca48a",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5624",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "19/09/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Pê-ru liên quan đến Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5624-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a06e1229-a8df-459d-980a-51c315f472e2",
+      "path": "raw/dieuuoc/HB5624/HB5624-1.pdf",
+      "sha256": "058664b88d14b54ebc498c04d74b561aeefd9acd08f99795b33d1f1bfaa2138e",
+      "bytes": 750550,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5624-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2796431e-82e4-46f1-9ff3-d173cc3afc45",
+      "path": "raw/dieuuoc/HB5624/HB5624-2.pdf",
+      "sha256": "85ed673c0a07508a97c3c1c14e3f5df83624957f9e1c3b53b6cc3ecf13de121c",
+      "bytes": 1120188,
+      "content_type": "application/pdf"
+    }
+  ]
+}

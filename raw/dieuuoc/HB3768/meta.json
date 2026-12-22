@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3768",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3768/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-dan-chu",
+  "fetched_at": "2026-12-22T04:57:52.331061021Z",
+  "page_sha256": "ead851e267a76483ccbd0ad949d20976dd44ba052d55a268439d8fb75e5abc3a",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3768",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/10/2009",
+    "Ngày hiệu lực": "06/02/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ xã hội chủ nghĩa Xri Lan-ca về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3768-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3481d251-0ad5-4581-aa84-47e886e925d0",
+      "path": "raw/dieuuoc/HB3768/HB3768-1.pdf",
+      "sha256": "86165dd9ba7faa2e993abcbd4ceffc79bb0e68a049f067d35ad01525ca815ed1",
+      "bytes": 980365,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB3768-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0b1d6e23-c1c8-4a9c-8f07-63aaee8c52aa",
+      "path": "raw/dieuuoc/HB3768/HB3768-2.pdf",
+      "sha256": "a620616fe6165ee0389ae2cab8aa77a2d9f47d5bfc070e4c00d7ad1d54eb5f94",
+      "bytes": 18035,
+      "content_type": "application/pdf"
+    }
+  ]
+}

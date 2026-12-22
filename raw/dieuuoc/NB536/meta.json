@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB536",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB536/tuyen-bo-chung-ve-quan-he-doi-tac-toan-dien-asean-va-o-xto-ray-li-a-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:53:07.100283863Z",
+  "page_sha256": "8b22bed4e2473c14d2a45604db3d76690bbc1479e7f78e6847ab92932e78e2ec",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB536",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/08/2007",
+    "Ngày hiệu lực": "01/08/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố chung về quan hệ đối tác toàn diện ASEAN và Ô-xtơ-rây-li-a [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB536-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/70e0048a-7bed-4376-af08-0c03db5f6b95",
+      "path": "raw/dieuuoc/NB536/NB536-1.pdf",
+      "sha256": "88db655b0b7a233d536519d4131632678c80410e6b7c470243ed034aa29b577d",
+      "bytes": 1492611,
+      "content_type": "application/pdf"
+    }
+  ]
+}

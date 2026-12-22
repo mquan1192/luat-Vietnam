@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB913",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB913/the-le-chung-cua-lien-minh-buu-chinh-the-gioi-2016-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:42:13.964177838Z",
+  "page_sha256": "e9b46555643319490224f49a37a31cd3a22e1cdb30d2d49d517e26f53afbfa95",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB913",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/10/2016",
+    "Ngày hiệu lực": "01/01/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thể lệ chung của Liên minh Bưu chính thế giới 2016 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB913-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1bf90b70-4419-4299-8921-6c03f1671c91",
+      "path": "raw/dieuuoc/NB913/NB913-1.pdf",
+      "sha256": "a4883f4094b7fffc2753041370f68a2f38531af6110a3d24e2a0b211c741d964",
+      "bytes": 4429151,
+      "content_type": "application/pdf"
+    }
+  ]
+}

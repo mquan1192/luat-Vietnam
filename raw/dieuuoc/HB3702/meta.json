@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3702",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3702/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-co-oet-ve",
+  "fetched_at": "2026-12-22T05:00:05.665815480Z",
+  "page_sha256": "75aae6c17e46f9c3092b46405549817a2cb72f2bd7260f24292f9d0c827eaad4",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3702",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/03/2009",
+    "Ngày hiệu lực": "11/02/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Cô-oét về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3702-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/816d4d48-d6ea-41f3-829f-a6579e5e1f45",
+      "path": "raw/dieuuoc/HB3702/HB3702-1.pdf",
+      "sha256": "06e793041370cf00d1b87798a162358b8d319c48fdeb977e7cefba2ad0ef0a6f",
+      "bytes": 19455630,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB3702-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/816d4d48-d6ea-41f3-829f-a6579e5e1f45",
+      "path": "raw/dieuuoc/HB3702/HB3702-2.pdf",
+      "sha256": "148c78a14b48782a088e21ce9a727c65a3898828bd9c89ba6968bbe243c4e049",
+      "bytes": 1399940,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

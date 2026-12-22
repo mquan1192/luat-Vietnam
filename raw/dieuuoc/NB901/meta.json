@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB901",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB901/hiep-dinh-thanh-lap-trung-tam-dieu-phoi-asean-ve-thu-y-va-benh-truyen-lay-tu-dong-vat-sang-nguoi",
+  "fetched_at": "2026-12-22T03:41:54.015895061Z",
+  "page_sha256": "6e35dcff389c2a30f997e8a24682d59d846aeb5b846167e2c03c9b95eaea4a3d",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB901",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/10/2016",
+    "Ngày hiệu lực": "08/09/2021",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định thành lập Trung tâm điều phối ASEAN về Thú y và Bệnh truyền lây từ động vật sang người [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB901-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ba1448e7-8b31-45eb-9d16-1ea40d28bc9c",
+      "path": "raw/dieuuoc/NB901/NB901-1.pdf",
+      "sha256": "cde7d02d468368add6e4e5f3488b14ca1b8bae37b9e096c16d305be037ca4d3c",
+      "bytes": 893195,
+      "content_type": "application/pdf"
+    }
+  ]
+}

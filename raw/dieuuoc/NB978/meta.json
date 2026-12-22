@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB978",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB978/cong-uoc-ve-thu-thap-chung-cu-o-nuoc-ngoai-trong-linh-vuc-dan-su-hoac-thuong-mai-gia-nhap-2020",
+  "fetched_at": "2026-12-22T03:36:04.958201643Z",
+  "page_sha256": "915b06814a190cb43b73a0b9e14cd711cab6a13a666282c425d3bda1904d3aef",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB978",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/03/2020",
+    "Ngày hiệu lực": "03/05/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước về thu thập chứng cứ ở nước ngoài trong lĩnh vực dân sự hoặc thương mại (Gia nhập 2020)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB978-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/04b79fed-07d0-484e-bd12-176e7b021d69",
+      "path": "raw/dieuuoc/NB978/NB978-1.pdf",
+      "sha256": "46a5224922561e23b6aaecad22e423606229e489bfa8784c3acddea2a9d005f1",
+      "bytes": 1714566,
+      "content_type": "application/pdf"
+    }
+  ]
+}

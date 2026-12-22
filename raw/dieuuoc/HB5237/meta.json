@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5237",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5237/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-ha-lan-ve-hop-tac-va-ho-tro",
+  "fetched_at": "2026-12-22T04:19:14.999480339Z",
+  "page_sha256": "6fa80561b9566b9e297e96e21b3dc08ddeccf51bcf7c8f6f42a2104144c6cd37",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5237",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/04/2019",
+    "Ngày hiệu lực": "01/02/2020",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Hà Lan về hợp tác và hỗ trợ hành chính lẫn nhau trong lĩnh vực hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5237-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/dd9e3584-d82b-4d38-a00e-f5aa34c73e29",
+      "path": "raw/dieuuoc/HB5237/HB5237-1.pdf",
+      "sha256": "c614f8173fae4ebf8393a040f9a84f363a073348f2d3515bab03823d20d5be17",
+      "bytes": 661861,
+      "content_type": "application/pdf"
+    }
+  ]
+}

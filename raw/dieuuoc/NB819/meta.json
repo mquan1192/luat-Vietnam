@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB819",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB819/hiep-dinh-lien-chinh-phu-ve-cang-can",
+  "fetched_at": "2026-12-22T03:46:51.495876641Z",
+  "page_sha256": "a8bae17e7f091e3eaa7275a8e802ce7a1efb2ecf3b4a109bfa960be61b34e539",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB819",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/11/2013",
+    "Ngày hiệu lực": "23/04/2016",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Liên Chính phủ về Cảng cạn",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB819-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1b848e04-451e-469c-bc56-7c8f979720df",
+      "path": "raw/dieuuoc/NB819/NB819-1.pdf",
+      "sha256": "dcea38c7f682e4154edd2f47b2e001671dbf2d622642938f617c87fca42c61b1",
+      "bytes": 1071528,
+      "content_type": "application/pdf"
+    }
+  ]
+}

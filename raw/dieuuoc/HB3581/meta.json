@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3581",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3581/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-hy-lap",
+  "fetched_at": "2026-12-22T05:03:31.284122289Z",
+  "page_sha256": "5cdf48b29fdd2eb44602da95af0acc268ff46192d29fd7aed1b99805838cf3b0",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3581",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/10/2008",
+    "Ngày hiệu lực": "08/12/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Hy Lạp về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3581-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1a623714-70de-449e-b8e1-10c184863c3b",
+      "path": "raw/dieuuoc/HB3581/HB3581-1.pdf",
+      "sha256": "965b09237731c77cde6cb42cbf45624519457c5cc5b15bbcb09ec782ed3836f1",
+      "bytes": 19439100,
+      "content_type": "application/pdf"
+    }
+  ]
+}

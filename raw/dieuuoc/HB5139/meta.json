@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5139",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5139/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-ha-lan-ve",
+  "fetched_at": "2026-12-22T04:19:12.438919187Z",
+  "page_sha256": "8618e84b5e2ba75aaee9e1bad555bbd98e11d72f529ae2fb5adfcc9af3b64b9b",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5139",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/04/2019",
+    "Ngày hiệu lực": "01/12/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Hà Lan về việc thân nhân thành viên cơ quan đại diện ngoại giao, cơ quan lãnh sự làm việc có thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5139-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c0008fcd-a984-4dc7-85ca-87b51860eaf7",
+      "path": "raw/dieuuoc/HB5139/HB5139-1.pdf",
+      "sha256": "6c2932620338eec7dcf83fabe392d414a548ab473cff8808a75621bacc04f953",
+      "bytes": 289960,
+      "content_type": "application/pdf"
+    }
+  ]
+}

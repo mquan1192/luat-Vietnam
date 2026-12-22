@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB602",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB602/nghi-dinh-thu-hoi-nhap-nganh-du-lich-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:57:07.060677170Z",
+  "page_sha256": "7c13485c664458126eabd99945d37bbabb06df75b6f4123f5b5a556715a1d1b2",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB602",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "31/08/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Hội nhập ngành Du lịch ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB602-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/84dc0787-99eb-4e62-bc98-3849358de1a4",
+      "path": "raw/dieuuoc/NB602/NB602-1.pdf",
+      "sha256": "4288b223b6a867eb041879a434977107c56ac1590373b55a7a94b7b6cecff7db",
+      "bytes": 1470352,
+      "content_type": "application/pdf"
+    }
+  ]
+}

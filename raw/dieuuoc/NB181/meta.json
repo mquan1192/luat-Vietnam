@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB181",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB181/nghi-dinh-thu-ve-cuoc-hop-dai-dien-duoc-trieu-tap-ve-viec-thanh-lap-trung-tam-quoc-te-ve-ky-thuat-di",
+  "fetched_at": "2026-12-22T04:05:56.351570671Z",
+  "page_sha256": "166fd8a07dd7098da2e1eef07aa6147d233f0b5d72a16bd8b9eda018acd6a2b1",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB181",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/09/1984",
+    "Ngày hiệu lực": "03/02/1994",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư về Cuộc họp đại diện được triệu tập về việc thành lập Trung tâm quốc tế về kỹ thuật di truyền và công nghệ sinh học [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB181-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/16061556-5cdd-4d44-b9f8-c6b1baf6702b",
+      "path": "raw/dieuuoc/NB181/NB181-1.pdf",
+      "sha256": "bb13c5dc6dfcf0605713bb40bfbaa6481ff637fbd494164c5743aba57a557b5f",
+      "bytes": 21672,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2661",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2661/hiep-dinh-ve-khuyen-khich-va-bao-ho-dau-tu-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T05:09:36.560513144Z",
+  "page_sha256": "c33b58f3d54e47309e19ddb4f408ce1023394aae82d1c10599b78d37e4255b4c",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2661",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/05/2005",
+    "Ngày hiệu lực": "23/03/2006",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về khuyến khích và bảo hộ đầu tư giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa nhân dân Băng-la-đét [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2661-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d282fa65-5461-4462-b883-d8abf4fb2dcd",
+      "path": "raw/dieuuoc/HB2661/HB2661-1.pdf",
+      "sha256": "042f978e8c2d5540e7f8c51b95ce0f099e7e4d86e903be7a3c91a1cab5097ed7",
+      "bytes": 6038326,
+      "content_type": "application/pdf"
+    }
+  ]
+}

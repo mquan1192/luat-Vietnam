@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3887",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3887/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa",
+  "fetched_at": "2026-12-22T04:53:42.223947656Z",
+  "page_sha256": "7262fbff38af6cb26ffd0c39e723280b7b3fe2a3646b9cdd497c286c6936b24c",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3887",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/04/2010",
+    "Ngày hiệu lực": "28/03/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Dân chủ và Nhân dân An-giê-ri",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3887-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b72bac61-3c96-482f-9131-b8813abdfa70",
+      "path": "raw/dieuuoc/HB3887/HB3887-1.pdf",
+      "sha256": "a7401e1d55a10118c2e15c2525c7106e83aabbff5c7b06a19ed655631ed60ffa",
+      "bytes": 878588,
+      "content_type": "application/pdf"
+    }
+  ]
+}

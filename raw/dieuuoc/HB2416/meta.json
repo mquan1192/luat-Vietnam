@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2416",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2416/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-xa-hoi-chu-nghia",
+  "fetched_at": "2026-12-22T05:12:20.503911537Z",
+  "page_sha256": "0322f63d1b55c29f2549c991dd9f17ec89d1cb3af8935a64aaaafbdf573d7fd6",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2416",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/07/2003",
+    "Ngày hiệu lực": "19/09/2003",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa xã hội chủ nghĩa dân chủ Xri Lan-ca về miễn thị thực cho người mang hộ chiếu ngoại giao và công vụ (Dịch không chính thức)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2416-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/857a5bef-53a9-41e9-b970-a65fa3cf7ca2",
+      "path": "raw/dieuuoc/HB2416/HB2416-1.pdf",
+      "sha256": "c602164e0502f4097be76a1d55844079a0e544d509067c8a59f7309d89c1932f",
+      "bytes": 261470,
+      "content_type": "application/pdf"
+    }
+  ]
+}

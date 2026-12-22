@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5622",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5622/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-pe-ru",
+  "fetched_at": "2026-12-22T04:30:35.422048367Z",
+  "page_sha256": "bf3a6b7697f287701759f2feffe5c05997163ce4c08d6fc0b1854cedf1dfe3d9",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5622",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "19/09/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Pê-ru liên quan Mục D (Dịch vụ thẻ thanh toán điện tử) của Phụ lục 11-B (Các cam kết cụ thể) tại Chương 11 (Dịch vụ tài chính) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5622-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/db433559-8336-4d48-8d56-07eef73b0fb1",
+      "path": "raw/dieuuoc/HB5622/HB5622-1.pdf",
+      "sha256": "160e43d9c594c2fdf06b489ea58b82737c05ae484695ca4b2f587a9e4e20272f",
+      "bytes": 1574899,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5622-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/57fd8227-463d-4a77-aea4-e1041bf5eb36",
+      "path": "raw/dieuuoc/HB5622/HB5622-2.pdf",
+      "sha256": "2721a5e8efcc81d8e82616a860d4df5429f0121fcf782042bf04d483762a89e8",
+      "bytes": 1441242,
+      "content_type": "application/pdf"
+    }
+  ]
+}

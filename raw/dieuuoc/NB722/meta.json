@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB722",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB722/hiep-dinh-khung-asean-ve-tao-dieu-kien-thuan-loi-cho-van-tai-lien-quoc-gia-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:49:44.968389602Z",
+  "page_sha256": "b9c79a0e8e2663bea099defd653db85bfbd7557b7a0f8a3c6aa88ef54c794d0d",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB722",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/12/2009",
+    "Ngày hiệu lực": "25/05/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định khung ASEAN về tạo điều kiện thuận lợi cho vận tải liên quốc gia [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB722-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/14ec22bd-57e3-4cd0-acf3-3adea9e59506",
+      "path": "raw/dieuuoc/NB722/NB722-1.pdf",
+      "sha256": "9d8f10efca090de74d81c5273d092f7a33f25c8d347a4d5f845d5a0985946fd4",
+      "bytes": 1244943,
+      "content_type": "application/pdf"
+    }
+  ]
+}

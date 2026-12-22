@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB872",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB872/dieu-le-hoat-dong-ngan-hang-dau-tu-co-so-ha-tang-chau-a-aiib",
+  "fetched_at": "2026-12-22T03:45:00.882590753Z",
+  "page_sha256": "ceb6f784ba7906632c8e9fa74871a01ca166a55f65723cb6b417b07882246857",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB872",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/06/2015",
+    "Ngày hiệu lực": "11/04/2016",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Điều lệ Hoạt động Ngân hàng đầu tư cơ sở hạ tầng Châu Á (AIIB)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB872-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/53426912-58b4-445e-b239-968f68ea72d6",
+      "path": "raw/dieuuoc/NB872/NB872-1.pdf",
+      "sha256": "426b484d86fb693fdbbb7c35189c510abd0c053066cde7c2d9074855347ab9d5",
+      "bytes": 4336960,
+      "content_type": "application/pdf"
+    }
+  ]
+}

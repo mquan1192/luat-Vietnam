@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4113",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4113/thoa-thuan-tai-tro-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-hop-chung",
+  "fetched_at": "2026-12-22T04:53:24.781759307Z",
+  "page_sha256": "2585f27fece1ac66f716a853a100e2333d2461b2b2b5485f2c6adbba89b4f34e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4113",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/09/2010",
+    "Ngày hiệu lực": "15/09/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thỏa thuận tài trợ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Hợp chúng quốc Hoa Kỳ về Dự án Hải quan một cửa quốc gia",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4113-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ab200f7d-6944-4b59-925c-d5d6f15d308e",
+      "path": "raw/dieuuoc/HB4113/HB4113-1.pdf",
+      "sha256": "89aaf7ef62523efd60d070944d7e2d06f0714fc5466510dedc13cdc2fdfe8453",
+      "bytes": 2416644,
+      "content_type": "application/pdf"
+    }
+  ]
+}

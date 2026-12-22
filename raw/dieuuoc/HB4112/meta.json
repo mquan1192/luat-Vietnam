@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4112",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4112/hiep-dinh-ve-chuyen-giao-nguoi-bi-ket-an-phat-tu-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong",
+  "fetched_at": "2026-12-22T04:38:35.688286629Z",
+  "page_sha256": "fabb9381b37b3f98d92aba155add162a3941c5c1f47c79ef38eb0ccc37723a5c",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4112",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/10/2014",
+    "Ngày hiệu lực": "01/05/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về chuyển giao người bị kết án phạt tù giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Tây Ban Nha",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4112-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/14007061-f83f-430e-9446-8421432bcfba",
+      "path": "raw/dieuuoc/HB4112/HB4112-1.pdf",
+      "sha256": "5f9cae24369476750ac277f8d062227babe98585ea87fb1e30888eedb6d044c0",
+      "bytes": 36038,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4112-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2b42622c-13e6-4268-bf34-e82c007dffff",
+      "path": "raw/dieuuoc/HB4112/HB4112-2.pdf",
+      "sha256": "3ef3078886d34d9b57a0f1e8d8ed0b5301e7475663c602ddf5436c40d48d7b96",
+      "bytes": 878076,
+      "content_type": "application/pdf"
+    }
+  ]
+}

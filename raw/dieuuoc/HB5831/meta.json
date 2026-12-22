@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5831",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5831/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-quoc-lich-then",
+  "fetched_at": "2026-12-22T03:29:52.746550862Z",
+  "page_sha256": "8b2f0f4c9418b4ff51edaa72e7a2db40ffc65b0ecc9ea2cf55018f8e4f19b723",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5831",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/10/2026",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Công quốc Lích-then-xtai-in về loại bỏ đánh thuế hai lần đối với các loại thuế đánh vào thu nhập và ngăn ngừa trốn thuế và tránh thuế",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5831-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b720c02b-3bd4-46f3-97a7-585e25958359",
+      "path": "raw/dieuuoc/HB5831/HB5831-1.pdf",
+      "sha256": "09145511d6a2d37e425a0faff9cd38ebca6c16b1e9d225ae70264b3d8ac286a1",
+      "bytes": 36584911,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB619",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB619/thoa-thuan-cua-asean-ve-cong-nhan-lan-nhau-ve-thiet-bi-dien-va-dien-tu-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:04:14.929049718Z",
+  "page_sha256": "b57ec551478c6035157c3996f537569f11294a21f1192a3091acbbb5f7e75342",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB619",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/04/2002",
+    "Ngày hiệu lực": "05/04/2002",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận của ASEAN về công nhận lẫn nhau về thiết bị điện và điện tử [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB619-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fd7b9ca8-f82f-43f1-a566-1ba4add0c364",
+      "path": "raw/dieuuoc/NB619/NB619-1.pdf",
+      "sha256": "d955f9c24076501caf9281263fb285120b744f65d3ede977a940ab4ed607d210",
+      "bytes": 761827,
+      "content_type": "application/pdf"
+    }
+  ]
+}

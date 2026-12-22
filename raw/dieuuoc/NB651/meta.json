@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB651",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB651/tuyen-bo-xinh-ga-po-ve-bien-doi-khi-hau-nang-luong-va-moi-truong-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:52:20.327694480Z",
+  "page_sha256": "db0b7ac6b25e4c2d47918cc9b4497444504cd8ccd67eac6d4d7c7c5356e89034",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB651",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/11/2007",
+    "Ngày hiệu lực": "21/11/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố Xinh-ga-po về biến đổi khí hậu, năng lượng và môi trường [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB651-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/480635cc-d52a-4f57-b2ac-4a903f29021c",
+      "path": "raw/dieuuoc/NB651/NB651-1.pdf",
+      "sha256": "02ef728d4f4491ac61a399130c19bbd6b5e6d3fa70e4aeb44cecc970c2771531",
+      "bytes": 421471,
+      "content_type": "application/pdf"
+    }
+  ]
+}

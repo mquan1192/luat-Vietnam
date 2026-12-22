@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB783",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB783/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-7-ve-dich-vu-van-tai-hang-khong-trong-khuon-kho-hiep-dinh",
+  "fetched_at": "2026-12-22T03:48:42.522205217Z",
+  "page_sha256": "508ce6e61c1d563ee93be24bfa1b3cef02428476faca9e23b3fdfa3d3b55158e",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB783",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/12/2011",
+    "Ngày hiệu lực": "11/01/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện Gói cam kết thứ 7 về dịch vụ vận tải hàng không trong khuôn khổ Hiệp định khung ASEAN về dịch vụ (AFAS)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB783-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/929d8307-91c1-4309-9252-1543ad49966a",
+      "path": "raw/dieuuoc/NB783/NB783-1.pdf",
+      "sha256": "350c659077a5b6e15934a2029465bfae3f90bbc54edce1f498755d0df66145ad",
+      "bytes": 385866,
+      "content_type": "application/pdf"
+    }
+  ]
+}

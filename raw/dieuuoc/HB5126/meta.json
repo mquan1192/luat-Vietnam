@@ -1,0 +1,44 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5126",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5126/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-chi-le",
+  "fetched_at": "2026-12-22T04:31:48.114434303Z",
+  "page_sha256": "0c1725ad0321516fed66b6dd49e7274a93f5852ef23fd6f9b617c4dd91a0e8a2",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5126",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/11/2017",
+    "Ngày hiệu lực": "23/04/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Chi-lê về việc lao động có thu nhập của thân nhân thành viên cơ quan đại diện ngoại giao, cơ quan lãnh sự và phái đoàn thường trực tại các tổ chức quốc tế",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5126-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0d27c4e3-3977-40ac-b9c6-bc5eea1fe989",
+      "path": "raw/dieuuoc/HB5126/HB5126-1.pdf",
+      "sha256": "d682be1e850ec297ea9e82c9ecd5e8f5fb27f0cf77a167ad1700ccda96b974ed",
+      "bytes": 1400925,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB5126-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0d27c4e3-3977-40ac-b9c6-bc5eea1fe989",
+      "path": "raw/dieuuoc/HB5126/HB5126-2.pdf",
+      "sha256": "f78889fc6446b50915c844a765f94bf21f9fdb3a951ceb31e971a983d00a6455",
+      "bytes": 2683111,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB5126-3.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0d27c4e3-3977-40ac-b9c6-bc5eea1fe989",
+      "path": "raw/dieuuoc/HB5126/HB5126-3.pdf",
+      "sha256": "c6e2fa76cb5a5bd51ed96edd0e4f0942b1056b8b1bed5bddee20bb0665888838",
+      "bytes": 107885,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

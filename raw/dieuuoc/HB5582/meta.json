@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5582",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5582/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ca-na-da-lien-quan",
+  "fetched_at": "2026-12-22T04:23:50.011295937Z",
+  "page_sha256": "1e2e0d60eadd0986a28f3b566414779031c3d5fe12a15153a8063c05b769013c",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5582",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ca-na-đa liên quan đến Điều 18.53 (Các biện pháp liên quan tới việc lưu hành một số dược phẩm nhất định) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5582-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2e1b7df9-aa9b-49c6-8f4b-339451c4a6b7",
+      "path": "raw/dieuuoc/HB5582/HB5582-1.pdf",
+      "sha256": "d4baa2319d3b48cd9a7bf9ea96edf2f3cc7c776cc20ef33dbb437d3076cc6e1e",
+      "bytes": 997971,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB230",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB230/nghi-dinh-thu-thu-hai-bo-sung-hiep-uoc-than-thien-va-hop-tac-o-dong-nam-a-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:00.484188101Z",
+  "page_sha256": "8db1fd75581d01897f6ab2afaa8d6afcdd6ea0cbe74bcbd9942544e489b295a6",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB230",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/07/1998",
+    "Ngày hiệu lực": "17/07/2000",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thứ hai bổ sung Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB230-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/345a9018-413c-4e64-b820-0ebf934d5d04",
+      "path": "raw/dieuuoc/NB230/NB230-1.pdf",
+      "sha256": "01f9aee13bfa50393b0fa39fdf2d223fca73356841176a91a2448533a693e899",
+      "bytes": 96611,
+      "content_type": "application/pdf"
+    }
+  ]
+}

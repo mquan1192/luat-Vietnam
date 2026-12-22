@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2398",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2398/hiep-dinh-hop-tac-kinh-te-thuong-mai-van-hoa-khoa-hoc-va-cong-nghe-giua-chinh-phu-nuoc-cong-hoa-xa",
+  "fetched_at": "2026-12-22T05:12:33.288092194Z",
+  "page_sha256": "0edaebc9f14655e491ef592a3968f345c5bd6d0c6229f061cd595edaaa375eb9",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2398",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/05/2003",
+    "Ngày hiệu lực": "30/05/2003",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác kinh tế-thương mại, văn hóa, khoa học và công nghệ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Xi-ê-ra Lê-ôn",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2398-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b2d4499b-57ca-44ce-a5d7-c8176a8adac8",
+      "path": "raw/dieuuoc/HB2398/HB2398-1.pdf",
+      "sha256": "990a3e291f8802bfc5ec07bb037c90b1f8675e4de28e657690029b6dadae40a6",
+      "bytes": 377553,
+      "content_type": "application/pdf"
+    }
+  ]
+}

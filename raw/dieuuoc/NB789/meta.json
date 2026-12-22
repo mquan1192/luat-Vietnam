@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB789",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB789/hiep-dinh-cung-co-de-an-tang-cuong-giang-day-tieng-phap-tai-dong-nam-a-valofrase",
+  "fetched_at": "2026-12-22T03:48:40.772830345Z",
+  "page_sha256": "1fed9b1249f28c3ae714cdb2bb876b564e09bfac2c23770fd7b48c302a8edbc7",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB789",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/01/2012",
+    "Ngày hiệu lực": "10/01/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định củng cố Đề án tăng cường giảng dạy tiếng Pháp tại Đông Nam Á (VALOFRASE)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB789-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6f15a926-e8bb-4565-8010-46284dd40406",
+      "path": "raw/dieuuoc/NB789/NB789-1.pdf",
+      "sha256": "e042d103e9969e34b5def2932b4dcb2360172589caf0319bdf6e5d29b2f2568e",
+      "bytes": 1245638,
+      "content_type": "application/pdf"
+    }
+  ]
+}

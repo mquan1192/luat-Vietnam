@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3042",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3042/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-lien",
+  "fetched_at": "2026-12-22T04:18:44.038024963Z",
+  "page_sha256": "c21eb13816a839e14999e46b6a6c33023f7b27dcc1f3d661a9c24b459a6e400b",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3042",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/10/2019",
+    "Ngày hiệu lực": "29/11/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Liên bang Ni-giê-ri-a về miễn thị thực cho người mang hộ chiếu ngoại giao hoặc hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3042-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ea2ccae1-5e3a-4e90-af3d-807ed8ca0db1",
+      "path": "raw/dieuuoc/HB3042/HB3042-1.pdf",
+      "sha256": "f709b5e9fc204c103f813be6991413e6927563f77f5ec9370e1997d7bb0b0845",
+      "bytes": 1753802,
+      "content_type": "application/pdf"
+    }
+  ]
+}

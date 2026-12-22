@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB903",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB903/cong-uoc-asean-ve-phong-chong-buon-ban-nguoi-dac-biet-la-phu-nu-va-tre-em",
+  "fetched_at": "2026-12-22T03:44:17.273909010Z",
+  "page_sha256": "243824d71105d8367e6302c5b029efe2aebd70d80885cad56ee9fde42239d5ff",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB903",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/11/2015",
+    "Ngày hiệu lực": "08/03/2017",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước ASEAN về phòng chống buôn bán người, đặc biệt là phụ nữ và trẻ em",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB903-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cef77ee1-ce1b-4d58-bb7a-0dc77acc0776",
+      "path": "raw/dieuuoc/NB903/NB903-1.pdf",
+      "sha256": "fd9cc5780496496c48b87787c8ed10763003e288f60fc61d6de0543e8d09bd5d",
+      "bytes": 35723,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB903-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/93b6bbbe-e3d6-45f9-85c5-9ab0879effa3",
+      "path": "raw/dieuuoc/NB903/NB903-2.pdf",
+      "sha256": "a34186766e8b7e9aff1275eaa345ac5ece1efe0b483674ba488b66451d9a2a2a",
+      "bytes": 9904203,
+      "content_type": "application/pdf"
+    }
+  ]
+}

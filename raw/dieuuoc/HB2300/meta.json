@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2300",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2300/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-pa-na-ma-ve-mien",
+  "fetched_at": "2026-12-22T05:13:25.853501664Z",
+  "page_sha256": "014ea55af46d5c6757eb38a97ed29650900cd89bbf5dc499037439d7573af257",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2300",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/09/2002",
+    "Ngày hiệu lực": "04/11/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Pa-na-ma về miễn thị thực đối với người mang hộ chiếu ngoại giao, hộ chiếu công vụ, hộ chiếu lãnh sự và hộ chiếu đặc biệt",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2300-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c217e22b-dc95-4f38-9731-174e7eecd0ec",
+      "path": "raw/dieuuoc/HB2300/HB2300-1.pdf",
+      "sha256": "1b623c648dc99da4079854b71b724c8aa3371708b0afccdd10f59a0ef1d76be1",
+      "bytes": 305383,
+      "content_type": "application/pdf"
+    }
+  ]
+}

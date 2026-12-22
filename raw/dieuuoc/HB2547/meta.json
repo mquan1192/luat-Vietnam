@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2547",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2547/phu-luc-bo-sung-ban-ghi-nho-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-ngan-hang-dau",
+  "fetched_at": "2026-12-22T05:10:26.477956795Z",
+  "page_sha256": "3734e5500290115298e3000f3d5264230833f06802a0ab88b824f36d6e15c225",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2547",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/09/2004",
+    "Ngày hiệu lực": "20/09/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Phụ lục bổ sung Bản ghi nhớ giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Ngân hàng Đầu tư Bắc Âu ký ngày 12/9/1996 và Hiệp định khung về hợp tác tài chính giữa Chính phủ Việt Nam và Ngân hàng Đầu tư Bắc Âu ký ngày 04/10/1999 [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2547-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0384a351-5cbf-4531-8df2-600923f3f942",
+      "path": "raw/dieuuoc/HB2547/HB2547-1.pdf",
+      "sha256": "c44c9e03fa97249dfa011e350577ad3098d85b8b45242bfacb3be5c048ed68de",
+      "bytes": 77508,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4445",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4445/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-pa-le-xtin-ve",
+  "fetched_at": "2026-12-22T04:42:04.274851724Z",
+  "page_sha256": "b91958a472f585d8055abb3c639786fa593b743b5439876b52018a6c08e7c8d9",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4445",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/11/2013",
+    "Ngày hiệu lực": "02/04/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Pa-le-xtin về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4445-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/29fe4bb9-c7c6-436b-85d3-6184858e8e75",
+      "path": "raw/dieuuoc/HB4445/HB4445-1.pdf",
+      "sha256": "3586821163e95f97644e2b854ca284079760adf5adb33a1c854d70d833e554c5",
+      "bytes": 2386792,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5256",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5256/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-bot-xoa",
+  "fetched_at": "2026-12-22T04:18:46.229889441Z",
+  "page_sha256": "c9a5f7f5a7807646935328077248fd9692ebd4a7a31f27b1f03ef432c17b5654",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5256",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/08/2019",
+    "Ngày hiệu lực": "25/10/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Bốt-xoa-na về miễn thị thực cho người mang hộ chiếu ngoại giao hoặc hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5256-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d9ee429e-816a-4d60-84b8-14fed00746ff",
+      "path": "raw/dieuuoc/HB5256/HB5256-1.pdf",
+      "sha256": "94b8bf385e5f46b9ca213441dc41152d9d833f9cb21b13c6c45140b4719f98ff",
+      "bytes": 421007,
+      "content_type": "application/pdf"
+    }
+  ]
+}

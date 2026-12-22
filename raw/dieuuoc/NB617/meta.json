@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB617",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB617/tuyen-bo-chung-giua-asean-va-pa-ki-xtan-ve-hop-tac-chong-khung-bo-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:54:25.994171404Z",
+  "page_sha256": "3db9cae070b7819201b99b3459c722dc64bfa93b943ce14b29ad24047dfbae27",
+  "attrs": {
+    "Chủ đề": "An ninh, quốc phòng, phòng chống tội phạm",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB617",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/07/2005",
+    "Ngày hiệu lực": "29/07/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố chung giữa ASEAN và Pa-ki-xtan về Hợp tác chống khủng bố [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB617-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/67380b39-1eb3-4bfc-b2c5-6626227fb61f",
+      "path": "raw/dieuuoc/NB617/NB617-1.pdf",
+      "sha256": "7c624f9f7b4f821db5e5d17f83383edb0ff358bce3f2dedbf433a1e4d507cbcf",
+      "bytes": 191769,
+      "content_type": "application/pdf"
+    }
+  ]
+}

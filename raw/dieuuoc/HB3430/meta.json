@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3430",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3430/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-na-uy-ve",
+  "fetched_at": "2026-12-22T05:06:53.061544029Z",
+  "page_sha256": "560bcd1d3303c4ca36b3550066c39658c08ac6c149099395a461951131fbab55",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3430",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/12/2007",
+    "Ngày hiệu lực": "04/12/2007",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Na Uy về trợ giúp phát triển hệ thống quản lý an toàn và môi trường lao động và kiểm soát ô nhiễm môi trường trong ngành công nghiệp dầu khí Việt Nam, giai đoạn III [dịch không chính thức]",
+    "Trạng thái": "Hết hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3430-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/11ec296b-21f9-44fc-85c9-b3d1225e7289",
+      "path": "raw/dieuuoc/HB3430/HB3430-1.pdf",
+      "sha256": "a54b0f2f7b344224ae3119f4aa311c7da286e7cb3cd874751cfd65f3b3fbe266",
+      "bytes": 1191519,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB919",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB919/thoa-thuan-thua-nhan-lan-nhau-trong-asean-doi-voi-bao-cao-nghien-cuu-tuong-duong-sinh-hoc-cua-thuoc",
+  "fetched_at": "2026-12-22T03:41:04.621885921Z",
+  "page_sha256": "2ed58d5d3f6cc089d2c36311c41ac51af3138859774c32ae4542b73d9afe59e6",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB919",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/11/2017",
+    "Ngày hiệu lực": "02/11/2017",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận thừa nhận lẫn nhau trong ASEAN đối với báo cáo nghiên cứu tương đương sinh học của thuốc generic [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB919-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8ac9f31c-1993-4b64-83dd-7309986dbf95",
+      "path": "raw/dieuuoc/NB919/NB919-1.pdf",
+      "sha256": "470a026052a3f51080b16edbcd0794f0a90eacf6ed2f0a91e628c3d6a38b21ad",
+      "bytes": 2588303,
+      "content_type": "application/pdf"
+    }
+  ]
+}

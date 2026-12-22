@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5125",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5125/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-cam-pu-chia",
+  "fetched_at": "2026-12-22T04:22:41.528008237Z",
+  "page_sha256": "519284699e5e8966722ef8ea8f6b66de0dea453d0de323ca4ff829d5b6a3494d",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5125",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "31/03/2018",
+    "Ngày hiệu lực": "20/02/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Cam-pu-chia về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5125-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ea50ead9-dedc-475c-a8ef-ed16c560c18b",
+      "path": "raw/dieuuoc/HB5125/HB5125-1.pdf",
+      "sha256": "06c41567cee079021b6a97db74dedc677d0aebde58ca1fb5fd3b19b2278470dc",
+      "bytes": 10386645,
+      "content_type": "application/pdf"
+    }
+  ]
+}

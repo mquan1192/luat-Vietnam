@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3987",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3987/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-bun-ga",
+  "fetched_at": "2026-12-22T04:53:34.080900586Z",
+  "page_sha256": "cb26b2110a5311e98206cca496354dd5ba2d86a1547b177c17631cdd150bfa8e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3987",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/07/2010",
+    "Ngày hiệu lực": "19/08/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Bun-ga-ri về thực hiện Điều III.2.4.1 của Biên bản khóa họp lần thứ 21 Ủy ban Liên chính phủ Việt Nam - Bun-ga-ri về hợp tác kinh tế, thương mại, khoa học, kỹ thuật",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3987-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8e3ced46-b6e8-4400-a458-d8d8b1409b51",
+      "path": "raw/dieuuoc/HB3987/HB3987-1.pdf",
+      "sha256": "74c41525c0e1f1970e8451f01469fbe808172df2027b3f528386bf28605fc18a",
+      "bytes": 50712,
+      "content_type": "application/pdf"
+    }
+  ]
+}

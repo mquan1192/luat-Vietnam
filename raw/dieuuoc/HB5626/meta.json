@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5626",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5626/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-pe-ru",
+  "fetched_at": "2026-12-22T04:30:56.375452961Z",
+  "page_sha256": "5def77c37d151e91ddb88299357c577449c255a4864abbbb3e32a60cc7eee2db",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5626",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "19/09/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Pê-ru về mối quan hệ giữa Chương 19 (Lao động) và Chương 28 (Giải quyết tranh chấp) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5626-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/35a485e5-ee81-4734-a355-4406b243c53a",
+      "path": "raw/dieuuoc/HB5626/HB5626-1.pdf",
+      "sha256": "7e93590c61f5ee9b4b4bd6cc7bf08340cdce265002526f0fe3895cf116872fc7",
+      "bytes": 1389507,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5626-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0f488d74-81df-4226-b4fb-e97d180085c1",
+      "path": "raw/dieuuoc/HB5626/HB5626-2.pdf",
+      "sha256": "18f59cf4b89fa366ee987fb2c3e7f8eadf26299acee22f1061e5f8e4c275dd32",
+      "bytes": 1496711,
+      "content_type": "application/pdf"
+    }
+  ]
+}

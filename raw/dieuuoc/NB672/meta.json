@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB672",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB672/hiep-dinh-thanh-lap-khu-vuc-thuong-mai-tu-do-asean-o-xto-ray-li-a-niu-di-lan-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:50:26.692043718Z",
+  "page_sha256": "046e6c06b4fddffd3ed8c905d9895b753b52ab510f78ab39e5d4c23942eaacfd",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB672",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/02/2009",
+    "Ngày hiệu lực": "01/01/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định thành lập khu vực thương mại tự do ASEAN - Ô-xtơ-rây-li-a - Niu Di-lân [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB672-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5548ed49-d537-4157-9179-c5d9244b2a86",
+      "path": "raw/dieuuoc/NB672/NB672-1.pdf",
+      "sha256": "3e53ba3b90a19b46d20c78d5d0d65511ac2e5cfff6084e20baa541f346e7afae",
+      "bytes": 1853643,
+      "content_type": "application/pdf"
+    }
+  ]
+}

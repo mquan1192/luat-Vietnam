@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2495",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2495/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-dan-chu",
+  "fetched_at": "2026-12-22T05:10:45.774102518Z",
+  "page_sha256": "8fd6875c4a796986acc92d994f89dbea503f6b505e0f746ba28386fd295294ec",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2495",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/03/2004",
+    "Ngày hiệu lực": "01/07/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào về miễn thị thực cho công dân hai nước mang hộ chiếu phổ thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2495-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/86ea263f-ecf7-47da-8503-bfb9812af145",
+      "path": "raw/dieuuoc/HB2495/HB2495-1.pdf",
+      "sha256": "d5da218ebcd711282e25747d6a34827d63a2e80e0de3ea99e4c08c0270e8b971",
+      "bytes": 255580,
+      "content_type": "application/pdf"
+    }
+  ]
+}

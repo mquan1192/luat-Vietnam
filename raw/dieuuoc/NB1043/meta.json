@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "NB1043",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB1043/dieu-le-cua-to-chuc-tai-chinh-quoc-te-ifc-sua-doi-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:35:53.275882975Z",
+  "page_sha256": "a08159fb181c6adc4ca5d7439b6dc22cebb93d4e3d5ba75d68196826ba99335e",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB1043",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/04/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Điều lệ của Tổ chức Tài chính quốc tế (IFC) (sửa đổi) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB1043-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3053e857-6beb-43aa-ad2f-b9c0a1290548",
+      "path": "raw/dieuuoc/NB1043/NB1043-1.pdf",
+      "sha256": "259cd758d81d6bc7158d11e85246dc9550fe1461398e75cb0c8cefe8e7d8c12d",
+      "bytes": 278130,
+      "content_type": "application/pdf"
+    }
+  ]
+}

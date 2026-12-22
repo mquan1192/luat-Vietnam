@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB778",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB778/ban-ghi-nho-giua-chinh-phu-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong-nam-a-va-nuoc-cong-hoa",
+  "fetched_at": "2026-12-22T03:49:04.418755202Z",
+  "page_sha256": "1112cc84af91209e72408fb1afd25068b20b7808b59b7268c6b01d0ef78a88c3",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB778",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/06/2011",
+    "Ngày hiệu lực": "14/06/2011",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và nước Cộng hòa nhân dân Trung Hoa về hợp tác hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB778-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cd1c614c-fa09-4889-a2bd-00269ef63af1",
+      "path": "raw/dieuuoc/NB778/NB778-1.pdf",
+      "sha256": "1dea67ff8da3eceaac9d0c95e198857071e51f68dbf9a99223acfd88b11b087c",
+      "bytes": 493382,
+      "content_type": "application/pdf"
+    }
+  ]
+}

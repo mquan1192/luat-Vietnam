@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "NB959",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB959/hiep-dinh-asean-ve-thuong-mai-dien-tu-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:38:10.647312532Z",
+  "page_sha256": "63382716c6f23c74a6ecdfe5a76750c9c9c5a16c5d625d97c0e14d3baadfeb5e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB959",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/01/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định ASEAN về Thương mại điện tử [dịch không chính thức]",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB959-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/780e0bfb-ed57-4909-a129-5bcceca9bafe",
+      "path": "raw/dieuuoc/NB959/NB959-1.pdf",
+      "sha256": "3e5cc71b54524bc96ca306899f785219b3a986b39840c5215845328334df671a",
+      "bytes": 4313915,
+      "content_type": "application/pdf"
+    }
+  ]
+}

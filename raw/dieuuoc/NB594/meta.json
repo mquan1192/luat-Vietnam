@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB594",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB594/thoa-thuan-khung-asean-thua-nhan-lan-nhau-ve-cac-dich-vu-ke-toan-va-kiem-toan-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:50:46.208009694Z",
+  "page_sha256": "1d45341830685212d099c16b876b14f46f42caefe9a52994ecf43266e3decafd",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB594",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/02/2009",
+    "Ngày hiệu lực": "26/05/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận khung ASEAN thừa nhận lẫn nhau về các dịch vụ kế toán và kiểm toán [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB594-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1b5cd533-fc1c-49e9-bfa3-6f0bca4daf1e",
+      "path": "raw/dieuuoc/NB594/NB594-1.pdf",
+      "sha256": "2e11b7e646ba092230a30565102b5e9f938cd091e0e090d57ba14cd82c4372d2",
+      "bytes": 1142570,
+      "content_type": "application/pdf"
+    }
+  ]
+}

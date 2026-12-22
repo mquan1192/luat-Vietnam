@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3322",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3322/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-tuy-ni",
+  "fetched_at": "2026-12-22T05:07:26.107810757Z",
+  "page_sha256": "df313c2bca34769329c6bbb93ddb8b78184f31e8a42363a0435c9c958f9ea399",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3322",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/06/2007",
+    "Ngày hiệu lực": "20/01/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Tuy-ni-di về miễn thị thực cho người mang hộ chiếu ngoại giao, hộ chiếu công vụ và hộ chiếu đặc biệt",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3322-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3195687e-9da2-4863-9688-add69449af89",
+      "path": "raw/dieuuoc/HB3322/HB3322-1.pdf",
+      "sha256": "320c110d694f85b23f0ebd09b281f82335ff228942cc6d0a1c942415fddb1df0",
+      "bytes": 142026,
+      "content_type": "application/pdf"
+    }
+  ]
+}

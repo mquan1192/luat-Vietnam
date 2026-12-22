@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1597",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1597/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-pa-ra",
+  "fetched_at": "2026-12-22T05:08:05.927501228Z",
+  "page_sha256": "8786e7f396436fa355e96ce51c53f8ce9b7761fb743298dfbaf97c5aac136513",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1597",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2007",
+    "Ngày hiệu lực": "26/10/2008",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Pa-ra-guay về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1597-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/17a2e0f4-623f-47a2-a0b5-44a1221cca6b",
+      "path": "raw/dieuuoc/HB1597/HB1597-1.pdf",
+      "sha256": "3e0c8a87a6d91f43c3f5e83ff0274503d68c266db065852d42e8710d5d776088",
+      "bytes": 221400,
+      "content_type": "application/pdf"
+    }
+  ]
+}

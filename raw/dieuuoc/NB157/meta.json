@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB157",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB157/hiep-dinh-khai-thac-cua-to-chuc-ve-tinh-vien-thong-quoc-te-intelsat-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:06:15.353956615Z",
+  "page_sha256": "9864b9a9ff7c81dee7907bf5330b82ab93ae1d7c502d30dbc854aca3e6ed63c7",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB157",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/10/1979",
+    "Ngày hiệu lực": "24/10/1979",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định khai thác của Tổ chức vệ tinh viễn thông quốc tế INTELSAT [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB157-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0a904997-e054-4230-b23d-1281bb80a2e1",
+      "path": "raw/dieuuoc/NB157/NB157-1.pdf",
+      "sha256": "a5ab1afcd00c5ae79270b4f5ee284e13f2b53f719355bcffcb647d75e92d5695",
+      "bytes": 2318641,
+      "content_type": "application/pdf"
+    }
+  ]
+}

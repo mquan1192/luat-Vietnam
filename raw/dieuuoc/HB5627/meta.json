@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5627",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5627/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-pe-ru",
+  "fetched_at": "2026-12-22T04:31:04.070932704Z",
+  "page_sha256": "642db4a1015cfcab22e5189df42253f4cc6bc1770f922d31fef431b6e746300d",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5627",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "19/09/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Pê-ru về Đa dạng sinh học và Kiến thức truyền thống và Minh bạch hóa và công bằng thủ tục cho các sản phẩm dược phẩm và thiết bị y tế theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5627-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/17c2fca5-dd2a-4dc7-b4bb-1cf50d78f8c7",
+      "path": "raw/dieuuoc/HB5627/HB5627-1.pdf",
+      "sha256": "e1027267586ba015042c3e728559fb5346d544bc23cd6a25275c36c2caf5af5d",
+      "bytes": 1194021,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5627-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c32de541-13df-4908-9b64-57263e8f30a1",
+      "path": "raw/dieuuoc/HB5627/HB5627-2.pdf",
+      "sha256": "828b6d3373285121cd3a2d0453499860bbcde3c8314a4126c70018f3dd03cce0",
+      "bytes": 872778,
+      "content_type": "application/pdf"
+    }
+  ]
+}

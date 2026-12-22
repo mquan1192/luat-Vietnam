@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB808",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB808/ban-ghi-nho-giua-chinh-phu-cac-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-cong-hoa-dan-chu-nhan-dan-lao",
+  "fetched_at": "2026-12-22T03:47:39.624255811Z",
+  "page_sha256": "c3fe13a94c4bd5b44ada319e8174362e93712b7e472ef4b6ff3c7370656e954f",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB808",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/01/2013",
+    "Ngày hiệu lực": "17/04/2013",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ các nước Cộng hòa xã hội chủ nghĩa Việt Nam, Cộng hòa dân chủ nhân dân Lào và Vương quốc Cam-pu-chia về Vận tải đường bộ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB808-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/91f7acc1-e9a8-4594-be11-6328cc0c0c46",
+      "path": "raw/dieuuoc/NB808/NB808-1.pdf",
+      "sha256": "49da47dc341ce896c0aa6ef546f3d697a1430c926a7329e00ad97ebf1da83978",
+      "bytes": 6939783,
+      "content_type": "application/pdf"
+    }
+  ]
+}

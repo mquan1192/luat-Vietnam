@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5436",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5436/ban-ghi-nho-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xi-a-ve-tuyen",
+  "fetched_at": "2026-12-22T04:16:35.897593431Z",
+  "page_sha256": "18e274c5f61dd671157b5053047030e8c981af9e5a29d8a6050fcbf63a06ef3e",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5436",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/03/2022",
+    "Ngày hiệu lực": "21/03/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xi-a về tuyển dụng, việc làm và hồi hương lao động",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5436-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6694e7b6-0816-4e69-ba14-7d67496a39b1",
+      "path": "raw/dieuuoc/HB5436/HB5436-1.pdf",
+      "sha256": "32a330f7265cf67d642c687a208bfca97be77ff4db98d3caecb21ce809c21ed2",
+      "bytes": 1829059,
+      "content_type": "application/pdf"
+    }
+  ]
+}

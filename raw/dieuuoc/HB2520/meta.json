@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2520",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2520/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc",
+  "fetched_at": "2026-12-22T05:10:35.939900046Z",
+  "page_sha256": "a4bf7ced3de42a0e587dd3164e77b6dc2204c7b1b1a78e5772927b3b96c11ba1",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2520",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/05/2004",
+    "Ngày hiệu lực": "18/10/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Ô-man",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2520-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/35bcba4c-21e6-4208-bd0e-5a48fd4552f1",
+      "path": "raw/dieuuoc/HB2520/HB2520-1.pdf",
+      "sha256": "36f3629112cf7ff8824e14abdd7c389014d4dc0b32c1a80e9dff3ec67203bdc7",
+      "bytes": 320064,
+      "content_type": "application/pdf"
+    }
+  ]
+}

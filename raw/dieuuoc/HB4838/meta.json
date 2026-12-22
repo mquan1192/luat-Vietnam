@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4838",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4838/hiep-dinh-ve-chuyen-giao-nguoi-bi-ket-an-phat-tu-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:12:57.508974854Z",
+  "page_sha256": "61bf2239ab32f602f127b90f2d3a47cf26c27c47f0e1dc0e6d4bc3f5a0e442ac",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4838",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/08/2023",
+    "Ngày hiệu lực": "10/04/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về chuyển giao người bị kết án phạt tù giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Ca-dắc-xtan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4838-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a7d9264d-0905-4f72-b1da-39f60ced7df7",
+      "path": "raw/dieuuoc/HB4838/HB4838-1.pdf",
+      "sha256": "fe9d2da251f47186d60c95a23cd8b4a73307b3a9a919244cf7b1035ca1fc62ff",
+      "bytes": 1300890,
+      "content_type": "application/pdf"
+    }
+  ]
+}

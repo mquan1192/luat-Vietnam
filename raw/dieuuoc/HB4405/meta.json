@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4405",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4405/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-dong-u",
+  "fetched_at": "2026-12-22T04:41:37.509044123Z",
+  "page_sha256": "615f1050ae2cfe981208994f3b32930b5cd6e32deff7c3777b675ae43b8651a6",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4405",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/12/2013",
+    "Ngày hiệu lực": "26/07/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Đông U-ru-goay về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4405-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1c142bbc-8b7f-46c6-8163-59a7c0605ece",
+      "path": "raw/dieuuoc/HB4405/HB4405-1.pdf",
+      "sha256": "51923111c95e1f7d9e41ac4fdd71d00b56078b5825b376cdd212c1758088bf4a",
+      "bytes": 5079215,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4405-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/19ed3555-c3c5-4085-b975-a9c4eb2b7207",
+      "path": "raw/dieuuoc/HB4405/HB4405-2.pdf",
+      "sha256": "31bf9a68ec139700d6f1021bd53c42f8210250a23af803fddad4d02364eb8e02",
+      "bytes": 23295,
+      "content_type": "application/pdf"
+    }
+  ]
+}

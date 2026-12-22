@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "BS-CEDAW",
+  "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-8&chapter=4&clang=_en",
+  "fetched_at": "2026-12-22T04:06:07.531602738Z",
+  "page_sha256": "1c6d96d462fc1e9557fe17f0a8cd5326fbfd8d7659e9586ebe5e514443ddfdb8",
+  "attrs": {
+    "Bản dịch": "Bản dịch tiếng Việt tham khảo do cơ quan nhà nước tỉnh Đắk Lắk đăng, không phải bản dịch chính thức.",
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "BS-CEDAW",
+    "Nguồn": "Sở Nông nghiệp và Môi trường tỉnh Đắk Lắk",
+    "Ngày ban hành": "29/07/1980",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước về xóa bỏ mọi hình thức phân biệt đối xử với phụ nữ (CEDAW)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "BS-CEDAW-1.pdf",
+      "url": "https://trungtamnuoc.snnmt.daklak.gov.vn/V%C4%83n%20b%E1%BA%A3n%20tuy%C3%AAn%20truy%E1%BB%81n/Cong%20uoc%20ve%20xoa%20bo%20moi%20hinh%20thuc%20phan%20biet%20doi%20xu%20chong%20lai%20phu%20nu,%201979.pdf",
+      "path": "raw/dieuuoc/BS-CEDAW/BS-CEDAW-1.pdf",
+      "sha256": "1571ceced728309a67c001fe9c8ea5d717486ea1199550e654323dfde855c6b0",
+      "bytes": 228457,
+      "content_type": "application/pdf"
+    }
+  ]
+}

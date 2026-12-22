@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB179",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB179/cong-uoc-to-chuc-khi-tuong-the-gioi-wmo-gia-nhap-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:06:19.974896089Z",
+  "page_sha256": "39ef93a636efaf03e7c9e4ae3d828adc44fb7d034a1ce71075dc676c09a8fd1d",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB179",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/07/1975",
+    "Ngày hiệu lực": "07/08/1975",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước Tổ chức Khí tượng thế giới (WMO) (gia nhập) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB179-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/820ede59-566e-452d-b760-b2cd5db9997d",
+      "path": "raw/dieuuoc/NB179/NB179-1.pdf",
+      "sha256": "bbb9a68b7e90a9e3660a2caedcce2cdd2ecb007908ccaf30f5c78775ab97d68b",
+      "bytes": 806409,
+      "content_type": "application/pdf"
+    }
+  ]
+}

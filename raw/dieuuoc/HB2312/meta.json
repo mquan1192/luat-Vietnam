@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2312",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2312/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-mong-co-ve-hop-tac-va-ho",
+  "fetched_at": "2026-12-22T05:12:50.866792534Z",
+  "page_sha256": "4d248104ac8a8427b02d4f328a23d8cad855d8b1f03e385922c5420692df5afc",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2312",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/10/2002",
+    "Ngày hiệu lực": "03/11/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Mông Cổ về hợp tác và hỗ trợ lẫn nhau trong lĩnh vực hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2312-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0c4c4236-daee-406f-955c-398a4c8a076c",
+      "path": "raw/dieuuoc/HB2312/HB2312-1.pdf",
+      "sha256": "57d798cef1a91d2eb68d6e0e636fd19731b67c4bc792333fc67168b7cc588347",
+      "bytes": 295477,
+      "content_type": "application/pdf"
+    }
+  ]
+}

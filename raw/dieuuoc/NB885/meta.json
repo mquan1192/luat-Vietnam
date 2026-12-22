@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB885",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB885/cong-uoc-cua-lien-hop-quoc-ve-hop-dong-mua-ban-hang-hoa-quoc-te-gia-nhap-2015",
+  "fetched_at": "2026-12-22T03:43:13.976042658Z",
+  "page_sha256": "4606b581ad8a9eb9af1f4722c6909405019464fbbf27e7099d5e8bd1660c3db2",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB885",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/12/2015",
+    "Ngày hiệu lực": "18/12/2015",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước của Liên hợp quốc về Hợp đồng mua bán hàng hóa quốc tế (Gia nhập 2015)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB885-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/34f8dbcb-79ca-4dee-b8c5-69c81311bcaa",
+      "path": "raw/dieuuoc/NB885/NB885-1.pdf",
+      "sha256": "f56b6191d0bb1a708bf3f03d767024e1b9c46bf578e204a343bf0f6350b7ae48",
+      "bytes": 8835569,
+      "content_type": "application/pdf"
+    }
+  ]
+}

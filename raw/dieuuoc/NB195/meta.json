@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB195",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB195/nghi-dinh-thu-ky-o-to-cua-cong-uoc-khung-cua-lien-hop-quoc-ve-bien-doi-khi-hau",
+  "fetched_at": "2026-12-22T04:04:59.499021226Z",
+  "page_sha256": "cd50b21d129fb3d19143c1836993ca03fd9deb40ed2bbe7dfea15f787b0bc7a7",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB195",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/12/1998",
+    "Ngày hiệu lực": "16/02/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Ky-ô-tô của Công ước khung của Liên hợp quốc về biến đổi khí hậu",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB195-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e85a4481-964f-422c-8006-d4f176126f12",
+      "path": "raw/dieuuoc/NB195/NB195-1.pdf",
+      "sha256": "5a0f2ce4a2471ccc17e581baedc7ab68515a27553e72627a930db989d4723243",
+      "bytes": 1147331,
+      "content_type": "application/pdf"
+    }
+  ]
+}

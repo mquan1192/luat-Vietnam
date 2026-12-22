@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3623",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3623/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-bo-li-va",
+  "fetched_at": "2026-12-22T05:02:31.195310797Z",
+  "page_sha256": "e6dd0db3ba394a8a3c433c6b25f25b349b201d7eb67493c8ef980a739c7c85e3",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3623",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/11/2008",
+    "Ngày hiệu lực": "17/06/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Bô-li-va Vê-nê-xu-ê-la về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3623-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9415d7d3-c165-4738-93ba-8f7923f1e5c2",
+      "path": "raw/dieuuoc/HB3623/HB3623-1.pdf",
+      "sha256": "56a24ea698bf912c3586d2d1e9ccb0e7418f45f9404fe15d1acb0bb9c34231ef",
+      "bytes": 2256967,
+      "content_type": "application/pdf"
+    }
+  ]
+}

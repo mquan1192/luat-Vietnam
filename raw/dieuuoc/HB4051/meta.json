@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4051",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4051/nghi-dinh-thu-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-e",
+  "fetched_at": "2026-12-22T04:52:44.120439232Z",
+  "page_sha256": "0b125f898a66599e34f11427b07546199dbc9becfe3ae09ce9278fb9e03fd212",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4051",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/01/2011",
+    "Ngày hiệu lực": "11/02/2012",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa E-xtô-ni-a về sửa đổi Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa E-xtô-ni-a về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4051-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/511ae2e6-a015-45b8-bb4c-d3d1c7df728e",
+      "path": "raw/dieuuoc/HB4051/HB4051-1.pdf",
+      "sha256": "95fc482be8bf58f8c3ef75c29b20d34da62a760ffdc2d09f23bbae360035e63e",
+      "bytes": 167063,
+      "content_type": "application/pdf"
+    }
+  ]
+}

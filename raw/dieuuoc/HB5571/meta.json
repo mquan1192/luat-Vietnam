@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5571",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5571/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-bru-nay-da-rut-xa",
+  "fetched_at": "2026-12-22T04:23:08.859098784Z",
+  "page_sha256": "efc4eefd3f07c7da9afce5387f318c9a6c57628d0263670647d5dc9d806e407b",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5571",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "12/07/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Bru-nây Đa-rút-xa-lam liên quan đến Mục D (Dịch vụ thẻ thanh toán điện tử) của Phụ lục 11-B (Các cam kết cụ thể) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5571-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/79626d91-0eb5-422f-8abf-bd9a201c367b",
+      "path": "raw/dieuuoc/HB5571/HB5571-1.pdf",
+      "sha256": "1e73be5fe7d468b1d76a0b2a2058fb38a846ec33dc7b0302b5cc6617ef15cea9",
+      "bytes": 1052208,
+      "content_type": "application/pdf"
+    }
+  ]
+}

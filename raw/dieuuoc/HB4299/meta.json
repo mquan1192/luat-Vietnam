@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4299",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4299/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-san-ma",
+  "fetched_at": "2026-12-22T04:47:04.361103367Z",
+  "page_sha256": "883cd83eb7170f3d233e400f1e1ce2b33a478b4e6683bac55d8cad7998edd9c2",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4299",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/02/2013",
+    "Ngày hiệu lực": "13/01/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa San Ma-ri-nô về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4299-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6323f010-d1f0-40f4-acad-6528f380afb1",
+      "path": "raw/dieuuoc/HB4299/HB4299-1.pdf",
+      "sha256": "60f5dca144977203316994fb66fae42446e30dd6198ce9b7c6a6466a30fabb5b",
+      "bytes": 39646569,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4299-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e207a56d-2c98-44cc-9ecf-7156548024e8",
+      "path": "raw/dieuuoc/HB4299/HB4299-2.pdf",
+      "sha256": "2eb943863c8756c423a1dc660b177a4dca48fe8c21b643b568cf8fcef8613b42",
+      "bytes": 18635,
+      "content_type": "application/pdf"
+    }
+  ]
+}

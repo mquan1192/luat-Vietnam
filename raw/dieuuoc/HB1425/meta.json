@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1425",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1425/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-dan-mach-ve-van",
+  "fetched_at": "2026-12-22T04:17:31.567396683Z",
+  "page_sha256": "4793de7bee1411e01004aad48c9fb3fdefa54e9fbe524aee8791a3d270ecc495",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1425",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/10/2020",
+    "Ngày hiệu lực": "09/06/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Đan Mạch về vấn đề lao động của thân nhân thành viên cơ quan đại diện ngoại giao, cơ quan lãnh sự và phái đoàn thường trực tại tổ chức quốc tế",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1425-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0fa9de27-95b1-4b73-b370-258742ea9bf6",
+      "path": "raw/dieuuoc/HB1425/HB1425-1.pdf",
+      "sha256": "924b6326eb063795d5f55fc40da6d15aa97692f8f10b9cba8beae405e00dd4f0",
+      "bytes": 1693797,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5241",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5241/hiep-dinh-ve-dan-do-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cac-tieu-vuong-quoc-a-rap-thong",
+  "fetched_at": "2026-12-22T04:12:06.945754926Z",
+  "page_sha256": "eb989be2b1bb4d2bc334993697e23447cd74ff5bddbaceb31a7f180517559eed",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5241",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/12/2023",
+    "Ngày hiệu lực": "24/11/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Các Tiểu Vương quốc Ả-rập thống nhất",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5241-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a8fc001c-318c-42e0-8a3d-63876e01c9c2",
+      "path": "raw/dieuuoc/HB5241/HB5241-1.pdf",
+      "sha256": "2094d2a224bdcf6a548413e4e7c704a2295c30e4d3b6e77181c5f5e3f20bc066",
+      "bytes": 8002058,
+      "content_type": "application/pdf"
+    }
+  ]
+}

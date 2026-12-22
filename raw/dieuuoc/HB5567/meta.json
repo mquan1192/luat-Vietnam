@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5567",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5567/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ca-na-da-lien-quan",
+  "fetched_at": "2026-12-22T04:22:49.194736427Z",
+  "page_sha256": "e24ce67d1869845d705eae85fc2b9a3d035eaab39b484e0bcbf265a2c5f3a478",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5567",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ca-na-đa liên quan đến Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5567-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/77e1aae8-0362-4d2f-af36-6555e94a191e",
+      "path": "raw/dieuuoc/HB5567/HB5567-1.pdf",
+      "sha256": "40235c2a1798b3f4c3a47664cb76d96260860386d41adf84c1289d50afe69289",
+      "bytes": 1030922,
+      "content_type": "application/pdf"
+    }
+  ]
+}

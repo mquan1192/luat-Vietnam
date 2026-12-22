@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2610",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2610/thoa-thuan-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-xinh-ga",
+  "fetched_at": "2026-12-22T05:09:49.058702681Z",
+  "page_sha256": "13328613bad6a4b7f8b98290802bc3a3962f997dc2c195fe73b65c5416414590",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2610",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/12/2004",
+    "Ngày hiệu lực": "06/12/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Xinh-ga-po kết thúc đàm phán song phương về việc nước Cộng hòa xã hội chủ nghĩa Việt Nam gia nhập Tổ chức Thương mại thế giới (WTO) [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2610-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5a3769dd-6ec4-48ab-814d-0d790c4e4538",
+      "path": "raw/dieuuoc/HB2610/HB2610-1.pdf",
+      "sha256": "6ea913975b23ef0f5ecb5ae35c8c30a0bd01841e1957dae264ab5436301de393",
+      "bytes": 99850,
+      "content_type": "application/pdf"
+    }
+  ]
+}

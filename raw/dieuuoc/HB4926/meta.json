@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4926",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4926/hiep-dinh-ve-chuyen-giao-nguoi-bi-ket-an-phat-tu-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa",
+  "fetched_at": "2026-12-22T04:18:11.516709495Z",
+  "page_sha256": "b3fa680a749fe9332310200ba4b4bdd3103540b94f6449c5b93d2e832bcfd2b3",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4926",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/01/2020",
+    "Ngày hiệu lực": "16/07/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về chuyển giao người bị kết án phạt tù giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa dân chủ nhân dân Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4926-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f9a2ac78-0070-4c4a-bfa9-8d63f917a415",
+      "path": "raw/dieuuoc/HB4926/HB4926-1.pdf",
+      "sha256": "48d20d54d5a7111e6051933d833922507326c99373df32eaab3842030c245477",
+      "bytes": 1414997,
+      "content_type": "application/pdf"
+    }
+  ]
+}

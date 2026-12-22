@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB898",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB898/nghi-dinh-thu-2-ve-chi-dinh-cac-cua-khau-bien-gioi-thuoc-hiep-dinh-khung-asean-ve-tao-thuan-loi-cho",
+  "fetched_at": "2026-12-22T03:39:11.894104967Z",
+  "page_sha256": "a00cb7db1b4af6c3662a5c1dfc6d4696d5fd7361e253ed36479ac2b94a98f1b4",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB898",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/05/2018",
+    "Ngày hiệu lực": "06/10/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư 2 về Chỉ định các cửa khẩu biên giới thuộc Hiệp định khung ASEAN về Tạo thuận lợi cho hàng hóa quá cảnh [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB898-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bec4ae13-5feb-4cb3-af73-5209350a9f13",
+      "path": "raw/dieuuoc/NB898/NB898-1.pdf",
+      "sha256": "015c96a96d146468019156ce5d862ea2e6b4abb3e6b7e721a24210e1802f1e0d",
+      "bytes": 234934,
+      "content_type": "application/pdf"
+    }
+  ]
+}

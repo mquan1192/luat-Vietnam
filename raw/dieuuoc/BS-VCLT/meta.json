@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "BS-VCLT",
+  "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXIII-1&chapter=23&clang=_en",
+  "fetched_at": "2026-12-22T04:06:26.623250302Z",
+  "page_sha256": "2f8c8a80a148422c27f763be5e85d25559cebb52b6cf040a412d13c4f44c3dea",
+  "attrs": {
+    "Bản dịch": "Chưa tìm được bản tiếng Việt từ nguồn chính thức; nội dung là bản tiếng Anh do Liên hợp quốc công bố.",
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "BS-VCLT",
+    "Nguồn": "Liên hợp quốc, UN Treaty Collection (treaties.un.org)",
+    "Ngày ban hành": "23/05/1969",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước Viên năm 1969 về Luật Điều ước quốc tế (gia nhập 2001)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "BS-VCLT-1.pdf",
+      "url": "https://treaties.un.org/doc/Treaties/1980/01/19800127%2000-52%20AM/Ch_XXIII_01.pdf",
+      "path": "raw/dieuuoc/BS-VCLT/BS-VCLT-1.pdf",
+      "sha256": "90c364c5908d58ff07646c2d739c78c9135391f9c12e9ed7c532affd1d5e5c4c",
+      "bytes": 3646197,
+      "content_type": "application/pdf"
+    }
+  ]
+}

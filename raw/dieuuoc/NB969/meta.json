@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB969",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB969/nghi-dinh-thu-cuoi-cung-cua-cong-uoc-buu-chinh-the-gioi-2019-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:36:18.518502609Z",
+  "page_sha256": "e203cfa52d44613fe677f45b631461faa72ce88b20146260939e7fe934ddfe71",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB969",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/09/2019",
+    "Ngày hiệu lực": "23/01/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư cuối cùng của Công ước Bưu chính Thế giới [2019] [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB969-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1de8672c-49a7-4756-85db-9d60dc3e72f6",
+      "path": "raw/dieuuoc/NB969/NB969-1.pdf",
+      "sha256": "0b07607fc5fc4f1d1e871d837df5addf222aca1527580a7a16cd011e47ae4767",
+      "bytes": 404577,
+      "content_type": "application/pdf"
+    }
+  ]
+}

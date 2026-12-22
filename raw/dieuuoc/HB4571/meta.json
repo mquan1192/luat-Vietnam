@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4571",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4571/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-hoi-giao",
+  "fetched_at": "2026-12-22T04:38:26.478526644Z",
+  "page_sha256": "664d8d5a5c3d23ac115b6415fad776582589b4dc504976093b90c23eb91003b8",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4571",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/10/2014",
+    "Ngày hiệu lực": "26/06/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Hồi giáo I-ran về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4571-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f93c92cb-5cbc-4bfd-8da2-33a8c8127d87",
+      "path": "raw/dieuuoc/HB4571/HB4571-1.pdf",
+      "sha256": "695d33b547bbd36aea8e748048b4d16f266d51dac516eed5b9d654607229a996",
+      "bytes": 19077,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4571-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cbdeece0-7d21-4cc7-939d-e08130f2bd95",
+      "path": "raw/dieuuoc/HB4571/HB4571-2.pdf",
+      "sha256": "326d60928fa23dc17a5a4f8f3191a28f9bf4336d1e9afc78023294c25d96181f",
+      "bytes": 4268708,
+      "content_type": "application/pdf"
+    }
+  ]
+}

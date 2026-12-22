@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB977",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB977/ban-ghi-nho-giua-cac-chinh-phu-vuong-quoc-cam-pu-chia-cong-hoa-nhan-dan-trung-hoa-cong-hoa-dan-chu",
+  "fetched_at": "2026-12-22T03:35:59.538245917Z",
+  "page_sha256": "44c098ac895ac2126404467ed3d021d1fa2ae2656adce00aedda0781c96189dc",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB977",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/03/2020",
+    "Ngày hiệu lực": "13/12/2023",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa các Chính phủ Vương quốc Cam-pu-chia, Cộng hòa nhân dân Trung Hoa, Cộng hòa dân chủ nhân dân Lào, Cộng hòa Liên bang Mi-an-ma, Vương quốc Thái Lan và Cộng hòa xã hội chủ nghĩa Việt Nam về việc mở rộng các tuyến đường và cặp cửa khẩu bổ sung vào Nghị định thư số 1 Hiệp định CBTA",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB977-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d5db5ff4-1ddf-4600-be86-41396eab3bf8",
+      "path": "raw/dieuuoc/NB977/NB977-1.pdf",
+      "sha256": "b471f3cdf023827b7ce23ef5269f1674a4522576ac4872220cf017ff1d11f647",
+      "bytes": 1944737,
+      "content_type": "application/pdf"
+    }
+  ]
+}

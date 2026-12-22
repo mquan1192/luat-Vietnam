@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3630",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3630/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-quyen-khu-hanh-chinh-dac",
+  "fetched_at": "2026-12-22T05:01:49.449224290Z",
+  "page_sha256": "db0f8d3ea07ffd08ff379bdcbc938cd5bdb15f86739b69dd6033598764633210",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3630",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/12/2008",
+    "Ngày hiệu lực": "12/08/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính quyền Khu Hành chính đặc biệt Hồng Kông của nước Cộng hòa nhân dân Trung Hoa về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và Nghị định thư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3630-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9324e2f2-b78d-4a09-bdee-12e911d010b9",
+      "path": "raw/dieuuoc/HB3630/HB3630-1.pdf",
+      "sha256": "a7eff8dac3ff24ee007aa2bec9d5193470793873591eb851164472af24958e62",
+      "bytes": 2530254,
+      "content_type": "application/pdf"
+    }
+  ]
+}

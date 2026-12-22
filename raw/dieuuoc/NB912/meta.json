@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB912",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB912/hien-chuong-lien-minh-buu-chinh-the-gioi-2016-nghi-dinh-thu-bo-sung-lan-thu-9-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:42:04.188844634Z",
+  "page_sha256": "9007f73ca0f79f5a4b61a3ad8c7ccfd67f43a5c7e62bee27af91edf16d57692d",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB912",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/10/2016",
+    "Ngày hiệu lực": "01/01/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiến chương Liên minh Bưu chính Thế giới 2016 (Nghị định thư bổ sung lần thứ 9) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB912-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9526d441-bac2-4d82-9b92-30a5f4314997",
+      "path": "raw/dieuuoc/NB912/NB912-1.pdf",
+      "sha256": "e3a638015917c86954e0cb5a0d7f463efb70462071e3e84b83b646d2e23988b2",
+      "bytes": 1274371,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5111",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5111/hiep-dinh-giua-chinh-phu-nuoc-chxhcn-viet-nam-va-chinh-phu-nuoc-chnd-trung-hoa-ve-hop-tac-va-ho-tro",
+  "fetched_at": "2026-12-22T03:30:52.104625858Z",
+  "page_sha256": "aec44d578f4ae163d5dedd50476eae8ddd0e7897d6f34eb5079144e15fec31f4",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5111",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/04/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước CHXHCN Việt Nam và Chính phủ nước CHND Trung Hoa về hợp tác và hỗ trợ hành chính lẫn nhau trong lĩnh vực hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5111-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/816223d7-def0-475e-b0ec-8c019959c6ef",
+      "path": "raw/dieuuoc/HB5111/HB5111-1.pdf",
+      "sha256": "7390ceac1d6ae45bd0e581f07f44befe5822065a8298470f7cd9a50235e128ca",
+      "bytes": 14907199,
+      "content_type": "application/pdf"
+    }
+  ]
+}

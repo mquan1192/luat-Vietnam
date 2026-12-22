@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3937",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3937/bien-ban-ky-hop-lan-thu-3-uy-ban-hon-hop-kinh-te-va-thuong-mai-viet-nam-niu-di-lan",
+  "fetched_at": "2026-12-22T04:55:41.402354866Z",
+  "page_sha256": "ffba9fc0f203a00c67d083d6f360521dc243745b42d893ce2eeb4ac57d9cb938",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3937",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/02/2010",
+    "Ngày hiệu lực": "25/02/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Biên bản Kỳ họp lần thứ 3 Ủy ban hỗn hợp kinh tế và thương mại Việt Nam -Niu Di-lân",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3937-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6ee649c7-f886-4cb0-a39d-6f4e214dc603",
+      "path": "raw/dieuuoc/HB3937/HB3937-1.pdf",
+      "sha256": "8d9920540fba96c1c7a1c776af31f7e13e51b89456d61790e9db792caf710cb9",
+      "bytes": 104750,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB489",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB489/phu-luc-1-van-chuyen-hang-nguy-hiem-cua-hiep-dinh-giua-cac-chinh-phu-vuong-quoc-campuchia-cong-hoa",
+  "fetched_at": "2026-12-22T03:54:45.628595091Z",
+  "page_sha256": "05dd620185d16d27172f1bdcdd5ef3bf5473e96ed4602ea153dde874cea86529",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB489",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/12/2004",
+    "Ngày hiệu lực": "17/01/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Phụ lục 1 \"Vận chuyển hàng nguy hiểm\" của Hiệp định giữa các Chính phủ Vương quốc Campuchia, Cộng hòa nhân dân Trung Hoa, Cộng hòa dân chủ nhân dân Lào, Liên bang Mi an ma, Vương quốc Thái Lan và Cộng hòa xã hội chủ nghĩa Việt Nam về tạo thuận lợi cho vận chuyển hàng hóa và người qua lại biên giới (Hiệp định GMS) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB489-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f83b1cfa-bc99-48ea-8f27-fd8287e6084a",
+      "path": "raw/dieuuoc/NB489/NB489-1.pdf",
+      "sha256": "b325bce759324a07b3e6c3e8fd3e7e57413d54add3681dce2ec107087e9dc1c6",
+      "bytes": 114696,
+      "content_type": "application/pdf"
+    }
+  ]
+}

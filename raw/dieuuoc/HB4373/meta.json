@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4373",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4373/hiep-dinh-ve-chuyen-giao-nguoi-bi-ket-an-phat-tu-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-hung-ga",
+  "fetched_at": "2026-12-22T04:42:49.726314012Z",
+  "page_sha256": "1b18f84de8031a39f9a543b0a6ddfda6009a0da7dc0a61a80a637f99290e1d98",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4373",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/09/2013",
+    "Ngày hiệu lực": "30/06/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về chuyển giao người bị kết án phạt tù giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Hung-ga-ri",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4373-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/430f261a-6d46-4077-98f2-540d0d819a45",
+      "path": "raw/dieuuoc/HB4373/HB4373-1.pdf",
+      "sha256": "87fbadfbe6b6f9b8ade117ce5d73436bc202f88152a15fbe67790d18330610f5",
+      "bytes": 4816935,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4373-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e63310cb-67e8-4b04-a7d2-a79524923f8c",
+      "path": "raw/dieuuoc/HB4373/HB4373-2.pdf",
+      "sha256": "1ee819011d1bc7cde1dd3041ec722bcaf95e272d2d8bbfb0376943abd5e8774d",
+      "bytes": 260142,
+      "content_type": "application/pdf"
+    }
+  ]
+}

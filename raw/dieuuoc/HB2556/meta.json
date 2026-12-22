@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2556",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2556/hiep-dinh-tai-chinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-uy-ban-chau-au-ec-ve",
+  "fetched_at": "2026-12-22T05:10:34.213555377Z",
+  "page_sha256": "975cab2ed305e4c0f1e099dffd38cced6a8e261fa988656a9ec2628de8bec339",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2556",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/05/2004",
+    "Ngày hiệu lực": "07/10/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tài chính giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Uỷ ban Châu Âu (EC) về Dự án hỗ trợ thương mại đa biên cho Việt Nam giai đoạn II (MUTRAP II) [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2556-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bb1753f9-ad16-4482-8466-2a08274d63bd",
+      "path": "raw/dieuuoc/HB2556/HB2556-1.pdf",
+      "sha256": "7f083d1355065b05bf6fe096377605681b7a956c15076502933a8a0d3109b4ec",
+      "bytes": 1753350,
+      "content_type": "application/pdf"
+    }
+  ]
+}

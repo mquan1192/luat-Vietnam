@@ -1,6 +1,6 @@
 # Điều ước quốc tế Việt Nam ký kết, gia nhập
 
-Danh mục 1.923 điều ước lấy từ Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (<https://treaty.mofa.gov.vn>). Kho giữ thuộc tính và liên kết; toàn văn đọc tại nguồn. Sinh bởi `luat dieu-uoc`, không sửa tay.
+Danh mục 1.923 điều ước lấy từ Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (<https://treaty.mofa.gov.vn>). Trang này giữ thuộc tính và liên kết; điều ước đã có toàn văn thì tra ở ô tìm kiếm hoặc trang Quốc tế của QLaw. Sinh bởi `luat dieu-uoc`, không sửa tay.
 
 | Nhóm | Giai đoạn ký | Số điều ước | Trang |
 |---|---|---|---|

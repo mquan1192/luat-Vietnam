@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB530",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB530/nghi-dinh-thu-asean-ve-hoi-nhap-nganh-dich-vu-logistics-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:52:53.565554608Z",
+  "page_sha256": "7fce0fb52decef32dde1d55e78259179421444a9d4f1b2d815a459d880fbfbf2",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB530",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/08/2007",
+    "Ngày hiệu lực": "20/02/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư ASEAN về Hội nhập ngành dịch vụ logistics [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB530-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bb43fcc0-f2aa-44e5-8895-e3d53de918f4",
+      "path": "raw/dieuuoc/NB530/NB530-1.pdf",
+      "sha256": "d074ec883c9200379a39e20023e8c1b37603c04cce940547488a6143454035ef",
+      "bytes": 552406,
+      "content_type": "application/pdf"
+    }
+  ]
+}

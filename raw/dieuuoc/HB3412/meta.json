@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3412",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3412/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-ao-ve",
+  "fetched_at": "2026-12-22T05:04:05.506652281Z",
+  "page_sha256": "1a87468f386391f5659a855e58edd0f23868d65a1813a5f705c53df55c6eb99f",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3412",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/06/2008",
+    "Ngày hiệu lực": "01/01/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Áo về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3412-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/51eb2884-c4ca-49b9-9f96-1eb03deddeb4",
+      "path": "raw/dieuuoc/HB3412/HB3412-1.pdf",
+      "sha256": "a07ca180a157fd6bed445d88340e121d4af2b2c3edbfb8dbec0c63345a30f22b",
+      "bytes": 4747503,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5403",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5403/ban-ghi-nho-ve-loai-va-so-luong-xe-thuong-mai-doi-voi-viec-thuc-hien-hiep-dinh-va-nghi-dinh-thu-giua",
+  "fetched_at": "2026-12-22T04:15:55.275338927Z",
+  "page_sha256": "24795d53cd904ee63433407eeba25f2829ce7c8573857c1a75b1cb0a4e4de573",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5403",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/11/2022",
+    "Ngày hiệu lực": "08/11/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ về loại và số lượng xe thương mại đối với việc thực hiện Hiệp định và Nghị định thư giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Hoàng gia Cam-pu-chia về vận tải đường bộ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5403-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ef5dc31b-5dc8-4e08-b2c5-856fe6fe839b",
+      "path": "raw/dieuuoc/HB5403/HB5403-1.pdf",
+      "sha256": "7e2f55d816bcb8d295246382c98366749f4682dfc52e8bf5ae8957e93345989e",
+      "bytes": 120596,
+      "content_type": "application/pdf"
+    }
+  ]
+}

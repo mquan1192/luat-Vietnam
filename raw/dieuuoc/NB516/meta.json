@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB516",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB516/nghi-dinh-thu-thu-hai-sua-doi-hiep-dinh-khung-ve-hop-tac-kinh-te-toan-dien-giua-hiep-hoi-cac-quoc",
+  "fetched_at": "2026-12-22T03:53:39.905769950Z",
+  "page_sha256": "4e67730d7c2eef3ddf938530bec084e1e6ef4b0a9cf70c28446bce9a41e66933",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB516",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/12/2006",
+    "Ngày hiệu lực": "08/12/2006",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thứ hai sửa đổi Hiệp định khung về hợp tác kinh tế toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và Cộng hòa nhân dân Trung Hoa [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB516-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/da132435-90fc-47f7-93a1-8e0ab66f63de",
+      "path": "raw/dieuuoc/NB516/NB516-1.pdf",
+      "sha256": "c03d04f8e7c0b6881f8614eb97b44b591473396fb7e29c2bbf18a0e9bbab7994",
+      "bytes": 329076,
+      "content_type": "application/pdf"
+    }
+  ]
+}

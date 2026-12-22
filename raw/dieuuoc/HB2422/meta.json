@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2422",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2422/hiep-dinh-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-li-bang",
+  "fetched_at": "2026-12-22T05:12:15.210471188Z",
+  "page_sha256": "5abda258ef928033be7d6600cd6760b0976dfff9575bb6a114b0e656c0955036",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2422",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/08/2003",
+    "Ngày hiệu lực": "30/12/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Thương mại giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Li-băng",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2422-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bf4d795d-f66e-4384-860d-710df38fe9e9",
+      "path": "raw/dieuuoc/HB2422/HB2422-1.pdf",
+      "sha256": "573c75e4c1e789f65b5962e86e984225c4ac55c59312aef699740bd44649e1d7",
+      "bytes": 179903,
+      "content_type": "application/pdf"
+    }
+  ]
+}

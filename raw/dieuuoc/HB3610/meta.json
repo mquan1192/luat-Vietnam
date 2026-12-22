@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3610",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3610/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-nga-ve-hop",
+  "fetched_at": "2026-12-22T05:02:57.454381947Z",
+  "page_sha256": "083ece37ce98a2150d6f0248a6d1515fac811e7c2c2adde256982ca913741498",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3610",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/10/2008",
+    "Ngày hiệu lực": "22/02/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Nga về hợp tác trong lĩnh vực bảo hộ quyền sở hữu trí tuệ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3610-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6e2db0f3-6dfd-4f03-80f9-9f2ff0e1120b",
+      "path": "raw/dieuuoc/HB3610/HB3610-1.pdf",
+      "sha256": "ff84a32a888c75defcfe3eabe577ace7740099bf267f0b1792d2c09d8134c63d",
+      "bytes": 337967,
+      "content_type": "application/pdf"
+    }
+  ]
+}

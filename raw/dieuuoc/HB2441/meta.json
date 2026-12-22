@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2441",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2441/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-chi-le-ve-mien-thi",
+  "fetched_at": "2026-12-22T05:10:55.751907460Z",
+  "page_sha256": "2a6b2827b40772e3eaf51d41a9bff22dba31c2cb242335a774df305e890ef7e9",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2441",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/10/2003",
+    "Ngày hiệu lực": "25/06/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Chi-lê về miễn thị thực cho người mang hộ chiếu ngoại giao, hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2441-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/94fbe119-545e-470d-b7af-b1c54b313993",
+      "path": "raw/dieuuoc/HB2441/HB2441-1.pdf",
+      "sha256": "89a9fb752cd45ab36f3be5fa1a810b5d05dd434c73391efbe92afbd4e6b84d76",
+      "bytes": 1091517,
+      "content_type": "application/pdf"
+    }
+  ]
+}

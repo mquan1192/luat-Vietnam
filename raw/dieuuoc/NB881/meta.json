@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB881",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB881/nghi-dinh-thu-thu-3-sua-doi-hiep-dinh-ve-thuong-mai-hang-hoa-thuoc-hiep-dinh-khung-ve-hop-tac-kinh",
+  "fetched_at": "2026-12-22T03:43:30.374042001Z",
+  "page_sha256": "7e0f1d151c4d2ec15aadf5f03f1bb279097bbba794df2c385aa995e399b316f6",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB881",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/11/2015",
+    "Ngày hiệu lực": "13/12/2023",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thứ 3 sửa đổi Hiệp định về thương mại hàng hóa thuộc Hiệp định khung về hợp tác kinh tế toàn diện giữa Chính phủ các nước thành viên Hiệp hội các quốc gia Đông Nam Á và Đại Hàn Dân quốc",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB881-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f752091e-0928-4a4b-a51a-197f21d9f6c8",
+      "path": "raw/dieuuoc/NB881/NB881-1.pdf",
+      "sha256": "97611a80628dafd5aecebc107a71f3ac85271ac9b1954dc7db3ed2a3ea53c557",
+      "bytes": 245046,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB881-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cd19c37d-9b17-4eb5-a98a-2fc2b7c40414",
+      "path": "raw/dieuuoc/NB881/NB881-2.pdf",
+      "sha256": "12d47a6e608d057c68d232caed88486c5a3fdee86977614c7bca256025cfb01c",
+      "bytes": 3146826,
+      "content_type": "application/pdf"
+    }
+  ]
+}

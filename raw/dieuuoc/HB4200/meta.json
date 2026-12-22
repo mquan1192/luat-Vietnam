@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4200",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4200/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-ac-me-ni",
+  "fetched_at": "2026-12-22T04:49:29.050114201Z",
+  "page_sha256": "609321de3fd9831c331235da0990062ff8d147957f06dacbf78fe8bef0e00dda",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4200",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/06/2012",
+    "Ngày hiệu lực": "10/08/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Ác-mê-ni-a về Hợp tác kinh tế - thương mại, khoa học và kỹ thuật",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4200-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f54c88ab-ef7a-4cd2-9aee-3baa37edb139",
+      "path": "raw/dieuuoc/HB4200/HB4200-1.pdf",
+      "sha256": "6fbf58ff24387375c8e09fc4687c4dc55b152f8c376f0934dca48e7df61a489c",
+      "bytes": 7185741,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4200-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e24a7453-c165-42b9-9e83-56c0f93ae3e4",
+      "path": "raw/dieuuoc/HB4200/HB4200-2.pdf",
+      "sha256": "7812e2eefa6fc278a937167c9949196bf4d163c4a479192e45365551ab0653e9",
+      "bytes": 23355,
+      "content_type": "application/pdf"
+    }
+  ]
+}

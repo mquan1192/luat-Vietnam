@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5267",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5267/nghi-dinh-thu-thu-hai-sua-doi-hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:18:33.475926932Z",
+  "page_sha256": "4cf082c1fc5848103eb3da95e9564604906d0c95c24c5da5cc45fc34861c088e",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5267",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/11/2019",
+    "Ngày hiệu lực": "20/01/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư thứ hai sửa đổi Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Đại Hàn Dân Quốc về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập ký tại Hà Nội ngày 20 tháng 5 năm 1994",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5267-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4e4a1604-dee2-4d44-b111-20a2978c9e59",
+      "path": "raw/dieuuoc/HB5267/HB5267-1.pdf",
+      "sha256": "129847e1cc696ec581218a8925b605e66dc81363395ad7a602d0e93ba00cbad7",
+      "bytes": 1535211,
+      "content_type": "application/pdf"
+    }
+  ]
+}

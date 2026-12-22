@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4325",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4325/hiep-dinh-hop-tac-kinh-te-va-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:44:49.238325738Z",
+  "page_sha256": "8a227e0071f926c3fd5ef5d2893d2ad90def9fb87bc386ad196d864c9273c417",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4325",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/04/2013",
+    "Ngày hiệu lực": "18/06/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Hợp tác kinh tế và thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Pa-na-ma",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4325-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4119ee18-0bb4-48e6-aca2-d275316051c3",
+      "path": "raw/dieuuoc/HB4325/HB4325-1.pdf",
+      "sha256": "3484a900f26607dd00de2ad9fc0fa449229214b4e357b12e95daac516c134c63",
+      "bytes": 2102379,
+      "content_type": "application/pdf"
+    }
+  ]
+}

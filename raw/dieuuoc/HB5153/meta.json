@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5153",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5153/hiep-dinh-tuong-tro-tu-phap-trong-linh-vuc-dan-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:21:28.986038538Z",
+  "page_sha256": "72e2e53c21eeb810ad6ad0111f6792dc819768736ff13d7d186222d82a26dd94",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5153",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/09/2018",
+    "Ngày hiệu lực": "06/03/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp trong lĩnh vực dân sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Hung-ga-ri",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5153-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/59db4400-1e6f-4ccb-b645-e5711ff3a034",
+      "path": "raw/dieuuoc/HB5153/HB5153-1.pdf",
+      "sha256": "b4d983f4577efdd0d985e021ed2b0c4cc2fc6b32e5a87be4ab22b50bd331aca6",
+      "bytes": 3038470,
+      "content_type": "application/pdf"
+    }
+  ]
+}

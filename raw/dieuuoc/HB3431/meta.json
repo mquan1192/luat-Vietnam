@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3431",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3431/hiep-dinh-hop-tac-ve-con-nuoi-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-tay-ban-nha",
+  "fetched_at": "2026-12-22T05:06:48.540282623Z",
+  "page_sha256": "85b97f0c803942ba65469d543a931f172214237b6476c776c491e46100782ab1",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3431",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/12/2007",
+    "Ngày hiệu lực": "07/01/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác về con nuôi giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Tây Ban Nha",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3431-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/dd4f6314-d008-4e88-87a7-6407e633cae5",
+      "path": "raw/dieuuoc/HB3431/HB3431-1.pdf",
+      "sha256": "e7eae446ba8da0f5182d5271c7294d95f99bc354e949fa9497c3008950aebc14",
+      "bytes": 2429523,
+      "content_type": "application/pdf"
+    }
+  ]
+}

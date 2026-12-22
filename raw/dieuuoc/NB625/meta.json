@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB625",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB625/ban-ghi-nho-giua-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong-nam-a-va-dai-hoc-lien-hop-quoc",
+  "fetched_at": "2026-12-22T03:57:17.656809718Z",
+  "page_sha256": "e1a856719fd4cc30fdb0aadf98373442d09826ed955a37937f10fceeab8894aa",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB625",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/08/2004",
+    "Ngày hiệu lực": "24/08/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Đại học Liên hợp quốc về Phát triển Bền vững [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB625-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c25e0a70-a8a9-42cb-95d8-cca64b29d9b9",
+      "path": "raw/dieuuoc/NB625/NB625-1.pdf",
+      "sha256": "7733241b5afde2fd5f0fb81a0d3c6bf9339ba56dc30a400a40b0d618c1c2eeb3",
+      "bytes": 160957,
+      "content_type": "application/pdf"
+    }
+  ]
+}

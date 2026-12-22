@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5592",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5592/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-chi",
+  "fetched_at": "2026-12-22T04:25:27.560901486Z",
+  "page_sha256": "2cc045fd529c83197ed8a71404b19452b30676d2fd6a4c2a7218a602fb2b8833",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5592",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "21/02/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Chi-lê về mối quan hệ giữa Chương 19 (Lao động) và Chương 28 (Giải quyết tranh chấp) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5592-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cc984249-3028-4424-b5f6-0d549e14a1a4",
+      "path": "raw/dieuuoc/HB5592/HB5592-1.pdf",
+      "sha256": "91282fc68343d77d0e1b4f1a7f34ac1c28701743a05e490a4750034eebae8cff",
+      "bytes": 2756945,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5592-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/94c14523-1ae0-4e07-a083-f53cfd63e924",
+      "path": "raw/dieuuoc/HB5592/HB5592-2.pdf",
+      "sha256": "fdc416aff2886c1e8dd7edacee92ca880d5f5ac86d44d1b4737f29d3c1cf9d86",
+      "bytes": 1046347,
+      "content_type": "application/pdf"
+    }
+  ]
+}

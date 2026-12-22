@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4913",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4913/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-mong-co-ve-chuyen-giao-nguoi-bi-ket-an",
+  "fetched_at": "2026-12-22T04:21:21.063958738Z",
+  "page_sha256": "3dd8e699c8a93ffab1545cc5012dff642da7517f8ae5e6f98597cfce14534d57",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4913",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/10/2018",
+    "Ngày hiệu lực": "28/05/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Mông Cổ về chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4913-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/109cbeb7-1735-44ec-98e8-87a0d879eb5a",
+      "path": "raw/dieuuoc/HB4913/HB4913-1.pdf",
+      "sha256": "4152102e2041d8ef53003f86043258a43837891b6bf6528a02622c780c9f6e6a",
+      "bytes": 6693390,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5560",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5560/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-ca-dac",
+  "fetched_at": "2026-12-22T04:13:00.228545384Z",
+  "page_sha256": "3c002d6e17252006f5313e73e8b993af9720127a5f99e92f57e7d14ccb6938ab",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5560",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/08/2023",
+    "Ngày hiệu lực": "25/05/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Ca-dắc-xtan về miễn thị thực cho người mang hộ chiếu phổ thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5560-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/18a3da8f-6d28-42c9-88d5-be23fa1b3a80",
+      "path": "raw/dieuuoc/HB5560/HB5560-1.pdf",
+      "sha256": "d3fc6edd922daeab6177cd9444cf930fdfdf8a6e3e0ade20cd37d75ae69f9d07",
+      "bytes": 580507,
+      "content_type": "application/pdf"
+    }
+  ]
+}

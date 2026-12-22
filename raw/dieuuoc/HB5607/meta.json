@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5607",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5607/ban-ghi-nho-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xia-lien-quan",
+  "fetched_at": "2026-12-22T04:27:06.805951752Z",
+  "page_sha256": "d483199aeb26415339eae23932cb0ef4ca17adeba071bd3a16ba1eef515e9925",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5607",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "29/11/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xia liên quan đến đa dạng sinh học và kiến thức truyền thống theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5607-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c9104c56-80d3-41f7-96c2-5733d17ba706",
+      "path": "raw/dieuuoc/HB5607/HB5607-1.pdf",
+      "sha256": "3b2a76b436ae3330a08bdb1002d996b87680bdc6946ba0c19ff6032eba35305e",
+      "bytes": 1580317,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5607-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4edca06c-20e3-4cfa-b1f0-6997cb7df55c",
+      "path": "raw/dieuuoc/HB5607/HB5607-2.pdf",
+      "sha256": "d5bc40fe59944c20bf07841effb65479f49b10cee625d65d7d1f18b7202d526d",
+      "bytes": 338032,
+      "content_type": "application/pdf"
+    }
+  ]
+}

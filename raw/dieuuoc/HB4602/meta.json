@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4602",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4602/hiep-dinh-ve-dan-do-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-phap",
+  "fetched_at": "2026-12-22T04:33:44.513345704Z",
+  "page_sha256": "5cfce8698d38bee70fef722e1188fb750ee170a61d01fd2064a4c56f41e11c08",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4602",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/09/2016",
+    "Ngày hiệu lực": "01/05/2020",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa Pháp",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4602-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/32ba3049-c982-4dc7-90c9-8ca00b8ecedd",
+      "path": "raw/dieuuoc/HB4602/HB4602-1.pdf",
+      "sha256": "96f5dca89c033dae8196c705d22180b44533fae2fd385208bc024ab742533317",
+      "bytes": 771884,
+      "content_type": "application/pdf"
+    }
+  ]
+}

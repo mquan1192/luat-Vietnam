@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5613",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5613/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-me-hi-co",
+  "fetched_at": "2026-12-22T04:28:27.315100521Z",
+  "page_sha256": "53dd35178a86290136845a08b9e7519c75719de263508dc8f69dddeb79b0fe94",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5613",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mê-hi-cô về việc thành lập chương trình giám sát đối với các doanh nghiệp dệt may đã đăng ký tại Việt Nam để trao đổi thông tin và hỗ trợ quản lý rủi ro trong việc xác định và xử lý các vi phạm hải quan trong lĩnh vực dệt may theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5613-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9cd0577a-9c3a-4d7b-b8e6-69d1ca3141a3",
+      "path": "raw/dieuuoc/HB5613/HB5613-1.pdf",
+      "sha256": "88da4c2c95b642703067cc3cc147eccc1ea019ba5f3a5afe9bf8406e3e63f935",
+      "bytes": 8300555,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5613-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c63bad46-3995-439a-939d-7d11874348b5",
+      "path": "raw/dieuuoc/HB5613/HB5613-2.pdf",
+      "sha256": "fb5f3a3861c58cd2497dde58a6a48a015f3475f03ec407391ace4b914bef8970",
+      "bytes": 3546464,
+      "content_type": "application/pdf"
+    }
+  ]
+}

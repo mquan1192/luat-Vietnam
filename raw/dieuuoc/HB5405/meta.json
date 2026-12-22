@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5405",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5405/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa",
+  "fetched_at": "2026-12-22T04:15:52.761283148Z",
+  "page_sha256": "ada3ac66e5a8c2dd2ca4c94384b425939d948973acb37dc75635373a17182d3d",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5405",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/11/2022",
+    "Ngày hiệu lực": "26/06/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa U-dơ-bê-ki-xtan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5405-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a8a76572-13e9-48fa-83e8-9c06dbbdfe6b",
+      "path": "raw/dieuuoc/HB5405/HB5405-1.pdf",
+      "sha256": "b905ba04aa4d2f99c621ece71ecf45e9c8849b22a943255211dec94a958f008d",
+      "bytes": 3469375,
+      "content_type": "application/pdf"
+    }
+  ]
+}

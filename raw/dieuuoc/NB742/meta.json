@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB742",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB742/thoa-thuan-co-che-bao-lanh-tin-dung-va-dau-tu-asean-3",
+  "fetched_at": "2026-12-22T03:49:41.937410812Z",
+  "page_sha256": "d5e95c376a82b78af624a5771a2d41276652a1d86698b3b17d644b685475a62a",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB742",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/07/2010",
+    "Ngày hiệu lực": "18/07/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận cơ chế bảo lãnh tín dụng và đầu tư ASEAN + 3",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB742-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c57c1b26-e253-4f23-98a1-287d813f8704",
+      "path": "raw/dieuuoc/NB742/NB742-1.pdf",
+      "sha256": "f8b9aec6390b0b5b6f519f985e16f964ce4c852c8c19a65bc31fdc2ae48dfe03",
+      "bytes": 1183520,
+      "content_type": "application/pdf"
+    }
+  ]
+}

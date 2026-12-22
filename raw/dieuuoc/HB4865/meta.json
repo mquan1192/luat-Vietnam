@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4865",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4865/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-hoi-giao",
+  "fetched_at": "2026-12-22T04:33:40.164787953Z",
+  "page_sha256": "fd755e1c22a654a31e380226f1bed270f296c96fea77c688b3b56f576a22a330",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4865",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/10/2016",
+    "Ngày hiệu lực": "21/07/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Hồi giáo I-ran về miễn thị thực cho người mang hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4865-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e646af2e-acdd-428c-88e3-f08e4b20597a",
+      "path": "raw/dieuuoc/HB4865/HB4865-1.pdf",
+      "sha256": "7f0c05fc1b9a139ee1ae4c904b56c3b32ae301da96a2c9ad3d6a08310ddaa3de",
+      "bytes": 1958939,
+      "content_type": "application/pdf"
+    }
+  ]
+}

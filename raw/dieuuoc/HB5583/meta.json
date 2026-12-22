@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5583",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5583/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ca-na-da-lien-quan",
+  "fetched_at": "2026-12-22T04:23:54.049917499Z",
+  "page_sha256": "304cccaa4024e6ea5e4e1f85f6d9930a0bbe6851b72a02c8a0fd64213a1f91cb",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5583",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ca-na-đa liên quan đến Chương 19 (Lao động) và Chương 28 (Giải quyết tranh chấp) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5583-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/83c73f2a-f674-49f7-b06f-5b2523b5158e",
+      "path": "raw/dieuuoc/HB5583/HB5583-1.pdf",
+      "sha256": "f29f9e0ae27dbb88c722876475227a25b1bc002397fab0804c25c0acfba837ab",
+      "bytes": 1563546,
+      "content_type": "application/pdf"
+    }
+  ]
+}

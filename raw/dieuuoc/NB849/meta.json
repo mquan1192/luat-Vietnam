@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB849",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB849/ban-ghi-nho-giua-hiep-hoi-cac-quoc-gia-dong-nam-a-va-cong-hoa-dan-chu-nhan-dan-trung-hoa-ve-hop-tac",
+  "fetched_at": "2026-12-22T03:46:46.693014186Z",
+  "page_sha256": "a1d1bbf3b1ffbf4060ac955db16cb7331adb03f01528cc3088825f9729bcc9ec",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB849",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/11/2013",
+    "Ngày hiệu lực": "15/11/2013",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Hiệp hội các quốc gia Đông Nam Á và Cộng hòa dân chủ nhân dân Trung Hoa về hợp tác trong lĩnh vực Công nghệ thông tin và Truyền thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB849-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c567977d-1381-4a79-a334-10689e188a5e",
+      "path": "raw/dieuuoc/NB849/NB849-1.pdf",
+      "sha256": "e8c86942210f229d21b51c21116f4c2053dd07d095097fbcec3075bb312c4957",
+      "bytes": 4474170,
+      "content_type": "application/pdf"
+    }
+  ]
+}

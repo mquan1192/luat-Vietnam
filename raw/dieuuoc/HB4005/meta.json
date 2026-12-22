@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4005",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4005/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-nhan-dan",
+  "fetched_at": "2026-12-22T04:53:10.037584993Z",
+  "page_sha256": "48bdae096669553ad934d7c28324acfa5391fb7472a4b487f0d85b236da95f1d",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4005",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/09/2010",
+    "Ngày hiệu lực": "14/03/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa nhân dân Trung Hoa về Tăng cường hợp tác phòng, chống buôn bán người",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4005-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3cb8d1ce-7d5d-4370-8a1d-a7b934a30707",
+      "path": "raw/dieuuoc/HB4005/HB4005-1.pdf",
+      "sha256": "e794d1862ce5b46623350dccc15096ea392d6a761fba7eebb923f41b0e4a3a0b",
+      "bytes": 6690365,
+      "content_type": "application/pdf"
+    }
+  ]
+}

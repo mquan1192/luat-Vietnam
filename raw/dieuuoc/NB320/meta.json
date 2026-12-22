@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB320",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB320/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-cac-nuoc-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:57:00.038932349Z",
+  "page_sha256": "ee18fac8d4a966302da1fb2a683078d6230d1b652a41a5156fffb5d32a85b805",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB320",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "25/10/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự (giữa các nước ASEAN) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB320-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d7ce9304-74fb-4ba9-8385-01f0b897863e",
+      "path": "raw/dieuuoc/NB320/NB320-1.pdf",
+      "sha256": "d057cc49b1d2350695c86d6c21f8ceaaa0b8631b4d2f164319f3dcd563c5e485",
+      "bytes": 1062486,
+      "content_type": "application/pdf"
+    }
+  ]
+}

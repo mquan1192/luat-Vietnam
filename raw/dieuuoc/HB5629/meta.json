@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5629",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5629/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-xinh-ga-po-lien",
+  "fetched_at": "2026-12-22T04:31:13.953451345Z",
+  "page_sha256": "7a812687eaa0ebeadccc24e05cf3b174f3ac8cb425fb3f6cfff823b98515c3e6",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5629",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Xinh-ga-po liên quan đến Điều 14.11 (Lưu chuyển thông tin xuyên biên giới bằng phương tiện điện tử) và Điều 14.13 (Vị trí đặt hệ thống máy chủ) của Chương 14 (Thương mại điện tử) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương về thương mại điện tử",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5629-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b1a6dc00-98b2-4695-8ccd-bf5a515f6755",
+      "path": "raw/dieuuoc/HB5629/HB5629-1.pdf",
+      "sha256": "da9d292422672dcd67391f0fe821adaebddcd53613a58a2973718e7462c6b608",
+      "bytes": 569023,
+      "content_type": "application/pdf"
+    }
+  ]
+}

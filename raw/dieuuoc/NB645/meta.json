@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB645",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB645/hiep-dinh-thanh-lap-trung-tam-asean-ve-nang-luong-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:02.459339746Z",
+  "page_sha256": "d1613f90fdddec00465e9ffa6c245bef9ea3a6334a8ac4e0568e0ad22698faa7",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB645",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/05/1998",
+    "Ngày hiệu lực": "31/01/2000",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định thành lập Trung tâm ASEAN về Năng lượng [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB645-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2bf4686f-2e17-4023-8402-acee397b3bce",
+      "path": "raw/dieuuoc/NB645/NB645-1.pdf",
+      "sha256": "7d9b11021b3cd0219cfecbc88b35076c061d0c1198ee4eff89a8ed5cc60e6e29",
+      "bytes": 291877,
+      "content_type": "application/pdf"
+    }
+  ]
+}

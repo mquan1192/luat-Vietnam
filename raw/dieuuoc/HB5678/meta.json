@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5678",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5678/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-chxhcn-viet-nam-va-chinh-phu-nuoc-chdcnd-lao",
+  "fetched_at": "2026-12-22T04:11:18.449720551Z",
+  "page_sha256": "eb9f3f5de900c5a4253db14c443364a8619771b66d35c5d51652fe57fac4bc67",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5678",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/04/2024",
+    "Ngày hiệu lực": "24/02/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Thương mại giữa Chính phủ nước CHXHCN Việt Nam và Chính phủ nước CHDCND Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5678-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e9dc09df-33cb-4465-b0b2-c680cbb5ece9",
+      "path": "raw/dieuuoc/HB5678/HB5678-1.pdf",
+      "sha256": "3b8147c220568eff9dcb226a83d8ccd11fc94f98cd4b2630b360a4f8143247ce",
+      "bytes": 7125012,
+      "content_type": "application/pdf"
+    }
+  ]
+}

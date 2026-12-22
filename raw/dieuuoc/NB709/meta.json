@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB709",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB709/van-kien-gio-ne-vo-ngay-02-7-1999-cua-thoa-uoc-la-hay-ve-dang-ky-quoc-te-kieu-dang-cong-nghiep-gia",
+  "fetched_at": "2026-12-22T03:36:13.779635613Z",
+  "page_sha256": "0a5b017f6072231f540ead356702477e8607f3ce7437dff3390611eb4fb161dd",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB709",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/09/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Văn kiện Giơ-ne-vơ ngày 02/7/1999 của Thỏa ước La Hay về đăng ký quốc tế kiểu dáng công nghiệp (Gia nhập 2019) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB709-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f066a097-2d41-45a0-99cf-4e2530a0e209",
+      "path": "raw/dieuuoc/NB709/NB709-1.pdf",
+      "sha256": "4cf441d5d5aad736f1a52a27bb5e39d7e780192ae4641e25b612a47241312645",
+      "bytes": 2876144,
+      "content_type": "application/pdf"
+    }
+  ]
+}

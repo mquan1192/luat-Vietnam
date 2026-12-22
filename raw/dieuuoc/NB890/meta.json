@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB890",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB890/ban-ghi-nho-hop-tac-giua-hiep-hoi-cac-quoc-gia-dong-nam-a-va-lien-minh-vien-thong-the-gioi-ve-hop",
+  "fetched_at": "2026-12-22T03:43:21.861199585Z",
+  "page_sha256": "79cce12f8d34f0acafab85d2b3ad00a83b10de962219259952cdc90d5805a6cf",
+  "attrs": {
+    "Chủ đề": "Vay, viện trợ, hỗ trợ phát triển",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB890",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/11/2015",
+    "Ngày hiệu lực": "26/11/2015",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ hợp tác giữa Hiệp hội các quốc gia Đông Nam Á và Liên minh viễn thông thế giới về hợp tác phát triển trong lĩnh vực công nghệ thông tin và truyền thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB890-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/83ba0062-0eb1-4d43-b7dd-0d0b8f568fcd",
+      "path": "raw/dieuuoc/NB890/NB890-1.pdf",
+      "sha256": "8c0a9802ca28dd666756a35d8583a089d89375c8d718a087be5ee416b5362f2a",
+      "bytes": 2723612,
+      "content_type": "application/pdf"
+    }
+  ]
+}

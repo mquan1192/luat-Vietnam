@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB841",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB841/ban-ghi-nho-ve-viec-thanh-lap-hiep-hoi-duong-sat-me-cong-mo-rong",
+  "fetched_at": "2026-12-22T03:46:12.515040737Z",
+  "page_sha256": "cec84f942a1984e9408f7d400947673f3ce0186282b1769c017ec8fd84d250cc",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB841",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/08/2014",
+    "Ngày hiệu lực": "08/08/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ về việc thành lập Hiệp hội Đường sắt Mê Công mở rộng",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB841-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1b2f8ef0-6efb-4b6a-a154-16b79ef915b4",
+      "path": "raw/dieuuoc/NB841/NB841-1.pdf",
+      "sha256": "089f17a6e28b417da53947831854198317909cd9290139bd76b4eb5bfd44111b",
+      "bytes": 625120,
+      "content_type": "application/pdf"
+    }
+  ]
+}

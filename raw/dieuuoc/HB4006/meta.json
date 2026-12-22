@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4006",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4006/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-mo-dam",
+  "fetched_at": "2026-12-22T04:53:33.381061527Z",
+  "page_sha256": "9be5b039ce29e6c593557ce36df1fbcf9dd8b22ad8e9a88546b08e315fe9c77d",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4006",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/09/2010",
+    "Ngày hiệu lực": "07/03/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Mô-dăm-bích về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4006-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/52fc98c5-af0e-4c8b-8a7e-c3e9fe7b7534",
+      "path": "raw/dieuuoc/HB4006/HB4006-1.pdf",
+      "sha256": "fc776f2831d5285f39ae89a65381bd3ffe59e418651a93a143c128e657535974",
+      "bytes": 4284998,
+      "content_type": "application/pdf"
+    }
+  ]
+}

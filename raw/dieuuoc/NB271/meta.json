@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB271",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB271/hiep-dinh-khung-asean-ve-hoi-nhap-cac-nganh-uu-tien-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:56:56.397590793Z",
+  "page_sha256": "d6b1206c6e7218604d4013ac197a72addd835a2ce16129f5c1d634f538c27acf",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB271",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "31/08/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định khung ASEAN về Hội nhập các ngành ưu tiên [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB271-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4cfd52c4-4fca-41f5-8112-56b8e4e6f996",
+      "path": "raw/dieuuoc/NB271/NB271-1.pdf",
+      "sha256": "bcead851f84183f6b5a0e1fcc7453f325107d88bdb4bf8973f6748c740e3a77a",
+      "bytes": 7119984,
+      "content_type": "application/pdf"
+    }
+  ]
+}

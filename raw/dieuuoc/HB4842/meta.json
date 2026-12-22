@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4842",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4842/hiep-dinh-ve-quy-che-quan-ly-bien-gioi-va-cua-khau-bien-gioi-tren-dat-lien-giua-chinh-phu-nuoc-cong",
+  "fetched_at": "2026-12-22T04:34:22.491531371Z",
+  "page_sha256": "151e29401270bed63332bec947c5c4ffcf128ec89e2e3d968f828a2af20223b9",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4842",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/03/2016",
+    "Ngày hiệu lực": "05/09/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về quy chế quản lý biên giới và cửa khẩu biên giới trên đất liền giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4842-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2867b25a-be40-4f36-a77a-7f9adede1464",
+      "path": "raw/dieuuoc/HB4842/HB4842-1.pdf",
+      "sha256": "2272737513b7af16c0fdc10e9cbf53ed628d14b932ee0388762e1184ceff4a43",
+      "bytes": 8217760,
+      "content_type": "application/pdf"
+    }
+  ]
+}

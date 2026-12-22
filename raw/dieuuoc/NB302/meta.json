@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB302",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB302/nghi-dinh-thu-sua-doi-thu-hai-doi-voi-hiep-dinh-ve-an-toan-luong-thuc-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:10.793054071Z",
+  "page_sha256": "2945d529b5f0a350176683f89a8d2a944722cf0b16516085d0e84dbd13b1cf00",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB302",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/07/1997",
+    "Ngày hiệu lực": "23/07/1997",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi thứ hai đối với Hiệp định về an toàn lương thực ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB302-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/12d5f197-6dec-423a-a584-7a76dc556667",
+      "path": "raw/dieuuoc/NB302/NB302-1.pdf",
+      "sha256": "ff8b87c91761c759f7da6eca31892d94c9bd7b9c787387e168a77e20b4f0d5f7",
+      "bytes": 212369,
+      "content_type": "application/pdf"
+    }
+  ]
+}

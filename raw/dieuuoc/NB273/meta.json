@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB273",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB273/nghi-dinh-thu-ve-viec-trien-khai-cam-ket-ban-dau-theo-hiep-dinh-khung-asean-ve-dich-vu-dich-khong",
+  "fetched_at": "2026-12-22T04:05:08.081132626Z",
+  "page_sha256": "6de79e466ef570f9ba637551ec83ee8c35149fb8d7d90b3bf006d0933f767194",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB273",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/12/1997",
+    "Ngày hiệu lực": "19/09/1998",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư về việc triển khai cam kết ban đầu theo Hiệp định khung ASEAN về dịch vụ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB273-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ef06f9fc-7f38-4312-bd37-df022564b554",
+      "path": "raw/dieuuoc/NB273/NB273-1.pdf",
+      "sha256": "df7252dcecc4ff4b1d1071ec0846e32d7476f0d6ce4b22f95b3f97abd403bddd",
+      "bytes": 107043,
+      "content_type": "application/pdf"
+    }
+  ]
+}

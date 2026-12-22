@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4056",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4056/hiep-dinh-tai-tro-khung-va-yeu-cau-tai-tro-lan-1-cho-chuong-trinh-dau-tu-nganh-nuoc-viet-nam-giua",
+  "fetched_at": "2026-12-22T04:52:38.402550741Z",
+  "page_sha256": "b5529d76270d30053ebe3928649407f19ed6ffae75496b90eca812514b3162bd",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4056",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/05/2011",
+    "Ngày hiệu lực": "09/06/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tài trợ khung và Yêu cầu tài trợ lần 1 cho Chương trình đầu tư ngành nước Việt Nam giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Ngân hàng Phát triển Châu Á",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4056-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/071d5a09-b3fd-410e-804f-c1dec0532e67",
+      "path": "raw/dieuuoc/HB4056/HB4056-1.pdf",
+      "sha256": "042173a9b80956f8fc0a7113943374f9238bd45c4585f3a6dc53758621e7d55b",
+      "bytes": 890029,
+      "content_type": "application/pdf"
+    }
+  ]
+}

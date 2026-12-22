@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB935",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB935/hiep-dinh-khung-asean-ve-tao-thuan-loi-van-tai-hanh-khach-qua-bien-gioi-bang-phuong-tien-giao-thong",
+  "fetched_at": "2026-12-22T03:41:41.734207832Z",
+  "page_sha256": "b899c0668238bd68520feaf7289370709f58fd828a3594339ca46b4ee8f0f7c5",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB935",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/10/2017",
+    "Ngày hiệu lực": "19/01/2022",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định khung ASEAN về tạo thuận lợi vận tải hành khách qua biên giới bằng phương tiện giao thông đường bộ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB935-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2a19637f-6f5c-47c8-8ecf-1c859164e538",
+      "path": "raw/dieuuoc/NB935/NB935-1.pdf",
+      "sha256": "752e69898606f258d8c4ac2513f0669a79bd4a3b420f8acadac490b9677ddf6c",
+      "bytes": 890119,
+      "content_type": "application/pdf"
+    }
+  ]
+}

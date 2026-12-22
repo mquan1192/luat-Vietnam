@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB248",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB248/hiep-dinh-thuong-mai-hang-hoa-thuoc-hiep-dinh-khung-ve-hop-tac-kinh-te-toan-dien-giua-hiep-hoi-cac",
+  "fetched_at": "2026-12-22T03:55:03.241769062Z",
+  "page_sha256": "ce8e32597f50a795a5a427324971aa9588cfde5352ce6682d6d4a8a8886465fd",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB248",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "19/10/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Thương mại Hàng hóa thuộc Hiệp định khung về Hợp tác kinh tế toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và Cộng hòa nhân dân Trung Hoa [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB248-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/522ba58f-f411-4801-b8c5-cc57cd195775",
+      "path": "raw/dieuuoc/NB248/NB248-1.pdf",
+      "sha256": "34aee6598278143559e1becb381378840ef1ae10569d963f3842e7e6e59492bd",
+      "bytes": 551793,
+      "content_type": "application/pdf"
+    }
+  ]
+}

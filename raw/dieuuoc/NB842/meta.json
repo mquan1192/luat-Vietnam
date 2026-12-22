@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB842",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB842/hiep-dinh-asean-ve-trang-thiet-bi-y-te",
+  "fetched_at": "2026-12-22T03:45:45.901969618Z",
+  "page_sha256": "51ad64b9a07bc245a1ceea1a8dc70de60e8a883e81a1a5de16647c32a51b3a81",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB842",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/11/2014",
+    "Ngày hiệu lực": "23/03/2016",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định ASEAN về trang thiết bị y tế",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB842-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4a605850-ab16-4f97-ad54-bfd4e30aabb7",
+      "path": "raw/dieuuoc/NB842/NB842-1.pdf",
+      "sha256": "f260073b5033391fe95ddce3edbe44965069ecc58b5c456c38d8b9997b288907",
+      "bytes": 4225463,
+      "content_type": "application/pdf"
+    }
+  ]
+}

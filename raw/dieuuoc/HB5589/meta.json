@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5589",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5589/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-chi-le-ve-thuong",
+  "fetched_at": "2026-12-22T04:24:52.009286607Z",
+  "page_sha256": "0834456c20eabbbd29f22569b4422dde5bd77398bfd6b4e10cab5410bdff2cd9",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5589",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "21/02/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Chi-lê về thương mại điện tử theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5589-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/44c46937-355b-4c36-a410-170bd3407896",
+      "path": "raw/dieuuoc/HB5589/HB5589-1.pdf",
+      "sha256": "b6ee2979d557a5c82ca845ee0652efb7c9c7343ad61834e6014109b9000a20b7",
+      "bytes": 826730,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5589-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a2aa0715-8188-4761-ae12-d304b37b7854",
+      "path": "raw/dieuuoc/HB5589/HB5589-2.pdf",
+      "sha256": "b322a691c26e6fbb971fc7a767ee5fe280f5745a66db3623adfb7770c2ba8f40",
+      "bytes": 2057938,
+      "content_type": "application/pdf"
+    }
+  ]
+}

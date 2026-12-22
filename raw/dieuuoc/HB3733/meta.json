@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3733",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3733/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-o-man-ve",
+  "fetched_at": "2026-12-22T04:52:42.774104151Z",
+  "page_sha256": "f7be1105de39154bf7ddc2c3fec00349b8d521cdb9118af68fc3758064685c37",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3733",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/01/2011",
+    "Ngày hiệu lực": "23/06/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Ô-man về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3733-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/04c46900-7e97-4475-b876-f13b4ab7a860",
+      "path": "raw/dieuuoc/HB3733/HB3733-1.pdf",
+      "sha256": "9c5b4fb56e30053c8f6b103e2d7e66766fcd00139f03bbf34685e7e7e1e7a5f4",
+      "bytes": 1823706,
+      "content_type": "application/pdf"
+    }
+  ]
+}

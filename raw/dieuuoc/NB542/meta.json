@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB542",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB542/hiep-dinh-khung-asean-sua-doi-ve-hoi-nhap-cac-nganh-uu-tien-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:53:46.055332602Z",
+  "page_sha256": "c2dfa869be2dc1fbe75648437bdb679da98210e61e2e9db632178e0a80d9aa8e",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB542",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/12/2006",
+    "Ngày hiệu lực": "22/06/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định khung ASEAN (sửa đổi) về hội nhập các ngành ưu tiên [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB542-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fa4272d4-4ff8-48e5-a9fa-62d7a9226e9d",
+      "path": "raw/dieuuoc/NB542/NB542-1.pdf",
+      "sha256": "66aa9a5e1763b448745920c23896a2f292a7a52bfd60f12b79294e4bc2b51400",
+      "bytes": 414234,
+      "content_type": "application/pdf"
+    }
+  ]
+}

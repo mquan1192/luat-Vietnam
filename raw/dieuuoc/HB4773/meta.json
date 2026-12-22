@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4773",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4773/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-man-ta",
+  "fetched_at": "2026-12-22T04:34:05.266375038Z",
+  "page_sha256": "b2b5dae6c945e878aa2138a683af8559e0e03938ba2dda5adca934a800f4f20e",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4773",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/07/2016",
+    "Ngày hiệu lực": "25/11/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Man-ta về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4773-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/100c7005-a186-4b13-9964-1b0ee3bd20c3",
+      "path": "raw/dieuuoc/HB4773/HB4773-1.pdf",
+      "sha256": "1936890ad9d886602b9a28f08696f714314066553e3cbe060508d1972b363132",
+      "bytes": 2130846,
+      "content_type": "application/pdf"
+    }
+  ]
+}

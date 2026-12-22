@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2450",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2450/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong",
+  "fetched_at": "2026-12-22T05:10:51.167765983Z",
+  "page_sha256": "0ff4dd99a200db5a563ac4763be103eb0285f49bd3245e6ad7ecca310aca9080",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2450",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/11/2003",
+    "Ngày hiệu lực": "06/08/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Mô-dăm-bích",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2450-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/00b00c85-909a-417e-99cd-300a7ab797cc",
+      "path": "raw/dieuuoc/HB2450/HB2450-1.pdf",
+      "sha256": "973ae6d7a50ea89252c4cb5ca62cf40c1c3a762ed5b1469cd0473cf8b29c68cf",
+      "bytes": 712241,
+      "content_type": "application/pdf"
+    }
+  ]
+}

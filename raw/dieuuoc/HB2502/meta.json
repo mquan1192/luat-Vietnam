@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2502",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2502/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-hoi-giao",
+  "fetched_at": "2026-12-22T05:10:44.372103422Z",
+  "page_sha256": "089f0ccf9cbbfa68ec5727be2230e73a6172ced239d873fdc12ae945c2993cf9",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2502",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/03/2004",
+    "Ngày hiệu lực": "04/02/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa hồi giáo Pa-ki-xtan về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2502-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4f9a2571-da40-4928-8c0d-6c9a7d5c059a",
+      "path": "raw/dieuuoc/HB2502/HB2502-1.pdf",
+      "sha256": "0efdd3fc7803bb6057eb02f7724d3601e7e248f047647b13da9a99eefd30db9a",
+      "bytes": 3918236,
+      "content_type": "application/pdf"
+    }
+  ]
+}

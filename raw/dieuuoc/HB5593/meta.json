@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5593",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5593/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-chi",
+  "fetched_at": "2026-12-22T04:25:35.147007398Z",
+  "page_sha256": "b1d84e4fa894ce6153bcd771c8853ca9df097ee714272d78d0ade969450cbd6e",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5593",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "21/02/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Chi-lê về Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5593-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d49f98a0-ada5-4e55-84d0-73c99d910d21",
+      "path": "raw/dieuuoc/HB5593/HB5593-1.pdf",
+      "sha256": "2a36b4324f4f351498b268de27b2f9e8c63ccb86905cb2b83a53ed59caa4229b",
+      "bytes": 650074,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5593-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3e8ad612-d4a4-4896-a2ca-d2c41bfbae13",
+      "path": "raw/dieuuoc/HB5593/HB5593-2.pdf",
+      "sha256": "9c4315015cc140d6346b140fc7da32f775728ae0c92f611345abae1ddcbfc447",
+      "bytes": 1577406,
+      "content_type": "application/pdf"
+    }
+  ]
+}

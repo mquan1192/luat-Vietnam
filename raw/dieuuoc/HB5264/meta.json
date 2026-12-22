@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5264",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5264/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-chxhcn-viet-nam-va-cac-tieu-vuong-quoc-a-rap-thong",
+  "fetched_at": "2026-12-22T04:12:32.464427252Z",
+  "page_sha256": "3c9f0f0fea84f35350a6bdba4a8ebb1806eb97b7c439598a841f01d27d4655da",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5264",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/12/2023",
+    "Ngày hiệu lực": "09/07/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa nước CHXHCN Việt Nam và Các Tiểu vương quốc Ả-rập Thống nhất",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5264-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4d86ee6d-7ecd-4cd3-b41e-bbe293cddc61",
+      "path": "raw/dieuuoc/HB5264/HB5264-1.pdf",
+      "sha256": "5300b6ecc03303c42534b181152e4a634a7d218faf78d99ac312db9e09c68e1d",
+      "bytes": 7481095,
+      "content_type": "application/pdf"
+    }
+  ]
+}

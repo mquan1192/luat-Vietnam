@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4906",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4906/hiep-dinh-gia-han-va-bo-sung-quy-hoach-phat-trien-5-nam-hop-tac-kinh-te-thuong-mai-giua-chinh-phu",
+  "fetched_at": "2026-12-22T04:33:41.113398681Z",
+  "page_sha256": "d8ae2780e7384c3e65a6337b2f27faeb1b9592b87191488f9752444a2fa27d4e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4906",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/09/2016",
+    "Ngày hiệu lực": "12/09/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định gia hạn và bổ sung Quy hoạch phát triển 5 năm hợp tác kinh tế thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4906-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b04039f9-425f-4151-acbd-e1a064b78ce4",
+      "path": "raw/dieuuoc/HB4906/HB4906-1.pdf",
+      "sha256": "389592afead0aa09c5729f099ebba0db236feec23f9e02de6e63c76ccc720f5b",
+      "bytes": 78269,
+      "content_type": "application/pdf"
+    }
+  ]
+}

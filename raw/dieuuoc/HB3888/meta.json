@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3888",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3888/hiep-dinh-ve-dan-do-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-dan-chu-va-nhan",
+  "fetched_at": "2026-12-22T04:54:15.084350452Z",
+  "page_sha256": "cff3251d8d9cc3f6795a714984c55b306449eb5f55b5b10c3f0ad518ffaf01b0",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3888",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/04/2010",
+    "Ngày hiệu lực": "28/03/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Dân chủ và Nhân dân An-giê-ri",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3888-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/528c7078-6f29-447c-a174-4b8e91e626a5",
+      "path": "raw/dieuuoc/HB3888/HB3888-1.pdf",
+      "sha256": "e5d17f7b302bcd352bc33aace03a01ffaaf8c0f26bdd4605ba48182c09d57038",
+      "bytes": 18193258,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4916",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4916/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa",
+  "fetched_at": "2026-12-22T04:14:29.475086518Z",
+  "page_sha256": "23a0c94c7e714afa9d7f89841c5737f21bfee565eb547f102a39b8cbff3c26d8",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4916",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/04/2023",
+    "Ngày hiệu lực": "17/03/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Séc",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4916-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a7a1c058-db16-4927-869a-089cdf762af6",
+      "path": "raw/dieuuoc/HB4916/HB4916-1.pdf",
+      "sha256": "123f61f8a6db5b8ece6799a794fe50075dbe0d3c2b3171670698d4771be72d52",
+      "bytes": 19395479,
+      "content_type": "application/pdf"
+    }
+  ]
+}

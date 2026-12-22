@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB575",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB575/hiep-dinh-thuong-mai-dich-vu-thuoc-hiep-dinh-khung-hop-tac-kinh-te-toan-dien-giua-cac-chinh-phu-cac",
+  "fetched_at": "2026-12-22T03:52:15.013430231Z",
+  "page_sha256": "99bf48b9975781e4c44b620594f405da78d03719f0d5b456ac88bb4a0017a031",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB575",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/11/2007",
+    "Ngày hiệu lực": "01/05/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định thương mại dịch vụ thuộc Hiệp định khung hợp tác kinh tế toàn diện giữa các Chính phủ các nước thành viên Hiệp hội các quốc gia Đông Nam Á và Đại Hàn Dân Quốc [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB575-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/78cf2a01-0945-4f2a-8e19-a53225c99a2e",
+      "path": "raw/dieuuoc/NB575/NB575-1.pdf",
+      "sha256": "b8069f8648a89052a13765ba084b0c60d5fdaa6061ccc3cb9dd7b5b18153e7cc",
+      "bytes": 1272883,
+      "content_type": "application/pdf"
+    }
+  ]
+}

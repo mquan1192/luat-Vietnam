@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2902",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2902/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-hoi-dong-lien-bang-thuy-si-ve",
+  "fetched_at": "2026-12-22T05:08:17.813439694Z",
+  "page_sha256": "0150284e843cbb8766d8b9820713b6cd07b408a8c5c8305fd7022da8df2467be",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2902",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/09/2006",
+    "Ngày hiệu lực": "11/11/2006",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Hội đồng Liên bang Thụy Sĩ về nhận trở lại công dân Việt Nam cư trú bất hợp pháp",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2902-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7f20234a-be8a-4366-891e-1326cb0ec9bc",
+      "path": "raw/dieuuoc/HB2902/HB2902-1.pdf",
+      "sha256": "527d37674391097a28a30442c0d2f008be65694c6507e909ee49b1e9c6c7d07e",
+      "bytes": 660740,
+      "content_type": "application/pdf"
+    }
+  ]
+}

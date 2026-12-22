@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5222",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5222/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-lit-va",
+  "fetched_at": "2026-12-22T04:19:22.678586167Z",
+  "page_sha256": "e08193d229065a99c9a1f9ab6612ad53afc75a70838a8156048cf97bf9c7e996",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5222",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/01/2019",
+    "Ngày hiệu lực": "17/11/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Lít-va về miễn thị thực cho người mang hộ chiếu ngoại giao",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5222-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b664491c-b8e6-4416-bad8-ff8c277e6120",
+      "path": "raw/dieuuoc/HB5222/HB5222-1.pdf",
+      "sha256": "a1d04ac2a9152bc61d7e2775147186982c740e3e9b4ee5761e7262c9e1846121",
+      "bytes": 2678224,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5145",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5145/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa",
+  "fetched_at": "2026-12-22T04:18:07.087465096Z",
+  "page_sha256": "21b8346fdea73d52ccd043ec51699861fad44e571ab48663f50c34d67dcf1152",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5145",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/01/2020",
+    "Ngày hiệu lực": "18/02/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa dân chủ nhân dân Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5145-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b2ee7c31-d0a3-427c-bcbc-60cdf69ae306",
+      "path": "raw/dieuuoc/HB5145/HB5145-1.pdf",
+      "sha256": "a397df190b6a5ead1cccb898e66bbb1b2fd328108293158be1d4a4eb0060286d",
+      "bytes": 2050849,
+      "content_type": "application/pdf"
+    }
+  ]
+}

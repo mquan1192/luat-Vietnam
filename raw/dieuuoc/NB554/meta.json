@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB554",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB554/hiep-dinh-thuong-mai-dich-vu-thuoc-hiep-dinh-khung-ve-hop-tac-kinh-te-toan-dien-giua-hiep-hoi-cac",
+  "fetched_at": "2026-12-22T03:53:16.597776864Z",
+  "page_sha256": "bb8fcb2020c6f77abcbda34b01ba6c03c278c70fcb4987feacd4d6bbf7de1421",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB554",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/01/2007",
+    "Ngày hiệu lực": "01/07/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định thương mại dịch vụ thuộc Hiệp định khung về hợp tác kinh tế toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và Cộng hòa nhân dân Trung Hoa [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB554-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/996917ab-9709-4af8-9083-f57165516a2e",
+      "path": "raw/dieuuoc/NB554/NB554-1.pdf",
+      "sha256": "ca411eeb4ee87450055b14403ed91d1dfc9dda07928e282f78f2425429f1d4fe",
+      "bytes": 1133840,
+      "content_type": "application/pdf"
+    }
+  ]
+}

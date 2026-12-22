@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4682",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4682/hiep-dinh-bo-sung-cho-hiep-dinh-khung-ve-hop-tac-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet",
+  "fetched_at": "2026-12-22T04:38:02.992032801Z",
+  "page_sha256": "99c13346c976cad2166c458c97221e3a2d3e025da056b9c2ef722c50ef1da6c5",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4682",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/03/2015",
+    "Ngày hiệu lực": "17/07/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "HIệp định bổ sung cho Hiệp định khung về hợp tác giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Bô-li-va Vê-nê-xu-ê-la về hợp tác trong lĩnh vực thương mại",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4682-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/230e97f1-4a81-447c-a2ab-a04b692e3139",
+      "path": "raw/dieuuoc/HB4682/HB4682-1.pdf",
+      "sha256": "e44c47e59a92b9cd84ed50a67c47975e7a18d190a8c91fac236d694e6ab19175",
+      "bytes": 18827,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4682-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8276bccb-7432-4fe6-ad98-ce393e3973a1",
+      "path": "raw/dieuuoc/HB4682/HB4682-2.pdf",
+      "sha256": "d4b5ef02e26464e44035cd969fa027f6d375e5bc60daa70f2cd36c359ec339d0",
+      "bytes": 540234,
+      "content_type": "application/pdf"
+    }
+  ]
+}

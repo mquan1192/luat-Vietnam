@@ -682,6 +682,82 @@ fn chia(doan: Vec<String>, ten: &str) -> Vec<Node> {
     nodes
 }
 
+/// Chữ Hán, Nga, Ả Rập qua máy nhận dạng tiếng Việt ra chuỗi ký tự có dấu nhưng không có từ thật.
+fn la_tieng_viet(v: &[String]) -> bool {
+    let (mut tu, mut hay) = (0usize, 0usize);
+    for w in v
+        .iter()
+        .flat_map(|l| l.split(|c: char| !c.is_alphabetic()))
+        .filter(|w| !w.is_empty())
+    {
+        tu += 1;
+        hay += usize::from(matches!(
+            w.to_lowercase().as_str(),
+            "của"
+                | "và"
+                | "các"
+                | "có"
+                | "được"
+                | "trong"
+                | "cho"
+                | "này"
+                | "không"
+                | "với"
+                | "những"
+                | "một"
+                | "theo"
+                | "nước"
+                | "về"
+                | "hoặc"
+        ));
+    }
+    hay * 100 >= tu * 5
+}
+
+/// Bỏ mục lục đầu file: một loạt điều gần như không có nội dung, rồi số điều quay về 1. Mục lục có
+/// kèm ý chính từng khoản (công ước Berne) nhận ra nhờ cùng dãy số và ngắn hơn hẳn phần sau.
+fn bo_muc_luc(nodes: Vec<Node>) -> Vec<Node> {
+    let mo: Vec<usize> = (0..nodes.len())
+        .filter(|&i| nodes[i].kind == Kind::Dieu && matches!(nodes[i].so.as_str(), "1" | "I"))
+        .collect();
+    let [a, b, ..] = mo[..] else { return nodes };
+    let het = mo.get(2).copied().unwrap_or(nodes.len());
+    let dieu = |x: &[Node]| -> Vec<(String, usize)> {
+        x.iter()
+            .filter(|n| n.kind == Kind::Dieu)
+            .map(|n| {
+                let chu = n.noi_dung.iter().map(|l| l.chars().count()).sum();
+                (n.so.clone(), chu)
+            })
+            .collect()
+    };
+    let (dau, sau) = (dieu(&nodes[a..b]), dieu(&nodes[b..het]));
+    let tong = |v: &[(String, usize)]| v.iter().map(|x| x.1).sum::<usize>();
+    let rong = dau.iter().filter(|x| x.1 < 160).count();
+    let trung = dau
+        .iter()
+        .filter(|x| sau.iter().any(|y| y.0 == x.0))
+        .count();
+    let la_muc_luc = trung * 10 >= dau.len() * 8
+        && ((dau.len() >= 5 && rong * 10 >= dau.len() * 9 && tong(&dau) * 2 < tong(&sau))
+            || (dau.len() >= 10 && tong(&dau) < dau.len() * 250 && tong(&dau) * 4 < tong(&sau)));
+    if !la_muc_luc {
+        return nodes;
+    }
+    // Chương đứng ngay trước "Điều 1" thật thuộc về phần sau.
+    let b = if nodes[b - 1].kind == Kind::Chuong {
+        b - 1
+    } else {
+        b
+    };
+    nodes
+        .into_iter()
+        .enumerate()
+        .filter(|(i, _)| *i < a || *i >= b)
+        .map(|(_, n)| n)
+        .collect()
+}
+
 /// Tách cấu trúc toàn văn điều ước: bản tiếng Việt chia điều như luật, bản tiếng Anh giữ nguyên khối
 /// ở cuối. Bản tiếng Việt chỉ là thông báo của Bộ Ngoại giao thì bản tiếng Anh mới là toàn văn, chia
 /// điều theo "Article".
@@ -694,12 +770,15 @@ pub fn tach(blocks: &[Block]) -> Vec<Node> {
         })
         .collect();
     let so_tu = |v: &[String]| -> usize { v.iter().map(|l| l.split_whitespace().count()).sum() };
-    let (viet, anh, _) = tach_tieng(doan);
+    let (mut viet, anh, _) = tach_tieng(doan);
+    if so_tu(&anh) >= 100 && !la_tieng_viet(&viet) {
+        viet.clear();
+    }
     let (tv, ta) = (so_tu(&viet), so_tu(&anh));
-    let mut nodes = chia(viet, "");
-    let co_dieu = nodes.iter().any(|n| n.kind == Kind::Dieu);
-    if ta >= 100 && (tv < 100 || (!co_dieu && ta >= tv * 3)) {
-        let mut a = chia(anh, TEN_BAN_ANH);
+    let so_dieu = |v: &[Node]| v.iter().filter(|n| n.kind == Kind::Dieu).count();
+    let mut nodes = bo_muc_luc(chia(viet, ""));
+    if ta >= 100 && (tv < 100 || (so_dieu(&nodes) == 0 && ta >= tv * 3)) {
+        let mut a = bo_muc_luc(chia(anh, TEN_BAN_ANH));
         // Trang văn bản nhận ra bản tiếng Anh qua khối mở đầu.
         if a.first().is_none_or(|n| n.kind != Kind::MoDau) {
             a.insert(0, Node::new(Kind::MoDau, "", TEN_BAN_ANH, ""));
@@ -1069,6 +1148,20 @@ mod tests {
             ]
         );
         assert_eq!((la_ma("IV"), la_ma("XIV")), (Some(4), Some(14)));
+    }
+
+    #[test]
+    fn muc_luc_va_chu_rac() {
+        let mut v: Vec<String> = (1..=6).map(|i| format!("Điều {i}. Tên điều {i}")).collect();
+        for i in 1..=6 {
+            v.push(format!("Điều {i}"));
+            v.push("Các Bên ký kết thực hiện hiệp định này theo pháp luật của mình.".into());
+        }
+        let r = bo_muc_luc(chia(v, ""));
+        assert_eq!(r.len(), 6);
+        assert!(r.iter().all(|n| n.noi_dung.len() == 1));
+        assert!(!la_tieng_viet(&["4®El ộ ẫớ ưứ ằh ệ ộị".into()]));
+        assert!(la_tieng_viet(&["Các Bên ký kết của Hiệp định này".into()]));
     }
 
     #[test]

@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5769",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5769/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-hiep-vuong-quoc-anh-va-bac",
+  "fetched_at": "2026-12-22T04:09:54.045982681Z",
+  "page_sha256": "815a90bff53fe44b7eab0d9c85c231a90ec5995ed2d74e41ff6a6adcabe8611e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5769",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/10/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên hiệp Vương quốc Anh và Bắc Ai-len về hợp tác và hỗ trợ hành chính lẫn nhau trong lĩnh vực hải quan",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5769-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c8925553-6077-4519-b8bf-20598b397186",
+      "path": "raw/dieuuoc/HB5769/HB5769-1.pdf",
+      "sha256": "22fb705e06d2023c1d948d30cace6fc4ab900258bdf9a1837f841287062ac5f4",
+      "bytes": 13688654,
+      "content_type": "application/pdf"
+    }
+  ]
+}

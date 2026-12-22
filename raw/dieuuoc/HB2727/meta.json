@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2727",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2727/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-xa-hoi",
+  "fetched_at": "2026-12-22T05:08:41.934212234Z",
+  "page_sha256": "231bc68ec3452e793184a8ed0f32ddc12bb77a53e460ccda837aebd4264feec3",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2727",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/10/2005",
+    "Ngày hiệu lực": "28/09/2006",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa Xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa xã hội chủ nghĩa dân chủ Xri Lan-ca về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2727-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9d9cb8fd-5bba-4f0e-83db-f957cd199b2d",
+      "path": "raw/dieuuoc/HB2727/HB2727-1.pdf",
+      "sha256": "05b4dd2e120e32443feb416f72cab826e629ff48bea10357539ee57ad5d09273",
+      "bytes": 2124187,
+      "content_type": "application/pdf"
+    }
+  ]
+}

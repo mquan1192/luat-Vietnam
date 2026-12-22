@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB759",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB759/hiep-dinh-quy-du-tru-gao-khan-cap-asean-3",
+  "fetched_at": "2026-12-22T03:49:02.371896648Z",
+  "page_sha256": "6586c04dc16204dad24ff8bb1c321578249ec57c290f565fcce059196c513749",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB759",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/10/2011",
+    "Ngày hiệu lực": "12/07/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Quỹ dự trữ gạo khẩn cấp ASEAN + 3",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB759-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/683168c7-13dd-46f3-acee-34be9ede8f48",
+      "path": "raw/dieuuoc/NB759/NB759-1.pdf",
+      "sha256": "c38506e8aa04c799b8169e94b8f3980b2f16480f33f167b16e18891fb6e23ebf",
+      "bytes": 684492,
+      "content_type": "application/pdf"
+    }
+  ]
+}

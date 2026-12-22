@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3476",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3476/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-cro-a-ti",
+  "fetched_at": "2026-12-22T04:57:48.674090286Z",
+  "page_sha256": "0fca06596c2c99ad854e1ed00a3a352a8b87d5c6ae26460eac33a54dfc84de07",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3476",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/10/2009",
+    "Ngày hiệu lực": "27/03/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Crô-a-ti-a về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3476-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8d2dddc7-c7f5-4d7c-bb69-7ef5fdc6a1ab",
+      "path": "raw/dieuuoc/HB3476/HB3476-1.pdf",
+      "sha256": "17061655d5a32da7dc5574fc45a340ca77f2495cdb6aeb2eff049a160c86090e",
+      "bytes": 235808,
+      "content_type": "application/pdf"
+    }
+  ]
+}

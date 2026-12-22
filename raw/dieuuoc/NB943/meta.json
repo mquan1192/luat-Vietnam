@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB943",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB943/hiep-dinh-doi-tac-toan-dien-va-tien-bo-xuyen-thai-binh-duong-cptpp-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:40:49.456131462Z",
+  "page_sha256": "c5b549dc7b8f3283f7a9abce6963e27935a252daf3666921b66b708a5899a857",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB943",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB943-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3871df6e-b2ed-4f2e-8ad5-9a326914d3fc",
+      "path": "raw/dieuuoc/NB943/NB943-1.pdf",
+      "sha256": "37e0913af6a71b4152fb712fbc84bf41694e2055d8e95e75406340e26575b789",
+      "bytes": 3100401,
+      "content_type": "application/pdf"
+    }
+  ]
+}

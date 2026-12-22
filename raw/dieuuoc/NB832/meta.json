@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB832",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB832/hiep-dinh-dau-tu-trong-khuon-kho-hiep-dinh-khung-ve-hop-tac-kinh-te-toan-dien-giua-hiep-hoi-cac-quoc",
+  "fetched_at": "2026-12-22T03:45:59.402165634Z",
+  "page_sha256": "129eefac984b45c25650feaf790818fb2d3f4bb1d3598d7d6f082101a1ca8a79",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB832",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/11/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Đầu tư trong khuôn khổ Hiệp định khung về Hợp tác kinh tế toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và Cộng hòa Ấn Độ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB832-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/acdb415c-ba69-4efc-83b8-d1d8f8cca0fe",
+      "path": "raw/dieuuoc/NB832/NB832-1.pdf",
+      "sha256": "752d7a7d5e08b0099f3e3bd1fed96f00a19ce24c0b1254b57a763c66f2c5a650",
+      "bytes": 3942963,
+      "content_type": "application/pdf"
+    }
+  ]
+}

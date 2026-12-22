@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB915",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB915/nghi-dinh-thu-cuoi-cung-cong-uoc-buu-chinh-the-gioi-2016-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:42:30.248267446Z",
+  "page_sha256": "a049ec70b7e7cb3d9a3ff8cd0b73c8e116f8a78f1de35096de732b940a370a9a",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB915",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/10/2016",
+    "Ngày hiệu lực": "01/01/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư cuối cùng Công ước Bưu chính Thế giới [2016] [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB915-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1b18d84f-15dd-4bd8-8a73-a174bd63c17d",
+      "path": "raw/dieuuoc/NB915/NB915-1.pdf",
+      "sha256": "8526df76ca8821d737d8bb1f8a4ea7db295399a8a16633cc93e4b2c948c2de09",
+      "bytes": 1350177,
+      "content_type": "application/pdf"
+    }
+  ]
+}

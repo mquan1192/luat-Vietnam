@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5612",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5612/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-me-hi-co",
+  "fetched_at": "2026-12-22T04:28:02.900481075Z",
+  "page_sha256": "2b964639fb1aa505951ebe5e4bb00b8e0e82730f6b20c7a81fa5c8d9bad07f1e",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5612",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mê-hi-cô về mối quan hệ giữa Chương 19 (Lao động) và Chương 28 (Giải quyết tranh chấp) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5612-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b83155e7-7cc1-488d-9505-c8ef306c6195",
+      "path": "raw/dieuuoc/HB5612/HB5612-1.pdf",
+      "sha256": "8dc283f5c897f3acb1601c1a742112ec03f7959d6dc545dbc79d647c0845ba0f",
+      "bytes": 3453079,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5612-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/591d22c0-c413-438e-9b51-d60861234114",
+      "path": "raw/dieuuoc/HB5612/HB5612-2.pdf",
+      "sha256": "216c73be0ea2c5a08a225701244586b48e3b5825d8ff7718adf29ff86b2e6378",
+      "bytes": 1427900,
+      "content_type": "application/pdf"
+    }
+  ]
+}

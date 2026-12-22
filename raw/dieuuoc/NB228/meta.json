@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB228",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB228/hiep-uoc-than-thien-va-hop-tac-o-dong-nam-a-gia-nhap-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:44.719278179Z",
+  "page_sha256": "2569fce7be5fb77ba75b597d9ca83ce3470ec50a549a1c3e65c58f214778eb7a",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB228",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/05/1992",
+    "Ngày hiệu lực": "16/06/1992",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á (gia nhập) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB228-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b84d701e-df8b-45b9-a843-f7732edf830c",
+      "path": "raw/dieuuoc/NB228/NB228-1.pdf",
+      "sha256": "cb0848e92ced55fa547eb9967e5c01c76b4cc3774922186508b7c17f7fcd0b3c",
+      "bytes": 245313,
+      "content_type": "application/pdf"
+    }
+  ]
+}

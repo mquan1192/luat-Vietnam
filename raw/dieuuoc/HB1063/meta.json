@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1063",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1063/ban-ghi-nho-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-nhan",
+  "fetched_at": "2026-12-22T05:08:04.607818954Z",
+  "page_sha256": "af25bf8d984df36ad77df1f28198f851d4d620894d07c69730ee0cfa5dff5ce2",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1063",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/03/2007",
+    "Ngày hiệu lực": "19/05/2007",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà nhân dân Trung Hoa về triển khai bước đầu Hiệp định giữa các Chính phủ Vương quốc Cam-pu-chia, Cộng hoà nhân dân Trung Hoa, Cộng hoà dân chủ nhân dân Lào, Liên bang Mi-an-ma, Vương quốc Thái Lan và Cộng hoà xã hội chủ nghĩa Việt Nam về tạo thuận lợi cho vận chuyển người và hàng hoá qua lại biên giới tại Hà Khẩu, nước Cộng hoà nhân dân Trung Hoa và Lào Cai, nước Cộng hoà xã hội chủ nghĩa Việt Nam [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1063-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3d7f3a51-0ea9-4edf-882a-358f34cd0b2e",
+      "path": "raw/dieuuoc/HB1063/HB1063-1.pdf",
+      "sha256": "982f7556b35cc4fd656395d95a7025c9e80203fa30b71b44b84092174a3e8dca",
+      "bytes": 639985,
+      "content_type": "application/pdf"
+    }
+  ]
+}

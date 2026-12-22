@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5154",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5154/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-mo-dam-bich-ve-dan-do",
+  "fetched_at": "2026-12-22T04:18:17.262505260Z",
+  "page_sha256": "098db1d3d6370c1307dc928d621c0df1ff35b52e9f03e99431f18c772beeed97",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5154",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/12/2019",
+    "Ngày hiệu lực": "12/05/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa Mô-dăm-bích về dẫn độ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5154-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ff5efa24-0b1d-45e0-917f-15dfff0a9bc7",
+      "path": "raw/dieuuoc/HB5154/HB5154-1.pdf",
+      "sha256": "7f741077d826d93f5c1d0fda88d75f12e6346f0ab5ee5e6512e65b96662783bb",
+      "bytes": 2621011,
+      "content_type": "application/pdf"
+    }
+  ]
+}

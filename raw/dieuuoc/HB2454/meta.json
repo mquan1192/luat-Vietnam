@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2454",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2454/hiep-dinh-hop-tac-kinh-te-thuong-mai-van-hoa-khoa-hoc-va-cong-nghe-giua-chinh-phu-nuoc-cong-hoa-xa",
+  "fetched_at": "2026-12-22T05:10:48.447584239Z",
+  "page_sha256": "e91dd374d35dd8a4ed910da5c272a48dc2c7e5456f482a599db3911daddbb576",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2454",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/11/2003",
+    "Ngày hiệu lực": "18/11/2003",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác kinh tế-thương mại, văn hóa, khoa học và công nghệ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Ma-đa-gát-xca",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2454-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b38a38c9-4d75-42c9-8d12-20853454990c",
+      "path": "raw/dieuuoc/HB2454/HB2454-1.pdf",
+      "sha256": "d1c80b998334ba1330e66a84f306c412f613f67bd672d68162fbe038fb80767a",
+      "bytes": 261430,
+      "content_type": "application/pdf"
+    }
+  ]
+}

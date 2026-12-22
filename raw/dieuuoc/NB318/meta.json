@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB318",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB318/tuyen-bo-asean-ve-di-san-van-hoa-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:04:45.711750703Z",
+  "page_sha256": "c86444244070e67bc7a17e6a5fa410dd803123ce169d9e9c117c5e68bd674dde",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB318",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/07/2000",
+    "Ngày hiệu lực": "25/07/2000",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố ASEAN về di sản văn hóa [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB318-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9d37278b-fd8f-42c0-a40d-a5a60cc92cda",
+      "path": "raw/dieuuoc/NB318/NB318-1.pdf",
+      "sha256": "774df9973176e6551f0a84a8adec549bd22e62b4d5bca64f6ef56ffbad82f9a6",
+      "bytes": 436951,
+      "content_type": "application/pdf"
+    }
+  ]
+}

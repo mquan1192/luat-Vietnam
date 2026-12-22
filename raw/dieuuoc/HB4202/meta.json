@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4202",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4202/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-ma-roc-ve",
+  "fetched_at": "2026-12-22T04:49:13.670222182Z",
+  "page_sha256": "e760b2f94d36e9665c7a4c2301cd3be9f3b98af61c6c496cb3709acd5c2bb40f",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4202",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/06/2012",
+    "Ngày hiệu lực": "29/03/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Ma-rốc về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4202-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/20c0734d-9390-4d74-b390-2b94f8743158",
+      "path": "raw/dieuuoc/HB4202/HB4202-1.pdf",
+      "sha256": "8c4b06e88816fd26cccf7ba6b9587c6c0b3de99c8ffb80b98a22208e76216889",
+      "bytes": 15894203,
+      "content_type": "application/pdf"
+    }
+  ]
+}

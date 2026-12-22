@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5467",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5467/ban-ghi-nho-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-nhan",
+  "fetched_at": "2026-12-22T04:13:27.650808903Z",
+  "page_sha256": "ce87cb8c694ee1b7cba0f2a9208770a5c916b213de2f46280cb1a1d2f0ace958",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5467",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/05/2023",
+    "Ngày hiệu lực": "29/05/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Nhân dân Băng-la-đét về thương mại gạo",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5467-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/998b123e-0d9e-4d74-ad98-3ab8d0a08b9d",
+      "path": "raw/dieuuoc/HB5467/HB5467-1.pdf",
+      "sha256": "d01b34af92606f1ecca40dd8f601585bb566c88828f21dd6975e23ad588a7cc0",
+      "bytes": 898407,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB837",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB837/hiep-dinh-dinh-chien-chien-su-o-viet-nam-hiep-dinh-gio-ne-vo-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:07:33.855916219Z",
+  "page_sha256": "ee59f2c0d16135e9efbb4c3e2d3f722d0d1f8b05fea5eb0891fee53dda1147aa",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB837",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/07/1954",
+    "Ngày hiệu lực": "22/07/1954",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Đình chiến chiến sự ở Việt Nam (Hiệp định Giơ-ne-vơ) [dịch không chính thức]",
+    "Trạng thái": "Hết hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB837-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b9015f50-2bfd-44d8-a931-999d42d52bd0",
+      "path": "raw/dieuuoc/NB837/NB837-1.pdf",
+      "sha256": "ec88cbdaabd87339dfd81812b2a37d0cb093f01dd48088b24305689709ea3b4e",
+      "bytes": 11017769,
+      "content_type": "application/pdf"
+    }
+  ]
+}

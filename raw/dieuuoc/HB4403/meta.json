@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4403",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4403/hiep-dinh-khung-ve-hop-tac-kinh-te-va-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet",
+  "fetched_at": "2026-12-22T04:41:54.591802735Z",
+  "page_sha256": "c1cdc67340bf46f233e365804d936d7ea4d3ef0409f601225cafe02b00d7b7c1",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4403",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/12/2013",
+    "Ngày hiệu lực": "22/05/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định khung về hợp tác kinh tế và thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Đa dân tộc Bô-li-vi-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4403-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f5110896-6846-4890-9e9e-b2a89063b1c3",
+      "path": "raw/dieuuoc/HB4403/HB4403-1.pdf",
+      "sha256": "9f592f4136756561b54c54193f24b56abc6d9e4691e07cf0f460a6c8992b0e8a",
+      "bytes": 8203779,
+      "content_type": "application/pdf"
+    }
+  ]
+}

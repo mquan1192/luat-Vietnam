@@ -1,0 +1,309 @@
+{
+  "source": "dieuuoc",
+  "id": "NB985",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB985/hiep-dinh-doi-tac-kinh-te-toan-dien-khu-vuc-rcep",
+  "fetched_at": "2026-12-22T04:02:22.127686994Z",
+  "page_sha256": "8bcfca9d15fbb4dac4d2f86a040b8799a2210ee9261fe1b754b24302d4fd2a3a",
+  "attrs": {
+    "Bản dịch": "Bản tiếng Việt tham khảo do Trung tâm WTO và Hội nhập (VCCI) đăng, gồm lời văn các chương; chưa gồm Phụ lục 3A và các biểu cam kết.",
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB985",
+    "Nguồn": "Trung tâm WTO và Hội nhập, VCCI (trungtamwto.vn)",
+    "Ngày ban hành": "15/11/2020",
+    "Ngày hiệu lực": "01/01/2022",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Đối tác kinh tế toàn diện khu vực (RCEP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB985-1.pdf",
+      "url": "https://trungtamwto.vn/download/20570/00-loi-mo-dau.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-1.pdf",
+      "sha256": "df17fb8cd9a4cd9313f3dba68f02a4740d0ed6866f938c01057196fb3af1468e",
+      "bytes": 304259,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-2.pdf",
+      "url": "https://trungtamwto.vn/download/20571/01-chuong-cac-dieu-khoan-ban-dau-va-dinh-nghia-chung.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-2.pdf",
+      "sha256": "c6ccdf438697f074afc1dd8b94af92151184ff0c84496e177a9538ad490ec588",
+      "bytes": 230277,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-3.pdf",
+      "url": "https://trungtamwto.vn/download/20572/02-chuong-thuong-mai-hang-hoa.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-3.pdf",
+      "sha256": "9fea406d2567f4260bad7d3f2e693dc96fc2c52dbaf6b0f916b6c1ebeef820d1",
+      "bytes": 488676,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-4.pdf",
+      "url": "https://trungtamwto.vn/download/20573/03-chuong-quy-tac-xuat-xu.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-4.pdf",
+      "sha256": "8febdf8d676452795059853b44672527951807de27bb2ca65291534dfa14b2c0",
+      "bytes": 522002,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-5.pdf",
+      "url": "https://trungtamwto.vn/download/20575/03b-phu-luc-3b.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-5.pdf",
+      "sha256": "d4c4b12fd7b42277356f99249b1db1527cca037583bd55a2667e76bb55e724ae",
+      "bytes": 171242,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-6.pdf",
+      "url": "https://trungtamwto.vn/download/20577/04-chuong-cac-thu-tuc-hai-quan-va-thuan-loi-hoa-thuong-mai.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-6.pdf",
+      "sha256": "50a5ee15e1510eea666cde3a0f55fcbf4985691492d27f6bb04b6e42952d21a0",
+      "bytes": 516423,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-7.pdf",
+      "url": "https://trungtamwto.vn/download/20579/04a-phu-luc-4a.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-7.pdf",
+      "sha256": "dec649f85b540201a959261703c3ea7da4fcd303f20e73aae2fb732041c07114",
+      "bytes": 338523,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-8.pdf",
+      "url": "https://trungtamwto.vn/download/20580/05-chuong-cac-bien-phap-an-toan-thuc-pham-va-kiem-dich-dong-thuc-vat-sps.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-8.pdf",
+      "sha256": "86820ce0faa8d6612f547c840610d7c9013fd1cd4d74b47cac7fda1c58742437",
+      "bytes": 389538,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-9.pdf",
+      "url": "https://trungtamwto.vn/download/20581/06-chuong-tieu-chuan-quy-chuan-ky-thuat-va-quy-trinh-ky-thuat-va-quy-trinh-danh-gia-su-phu-hop.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-9.pdf",
+      "sha256": "9d59a57405053b2d76f8c9b13f128b046d88672a1b67aba3722c6b53be738896",
+      "bytes": 223112,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-10.pdf",
+      "url": "https://trungtamwto.vn/download/20582/07-chuong-phong-ve-thuong-mai.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-10.pdf",
+      "sha256": "76479ee047c2cc940f440bcb822cb7d6878cfadd5f02e6a9ea0e229dd50114eb",
+      "bytes": 383621,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-11.pdf",
+      "url": "https://trungtamwto.vn/download/20583/07a-phu-luc-7a.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-11.pdf",
+      "sha256": "bce7e0d8f83c9d03759a193b53c9e22ba0093ab499b435054163e9d7235ba0db",
+      "bytes": 254497,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-12.pdf",
+      "url": "https://trungtamwto.vn/download/20584/08-chuong-thuong-mai-dich-vu.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-12.pdf",
+      "sha256": "37e7800b8479a873555c14b32e3f277a636494970bd9cb3d05af057ac2053ff8",
+      "bytes": 552723,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-13.pdf",
+      "url": "https://trungtamwto.vn/download/20585/08a-phu-luc-8a.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-13.pdf",
+      "sha256": "d1e1ef518ed672f4129cd8f8b944b4d80b04d24009d0285e8e3611e61b138757",
+      "bytes": 375090,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-14.pdf",
+      "url": "https://trungtamwto.vn/download/20586/08b-phu-luc-8b.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-14.pdf",
+      "sha256": "fea11fd043bcfaea9b0bbac984612f38cdb15cb0b1cfa05293abc2b3a4725b26",
+      "bytes": 424682,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-15.pdf",
+      "url": "https://trungtamwto.vn/download/20587/08c-phu-luc-8c.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-15.pdf",
+      "sha256": "0141b8d31f69aee2e1632351b799d46c09cc8673586931b6a3ca8c8e7ee890c1",
+      "bytes": 133757,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-16.pdf",
+      "url": "https://trungtamwto.vn/download/20588/09-chuong-di-chuyen-the-nhan.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-16.pdf",
+      "sha256": "0a87501ee6de02262c2d62336c207833bebbe86cafba069d1905f20e08774149",
+      "bytes": 232662,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-17.pdf",
+      "url": "https://trungtamwto.vn/download/20589/10-chuong-dau-tu.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-17.pdf",
+      "sha256": "4f576113ac904437ba00f048cd3494e4bde00c6ca05da9d142783e71eb26ddaf",
+      "bytes": 378932,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-18.pdf",
+      "url": "https://trungtamwto.vn/download/20590/10a-phu-luc-10a.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-18.pdf",
+      "sha256": "e528850332e42f0b86415a1f92ba7e5b9d69c223f8acf6af6a438794334b7500",
+      "bytes": 231539,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-19.pdf",
+      "url": "https://trungtamwto.vn/download/20591/10b-phu-luc-10b.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-19.pdf",
+      "sha256": "c8a5590e54daae168ef1cd1083cf343ed1b9d71ebeed22a72e871b86ef9c3bc7",
+      "bytes": 240230,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-20.pdf",
+      "url": "https://trungtamwto.vn/download/20592/11-chuong-so-huu-tri-tue.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-20.pdf",
+      "sha256": "7f8c5746e7779ad29c4044322d53299d8065be4f3bc2bbd230ffa903763baf45",
+      "bytes": 764396,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-21.pdf",
+      "url": "https://trungtamwto.vn/download/20593/11a-phu-luc-11a.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-21.pdf",
+      "sha256": "0c06038c07fec7092ee07df537596cd6d22ff647f7fabb0cfa8227c5ac1b73d4",
+      "bytes": 257046,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-22.pdf",
+      "url": "https://trungtamwto.vn/download/20594/11b-phu-luc-11b.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-22.pdf",
+      "sha256": "77955c32eb111d5984d3ceed9e5f9a5bf15c8b2bc50fd7ac9efe408b3bb7e895",
+      "bytes": 250716,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-23.pdf",
+      "url": "https://trungtamwto.vn/download/20595/12-chuong-thuong-mai-dien-tu.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-23.pdf",
+      "sha256": "c07121a0c0c75cef874c09747853b733ab619247c81fa41418168e55a8f7693d",
+      "bytes": 455537,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-24.pdf",
+      "url": "https://trungtamwto.vn/download/20596/13-chuong-canh-tranh.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-24.pdf",
+      "sha256": "ba1f6d4d531f94ab07b8368767d4fc7b192f619b0b5b79928c92cee250571f1e",
+      "bytes": 324715,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-25.pdf",
+      "url": "https://trungtamwto.vn/download/20597/13a-phu-luc-13a.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-25.pdf",
+      "sha256": "1aa77a3c00dbd5ea8b5da7dc308265d5a299674d4730433c620d15269d758514",
+      "bytes": 147322,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-26.pdf",
+      "url": "https://trungtamwto.vn/download/20598/13b-phu-luc-13b.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-26.pdf",
+      "sha256": "f7c7f7685505c81e3fd5dba35f1501681200f1f216c4222686a6c468830c0e6b",
+      "bytes": 147147,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-27.pdf",
+      "url": "https://trungtamwto.vn/download/20599/13c-phu-luc-13c.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-27.pdf",
+      "sha256": "1b2686fae74f2effae71a260b838a4f3533f8db15fffa0fb01aafb08ac7e3837",
+      "bytes": 147138,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-28.pdf",
+      "url": "https://trungtamwto.vn/download/20600/13d-phu-luc-13d.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-28.pdf",
+      "sha256": "c55c4ca9af2343317c841ed3a1831c8fbd358d556d50cc647a46967124d52953",
+      "bytes": 147086,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-29.pdf",
+      "url": "https://trungtamwto.vn/download/20601/14-chuong-doanh-nghiep-nho-va-vua.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-29.pdf",
+      "sha256": "954cf9e1899fd107cbf040592c6ed08ef23be5791f13c577b6d2dcdb3d1d80fc",
+      "bytes": 141959,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-30.pdf",
+      "url": "https://trungtamwto.vn/download/20602/15-chuong-hop-tac-kinh-te-va-ki-thuat.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-30.pdf",
+      "sha256": "faddf35b7cc274f1ace44f97bd40240979cfa4f3179f2656ef448145bfb86b58",
+      "bytes": 156515,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-31.pdf",
+      "url": "https://trungtamwto.vn/download/20603/16-chuong-mua-sam-chinh-phu.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-31.pdf",
+      "sha256": "bc8e0c6e4660cd067f2b5a18149678ea2572f30d22a2b66cbea4ee11f3d371e9",
+      "bytes": 228567,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-32.pdf",
+      "url": "https://trungtamwto.vn/download/20604/17-chuong-cac-dieu-khoan-chung-va-ngoai-le.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-32.pdf",
+      "sha256": "e90688e7a843f687804a1f920b56c5ec4b46bf96871fced1c054d17f9d97a939",
+      "bytes": 465247,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-33.pdf",
+      "url": "https://trungtamwto.vn/download/20605/18-chuong-cac-dieu-khoan-the-che.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-33.pdf",
+      "sha256": "3b04de17b317770e515f51f3a2b86830e6c9ac0a50fa997477d3f6a96d63e66e",
+      "bytes": 313298,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-34.pdf",
+      "url": "https://trungtamwto.vn/download/20608/18a-phu-luc-18a.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-34.pdf",
+      "sha256": "047469e988d5ac1af736d2fad20325cf610bccf1ec7cd3d8975d140a3acbc954",
+      "bytes": 239082,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-35.pdf",
+      "url": "https://trungtamwto.vn/download/20606/19-chuong-giai-quyet-tranh-chap.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-35.pdf",
+      "sha256": "13079b0fb6a2b2be8998f0bacc0f2909e666652708433f8de70e6fab47db427f",
+      "bytes": 528413,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB985-36.pdf",
+      "url": "https://trungtamwto.vn/download/20607/20-chuong-cac-dieu-khoan-cuoi.pdf",
+      "path": "raw/dieuuoc/NB985/NB985-36.pdf",
+      "sha256": "44f7cc46bbd4af723d47e94ceb63dc3212149364461ce3548c418774a0a8357c",
+      "bytes": 331450,
+      "content_type": "application/pdf"
+    }
+  ]
+}

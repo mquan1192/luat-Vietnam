@@ -1,0 +1,52 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4684",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4684/hiep-dinh-thuong-mai-tu-do-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-voi-lien-minh-kinh-te-a-au",
+  "fetched_at": "2026-12-22T04:35:40.144327155Z",
+  "page_sha256": "398a38d4375507baa53077567f647af503894f40e97676fce5b8ff4ce195dd98",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4684",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/05/2015",
+    "Ngày hiệu lực": "05/10/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại tự do giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam với Liên minh Kinh tế Á - Âu và các quốc gia thành viên Liên minh [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4684-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/868ec400-f371-4a79-a680-5fd3fe9fa9a6",
+      "path": "raw/dieuuoc/HB4684/HB4684-1.pdf",
+      "sha256": "df8b8cbe2c3eefd72b22980bcc740b4ab0e6679cb1c62fa54e3e86fabdb0d46b",
+      "bytes": 140023,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4684-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/65f5db34-0809-433c-8ae7-ca953292aebd",
+      "path": "raw/dieuuoc/HB4684/HB4684-2.pdf",
+      "sha256": "f31e618b90ba80925d58e6eef4f53b2e45ad72fd4951d96910a9c318261b606e",
+      "bytes": 192350,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB4684-3.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/65f5db34-0809-433c-8ae7-ca953292aebd",
+      "path": "raw/dieuuoc/HB4684/HB4684-3.pdf",
+      "sha256": "aa830e271cb9df03e06e79fa70078781b8d0e1845ed96d2733c1381b3db4beac",
+      "bytes": 4653186,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB4684-4.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/65f5db34-0809-433c-8ae7-ca953292aebd",
+      "path": "raw/dieuuoc/HB4684/HB4684-4.pdf",
+      "sha256": "e8d9d7720ddbe9128041dca39be737b0a0d3f405db56a29d073a48f94122ac1c",
+      "bytes": 183310,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

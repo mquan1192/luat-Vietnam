@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB897",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB897/cong-uoc-la-hay-ve-tong-dat-ra-nuoc-ngoai-giay-to-tu-phap-va-ngoai-tu-phap-trong-linh-vuc-dan-su",
+  "fetched_at": "2026-12-22T03:42:50.987347134Z",
+  "page_sha256": "b9df696ef3b5344e5620978ede2c8b1f7469b4890a4a2a1dec8d65a8906a9828",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB897",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/03/2016",
+    "Ngày hiệu lực": "01/10/2016",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước La Hay về tống đạt ra nước ngoài giấy tờ tư pháp và ngoài tư pháp trong lĩnh vực dân sự hoặc thương mại (Gia nhập 2016)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB897-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6342eecc-589b-4c51-a7c1-ca9565ade700",
+      "path": "raw/dieuuoc/NB897/NB897-1.pdf",
+      "sha256": "7f0fdbecf2e0919539b36bb57a891ad21e0f21fd458e5966c95fd62739db23a5",
+      "bytes": 643361,
+      "content_type": "application/pdf"
+    }
+  ]
+}

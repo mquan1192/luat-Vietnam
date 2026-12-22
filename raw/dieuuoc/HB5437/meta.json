@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5437",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5437/thoa-thuan-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-dan-chu",
+  "fetched_at": "2026-12-22T04:16:42.262481042Z",
+  "page_sha256": "0cca22739cceacc03c35e0e5906b7605791bb1190d3436a8c8ecb8779103f309",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5437",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/03/2022",
+    "Ngày hiệu lực": "21/03/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Dân chủ Nhân dân Lào về Quy trình thực hiện dự án đầu tư xây dựng sử dụng nguồn vốn viện trợ của Chính phủ Việt Nam do Chính phủ Lào đảm nhận có sự phối hợp của Chính phủ Việt Nam",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5437-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d1452c4f-124f-49cd-bc1b-829a2f075e49",
+      "path": "raw/dieuuoc/HB5437/HB5437-1.pdf",
+      "sha256": "91c5673ac6e3bd3a608280e2e123e9d0181e7938a15abaac9d9a9f317276172b",
+      "bytes": 3061995,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3501",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3501/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-be-la",
+  "fetched_at": "2026-12-22T05:05:34.545045166Z",
+  "page_sha256": "338476c658560013c76dd5602bfecef705e1b19ea08906175222937bd1e21453",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3501",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/04/2008",
+    "Ngày hiệu lực": "25/11/2008",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt nam và Chính phủ nước Cộng hòa Bê-la-rút về hợp tác và hỗ trợ hành chính lẫn nhau trong lĩnh vực Hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3501-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/514197a3-8243-4088-b35d-574c435d1a21",
+      "path": "raw/dieuuoc/HB3501/HB3501-1.pdf",
+      "sha256": "3168c5fe56fc56dbb5634ffdd71a8da22417a7795f485b90127e6b9c15391abc",
+      "bytes": 1275891,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB3501-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5762b1d0-3d6e-49ee-976a-94266d8c872f",
+      "path": "raw/dieuuoc/HB3501/HB3501-2.pdf",
+      "sha256": "1e3439c3df2de81e4b031398ec54a100226e83375d3e40d833b4ec6f80938c19",
+      "bytes": 34596,
+      "content_type": "application/pdf"
+    }
+  ]
+}

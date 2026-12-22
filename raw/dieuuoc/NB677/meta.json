@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB677",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB677/nghi-dinh-thu-khong-bat-buoc-ve-buon-ban-tre-em-mai-dam-tre-em-va-van-hoa-pham-khieu-dam-tre-em-bo",
+  "fetched_at": "2026-12-22T04:04:41.992079468Z",
+  "page_sha256": "2fabcfbf05cb29cdc1c3afef4de98473177143282adc320c76601b3f82936dd8",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB677",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/09/2000",
+    "Ngày hiệu lực": "18/01/2002",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư không bắt buộc về buôn bán trẻ em, mại dâm trẻ em và văn hóa phẩm khiêu dâm trẻ em, bổ sung cho Công ước về Quyền trẻ em",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB677-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e0543d85-7941-4981-b462-19ca4fc049ec",
+      "path": "raw/dieuuoc/NB677/NB677-1.pdf",
+      "sha256": "9ded983b8ac3f76619f37a81e4bc50a28636aa34d85c01544e2318effe72fc87",
+      "bytes": 753560,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3764",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3764/quan-he-doi-tac-toan-dien-giua-viet-nam-va-o-xtray-li-a",
+  "fetched_at": "2026-12-22T04:58:26.677913603Z",
+  "page_sha256": "e67723f86ee655c12f444348112924546e9d348eda9f3203ac428bb917566f7e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3764",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/09/2009",
+    "Ngày hiệu lực": "07/09/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Quan hệ đối tác toàn diện giữa Viêt Nam và Ô-xtrây-li-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3764-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/96855130-1b60-4245-9c6b-8ae33f61cf55",
+      "path": "raw/dieuuoc/HB3764/HB3764-1.pdf",
+      "sha256": "f665b7ff2359bc5c11d47685aae13ac4b29a53cfebbe508c5cf4e779c138b9a1",
+      "bytes": 666695,
+      "content_type": "application/pdf"
+    }
+  ]
+}

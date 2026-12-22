@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB986",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB986/dieu-le-cua-to-chuc-tai-chinh-quoc-te-ifc-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:06:43.528772305Z",
+  "page_sha256": "f518637ddd07dd83ec28b32756cb4f4377c76d5150c902db3d77ca38443a821b",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB986",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/02/1967",
+    "Ngày hiệu lực": "23/02/1967",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Điều lệ của Tổ chức Tài chính quốc tế (IFC) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB986-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b0f65aaa-94bc-4e12-b442-54c1429a57e7",
+      "path": "raw/dieuuoc/NB986/NB986-1.pdf",
+      "sha256": "b814b96ecf8ca27414cb92851c01d9eda9cd0a76d946fc05a7d9af6e404e4524",
+      "bytes": 345929,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB986-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/052fa512-dc01-4b08-9592-599c30492b21",
+      "path": "raw/dieuuoc/NB986/NB986-2.pdf",
+      "sha256": "f0576dd3ae804f3ae9f399670452e47a2fc5bef4885a4cea5f39345a3e14581a",
+      "bytes": 6970887,
+      "content_type": "application/pdf"
+    }
+  ]
+}

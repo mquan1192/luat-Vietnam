@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3787",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3787/hiep-dinh-ve-cua-khau-va-quy-che-quan-ly-cua-khau-bien-gioi-tren-dat-lien-giua-chinh-phu-nuoc-cong",
+  "fetched_at": "2026-12-22T04:57:44.695957073Z",
+  "page_sha256": "399cdabbfd6728726c8f87cd44554b22f109fa95384d2ece4e309086e6c53924",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3787",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/11/2009",
+    "Ngày hiệu lực": "14/07/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về cửa khẩu và quy chế quản lý cửa khẩu biên giới trên đất liền giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3787-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cc61ca77-8354-4b14-a891-0741cf7385bf",
+      "path": "raw/dieuuoc/HB3787/HB3787-1.pdf",
+      "sha256": "adc9d827852f897d72cd70027fde7b2cf6db00691f0cb0154c0eff51ce277480",
+      "bytes": 1235287,
+      "content_type": "application/pdf"
+    }
+  ]
+}

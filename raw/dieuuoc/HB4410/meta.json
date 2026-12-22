@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4410",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4410/hiep-dinh-ve-dan-do-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-cam-pu-chia",
+  "fetched_at": "2026-12-22T04:41:06.569510585Z",
+  "page_sha256": "e1957ae48cd4f133607dc20776944102e7acab95c933fed86307e6a7529fece0",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4410",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/12/2013",
+    "Ngày hiệu lực": "09/10/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Cam-pu-chia",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4410-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b4dc4cdc-0c53-4297-8c0f-2c3d2f8ba432",
+      "path": "raw/dieuuoc/HB4410/HB4410-1.pdf",
+      "sha256": "16dde17cd8ddc8750399f968cec521ac135b1b1c8bc2e9ca41b06b59b9c80ba6",
+      "bytes": 28440066,
+      "content_type": "application/pdf"
+    }
+  ]
+}

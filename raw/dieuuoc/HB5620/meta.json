@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5620",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5620/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-niu-di-lan-lien",
+  "fetched_at": "2026-12-22T04:30:19.782476230Z",
+  "page_sha256": "20551cf7f7efc0a5d3f1808855c2e11b298fd22e61815e23f07ff86ff6ae4984",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5620",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Niu Di-lân liên quan đến Mục B (Giải quyết tranh chấp giữa nhà đầu tư và nhà nước) thuộc chương 9 (Đầu tư) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5620-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6593c3a1-de95-4ab0-98fa-73171383e985",
+      "path": "raw/dieuuoc/HB5620/HB5620-1.pdf",
+      "sha256": "d20f28feb172df60518a55953735009a4df9f4841a32878a7e6d47f20d7978e4",
+      "bytes": 3143529,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5620-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b1989905-98e0-4254-a87d-a756538ca21d",
+      "path": "raw/dieuuoc/HB5620/HB5620-2.pdf",
+      "sha256": "79729742f68021c24cb683566028b058294bdac73fc184a44c805ef7c6b529fa",
+      "bytes": 1704884,
+      "content_type": "application/pdf"
+    }
+  ]
+}

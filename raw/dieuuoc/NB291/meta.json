@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB291",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB291/hiep-dinh-khung-asean-ve-tao-dieu-kien-thuan-loi-cho-hang-qua-canh-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:04:52.388382848Z",
+  "page_sha256": "72931a7aaef9b3d6da53ad6c2042757c1498e4778bd93bc60597d6db1a1ff631",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB291",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/12/1998",
+    "Ngày hiệu lực": "02/10/2000",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định khung ASEAN về tạo điều kiện thuận lợi cho hàng quá cảnh [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB291-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/def8913d-ea11-4a66-aa95-0f6b5ac4cf10",
+      "path": "raw/dieuuoc/NB291/NB291-1.pdf",
+      "sha256": "58504dec6f6ac44b8f1cb78ff81ec3ac96aac4080e667bf12094a1ad9145ae24",
+      "bytes": 628074,
+      "content_type": "application/pdf"
+    }
+  ]
+}

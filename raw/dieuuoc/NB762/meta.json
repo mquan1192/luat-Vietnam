@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB762",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB762/nghi-dinh-thu-sua-doi-hiep-dinh-asean-ve-di-chuyen-the-nhan",
+  "fetched_at": "2026-12-22T03:34:38.229691Z",
+  "page_sha256": "07ed59a93dcb92e2f18363efc37760e7dae658e051fa26f12ee9ed4d86203f10",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB762",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/03/2024",
+    "Ngày hiệu lực": "19/08/2024",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định ASEAN về di chuyển thể nhân",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB762-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5f1b72bd-44dc-4ce4-bc4e-65dfebcbabb0",
+      "path": "raw/dieuuoc/NB762/NB762-1.pdf",
+      "sha256": "b0faf82a72a12cd5093aa106730292d08a9c077595a2a60c2a67df5b244b4b71",
+      "bytes": 4792617,
+      "content_type": "application/pdf"
+    }
+  ]
+}

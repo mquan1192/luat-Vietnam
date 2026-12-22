@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2690",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2690/ban-ghi-nho-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-nhan",
+  "fetched_at": "2026-12-22T05:08:55.734895749Z",
+  "page_sha256": "1dc4aec589c954812117ed061fef5702b1eca257586e39eb473df8a7e2b86fea",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2690",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/07/2005",
+    "Ngày hiệu lực": "19/10/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và chính phủ nước Công hòa nhân dân Trung Hoa về một số vấn đề của Hiệp định thương mại hàng hóa thuộc Hiệp định khung về hợp tác kinh tế toàn diện giữa ASEAN và Trung Quốc",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2690-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cfca0b0b-dd73-4261-8fe7-b34ef092e3ac",
+      "path": "raw/dieuuoc/HB2690/HB2690-1.pdf",
+      "sha256": "4f06d359e1cca524ae9976e82acfceeeb492d337f8e162e3801172abf5efa030",
+      "bytes": 2691701,
+      "content_type": "application/pdf"
+    }
+  ]
+}

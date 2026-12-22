@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4509",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4509/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-o-xto-ray-li",
+  "fetched_at": "2026-12-22T04:39:45.139878581Z",
+  "page_sha256": "0ccd15b72efdfbe95ad412da446a0bc6827bd9bc2f4eed511facce381b3f1639",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4509",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/07/2014",
+    "Ngày hiệu lực": "05/04/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Ô-xtơ-rây-li-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4509-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3f73393c-e8fe-43ea-9f38-289904780845",
+      "path": "raw/dieuuoc/HB4509/HB4509-1.pdf",
+      "sha256": "842fe81398cd0394b0c7b44cf7f82b0f6b2ab967b7ed62ec08826601f71d54a9",
+      "bytes": 835444,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4509-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/94b46473-26fa-4954-8f1b-c4a742a9841a",
+      "path": "raw/dieuuoc/HB4509/HB4509-2.pdf",
+      "sha256": "58a731453e0c764e155c7f5296b36151db95615021e8e6a2c75e982c607f3907",
+      "bytes": 34865,
+      "content_type": "application/pdf"
+    }
+  ]
+}

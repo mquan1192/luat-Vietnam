@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB589",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB589/ban-ghi-nho-ve-thanh-lap-trung-tam-asean-han-quoc-giua-cac-quoc-gia-thanh-vien-asean-va-dai-han-dan",
+  "fetched_at": "2026-12-22T03:52:17.789719220Z",
+  "page_sha256": "0e2b462d2ccf4876fe203018a61364f8f1da683ca59b25e3b24db87ae6bb6391",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB589",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/11/2007",
+    "Ngày hiệu lực": "03/12/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ về thành lập Trung tâm ASEAN - Hàn Quốc giữa các quốc gia thành viên ASEAN và Đại hàn Dân quốc [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB589-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/57622ea0-004a-4fc2-962e-088611526d6f",
+      "path": "raw/dieuuoc/NB589/NB589-1.pdf",
+      "sha256": "339e4c5f4dcaf59d210515e2fe59f29992079085d8cb436b07ef6a20a841289d",
+      "bytes": 764732,
+      "content_type": "application/pdf"
+    }
+  ]
+}

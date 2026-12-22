@@ -1,0 +1,29 @@
+{
+  "source": "dieuuoc",
+  "id": "NB28",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB28/cong-uoc-ve-cong-nhan-va-thi-hanh-quyet-dinh-cua-trong-tai-nuoc-ngoai-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:21.321333517Z",
+  "page_sha256": "53a4ea8e2238eaddfe0d202b56d35b672ccbabd1ff14953874dbcd27b2ff269c",
+  "attrs": {
+    "Bản dịch": "Bản dịch tiếng Việt tham khảo do trang newyorkconvention.org đăng, không phải bản dịch chính thức.",
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB28",
+    "Nguồn": "newyorkconvention.org",
+    "Ngày ban hành": "12/09/1995",
+    "Ngày hiệu lực": "11/12/1995",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước về công nhận và thi hành quyết định của trọng tài nước ngoài [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB28-1.pdf",
+      "url": "https://www.newyorkconvention.org/media/uploads/pdf/4/4/4408_vietnamese-translation-of-the-new-york-convention.pdf",
+      "path": "raw/dieuuoc/NB28/NB28-1.pdf",
+      "sha256": "b9fa240423d95a883fb043a08c1c5ddcbebb09bffe8365c4f8676bae6a44d427",
+      "bytes": 562686,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB790",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB790/nghi-dinh-thu-thu-2-sua-doi-hiep-dinh-ve-thuong-mai-hang-hoa-thuoc-hiep-dinh-khung-ve-hop-tac-kinh",
+  "fetched_at": "2026-12-22T03:48:54.261706501Z",
+  "page_sha256": "65fa5ce1e8093f5b5f16d8107caa70d553a4e72be20a7837da9d1917e044c055",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB790",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/11/2011",
+    "Ngày hiệu lực": "11/07/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thứ 2 sửa đổi Hiệp định về thương mại hàng hóa thuộc Hiệp định khung về hợp tác kinh tế toàn diện giữa Chính phủ các nước thành viên Hiệp hội các quốc gia Đông Nam Á và Đại Hàn Dân quốc",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB790-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f7959170-68ba-4513-b349-0465eefce845",
+      "path": "raw/dieuuoc/NB790/NB790-1.pdf",
+      "sha256": "5ab18577c166ecd217db46e1ce181a24a1f0a65da442995684bfb75bf10cf5f6",
+      "bytes": 3453045,
+      "content_type": "application/pdf"
+    }
+  ]
+}
