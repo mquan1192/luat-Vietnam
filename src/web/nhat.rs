@@ -24,7 +24,7 @@ const LUU_Y: &str = "Bản tiếng Việt là bản dịch tham khảo do QLaw s
 const E_GOV: &str = "https://laws.e-gov.go.jp";
 
 /// Cách nói quen dùng của người Việt ở Nhật → chữ dùng trong bản dịch. Cột trái không dấu, chữ thường.
-const DONG_NGHIA: [(&str, &str); 41] = [
+const DONG_NGHIA: [(&str, &str); 50] = [
     ("nghi viec", "thôi việc"),
     ("phat tien", "tiền phạt vi phạm bồi thường"),
     ("thai san", "trước và sau khi sinh"),
@@ -42,6 +42,15 @@ const DONG_NGHIA: [(&str, &str); 41] = [
     ("quyt luong", "trả lương"),
     ("tru luong", "khấu trừ lương trả lương"),
     ("giu luong", "tiết kiệm bắt buộc trả lương"),
+    ("that nghiep", "trợ cấp cơ bản thất nghiệp"),
+    ("tien that nghiep", "trợ cấp cơ bản thất nghiệp"),
+    ("koyou hoken", "bảo hiểm việc làm thất nghiệp"),
+    ("hello work", "cơ quan ổn định việc làm công"),
+    ("ikukyu", "nghỉ chăm con"),
+    ("nghi nuoi con", "nghỉ chăm con"),
+    ("con om", "nghỉ phép chăm con ốm"),
+    ("sekuhara", "quấy rối tình dục"),
+    ("saitei chingin", "tiền lương tối thiểu"),
     ("rosai", "tai nạn lao động"),
     ("roudousaigai", "tai nạn lao động"),
     ("nenkin", "lương hưu"),
