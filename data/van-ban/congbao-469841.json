@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/221-2026-nd-cp.md",
-  "so_dieu": 70,
+  "so_dieu": 86,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -1332,8 +1332,15 @@
         "m) Thông tin về Hội đồng điều tra, đầu mối liên lạc;",
         "n) Thông tin về hàng nguy hiểm trên tàu bay;",
         "o) Yêu cầu quốc gia được thông báo phản hồi về việc có cử Đại diện được ủy quyền tham gia điều tra hay không; trường hợp cử Đại diện được ủy quyền thì thông báo tên, thông tin liên hệ và thời gian dự kiến có mặt tại hiện trường.",
-        "4. Ngôn ngữ thông báo là tiếng Anh hoặc một trong các ngôn ngữ làm việc của ICAO; trường hợp cần thiết có thể sử dụng ngôn ngữ của quốc gia nhận thông báo.",
-        "Điều 71. Trách nhiệm bảo vệ hiện trường và bảo toàn bằng chứng",
+        "4. Ngôn ngữ thông báo là tiếng Anh hoặc một trong các ngôn ngữ làm việc của ICAO; trường hợp cần thiết có thể sử dụng ngôn ngữ của quốc gia nhận thông báo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "71",
+      "tieu_de": "Trách nhiệm bảo vệ hiện trường và bảo toàn bằng chứng",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Trách nhiệm của Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương:",
         "a) Ngay khi nhận được thông báo hoặc phát hiện tàu bay bị tai nạn, sự cố nghiêm trọng trên địa bàn, Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương tổ chức các lực lượng để cứu nạn, cứu hộ và bảo vệ hiện trường;",
         "b) Thiết lập vành đai an ninh, phong tỏa khu vực xảy ra tai nạn (bao gồm cả khu vực có mảnh vỡ phân tán); ngăn chặn người không có nhiệm vụ xâm nhập để bảo đảm an ninh trật tự và bảo vệ nguyên trạng hiện trường cho đến khi Cơ quan điều tra tiếp nhận quyền kiểm soát hiện trường cho mục đích xác minh, điều tra.",
@@ -1347,8 +1354,15 @@
         "d) Khi tàu bay hoặc mảnh vỡ gây cản trở nghiêm trọng đến hoạt động giao thông công cộng (đường băng, đường sắt, đường bộ huyết mạch) và việc di dời là bắt buộc để khôi phục hoạt động an toàn.",
         "5. Bàn giao hiện trường:",
         "a) Lực lượng bảo vệ hiện trường có trách nhiệm bàn giao toàn bộ quyền kiểm soát hiện trường, các bằng chứng đã thu thập và các thông tin liên quan cho Hội đồng điều tra hoặc Tổ điều tra ngay khi Hội đồng điều tra hoặc Tổ điều tra tiếp cận được hiện trường và yêu cầu quyền kiểm soát;",
-        "b) Lực lượng bảo vệ hiện trường có trách nhiệm tiếp tục phối hợp với Hội đồng hoặc Tổ điều tra trong việc bảo vệ hiện trường cho đến khi Hội đồng điều tra hoặc Tổ điều tra quyết định di chuyển tàu bay, vật chứng liên quan về nơi bảo quản, bảo vệ để phục vụ điều tra.",
-        "Điều 72. Bảo quản hồ sơ, dữ liệu và vật chứng phục vụ điều tra",
+        "b) Lực lượng bảo vệ hiện trường có trách nhiệm tiếp tục phối hợp với Hội đồng hoặc Tổ điều tra trong việc bảo vệ hiện trường cho đến khi Hội đồng điều tra hoặc Tổ điều tra quyết định di chuyển tàu bay, vật chứng liên quan về nơi bảo quản, bảo vệ để phục vụ điều tra."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "72",
+      "tieu_de": "Bảo quản hồ sơ, dữ liệu và vật chứng phục vụ điều tra",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Cơ quan điều tra chịu trách nhiệm tổ chức việc tiếp nhận, quản lý, niêm phong, lưu giữ và bảo quản hồ sơ, dữ liệu và vật chứng thu thập được trong quá trình điều tra theo quy định của pháp luật.",
         "2. Việc bảo quản hồ sơ, dữ liệu và vật chứng phục vụ điều tra bao gồm các nội dung sau đây:",
         "a) Tiếp nhận, kiểm kê, phân loại, ghi nhận tình trạng ban đầu của hồ sơ, dữ liệu và vật chứng;",
@@ -1360,44 +1374,107 @@
         "3. Việc thu thập, bảo quản, khai thác và phân tích dữ liệu, vật chứng phục vụ điều tra phải bảo đảm tính khách quan, trung thực, khoa học, chính xác; duy trì tính toàn vẹn, khả năng truy xuất nguồn gốc và chuỗi quản lý chứng cứ; không làm thay đổi, hư hỏng hoặc mất mát dữ liệu, vật chứng.",
         "4. Phạm vi dữ liệu, vật chứng phải thu thập và bảo vệ bao gồm tàu bay, xác tàu bay, bộ phận, linh kiện, mảnh vỡ, hàng hóa, hành lý; dấu vết, hiện trạng tại hiện trường; thiết bị ghi dữ liệu chuyến bay, thiết bị ghi âm buồng lái và các thiết bị ghi khác; dữ liệu giám sát bay, dữ liệu điều hành bay, dữ liệu kiểm soát không lưu, bản ghi âm và bản diễn giải lời ghi âm; hồ sơ khai thác, bảo dưỡng, kế hoạch bay, nhật ký kỹ thuật, hồ sơ nhân sự, dữ liệu khí tượng; thông tin y tế, kết quả xét nghiệm nồng độ cồn, chất kích thích đối với thành viên tổ bay khi cần thiết; các tài liệu, dữ liệu và vật chứng khác có liên quan.",
         "5. Đối với thiết bị ghi dữ liệu chuyến bay, Hội đồng điều tra tổ chức thu hồi, bảo quản, áp dụng biện pháp bảo quản chuyên dụng đối với thiết bị thu hồi dưới nước hoặc trong điều kiện đặc biệt; việc mở, giải mã, khai thác dữ liệu được thực hiện tại cơ sở có đủ năng lực kỹ thuật trong nước hoặc của quốc gia thành viên ICAO, đặc biệt là Quốc gia thiết kế, Quốc gia sản xuất hoặc cơ sở được các quốc gia này chấp thuận.",
-        "6. Người khai thác tàu bay, tổ chức cung cấp dịch vụ hàng không và tổ chức, cá nhân có liên quan có trách nhiệm thu thập, lưu giữ và cung cấp đầy đủ, kịp thời dữ liệu, tài liệu theo yêu cầu của Hội đồng điều tra; hỗ trợ kỹ thuật, tạo điều kiện tiếp cận hiện trường và hệ thống dữ liệu; không che giấu, sửa đổi, tiêu hủy hoặc làm sai lệch chứng cứ.",
-        "Điều 73. Trách nhiệm phối hợp của các tổ chức, cá nhân",
-        "Khi nhận được đề nghị của Hội đồng điều tra về việc trưng tập các cá nhân, huy động các tổ chức hoặc các trang thiết bị, phương tiện để thực hiện điều tra, các bộ, cơ quan ngang bộ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương có trách nhiệm chỉ đạo, phối hợp với Hội đồng điều tra bảo đảm thực hiện đầy đủ theo yêu cầu của công tác điều tra.",
-        "Điều 74. Phối hợp với cơ quan có thẩm quyền tiến hành tố tụng",
+        "6. Người khai thác tàu bay, tổ chức cung cấp dịch vụ hàng không và tổ chức, cá nhân có liên quan có trách nhiệm thu thập, lưu giữ và cung cấp đầy đủ, kịp thời dữ liệu, tài liệu theo yêu cầu của Hội đồng điều tra; hỗ trợ kỹ thuật, tạo điều kiện tiếp cận hiện trường và hệ thống dữ liệu; không che giấu, sửa đổi, tiêu hủy hoặc làm sai lệch chứng cứ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "73",
+      "tieu_de": "Trách nhiệm phối hợp của các tổ chức, cá nhân",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Khi nhận được đề nghị của Hội đồng điều tra về việc trưng tập các cá nhân, huy động các tổ chức hoặc các trang thiết bị, phương tiện để thực hiện điều tra, các bộ, cơ quan ngang bộ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương có trách nhiệm chỉ đạo, phối hợp với Hội đồng điều tra bảo đảm thực hiện đầy đủ theo yêu cầu của công tác điều tra."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "74",
+      "tieu_de": "Phối hợp với cơ quan có thẩm quyền tiến hành tố tụng",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Trong quá trình tổ chức điều tra sự cố nghiêm trọng, tai nạn tàu bay, nếu phát hiện hành vi can thiệp bất hợp pháp, Hội đồng điều tra sẽ thông báo cho Bộ Công an để xem xét xử lý theo quy định.",
         "2. Trường hợp vụ việc liên quan đến sự cố nghiêm trọng, tai nạn tàu bay được khởi tố vụ án hình sự theo quy định của pháp luật về tố tụng hình sự, Hội đồng điều tra có trách nhiệm phối hợp với cơ quan có thẩm quyền tiến hành tố tụng; cung cấp đầy đủ, kịp thời thông tin, tài liệu cần thiết theo yêu cầu để phục vụ hoạt động điều tra, truy tố, xét xử.",
-        "3. Hoạt động điều tra của cơ quan có thẩm quyền tiến hành tố tụng được tiến hành độc lập với hoạt động của Hội đồng điều tra của Bộ Xây dựng.",
-        "Điều 75. Tổ chức điều tra lại",
+        "3. Hoạt động điều tra của cơ quan có thẩm quyền tiến hành tố tụng được tiến hành độc lập với hoạt động của Hội đồng điều tra của Bộ Xây dựng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "75",
+      "tieu_de": "Tổ chức điều tra lại",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Việc quyết định điều tra lại đối với sự cố nghiêm trọng hoặc tai nạn tàu bay sau khi kết thúc điều tra chỉ được thực hiện trong trường hợp phát hiện chứng cứ mới quan trọng có thể làm thay đổi kết luận về nguyên nhân và trách nhiệm đối với sự cố, tai nạn tàu bay.",
-        "2. Thẩm quyền tổ chức điều tra và thủ tục mở lại điều tra sự cố nghiêm trọng, tai nạn tàu bay áp dụng như đối với việc tổ chức điều tra lần đầu.",
-        "Điều 76. Trả lại tàu bay và các trang bị, thiết bị tàu bay",
+        "2. Thẩm quyền tổ chức điều tra và thủ tục mở lại điều tra sự cố nghiêm trọng, tai nạn tàu bay áp dụng như đối với việc tổ chức điều tra lần đầu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "76",
+      "tieu_de": "Trả lại tàu bay và các trang bị, thiết bị tàu bay",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Cơ quan điều tra sự cố nghiêm trọng, tai nạn tàu bay phải trả tàu bay và các trang bị, thiết bị tàu bay bị sự cố, tai nạn cho người có quyền đối với tàu bay hoặc người được quốc gia đăng ký tàu bay hoặc quốc gia của người khai thác chỉ định khi không cần giữ lại để phục vụ công tác điều tra.",
         "2. Việc trả tàu bay, trang bị, thiết bị tàu bay phải lập biên bản giao nhận. Biên bản giao nhận bao gồm các nội dung sau đây:",
         "a) Tên và địa chỉ của người hoặc tổ chức giao, nhận;",
         "b) Mô tả sơ bộ đối tượng được bàn giao;",
         "c) Ngày giờ, địa điểm bàn giao;",
-        "d) Chữ ký của đại diện cơ quan điều tra sự cố, tai nạn tàu bay và đại diện bên nhận.",
-        "Điều 77. Báo cáo sơ bộ về điều tra",
+        "d) Chữ ký của đại diện cơ quan điều tra sự cố, tai nạn tàu bay và đại diện bên nhận."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "77",
+      "tieu_de": "Báo cáo sơ bộ về điều tra",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Hội đồng điều tra lập báo cáo sơ bộ về điều tra sự cố nghiêm trọng hoặc tai nạn tàu bay theo mẫu quy định tại Phụ lục V ban hành kèm theo Nghị định này.",
         "2. Trong thời hạn 30 ngày kể từ ngày xảy ra sự cố nghiêm trọng, tai nạn tàu bay, Hội đồng điều tra gửi báo cáo sơ bộ cho Quốc gia đăng ký tàu bay, Quốc gia của người khai thác tàu bay, Quốc gia thiết kế, Quốc gia sản xuất, quốc gia cung cấp thông tin, cơ sở vật chất quan trọng hoặc chuyên gia phục vụ điều tra và ICAO đối với tàu bay có khối lượng cất cánh tối đa được chứng nhận trên 2.250 kg.",
-        "3. Khi có thông tin liên quan trực tiếp đến an toàn hàng không trong quá trình điều tra, Hội đồng điều tra gửi ngay thông tin đó đến các quốc gia liên quan và ICAO bằng phương thức liên lạc nhanh nhất phù hợp.",
-        "Điều 78. Báo cáo chính thức, báo cáo tạm thời và công bố kết quả điều tra",
+        "3. Khi có thông tin liên quan trực tiếp đến an toàn hàng không trong quá trình điều tra, Hội đồng điều tra gửi ngay thông tin đó đến các quốc gia liên quan và ICAO bằng phương thức liên lạc nhanh nhất phù hợp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "78",
+      "tieu_de": "Báo cáo chính thức, báo cáo tạm thời và công bố kết quả điều tra",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Hội đồng điều tra có trách nhiệm dự thảo, phối hợp với các quốc gia, tổ chức tham gia điều tra và hoàn thành báo cáo chính thức về kết quả điều tra theo cấu trúc phù hợp với Phụ ước 13 của Công ước Chicago theo mẫu quy định tại Phụ lục VI ban hành kèm theo Nghị định này.",
         "2. Hội đồng điều tra gửi dự thảo báo cáo chính thức cho Quốc gia đăng ký tàu bay, Quốc gia của người khai thác tàu bay, Quốc gia thiết kế, Quốc gia sản xuất và quốc gia đã cung cấp thông tin, cơ sở vật chất quan trọng hoặc chuyên gia phục vụ điều tra để lấy ý kiến. Thông qua Quốc gia của người khai thác, Hội đồng điều tra gửi dự thảo báo cáo chính thức cho người khai thác tàu bay để góp ý; thông qua Quốc gia thiết kế và Quốc gia sản xuất, Hội đồng điều tra gửi dự thảo cho tổ chức chịu trách nhiệm thiết kế kiểu loại và tổ chức chịu trách nhiệm sản xuất, lắp ráp cuối cùng để góp ý.",
         "3. Trong thời hạn 60 ngày kể từ ngày gửi dự thảo báo cáo chính thức, nếu nhận được ý kiến góp ý, Hội đồng điều tra nghiên cứu, chỉnh lý dự thảo; trường hợp không thống nhất với ý kiến góp ý thì đính kèm nguyên văn ý kiến đó vào phụ lục của báo cáo chính thức, trừ trường hợp có thỏa thuận khác với quốc gia góp ý.",
         "4. Hội đồng điều tra công bố báo cáo chính thức trong thời hạn tối đa 12 tháng kể từ ngày xảy ra sự cố nghiêm trọng, tai nạn tàu bay. Trường hợp không thể công bố báo cáo chính thức trong thời hạn này, Hội đồng điều tra công bố báo cáo tạm thời nêu rõ tiến triển của cuộc điều tra và các vấn đề an toàn, khuyến cáo an toàn, nếu có.",
-        "5. Khi kết thúc điều tra, Hội đồng điều tra gửi báo cáo chính thức cho các quốc gia tham gia điều tra; Quốc gia đăng ký tàu bay; Quốc gia của người khai thác tàu bay; Quốc gia thiết kế; Quốc gia sản xuất; quốc gia có công dân bị chết hoặc bị thương nặng; quốc gia đã cung cấp thông tin, cơ sở vật chất quan trọng hoặc chuyên gia phục vụ điều tra; và ICAO đối với trường hợp thuộc diện phải gửi báo cáo theo quy định của ICAO.",
-        "Điều 79. Báo cáo dữ liệu sự cố nghiêm trọng, tai nạn tàu bay theo hệ thống báo cáo của ICAO",
+        "5. Khi kết thúc điều tra, Hội đồng điều tra gửi báo cáo chính thức cho các quốc gia tham gia điều tra; Quốc gia đăng ký tàu bay; Quốc gia của người khai thác tàu bay; Quốc gia thiết kế; Quốc gia sản xuất; quốc gia có công dân bị chết hoặc bị thương nặng; quốc gia đã cung cấp thông tin, cơ sở vật chất quan trọng hoặc chuyên gia phục vụ điều tra; và ICAO đối với trường hợp thuộc diện phải gửi báo cáo theo quy định của ICAO."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "79",
+      "tieu_de": "Báo cáo dữ liệu sự cố nghiêm trọng, tai nạn tàu bay theo hệ thống báo cáo của ICAO",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Hội đồng điều tra có trách nhiệm lập và hoàn thành báo cáo dữ liệu sự cố nghiêm trọng, tai nạn tàu bay theo mẫu biểu, cấu trúc dữ liệu và phương thức báo cáo do ICAO quy định.",
         "2. Đối với tai nạn xảy ra với tàu bay có khối lượng cất cánh tối đa được chứng nhận trên 2.250 kg, Hội đồng điều tra gửi báo cáo dữ liệu tai nạn tàu bay cho ICAO ngay khi có thể sau khi kết thúc điều tra.",
         "3. Đối với sự cố nghiêm trọng được điều tra xảy ra với tàu bay có khối lượng cất cánh tối đa được chứng nhận trên 5.700 kg, Hội đồng điều tra gửi báo cáo dữ liệu sự cố cho ICAO ngay khi có thể sau khi kết thúc điều tra.",
-        "4. Hội đồng điều tra cung cấp thông tin bổ sung, dữ liệu liên quan hoặc bản cập nhật báo cáo khi ICAO hoặc quốc gia có lợi ích liên quan yêu cầu, phù hợp với quy định về bảo vệ và chia sẻ thông tin điều tra an toàn hàng không.",
-        "Điều 80. Khuyến cáo an toàn hàng không",
+        "4. Hội đồng điều tra cung cấp thông tin bổ sung, dữ liệu liên quan hoặc bản cập nhật báo cáo khi ICAO hoặc quốc gia có lợi ích liên quan yêu cầu, phù hợp với quy định về bảo vệ và chia sẻ thông tin điều tra an toàn hàng không."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "80",
+      "tieu_de": "Khuyến cáo an toàn hàng không",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Trong bất kỳ giai đoạn nào của quá trình điều tra sự cố nghiêm trọng, tai nạn tàu bay, Hội đồng điều tra có trách nhiệm kiến nghị quốc gia, nhà chức trách hàng không, tổ chức, cá nhân trong nước và nước ngoài thực hiện kịp thời hành động khắc phục, phòng ngừa cần thiết để tăng cường bảo đảm an toàn hàng không.",
         "2. Trường hợp khuyến cáo an toàn liên quan đến mối nguy có tính chất toàn cầu hoặc cần có hành động ở cấp quốc tế, Hội đồng điều tra thông báo khuyến cáo an toàn đến ICAO theo phương thức phù hợp.",
         "3. Cục Hàng không Việt Nam, tổ chức, cá nhân có liên quan có trách nhiệm nghiên cứu, triển khai hoặc phản hồi việc thực hiện khuyến cáo an toàn của Hội đồng điều tra; Hội đồng điều tra lưu giữ phản hồi đối với các khuyến cáo an toàn được ban hành.",
-        "4. Khi nhận được khuyến cáo an toàn từ quốc gia tiến hành điều tra hoặc cơ quan, tổ chức có thẩm quyền theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên, Hội đồng điều tra tiếp nhận, đánh giá kỹ thuật và chuyển khuyến cáo đến Cục Hàng không Việt Nam và cơ quan, tổ chức có liên quan để xem xét thực hiện; cơ quan, tổ chức có liên quan thông báo biện pháp đã thực hiện, đang xem xét hoặc lý do không thực hiện trong thời hạn 90 ngày kể từ ngày nhận được khuyến cáo, trừ trường hợp điều ước quốc tế có quy định khác.",
-        "Điều 81. Điều tra sự cố nghiêm trọng, tai nạn tàu bay ở nước ngoài",
+        "4. Khi nhận được khuyến cáo an toàn từ quốc gia tiến hành điều tra hoặc cơ quan, tổ chức có thẩm quyền theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên, Hội đồng điều tra tiếp nhận, đánh giá kỹ thuật và chuyển khuyến cáo đến Cục Hàng không Việt Nam và cơ quan, tổ chức có liên quan để xem xét thực hiện; cơ quan, tổ chức có liên quan thông báo biện pháp đã thực hiện, đang xem xét hoặc lý do không thực hiện trong thời hạn 90 ngày kể từ ngày nhận được khuyến cáo, trừ trường hợp điều ước quốc tế có quy định khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "81",
+      "tieu_de": "Điều tra sự cố nghiêm trọng, tai nạn tàu bay ở nước ngoài",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Trường hợp việc điều tra sự cố nghiêm trọng hoặc tai nạn tàu bay do quốc gia khác thực hiện, Bộ Xây dựng có trách nhiệm:",
         "a) Cung cấp cho quốc gia nơi xảy ra sự cố nghiêm trọng, tai nạn tàu bay các thông tin về tàu bay, tổ bay đối với tàu bay đăng ký quốc tịch Việt Nam hoặc do người khai thác Việt Nam khai thác ngay khi nhận được thông báo;",
         "b) Cung cấp cho quốc gia nơi xảy ra sự cố nghiêm trọng, tai nạn tàu bay các thông tin về tàu bay đối với tàu bay được thiết kế hoặc sản xuất tại Việt Nam ngay khi nhận được thông báo;",
@@ -1411,11 +1488,25 @@
         "d) Có công dân Việt Nam là nạn nhân trong sự cố nghiêm trọng hoặc tai nạn tàu bay xảy ra ở nước ngoài.",
         "3. Cơ quan điều tra thuộc Bộ Xây dựng có thể tiến hành điều tra theo ủy thác và đề nghị của các quốc gia thành viên ICAO. Trong trường hợp này, kinh phí hoạt động do quốc gia thành viên ICAO ủy quyền bảo đảm hoặc theo thỏa thuận song phương giữa Việt Nam và quốc gia thành viên ICAO.",
         "4. Trường hợp Việt Nam tham gia điều tra do quốc gia khác tiến hành, Hội đồng điều tra có trách nhiệm phản hồi thông báo tai nạn, sự cố nghiêm trọng kịp thời; cung cấp thông tin liên quan đến tàu bay, tổ bay, hàng nguy hiểm và thông tin cần thiết khác theo yêu cầu của quốc gia tiến hành điều tra; chỉ định Đại diện được ủy quyền và cố vấn khi Việt Nam là Quốc gia đăng ký, Quốc gia của người khai thác, Quốc gia thiết kế, Quốc gia sản xuất hoặc quốc gia có công dân bị chết, bị thương nặng.",
-        "5. Trường hợp quốc gia tiến hành điều tra không công bố báo cáo chính thức hoặc báo cáo tạm thời trong thời hạn phù hợp và phát sinh vấn đề an toàn cần được xử lý, Hội đồng điều tra của Việt Nam khi tham gia điều tra có thể đề nghị quốc gia tiến hành điều tra công bố thông báo vấn đề an toàn; nếu không nhận được phản hồi trong thời hạn 30 ngày, Hội đồng điều tra có thể ban hành thông báo về vấn đề an toàn trên cơ sở thông tin sẵn có và sau khi trao đổi với các cơ quan điều tra của các quốc gia tham gia điều tra, phù hợp với Phụ ước 13 của Công ước Chicago.",
-        "Điều 82. Ủy thác điều tra sự cố nghiêm trọng, tai nạn tàu bay",
+        "5. Trường hợp quốc gia tiến hành điều tra không công bố báo cáo chính thức hoặc báo cáo tạm thời trong thời hạn phù hợp và phát sinh vấn đề an toàn cần được xử lý, Hội đồng điều tra của Việt Nam khi tham gia điều tra có thể đề nghị quốc gia tiến hành điều tra công bố thông báo vấn đề an toàn; nếu không nhận được phản hồi trong thời hạn 30 ngày, Hội đồng điều tra có thể ban hành thông báo về vấn đề an toàn trên cơ sở thông tin sẵn có và sau khi trao đổi với các cơ quan điều tra của các quốc gia tham gia điều tra, phù hợp với Phụ ước 13 của Công ước Chicago."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "82",
+      "tieu_de": "Ủy thác điều tra sự cố nghiêm trọng, tai nạn tàu bay",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Trong trường hợp cần thiết, Hội đồng điều tra có thể ủy thác một phần hoặc toàn bộ việc điều tra cho các Cơ quan điều tra tai nạn, sự cố tàu bay của quốc gia nơi xảy ra sự cố, tai nạn tàu bay hoặc các cơ quan điều tra nước ngoài có liên quan.",
-        "2. Kinh phí liên quan đến hoạt động ủy thác do ngân sách nhà nước bảo đảm theo văn bản ủy thác giữa Hội đồng điều tra và Cơ quan điều tra tai nạn sự cố tàu bay nước ngoài sở tại hoặc các cơ quan điều tra nước ngoài có liên quan.",
-        "Điều 83. Bảo đảm tổ chức điều tra sự cố nghiêm trọng, tai nạn tàu bay",
+        "2. Kinh phí liên quan đến hoạt động ủy thác do ngân sách nhà nước bảo đảm theo văn bản ủy thác giữa Hội đồng điều tra và Cơ quan điều tra tai nạn sự cố tàu bay nước ngoài sở tại hoặc các cơ quan điều tra nước ngoài có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "83",
+      "tieu_de": "Bảo đảm tổ chức điều tra sự cố nghiêm trọng, tai nạn tàu bay",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Về cơ sở hạ tầng, vật chất",
         "a) Nhà nước bảo đảm cơ quan điều tra sự cố nghiêm trọng, tai nạn tàu bay được trang bị hệ thống hạ tầng, cơ sở vật chất kỹ thuật phục vụ cho văn phòng làm việc, hoạt động thử nghiệm, thí nghiệm, phân tích, giải mã, bảo vệ vật chứng và bảo vệ, lưu trữ hồ sơ hỗ trợ công tác điều tra, trang bị thiết bị cần thiết cho việc tiếp cận hiện trường và thực hiện điều tra;",
         "b) Trường hợp không trang bị được các trang thiết bị cần thiết, cơ quan điều tra được quyền thuê sử dụng hoặc thuê các hoạt động chuyên môn phục vụ công tác điều tra.",
@@ -1429,10 +1520,20 @@
         "c) Chi phí bảo đảm hoạt động thu thập bằng chứng, mảnh vỡ tàu bay;",
         "d) Chi phí tìm kiếm, phân tích, giải mã thiết bị ghi âm buồng lái;",
         "đ) Chi phí điều tra lại (nếu có);",
-        "e) Các chi phí khác theo quy định của Phụ ước 13 của Công ước Chicago.",
-        "Chương VI",
-        "ĐIỀU KHOẢN THI HÀNH",
-        "Điều 84. Hiệu lực thi hành",
+        "e) Các chi phí khác theo quy định của Phụ ước 13 của Công ước Chicago."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "84",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
         "2. Các Nghị định hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành:",
         "a) Nghị định số 66/2015/NĐ-CP ngày 12 tháng 8 năm 2015 của Chính phủ quy định về Nhà chức trách hàng không;",
@@ -1440,14 +1541,28 @@
         "c) Nghị định số 92/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về các ngành, nghề kinh doanh có điều kiện trong lĩnh vực hàng không dân dụng;",
         "d) Nghị định số 89/2019/NĐ-CP ngày 15 tháng 11 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 92/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về các ngành, nghề kinh doanh có điều kiện trong lĩnh vực hàng không dân dụng và Nghị định số 30/2013/NĐ-CP ngày 08 tháng 4 năm 2013 của Chính phủ về kinh doanh vận chuyển hàng không và hoạt động hàng không chung;",
         "đ) Nghị định số 64/2022/NĐ-CP ngày 15 tháng 9 năm 2022 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng không dân dụng.",
-        "3. Các quy định về khám sức khỏe, cấp Giấy chứng nhận sức khỏe nhân viên hàng không và công bố cơ sở y tế đủ điều kiện khám sức khỏe nhân viên hàng không tại Điều 44 và Điều 45 Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2027. Trong khoảng thời gian từ ngày 01 tháng 7 năm 2026 đến hết ngày 30 tháng 6 năm 2027, các hoạt động này được tiếp tục thực hiện theo quy định, trình tự, thủ tục đã được áp dụng trước ngày Nghị định này có hiệu lực.",
-        "Điều 85. Điều khoản chuyển tiếp",
+        "3. Các quy định về khám sức khỏe, cấp Giấy chứng nhận sức khỏe nhân viên hàng không và công bố cơ sở y tế đủ điều kiện khám sức khỏe nhân viên hàng không tại Điều 44 và Điều 45 Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2027. Trong khoảng thời gian từ ngày 01 tháng 7 năm 2026 đến hết ngày 30 tháng 6 năm 2027, các hoạt động này được tiếp tục thực hiện theo quy định, trình tự, thủ tục đã được áp dụng trước ngày Nghị định này có hiệu lực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "85",
+      "tieu_de": "Điều khoản chuyển tiếp",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
         "1. Cơ sở đào tạo, huấn luyện nghiệp vụ nhân viên hàng không đã được cấp giấy chứng nhận Cơ sở đủ điều kiện đào tạo, huấn luyện nghiệp vụ nhân viên hàng không trước ngày Nghị định này có hiệu lực được tiếp tục hoạt động đào tạo, huấn luyện đến hết ngày 30 tháng 6 năm 2027.",
         "2. Giấy chứng nhận Cơ sở đủ điều kiện đào tạo, huấn luyện nghiệp vụ nhân viên hàng không được cấp trước ngày Nghị định này có hiệu lực có giá trị hiệu lực đến hết ngày 30 tháng 6 năm 2027.",
         "3. Trong thời hạn 12 tháng kể từ ngày Nghị định có hiệu lực, các cơ sở đào tạo, huấn luyện nghiệp vụ nhân viên hàng không quy định tại khoản 1 Điều này có trách nhiệm đào tạo, bồi dưỡng đội ngũ giáo viên theo tiêu chuẩn giáo viên quy định tại Điều 50 Nghị định này. Sau thời hạn trên, Cục Hàng không Việt Nam thực hiện thu hồi và hủy bỏ giấy chứng nhận đối với các cơ sở đào tạo không đáp ứng tiêu chuẩn giáo viên quy định tại Điều 50 Nghị định này.",
         "4. Trong thời hạn 24 tháng kể từ ngày Nghị định này có hiệu lực, Cơ sở đào tạo, huấn luyện nghiệp vụ nhân viên hàng không quy định tại khoản 1 Điều này có trách nhiệm bảo đảm tuân thủ đầy đủ các yêu cầu về cơ sở vật chất quy định tại Điều 49 Nghị định này. Sau thời hạn trên, Cục Hàng không Việt Nam thực hiện thu hồi và huỷ bỏ giấy chứng nhận đối với các cơ sở không đáp ứng điều kiện về cơ sở vật chất quy định tại Điều 49 Nghị định này.",
-        "5. Trong thời hạn 12 tháng kể từ ngày Nghị định có hiệu lực, các tổ chức quy định tại Nghị định này có trách nhiệm xây dựng, triển khai hệ thống quản lý an toàn hàng không và bộ chỉ số an toàn theo Chương trình an toàn hàng không dân dụng Việt Nam. Trong thời hạn này, các tổ chức thực hiện theo Tài liệu về hệ thống quản lý an toàn đã được Nhà chức trách hàng không Việt Nam phê chuẩn, chấp thuận trước thời điểm Nghị định này có hiệu lực.",
-        "Điều 86. Trách nhiệm thi hành",
+        "5. Trong thời hạn 12 tháng kể từ ngày Nghị định có hiệu lực, các tổ chức quy định tại Nghị định này có trách nhiệm xây dựng, triển khai hệ thống quản lý an toàn hàng không và bộ chỉ số an toàn theo Chương trình an toàn hàng không dân dụng Việt Nam. Trong thời hạn này, các tổ chức thực hiện theo Tài liệu về hệ thống quản lý an toàn đã được Nhà chức trách hàng không Việt Nam phê chuẩn, chấp thuận trước thời điểm Nghị định này có hiệu lực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "86",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
         "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
       ]
     },
@@ -2102,6 +2217,33 @@
   ],
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/2022/NĐ-CP",
+      "id": "congbao-37900"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2015/NĐ-CP",
+      "id": "congbao-16137"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "75/2007/NĐ-CP",
+      "id": "vanban-25915"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/2019/NĐ-CP",
+      "id": "congbao-29993"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2016/NĐ-CP",
+      "id": "congbao-20503"
+    }
   ],
   "tinh_trang": "con_hieu_luc"
 }

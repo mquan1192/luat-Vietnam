@@ -20,3 +20,32 @@ File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải 
 - Yêu cầu máy nhà: Linux x86_64, glibc từ 2.35 (Ubuntu 22.04, Debian 12 trở lên), có `git`, `curl`, `tar`. Máy khác thì build tại chỗ bằng `cargo build --release`.
 - Tiết kiệm phút Actions: `release` chỉ chạy theo tag, `ci` chỉ chạy khi có pull request, `cap-nhat` mỗi ngày một lần. Repo public nên Actions hiện không tính phút; nếu sau này chuyển private và hết phút free thì build ở máy nhà như cũ, `deploy/luat-cap-nhat.sh` tự dùng `cargo` khi không thấy `/opt/qlaw/current/luat`.
 - Triển khai: `deploy/luat-web.service` (systemd, giới hạn 1.536 MB). File chạy build sẵn: xem mục "Phát hành và cài trên máy nhà". Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
+
+## Cảnh báo khi hỏng
+
+Workflow `canh-bao` chạy 4 lần một ngày và ngay sau mỗi lượt `cap-nhat`. Có vấn đề thì nó mở một issue nhãn `canh-bao` giao cho chủ repo, nên GitHub tự gửi email và thông báo trên app GitHub. Vấn đề hết thì issue tự đóng. Mỗi mục chỉ có một issue đang mở.
+
+| Mục | Báo khi |
+|---|---|
+| Lượt thu ban đêm | Lượt `cap-nhat` gần nhất không thành công, hoặc quá 36 giờ không có lượt theo lịch |
+| Dữ liệu cũ | Ngày "tổng hợp đến" trên `main` hoặc trên trang cũ hơn 4 ngày |
+| Trang | Ba lần gọi `/trang-thai` liền đều không được |
+| AI | Một phần AI không trả lời, hoặc phần bắt buộc đang tắt |
+
+Trang tự nêu tình trạng ở `/trang-thai` (công khai): ngày dữ liệu, số văn bản, và `tim_nghia`, `nhung`, `doc_ky` là `ok`, `loi`, `tat` hoặc `chua-kiem`. Trang không nêu địa chỉ, tên máy hay nội dung lỗi.
+
+Đặt ở Settings, Secrets and variables, Actions, Variables:
+
+| Biến | Ý nghĩa | Mặc định |
+|---|---|---|
+| `LUAT_SITE_URL` | Địa chỉ công khai của trang. Chưa đặt thì không kiểm trang và AI | trống |
+| `LUAT_CANH_BAO_NGAY` | Số ngày thì coi dữ liệu là cũ | `4` |
+| `LUAT_AI_CAN` | Phần AI bắt buộc phải bật | `tim_nghia,doc_ky` |
+
+Sau khi deploy:
+
+1. Mở `<địa chỉ trang>/trang-thai`, thấy `tim_nghia` và `doc_ky` là `ok`.
+2. Đặt biến `LUAT_SITE_URL`. Máy chủ chưa bật `luat-keo-du-lieu.timer` thì bật, nếu không dữ liệu trên trang sẽ đứng yên và bị báo.
+3. Actions, workflow `canh-bao`, "Run workflow", chọn "thu" để nhận một tin thử.
+
+Máy nhà tắt hay mất mạng cũng được báo ở mục "Trang". Lịch của GitHub có thể trễ vài giờ, nên đây không phải cảnh báo tức thì.

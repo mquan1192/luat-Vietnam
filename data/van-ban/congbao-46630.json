@@ -4,7 +4,7 @@
   "loai": "Nghị định",
   "co_quan": "CHÍNH PHỦ",
   "ngay_ban_hanh": "2025-11-17",
-  "ngay_hieu_luc": "1900-01-01",
+  "ngay_hieu_luc": "2025-11-17",
   "trich_yeu": "sửa đổi, bổ sung một số điều của Nghị định số 38/2024/NĐ-CP ngày 05 tháng 4 năm 2024 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực thủy sản.",
   "nguoi_ky": "TRẦN HỒNG HÀ",
   "nguon": {
@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/301-2025-nd-cp.md",
-  "so_dieu": 20,
+  "so_dieu": 30,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -385,8 +385,14 @@
         "a) Phạt tiền đến 1.000.000.000 đồng;",
         "b) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
         "c) Tịch thu tang vật, phương tiện vi phạm hành chính;",
-        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”.",
-        "Điều 21. Sửa đổi, bổ sung Điều 48 như sau:",
+        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Sửa đổi, bổ sung Điều 48 như sau:",
+      "noi_dung": [
         "“Điều 48. Thẩm quyền của Bộ đội Biên phòng",
         "1. Chiến sĩ Bộ đội Biên phòng đang thi hành công vụ có quyền:",
         "a) Phạt tiền đến 50.000.000 đồng;",
@@ -412,8 +418,14 @@
         "a) Phạt tiền đến 1.000.000.000 đồng;",
         "b) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
         "c) Tịch thu tang vật, phương tiện vi phạm hành chính;",
-        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”.",
-        "Điều 22. Sửa đổi, bổ sung Điều 49 như sau:",
+        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Sửa đổi, bổ sung Điều 49 như sau:",
+      "noi_dung": [
         "“Điều 49. Thẩm quyền của Cảnh sát biển",
         "1. Cảnh sát viên Cảnh sát biển đang thi hành công vụ có quyền:",
         "a) Phạt tiền đến 50.000.000 đồng;",
@@ -443,8 +455,14 @@
         "a) Phạt tiền đến 1.000.000.000 đồng;",
         "b) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
         "c) Tịch thu tang vật, phương tiện vi phạm hành chính;",
-        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”.",
-        "Điều 23. Sửa đổi, bổ sung Điều 50 như sau:",
+        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Sửa đổi, bổ sung Điều 50 như sau:",
+      "noi_dung": [
         "“Điều 50. Thẩm quyền của Hải quan",
         "1. Công chức Hải quan đang thi hành công vụ có quyền:",
         "a) Phạt tiền đến 50.000.000 đồng;",
@@ -462,8 +480,14 @@
         "a) Phạt tiền đến 1.000.000.000 đồng;",
         "b) Tịch thu tang vật, phương tiện vi phạm hành chính;",
         "c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
-        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”.",
-        "Điều 24. Sửa đổi, bổ sung Điều 51 như sau:",
+        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "tieu_de": "Sửa đổi, bổ sung Điều 51 như sau:",
+      "noi_dung": [
         "“Điều 51. Thẩm quyền của Quản lý thị trường",
         "1. Kiểm soát viên thị trường đang thi hành công vụ có quyền:",
         "a) Phạt tiền đến 100.000.000 đồng;",
@@ -481,9 +505,19 @@
         "a) Phạt tiền đến 1.000.000.000 đồng;",
         "b) Tịch thu tang vật, phương tiện vi phạm hành chính;",
         "c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
-        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”.",
-        "Điều 25. Bãi bỏ Điều 52.",
-        "Điều 26. Sửa đổi, bổ sung Điều 53 như sau:",
+        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Bãi bỏ Điều 52."
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Sửa đổi, bổ sung Điều 53 như sau:",
+      "noi_dung": [
         "“Điều 53. Thẩm quyền của Kiểm ngư",
         "1. Kiểm ngư viên đang thi hành công vụ có quyền:",
         "a) Phạt tiền đến 50.000.000 đồng;",
@@ -501,8 +535,14 @@
         "a) Phạt tiền đến 1.000.000.000 đồng;",
         "b) Tịch thu tang vật, phương tiện vi phạm hành chính;",
         "c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
-        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”.",
-        "Điều 27. Sửa đổi, bổ sung Điều 54 như sau:",
+        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "tieu_de": "Sửa đổi, bổ sung Điều 54 như sau:",
+      "noi_dung": [
         "“Điều 54. Thẩm quyền của Kiểm lâm",
         "1. Kiểm lâm viên đang thi hành công vụ có quyền",
         "a) Phạt tiền đến 50.000.000 đồng;",
@@ -524,8 +564,14 @@
         "a) Phạt tiền đến 1.000.000.000 đồng;",
         "b) Tịch thu tang vật, phương tiện vi phạm hành chính;",
         "c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
-        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”.",
-        "Điều 28. Sửa đổi, bổ sung Điều 55 như sau:",
+        "d) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và các biện pháp khắc phục hậu quả tương ứng quy định tại khoản 3 Điều 4 Nghị định này.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "tieu_de": "Sửa đổi, bổ sung Điều 55 như sau:",
+      "noi_dung": [
         "“Điều 55. Phân định thẩm quyền xử phạt",
         "1. Chủ tịch Ủy ban nhân dân cấp tỉnh, Cục trưởng Cục Thủy sản và Kiểm ngư xử phạt đối với hành vi vi phạm hành chính quy định tại Chương II Nghị định này.",
         "2. Chủ tịch Ủy ban nhân dân cấp xã xử phạt đối với những hành vi vi phạm hành chính quy định tại các Điều 6; Điều 7; Điều 8; Điều 9; Điều 10; Điều 11; Điều 13; Điều 14; Điều 15; Điều 16; Điều 17; Điều 18; Điều 19; khoản 1 Điều 20; Điều 21; Điều 22; Điều 23; Điều 24; Điều 25; Điều 26; Điều 27; Điều 28; Điều 29; Điều 30; Điều 31; Điều 32; Điều 33; Điều 34; Điều 35; Điều 36; Điều 37; Điều 38; Điều 39; Điều 40; Điều 41; khoản 1, khoản 2, khoản 3, các điểm a, b, c khoản 5, các điểm a, b, c khoản 6 Điều 42; Điều 43 và Điều 44 theo thẩm quyền quy định tại khoản 1 và khoản 2 Điều 46 của Nghị định này và chức năng, nhiệm vụ được giao.",
@@ -544,11 +590,23 @@
         "7. Hải quan xử phạt đối với những hành vi vi phạm hành chính quy định tại Điều 11; các khoản 3, 4 và 5 Điều 15; Điều 18; Điều 32; Điều 42 và khoản 1 Điều 44 theo thẩm quyền quy định tại Điều 50 Nghị định này và chức năng, nhiệm vụ được giao.",
         "8. Quản lý thị trường xử phạt đối với những hành vi vi phạm hành chính quy định tại Điều 11; Điều 12; Điều 13; Điều 14; các khoản 2, 3, 4 và 5 Điều 15; Điều 18; khoản 2 Điều 28; Điều 32; Điều 41; Điều 42; Điều 43 và khoản 1 Điều 44 theo thẩm quyền quy định tại Điều 51 Nghị định này và chức năng, nhiệm vụ được giao.",
         "9. Kiểm ngư xử phạt đối với những hành vi vi phạm hành chính quy định tại Điều 6; Điều 7; Điều 8; Điều 9; Điều 20; Điều 21; Điều 22; Điều 23; Điều 24; Điều 25; Điều 26; Điều 27; Điều 28; Điều 29; Điều 30; Điều 33; Điều 35; Điều 36; Điều 37; Điều 38; Điều 39; Điều 40; Điều 41; Điều 42; Điều 43 và Điều 44 theo thẩm quyền quy định tại Điều 53 Nghị định này và chức năng, nhiệm vụ được giao.",
-        "10. Kiểm lâm xử phạt đối với những hành vi vi phạm hành chính quy định tại Điều 6; Điều 7; Điều 8; Điều 9; Điều 23 và Điều 43 theo thẩm quyền quy định tại Điều 54 Nghị định này và chức năng, nhiệm vụ được giao.”.",
-        "Điều 29. Bổ sung Điều 58a vào sau Điều 58 như sau:",
+        "10. Kiểm lâm xử phạt đối với những hành vi vi phạm hành chính quy định tại Điều 6; Điều 7; Điều 8; Điều 9; Điều 23 và Điều 43 theo thẩm quyền quy định tại Điều 54 Nghị định này và chức năng, nhiệm vụ được giao.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "tieu_de": "Bổ sung Điều 58a vào sau Điều 58 như sau:",
+      "noi_dung": [
         "“Điều 58a. Xử lý vi phạm hành chính trên môi trường điện tử",
-        "Việc xử lý vi phạm hành chính theo quy định tại Nghị định này trên môi trường điện tử được áp dụng theo quy định tại Điều 28a và Điều 28b Nghị định số 118/2021/NĐ-CP ngày 23 tháng 12 năm 2021 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính (được sửa đổi, bổ sung tại Nghị định số 190/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ).”.",
-        "Điều 30. Hiệu lực thi hành",
+        "Việc xử lý vi phạm hành chính theo quy định tại Nghị định này trên môi trường điện tử được áp dụng theo quy định tại Điều 28a và Điều 28b Nghị định số 118/2021/NĐ-CP ngày 23 tháng 12 năm 2021 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính (được sửa đổi, bổ sung tại Nghị định số 190/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ).”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "30",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
         "Nghị định này có hiệu lực thi hành từ ngày 17 tháng 11 năm 2025./."
       ]
     },

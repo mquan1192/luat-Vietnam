@@ -30,16 +30,27 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-quyet/66-23-2026-nq-cp.md",
-  "so_dieu": 0,
+  "so_dieu": 1,
   "cau_truc": [
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "“e) Cập nhật thông tin nhận biết khách hàng theo tần suất tối thiểu 1 năm/lần hoặc khi rủi ro mới phát sinh hoặc khi biết thông tin nhận biết khách hàng có sự thay đổi.’’.",
-        "Điều 3. Tổ chức thực hiện và hiệu lực thi hành",
+        "“e) Cập nhật thông tin nhận biết khách hàng theo tần suất tối thiểu 1 năm/lần hoặc khi rủi ro mới phát sinh hoặc khi biết thông tin nhận biết khách hàng có sự thay đổi.’’."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Tổ chức thực hiện và hiệu lực thi hành",
+      "noi_dung": [
         "1. Nghị quyết này có hiệu lực thi hành từ ngày 24 tháng 7 năm 2026 đến hết ngày 28 tháng 02 năm 2027.",
         "2. Trường hợp Luật sửa đổi, bổ sung một số điều của Luật Ngân hàng",
-        "nhằm tháo gỡ vướng mắc, khó khăn trong quá trình thực hiện Nghị quyết này./.",
+        "nhằm tháo gỡ vướng mắc, khó khăn trong quá trình thực hiện Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     }

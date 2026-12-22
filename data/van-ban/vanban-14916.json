@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/123-2005-nd-cp.md",
-  "so_dieu": 16,
+  "so_dieu": 36,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -288,8 +288,15 @@
         "4. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng đối với hành vi thi công công trình thuộc diện phải thẩm duyệt về phòng cháy và chữa cháy mà không có “Giấy chứng nhận thẩm duyệt về phòng cháy và chữa cháy''.",
         "5. Phạt tiền từ 15.000.000 đồng đến 20.000.000 đồng đối với một trong những hành vi sau:",
         "a) Không có thiết kế hệ thống phòng cháy và chữa cháy đối với công trình thuộc diện phải có thiết kế về phòng cháy và chữa cháy;",
-        "b) Đưa công trình vào hoạt động mà chưa được nghiệm thu về phòng cháy và chữa cháy theo quy định.",
-        "Điều 17. Xử phạt vi phạm quy định về khoảng cách an toàn phòng cháy, chữa cháy và ngăn cháy",
+        "b) Đưa công trình vào hoạt động mà chưa được nghiệm thu về phòng cháy và chữa cháy theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Xử phạt vi phạm quy định về khoảng cách an toàn phòng cháy, chữa cháy và ngăn cháy",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với một trong những hành vi sau:",
         "a) Bố trí, sắp xếp vật tư, hàng hoá không đảm bảo khoảng cách an toàn phòng cháy, chữa cháy và ngăn cháy theo quy định;",
         "b) Tường ngăn cháy, vách ngăn cháy, cửa ngăn cháy hoặc các giải pháp chống cháy lan không bảo đảm yêu cầu theo quy định.",
@@ -302,8 +309,15 @@
         "b) Không làm tường ngăn cháy, vách ngăn cháy, cửa ngăn cháy và các giải pháp ngăn cháy khác theo quy định;",
         "c) Xây dựng công trình trong phạm vi khoảng cách ngăn cháy;",
         "d) Làm mất tác dụng ngăn cháy của tường ngăn cháy, vách ngăn cháy, cửa ngăn cháy và các giải pháp ngăn cháy khác.",
-        "4. Ngoài việc bị phạt tiền, vi phạm điểm a khoản 1; điểm a khoản 2; điểm d khoản 3 Điều này còn bị buộc khôi phục lại tình trạng ban đầu đã bị thay đổi do hành vi vi phạm hành chính gây ra; vi phạm điểm c khoản 2; điểm c khoản 3 Điều này còn bị buộc phải tháo dỡ công trình xây dựng trái phép.",
-        "Điều 18. Xử phạt vi phạm quy định về thoát nạn trong phòng cháy và chữa cháy",
+        "4. Ngoài việc bị phạt tiền, vi phạm điểm a khoản 1; điểm a khoản 2; điểm d khoản 3 Điều này còn bị buộc khôi phục lại tình trạng ban đầu đã bị thay đổi do hành vi vi phạm hành chính gây ra; vi phạm điểm c khoản 2; điểm c khoản 3 Điều này còn bị buộc phải tháo dỡ công trình xây dựng trái phép."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Xử phạt vi phạm quy định về thoát nạn trong phòng cháy và chữa cháy",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt cảnh cáo hoặc phạt tiền từ 200.000 đồng đến 1.000.000 đồng đối với một trong những hành vi sau:",
         "a) Bố trí, sắp xếp vật tư, hàng hoá, phương tiện giao thông và các vật dụng khác cản trở lối thoát nạn;",
         "b) Đóng, khoá các cửa thoát nạn mà theo quy định phải thường xuyên mở;",
@@ -313,8 +327,15 @@
         "b) Không có thiết bị thông gió, thoát khói theo quy định cho lối thoát nạn;",
         "c) Không có thiết bị chiếu sáng sự cố trên lối thoát nạn theo quy định hoặc có nhưng không có tác dụng.",
         "3. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với hành vi xây dựng công trình hoặc hạng mục công trình cản trở lối thoát nạn.",
-        "4. Ngoài việc bị phạt cảnh cáo hoặc phạt tiền, vi phạm khoản 1, khoản 3 Điều này còn bị buộc khôi phục lại tình trạng ban đầu đã bị thay đổi do hành vi vi phạm hành chính gây ra.",
-        "Điều 19. Xử phạt vi phạm về xây dựng và tổ chức thực tập phương án chữa cháy",
+        "4. Ngoài việc bị phạt cảnh cáo hoặc phạt tiền, vi phạm khoản 1, khoản 3 Điều này còn bị buộc khôi phục lại tình trạng ban đầu đã bị thay đổi do hành vi vi phạm hành chính gây ra."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Xử phạt vi phạm về xây dựng và tổ chức thực tập phương án chữa cháy",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt tiền từ 100.000 đồng đến 200.000 đồng đối với hành vi xây dựng phương án chữa cháy không đảm bảo yêu cầu theo quy định.",
         "2. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với một trong những hành vi sau:",
         "a) Không trình phê duyệt phương án chữa cháy theo quy định;",
@@ -322,13 +343,27 @@
         "c) Không tham gia thực tập phương án chữa cháy theo quy định.",
         "3. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với một trong những hành vi sau:",
         "a) Không xây dựng phương án chữa cháy theo quy định;",
-        "b) Không tổ chức thực tập phương án chữa cháy theo quy định.",
-        "Điều 20. Xử phạt vi phạm về thông tin báo cháy",
+        "b) Không tổ chức thực tập phương án chữa cháy theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Xử phạt vi phạm về thông tin báo cháy",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt cảnh cáo hoặc phạt tiền từ 50.000 đồng đến 100.000 đồng đối với hành vi làm hư hỏng hoặc làm mất tác dụng của phương tiện, thiết bị thông tin báo cháy.",
         "2. Phạt tiền từ 200.000 đồng đến 1.000.000 đồng đối với hành vi không có hiệu lệnh, thiết bị thông tin báo cháy theo quy định.",
         "3. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với hành vi báo cháy giả.",
-        "4. Ngoài việc bị phạt cảnh cáo hoặc phạt tiền, vi phạm khoản 1 Điều này còn bị buộc khôi phục lại tình trạng ban đầu đã bị thay đổi.",
-        "Điều 21. Xử phạt vi phạm về trang bị, bảo quản và sử dụng phương tiện phòng cháy và chữa cháy",
+        "4. Ngoài việc bị phạt cảnh cáo hoặc phạt tiền, vi phạm khoản 1 Điều này còn bị buộc khôi phục lại tình trạng ban đầu đã bị thay đổi."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Xử phạt vi phạm về trang bị, bảo quản và sử dụng phương tiện phòng cháy và chữa cháy",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt cảnh cáo hoặc phạt tiền từ 200.000 đồng đến 500.000 đồng đối với một trong những hành vi sau:",
         "a) Bố trí, lắp đặt phương tiện phòng cháy và chữa cháy không đúng nơi quy định;",
         "b) Không bảo dưỡng phương tiện phòng cháy và chữa cháy định kỳ theo quy định.",
@@ -340,8 +375,15 @@
         "3. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với hành vi cố ý làm hư hỏng phương tiện phòng cháy và chữa cháy.",
         "4. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với một trong những hành vi sau:",
         "a) Không trang bị, lắp đặt phương tiện, hệ thống phòng cháy và chữa cháy theo quy định;",
-        "b) Hoán cải xe ô tô chữa cháy, tàu, thuyền chữa cháy chuyên dùng khi chưa được phép của cơ quan có thẩm quyền.",
-        "Điều 22. Xử phạt vi phạm về công tác chữa cháy",
+        "b) Hoán cải xe ô tô chữa cháy, tàu, thuyền chữa cháy chuyên dùng khi chưa được phép của cơ quan có thẩm quyền."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Xử phạt vi phạm về công tác chữa cháy",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt cảnh cáo hoặc phạt tiền từ 50.000 đồng đến 100.000 đồng đối với hành vi vào khu vực chữa cháy để làm các việc khác ngoài nhiệm vụ chữa cháy, cứu người, cứu tài sản hoặc làm bất cứ việc gì khi không được phép của người có thẩm quyền.",
         "2. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với một trong những hành vi sau:",
         "a) Không chuẩn bị sẵn sàng, đầy đủ về lực lượng theo quy định để chữa cháy;",
@@ -356,46 +398,107 @@
         "g) Không bảo vệ hiện trường vụ cháy sau khi đám cháy đã được dập tắt.",
         "4. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với một trong những hành vi sau:",
         "a) Chống lại người thi hành công vụ trong khi đang thi hành nhiệm vụ chữa cháy;",
-        "b) Lợi dụng việc chữa cháy để xâm hại đến sức khoẻ, tài sản hợp pháp của công dân và tài sản của nhà nước.",
-        "Điều 23. Xử phạt vi phạm về tuyên truyền, phổ biến pháp luật, kiến thức, học tập, bồi dưỡng và huấn luyện về phòng cháy và chữa cháy",
+        "b) Lợi dụng việc chữa cháy để xâm hại đến sức khoẻ, tài sản hợp pháp của công dân và tài sản của nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Xử phạt vi phạm về tuyên truyền, phổ biến pháp luật, kiến thức, học tập, bồi dưỡng và huấn luyện về phòng cháy và chữa cháy",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt cảnh cáo hoặc phạt tiền từ 50.000 đồng đến 100.000 đồng đối với hành vi làm hư hỏng băng rôn, khẩu hiệu, panô, áp phích, tranh ảnh tuyên truyền cổ động về phòng cháy và chữa cháy.",
         "2. Phạt tiền từ 200.000 đồng đến 1.000.000 đồng đối với một trong những hành vi sau:",
         "a) Không tổ chức tuyên truyền phổ biến pháp luật, học tập, bồi dưỡng kiến thức và huấn luyện về phòng cháy và chữa cháy theo quy định;",
         "b) Không có “Giấy chứng nhận huấn luyện nghiệp vụ phòng cháy và chữa cháy” theo quy định.",
         "3. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với hành vi không đưa kiến thức về phòng cháy và chữa cháy vào chương trình đào tạo người điều khiển phương tiện giao thông cơ giới theo quy định.",
-        "4. Ngoài việc bị phạt cảnh cáo hoặc phạt tiền, vi phạm khoản 1 Điều này còn bị buộc khôi phục lại tình trạng ban đầu do hành vi vi phạm hành chính gây ra.",
-        "Điều 24. Xử phạt vi phạm về thành lập, tổ chức, quản lý lực lượng dân phòng, lực lượng phòng cháy và chữa cháy cơ sở, lực lượng phòng cháy và chữa cháy chuyên ngành",
+        "4. Ngoài việc bị phạt cảnh cáo hoặc phạt tiền, vi phạm khoản 1 Điều này còn bị buộc khôi phục lại tình trạng ban đầu do hành vi vi phạm hành chính gây ra."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "tieu_de": "Xử phạt vi phạm về thành lập, tổ chức, quản lý lực lượng dân phòng, lực lượng phòng cháy và chữa cháy cơ sở, lực lượng phòng cháy và chữa cháy chuyên ngành",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt tiền từ 200.000 đồng đến 1.000.000 đồng đối với hành vi không có biện pháp quản lý và duy trì hoạt động của đội dân phòng, đội phòng cháy và chữa cháy cơ sở hoặc chuyên ngành theo quy định.",
         "2. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với hành vi đội dân phòng, đội phòng cháy và chữa cháy cơ sở hay chuyên ngành không tham gia hoạt động phòng cháy và chữa cháy khi được người có thẩm quyền yêu cầu.",
-        "3. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với hành vi không thành lập đội dân phòng, đội phòng cháy và chữa cháy cơ sở hay chuyên ngành theo quy định.",
-        "Điều 25. Xử phạt vi phạm quy định trong hoạt động sản xuất, kinh doanh phương tiện phòng cháy và chữa cháy và thiết kế về phòng cháy và chữa cháy",
+        "3. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với hành vi không thành lập đội dân phòng, đội phòng cháy và chữa cháy cơ sở hay chuyên ngành theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Xử phạt vi phạm quy định trong hoạt động sản xuất, kinh doanh phương tiện phòng cháy và chữa cháy và thiết kế về phòng cháy và chữa cháy",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với hành vi kinh doanh phưương tiện phòng cháy và chữa cháy chưa được kiểm định theo quy định.",
-        "2. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với hành vi hoạt động sản xuất, kinh doanh phương tiện phòng cháy và chữa cháy và thiết kế về phòng cháy và chữa cháy khi chưưa đủ điều kiện về cơ sở vật chất, chuyên môn kỹ thuật theo quy định.",
-        "Điều 26. Xử phạt vi phạm về bảo hiểm cháy, nổ bắt buộc",
+        "2. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với hành vi hoạt động sản xuất, kinh doanh phương tiện phòng cháy và chữa cháy và thiết kế về phòng cháy và chữa cháy khi chưưa đủ điều kiện về cơ sở vật chất, chuyên môn kỹ thuật theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Xử phạt vi phạm về bảo hiểm cháy, nổ bắt buộc",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với một trong những hành vi sau:",
         "1. Doanh nghiệp kinh doanh bảo hiểm cháy, nổ bắt buộc không có biện pháp đề phòng, hạn chế tổn thất cho đối tượng tham gia bảo hiểm cháy, nổ bắt buộc theo quy định.",
-        "2. Không bán hoặc không mua bảo hiểm cháy, nổ bắt buộc theo quy định.",
-        "Điều 27. Xử phạt cá nhân, tổ chức để xảy ra cháy, nổ",
+        "2. Không bán hoặc không mua bảo hiểm cháy, nổ bắt buộc theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "tieu_de": "Xử phạt cá nhân, tổ chức để xảy ra cháy, nổ",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Phạt cảnh cáo hoặc phạt tiền từ 100.000 đồng đến 200.000 đồng đối với hành vi vô ý để xảy ra cháy, nổ nhưng chưa gây thiệt hại hoặc gây thiệt hại đến 1.000.000 đồng.",
         "2. Phạt tiền từ 200.000 đồng đến 1.000.000 đồng đối với một trong những hành vi sau:",
         "a) Để xảy ra cháy, nổ do vi phạm quy định an toàn phòng cháy và chữa cháy nhưng chưa gây thiệt hại hoặc gây thiệt hại đến 500.000 đồng;",
         "b) Vô ý để xảy ra cháy, nổ gây thiệt hại từ 1.000.000 đồng đến 25.000.000 đồng.",
-        "3. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với hành vi vô ý để xảy ra cháy, nổ gây thiệt hại từ 25.000.000 đồng đến 50.000.000 đồng.",
-        "Chương III",
+        "3. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với hành vi vô ý để xảy ra cháy, nổ gây thiệt hại từ 25.000.000 đồng đến 50.000.000 đồng."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "noi_dung": [
         "THẩM QUYềN xử phạt vi phạm hành chính",
-        "về phòng cháy và chữa cháy",
-        "Điều 28. Nguyên tắc xác định thẩm quyền xử phạt vi phạm hành chính",
+        "về phòng cháy và chữa cháy"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "tieu_de": "Nguyên tắc xác định thẩm quyền xử phạt vi phạm hành chính",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Thẩm quyền xử phạt vi phạm hành chính theo quy định của Nghị định này là thẩm quyền áp dụng đối với một hành vi vi phạm hành chính. Trong trường hợp phạt tiền thì thẩm quyền xử phạt được xác định căn cứ vào mức cao nhất của khung tiền phạt được quy định đối với từng hành vi vi phạm cụ thể.",
         "2. Trong trường hợp xử phạt một người thực hiện nhiều hành vi vi phạm hành chính thì thẩm quyền xử phạt được xác định theo nguyên tắc sau đây:",
         "a) Nếu hình thức, mức xử phạt được quy định đối với từng hành vi đều thuộc thẩm quyền của người ra quyết định xử phạt, thì thẩm quyền xử phạt vẫn thuộc người đó;",
         "b) Nếu hình thức, mức xử phạt được quy định đối với một trong các hành vi vi phạm vượt quá thẩm quyền của người ra quyết định xử phạt thì phải chuyển vụ vi phạm đến cấp có thẩm quyền xử phạt;",
         "c) Trong trường hợp vi phạm hành chính thuộc thẩm quyền xử phạt của nhiều người thì việc xử phạt do người thụ lý đầu tiên thực hiện;",
-        "d) Nếu các hành vi thuộc thẩm quyền xử phạt của nhiều người thuộc các ngành khác nhau thì quyền xử phạt thuộc Chủ tịch ủy ban nhân dân cấp có thẩm quyền xử phạt nơi xảy ra vi phạm.",
-        "Điều 29. Thẩm quyền xử phạt vi phạm hành chính đối với các hành vi vi phạm pháp luật về phòng cháy và chữa cháy",
+        "d) Nếu các hành vi thuộc thẩm quyền xử phạt của nhiều người thuộc các ngành khác nhau thì quyền xử phạt thuộc Chủ tịch ủy ban nhân dân cấp có thẩm quyền xử phạt nơi xảy ra vi phạm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "tieu_de": "Thẩm quyền xử phạt vi phạm hành chính đối với các hành vi vi phạm pháp luật về phòng cháy và chữa cháy",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Chủ tịch ủy ban nhân dân các cấp, Trưởng Công an các cấp có thẩm quyền xử phạt trong phạm vi quản lý của địa phương mình đối với các hành vi vi phạm quy định tại Nghị định này.",
         "2. Lực lượng Cảnh sát Phòng cháy và chữa cháy có thẩm quyền xử phạt đối với các hành vi vi phạm quy định tại Nghị định này và các hành vi vi phạm về phòng cháy và chữa cháy quy định tại những văn bản quy phạm pháp luật khác; lực lượng Cảnh sát Quản lý hành chính về trật tự xã hội, lực lượng Cảnh sát Giao thông đường bộ - đường sắt, lực lượng Cảnh sát Giao thông đường thủy có thẩm quyền xử phạt đối với các hành vi vi phạm quy định tại Nghị định này thuộc chức năng, nhiệm vụ và phạm vi quản lý của mình.",
-        "3. Những người được quy định tại Điều 32, 33, 34, 35, 36, 37, 38, 39, 40 Pháp lệnh Xử phạt vi phạm hành chính năm 2002, trong phạm vi thực hiện chức năng nhiệm vụ của mình, phát hiện hành vi vi phạm hành chính về phòng cháy và chữa cháy thì có thẩm quyền xử phạt theo Nghị định này.",
-        "Điều 30. Thẩm quyền quyết định hình thức, mức xử phạt và áp dụng các biện pháp xử lý vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy",
+        "3. Những người được quy định tại Điều 32, 33, 34, 35, 36, 37, 38, 39, 40 Pháp lệnh Xử phạt vi phạm hành chính năm 2002, trong phạm vi thực hiện chức năng nhiệm vụ của mình, phát hiện hành vi vi phạm hành chính về phòng cháy và chữa cháy thì có thẩm quyền xử phạt theo Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "30",
+      "tieu_de": "Thẩm quyền quyết định hình thức, mức xử phạt và áp dụng các biện pháp xử lý vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Chủ tịch ủy ban nhân dân cấp xã có quyền:",
         "a) Phạt cảnh cáo;",
         "b) Phạt tiền đến 500.000 đồng;",
@@ -447,29 +550,79 @@
         "b) Phạt tiền đến mức tối đa được quy định;",
         "c) Tước quyền sử dụng giấy phép, giấy chứng nhận, chứng chỉ hành nghề thuộc thẩm quyền;",
         "d) Tịch thu hàng hoá, phương tiện được sử dụng để vi phạm hành chính;",
-        "đ) áp dụng các biện pháp khắc phục hậu quả theo quy định của Pháp lệnh Xử lý vi phạm hành chính năm 2002.",
-        "Chương IV",
+        "đ) áp dụng các biện pháp khắc phục hậu quả theo quy định của Pháp lệnh Xử lý vi phạm hành chính năm 2002."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "noi_dung": [
         "Thủ tục xử phạt và khiếu nại, tố cáo",
         "trong xử phạt vi phạm hành chính",
-        "về phòng cháy và chữa cháy",
-        "Điều 31. Thủ tục xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy",
+        "về phòng cháy và chữa cháy"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "31",
+      "tieu_de": "Thủ tục xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Thủ tục, trình tự xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy thực hiện theo các quy định của Pháp lệnh Xử lý vi phạm hành chính và Nghị định số 134/2003/NĐ-CP ngày 14 tháng 11 năm 2003 quy định chi tiết thi hành một số điều của Pháp lệnh Xử lý vi phạm hành chính năm 2002.",
         "2. Các tài liệu liên quan đến việc xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy phải lưu giữ đầy đủ tại cơ quan xử phạt. Biên bản vi phạm hành chính được lập theo mẫu quy định của Nghị định số 134/2003/NĐ-CP nói trên.",
-        "3. Khi áp dụng hình thức tịch thu tang vật, phương tiện vi phạm, người có thẩm quyền xử phạt phải thực hiện đúng các quy định tại Điều 60, Điều 61 của Pháp lệnh Xử lý vi phạm hành chính và Điều 32 Nghị định số 134/2003/NĐ-CP nói trên.",
-        "Điều 32. Chấp hành quyết định xử phạt hành chính",
+        "3. Khi áp dụng hình thức tịch thu tang vật, phương tiện vi phạm, người có thẩm quyền xử phạt phải thực hiện đúng các quy định tại Điều 60, Điều 61 của Pháp lệnh Xử lý vi phạm hành chính và Điều 32 Nghị định số 134/2003/NĐ-CP nói trên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "32",
+      "tieu_de": "Chấp hành quyết định xử phạt hành chính",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Cá nhân, tổ chức bị xử phạt vi phạm hành chính về phòng cháy và chữa cháy phải chấp hành quyết định xử phạt trong thời hạn mười ngày, kể từ ngày được giao quyết định xử phạt, trừ trường hợp pháp luật có quy định khác.",
-        "2. Quá thời hạn quy định tại khoản 1 Điều này mà cá nhân, tổ chức bị xử phạt vi phạm hành chính không tự nguyện chấp hành quyết định xử phạt thì bị cưỡng chế thi hành quyết định xử phạt theo quy định của pháp luật.",
-        "Điều 33. Khiếu nại, tố cáo",
+        "2. Quá thời hạn quy định tại khoản 1 Điều này mà cá nhân, tổ chức bị xử phạt vi phạm hành chính không tự nguyện chấp hành quyết định xử phạt thì bị cưỡng chế thi hành quyết định xử phạt theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "33",
+      "tieu_de": "Khiếu nại, tố cáo",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Cá nhân, tổ chức bị xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy hoặc người đại diện hợp pháp của họ có quyền khiếu nại khởi kiện về việc xử phạt đối với họ theo quy định của pháp luật.",
         "2. Công dân có quyền tố cáo những vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy của tổ chức, cá nhân và tố cáo hành vi vi phạm của người có thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy với các cơ quan nhà nước có thẩm quyền.",
-        "3. Thẩm quyền, thủ tục, trình tự, thời hạn giải quyết khiếu nại, tố cáo, khởi kiện hành chính thực hiện theo các quy định của pháp luật.",
-        "Chương V",
-        "ĐIỀU KHOẢN THI HÀNH",
-        "Điều 34. Hiệu lực thi hành",
-        "Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo. Những quy định trước đây về xử phạt vi phạm hành chính đối với các hành vi vi phạm quy định về phòng cháy và chữa cháy trái với Nghị định này đều bãi bỏ.",
-        "Điều 35. Tổ chức thực hiện",
-        "Bộ trưởng Bộ Công an chịu trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này.",
-        "Điều 36. Trách nhiệm thi hành",
+        "3. Thẩm quyền, thủ tục, trình tự, thời hạn giải quyết khiếu nại, tố cáo, khởi kiện hành chính thực hiện theo các quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "34",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo. Những quy định trước đây về xử phạt vi phạm hành chính đối với các hành vi vi phạm quy định về phòng cháy và chữa cháy trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "35",
+      "tieu_de": "Tổ chức thực hiện",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Bộ trưởng Bộ Công an chịu trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "36",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
       ]
     },

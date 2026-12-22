@@ -93,14 +93,54 @@ fn is_upper_title(s: &str) -> bool {
 }
 
 /// Đếm độ sâu ngoặc kép cong để không nhầm "Điều" trong đoạn trích sửa đổi với điều của văn bản.
-fn quote_delta(s: &str) -> i32 {
-    s.chars()
-        .map(|c| match c {
-            '“' => 1,
-            '”' => -1,
-            _ => 0,
+/// `dang_mo` là độ sâu trước dòng này.
+///
+/// Nguồn hay mở bằng “ mà đóng bằng dấu thẳng ("Buôn bán"), hoặc quên đóng. Dấu thẳng đóng được
+/// ngoặc cong mở trong cùng dòng, hoặc đoạn trích nhiều dòng khi nó đứng cuối dòng. Ngoặc mở giữa
+/// câu thường (định nghĩa, tên gọi) không kéo sang dòng sau: chỉ đoạn trích của lệnh sửa đổi mới kéo.
+fn quote_delta(s: &str, dang_mo: i32) -> i32 {
+    let (mut mo, mut dong) = (0, 0);
+    let mut thang_mo = false;
+    let ky_tu: Vec<char> = s.chars().collect();
+    let mut i = 0;
+    while i < ky_tu.len() {
+        let doi = ky_tu[i] == '’' && ky_tu.get(i + 1) == Some(&'’');
+        match ky_tu[i] {
+            '“' => mo += 1,
+            '”' if mo > 0 => mo -= 1,
+            '”' => dong += 1,
+            '"' if thang_mo => thang_mo = false,
+            '"' if mo > 0 => mo -= 1,
+            '"' if dang_mo > dong
+                && ky_tu[i + 1..]
+                    .iter()
+                    .all(|c| matches!(c, '.' | ';' | ',' | ' ')) =>
+            {
+                dong += 1
+            }
+            '"' => thang_mo = true,
+            '’' if doi && mo > 0 => {
+                mo -= 1;
+                i += 1;
+            }
+            _ => {}
+        }
+        i += 1;
+    }
+    if mo > 0 && dang_mo <= dong && !mo_trich(s) {
+        mo = 0;
+    }
+    mo - dong
+}
+
+/// Dòng có thể mở một đoạn trích nhiều dòng: bắt đầu bằng ngoặc, hoặc là lệnh sửa đổi.
+fn mo_trich(s: &str) -> bool {
+    static R: OnceLock<Regex> = OnceLock::new();
+    s.starts_with('“')
+        || R.get_or_init(|| {
+            Regex::new(r"(?i)sửa đổi|bổ sung|thay thế|thay cụm|thay bằng|như sau|:\s*“").unwrap()
         })
-        .sum()
+        .is_match(s)
 }
 
 /// Dòng tiêu đề điều: ngắn, không phải khoản / điểm, không kết thúc như một câu.
@@ -134,15 +174,32 @@ fn closes_quote(line: &str, last: Option<u32>, r: &Re) -> bool {
     };
     let next = matches!((last, leading_int(&c[1])), (Some(l), Some(n)) if n == l + 1);
     let rest = c.get(2).map_or("", |m| m.as_str()).to_lowercase();
-    next && [
-        "hiệu lực",
-        "chuyển tiếp",
-        "quy định chi tiết",
-        "tổ chức thực hiện",
-        "trách nhiệm thi hành",
-    ]
-    .iter()
-    .any(|k| rest.contains(k))
+    // "Điều 8. Sửa đổi, bổ sung Điều 22 như sau:" ngay sau Điều 7 là điều kế tiếp của văn bản sửa đổi.
+    let lenh = ["sửa đổi", "bổ sung", "bãi bỏ", "thay thế"]
+        .iter()
+        .any(|k| rest.starts_with(k))
+        && [
+            "điều",
+            "khoản",
+            "điểm",
+            "biểu mẫu",
+            "phụ lục",
+            "cụm từ",
+            "nghị định",
+            "luật",
+        ]
+        .iter()
+        .any(|k| rest.contains(k));
+    next && (lenh
+        || [
+            "hiệu lực",
+            "chuyển tiếp",
+            "quy định chi tiết",
+            "tổ chức thực hiện",
+            "trách nhiệm thi hành",
+        ]
+        .iter()
+        .any(|k| rest.contains(k)))
 }
 
 /// Văn bản hợp nhất bản PDF: số chú thích viết lên trên dính vào số điều ("Điều 43." = Điều 4,
@@ -218,7 +275,7 @@ pub fn split(blocks: &[Block]) -> Vec<Node> {
             quote_depth = 0;
         }
         let at_top = quote_depth <= 0;
-        quote_depth = (quote_depth + quote_delta(&line)).max(0);
+        quote_depth = (quote_depth + quote_delta(&line, quote_depth)).max(0);
 
         if expect_title {
             expect_title = false;
@@ -319,6 +376,92 @@ pub fn split(blocks: &[Block]) -> Vec<Node> {
     }
     nodes.retain(|n| !(n.kind == Kind::MoDau && n.noi_dung.is_empty()));
     nodes
+}
+
+/// File của một số Công báo in chung nhiều văn bản: đầu file là văn bản khác, còn văn bản cần tìm
+/// (có dòng "Số: <số hiệu>" của chính nó) bị dồn vào phụ lục. Khi phần sau dòng đó tách ra được nhiều
+/// điều hơn phần đang có thì chỉ giữ từ đó trở đi.
+pub fn bo_van_ban_dung_truoc(nodes: &mut Vec<Node>, so_ky_hieu: &str) -> bool {
+    if so_ky_hieu.is_empty() {
+        return false;
+    }
+    let dau = format!("Số: {so_ky_hieu} ");
+    let cho = nodes.iter().enumerate().skip(1).find_map(|(i, n)| {
+        (n.kind == Kind::PhuLuc)
+            .then(|| n.noi_dung.iter().position(|l| l.contains(&dau)))
+            .flatten()
+            .map(|k| (i, k))
+    });
+    let Some((i, k)) = cho else {
+        return false;
+    };
+    let mut blocks = Vec::new();
+    thanh_dong(&nodes[i].noi_dung[k..], &mut blocks);
+    let mut moi = split(&blocks);
+    let dem = |v: &[Node]| v.iter().filter(|n| n.kind == Kind::Dieu).count();
+    if dem(&moi) <= dem(nodes) {
+        return false;
+    }
+    moi.extend(nodes.drain(i + 1..));
+    *nodes = moi;
+    true
+}
+
+/// Đổi các dòng đã lưu về lại đoạn và dòng bảng như lúc đọc từ file gốc.
+fn thanh_dong(dong: &[String], blocks: &mut Vec<Block>) {
+    blocks.extend(dong.iter().map(
+        |l| match l.strip_prefix("| ").and_then(|x| x.strip_suffix(" |")) {
+            Some(o) => Block::Row(o.split(" | ").map(str::to_string).collect()),
+            None => Block::Para(l.clone()),
+        },
+    ));
+}
+
+/// Bản đã trích lúc trước còn điều nằm lẫn trong điều khác (thường do một ngoặc kép không đóng làm
+/// cả phần sau bị coi là đoạn trích): ghép lại thành dòng rồi tách lại phần trước chữ ký.
+/// Chỉ nhận khi số điều tăng và mọi điều cũ vẫn còn nguyên thứ tự; trả về true khi có đổi.
+pub fn tach_sot(nodes: &mut Vec<Node>) -> bool {
+    let het = nodes
+        .iter()
+        .position(|n| matches!(n.kind, Kind::Cuoi | Kind::PhuLuc))
+        .unwrap_or(nodes.len());
+    let r = re();
+    if !nodes[..het]
+        .iter()
+        .any(|n| n.noi_dung.iter().any(|l| r.dieu.is_match(l)))
+    {
+        return false;
+    }
+    let mut blocks = Vec::new();
+    for n in &nodes[..het] {
+        let dau = match n.kind {
+            Kind::Dieu => Some(format!("Điều {}.", n.so)),
+            Kind::Chuong => Some(format!("Chương {}", n.so)),
+            Kind::Muc => Some(format!("Mục {}", n.so)),
+            Kind::Phan => Some(format!("Phần thứ {}", n.so)),
+            _ => None,
+        };
+        if let Some(dau) = dau {
+            blocks.push(Block::Para(
+                format!("{dau} {}", n.tieu_de).trim_end().to_string(),
+            ));
+        }
+        thanh_dong(&n.noi_dung, &mut blocks);
+    }
+    let moi = split(&blocks);
+    let so = |v: &[Node]| -> Vec<String> {
+        v.iter()
+            .filter(|n| n.kind == Kind::Dieu)
+            .map(|n| n.so.clone())
+            .collect()
+    };
+    let (cu, sau) = (so(&nodes[..het]), so(&moi));
+    let mut it = sau.iter();
+    if sau.len() <= cu.len() || !cu.iter().all(|x| it.any(|y| y == x)) {
+        return false;
+    }
+    nodes.splice(..het, moi);
+    true
 }
 
 /// Các ô có chữ của một dòng: dòng bảng "| a | b |" cho ["a", "b"], dòng thường cho chính nó.
@@ -866,5 +1009,85 @@ mod tests {
         assert_eq!(n[3].noi_dung.len(), 4);
         assert_eq!(n[5].vi_tri, "Chương I > Mục 2");
         assert_eq!(n[7].noi_dung, vec!["| 1 | A |"]);
+    }
+
+    fn so_dieu(n: &[Node]) -> Vec<&str> {
+        n.iter()
+            .filter(|x| x.kind == Kind::Dieu)
+            .map(|x| x.so.as_str())
+            .collect()
+    }
+
+    #[test]
+    fn ngoac_khong_dong_khong_nuot_cac_dieu_sau() {
+        let v: Vec<Block> = [
+            "Điều 3. Giải thích từ ngữ",
+            "2. “Buôn bán\" là việc chào hàng, bày bán.",
+            "4. “Giấy phép kinh doanh gồm giấy phép, giấy chứng nhận.",
+            "Điều 4. Hình thức xử phạt",
+            "Phạt tiền.",
+            "Điều 5. Sửa đổi khoản 2 như sau:",
+            "“2. Điều kiện gồm:",
+            "Điều 6. trong đoạn trích",
+            "a) Có \"giấy phép\" còn hạn.\"",
+            "Điều 6. Bãi bỏ Điều 9",
+            "“Điều 9. ngoặc không đóng",
+            "Điều 7. Sửa đổi, bổ sung khoản 1 Điều 10 như sau:",
+            "Nội dung.",
+        ]
+        .iter()
+        .map(|s| p(s))
+        .collect();
+        let n = split(&v);
+        assert_eq!(so_dieu(&n), ["3", "4", "5", "6", "7"]);
+        assert_eq!(n[2].noi_dung.len(), 3);
+    }
+
+    #[test]
+    fn tach_lai_ban_da_trich_con_dieu_nam_lan() {
+        let mut n = vec![
+            dieu("1", "Phạm vi", &["Nội dung."]),
+            dieu(
+                "2",
+                "Giải thích từ ngữ",
+                &[
+                    "1. “Buôn bán\" là chào hàng.",
+                    "| a | b |",
+                    "Chương II",
+                    "XỬ PHẠT",
+                    "Điều 3. Hình thức",
+                    "Phạt tiền.",
+                ],
+            ),
+            Node::new(Kind::Cuoi, "", "", ""),
+        ];
+        assert!(tach_sot(&mut n));
+        assert_eq!(so_dieu(&n), ["1", "2", "3"]);
+        assert_eq!(n[1].noi_dung[1], "| a | b |");
+        assert_eq!(n[2].tieu_de, "XỬ PHẠT");
+        assert_eq!(n[4].kind, Kind::Cuoi);
+        assert!(!tach_sot(&mut n), "đã tách thì không đổi nữa");
+    }
+
+    #[test]
+    fn bo_van_ban_in_chung_dung_truoc() {
+        let mut pl = Node::new(Kind::PhuLuc, "II", "", "");
+        pl.noi_dung = [
+            "Mẫu của thông tư",
+            "| CHÍNH PHỦ Số: 155/2020/NĐ-CP | CỘNG HÒA |",
+            "NGHỊ ĐỊNH",
+            "Điều 1. Phạm vi",
+            "Nội dung.",
+            "Điều 2. Đối tượng",
+        ]
+        .map(String::from)
+        .to_vec();
+        let goc = vec![dieu("1", "Của thông tư", &["Căn cứ."]), pl];
+        let mut n = goc.clone();
+        assert!(!bo_van_ban_dung_truoc(&mut n, "121/2020/TT-BTC"));
+        assert_eq!(n, goc);
+        assert!(bo_van_ban_dung_truoc(&mut n, "155/2020/NĐ-CP"));
+        assert_eq!(so_dieu(&n), ["1", "2"]);
+        assert!(n.iter().all(|x| x.tieu_de != "Của thông tư"));
     }
 }

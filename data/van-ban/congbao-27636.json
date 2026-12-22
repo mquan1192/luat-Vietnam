@@ -42,7 +42,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/155-2018-nd-cp.md",
-  "so_dieu": 5,
+  "so_dieu": 22,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -618,15 +618,31 @@
         "83. Sửa đổi Phụ lục V: Bổ sung “Thuốc phiện và các chế phẩm từ thuốc phiện\".",
         "84. Sửa đổi Mẫu số 06 ban hành tại Phụ lục VI.",
         "85. Bổ sung Mẫu số 07 vào Phụ lục VI.",
-        "86. Sửa đổi Mẫu số 01, 02, 03, 04 ban hành tại Phụ lục VII.",
-        "Chương III",
-        "LĨNH VỰC HIẾN, LẤY, GHÉP MÔ, BỘ PHẬN CƠ THỂ NGƯỜI",
-        "VÀ HIẾN, LẤY XÁC",
-        "Điều 6. Bãi bỏ các quy định sau đây của Nghị định số 118/2016/NĐ-CP ngày 22 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 56/2008/NĐ-CP ngày 29 tháng 4 năm 2008 của Chính phủ quy định về tổ chức, hoạt động của ngân hàng mô và Trung tâm Điều phối Quốc gia về ghép bộ phận cơ thể người",
+        "86. Sửa đổi Mẫu số 01, 02, 03, 04 ban hành tại Phụ lục VII."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "LĨNH VỰC HIẾN, LẤY, GHÉP MÔ, BỘ PHẬN CƠ THỂ NGƯỜI VÀ HIẾN, LẤY XÁC"
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Bãi bỏ các quy định sau đây của Nghị định số 118/2016/NĐ-CP ngày 22 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 56/2008/NĐ-CP ngày 29 tháng 4 năm 2008 của Chính phủ quy định về tổ chức, hoạt động của ngân hàng mô và Trung tâm Điều phối Quốc gia về ghép bộ phận cơ thể người",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Tiết 4 điểm b khoản 2 Điều 3a.",
         "2. Tiết 4 điểm c khoản 2 Điều 3a.",
-        "3. Tiết 2 điểm d khoản 1 Điều 4.",
-        "Điều 7. Sửa đổi, bổ sung một số điều của Nghị định số 118/2016/NĐ-CP ngày 22 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 56/2008/NĐ-CP ngày 29 tháng 4 năm 2008 của Chính phủ quy định về tổ chức, hoạt động của ngân hàng mô và Trung tâm Điều phối Quốc gia về ghép bộ phận cơ thể người",
+        "3. Tiết 2 điểm d khoản 1 Điều 4."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Sửa đổi, bổ sung một số điều của Nghị định số 118/2016/NĐ-CP ngày 22 tháng 7 năm 2016 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 56/2008/NĐ-CP ngày 29 tháng 4 năm 2008 của Chính phủ quy định về tổ chức, hoạt động của ngân hàng mô và Trung tâm Điều phối Quốc gia về ghép bộ phận cơ thể người",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Điều 3a được sửa đổi như sau:",
         "“Điều 3a. Điều kiện hoạt động và cấp Giấy phép hoạt động ngân hàng mô",
         "1. Điều kiện hoạt động của ngân hàng mô: Ngân hàng mô chỉ được hoạt động sau khi có Giấy phép hoạt động ngân hàng mô do Bộ Y tế cấp.",
@@ -664,10 +680,20 @@
         "b) Sau khi tiếp nhận, trong thời gian 03 ngày làm việc, Bộ Y tế có trách nhiệm xem xét tính hợp lệ của hồ sơ. Trường hợp hồ sơ chưa hợp lệ, Bộ Y tế có văn bản thông báo hướng dẫn để cơ quan, tổ chức, cá nhân hoàn thiện hồ sơ;",
         "c) Trong thời gian 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Bộ trưởng Bộ Y tế ra Quyết định thành lập Hội đồng thẩm định cấp Giấy phép hoạt động ngân hàng mô. Thành phần Hội đồng thẩm định tối thiểu gồm 5 thành viên là đại diện đơn vị có liên quan của Bộ Y tế, chuyên gia về y tế, pháp luật;",
         "d) Trong thời hạn 17 ngày làm việc kể từ ngày có Quyết định thành lập, Hội đồng tiến hành thẩm định tại ngân hàng mô, lập biên bản thẩm định và báo cáo kết quả thẩm định cho Bộ trưởng Bộ Y tế, căn cứ kết quả thẩm định của Hội đồng, Bộ trưởng Bộ Y tế cấp Giấy phép hoạt động cho ngân hàng mô theo mẫu quy định tại Phụ lục III kèm theo Nghị định này;",
-        "Thời gian giải quyết: Từ khi nhận được hồ sơ hợp lệ của cơ sở đề nghị Bộ Y tế cấp Giấy phép hoạt động ngân hàng mô đến khi Bộ Y tế cấp phép là 30 ngày.”",
-        "Chương IV",
-        "LĨNH VỰC HÓA CHẤT CHẾ PHẨM DIỆT CÔN TRÙNG, DIỆT KHUẨN DÙNG TRONG LĨNH VỰC GIA DỤNG VÀ Y TẾ",
-        "Điều 8. Bãi bỏ các quy định sau đây của Nghị định số 91/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về quản lý hóa chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế",
+        "Thời gian giải quyết: Từ khi nhận được hồ sơ hợp lệ của cơ sở đề nghị Bộ Y tế cấp Giấy phép hoạt động ngân hàng mô đến khi Bộ Y tế cấp phép là 30 ngày.”"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "LĨNH VỰC HÓA CHẤT CHẾ PHẨM DIỆT CÔN TRÙNG, DIỆT KHUẨN DÙNG TRONG LĨNH VỰC GIA DỤNG VÀ Y TẾ"
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Bãi bỏ các quy định sau đây của Nghị định số 91/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về quản lý hóa chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Khoản 1 Điều 4.",
         "2. Điểm c khoản 1 và khoản 2 Điều 5.",
         "3. Điểm c, e, g khoản 1 và điểm c khoản 2 Điều 7.",
@@ -677,8 +703,15 @@
         "7. Khoản 5 Điều 15.",
         "8. Điểm b khoản 1 Điều 40.",
         "9. Khoản 1 và khoản 3 Điều 41.",
-        "10. Khoản 3 Điều 42.",
-        "Điều 9. Sửa đổi một số điều của Nghị định số 91/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về quản lý hóa chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế",
+        "10. Khoản 3 Điều 42."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Sửa đổi một số điều của Nghị định số 91/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về quản lý hóa chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Khoản 1 Điều 6 được sửa đổi như sau:",
         "“Đáp ứng các yêu cầu tại Mục 1 Chương II Nghị định số 113/2017/NĐ-CP ngày 09 tháng 10 năm 2017 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật hóa chất.”",
         "2. Điểm d khoản 2 Điều 7 được sửa đổi như sau:",
@@ -719,10 +752,20 @@
         "“2. Danh sách người được tập huấn kiến thức có xác nhận của chủ cơ sở.\"",
         "14. Bổ sung khoản 1a vào trước khoản 1 Điều 63 như sau:",
         "“1a. Tổ chức tập huấn cho người trực tiếp thực hiện diệt côn trùng, diệt khuẩn của cơ sở. Trường hợp không tổ chức tập huấn, chủ cơ sở phải cử người trực tiếp thực hiện diệt côn trùng, diệt khuẩn của cơ sở đến học tại các đơn vị có cung cấp chương trình tập huấn có các nội dung theo quy định tại khoản 2 Điều 41 Nghị định này.”",
-        "15. Sửa đổi Mẫu số 01, 03, 04, 05, 06 và 08 Phụ lục I; Phụ lục VI; Phụ lục VII và Phụ lục IX ban hành kèm theo Nghị định này.",
-        "Chương V",
-        "LĨNH VỰC KHÁM BỆNH, CHỮA BỆNH",
-        "Điều 10. Bãi bỏ các quy định sau đây của Nghị định số 109/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định cấp chứng chỉ hành nghề đối với người hành nghề và cấp giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh",
+        "15. Sửa đổi Mẫu số 01, 03, 04, 05, 06 và 08 Phụ lục I; Phụ lục VI; Phụ lục VII và Phụ lục IX ban hành kèm theo Nghị định này."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "LĨNH VỰC KHÁM BỆNH, CHỮA BỆNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Bãi bỏ các quy định sau đây của Nghị định số 109/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định cấp chứng chỉ hành nghề đối với người hành nghề và cấp giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Điểm d khoản 1 Điều 7.",
         "2. Khoản 17, 18 và 19 Điều 22.",
         "3. Điểm a khoản 3 Điều 23.",
@@ -750,8 +793,15 @@
         "25. Khoản 5 Điều 31.",
         "26. Điểm b khoản 2, điểm b khoản 3 và điểm a khoản 4 Điều 32.",
         "27. Điều 33, 34, 35, 36, 37 và 38.",
-        "28. Điểm b và c khoản 1, điểm a khoản 2 Điều 39.",
-        "Điều 11. Sửa đổi một số điều của Nghị định số 109/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định cấp chứng chỉ hành nghề đối với người hành nghề và cấp giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh",
+        "28. Điểm b và c khoản 1, điểm a khoản 2 Điều 39."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Sửa đổi một số điều của Nghị định số 109/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định cấp chứng chỉ hành nghề đối với người hành nghề và cấp giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Sửa đổi điểm b khoản 1 Điều 4 như sau:",
         "“b) Cấp điều chỉnh chứng chỉ hành nghề khi có thay đổi nội dung trong chứng chỉ hành nghề, bao gồm:",
         "- Bổ sung phạm vi hoạt động chuyên môn trong chứng chỉ hành nghề khi người hành nghề đề nghị thêm chuyên khoa khác với phạm vi hoạt động chuyên môn đã được cấp trong chứng chỉ hành nghề;",
@@ -953,10 +1003,20 @@
         "c) Có kết luận của Hội đồng chuyên môn của Sở Y tế thành lập về việc người được cấp Giấy chứng nhận có sai sót chuyên môn gây hậu quả nghiêm trọng đến sức khỏe và tính mạng người bệnh;",
         "d) Người được cấp Giấy chứng nhận thuộc một trong các đối tượng quy định tại khoản 4 Điều 18 của Luật khám bệnh, chữa bệnh.”",
         "12. Bổ sung khoản 5 Điều 50 như sau:",
-        "“Phòng khám đa khoa khu vực có điều trị nội trú chỉ áp dụng đối với các phòng khám đa khoa khu vực có điều trị nội trú đã được thành lập và hoạt động trước ngày Nghị định này có hiệu lực, tại các khu vực miền núi, vùng sâu, vùng xa, được Ủy ban nhân dân tỉnh, thành phố và Sở Y tế cho phép bằng văn bản.”",
-        "Chương VI",
-        "LĨNH VỰC MỸ PHẨM",
-        "Điều 12. Bãi bỏ một số văn bản, quy định thuộc lĩnh vực mỹ phẩm",
+        "“Phòng khám đa khoa khu vực có điều trị nội trú chỉ áp dụng đối với các phòng khám đa khoa khu vực có điều trị nội trú đã được thành lập và hoạt động trước ngày Nghị định này có hiệu lực, tại các khu vực miền núi, vùng sâu, vùng xa, được Ủy ban nhân dân tỉnh, thành phố và Sở Y tế cho phép bằng văn bản.”"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "LĨNH VỰC MỸ PHẨM"
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Bãi bỏ một số văn bản, quy định thuộc lĩnh vực mỹ phẩm",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
         "1. Bãi bỏ các quy định sau đây của Nghị định số 93/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định điều kiện sản xuất mỹ phẩm:",
         "a) Khoản 1 Điều 3;",
         "b) Điểm c và e khoản 3 Điều 4;",
@@ -965,12 +1025,29 @@
         "2. Bãi bỏ một số quy định của Thông tư số 06/2011/TT-BYT ngày 25 tháng 01 năm 2011 của Bộ Y tế quy định về quản lý mỹ phẩm:",
         "a) Khoản 2 Điều 4;",
         "b) Điểm b, d và g khoản 1 Điều 34;",
-        "c) Khoản 1 Điều 35.",
-        "Điều 13. Sửa đổi điểm a khoản 3 Điều 4 của Nghị định số 93/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định điều kiện sản xuất mỹ phẩm",
-        "“a) Nguyên liệu, phụ liệu, bán thành phẩm dùng trong sản xuất mỹ phẩm phải đạt tiêu chuẩn chất lượng của nhà sản xuất.”",
-        "Chương VII",
-        "LĨNH VỰC PHÒNG, CHỐNG BỆNH TRUYỀN NHIỄM",
-        "Điều 14. Bãi bỏ một số quy định thuộc lĩnh vực phòng, chống bệnh truyền nhiễm",
+        "c) Khoản 1 Điều 35."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Sửa đổi điểm a khoản 3 Điều 4 của Nghị định số 93/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định điều kiện sản xuất mỹ phẩm",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "“a) Nguyên liệu, phụ liệu, bán thành phẩm dùng trong sản xuất mỹ phẩm phải đạt tiêu chuẩn chất lượng của nhà sản xuất.”"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VII",
+      "tieu_de": "LĨNH VỰC PHÒNG, CHỐNG BỆNH TRUYỀN NHIỄM"
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Bãi bỏ một số quy định thuộc lĩnh vực phòng, chống bệnh truyền nhiễm",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
         "1. Bãi bỏ một số quy định của Nghị định số 103/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về bảo đảm an toàn sinh học tại phòng xét nghiệm:",
         "a) Điều 2;",
         "b) Điểm d khoản 1 Điều 4;",
@@ -990,8 +1067,15 @@
         "b) Điểm b, c, d, đ và e khoản 1 Điều 9;",
         "c) Điểm b và d khoản 2 Điều 9;",
         "d) Điểm b khoản 1 Điều 10.",
-        "3. Bãi bỏ Thông tư số 43/2011/TT-BYT ngày 05 tháng 12 năm 2011 của Bộ Y tế quy định chế độ quản lý mẫu bệnh phẩm bệnh truyền nhiễm.",
-        "Điều 15. Sửa đổi, bổ sung một số quy định thuộc lĩnh vực phòng, chống bệnh truyền nhiễm",
+        "3. Bãi bỏ Thông tư số 43/2011/TT-BYT ngày 05 tháng 12 năm 2011 của Bộ Y tế quy định chế độ quản lý mẫu bệnh phẩm bệnh truyền nhiễm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Sửa đổi, bổ sung một số quy định thuộc lĩnh vực phòng, chống bệnh truyền nhiễm",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
         "1. Sửa đổi một số điều của Nghị định số 103/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về bảo đảm an toàn sinh học tại phòng xét nghiệm:",
         "a) Điểm d khoản 1 Điều 4 được sửa đổi như sau:",
         "\"d) Cơ sở quy định tại các điểm a, b, c khoản này được phép bảo quản, lưu giữ, sử dụng, nghiên cứu, trao đổi và tiêu hủy mẫu máu, huyết thanh, huyết tương, nước tiểu, phân, dịch tiết cơ thể người, các mẫu khác từ người có chứa hoặc có khả năng chứa tác nhân gây bệnh truyền nhiễm cho người, các chủng vi sinh vật, mẫu có chứa vi sinh vật có khả năng gây bệnh cho người nếu có các trang thiết bị bảo quản mẫu bệnh phẩm và các quy định về thực hành chuẩn liên quan đến việc lưu giữ, sử dụng, nghiên cứu, trao đổi và tiêu hủy mẫu bệnh phẩm.\"",
@@ -1042,10 +1126,20 @@
         "g) Điểm d khoản 2 Điều 10 được sửa đổi như sau:",
         "“d) Nhân sự: Có tối thiểu 02 nhân viên chuyên ngành y đáp ứng điều kiện quy định tại điểm b khoản 3 Điều 9 Nghị định này.”",
         "h) Khoản 2 Điều 11 được sửa đổi như sau:",
-        "“2. Trong thời hạn 03 ngày làm việc, kể từ ngày nhận được thông báo đủ điều kiện tiêm chủng, Sở Y tế phải đăng tải thông tin về tên, địa chỉ, người đứng đầu cơ sở đã công bố đủ điều kiện tiêm chủng trên Trang thông tin điện tử của Sở Y tế (thời điểm tính ngày phải công bố thông tin được xác định theo dấu công văn đến của Sở Y tế).”",
-        "Chương VIII",
-        "LĨNH VỰC PHÒNG, CHỐNG HIV/AIDS",
-        "Điều 16. Bãi bỏ một số quy định thuộc lĩnh vực phòng, chống HIV/AIDS",
+        "“2. Trong thời hạn 03 ngày làm việc, kể từ ngày nhận được thông báo đủ điều kiện tiêm chủng, Sở Y tế phải đăng tải thông tin về tên, địa chỉ, người đứng đầu cơ sở đã công bố đủ điều kiện tiêm chủng trên Trang thông tin điện tử của Sở Y tế (thời điểm tính ngày phải công bố thông tin được xác định theo dấu công văn đến của Sở Y tế).”"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VIII",
+      "tieu_de": "LĨNH VỰC PHÒNG, CHỐNG HIV/AIDS"
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Bãi bỏ một số quy định thuộc lĩnh vực phòng, chống HIV/AIDS",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
         "1. Bãi bỏ các quy định sau đây của Nghị định số 75/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định điều kiện thực hiện xét nghiệm HIV:",
         "a) Điều 3;",
         "b) Điểm b khoản 1 Điều 5;",
@@ -1055,8 +1149,15 @@
         "b) Tiết 6, 7 điểm a khoản 2 Điều 12;",
         "c) Nội dung “Số lượng nhân viên làm việc toàn thời gian phải đạt tỷ lệ từ 75% trở lên trên tổng số nhân viên của cơ sở điều trị thay thế” quy định tại điểm h khoản 3 Điều 12;",
         "d) Điểm b khoản 1 Điều 13.",
-        "3. Bãi bỏ Thông tư số 15/2013/TT-BYT ngày 24 tháng 5 năm 2013 hướng dẫn bảo đảm chất lượng thực hiện kỹ thuật xét nghiệm HIV.",
-        "Điều 17. Sửa đổi, bổ sung một số điều của Nghị định số 75/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định điều kiện thực hiện xét nghiệm HIV",
+        "3. Bãi bỏ Thông tư số 15/2013/TT-BYT ngày 24 tháng 5 năm 2013 hướng dẫn bảo đảm chất lượng thực hiện kỹ thuật xét nghiệm HIV."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Sửa đổi, bổ sung một số điều của Nghị định số 75/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định điều kiện thực hiện xét nghiệm HIV",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
         "1. Điều 4 được sửa đổi như sau:",
         "“1. Xét nghiệm sàng lọc HIV do cơ sở y tế cung cấp:",
         "a) Nhân sự:",
@@ -1077,14 +1178,31 @@
         "c) Có chỗ rửa tay;",
         "d) Có phương tiện hoặc biện pháp xử lý chất thải trước khi chuyển vào nơi chứa chất thải chung.\"",
         "4. Điểm c khoản 4 Điều 5 được sửa đổi như sau:",
-        "“c) Có kết quả thực hiện xét nghiệm chính xác trên bộ mẫu kiểm chuẩn của cơ sở xét nghiệm HIV được Bộ Y tế công nhận.”",
-        "Chương IX",
-        "LĨNH VỰC SỨC KHỎE SINH SẢN",
-        "Điều 18. Bãi bỏ một số quy định thuộc lĩnh vực sức khỏe sinh sản",
+        "“c) Có kết quả thực hiện xét nghiệm chính xác trên bộ mẫu kiểm chuẩn của cơ sở xét nghiệm HIV được Bộ Y tế công nhận.”"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IX",
+      "tieu_de": "LĨNH VỰC SỨC KHỎE SINH SẢN"
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Bãi bỏ một số quy định thuộc lĩnh vực sức khỏe sinh sản",
+      "vi_tri": "Chương IX",
+      "noi_dung": [
         "1. Bãi bỏ Điều 7 Nghị định số 88/2008/NĐ-CP ngày 05 tháng 8 năm 2008 của Chính phủ về xác định lại giới tính.",
         "2. Bãi bỏ khoản 1 Điều 1 Nghị định số 98/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ ban hành sửa đổi, bổ sung một số điều của Nghị định số 10/2015/NĐ-CP ngày 28 tháng 01 năm 2015 của Chính phủ quy định về sinh con bằng kỹ thuật thụ tinh trong ống nghiệm và điều kiện mang thai hộ vì mục đích nhân đạo.",
-        "3. Bãi bỏ Thông tư số 29/2010/TT-BYT ngày 24 tháng 5 năm 2010 hướng dẫn thi hành một số điều Nghị định số 88/2008/NĐ-CP ngày 05 tháng 8 năm 2008 của Chính phủ về xác định lại giới tính.",
-        "Điều 19. Sửa đổi, bổ sung một số quy định thuộc lĩnh vực sức khỏe sinh sản",
+        "3. Bãi bỏ Thông tư số 29/2010/TT-BYT ngày 24 tháng 5 năm 2010 hướng dẫn thi hành một số điều Nghị định số 88/2008/NĐ-CP ngày 05 tháng 8 năm 2008 của Chính phủ về xác định lại giới tính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Sửa đổi, bổ sung một số quy định thuộc lĩnh vực sức khỏe sinh sản",
+      "vi_tri": "Chương IX",
+      "noi_dung": [
         "1. Sửa đổi, bổ sung Nghị định số 88/2008/NĐ-CP ngày 05 tháng 8 năm 2008 của Chính phủ về xác định lại giới tính như sau:",
         "a) Điều 8 được sửa đổi như sau:",
         "\"Điều 8. Điều kiện đối với cơ sở khám bệnh, chữa bệnh được phép can thiệp y tế để xác định lại giới tính",
@@ -1108,12 +1226,29 @@
         "- 02 bác sĩ lâm sàng phải có chứng chỉ hành nghề theo quy định của Luật khám bệnh, chữa bệnh;",
         "- Các nhân sự phải có văn bằng, chứng chỉ hoặc chứng nhận đã được đào tạo về kỹ thuật thụ tinh trong ống nghiệm do cơ sở đào tạo trong nước hoặc nước ngoài cấp;",
         "- Các nhân sự phải có xác nhận đã thực hành ít nhất 20 chu kỳ điều trị vô sinh bằng kỹ thuật thụ tinh trong ống nghiệm do cơ sở đã được Bộ Y tế công nhận đủ điều kiện thực hiện kỹ thuật thụ tinh trong ống nghiệm cấp.”",
-        "b) Sửa đổi Mẫu số 02 - Biên bản Thẩm định cơ sở được thực hiện kỹ thuật thụ tinh trong ống nghiệm, lưu giữ tinh trùng, lưu giữ phôi kèm theo Nghị định số 10/2015/NĐ-CP ngày 28 tháng 01 năm 2015 của Chính phủ quy định về sinh con bằng kỹ thuật thụ tinh trong ống nghiệm và điều kiện mang thai hộ vì mục đích nhân đạo.\"",
-        "Chương X",
-        "ĐIỀU KHOẢN THI HÀNH",
-        "Điều 20. Hiệu lực thi hành",
-        "Nghị định này có hiệu lực thi hành từ ngày ký ban hành.",
-        "Điều 21. Điều khoản chuyển tiếp",
+        "b) Sửa đổi Mẫu số 02 - Biên bản Thẩm định cơ sở được thực hiện kỹ thuật thụ tinh trong ống nghiệm, lưu giữ tinh trùng, lưu giữ phôi kèm theo Nghị định số 10/2015/NĐ-CP ngày 28 tháng 01 năm 2015 của Chính phủ quy định về sinh con bằng kỹ thuật thụ tinh trong ống nghiệm và điều kiện mang thai hộ vì mục đích nhân đạo.\""
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "X",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương X",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành từ ngày ký ban hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Điều khoản chuyển tiếp",
+      "vi_tri": "Chương X",
+      "noi_dung": [
         "1. Điều khoản chuyển tiếp đối với Nghị định số 89/2018/NĐ-CP:",
         "a) Đối với đơn vị đã được cấp phép xuất, nhập khẩu mẫu bệnh phẩm trước ngày Nghị định này có hiệu lực thi hành được thực hiện việc nhập khẩu mẫu bệnh phẩm theo các nội dung đã ghi trong giấy phép;",
         "b) Đối với đơn vị đề nghị cấp phép xuất, nhập khẩu mẫu bệnh phẩm đã nộp hồ sơ trước ngày Nghị định này có hiệu lực thi hành nhưng chưa được cấp giấy phép thì thực hiện việc nhập khẩu mẫu bệnh phẩm theo quy định tại Nghị định này.",
@@ -1130,8 +1265,15 @@
         "b) Các nguyên liệu làm thuốc để sản xuất thuốc theo hồ sơ đăng ký thuốc đã có giấy đăng ký lưu hành thuốc đã được công bố trước ngày Nghị định này có hiệu lực tiếp tục được phép nhập khẩu đến hết thời hạn hiệu lực của giấy đăng ký lưu hành thuốc;",
         "c) Các thuốc đã được các cơ sở bán lẻ thuốc trong khuôn viên cơ sở khám bệnh, chữa bệnh mua vào trước ngày Nghị định này có hiệu lực được thực hiện theo quy định tại Nghị định số 54/2017/NĐ-CP.",
         "5. Điều khoản chuyển tiếp đối với Nghị định số 109/2016/NĐ-CP:",
-        "Các hồ sơ đề nghị cấp chứng chỉ hành nghề hoặc cấp giấy phép hoạt động trước thời điểm Nghị định này có hiệu lực thì áp dụng theo quy định của Nghị định số 109/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ.",
-        "Điều 22. Trách nhiệm thi hành",
+        "Các hồ sơ đề nghị cấp chứng chỉ hành nghề hoặc cấp giấy phép hoạt động trước thời điểm Nghị định này có hiệu lực thì áp dụng theo quy định của Nghị định số 109/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương X",
+      "noi_dung": [
         "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
       ]
     },

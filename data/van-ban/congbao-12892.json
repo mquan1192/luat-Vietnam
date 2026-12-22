@@ -26,7 +26,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/94-2011-nd-cp.md",
-  "so_dieu": 1,
+  "so_dieu": 3,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -144,9 +144,21 @@
         "12. Khoản 1 Điều 22 được sửa đổi như sau:",
         "“Điều 22. Hợp đồng dịch vụ cai nghiện ma túy tự nguyện",
         "1. Căn cứ nguyện vọng của người nghiện ma túy hoặc gia đình hoặc người giám hộ của người nghiện ma túy, người đứng đầu cơ sở cai nghiện ký hợp đồng dịch vụ cai nghiện ma túy tự nguyện trong phạm vi được phép thực hiện ghi trong giấy phép hoạt động cai nghiện ma túy tự nguyện của cơ sở cai nghiện ma túy tự nguyện.",
-        "Thời gian điều trị cắt cơn, giải độc và phục hồi sức khỏe tối thiểu là hai mươi ngày; thời gian giáo dục, phục hồi hành vi, nhân cách; lao động trị liệu, tư vấn hướng nghiệp, dạy nghề, chuẩn bị tái hòa nhập cộng đồng; phòng, chống tái nghiện hoặc thực hiện toàn bộ quy trình cai nghiện, phục hồi tối thiểu là sáu tháng, kể từ ngày thực hiện hợp đồng dịch vụ cai nghiện ma túy tự nguyện”.",
-        "Điều 2. Bãi bỏ Điều 6, Điều 9 Nghị định số 147/2003/NĐ-CP ngày 02 tháng 12 năm 2003 của Chính phủ quy định về điều kiện, thủ tục cấp phép và quản lý hoạt động của các cơ sở cai nghiện ma túy tự nguyện.",
-        "Điều 3. Điều khoản thi hành",
+        "Thời gian điều trị cắt cơn, giải độc và phục hồi sức khỏe tối thiểu là hai mươi ngày; thời gian giáo dục, phục hồi hành vi, nhân cách; lao động trị liệu, tư vấn hướng nghiệp, dạy nghề, chuẩn bị tái hòa nhập cộng đồng; phòng, chống tái nghiện hoặc thực hiện toàn bộ quy trình cai nghiện, phục hồi tối thiểu là sáu tháng, kể từ ngày thực hiện hợp đồng dịch vụ cai nghiện ma túy tự nguyện”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bãi bỏ Điều 6, Điều 9 Nghị định số 147/2003/NĐ-CP ngày 02 tháng 12 năm 2003 của Chính phủ quy định về điều kiện, thủ tục cấp phép và quản lý hoạt động của các cơ sở cai nghiện ma túy tự nguyện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Điều khoản thi hành",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành từ ngày 02 tháng 12 năm 2011.",
         "2. Các cơ sở được cấp phép trước ngày Nghị định này có hiệu lực thì chậm nhất sau một năm phải bổ sung hoàn thiện theo quy định của Nghị định này.",
         "3. Trách nhiệm hướng dẫn thi hành Bộ Lao động - Thương binh và Xã hội chủ trì, phối hợp với Bộ Y tế và các Bộ, ngành liên quan chịu trách nhiệm hướng dẫn thi hành Nghị định này.",
@@ -167,6 +179,11 @@
     "Hình sự, an ninh, quốc phòng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "147/2003/NĐ-CP",
+      "id": "vanban-12385"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "147/2003/NĐ-CP",

@@ -26,7 +26,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/60-2015-nd-cp.md",
-  "so_dieu": 1,
+  "so_dieu": 3,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -275,11 +275,23 @@
         "- Không được đầu tư quá 10% tổng giá trị tài sản của quỹ vào chứng khoán phát hành của một nhóm công ty có quan hệ công ty mẹ, công ty con, công ty liên kết;",
         "- Không được đầu tư vào quá 10% tổng số chứng khoán đang lưu hành của một tổ chức phát hành;”",
         "24. Bãi bỏ Điều 3, Điều 8, Khoản 1 và Khoản 4 Điều 23, Điểm i Khoản 1",
-        "Điều 60, Điểm b Khoản 10 Điều 71, Khoản 4 Điều 77",
-        "Điều 2. Điều khoản thi hành",
+        "Điều 60, Điểm b Khoản 10 Điều 71, Khoản 4 Điều 77"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Điều khoản thi hành",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 9 năm 2015.",
-        "2. Bãi bỏ Quyết định số 55/2009/QĐ-TTg ngày 15 tháng 4 năm 2009 của Thủ tướng Chính phủ về tỷ lệ tham gia của nhà đầu tư nước ngoài trên thị trường chứng khoán Việt Nam.",
-        "Điều 3. Tổ chức thực hiện",
+        "2. Bãi bỏ Quyết định số 55/2009/QĐ-TTg ngày 15 tháng 4 năm 2009 của Thủ tướng Chính phủ về tỷ lệ tham gia của nhà đầu tư nước ngoài trên thị trường chứng khoán Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Tổ chức thực hiện",
+      "noi_dung": [
         "1. Bộ Tài chính có trách nhiệm hướng dẫn thi hành Nghị định này.",
         "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
       ]
@@ -311,6 +323,13 @@
     {
       "loai": "thay_the",
       "so_ky_hieu": "55/2009/QĐ-TT"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "155/2020/NĐ-CP",
+      "id": "congbao-32880"
     }
   ],
   "tinh_trang": "het_hieu_luc",

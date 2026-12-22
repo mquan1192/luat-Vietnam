@@ -835,11 +835,15 @@ fn bu_thuoc_tinh(loai: String, trich_yeu: String, so: &str, cau_truc: &[Node]) -
 fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
     let a = |k: &str| m.attrs.get(k).map(|v| nfc(v)).unwrap_or_default();
     let so = la_tinh(&a("Số, ký hiệu")).into_owned();
-    let (loai, trich_yeu) = sua_loai(
+    let (loai, mut trich_yeu) = sua_loai(
         bo_loai_gia(a("Loại văn bản")),
         la_tinh(&a("Trích yếu")).into_owned(),
     );
-    let (cau_truc, ghi_chu) = extract(store, m)?;
+    let (mut cau_truc, ghi_chu) = extract(store, m)?;
+    if structure::bo_van_ban_dung_truoc(&mut cau_truc, &so) {
+        structure::tach_cuoi(&mut cau_truc);
+        trich_yeu.clear();
+    }
     let (loai, trich_yeu) = bu_thuoc_tinh(loai, trich_yeu, &so, &cau_truc);
     let loai_dir = slugify(if loai.is_empty() { "khac" } else { &loai });
     let ban_hanh = parse_date(&a("Ngày ban hành"));
@@ -969,6 +973,18 @@ fn build_set(
             let mut d: VanBan = serde_json::from_slice(&fs::read(&cached)?)?;
             // Bản trích trước khi tách chữ ký, phụ lục khỏi điều cuối: tách ngay (đã tách thì không đổi).
             structure::tach_cuoi(&mut d.cau_truc);
+            // Bản trích trước khi sửa cách đếm ngoặc kép: điều nào còn nằm lẫn thì tách ra.
+            let dung_truoc = structure::bo_van_ban_dung_truoc(&mut d.cau_truc, &d.so_ky_hieu);
+            if dung_truoc {
+                // Trích yếu của nguồn cũng là của văn bản đứng trước: để trống, bên dưới bù lại.
+                d.trich_yeu.clear();
+            }
+            if m.source != crate::an_le::SOURCE
+                && (structure::tach_sot(&mut d.cau_truc) || dung_truoc)
+            {
+                structure::tach_cuoi(&mut d.cau_truc);
+                d.so_dieu = d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count();
+            }
             // Bản trích trước khi đổi chữ Kirin trong số hiệu, trích yếu: đổi ngay, đặt lại tên file KB.
             if let std::borrow::Cow::Owned(so) = la_tinh(&d.so_ky_hieu) {
                 d.so_ky_hieu = so;

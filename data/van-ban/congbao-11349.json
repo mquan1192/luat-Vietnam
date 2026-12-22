@@ -26,7 +26,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/41-2015-nd-cp.md",
-  "so_dieu": 11,
+  "so_dieu": 21,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -217,8 +217,15 @@
         "5. Thành phần của Hội đồng xét tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú” gồm Chủ tịch Hội đồng, Phó Chủ tịch Hội đồng và các ủy viên Hội đồng là đại diện các cơ quan, tổ chức có liên quan và một số “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”.",
         "6. Hội đồng xét tặng các cấp sử dụng con dấu của cơ quan, đơn vị do Chủ tịch Hội đồng là lãnh đạo của cơ quan, đơn vị đó. Hội đồng xét tặng cấp tỉnh được sử dụng con dấu của Sở Y tế khi có ủy quyền của Chủ tịch Hội đồng.",
         "7. Tổ Thư ký do Chủ tịch Hội đồng thành lập để giúp Hội đồng thẩm định hồ sơ xét tặng và chịu trách nhiệm trước Hội đồng về tính hợp lệ của hồ sơ; tổng hợp kết quả xét tặng của Hội đồng; hoàn chỉnh hồ sơ theo quy định tại Nghị định này.",
-        "8. Đơn vị thực hiện chức năng, nhiệm vụ về thi đua, khen thưởng của cơ quan, tổ chức là thường trực Hội đồng xét tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”. Đối với Hội đồng cấp Nhà nước, Bộ Y tế là thường trực Hội đồng.",
-        "Điều 12. Hội đồng cấp cơ sở",
+        "8. Đơn vị thực hiện chức năng, nhiệm vụ về thi đua, khen thưởng của cơ quan, tổ chức là thường trực Hội đồng xét tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”. Đối với Hội đồng cấp Nhà nước, Bộ Y tế là thường trực Hội đồng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Hội đồng cấp cơ sở",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Hội đồng cấp cơ sở cấp huyện có Trạm Y tế xã trực thuộc Phòng Y tế và các cơ sở y tế khác trên địa bàn",
         "a) Thành phần hội đồng gồm: Chủ tịch Hội đồng là lãnh đạo Ủy ban nhân dân cấp huyện; Phó Chủ tịch Hội đồng là lãnh đạo phòng Y tế và Chủ tịch Công đoàn cấp huyện; Ủy viên Hội đồng là lãnh đạo Phòng Y tế, một số Trưởng trạm Y tế cấp xã, một số “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú” (nếu có);",
         "b) Đối tượng xét tặng là các thầy thuốc đã và đang công tác tại Phòng Y tế, Trạm Y tế, Hội nghề nghiệp, Trung tâm Dân số - Kế hoạch hóa gia đình huyện và các cơ sở y tế tư nhân.",
@@ -232,8 +239,15 @@
         "a) Thành phần Hội đồng gồm: Chủ tịch Hội đồng là đại diện lãnh đạo Bộ Y tế; Phó Chủ tịch Hội đồng là lãnh đạo Văn phòng Bộ và Chủ tịch Công đoàn cơ quan Bộ;",
         "Ủy viên Hội đồng là lãnh đạo Thanh tra Bộ, Vụ Tổ chức cán bộ và một số Vụ, Cục, Tổng cục thuộc Bộ, một số “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú” (nếu có);",
         "b) Đối tượng xét tặng là các thầy thuốc đã, đang công tác tại cơ quan Bộ và các cơ quan Trung ương không đủ điều kiện thành lập Hội đồng.",
-        "5. Bộ trưởng Bộ Quốc phòng và Bộ Công an hướng dẫn cụ thể việc thành lập Hội đồng cấp cơ sở tại các đơn vị y tế trực thuộc.",
-        "Điều 13. Hội đồng cấp Bộ, tỉnh",
+        "5. Bộ trưởng Bộ Quốc phòng và Bộ Công an hướng dẫn cụ thể việc thành lập Hội đồng cấp cơ sở tại các đơn vị y tế trực thuộc."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Hội đồng cấp Bộ, tỉnh",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Hội đồng cấp Bộ Y tế, thành phần Hội đồng gồm:",
         "a) Chủ tịch Hội đồng là đại diện lãnh đạo Bộ Y tế;",
         "b) Phó Chủ tịch Hội đồng là đại diện lãnh đạo Bộ Y tế, Chủ tịch Công đoàn ngành Y tế, Vụ trưởng Vụ Truyền thông và Thi đua, khen thưởng;",
@@ -246,15 +260,33 @@
         "4. Hội đồng cấp tỉnh, thành phần Hội đồng gồm:",
         "a) Chủ tịch Hội đồng là đại diện lãnh đạo Ủy ban nhân dân cấp tỉnh;",
         "b) Phó Chủ tịch Hội đồng là Phó Chủ tịch Ủy ban nhân dân cấp tỉnh, đại diện lãnh đạo Sở Y tế, đại diện lãnh đạo Ban Thi đua - Khen thưởng cấp tỉnh;",
-        "c) Các thành viên Hội đồng là Phó Giám đốc Sở Y tế, Chủ tịch Công đoàn ngành Y tế, đại diện lãnh đạo đơn vị phụ trách công tác thi đua, khen thưởng của Sở Y tế, lãnh đạo một số đơn vị thuộc/trực thuộc Sở, đại diện Hội nghề nghiệp về y, dược, một số “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”.",
-        "Điều 14. Hội đồng cấp Nhà nước",
+        "c) Các thành viên Hội đồng là Phó Giám đốc Sở Y tế, Chủ tịch Công đoàn ngành Y tế, đại diện lãnh đạo đơn vị phụ trách công tác thi đua, khen thưởng của Sở Y tế, lãnh đạo một số đơn vị thuộc/trực thuộc Sở, đại diện Hội nghề nghiệp về y, dược, một số “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Hội đồng cấp Nhà nước",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "1. Hội đồng cấp Nhà nước do Thủ tướng Chính phủ quyết định thành lập theo đề nghị của Bộ trưởng Bộ Y tế, gồm:",
         "a) Chủ tịch Hội đồng là Bộ trưởng Bộ Y tế;",
         "b) Phó Chủ tịch Hội đồng là đại diện lãnh đạo Bộ Y tế, Tổng Liên đoàn Lao động Việt Nam;",
         "c) Thành phần Hội đồng là đại diện Văn phòng Chủ tịch nước, Văn phòng Chính phủ, Ban Thi đua - Khen thưởng Trung ương, Bộ Quốc phòng, Bộ Công an; Hội nghề nghiệp về y, dược; lãnh đạo các đơn vị chức năng thuộc Bộ Y tế, gồm: Văn phòng Bộ, Thanh tra Bộ, Vụ Tổ chức cán bộ, Vụ Truyền thông và Thi đua, khen thưởng, các Vụ, Cục, Tổng cục có liên quan và một số “Thầy thuốc Nhân dân”.",
-        "2. Hội đồng cấp Nhà nước hoàn chỉnh hồ sơ, báo cáo Bộ trưởng Bộ Y tế trình Thủ tướng Chính phủ xem xét, trình Chủ tịch nước quyết định phong tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”.",
-        "Chương IV QUY TRÌNH, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU \"THẦY THUỐC NHÂN DÂN\", \"THẦY THUỐC ƯU TÚ\"",
-        "Điều 15. Quy trình xét tặng tại Hội đồng cấp cơ sở",
+        "2. Hội đồng cấp Nhà nước hoàn chỉnh hồ sơ, báo cáo Bộ trưởng Bộ Y tế trình Thủ tướng Chính phủ xem xét, trình Chủ tịch nước quyết định phong tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "QUY TRÌNH, HỒ SƠ ĐỀ NGHỊ XÉT TẶNG DANH HIỆU \"THẦY THUỐC NHÂN DÂN\", \"THẦY THUỐC ƯU TÚ\""
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Quy trình xét tặng tại Hội đồng cấp cơ sở",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Cá nhân đề nghị xét tặng tự mình hoặc ủy quyền cho cá nhân, tổ chức khác lập hồ sơ xét tặng quy định tại Khoản 1 Điều 18 Nghị định này và gửi hồ sơ trực tiếp hoặc qua đường bưu điện tới Hội đồng cấp cơ sở (qua Thường trực Hội đồng).",
         "2. Thường trực Hội đồng cấp cơ sở thực hiện các nhiệm vụ sau:",
         "a) Trình cấp có thẩm quyền quyết định thành lập Hội đồng cấp cơ sở xét tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú” và Tổ thư ký giúp việc cho Hội đồng;",
@@ -265,8 +297,15 @@
         "3. Hội đồng cấp cơ sở thực hiện các nhiệm vụ sau:",
         "a) Hội đồng tiến hành họp và bỏ phiếu kín để chọn cá nhân có đủ tiêu chuẩn xét tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”. Các cá nhân đạt 90% số phiếu đồng ý trở lên trên tổng số thành viên Hội đồng theo quyết định thành lập thì được đưa vào danh sách trình Hội đồng cấp trên xem xét;",
         "b) Thông báo bằng hình thức niêm yết công khai danh sách kết quả xét chọn của Hội đồng tại trụ sở làm việc của đơn vị trong thời hạn 10 ngày làm việc;",
-        "c) Trường hợp có phản ánh kiến nghị thì Hội đồng có trách nhiệm xem xét, báo cáo người có thẩm quyền xử lý theo quy định của pháp luật.",
-        "Điều 16. Quy trình xét tặng tại Hội đồng cấp Bộ, tỉnh",
+        "c) Trường hợp có phản ánh kiến nghị thì Hội đồng có trách nhiệm xem xét, báo cáo người có thẩm quyền xử lý theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Quy trình xét tặng tại Hội đồng cấp Bộ, tỉnh",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Hội đồng cấp Bộ, tỉnh tiếp nhận hồ sơ từ Hội đồng cấp cơ sở.",
         "2. Thường trực Hội đồng cấp Bộ, tỉnh tiếp nhận và thẩm định về thành phần và tính hợp lệ của các tài liệu có trong hồ sơ do Hội đồng cấp cơ sở trình; tiếp nhận, xem xét, báo cáo người có thẩm quyền giải quyết phản ánh kiến nghị liên quan đến việc xét tặng danh hiệu; gửi tài liệu quy định tại Điểm e, Điểm g Khoản 2 Điều 18 Nghị định này đến các thành viên của Hội đồng và tổ chức các cuộc họp của Hội đồng.",
         "3. Hội đồng cấp Bộ, tỉnh thực hiện các nhiệm vụ sau:",
@@ -275,8 +314,15 @@
         "b) Thông báo công khai kết quả xét chọn trên các phương tiện thông tin của Bộ, tỉnh trong thời hạn 10 ngày làm việc;",
         "c) Trường hợp có phản ánh kiến nghị thì Hội đồng có trách nhiệm xem xét, báo cáo người có thẩm quyền xử lý theo quy định của pháp luật.",
         "4. Hội đồng cấp Bộ gửi hồ sơ xét tặng danh hiệu “Thầy thuốc Nhân dân” tới Ban cán sự đảng Bộ cho ý kiến, Hội đồng cấp tỉnh gửi hồ sơ xét tặng danh hiệu",
-        "“Thầy thuốc Nhân dân” tới Thường trực tỉnh ủy, thành ủy cho ý kiến, trước khi trình Hội đồng cấp Nhà nước.",
-        "Điều 17. Quy trình xét tặng ở Hội đồng cấp Nhà nước",
+        "“Thầy thuốc Nhân dân” tới Thường trực tỉnh ủy, thành ủy cho ý kiến, trước khi trình Hội đồng cấp Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Quy trình xét tặng ở Hội đồng cấp Nhà nước",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Hội đồng cấp Nhà nước tiếp nhận hồ sơ từ Hội đồng cấp Bộ, tỉnh.",
         "2. Thường trực Hội đồng cấp Nhà nước tiếp nhận và thẩm định về thành phần và tính hợp lệ của các tài liệu có trong hồ sơ do Hội đồng cấp Bộ, tỉnh trình; tiếp nhận, xem xét, báo cáo người có thẩm quyền giải quyết phản ánh kiến nghị liên quan đến việc xét tặng danh hiệu; gửi tài liệu quy định tại Điểm e, Điểm g Khoản 2",
         "Điều 18 Nghị định này đến các thành viên của Hội đồng và tổ chức các cuộc họp của Hội đồng.",
@@ -285,8 +331,15 @@
         "“Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”. Các cá nhân đạt 90% số phiếu đồng ý trở lên trên tổng số thành viên Hội đồng thì được đưa vào danh sách gửi Ban Thi đua - Khen thưởng Trung ương thẩm định, trình Thủ tướng Chính phủ xem xét để trình Chủ tịch nước quyết định;",
         "b) Thông báo công khai kết quả xét chọn trên Cổng Thông tin điện tử Chính phủ, Cổng Thông tin điện tử Bộ Y tế, Báo Sức khỏe và Đời sống trong thời gian 15 ngày làm việc;",
         "c) Trường hợp có phản ánh kiến nghị thì Hội đồng có trách nhiệm xem xét, báo cáo người có thẩm quyền xử lý theo quy định của pháp luật;",
-        "d) Sau khi hết thời hạn thông báo quy định tại Điểm b Khoản này, Hội đồng cấp Nhà nước hoàn thiện hồ sơ xét tặng trình Bộ trưởng Bộ Y tế. Bộ Y tế gửi Ban Thi đua - Khen thưởng Trung ương thẩm định, trình Thủ tướng Chính phủ xem xét để trình Chủ tịch nước quyết định.",
-        "Điều 18. Hồ sơ đề nghị xét tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”",
+        "d) Sau khi hết thời hạn thông báo quy định tại Điểm b Khoản này, Hội đồng cấp Nhà nước hoàn thiện hồ sơ xét tặng trình Bộ trưởng Bộ Y tế. Bộ Y tế gửi Ban Thi đua - Khen thưởng Trung ương thẩm định, trình Thủ tướng Chính phủ xem xét để trình Chủ tịch nước quyết định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Hồ sơ đề nghị xét tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú”",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Hồ sơ đề nghị xét tặng của cá nhân bao gồm:",
         "a) Bản khai thành tích đề nghị xét tặng danh hiệu “Thầy thuốc Nhân dân” theo Mẫu số 08, “Thầy thuốc Ưu tú” theo Mẫu số 09 quy định tại Phụ lục ban hành kèm theo Nghị định này;",
         "b) Các tài liệu chứng minh về thành tích cống hiến trong hoạt động chuyên môn, nghiên cứu khoa học và những đóng góp đối với sự nghiệp bảo vệ, chăm sóc và nâng cao sức khỏe nhân dân gồm: Bản sao có chứng thực trong trường hợp cá nhân nộp hồ sơ qua đường bưu điện hoặc bản photocopy kèm theo bản gốc để đối chiếu trong trường hợp cá nhân nộp trực tiếp tại Thường trực hội đồng cấp cơ sở đối với giấy chứng nhận hoặc quyết định tặng thưởng huân chương, huy chương, giải thưởng, danh hiệu vinh dự Nhà nước, và các hình thức thi đua, khen thưởng khác liên quan; quyết định công nhận kết quả của Hội đồng Khoa học Công nghệ, Hội đồng sáng kiến cấp có thẩm quyền hoặc Bằng độc quyền sáng chế, Giấy chứng nhận sáng kiến.",
@@ -299,19 +352,44 @@
         "e) Danh sách trích ngang thành tích cá nhân đề nghị xét tặng danh hiệu “Thầy thuốc Ưu tú” theo Mẫu số 06 quy định tại Phụ lục ban hành kèm theo Nghị định này;",
         "g) Báo cáo về quy trình xét tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú” theo Mẫu số 07 quy định tại Phụ lục ban hành kèm theo Nghị định này;",
         "h) Quyết định thành lập Hội đồng;",
-        "i) Hồ sơ cá nhân quy định tại Khoản 1 Điều này.",
-        "Điều 19. Số lượng và thời gian gửi hồ sơ",
+        "i) Hồ sơ cá nhân quy định tại Khoản 1 Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Số lượng và thời gian gửi hồ sơ",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
         "1. Cá nhân đề nghị xét tặng danh hiệu nộp 01 bộ hồ sơ về Hội đồng cấp cơ sở chậm nhất là ngày 01 tháng 7 của năm xét tặng.",
         "2. Hội đồng cấp cơ sở nộp 02 hồ sơ xét tặng về Hội đồng cấp Bộ, tỉnh chậm nhất là ngày 15 tháng 8 của năm xét tặng.",
         "3. Hội đồng cấp Bộ, tỉnh nộp 02 hồ sơ về Hội đồng cấp Nhà nước chậm nhất là ngày 15 tháng 10 của năm xét tặng.",
         "4. Hồ sơ đề nghị xét tặng được nộp trực tiếp hoặc qua đường bưu điện tại Thường trực Hội đồng quy định tại Điều 18 Nghị định này.",
-        "5. Thường trực Hội đồng các cấp tiếp nhận và kiểm tra hồ sơ. Trường hợp hồ sơ chưa đúng quy định tại Điều 18 Nghị định này, trong thời hạn 10 ngày làm việc Thường trực Hội đồng tiếp nhận hồ sơ phải thông báo cho cá nhân, Hội đồng cấp dưới để bổ sung hồ sơ. Sau khi nhận được thông báo, trong thời hạn 10 ngày làm việc, cá nhân, Hội đồng cấp dưới phải hoàn thành việc bổ sung hồ sơ.",
-        "Chương V ĐIỀU KHOẢN THI HÀNH",
-        "Điều 20. Hiệu lực thi hành",
+        "5. Thường trực Hội đồng các cấp tiếp nhận và kiểm tra hồ sơ. Trường hợp hồ sơ chưa đúng quy định tại Điều 18 Nghị định này, trong thời hạn 10 ngày làm việc Thường trực Hội đồng tiếp nhận hồ sơ phải thông báo cho cá nhân, Hội đồng cấp dưới để bổ sung hồ sơ. Sau khi nhận được thông báo, trong thời hạn 10 ngày làm việc, cá nhân, Hội đồng cấp dưới phải hoàn thành việc bổ sung hồ sơ."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 20 tháng 6 năm 2015.",
         "2. Bãi bỏ các quy định về việc xét tặng danh hiệu “Thầy thuốc Nhân dân”,",
-        "“Thầy thuốc Ưu tú” trái với quy định tại Nghị định này.",
-        "Điều 21. Trách nhiệm thi hành",
+        "“Thầy thuốc Ưu tú” trái với quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Bộ trưởng Bộ Y tế ban hành kế hoạch xét tặng danh hiệu “Thầy thuốc Nhân dân”, “Thầy thuốc Ưu tú” và hướng dẫn tổ chức, triển khai trong toàn ngành Y tế.",
         "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
       ]

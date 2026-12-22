@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/10-2005-nd-cp.md",
-  "so_dieu": 7,
+  "so_dieu": 15,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -125,10 +125,24 @@
       "tieu_de": "Hải quan hiệu",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "Hải quan hiệu bằng kim loại hình vành khuyên có chiều cao 60mm, chiều rộng 54 mm, phía trên có hình Quốc huy nước Cộng hoà xã hội chủ nghĩa Việt Nam có đường kính 28 mm. Dưới Quốc huy có hình lồng chìa khoá, mỏ neo, cánh én đều là màu vàng, dưới cùng có hai chữ in hoa “Hải quan'' màu vàng trên nền đỏ, bao quanh hải quan hiệu là cành tùng màu vàng.",
-        "Điều 8. Phù hiệu hải quan",
-        "Phù hiệu hải quan là cành tùng đơn bằng kim loại màu vàng, đeo trên ve cổ áo trang phục xuân - hè, thu - đông và lễ phục. Riêng phù hiệu của lãnh đạo Tổng cục Hải quan có thêm 01 ngôi sao bằng kim loại màu vàng gắn ở cạnh phía trong của cành tùng.",
-        "Điều 9. Cấp hiệu hải quan",
+        "Hải quan hiệu bằng kim loại hình vành khuyên có chiều cao 60mm, chiều rộng 54 mm, phía trên có hình Quốc huy nước Cộng hoà xã hội chủ nghĩa Việt Nam có đường kính 28 mm. Dưới Quốc huy có hình lồng chìa khoá, mỏ neo, cánh én đều là màu vàng, dưới cùng có hai chữ in hoa “Hải quan'' màu vàng trên nền đỏ, bao quanh hải quan hiệu là cành tùng màu vàng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Phù hiệu hải quan",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Phù hiệu hải quan là cành tùng đơn bằng kim loại màu vàng, đeo trên ve cổ áo trang phục xuân - hè, thu - đông và lễ phục. Riêng phù hiệu của lãnh đạo Tổng cục Hải quan có thêm 01 ngôi sao bằng kim loại màu vàng gắn ở cạnh phía trong của cành tùng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Cấp hiệu hải quan",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Cấp hiệu hải quan bao gồm: nền cấp hiệu, cúc cấp hiệu, sao năm cánh có vân nổi, vạch cấp hiệu; và có một phần biểu tượng hải quan gồm hình lồng chìa khoá, mỏ neo, cánh én gắn trên nền cấp hiệu, cụ thể:",
         "a) Nền cấp hiệu làm bằng vải nỉ, màu xanh nước biển. Riêng cấp hiệu của lãnh đạo Tổng cục Hải quan có nền hoa văn màu vàng.",
         "Kích thước của cấp hiệu: hình chữ nhật, một đầu vát nhọn cân, có kích thước rộng 48 mm, dài 120 mm, độ chếch đầu nhọn 18 mm.",
@@ -154,8 +168,15 @@
         "- Ngạch kiểm tra viên chính hải quan và tương đương: 2 vạch ngang bằng kim loại màu bạc (II).",
         "- Ngạch kiểm tra viên hải quan và tương đương: 1 vạch ngang bằng kim loại màu bạc (I).",
         "- Ngạch kiểm tra viên trung cấp hải quan và tương đương: 2 vạch chữ “vê” nằm ngang bằng kim loại màu bạc (>>).",
-        "- Ngạch nhân viên hải quan và tương đương: 1 vạch chữ “vê” nằm ngang bằng kim loại màu bạc (>).",
-        "Điều 10. Trang phục hải quan",
+        "- Ngạch nhân viên hải quan và tương đương: 1 vạch chữ “vê” nằm ngang bằng kim loại màu bạc (>)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Trang phục hải quan",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. áo quần lễ phục",
         "a) áo mùa đông: màu ghi hồng, có vải lót trong, ve nhọn, cổ thụt. Thân sau có cầu vai, cầu vai có 2 đỉa. Ngực có 4 cúc to (đường kính 22 mm) bằng kim loại màu vàng nhạt có hình nổi lá chắn ở giữa, bên trong lá chắn có hình lồng chìa khoá, mỏ neo, cánh én. Sống lưng áo sau có xẻ.",
         "- áo nam: hai thân trước có 4 túi, nắp (hình cánh dơi) nổi ngoài.",
@@ -191,20 +212,58 @@
         "- áo bông màu xanh đen có in biểu tượng hải quan ở phía ngoài cánh tay trái của áo.",
         "- áo len dài tay màu ghi, cổ hình trái tim, có thêu biểu tượng hải quan ở phía ngoài cánh tay trái của áo.",
         "10. Trang phục niên hạn khác, gồm: thắt lưng, găng tay trắng dùng trong các dịp lễ, tết, hội nghị lớn; găng tay màu ghi dùng cho lực lượng tuần tra, kiểm soát, kiểm tra, giám sát vào mùa đông, ủng và quần áo bảo hộ lao động dùng cho lực lượng kiểm tra, giám sát, kiểm soát hải quan.",
-        "11. Tiêu chuẩn cụ thể về từng loại trang phục để cấp phát cho công chức hải quan hàng năm do Bộ trưởng Bộ Tài chính quy định.",
-        "Điều 11. Giấy chứng minh hải quan",
+        "11. Tiêu chuẩn cụ thể về từng loại trang phục để cấp phát cho công chức hải quan hàng năm do Bộ trưởng Bộ Tài chính quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Giấy chứng minh hải quan",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Giấy chứng minh hải quan được cấp cho công chức hải quan như quy định tại khoản 8 Điều 3 Nghị định này.",
         "2. Giấy chứng minh hải quan hình chữ nhật, dài 88 mm, rộng 65 mm. Hai mặt của giấy chứng minh hải quan được quy định như sau:",
         "- Mặt trước: nền màu đỏ, có viền màu vàng xung quanh cách mép ngoài 4 mm; phía trên có hàng chữ in hoa màu vàng: “Cộng hoà xã hội chủ nghĩa Việt nam”. Chính giữa có in biểu tượng, chiều cao 25 mm, chiều rộng 25 mm. Phía dưới in chữ hoa màu vàng: “giấy chứng minh Hải quan”.",
         "- Mặt sau: màu vàng nhạt, in hoa văn, ở chính giữa in chìm hình lồng chìa khoá, mỏ neo, cánh én màu trắng.",
         "- Bên trái từ trên xuống là hình biểu tượng hải quan, chiều cao 15 mm, chiều rộng 15 mm; ảnh của người được cấp giấy chứng minh hải quan cỡ 3 x 4 cm, mặc trang phục hải quan; dưới ảnh có số chứng minh hải quan là số hiệu công chức hải quan.",
-        "- Bên phải từ trên xuống chữ in hoa: “Cộng hoà xã hội chủ nghĩa Việt nam”; hàng dưới: “Độc lập - Tự do - Hạnh phúc”; riêng chữ in hoa “Giấy chứng minh” được in hoa màu đỏ; họ và tên, năm sinh, chức vụ, đơn vị; ngày, tháng, năm cấp giấy chứng minh; chức danh người cấp giấy chứng minh ký tên và đóng dấu.",
-        "Điều 12. Nghiêm cấm các cơ quan, đơn vị, tổ chức và cá nhân sản xuất, tàng trữ, vận chuyển, mua bán và sử dụng cờ hiệu hải quan, biểu tượng hải quan, hải quan hiệu, cấp hiệu, phù hiệu, trang phục và giấy chứng minh hải quan trái với quy định của Nghị định này.",
-        "Chương III",
-        "điều khoản thi hành",
-        "Điều 13. Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo và thay thế Nghị định số 18/2000/NĐ-CP ngày 29 tháng 5 năm 2000 của Chính phủ quy định về hải quan hiệu, phù hiệu, cấp hiệu, biểu tượng, cờ truyền thống, cờ hiệu và trang phục của Hải quan Việt Nam.",
-        "Điều 14. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
-        "Điều 15. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
+        "- Bên phải từ trên xuống chữ in hoa: “Cộng hoà xã hội chủ nghĩa Việt nam”; hàng dưới: “Độc lập - Tự do - Hạnh phúc”; riêng chữ in hoa “Giấy chứng minh” được in hoa màu đỏ; họ và tên, năm sinh, chức vụ, đơn vị; ngày, tháng, năm cấp giấy chứng minh; chức danh người cấp giấy chứng minh ký tên và đóng dấu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Nghiêm cấm các cơ quan, đơn vị, tổ chức và cá nhân sản xuất, tàng trữ, vận chuyển, mua bán và sử dụng cờ hiệu hải quan, biểu tượng hải quan, hải quan hiệu, cấp hiệu, phù hiệu, trang phục và giấy chứng minh hải quan trái với quy định của Nghị định này."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "noi_dung": [
+        "điều khoản thi hành"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Nghị định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo và thay thế Nghị định số 18/2000/NĐ-CP ngày 29 tháng 5 năm 2000 của Chính phủ quy định về hải quan hiệu, phù hiệu, cấp hiệu, biểu tượng, cờ truyền thống, cờ hiệu và trang phục của Hải quan Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Bộ Tài chính hướng dẫn thi hành Nghị định này.",
+      "vi_tri": "Chương III"
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này ./."
       ]
     },
     {
@@ -240,6 +299,12 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "18/2000/NĐ-CP"
+    }
   ],
   "bi_tac_dong": [
     {

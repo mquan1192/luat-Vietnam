@@ -1,0 +1,51 @@
+name: canh-bao
+# Canh QLaw: lượt thu ban đêm lỗi, dữ liệu quá cũ, trang hoặc AI ngừng chạy. Có vấn đề thì mở issue
+# giao cho chủ repo (GitHub tự gửi email và thông báo trên điện thoại), ổn lại thì tự đóng.
+# Chi tiết và các biến: docs/VAN_HANH.md, mục "Cảnh báo khi hỏng".
+on:
+  schedule:
+    # 4 lần một ngày, tránh đầu giờ (GitHub hay trễ). Giờ Việt Nam: 8:23, 14:23, 20:23, 2:23.
+    - cron: "23 1,7,13,19 * * *"
+  # Lượt thu vừa xong thì kiểm ngay, không đợi tới lịch.
+  workflow_run:
+    workflows: [cap-nhat]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      thu:
+        description: "Gửi một tin thử để xem cảnh báo có tới không"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+  issues: write
+  pull-requests: read
+concurrency:
+  group: canh-bao
+  cancel-in-progress: false
+jobs:
+  canh-bao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Repo dùng định dạng đối tượng SHA-256; actions/checkout không fetch được. Chỉ lấy hai tệp cần.
+      - name: Checkout (SHA-256)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
+          auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $auth"
+          git sparse-checkout set --no-cone /tools/canh_bao.py /data/catalog.json
+          git fetch -q --depth=1 --filter=blob:none origin main
+          git checkout -q FETCH_HEAD
+      - name: Kiểm và báo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LUAT_SITE_URL: ${{ vars.LUAT_SITE_URL }}
+          LUAT_CANH_BAO_NGAY: ${{ vars.LUAT_CANH_BAO_NGAY }}
+          LUAT_AI_CAN: ${{ vars.LUAT_AI_CAN }}
+          THU: ${{ inputs.thu && '--thu' || '' }}
+        run: python3 tools/canh_bao.py $THU
