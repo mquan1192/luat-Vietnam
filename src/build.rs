@@ -932,7 +932,8 @@ pub fn la_goi(loai: &str) -> bool {
 
 /// Dựng phần trong git (gốc repo) và gói `goi/` (chỉ khi máy có bản gốc hoặc bộ đệm của gói).
 pub fn build(store: &Store) -> Result<BuildStats> {
-    let (goi, chinh): (Vec<RawMeta>, Vec<RawMeta>) = store.all_raw()?.into_iter().partition(|m| {
+    let metas = crate::dinh_chinh::Bang::doc(&store.root)?.ap_dung(store.all_raw()?);
+    let (goi, chinh): (Vec<RawMeta>, Vec<RawMeta>) = metas.into_iter().partition(|m| {
         la_goi(&nfc(m
             .attrs
             .get("Loại văn bản")
@@ -966,6 +967,7 @@ fn build_set(
     ngoai: &[VanBan],
 ) -> Result<(BuildStats, Vec<VanBan>)> {
     let manifest = store.load_manifest()?;
+    let dinh_chinh = crate::dinh_chinh::Bang::doc(&store.root)?;
     let an_le_het: std::collections::HashSet<String> = metas
         .iter()
         .filter(|m| m.source == crate::an_le::SOURCE)
@@ -1003,6 +1005,14 @@ fn build_set(
                 structure::tach_cuoi(&mut d.cau_truc);
                 d.so_dieu = d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count();
             }
+            if let Some(so) = dinh_chinh.so(&d.id).filter(|so| *so != d.so_ky_hieu) {
+                d.so_ky_hieu = so.to_string();
+                let thu_muc = d.kb_path.rsplit_once('/').map_or("", |x| x.0).to_string();
+                d.kb_path = format!(
+                    "{thu_muc}/{}.md",
+                    so_slug(&d.so_ky_hieu, &d.id, d.ngay_ban_hanh)
+                );
+            }
             // Bản trích trước khi đổi chữ Kirin trong số hiệu, trích yếu: đổi ngay, đặt lại tên file KB.
             if let std::borrow::Cow::Owned(so) = la_tinh(&d.so_ky_hieu) {
                 d.so_ky_hieu = so;
@@ -1014,6 +1024,23 @@ fn build_set(
             }
             if let std::borrow::Cow::Owned(ty) = la_tinh(&d.trich_yeu) {
                 d.trich_yeu = ty;
+            }
+            // Bản trích có thể đã mang nhầm tên của Luật trùng số: nghị quyết Quốc hội luôn lấy lại
+            // loại, trích yếu theo nguồn.
+            if d.so_ky_hieu.contains("/QH") {
+                let a = |k: &str| m.attrs.get(k).map(|v| nfc(v)).unwrap_or_default();
+                let (loai, ty) = sua_loai(
+                    bo_loai_gia(a("Loại văn bản")),
+                    la_tinh(&a("Trích yếu")).into_owned(),
+                );
+                if loai == "Nghị quyết" && !ty.trim().is_empty() {
+                    d.kb_path = format!(
+                        "{KB_PART}/{}/{}.md",
+                        slugify(&loai),
+                        so_slug(&d.so_ky_hieu, &d.id, d.ngay_ban_hanh)
+                    );
+                    (d.loai, d.trich_yeu) = (loai, ty);
+                }
             }
             if d.loai.trim().is_empty() || d.trich_yeu.trim().is_empty() {
                 // Bản trích trước khi có bù thuộc tính: bù ngay, chuyển file KB khỏi thư mục "khac".
@@ -1053,7 +1080,7 @@ fn build_set(
         "vanban" => 1,
         _ => 2,
     };
-    let key = |d: &VanBan| {
+    let key_so = |d: &VanBan| {
         format!(
             "{}|{}",
             crate::thieu::norm(&d.so_ky_hieu),
@@ -1061,6 +1088,15 @@ fn build_set(
                 .map(|n| n.format("%Y").to_string())
                 .unwrap_or_default()
         )
+    };
+    let rieng = nghi_quyet_trung_so(&docs, key_so);
+    let key = |d: &VanBan| {
+        let k = key_so(d);
+        if rieng.contains(&d.id) {
+            k + "|nq"
+        } else {
+            k
+        }
     };
     // Chỉ bỏ bản của nguồn kém ưu tiên hơn; trùng trong cùng một nguồn thì giữ cả (thêm hậu tố bên dưới).
     // Bản không có toàn văn (vd. file Công báo chỉ có trang bìa) luôn xếp sau bản có toàn văn.
@@ -1073,7 +1109,7 @@ fn build_set(
         *e = (*e).min(src_rank(d));
     }
     // Công báo có lúc xếp Luật vào mục "Nghị quyết" với trích yếu sai; nguồn khác ghi là Luật thì
-    // lấy loại, trích yếu, đường dẫn của bản Luật (Quốc hội đánh số chung một dãy nên số hiệu đủ tin).
+    // lấy loại, trích yếu, đường dẫn của bản Luật. Nghị quyết thật trùng số với Luật đã tách khóa ở trên.
     let luat: HashMap<String, (String, String, String)> = docs
         .iter()
         .filter(|d| d.loai == "Luật" && !d.so_ky_hieu.is_empty())
@@ -1218,6 +1254,39 @@ fn lacks_text(d: &VanBan) -> bool {
             && d.ghi_chu
                 .as_deref()
                 .is_some_and(|g| g.contains("không chứa toàn văn")))
+}
+
+/// Nghị quyết của Quốc hội mang số trùng với một Luật (hai dãy số riêng từ khóa XII đến nay, vd.
+/// 34/2026/QH16 vừa là Luật vừa là nghị quyết). Trả về id các nghị quyết thật; bản Công báo xếp Luật
+/// nhầm vào mục "Nghị quyết" thì không có trong tập này.
+fn nghi_quyet_trung_so(
+    docs: &[VanBan],
+    key: impl Fn(&VanBan) -> String,
+) -> std::collections::HashSet<String> {
+    let mut luat: HashMap<String, Vec<&VanBan>> = HashMap::new();
+    for d in docs.iter().filter(|d| d.loai == "Luật") {
+        luat.entry(key(d)).or_default().push(d);
+    }
+    let la_mot = |nq: &VanBan, l: &VanBan| {
+        let ty = nq.trich_yeu.trim().to_lowercase();
+        let gan = match (nq.ngay_ban_hanh, l.ngay_ban_hanh) {
+            (Some(a), Some(b)) => (a - b).num_days().abs() <= 3,
+            _ => true,
+        };
+        // Công báo từng ghi sai cả ngày lẫn trích yếu của Luật Đất đai 2024: số điều vẫn khớp.
+        ty.starts_with("luật")
+            || ty.starts_with("bộ luật")
+            || gan
+            || (l.so_dieu >= 20 && nq.so_dieu == l.so_dieu)
+    };
+    docs.iter()
+        .filter(|d| d.loai == "Nghị quyết" && d.so_ky_hieu.contains("/QH"))
+        .filter(|d| {
+            luat.get(&key(d))
+                .is_some_and(|ls| !ls.iter().any(|l| la_mot(d, l)))
+        })
+        .map(|d| d.id.clone())
+        .collect()
 }
 
 fn title_of(d: &VanBan) -> String {
@@ -1688,6 +1757,46 @@ mod tests {
         )
         .unwrap();
         assert!(st.is_some_and(|s| s.success()));
+    }
+
+    #[test]
+    fn nghi_quyet_trung_so_voi_luat() {
+        let vb = |id: &str, loai: &str, ngay: &str, ty: &str, so_dieu: usize| -> super::VanBan {
+            serde_json::from_value(serde_json::json!({
+                "id": id, "so_ky_hieu": "34/2026/QH16", "loai": loai, "co_quan": "Quốc hội",
+                "ngay_ban_hanh": ngay, "trich_yeu": ty, "kb_path": "", "so_dieu": so_dieu,
+                "cau_truc": [],
+                "nguon": {"ten": "", "url": "", "fetched_at": "2026-12-01T00:00:00Z",
+                          "page_sha256": "", "files": []}
+            }))
+            .unwrap()
+        };
+        let docs = [
+            vb("luat", "Luật", "2026-11-20", "Luật sửa đổi Luật Đầu tư", 40),
+            vb(
+                "nq",
+                "Nghị quyết",
+                "2026-08-24",
+                "Về công tác phòng, chống tội phạm",
+                8,
+            ),
+            vb(
+                "nham-muc",
+                "Nghị quyết",
+                "2026-11-20",
+                "luật sửa đổi Luật Đầu tư",
+                40,
+            ),
+            vb(
+                "sai-ngay",
+                "Nghị quyết",
+                "2026-07-31",
+                "quy định kỹ thuật",
+                40,
+            ),
+        ];
+        let r = super::nghi_quyet_trung_so(&docs, |d| d.so_ky_hieu.clone());
+        assert_eq!(r.into_iter().collect::<Vec<_>>(), ["nq"]);
     }
 
     #[test]

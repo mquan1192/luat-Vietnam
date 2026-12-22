@@ -2,17 +2,17 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.026 văn bản: **0 lỗi**, 298 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.073 văn bản: **0 lỗi**, 311 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
 | Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 1 |
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
-| Số điều nhảy cóc | Cảnh báo | 71 |
-| Không bắt đầu từ Điều 1 | Cảnh báo | 44 |
-| Không thấy câu kết "... thông qua" | Cảnh báo | 25 |
-| File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 155 |
+| Số điều nhảy cóc | Cảnh báo | 73 |
+| Không bắt đầu từ Điều 1 | Cảnh báo | 47 |
+| Không thấy câu kết "... thông qua" | Cảnh báo | 26 |
+| File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 162 |
 | Chưa có toàn văn | Cảnh báo | 2 |
 
 ## Thiếu phần file nguồn (văn bản chia nhiều số Công báo)
@@ -58,6 +58,8 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [106/2005/NĐ-CP](../kb/luat/van-ban/nghi-dinh/106-2005-nd-cp.md) (vanban-14834): thiếu Điều 12
 - [128/2005/NĐ-CP](../kb/luat/van-ban/nghi-dinh/128-2005-nd-cp.md) (vanban-14925): thiếu Điều 8
 - [.](../kb/luat/van-ban/hien-phap/-2013.md) (vanban-171264): thiếu Điều 3–4
+- [37/2026/QH16](../kb/luat/van-ban/nghi-quyet/37-2026-qh16.md) (vanban-219326): thiếu Điều 8
+- [46/2026/QH16](../kb/luat/van-ban/nghi-quyet/46-2026-qh16.md) (vanban-219332): thiếu Điều 5
 - [40/2026/QH16](../kb/luat/van-ban/luat/40-2026-qh16.md) (vanban-220653): thiếu Điều 86, thiếu Điều 88
 - [47/2026/QH16](../kb/luat/van-ban/luat/47-2026-qh16.md) (vanban-220660): thiếu Điều 58, thiếu Điều 68
 - [48/2026/QH16](../kb/luat/van-ban/luat/48-2026-qh16.md) (vanban-220661): thiếu Điều 15, thiếu Điều 26, thiếu Điều 48, thiếu Điều 59
@@ -96,6 +98,9 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 ## Không bắt đầu từ Điều 1
 
 - [2224/BYT-TCDS](../kb/luat/van-ban/cong-van/2224-byt-tcds-2011.md) (congbao-10279): điều đầu tiên là Điều 4
+- [92/2015/QH13](../kb/luat/van-ban/nghi-quyet/92-2015-qh13.md) (congbao-13900): điều đầu tiên là Điều 2
+- [95/2015/QH13](../kb/luat/van-ban/nghi-quyet/95-2015-qh13.md) (congbao-14844): điều đầu tiên là Điều 2
+- [91/2015/QH13](../kb/luat/van-ban/nghi-quyet/91-2015-qh13.md) (congbao-14952): điều đầu tiên là Điều 2
 - [111/2015/QH13](../kb/luat/van-ban/nghi-quyet/111-2015-qh13.md) (congbao-18257): điều đầu tiên là Điều 2
 - [03/VBHN-VPQH](../kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-vpqh-2016.md) (congbao-19602): điều đầu tiên là Điều 4
 - [03/VBHN-BCT](../kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-bct-2016.md) (congbao-19969): điều đầu tiên là Điều 5
@@ -155,6 +160,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [30/2026/QH16](../kb/luat/van-ban/luat/30-2026-qh16.md) (vanban-220642): không thấy câu "... thông qua ngày ..." (Điều cuối: 36)
 - [31/2026/QH16](../kb/luat/van-ban/luat/31-2026-qh16.md) (vanban-220643): không thấy câu "... thông qua ngày ..." (Điều cuối: 31)
 - [32/2026/QH16](../kb/luat/van-ban/luat/32-2026-qh16.md) (vanban-220644): không thấy câu "... thông qua ngày ..." (Điều cuối: 83)
+- [34/2026/QH16](../kb/luat/van-ban/luat/34-2026-qh16.md) (vanban-220646): không thấy câu "... thông qua ngày ..." (Điều cuối: 3)
 - [37/2026/QH16](../kb/luat/van-ban/luat/37-2026-qh16.md) (vanban-220650): không thấy câu "... thông qua ngày ..." (Điều cuối: 47)
 - [39/2026/QH16](../kb/luat/van-ban/luat/39-2026-qh16.md) (vanban-220652): không thấy câu "... thông qua ngày ..." (Điều cuối: 28)
 - [40/2026/QH16](../kb/luat/van-ban/luat/40-2026-qh16.md) (vanban-220653): không thấy câu "... thông qua ngày ..." (Điều cuối: 131)
@@ -171,7 +177,10 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 ## File nguồn chỉ có trang bìa / lệnh công bố
 
 - [79/CP-KGVX](../kb/luat/van-ban/dinh-chinh/79-cp-kgvx-2011.md) (congbao-11146): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [73/2014/QH13](../kb/luat/van-ban/nghi-quyet/73-2014-qh13.md) (congbao-11588): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [230/CP-KGVX](../kb/luat/van-ban/cong-van/230-cp-kgvx-2015.md) (congbao-11849): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [02/2011/QH13](../kb/luat/van-ban/nghi-quyet/02-2011-qh13.md) (congbao-11986): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [05/2011/QH13](../kb/luat/van-ban/nghi-quyet/05-2011-qh13.md) (congbao-11990): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [764/BYT-DP](../kb/luat/van-ban/dinh-chinh/764-byt-dp-2012.md) (congbao-15117): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [9013/BGDĐT-NGCBQLGD](../kb/luat/van-ban/cong-van/9013-bgddt-ngcbqlgd-2012.md) (congbao-1568): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [461/BYT-ATTP](../kb/luat/van-ban/cong-van/461-byt-attp-2013.md) (congbao-1632): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
@@ -307,6 +316,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [312/NQ-UBTVQH16](../kb/luat/van-ban/nghi-quyet/312-nq-ubtvqh16-2026.md) (congbao-470270): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [382/NQ-UBTVQH16](../kb/luat/van-ban/nghi-quyet/382-nq-ubtvqh16-2026.md) (congbao-470271): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [386/NQ-UBTVQH16](../kb/luat/van-ban/nghi-quyet/386-nq-ubtvqh16-2026.md) (congbao-470272): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [32/2026/QH16](../kb/luat/van-ban/nghi-quyet/32-2026-qh16.md) (congbao-470275): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [33/2026/QH16](../kb/luat/van-ban/nghi-quyet/33-2026-qh16.md) (congbao-470276): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [388/NQ-UBTVQH16](../kb/luat/van-ban/nghi-quyet/388-nq-ubtvqh16-2026.md) (congbao-470313): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [401/NQ-UBTVQH16](../kb/luat/van-ban/nghi-quyet/401-nq-ubtvqh16-2026.md) (congbao-470314): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
@@ -319,6 +329,9 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [404/NQ-CP](../kb/luat/van-ban/nghi-quyet/404-nq-cp-2026.md) (congbao-471983): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [18029/BTC-CST](../kb/luat/van-ban/cong-van/18029-btc-cst-2012.md) (congbao-548): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [701/TTg-KTN](../kb/luat/van-ban/cong-van/701-ttg-ktn-2013.md) (congbao-5482): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [41/2013/QH13](../kb/luat/van-ban/nghi-quyet/41-2013-qh13.md) (congbao-5527): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [42/2013/QH13](../kb/luat/van-ban/nghi-quyet/42-2013-qh13.md) (congbao-5530): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+- [43/2013/QH13](../kb/luat/van-ban/nghi-quyet/43-2013-qh13.md) (congbao-5531): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [9231/BKH-QLĐT](../kb/luat/van-ban/cong-van/9231-bkh-qldt-2010.md) (congbao-6854): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [260/ĐC-TTg](../kb/luat/van-ban/dinh-chinh/260-dc-ttg-2011.md) (congbao-8136): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
 - [722/BTTTT-VP](../kb/luat/van-ban/cong-van/722-btttt-vp-2015.md) (congbao-8749): File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.

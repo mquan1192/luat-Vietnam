@@ -1,6 +1,6 @@
 {
   "tong_hop_den": "2026-12-19T16:21:16.230439941Z",
-  "so_van_ban": 10026,
+  "so_van_ban": 10073,
   "van_ban": [
     {
       "id": "vanban-220693",
@@ -955,6 +955,23 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
+      "id": "vanban-220646",
+      "so_ky_hieu": "34/2026/QH16",
+      "loai": "Luật",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-20",
+      "ngay_hieu_luc": "2027-03-31",
+      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/luat/34-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220646&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
       "id": "vanban-220650",
       "so_ky_hieu": "37/2026/QH16",
       "loai": "Luật",
@@ -1243,6 +1260,56 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
+      "id": "vanban-220350",
+      "so_ky_hieu": "50/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-13",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Phê chuẩn quyết toán ngân sách nhà nước năm 2025",
+      "so_dieu": 8,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/50-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220350&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ]
+    },
+    {
+      "id": "vanban-220450",
+      "so_ky_hieu": "51/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-13",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Về việc kết thúc thực hiện Nghị quyết số 38/2004/QH11 và Nghị quyết số 66/2013/QH13 của Quốc hội về chủ trương đầu tư xây dựng đường Hồ Chí Minh",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/51-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220450&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức",
+        "Doanh nghiệp, đầu tư, thương mại"
+      ]
+    },
+    {
+      "id": "vanban-220403",
+      "so_ky_hieu": "52/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-13",
+      "ngay_hieu_luc": "2026-11-13",
+      "trich_yeu": "Cho thôi làm nhiệm vụ đại biểu Quốc hội khóa XVI đối với ông Hồ Sỹ Hùng",
+      "so_dieu": 2,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/52-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220403&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-470952",
       "so_ky_hieu": "407/2026/NĐ-CP",
       "loai": "Nghị định",
@@ -1447,6 +1514,51 @@
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
       "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-220349",
+      "so_ky_hieu": "48/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-09",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Về dự toán ngân sách nhà nước năm 2027",
+      "so_dieu": 6,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/48-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220349&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ]
+    },
+    {
+      "id": "vanban-220348",
+      "so_ky_hieu": "49/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-09",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Về phân bổ ngân sách trung ương năm 2027",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/49-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220348&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ]
+    },
+    {
+      "id": "vanban-220402",
+      "so_ky_hieu": "47/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-07",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Về Kế hoạch phát triển kinh tế - xã hội năm 2027",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/47-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220402&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)"
     },
     {
       "id": "congbao-470929",
@@ -3867,17 +3979,17 @@
     {
       "id": "vanban-219324",
       "so_ky_hieu": "34/2026/QH16",
-      "loai": "Luật",
+      "loai": "Nghị quyết",
       "co_quan": "Quốc hội",
       "ngay_ban_hanh": "2026-08-24",
       "ngay_hieu_luc": "2027-01-01",
-      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư",
+      "trich_yeu": "Về công tác phòng, chống tội phạm và vi phạm pháp luật, công tác của Viện kiểm sát nhân dân, của Tòa án nhân dân và công tác thi hành án",
       "so_dieu": 8,
-      "kb_path": "kb/luat/van-ban/luat/34-2026-qh16.md",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/34-2026-qh16.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=219324&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
-        "Doanh nghiệp, đầu tư, thương mại"
+        "Dân sự, gia đình, tư pháp"
       ],
       "tinh_trang": "chua_co_hieu_luc"
     },
@@ -3914,6 +4026,23 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
+      "id": "vanban-219326",
+      "so_ky_hieu": "37/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-08-24",
+      "ngay_hieu_luc": "2026-09-01",
+      "trich_yeu": "Về cơ chế, chính sách đặc thù để xử lý vi phạm pháp luật liên quan đến kinh tế nhà nước, kinh tế tư nhân và ứng dụng khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số",
+      "so_dieu": 12,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/37-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=219326&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Giáo dục, khoa học, thông tin"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "vanban-219327",
       "so_ky_hieu": "38/2026/QH16",
       "loai": "Nghị quyết",
@@ -3929,6 +4058,101 @@
         "Doanh nghiệp, đầu tư, thương mại",
         "Đất đai, xây dựng, giao thông"
       ]
+    },
+    {
+      "id": "vanban-219328",
+      "so_ky_hieu": "39/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-08-24",
+      "ngay_hieu_luc": "2026-09-20",
+      "trich_yeu": "Về việc thành lập thành phố Bắc Ninh",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/39-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=219328&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-219329",
+      "so_ky_hieu": "40/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-08-24",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Về điều chỉnh chủ trương đầu tư Dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/40-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=219329&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Đất đai, xây dựng, giao thông",
+        "Doanh nghiệp, đầu tư, thương mại"
+      ]
+    },
+    {
+      "id": "vanban-219339",
+      "so_ky_hieu": "41/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-08-24",
+      "ngay_hieu_luc": "2026-09-01",
+      "trich_yeu": "Quy định cơ chế, chính sách đặc thù tháo gỡ khó khăn, vướng mắc trong việc thực hiện các dự án, công trình phục vụ Hội nghị cấp cao APEC 2027 tại đặc khu Phú Quốc, tỉnh An Giang",
+      "so_dieu": 12,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/41-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=219339&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-219330",
+      "so_ky_hieu": "43/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-08-24",
+      "ngay_hieu_luc": "2026-08-24",
+      "trich_yeu": "Về giảm thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp đối với cá nhân và doanh nghiệp",
+      "so_dieu": 2,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/43-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=219330&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại",
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-219331",
+      "so_ky_hieu": "44/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-08-24",
+      "ngay_hieu_luc": "2026-08-24",
+      "trich_yeu": "Về việc tách Dự án điện hạt nhân Ninh Thuận thành các dự án độc lập",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/44-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=219331&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-219332",
+      "so_ky_hieu": "46/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-08-24",
+      "ngay_hieu_luc": "2026-08-24",
+      "trich_yeu": "Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phát triển văn hóa - xã hội, nông thôn, dân tộc và miền núi giai đoạn 2026 - 2035",
+      "so_dieu": 5,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/46-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=219332&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470445",
@@ -4967,6 +5191,23 @@
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức",
         "Đối ngoại, hội nhập"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-470275",
+      "so_ky_hieu": "32/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2026-08-03",
+      "ngay_hieu_luc": "2026-08-03",
+      "trich_yeu": "Phê chuẩn đề nghị của Thủ tướng Chính phủ về việc miễn nhiệm chức vụ Bộ Trưởng Bộ Nội vụ nhiệm kỳ 2026-2031",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/32-2026-qh16.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-32-2026-qh16-470275.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
       ],
       "tinh_trang": "con_hieu_luc"
     },
@@ -9127,6 +9368,36 @@
         "Đất đai, xây dựng, giao thông"
       ],
       "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-218009",
+      "so_ky_hieu": "30/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-04-24",
+      "ngay_hieu_luc": "2026-04-30",
+      "trich_yeu": "Về việc thành lập thành phố Đồng Nai",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/30-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=218009&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-218061",
+      "so_ky_hieu": "31/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-04-24",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Kỳ họp thứ Nhất, Quốc hội khóa XVI",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/31-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=218061&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ]
     },
     {
       "id": "congbao-469528",
@@ -18643,24 +18914,6 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
-      "id": "congbao-46368",
-      "so_ky_hieu": "163/2024/NĐ-CP",
-      "loai": "Nghị định",
-      "co_quan": "CHÍNH PHỦ",
-      "ngay_ban_hanh": "2025-10-06",
-      "ngay_hieu_luc": "2025-11-20",
-      "trich_yeu": "quy định về nội dung, trình tự phê duyệt quy hoạch kho số viễn thông, quy hoạch tài nguyên Internet và thực hiện việc phê duyệt quy hoạch.",
-      "so_dieu": 12,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/163-2024-nd-cp-congbao-46368.md",
-      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-163-2024-nd-cp-46368.htm",
-      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
-      "linh_vuc": [
-        "Giáo dục, khoa học, thông tin",
-        "Đất đai, xây dựng, giao thông"
-      ],
-      "tinh_trang": "con_hieu_luc"
-    },
-    {
       "id": "congbao-46383",
       "so_ky_hieu": "1849/NQ-UBTVQH15",
       "loai": "Nghị quyết",
@@ -18947,7 +19200,7 @@
       "ngay_ban_hanh": "2025-09-19",
       "ngay_hieu_luc": "2025-09-19",
       "trich_yeu": "quy định cơ chế, chính sách thu hút chuyên gia khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số.",
-      "so_dieu": 0,
+      "so_dieu": 16,
       "kb_path": "kb/luat/van-ban/nghi-dinh/249-2025-nd-cp.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-249-2025-nd-cp-46290.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
@@ -82088,7 +82341,8 @@
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng",
         "Đất đai, xây dựng, giao thông"
-      ]
+      ],
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-21843",
@@ -89155,6 +89409,23 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
+      "id": "congbao-18149",
+      "so_ky_hieu": "101/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-11-14",
+      "ngay_hieu_luc": "2015-11-14",
+      "trich_yeu": "về phân bổ ngân sách trung ương năm 2016.",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/101-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-2015-qh13-18149.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-18102",
       "so_ky_hieu": "122/2015/NĐ-CP",
       "loai": "Nghị định",
@@ -89189,6 +89460,23 @@
         "Đất đai, xây dựng, giao thông"
       ],
       "tinh_trang": "het_hieu_luc"
+    },
+    {
+      "id": "congbao-18096",
+      "so_ky_hieu": "100/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-11-12",
+      "ngay_hieu_luc": "2015-11-12",
+      "trich_yeu": "phê duyệt chủ trương đầu tư các Chương trình mục tiêu quốc gia giai đoạn 2016 - 2020.",
+      "so_dieu": 9,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/100-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-100-2015-qh13-18096.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-18270",
@@ -89259,6 +89547,37 @@
         "Doanh nghiệp, đầu tư, thương mại"
       ],
       "tinh_trang": "het_hieu_luc"
+    },
+    {
+      "id": "congbao-18148",
+      "so_ky_hieu": "99/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-11-11",
+      "ngay_hieu_luc": "2015-11-11",
+      "trich_yeu": "về dự toán ngân sách nhà nước năm 2016.",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/99-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-99-2015-qh13-18148.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-18093",
+      "so_ky_hieu": "98/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-11-10",
+      "ngay_hieu_luc": "2015-11-10",
+      "trich_yeu": "về Kế hoạch phát triển kinh tế - xã hội năm 2016.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/98-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-98-2015-qh13-18093.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-17998",
@@ -90539,6 +90858,58 @@
       "tinh_trang": "het_hieu_luc"
     },
     {
+      "id": "congbao-14844",
+      "so_ky_hieu": "95/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-06-26",
+      "ngay_hieu_luc": "2015-06-26",
+      "trich_yeu": "phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về việc bổ nhiệm Thẩm phán Tòa án nhân dân tối cao.",
+      "so_dieu": 1,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/95-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-95-2015-qh13-14844.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Dân sự, gia đình, tư pháp"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-14848",
+      "so_ky_hieu": "96/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-06-26",
+      "ngay_hieu_luc": "2015-06-26",
+      "trich_yeu": "về tăng cường các biện pháp phòng, chống oan, sai và bảo đảm bồi thường cho người bị thiệt hại trong hoạt động tố tụng hình sự.",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/96-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-96-2015-qh13-14848.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Dân sự, gia đình, tư pháp",
+        "Hình sự, an ninh, quốc phòng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-14954",
+      "so_ky_hieu": "97/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-06-26",
+      "ngay_hieu_luc": "2015-06-26",
+      "trich_yeu": "về chất vấn và trả lời chất vấn tại kỳ họp thứ 9, Quốc hội khóa XIII.",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/97-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-97-2015-qh13-14954.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "het_hieu_luc"
+    },
+    {
       "id": "congbao-15274",
       "so_ky_hieu": "82/2015/QH13",
       "loai": "Luật",
@@ -90607,6 +90978,24 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
+      "id": "congbao-14953",
+      "so_ky_hieu": "94/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-06-25",
+      "ngay_hieu_luc": "2015-06-25",
+      "trich_yeu": "về chủ trương đầu tư Dự án Cảng hàng không quốc tế Long Thành.",
+      "so_dieu": 5,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/94-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-94-2015-qh13-14953.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Đất đai, xây dựng, giao thông",
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-15272",
       "so_ky_hieu": "81/2015/QH13",
       "loai": "Luật",
@@ -90637,6 +91026,23 @@
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "het_hieu_luc"
+    },
+    {
+      "id": "congbao-15230",
+      "so_ky_hieu": "93/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+      "ngay_ban_hanh": "2015-06-22",
+      "ngay_hieu_luc": "2016-01-01",
+      "trich_yeu": "về việc thực hiện chính sách hưởng bảo hiểm xã hội một lần đối với người lao động.",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/93-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-93-2015-qh13-15230.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Lao động, việc làm, an sinh xã hội"
       ],
       "tinh_trang": "het_hieu_luc"
     },
@@ -90741,6 +91147,40 @@
       "tinh_trang": "het_hieu_luc"
     },
     {
+      "id": "congbao-14952",
+      "so_ky_hieu": "91/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-06-18",
+      "ngay_hieu_luc": "2015-06-18",
+      "trich_yeu": "về chương trình hoạt động giám sát của Quốc hội năm 2016.",
+      "so_dieu": 2,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/91-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-91-2015-qh13-14952.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-13900",
+      "so_ky_hieu": "92/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-06-18",
+      "ngay_hieu_luc": "2015-06-18",
+      "trich_yeu": "về việc bãi nhiệm đại biểu Quốc hội Châu Thị Thu Nga, đại biểu Quốc hội khóa XIII thuộc đoàn đại biểu Quốc hội thành phố Hà Nội.",
+      "so_dieu": 1,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/92-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-92-2015-qh13-13900.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-13563",
       "so_ky_hieu": "57/2015/NĐ-CP",
       "loai": "Nghị định",
@@ -90788,6 +91228,23 @@
       "kb_path": "kb/luat/van-ban/chi-thi/13-ct-ttg-2015.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-13-ct-ttg-13049.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)"
+    },
+    {
+      "id": "congbao-13632",
+      "so_ky_hieu": "90/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-06-10",
+      "ngay_hieu_luc": "2015-06-10",
+      "trich_yeu": "phê chuẩn quyết toán ngân sách nhà nước năm 2013.",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/90-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-90-2015-qh13-13632.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-13045",
@@ -90852,6 +91309,24 @@
       "kb_path": "kb/luat/van-ban/luat/75-2015-qh13.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-75-2015-qh13-15259.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-14843",
+      "so_ky_hieu": "89/2015/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2015-06-09",
+      "ngay_hieu_luc": "2015-06-09",
+      "trich_yeu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII, năm 2015 và Chương trình xây dựng luật, pháp lệnh năm 2016.",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/89-2015-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-2015-qh13-14843.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức",
+        "Đất đai, xây dựng, giao thông"
+      ],
       "tinh_trang": "con_hieu_luc"
     },
     {
@@ -93126,6 +93601,23 @@
       "tinh_trang": "het_hieu_luc"
     },
     {
+      "id": "congbao-15625",
+      "so_ky_hieu": "70/2014/QH13",
+      "loai": "Luật",
+      "co_quan": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+      "ngay_ban_hanh": "2014-11-26",
+      "ngay_hieu_luc": "2016-01-01",
+      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt.",
+      "so_dieu": 2,
+      "kb_path": "kb/luat/van-ban/luat/70-2014-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-70-2014-qh13-15625.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "het_hieu_luc"
+    },
+    {
       "id": "congbao-8160",
       "so_ky_hieu": "71/2014/QH13",
       "loai": "Luật",
@@ -94799,6 +95291,40 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
+      "id": "congbao-11588",
+      "so_ky_hieu": "73/2014/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "CHỦ TỊCH NƯỚC",
+      "ngay_ban_hanh": "2014-06-24",
+      "ngay_hieu_luc": "2014-06-24",
+      "trich_yeu": "về việc gia nhập công ước về quyền lợi quốc tế đối với trang thiết bị lưu động và Nghị định thư về các vấn đề cụ thể đối với trang thiết bị tàu bay quốc hội.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/73-2014-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-2014-qh13-11588.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-11602",
+      "so_ky_hieu": "74/2014/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2014-06-24",
+      "ngay_hieu_luc": "2014-06-24",
+      "trich_yeu": "về chương trình hoạt động giám sát của Quốc hội năm 2015.",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/74-2014-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-74-2014-qh13-11602.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-11603",
       "so_ky_hieu": "75/2014/QH13",
       "loai": "Nghị quyết",
@@ -95152,6 +95678,40 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
+      "id": "congbao-11225",
+      "so_ky_hieu": "71/2014/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2014-06-09",
+      "ngay_hieu_luc": "2014-06-09",
+      "trich_yeu": "phê chuẩn quyết toán ngân sách nhà nước năm 2012.",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/71-2014-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-2014-qh13-11225.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-11226",
+      "so_ky_hieu": "72/2014/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2014-06-09",
+      "ngay_hieu_luc": "2014-06-09",
+      "trich_yeu": "về phân bổ, sử dụng nguồn tăng bội chi ngân sách nhà nước và giảm chi ngân sách trung ương năm 2013.",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/72-2014-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-2014-qh13-11226.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "vbpl-76703",
       "so_ky_hieu": "40/NQ-CP",
       "loai": "Nghị quyết",
@@ -95276,17 +95836,18 @@
     {
       "id": "congbao-11020",
       "so_ky_hieu": "70/2014/QH13",
-      "loai": "Luật",
+      "loai": "Nghị quyết",
       "co_quan": "QUỐC HỘI",
       "ngay_ban_hanh": "2014-05-30",
       "ngay_hieu_luc": "2014-05-30",
-      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt.",
+      "trich_yeu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII, năm 2014 và Chương trình xây dựng luật, pháp lệnh năm 2015.",
       "so_dieu": 4,
-      "kb_path": "kb/luat/van-ban/luat/70-2014-qh13.md",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/70-2014-qh13.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-70-2014-qh13-11020.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
-        "Tài chính, thuế, ngân hàng"
+        "Bộ máy nhà nước, cán bộ, công chức",
+        "Đất đai, xây dựng, giao thông"
       ],
       "tinh_trang": "con_hieu_luc"
     },
@@ -101236,6 +101797,23 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
+      "id": "congbao-5849",
+      "so_ky_hieu": "44/2013/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2013-06-11",
+      "ngay_hieu_luc": "2013-06-11",
+      "trich_yeu": "xác nhận kết quả lấy phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội bầu hoặc phê chuẩn.",
+      "so_dieu": 2,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/44-2013-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-44-2013-qh13-5849.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-5731",
       "so_ky_hieu": "72/NQ-CP",
       "loai": "Nghị quyết",
@@ -101360,6 +101938,59 @@
       "nguon": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-09-ct-ttg-5525.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-5530",
+      "so_ky_hieu": "42/2013/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2013-05-24",
+      "ngay_hieu_luc": "2013-05-24",
+      "trich_yeu": "miễn nhiệm chức vụ Tổng Kiểm toán Nhà nước.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/42-2013-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-42-2013-qh13-5530.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-5531",
+      "so_ky_hieu": "43/2013/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2013-05-24",
+      "ngay_hieu_luc": "2013-05-24",
+      "trich_yeu": "phê chuẩn đề nghi của Thủ tướng Chính phủ về việc bổ nhiệm Bộ trưởng Bộ Tài chính.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/43-2013-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-43-2013-qh13-5531.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức",
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-5527",
+      "so_ky_hieu": "41/2013/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2013-05-23",
+      "ngay_hieu_luc": "2013-05-23",
+      "trich_yeu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc miễn nhiệm chức vụ Bộ trưởng Bộ Tài chính.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/41-2013-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-41-2013-qh13-5527.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức",
         "Tài chính, thuế, ngân hàng"
       ],
       "tinh_trang": "con_hieu_luc"
@@ -103843,6 +104474,23 @@
       "tinh_trang": "het_hieu_luc"
     },
     {
+      "id": "congbao-1201",
+      "so_ky_hieu": "24/2012/QH13",
+      "loai": "Luật",
+      "co_quan": "CHỦ TỊCH NƯỚC",
+      "ngay_ban_hanh": "2012-11-20",
+      "ngay_hieu_luc": "2013-07-01",
+      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Điện lực.",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/luat/24-2012-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-24-2012-qh13-1201.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "het_hieu_luc"
+    },
+    {
       "id": "congbao-17203",
       "so_ky_hieu": "77/NQ-CP",
       "loai": "Nghị quyết",
@@ -105372,18 +106020,15 @@
     {
       "id": "congbao-953",
       "so_ky_hieu": "24/2012/QH13",
-      "loai": "Luật",
+      "loai": "Nghị quyết",
       "co_quan": "QUỐC HỘI",
       "ngay_ban_hanh": "2012-06-20",
       "ngay_hieu_luc": "2012-06-20",
-      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Điện lực.",
+      "trich_yeu": "về việc thi hành Luật Xử lý vi phạm hành chính.",
       "so_dieu": 4,
-      "kb_path": "kb/luat/van-ban/luat/24-2012-qh13.md",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/24-2012-qh13.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-24-2012-qh13-953.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
-      "linh_vuc": [
-        "Doanh nghiệp, đầu tư, thương mại"
-      ],
       "tinh_trang": "con_hieu_luc"
     },
     {
@@ -108645,6 +109290,40 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
+      "id": "congbao-11989",
+      "so_ky_hieu": "04/2011/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2011-08-03",
+      "ngay_hieu_luc": "2011-08-03",
+      "trich_yeu": "phê chuẩn đề nghi của Thủ tướng Chính phủ về việc bổ nhiệm các Phó Thủ tướng Chính phủ, các Bộ trưởng và các thành viên khác của Chính phủ.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/04-2011-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-04-2011-qh13-11989.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-11990",
+      "so_ky_hieu": "05/2011/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2011-08-03",
+      "ngay_hieu_luc": "2011-08-03",
+      "trich_yeu": "phê chuẩn đề nghị của Chủ tịch nước về danh sách Phó Chủ tịch và các Ủy viên Hội đồng Quốc phòng và An ninh.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/05-2011-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-05-2011-qh13-11990.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Hình sự, an ninh, quốc phòng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-11924",
       "so_ky_hieu": "1315/CT-TTg",
       "loai": "Chỉ thị",
@@ -108658,6 +109337,23 @@
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-11988",
+      "so_ky_hieu": "03/2011/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2011-08-02",
+      "ngay_hieu_luc": "2011-08-02",
+      "trich_yeu": "về cơ cấu tổ chức của Chính phủ và số Phó Thủ tướng Chính phủ nhiệm kỳ khóa XIII.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/03-2011-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-2011-qh13-11988.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
       ],
       "tinh_trang": "con_hieu_luc"
     },
@@ -108711,6 +109407,23 @@
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Dân sự, gia đình, tư pháp"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-11986",
+      "so_ky_hieu": "02/2011/QH13",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2011-07-29",
+      "ngay_hieu_luc": "2011-07-29",
+      "trich_yeu": "miễn nhiệm Tổng Kiểm toán Nhà nước.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/02-2011-qh13.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2011-qh13-11986.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
       ],
       "tinh_trang": "con_hieu_luc"
     },
@@ -111401,6 +112114,69 @@
       "tinh_trang": "het_hieu_luc"
     },
     {
+      "id": "congbao-5980",
+      "so_ky_hieu": "57/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2010-11-26",
+      "ngay_hieu_luc": "2010-11-26",
+      "trich_yeu": "về kết quả giám sát việc thực hiện cải cách thủ tục hành chính trong một số lĩnh vưc liên quan trực tiếp đến công dân và doanh nghiêp theo chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2001 -2010.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/57-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-57-2010-qh12-5980.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-6407",
+      "so_ky_hieu": "58/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2010-11-26",
+      "ngay_hieu_luc": "2010-11-26",
+      "trich_yeu": "về việc thực hiện Nghị quyết số 07/1997/QH10 và Nghị quyết số 44/2005/QH11 về dự án nhà máy lọc dầu số 1 Dung Quất.",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/58-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-2010-qh12-6407.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-5978",
+      "so_ky_hieu": "55/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2010-11-24",
+      "ngay_hieu_luc": "2011-01-01",
+      "trich_yeu": "về miễn, giảm thuế sử dụng đất nông nghiệp.",
+      "so_dieu": 5,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/55-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-55-2010-qh12-5978.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng",
+        "Đất đai, xây dựng, giao thông"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-8882",
+      "so_ky_hieu": "56/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2010-11-24",
+      "ngay_hieu_luc": "2010-11-24",
+      "trich_yeu": "về việc thi hành Luật Tố tụng hành chính.",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/56-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-56-2010-qh12-8882.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Dân sự, gia đình, tư pháp"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-644",
       "so_ky_hieu": "61/2010/QH12",
       "loai": "Luật",
@@ -111487,6 +112263,23 @@
       "tinh_trang": "het_hieu_luc"
     },
     {
+      "id": "congbao-6520",
+      "so_ky_hieu": "54/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2010-11-17",
+      "ngay_hieu_luc": "2010-11-17",
+      "trich_yeu": "về chương trình hoạt động giám sát của Quốc hội năm 2011.",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/54-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-2010-qh12-6520.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-4935",
       "so_ky_hieu": "59/2010/QH12",
       "loai": "Luật",
@@ -111534,6 +112327,23 @@
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Đất đai, xây dựng, giao thông"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-5425",
+      "so_ky_hieu": "53/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2010-11-15",
+      "ngay_hieu_luc": "2010-11-15",
+      "trich_yeu": "về phân bổ ngân sách trung ương năm 2011.",
+      "so_dieu": 5,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/53-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-2010-qh12-5425.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
       ],
       "tinh_trang": "con_hieu_luc"
     },
@@ -111587,6 +112397,23 @@
       "tinh_trang": "het_hieu_luc"
     },
     {
+      "id": "congbao-5357",
+      "so_ky_hieu": "52/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2010-11-10",
+      "ngay_hieu_luc": "2010-11-10",
+      "trich_yeu": "về dự toán ngân sách nhà nước năm 2011.",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/52-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-52-2010-qh12-5357.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "congbao-5020",
       "so_ky_hieu": "110/2010/NĐ-CP",
       "loai": "Nghị định",
@@ -111633,6 +112460,20 @@
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-5353",
+      "so_ky_hieu": "51/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2010-11-08",
+      "ngay_hieu_luc": "2010-11-08",
+      "trich_yeu": "về kế hoạch phát triển kinh tế - xã hội năm 2011.",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/51-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-51-2010-qh12-5353.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "tinh_trang": "con_hieu_luc"
     },
     {
@@ -116784,14 +117625,14 @@
     },
     {
       "id": "vanban-84687",
-      "so_ky_hieu": "27/2008/NĐ-CP",
+      "so_ky_hieu": "27/2009/NĐ-CP",
       "loai": "Nghị định",
       "co_quan": "Chính phủ",
       "ngay_ban_hanh": "2009-03-19",
       "ngay_hieu_luc": null,
       "trich_yeu": "Sửa đổi, bổ sung Nghị định số 107/2004/NĐ-CP ngày 01 tháng 4 năm 2004 của Chính phủ quy định số lượng Phó Chủ tịch và cơ cấu thành viên Ủy ban nhân dân các cấp",
       "so_dieu": 2,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/27-2008-nd-cp.md",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/27-2009-nd-cp.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=84687&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
@@ -116801,33 +117642,16 @@
     },
     {
       "id": "vanban-84587",
-      "so_ky_hieu": "26/2008/NĐ-CP",
+      "so_ky_hieu": "26/2009/NĐ-CP",
       "loai": "Nghị định",
       "co_quan": "Chính phủ",
       "ngay_ban_hanh": "2009-03-16",
       "ngay_hieu_luc": null,
       "trich_yeu": "Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt",
       "so_dieu": 9,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/26-2008-nd-cp.md",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/26-2009-nd-cp.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=84587&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
-      "linh_vuc": [
-        "Tài chính, thuế, ngân hàng"
-      ],
-      "tinh_trang": "het_hieu_luc"
-    },
-    {
-      "id": "vbpl-12291",
-      "so_ky_hieu": "26/2009/NĐ-CP",
-      "loai": "Nghị định",
-      "co_quan": "Chính phủ",
-      "ngay_ban_hanh": "2009-03-16",
-      "ngay_hieu_luc": "2009-04-01",
-      "trich_yeu": "Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt",
-      "so_dieu": 9,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/26-2009-nd-cp.md",
-      "nguon": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12291",
-      "nguon_ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
@@ -131068,20 +131892,21 @@
     },
     {
       "id": "vanban-15100",
-      "so_ky_hieu": "03/2005/ND-CP",
+      "so_ky_hieu": "03/2006/NĐ-CP",
       "loai": "Nghị định",
       "co_quan": "Chính phủ",
       "ngay_ban_hanh": "2006-01-06",
       "ngay_hieu_luc": null,
       "trich_yeu": "Nghị định quy định mức lương tối thiểu đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam",
       "so_dieu": 5,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/03-2005-nd-cp-vanban-15100.md",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/03-2006-nd-cp.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=15100&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại",
         "Lao động, việc làm, an sinh xã hội"
-      ]
+      ],
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "vanban-15098",
@@ -131098,19 +131923,6 @@
       "linh_vuc": [
         "Đất đai, xây dựng, giao thông"
       ]
-    },
-    {
-      "id": "vanban-15093",
-      "so_ky_hieu": "01/2005/ND-CP",
-      "loai": "Nghị định",
-      "co_quan": "Chính phủ",
-      "ngay_ban_hanh": "2006-01-04",
-      "ngay_hieu_luc": null,
-      "trich_yeu": "Nghị định điều chỉnh địa giới hành chính, mở rộng thị xã Hà Đông, tỉnh Hà Tây",
-      "so_dieu": 3,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/01-2005-nd-cp-vanban-15093.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=15093&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)"
     },
     {
       "id": "vbpl-16423",
@@ -131130,17 +131942,17 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
-      "id": "vbpl-16845",
+      "id": "vanban-15093",
       "so_ky_hieu": "01/2006/NĐ-CP",
       "loai": "Nghị định",
       "co_quan": "Chính phủ",
       "ngay_ban_hanh": "2006-01-04",
-      "ngay_hieu_luc": "2006-01-28",
-      "trich_yeu": "Về việc điều chỉnh địa giới hành chính, mở rộng thị xã Hà Đông, tỉnh Hà Tây",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Nghị định điều chỉnh địa giới hành chính, mở rộng thị xã Hà Đông, tỉnh Hà Tây",
       "so_dieu": 3,
       "kb_path": "kb/luat/van-ban/nghi-dinh/01-2006-nd-cp.md",
-      "nguon": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16845",
-      "nguon_ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=15093&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "tinh_trang": "con_hieu_luc"
     },
     {
@@ -136982,19 +137794,20 @@
     },
     {
       "id": "vanban-13321",
-      "so_ky_hieu": "160/21004/NĐ-CP",
+      "so_ky_hieu": "160/2004/NĐ-CP",
       "loai": "Nghị định",
       "co_quan": "Chính phủ",
       "ngay_ban_hanh": "2004-09-03",
       "ngay_hieu_luc": null,
       "trich_yeu": "Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về viễn thông",
       "so_dieu": 65,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/160-21004-nd-cp-2004.md",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/160-2004-nd-cp.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=13321&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
         "Giáo dục, khoa học, thông tin"
-      ]
+      ],
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "vanban-13292",
@@ -147287,30 +148100,16 @@
     },
     {
       "id": "vanban-10182",
-      "so_ky_hieu": "08/2001/NĐ-CP",
+      "so_ky_hieu": "08/2002/NĐ-CP",
       "loai": "Nghị định",
       "co_quan": "Chính phủ",
       "ngay_ban_hanh": "2002-01-14",
       "ngay_hieu_luc": null,
       "trich_yeu": "Nghị định về việc điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường, tỉnh Lai Châu",
       "so_dieu": 4,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/08-2001-nd-cp.md",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/08-2002-nd-cp.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=10182&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
-      "tinh_trang": "het_hieu_luc"
-    },
-    {
-      "id": "vbpl-22853",
-      "so_ky_hieu": "08/2002/NĐ-CP",
-      "loai": "Nghị định",
-      "co_quan": "Chính phủ",
-      "ngay_ban_hanh": "2002-01-14",
-      "ngay_hieu_luc": "2002-01-29",
-      "trich_yeu": "Về việc điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường, tỉnh Lai Châu",
-      "so_dieu": 3,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/08-2002-nd-cp.md",
-      "nguon": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22853",
-      "nguon_ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
       "tinh_trang": "con_hieu_luc"
     },
     {
@@ -147343,30 +148142,16 @@
     },
     {
       "id": "vanban-10166",
-      "so_ky_hieu": "05/2001/NĐ-CP",
+      "so_ky_hieu": "05/2002/NĐ-CP",
       "loai": "Nghị định",
       "co_quan": "Chính phủ",
       "ngay_ban_hanh": "2002-01-11",
       "ngay_hieu_luc": null,
       "trich_yeu": "Nghị định thành lập thành phố Yên Bái thuộc tỉnh Yên Bái",
       "so_dieu": 4,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/05-2001-nd-cp.md",
+      "kb_path": "kb/luat/van-ban/nghi-dinh/05-2002-nd-cp.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=10166&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
-      "tinh_trang": "het_hieu_luc"
-    },
-    {
-      "id": "vbpl-22865",
-      "so_ky_hieu": "05/2002/NĐ-CP",
-      "loai": "Nghị định",
-      "co_quan": "Chính phủ",
-      "ngay_ban_hanh": "2002-01-11",
-      "ngay_hieu_luc": "2002-01-26",
-      "trich_yeu": "Về việc thành lập thành phố Yên Bái thuộc tỉnh Yên Bái.",
-      "so_dieu": 3,
-      "kb_path": "kb/luat/van-ban/nghi-dinh/05-2002-nd-cp.md",
-      "nguon": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22865",
-      "nguon_ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
       "tinh_trang": "con_hieu_luc"
     },
     {

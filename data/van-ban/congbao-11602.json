@@ -1,11 +1,11 @@
 {
   "id": "congbao-11602",
   "so_ky_hieu": "74/2014/QH13",
-  "loai": "Luật",
+  "loai": "Nghị quyết",
   "co_quan": "QUỐC HỘI",
   "ngay_ban_hanh": "2014-06-24",
   "ngay_hieu_luc": "2014-06-24",
-  "trich_yeu": "Luật giáo dục nghề nghiệp.",
+  "trich_yeu": "về chương trình hoạt động giám sát của Quốc hội năm 2015.",
   "nguoi_ky": "NGUYỄN SINH HÙNG",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -25,7 +25,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/luat/74-2014-qh13.md",
+  "kb_path": "kb/luat/van-ban/nghi-quyet/74-2014-qh13.md",
   "so_dieu": 3,
   "cau_truc": [
     {
@@ -83,5 +83,14 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "74634"
+  }
 }

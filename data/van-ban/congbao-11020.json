@@ -1,11 +1,11 @@
 {
   "id": "congbao-11020",
   "so_ky_hieu": "70/2014/QH13",
-  "loai": "Luật",
+  "loai": "Nghị quyết",
   "co_quan": "QUỐC HỘI",
   "ngay_ban_hanh": "2014-05-30",
   "ngay_hieu_luc": "2014-05-30",
-  "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt.",
+  "trich_yeu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII, năm 2014 và Chương trình xây dựng luật, pháp lệnh năm 2015.",
   "nguoi_ky": "NGUYỄN SINH HÙNG",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -25,7 +25,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/luat/70-2014-qh13.md",
+  "kb_path": "kb/luat/van-ban/nghi-quyet/70-2014-qh13.md",
   "so_dieu": 4,
   "cau_truc": [
     {
@@ -173,14 +173,8 @@
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
-    "Tài chính, thuế, ngân hàng"
-  ],
-  "quan_he": [
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "27/2008/QH12",
-      "id": "vanban-81144"
-    }
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
   ],
   "tinh_trang": "con_hieu_luc"
 }

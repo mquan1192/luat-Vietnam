@@ -11,9 +11,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Hướng dẫn](#huong-dan) | 1 |
 | [Luật](#luat) | 617 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2729 |
+| [Nghị quyết](#nghi-quyet) | 2781 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 29 |
-| [Nghị định](#nghi-dinh) | 4724 |
+| [Nghị định](#nghi-dinh) | 4719 |
 | [Pháp lệnh](#phap-lenh) | 56 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
@@ -1098,6 +1098,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [30/2026/QH16](luat/30-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Luật sư |
 | [31/2026/QH16](luat/31-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Nuôi con nuôi |
 | [32/2026/QH16](luat/32-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Văn bản quy phạm pháp luật |
+| [34/2026/QH16](luat/34-2026-qh16.md) | 20/11/2026 | 31/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư |
 | [37/2026/QH16](luat/37-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Thỏa thuận quốc tế |
 | [39/2026/QH16](luat/39-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật An ninh dữ liệu |
 | [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 | 01/01/2028 | Quốc hội | Luật Xử lý vi phạm hành chính |
@@ -1116,7 +1117,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [22/2026/QH16](luat/22-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
 | [23/2026/QH16](luat/23-2026-qh16.md) | 24/08/2026 | 01/12/2026 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Ngân hàng Nhà nước Việt Nam, Luật Phòng, chống rửa tiền và Luật Các tổ chức tín dụng |
 | [24/2026/QH16](luat/24-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Đầu tư |
-| [34/2026/QH16](luat/34-2026-qh16.md) | 24/08/2026 | 01/01/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư |
 | [10/2026/QH16](luat/10-2026-qh16.md) | 23/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Dầu khí |
 | [11/2026/QH16](luat/11-2026-qh16.md) | 23/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Hải quan |
 | [12/2026/QH16](luat/12-2026-qh16.md) | 23/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Phổ biến, giáo dục pháp luật |
@@ -1399,6 +1399,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [67/2014/QH13](luat/67-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật đầu tư |
 | [68/2014/QH13](luat/68-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật doanh nghiệp |
 | [69/2014/QH13](luat/69-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp. |
+| [70/2014/QH13](luat/70-2014-qh13.md) | 26/11/2014 | 01/01/2016 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt. |
 | [71/2014/QH13](luat/71-2014-qh13.md) | 26/11/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của các Luật về thuế. |
 | [64/2014/QH13](luat/64-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của Luật thi hành án dân sự. |
 | [65/2014/QH13](luat/65-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật nhà ở. |
@@ -1421,7 +1422,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [48/2014/QH13](luat/48-2014-qh13.md) | 17/06/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa. |
 | [47/2014/QH13](luat/47-2014-qh13.md) | 16/06/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam. |
 | [46/2014/QH13](luat/46-2014-qh13.md) | 13/06/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế. |
-| [70/2014/QH13](luat/70-2014-qh13.md) | 30/05/2014 | 30/05/2014 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt. |
 | [45/2013/QH13](luat/45-2013-qh13.md) | 29/11/2013 | 01/07/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật Đất đai. |
 | [43/2013/QH13](luat/43-2013-qh13.md) | 26/11/2013 | 01/07/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật đấu thầu. |
 | [44/2013/QH13](luat/44-2013-qh13.md) | 26/11/2013 | 01/07/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật thực hành tiết kiệm, chống lãng phí. |
@@ -1448,6 +1448,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [21/2012/QH13](luat/21-2012-qh13.md) | 20/11/2012 | 01/07/2013 | CHỦ TỊCH NƯỚC | Luật Sửa đổi, bổ sung một số điều của Luật quản lý thuế. |
 | [22/2012/QH13](luat/22-2012-qh13.md) | 20/11/2012 | 01/07/2013 | CHỦ TỊCH NƯỚC | Luật Dự trữ quốc gia. |
 | [23/2012/QH13](luat/23-2012-qh13.md) | 20/11/2012 | 01/07/2013 | CHỦ TỊCH NƯỚC | Luật Hợp tác xã. |
+| [24/2012/QH13](luat/24-2012-qh13.md) | 20/11/2012 | 01/07/2013 | CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của Luật Điện lực. |
 | [16/2012/QH13](luat/16-2012-qh13.md) | 21/06/2012 | 01/01/2013 | QUỐC HỘI | luật Quảng cáo. |
 | [17/2012/QH13](luat/17-2012-qh13.md) | 21/06/2012 | 01/01/2013 | QUỐC HỘI | Luật tài nguyên nước. |
 | [18/2012/QH13](luat/18-2012-qh13.md) | 21/06/2012 | 01/01/2013 | QUỐC HỘI | luật Biển Việt Nam. |
@@ -1456,7 +1457,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [13/2012/QH13](luat/13-2012-qh13.md) | 20/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | Giám định tư pháp. |
 | [14/2012/QH13](luat/14-2012-qh13.md) | 20/06/2012 | 01/01/2013 | QUỐC HỘI | luật phổ biến, giáo dục pháp luật. |
 | [15/2012/QH13](luat/15-2012-qh13.md) | 20/06/2012 | 01/07/2013 | QUỐC HỘI | luật xử lý vi phạm hành chính. |
-| [24/2012/QH13](luat/24-2012-qh13.md) | 20/06/2012 | 20/06/2012 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Điện lực. |
 | [06/2012/QH13](luat/06-2012-qh13.md) | 18/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | bảo hiểm tiền gửi. |
 | [07/2012/QH13](luat/07-2012-qh13.md) | 18/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | phòng, chống rửa tiền. |
 | [08/2012/QH13](luat/08-2012-qh13.md) | 18/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | giáo dục đại học. |
@@ -1714,11 +1714,17 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [59/2026/QH16](nghi-quyet/59-2026-qh16.md) | 21/11/2026 | 01/01/2027 | Quốc hội | Về một số cơ chế, chính sách đặc thù phát triển du lịch Việt Nam |
 | [63/2026/QH16](nghi-quyet/63-2026-qh16.md) | 21/11/2026 | 21/11/2026 | Quốc hội | Về chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp để tháo gỡ khó khăn cho người nộp thuế |
 | [64/2026/QH16](nghi-quyet/64-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Kỳ họp thứ 2, Quốc hội khóa XVI |
+| [50/2026/QH16](nghi-quyet/50-2026-qh16.md) | 13/11/2026 |  | Quốc hội | Phê chuẩn quyết toán ngân sách nhà nước năm 2025 |
+| [51/2026/QH16](nghi-quyet/51-2026-qh16.md) | 13/11/2026 |  | Quốc hội | Về việc kết thúc thực hiện Nghị quyết số 38/2004/QH11 và Nghị quyết số 66/2013/QH13 của Quốc hội về chủ trương đầu tư xây dựng đường Hồ Chí Minh |
+| [52/2026/QH16](nghi-quyet/52-2026-qh16.md) | 13/11/2026 | 13/11/2026 | Quốc hội | Cho thôi làm nhiệm vụ đại biểu Quốc hội khóa XVI đối với ông Hồ Sỹ Hùng |
 | [24/2026/UBTVQH16](nghi-quyet/24-2026-ubtvqh16.md) | 11/11/2026 | 11/11/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Nghị quyết về nhiệm vụ, quyền hạn cụ thể và cơ cấu tổ chức của Hội đồng Dân tộc, các Ủy ban của Quốc hội |
 | [48/2026/NQ-CP](nghi-quyet/48-2026-nq-cp.md) | 11/11/2026 | 11/11/2026 | CHÍNH PHỦ | Tiếp tục kéo dài hỗ trợ mức đóng bảo hiểm y tế đối với người dân tộc thiểu số đang sinh sống tại địa bàn các xã khu vực II, khu vực III, thôn đặc biệt khó khăn thuộc vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2016-2020 mà các xã này không còn trong danh sách của giai đoạn 2021-2025 |
 | [46/2026/NQ-CP](nghi-quyet/46-2026-nq-cp.md) | 10/11/2026 | 25/12/2026 | CHÍNH PHỦ | Về việc chia cổ tức của Tổng công ty Hàng hải Việt Nam - CTCP |
 | [47/2026/NQ-CP](nghi-quyet/47-2026-nq-cp.md) | 10/11/2026 | 10/11/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung Nghị quyết số 16/2026/NQ-CP ngày 07 tháng 4 năm 2026 của Chính phủ quy định về cơ chế, chính sách tháo gỡ khó khăn, vướng mắc đối với dự án đầu tư theo hình thức Xây dựng - Chuyển giao |
 | [358/NQ-CP](nghi-quyet/358-nq-cp-2026.md) | 09/11/2026 | 09/11/2026 | CHÍNH PHỦ | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 27-NQ/TW ngày 28 tháng 8 năm 2026 của Bộ Chính trị về phát triển các vùng và tổ chức không gian phát triển quốc gia trong giai đoạn mới |
+| [48/2026/QH16](nghi-quyet/48-2026-qh16.md) | 09/11/2026 |  | Quốc hội | Về dự toán ngân sách nhà nước năm 2027 |
+| [49/2026/QH16](nghi-quyet/49-2026-qh16.md) | 09/11/2026 |  | Quốc hội | Về phân bổ ngân sách trung ương năm 2027 |
+| [47/2026/QH16](nghi-quyet/47-2026-qh16.md) | 07/11/2026 |  | Quốc hội | Về Kế hoạch phát triển kinh tế - xã hội năm 2027 |
 | [353/NQ-CP](nghi-quyet/353-nq-cp-2026.md) | 06/11/2026 |  | CHÍNH PHỦ | Phiên họp Chính phủ thường kỳ tháng 10 năm 2026 |
 | [45/2026/NQ-CP](nghi-quyet/45-2026-nq-cp.md) | 31/10/2026 | 01/11/2026 | CHÍNH PHỦ | Ban hành quy định về thuế tiêu thụ đặc biệt đối với xăng |
 | [44/2026/NQ-CP](nghi-quyet/44-2026-nq-cp.md) | 30/10/2026 | 30/10/2026 | CHÍNH PHỦ | Về giải pháp tháo gỡ khó khăn trong triển khai hợp đồng lao động điện tử theo quy định tại Nghị định số 337/2025/NĐ-CP ngày 24 tháng 12 năm 2025 của Chính phủ |
@@ -1742,9 +1748,17 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [258/NQ-CP](nghi-quyet/258-nq-cp-2026.md) | 31/08/2026 |  | CHÍNH PHỦ | Về nhiệm vụ, giải pháp chủ yếu đẩy mạnh công tác cải cách thủ tục hành chính, góp phần thúc đẩy tăng trưởng hai con số giai đoạn 2026 - 2030 |
 | [17/2026/UBTVQH16](nghi-quyet/17-2026-ubtvqh16.md) | 28/08/2026 | 28/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội |
 | [39/2026/NQ-CP](nghi-quyet/39-2026-nq-cp.md) | 25/08/2026 | 25/08/2026 | CHÍNH PHỦ | Về cơ chế chuyển tiếp sử dụng nhãn, bao bì hàng hóa đã in tên cũ khi doanh nghiệp thay đổi tên nhưng không thay đổi pháp nhân và chủ thể chịu trách nhiệm về hàng hóa |
+| [34/2026/QH16](nghi-quyet/34-2026-qh16.md) | 24/08/2026 | 01/01/2027 | Quốc hội | Về công tác phòng, chống tội phạm và vi phạm pháp luật, công tác của Viện kiểm sát nhân dân, của Tòa án nhân dân và công tác thi hành án |
 | [35/2026/QH16](nghi-quyet/35-2026-qh16.md) | 24/08/2026 | 20/09/2026 | Quốc hội | Về việc di chuyển 02 di tích lịch sử - văn hóa trong phạm vi thực hiện Dự án đầu tư xây dựng tuyến đường kết nối Cảng hàng không quốc tế Gia Bình với Thủ đô Hà Nội theo quy định tại Điều 2 của Nghị quyết số 256/2025/QH15 của Quốc hội |
 | [36/2026/QH16](nghi-quyet/36-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Về việc thành lập thành phố Quảng Ninh |
+| [37/2026/QH16](nghi-quyet/37-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Về cơ chế, chính sách đặc thù để xử lý vi phạm pháp luật liên quan đến kinh tế nhà nước, kinh tế tư nhân và ứng dụng khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số |
 | [38/2026/QH16](nghi-quyet/38-2026-qh16.md) | 24/08/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 5 - Vùng Thủ đô Hà Nội |
+| [39/2026/QH16](nghi-quyet/39-2026-qh16.md) | 24/08/2026 | 20/09/2026 | Quốc hội | Về việc thành lập thành phố Bắc Ninh |
+| [40/2026/QH16](nghi-quyet/40-2026-qh16.md) | 24/08/2026 |  | Quốc hội | Về điều chỉnh chủ trương đầu tư Dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng |
+| [41/2026/QH16](nghi-quyet/41-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Quy định cơ chế, chính sách đặc thù tháo gỡ khó khăn, vướng mắc trong việc thực hiện các dự án, công trình phục vụ Hội nghị cấp cao APEC 2027 tại đặc khu Phú Quốc, tỉnh An Giang |
+| [43/2026/QH16](nghi-quyet/43-2026-qh16.md) | 24/08/2026 | 24/08/2026 | Quốc hội | Về giảm thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp đối với cá nhân và doanh nghiệp |
+| [44/2026/QH16](nghi-quyet/44-2026-qh16.md) | 24/08/2026 | 24/08/2026 | Quốc hội | Về việc tách Dự án điện hạt nhân Ninh Thuận thành các dự án độc lập |
+| [46/2026/QH16](nghi-quyet/46-2026-qh16.md) | 24/08/2026 | 24/08/2026 | Quốc hội | Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phát triển văn hóa - xã hội, nông thôn, dân tộc và miền núi giai đoạn 2026 - 2035 |
 | [38/2026/NQ-CP](nghi-quyet/38-2026-nq-cp.md) | 20/08/2026 | 20/08/2026 | CHÍNH PHỦ | Quy định chế độ, mức đài thọ của Chính phủ Việt Nam cho đại biểu tham dự các hội nghị trong Năm APEC 2027 |
 | [229/NQ-CP](nghi-quyet/229-nq-cp-2026.md) | 13/08/2026 | 13/08/2026 | CHÍNH PHỦ | Về việc ban hành Kế hoạch của Chính phủ thực hiện Nghị quyết số 21-NQ/TW ngày 28 tháng 7 năm 2026 của Ban Chấp hành Trung ương Đảng khóa XIV về quan điểm, định hướng sửa đổi Luật Đất đai và các luật có liên quan và Kế hoạch số 07-KH/TW ngày 28 tháng 7 năm 2026 của Bộ Chính trị thực hiện Nghị quyết số 21-NQ/TW |
 | [401/NQ-UBTVQH16](nghi-quyet/401-nq-ubtvqh16-2026.md) | 12/08/2026 | 10/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân thành phố Hải Phòng khóa XVII, nhiệm kỳ 2026-2031 |
@@ -1762,6 +1776,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [382/NQ-UBTVQH16](nghi-quyet/382-nq-ubtvqh16-2026.md) | 04/08/2026 | 28/07/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân tỉnh Ninh Bình khóa XVI, nhiệm kỳ 2026-2031 |
 | [388/NQ-UBTVQH16](nghi-quyet/388-nq-ubtvqh16-2026.md) | 04/08/2026 | 20/09/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Về việc thành lập các phường thuộc tỉnh Bắc Ninh |
 | [15/2026/UBTVQH16](nghi-quyet/15-2026-ubtvqh16.md) | 03/08/2026 | 03/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Nghị quyết số 95/2025/UBTVQH15 ngày 13 tháng 8 năm 2025 của Ủy ban Thường vụ Quốc hội quy định Danh mục nhiệm vụ, hoạt động và định mức khoán chi cho từng nhiệm vụ, hoạt động đối với nội dung thẩm tra, thông qua văn bản quy phạm pháp luật của Quốc hội, Ủy ban Thường vụ Quốc hội và thẩm tra, phê chuẩn, quyết định việc gia nhập điều ước quốc tế, tổ chức quốc tế thuộc thẩm quyền của Quốc hội |
+| [32/2026/QH16](nghi-quyet/32-2026-qh16.md) | 03/08/2026 | 03/08/2026 | QUỐC HỘI | Phê chuẩn đề nghị của Thủ tướng Chính phủ về việc miễn nhiệm chức vụ Bộ Trưởng Bộ Nội vụ nhiệm kỳ 2026-2031 |
 | [33/2026/QH16](nghi-quyet/33-2026-qh16.md) | 03/08/2026 | 03/08/2026 | QUỐC HỘI | Phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm Bộ trưởng Bộ Nội vụ nhiệm kỳ 2026-2031 |
 | [36/2026/NQ-CP](nghi-quyet/36-2026-nq-cp.md) | 31/07/2026 | 31/07/2026 | CHÍNH PHỦ | Quy định đơn giản hóa thủ tục hành chính về mã số vùng trồng, mã số cơ sở đóng gói |
 | [14/2026/UBTVQH16](nghi-quyet/14-2026-ubtvqh16.md) | 30/07/2026 | 01/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số điều của Quy chế làm việc của Ủy ban Thường vụ Quốc hội ban hành kèm theo Nghị quyết số 29/2022/UBTVQH15 ngày 12 tháng 12 năm 2022 của Ủy ban Thường vụ Quốc hội đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 90/2025/UBTVQH15 |
@@ -1821,6 +1836,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [113/NQ-CP](nghi-quyet/113-nq-cp-2026.md) | 25/04/2026 | 25/04/2026 | CHÍNH PHỦ | Về thanh toán các chi phí khám bệnh, chữa bệnh bảo hiểm y tế vượt dự toán, vượt tổng mức thanh toán giai đoạn năm 2018 - 2022 |
 | [28/2026/QH16](nghi-quyet/28-2026-qh16.md) | 24/04/2026 | 01/07/2026 | Quốc hội | Về phát triển văn hóa Việt Nam |
 | [29/2026/QH16](nghi-quyet/29-2026-qh16.md) | 24/04/2026 | 01/05/2026 | Quốc hội | Cơ chế, chính sách đặc thù để xử lý vi phạm pháp luật về đất đai của tổ chức, cá nhân xảy ra trước khi Luật Đất đai năm 2024 có hiệu lực và tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài |
+| [30/2026/QH16](nghi-quyet/30-2026-qh16.md) | 24/04/2026 | 30/04/2026 | Quốc hội | Về việc thành lập thành phố Đồng Nai |
+| [31/2026/QH16](nghi-quyet/31-2026-qh16.md) | 24/04/2026 |  | Quốc hội | Kỳ họp thứ Nhất, Quốc hội khóa XVI |
 | [1/2026/UBTVQH16](nghi-quyet/1-2026-ubtvqh16.md) | 20/04/2026 | 20/04/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Điều chỉnh Chương trình lập pháp năm 2026 |
 | [02/2026/NQ-HĐTP](nghi-quyet/02-2026-nq-hdtp.md) | 17/04/2026 | 01/06/2026 | HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO | Hướng dẫn áp dụng một số quy định của Luật Phục hồi, phá sản |
 | [109/NQ-CP](nghi-quyet/109-nq-cp-2026.md) | 16/04/2026 | 16/04/2026 | CHÍNH PHỦ | Cập nhật, bổ sung Chương trình hành động của Chính phủ thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng và Kết luận số 18-KL/TW của Trung ương về Kế hoạch phát triển kinh tế - xã hội, tài chính quốc gia và vay, trả nợ công, đầu tư công trung hạn 5 năm 2026 - 2030 gắn với thực hiện mục tiêu phấn đấu tăng trưởng “2 con số" |
@@ -3645,6 +3662,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [105/2015/QH13](nghi-quyet/105-2015-qh13.md) | 25/11/2015 | 25/11/2015 | QUỐC HỘI | về ngày bầu cử đại biểu Quốc hội khóa XIV và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2016 - 2021; thành lập Hội đồng bầu cử quốc gia. |
 | [106/2015/QH13](nghi-quyet/106-2015-qh13.md) | 25/11/2015 | 01/01/2016 | Quốc hội | Về việc bầu Tổng thư ký Quốc hội, nhiệm kỳ Quốc hội khóa XIII |
 | [102/2015/QH13](nghi-quyet/102-2015-qh13.md) | 24/11/2015 | 01/01/2016 | CHỦ TỊCH NƯỚC - QUỐC HỘI | ban hành nội quy kỳ họp Quốc hội. |
+| [101/2015/QH13](nghi-quyet/101-2015-qh13.md) | 14/11/2015 | 14/11/2015 | QUỐC HỘI | về phân bổ ngân sách trung ương năm 2016. |
+| [100/2015/QH13](nghi-quyet/100-2015-qh13.md) | 12/11/2015 | 12/11/2015 | QUỐC HỘI | phê duyệt chủ trương đầu tư các Chương trình mục tiêu quốc gia giai đoạn 2016 - 2020. |
+| [99/2015/QH13](nghi-quyet/99-2015-qh13.md) | 11/11/2015 | 11/11/2015 | QUỐC HỘI | về dự toán ngân sách nhà nước năm 2016. |
+| [98/2015/QH13](nghi-quyet/98-2015-qh13.md) | 10/11/2015 | 10/11/2015 | QUỐC HỘI | về Kế hoạch phát triển kinh tế - xã hội năm 2016. |
 | [79/NQ-CP](nghi-quyet/79-nq-cp-2015.md) | 04/11/2015 | 04/11/2015 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 10 năm 2015. |
 | [03/2015/NQ-HĐTP](nghi-quyet/03-2015-nq-hdtp.md) | 28/10/2015 | 16/12/2015 | HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO | về quy trình lựa chọn, công bố và áp dụng án lệ. |
 | [1050/2015/UBTVQH13](nghi-quyet/1050-2015-ubtvqh13.md) | 09/10/2015 | 01/01/2016 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện nghiên cứu lập pháp. |
@@ -3656,8 +3677,17 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [54/NQ-CP](nghi-quyet/54-nq-cp-2015.md) | 30/07/2015 | 30/07/2015 | CHÍNH PHỦ | về việc phân công Phó Thủ tướng Chính phủ Nguyễn Xuân Phúc thay mặt Chính phủ chủ trì xét duyệt hồ sơ đề nghị đặc xá trong trường hợp đặc biệt năm 2015. |
 | [973/2015/UBTVQH13](nghi-quyet/973-2015-ubtvqh13.md) | 14/07/2015 | 14/07/2015 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về sửa đổi, bổ sung bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước và đại biểu Quốc hội hoạt động chuyên trách, bảng lương chuyên môn, nghiệp vụ ngành Tòa án, ngành Kiểm sát ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30 tháng 9 năm 2004 của Ủy ban thường vụ Quốc hội; sửa đổi, bổ sung Nghị quyết số 522b/NQ-UBTVQH13 ngày 16 tháng 8 năm 2012 của Ủy ban thường vụ Quốc hội về trang phục đối với cán bộ, công chức, viên chức ngành kiểm sát và giấy chứng minh kiểm sát viên. |
 | [51/NQ-CP](nghi-quyet/51-nq-cp-2015.md) | 02/07/2015 |  | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2015. |
+| [95/2015/QH13](nghi-quyet/95-2015-qh13.md) | 26/06/2015 | 26/06/2015 | QUỐC HỘI | phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về việc bổ nhiệm Thẩm phán Tòa án nhân dân tối cao. |
+| [96/2015/QH13](nghi-quyet/96-2015-qh13.md) | 26/06/2015 | 26/06/2015 | QUỐC HỘI | về tăng cường các biện pháp phòng, chống oan, sai và bảo đảm bồi thường cho người bị thiệt hại trong hoạt động tố tụng hình sự. |
+| [97/2015/QH13](nghi-quyet/97-2015-qh13.md) | 26/06/2015 | 26/06/2015 | QUỐC HỘI | về chất vấn và trả lời chất vấn tại kỳ họp thứ 9, Quốc hội khóa XIII. |
+| [94/2015/QH13](nghi-quyet/94-2015-qh13.md) | 25/06/2015 | 25/06/2015 | QUỐC HỘI | về chủ trương đầu tư Dự án Cảng hàng không quốc tế Long Thành. |
+| [93/2015/QH13](nghi-quyet/93-2015-qh13.md) | 22/06/2015 | 01/01/2016 | QUỐC HỘI - CHỦ TỊCH NƯỚC | về việc thực hiện chính sách hưởng bảo hiểm xã hội một lần đối với người lao động. |
 | [46/NQ-CP](nghi-quyet/46-nq-cp-2015.md) | 18/06/2015 | 18/06/2015 | CHÍNH PHỦ | về việc miễn thị thực có thời hạn đối với công dân các nước: Vương quốc Anh, Cộng hòa Pháp, Cộng hòa Liên bang Đức, Vương quốc Tây Ban Nha, Cộng hòa I-ta-li-a. |
+| [91/2015/QH13](nghi-quyet/91-2015-qh13.md) | 18/06/2015 | 18/06/2015 | QUỐC HỘI | về chương trình hoạt động giám sát của Quốc hội năm 2016. |
+| [92/2015/QH13](nghi-quyet/92-2015-qh13.md) | 18/06/2015 | 18/06/2015 | QUỐC HỘI | về việc bãi nhiệm đại biểu Quốc hội Châu Thị Thu Nga, đại biểu Quốc hội khóa XIII thuộc đoàn đại biểu Quốc hội thành phố Hà Nội. |
+| [90/2015/QH13](nghi-quyet/90-2015-qh13.md) | 10/06/2015 | 10/06/2015 | QUỐC HỘI | phê chuẩn quyết toán ngân sách nhà nước năm 2013. |
 | [41/NQ-CP](nghi-quyet/41-nq-cp-2015.md) | 09/06/2015 |  | CHÍNH PHỦ | về việc đẩy mạnh công tác đấu tranh chống buôn lậu, gian lận thương mại và hàng giả trong tình hình mới. |
+| [89/2015/QH13](nghi-quyet/89-2015-qh13.md) | 09/06/2015 | 09/06/2015 | QUỐC HỘI | điều chỉnh Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII, năm 2015 và Chương trình xây dựng luật, pháp lệnh năm 2016. |
 | [39/NQ-CP](nghi-quyet/39-nq-cp-2015.md) | 01/06/2015 | 01/06/2015 | CHÍNH PHỦ | về việc miễn thị thực có thời hạn đối với công dân nước Cộng hòa Bê-la-rút. |
 | [40/NQ-CP](nghi-quyet/40-nq-cp-2015.md) | 01/06/2015 | 01/06/2015 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 5 năm 2015. |
 | [953/NQ-UBTVQH13](nghi-quyet/953-nq-ubtvqh13-2015.md) | 28/05/2015 | 01/06/2015 | Uỷ ban Thường vụ Quốc hội | THÀNH LẬP VIỆN KIỂM SÁT NHÂN DÂN CẤP CAO |
@@ -3707,12 +3737,17 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [53/NQ-CP](nghi-quyet/53-nq-cp-2014.md) | 29/07/2014 | 29/07/2014 | CHÍNH PHỦ | phiên họp Chính phủ chuyên đề xây dựng pháp luật tháng 7 năm 2014. |
 | [49/NQ-CP](nghi-quyet/49-nq-cp-2014.md) | 10/07/2014 | 10/07/2014 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ tiếp tục thực hiện Nghị quyết Hội nghị lần thứ 4 Ban Chấp hành Trung ương Đảng Khóa X về một số chủ trương, chính sách lớn để nền kinh tế phát triển nhanh và bền vững khi Việt Nam là thành viên của Tổ chức Thương mại thế giới. |
 | [47/NQ-CP](nghi-quyet/47-nq-cp-2014.md) | 08/07/2014 | 08/07/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2014. |
+| [73/2014/QH13](nghi-quyet/73-2014-qh13.md) | 24/06/2014 | 24/06/2014 | CHỦ TỊCH NƯỚC | về việc gia nhập công ước về quyền lợi quốc tế đối với trang thiết bị lưu động và Nghị định thư về các vấn đề cụ thể đối với trang thiết bị tàu bay quốc hội. |
+| [74/2014/QH13](nghi-quyet/74-2014-qh13.md) | 24/06/2014 | 24/06/2014 | QUỐC HỘI | về chương trình hoạt động giám sát của Quốc hội năm 2015. |
 | [75/2014/QH13](nghi-quyet/75-2014-qh13.md) | 24/06/2014 | 24/06/2014 | QUỐC HỘI | về chất vấn và trả lời chất vấn tại kỳ họp thứ 7, Quốc hội khóa XIII. |
 | [76/2014/QH13](nghi-quyet/76-2014-qh13.md) | 24/06/2014 | 24/06/2014 | QUỐC HỘI | đẩy mạnh thực hiện mục tiêu giảm nghèo bền vững đến năm 2020. |
 | [44/NQ-CP](nghi-quyet/44-nq-cp-2014.md) | 09/06/2014 | 09/06/2014 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 29-NQ/TW ngày 04 tháng 11 năm 2013 Hội nghị lần thứ tám Ban Chấp hành Trung ương khóa XI về đổi mới căn bản, toàn diện giáo dục và đào tạo, đáp ứng yêu cầu công nghiệp hóa, hiện đại hóa trong điều kiện kinh tế thị trường định hướng xã hội chủ nghĩa và hội nhập quốc tế. |
+| [71/2014/QH13](nghi-quyet/71-2014-qh13.md) | 09/06/2014 | 09/06/2014 | QUỐC HỘI | phê chuẩn quyết toán ngân sách nhà nước năm 2012. |
+| [72/2014/QH13](nghi-quyet/72-2014-qh13.md) | 09/06/2014 | 09/06/2014 | QUỐC HỘI | về phân bổ, sử dụng nguồn tăng bội chi ngân sách nhà nước và giảm chi ngân sách trung ương năm 2013. |
 | [40/NQ-CP](nghi-quyet/40-nq-cp-2014.md) | 06/06/2014 | 06/06/2014 | Chính phủ | Về việc phê duyệt “Hiệp định về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản” giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Đông U-ru-goay |
 | [43/NQ-CP](nghi-quyet/43-nq-cp-2014.md) | 06/06/2014 | 06/06/2014 | CHÍNH PHỦ | về một số nhiệm vụ trọng tâm cải cách thủ tục hành chính trong hình thành và thực hiện dự án đầu tư có sử dụng đất để cải thiện môi trường kinh doanh.q |
 | [35/NQ-CP](nghi-quyet/35-nq-cp-2014.md) | 03/06/2014 | 03/06/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 5 năm 2014. |
+| [70/2014/QH13](nghi-quyet/70-2014-qh13.md) | 30/05/2014 | 30/05/2014 | QUỐC HỘI | điều chỉnh Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII, năm 2014 và Chương trình xây dựng luật, pháp lệnh năm 2015. |
 | [759/2014/UBTVQH13](nghi-quyet/759-2014-ubtvqh13.md) | 15/05/2014 | 01/07/2014 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quy định chi tiết về hoạt động tiếp công dân của các cơ quan của Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân và đại biểu Hội đồng nhân dân các cấp. |
 | [31/NQ-CP](nghi-quyet/31-nq-cp-2014.md) | 13/05/2014 |  |  | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 22-NQ/TW ngày 10 tháng 4 năm 2013 của Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam về hội nhập quốc tế |
 | [29/NQ-CP](nghi-quyet/29-nq-cp-2014.md) | 02/05/2014 | 02/05/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 4 năm 2014. |
@@ -3784,11 +3819,15 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [47/2013/QH13](nghi-quyet/47-2013-qh13.md) | 20/06/2013 | 20/06/2013 | Quốc hội | về Chương trình hoạt động giám sát của Quốc hội năm 2014 |
 | [79/NQ-CP](nghi-quyet/79-nq-cp-2013.md) | 20/06/2013 | 20/06/2013 | CHÍNH PHỦ | về thực hiện thí điểm biện pháp bình ổn giá dịch vụ xếp dỡ container khu vực cảng biển nước sâu Cái Mép - Thị Vải, tỉnh Bà Rịa - Vũng Tàu. |
 | [76/NQ-CP](nghi-quyet/76-nq-cp-2013.md) | 13/06/2013 | 13/06/2013 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị quyết số 30c/NQ-CP ngày 08 tháng 11 năm 2011 của Chính phủ ban hành Chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2011 - 2020. |
+| [44/2013/QH13](nghi-quyet/44-2013-qh13.md) | 11/06/2013 | 11/06/2013 | QUỐC HỘI | xác nhận kết quả lấy phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội bầu hoặc phê chuẩn. |
 | [72/NQ-CP](nghi-quyet/72-nq-cp-2013.md) | 10/06/2013 | 10/06/2013 | CHÍNH PHỦ | về việc điều chỉnh địa giới hành chính huyện Mộc Châu để thành lập huyện Vân Hồ thuộc tỉnh Sơn La. |
 | [70/NQ-CP](nghi-quyet/70-nq-cp-2013.md) | 07/06/2013 | 07/06/2013 | Chính phủ | Về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Nghệ An |
 | [68/NQ-CP](nghi-quyet/68-nq-cp-2013.md) | 04/06/2013 |  | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 5 năm 2013. |
 | [65/NQ-CP](nghi-quyet/65-nq-cp-2013.md) | 30/05/2013 | 30/05/2013 | CHÍNH PHỦ | về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Lào Cai. |
 | [64/NQ-CP](nghi-quyet/64-nq-cp-2013.md) | 27/05/2013 | 27/05/2013 | CHÍNH PHỦ | về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Yên Bái. |
+| [42/2013/QH13](nghi-quyet/42-2013-qh13.md) | 24/05/2013 | 24/05/2013 | QUỐC HỘI | miễn nhiệm chức vụ Tổng Kiểm toán Nhà nước. |
+| [43/2013/QH13](nghi-quyet/43-2013-qh13.md) | 24/05/2013 | 24/05/2013 | QUỐC HỘI | phê chuẩn đề nghi của Thủ tướng Chính phủ về việc bổ nhiệm Bộ trưởng Bộ Tài chính. |
+| [41/2013/QH13](nghi-quyet/41-2013-qh13.md) | 23/05/2013 | 23/05/2013 | QUỐC HỘI | phê chuẩn đề nghị của Thủ tướng Chính phủ về việc miễn nhiệm chức vụ Bộ trưởng Bộ Tài chính. |
 | [60/NQ-CP](nghi-quyet/60-nq-cp-2013.md) | 10/05/2013 |  | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 4 năm 2013. |
 | [59/NQ-CP](nghi-quyet/59-nq-cp-2013.md) | 04/05/2013 | 04/05/2013 | CHÍNH PHỦ | về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Bình Thuận. |
 | [54/NQ-CP](nghi-quyet/54-nq-cp-2013.md) | 17/04/2013 | 17/04/2013 | Chính phủ | Về Quy hoạch sử dụng đất đến năm 2020 và Kế hoạch sử dụng đất 5 năm kỳ đầu (2011-2015) của tỉnh Kon Tum |
@@ -3863,6 +3902,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [28/2012/QH13](nghi-quyet/28-2012-qh13.md) | 21/06/2012 | 21/06/2012 | Quốc hội | Về bổ sung một số dự án sử dụng nguồn vốn trái phiếu Chính phủ giai đoạn 2011 – 2015 |
 | [29/2012/QH13](nghi-quyet/29-2012-qh13.md) | 21/06/2012 | 21/06/2012 | CHỦ TỊCH NƯỚC | về ban hành một số chính sách thuế nhằm tháo gỡ khó khăn cho tổ chức và cá nhân. |
 | [30/2012/QH13](nghi-quyet/30-2012-qh13.md) | 21/06/2012 | 21/06/2012 | Quốc hội | Về chất vấn và trả lời chất vấn tại kỳ họp thứ 3, Quốc hội khóa XIII |
+| [24/2012/QH13](nghi-quyet/24-2012-qh13.md) | 20/06/2012 | 20/06/2012 | QUỐC HỘI | về việc thi hành Luật Xử lý vi phạm hành chính. |
 | [01/2012/NQ-HĐTP](nghi-quyet/01-2012-nq-hdtp.md) | 13/06/2012 | 28/07/2012 | HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO | hướng dẫn áp dụng một số quy định của pháp luật về án phí, lệ phí Tòa án. |
 | [15/NQ-CP](nghi-quyet/15-nq-cp-2012.md) | 08/06/2012 | 08/06/2012 | CHÍNH PHỦ | về Chương trình hành động của Chính phủ thực hiện Nghị quyết số 12-NQ/TW ngày 16 tháng 01 năm 2012 của Hội nghị lần thứ tư Ban Chấp hành Trung ương Đảng (khóa XI) "Một số vấn đề cấp bách về xây dựng Đảng hiện nay". |
 | [16/NQ-CP](nghi-quyet/16-nq-cp-2012.md) | 08/06/2012 | 08/06/2012 | CHÍNH PHỦ | ban hành Chương trình hành động thực hiện Nghị quyết số 13-NQ/T.Ư ngày 16 tháng 01 năm 2012 của Ban Chấp hành Trung ương về xây dựng kết cấu hạ tầng đồng bộ nhằm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại vào năm 2020. |
@@ -3909,8 +3949,12 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [07/2011/QH13](nghi-quyet/07-2011-qh13.md) | 06/08/2011 | 06/08/2011 | Quốc hội | Về Chương trình xây dựng Luật, Pháp lệnh năm 2012 và điều chỉnh chương trình xây dựng Luật, Pháp lệnh 2011 |
 | [08/2011/QH13](nghi-quyet/08-2011-qh13.md) | 06/08/2011 | 06/08/2011 | QUỐC HỘI | về ban hành bổ sung một số giải pháp về thuế nhằm tháo gỡ khó khăn cho doanh nghiệp và cá nhân. |
 | [09/2011/QH13](nghi-quyet/09-2011-qh13.md) | 06/08/2011 | 06/08/2011 | QUỐC HỘI | phê chuẩn quyết toán ngân sách nhà nước năm 2009. |
+| [04/2011/QH13](nghi-quyet/04-2011-qh13.md) | 03/08/2011 | 03/08/2011 | QUỐC HỘI | phê chuẩn đề nghi của Thủ tướng Chính phủ về việc bổ nhiệm các Phó Thủ tướng Chính phủ, các Bộ trưởng và các thành viên khác của Chính phủ. |
+| [05/2011/QH13](nghi-quyet/05-2011-qh13.md) | 03/08/2011 | 03/08/2011 | QUỐC HỘI | phê chuẩn đề nghị của Chủ tịch nước về danh sách Phó Chủ tịch và các Ủy viên Hội đồng Quốc phòng và An ninh. |
+| [03/2011/QH13](nghi-quyet/03-2011-qh13.md) | 02/08/2011 | 02/08/2011 | QUỐC HỘI | về cơ cấu tổ chức của Chính phủ và số Phó Thủ tướng Chính phủ nhiệm kỳ khóa XIII. |
 | [01/2011/NQ-HĐTP](nghi-quyet/01-2011-nq-hdtp.md) | 29/07/2011 | 12/09/2011 | HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO | hướng dẫn thi hành một số quy định của Nghị quyết số 56/2010/QH12 ngày 24/11/2010 của Quốc hội về việc thi hành Luật Tố tụng hành chính. |
 | [02/2011/NQ-HĐTP](nghi-quyet/02-2011-nq-hdtp.md) | 29/07/2011 | 29/07/2011 | HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO | hướng dẫn thi hành một số quy định của Luật Tố tụng hành chính. |
+| [02/2011/QH13](nghi-quyet/02-2011-qh13.md) | 29/07/2011 | 29/07/2011 | QUỐC HỘI | miễn nhiệm Tổng Kiểm toán Nhà nước. |
 | [87/NQ-CP](nghi-quyet/87-nq-cp-2011.md) | 26/07/2011 | 26/07/2011 | CHÍNH PHỦ | Phiên họp Chính phủ thường kỳ tháng 7 năm 2011. |
 | [1269/2011/UBTVQH12](nghi-quyet/1269-2011-ubtvqh12.md) | 14/07/2011 | 01/01/2012 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về biểu thuế bảo vệ môi trường. |
 | [86/NQ-CP](nghi-quyet/86-nq-cp-2011.md) | 05/07/2011 | 05/07/2011 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2011. |
@@ -3965,9 +4009,17 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [46/NQ-CP](nghi-quyet/46-nq-cp-2010.md) | 07/12/2010 | 07/12/2010 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 11 năm 2010. |
 | [47/NQ-CP](nghi-quyet/47-nq-cp-2010.md) | 07/12/2010 | 07/12/2010 | CHÍNH PHỦ | về việc thành lập thị trấn Yên Bình - thị trấn huyện lỵ huyện Quang Bình, tỉnh Hà Giang. |
 | [1004/2010/UBTVQH12](nghi-quyet/1004-2010-ubtvqh12.md) | 03/12/2010 | 01/01/2011 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | sửa đổi, bổ sung một số điều Nghị quyết của Ủy ban thường vụ Quốc hội về việc thành lập cơ quan Điều tra hình sự, cơ quan An ninh điều tra quân khu và tương đương, cơ quan điều tra hình sự khu vực. |
+| [57/2010/QH12](nghi-quyet/57-2010-qh12.md) | 26/11/2010 | 26/11/2010 | QUỐC HỘI | về kết quả giám sát việc thực hiện cải cách thủ tục hành chính trong một số lĩnh vưc liên quan trực tiếp đến công dân và doanh nghiêp theo chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2001 -2010. |
+| [58/2010/QH12](nghi-quyet/58-2010-qh12.md) | 26/11/2010 | 26/11/2010 | QUỐC HỘI | về việc thực hiện Nghị quyết số 07/1997/QH10 và Nghị quyết số 44/2005/QH11 về dự án nhà máy lọc dầu số 1 Dung Quất. |
+| [55/2010/QH12](nghi-quyet/55-2010-qh12.md) | 24/11/2010 | 01/01/2011 | QUỐC HỘI | về miễn, giảm thuế sử dụng đất nông nghiệp. |
+| [56/2010/QH12](nghi-quyet/56-2010-qh12.md) | 24/11/2010 | 24/11/2010 | QUỐC HỘI | về việc thi hành Luật Tố tụng hành chính. |
+| [54/2010/QH12](nghi-quyet/54-2010-qh12.md) | 17/11/2010 | 17/11/2010 | QUỐC HỘI | về chương trình hoạt động giám sát của Quốc hội năm 2011. |
 | [45/NQ-CP](nghi-quyet/45-nq-cp-2010.md) | 16/11/2010 | 16/11/2010 | CHÍNH PHỦ | về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Giao thông vận tải. |
+| [53/2010/QH12](nghi-quyet/53-2010-qh12.md) | 15/11/2010 | 15/11/2010 | QUỐC HỘI | về phân bổ ngân sách trung ương năm 2011. |
+| [52/2010/QH12](nghi-quyet/52-2010-qh12.md) | 10/11/2010 | 10/11/2010 | QUỐC HỘI | về dự toán ngân sách nhà nước năm 2011. |
 | [43/NQ-CP](nghi-quyet/43-nq-cp-2010.md) | 09/11/2010 | 09/11/2010 | CHÍNH PHỦ | về việc điều chỉnh địa giới hành chính xã, thành lập thị trấn Mường Khương - thị trấn huyện lỵ huyện Mường Khương, tỉnh Lào Cai. |
 | [44/NQ-CP](nghi-quyet/44-nq-cp-2010.md) | 09/11/2010 | 09/11/2010 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 10 năm 2010. |
+| [51/2010/QH12](nghi-quyet/51-2010-qh12.md) | 08/11/2010 | 08/11/2010 | QUỐC HỘI | về kế hoạch phát triển kinh tế - xã hội năm 2011. |
 | [42/NQ-CP](nghi-quyet/42-nq-cp-2010.md) | 01/11/2010 | 01/11/2010 | CHÍNH PHỦ | về việc điều chỉnh mở rộng địa giới hành chính thị xã Cao Bằng, thị trấn Quảng Uyên; thành lập các phường thuộc thị xã Cao Bằng, tỉnh Cao Bằng. |
 | [40/NQ-CP](nghi-quyet/40-nq-cp-2010.md) | 25/10/2010 | 25/10/2010 | CHÍNH PHỦ | về việc thành lập thị trấn Thanh Thủy thuộc huyện Thanh Thủy tỉnh Phú Thọ. |
 | [41/NQ-CP](nghi-quyet/41-nq-cp-2010.md) | 25/10/2010 | 25/10/2010 | CHÍNH PHỦ | về việc thành lập thị xã Ninh Hòa và thành lập các phường thuộc thị xã Ninh Hòa, tỉnh Khánh Hòa. |
@@ -5012,7 +5064,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [261/2025/NĐ-CP](nghi-dinh/261-2025-nd-cp.md) | 10/10/2025 | 10/10/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 100/2024/NĐ-CP ngày 26 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều. |
 | [258/2025/NĐ-CP](nghi-dinh/258-2025-nd-cp.md) | 09/10/2025 | 09/10/2025 | CHÍNH PHỦ | về quản lý công viên, cây xanh, mặt nước. |
 | [257/2025/NĐ-CP](nghi-dinh/257-2025-nd-cp.md) | 08/10/2025 | 08/10/2025 | CHÍNH PHỦ | quy định chi tiết về việc thực hiện dự án áp dụng loại hợp đồng Xây dựng - Chuyển giao. |
-| [163/2024/NĐ-CP](nghi-dinh/163-2024-nd-cp-congbao-46368.md) | 06/10/2025 | 20/11/2025 | CHÍNH PHỦ | quy định về nội dung, trình tự phê duyệt quy hoạch kho số viễn thông, quy hoạch tài nguyên Internet và thực hiện việc phê duyệt quy hoạch. |
 | [255/2025/NĐ-CP](nghi-dinh/255-2025-nd-cp.md) | 29/09/2025 | 15/11/2021 | CHÍNH PHỦ | xác định các dân tộc còn gặp nhiều khó khăn, có khó khăn đặc thù giai đoạn 2026 - 2030. |
 | [253/2025/NĐ-CP](nghi-dinh/253-2025-nd-cp.md) | 26/09/2025 | 26/09/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 45/2021/NĐ-CP ngày 31 tháng 3 năm 2021 của Chính phủ về thành lập, tổ chức và hoạt động của Quỹ hỗ trợ phát triển hợp tác xã. |
 | [254/2025/NĐ-CP](nghi-dinh/254-2025-nd-cp.md) | 26/09/2025 | 26/09/2025 | CHÍNH PHỦ | quy định về quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công. |
@@ -7426,9 +7477,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [30/2009/NĐ-CP](nghi-dinh/30-2009-nd-cp.md) | 30/03/2009 | 14/05/2009 | Chính phủ | Về việc sửa đổi, bổ sung một số điều của Nghị định số 105/2004/NĐ-CP ngày 30 tháng 3 năm 2004 của Chính phủ về kiểm toán độc lập |
 | [29/2009/NĐ-CP](nghi-dinh/29-2009-nd-cp.md) | 26/03/2009 |  | Chính phủ | Về đăng ký và mua, bán tàu biển |
 | [28/2009/NĐ-CP](nghi-dinh/28-2009-nd-cp.md) | 20/03/2009 |  | Chính phủ | Quy định xử phạt vi phạm hành chính trong quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin điện tử trên Internet |
-| [27/2008/NĐ-CP](nghi-dinh/27-2008-nd-cp.md) | 19/03/2009 |  | Chính phủ | Sửa đổi, bổ sung Nghị định số 107/2004/NĐ-CP ngày 01 tháng 4 năm 2004 của Chính phủ quy định số lượng Phó Chủ tịch và cơ cấu thành viên Ủy ban nhân dân các cấp |
-| [26/2008/NĐ-CP](nghi-dinh/26-2008-nd-cp.md) | 16/03/2009 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt |
-| [26/2009/NĐ-CP](nghi-dinh/26-2009-nd-cp.md) | 16/03/2009 | 01/04/2009 | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt |
+| [27/2009/NĐ-CP](nghi-dinh/27-2009-nd-cp.md) | 19/03/2009 |  | Chính phủ | Sửa đổi, bổ sung Nghị định số 107/2004/NĐ-CP ngày 01 tháng 4 năm 2004 của Chính phủ quy định số lượng Phó Chủ tịch và cơ cấu thành viên Ủy ban nhân dân các cấp |
+| [26/2009/NĐ-CP](nghi-dinh/26-2009-nd-cp.md) | 16/03/2009 |  | Chính phủ | Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt |
 | [10/NĐ-CP](nghi-dinh/10-nd-cp-2009.md) | 06/03/2009 |  | Chính phủ | Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc thành phố Đà Lạt, huyện Đức Trọng, huyện Di Linh, tỉnh Lâm Đồng |
 | [25/2009/NĐ-CP](nghi-dinh/25-2009-nd-cp.md) | 06/03/2009 |  | Chính phủ | Về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển, hải đảo |
 | [24/2009/NĐ-CP](nghi-dinh/24-2009-nd-cp.md) | 05/03/2009 |  | Chính phủ | Quy định chi tiết và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật |
@@ -7940,10 +7990,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [04/2006/NĐ-CP](nghi-dinh/04-2006-nd-cp.md) | 09/01/2006 |  | Chính phủ | Nghị định thành lập và quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của Hội đồng xử lý vụ việc chống bán phá giá, chống trợ cấp và tự vệ |
 | [05/2006/NĐ-CP](nghi-dinh/05-2006-nd-cp.md) | 09/01/2006 |  | Chính phủ | Nghị định thành lập và quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Hội đồng cạnh tranh |
 | [06/2006/NĐ-CP](nghi-dinh/06-2006-nd-cp.md) | 09/01/2006 |  | Chính phủ | Nghị định Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cục Quản lý cạnh tranh |
-| [03/2005/ND-CP](nghi-dinh/03-2005-nd-cp-vanban-15100.md) | 06/01/2006 |  | Chính phủ | Nghị định quy định mức lương tối thiểu đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam |
+| [03/2006/NĐ-CP](nghi-dinh/03-2006-nd-cp.md) | 06/01/2006 |  | Chính phủ | Nghị định quy định mức lương tối thiểu đối với lao động Việt Nam làm việc cho doanh nghiệp có vốn đầu tư nước ngoài, cơ quan, tổ chức nước ngoài, tổ chức quốc tế và cá nhân người nước ngoài tại Việt Nam |
 | [02/2006/ND-CP](nghi-dinh/02-2006-nd-cp.md) | 05/01/2006 |  | Chính phủ | Nghị định ban hành Quy chế khu đô thị mới |
-| [01/2005/ND-CP](nghi-dinh/01-2005-nd-cp-vanban-15093.md) | 04/01/2006 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, mở rộng thị xã Hà Đông, tỉnh Hà Tây |
-| [01/2006/NĐ-CP](nghi-dinh/01-2006-nd-cp.md) | 04/01/2006 | 28/01/2006 | Chính phủ | Về việc điều chỉnh địa giới hành chính, mở rộng thị xã Hà Đông, tỉnh Hà Tây |
+| [01/2006/NĐ-CP](nghi-dinh/01-2006-nd-cp.md) | 04/01/2006 |  | Chính phủ | Nghị định điều chỉnh địa giới hành chính, mở rộng thị xã Hà Đông, tỉnh Hà Tây |
 | [159/2005/NĐ-CP](nghi-dinh/159-2005-nd-cp.md) | 27/12/2005 |  | Chính phủ | Nghị định phân loại đơn vị hành chính xã, phường, thị trấn |
 | [160/2005/NĐ-CP](nghi-dinh/160-2005-nd-cp.md) | 27/12/2005 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành Luật Khoáng sản và Luật sửa đổi, bổ sung một số điều của Luật Khoáng sản |
 | [161/2005/NĐ-CP](nghi-dinh/161-2005-nd-cp.md) | 27/12/2005 |  | Chính phủ | Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Ban bành văn bản quy phạm pháp luật và Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật |
@@ -8143,7 +8192,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [161/2004/NĐ-CP](nghi-dinh/161-2004-nd-cp.md) | 07/09/2004 |  | Chính phủ | Nghị định về xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán |
 | [162/2004/NĐ-CP](nghi-dinh/162-2004-nd-cp.md) | 07/09/2004 |  | Chính phủ | Nghị định Ban hành Quy chế tạm giữ người theo thủ tục hành chính |
 | [163/2004/NĐ-CP](nghi-dinh/163-2004-nd-cp.md) | 07/09/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Vệ sinh an toàn thực phẩm |
-| [160/21004/NĐ-CP](nghi-dinh/160-21004-nd-cp-2004.md) | 03/09/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về viễn thông |
+| [160/2004/NĐ-CP](nghi-dinh/160-2004-nd-cp.md) | 03/09/2004 |  | Chính phủ | Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về viễn thông |
 | [159/2004/NĐ-CP](nghi-dinh/159-2004-nd-cp.md) | 31/08/2004 |  | Chính phủ | Nghị định về hoạt động thông tin khoa học và công nghệ |
 | [158/2004/NĐ-CP](nghi-dinh/158-2004-nd-cp.md) | 25/08/2004 |  | Chính phủ | Nghị định thành lập Ban Thi đua - Khen thưởng Trung ương |
 | [157/2004/NĐ-CP](nghi-dinh/157-2004-nd-cp.md) | 18/08/2004 |  | Chính phủ | Nghị định Quy định chi tiết thi hành một số điều của Pháp lệnh Bưu chính, Viễn thông về bưu chính |
@@ -8562,12 +8611,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [10/2002/NĐ-CP](nghi-dinh/10-2002-nd-cp.md) | 16/01/2002 |  | Chính phủ | Nghị định của Chính phủ về chế độ tài chính áp dụng cho đơn vị sự nghiệp có thu |
 | [06/2002/NĐ-CP](nghi-dinh/06-2002-nd-cp.md) | 14/01/2002 |  | Chính phủ | Nghị định Quy định chi tiết thi hành Pháp lệnh Đo lường |
 | [07/2002/NĐ-CP](nghi-dinh/07-2002-nd-cp.md) | 14/01/2002 |  | Chính phủ | Nghị định về việc thành lập xã thuộc các huyện Gò Công Tây, Gò Công Đông, tỉnh Tiền Giang |
-| [08/2001/NĐ-CP](nghi-dinh/08-2001-nd-cp.md) | 14/01/2002 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường, tỉnh Lai Châu |
-| [08/2002/NĐ-CP](nghi-dinh/08-2002-nd-cp.md) | 14/01/2002 | 29/01/2002 | Chính phủ | Về việc điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường, tỉnh Lai Châu |
+| [08/2002/NĐ-CP](nghi-dinh/08-2002-nd-cp.md) | 14/01/2002 |  | Chính phủ | Nghị định về việc điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường, tỉnh Lai Châu |
 | [09/2002/NĐ-CP](nghi-dinh/09-2002-nd-cp.md) | 14/01/2002 |  | Chính phủ | Nghị định về việc giải thể thị trấn nông trường Chí Linh để thành lập thị trấn Bến Tắm thuộc huyện Chí Linh và đổi tên xã Ninh Thọ thành xã Hồng Phong, huyện Ninh Giang, tỉnh Hải Dương |
 | [04/2002/NĐ-CP](nghi-dinh/04-2002-nd-cp.md) | 11/01/2002 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính huyện Long Phú để thành lập huyện Cù Lao Dung; thành lập xã, thị trấn thuộc huyện Cù Lao Dung, tỉnh Sóc Trăng |
-| [05/2001/NĐ-CP](nghi-dinh/05-2001-nd-cp.md) | 11/01/2002 |  | Chính phủ | Nghị định thành lập thành phố Yên Bái thuộc tỉnh Yên Bái |
-| [05/2002/NĐ-CP](nghi-dinh/05-2002-nd-cp.md) | 11/01/2002 | 26/01/2002 | Chính phủ | Về việc thành lập thành phố Yên Bái thuộc tỉnh Yên Bái. |
+| [05/2002/NĐ-CP](nghi-dinh/05-2002-nd-cp.md) | 11/01/2002 |  | Chính phủ | Nghị định thành lập thành phố Yên Bái thuộc tỉnh Yên Bái |
 | [03/2002/NĐ-CP](nghi-dinh/03-2002-nd-cp.md) | 07/01/2002 |  | Chính phủ | Nghị định về an ninh, an toàn dầu khí |
 | [100/2001/NĐ-CP](nghi-dinh/100-2001-nd-cp.md) | 26/12/2001 |  | Chính phủ | Nghị định về điều chỉnh địa giới hành chính thành lập xã thuộc các huyện Ia Grai, Chư Păh, tỉnh Gia Lai |
 | [99/2001/NĐ-CP](nghi-dinh/99-2001-nd-cp.md) | 25/12/2001 |  | Chính phủ | Nghị định về thành lập phường và điều chỉnh địa giới hành chính phường thuộc thị xã Phan Rang - Tháp Chàm, tỉnh Ninh Thuận |

@@ -1,0 +1,12 @@
+# Đính chính chỗ nguồn ghi sai, áp lúc `luat build` (src/dinh_chinh.rs).
+# mã văn bản<TAB>việc (so, bo, bo-file)<TAB>giá trị<TAB>lý do
+vanban-84687	so	27/2009/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 19/03/2009, đầu văn bản ghi 27/2009/NĐ-CP
+vanban-84587	so	26/2009/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 16/03/2009, đầu văn bản ghi 26/2009/NĐ-CP
+vanban-15100	so	03/2006/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 06/01/2006, đầu văn bản ghi 03/2006/NĐ-CP
+vanban-15093	so	01/2006/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 04/01/2006, đầu văn bản ghi 01/2006/NĐ-CP
+vanban-13321	so	160/2004/NĐ-CP	Nguồn gõ thừa chữ số ở năm (160/21004)
+vanban-10182	so	08/2002/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 14/01/2002, đầu văn bản ghi 08/2002/NĐ-CP
+vanban-10166	so	05/2002/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 11/01/2002, đầu văn bản ghi 05/2002/NĐ-CP
+congbao-46368	bo		Công báo ghi 163/2024/NĐ-CP nhưng nội dung là Thông tư 21/2025/TT-BKHCN (đã có ở vbpl-183307); nghị định thật là congbao-43647
+congbao-46290	bo-file	2026_14_	File đính kèm nhầm: bản thử của Công báo, nội dung là Nghị định 278/2025/NĐ-CP
+congbao-42067	bo-file	.doc	File .doc của số Công báo này chứa Thông tư 10/2024/TT-BKHĐT; bản PDF đúng là 62/2024/NĐ-CP

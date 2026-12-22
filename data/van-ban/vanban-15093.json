@@ -1,6 +1,6 @@
 {
   "id": "vanban-15093",
-  "so_ky_hieu": "01/2005/ND-CP",
+  "so_ky_hieu": "01/2006/NĐ-CP",
   "loai": "Nghị định",
   "co_quan": "Chính phủ",
   "ngay_ban_hanh": "2006-01-04",
@@ -22,7 +22,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/nghi-dinh/01-2005-nd-cp-vanban-15093.md",
+  "kb_path": "kb/luat/van-ban/nghi-dinh/01-2006-nd-cp.md",
   "so_dieu": 3,
   "cau_truc": [
     {
@@ -79,5 +79,11 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16845"
+  }
 }

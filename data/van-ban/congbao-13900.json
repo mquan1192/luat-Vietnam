@@ -1,0 +1,60 @@
+{
+  "id": "congbao-13900",
+  "so_ky_hieu": "92/2015/QH13",
+  "loai": "Nghị quyết",
+  "co_quan": "QUỐC HỘI",
+  "ngay_ban_hanh": "2015-06-18",
+  "ngay_hieu_luc": "2015-06-18",
+  "trich_yeu": "về việc bãi nhiệm đại biểu Quốc hội Châu Thị Thu Nga, đại biểu Quốc hội khóa XIII thuộc đoàn đại biểu Quốc hội thành phố Hà Nội.",
+  "nguoi_ky": "NGUYỄN SINH HÙNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-92-2015-qh13-13900.htm",
+    "fetched_at": "2026-12-13T23:59:08.824969677Z",
+    "page_sha256": "202fd3325a183a046c53a12ab3603993f2ecfd2bb7025b5de6a40f65759a541a",
+    "cong_bao": "Công báo số 657 + 658 ngày 2015-07-08",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-13894.htm",
+    "files": [
+      {
+        "name": "2015_657 + 658-92_2015_QH13.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnb8CdP0zOo6i36LugHj-sKM2DHSvKvtzWWd9i8v7JdxhDSicFc7oU0cZyV4Wv0vM&file_name=2015_657+%2b+658-92_2015_QH13.pdf",
+        "path": "raw/congbao/13900/2015_657---658-92_2015_QH13.pdf",
+        "sha256": "96c1900c6f392f46f6c1e7d0f72614da2cc2a0bf1c33b948360835e703d5b8cd",
+        "bytes": 944092,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/92-2015-qh13.md",
+  "so_dieu": 1,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "PHẦN VĂN BẢN QUY PHẠM PHÁP LUẬT QUỐC HỘI QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phỳc Nghị quyết số: 92/2015/QH13 NGHỊ QUYẾT VỀ VIỆC BÃI NHIỆM ĐẠI BIỂU QUỐC HỘI CHÂU THỊ THU NGA, ĐẠI BIỂU QUỐC HỘI KHỂA XIII THUỘC ĐOÀN ĐẠI BIỂU QUỐC HỘI THÀNH PHỐ HÀ NỘI QUỐC HỘI NƯỚC CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM 4 CỄNG BÁO/Số 657 + 658/Ngày 08-7-2015 biểu Quốc hội. Bà Chõu Thị Thu Nga khụng cũn xứng đáng với sự tớn nhiệm của Nhõn dõn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Ủy ban thường vụ Quốc hội, Ủy ban Trung ương Mặt trận Tổ quốc Việt",
+      "noi_dung": [
+        "Nam, Ủy ban Mặt trận Tổ quốc Việt Nam thành phố Hà Nội, Đoàn đại biểu Quốc hội thành phố Hà Nội và bà Châu Thị Thu Nga theo trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIH, kỳ họp thứ chín, thông qua ngày 18 tháng 6 năm 2015.l.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "Nguyễn Sinh Hùng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 94%. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc"
+}
