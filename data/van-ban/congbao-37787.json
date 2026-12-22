@@ -723,7 +723,7 @@
         "3. Nội dung thay đổi giấy xác nhận",
         "4. Cam kết",
         "(Tên tổ chức) cam kết chịu trách nhiệm về tính chính xác của các thông tin cung cấp nêu trên cùng các tài liệu kèm theo và cam kết tuân thủ các quy định của pháp luật.",
-        "|  | NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA TỔ CHỨC (Chữ ký/chữ ký số của người đại diện theo phỏp luật, dấu/chữ ký số của tổ chức) Họ và tờn |",
+        "|  | NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA TỔ CHỨC (Chữ ký/chữ ký số của người đại diện theo pháp luật, dấu/chữ ký số của tổ chức) Họ và tên |",
         "Mẫu XT03",
         "| BỘ CÔNG AN Số:... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ..., ngày... tháng... năm... |",
         "GIẤY XÁC NHẬN ĐỦ ĐIỀU KIỆN",
@@ -783,7 +783,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "thay_the",

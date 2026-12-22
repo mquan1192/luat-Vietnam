@@ -900,7 +900,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "CÁC BIỆN PHÁP BẢO VỆ TRẺ EM TRONG QUÁ TRÈNH TỎ TỤNG, XU LY VI PHẠM HANH CHINH, PHỤC HOI VÀ TÀI HỀA NHẬP CỘNG ĐÔNG",
+      "tieu_de": "CÁC BIỆN PHÁP BẢO VỆ TRẺ EM TRONG QUÁ TRÌNH TỎ TỤNG, XU LY VI PHẠM HANH CHINH, PHỤC HOI VÀ TÀI HÒA NHẬP CỘNG ĐÔNG",
       "vi_tri": "Chương IV"
     },
     {
@@ -969,7 +969,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TRẺ EM THAM GIA VÀO CÁC VÁN ĐÈ VÈ TRẺ EM"
+      "tieu_de": "TRẺ EM THAM GIA VÀO CÁC VÁN ĐÈ VÌ TRẺ EM"
     },
     {
       "kind": "dieu",
@@ -1405,7 +1405,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

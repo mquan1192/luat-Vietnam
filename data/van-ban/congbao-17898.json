@@ -131,7 +131,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUY ĐỊNH VỀ KIẤM NHIỆM ĐỐI VỚI NGƯỜI ĐẠI DIỆN, SỐ LƯỢNG NGƯỜI ĐẠI DIỆN ĐƯỢC GIỚI THIỆU ĐỂ BẦU GIỮ CHỨC DANH THÀNH VIẤN HỘI ĐỒNG QUẢN TRỊ, ĐỂ BỔ NHIỆM GIỮ CHỨC DANH PHỂ TỔNG GIÁM ĐỐC, PHỂ GIÁM ĐỐC"
+      "tieu_de": "QUY ĐỊNH VỀ KIÊM NHIỆM ĐỐI VỚI NGƯỜI ĐẠI DIỆN, SỐ LƯỢNG NGƯỜI ĐẠI DIỆN ĐƯỢC GIỚI THIỆU ĐỂ BẦU GIỮ CHỨC DANH THÀNH VIÊN HỘI ĐỒNG QUẢN TRỊ, ĐỂ BỔ NHIỆM GIỮ CHỨC DANH PHÓ TỔNG GIÁM ĐỐC, PHÓ GIÁM ĐỐC"
     },
     {
       "kind": "dieu",
@@ -718,7 +718,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

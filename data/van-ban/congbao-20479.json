@@ -578,7 +578,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "XỬ Lí NỢ XẤU VÀ TÀI SẢN BẢO ĐẢM CỦA CỄNG TY QUẢN Lí TÀI SẢN"
+      "tieu_de": "XỬ LÝ NỢ XẤU VÀ TÀI SẢN BẢO ĐẢM CỦA CÔNG TY QUẢN LÝ TÀI SẢN"
     },
     {
       "kind": "muc",
@@ -1338,7 +1338,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ]

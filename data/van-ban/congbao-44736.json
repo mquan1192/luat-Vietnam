@@ -851,7 +851,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "LẬP, PHẤ DUYỆT, GIAO, TRIỂN KHAI THỰC HIỆN VÀ THEO DẾI, KIỂM TRA, ĐÁNH GIÁ KẾ HOẠCH ĐẦU TƯ CỄNG"
+      "tieu_de": "LẬP, PHÊ DUYỆT, GIAO, TRIỂN KHAI THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ KẾ HOẠCH ĐẦU TƯ CÔNG"
     },
     {
       "kind": "dieu",
@@ -1157,7 +1157,7 @@
         "6. Thời gian thực hiện:",
         "7. Cơ quan, đơn vị thực hiện chương trình/dự án:",
         "8. Các thông tin khác (nếu có):",
-        "II. QUÁ TRÈNH TRIỂN KHAI XÂY DỰNG BÁO CÁO NGHIẤN CỨU TIỀN KHẢ THI DỰ ÁN NHỂM A, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÈNH, DỰ ÁN",
+        "II. QUÁ TRÌNH TRIỂN KHAI XÂY DỰNG BÁO CÁO NGHIÊN CỨU TIỀN KHẢ THI DỰ ÁN NHÓM A, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN",
         "- Nêu đầy đủ quá trình triển khai xây dựng báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư chương trình, dự án.",
         "- Đánh giá tình hình thực hiện chương trình, dự án giai đoạn trước (nếu chuyển từ giai đoạn trước sang).",
         "- Việc thẩm định chủ trương đầu tư, thẩm định nguồn vốn và khả năng cân đối vốn chương trình/dự án.",
@@ -1267,7 +1267,7 @@
         "4. Hình thức thẩm định: Tổ chức họp hoặc lấy ý kiến bằng văn bản hoặc áp dụng cả hai hình thức (nếu cần thiết).",
         "Phần thứ hai",
         "Ý KIẾN THẨM ĐỊNH CHƯƠNG TRÌNH ………..",
-        "I. Mễ TẢ THỄNG TIN CHUNG CHƯƠNG TRÈNH VÀ ĐỀ XUẤT CỦA CHỦ CHƯƠNG TRÈNH",
+        "I. MÔ TẢ THÔNG TIN CHUNG CHƯƠNG TRÌNH VÀ ĐỀ XUẤT CỦA CHỦ CHƯƠNG TRÌNH",
         "1. Tên chương trình:",
         "2. Chủ chương trình:",
         "3. Đối tượng thụ hưởng của chương trình:",
@@ -1399,7 +1399,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

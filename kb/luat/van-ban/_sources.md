@@ -3014,6 +3014,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 124/2021/NĐ-CP](nghi-dinh/124-2021-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-124-2021-nd-cp-36406.htm> | 2026-12-13 13:14:05 | `4716222e0d9fc571` |
 | [Nghị định 119/2021/NĐ-CP](nghi-dinh/119-2021-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-119-2021-nd-cp-36408.htm> | 2026-12-13 13:14:10 | `74e00bbe9b170fc3` |
 | [Nghị quyết 163/NQ-CP](nghi-quyet/163-nq-cp-2021.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-163-nq-cp-36410.htm> | 2026-12-13 23:14:09 | `3c8a863dd3a7e8a2` |
+| [Nghị định 122/2021/NĐ-CP](nghi-dinh/122-2021-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2021-nd-cp-36412.htm> | 2026-12-13 13:14:04 | `6960019975483660` |
 | [Nghị định 123/2021/NĐ-CP](nghi-dinh/123-2021-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2021-nd-cp-36413.htm> | 2026-12-13 13:13:59 | `5c17f0ce27e93a88` |
 | [Nghị định 125/2021/NĐ-CP](nghi-dinh/125-2021-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2021-nd-cp-36421.htm> | 2026-12-13 13:13:57 | `491047f11b5ed301` |
 | [Nghị quyết 12/2021/UBTVQH15](nghi-quyet/12-2021-ubtvqh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-12-2021-ubtvqh15-36426.htm> | 2026-12-13 23:14:07 | `9a2191eb55ffd22f` |
@@ -8749,7 +8750,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 25/2006/NQ-CP](nghi-quyet/25-2006-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15185> | 2026-08-08 12:13:09 | `a2255bd7e1bb31bc` |
 | [Nghị quyết 24/2006/NQ-CP](nghi-quyet/24-2006-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15194> | 2026-08-08 12:13:09 | `e94fc1c5a68d36e1` |
 | [Nghị quyết 39/2021/NQ-QH15](nghi-quyet/39-2021-nq-qh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152254> | 2026-08-08 12:13:09 | `c29e51935fbe86ac` |
-| [Nghị định 122/2021/NĐ-CP](nghi-dinh/122-2021-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152619> | 2026-08-08 12:13:09 | `f92e24a4f888fe96` |
 | [Chỉ thị 66/2006/CT-BNN](chi-thi/66-2006-ct-bnn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15275> | 2026-08-08 12:13:09 | `4ecf49de034b40d0` |
 | [Nghị định 19/2022/NĐ-CP](nghi-dinh/19-2022-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152938> | 2026-08-08 12:13:09 | `9f41666886612a09` |
 | [Nghị định 142/2021/NĐ-CP](nghi-dinh/142-2021-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152993> | 2026-08-08 12:13:09 | `b2dc02478d33c9ca` |

@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 171 ngày 31/03/2026](https://congbao.chinhphu.vn/cong-bao/171-47086.htm)
 - Bản gốc `2026_171_35/VBHN-VPQH.docx`: lưu tại `raw/congbao/469120/2026_171_35-VBHN-VPQH.docx`, sha256 `763cdda46943e10a906dea07167ce6b4b1e5318074b27ff36ed05962b5ec70c4`
 - Bản gốc `2026_171_35/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -82,7 +84,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 33. Bảo đảm an toàn, an ninh trong hoạt động hóa chất
   - Điều 34. Nghĩa vụ của tổ chức, cá nhân về bảo đảm an toàn, an ninh hóa chất
   - Điều 35. Khoảng cách an toàn
-- **Mục 2. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT**
+- **Mục 2. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT**
   - Điều 36. Huấn luyện an toàn về chuyên ngành hóa chất
   - Điều 37. Kế hoạch phòng ngừa, ứng phó sự cố hóa chất
   - Điều 38. Biện pháp phòng ngừa, ứng phó sự cố hóa chất
@@ -840,7 +842,7 @@ _35/VBHN-VPQH · Chương VI > Mục 1_
 
 4. Ủy ban nhân dân cấp tỉnh ban hành lộ trình thực hiện quy định về khoảng cách an toàn đối với công trình hóa chất hoạt động trên địa bàn trước ngày quy chuẩn kỹ thuật quy định tại khoản 2 Điều này có hiệu lực mà không đáp ứng khoảng cách an toàn.
 
-#### Mục 2. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT
+#### Mục 2. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT
 
 ##### Điều 36. Huấn luyện an toàn về chuyên ngành hóa chất
 

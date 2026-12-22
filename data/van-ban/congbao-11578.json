@@ -72,7 +72,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC, NHIỆM VỤ, QUYỀN HẠN CỦA THANH TRA NGÀNH NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN"
+      "tieu_de": "TỔ CHỨC, NHIỆM VỤ, QUYỀN HẠN CỦA THANH TRA NGÀNH NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN"
     },
     {
       "kind": "dieu",
@@ -391,7 +391,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "KẾ HOẠCH THANH TRA, XỬ Lí CHỒNG CHẪO TRONG HOẠT ĐỘNG THANH TRA VÀ CHẾ ĐỘ THỄNG TIN, BÁO CÁO",
+      "tieu_de": "KẾ HOẠCH THANH TRA, XỬ LÝ CHỒNG CHÉO TRONG HOẠT ĐỘNG THANH TRA VÀ CHẾ ĐỘ THÔNG TIN, BÁO CÁO",
       "vi_tri": "Chương III"
     },
     {
@@ -456,7 +456,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THANH TRA VIẤN, NGƯỜI ĐƯỢC GIAO THỰC HIỆN NHIỆM VỤ THANH TRA CHUYẤN NGÀNH VÀ CỘNG TÁC VIẤN THANH TRA"
+      "tieu_de": "THANH TRA VIÊN, NGƯỜI ĐƯỢC GIAO THỰC HIỆN NHIỆM VỤ THANH TRA CHUYÊN NGÀNH VÀ CỘNG TÁC VIÊN THANH TRA"
     },
     {
       "kind": "dieu",
@@ -514,7 +514,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THANH TRA NGÀNH NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN"
+      "tieu_de": "TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG THANH TRA NGÀNH NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN"
     },
     {
       "kind": "dieu",
@@ -597,7 +597,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

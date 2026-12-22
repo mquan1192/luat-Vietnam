@@ -1124,7 +1124,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "MỐI QUAN HỆ CỦA VNPT VỚI CÁC ĐƠN VỊ TRỰC THUỘC, CỄNG TY CON, CỄNG TY LIẤN KẾT"
+      "tieu_de": "MỐI QUAN HỆ CỦA VNPT VỚI CÁC ĐƠN VỊ TRỰC THUỘC, CÔNG TY CON, CÔNG TY LIÊN KẾT"
     },
     {
       "kind": "muc",
@@ -1379,7 +1379,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "QUAN HỆ CỦA VNPT VỚI CÁC ĐƠN VỊ TRỰC THUỘC, CỄNG TY CON, CỄNG TY LIẤN KẾT",
+      "tieu_de": "QUAN HỆ CỦA VNPT VỚI CÁC ĐƠN VỊ TRỰC THUỘC, CÔNG TY CON, CÔNG TY LIÊN KẾT",
       "vi_tri": "Chương V"
     },
     {
@@ -1869,7 +1869,7 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "DANH SÁCH CÁC CỄNG TY CON CỦA TẬP ĐOÀN BƯU CHÍNH VIỄN THỄNG VIỆT NAM (Ban hành kốm theo Điều lệ tổ chức và hoạt động của Tập đoàn Bưu chớnh Viễn thụng Việt Nam tại Nghị định số 25/2016/NĐ-CP ngày 06 thỏng 4 năm 2016 của Chớnh phủ) I. CÁC CỄNG TY CON DO VNPT SỞ HỮU 100% VỐN ĐIỀU LỆ",
+      "tieu_de": "DANH SÁCH CÁC CÔNG TY CON CỦA TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tập đoàn Bưu chính Viễn thông Việt Nam tại Nghị định số 25/2016/NĐ-CP ngày 06 tháng 4 năm 2016 của Chính phủ) I. CÁC CÔNG TY CON DO VNPT SỞ HỮU 100% VỐN ĐIỀU LỆ",
       "noi_dung": [
         "1. Tổng công ty Truyền thông (VNPT- Media).",
         "2. Tổng Công ty Dịch vụ viễn thông (VNPT - Vinaphone).",
@@ -1884,7 +1884,7 @@
     {
       "kind": "phu_luc",
       "so": "III",
-      "tieu_de": "DANH SÁCH CÁC CỄNG TY LIẤN KẾT CỦA TẬP ĐOÀN BƯU CHÍNH VIỄN THỄNG VIỆT NAM (Ban hành kốm theo Điều lệ tổ chức và hoạt động của Tập đoàn Bưu chớnh Viễn thụng Việt Nam tại Nghị định số 25/2016/NĐ-CP ngày 06 thỏng 4 năm 2016 của Chớnh phủ)",
+      "tieu_de": "DANH SÁCH CÁC CÔNG TY LIÊN KẾT CỦA TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Tập đoàn Bưu chính Viễn thông Việt Nam tại Nghị định số 25/2016/NĐ-CP ngày 06 tháng 4 năm 2016 của Chính phủ)",
       "noi_dung": [
         "1. Công ty cổ phần Quảng cáo Truyền thông đa phương tiện (SMJ).",
         "2. Công ty cổ phần Đầu tư Phát triển công nghệ và truyền thông (NEO).",
@@ -1968,7 +1968,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

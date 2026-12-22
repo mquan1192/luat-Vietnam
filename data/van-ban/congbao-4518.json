@@ -111,7 +111,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "ĐĂNG Kí, CHẤM DỨT HOẠT ĐỘNG, THU HỒI GIẤY PHẪP THÀNH LẬP, GIẤY ĐĂNG Kí HOẠT ĐỘNG CỦA TRUNG TÂM TRỌNG TÀI, CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI"
+      "tieu_de": "ĐĂNG KÝ, CHẤM DỨT HOẠT ĐỘNG, THU HỒI GIẤY PHÉP THÀNH LẬP, GIẤY ĐĂNG KÝ HOẠT ĐỘNG CỦA TRUNG TÂM TRỌNG TÀI, CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI"
     },
     {
       "kind": "dieu",
@@ -327,7 +327,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THÀNH LẬP, ĐĂNG Kí, CHẤM DỨT HOẠT ĐỘNG, THU HỒI GIẤY PHẪP THÀNH LẬP, GIẤY ĐĂNG Kí HOẠT ĐỘNG CỦA CHI NHÁNH, VĂN PHỀNG ĐẠI DIỆN CỦA TỔ CHỨC TRỌNG TÀI NƯỚC NGOÀI TẠI VIỆT NAM"
+      "tieu_de": "THÀNH LẬP, ĐĂNG KÝ, CHẤM DỨT HOẠT ĐỘNG, THU HỒI GIẤY PHÉP THÀNH LẬP, GIẤY ĐĂNG KÝ HOẠT ĐỘNG CỦA CHI NHÁNH, VĂN PHÒNG ĐẠI DIỆN CỦA TỔ CHỨC TRỌNG TÀI NƯỚC NGOÀI TẠI VIỆT NAM"
     },
     {
       "kind": "dieu",
@@ -493,7 +493,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Doanh nghiệp, đầu tư, thương mại"

@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/03-2022-nd-cp.md",
-  "so_dieu": 50,
+  "so_dieu": 51,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -745,8 +745,15 @@
         "b) Công chức, viên chức đang thi hành công vụ, nhiệm vụ về phòng, chống thiên tai; thủy lợi; đê điều;",
         "c) Công chức, viên chức thuộc cơ quan thanh tra nhà nước, cơ quan được giao thực hiện chức năng thanh tra chuyên ngành đang thi hành công vụ, nhiệm vụ;",
         "d) Người thuộc lực lượng quân đội nhân dân, công an nhân dân đang thi hành công vụ.",
-        "3. Người có thẩm quyền lập biên bản quy định tại khoản 2 Điều này có trách nhiệm ra quyết định xử phạt theo thẩm quyền hoặc chuyển đến người có thẩm quyền xử phạt theo quy định của pháp luật về xử lý vi phạm hành chính và Nghị định này.",
-        "Điều 38 Thẩm quyền xử phạt của Chủ tịch Ủy ban nhân dân",
+        "3. Người có thẩm quyền lập biên bản quy định tại khoản 2 Điều này có trách nhiệm ra quyết định xử phạt theo thẩm quyền hoặc chuyển đến người có thẩm quyền xử phạt theo quy định của pháp luật về xử lý vi phạm hành chính và Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "38",
+      "tieu_de": "Thẩm quyền xử phạt của Chủ tịch Ủy ban nhân dân",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Chủ tịch Ủy ban nhân dân cấp xã có quyền:",
         "a) Phạt cảnh cáo;",
         "b) Phạt tiền đến 5.000.000 đồng;",

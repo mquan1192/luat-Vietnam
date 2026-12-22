@@ -41,7 +41,7 @@
     {
       "kind": "chuong",
       "so": "I",
-      "tieu_de": "NGUYẤN TẮC, CHẾ ĐỘ, HÈNH THỨC, NỘI DUNG VÀ QUY TRÈNH KHAI BÁO, THỄNG TIN, BÁO CÁO BỆNH TRUYỀN NHIỄM"
+      "tieu_de": "NGUYÊN TẮC, CHẾ ĐỘ, HÌNH THỨC, NỘI DUNG VÀ QUY TRÌNH KHAI BÁO, THÔNG TIN, BÁO CÁO BỆNH TRUYỀN NHIỄM"
     },
     {
       "kind": "dieu",
@@ -761,7 +761,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Y tế, dược, thực phẩm"

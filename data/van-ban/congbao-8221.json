@@ -349,7 +349,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "THẨM QUYỀN, HỒ SƠ, QUY TRÈNH, THỦ TỤC VÀ THỜI GIAN KIỂM TRA CỄNG NHẬN ĐẠT CHUẨN PHỔ CẬP GIÁO DỤC, XỂA MÙ CHỮ"
+      "tieu_de": "THẨM QUYỀN, HỒ SƠ, QUY TRÌNH, THỦ TỤC VÀ THỜI GIAN KIỂM TRA CÔNG NHẬN ĐẠT CHUẨN PHỔ CẬP GIÁO DỤC, XÓA MÙ CHỮ"
     },
     {
       "kind": "dieu",
@@ -560,7 +560,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

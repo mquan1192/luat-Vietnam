@@ -370,7 +370,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CỄNG TY TÀI CHÍNH TỔNG HỢP, CỄNG TY TÀI CHÍNH BAO THANH TOÁN, CỄNG TY TÀI CHÍNH TÍN DỤNG TIẤU DÙNG VÀ CỄNG TY CHO THUẤ TÀI CHÍNH",
+      "tieu_de": "CÔNG TY TÀI CHÍNH TỔNG HỢP, CÔNG TY TÀI CHÍNH BAO THANH TOÁN, CÔNG TY TÀI CHÍNH TÍN DỤNG TIÊU DÙNG VÀ CÔNG TY CHO THUÊ TÀI CHÍNH",
       "vi_tri": "Chương II"
     },
     {
@@ -982,7 +982,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ]

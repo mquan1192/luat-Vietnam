@@ -184,7 +184,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "MIỄN, GIẢM GIÁ Vẫ, GIÁ DỊCH VỤ, THỰC HIỆN LỘ TRÈNH CẢI TẠO CỄNG TRÈNH CỄNG CỘNG, PHƯƠNG TIỆN GIAO THỄNG TIẾP CẬN"
+      "tieu_de": "MIỄN, GIẢM GIÁ VÉ, GIÁ DỊCH VỤ, THỰC HIỆN LỘ TRÌNH CẢI TẠO CÔNG TRÌNH CÔNG CỘNG, PHƯƠNG TIỆN GIAO THÔNG TIẾP CẬN"
     },
     {
       "kind": "dieu",
@@ -597,7 +597,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

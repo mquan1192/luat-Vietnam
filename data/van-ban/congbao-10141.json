@@ -252,7 +252,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THANH TRA CỄNG AN TỈNH, THANH TRA CẢNH SÁT PHỀNG CHÁY VÀ CHỮA CHÁY TỈNH, THANH TRA CỄNG AN HUYỆN",
+      "tieu_de": "THANH TRA CÔNG AN TỈNH, THANH TRA CẢNH SÁT PHÒNG CHÁY VÀ CHỮA CHÁY TỈNH, THANH TRA CÔNG AN HUYỆN",
       "vi_tri": "Chương II"
     },
     {
@@ -612,7 +612,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THANH TRA VIẤN TRONG CỄNG AN NHÂN DÂN VÀ CỘNG TÁC VIẤN THANH TRA CỄNG AN NHÂN DÂN"
+      "tieu_de": "THANH TRA VIÊN TRONG CÔNG AN NHÂN DÂN VÀ CỘNG TÁC VIÊN THANH TRA CÔNG AN NHÂN DÂN"
     },
     {
       "kind": "dieu",
@@ -677,7 +677,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "QUẢN Lí NHÀ NƯỚC VỀ CỄNG TÁC THANH TRA VÀ BẢO ĐẢM CỄNG TÁC THANH TRA TRONG CỄNG AN NHÂN DÂN"
+      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VỀ CÔNG TÁC THANH TRA VÀ BẢO ĐẢM CÔNG TÁC THANH TRA TRONG CÔNG AN NHÂN DÂN"
     },
     {
       "kind": "dieu",
@@ -814,7 +814,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],

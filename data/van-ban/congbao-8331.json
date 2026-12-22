@@ -433,7 +433,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ QUẢN Lí, SỬ DỤNG CHỨNG CHỈ KIỂM TOÁN VIẤN, CẬP NHẬT KIẾN THỨC CHO KIỂM TOÁN VIẤN",
+      "tieu_de": "HÀNH VI VI PHẠM QUY ĐỊNH VỀ QUẢN LÝ, SỬ DỤNG CHỨNG CHỈ KIỂM TOÁN VIÊN, CẬP NHẬT KIẾN THỨC CHO KIỂM TOÁN VIÊN",
       "vi_tri": "Chương III"
     },
     {
@@ -1070,7 +1070,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

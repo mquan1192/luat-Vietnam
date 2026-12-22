@@ -110,7 +110,7 @@
         "| 2.2 | Đất chuyên trồng lúa nước chuyển sang đất nuôi trồng thủy sản | 583 |",
         "| 2.3 | Đất rừng sản xuất chuyển sang đất nông nghiệp không phải rừng | 491 |",
         "| 2.4 | Đất rừng phòng hộ chuyển sang đất nông nghiệp không phải rừng | 345 |",
-        "| 3 | ĐẤT PHI NỄNG NGHIỆP KHỄNG THU TIỀN SỬ DỤNG ĐẤT CHUYỂN SANG ĐẤT PHI NỄNG NGHIỆP Cể THU TIỀN SỬ DỤNG ĐẤT KHỄNG PHẢI ĐẤT Ở | 26 |",
+        "| 3 | ĐẤT PHI NÔNG NGHIỆP KHÔNG THU TIỀN SỬ DỤNG ĐẤT CHUYỂN SANG ĐẤT PHI NÔNG NGHIỆP CÓ THU TIỀN SỬ DỤNG ĐẤT KHÔNG PHẢI ĐẤT Ở | 26 |",
         "| 3.1 | Đất trụ sở cơ quan |  |",
         "| 3.2 | Đất nghĩa trang, nghĩa địa | 8 |",
         "| 3.3 | Đất sông suối và mặt nước chuyên dùng | 18 |",
@@ -242,7 +242,7 @@
         "| 2.2 | Đất chuyên trồng lúa nước chuyển sang đất nuôi trồng thủy sản | 583 | 249 | 78 | 132 | 52 | 72 |",
         "| 2.3 | Đất rừng sản xuất chuyển sang đất nông nghiệp không phải rừng | 491 | 301 | 190 |  |  |  |",
         "| 2.4 | Đất rừng phòng hộ chuyển sang đất nông nghiệp không phải rừng | 345 | 293 | 11 | 14 | 12 | 15 |",
-        "| 3 | ĐẤT PHI NỄNG NGHIỆP KHỄNG THU TIỀN SỬ DỤNG ĐẤT CHUYỂN SANG ĐẤT PHI NỄNG NGHIỆP Cể THU TIỀN SỬ DỤNG ĐẤT KHỄNG PHẢI ĐẤT Ở | 26 | 14 | 3 | 3 | 3 | 3 |",
+        "| 3 | ĐẤT PHI NÔNG NGHIỆP KHÔNG THU TIỀN SỬ DỤNG ĐẤT CHUYỂN SANG ĐẤT PHI NÔNG NGHIỆP CÓ THU TIỀN SỬ DỤNG ĐẤT KHÔNG PHẢI ĐẤT Ở | 26 | 14 | 3 | 3 | 3 | 3 |",
         "| 3.1 | Đất nghĩa trang, nghĩa địa | 8 | 8 |  |  |  |  |",
         "| 3.2 | Đất sông suối và mặt nước chuyên dùng | 18 | 6 | 3 | 3 | 3 | 3 |",
         "| 4 | ĐẤT PHI NÔNG NGHIỆP KHÔNG PHẢI ĐẤT Ở CHUYỂN SANG ĐẤT Ở | 9 | 7 |  |  | 2 |  |",
@@ -324,11 +324,11 @@
     {
       "kind": "cuoi",
       "noi_dung": [
-        "| Nơi nhận: - Ban Bớ thư Trung ương Đảng; - Ủy ban Thường vụ Quốc hội; - Thủ tướng, cỏc Phú Thủ tướng Chớnh phủ; - Cỏc Bộ: Tài nguyờn và Mụi trường, Tư phỏp, Kế hoạch và Đầu tư, Tài chớnh, Thủy sản, Cụng nghiệp, Xõy dựng, Nụng nghiệp và Phỏt triển nụng thụn, Giao thụng vận tải, Quốc phũng, Cụng an, Giỏo dục và Đào tạo, Văn húa - Thụng tin; - Văn phũng Trung ương và cỏc Ban của Đảng; - Văn phũng Chủ tịch nước; - Hội đồng Dõn tộc và cỏc Ủy ban của Quốc hội; - Văn phũng Quốc hội; - Toà ỏn nhõn dõn tối cao; - Viện Kiểm sỏt nhõn dõn tối cao; - Kiểm toỏn Nhà nước; - Cơ quan Trung ương của cỏc đoàn thể; - Ủy ban Thể dục thể thao; - Tổng cục Du lịch; - UBND tỉnh Quảng Bỡnh; - Sở TN&MT tỉnh Quảng Bình; - VPCP: BTCN, cỏc PCN, Website Chớnh phủ, Người phỏt ngụn của Thủ tướng Chớnh phủ, Vụ ĐP, Cụng bỏo; - Lưu: Văn thư, NN (5b). A. | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Tấn Dũng đã ký |"
+        "| Nơi nhận: - Ban Bí thư Trung ương Đảng; - Ủy ban Thường vụ Quốc hội; - Thủ tướng, các Phú Thủ tướng Chính phủ; - Các Bộ: Tài nguyên và Môi trường, Tư pháp, Kế hoạch và Đầu tư, Tài chính, Thủy sản, Công nghiệp, Xây dựng, Nông nghiệp và Phát triển nông thôn, Giao thông vận tải, Quốc phòng, Công an, Giáo dục và Đào tạo, Văn hóa - Thông tin; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Toà án nhân dân tối cao; - Viện Kiểm sát nhân dân tối cao; - Kiểm toán Nhà nước; - Cơ quan Trung ương của các đoàn thể; - Ủy ban Thể dục thể thao; - Tổng cục Du lịch; - UBND tỉnh Quảng Bình; - Sở TN&MT tỉnh Quảng Bình; - VPCP: BTCN, các PCN, Website Chính phủ, Người phát ngôn của Thủ tướng Chính phủ, Vụ ĐP, Công báo; - Lưu: Văn thư, NN (5b). A. | TM. CHÍNH PHỦ THỦ TƯỚNG Nguyễn Tấn Dũng đã ký |"
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

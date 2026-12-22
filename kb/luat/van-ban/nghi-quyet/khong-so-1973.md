@@ -33,7 +33,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `noi-dung.html`: lưu tại `raw/vbpl/1695/noi-dung.html`, sha256 `1c65e3d54b6c27dbc60f32cdc39fd37d98252121a199d5d9c98342de7d61ca35`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.
+> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
@@ -46,7 +46,7 @@ Hà Nội, ngày 21 tháng 2 năm 1973
 
 NGHỊ QUYẾT
 
-VỀ VIỆC Kí KẾT HIỆP ĐỊNH VỀ CHẤM DỨT CHIẾN TRANH, LẬP LẠI HỀA BÈNH Ở VIỆT NAM
+VỀ VIỆC KÝ KẾT HIỆP ĐỊNH VỀ CHẤM DỨT CHIẾN TRANH, LẬP LẠI HÒA BÌNH Ở VIỆT NAM
 
 QUỐC HỘI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA
 

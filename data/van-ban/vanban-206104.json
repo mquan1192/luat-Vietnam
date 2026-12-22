@@ -432,7 +432,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CỄNG NGHỆ TRONG QUẢN Lí VÀ THANH TOÁN KHỄNG DÙNG TIỀN MẶT",
+      "tieu_de": "CẢI CÁCH HÀNH CHÍNH, ỨNG DỤNG KHOA HỌC, CÔNG NGHỆ TRONG QUẢN LÝ VÀ THANH TOÁN KHÔNG DÙNG TIỀN MẶT",
       "vi_tri": "Chương II"
     },
     {
@@ -1410,5 +1410,5 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn."
 }

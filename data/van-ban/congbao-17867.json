@@ -201,7 +201,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "PHỐI HỢP TRONG PHỀNG, CHỐNG TỘI PHẠM VÀ VI PHẠM HÀNH CHÍNH VỀ MỄI TRƯỜNG, TÀI NGUYẤN, AN TOÀN THỰC PHẨM"
+      "tieu_de": "PHỐI HỢP TRONG PHÒNG, CHỐNG TỘI PHẠM VÀ VI PHẠM HÀNH CHÍNH VỀ MÔI TRƯỜNG, TÀI NGUYÊN, AN TOÀN THỰC PHẨM"
     },
     {
       "kind": "dieu",
@@ -374,7 +374,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Tài nguyên, môi trường, nông nghiệp"

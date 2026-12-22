@@ -821,7 +821,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "THỦ TỤC CẤP PHẪP HOẠT ĐỘNG KHOÁNG SẢN, PHẤ DUYỆT TRỮ LƯỢNG KHOÁNG SẢN VÀ ĐÓNG CỬA MỎ KHOÁNG SẢN"
+      "tieu_de": "THỦ TỤC CẤP PHÉP HOẠT ĐỘNG KHOÁNG SẢN, PHÊ DUYỆT TRỮ LƯỢNG KHOÁNG SẢN VÀ ĐÓNG CỬA MỎ KHOÁNG SẢN"
     },
     {
       "kind": "muc",
@@ -1312,7 +1312,7 @@
     {
       "kind": "phu_luc",
       "so": "I",
-      "tieu_de": "QUY Mễ TÀI NGUYẤN, TRỮ LƯỢNG KHOÁNG SẢN PHÂN TÁN, NHỎ LẺ THEO NHÓM/LOẠI KHOÁNG SẢN (Kốm theo Nghị định số 158/2016/NĐ-CP ngày 29 thỏng 11 năm 2016 của Chớnh phủ) TT Loại khoỏng sản Than Sắt Mangan Cromit Molybden Wolfram Nickel Antimon Đồng Chỡ + Kẽm Thiếc gốc Thiếc sa khoỏng Bauxit trầm tớch Titan trong quặng gốc Titan trong sa khoỏng Vàng gốc Vàng sa khoỏng Apatit Barit Fluorit Phosphorit Serpentin Talc Dolomit Graphit Muscovit Bentonit Đơn vị tớnh Ngàn tấn Ngàn tấn Fe Ngàn tấn MnO2 Ngàn tấn Cr2O3 Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Ngàn tấn quặng Ngàn tấn TiO2 Ngàn tấn (tổng khoỏng vật cú ớch) Kg Kg Ngàn tấn quặng Ngàn tấn Ngàn tấn Ngàn tấn Ngàn tấn quặng Ngàn tấn quặng Ngàn tấn quặng Ngàn tấn quặng Tấn quặng Ngàn tấn Tổng trữ lượng, tài nguyờn dự tớnh < 500 < 200 < 200 < 10 < 100 < 50 <500 < 200 < 4.500 < 9.000 < 1.000 < 20 < 30 < 500 < 50 < 1.000 < 20 < 12 < 50 < 1.000 < 10 < 120 < 10 < 500 < 100",
+      "tieu_de": "QUY MÔ TÀI NGUYÊN, TRỮ LƯỢNG KHOÁNG SẢN PHÂN TÁN, NHỎ LẺ THEO NHÓM/LOẠI KHOÁNG SẢN (Kèm theo Nghị định số 158/2016/NĐ-CP ngày 29 tháng 11 năm 2016 của Chính phủ) TT Loại khoáng sản Than Sắt Mangan Cromit Molybden Wolfram Nickel Antimon Đồng Chì + Kẽm Thiếc gốc Thiếc sa khoáng Bauxit trầm tích Titan trong quặng gốc Titan trong sa khoáng Vàng gốc Vàng sa khoáng Apatit Barit Fluorit Phosphorit Serpentin Talc Dolomit Graphit Muscovit Bentonit Đơn vị tính Ngàn tấn Ngàn tấn Fe Ngàn tấn MnO2 Ngàn tấn Cr2O3 Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Tấn kim loại Ngàn tấn quặng Ngàn tấn TiO2 Ngàn tấn (tổng khoáng vật có ích) Kg Kg Ngàn tấn quặng Ngàn tấn Ngàn tấn Ngàn tấn Ngàn tấn quặng Ngàn tấn quặng Ngàn tấn quặng Ngàn tấn quặng Tấn quặng Ngàn tấn Tổng trữ lượng, tài nguyên dự tính < 500 < 200 < 200 < 10 < 100 < 50 <500 < 200 < 4.500 < 9.000 < 1.000 < 20 < 30 < 500 < 50 < 1.000 < 20 < 12 < 50 < 1.000 < 10 < 120 < 10 < 500 < 100",
       "noi_dung": [
         "TT",
         "Loại khoáng sản Diatomit Đá hoa trắng để sản xuất bột Sét xi măng Sét gốm, chịu lửa Sét kaolin Nguyên liệu felspat Đá vôi xi măng Quarzit, thạch anh (không phải tinh thể), silic Magnesit Cát thủy tinh Puzolan Đá ốp lát các loại (tính theo thu hồi độ nguyên khối > 0,4 m3) Ngàn tấn Ngàn tấn Ngàn tấn Ngàn tấn Ngàn tấn Ngàn tấn Triệu tấn Tổng trữ lượng, tài nguyên dự tính < 100 < 250 < 2.500 < 70 < 50 < 130 < 10 Ngàn tấn",
@@ -1339,7 +1339,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

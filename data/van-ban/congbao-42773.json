@@ -471,7 +471,7 @@
         "40. Sửa đổi, bổ sung tên Mục 6 như sau:",
         "“Mục 6",
         "TỪ CHỨC, MIỄN NHIỆM ĐỐI VỚI CÔNG CHỨC LÃNH ĐẠO,",
-        "QUẢN Lí VÀ TẠM ĐÌNH CHỈ CỄNG TÁC ĐỐI VỚI CỄNG CHỨC”",
+        "QUẢN LÝ VÀ TẠM ĐÌNH CHỈ CÔNG TÁC ĐỐI VỚI CÔNG CHỨC”",
         "42. Sửa đổi Điều 65 như sau:",
         "“Điều 65. Từ chức đối với công chức lãnh đạo, quản lý",
         "1. Việc xem xét từ chức đối với công chức giữ chức vụ lãnh đạo, quản lý được thực hiện trong các trường hợp sau:",
@@ -611,7 +611,7 @@
         "| Trình độ chuyên môn: |",
         "II. VĂN BẰNG, CHỨNG CHỈ THEO YÊU CẦU CỦA VỊ TRÍ VIỆC LÀM TUYỂN DỤNG",
         "| Tên trường, cơ sở đào tạo | Ngày, tháng, năm cấp văn bằng, chứng chỉ | Trình độ văn bằng, chứng chỉ | Số hiệu của văn bằng, chứng chỉ | Chuyên ngành đào tạo (ghi theo bảng điểm) | Ngành đào tạo | Hình thức đào tạo | Xếp loại bằng, chứng chỉ |",
-        "III. THỄNG TIN VỀ QUÁ TRÈNH CỄNG TÁC (nếu cú)",
+        "III. THÔNG TIN VỀ QUÁ TRÌNH CÔNG TÁC (nếu có)",
         "| Từ ngày, tháng, năm đến ngày, tháng, năm | Cơ quan, tổ chức, đơn vị công tác |",
         "IV. THÔNG TIN ĐĂNG KÝ DỰ TUYỂN",
         "| 1. Đạt kết quả kiểm định chất lượng đầu vào công chức: Có ☐ Không ☐ Kết quả kiểm định chất lượng đầu vào công chức:………… điểm; Kỳ thi năm…. Có giá trị sử dụng từ ngày …/…/… đến ngày …/…/… |",
@@ -631,7 +631,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

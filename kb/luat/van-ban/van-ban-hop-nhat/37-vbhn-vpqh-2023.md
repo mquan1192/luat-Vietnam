@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2024_387 + 388_37-VBHN-VPQH.doc`: lưu tại `raw/congbao/41381/2024_387---388_37-VBHN-VPQH.doc`, sha256 `8225bd4d421187691b15d3039a8ba42fdea2d06ae549161238700ed2d35a34cd`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -1559,7 +1559,7 @@ _37/VBHN-VPQH · Chương III > Mục 5_
 
 #### Mục 6
 
-CHẾ ĐỘ QUẢN Lí, SỬ DỤNG TÀI SẢN CỄNG TẠI CÁC Tễ̉ CHỨC
+CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI CÁC TỔ CHỨC
 
 ##### Điều 67. Quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam
 

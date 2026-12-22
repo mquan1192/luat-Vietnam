@@ -189,7 +189,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUY HOẠCH BẢO VỆ MỄI TRƯỜNG, ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG"
+      "tieu_de": "QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG"
     },
     {
       "kind": "muc",
@@ -1538,7 +1538,7 @@
       "kind": "chuong",
       "so": "X",
       "noi_dung": [
-        "XỬ Lí ễ NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MỄI TRƯỜNG"
+        "XỬ LÝ Ô NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MÔI TRƯỜNG"
       ]
     },
     {
@@ -1546,7 +1546,7 @@
       "so": "1",
       "vi_tri": "Chương X",
       "noi_dung": [
-        "XỬ Lí CƠ SỞ GÂY ễ NHIỄM MỄI TRƯỜNG NGHIẤM TRỌNG"
+        "XỬ LÝ CƠ SỞ GÂY Ô NHIỄM MÔI TRƯỜNG NGHIÊM TRỌNG"
       ]
     },
     {
@@ -1575,7 +1575,7 @@
       "so": "2",
       "vi_tri": "Chương X",
       "noi_dung": [
-        "XỬ Lí, PHỤC HỒI MỄI TRƯỜNG KHU VỰC BỊ ễ NHIỄM"
+        "XỬ LÝ, PHỤC HỒI MÔI TRƯỜNG KHU VỰC BỊ Ô NHIỄM"
       ]
     },
     {
@@ -1927,9 +1927,9 @@
     {
       "kind": "chuong",
       "so": "XIII",
-      "tieu_de": "THỄNG TIN MỄI TRƯỜNG, CHỈ THỊ MỄI TRƯỜNG,",
+      "tieu_de": "THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG,",
       "noi_dung": [
-        "THỐNG Kấ MỄI TRƯỜNG VÀ BÁO CÁO MỄI TRƯỜNG"
+        "THỐNG KÊ MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG"
       ]
     },
     {
@@ -1993,7 +1993,7 @@
       "so": "2",
       "vi_tri": "Chương XIII",
       "noi_dung": [
-        "CHỈ THỊ MỄI TRƯỜNG VÀ THỐNG Kấ MỄI TRƯỜNG"
+        "CHỈ THỊ MÔI TRƯỜNG VÀ THỐNG KÊ MÔI TRƯỜNG"
       ]
     },
     {
@@ -2589,7 +2589,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

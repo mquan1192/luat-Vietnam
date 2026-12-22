@@ -19,7 +19,11 @@
   "files": [
     {
       "name": "2019_1001 + 1002_54-2019-QH14.pdf",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4n1RdM7_oj5oLDX3pPZUS_oIjL1LonfbNYWFYuhqfJW6roRRcNNMEi_LIshyFP1T0p7nRqwWhVj6zjW2tjbK0g~~&file_name=2019_1001+%2b+1002_54-2019-QH14.pdf"
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4n1RdM7_oj5oLDX3pPZUS_oIjL1LonfbNYWFYuhqfJW6roRRcNNMEi_LIshyFP1T0p7nRqwWhVj6zjW2tjbK0g~~&file_name=2019_1001+%2b+1002_54-2019-QH14.pdf",
+      "path": "raw/congbao/30258/2019_1001---1002_54-2019-QH14.pdf",
+      "sha256": "4d9d6d54171ca5b23793e56746e63bc9a0e23f1d5072508e2dd4771adf3eb331",
+      "bytes": 606168,
+      "content_type": "application/pdf"
     },
     {
       "name": "2019_1001 + 1002_54-2019-QH14.doc",
@@ -31,7 +35,11 @@
     },
     {
       "name": "2019_999 + 1000_54-2019-QH14.pdf",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4n1RdM7_oj5oLDX3pPZUS3YhKKYnaE-FP12U4rX7zurINPPE_t5K_zfN2OPSFBWtz49y7Gh60AqELHYTHzQ5zA~~&file_name=2019_999+%2b+1000_54-2019-QH14.pdf"
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4n1RdM7_oj5oLDX3pPZUS3YhKKYnaE-FP12U4rX7zurINPPE_t5K_zfN2OPSFBWtz49y7Gh60AqELHYTHzQ5zA~~&file_name=2019_999+%2b+1000_54-2019-QH14.pdf",
+      "path": "raw/congbao/30258/2019_999---1000_54-2019-QH14.pdf",
+      "sha256": "fe01f23373bb67e6bb2816a75799edde41ae9cc7f501de8388cc1401f713044a",
+      "bytes": 1142818,
+      "content_type": "application/pdf"
     },
     {
       "name": "2019_999 + 1000_54-2019-QH14.doc",

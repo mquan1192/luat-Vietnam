@@ -396,27 +396,27 @@
         "các Vụ, Cục, đơn vị trực thuộc, Công báo;",
         "- Lưu: Văn thư, VX (5b). HL. 310",
         "Mẫu số 1",
-        "|  | Tờn cơ quan chủ quản.... |  | cộng hoà xã hội chủ nghĩa việt Nam |  |"
+        "|  | Tên cơ quan chủ quản.... |  | cộng hoà xã hội chủ nghĩa việt Nam |  |"
       ]
     },
     {
       "kind": "phu_luc",
       "noi_dung": [
-        "|  | Tờn nhà xuất bản...... ________ |  | Độc lập - Tự do - Hạnh phỳc ____________________________________ |  |",
+        "|  | Tên nhà xuất bản...... ________ |  | Độc lập - Tự do - Hạnh phúc ____________________________________ |  |",
         "| Số : .................. | .............ngày........tháng........năm........ |",
         "| Giấy đăng ký kế hoạch xuất bản |",
-        "| Kớnh gửi : Cục Xuất bản ơ |",
-        "| TT | Tờn tỏc phẩm | Tỏc giả | Người dịch, hiệu đính | Tờn nguyờn bản | Ngữ được dịch | Ngữ xuất bản | Xuất bản lần đầu | Tỏi bản | Nhà nước đặt hàng | Thể loại | Túm tắt nội dung | Khuụn khổ | Số trang | Số lượng in | Phương thức xuất bản | Đối tượng phục vụ | Thời gian phỏt hành |",
-        "|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Tự xuất bản | Liờn kết (tờn, địa chỉ tổ chức liờn kết) |  |  |",
+        "| Kính gửi : Cục Xuất bản ơ |",
+        "| TT | Tên tác phẩm | Tác giả | Người dịch, hiệu đính | Tên nguyên bản | Ngữ được dịch | Ngữ xuất bản | Xuất bản lần đầu | Tỏi bản | Nhà nước đặt hàng | Thể loại | Túm tắt nội dung | Khuôn khổ | Số trang | Số lượng in | Phương thức xuất bản | Đối tượng phục vụ | Thời gian phát hành |",
+        "|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Tự xuất bản | Liên kết (tên, địa chỉ tổ chức liên kết) |  |  |",
         "| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) | (11) | (12) | (13) | (14) | (15) | (16) | (17) | (18) | (19) |",
-        "|  | I. Chớnh trị, phỏp luật |",
-        "|  | II. Khoa học - cụng nghệ, kinh tế |",
-        "|  | III. Văn húa - xó hội, nghệ thuật |",
+        "|  | I. Chính trị, pháp luật |",
+        "|  | II. Khoa học - công nghệ, kinh tế |",
+        "|  | III. Văn hóa - xã hội, nghệ thuật |",
         "|  | IV. Văn học |",
-        "|  | V. Giỏo khoa - giỏo trỡnh - tham khảo |",
-        "|  | VI. Thiếu niờn, nhi đồng |",
+        "|  | V. Giáo khoa - giáo trình - tham khảo |",
+        "|  | VI. Thiếu niên, nhi đồng |",
         "|  | VII. Từ diển, ngoại văn |",
-        "|  | Xột duyệt của cơ quan chủ quản (Ký tờn, đóng dấu) |  |  |  | Lónh đạo nhà xuất bản (Ký tờn, đóng dấu) |  |",
+        "|  | Xét duyệt của cơ quan chủ quản (Ký tên, đóng dấu) |  |  |  | Lãnh đạo nhà xuất bản (Ký tên, đóng dấu) |  |",
         "Mẫu số 2",
         "| Bộ Văn hoá - Thông tin Cục Xuất bản _________ | Cộng hoà xã hội chủ nghĩa Việt nam Độc lập - Tự do - Hạnh phúc __________________________________________________________________ |",
         "| SỐ: /XB-QLXB | Hà Nội, ngày tháng 8 năm 2005 |",
@@ -469,7 +469,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

@@ -943,7 +943,7 @@
         "| Nơi nhận: - ...... ; - ...... ; - Lưu: VT,... | THỦ TRƯỞNG CƠ QUAN/TỔ CHỨC (Chữ ký, dấu, ghi rõ họ tên) |",
         "Mẫu số 13",
         "| TÊN CƠ QUAN, TỔ CHỨC CHỦ QUẢN 1 TÊN CƠ QUAN, TỔ CHỨC 2 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
-        "THỐNG Kấ SỐ LƯỢNG CỄNG DÂN VIỆT NAM RA NƯỚC NGOÀI GIẢNG DẠY, NGHIẤN CỨU KHOA HỌC VÀ TRAO ĐỔI HỌC THUẬT",
+        "THỐNG KÊ SỐ LƯỢNG CÔNG DÂN VIỆT NAM RA NƯỚC NGOÀI GIẢNG DẠY, NGHIÊN CỨU KHOA HỌC VÀ TRAO ĐỔI HỌC THUẬT",
         "NĂM…………",
         "(Kèm theo Báo cáo số /BC-….. ngày...... tháng..... năm...…..)",
         "____________",
@@ -1078,7 +1078,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

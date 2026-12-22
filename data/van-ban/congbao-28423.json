@@ -401,7 +401,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TUYẤN TRUYỀN, GIÁO DỤC PHỀNG TRÁNH TAI NẠN BOM MÈN VẬT NỔ VÀ HỖ TRỢ NẠN NHÂN BOM MÌN VẬT NỔ SAU CHIẾN TRANH"
+      "tieu_de": "TUYÊN TRUYỀN, GIÁO DỤC PHÒNG TRÁNH TAI NẠN BOM MÌN VẬT NỔ VÀ HỖ TRỢ NẠN NHÂN BOM MÌN VẬT NỔ SAU CHIẾN TRANH"
     },
     {
       "kind": "dieu",
@@ -762,7 +762,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

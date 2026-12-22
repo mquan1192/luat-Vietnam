@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1319 + 1320_129-VBHN-VPQH.doc`: lưu tại `raw/congbao/46107/2025_1319---1320_129-VBHN-VPQH.doc`, sha256 `ca04e18fd31002ad225e46e91f4892862bc54464a715598c7ac05831d8ff2ebd`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -414,7 +414,7 @@ Chức vụ trong từng tổ chức đoàn thể:..............................
 
 19. Là đại biểu Hội đồng nhân dân (nếu có).................... nhiệm kỳ..........................
 
-TỂM TẮT QUÁ TRÈNH CỄNG TÁC
+TÓM TẮT QUÁ TRÌNH CÔNG TÁC
 
 | Thời gian | Làm công việc, giữ chức vụ, cấp bậc gì? tại cơ quan, tổ chức, đơn vị nào? ở đâu? |
 |---|---|
@@ -1480,7 +1480,7 @@ Phó Trưởng Đoàn đại biểu Quốc hội khóa...
 | I. TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI |
 | 1 | Ông (Bà)......... |  |  |  |
 | 2 | Ông (Bà)......... |  |  |  |
-| II. PHỂ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI CHUYẤN TRÁCH (HOẶC PHỂ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI PHỤ TRÁCH ĐOÀN) |
+| II. PHÓ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI CHUYÊN TRÁCH (HOẶC PHÓ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI PHỤ TRÁCH ĐOÀN) |
 | 1 | Ông (Bà)......... |  |  |  |
 | 2 | Ông (Bà)......... |  |  |  |
 | III. PHÓ TRƯỞNG ĐOÀN ĐẠI BIỂU QUỐC HỘI KIÊM NHIỆM (nếu có) |

@@ -137,7 +137,7 @@
     },
     {
       "kind": "phu_luc",
-      "tieu_de": "DANH MỤC ĐƠN VỊ SỬ DỤNG LAO ĐỘNG KHỄNG ĐƯỢC ĐÌNH CỄNG",
+      "tieu_de": "DANH MỤC ĐƠN VỊ SỬ DỤNG LAO ĐỘNG KHÔNG ĐƯỢC ĐÌNH CÔNG",
       "noi_dung": [
         "(Ban hành kèm theo Nghị định số 41/2013/NĐ-CP ngày 08 tháng 5 năm 2013 của Chính phủ) I. Sản xuất, truyền tải, điều độ hệ thống điện",
         "1. Công ty Thủy điện Hòa Bình.",
@@ -179,7 +179,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 254 ngày 28/04/2026](https://congbao.chinhphu.vn/cong-bao/254-47172.htm)
 - Bản gốc `2026_254_98/VBHN-VPQH.docx`: lưu tại `raw/congbao/469382/2026_254_98-VBHN-VPQH.docx`, sha256 `1802942456fc4133728226d078d55132461e5c92ec068f043c823346df091dea`
 - Bản gốc `2026_254_98/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -64,14 +66,14 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 17. Quản lý chất lượng môi trường đất
   - Điều 18. Xử lý, cải tạo và phục hồi môi trường đất
   - Điều 19. Trách nhiệm bảo vệ môi trường đất
-- **Mục 4. BẢO VỆ MỄI TRƯỜNG DI SẢN THIẤN NHIẤN**
+- **Mục 4. BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN**
   - Điều 20. Di sản thiên nhiên
   - Điều 21. Nội dung bảo vệ môi trường di sản thiên nhiên
 - **Chương III. CHIẾN LƯỢC BẢO VỆ MÔI TRƯỜNG QUỐC GIA, QUY HOẠCH BẢO VỆ MÔI TRƯỜNG QUỐC GIA; NỘI DUNG BẢO VỆ MÔI TRƯỜNG TRONG QUY HOẠCH VÙNG, QUY HOẠCH TỈNH**
   - Điều 22. Chiến lược bảo vệ môi trường quốc gia
   - Điều 23. Quy hoạch bảo vệ môi trường
   - Điều 24. Nội dung bảo vệ môi trường trong quy hoạch vùng, quy hoạch tỉnh
-- **Chương IV. ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG, GIẤY PHẪP MỄI TRƯỜNG**
+- **Chương IV. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG, GIẤY PHÉP MÔI TRƯỜNG**
 - **Mục 1. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC**
   - Điều 25. Đối tượng phải thực hiện đánh giá môi trường chiến lược
   - Điều 26. Thực hiện đánh giá môi trường chiến lược
@@ -110,7 +112,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 54. Trách nhiệm tái chế của tổ chức, cá nhân sản xuất, nhập khẩu
   - Điều 55. Trách nhiệm thu gom, xử lý chất thải của tổ chức, cá nhân sản xuất, nhập khẩu
   - Điều 56. Bảo vệ môi trường làng nghề
-- **Mục 2. BẢO VỆ MỄI TRƯỜNG ĐÔ THỊ VÀ NỄNG THỄN**
+- **Mục 2. BẢO VỆ MÔI TRƯỜNG ĐÔ THỊ VÀ NÔNG THÔN**
   - Điều 57. Bảo vệ môi trường khu đô thị, khu dân cư
   - Điều 58. Bảo vệ môi trường nông thôn
   - Điều 59. Bảo vệ môi trường nơi công cộng
@@ -189,8 +191,8 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 118. Báo cáo công tác bảo vệ môi trường
   - Điều 119. Báo cáo công tác bảo vệ môi trường trong hoạt động sản xuất, kinh doanh, dịch vụ
   - Điều 120. Báo cáo hiện trạng môi trường
-- **Chương X. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG**
-- **Mục 1. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG**
+- **Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG**
+- **Mục 1. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG**
   - Điều 121. Quy định chung về phòng ngừa, ứng phó sự cố môi trường
   - Điều 122. Trách nhiệm phòng ngừa sự cố môi trường
   - Điều 123. Phân cấp sự cố môi trường và các giai đoạn ứng phó sự cố môi trường
@@ -712,7 +714,7 @@ b) Xử lý, cải tạo và phục hồi khu vực ô nhiễm môi trường đ
 
 c) Công khai thông tin về khu vực ô nhiễm môi trường đất trên địa bàn; cập nhật vào hệ thống thông tin, cơ sở dữ liệu môi trường theo quy định.
 
-#### Mục 4. BẢO VỆ MỄI TRƯỜNG DI SẢN THIẤN NHIẤN
+#### Mục 4. BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN
 
 ##### Điều 20. Di sản thiên nhiên
 
@@ -800,7 +802,7 @@ _98/VBHN-VPQH · Chương III_
 
 3. Cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh xây dựng nội dung bảo vệ môi trường trong quy hoạch tỉnh.
 
-### Chương IV. ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG, GIẤY PHẪP MỄI TRƯỜNG
+### Chương IV. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG, GIẤY PHÉP MÔI TRƯỜNG
 
 #### Mục 1. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC
 
@@ -1720,7 +1722,7 @@ d) Chỉ đạo xây dựng hệ thống thu gom, xử lý nước thải; khu t
 
 7. Chính phủ quy định chi tiết Điều này.
 
-#### Mục 2. BẢO VỆ MỄI TRƯỜNG ĐÔ THỊ VÀ NỄNG THỄN
+#### Mục 2. BẢO VỆ MÔI TRƯỜNG ĐÔ THỊ VÀ NÔNG THÔN
 
 ##### Điều 57. Bảo vệ môi trường khu đô thị, khu dân cư
 
@@ -2298,7 +2300,7 @@ c) Hoàn thành việc xử lý ô nhiễm, cải tạo môi trường, lập h�
 
 #### Mục 3
 
-QUẢN Lí CHẤT THẢI RẮN CỄNG NGHIỆP THỄNG THƯỜNG
+QUẢN LÝ CHẤT THẢI RẮN CÔNG NGHIỆP THÔNG THƯỜNG
 
 ##### Điều 81. Phân loại, lưu giữ, vận chuyển chất thải rắn công nghiệp thông thường
 
@@ -3286,9 +3288,9 @@ b) Báo cáo chuyên đề về hiện trạng môi trường quốc gia đượ
 
 5. Bộ trưởng Bộ Nông nghiệp và Môi trường hướng dẫn việc lập báo cáo hiện trạng môi trường; hướng dẫn việc triển khai thực hiện, lập báo cáo hiện trạng môi trường của các Bộ, cơ quan ngang Bộ và Ủy ban nhân dân cấp tỉnh.
 
-### Chương X. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG
+### Chương X. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG VÀ BỒI THƯỜNG THIỆT HẠI VỀ MÔI TRƯỜNG
 
-#### Mục 1. PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG
+#### Mục 1. PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG
 
 ##### Điều 121. Quy định chung về phòng ngừa, ứng phó sự cố môi trường
 

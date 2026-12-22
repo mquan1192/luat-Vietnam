@@ -33,7 +33,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `noi-dung.html`: lưu tại `raw/vbpl/10439/noi-dung.html`, sha256 `a42f184e5ad3814e482c13e48301ee2cd01a571d09c03d23304557e19be64edd`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.
+> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
@@ -41,7 +41,7 @@ tinh_trang: con_hieu_luc
 
 NGHỊ QUYẾT
 
-VỀ VIỆC BAN HÀNH QUY CHẾ PHỐI HỢP GIỮA BỘ TRƯỞNG BỘ TƯ PHÁP, CHÁNH ÁN TỀA ÁN NHÂN DÂN TỐI CAO VÀ BỘ TRƯỞNG BỘ QUỐC PHỀNG TRONG VIỆC QUẢN Lí CÁC TỀA ÁN NHÂN DÂN ĐỊA PHƯƠNG, CÁC TỀA ÁN QUÂN SỰ QUÂN KHU VÀ TƯƠNG ĐƯƠNG, CÁC TỀA ÁN QUÂN SỰ KHU VỰC VỀ MẶT TỔ CHỨC
+VỀ VIỆC BAN HÀNH QUY CHẾ PHỐI HỢP GIỮA BỘ TRƯỞNG BỘ TƯ PHÁP, CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO VÀ BỘ TRƯỞNG BỘ QUỐC PHÒNG TRONG VIỆC QUẢN LÝ CÁC TÒA ÁN NHÂN DÂN ĐỊA PHƯƠNG, CÁC TÒA ÁN QUÂN SỰ QUÂN KHU VÀ TƯƠNG ĐƯƠNG, CÁC TÒA ÁN QUÂN SỰ KHU VỰC VỀ MẶT TỔ CHỨC
 
 ỦY BAN THƯỜNG VỤ QUỐC HỘI
 
@@ -73,7 +73,7 @@ Nông Đức Mạnh
 
 QUY CHẾ
 
-PHỐI HỢP GIỮA BỘ TRƯỞNG BỘ TƯ PHÁP, CHÁNH ÁN TỀA ÁN NHÂN DÂN TỐI CAO VÀ BỘ TRƯỞNG BỘ QUỐC PHỀNG TRONG VIỆC QUẢN Lí CÁC TỀA ÁN NHÂN DÂN ĐỊA PHƯƠNG, CÁC TỀA ÁN QUÂN SỰ QUÂN KHU VÀ TƯƠNG ĐƯƠNG, CÁC TỀA ÁN QUÂN SỰ KHU VỰC VỀ MẶT TỔ CHỨC
+PHỐI HỢP GIỮA BỘ TRƯỞNG BỘ TƯ PHÁP, CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO VÀ BỘ TRƯỞNG BỘ QUỐC PHÒNG TRONG VIỆC QUẢN LÝ CÁC TÒA ÁN NHÂN DÂN ĐỊA PHƯƠNG, CÁC TÒA ÁN QUÂN SỰ QUÂN KHU VÀ TƯƠNG ĐƯƠNG, CÁC TÒA ÁN QUÂN SỰ KHU VỰC VỀ MẶT TỔ CHỨC
 
 (Ban hành kèm theo Nghị quyết số 46 NQ/UBTVQH9 ngày 29-9-1993)
 

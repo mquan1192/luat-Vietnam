@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `07_VBHN-VPQH(16355).pdf`: lưu tại `raw/congbao/21876/07_VBHN-VPQH-16355-.pdf`, sha256 `76887aa599ecca5d356fa9c7ee7b806d221a84f79a27fd8543f433cdda9baad9`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -172,7 +172,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 108. Chuẩn bị mặt bằng xây dựng
   - Điều 109. Yêu cầu đối với công trường xây dựng
   - Điều 110. Yêu cầu về sử dụng vật liệu xây dựng
-- **Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH**
+- **Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH**
   - Điều 111. Yêu cầu đối với thi công xây dựng công trình
   - Điều 112. Quyền và nghĩa vụ của chủ đầu tư trong việc thi công xây dựng công trình
   - Điều 113. Quyền và nghĩa vụ của nhà thầu thi công xây dựng
@@ -182,13 +182,13 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 117. Di dời công trình xây dựng
   - Điều 118. Phá dỡ công trình xây dựng
   - Điều 119. Sự cố công trình xây dựng
-- **Mục 3. GIÁM SÁT THI CỄNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CỄNG TRÈNH XÂY DỰNG**
+- **Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CÔNG TRÌNH XÂY DỰNG**
   - Điều 120. Giám sát thi công xây dựng công trình
   - Điều 121. Quyền và nghĩa vụ của chủ đầu tư trong việc giám sát thi công xây dựng công trình
   - Điều 122. Quyền và nghĩa vụ của nhà thầu giám sát thi công xây dựng công trình
   - Điều 123. Nghiệm thu công trình xây dựng
   - Điều 124. Bàn giao công trình xây dựng
-- **Mục 4. BẢO HÀNH, BẢO TRÈ CỄNG TRÈNH XÂY DỰNG**
+- **Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG**
   - Điều 125. Bảo hành công trình xây dựng
   - Điều 126. Bảo trì công trình xây dựng
   - Điều 127. Dừng khai thác sử dụng công trình xây dựng
@@ -2479,7 +2479,7 @@ _07/VBHN-VPQH · Chương VI > Mục 1_
 
 4. Ưu tiên sử dụng vật liệu tại chỗ, vật liệu trong nước. Đối với dự án sử dụng vốn nhà nước, việc sử dụng vật liệu nhập khẩu phải được quy định trong nội dung hồ sơ mời thầu, hồ sơ yêu cầu phù hợp với thiết kế xây dựng và chỉ dẫn kỹ thuật (nếu có) do người quyết định đầu tư quyết định.
 
-#### Mục 2. THI CỄNG XÂY DỰNG CỄNG TRÈNH
+#### Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH
 
 ##### Điều 111. Yêu cầu đối với thi công xây dựng công trình
 
@@ -2699,7 +2699,7 @@ b) Cơ quan nhà nước có thẩm quyền tổ chức giám định nguyên nh
 
 4. Tổ chức, cá nhân gây ra sự cố công trình có trách nhiệm bồi thường thiệt hại và chịu chi phí có liên quan, bị xử lý vi phạm hành chính; cá nhân bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
-#### Mục 3. GIÁM SÁT THI CỄNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CỄNG TRÈNH XÂY DỰNG
+#### Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CÔNG TRÌNH XÂY DỰNG
 
 ##### Điều 120. Giám sát thi công xây dựng công trình
 
@@ -2823,7 +2823,7 @@ b) Bảo đảm an toàn trong vận hành, khai thác khi đưa công trình v�
 
 4. Trường hợp chưa bàn giao được công trình cho chủ quản lý sử dụng thì chủ đầu tư có trách nhiệm tạm thời quản lý, vận hành công trình xây dựng.
 
-#### Mục 4. BẢO HÀNH, BẢO TRÈ CỄNG TRÈNH XÂY DỰNG
+#### Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG
 
 ##### Điều 125. Bảo hành công trình xây dựng
 

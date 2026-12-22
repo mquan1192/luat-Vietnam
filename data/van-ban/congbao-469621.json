@@ -1321,7 +1321,7 @@
     {
       "kind": "phu_luc",
       "so": "VI",
-      "tieu_de": "MẪU KẾ HOẠCH TÀI CHÍNH, BÁO CÁO KẾT QUẢ THỰC HIỆN VÀ THỄNG BÁO TÈNH HÈNH CHI TRẢ",
+      "tieu_de": "MẪU KẾ HOẠCH TÀI CHÍNH, BÁO CÁO KẾT QUẢ THỰC HIỆN VÀ THÔNG BÁO TÌNH HÌNH CHI TRẢ",
       "noi_dung": [
         "(Kèm theo Nghị định số 180/2026/NĐ-CP",
         "ngày 21 tháng 5 năm 2026 của Chính phủ)",
@@ -1481,7 +1481,7 @@
         "_______________________________________________________________",
         "| CƠ QUAN CHỦ QUẢN ĐƠN VỊ BÁO CÁO ____________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _________________________________________ |",
         "|  | ...., ngày … tháng … năm … |",
-        "THỄNG BÁO TÈNH HÈNH THỰC HIỆN CHI TRẢ TIỀN DỊCH VỤ",
+        "THÔNG BÁO TÌNH HÌNH THỰC HIỆN CHI TRẢ TIỀN DỊCH VỤ",
         "Năm: …",
         "_____________",
         "Đơn vị chi trả … thông báo tình hình thực hiện chi trả dịch vụ năm … như sau:",
@@ -1499,6 +1499,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

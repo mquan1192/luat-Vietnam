@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/luat/16-1999-qh10.md",
-  "so_dieu": 49,
+  "so_dieu": 50,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -678,8 +678,15 @@
       "noi_dung": [
         "1. Chính phủ thống nhất quản lý nhà nước về sĩ quan.",
         "2. Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện việc quản lý nhà nước về sĩ quan; chủ trì phối hợp với các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Uỷ ban nhân dân tỉnh, thành phố trực thuộc trung ương để thực hiện việc quản lý nhà nước về sĩ quan.",
-        "3. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với Bộ Quốc phòng thực hiện việc quản lý nhà nước về sĩ quan; đào tạo, cung cấp cho quân đội những cán bộ phù hợp với yêu cầu quân sự; ưu tiên tiếp nhận, bố trí việc làm cho sĩ quan đã hoàn thành nhiệm vụ trong quân đội, có đủ điều kiện chuyển ngành theo kế hoạch của Chính phủ; bảo đảm điều kiện để thực hiện chính sách, chế độ đối với sĩ quan tại ngũ, sĩ quan thôi phục vụ tại ngũ và gia đình sĩ quan.",
-        "Điều 47 Trách nhiệm của chính quyền địa phương các cấp",
+        "3. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với Bộ Quốc phòng thực hiện việc quản lý nhà nước về sĩ quan; đào tạo, cung cấp cho quân đội những cán bộ phù hợp với yêu cầu quân sự; ưu tiên tiếp nhận, bố trí việc làm cho sĩ quan đã hoàn thành nhiệm vụ trong quân đội, có đủ điều kiện chuyển ngành theo kế hoạch của Chính phủ; bảo đảm điều kiện để thực hiện chính sách, chế độ đối với sĩ quan tại ngũ, sĩ quan thôi phục vụ tại ngũ và gia đình sĩ quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "47",
+      "tieu_de": "Trách nhiệm của chính quyền địa phương các cấp",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "Chính quyền địa phương các cấp trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm:",
         "1. Giáo dục hướng nghiệp, tạo nguồn đào tạo sĩ quan trong thanh niên;",
         "2. Ưu tiên tiếp nhận, bố trí việc làm đối với sĩ quan chuyển ngành, phục viên;",

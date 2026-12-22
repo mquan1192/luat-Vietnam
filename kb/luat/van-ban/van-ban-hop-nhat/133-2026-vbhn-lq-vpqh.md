@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 524-VBHN ngày 24/09/2026](https://congbao.chinhphu.vn/cong-bao/524-vbhn-47493.htm)
 - Bản gốc `2026_524-VBHN_133/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470536/2026_524-VBHN_133-2026-VBHN-LQ-VPQH.docx`, sha256 `7883bdfc0fde9c8074ca71bc5468ed709aff7bfc6929bb4dd689409b2f5105ea`
 - Bản gốc `2026_524-VBHN_133/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -296,7 +298,7 @@ _133/2026/VBHN-LQ-VPQH · Chương I_
 
 ### Chương II
 
-ĐĂNG Kí NGHĨA VỤ QUÂN SỰ VÀ QUẢN Lí CỄNG DÂN
+ĐĂNG KÝ NGHĨA VỤ QUÂN SỰ VÀ QUẢN LÝ CÔNG DÂN
 
 TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUÂN SỰ
 

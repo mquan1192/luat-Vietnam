@@ -232,7 +232,7 @@
     {
       "kind": "phu_luc",
       "so": "3",
-      "tieu_de": "MỨC CHI TỐI ĐA ĐỐI VỚI SẢN PHẨM, CỄNG VIỆC GẮN VỚI NGƯỜI THỰC HIỆN CÁC NHIỆM VỤ, HOẠT ĐỘNG TRONG THẨM TRA, THỄNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT; THẨM TRA, PHẤ CHUẨN, QUYẾT ĐỊNH GIA NHẬP ĐIỀU ƯỚC QUỐC TẾ, TỔ CHỨC QUỐC TẾ",
+      "tieu_de": "MỨC CHI TỐI ĐA ĐỐI VỚI SẢN PHẨM, CÔNG VIỆC GẮN VỚI NGƯỜI THỰC HIỆN CÁC NHIỆM VỤ, HOẠT ĐỘNG TRONG THẨM TRA, THÔNG QUA VĂN BẢN QUY PHẠM PHÁP LUẬT; THẨM TRA, PHÊ CHUẨN, QUYẾT ĐỊNH GIA NHẬP ĐIỀU ƯỚC QUỐC TẾ, TỔ CHỨC QUỐC TẾ",
       "noi_dung": [
         "(Ban hành kèm theo Nghị quyết số 15/2026/UBTVQH16 ngày 03/8/2026 của Ủy ban Thường vụ Quốc hội)",
         "| STT | Sản phẩm, công việc | ĐVT | Mức chi tối đa (triệu đồng) |",
@@ -331,6 +331,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"

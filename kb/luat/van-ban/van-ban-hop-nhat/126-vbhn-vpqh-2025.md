@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1311 + 1312_126-VBHN-VPQH.doc`: lưu tại `raw/congbao/46086/2025_1311---1312_126-VBHN-VPQH.doc`, sha256 `dc590ad2cc1a25189e5a5c02b6ff8e283d57cc85868257d4d2cec1c5feac78b2`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -108,7 +108,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 50. Lựa chọn nhà thầu, nhà đầu tư qua mạng
   - Điều 51. Yêu cầu đối với Hệ thống mạng đấu thầu quốc gia
   - Điều 52. Trách nhiệm của tổ chức vận hành Hệ thống mạng đấu thầu quốc gia
-- **Chương V. MUA SẮM TẬP TRUNG; MUA THUỐC, HỂA CHẤT, VẬT TƯ XẪT NGHIỆM, THIẾT BỊ Y TẾ; CUNG CẤP SẢN PHẨM, DỊCH VỤ CỄNG**
+- **Chương V. MUA SẮM TẬP TRUNG; MUA THUỐC, HÓA CHẤT, VẬT TƯ XÉT NGHIỆM, THIẾT BỊ Y TẾ; CUNG CẤP SẢN PHẨM, DỊCH VỤ CÔNG**
   - Điều 53. Mua sắm tập trung
   - Điều 54. Thỏa thuận khung
   - Điều 55. Lựa chọn nhà thầu cung cấp thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế
@@ -1573,7 +1573,7 @@ _126/VBHN-VPQH · Chương IV > Mục 3_
 
 8. Thực hiện trách nhiệm khác theo quy định của Luật này và quy định khác của pháp luật có liên quan.
 
-### Chương V. MUA SẮM TẬP TRUNG; MUA THUỐC, HỂA CHẤT, VẬT TƯ XẪT NGHIỆM, THIẾT BỊ Y TẾ; CUNG CẤP SẢN PHẨM, DỊCH VỤ CỄNG
+### Chương V. MUA SẮM TẬP TRUNG; MUA THUỐC, HÓA CHẤT, VẬT TƯ XÉT NGHIỆM, THIẾT BỊ Y TẾ; CUNG CẤP SẢN PHẨM, DỊCH VỤ CÔNG
 
 ##### Điều 53. Mua sắm tập trung
 

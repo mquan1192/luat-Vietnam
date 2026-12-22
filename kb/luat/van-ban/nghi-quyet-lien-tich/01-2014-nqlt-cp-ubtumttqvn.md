@@ -32,7 +32,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `2014_1021+1022-01_2014_NQLT-CP-UBTƯMTTQVN.pdf`: lưu tại `raw/congbao/14822/2014_1021-1022-01_2014_NQLT-CP-UBTƯMTTQVN.pdf`, sha256 `d9e6d856a4f55b96161aa14ba302c020fc615e1e91544b19c930d90417ca33d1`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -56,7 +56,7 @@ tinh_trang: con_hieu_luc
 - **Chương IV. ĐIỀU KHOẢN THI HÀNH**
   - Điều 15. Hiệu lực thi hành
   - Điều 16. Tổ chức thực hiện
-- **Phụ lục. MẪU VĂN BẢN TRONG BẦU HỀA GIẢI VIẤN, BẦU TỔ TRƯỞNG TỔ HỀA GIẢI, THỄI LÀM HỀA GIẢI VIẤN (Ban hành kốm theo Nghị quyết liờn tịch số 01/2014/NQLT-CP-UBTƯMTTQVN ngày 18 thỏng 11 năm 2014 của Chớnh phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn phối hợp thực hiện một số quy định của phỏp luật về hũa giải ở cơ sở) Mẫu số 01 Biờn bản về kết quả biểu quyết bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 02 Biờn bản kiểm phiếu bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 03 Biờn bản kiểm phiếu bầu hũa giải viờn bằng hỡnh thức phỏt phiếu lấy ý kiến cỏc hộ gia đình Mẫu số 04 Biờn bản về kết quả biểu quyết bầu tổ trưởng tổ hũa giải Mẫu số 05 Biờn bản kiểm phiếu bầu tổ trưởng tổ hũa giải Mẫu số 06 Danh sỏch đề nghị cụng nhận hũa giải viờn Mẫu số 07 Giấy đề nghị cụng nhận tổ trưởng tổ hũa giải Mẫu số 08 Giấy đề nghị về việc thụi làm hũa giải viờn Mẫu số 09 Bỏo cỏo về việc thụi làm hũa giải viờn Mẫu số 01 Xó, phường, thị trấn:**
+- **Phụ lục. MẪU VĂN BẢN TRONG BẦU HÒA GIẢI VIÊN, BẦU TỔ TRƯỞNG TỔ HÒA GIẢI, THÔI LÀM HÒA GIẢI VIÊN (Ban hành kèm theo Nghị quyết liên tịch số 01/2014/NQLT-CP-UBTƯMTTQVN ngày 18 tháng 11 năm 2014 của Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn phối hợp thực hiện một số quy định của pháp luật về hòa giải ở cơ sở) Mẫu số 01 Biên bản về kết quả biểu quyết bầu hòa giải viên tại cuộc họp đại diện các hộ gia đình Mẫu số 02 Biên bản kiểm phiếu bầu hòa giải viên tại cuộc họp đại diện các hộ gia đình Mẫu số 03 Biên bản kiểm phiếu bầu hòa giải viên bằng hình thức phát phiếu lấy ý kiến các hộ gia đình Mẫu số 04 Biên bản về kết quả biểu quyết bầu tổ trưởng tổ hòa giải Mẫu số 05 Biên bản kiểm phiếu bầu tổ trưởng tổ hòa giải Mẫu số 06 Danh sách đề nghị công nhận hòa giải viên Mẫu số 07 Giấy đề nghị công nhận tổ trưởng tổ hòa giải Mẫu số 08 Giấy đề nghị về việc thôi làm hòa giải viên Mẫu số 09 Báo cáo về việc thôi làm hòa giải viên Mẫu số 01 Xã, phường, thị trấn:**
 
 ## Toàn văn
 
@@ -304,7 +304,7 @@ TM. CHÍNH PHỦ THỦ TƯỚNG
 
 Nguyễn Thiện Nhân Nguyễn Tấn Dũng
 
-### Phụ lục. MẪU VĂN BẢN TRONG BẦU HỀA GIẢI VIẤN, BẦU TỔ TRƯỞNG TỔ HỀA GIẢI, THỄI LÀM HỀA GIẢI VIẤN (Ban hành kốm theo Nghị quyết liờn tịch số 01/2014/NQLT-CP-UBTƯMTTQVN ngày 18 thỏng 11 năm 2014 của Chớnh phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn phối hợp thực hiện một số quy định của phỏp luật về hũa giải ở cơ sở) Mẫu số 01 Biờn bản về kết quả biểu quyết bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 02 Biờn bản kiểm phiếu bầu hũa giải viờn tại cuộc họp đại diện cỏc hộ gia đình Mẫu số 03 Biờn bản kiểm phiếu bầu hũa giải viờn bằng hỡnh thức phỏt phiếu lấy ý kiến cỏc hộ gia đình Mẫu số 04 Biờn bản về kết quả biểu quyết bầu tổ trưởng tổ hũa giải Mẫu số 05 Biờn bản kiểm phiếu bầu tổ trưởng tổ hũa giải Mẫu số 06 Danh sỏch đề nghị cụng nhận hũa giải viờn Mẫu số 07 Giấy đề nghị cụng nhận tổ trưởng tổ hũa giải Mẫu số 08 Giấy đề nghị về việc thụi làm hũa giải viờn Mẫu số 09 Bỏo cỏo về việc thụi làm hũa giải viờn Mẫu số 01 Xó, phường, thị trấn:
+### Phụ lục. MẪU VĂN BẢN TRONG BẦU HÒA GIẢI VIÊN, BẦU TỔ TRƯỞNG TỔ HÒA GIẢI, THÔI LÀM HÒA GIẢI VIÊN (Ban hành kèm theo Nghị quyết liên tịch số 01/2014/NQLT-CP-UBTƯMTTQVN ngày 18 tháng 11 năm 2014 của Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn phối hợp thực hiện một số quy định của pháp luật về hòa giải ở cơ sở) Mẫu số 01 Biên bản về kết quả biểu quyết bầu hòa giải viên tại cuộc họp đại diện các hộ gia đình Mẫu số 02 Biên bản kiểm phiếu bầu hòa giải viên tại cuộc họp đại diện các hộ gia đình Mẫu số 03 Biên bản kiểm phiếu bầu hòa giải viên bằng hình thức phát phiếu lấy ý kiến các hộ gia đình Mẫu số 04 Biên bản về kết quả biểu quyết bầu tổ trưởng tổ hòa giải Mẫu số 05 Biên bản kiểm phiếu bầu tổ trưởng tổ hòa giải Mẫu số 06 Danh sách đề nghị công nhận hòa giải viên Mẫu số 07 Giấy đề nghị công nhận tổ trưởng tổ hòa giải Mẫu số 08 Giấy đề nghị về việc thôi làm hòa giải viên Mẫu số 09 Báo cáo về việc thôi làm hòa giải viên Mẫu số 01 Xã, phường, thị trấn:
 
 .................................
 
@@ -326,7 +326,7 @@ Thôn/tổ dân phố...........................................................
 
 Tổ bầu hòa giải viên gồm các thành viên sau đây:
 
-ễng (Bà):........................................................................... - Tổ Trưởng ễng (Bà):........................................................................... - Phú tổ trưởng ễng (Bà):........................................................................... - Thành viờn ễng (Bà):........................................................................... - Thành viờn ễng (Bà):........................................................................... - Thành viờn ễng (Bà):........................................................................... - Thành viờn ễng (Bà):........................................................................... - Thành viờn đã tiến hành xỏc định kết quả biểu quyết bầu hũa giải viờn.
+Ông (Bà):........................................................................... - Tổ Trưởng Ông (Bà):........................................................................... - Phó tổ trưởng Ông (Bà):........................................................................... - Thành viên Ông (Bà):........................................................................... - Thành viên Ông (Bà):........................................................................... - Thành viên Ông (Bà):........................................................................... - Thành viên Ông (Bà):........................................................................... - Thành viên đã tiến hành xác định kết quả biểu quyết bầu hòa giải viên.
 
 Tổng số đại diện hộ gia đình trong thôn, tổ dân phố:...........................................
 
@@ -372,7 +372,7 @@ Thôn/tổ dân phố................................................ tổ chứ
 
 Tổ bầu hòa giải viên gồm các thành viên sau đây:
 
-ễng (Bà):........................................................................... - Tổ Trưởng ễng (Bà):........................................................................... - Phú tổ trưởng ễng (Bà):........................................................................... - Thành viờn ễng (Bà):........................................................................... - Thành viờn ễng (Bà):........................................................................... - Thành viờn ễng (Bà):........................................................................... - Thành viờn ễng (Bà):........................................................................... - Thành viờn đã tiến hành kiểm phiếu bầu hũa giải viờn với sự cú mặt chứng kiến của đại diện hộ gia đình khụng cú thành viờn trong danh sỏch bầu làm hũa giải viờn là ụng (bà):.........................................................., địa chỉ.......................................................
+Ông (Bà):........................................................................... - Tổ Trưởng Ông (Bà):........................................................................... - Phó tổ trưởng Ông (Bà):........................................................................... - Thành viên Ông (Bà):........................................................................... - Thành viên Ông (Bà):........................................................................... - Thành viên Ông (Bà):........................................................................... - Thành viên Ông (Bà):........................................................................... - Thành viên đã tiến hành kiểm phiếu bầu hòa giải viên với sự có mặt chứng kiến của đại diện hộ gia đình không có thành viên trong danh sách bầu làm hòa giải viên là ông (bà):.........................................................., địa chỉ.......................................................
 
 .....................................................................................................................................
 
@@ -424,7 +424,7 @@ Tại:..........................................................................
 
 Tổ bầu hòa giải viên gồm các thành viên sau đây:
 
-ễng (Bà):............................................................................ - Tổ Trưởng ễng (Bà):............................................................................ - Phú tổ trưởng ễng (Bà):........................................................................... - Thành viờn ễng (Bà):............................................................................ - Thành viờn ễng (Bà):............................................................................ - Thành viờn ễng (Bà):............................................................................ - Thành viờn ễng (Bà):............................................................................ - Thành viờn đã tiến hành kiểm phiếu lấy ý kiến cỏc hộ gia đình về việc bầu hũa giải viờn với sự cú mặt chứng kiến của đại diện hộ gia đình khụng cú thành viờn trong danh sỏch bầu làm hũa giải viờn là ụng (bà):................................., địa chỉ................................
+Ông (Bà):............................................................................ - Tổ Trưởng Ông (Bà):............................................................................ - Phó tổ trưởng Ông (Bà):........................................................................... - Thành viên Ông (Bà):............................................................................ - Thành viên Ông (Bà):............................................................................ - Thành viên Ông (Bà):............................................................................ - Thành viên Ông (Bà):............................................................................ - Thành viên đã tiến hành kiểm phiếu lấy ý kiến các hộ gia đình về việc bầu hòa giải viên với sự có mặt chứng kiến của đại diện hộ gia đình không có thành viên trong danh sách bầu làm hòa giải viên là ông (bà):................................., địa chỉ................................
 
 .....................................................................................................................................
 
@@ -518,7 +518,7 @@ tổ chức cuộc họp bầu tổ trưởng tổ hòa giải bằng hình th�
 
 Tổ kiểm phiếu bao gồm các ông (bà) có tên sau đây:
 
-ễng (Bà):................................................................................ - Tổ Trưởng ễng (Bà):................................................................................ - Thành viờn ễng (Bà):................................................................................ - Thành viờn Số lượng hũa giải viờn của tổ hũa giải:................................................................
+Ông (Bà):................................................................................ - Tổ Trưởng Ông (Bà):................................................................................ - Thành viên Ông (Bà):................................................................................ - Thành viên Số lượng hòa giải viên của tổ hòa giải:................................................................
 
 Số lượng hòa giải viên tham dự cuộc họp:...........................................................
 

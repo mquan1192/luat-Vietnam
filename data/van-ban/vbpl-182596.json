@@ -213,7 +213,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CHI PHÍ XEM XẪT, THẨM ĐỊNH TẠI CHỖ TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH; CHI PHÍ XEM XẪT TẠI CHỖ TRONG TỐ TỤNG HÈNH SỰ"
+      "tieu_de": "CHI PHÍ XEM XÉT, THẨM ĐỊNH TẠI CHỖ TRONG TỐ TỤNG DÂN SỰ, TỐ TỤNG HÀNH CHÍNH; CHI PHÍ XEM XÉT TẠI CHỖ TRONG TỐ TỤNG HÌNH SỰ"
     },
     {
       "kind": "muc",
@@ -652,7 +652,7 @@
       "kind": "chuong",
       "so": "VI",
       "noi_dung": [
-        "CHI PHÍ CHO LUẬT SƯ, TRỢ GIÚP VIẤN PHÁP Lí, BÀO CHỮA VIẤN NHÂN DÂN TRONG TRƯỜNG HỢP CHỈ ĐỊNH NGƯỜI BÀO CHỮA TRONG TỐ TỤNG HÈNH SỰ"
+        "CHI PHÍ CHO LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ, BÀO CHỮA VIÊN NHÂN DÂN TRONG TRƯỜNG HỢP CHỈ ĐỊNH NGƯỜI BÀO CHỮA TRONG TỐ TỤNG HÌNH SỰ"
       ]
     },
     {
@@ -1035,7 +1035,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Tài chính, thuế, ngân hàng"

@@ -166,14 +166,14 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIẤN CỐ HỂA ĐÊ ĐIỀU"
+      "tieu_de": "QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU"
     },
     {
       "kind": "muc",
       "so": "1",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "QUY HOẠCH PHỀNG, CHỐNG LŨ CỦA TUYẾN SỄNG Cể ĐÊ"
+        "QUY HOẠCH PHÒNG, CHỐNG LŨ CỦA TUYẾN SÔNG CÓ ĐÊ"
       ]
     },
     {
@@ -345,7 +345,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIẤN CỐ HỂA ĐÊ ĐIỀU",
+      "tieu_de": "ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU",
       "vi_tri": "Chương II"
     },
     {
@@ -802,7 +802,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

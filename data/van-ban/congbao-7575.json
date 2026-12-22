@@ -516,7 +516,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ ĐĂNG Kí, ĐĂNG KIỂM TÀU THUYỀN VÀ BỐ TRÍ THUYỀN VIẤN, SỬ DỤNG CHỨNG CHỈ CHUYẤN MỄN, SỐ THUYỀN VIẤN, HỘ CHIẾU THUYỀN VIẤN",
+      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ ĐĂNG KÝ, ĐĂNG KIỂM TÀU THUYỀN VÀ BỐ TRÍ THUYỀN VIÊN, SỬ DỤNG CHỨNG CHỈ CHUYÊN MÔN, SỐ THUYỀN VIÊN, HỘ CHIẾU THUYỀN VIÊN",
       "vi_tri": "Chương II"
     },
     {
@@ -764,7 +764,7 @@
     {
       "kind": "muc",
       "so": "8",
-      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ HOẠT ĐỘNG ỨNG PHỂ SỰ CỐ TRÀN DẦU, QUẢN Lí TIẾP NHẬN VÀ XỬ Lí CHẤT THẢI LỎNG Cể DẦU TỪ TÀU BIỂN TẠI CẢNG BIỂN",
+      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ HOẠT ĐỘNG ỨNG PHÓ SỰ CỐ TRÀN DẦU, QUẢN LÝ TIẾP NHẬN VÀ XỬ LÝ CHẤT THẢI LỎNG CÓ DẦU TỪ TÀU BIỂN TẠI CẢNG BIỂN",
       "vi_tri": "Chương II"
     },
     {
@@ -1840,7 +1840,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 176 ngày 01/04/2026](https://congbao.chinhphu.vn/cong-bao/176-47092.htm)
 - Bản gốc `2026_176_49/VBHN-VPQH.docx`: lưu tại `raw/congbao/469134/2026_176_49-VBHN-VPQH.docx`, sha256 `507ffb4b542ae27b576266df58a4d6273c72c0d7a5d0415acc9a5766c7bf07e7`
 - Bản gốc `2026_176_49/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -1402,7 +1404,7 @@ _49/VBHN-VPQH · Chương III_
 
 a) Đường cao tốc do Nhà nước đầu tư theo hình thức đầu tư công;
 
-b) Đường cao tốc được đầu tư theo cỏc hỡnh thức khỏc khi kết thỳc hợp đồng, chuyển giao cho Nhà nước.
+b) Đường cao tốc được đầu tư theo các hình thức khác khi kết thúc hợp đồng, chuyển giao cho Nhà nước.
 
 2. Quản lý, sử dụng các nguồn thu từ phí sử dụng đường cao tốc được quy định như sau:
 

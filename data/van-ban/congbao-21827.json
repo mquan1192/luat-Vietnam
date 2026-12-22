@@ -294,7 +294,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THANH TRA VIẤN, CỘNG TÁC VIẤN THANH TRA NGÀNH VĂN HỂA, THỂ THAO VÀ DU LỊCH"
+      "tieu_de": "THANH TRA VIÊN, CỘNG TÁC VIÊN THANH TRA NGÀNH VĂN HÓA, THỂ THAO VÀ DU LỊCH"
     },
     {
       "kind": "dieu",
@@ -442,7 +442,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],

@@ -465,7 +465,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CỄNG BỐ THỄNG TIN TRẤN CỔNG THỄNG TIN QUẢN Lí HOẠT ĐỘNG THƯƠNG MẠI ĐIỆN TỬ"
+      "tieu_de": "CÔNG BỐ THÔNG TIN TRÊN CỔNG THÔNG TIN QUẢN LÝ HOẠT ĐỘNG THƯƠNG MẠI ĐIỆN TỬ"
     },
     {
       "kind": "dieu",
@@ -569,7 +569,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ]

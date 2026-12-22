@@ -1028,7 +1028,7 @@
       "so": "3",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "XỬ Lí TÀI SẢN CỄNG TẠI ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP"
+        "XỬ LÝ TÀI SẢN CÔNG TẠI ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP"
       ]
     },
     {
@@ -1806,7 +1806,7 @@
       "kind": "chuong",
       "so": "X",
       "noi_dung": [
-        "QUẢN Lí, SỬ DỤNG HỂA ĐƠN BÁN TÀI SẢN CỄNG",
+        "QUẢN LÝ, SỬ DỤNG HÓA ĐƠN BÁN TÀI SẢN CÔNG",
         "KHI XỬ LÝ TÀI SẢN CÔNG"
       ]
     },
@@ -2233,7 +2233,7 @@
       "so": "1",
       "vi_tri": "Chương XIV",
       "noi_dung": [
-        "HẠCH TOÁN, THỐNG Kấ, GHI NHẬN THỄNG TIN VỀ TÀI SẢN CỄNG"
+        "HẠCH TOÁN, THỐNG KÊ, GHI NHẬN THÔNG TIN VỀ TÀI SẢN CÔNG"
       ]
     },
     {
@@ -2503,7 +2503,7 @@
       "kind": "chuong",
       "so": "XV",
       "noi_dung": [
-        "CỄNG CỤ TÀI CHÍNH QUẢN Lí RỦI RO ĐỐI VỚI TÀI SẢN CỄNG"
+        "CÔNG CỤ TÀI CHÍNH QUẢN LÝ RỦI RO ĐỐI VỚI TÀI SẢN CÔNG"
       ]
     },
     {
@@ -2691,7 +2691,7 @@
         "ĐẠI DIỆN CƠ QUAN CHỨNG KIẾN (nếu có)",
         "(Ký, ghi rõ họ tên)",
         "Mẫu số 02/TSC-ĐA",
-        "| TẤN CƠ QUAN CHỦ QUẢN TẤN ĐƠN VỊ SỰ NGHIỆP CỄNG LẬP Sụ́: /....-ĐA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày... tháng.... năm..... |",
+        "| TÊN CƠ QUAN CHỦ QUẢN TÊN ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP Số: /....-ĐA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .........., ngày... tháng.... năm..... |",
         "ĐỀ ÁN",
         "Sử dụng tài sản công tại đơn vị sự nghiệp công lập",
         "vào mục đích kinh doanh/cho thuê/liên doanh, liên kết",
@@ -3021,7 +3021,7 @@
         "| NGƯỜI LẬP (Ký, ghi rõ họ tên) | PHỤ TRÁCH KẾ TOÁN (Ký, ghi rõ họ tên) | ........, ngày... tháng... năm... THỦ TRƯỞNG ĐƠN VỊ (Ký, ghi rõ họ tên và đóng dấu) |",
         "Mẫu số 10/TSC-HĐ",
         "TÊN ĐƠN VỊ:......................",
-        "BÁO CÁO TÈNH HÈNH QUẢN Lí,",
+        "BÁO CÁO TÌNH HÌNH QUẢN LÝ,",
         "SỬ DỤNG HÓA ĐƠN BÁN TÀI SẢN CÔNG",
         "Kỳ báo cáo: Từ ngày.../.../....... đến ngày.../.../.....",
         "| STT | KÝ HIỆU SỐ HÓA ĐƠN | TỒN KỲ TRƯỚC (số) | NHẬP TRONG KỲ (số) | XUẤT TRONG KỲ (số) | TỒN CUỐI KỲ (số) | SỐ TIỀN GHI TRÊN HÓA ĐƠN ĐÃ SỬ DỤNG (đồng) |",
@@ -3033,7 +3033,7 @@
         "Mẫu số 11/TSC-HĐ",
         "Ủy ban nhân dân..............",
         "Sở Tài chính/Phòng TC-KH",
-        "SỔ THEO DẾI VIỆC BÁN HỂA ĐƠN BÁN TÀI SẢN CỄNG",
+        "SỔ THEO DÕI VIỆC BÁN HÓA ĐƠN BÁN TÀI SẢN CÔNG",
         "(Áp dụng đối với trường hợp bán quyển hóa đơn)",
         "Tên đơn vị mua hóa đơn:....................................................................................................",
         "Địa chỉ:........................................................ Số điện thoại:.................................................",
@@ -3046,10 +3046,10 @@
         "Mẫu số 12/TSC-HĐ",
         "Ủy ban nhân dân..............",
         "Sở Tài chính/Phòng TC-KH",
-        "SỔ THEO DẾI VIỆC BÁN HỂA ĐƠN BÁN TÀI SẢN CỄNG",
+        "SỔ THEO DÕI VIỆC BÁN HÓA ĐƠN BÁN TÀI SẢN CÔNG",
         "(Áp dụng đối với trường hợp bán hóa đơn lẻ)",
         "Năm.................",
-        "| STT | NGÀY, THÁNG, NĂM | TÊN ĐƠN VỊ MUA HÓA ĐƠN | ĐỊA CHỈ | MST/ MSĐVCQHVNS | KÝ HIỆU HÓA ĐƠN | SỐ HÓA ĐƠN | NGƯỜI MUA HỂA ĐƠN Kí TẤN | GHI CHÚ |",
+        "| STT | NGÀY, THÁNG, NĂM | TÊN ĐƠN VỊ MUA HÓA ĐƠN | ĐỊA CHỈ | MST/ MSĐVCQHVNS | KÝ HIỆU HÓA ĐƠN | SỐ HÓA ĐƠN | NGƯỜI MUA HÓA ĐƠN KÝ TÊN | GHI CHÚ |",
         "| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) |",
         "Mẫu số 13/TSC-HĐ",
         "Ủy ban nhân dân..............",
@@ -3109,7 +3109,7 @@
         "Đơn vị cam kết: Việc khai báo trên là đúng sự thật, nếu sai đơn vị xin chịu trách nhiệm trước pháp luật./.",
         "| Nơi nhận: - Sở Tài chính/Phòng TC-KH............; - Lưu: VT,.... | THỦ TRƯỞNG ĐƠN VỊ (Ký, ghi rõ họ tên và đóng dấu) |",
         "Mẫu số 17a/TSC-QSDĐ",
-        "| CƠ QUAN QUẢN Lí CẤP TRẤN CƠ QUAN, Tễ̉ CHỨC, ĐƠN VỊ QUẢN LÝ, SỬ DỤNG ĐẤT Sụ́: /.............-............ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày........ tháng........ năm....... |",
+        "| CƠ QUAN QUẢN LÝ CẤP TRẤN CƠ QUAN, TỔ CHỨC, ĐƠN VỊ QUẢN LÝ, SỬ DỤNG ĐẤT Số: /.............-............ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày........ tháng........ năm....... |",
         "VĂN BẢN XÁC ĐỊNH GIÁ TRỊ QUYỀN SỬ DỤNG ĐẤT",
         "ĐỂ TÍNH VÀO GIÁ TRỊ TÀI SẢN CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
         "Căn cứ Nghị định số 151/2017/NĐ-CP ngày 26 tháng 12 năm 2017 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công;",
@@ -3130,7 +3130,7 @@
         "2 Ghi cụ thể các hồ sơ pháp lý về đất như: Quyết định giao đất/cho thuê đất/công nhận quyền sử dụng đất; Hợp đồng thuê đất; các giấy tờ khác liên quan đến quyền sử dụng đất.",
         "3 Ghi tên cơ quan quản lý cấp trên trực tiếp của cơ quan/tổ chức/đơn vị.",
         "Mẫu số 17b/TSC-QSDĐ",
-        "| CƠ QUAN QUẢN Lí CẤP TRẤN CƠ QUAN, Tễ̉ CHỨC, ĐƠN VỊ QUẢN LÝ, SỬ DỤNG ĐẤT Sụ́: /.............-............ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày........ tháng........ năm....... |",
+        "| CƠ QUAN QUẢN LÝ CẤP TRẤN CƠ QUAN, TỔ CHỨC, ĐƠN VỊ QUẢN LÝ, SỬ DỤNG ĐẤT Số: /.............-............ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ......., ngày........ tháng........ năm....... |",
         "VĂN BẢN ĐIỀU CHỈNH GIÁ TRỊ QUYỀN SỬ DỤNG ĐẤT",
         "ĐỂ TÍNH VÀO GIÁ TRỊ TÀI SẢN CỦA CƠ QUAN, TỔ CHỨC, ĐƠN VỊ",
         "Căn cứ Nghị định số 151/2017/NĐ-CP ngày 26 tháng 12 năm 2017 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công;",
@@ -3154,7 +3154,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

@@ -29,7 +29,9 @@ linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
 - Đăng trên: [Công báo số 462-VBHN ngày 07/08/2026](https://congbao.chinhphu.vn/cong-bao/462-vbhn-47403.htm)
 - Bản gốc `2026_462-VBHN_123/2026/VBHN-PL-VPQH.docx`: lưu tại `raw/congbao/470219/2026_462-VBHN_123-2026-VBHN-PL-VPQH.docx`, sha256 `4807027a72ed8905e3ade38d7527c7af3df2dde6d0da2821a8469cd09224c279`
 - Bản gốc `2026_462-VBHN_123/2026/VBHN-PL-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -86,7 +88,7 @@ linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
   - Điều 38. Điều kiện, tiêu chuẩn người có công giúp đỡ cách mạng
   - Điều 39. Chế độ ưu đãi đối với người có công giúp đỡ cách mạng
   - Điều 40. Chế độ ưu đãi đối với thân nhân của người có công giúp đỡ cách mạng
-- **Chương III. CỄNG TRÈNH GHI CỄNG LIỆT SĨ, MỘ LIỆT SĨ**
+- **Chương III. CÔNG TRÌNH GHI CÔNG LIỆT SĨ, MỘ LIỆT SĨ**
   - Điều 41. Công trình ghi công liệt sĩ
   - Điều 42. Mộ liệt sĩ
   - Điều 43. Quản lý công trình ghi công liệt sĩ, mộ liệt sĩ
@@ -875,7 +877,7 @@ _123/2026/VBHN-PL-VPQH · Chương II > Mục 11_
 
 3. Trợ cấp mai táng đối với người hoặc tổ chức thực hiện mai táng khi người có công giúp đỡ cách mạng chết.
 
-### Chương III. CỄNG TRÈNH GHI CỄNG LIỆT SĨ, MỘ LIỆT SĨ
+### Chương III. CÔNG TRÌNH GHI CÔNG LIỆT SĨ, MỘ LIỆT SĨ
 
 ##### Điều 41. Công trình ghi công liệt sĩ
 
@@ -1069,7 +1071,7 @@ _123/2026/VBHN-PL-VPQH · Chương V_
 
 ### Chương VI. TẠM ĐÌNH CHỈ, CHẤM DỨT HƯỞNG CHẾ ĐỘ ƯU ĐÃI
 
-NGƯỜI Cể CỄNG VỚI CÁCH MẠNG, XỬ Lí VI PHẠM
+NGƯỜI CÓ CÔNG VỚI CÁCH MẠNG, XỬ LÝ VI PHẠM
 
 ##### Điều 53. Các trường hợp không xem xét công nhận người có công với cách mạng
 

@@ -1139,7 +1139,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "GIẢI PHỂNG MẶT BẰNG XÂY DỰNG CỄNG TRÈNH",
+      "tieu_de": "GIẢI PHÓNG MẶT BẰNG XÂY DỰNG CÔNG TRÌNH",
       "vi_tri": "Chương V"
     },
     {
@@ -1193,7 +1193,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THI CỄNG XÂY DỰNG CỄNG TRÈNH",
+      "tieu_de": "THI CÔNG XÂY DỰNG CÔNG TRÌNH",
       "vi_tri": "Chương V"
     },
     {
@@ -1447,7 +1447,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "GIÁM SÁT THI CỄNG XÂY DỰNG CỄNG TRÈNH",
+      "tieu_de": "GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH",
       "vi_tri": "Chương V"
     },
     {
@@ -1999,7 +1999,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2020_1067 + 1068_16-VBHN-VPQH.doc`: lưu tại `raw/congbao/32399/2020_1067---1068_16-VBHN-VPQH.doc`, sha256 `e664949515cf846a656ca510b12622b6f88998c03a54d0db0631f1c5374f31f1`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -209,7 +209,7 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 13. Không gian đô thị là không gian bao gồm các vật thể kiến trúc đô thị, cây xanh, mặt nước trong đô thị có ảnh hưởng trực tiếp đến cảnh quan đô thị.
 
-14. Cảnh quan đô thị là khụng gian cụ thể cú nhiều hướng quan sỏt ở trong đô thị như khụng gian trước tổ hợp kiến trỳc, quảng trường, đường phố, hố, đường đi bộ, cụng viờn, thảm thực vật, vườn cõy, vườn hoa, đồi, nỳi, gũ đất, đảo, cự lao, triền đất tự nhiờn, dải đất ven bờ biển, mặt hồ, mặt sụng, kờnh, rạch trong đô thị và khụng gian sử dụng chung thuộc đô thị.
+14. Cảnh quan đô thị là không gian cụ thể có nhiều hướng quan sát ở trong đô thị như không gian trước tổ hợp kiến trúc, quảng trường, đường phố, hè, đường đi bộ, công viên, thảm thực vật, vườn cây, vườn hoa, đồi, núi, gò đất, đảo, cù lao, triền đất tự nhiên, dải đất ven bờ biển, mặt hồ, mặt sông, kênh, rạch trong đô thị và không gian sử dụng chung thuộc đô thị.
 
 15. Chỉ tiêu sử dụng đất quy hoạch đô thị là chỉ tiêu để quản lý phát triển không gian, kiến trúc được xác định cụ thể cho một khu vực hay một lô đất bao gồm mật độ xây dựng, hệ số sử dụng đất, chiều cao xây dựng tối đa, tối thiểu của công trình.
 
@@ -1021,7 +1021,7 @@ b) Tổ chức triển khai cắm mốc giới ngoài thực địa theo hồ s�
 
 #### Mục 2
 
-QUẢN Lí KHỄNG GIAN, KIẾN TRÚC, CẢNH QUAN ĐÔ THỊ
+QUẢN LÝ KHÔNG GIAN, KIẾN TRÚC, CẢNH QUAN ĐÔ THỊ
 
 ##### Điều 58. Nguyên tắc quản lý không gian, kiến trúc, cảnh quan đô thị
 
@@ -1077,7 +1077,7 @@ _16/VBHN-VPQH · Chương V > Mục 3_
 
 #### Mục 4
 
-QUẢN Lí XÂY DỰNG HỆ THỐNG CÁC CỄNG TRÈNH HẠ TẦNG
+QUẢN LÝ XÂY DỰNG HỆ THỐNG CÁC CÔNG TRÌNH HẠ TẦNG
 
 VÀ KHÔNG GIAN NGẦM ĐÔ THỊ THEO QUY HOẠCH
 

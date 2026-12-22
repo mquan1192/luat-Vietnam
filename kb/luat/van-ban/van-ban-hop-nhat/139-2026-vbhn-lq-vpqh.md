@@ -35,7 +35,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 525-VBHN ngày 24/09/2026](https://congbao.chinhphu.vn/cong-bao/525-vbhn-47494.htm)
 - Bản gốc `2026_525-VBHN_139/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470542/2026_525-VBHN_139-2026-VBHN-LQ-VPQH.docx`, sha256 `aef3748ee81b2b27b794291c269d8d6c984a2450abc35474ac625d3c8f90aa4d`
 - Bản gốc `2026_525-VBHN_139/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -708,7 +710,7 @@ a) Trường hợp không tham gia bảo hiểm y tế, nếu bị ốm đau, b�
 
 b) Trường hợp không tham gia bảo hiểm xã hội, nếu bị tai nạn làm suy giảm khả năng lao động theo kết luận của Hội đồng giám định y khoa thì được xét trợ cấp tùy theo mức độ suy giảm khả năng lao động; nếu chết thì được hưởng trợ cấp tiền tuất, tiền mai táng phí;
 
-c) Trường hợp bị thương thỡ được xột hưởng chớnh sỏch như thương binh, nếu hy sinh thỡ được xột cụng nhận là liệt sĩ theo quy định của phỏp luật.
+c) Trường hợp bị thương thì được xét hưởng chính sách như thương binh, nếu hy sinh thì được xét công nhận là liệt sĩ theo quy định của pháp luật.
 
 2. Dân quân khi thực hiện biện pháp triệt sản, dân quân nữ khi thực hiện biện pháp đặt vòng tránh thai, dân quân nam có vợ sinh con được nghỉ thực hiện nhiệm vụ Dân quân tự vệ; thời gian được nghỉ theo quy định của pháp luật về bảo hiểm xã hội.
 

@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 133 ngày 28/02/2026](https://congbao.chinhphu.vn/cong-bao/133-47032.htm)
 - Bản gốc `2026_133_20/VBHN-VPQH.docx`: lưu tại `raw/congbao/468973/2026_133_20-VBHN-VPQH.docx`, sha256 `b45eb9d18a518a9855f9eb18a8c0b9e85105a19b4124ebfb42df98d49f3170c2`
 - Bản gốc `2026_133_20/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -83,7 +85,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Mục 8. PHÁT TRIỂN BỀN VỮNG CÔNG NGHIỆP CÔNG NGHỆ SỐ**
   - Điều 32. Phát triển bền vững trong công nghiệp công nghệ số
   - Điều 33. Phát triển sản phẩm, dịch vụ công nghệ số thân thiện môi trường
-- **Mục 9. THỄNG TIN VỀ CỄNG NGHIỆP CỄNG NGHỆ SỐ**
+- **Mục 9. THÔNG TIN VỀ CÔNG NGHIỆP CÔNG NGHỆ SỐ**
   - Điều 34. Hệ thống thông tin quốc gia, cơ sở dữ liệu công nghiệp công nghệ số
   - Điều 35. Trách nhiệm cung cấp, thu thập, cập nhật và quản lý cơ sở dữ liệu công nghiệp công nghệ số
 - **Chương III. CÔNG NGHIỆP BÁN DẪN**
@@ -676,7 +678,7 @@ _20/VBHN-VPQH · Chương II > Mục 8_
 
 2. Nhà nước có cơ chế hỗ trợ tổ chức, doanh nghiệp nghiên cứu, cải tiến, chuyển đổi hoạt động công nghiệp công nghệ số để tạo ra sản phẩm, dịch vụ công nghệ số là sản phẩm, dịch vụ thân thiện môi trường theo quy định pháp luật về bảo vệ môi trường từ nguồn tài chính cho phát triển công nghiệp công nghệ số quy định tại Điều 11 của Luật này.
 
-#### Mục 9. THỄNG TIN VỀ CỄNG NGHIỆP CỄNG NGHỆ SỐ
+#### Mục 9. THÔNG TIN VỀ CÔNG NGHIỆP CÔNG NGHỆ SỐ
 
 ##### Điều 34. Hệ thống thông tin quốc gia, cơ sở dữ liệu công nghiệp công nghệ số
 

@@ -2367,14 +2367,14 @@
         "Căn cứ Quyết định số............. của Thủ tướng Chính phủ về tiêu chuẩn, định mức nhà ở công vụ;",
         "Căn cứ Quyết định số... ngày... tháng...năm.... của (cơ quan đại diện chủ sở hữu nhà ở công vụ).... về việc bố trí cho thuê nhà ở công vụ;",
         "Hai bên chúng tôi gồm:",
-        "BẤN CHO THUẤ NHÀ Ở CỄNG VỤ (sau đây gọi tắt là Bờn cho thuờ):",
+        "BÊN CHO THUÊ NHÀ Ở CÔNG VỤ (sau đây gọi tắt là Bên cho thuê):",
         "- Ông (bà):................................................................ Chức vụ:.............................",
         "- Số CCCD:.......................................... cấp ngày.../.../..., tại................................",
         "- Đại diện cho:.......................................................................................................",
         "- Địa chỉ cơ quan:..................................................................................................",
         "- Điện thoại:.................................................... Fax:..............................................",
         "- Số tài khoản:............................................... tại Kho bạc:....................................",
-        "BẤN THUẤ NHÀ Ở CỄNG VỤ (sau đây gọi tắt là Bờn thuờ):",
+        "BÊN THUÊ NHÀ Ở CÔNG VỤ (sau đây gọi tắt là Bên thuê):",
         "- Ông (bà):....................................................... Chức vụ:......................................",
         "- Số định danh cá nhân:.........................................................................................",
         "- Điện thoại:.................................................... Fax (nếu có):................................",
@@ -2443,7 +2443,7 @@
         "Điều 7. Điều khoản thi hành",
         "1. Các Bên cùng cam kết thực hiện đúng các nội dung thỏa thuận trong Hợp đồng. Trường hợp có tranh chấp hoặc vi phạm hợp đồng thì các bên thương lượng giải quyết, nếu không thương lượng được thì đề nghị Tòa án nhân dân giải quyết.",
         "2. Hợp đồng này có hiệu lực kể từ ngày ký và được lập thành....bản, có giá trị như nhau, mỗi bên giữ.... bản.",
-        "| BẤN THUẤ NHÀ Ở CỄNG VỤ (Ký và ghi rừ họ tờn) | BẤN CHO THUẤ NHÀ Ở CỄNG VỤ (Ký tờn, đóng dấu và ghi rừ họ tờn, chức vụ của người ký) |",
+        "| BÊN THUÊ NHÀ Ở CÔNG VỤ (Ký và ghi rõ họ tên) | BÊN CHO THUÊ NHÀ Ở CÔNG VỤ (Ký tên, đóng dấu và ghi rõ họ tên, chức vụ của người ký) |",
         "Mẫu số 03. Đơn đề nghị thuê nhà ở công vụ",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
@@ -2517,7 +2517,7 @@
     {
       "kind": "phu_luc",
       "so": "V",
-      "tieu_de": "CÁC MẪU LIẤN QUAN ĐẾN THUẤ, THUẤ MUA, MUA NHÀ Ở PHỤC VỤ TÁI ĐỊNH CƯ, NHÀ Ở CŨ THUỘC TÀI SẢN CỄNG",
+      "tieu_de": "CÁC MẪU LIÊN QUAN ĐẾN THUÊ, THUÊ MUA, MUA NHÀ Ở PHỤC VỤ TÁI ĐỊNH CƯ, NHÀ Ở CŨ THUỘC TÀI SẢN CÔNG",
       "noi_dung": [
         "(Kèm theo Nghị định số 95/2024/NĐ-CP ngày 24 tháng 7 năm 2024 của Chính phủ)",
         "| Mẫu số 01 | Đơn đề nghị thuê, thuê mua, mua nhà ở phục vụ tái định cư |",
@@ -2691,7 +2691,7 @@
         "2.1.1. Chi phí trực tiếp:",
         "a) Chi phí sử dụng năng lượng, nguyên, nhiên, vật liệu và các chi phí khác (nếu có) để phục vụ công tác vận hành nhà chung cư (bao gồm thang máy, máy bơm nước, máy phát điện dự phòng, hệ thống hạ tầng kỹ thuật và các trang thiết bị khác);",
         "b) Chi phí nhân công điều khiển và duy trì hoạt động của hệ thống trang thiết bị nhà chung cư (bao gồm thang máy, máy bơm nước, máy phát điện dự phòng, hệ thống hạ tầng kỹ thuật và các trang thiết bị khác);",
-        "c) Chi phớ cho cỏc dịch vụ trong khu nhà chung cư như: bảo vệ, vệ sinh mụi trường, thu gom rỏc thải, chăm súc vườn hoa, cõy cảnh, diệt cụn trựng và cỏc dịch vụ khỏc (nếu cú) được xỏc định trờn cơ sở khối lượng cụng việc cần thực hiện và mức giao khoỏn thỏa thuận trong hợp đồng dịch vụ;",
+        "c) Chi phí cho các dịch vụ trong khu nhà chung cư như: bảo vệ, vệ sinh môi trường, thu gom rác thải, chăm sóc vườn hoa, cây cảnh, diệt côn trùng và các dịch vụ khác (nếu có) được xác định trên cơ sở khối lượng công việc cần thực hiện và mức giao khoán thỏa thuận trong hợp đồng dịch vụ;",
         "d) Chi phí điện chiếu sáng công cộng, nước công cộng trong khu nhà chung cư;",
         "đ) Chi phí văn phòng phẩm, bàn ghế, phòng làm việc, chi phí điện, nước sinh hoạt và một số chi phí khác của bộ phận quản lý nhà chung cư.",
         "2.1.2. Chi phí quản lý chung của đơn vị quản lý vận hành được phân bổ vào giá dịch vụ nhà chung cư, bao gồm:",
@@ -2722,7 +2722,7 @@
     {
       "kind": "phu_luc",
       "so": "VIII",
-      "tieu_de": "PHƯƠNG PHÁP XÁC ĐỊNH GIÁ TRỊ CỀN LẠI CỦA NHÀ Ở CŨ THUỘC TÀI SẢN CỄNG, HỆ SỐ ĐIỀU CHỈNH GIÁ TRỊ SỬ DỤNG CỦA NHÀ Ở CŨ THUỘC TÀI SẢN CỄNG",
+      "tieu_de": "PHƯƠNG PHÁP XÁC ĐỊNH GIÁ TRỊ CÒN LẠI CỦA NHÀ Ở CŨ THUỘC TÀI SẢN CÔNG, HỆ SỐ ĐIỀU CHỈNH GIÁ TRỊ SỬ DỤNG CỦA NHÀ Ở CŨ THUỘC TÀI SẢN CÔNG",
       "noi_dung": [
         "(Kèm theo Nghị định số 95/2024/NĐ-CP ngày 24 tháng 7 năm 2024 của Chính phủ)",
         "1. Phương pháp xác định giá trị còn lại của nhà ở cũ thuộc tài sản công khi thực hiện bán nhà ở này",
@@ -3016,9 +3016,9 @@
       "so": "XIII",
       "tieu_de": "MẪU GIẤY CHỨNG NHẬN ĐÃ HOÀN THÀNH KHÓA ĐÀO TẠO, BỒI DƯỠNG KIẾN THỨC",
       "noi_dung": [
-        "CHUYẤN MỄN, NGHIỆP VỤ QUẢN Lí VẬN HÀNH NHÀ CHUNG CƯ",
+        "CHUYÊN MÔN, NGHIỆP VỤ QUẢN LÝ VẬN HÀNH NHÀ CHUNG CƯ",
         "(Kèm theo Nghị định số 95/2024/NĐ-CP ngày 24 tháng 7 năm 2024 của Chính phủ)",
-        "| TÊN CƠ SỞ ĐÀO TẠO Ảnh 3 x 4 (đóng dấu nổi của cơ sở đào tạo) Số:........./ĐTQLVH(1) (..................) (2) | CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc GIẤY CHỨNG NHẬN ĐÃ HOÀN THÀNH KHỂA ĐÀO TẠO CHUYẤN MỄN, NGHIỆP VỤ QUẢN Lí VẬN HÀNH NHÀ CHUNG CƯ TẤN CƠ SỞ ĐÀO TẠO(3) Cấp cho ụng/bà:........................... Số định danh cỏ nhõn/CCCD (Hộ chiếu) số:...... cấp ngày..../..../ tại ... Đã hoàn thành khúa đào tạo chuyờn mụn, nghiệp vụ quản lý vận hành nhà chung cư tổ chức tại: .............................................................................................. Từ ngày...... thỏng...... năm...... Đến ngày... thỏng...... năm...... Xếp loại:.................. ..., ngày... thỏng... năm.... THỦ TRƯỞNG CƠ SỞ ĐÀO TẠO (4) (Ký, ghi rừ họ tờn và đóng dấu) |",
+        "| TÊN CƠ SỞ ĐÀO TẠO Ảnh 3 x 4 (đóng dấu nổi của cơ sở đào tạo) Số:........./ĐTQLVH(1) (..................) (2) | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc GIẤY CHỨNG NHẬN ĐÃ HOÀN THÀNH KHÓA ĐÀO TẠO CHUYÊN MÔN, NGHIỆP VỤ QUẢN LÝ VẬN HÀNH NHÀ CHUNG CƯ TẤN CƠ SỞ ĐÀO TẠO(3) Cấp cho ông/bà:........................... Số định danh cỏ nhân/CCCD (Hộ chiếu) số:...... cấp ngày..../..../ tại ... Đã hoàn thành khóa đào tạo chuyên mụn, nghiệp vụ quản lý vận hành nhà chung cư tổ chức tại: .............................................................................................. Từ ngày...... tháng...... năm...... Đến ngày... tháng...... năm...... Xếp loại:.................. ..., ngày... tháng... năm.... THỦ TRƯỞNG CƠ SỞ ĐÀO TẠO (4) (Ký, ghi rõ họ tên và đóng dấu) |",
         "Ghi chú:",
         "1. Số giấy chứng nhận được ghi theo thứ tự; trường hợp cấp đổi hoặc cấp lại giấy chứng nhận thì ghi theo số giấy chứng nhận cũ; trường hợp cơ sở khác cấp lại giấy chứng nhận thì ghi theo số mới.",
         "2. Ghi cấp đổi hoặc cấp lại; trường hợp cấp lại thì ghi (cấp lại lần thứ.....).",
@@ -3031,7 +3031,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

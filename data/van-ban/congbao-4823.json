@@ -144,7 +144,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUYỀN, TRÁCH NHIỆM CỦA CỄNG ĐOÀN VÀ ĐOÀN VIẤN CỄNG ĐOÀN"
+      "tieu_de": "QUYỀN, TRÁCH NHIỆM CỦA CÔNG ĐOÀN VÀ ĐOÀN VIÊN CÔNG ĐOÀN"
     },
     {
       "kind": "muc",
@@ -488,7 +488,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

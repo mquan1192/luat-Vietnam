@@ -4311,7 +4311,7 @@
     {
       "kind": "chuong",
       "so": "XXII",
-      "tieu_de": "THỦ TỤC GIẢI QUYẾT YẤU CẦU THỄNG BÁO TÈM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ",
+      "tieu_de": "THỦ TỤC GIẢI QUYẾT YÊU CẦU THÔNG BÁO TÌM KIẾM NGƯỜI VẮNG MẶT TẠI NƠI CƯ TRÚ",
       "vi_tri": "Phần thứ năm"
     },
     {
@@ -4669,7 +4669,7 @@
     {
       "kind": "chuong",
       "so": "XXVII",
-      "tieu_de": "THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI",
+      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI",
       "vi_tri": "Phần thứ sáu"
     },
     {
@@ -4800,7 +4800,7 @@
     {
       "kind": "chuong",
       "so": "XXVIII",
-      "tieu_de": "THỦ TỤC XẪT ĐƠN YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI KHỄNG Cể YẤU CẦU THI HÀNH TẠI VIỆT NAM",
+      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM",
       "vi_tri": "Phần thứ sáu"
     },
     {
@@ -4853,7 +4853,7 @@
     {
       "kind": "chuong",
       "so": "XXIX",
-      "tieu_de": "THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM QUYẾT ĐỊNH CỦA TRỌNG TÀI NƯỚC NGOÀI",
+      "tieu_de": "THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM QUYẾT ĐỊNH CỦA TRỌNG TÀI NƯỚC NGOÀI",
       "vi_tri": "Phần thứ sáu"
     },
     {
@@ -5572,7 +5572,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],

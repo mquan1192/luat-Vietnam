@@ -78,7 +78,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "TRÁCH NHIỆM TRUYỀN TIN; TẦN SUẤT, THỜI LƯỢNG PHÁT TIN; MẠNG LƯỚI THỄNG TIN, TRANG THIẾT BỊ PHỤC VỤ HOẠT ĐỘNG CHỈ ĐẠO, CHỈ HUY ỨNG PHỂ THIẤN TAI",
+      "tieu_de": "TRÁCH NHIỆM TRUYỀN TIN; TẦN SUẤT, THỜI LƯỢNG PHÁT TIN; MẠNG LƯỚI THÔNG TIN, TRANG THIẾT BỊ PHỤC VỤ HOẠT ĐỘNG CHỈ ĐẠO, CHỈ HUY ỨNG PHÓ THIÊN TAI",
       "vi_tri": "Chương II"
     },
     {
@@ -484,7 +484,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

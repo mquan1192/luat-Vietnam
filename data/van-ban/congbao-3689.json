@@ -131,7 +131,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XỬ Lí THỄNG TIN PHÁT HIỆN LÃNG PHÍ VÀ BIỆN PHÁP BẢO VỆ NGƯỜI CUNG CẤP THỄNG TIN PHÁT HIỆN LÃNG PHÍ",
+      "tieu_de": "XỬ LÝ THÔNG TIN PHÁT HIỆN LÃNG PHÍ VÀ BIỆN PHÁP BẢO VỆ NGƯỜI CUNG CẤP THÔNG TIN PHÁT HIỆN LÃNG PHÍ",
       "vi_tri": "Chương II"
     },
     {
@@ -569,7 +569,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

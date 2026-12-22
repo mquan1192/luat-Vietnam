@@ -751,7 +751,7 @@
         "TÊN LỆ PHÍ",
         "CƠ QUAN QUY ĐỊNH",
         "I",
-        "LỆ PHÍ QUẢN Lí NHÀ NƯỚC LIẤN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CỄNG DÂN",
+        "LỆ PHÍ QUẢN LÝ NHÀ NƯỚC LIÊN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN",
         "Lệ phí quốc tịch Bộ Tài chính * Bộ Tài chính quy định đối với hoạt động do cơ quan trung ương cấp;",
         "* Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động do cơ quan địa phương thực hiện.",
         "Lệ phí đăng ký cư trú * Bộ Tài chính quy định đối Lệ phí cấp chứng minh nhân dân, căn cước với hoạt động do cơ quan công dân trung ương cấp;",
@@ -908,7 +908,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

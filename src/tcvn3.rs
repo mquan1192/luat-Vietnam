@@ -123,13 +123,77 @@ pub fn convert_if_marked(s: &str) -> String {
     }
 }
 
+/// Từ có dấu hiệu chắc chắn là chữ TCVN3: ký tự đánh dấu đứng cạnh chữ cái. Chữ hoa có dấu của
+/// Unicode ("HÒA", "Ông") trùng mã với chữ TCVN3 nên chỉ tính khi đứng sau một chữ và cạnh chữ thường
+/// ("KiÓm"); "ñ" không tính vì hay là "đ" của phông khác.
+fn la_tu_tcvn3(w: &str) -> bool {
+    let c: Vec<char> = w.chars().collect();
+    (0..c.len()).any(|i| {
+        if !is_marker(c[i]) || "ñÑðÐ".contains(c[i]) {
+            return false;
+        }
+        let truoc = i.checked_sub(1).map(|j| c[j]);
+        let sau = c.get(i + 1).copied();
+        let chu = |x: Option<char>| x.is_some_and(char::is_alphabetic);
+        let thuong = |x: Option<char>| x.is_some_and(char::is_lowercase);
+        if "ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝ".contains(c[i]) {
+            chu(truoc) && (thuong(truoc) || thuong(sau))
+        } else {
+            chu(truoc) || chu(sau)
+        }
+    })
+}
+
 /// Đoạn lẻ gõ TCVN3 trong văn bản Unicode (hay gặp ở bản .rtf cũ: tiêu đề "§iÒu 13. KiÓm ®Þnh"):
-/// chuyển khi có từ 3 ký tự chỉ TCVN3 mới có và không có chữ Việt Unicode.
+/// chuyển khi có từ 3 từ chắc chắn là TCVN3. Phần lớn từ có dấu là TCVN3 thì chuyển cả các từ không rõ
+/// ("cã"); không thì chỉ chuyển đúng các từ chắc chắn, để "không", "pháp luật" gõ Unicode còn nguyên.
 pub fn convert_mixed(s: &str) -> String {
-    if s.chars().filter(|&c| is_marker(c)).count() < 3 {
+    let chac = s.split(' ').filter(|w| la_tu_tcvn3(w)).count();
+    if chac < 3 {
         return s.to_string();
     }
-    convert_tokens(s)
+    let mo_ho = s
+        .split(' ')
+        .filter(|w| !has_unicode_vi(w) && !la_tu_tcvn3(w))
+        .filter(|w| w.chars().any(|c| map(c).is_some() && c.is_alphabetic()))
+        .count();
+    if chac >= mo_ho {
+        return convert_tokens(s);
+    }
+    s.split(' ')
+        .map(|w| {
+            if la_tu_tcvn3(w) {
+                convert(w)
+            } else {
+                w.to_string()
+            }
+        })
+        .collect::<Vec<_>>()
+        .join(" ")
+}
+
+/// "ñ", "ð" sót lại từ file PDF có phông gõ sai mã: "ñược" → "được", "ðiều" → "Điều". Riêng "ñy ban",
+/// "ñng hộ", "chñ" là chữ "ủ" của TCVN3 (chữ "đ" chỉ đứng đầu tiếng, trước nguyên âm).
+pub fn sua_d(s: &str) -> std::borrow::Cow<'_, str> {
+    if !s.contains(['ñ', 'Ñ', 'ð']) {
+        return s.into();
+    }
+    let c: Vec<char> = s.chars().collect();
+    let mut o = String::with_capacity(s.len());
+    for (i, &x) in c.iter().enumerate() {
+        let dau_tieng = i == 0 || !c[i - 1].is_alphabetic();
+        let sau = c.get(i + 1).copied().unwrap_or(' ');
+        let truoc_nguyen_am = sau.is_alphabetic() && !"nNyY".contains(sau);
+        o.push(match x {
+            'ð' => 'Đ',
+            'ñ' if dau_tieng && !truoc_nguyen_am && sau.is_alphabetic() => 'ủ',
+            'ñ' if !dau_tieng => 'ủ',
+            'ñ' => 'đ',
+            'Ñ' => 'Đ',
+            x => x,
+        });
+    }
+    o.into()
 }
 
 /// Chuyển đoạn trong văn bản đã xác định là TCVN3: đoạn lẫn chữ Unicode thì chuyển từng từ.
@@ -200,6 +264,17 @@ mod tests {
             "Điều 13. Kiểm định"
         );
         assert_eq!(convert_mixed("Sản phẩm® ©"), "Sản phẩm® ©");
+        // Chữ hoa có dấu của Unicode trùng mã TCVN3: đoạn này đã đúng, không được đổi.
+        for s in [
+            "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM, CÔNG BỐ, PHÒNG: Hạnh phúc, không, pháp luật",
+            "Ông A, Ô B · § 5 « không » ¬ có của công ty",
+        ] {
+            assert_eq!(convert_mixed(s), s);
+        }
+        assert_eq!(
+            sua_d("ñược ðiều ñy ban, chñ sở hữu ñ)"),
+            "được Điều ủy ban, chủ sở hữu đ)"
+        );
         assert_eq!(
             convert_mixed("\u{a7}i\u{d2}u 13. Ki\u{d3}m \u{ae}\u{de}nh thiết bị"),
             "Điều 13. Kiểm định thiết bị"

@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1291 + 1292_111-VBHN-VPQH.doc`: lưu tại `raw/congbao/46047/2025_1291---1292_111-VBHN-VPQH.doc`, sha256 `255bd640f0bbde2842da88ac6be7d789e4c1be5c240aca8c2885afc1b45eeba5`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -1609,7 +1609,7 @@ d) Có hành vi vi phạm pháp luật khác.
 
 #### Mục 4
 
-THẨM TRA VIẤN TỀA ÁN, THƯ Kí TỀA ÁN
+THẨM TRA VIÊN TÒA ÁN, THƯ KÝ TÒA ÁN
 
 Điều 111. Thẩm tra viên Tòa án
 

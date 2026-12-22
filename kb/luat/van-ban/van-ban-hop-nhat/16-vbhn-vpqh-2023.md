@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2023_1227 + 1228_16-VBHN-VPQH.doc`: lưu tại `raw/congbao/40476/2023_1227---1228_16-VBHN-VPQH.doc`, sha256 `7995b4c1f517a526646db43c91c73d8888831d083c01baf4d6f02a8461df6915`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -763,7 +763,7 @@ Việc công bố, công khai quy hoạch đô thị, quy hoạch nông thôn th
 
 ### Chương III
 
-THẨM ĐỊNH, QUYẤ́T ĐỊNH HOẶC PHẤ DUYỆT, CỄNG Bễ́
+THẨM ĐỊNH, QUYẤ́T ĐỊNH HOẶC PHÊ DUYỆT, CÔNG BỐ
 
 VÀ CUNG CẤP THÔNG TIN QUY HOẠCH
 
@@ -899,7 +899,7 @@ Nội dung quyết định hoặc phê duyệt quy hoạch bao gồm các nội 
 
 #### Mục 3
 
-CỄNG Bễ́ VÀ CUNG CẤP THỄNG TIN QUY HOẠCH
+CÔNG BỐ VÀ CUNG CẤP THÔNG TIN QUY HOẠCH
 
 ##### Điều 38. Công bố quy hoạch
 
@@ -1484,7 +1484,7 @@ d) Các quy hoạch về đầu tư phát triển hàng hóa, dịch vụ, sản
 
 ### Phụ lục III. DANH MỤC CÁC BỘ LUẬT, LUẬT CÓ QUY ĐỊNH
 
-LIẤN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, Bễ̉ SUNG
+LIÊN QUAN ĐẾN QUY HOẠCH CẦN SỬA ĐỔI, BỔ SUNG
 
 | TT | TÊN BỘ LUẬT, LUẬT | CÁC ĐIỂM, KHOẢN, ĐIỀU CẦN SỬA ĐỔI, BỔ SUNG |
 |---|---|---|

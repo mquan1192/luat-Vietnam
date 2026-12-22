@@ -621,7 +621,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "CHO THÔI GIỮ CHỨC VỤ, TỪ CHỨC, MIỄN NHIỆM, TẠM ĐÌNH CHỈ CỄNG TÁC, THỄI VIỆC, NGHỈ HƯU, MIỄN TRỪ TRÁCH NHIỆM"
+      "tieu_de": "CHO THÔI GIỮ CHỨC VỤ, TỪ CHỨC, MIỄN NHIỆM, TẠM ĐÌNH CHỈ CÔNG TÁC, THÔI VIỆC, NGHỈ HƯU, MIỄN TRỪ TRÁCH NHIỆM"
     },
     {
       "kind": "muc",
@@ -864,6 +864,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

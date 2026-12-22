@@ -91,7 +91,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CUNG CẤP THỄNG TIN CỦA CƠ QUAN NHÀ NƯỚC TRẤN MỄI TRƯỜNG MẠNG"
+      "tieu_de": "CUNG CẤP THÔNG TIN CỦA CƠ QUAN NHÀ NƯỚC TRÊN MÔI TRƯỜNG MẠNG"
     },
     {
       "kind": "dieu",
@@ -220,7 +220,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CUNG CẤP DỊCH VỤ CỄNG TRỰC TUYẾN TRẤN MỄI TRƯỜNG MẠNG"
+      "tieu_de": "CUNG CẤP DỊCH VỤ CÔNG TRỰC TUYẾN TRÊN MÔI TRƯỜNG MẠNG"
     },
     {
       "kind": "dieu",
@@ -320,7 +320,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "BẢO ĐẢM HOẠT ĐỘNG CUNG CẤP THỄNG TIN VÀ DỊCH VỤ CỄNG TRỰC TUYẾN TRẤN MỄI TRƯỜNG MẠNG"
+      "tieu_de": "BẢO ĐẢM HOẠT ĐỘNG CUNG CẤP THÔNG TIN VÀ DỊCH VỤ CÔNG TRỰC TUYẾN TRÊN MÔI TRƯỜNG MẠNG"
     },
     {
       "kind": "muc",
@@ -513,7 +513,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp",
     "Giáo dục, khoa học, thông tin"

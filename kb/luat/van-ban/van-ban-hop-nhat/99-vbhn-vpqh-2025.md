@@ -43,7 +43,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1267 + 1268_99-VBHN-VPQH.doc`: lưu tại `raw/congbao/46013/2025_1267---1268_99-VBHN-VPQH.doc`, sha256 `15b3b7d79f326c40f2a33632f2fbf01d12d7f0b855466f5f93f40101f6f6bf52`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -488,7 +488,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 393. Quyết định tuyên bố một người là đã chết
   - Điều 394. Đơn yêu cầu hủy bỏ quyết định tuyên bố một người là đã chết
   - Điều 395. Quyết định hủy bỏ quyết định tuyên bố một người là đã chết
-- **Chương XXVIII. THỦ TỤC GIẢI QUYẾT YẤU CẦU CỄNG NHẬN THUẬN TÈNH LY HỄN, THỎA THUẬN NUỄI CON, CHIA TÀI SẢN KHI LY HỄN**
+- **Chương XXVIII. THỦ TỤC GIẢI QUYẾT YÊU CẦU CÔNG NHẬN THUẬN TÌNH LY HÔN, THỎA THUẬN NUÔI CON, CHIA TÀI SẢN KHI LY HÔN**
   - Điều 396. Đơn yêu cầu công nhận thuận tình ly hôn, thỏa thuận nuôi con, chia tài sản khi ly hôn
   - Điều 397. Hòa giải và công nhận thuận tình ly hôn, thỏa thuận nuôi con, chia tài sản khi ly hôn
 - **Chương XXIX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ VĂN BẢN CÔNG CHỨNG VÔ HIỆU**
@@ -498,7 +498,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Chương XXX. THỦ TỤC GIẢI QUYẾT YÊU CẦU TUYÊN BỐ HỢP ĐỒNG LAO ĐỘNG VÔ HIỆU; THỎA ƯỚC LAO ĐỘNG TẬP THỂ VÔ HIỆU**
   - Điều 401. Yêu cầu tuyên bố hợp đồng lao động vô hiệu, thỏa ước lao động tập thể vô hiệu
   - Điều 402. Xem xét yêu cầu tuyên bố hợp đồng lao động vô hiệu, thỏa ước lao động tập thể vô hiệu
-- **Chương XXXI. THỦ TỤC XẪT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CỄNG**
+- **Chương XXXI. THỦ TỤC XÉT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CÔNG**
   - Điều 403. Yêu cầu Tòa án xét tính hợp pháp của cuộc đình công
   - Điều 404. Thủ tục gửi đơn yêu cầu Tòa án xét tính hợp pháp của cuộc đình công
   - Điều 405. Thẩm quyền xét tính hợp pháp của cuộc đình công
@@ -522,7 +522,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 420. Quyền yêu cầu Tòa án bắt giữ tàu bay, tàu biển
   - Điều 421. Thẩm quyền của Tòa án bắt giữ tàu bay, tàu biển
   - Điều 422. Thủ tục bắt giữ tàu bay, tàu biển
-- **Phần bảy. THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI**
+- **Phần bảy. THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI**
 - **Chương XXXV. QUY ĐỊNH CHUNG VỀ THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI**
   - Điều 423. Bản án, quyết định dân sự của Tòa án nước ngoài được công nhận và cho thi hành tại Việt Nam
   - Điều 424. Phán quyết của Trọng tài nước ngoài được công nhận và cho thi hành tại Việt Nam
@@ -533,8 +533,8 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 429. Bảo đảm quyền chuyển tiền, tài sản thi hành bản án, quyết định dân sự của Tòa án nước ngoài, phán quyết của Trọng tài nước ngoài
   - Điều 430. Lệ phí, chi phí xét đơn yêu cầu công nhận và cho thi hành hoặc không công nhận bản án, quyết định dân sự của Tòa án nước ngoài; công nhận và cho thi hành phán quyết của Trọng tài nước ngoài
   - Điều 431. Bản án, quyết định dân sự của Tòa án nước ngoài, quyết định của cơ quan khác có thẩm quyền của nước ngoài đương nhiên được công nhận tại Việt Nam
-- **Chương XXXVI. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI; THỦ TỤC XẪT ĐƠN YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI**
-- **Mục 1. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
+- **Chương XXXVI. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
+- **Mục 1. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
   - Điều 432. Thời hiệu yêu cầu công nhận và cho thi hành
   - Điều 433. Đơn yêu cầu công nhận và cho thi hành
   - Điều 434. Giấy tờ, tài liệu gửi kèm theo đơn yêu cầu
@@ -547,16 +547,16 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 441. Gửi quyết định của Tòa án
   - Điều 442. Kháng cáo, kháng nghị
   - Điều 443. Xét kháng cáo, kháng nghị
-- **Mục 2. THỦ TỤC XẪT ĐƠN YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
+- **Mục 2. THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
   - Điều 444. Thời hiệu yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài tại Việt Nam
   - Điều 445. Đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài tại Việt Nam
   - Điều 446. Giấy tờ, tài liệu gửi kèm theo đơn yêu cầu; thủ tục xét đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài tại Việt Nam
-- **Mục 3. THỦ TỤC YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
+- **Mục 3. THỦ TỤC YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI**
   - Điều 447. Thời hiệu yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam
   - Điều 448. Đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam
   - Điều 449. Thủ tục thụ lý, giải quyết đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam
   - Điều 450. Gửi quyết định của Tòa án và việc kháng cáo, kháng nghị
-- **Chương XXXVII. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI**
+- **Chương XXXVII. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI**
   - Điều 451. Thời hạn gửi đơn yêu cầu công nhận và cho thi hành
   - Điều 452. Đơn yêu cầu công nhận và cho thi hành tại Việt Nam phán quyết của Trọng tài nước ngoài
   - Điều 453. Giấy tờ, tài liệu gửi kèm theo đơn yêu cầu
@@ -6091,7 +6091,7 @@ _99/VBHN-VPQH · Phần thứ sáu > Chương XXVII_
 
 Trường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định hủy bỏ quyết định tuyên bố một người là đã chết; trong quyết định này, Tòa án phải quyết định về hậu quả pháp lý của việc hủy bỏ quyết định tuyên bố một người là đã chết theo quy định của Bộ luật Dân sự.
 
-### Chương XXVIII. THỦ TỤC GIẢI QUYẾT YẤU CẦU CỄNG NHẬN THUẬN TÈNH LY HỄN, THỎA THUẬN NUỄI CON, CHIA TÀI SẢN KHI LY HỄN
+### Chương XXVIII. THỦ TỤC GIẢI QUYẾT YÊU CẦU CÔNG NHẬN THUẬN TÌNH LY HÔN, THỎA THUẬN NUÔI CON, CHIA TÀI SẢN KHI LY HÔN
 
 ##### Điều 396. Đơn yêu cầu công nhận thuận tình ly hôn, thỏa thuận nuôi con, chia tài sản khi ly hôn
 
@@ -6185,7 +6185,7 @@ Trường hợp chấp nhận yêu cầu thì Thẩm phán ra quyết định tu
 
 6. Quyết định tuyên bố hợp đồng lao động vô hiệu, thỏa ước lao động tập thể vô hiệu phải gửi đến người có đơn hoặc văn bản yêu cầu, người sử dụng lao động, tổ chức đại diện tập thể lao động và cơ quan quản lý nhà nước về lao động nơi doanh nghiệp đóng trụ sở chính, cơ quan quản lý nhà nước về lao động cùng cấp trong trường hợp có liên quan đến doanh nghiệp không có trụ sở chính tại Việt Nam.
 
-### Chương XXXI. THỦ TỤC XẪT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CỄNG
+### Chương XXXI. THỦ TỤC XÉT TÍNH HỢP PHÁP CỦA CUỘC ĐÌNH CÔNG
 
 ##### Điều 403. Yêu cầu Tòa án xét tính hợp pháp của cuộc đình công
 
@@ -6427,7 +6427,7 @@ _99/VBHN-VPQH · Phần thứ sáu > Chương XXXIV_
 
 Thủ tục giải quyết việc dân sự liên quan đến việc bắt giữ tàu bay, tàu biển được thực hiện theo quy định của pháp luật về bắt giữ tàu bay, tàu biển.
 
-### Phần bảy. THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
+### Phần bảy. THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
 
 ### Chương XXXV. QUY ĐỊNH CHUNG VỀ THỦ TỤC CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM HOẶC KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; CÔNG NHẬN VÀ CHO THI HÀNH PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
 
@@ -6513,9 +6513,9 @@ _99/VBHN-VPQH · Phần thứ bảy > Chương XXXV_
 
 2. Bản án, quyết định về hôn nhân và gia đình của Tòa án nước ngoài, quyết định về hôn nhân và gia đình của cơ quan khác có thẩm quyền của nước ngoài mà nước đó và Cộng hòa xã hội chủ nghĩa Việt Nam chưa cùng là thành viên của điều ước quốc tế không có yêu cầu thi hành tại Việt Nam và không có đơn yêu cầu không công nhận tại Việt Nam.
 
-### Chương XXXVI. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI; THỦ TỤC XẪT ĐƠN YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TỀA ÁN NƯỚC NGOÀI
+### Chương XXXVI. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI; THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
 
-#### Mục 1. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
+#### Mục 1. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
 
 ##### Điều 432. Thời hiệu yêu cầu công nhận và cho thi hành
 
@@ -6729,7 +6729,7 @@ e) Hủy quyết định của Tòa án cấp sơ thẩm và đình chỉ việc
 
 4. Quyết định của Tòa án nhân dân cấp tỉnh có hiệu lực pháp luật kể từ ngày ra quyết định và có thể bị kháng nghị theo thủ tục giám đốc thẩm, tái thẩm theo quy định của Bộ luật này.
 
-#### Mục 2. THỦ TỤC XẪT ĐƠN YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
+#### Mục 2. THỦ TỤC XÉT ĐƠN YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
 
 ##### Điều 444. Thời hiệu yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài tại Việt Nam
 
@@ -6763,9 +6763,9 @@ _99/VBHN-VPQH · Phần thứ bảy > Chương XXXVI > Mục 2_
 
 3. Thủ tục xét đơn yêu cầu, việc gửi quyết định của Tòa án, việc kháng cáo, kháng nghị và xét kháng cáo, kháng nghị được thực hiện theo quy định tại các điều tương ứng tại Mục 1 Chương này.
 
-#### Mục 3. THỦ TỤC YẤU CẦU KHỄNG CỄNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
+#### Mục 3. THỦ TỤC YÊU CẦU KHÔNG CÔNG NHẬN BẢN ÁN, QUYẾT ĐỊNH DÂN SỰ CỦA TÒA ÁN NƯỚC NGOÀI
 
-KHỄNG Cể YẤU CẦU THI HÀNH TẠI VIỆT NAM
+KHÔNG CÓ YÊU CẦU THI HÀNH TẠI VIỆT NAM
 
 ##### Điều 447. Thời hiệu yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam
 
@@ -6809,7 +6809,7 @@ _99/VBHN-VPQH · Phần thứ bảy > Chương XXXVI > Mục 3_
 
 Việc gửi quyết định của Tòa án; việc kháng cáo, kháng nghị và xét kháng cáo, kháng nghị được thực hiện theo quy định tại các điều 441, 442 và 443 của Bộ luật này.
 
-### Chương XXXVII. THỦ TỤC XẪT ĐƠN YẤU CẦU CỄNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
+### Chương XXXVII. THỦ TỤC XÉT ĐƠN YÊU CẦU CÔNG NHẬN VÀ CHO THI HÀNH TẠI VIỆT NAM PHÁN QUYẾT CỦA TRỌNG TÀI NƯỚC NGOÀI
 
 ##### Điều 451. Thời hạn gửi đơn yêu cầu công nhận và cho thi hành
 

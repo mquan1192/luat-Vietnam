@@ -127,7 +127,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THAM GIA ĐÓNG GỂP CHƯƠNG TRÈNH HƯU TRÍ",
+      "tieu_de": "THAM GIA ĐÓNG GÓP CHƯƠNG TRÌNH HƯU TRÍ",
       "vi_tri": "Chương II"
     },
     {
@@ -525,7 +525,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "CỄNG BỐ THỄNG TIN, HẠCH TOÁN, KẾ TOÁN, CHI PHÍ VÀ CHẾ ĐỘ BÁO CÁO CỦA DOANH NGHIỆP QUẢN Lí QUỸ HƯU TRÍ",
+      "tieu_de": "CÔNG BỐ THÔNG TIN, HẠCH TOÁN, KẾ TOÁN, CHI PHÍ VÀ CHẾ ĐỘ BÁO CÁO CỦA DOANH NGHIỆP QUẢN LÝ QUỸ HƯU TRÍ",
       "vi_tri": "Chương II"
     },
     {
@@ -992,7 +992,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

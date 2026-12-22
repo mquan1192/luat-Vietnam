@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 205 ngày 10/04/2026](https://congbao.chinhphu.vn/cong-bao/205-47121.htm)
 - Bản gốc `2026_205_82/VBHN-VPQH.docx`: lưu tại `raw/congbao/469212/2026_205_82-VBHN-VPQH.docx`, sha256 `1e444c54cec8f6024de0b9d37a96eb768f6e0f1410c4ddb9e3e21f7f82f0067e`
 - Bản gốc `2026_205_82/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -1609,7 +1611,7 @@ d) Có hành vi vi phạm pháp luật khác.
 
 #### Mục 4
 
-THẨM TRA VIẤN TỀA ÁN, THƯ Kí TỀA ÁN
+THẨM TRA VIÊN TÒA ÁN, THƯ KÝ TÒA ÁN
 
 Điều 111. Thẩm tra viên Tòa án
 

@@ -345,7 +345,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THANH TRA VIẤN, CỄNG CHỨC THANH TRA CHUYẤN NGÀNH TÀI CHÍNH VÀ CỘNG TÁC VIẤN THANH TRA NGÀNH TÀI CHÍNH"
+      "tieu_de": "THANH TRA VIÊN, CÔNG CHỨC THANH TRA CHUYÊN NGÀNH TÀI CHÍNH VÀ CỘNG TÁC VIÊN THANH TRA NGÀNH TÀI CHÍNH"
     },
     {
       "kind": "dieu",
@@ -468,7 +468,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

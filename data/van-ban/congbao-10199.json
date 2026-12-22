@@ -77,7 +77,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CHỨC DANH NGHIẤN CỨU KHOA HỌC, CHỨC DANH CỄNG NGHỆ VÀ ƯU ĐÃI CÁ NHÂN HOẠT ĐỘNG KHOA HỌC VÀ CỄNG NGHỆ"
+      "tieu_de": "CHỨC DANH NGHIÊN CỨU KHOA HỌC, CHỨC DANH CÔNG NGHỆ VÀ ƯU ĐÃI CÁ NHÂN HOẠT ĐỘNG KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "dieu",
@@ -535,7 +535,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

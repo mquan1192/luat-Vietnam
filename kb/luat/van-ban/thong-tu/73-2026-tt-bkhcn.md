@@ -32,13 +32,13 @@ tinh_trang: chua_co_hieu_luc
 - Bản gốc `73-bkhcn.signed.pdf`: lưu tại `raw/vanban/220506/73-bkhcn.signed.pdf`, sha256 `948e541b3806e2745ff34677d4b1bdd2fdfb9efe76c739db3d79e538a42a3b7c`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
 ### Phần mở đầu
 
-Người ký: CỤC THỄNG TIN VÀ TRUYỀN THỄNG CHÍNH PHỦ Cơ quan: VĂN PHỀNG CHÍNH PHỦ
+Người ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ Cơ quan: VĂN PHÒNG CHÍNH PHỦ
 
 BỘ KHOA HỌC VÀ CÔNG NGHỆ
 

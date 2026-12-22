@@ -3327,7 +3327,7 @@
     {
       "kind": "phu_luc",
       "noi_dung": [
-        "THỄNG TIN CÁC CHẤT MA TÚY, TIỀN CHẤT ĐĂNG Kí NGHIẤN CỨU",
+        "THÔNG TIN CÁC CHẤT MA TÚY, TIỀN CHẤT ĐĂNG KÝ NGHIÊN CỨU",
         "(Kèm theo Quyết định cấp phép số ... ngày... tháng...năm... của….)",
         "_____________",
         "| STT | Tên thương mại/ Tên hóa học | Mã CAS | Mã số hàng hóa | ĐVT | Số lượng | Hàm lượng |",
@@ -5771,6 +5771,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],

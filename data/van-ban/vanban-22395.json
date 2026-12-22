@@ -577,7 +577,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "BẢO ĐẢM AN TOÀN THỄNG TIN TRẤN MỄI TRƯỜNG MẠNG",
+      "tieu_de": "BẢO ĐẢM AN TOÀN THÔNG TIN TRÊN MÔI TRƯỜNG MẠNG",
       "vi_tri": "Chương III"
     },
     {
@@ -835,7 +835,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

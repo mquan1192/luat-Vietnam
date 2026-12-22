@@ -222,7 +222,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI SĨ QUAN, HẠ SĨ QUAN, CHIẾN SĨ CỄNG AN NHÂN DÂN NGHỈ HƯU, CHUYỂN NGÀNH, THỄI PHỤC VỤ TRONG CỄNG AN NHÂN DÂN"
+      "tieu_de": "CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI SĨ QUAN, HẠ SĨ QUAN, CHIẾN SĨ CÔNG AN NHÂN DÂN NGHỈ HƯU, CHUYỂN NGÀNH, THÔI PHỤC VỤ TRONG CÔNG AN NHÂN DÂN"
     },
     {
       "kind": "dieu",
@@ -348,7 +348,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],

@@ -30,7 +30,7 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài nguyên, môi tr�
 - Bản gốc `05_VBHN-BGTVT(15440).pdf`: lưu tại `raw/congbao/20917/05_VBHN-BGTVT-15440-.pdf`, sha256 `1efb7782eb21ca3ecfd92c88bbf70b62090d949fa2fc2eb59c07968d843ac1a9`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -48,14 +48,14 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài nguyên, môi tr�
   - Điều 9. Hiệu lực thi hành3
   - Điều 10. Tổ chức thực hiện4
 - **Phụ lục**
-- **Phụ lục I. Mẫu - BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE/ĐỘNG CƠ NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE/ĐỘNG CƠ NHẬP KHẨU (Request for quality inspection of imported motor vehicle/engine of motor vehicle) Kớnh gửi (To): Cục Đăng kiểm Việt Nam Tổ chức, cỏ nhõn nhập khẩu (Importer):**
+- **Phụ lục I. Mẫu - BẢN ĐĂNG KÝ KIỂM TRA CHẤT LƯỢNG XE/ĐỘNG CƠ NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN ĐĂNG KÝ KIỂM TRA CHẤT LƯỢNG XE/ĐỘNG CƠ NHẬP KHẨU (Request for quality inspection of imported motor vehicle/engine of motor vehicle) Kính gửi (To): Cục Đăng kiểm Việt Nam Tổ chức, cá nhân nhập khẩu (Importer):**
 - **Phụ lục II. Mẫu - BẢN KHAI THÔNG SỐ, TÍNH NĂNG KỸ THUẬT CỦA XE (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải)**
 - **Phụ lục III. Mẫu - BẢN KHAI THÔNG SỐ, TÍNH NĂNG KỸ THUẬT CỦA ĐỘNG CƠ (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BẢN KHAI THÔNG SỐ, TÍNH NĂNG KỸ THUẬT CỦA ĐỘNG CƠ (Declaration for specification of engine)**
-- **Phụ lục. IVa Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT VÀ BẢO VỆ MỄI TRƯỜNG XE Mễ Tễ, XE GẮN MÁY NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
-- **Phụ lục. IVb Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG ĐỘNG CƠ XE Mễ Tễ, XE GẮN MÁY NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
-- **Phụ lục. Va Mẫu - THỄNG BÁO KHỄNG ĐẠT CHẤT LƯỢNG XE Mễ Tễ, XE GẮN MÁY NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
-- **Phụ lục. Vb Mẫu - THỄNG BÁO KHỄNG ĐẠT CHẤT LƯỢNG ĐỘNG CƠ Mễ Tễ, XE GẮN MÁY NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
-- **Phụ lục. VI5 MẪU BIẤN BẢN GHI NHẬN TÈNH TRẠNG XE Mễ Tễ, XE GẮN MÁY VI PHẠM QUY ĐỊNH TẠI NGHỊ ĐỊNH SỐ 187/2013/NĐ-CP**
+- **Phụ lục. IVa Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG XE MÔ TÔ, XE GẮN MÁY NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
+- **Phụ lục. IVb Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG ĐỘNG CƠ XE MÔ TÔ, XE GẮN MÁY NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
+- **Phụ lục. Va Mẫu - THÔNG BÁO KHÔNG ĐẠT CHẤT LƯỢNG XE MÔ TÔ, XE GẮN MÁY NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
+- **Phụ lục. Vb Mẫu - THÔNG BÁO KHÔNG ĐẠT CHẤT LƯỢNG ĐỘNG CƠ MÔ TÔ, XE GẮN MÁY NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM**
+- **Phụ lục. VI5 MẪU BIÊN BẢN GHI NHẬN TÌNH TRẠNG XE MÔ TÔ, XE GẮN MÁY VI PHẠM QUY ĐỊNH TẠI NGHỊ ĐỊNH SỐ 187/2013/NĐ-CP**
 
 ## Toàn văn
 
@@ -321,7 +321,7 @@ Số: 05/VBHN-BGTVT Hà Nội, ngày 30 tháng 8 năm 2016 BỘ TRƯỞNG Trươ
 
 2. Trong quá trình thực hiện, nếu có vướng mắc, các tổ chức, cá nhân có liên quan phản ánh kịp thời về Bộ Giao thông vận tải để xem xét, giải quyết./.”
 
-### Phụ lục I. Mẫu - BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE/ĐỘNG CƠ NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phỳc BẢN ĐĂNG Kí KIỂM TRA CHẤT LƯỢNG XE/ĐỘNG CƠ NHẬP KHẨU (Request for quality inspection of imported motor vehicle/engine of motor vehicle) Kớnh gửi (To): Cục Đăng kiểm Việt Nam Tổ chức, cỏ nhõn nhập khẩu (Importer):
+### Phụ lục I. Mẫu - BẢN ĐĂNG KÝ KIỂM TRA CHẤT LƯỢNG XE/ĐỘNG CƠ NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BẢN ĐĂNG KÝ KIỂM TRA CHẤT LƯỢNG XE/ĐỘNG CƠ NHẬP KHẨU (Request for quality inspection of imported motor vehicle/engine of motor vehicle) Kính gửi (To): Cục Đăng kiểm Việt Nam Tổ chức, cá nhân nhập khẩu (Importer):
 
 Địa chỉ (Address):
 
@@ -555,7 +555,7 @@ Hộp số (Gearbox type):
 
 (Place and Date), ngày tháng năm Đại diện Tổ chức, cá nhân nhập khẩu (Importer)
 
-### Phụ lục. IVa Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT VÀ BẢO VỆ MỄI TRƯỜNG XE Mễ Tễ, XE GẮN MÁY NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
+### Phụ lục. IVa Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG XE MÔ TÔ, XE GẮN MÁY NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -567,7 +567,7 @@ SOCIALIST REPUBLIC OF VIETNAM
 
 Independence - Freedom - Happiness Số (N0):
 
-GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT VÀ BẢO VỆ MỄI TRƯỜNG XE Mễ Tễ, XE GẮN MÁY NHẬP KHẨU
+GIẤY CHỨNG NHẬN CHẤT LƯỢNG AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG XE MÔ TÔ, XE GẮN MÁY NHẬP KHẨU
 
 (Certificate of conformity from inspection of quality technical safety and environmental protection for imported motorcycles, mopeds) Tình trạng phương tiện (Vehicle’s status):
 
@@ -647,7 +647,7 @@ Ghi chú:
 
 Note: This certificate will be expired if quality of the inspected motor vehicle is influenced by carrying, landing, storing, etc...
 
-### Phụ lục. IVb Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG ĐỘNG CƠ XE Mễ Tễ, XE GẮN MÁY NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
+### Phụ lục. IVb Mẫu - GIẤY CHỨNG NHẬN CHẤT LƯỢNG ĐỘNG CƠ XE MÔ TÔ, XE GẮN MÁY NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -725,7 +725,7 @@ Ghi chú:
 
 Note: This certificate will be expired if quality of the inspected motor vehicle is influenced by carrying, landing, storing, etc...
 
-### Phụ lục. Va Mẫu - THỄNG BÁO KHỄNG ĐẠT CHẤT LƯỢNG XE Mễ Tễ, XE GẮN MÁY NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
+### Phụ lục. Va Mẫu - THÔNG BÁO KHÔNG ĐẠT CHẤT LƯỢNG XE MÔ TÔ, XE GẮN MÁY NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -737,7 +737,7 @@ SOCIALIST REPUBLIC OF VIETNAM
 
 Independence - Freedom - Happiness Số (N0):
 
-THỄNG BÁO KHỄNG ĐẠT CHẤT LƯỢNG XE Mễ Tễ, XE GẮN MÁY NHẬP KHẨU
+THÔNG BÁO KHÔNG ĐẠT CHẤT LƯỢNG XE MÔ TÔ, XE GẮN MÁY NHẬP KHẨU
 
 (Notice of non - conformity of quality for imported motorcycles, mopeds) Tình trạng phương tiện (Vehicle’s status):
 
@@ -777,7 +777,7 @@ Lý do không đạt (Reason of non - conformity):
 
 Nơi nhận (Date) , ngày tháng năm Cơ quan kiểm tra chất lượng (Inspection body)
 
-### Phụ lục. Vb Mẫu - THỄNG BÁO KHỄNG ĐẠT CHẤT LƯỢNG ĐỘNG CƠ Mễ Tễ, XE GẮN MÁY NHẬP KHẨU (Ban hành kốm theo Thụng tư số 44/2012/TT-BGTVT ngày 23 thỏng 10 năm 2012 của Bộ trưởng Bộ Giao thụng vận tải) BỘ GIAO THỄNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
+### Phụ lục. Vb Mẫu - THÔNG BÁO KHÔNG ĐẠT CHẤT LƯỢNG ĐỘNG CƠ MÔ TÔ, XE GẮN MÁY NHẬP KHẨU (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -789,7 +789,7 @@ SOCIALIST REPUBLIC OF VIETNAM
 
 Independence - Freedom - Happiness Số (N0):
 
-THỄNG BÁO KHỄNG ĐẠT CHẤT LƯỢNG ĐỘNG CƠ XE Mễ Tễ, XE GẮN MÁY NHẬP KHẨU
+THÔNG BÁO KHÔNG ĐẠT CHẤT LƯỢNG ĐỘNG CƠ XE MÔ TÔ, XE GẮN MÁY NHẬP KHẨU
 
 (Notice of non - conformity of quality for imported engine of motorcycles, mopeds) Tình trạng động cơ (Engine’s status):
 
@@ -823,7 +823,7 @@ Lý do không đạt (Reason of non - conformity):
 
 Nơi nhận (Date) , ngày tháng năm Cơ quan kiểm tra chất lượng (Inspection body)
 
-### Phụ lục. VI5 MẪU BIẤN BẢN GHI NHẬN TÈNH TRẠNG XE Mễ Tễ, XE GẮN MÁY VI PHẠM QUY ĐỊNH TẠI NGHỊ ĐỊNH SỐ 187/2013/NĐ-CP
+### Phụ lục. VI5 MẪU BIÊN BẢN GHI NHẬN TÌNH TRẠNG XE MÔ TÔ, XE GẮN MÁY VI PHẠM QUY ĐỊNH TẠI NGHỊ ĐỊNH SỐ 187/2013/NĐ-CP
 
 (Ban hành kèm theo Thông tư số 44/2012/TT-BGTVT ngày 23 tháng 10 năm 2012 của Bộ trưởng Bộ Giao thông vận tải) BỘ GIAO THÔNG VẬN TẢI CỤC ĐĂNG KIỂM VIỆT NAM
 
@@ -831,7 +831,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-BIẤN BẢN GHI NHẬN TÈNH TRẠNG XE Mễ Tễ, XE GẮN MÁY VI PHẠM QUY ĐỊNH TẠI NGHỊ ĐỊNH SỐ 187/2013/NĐ-CP
+BIÊN BẢN GHI NHẬN TÌNH TRẠNG XE MÔ TÔ, XE GẮN MÁY VI PHẠM QUY ĐỊNH TẠI NGHỊ ĐỊNH SỐ 187/2013/NĐ-CP
 
 Theo đề nghị của:...........................................................................................
 

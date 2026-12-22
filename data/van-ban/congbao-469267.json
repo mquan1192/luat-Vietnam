@@ -637,7 +637,7 @@
         "| 5 | Phí khai thác và sử dụng thông tin trong cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác | Bộ Tài chính |",
         "B. DANH MỤC LỆ PHÍ",
         "| STT | TÊN LỆ PHÍ | CƠ QUAN QUY ĐỊNH |",
-        "| I | LỆ PHÍ QUẢN Lí NHÀ NƯỚC LIẤN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CỄNG DÂN |",
+        "| I | LỆ PHÍ QUẢN LÝ NHÀ NƯỚC LIÊN QUAN ĐẾN QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN |",
         "| 1 | Lệ phí quốc tịch | Bộ Tài chính |",
         "| 2 | Lệ phí đăng ký cư trú | * Bộ Tài chính quy định đối với hoạt động do cơ quan trung ương cấp; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động do cơ quan địa phương thực hiện. |",
         "| 3 | Lệ phí cấp chứng minh nhân dân, căn cước công dân | * Bộ Tài chính quy định đối với hoạt động do cơ quan trung ương cấp; * Hội đồng nhân dân cấp tỉnh quyết định đối với hoạt động do cơ quan địa phương thực hiện. |",
@@ -772,6 +772,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

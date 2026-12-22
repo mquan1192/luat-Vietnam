@@ -201,7 +201,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI, NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI, LUẬT SƯ, TRỢ GIÚP VIẤN PHÁP Lí VÀ NGƯỜI THAM GIA TRỢ GIÚP PHÁP Lí",
+      "tieu_de": "QUYỀN, NGHĨA VỤ CỦA NGƯỜI KHIẾU NẠI, NGƯỜI BỊ KHIẾU NẠI, NGƯỜI GIẢI QUYẾT KHIẾU NẠI, LUẬT SƯ, TRỢ GIÚP VIÊN PHÁP LÝ VÀ NGƯỜI THAM GIA TRỢ GIÚP PHÁP LÝ",
       "vi_tri": "Chương II"
     },
     {
@@ -753,7 +753,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

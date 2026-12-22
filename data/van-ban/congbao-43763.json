@@ -87,7 +87,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TRÈNH ĐỘ CHUYẤN MỄN, HUẤN LUYỆN, CẤP GIẤY CHỨNG NHẬN HUẤN LUYỆN TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, SỬ DỤNG VẬT LIỆU NỔ CỄNG NGHIỆP, ỨNG PHỂ SỰ CỐ TRONG SẢN XUẤT, KINH DOANH VẬT LIỆU NỔ CỄNG NGHIỆP"
+      "tieu_de": "TRÌNH ĐỘ CHUYÊN MÔN, HUẤN LUYỆN, CẤP GIẤY CHỨNG NHẬN HUẤN LUYỆN TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, SỬ DỤNG VẬT LIỆU NỔ CÔNG NGHIỆP, ỨNG PHÓ SỰ CỐ TRONG SẢN XUẤT, KINH DOANH VẬT LIỆU NỔ CÔNG NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -322,7 +322,7 @@
       "kind": "chuong",
       "so": "IV",
       "noi_dung": [
-        "QUẢN Lí, BẢO QUẢN VẬT LIỆU NỔ CỄNG NGHIỆP, TIỀN CHẤT THUỐC NỔ VÀ THU HỒI GIẤY PHẪP, GIẤY CHỨNG NHẬN VỀ QUẢN Lí, SỬ DỤNG VẬT LIỆU NỔ CỄNG NGHIỆP, TIỀN CHẤT THUỐC NỔ"
+        "QUẢN LÝ, BẢO QUẢN VẬT LIỆU NỔ CÔNG NGHIỆP, TIỀN CHẤT THUỐC NỔ VÀ THU HỒI GIẤY PHÉP, GIẤY CHỨNG NHẬN VỀ QUẢN LÝ, SỬ DỤNG VẬT LIỆU NỔ CÔNG NGHIỆP, TIỀN CHẤT THUỐC NỔ"
       ]
     },
     {
@@ -488,7 +488,7 @@
         "Mặt sau giấy chứng nhận:",
         "| ………..(1)………. ……………..(2)…………….. _______ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ....(3)..., ngày… tháng… năm… |",
         "|  | GIẤY CHỨNG NHẬN HUẤN LUYỆN KỸ THUẬT AN TOÀN …………..(4)……………. ………….…(2)…………….... CHỨNG NHẬN |",
-        "ưưễng/bà:……………………….… Số định danh cỏ nhõn hoặc số hộ chiếu…………..... Sinh ngày:……………………………………………..…................................................",
+        "ưưễng/bà:……………………….… Số định danh cá nhân hoặc số hộ chiếu…………..... Sinh ngày:……………………………………………..…................................................",
         "Là…………….(5)………..…, Đơn vị công tác:………………………………...............",
         "Trình độ chuyên môn:……………………………………………………………...........",
         "Đã qua kỳ kiểm tra kỹ thuật an toàn ……..…(4)……..…. đối với ….…....(6)…………... do ……………..…(2)…………… tổ chức ngày ………….…..…. đạt loại ………..…..",
@@ -496,7 +496,7 @@
         "|  | …………(7)……….. (Chữ ký, dấu) Nguyễn Văn A |",
         "| ………..(1)………. ……………..(2)…………….. _______ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ....(3)..., ngày… tháng… năm… |",
         "|  | GIẤY CHỨNG NHẬN HUẤN LUYỆN KỸ THUẬT AN TOÀN …………..(4)……………. ………….…(2)…………….... CHỨNG NHẬN |",
-        "ưưễng/bà:……………………….… Số định danh cỏ nhõn hoặc số hộ chiếu…………..... Sinh ngày:……………………………………………..…................................................",
+        "ưưễng/bà:……………………….… Số định danh cá nhân hoặc số hộ chiếu…………..... Sinh ngày:……………………………………………..…................................................",
         "Là…………….(5)………..…, Đơn vị công tác:………………………………...............",
         "Trình độ chuyên môn:……………………………………………………………...........",
         "Đã qua kỳ kiểm tra kỹ thuật an toàn ……..…(4)……..…. đối với ….…....(6)…………... do ……………..…(2)…………… tổ chức ngày ………….…..…. đạt loại ………..…..",
@@ -571,7 +571,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"

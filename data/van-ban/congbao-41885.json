@@ -316,7 +316,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "TUYẤN TRUYỀN TRỰC TIẾP QUA TUYẤN TRUYỀN VIẤN CƠ SỞ",
+      "tieu_de": "TUYÊN TRUYỀN TRỰC TIẾP QUA TUYÊN TRUYỀN VIÊN CƠ SỞ",
       "vi_tri": "Chương II"
     },
     {
@@ -624,7 +624,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

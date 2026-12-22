@@ -194,7 +194,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "ˆ + Kí KÉẾT THỎA THUẬN QUỐC TE NHÂN ĐANH QUOC HỘI, CƠ QUAN CUA QUOC HỌI, VAN PHONG QUOC HỌI, KIẤM TOÁN NHÀ NƯỚC",
+      "tieu_de": "ˆ + KÝ KÉẾT THỎA THUẬN QUỐC TE NHÂN ĐANH QUOC HỘI, CƠ QUAN CUA QUOC HỌI, VAN PHONG QUOC HỌI, KIÊM TOÁN NHÀ NƯỚC",
       "vi_tri": "Chương I"
     },
     {
@@ -230,7 +230,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "N Kí KẪT THỎA THUẬN QUOC TE NHAN DANH VĂN PHỀNG CHỦ TỊCH NƯỚC, TOA AN NHAN DAN TƠI CAO, VIỆN KIEM SÁT NHAN DÁN TOI CAO",
+      "tieu_de": "N KÝ KÉT THỎA THUẬN QUOC TE NHAN DANH VĂN PHÒNG CHỦ TỊCH NƯỚC, TOA AN NHAN DAN TƠI CAO, VIỆN KIEM SÁT NHAN DÁN TOI CAO",
       "vi_tri": "Chương I"
     },
     {
@@ -263,7 +263,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "KỶ KẪT THỎA THUẬN QUỐC TE NHÀN DANH CƠ QUAN TRUNG ƯƠNG CỦA Tễ CHỨC, CƠ QUAN CÁP TỈNH CÚA Tễ CHỨC",
+      "tieu_de": "KỶ KÉT THỎA THUẬN QUỐC TE NHÀN DANH CƠ QUAN TRUNG ƯƠNG CỦA TÔ CHỨC, CƠ QUAN CÁP TỈNH CÚA TÔ CHỨC",
       "vi_tri": "Chương I"
     },
     {
@@ -295,7 +295,7 @@
       "noi_dung": [
         "1. Cơ quan quản lý hoạt động đối ngoại của tổ chức quyết định việc ký kết thỏa thuận quôc tê nhân danh cơ quan câp tỉnh của tô chức.",
         "2. Chính phủ quy định việc ký kết và thực hiện thỏa thuận quốc tế nhân danh cơ quan câp tỉnh của tô chức.",
-        "Mục 5S KY KẪT THỂA THUẬN QUỐC TE NHÂN DANH CÁC BẤN Kí KẾT VIỆT NAM KHÁC"
+        "Mục 5S KY KÉT THÓA THUẬN QUỐC TE NHÂN DANH CÁC BÊN KÝ KẾT VIỆT NAM KHÁC"
       ]
     },
     {
@@ -324,7 +324,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "Kí KẪT THỎA THUẬN QUỐC TẾ NHÂN DANH NHIẤU CƠ QUAN, Tễ CHỨC; THỎA THUẬN QUỐC TẾ LIẤN QUAN ĐÉN QUỐC PHỀNG, AN NINH, XÚC TIẾN, ƯU ĐÃI ĐẦU TƯ; THỎA THUẬN QUỐC TẾ CỦA CÁC CƠ QUAN, ĐƠN VỊ TRONG QUÂN ĐỘI NHÂN DÂN VÀ CÔNG AN NHÂN DÂN",
+      "tieu_de": "KÝ KÉT THỎA THUẬN QUỐC TẾ NHÂN DANH NHIÊU CƠ QUAN, TÔ CHỨC; THỎA THUẬN QUỐC TẾ LIÊN QUAN ĐÉN QUỐC PHÒNG, AN NINH, XÚC TIẾN, ƯU ĐÃI ĐẦU TƯ; THỎA THUẬN QUỐC TẾ CỦA CÁC CƠ QUAN, ĐƠN VỊ TRONG QUÂN ĐỘI NHÂN DÂN VÀ CÔNG AN NHÂN DÂN",
       "vi_tri": "Chương I"
     },
     {
@@ -445,8 +445,8 @@
       "so": "IV",
       "tieu_de": "-",
       "noi_dung": [
-        "TRÈNH TỰ, THỦ TỤC RÚT GỌN ĐÓI VỚI Kí KẪT, SỬA ĐÔI,",
-        "Bệ SUNG, GIA HẠN, CHÁM DỨT HIỆU LỰC, RÚT KHỂI, TẠM ĐÌNH CHỈ THỰC HIỆN THỎA THUẬN QUỐC TẾ"
+        "TRÌNH TỰ, THỦ TỤC RÚT GỌN ĐÓI VỚI KÝ KÉT, SỬA ĐÔI,",
+        "Bệ SUNG, GIA HẠN, CHÁM DỨT HIỆU LỰC, RÚT KHÓI, TẠM ĐÌNH CHỈ THỰC HIỆN THỎA THUẬN QUỐC TẾ"
       ]
     },
     {
@@ -686,7 +686,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đối ngoại, hội nhập"
   ],

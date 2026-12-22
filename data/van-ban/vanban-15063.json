@@ -228,7 +228,7 @@
         "2. Giá bán hàng hoá nhập khẩu trên thị trường Việt Nam được xác định theo những nguyên tắc sau:",
         "a) Giá bán hàng hoá nhập khẩu là giá bán thực tế, nếu không có giá bán thực tế của hàng hoá nhập khẩu cần xác định trị giá tính thuế thì lấy giá bán thực tế của hàng hoá nhập khẩu giống hệt hay hàng hoá nhập khẩu tương tự còn nguyên trạng như khi nhập khẩu được bán trên thị trường trong nước để xác định giá bán thực tế;",
         "b) Người nhập khẩu và người mua hàng trong nước không có mối quan hệ đặc biệt;",
-        "c) Mức giá bán tính trên số lượng bán ra lớn nhất và đủ để hỡnh thành đơn giỏ;",
+        "c) Mức giá bán tính trên số lượng bán ra lớn nhất và đủ để hình thành đơn giá;",
         "d) Hàng hoá được bán ra (bán buôn hoặc bán lẻ) vào ngày sớm nhất ngay sau khi nhập khẩu, nhưng không chậm quá 90 ngày (ngày theo lịch) sau ngày nhập khẩu lô hàng đó.",
         "3. Các chi phí hợp lý phát sinh sau khi nhập khẩu hàng hoá:",
         "a) Trường hợp người nhập khẩu mua hàng theo phương thức mua đứt bán đoạn, các khoản được khấu trừ gồm:",
@@ -254,7 +254,7 @@
       "vi_tri": "Chương II",
       "noi_dung": [
         "1. Hàng hoá nhập khẩu vào Việt Nam nếu không xác định được trị giá tính thuế theo các phương pháp quy định từ Điều 7 đến Điều 10 Nghị định này thì trị giá tính thuế là trị giá tính toán. Trị giá tính toán được xác định bao gồm các khoản sau:",
-        "a) Giỏ thành hoặc trị giỏ của nguyờn vật liệu, chi phớ của quỏ trỡnh sản xuất hoặc quỏ trỡnh gia cụng khỏc của việc sản xuất hàng nhập khẩu;",
+        "a) Giá thành hoặc trị giá của nguyên vật liệu, chi phí của quá trình sản xuất hoặc quá trình gia công khác của việc sản xuất hàng nhập khẩu;",
         "b) Chi phí, lợi nhuận để bán hàng hoá nhập khẩu;",
         "c) Các chi phí điều chỉnh quy định tại điểm đ, e khoản 1 Điều 13 Nghị định này.",
         "2. Việc xác định trị giá tính toán phải dựa trên các số liệu của nhà sản xuất cung cấp và phù hợp với các nguyên tắc kế toán của nước sản xuất hàng hoá."
@@ -362,7 +362,7 @@
       "tieu_de": "Trì hoãn xác định trị giá tính thuế",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "1. Trong quá trình xác định trị giá tính thuế của hàng hóa nhập khẩu, người khai hải quan chưa cú đủ thụng tin để xỏc định trị giỏ tớnh thuế thì theo yờu cầu của người khai hải quan, cơ quan hải quan chấp nhận cho thụng quan hàng hoỏ với điều kiện người khai hải quan phải nộp một khoản bảo đảm cho tiền thuế của lô hàng dưới hình thức: bảo lãnh, đặt tiền ký quỹ hoặc những phương thức bảo đảm thích hợp khác ở mức đủ để thực hiện nghĩa vụ thuế.",
+        "1. Trong quá trình xác định trị giá tính thuế của hàng hóa nhập khẩu, người khai hải quan chưa có đủ thông tin để xác định trị giá tính thuế thì theo yêu cầu của người khai hải quan, cơ quan hải quan chấp nhận cho thông quan hàng hoá với điều kiện người khai hải quan phải nộp một khoản bảo đảm cho tiền thuế của lô hàng dưới hình thức: bảo lãnh, đặt tiền ký quỹ hoặc những phương thức bảo đảm thích hợp khác ở mức đủ để thực hiện nghĩa vụ thuế.",
         "2. Bộ Tài chính quy định mức, hình thức, thủ tục nộp khoản bảo đảm nêu tại khoản 1 Điều này."
       ]
     },
@@ -449,7 +449,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"

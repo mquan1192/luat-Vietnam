@@ -379,8 +379,8 @@
       "so": "1",
       "vi_tri": "Chương V",
       "noi_dung": [
-        "CỄNG NHẬN, GIẢI THỂ Tễ̉ CHỨC TỄN GIÁO; THÀNH LẬP, CHIA, TÁCH,",
-        "SÁP NHẬP, HỢP NHẤT, GIẢI THỂ Tễ̉ CHỨC TỄN GIÁO TRỰC THUỆ̃C"
+        "CÔNG NHẬN, GIẢI THỂ TỔ CHỨC TÔN GIÁO; THÀNH LẬP, CHIA, TÁCH,",
+        "SÁP NHẬP, HỢP NHẤT, GIẢI THỂ TỔ CHỨC TÔN GIÁO TRỰC THUỆ̃C"
       ]
     },
     {
@@ -508,7 +508,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ, THUYẤN CHUYẤ̉N, CÁCH CHỨC, BÃI NHIẬ́M, ĐÌNH CHỈ CHỨC SẮC, CHỨC VIỆC, NHÀ TU HÀNH",
+      "tieu_de": "PHONG PHẨM, BỔ NHIỆM, BẦU CỬ, SUY CỬ, THUYÊN CHUYẤ̉N, CÁCH CHỨC, BÃI NHIẬ́M, ĐÌNH CHỈ CHỨC SẮC, CHỨC VIỆC, NHÀ TU HÀNH",
       "vi_tri": "Chương V"
     },
     {
@@ -978,6 +978,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],

@@ -343,7 +343,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "THỰC HIỆN CÁC QUYỀN, TRÁCH NHIỆM VÀ NGHĨA VỤ CỦA CHỦ SỞ HỮU NHÀ NƯỚC ĐỐI VỚI DOANH NGHIỆP MÀ TỔNG CỄNG TY NẮM GIỮ 100% VỐN ĐIỀU LỆ LÀ CỄNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIẤN",
+      "tieu_de": "THỰC HIỆN CÁC QUYỀN, TRÁCH NHIỆM VÀ NGHĨA VỤ CỦA CHỦ SỞ HỮU NHÀ NƯỚC ĐỐI VỚI DOANH NGHIỆP MÀ TỔNG CÔNG TY NẮM GIỮ 100% VỐN ĐIỀU LỆ LÀ CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN",
       "vi_tri": "Chương II"
     },
     {
@@ -721,7 +721,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Bộ máy nhà nước, cán bộ, công chức"

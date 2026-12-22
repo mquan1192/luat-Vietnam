@@ -253,7 +253,7 @@
       "kind": "chuong",
       "so": "III",
       "noi_dung": [
-        "QUẢN Lí, SỬ DỤNG VÀ KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHỄNG GIAO CHO DOANH NGHIỆP KINH DOANH, KHAI THÁC CẢNG THEO HÈNH THỨC KHỄNG TÍNH THÀNH PHẦN VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP"
+        "QUẢN LÝ, SỬ DỤNG VÀ KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHÔNG GIAO CHO DOANH NGHIỆP KINH DOANH, KHAI THÁC CẢNG THEO HÌNH THỨC KHÔNG TÍNH THÀNH PHẦN VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP"
       ]
     },
     {
@@ -644,7 +644,7 @@
       "so": "5",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHỄNG ĐỂ THAM GIA DỰ ÁN ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CỄNG TƯ VÀ QUẢN Lí, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHỄNG ĐƯỢC ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CỄNG TƯ"
+        "SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHÔNG ĐỂ THAM GIA DỰ ÁN ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CÔNG TƯ VÀ QUẢN LÝ, SỬ DỤNG TÀI SẢN KẾT CẤU HẠ TẦNG HÀNG KHÔNG ĐƯỢC ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CÔNG TƯ"
       ]
     },
     {
@@ -872,7 +872,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

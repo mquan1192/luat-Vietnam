@@ -529,7 +529,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT"
+      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT"
     },
     {
       "kind": "dieu",
@@ -624,7 +624,7 @@
       "kind": "chuong",
       "so": "VII",
       "noi_dung": [
-        "KHAI BÁO, ĐĂNG Kí VÀ CUNG CẤP THỄNG TIN HỂA CHẤT"
+        "KHAI BÁO, ĐĂNG KÝ VÀ CUNG CẤP THÔNG TIN HÓA CHẤT"
       ]
     },
     {
@@ -994,7 +994,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

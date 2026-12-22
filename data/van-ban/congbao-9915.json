@@ -880,7 +880,7 @@
         "(Ký, ghi rõ họ tên)",
         "NGƯỜI LÀM CHỨNG",
         "(Ký, ghi rõ họ tên) Mẫu biên bản số 05",
-        "TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN LẬP BIẤN BẢN ___________",
+        "TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN LẬP BIÊN BẢN ___________",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ________________________ Số:……./BB-……… (1) …………, ngày….. tháng ….. năm …….",
         "BIÊN BẢN",
@@ -1153,7 +1153,7 @@
         "(Ký, ghi rõ họ tên và đóng dấu) Ghi lĩnh vực quản lý nhà nước.",
         "Ghi cụ thể Điều của Nghị định nào quy định thẩm quyền của người ra quyết định.",
         "Nếu là tổ chức ghi họ tên, chức vụ người đại diện cho tổ chức.",
-        "Mẫu quyết định số 06 CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM TẤN CƠ QUAN CHỦ QUẢN Độc lập - Tự do - Hạnh phỳc TẤN CƠ QUAN RA QUYẾT ĐỊNH _________________________ ____________ Số: ……./QĐ-TTTVPT …………, ngày ...... thỏng….. năm …….",
+        "Mẫu quyết định số 06 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN CƠ QUAN CHỦ QUẢN Độc lập - Tự do - Hạnh phúc TÊN CƠ QUAN RA QUYẾT ĐỊNH _________________________ ____________ Số: ……./QĐ-TTTVPT …………, ngày ...... tháng….. năm …….",
         "QUYẾT ĐỊNH",
         "Tịch thu tang vật, phương tiện vi phạm hành chính về………………………..(1) Căn cứ Điều 35 Nghị định số 128/2008/NĐ-CP ngày 16 tháng 12 năm 2008 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Xử lý vi phạm hành chính năm 2002 và Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Xử lý vi phạm hành chính năm 2008;",
         "Căn cứ Điều 11 Nghị định số 70/2006/NĐ-CP ngày 24 tháng 7 năm 2006 của Chính phủ quy định việc quản lý tang vật, phương tiện bị tạm giữ theo thủ tục hành chính;",
@@ -1174,7 +1174,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

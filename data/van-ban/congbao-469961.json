@@ -400,7 +400,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "PHÁT TRIỂN CÔNG NGHIỆP CÔNG NGHỆ CAO, CÔNG NGHIỆP CHIẾN LƯỢC; DOANH NGHIỆP SẢN XUẤT SẢN PHẨM CỄNG NGHỆ CAO, DOANH NGHIỆP CỄNG NGHỆ CAO VÀ DOANH NGHIỆP CỄNG NGHỆ CHIẾN LƯỢC"
+      "tieu_de": "PHÁT TRIỂN CÔNG NGHIỆP CÔNG NGHỆ CAO, CÔNG NGHIỆP CHIẾN LƯỢC; DOANH NGHIỆP SẢN XUẤT SẢN PHẨM CÔNG NGHỆ CAO, DOANH NGHIỆP CÔNG NGHỆ CAO VÀ DOANH NGHIỆP CÔNG NGHỆ CHIẾN LƯỢC"
     },
     {
       "kind": "dieu",
@@ -907,7 +907,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CHÍNH SÁCH THU HÚT VÀ PHÁT TRIỂN NGUỒN NHÂN LỰC CỄNG NGHỆ CAO, TỔNG CỄNG TRÈNH SƯ, CHUYẤN GIA, NHÀ KHOA HỌC XUẤT SẮC VỀ CÔNG NGHỆ CHIẾN LƯỢC"
+      "tieu_de": "CHÍNH SÁCH THU HÚT VÀ PHÁT TRIỂN NGUỒN NHÂN LỰC CÔNG NGHỆ CAO, TỔNG CÔNG TRÌNH SƯ, CHUYÊN GIA, NHÀ KHOA HỌC XUẤT SẮC VỀ CÔNG NGHỆ CHIẾN LƯỢC"
     },
     {
       "kind": "dieu",
@@ -1161,6 +1161,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

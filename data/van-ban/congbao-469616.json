@@ -912,7 +912,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "HÀNH VI VI PHẠM VỀ KẾT NỐI, CHIA SẺ CƠ SỞ HẠ TẦNG, CỄNG TRÈNH VIỄN THỄNG",
+      "tieu_de": "HÀNH VI VI PHẠM VỀ KẾT NỐI, CHIA SẺ CƠ SỞ HẠ TẦNG, CÔNG TRÌNH VIỄN THÔNG",
       "vi_tri": "Chương III"
     },
     {
@@ -1456,7 +1456,7 @@
     {
       "kind": "muc",
       "so": "8",
-      "tieu_de": "HÀNH VI VI PHẠM VỀ CUNG CẤP DỊCH VỤ NỘI DUNG THỄNG TIN TRẤN MẠNG VIỄN THỄNG DI ĐỘNG",
+      "tieu_de": "HÀNH VI VI PHẠM VỀ CUNG CẤP DỊCH VỤ NỘI DUNG THÔNG TIN TRÊN MẠNG VIỄN THÔNG DI ĐỘNG",
       "vi_tri": "Chương III"
     },
     {
@@ -2104,7 +2104,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH TRONG LĨNH VỰC CỄNG NGHỆ THỄNG TIN VÀ MẬT MÃ DÂN SỰ (THUỘC LĨNH VỰC AN NINH MẠNG), HÈNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ"
+      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH TRONG LĨNH VỰC CÔNG NGHỆ THÔNG TIN VÀ MẬT MÃ DÂN SỰ (THUỘC LĨNH VỰC AN NINH MẠNG), HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ"
     },
     {
       "kind": "muc",
@@ -2944,6 +2944,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

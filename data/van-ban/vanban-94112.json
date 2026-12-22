@@ -236,12 +236,12 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "XÂY DỰNG CỄNG TRÈNH NGẦM ĐÔ THỊ"
+      "tieu_de": "XÂY DỰNG CÔNG TRÌNH NGẦM ĐÔ THỊ"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "GIẤY PHẪP XÂY DỰNG CỄNG TRÈNH NGẦM ĐÔ THỊ",
+      "tieu_de": "GIẤY PHÉP XÂY DỰNG CÔNG TRÌNH NGẦM ĐÔ THỊ",
       "vi_tri": "Chương III"
     },
     {
@@ -293,7 +293,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "KHẢO SÁT, THIẾT KẾ CỄNG TRÈNH NGẦM ĐÔ THỊ",
+      "tieu_de": "KHẢO SÁT, THIẾT KẾ CÔNG TRÌNH NGẦM ĐÔ THỊ",
       "vi_tri": "Chương III"
     },
     {
@@ -335,7 +335,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "THI CỄNG XÂY DỰNG CỄNG TRÈNH NGẦM ĐÔ THỊ",
+      "tieu_de": "THI CÔNG XÂY DỰNG CÔNG TRÌNH NGẦM ĐÔ THỊ",
       "vi_tri": "Chương III"
     },
     {
@@ -411,12 +411,12 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TỔ CHỨC ĐẦU NỐI, QUAN TRẮC ĐỊA KỸ THUẬT VÀ BẢO TRÈ CỄNG TRÈNH NGẦM"
+      "tieu_de": "TỔ CHỨC ĐẦU NỐI, QUAN TRẮC ĐỊA KỸ THUẬT VÀ BẢO TRÌ CÔNG TRÌNH NGẦM"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "ĐẦU NỐI CỄNG TRÈNH NGẦM ĐÔ THỊ",
+      "tieu_de": "ĐẦU NỐI CÔNG TRÌNH NGẦM ĐÔ THỊ",
       "vi_tri": "Chương IV"
     },
     {
@@ -467,7 +467,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUAN TRẮC ĐỊA KỸ THUẬT VÀ BẢO TRÈ CỄNG TRÈNH NGẦM",
+      "tieu_de": "QUAN TRẮC ĐỊA KỸ THUẬT VÀ BẢO TRÌ CÔNG TRÌNH NGẦM",
       "vi_tri": "Chương IV"
     },
     {
@@ -627,7 +627,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

@@ -5727,7 +5727,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [130/2021/NĐ-CP](nghi-dinh/130-2021-nd-cp.md) | 30/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực bảo trợ, trợ giúp xã hội và trẻ em. |
 | [131/2021/NĐ-CP](nghi-dinh/131-2021-nd-cp.md) | 30/12/2021 | 01/01/1945 | CHÍNH PHỦ | quy định chi tiết và biện pháp thi hành Pháp lệnh Ưu đãi người có công với cách mạng. |
 | [134/2021/NĐ-CP](nghi-dinh/134-2021-nd-cp.md) | 30/12/2021 | 15/02/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 59/2019/NĐ-CP ngày 01 tháng 7 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tham nhũng. |
-| [122/2021/NĐ-CP](nghi-dinh/122-2021-nd-cp.md) | 28/12/2021 | 01/01/2022 | Chính phủ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư |
+| [122/2021/NĐ-CP](nghi-dinh/122-2021-nd-cp.md) | 28/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư. |
 | [123/2021/NĐ-CP](nghi-dinh/123-2021-nd-cp.md) | 28/12/2021 | 01/01/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của các Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực hàng hải; giao thông đường bộ, đường sắt; hàng không dân dụng. |
 | [124/2021/NĐ-CP](nghi-dinh/124-2021-nd-cp.md) | 28/12/2021 | 01/01/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 115/2018/NĐ-CP ngày 04 tháng 9 năm 2018 của Chính phủ quy định xử phạt vi phạm hành chính về an toàn thực phẩm và Nghị định số 117/2020/NĐ-CP ngày 28 tháng 9 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực y tế. |
 | [125/2021/NĐ-CP](nghi-dinh/125-2021-nd-cp.md) | 28/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực bình đẳng giới. |
@@ -5851,7 +5851,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [01/2021/NĐ-CP](nghi-dinh/01-2021-nd-cp.md) | 04/01/2021 | 04/01/2021 | CHÍNH PHỦ | về đăng ký doanh nghiệp. |
 | [153/2020/NĐ-CP](nghi-dinh/153-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | quy định về chào bán, giao dịch trái phiếu doanh nghiệp riêng lẻ tại thị trường trong nước và chào bán trái phiếu doanh nghiệp ra thị trường quốc tế. |
 | [154/2020/NĐ-CP](nghi-dinh/154-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật. |
-| [155/2020/NĐ-CP](nghi-dinh/155-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | Quy định chi tiết thi hành một số điều của Luật Chứng khoán |
+| [155/2020/NĐ-CP](nghi-dinh/155-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | 31-12-2020 - Thông tư số 121/2020/TT-BTC quy định về hoạt động của công ty chứng khoán. |
 | [156/2020/NĐ-CP](nghi-dinh/156-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán. |
 | [157/2020/NĐ-CP](nghi-dinh/157-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 85/2013/NĐ-CP ngày 29 tháng 7 năm 2013 của Chính phủ quy định chi tiết và biện pháp thi hành Luật Giám định tư pháp. |
 | [158/2020/NĐ-CP](nghi-dinh/158-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | về chứng khoán phái sinh và thị trường chứng khoán phái sinh. |

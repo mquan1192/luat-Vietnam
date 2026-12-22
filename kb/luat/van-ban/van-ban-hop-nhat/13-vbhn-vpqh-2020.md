@@ -41,7 +41,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2020_1067 + 1068_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/32396/2020_1067---1068_13-VBHN-VPQH.doc`, sha256 `0e1a6b06a32e75c49f8259a0b32be26c2c7ea4deabb2b6a476481f89e617d388`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -53,7 +53,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 5. Chính sách của Nhà nước về bảo vệ môi trường
   - Điều 6. Những hoạt động bảo vệ môi trường được khuyến khích
   - Điều 7. Những hành vi bị nghiêm cấm
-- **Chương II. QUY HOẠCH BẢO VỆ MỄI TRƯỜNG, ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG**
+- **Chương II. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG**
 - **Mục 1. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG**
   - Điều 8. Căn cứ lập và thời kỳ quy hoạch bảo vệ môi trường
   - Điều 9. Quy hoạch bảo vệ môi trường và nội dung bảo vệ môi trường trong quy hoạch vùng, quy hoạch tỉnh
@@ -201,7 +201,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 125. Trách nhiệm quan trắc môi trường
   - Điều 126. Điều kiện hoạt động quan trắc môi trường
   - Điều 127. Quản lý số liệu quan trắc môi trường
-- **Chương XIII. THỄNG TIN MỄI TRƯỜNG, CHỈ THỊ MỄI TRƯỜNG,**
+- **Chương XIII. THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG,**
 - **Mục 1. THÔNG TIN MÔI TRƯỜNG**
   - Điều 128. Thông tin môi trường
   - Điều 129. Thu thập và quản lý thông tin môi trường
@@ -472,7 +472,7 @@ _13/VBHN-VPQH · Chương I_
 
 16. Lợi dụng chức vụ, quyền hạn, vượt quá quyền hạn hoặc thiếu trách nhiệm của người có thẩm quyền để làm trái quy định về quản lý môi trường.
 
-### Chương II. QUY HOẠCH BẢO VỆ MỄI TRƯỜNG, ĐÁNH GIÁ MỄI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MỄI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG
+### Chương II. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG VÀ KẾ HOẠCH BẢO VỆ MÔI TRƯỜNG
 
 #### Mục 1. QUY HOẠCH BẢO VỆ MÔI TRƯỜNG
 
@@ -1838,11 +1838,11 @@ _13/VBHN-VPQH · Chương IX > Mục 5_
 
 ### Chương X
 
-XỬ Lí ễ NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MỄI TRƯỜNG
+XỬ LÝ Ô NHIỄM, PHỤC HỒI VÀ CẢI THIỆN MÔI TRƯỜNG
 
 #### Mục 1
 
-XỬ Lí CƠ SỞ GÂY ễ NHIỄM MỄI TRƯỜNG NGHIẤM TRỌNG
+XỬ LÝ CƠ SỞ GÂY Ô NHIỄM MÔI TRƯỜNG NGHIÊM TRỌNG
 
 ##### Điều 104. Xử lý cơ sở gây ô nhiễm môi trường nghiêm trọng
 
@@ -1876,7 +1876,7 @@ d) Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ và Ủy ban nhân d
 
 #### Mục 2
 
-XỬ Lí, PHỤC HỒI MỄI TRƯỜNG KHU VỰC BỊ ễ NHIỄM
+XỬ LÝ, PHỤC HỒI MÔI TRƯỜNG KHU VỰC BỊ Ô NHIỄM
 
 ##### Điều 105. Quy định chung về khắc phục ô nhiễm môi trường và phân loại khu vực ô nhiễm
 
@@ -2256,9 +2256,9 @@ _13/VBHN-VPQH · Chương XII_
 
 3. Khu công nghiệp, khu chế xuất, khu công nghệ cao, cụm công nghiệp, cơ sở sản xuất, kinh doanh, dịch vụ quản lý số liệu quan trắc môi trường và công bố kết quả quan trắc môi trường theo quy định của pháp luật.
 
-### Chương XIII. THỄNG TIN MỄI TRƯỜNG, CHỈ THỊ MỄI TRƯỜNG,
+### Chương XIII. THÔNG TIN MÔI TRƯỜNG, CHỈ THỊ MÔI TRƯỜNG,
 
-THỐNG Kấ MỄI TRƯỜNG VÀ BÁO CÁO MỄI TRƯỜNG
+THỐNG KÊ MÔI TRƯỜNG VÀ BÁO CÁO MÔI TRƯỜNG
 
 #### Mục 1. THÔNG TIN MÔI TRƯỜNG
 
@@ -2316,7 +2316,7 @@ Các thông tin quy định tại khoản này mà thuộc danh mục bí mật 
 
 #### Mục 2
 
-CHỈ THỊ MỄI TRƯỜNG VÀ THỐNG Kấ MỄI TRƯỜNG
+CHỈ THỊ MÔI TRƯỜNG VÀ THỐNG KÊ MÔI TRƯỜNG
 
 ##### Điều 132. Chỉ thị môi trường
 

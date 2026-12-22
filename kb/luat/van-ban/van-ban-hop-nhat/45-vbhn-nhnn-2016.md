@@ -30,7 +30,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 - Bản gốc `45_VBHN-NHNN(15703).pdf`: lưu tại `raw/congbao/21163/45_VBHN-NHNN-15703-.pdf`, sha256 `793b93f9d468d5064ebd1f05d8dac0092996bbeb22b904d88551d295ba635e0d`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -55,7 +55,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 18. Điều kiện chấp thuận hoạt động ngoại hối khác trên thị trường trong nước và thị trường quốc tế22
   - Điều 19. Hồ sơ, trình tự, thủ tục đề nghị chấp thuận hoạt động ngoại hối cơ bản trên thị trường trong nước và thị trường quốc tế23
   - Điều 20. Hồ sơ, trình tự, thủ tục đề nghị chấp thuận hoạt động ngoại hối khác trên thị trường trong nước và thị trường quốc tế24
-- **Mục 3. CỄNG TY TÀI CHÍNH TỔNG HỢP, CỄNG TY TÀI CHÍNH BAO THANH TOÁN, CỄNG TY TÀI CHÍNH TÍN DỤNG TIẤU DÙNG VÀ CỄNG TY CHO THUẤ TÀI CHÍNH**
+- **Mục 3. CÔNG TY TÀI CHÍNH TỔNG HỢP, CÔNG TY TÀI CHÍNH BAO THANH TOÁN, CÔNG TY TÀI CHÍNH TÍN DỤNG TIÊU DÙNG VÀ CÔNG TY CHO THUÊ TÀI CHÍNH**
   - Điều 21. Phạm vi hoạt động ngoại hối của công ty tài chính tổng hợp25
   - Điều 22. Phạm vi hoạt động ngoại hối của công ty tài chính bao thanh toán26
   - Điều 22a. Phạm vi hoạt động ngoại hối của công ty tài chính tín dụng tiêu dùng27
@@ -516,7 +516,7 @@ _45/VBHN-NHNN · Chương II > Mục 2_
 
 Hồ sơ, trình tự, thủ tục đề nghị chấp thuận, chấp thuận gia hạn hoạt động ngoại hối khác trên thị trường trong nước và thị trường quốc tế thực hiện như đối với ngân hàng thương mại theo quy định tại khoản 1, 4, 5 Điều 11 và Điều 12 Thông tư này.
 
-#### Mục 3. CỄNG TY TÀI CHÍNH TỔNG HỢP, CỄNG TY TÀI CHÍNH BAO THANH TOÁN, CỄNG TY TÀI CHÍNH TÍN DỤNG TIẤU DÙNG VÀ CỄNG TY CHO THUẤ TÀI CHÍNH
+#### Mục 3. CÔNG TY TÀI CHÍNH TỔNG HỢP, CÔNG TY TÀI CHÍNH BAO THANH TOÁN, CÔNG TY TÀI CHÍNH TÍN DỤNG TIÊU DÙNG VÀ CÔNG TY CHO THUÊ TÀI CHÍNH
 
 ##### Điều 21. Phạm vi hoạt động ngoại hối của công ty tài chính tổng hợp25
 

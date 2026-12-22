@@ -312,7 +312,7 @@
       "kind": "chuong",
       "so": "IV",
       "noi_dung": [
-        "THÀNH VIẤN GIAO DỊCH CÁC-BON, THÀNH VIẤN LƯU Kí",
+        "THÀNH VIÊN GIAO DỊCH CÁC-BON, THÀNH VIÊN LƯU KÝ",
         "CÁC-BON, NGÂN HÀNG THANH TOÁN"
       ]
     },
@@ -662,6 +662,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

@@ -30,7 +30,7 @@ linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo", "Đất �
 - Bản gốc `2643_VBHN-BVHTTDL(15337).pdf`: lưu tại `raw/congbao/20838/2643_VBHN-BVHTTDL-15337-.pdf`, sha256 `cf3199325ec550b55e52a69dedb3b5ff0ad2ac0814d71ef3d5554087bb71efdf`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -963,7 +963,7 @@ các văn bản tài chính liên quan hiện hành).
 
 Hà Nội, ngày........ tháng........ năm.....
 
-BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CỄNG NGHỆ VÀ MỄI TRƯỜNG
+BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG
 
 (Ký, ghi rõ họ tên và đóng dấu)
 
@@ -1245,7 +1245,7 @@ c) Trường hợp có căn cứ để khẳng định không còn nhu cầu th�
 
 Hợp đồng này có hiệu lực kể từ ngày ký. Hợp đồng gồm 05 (năm) trang và được lập thành 04 (bốn) bản có giá trị như nhau, Bên B giữ 03 (ba) bản, Bên A giữ 01 (một) bản./.
 
-BẤN A BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CỄNG NGHỆ VÀ MỄI TRƯỜNG
+BÊN A BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG
 
 (Ký, ghi rõ họ tên và đóng dấu)
 
@@ -1265,7 +1265,7 @@ TT
 
 Số Sản phẩm phải đạt lượng Tiêu chuẩn quốc gia đề nghị Bộ Khoa học, Công nghệ công bố/Quy chuẩn kỹ thuật quốc gia ban hành và gửi đăng ký với Bộ Khoa học, Công nghệ Đĩa CDR lưu file điện tử của tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia trên Bản thuyết minh dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia Báo cáo quá trình xây dựng dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia Báo cáo tổng hợp Dự án xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia Báo cáo tổng thuật tài liệu Các báo cáo tham luận của Hội thảo khoa học chuyên đề quy mô toàn quốc Các báo cáo góp ý của Hội nghị chuyên đề tham gia góp ý đối với dự thảo tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia Các báo cáo của chuyên gia tư vấn Các sản phẩm khác theo sự thỏa thuận của hai bên (nếu có) Tên sản phẩm
 
-BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CỄNG NGHỆ VÀ MỄI TRƯỜNG
+BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG
 
 Ghi chú
 
@@ -1291,7 +1291,7 @@ Năm 20....
 
 .................
 
-BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CỄNG NGHỆ VÀ MỄI TRƯỜNG
+BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG
 
 TỔ CHỨC BIÊN SOẠN
 
@@ -1335,7 +1335,7 @@ VI
 
 Cộng
 
-BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CỄNG NGHỆ VÀ MỄI TRƯỜNG
+BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG
 
 TỔ CHỨC BIÊN SOẠN
 
@@ -1887,7 +1887,7 @@ các văn bản tài chính liên quan hiện hành).
 
 Hà Nội, ngày........ tháng........ năm.......
 
-BỘ VĂN HỂA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CỄNG NGHỆ VÀ MỄI TRƯỜNG
+BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH TL. BỘ TRƯỞNG VỤ TRƯỞNG VỤ KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG
 
 (Ký, ghi rõ họ tên và đóng dấu)
 

@@ -938,7 +938,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN Cể THẨM QUYỀN TRONG VIỆC QUẢN Lí CỄNG TÁC GIẢI QUYẾT KHIẾU NẠI"
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ THẨM QUYỀN TRONG VIỆC QUẢN LÝ CÔNG TÁC GIẢI QUYẾT KHIẾU NẠI"
     },
     {
       "kind": "dieu",
@@ -1043,7 +1043,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

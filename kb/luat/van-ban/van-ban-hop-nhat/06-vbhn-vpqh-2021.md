@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2022_613 + 614_06-VBHN-VPQH.doc`: lưu tại `raw/congbao/37556/2022_613---614_06-VBHN-VPQH.doc`, sha256 `596f592fce52a9ff8907a24f830a0dcace0311f14a348e669682567105873317`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -807,7 +807,7 @@ _06/VBHN-VPQH · Chương VI_
 
 ### Chương VII. THỦ TRƯỞNG, PHÓ THỦ TRƯỞNG CƠ QUAN
 
-ĐIỀU TRA, ĐIỀU TRA VIẤN VÀ CÁN Bệ̃ ĐIỀU TRA
+ĐIỀU TRA, ĐIỀU TRA VIÊN VÀ CÁN Bệ̃ ĐIỀU TRA
 
 ##### Điều 45. Điều tra viên
 

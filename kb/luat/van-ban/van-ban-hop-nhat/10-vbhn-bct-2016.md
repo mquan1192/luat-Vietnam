@@ -30,7 +30,7 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Bộ máy nhà nước
 - Bản gốc `10_VBHN-BCT(14456).pdf`: lưu tại `raw/congbao/19979/10_VBHN-BCT-14456-.pdf`, sha256 `9b0e14c3d232444253c2b9248b8d7fea680639a2e06eeb4bdaa20d810baa4a5d`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
@@ -124,7 +124,7 @@ c) Trường hợp số vốn góp bằng tài sản thì phải có chứng th�
 
 3. Tổ chức, cá nhân trực tiếp xác nhận vốn pháp định cùng liên đới chịu trách nhiệm về tính chính xác, trung thực của số vốn tại thời điểm xác nhận.
 
-III. TRÈNH TỰ, THỦ TỤC CẤP, SỬA ĐỔI, BỔ SUNG, CẤP LẠI VÀ THU HỒI GIẤY PHẪP THÀNH LẬP SỞ GIAO DỊCH HÀNG HỂA
+III. TRÌNH TỰ, THỦ TỤC CẤP, SỬA ĐỔI, BỔ SUNG, CẤP LẠI VÀ THU HỒI GIẤY PHÉP THÀNH LẬP SỞ GIAO DỊCH HÀNG HÓA
 
 1. Trình tự, thủ tục cấp, sửa đổi, bổ sung, cấp lại Giấy phép thành lập Sở Giao dịch hàng hóa
 
@@ -200,7 +200,7 @@ c) Biên bản thông qua Điều lệ hoặc biên bản thông qua bản sửa
 
 5. Việc xem xét và phê chuẩn Điều lệ hoạt động của Sở Giao dịch hàng hóa được thực hiện đồng thời với việc thẩm tra hồ sơ và cấp Giấy phép thành lập Sở Giao dịch hàng hóa. Thời hạn phê chuẩn việc sửa đổi, bổ sung Điều lệ hoạt động của Sở Giao dịch hàng hóa được thực hiện trong ba mươi (30) ngày kể từ ngày nhận được hồ sơ đề nghị hợp lệ của Sở Giao dịch hàng hóa.
 
-V. CỄNG BỐ NỘI DUNG GIẤY PHẪP THÀNH LẬP, ĐIỀU LỆ HOẠT ĐỘNG VÀ CÁC THỄNG TIN KHÁC VỀ SỞ GIAO DỊCH HÀNG HỂA
+V. CÔNG BỐ NỘI DUNG GIẤY PHÉP THÀNH LẬP, ĐIỀU LỆ HOẠT ĐỘNG VÀ CÁC THÔNG TIN KHÁC VỀ SỞ GIAO DỊCH HÀNG HÓA
 
 1. Trong thời hạn ba mươi (30) ngày, kể từ ngày được cấp Giấy phép thành lập, Sở Giao dịch hàng hóa phải công bố nội dung Giấy phép thành lập trên một tờ báo điện tử hoặc báo viết đang hoạt động hợp pháp tại Việt Nam trong ba (03) số liên tiếp.
 

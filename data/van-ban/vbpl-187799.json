@@ -542,7 +542,7 @@
         "- Đối với tài sản là xe ô tô: Cột (3) = Cột (5) + Cột (6) + Cột (7) + Cột (8) + Cột (9) + Cột (10) + Cột (11). Trường hợp tài sản được sử dụng vào nhiều mục đích khác nhau thì ghi vào “sử dụng hỗn hợp”.",
         "- Đối với tài sản cố định khác: Số liệu (*) tại Cột (3) là tổng số lượng tài sản cố định; Ví dụ: Có 6 tivi và 8 máy điều hòa thì nhập số liệu (*) là 14 (tài sản); đồng thời số liệu (*) tại Cột (3) = Cột (5) + Cột (6) + Cột (7) + Cột (8) + Cột (9) + Cột (10) + Cột (11). Trường hợp tài sản được sử dụng vào nhiều mục đích khác nhau thì ghi vào “sử dụng hỗn hợp”.",
         "| BỘ, NGÀNH/ĐỊA PHƯƠNG: ………… | Mẫu số 03-BC/TG |",
-        "BÁO CÁO TỔNG HỢP TÈNH HÈNH TĂNG, GIẢM TÀI SẢN CỄNG CỦA CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI",
+        "BÁO CÁO TỔNG HỢP TÌNH HÌNH TĂNG, GIẢM TÀI SẢN CÔNG CỦA CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI",
         "Kỳ báo cáo: Từ ngày...../......./........ đến ngày …../……/…….",
         "Tỷ giá quy đổi: .................VND/USD (theo tỷ giá lập Báo cáo tài chính năm)",
         "Phần 1: Tổng hợp chung",
@@ -716,7 +716,7 @@
         "| STT | Địa chỉ nhà, đất | Số thứ tự thửa đất, tờ bản đồ | Diện tích (m 2 ) | Hiện trạng | Phương án xử lý đề xuất (**) | Ghi chú |",
         "| Đất | Sàn xây dựng nhà | Sàn sử dụng nhà | Cơ quan, tổ chức, đơn vị, DN đang được giao quản lý, sử dụng và khai thác | Hiện trạng sử dụng | Thời hạn khai thác (nếu có) |  |  |",
         "(**) Phương án xử lý đề xuất phải phù hợp với quy định của pháp luật về sắp xếp lại, xử lý nhà, đất hoặc pháp luật có liên quan khác.",
-        "III. í KIẾN CỦA CÁC CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, DOANH NGHIỆP Cể LIẤN QUAN",
+        "III. Ý KIẾN CỦA CÁC CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, DOANH NGHIỆP CÓ LIÊN QUAN",
         "1. Ý kiến của cơ quan, tổ chức, đơn vị, doanh nghiệp đang quản lý, sử dụng và khai thác nhà, đất:…………………………………………………………",
         "2. Ý kiến của tổ chức quản lý, kinh doanh nhà:…………….",
         "3. Ý kiến của các cơ quan, đơn vị có liên quan:……………………….",
@@ -758,7 +758,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

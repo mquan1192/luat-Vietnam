@@ -591,7 +591,7 @@
         "| Từ chối |  |  |  |",
         "| Lý do: |  |  |  |",
         "| Ghi chú:.................................................................................................................................................................. |  |",
-        "| CHUYẤN VIẤN KIỂM SOÁT CHI/GIAO DỊCH VIẤN | TRƯỞNG PHÒNG | GIÁM ĐỐC KHO BẠC NHÀ NƯỚC |",
+        "| CHUYÊN VIÊN KIỂM SOÁT CHI/GIAO DỊCH VIÊN | TRƯỞNG PHÒNG | GIÁM ĐỐC KHO BẠC NHÀ NƯỚC |",
         "| (Ký, ghi rõ họ tên) | (Ký, ghi rõ họ tên) | (Ký, ghi rõ họ tên, chức vụ và đóng dấu) |"
       ]
     },
@@ -675,12 +675,12 @@
         "| Từ chối |  |  |  |",
         "| Lý do: |  |  |  |",
         "| Ghi chú:................................................................................................................................................................................................................. |",
-        "| CHUYẤN VIẤN KIỂM SOÁT CHI/GIAO DỊCH VIẤN | TRƯỞNG PHÒNG | GIÁM ĐỐC KHO BẠC NHÀ NƯỚC |",
+        "| CHUYÊN VIÊN KIỂM SOÁT CHI/GIAO DỊCH VIÊN | TRƯỞNG PHÒNG | GIÁM ĐỐC KHO BẠC NHÀ NƯỚC |",
         "| (Ký, ghi rõ họ tên) | (Ký, ghi rõ họ tên) | (Ký, ghi rõ họ tên, chức vụ và chữ ký) |"
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"

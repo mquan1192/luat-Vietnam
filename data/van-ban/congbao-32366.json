@@ -624,7 +624,7 @@
         "| Loại tài sản, thu nhập | Tăng (3)/giảm (4) | Nội dung giải trình nguồn gốc tài sản tăng thêm và tổng thu nhập |",
         "|  | Số lượng tài sản | Giá trị tài sản, thu nhập |  |",
         "| 1. Quyền sử dụng thực tế đối với đất: 1.1. Đất ở 1.2. Các loại đất khác 2. Nhà ở, công trình xây dựng khác: 2.1. Nhà ở 2.2. Công trình xây dựng khác 3. Tài sản khác gắn liền với đất: 3.1. Cây lâu năm, rừng sản xuất là rừng trồng 3.2. Vật kiến trúc gắn liền với đất 4. Vàng, kim cương, bạch kim và các kim loại quý, đá quý khác có tổng giá trị từ 50 triệu đồng trở lên. 5. Tiền (tiền Việt Nam, ngoại tệ) gồm tiền mặt, tiền cho vay, tiền trả trước, tiền gửi cá nhân, tổ chức trong nước, tổ chức nước ngoài tại Việt Nam mà tổng giá trị quy đổi từ 50 triệu đồng trở lên. 6. Cổ phiếu, trái phiếu, vốn góp, các loại giấy tờ có giá khác mà tổng giá trị từ 50 triệu đồng trở lên (khai theo từng loại): 6.1. Cổ phiếu 6.2. Trái phiếu 6.3. Vốn góp 6.4. Các loại giấy tờ có giá khác 7. Tài sản khác có giá trị từ 50 triệu đồng trở lên: 7.1. Tài sản theo quy định của pháp luật phải đăng ký sử dụng và được cấp giấy đăng ký (tầu bay, tầu thủy, thuyền, máy ủi, máy xúc, ô tô, mô tô, xe gắn máy...). 7.2. Tài sản khác (đồ mỹ nghệ, đồ thờ cúng, bộ bàn ghế, cây cảnh, tranh, ảnh, tiền điện tử, các loại tài sản khác...). 8. Tài sản ở nước ngoài. 9. Tổng thu nhập giữa 02 lần kê khai (5). |  |  |  |",
-        "III. THỄNG TIN Mễ TẢ VỀ TÀI SẢN, THU NHẬP TĂNG THẤM (6)",
+        "III. THÔNG TIN MÔ TẢ VỀ TÀI SẢN, THU NHẬP TĂNG THÊM (6)",
         ".............................................................................................................................",
         ".............................................................................................................................",
         ".............................................................................................................................",
@@ -752,7 +752,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

@@ -277,7 +277,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÈNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ VỀ ĐỘNG VIẤN CỄNG NGHIỆP",
+      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ VỀ ĐỘNG VIÊN CÔNG NGHIỆP",
       "vi_tri": "Chương II"
     },
     {
@@ -336,7 +336,7 @@
     {
       "kind": "muc",
       "so": "4",
-      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÈNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ VỀ HOẠT ĐỘNG CỄNG NGHIỆP QUỐC PHỀNG",
+      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ VỀ HOẠT ĐỘNG CÔNG NGHIỆP QUỐC PHÒNG",
       "vi_tri": "Chương II"
     },
     {
@@ -443,7 +443,7 @@
     {
       "kind": "muc",
       "so": "6",
-      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÈNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ VỀ BẢO VỆ CỄNG TRÈNH QUỐC PHỀNG VÀ KHU QUÂN SỰ, LẤN CHIẾM ĐẤT QUỐC PHỀNG, ĐẤT Ở, NHÀ Ở DO QUÂN ĐỘI QUẢN Lí",
+      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ VỀ BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ, LẤN CHIẾM ĐẤT QUỐC PHÒNG, ĐẤT Ở, NHÀ Ở DO QUÂN ĐỘI QUẢN LÝ",
       "vi_tri": "Chương II"
     },
     {
@@ -532,7 +532,7 @@
     {
       "kind": "muc",
       "so": "7",
-      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÈNH THỨC XỬ PHẠT VỀ SỬ DỤNG GIẤY PHẪP LÁI XE QUÂN SỰ, BIỂN SỐ Mễ Tễ, BIỂN SỐ ễ Tễ, BIỂN SỐ PHƯƠNG TIỆN VẬN TẢI QUÂN SỰ",
+      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT VỀ SỬ DỤNG GIẤY PHÉP LÁI XE QUÂN SỰ, BIỂN SỐ MÔ TÔ, BIỂN SỐ Ô TÔ, BIỂN SỐ PHƯƠNG TIỆN VẬN TẢI QUÂN SỰ",
       "vi_tri": "Chương II"
     },
     {
@@ -985,7 +985,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],

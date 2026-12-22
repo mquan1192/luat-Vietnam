@@ -226,7 +226,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CHÍNH SÁCH ĐỐI VỚI ĐƠN VỊ, ĐỘI VIẤN VÀ CÁN BỘ QUẢN Lí THANH NIẤN XUNG PHONG"
+      "tieu_de": "CHÍNH SÁCH ĐỐI VỚI ĐƠN VỊ, ĐỘI VIÊN VÀ CÁN BỘ QUẢN LÝ THANH NIÊN XUNG PHONG"
     },
     {
       "kind": "dieu",
@@ -372,7 +372,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

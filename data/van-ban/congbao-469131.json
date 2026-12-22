@@ -804,7 +804,7 @@
       "so": "8",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "Tễ̉ HỢP CỄNG NGHIẬ́P AN NINH QUỄ́C GIA"
+        "TỔ HỢP CÔNG NGHIẬ́P AN NINH QUỄ́C GIA"
       ]
     },
     {
@@ -1133,7 +1133,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG, CƠ SỞ CỄNG NGHIỆP AN NINH, CƠ SỞ CỄNG NGHIỆP ĐỘNG VIẤN",
+      "tieu_de": "CHÍNH SÁCH ĐỐI VỚI CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG, CƠ SỞ CÔNG NGHIỆP AN NINH, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN",
       "vi_tri": "Chương IV"
     },
     {
@@ -1209,7 +1209,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CỄNG NGHIỆP QUỐC PHỀNG NỀNG CỐT, CƠ SỞ CỄNG NGHIỆP AN NINH NỀNG CỐT, CƠ SỞ CỄNG NGHIỆP ĐỘNG VIẤN",
+      "tieu_de": "CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI NGƯỜI LAO ĐỘNG TRONG CƠ SỞ CÔNG NGHIỆP QUỐC PHÒNG NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP AN NINH NÒNG CỐT, CƠ SỞ CÔNG NGHIỆP ĐỘNG VIÊN",
       "vi_tri": "Chương IV"
     },
     {
@@ -1454,7 +1454,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP QUỐC PHỀNG, AN NINH VÀ ĐỘNG VIẤN CỄNG NGHIỆP"
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC VỀ CÔNG NGHIỆP QUỐC PHÒNG, AN NINH VÀ ĐỘNG VIÊN CÔNG NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -1606,6 +1606,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"

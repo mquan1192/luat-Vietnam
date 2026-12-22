@@ -217,6 +217,34 @@ fn footnote_fix(last: Option<u32>, so: &str) -> Option<String> {
     })
 }
 
+/// Tiêu đề điều thiếu dấu chấm ("Điều 47 Trách nhiệm của chính quyền"): thêm dấu chấm khi đúng là điều
+/// kế tiếp và dòng trông như tiêu đề. "Điều 5 Luật Đất đai ..." là câu dẫn xuống dòng, không phải tiêu đề.
+fn them_cham(s: &str, last: Option<u32>) -> Option<String> {
+    static R: OnceLock<Regex> = OnceLock::new();
+    let r = R.get_or_init(|| Regex::new(r"^Điều\s+(\d+)\s+(\p{Lu}\p{Ll}.*)$").unwrap());
+    let c = r.captures(s.trim())?;
+    let (so, ten) = (c[1].parse::<u32>().ok()?, &c[2]);
+    let vien_dan = [
+        "Luật",
+        "Bộ luật",
+        "Nghị",
+        "Thông tư",
+        "Quyết định số",
+        "Hiến pháp",
+        "Pháp lệnh",
+        "Quy chế",
+        "Quy định này",
+        "Hiệp định",
+        "Công ước",
+        "Chương",
+    ];
+    (so == last.map_or(1, |l| l + 1)
+        && ten.chars().count() <= 200
+        && !ten.ends_with(['.', ',', ';', ':'])
+        && !vien_dan.iter().any(|v| ten.starts_with(v)))
+    .then(|| format!("Điều {so}. {ten}"))
+}
+
 /// Toàn văn thành một khối mở đầu, không tách điều (án lệ).
 pub fn mot_khoi(blocks: &[Block]) -> Vec<Node> {
     let mut n = Node::new(Kind::MoDau, "", "", "");
@@ -252,6 +280,9 @@ pub fn split(blocks: &[Block]) -> Vec<Node> {
 
     for b in blocks {
         let line = match b {
+            Block::Para(p) if quote_depth <= 0 && !ended => {
+                them_cham(p, last_dieu).unwrap_or_else(|| p.clone())
+            }
             Block::Para(p) => p.clone(),
             Block::Row(cells) => {
                 expect_title = false;
@@ -428,10 +459,12 @@ pub fn tach_sot(nodes: &mut Vec<Node>) -> bool {
         .position(|n| matches!(n.kind, Kind::Cuoi | Kind::PhuLuc))
         .unwrap_or(nodes.len());
     let r = re();
-    if !nodes[..het]
-        .iter()
-        .any(|n| n.noi_dung.iter().any(|l| r.dieu.is_match(l)))
-    {
+    if !nodes[..het].iter().any(|n| {
+        let so = leading_int(&n.so).filter(|_| n.kind == Kind::Dieu);
+        n.noi_dung
+            .iter()
+            .any(|l| r.dieu.is_match(l) || them_cham(l, so).is_some())
+    }) {
         return false;
     }
     let mut blocks = Vec::new();
@@ -756,6 +789,20 @@ mod tests {
         let mut n = Node::new(Kind::Dieu, so, ten, "");
         n.noi_dung = dong.iter().map(|x| x.to_string()).collect();
         n
+    }
+
+    #[test]
+    fn tieu_de_thieu_cham() {
+        let f = |s: &str, l| them_cham(s, l);
+        assert_eq!(
+            f("Điều 47 Trách nhiệm của chính quyền địa phương", Some(46)).as_deref(),
+            Some("Điều 47. Trách nhiệm của chính quyền địa phương")
+        );
+        assert!(f("Điều 1 Phạm vi điều chỉnh", None).is_some());
+        assert!(f("Điều 47 Luật Đất đai", Some(46)).is_none());
+        assert!(f("Điều 47 Trách nhiệm", Some(30)).is_none());
+        assert!(f("Điều 47 Nghị định này thì xử lý như sau:", Some(46)).is_none());
+        assert!(f("Điều 47 và Điều 48", Some(46)).is_none());
     }
 
     #[test]

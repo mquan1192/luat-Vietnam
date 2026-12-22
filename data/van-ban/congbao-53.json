@@ -517,7 +517,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THANH TRA VIẤN, NGƯỜI ĐƯỢC GIAO THỰC HIỆN NHIỆM VỤ THANH TRA CHUYẤN NGÀNH, CỘNG TÁC VIẤN THANH TRA"
+      "tieu_de": "THANH TRA VIÊN, NGƯỜI ĐƯỢC GIAO THỰC HIỆN NHIỆM VỤ THANH TRA CHUYÊN NGÀNH, CỘNG TÁC VIÊN THANH TRA"
     },
     {
       "kind": "dieu",
@@ -1240,7 +1240,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

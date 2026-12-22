@@ -708,7 +708,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "MUA SẮM TẬP TRUNG; MUA THUỐC, HỂA CHẤT, VẬT TƯ XẪT NGHIỆM, THIẾT BỊ Y TẾ; CUNG CÁP SẢN PHÁM, DỊCH VỤ CỄNG"
+      "tieu_de": "MUA SẮM TẬP TRUNG; MUA THUỐC, HÓA CHẤT, VẬT TƯ XÉT NGHIỆM, THIẾT BỊ Y TẾ; CUNG CÁP SẢN PHÁM, DỊCH VỤ CÔNG"
     },
     {
       "kind": "dieu",
@@ -1137,7 +1137,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

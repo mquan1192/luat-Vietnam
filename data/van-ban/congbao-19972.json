@@ -187,7 +187,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN, GIẤY PHẪP SẢN XUẤT, KINH DOANH HỂA CHẤT TRONG NGÀNH CỄNG NGHIỆP MỤC 1. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, KINH DOANH HỂA CHẤT THUỘC DANH MỤC HỂA CHẤT SẢN XUẤT, KINH DOANH Cể ĐIỀU KIỆN TRONG NGÀNH CỄNG NGHIỆP"
+      "tieu_de": "HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN, GIẤY PHÉP SẢN XUẤT, KINH DOANH HÓA CHẤT TRONG NGÀNH CÔNG NGHIỆP MỤC 1. HỒ SƠ, THỦ TỤC CẤP GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN SẢN XUẤT, KINH DOANH HÓA CHẤT THUỘC DANH MỤC HÓA CHẤT SẢN XUẤT, KINH DOANH CÓ ĐIỀU KIỆN TRONG NGÀNH CÔNG NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -317,7 +317,7 @@
       "vi_tri": "Chương III",
       "noi_dung": [
         "Giấy chứng nhận có thời hạn 05 (năm) năm, kể từ ngày cấp. Đối với tổ chức, cá nhân có nhiều điểm kinh doanh hàng hóa thì tại Giấy chứng nhận phải ghi rõ từng điểm kinh doanh đã được xác định đủ điều kiện.",
-        "MỤC 2. HỒ SƠ, THỦ TỤC CẤP GIẤY PHẪP SẢN XUẤT, KINH DOANH HỂA CHẤT THUỘC DANH MỤC HỂA CHẤT HẠN CHẾ SẢN XUẤT, KINH DOANH TRONG NGÀNH CỄNG NGHIỆP"
+        "MỤC 2. HỒ SƠ, THỦ TỤC CẤP GIẤY PHÉP SẢN XUẤT, KINH DOANH HÓA CHẤT THUỘC DANH MỤC HÓA CHẤT HẠN CHẾ SẢN XUẤT, KINH DOANH TRONG NGÀNH CÔNG NGHIỆP"
       ]
     },
     {
@@ -461,7 +461,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "LẬP, THẨM ĐỊNH HỒ SƠ CHO PHẪP SẢN XUẤT, NHẬP KHẨU, SỬ DỤNG HỂA CHẤT CẤM TRONG NGÀNH CỄNG NGHIỆP"
+      "tieu_de": "LẬP, THẨM ĐỊNH HỒ SƠ CHO PHÉP SẢN XUẤT, NHẬP KHẨU, SỬ DỤNG HÓA CHẤT CẤM TRONG NGÀNH CÔNG NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -543,7 +543,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "BIỆN PHÁP VÀ KẾ HOẠCH PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ HỂA CHẤT TRONG NGÀNH CỄNG NGHIỆP"
+      "tieu_de": "BIỆN PHÁP VÀ KẾ HOẠCH PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ HÓA CHẤT TRONG NGÀNH CÔNG NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -658,7 +658,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "PHIẾU KIỂM SOÁT MUA, BÁN HỂA CHẤT ĐỘC; XÂY DỰNG PHIẾU AN TOÀN HỂA CHẤT; HỒ SƠ ĐĂNG Kí VÀ ĐÁNH GIÁ HỂA CHẤT MỚI; BẢO MẬT THỄNG TIN"
+      "tieu_de": "PHIẾU KIỂM SOÁT MUA, BÁN HÓA CHẤT ĐỘC; XÂY DỰNG PHIẾU AN TOÀN HÓA CHẤT; HỒ SƠ ĐĂNG KÝ VÀ ĐÁNH GIÁ HÓA CHẤT MỚI; BẢO MẬT THÔNG TIN"
     },
     {
       "kind": "dieu",
@@ -854,7 +854,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Doanh nghiệp, đầu tư, thương mại"

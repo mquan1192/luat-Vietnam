@@ -506,7 +506,7 @@
         "2. Vượt quá tốc độ dồn cho phép.",
         "3. Dồn phóng, thả trôi từ dốc gù các toa xe có ghi \"cấm phóng\" và các toa xe khác theo quy định không được dồn phóng hoặc tại các ga có quy định cấm dồn phóng.",
         "4. Dồn phóng vào các đường có toa xe đang tác nghiệp kỹ thuật, đang sửa chữa, đang xếp, dỡ hàng, vào đường nhánh trong khu gian, vào đường chưa được chiếu sáng đầy đủ hoặc khi có sương mù, mưa to, gió lớn.",
-        "5. Để toa xe vượt khỏi mốc tránh va chạm sau mỗi cú dồn trừ các trường hợp đặc biệt theo quy định.",
+        "5. Để toa xe vượt khỏi mốc tránh va chạm sau mỗi có dồn trừ các trường hợp đặc biệt theo quy định.",
         "6. Để đầu máy, toa xe đỗ trên đường an toàn, đường lánh nạn khi không có lệnh của người có thẩm quyền.",
         "7. Dồn tàu ra khỏi giới hạn ga khi chưa được phép của nhân viên điều độ chạy tàu."
       ]
@@ -673,7 +673,7 @@
       "tieu_de": "XỬ PHẠT HÀNH CHÍNH HÀNH VI VI PHẠM KHÁC",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "Cể LIẤN QUAN ĐẾN GIAO THỄNG VẬN TẢI ĐƯỜNG SẮT"
+        "CÓ LIÊN QUAN ĐẾN GIAO THÔNG VẬN TẢI ĐƯỜNG SẮT"
       ]
     },
     {
@@ -934,7 +934,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

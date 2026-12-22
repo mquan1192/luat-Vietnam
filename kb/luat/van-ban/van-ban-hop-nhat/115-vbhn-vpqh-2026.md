@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 313 ngày 07/06/2026](https://congbao.chinhphu.vn/cong-bao/313-47232.htm)
 - Bản gốc `2026_313_115/VBHN-VPQH.docx`: lưu tại `raw/congbao/469627/2026_313_115-VBHN-VPQH.docx`, sha256 `b57fc4270e207cd1f701af8ef9d40924adde7574d9e653fd4c9c14e47d581739`
 - Bản gốc `2026_313_115/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -57,7 +59,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 14. Trách nhiệm của cá nhân, tổ chức Việt Nam khi nhận hình thức khen thưởng của cá nhân, tổ chức nước ngoài
   - Điều 15. Hành vi bị nghiêm cấm trong thi đua, khen thưởng
 - **Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA**
-  - Điều 16. Hỡnh thức, phạm vi tổ chức thi đua
+  - Điều 16. Hình thức, phạm vi tổ chức thi đua
   - Điều 17. Nội dung tổ chức phong trào thi đua
   - Điều 18. Thẩm quyền phát động, chỉ đạo phong trào thi đua
   - Điều 19. Danh hiệu thi đua đối với cá nhân
@@ -379,7 +381,7 @@ _115/VBHN-VPQH · Chương I_
 
 ### Chương II. TỔ CHỨC THI ĐUA, DANH HIỆU THI ĐUA VÀ TIÊU CHUẨN DANH HIỆU THI ĐUA
 
-##### Điều 16. Hỡnh thức, phạm vi tổ chức thi đua
+##### Điều 16. Hình thức, phạm vi tổ chức thi đua
 
 _115/VBHN-VPQH · Chương II_
 

@@ -737,7 +737,7 @@
         "5. Mẫu quyết định số 03:",
         "Quyết định cưỡng chế thi hành Quyết định xử phạt vi phạm hành chính trong lĩnh vực bảo hiểm xã hội",
         "6. Mẫu quyết định số 04:",
-        "Quyết định ỏp dụng cỏc biện phỏp khắc phục hậu quả do vi phạm hành chớnh gõy ra trong trường hợp khụng ỏp dụng xử phạt trong lĩnh vực bảo hiểm xó hội Mẫu biờn bản số 01 TẤN CƠ QUAN CHỦ QUẢN1 TẤN CƠ QUAN LẬP BIẤN BẢN ______",
+        "Quyết định áp dụng các biện pháp khắc phục hậu quả do vi phạm hành chính gây ra trong trường hợp không áp dụng xử phạt trong lĩnh vực bảo hiểm xã hội Mẫu biên bản số 01 TÊN CƠ QUAN CHỦ QUẢN1 TÊN CƠ QUAN LẬP BIÊN BẢN ______",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc ________________________ Số:......../BB-VPHC A2......, ngày..... tháng....năm......",
         "BIÊN BẢN",
@@ -803,7 +803,7 @@
         "Những người có ý kiến khác về nội dung biên bản phải tự ghi ý kiến của mình, lý do có ý kiến khác, ký và ghi rõ họ tên.",
         "Người lập biên bản phải ghi rõ lý do những người này từ chối không ký biên bản.",
         "Người lập biên bản phải ghi rõ lý do những người này từ chối không ký biên bản.",
-        "Mẫu biờn bản số 02 TẤN CƠ QUAN CHỦ QUẢN1 TẤN CƠ QUAN LẬP BIẤN BẢN _______",
+        "Mẫu biên bản số 02 TÊN CƠ QUAN CHỦ QUẢN1 TÊN CƠ QUAN LẬP BIÊN BẢN _______",
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc _________________________ Số:.../BB-VPHC A2......, ngày..... tháng.... năm......",
         "BIÊN BẢN",
@@ -1022,7 +1022,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

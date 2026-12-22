@@ -97,7 +97,7 @@
       "kind": "chuong",
       "so": "II",
       "noi_dung": [
-        "TIẤU CHÍ LỰA CHỌN, CỄNG NHẬN NGƯỜI Cể UY TÍN"
+        "TIÊU CHÍ LỰA CHỌN, CÔNG NHẬN NGƯỜI CÓ UY TÍN"
       ]
     },
     {
@@ -142,7 +142,7 @@
       "kind": "chuong",
       "so": "III",
       "noi_dung": [
-        "TRÈNH TỰ, THỦ TỤC LỰA CHỌN, CỄNG NHẬN, ĐƯA RA KHỎI, THAY THẾ, BỔ SUNG DANH SÁCH NGƯỜI Cể UY TÍN"
+        "TRÌNH TỰ, THỦ TỤC LỰA CHỌN, CÔNG NHẬN, ĐƯA RA KHỎI, THAY THẾ, BỔ SUNG DANH SÁCH NGƯỜI CÓ UY TÍN"
       ]
     },
     {
@@ -383,7 +383,7 @@
         "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "Độc lập - Tự do - Hạnh phúc",
         "_______________________________________",
-        "BIẤN BẢN HỌP LIẤN TỊCH THỄN",
+        "BIÊN BẢN HỌP LIÊN TỊCH THÔN",
         "Đề nghị đưa ra khỏi danh sách người có uy tín",
         "trong vùng đồng bào dân tộc thiểu số",
         "Hôm nay, ngày.......tháng......năm……, tại thôn (ghi rõ địa điểm tổ chức)…….",
@@ -421,6 +421,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],

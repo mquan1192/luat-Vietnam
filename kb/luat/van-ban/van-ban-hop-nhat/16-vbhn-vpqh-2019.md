@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2019_731 + 732_16-VBHN-VPQH.doc`: lưu tại `raw/congbao/29581/2019_731---732_16-VBHN-VPQH.doc`, sha256 `2bcf8dcda2565700e4407101e6a2bb92de7e1eaf11fbbbfac6823b87bc1454d1`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -586,13 +586,13 @@ c) Có đủ định biên thuyền viên và danh bạ thuyền viên theo quy 
 
 3. Đối với phương tiện không có động cơ trọng tải toàn phần từ 1 tấn đến 15 tấn hoặc có sức chở từ 5 người đến 12 người, phương tiện có động cơ công suất máy chính dưới 5 sức ngựa hoặc có sức chở dưới 5 người khi hoạt động trên đường thủy nội địa phải có giấy chứng nhận đăng ký phương tiện thủy nội địa và bảo đảm điều kiện an toàn như sau:
 
-a) Thõn phương tiện phải chắc chắn, khụng bị rũ nước vào bờn trong; phương tiện phải thắp một đèn cú ỏnh sỏng trắng ở nơi dễ nhỡn nếu hoạt động vào ban đêm; phương tiện chở người phải cú đủ chỗ cho người ngồi cõn bằng trờn phương tiện và cú đủ ỏo phao hoặc dụng cụ cứu sinh cho số người được phộp chở trờn phương tiện;
+a) Thân phương tiện phải chắc chắn, không bị rò nước vào bên trong; phương tiện phải thắp một đèn có ánh sáng trắng ở nơi dễ nhìn nếu hoạt động vào ban đêm; phương tiện chở người phải có đủ chỗ cho người ngồi cân bằng trên phương tiện và có đủ áo phao hoặc dụng cụ cứu sinh cho số người được phép chở trên phương tiện;
 
 b) Máy lắp trên phương tiện phải chắc chắn, an toàn, dễ khởi động và hoạt động ổn định;
 
 c) Phương tiện phải được kẻ hoặc gắn số đăng ký, ghi số lượng người được phép chở trên phương tiện;
 
-d) Phương tiện phải được sơn vạch dấu mớn nước an toàn và khi chở người, chở hàng khụng được ngập qua vạch dấu mớn nước an toàn. Dấu mớn nước an toàn của phương tiện được sơn một vạch cú màu khỏc với màu sơn mạn phương tiện; vạch sơn cú chiều rộng 25 milimột, chiều dài 250 milimột nằm ngang trờn hai bờn mạn tại vị trớ giữa của chiều dài lớn nhất của phương tiện; mộp trờn của vạch sơn cỏch mộp mạn 100 milimột đối với phương tiện chở hàng, cỏch mộp mạn 200 milimột đối với phương tiện chở người.
+d) Phương tiện phải được sơn vạch dấu mớn nước an toàn và khi chở người, chở hàng không được ngập qua vạch dấu mớn nước an toàn. Dấu mớn nước an toàn của phương tiện được sơn một vạch có màu khác với màu sơn mạn phương tiện; vạch sơn có chiều rộng 25 milimét, chiều dài 250 milimét nằm ngang trên hai bên mạn tại vị trí giữa của chiều dài lớn nhất của phương tiện; mép trên của vạch sơn cách mép mạn 100 milimét đối với phương tiện chở hàng, cách mép mạn 200 milimét đối với phương tiện chở người.
 
 4. Đối với phương tiện thô sơ có trọng tải toàn phần dưới 1 tấn hoặc sức chở dưới 5 người hoặc bè khi hoạt động trên đường thủy nội địa phải bảo đảm điều kiện an toàn quy định tại điểm a khoản 3 Điều này.
 

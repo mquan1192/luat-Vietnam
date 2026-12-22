@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1109 + 1110_71-VBHN-VPQH.doc`: lưu tại `raw/congbao/45869/2025_1109---1110_71-VBHN-VPQH.doc`, sha256 `f6369d44634dcc76bed9d945110caf1dea0a310d7be1572d99961618039fa555`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -1317,7 +1317,7 @@ _71/VBHN-VPQH · Chương V > Mục 2_
 
 _71/VBHN-VPQH · Chương V > Mục 2_
 
-1. Người tốt nghiệp cỏc khúa đào tạo theo chế độ cử tuyển, theo cỏc chương trỡnh do Nhà nước đặt hàng, cấp học bổng, chi phớ đào tạo hoặc do nước ngoài tài trợ theo hiệp định ký kết với Cộng hũa xó hội chủ nghĩa Việt Nam phải chấp hành sự điều động làm việc cú thời hạn của cơ quan nhà nước cú thẩm quyền; trường hợp khụng chấp hành thỡ phải bồi hoàn học bổng, chi phớ đào tạo.
+1. Người tốt nghiệp các khóa đào tạo theo chế độ cử tuyển, theo các chương trình do Nhà nước đặt hàng, cấp học bổng, chi phí đào tạo hoặc do nước ngoài tài trợ theo hiệp định ký kết với Cộng hòa xã hội chủ nghĩa Việt Nam phải chấp hành sự điều động làm việc có thời hạn của cơ quan nhà nước có thẩm quyền; trường hợp không chấp hành thì phải bồi hoàn học bổng, chi phí đào tạo.
 
 2. Người tốt nghiệp các khóa đào tạo do người sử dụng lao động cấp học bổng, chi phí đào tạo phải làm việc cho người sử dụng lao động theo thời hạn đã cam kết trong hợp đồng đào tạo; trường hợp không thực hiện đúng cam kết thì phải bồi hoàn học bổng, chi phí đào tạo.
 

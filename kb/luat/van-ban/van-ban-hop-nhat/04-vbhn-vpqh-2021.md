@@ -38,7 +38,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2022_613 + 614_04-VBHN-VPQH.doc`: lưu tại `raw/congbao/37555/2022_613---614_04-VBHN-VPQH.doc`, sha256 `9e827e29783297472864ea34f5cc7b3b3a7785ba76776e7359fb6dd9039bf698`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -98,7 +98,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 47. Thẩm định số liệu thống kê của bộ, ngành trong hệ thống chỉ tiêu thống kê quốc gia
   - Điều 48. Công bố thông tin thống kê nhà nước
   - Điều 49. Phổ biến thông tin thống kê nhà nước
-- **Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CỄNG NGHỆ THỄNG TIN - TRUYỀN THỄNG VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC**
+- **Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CÔNG NGHỆ THÔNG TIN - TRUYỀN THÔNG VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC**
   - Điều 50. Nghiên cứu, ứng dụng phương pháp thống kê tiên tiến
   - Điều 51. Phát triển và ứng dụng công nghệ thông tin - truyền thông
   - Điều 52. Hợp tác quốc tế về thống kê
@@ -930,7 +930,7 @@ d) Chịu sự kiểm tra về nghiệp vụ của cơ quan nhận báo cáo;
 
 ### Chương IV. PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ,
 
-CỄNG BỐ VÀ PHỔ BIẾN THỄNG TIN THỐNG Kấ NHÀ NƯỚC
+CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 45. Phân tích và dự báo thống kê
 
@@ -1016,7 +1016,7 @@ d) Xuất bản ấn phẩm, các hình thức lưu giữ thông tin điện t�
 
 5. Chính phủ quy định chi tiết về việc phổ biến thông tin thống kê nhà nước.
 
-### Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CỄNG NGHỆ THỄNG TIN - TRUYỀN THỄNG VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC
+### Chương V. NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CÔNG NGHỆ THÔNG TIN - TRUYỀN THÔNG VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC
 
 ##### Điều 50. Nghiên cứu, ứng dụng phương pháp thống kê tiên tiến
 
@@ -1248,7 +1248,7 @@ b) Có trình độ chuyên môn, nghiệp vụ thống kê.
 
 ### Chương VIII
 
-HOẠT ĐỘNG THỐNG Kấ, SỬ DỤNG THỄNG TIN THỐNG Kấ
+HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ
 
 NGOÀI THỐNG KÊ NHÀ NƯỚC
 

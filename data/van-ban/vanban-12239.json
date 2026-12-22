@@ -81,7 +81,7 @@
         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau :",
         "1. Bảo tồn các vùng đất ngập nước là các hoạt động khoanh vùng bảo vệ nghiêm ngặt môi trường, hệ sinh thái đặc thù, có giá trị đa dạng sinh học cao nhằm cân bằng sinh thái, bảo vệ các giống, loài đang sinh sống, cư trú và phát triển trên các vùng đất ngập nước.",
         "2. Phát triển bền vững các vùng đất ngập nước là các hoạt động sử dụng, khai thác hợp lý tiềm năng về phát triển kinh tế, văn hoá, xã hội trong giới hạn cho phép nhằm duy trì chức năng sinh thái và bảo vệ môi trường các vùng đất ngập nước.",
-        "3. Hệ sinh thái đặc thự là hệ thống các quần thể sinh vật mang tớnh đặc thự của vùng cùng sống và phát triển trong một môi trường nhất định, quan hệ tương tác với nhau và với môi trường đó.",
+        "3. Hệ sinh thái đặc thự là hệ thống các quần thể sinh vật mang tính đặc thự của vùng cùng sống và phát triển trong một môi trường nhất định, quan hệ tương tác với nhau và với môi trường đó.",
         "4. Đa dạng sinh học cao là sự phong phú và đa dạng của sinh giới về nguồn gen, về giống, loài sinh vật và hệ sinh thái trong tự nhiên.",
         "5. Công ước Ramsar là tên viết tắt của Công ước về các vùng đất ngập nước có tầm quan trọng quốc tế, đặc biệt như là nơi cư trú của các loài chim nước, được ký năm 1971 tại thành phố Ramsar, Cộng hoà Iran (Việt Nam là thành viên của Công ước Ramsar từ ngày 20 tháng 01 năm 1989).",
         "6. Khu Ramsar là vùng đất ngập nước có đủ điều kiện đáp ứng được các tiêu chí lựa chọn của một vùng đất ngập nước có tầm quan trọng quốc tế được quy định trong Công ước Ramsar."
@@ -259,7 +259,7 @@
       "noi_dung": [
         "Việc quản lý các khu bảo tồn đất ngập nước được quy định như sau :",
         "1. Bộ Tài nguyên và Môi trường có trách nhiệm xây dựng trình ban hành hoặc ban hành theo thẩm quyền các chính sách, văn bản quy phạm pháp luật về các khu bảo tồn đất ngập nước; thanh tra, kiểm tra việc thực hiện chính sách, pháp luật về bảo tồn đất ngập nước và là cơ quan đầu mối quốc gia chỉ đạo thực hiện Công ước Ramsar.",
-        "2. Bộ Nông nghiệp và Phát triển nông thôn, Bộ Thuỷ sản chỉ đạo và tổ chức quản lý các khu bảo tồn đất ngập nước chuyờn ngành có tầm quan trọng quốc tế, quốc gia.",
+        "2. Bộ Nông nghiệp và Phát triển nông thôn, Bộ Thuỷ sản chỉ đạo và tổ chức quản lý các khu bảo tồn đất ngập nước chuyên ngành có tầm quan trọng quốc tế, quốc gia.",
         "3. ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương tổ chức quản lý các khu bảo tồn đất ngập nước khác trên địa bàn của mình."
       ]
     },
@@ -341,7 +341,7 @@
       "tieu_de": "Hoạt động xây dựng công trình",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Các công trình xõy dựng trên các vùng đất ngập nước phải được lập báo cáo đánh giá tác động môi trường được cơ quan nhà nước có thẩm quyền phê duyệt và phải thực hiện nghiêm các yêu cầu của quyết định phê duyệt báo cáo đánh giá tác động môi trường."
+        "Các công trình xây dựng trên các vùng đất ngập nước phải được lập báo cáo đánh giá tác động môi trường được cơ quan nhà nước có thẩm quyền phê duyệt và phải thực hiện nghiêm các yêu cầu của quyết định phê duyệt báo cáo đánh giá tác động môi trường."
       ]
     },
     {
@@ -430,7 +430,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "thay_the",

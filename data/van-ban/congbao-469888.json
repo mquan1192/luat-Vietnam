@@ -282,7 +282,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "CUNG CẤP THỄNG TIN VÀ DỊCH VỤ CỄNG TRỰC TUYẾN CỦA CƠ QUAN NHÀ NƯỚC TRẤN MỄI TRƯỜNG SỐ"
+      "tieu_de": "CUNG CẤP THÔNG TIN VÀ DỊCH VỤ CÔNG TRỰC TUYẾN CỦA CƠ QUAN NHÀ NƯỚC TRÊN MÔI TRƯỜNG SỐ"
     },
     {
       "kind": "muc",
@@ -539,7 +539,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "BẢO ĐẢM HOẠT ĐỘNG CUNG CẤP THỄNG TIN VÀ DỊCH VỤ CỄNG TRỰC TUYẾN TRẤN MỄI TRƯỜNG SỐ",
+      "tieu_de": "BẢO ĐẢM HOẠT ĐỘNG CUNG CẤP THÔNG TIN VÀ DỊCH VỤ CÔNG TRỰC TUYẾN TRÊN MÔI TRƯỜNG SỐ",
       "vi_tri": "Chương III"
     },
     {
@@ -2655,7 +2655,7 @@
         "11. Hình thức quản lý dự án:",
         "12. Thời gian thực hiện dự án:",
         "13. Các nội dung khác:",
-        "II. í KIẾN CỦA CÁC CƠ QUAN, TỔ CHỨC Cể LIẤN QUAN",
+        "II. Ý KIẾN CỦA CÁC CƠ QUAN, TỔ CHỨC CÓ LIÊN QUAN",
         "Tổng hợp ý kiến của các cơ quan, tổ chức, cá nhân, chuyên gia phối hợp thẩm định.",
         "III. Ý KIẾN THẨM ĐỊNH",
         "Trình bày ý kiến thẩm định theo quy định về các nội dung thẩm định dự án.",
@@ -2797,7 +2797,7 @@
         "4. Quá trình tổ chức thẩm định:",
         "Phần thứ hai",
         "Ý KIẾN THẨM ĐỊNH",
-        "I. Mễ TẢ THỄNG TIN CHUNG VÀ ĐỀ XUẤT CỦA HỘI ĐỒNG/CƠ QUAN THẨM ĐỊNH KẾ HOẠCH THUẤ DỊCH VỤ CỄNG NGHỆ SỐ",
+        "I. MÔ TẢ THÔNG TIN CHUNG VÀ ĐỀ XUẤT CỦA HỘI ĐỒNG/CƠ QUAN THẨM ĐỊNH KẾ HOẠCH THUÊ DỊCH VỤ CÔNG NGHỆ SỐ",
         "1. Tên hoạt động thuê dịch vụ công nghệ số:",
         "2. Chủ trì thuê dịch vụ công nghệ số:",
         "3. Tổ chức tư vấn lập kế hoạch thuê dịch vụ công nghệ số (nếu có):",
@@ -2822,6 +2822,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

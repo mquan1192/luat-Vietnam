@@ -111,12 +111,12 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HỒ SƠ, QUY TRÈNH TIẾP NHẬN, GIẢI QUYẾT VÀ TRẢ KẾT QUẢ THỰC HIỆN LIẤN THỄNG ĐIỆN TỬ THỦ TỤC HÀNH CHÍNH"
+      "tieu_de": "HỒ SƠ, QUY TRÌNH TIẾP NHẬN, GIẢI QUYẾT VÀ TRẢ KẾT QUẢ THỰC HIỆN LIÊN THÔNG ĐIỆN TỬ THỦ TỤC HÀNH CHÍNH"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "THỰC HIỆN LIẤN THỄNG ĐIỆN TỬ NHỂM THỦ TỤC: ĐĂNG KÝ KHAI SINH, ĐĂNG KÝ THƯỜNG TRÚ, CẤP THẺ BẢO HIỂM Y TẾ CHO TRẺ EM DƯỚI 6 TUỔI",
+      "tieu_de": "THỰC HIỆN LIÊN THÔNG ĐIỆN TỬ NHÓM THỦ TỤC: ĐĂNG KÝ KHAI SINH, ĐĂNG KÝ THƯỜNG TRÚ, CẤP THẺ BẢO HIỂM Y TẾ CHO TRẺ EM DƯỚI 6 TUỔI",
       "vi_tri": "Chương II"
     },
     {
@@ -199,10 +199,10 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "THỰC HIỆN LIẤN THỄNG NHỂM THỦ TỤC:",
+      "tieu_de": "THỰC HIỆN LIÊN THÔNG NHÓM THỦ TỤC:",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "ĐĂNG Kí KHAI TỬ, XỂA ĐĂNG Kí THƯỜNG TRÚ,",
+        "ĐĂNG KÝ KHAI TỬ, XÓA ĐĂNG KÝ THƯỜNG TRÚ,",
         "GIẢI QUYẾT MAI TÁNG PHÍ, TỬ TUẤT"
       ]
     },
@@ -694,7 +694,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội",
     "Tài chính, thuế, ngân hàng"

@@ -725,7 +725,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "PHÂN TÍCH VÀ DỰ BÁO THỐNG Kấ, CỄNG BỐ VÀ PHỔ BIẾN THỄNG TIN THỐNG Kấ NHÀ NƯỚC"
+      "tieu_de": "PHÂN TÍCH VÀ DỰ BÁO THỐNG KÊ, CÔNG BỐ VÀ PHỔ BIẾN THÔNG TIN THỐNG KÊ NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -803,7 +803,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "NGHIẤN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG Kấ, CỄNG NGHỆ THỄNG TIN - TRUYỀN THỄNG VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG Kấ NHÀ NƯỚC"
+      "tieu_de": "NGHIÊN CỨU, ỨNG DỤNG PHƯƠNG PHÁP THỐNG KÊ, CÔNG NGHỆ THÔNG TIN - TRUYỀN THÔNG VÀ HỢP TÁC QUỐC TẾ TRONG HOẠT ĐỘNG THỐNG KÊ NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -855,7 +855,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "SỬ DỤNG CƠ SỞ DỮ LIỆU THỐNG Kấ VÀ THỄNG TIN THỐNG Kấ NHÀ NƯỚC"
+      "tieu_de": "SỬ DỤNG CƠ SỞ DỮ LIỆU THỐNG KÊ VÀ THÔNG TIN THỐNG KÊ NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -1032,7 +1032,7 @@
     {
       "kind": "chuong",
       "so": "VIII",
-      "tieu_de": "HOẠT ĐỘNG THỐNG Kấ, SỬ DỤNG THỄNG TIN THỐNG Kấ NGOÀI THỐNG Kấ NHÀ NƯỚC"
+      "tieu_de": "HOẠT ĐỘNG THỐNG KÊ, SỬ DỤNG THÔNG TIN THỐNG KÊ NGOÀI THỐNG KÊ NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -1128,7 +1128,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

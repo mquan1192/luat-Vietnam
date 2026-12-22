@@ -697,7 +697,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "BIỆN PHÁP HỖ TRỢ, THÚC ĐẨY CHUYỂN GIAO CỄNG NGHỆ, ỨNG DỤNG, ĐỔI MỚI CỄNG NGHỆ VÀ PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CỄNG NGHỆ"
+      "tieu_de": "BIỆN PHÁP HỖ TRỢ, THÚC ĐẨY CHUYỂN GIAO CÔNG NGHỆ, ỨNG DỤNG, ĐỔI MỚI CÔNG NGHỆ VÀ PHÁT TRIỂN THỊ TRƯỜNG KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "muc",
@@ -1129,7 +1129,7 @@
     {
       "kind": "muc",
       "so": "5",
-      "tieu_de": "CỄNG BỐ, TRÈNH DIỄN, GIỚI THIỆU CỄNG NGHỆ",
+      "tieu_de": "CÔNG BỐ, TRÌNH DIỄN, GIỚI THIỆU CÔNG NGHỆ",
       "vi_tri": "Chương V"
     },
     {
@@ -1409,7 +1409,7 @@
       "noi_dung": [
         "(Kèm theo Nghị định số 101/2026/NĐ-CP",
         "ngày 31 tháng 3 năm 2026 của Chính phủ)",
-        "A. CÁC CỄNG NGHỆ CAO THUỘC DANH MỤC CỄNG NGHỆ CAO ĐƯỢC ƯU TIẤN ĐẦU TƯ PHÁT TRIỂN THEO QUY ĐỊNH CỦA PHÁP LUẬT VỀ CỄNG NGHỆ CAO.",
+        "A. CÁC CÔNG NGHỆ CAO THUỘC DANH MỤC CÔNG NGHỆ CAO ĐƯỢC ƯU TIÊN ĐẦU TƯ PHÁT TRIỂN THEO QUY ĐỊNH CỦA PHÁP LUẬT VỀ CÔNG NGHỆ CAO.",
         "B. CÔNG NGHỆ KHUYẾN KHÍCH CHUYỂN GIAO KHÁC:",
         "1. Công nghệ chế tạo thiết bị quang điện tử hồng ngoại.",
         "2. Công nghệ chế tạo các thiết bị đo, phương tiện đo, cảm biến chính xác kỹ thuật số.",
@@ -1833,6 +1833,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

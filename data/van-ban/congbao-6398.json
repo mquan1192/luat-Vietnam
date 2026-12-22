@@ -124,7 +124,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HỀA GIẢI VIẤN, TỔ HỀA GIẢI"
+      "tieu_de": "HÒA GIẢI VIÊN, TỔ HÒA GIẢI"
     },
     {
       "kind": "muc",
@@ -496,7 +496,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],

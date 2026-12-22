@@ -292,7 +292,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUẢN Lí NỘI DUNG THỄNG TIN TRẤN DỊCH VỤ PHÁT THANH, TRUYỀN HÈNH"
+      "tieu_de": "QUẢN LÝ NỘI DUNG THÔNG TIN TRÊN DỊCH VỤ PHÁT THANH, TRUYỀN HÌNH"
     },
     {
       "kind": "dieu",
@@ -698,7 +698,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

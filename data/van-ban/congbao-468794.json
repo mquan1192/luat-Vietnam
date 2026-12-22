@@ -1357,7 +1357,7 @@
         "Mẫu số 02",
         "TÊN TỔ CHỨC:.......",
         "_________",
-        "DANH SÁCH THỬ NGHIỆM VIẤN/GIÁM ĐỊNH VIẤN/CHUYẤN GIA ĐÁNH GIÁ CỦA TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP ĐĂNG Kí",
+        "DANH SÁCH THỬ NGHIỆM VIÊN/GIÁM ĐỊNH VIÊN/CHUYÊN GIA ĐÁNH GIÁ CỦA TỔ CHỨC ĐÁNH GIÁ SỰ PHÙ HỢP ĐĂNG KÝ",
         "LĨNH VỰC HOẠT ĐỘNG1",
         "Danh sách giám định viên/chuyên gia đánh giá (đối với tổ chức giám định, tổ chức chứng nhận, tổ chức xác nhận giá trị sử dụng, tổ chức kiểm tra xác nhận):",
         "| STT | Họ và tên | Chuyên môn được đào tạo | Hệ thống quản lý được đào tạo | Kinh nghiệm công tác (ghi số năm) | Kinh nghiệm đánh giá sự phù hợp (ghi số ngày công) | Loại hợp đồng lao động đã ký | Ghi chú |",
@@ -1624,9 +1624,9 @@
         "LÃNH ĐẠO TỔ CHỨC",
         "(Ký tên, đóng dấu)",
         "Mẫu số 16",
-        "| TẤN CƠ QUAN CHỦ QUẢN (nếu cú) TẤN TỔ CHỨC CỄNG NHẬN _____________ Số: ......../BC -....... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ______________________________________ .........., ngày…… tháng …. năm …. |",
+        "| TÊN CƠ QUAN CHỦ QUẢN (nếu có) TÊN TỔ CHỨC CÔNG NHẬN _____________ Số: ......../BC -....... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ______________________________________ .........., ngày…… tháng …. năm …. |",
         "BÁO CÁO",
-        "TÈNH HÈNH HOẠT ĐỘNG CỄNG NHẬN",
+        "TÌNH HÌNH HOẠT ĐỘNG CÔNG NHẬN",
         "(Từ ngày.... /..../... đến ngày.... /..../....)",
         "Kính gửi: Bộ Khoa học và Công nghệ.",
         "1. Tên tổ chức công nhận:…………………………......................................",
@@ -1670,6 +1670,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

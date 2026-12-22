@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2014_35 + 36-19_VBHN-VPQH.pdf`: lưu tại `raw/congbao/1209/2014_35---36-19_VBHN-VPQH.pdf`, sha256 `0d9000be6c21766f7d7b5b9379dbb11ceb27be866354516792cc70f7000b2a4d`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -149,8 +149,8 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Mục 7. ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI BÍ MẬT KINH DOANH**
   - Điều 84. Điều kiện chung đối với bí mật kinh doanh được bảo hộ
   - Điều 85. Đối tượng không được bảo hộ với danh nghĩa bí mật kinh doanh
-- **Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CỄNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CỄNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA Lí**
-- **Mục 1. ĐĂNG Kí SÁNG CHẾ, KIỂU DÁNG CỄNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA Lí**
+- **Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ**
+- **Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ**
   - Điều 86. Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
   - Điều 87. Quyền đăng ký nhãn hiệu20
   - Điều 88. Quyền đăng ký chỉ dẫn địa lý
@@ -174,7 +174,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 105. Yêu cầu đối với đơn đăng ký nhãn hiệu
   - Điều 106. Yêu cầu đối với đơn đăng ký chỉ dẫn địa lý
   - Điều 107. Ủy quyền đại diện trong các thủ tục liên quan đến quyền sở hữu công nghiệp
-- **Mục 3. THỦ TỤC XỬ Lí ĐƠN ĐĂNG Kí SỞ HỮU CỄNG NGHIỆP VÀ CẤP VĂN BẰNG BẢO HỘ**
+- **Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP VÀ CẤP VĂN BẰNG BẢO HỘ**
   - Điều 108. Tiếp nhận đơn đăng ký sở hữu công nghiệp, ngày nộp đơn
   - Điều 109. Thẩm định hình thức đơn đăng ký sở hữu công nghiệp
   - Điều 110. Công bố đơn đăng ký sở hữu công nghiệp
@@ -300,7 +300,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 208. Nghĩa vụ của người yêu cầu áp dụng biện pháp khẩn cấp tạm thời
   - Điều 209. Hủy bỏ việc áp dụng biện pháp khẩn cấp tạm thời
   - Điều 210. Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời
-- **Chương XVIII. XỬ Lí XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÈNH SỰ; KIỂM SOÁT HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU LIẤN QUAN ĐẾN SỞ HỮU TRÍ TUỆ**
+- **Chương XVIII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ; KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ**
 - **Mục 1. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ**
   - Điều 211. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử phạt vi phạm hành chính34
   - Điều 212. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự
@@ -1617,9 +1617,9 @@ Các thông tin bí mật sau đây không được bảo hộ với danh nghĩa
 
 4. Thông tin bí mật khác không liên quan đến kinh doanh.
 
-### Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CỄNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CỄNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA Lí
+### Chương VIII. XÁC LẬP QUYỀN SỞ HỮU CÔNG NGHIỆP ĐỐI VỚI SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
 
-#### Mục 1. ĐĂNG Kí SÁNG CHẾ, KIỂU DÁNG CỄNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA Lí
+#### Mục 1. ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ
 
 ##### Điều 86. Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí
 
@@ -2023,7 +2023,7 @@ d) Ngày lập giấy ủy quyền;
 
 3. Giấy ủy quyền không có thời hạn ủy quyền được coi là có hiệu lực vô thời hạn và chỉ chấm dứt hiệu lực khi bên ủy quyền tuyên bố chấm dứt ủy quyền.
 
-#### Mục 3. THỦ TỤC XỬ Lí ĐƠN ĐĂNG Kí SỞ HỮU CỄNG NGHIỆP VÀ CẤP VĂN BẰNG BẢO HỘ
+#### Mục 3. THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP VÀ CẤP VĂN BẰNG BẢO HỘ
 
 ##### Điều 108. Tiếp nhận đơn đăng ký sở hữu công nghiệp, ngày nộp đơn
 
@@ -3643,7 +3643,7 @@ _19/VBHN-VPQH · Phần thứ năm > Chương XVII_
 
 Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời thực hiện theo quy định tại Chương VIII, Phần thứ nhất của Bộ luật tố tụng dân sự.
 
-### Chương XVIII. XỬ Lí XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÈNH SỰ; KIỂM SOÁT HÀNG HỂA XUẤT KHẨU, NHẬP KHẨU LIẤN QUAN ĐẾN SỞ HỮU TRÍ TUỆ
+### Chương XVIII. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ; KIỂM SOÁT HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ
 
 #### Mục 1. XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ
 

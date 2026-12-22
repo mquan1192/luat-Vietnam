@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1255 + 1256_96-VBHN-VPQH.doc`: lưu tại `raw/congbao/46002/2025_1255---1256_96-VBHN-VPQH.doc`, sha256 `f430ad47f11a7dd4a7089516ffe27e3508684131cc6d8afb2aff6f51cc5f1d11`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -1612,7 +1612,7 @@ _96/VBHN-VPQH · Chương III_
 
 ### Chương IV
 
-LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG SỬ DỤNG VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN Lí KẾ HOẠCH VỐN ĐẦU TƯ NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI
+LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG SỬ DỤNG VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN LÝ KẾ HOẠCH VỐN ĐẦU TƯ NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI
 
 ##### Điều 63. (được bãi bỏ)
 

@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 204 ngày 10/04/2026](https://congbao.chinhphu.vn/cong-bao/204-47120.htm)
 - Bản gốc `2026_204_79/VBHN-VPQH.docx`: lưu tại `raw/congbao/469209/2026_204_79-VBHN-VPQH.docx`, sha256 `57889200d36ccd995b62bac71b0195984b66d85a73036561e249b946bda841b9`
 - Bản gốc `2026_204_79/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -3450,7 +3452,7 @@ b) Đối với phần kinh phí bảo trì của khu kinh doanh dịch vụ th�
 
 #### Mục 5
 
-QUẢN Lí, SỬ DỤNG CỄNG TRÈNH HẠ TẦNG
+QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH HẠ TẦNG
 
 KỸ THUẬT KHU VỰC CÓ NHÀ CHUNG CƯ
 

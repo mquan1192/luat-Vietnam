@@ -30,7 +30,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Văn hóa, thể 
 - Bản gốc `2642_VBHN-BVHTTDL(15344).pdf`: lưu tại `raw/congbao/20835/2642_VBHN-BVHTTDL-15344-.pdf`, sha256 `c3d6a44f968417f2055e586d31979d621967495ae57d1175f123dbecfe66b343`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
@@ -696,11 +696,11 @@ CÁC THÀNH VIÊN
 
 TỔ TRƯỞNG
 
-Phụ lục 6 (Ban hành kốm theo Thụng tư số 88/2008/TT-BVHTTDL ngày 31 thỏng 12 năm 2008 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) MẪU BIỂN HẠNG CƠ SỞ LƯU TRÚ DU LỊCH LOẠI, TẤN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG VIỆT) LOẠI, TẤN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG ANH) ĐẠT TIẤU CHUẨN KINH DOANH LƯU TRÚ DU LỊCH
+Phụ lục 6 (Ban hành kèm theo Thông tư số 88/2008/TT-BVHTTDL ngày 31 tháng 12 năm 2008 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) MẪU BIỂN HẠNG CƠ SỞ LƯU TRÚ DU LỊCH LOẠI, TÊN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG VIỆT) LOẠI, TÊN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG ANH) ĐẠT TIÊU CHUẨN KINH DOANH LƯU TRÚ DU LỊCH
 
 STANDARD TOURIST ACCOMODATION SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH TỈNH (TP)...
 
-TỈNH (TP)...DEPARTMENT OF CULTURE, SPORTS AND TOURISM LOẠI, TẤN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG VIỆT) LOẠI, TẤN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG ANH) HẠNG CAO CẤP LUXURY TỔNG CỤC DU LỊCH VIETNAM NATIONAL ADMINISTRATION OF TOURISM LOẠI, TẤN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG VIỆT) LOẠI, TẤN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG ANH)
+TỈNH (TP)...DEPARTMENT OF CULTURE, SPORTS AND TOURISM LOẠI, TÊN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG VIỆT) LOẠI, TÊN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG ANH) HẠNG CAO CẤP LUXURY TỔNG CỤC DU LỊCH VIETNAM NATIONAL ADMINISTRATION OF TOURISM LOẠI, TÊN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG VIỆT) LOẠI, TÊN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG ANH)
 
 TỔNG CỤC DU LỊCH VIETNAM NATIONAL ADMINISTRATION OF TOURISM LOẠI, TÊN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG VIỆT) LOẠI, TÊN CƠ SỞ LƯU TRÚ DU LỊCH (TIẾNG ANH)
 
@@ -952,7 +952,7 @@ GIÁM ĐỐC HOẶC CHỦ CƠ SỞ
 
 Phụ lục này được sửa đổi theo quy định tại Khoản 2, Điều 3 của Thông tư số 04/2016/TT-BVHTTDL ngày 29 tháng 6 năm 2016 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch sửa đổi, bổ sung một số điều của Thông tư số 15/2012/TT-BVHTTDL; Thông tư số 07/2012/TT-BVHTTDL; Thông tư số 88/2008/TT-BVHTTDL và Thông tư số 05/2013/TT-BVHTTDL, có hiệu lực thi hành kể từ ngày 15 tháng 8 năm 2016.
 
-Phụ lục 10 (Ban hành kốm theo Thụng tư số 88/2008/TT-BVHTTDL ngày 31 thỏng 12 năm 2008 của Bộ trưởng Bộ Văn húa, Thể thao và Du lịch) MẪU BIỂN HIỆU ĐẠT TIẤU CHUẨN PHỤC VỤ KHÁCH DU LỊCH TẤN CƠ SỞ KINH DOANH DỊCH VỤ (TIẾNG VIỆT) TẤN CƠ SỞ KINH DOANH DỊCH VỤ (TIẾNG ANH) ĐẠT TIẤU CHUẨN PHỤC VỤ KHÁCH DU LỊCH STANDARD TOURIST SERVICE SỞ VĂN HỂA, THỂ THAO VÀ DU LỊCH TỈNH (TP)...
+Phụ lục 10 (Ban hành kèm theo Thông tư số 88/2008/TT-BVHTTDL ngày 31 tháng 12 năm 2008 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch) MẪU BIỂN HIỆU ĐẠT TIÊU CHUẨN PHỤC VỤ KHÁCH DU LỊCH TÊN CƠ SỞ KINH DOANH DỊCH VỤ (TIẾNG VIỆT) TÊN CƠ SỞ KINH DOANH DỊCH VỤ (TIẾNG ANH) ĐẠT TIÊU CHUẨN PHỤC VỤ KHÁCH DU LỊCH STANDARD TOURIST SERVICE SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH TỈNH (TP)...
 
 TỈNH (TP)...DEPARTMENT OF CULTURE, SPORTS AND TOURISM
 

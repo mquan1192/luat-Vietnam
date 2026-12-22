@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 117 ngày 20/02/2026](https://congbao.chinhphu.vn/cong-bao/117-47016.htm)
 - Bản gốc `2026_117_03/VBHN-VPQH.docx`: lưu tại `raw/congbao/468932/2026_117_03-VBHN-VPQH.docx`, sha256 `bb0362534310695506ff751350724125ad1919f27538b2c23b5f167a0db6b53d`
 - Bản gốc `2026_117_03/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -122,7 +124,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 70. Triển khai kế hoạch đầu tư công
   - Điều 71. Điều chỉnh kế hoạch đầu tư công
   - Điều 72. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công hằng năm
-- **Mục 2. THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG**
+- **Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
   - Điều 73. Theo dõi, kiểm tra kế hoạch đầu tư công
   - Điều 74. Đánh giá kế hoạch đầu tư công
   - Điều 75. Theo dõi, kiểm tra chương trình, dự án
@@ -1614,7 +1616,7 @@ _03/VBHN-VPQH · Chương III_
 
 ### Chương IV
 
-LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG SỬ DỤNG VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN Lí KẾ HOẠCH VỐN ĐẦU TƯ NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI
+LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG SỬ DỤNG VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN LÝ KẾ HOẠCH VỐN ĐẦU TƯ NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI
 
 ##### Điều 63. (được bãi bỏ)
 
@@ -1856,7 +1858,7 @@ Người đứng đầu Bộ, cơ quan trung ương, Hội đồng nhân dân c�
 
 4. Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp quyết định việc kéo dài thời gian thực hiện và giải ngân đối với vốn từ nguồn thu hợp pháp của cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư do Bộ, cơ quan trung ương, Ủy ban nhân dân cấp mình quản lý, trừ các đơn vị sự nghiệp công lập quy định tại khoản 3 Điều này.
 
-#### Mục 2. THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG
+#### Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 ##### Điều 73. Theo dõi, kiểm tra kế hoạch đầu tư công
 

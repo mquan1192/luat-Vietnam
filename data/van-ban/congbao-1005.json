@@ -445,7 +445,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "XỬ Lí KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH KHI TIẾP CỄNG DÂN; TIẤU CHUẨN CỦA CÁN BỘ TIẾP CỄNG DÂN",
+      "tieu_de": "XỬ LÝ KHIẾU NẠI, TỐ CÁO, KIẾN NGHỊ, PHẢN ÁNH KHI TIẾP CÔNG DÂN; TIÊU CHUẨN CỦA CÁN BỘ TIẾP CÔNG DÂN",
       "vi_tri": "Chương V"
     },
     {
@@ -569,7 +569,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "huong_dan",

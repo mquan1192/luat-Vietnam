@@ -181,7 +181,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "CÁC THỄNG TIN, CĂN CỨ Kí KẾT, NỘI DUNG, HỒ SƠ, LUẬT ÁP DỤNG VÀ NGỄN NGỮ SỬ DỤNG CHO HỢP ĐỒNG XÂY DỰNG",
+      "tieu_de": "CÁC THÔNG TIN, CĂN CỨ KÝ KẾT, NỘI DUNG, HỒ SƠ, LUẬT ÁP DỤNG VÀ NGÔN NGỮ SỬ DỤNG CHO HỢP ĐỒNG XÂY DỰNG",
       "vi_tri": "Chương II"
     },
     {
@@ -996,7 +996,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

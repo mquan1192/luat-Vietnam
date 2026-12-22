@@ -101,7 +101,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CÁC NỘI DUNG CỦA SẪC VÀ Kí PHÁT SẪC"
+      "tieu_de": "CÁC NỘI DUNG CỦA SẪC VÀ KÝ PHÁT SÉC"
     },
     {
       "kind": "dieu",
@@ -665,7 +665,7 @@
       "tieu_de": "Mẫu số: S01/CIC Người bị ký phát (ngân hàng)................",
       "noi_dung": [
         "Số hiệu:.......................",
-        "THỄNG TIN SẪC KHỄNG ĐỦ KHẢ NĂNG THANH TOÁN",
+        "THÔNG TIN SÉC KHÔNG ĐỦ KHẢ NĂNG THANH TOÁN",
         "Kính gửi:",
         "Số séc.............................................................. Ngày xuất trình séc......./....../.............",
         "Người ký phát séc (tổ chức hoặc cá nhân)..................................................................",
@@ -724,5 +724,5 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn."
 }

@@ -196,7 +196,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "ơ QUYẨN TỰ DO BÁO CHÍ, - QUYẪN TỰ DO NGỄN LUẬN TRẤN BẢO CHÍ CỦA CỄNG DÁN"
+      "tieu_de": "ơ QUYẨN TỰ DO BÁO CHÍ, - QUYẪN TỰ DO NGÔN LUẬN TRÊN BẢO CHÍ CỦA CÔNG DÁN"
     },
     {
       "kind": "dieu",
@@ -1107,7 +1107,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

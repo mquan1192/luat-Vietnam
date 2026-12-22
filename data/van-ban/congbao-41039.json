@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/02-2024-nd-cp.md",
-  "so_dieu": 16,
+  "so_dieu": 19,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -50,9 +50,14 @@
     {
       "kind": "chuong",
       "so": "I",
-      "tieu_de": "QUY ĐỊNH CHUNG",
+      "tieu_de": "QUY ĐỊNH CHUNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "vi_tri": "Chương I",
       "noi_dung": [
-        "Điều 1 Phạm vi điều chỉnh",
         "1. Nghị định này quy định về việc chuyển giao công trình điện là tài sản công sang Tập đoàn Điện lực Việt Nam.",
         "2. Công trình điện là tài sản công được chuyển giao theo quy định tại Nghị định này gồm:",
         "a) Công trình điện là tài sản công tại cơ quan nhà nước, đơn vị sự nghiệp công lập, đơn vị lực lượng vũ trang nhân dân, cơ quan Đảng Cộng sản Việt Nam, Mặt trận Tổ quốc Việt Nam, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức khác được thành lập theo quy định của pháp luật về hội (sau đây gọi là tài sản công tại cơ quan, tổ chức, đơn vị);",
@@ -68,13 +73,27 @@
         "c) Việc giao nhận và hoàn trả vốn đầu tư tài sản lưới điện hạ áp nông thôn đã có Quyết định phê duyệt đầu tư của cấp có thẩm quyền trước ngày 12 tháng 02 năm 2009;",
         "d) Việc điều chuyển, tiếp nhận vốn, tài sản và hoàn trả vốn đối với dự án Năng lượng nông thôn II;",
         "đ) Việc chuyển công trình điện là tài sản công được Nhà nước giao cho doanh nghiệp quản lý đã tính thành phần vốn nhà nước tại doanh nghiệp, công trình điện là tài sản của doanh nghiệp có vốn nhà nước;",
-        "e) Việc chuyển giao công trình điện sang Tập đoàn Điện lực Việt Nam có yêu cầu hoàn trả vốn.",
-        "Điều 2 Đối tượng áp dụng",
+        "e) Việc chuyển giao công trình điện sang Tập đoàn Điện lực Việt Nam có yêu cầu hoàn trả vốn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
         "1. Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Văn phòng Trung ương Đảng, Văn phòng Quốc hội, Văn phòng Chủ tịch nước, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Kiểm toán Nhà nước, Ngân hàng Chính sách xã hội, Đại học Quốc gia Hà Nội, Đại học Quốc gia Thành phố Hồ Chí Minh, cơ quan trung ương của Mặt trận Tổ quốc Việt Nam và của các tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức khác được thành lập theo quy định của pháp luật về hội (sau đây gọi là bộ, cơ quan trung ương), Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi là Ủy ban nhân dân cấp tỉnh).",
         "2. Cơ quan, tổ chức, đơn vị, Ban Quản lý dự án, doanh nghiệp và đối tượng khác có công trình điện thuộc phạm vi quy định tại khoản 2 Điều 1 Nghị định này.",
         "3. Tập đoàn Điện lực Việt Nam, các đơn vị được Tập đoàn Điện lực Việt Nam phân cấp, ủy quyền tiếp nhận công trình điện.",
-        "4. Các tổ chức, cá nhân khác có liên quan đến việc chuyển giao công trình điện theo quy định tại Nghị định này.",
-        "Điều 3 Giải thích từ ngữ",
+        "4. Các tổ chức, cá nhân khác có liên quan đến việc chuyển giao công trình điện theo quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Giải thích từ ngữ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:",
         "1. Công trình điện bao gồm:",
         "a) Đường dây và trạm biến áp có cấp điện áp từ 110kV trở lên;",
@@ -130,7 +149,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CHUYỂN GIAO CỄNG TRÈNH ĐIỆN LÀ TÀI SẢN CỄNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, DOANH NGHIỆP VÀ CÔNG TRÌNH ĐIỆN THUỘC DỰ ÁN HẠ TẦNG KỸ THUẬT ĐƯỢC ĐẦU TƯ BẰNG VỐN NHÀ NƯỚC"
+      "tieu_de": "CHUYỂN GIAO CÔNG TRÌNH ĐIỆN LÀ TÀI SẢN CÔNG TẠI CƠ QUAN, TỔ CHỨC, ĐƠN VỊ, DOANH NGHIỆP VÀ CÔNG TRÌNH ĐIỆN THUỘC DỰ ÁN HẠ TẦNG KỸ THUẬT ĐƯỢC ĐẦU TƯ BẰNG VỐN NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -306,10 +325,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "noi_dung": [
-        "CHUYỂN GIAO CỄNG TRÈNH ĐIỆN Cể NGUỒN GỐC",
-        "NGOÀI NGÂN SÁCH NHÀ NƯỚC"
-      ]
+      "tieu_de": "CHUYỂN GIAO CÔNG TRÌNH ĐIỆN CÓ NGUỒN GỐC NGOÀI NGÂN SÁCH NHÀ NƯỚC"
     },
     {
       "kind": "dieu",
@@ -370,7 +386,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "CHUYẤ̉N GIAO CỄNG TRÌNH ĐIỆN ĐƯỢC ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CÔNG TƯ"
+      "tieu_de": "CHUYẤ̉N GIAO CÔNG TRÌNH ĐIỆN ĐƯỢC ĐẦU TƯ THEO PHƯƠNG THỨC ĐỐI TÁC CÔNG TƯ"
     },
     {
       "kind": "dieu",
@@ -734,7 +750,7 @@
         "- ...........................................................................................................................",
         "- ...........................................................................................................................",
         "- ...........................................................................................................................",
-        "III. í KIẾN CỦA BẤN GIAO, BẤN NHẬN",
+        "III. Ý KIẾN CỦA BÊN GIAO, BÊN NHẬN",
         ".............................................................................................................................",
         ".............................................................................................................................",
         ".............................................................................................................................",
@@ -744,7 +760,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"

@@ -170,7 +170,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÈNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN Cể THẨM QUYỀN TRONG THI HÀNH ÁN HÈNH SỰ"
+      "tieu_de": "HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CÓ THẨM QUYỀN TRONG THI HÀNH ÁN HÌNH SỰ"
     },
     {
       "kind": "dieu",
@@ -2545,7 +2545,7 @@
     {
       "kind": "chuong",
       "so": "XIV",
-      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN NHÀ NƯỚC TRONG QUẢN Lí CỄNG TÁC THI HÀNH ÁN HÈNH SỰ"
+      "tieu_de": "NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN NHÀ NƯỚC TRONG QUẢN LÝ CÔNG TÁC THI HÀNH ÁN HÌNH SỰ"
     },
     {
       "kind": "dieu",
@@ -2719,7 +2719,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp",
     "Hình sự, an ninh, quốc phòng"

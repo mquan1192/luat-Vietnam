@@ -294,7 +294,7 @@
     {
       "kind": "phan",
       "so": "NHẤT:",
-      "tieu_de": "THỄNG TIN VỀ CÁC BẤN LIẤN QUAN",
+      "tieu_de": "THÔNG TIN VỀ CÁC BÊN LIÊN QUAN",
       "noi_dung": [
         "I. Thông tin về Bên cho vay (hoặc các Bên cho vay là tổ chức tín dụng trong nước trong trường hợp đồng tài trợ):",
         "1. Tên tổ chức tín dụng là Bên cho vay:",
@@ -432,7 +432,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ]

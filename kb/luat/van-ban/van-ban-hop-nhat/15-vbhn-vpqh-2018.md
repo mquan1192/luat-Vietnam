@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2018_841 + 842_15-VBHN-VPQH.doc`: lưu tại `raw/congbao/27034/2018_841---842_15-VBHN-VPQH.doc`, sha256 `e44c4ec0984d5e26573faec07f0bf82316375f1721e28dfe7cc87d1d4017e5f3`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -129,7 +129,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 74. Triển khai kế hoạch đầu tư công
   - Điều 75. Điều chỉnh kế hoạch đầu tư công
   - Điều 76. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công trung hạn và hằng năm
-- **Mục 2. THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG**
+- **Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG**
   - Điều 77. Theo dõi, kiểm tra kế hoạch đầu tư công
   - Điều 78. Đánh giá kế hoạch đầu tư công
   - Điều 79. Theo dõi, kiểm tra chương trình, dự án
@@ -1873,7 +1873,7 @@ b) Phần vốn nước ngoài trong kế hoạch đầu tư công hàng năm đ
 
 3. Đối với dự án sử dụng vốn tín dụng đầu tư phát triển của Nhà nước, các khoản vốn vay khác của ngân sách địa phương để đầu tư, thời gian giải ngân kế hoạch theo kỳ hạn vốn vay.
 
-#### Mục 2. THEO DẾI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH, CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG
+#### Mục 2. THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, THANH TRA KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
 
 ##### Điều 77. Theo dõi, kiểm tra kế hoạch đầu tư công
 

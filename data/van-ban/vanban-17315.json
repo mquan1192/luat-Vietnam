@@ -90,7 +90,7 @@
         "| 2.2.4.10 | Đất bãi thải, xử lý chất thải | 48 | 0.00 | 467 | 0.04 |",
         "| 2.3 | Đất tôn giáo, tín ngưỡng | 130 | 0.01 | 200 | 0.02 |",
         "| 2.4 | Đất nghĩa trang, nghĩa địa | 5412 | 0.49 | 5979 | 0.54 |",
-        "| 2.5 | Đất sông, suối và mặt nưước chuyờn dựng | 35635 | 3.20 | 40559 | 3.65 |",
+        "| 2.5 | Đất sông, suối và mặt nưước chuyên dựng | 35635 | 3.20 | 40559 | 3.65 |",
         "| 2.6 | Đất phi nông nghiệp khác | 139 | 0.01 | 199 | 0.02 |",
         "| 3. | Đất chưưa sử dụng | 153520 | 13.81 | 18400 | 1.65 |",
         "| 3.1 | Đất bằng chưưa sử dụng | 15657 | 1.41 | 2630 | 0.24 |",
@@ -157,7 +157,7 @@
         "| 2.2.1 | Đất sản xuất, kinh doanh phi nông nghiệp | 2402 |",
         "| 2.2.2 | Đất có mục đích công cộng | 806 |",
         "| 2.3 | Đất nghĩa trang, nghĩa địa | 11 |",
-        "| 2.4 | Đất sông, suối và mặt nưước chuyờn dựng | 1614 |",
+        "| 2.4 | Đất sông, suối và mặt nưước chuyên dựng | 1614 |",
         "(Vị trí, diện tích các loại đất trong quy hoạch sử dụng đất được thể hiện trên Bản đồ điều chỉnh quy hoạch sử dụng đất đến năm 2010 tỉnh Thanh Hóa, tỷ lệ 1/100.000 do Ủy ban nhân dân tỉnh Thanh Hóa xác lập ngày 01 tháng 3 năm 2006)."
       ]
     },
@@ -288,12 +288,12 @@
     {
       "kind": "dieu",
       "so": "3",
-      "tieu_de": "Căn cứ vào Nghị quyết này, Ủy ban nhõn dõn tỉnh Thanh Hóa có trách nhiệm:",
+      "tieu_de": "Căn cứ vào Nghị quyết này, Ủy ban nhân dân tỉnh Thanh Hóa có trách nhiệm:",
       "noi_dung": [
         "1. Tổ chức thực hiện quy hoạch, kế hoạch sử dụng đất phải gắn với mục tiêu phát triển kinh tế - xã hội, nhiệm vụ quốc phòng, an ninh, bảo vệ môi trường sinh thái;",
         "2. Việc giao đất, cho thuê đất, chuyển mục đích sử dụng đất phải theo đúng thẩm quyền và phải căn cứ vào quy hoạch, kế hoạch sử dụng đất đã được cấp có thẩm quyền xét duyệt, bảo đảm sử dụng đất đúng mục đích, tiết kiệm, hợp lý và có hiệu quả;",
-        "3. Tăng cường công tác thanh tra, kiểm tra việc quản lý sử dụng đất đai, giải quyết kịp thời các tranh chấp về đất đai, kiên quyết xử lý các trường hợp vi phạm pháp luật đất đai, vi phạm quy hoạch sử dụng đất đai; có các giải pháp cụ thể theo quy định của phỏp luật để huy động vốn và các nguồn lực đáp ứng nhu cầu vốn đầu tư cho việc thực hiện phương án quy hoạch sử dụng đất nờu trờn của tỉnh;",
-        "4. Trong trường hợp phải điều chỉnh các chỉ tiêu chủ yếu của quy hoạch, kế hoạch sử dụng đất thì Ủy ban nhõn dõn tỉnh Thanh Hóa trình Chính phủ xem xét, quyết định."
+        "3. Tăng cường công tác thanh tra, kiểm tra việc quản lý sử dụng đất đai, giải quyết kịp thời các tranh chấp về đất đai, kiên quyết xử lý các trường hợp vi phạm pháp luật đất đai, vi phạm quy hoạch sử dụng đất đai; có các giải pháp cụ thể theo quy định của pháp luật để huy động vốn và các nguồn lực đáp ứng nhu cầu vốn đầu tư cho việc thực hiện phương án quy hoạch sử dụng đất nêu trên của tỉnh;",
+        "4. Trong trường hợp phải điều chỉnh các chỉ tiêu chủ yếu của quy hoạch, kế hoạch sử dụng đất thì Ủy ban nhân dân tỉnh Thanh Hóa trình Chính phủ xem xét, quyết định."
       ]
     },
     {
@@ -310,7 +310,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

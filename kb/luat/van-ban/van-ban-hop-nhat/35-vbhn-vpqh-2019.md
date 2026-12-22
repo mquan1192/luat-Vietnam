@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2020_321 + 322_35-VBHN-VPQH.doc`: lưu tại `raw/congbao/30948/2020_321---322_35-VBHN-VPQH.doc`, sha256 `c05eeff121099ca7dcc7e417b67791d0525939b1b6124afafb2c2759b38351b0`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -87,7 +87,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 36. Hoạt động văn hóa, thể dục, thể thao, giải trí và du lịch đối với người khuyết tật
   - Điều 37. Tổ chức hoạt động văn hóa, thể dục, thể thao, giải trí và du lịch của người khuyết tật
   - Điều 38. Trách nhiệm của cơ sở văn hóa, thể dục, thể thao, giải trí và du lịch
-- **Chương VII. NHÀ CHUNG CƯ, CỄNG TRÈNH CỄNG CỘNG, GIAO THỄNG, CỄNG NGHỆ THỄNG TIN VÀ TRUYỀN THỄNG**
+- **Chương VII. NHÀ CHUNG CƯ, CÔNG TRÌNH CÔNG CỘNG, GIAO THÔNG, CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG**
   - Điều 39. Nhà chung cư và công trình công cộng
   - Điều 40. Lộ trình cải tạo nhà chung cư, công trình công cộng
   - Điều 41. Tham gia giao thông của người khuyết tật
@@ -683,7 +683,7 @@ _35/VBHN-VPQH · Chương VI_
 
 3. Dụng cụ, trang thiết bị phục vụ cho hoạt động văn hóa, thể dục, thể thao, giải trí và du lịch của người khuyết tật phải bảo đảm an toàn, thuận tiện và phù hợp với đặc điểm của người khuyết tật.
 
-### Chương VII. NHÀ CHUNG CƯ, CỄNG TRÈNH CỄNG CỘNG, GIAO THỄNG, CỄNG NGHỆ THỄNG TIN VÀ TRUYỀN THỄNG
+### Chương VII. NHÀ CHUNG CƯ, CÔNG TRÌNH CÔNG CỘNG, GIAO THÔNG, CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG
 
 ##### Điều 39. Nhà chung cư và công trình công cộng
 

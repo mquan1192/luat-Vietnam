@@ -41,7 +41,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_533 + 534_24-VBHN-VPQH.doc`: lưu tại `raw/congbao/44452/2025_533---534_24-VBHN-VPQH.doc`, sha256 `126c19f427014e599961436cdc5fd19fff9b4714b99e31b9e0a90c2b13811429`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -1919,7 +1919,7 @@ c) Ngân hàng thương mại được lựa chọn là ngân hàng thanh toán 
 
 ### Chương VI
 
-CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí
+CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ
 
 QUỸ ĐẦU TƯ CHỨNG KHOÁN
 

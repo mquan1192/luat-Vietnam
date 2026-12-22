@@ -994,7 +994,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "QUAN HỆ CỦA ĐƯỜNG SẮT VIỆT NAM VỚI CÁC ĐƠN VỊ TRỰC THUỘC, CỄNG TY CON, ĐƠN VỊ SỰ NGHIỆP, CỄNG TY LIẤN KẾT, CỄNG TY TỰ NGUYỆN THAM GIA LIẤN KẾT"
+      "tieu_de": "QUAN HỆ CỦA ĐƯỜNG SẮT VIỆT NAM VỚI CÁC ĐƠN VỊ TRỰC THUỘC, CÔNG TY CON, ĐƠN VỊ SỰ NGHIỆP, CÔNG TY LIÊN KẾT, CÔNG TY TỰ NGUYỆN THAM GIA LIÊN KẾT"
     },
     {
       "kind": "muc",
@@ -1093,7 +1093,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "QUAN HỆ CỦA ĐƯỜNG SẮT VIỆT NAM VỚI ĐƠN VỊ TRỰC THUỘC, CỄNG TY CON, CỄNG TY LIẤN KẾT, CỄNG TY TỰ NGUYỆN THAM GIA LIẤN KẾT",
+      "tieu_de": "QUAN HỆ CỦA ĐƯỜNG SẮT VIỆT NAM VỚI ĐƠN VỊ TRỰC THUỘC, CÔNG TY CON, CÔNG TY LIÊN KẾT, CÔNG TY TỰ NGUYỆN THAM GIA LIÊN KẾT",
       "vi_tri": "Chương V"
     },
     {
@@ -1395,7 +1395,7 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "DANH SÁCH CÁC CỄNG TY CON, CỄNG TY LIẤN KẾT CỦA ĐƯỜNG SẮT VIỆT NAM (Ban hành kốm theo Điều lệ tổ chức và hoạt động của Đường sắt Việt Nam tại Nghị định số 175/2013/NĐ-CP ngày 13 thỏng 11 năm 2013 của Chớnh phủ) I. CỄNG TY CON DO ĐƯỜNG SẮT VIỆT NAM SỞ HỮU 100% VỐN ĐIỀU LỆ",
+      "tieu_de": "DANH SÁCH CÁC CÔNG TY CON, CÔNG TY LIÊN KẾT CỦA ĐƯỜNG SẮT VIỆT NAM (Ban hành kèm theo Điều lệ tổ chức và hoạt động của Đường sắt Việt Nam tại Nghị định số 175/2013/NĐ-CP ngày 13 tháng 11 năm 2013 của Chính phủ) I. CÔNG TY CON DO ĐƯỜNG SẮT VIỆT NAM SỞ HỮU 100% VỐN ĐIỀU LỆ",
       "noi_dung": [
         "1. Công ty trách nhiệm hữu hạn một thành viên Quản lý đường sắt Hà Hải.",
         "2. Công ty trách nhiệm hữu hạn một thành viên Quản lý đường sắt Hà Thái.",
@@ -1421,7 +1421,7 @@
         "22. Công ty trách nhiệm hữu hạn một thành viên In Đường sắt.",
         "23. Công ty trách nhiệm hữu hạn một thành viên In đường sắt Sài Gòn.",
         "24. Công ty trách nhiệm hữu hạn một thành viên Vận tải Hàng hóa Đường sắt.",
-        "II. CỄNG TY CỔ PHẦN, CỄNG TY TRÁCH NHIỆM HỮU HẠN 2 THÀNH VIẤN DO ĐƯỜNG SẮT VIỆT NAM NẮM GIỮ TRẤN 50% VỐN ĐIỀU LỆ",
+        "II. CÔNG TY CỔ PHẦN, CÔNG TY TRÁCH NHIỆM HỮU HẠN 2 THÀNH VIÊN DO ĐƯỜNG SẮT VIỆT NAM NẮM GIỮ TRÊN 50% VỐN ĐIỀU LỆ",
         "1. Công ty cổ phần Đầu tư và Xây dựng Giao thông vận tải.",
         "2. Công ty cổ phần Xuất nhập khẩu vật tư thiết bị đường sắt.",
         "3. Công ty cổ phần Vật tư Đường sắt Sài Gòn.",
@@ -1455,7 +1455,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

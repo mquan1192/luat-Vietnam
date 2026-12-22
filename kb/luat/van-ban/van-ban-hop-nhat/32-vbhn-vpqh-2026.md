@@ -36,7 +36,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 170 ngày 31/03/2026](https://congbao.chinhphu.vn/cong-bao/170-47085.htm)
 - Bản gốc `2026_170_32/VBHN-VPQH.docx`: lưu tại `raw/congbao/469117/2026_170_32-VBHN-VPQH.docx`, sha256 `a205b5a287237f0fb43a74e6dcb77dc379fe42517913045d57f355dddbcb9528`
 - Bản gốc `2026_170_32/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -97,7 +99,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 46. Quyền của tổ chức, cá nhân kinh doanh dịch vụ chuyển giao công nghệ
   - Điều 47. Nghĩa vụ của tổ chức, cá nhân kinh doanh dịch vụ chuyển giao công nghệ
   - Điều 48. Tổ chức thực hiện hoạt động đánh giá, thẩm định giá, giám định công nghệ
-- **Mục 4. CHUYỂN GIAO CỄNG NGHỆ CHO VÙNG NỄNG THỄN, MIỀN NÚI, HẢI ĐẢO, ĐỊA BÀN CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI KHÓ KHĂN, ĐẶC BIỆT KHÓ KHĂN**
+- **Mục 4. CHUYỂN GIAO CÔNG NGHỆ CHO VÙNG NỄNG THỄN, MIỀN NÚI, HẢI ĐẢO, ĐỊA BÀN CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI KHÓ KHĂN, ĐẶC BIỆT KHÓ KHĂN**
   - Điều 49. Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn
   - Điều 50. Trách nhiệm của tổ chức, cá nhân trong hoạt động chuyển giao công nghệ cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn
   - Điều 51. Trách nhiệm của cơ quan quản lý nhà nước trong hoạt động chuyển giao công nghệ cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn
@@ -1007,7 +1009,7 @@ _32/VBHN-VPQH · Chương IV > Mục 3_
 
 3. Chính phủ quy định cụ thể thẩm quyền, trình tự, thủ tục, điều kiện cấp Giấy chứng nhận đủ điều kiện hoạt động dịch vụ đánh giá, giám định công nghệ; điều kiện đặc thù về nhân lực, cơ sở vật chất - kỹ thuật đối với tổ chức thực hiện hoạt động thẩm định giá công nghệ.
 
-#### Mục 4. CHUYỂN GIAO CỄNG NGHỆ CHO VÙNG NỄNG THỄN, MIỀN NÚI, HẢI ĐẢO, ĐỊA BÀN CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI KHÓ KHĂN, ĐẶC BIỆT KHÓ KHĂN
+#### Mục 4. CHUYỂN GIAO CÔNG NGHỆ CHO VÙNG NỄNG THỄN, MIỀN NÚI, HẢI ĐẢO, ĐỊA BÀN CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI KHÓ KHĂN, ĐẶC BIỆT KHÓ KHĂN
 
 ##### Điều 49. Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn
 

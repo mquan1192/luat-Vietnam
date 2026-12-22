@@ -97,10 +97,12 @@ fn trong_danh_muc(store: &Store) -> Option<std::collections::HashSet<String>> {
 }
 
 /// `chi`: chỉ tải một loại (PDF chờ OCR, hoặc .doc/.rtf chờ chuyển); None = cả hai.
+/// `ma`: khác rỗng thì tải mọi file của đúng các văn bản này, không xét ghi chú.
 pub fn run(
     f: &mut Fetcher,
     store: &Store,
     chi: Option<Can>,
+    ma: &[String],
     limit: Option<usize>,
 ) -> Result<Stats> {
     let mut st = Stats::default();
@@ -110,13 +112,16 @@ pub fn run(
         if m.source == crate::dieu_uoc::SOURCE {
             continue;
         }
-        if dang_dung
-            .as_ref()
-            .is_some_and(|s| !s.contains(&format!("{}-{}", m.source, m.id)))
-        {
-            continue;
-        }
-        let Some(can) = ghi_chu(store, &m).as_deref().and_then(can_tai) else {
+        let id = format!("{}-{}", m.source, m.id);
+        let can = if ma.is_empty() {
+            if dang_dung.as_ref().is_some_and(|s| !s.contains(&id)) {
+                continue;
+            }
+            ghi_chu(store, &m).as_deref().and_then(can_tai)
+        } else {
+            ma.contains(&id).then_some(Can::MoiFile)
+        };
+        let Some(can) = can else {
             continue;
         };
         let nhom = if can == Can::MoiFile { Can::Khac } else { can };

@@ -349,7 +349,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CHĂM SÓC, NUỄI DƯỠNG TẠI CỆ̃NG ĐỒNG"
+      "tieu_de": "CHĂM SÓC, NUÔI DƯỠNG TẠI CỆ̃NG ĐỒNG"
     },
     {
       "kind": "dieu",
@@ -1011,7 +1011,7 @@
         "Tôi đề nghị Chủ tịch Ủy ban nhân dân xã/phường/thị trấn............................... xem xét, đề nghị Chủ tịch Ủy ban nhân dân huyện/quận/thị xã/thành phố thuộc tỉnh cho phép gia đình và tôi được nhận chăm sóc, nuôi dưỡng ông/bà/ cháu................ .................. (hồ sơ người được nhận chăm sóc nuôi dưỡng kèm theo)",
         "Tôi xin cam đoan sẽ chăm sóc, nuôi dưỡng đối tượng theo đúng quy định.",
         "|  | Ngày... tháng... năm... NGƯỜI KHAI (Ký, ghi rõ họ tên ) |",
-        "| í KIẾN CỦA NGƯỜI GIÁM HỘ HOẶC ĐỐI TƯỢNG ĐƯỢC NHẬN CHĂM SỂC, NUỄI DƯỠNG (Ký, ghi rừ họ tờn) |  |",
+        "| Ý KIẾN CỦA NGƯỜI GIÁM HỘ HOẶC ĐỐI TƯỢNG ĐƯỢC NHẬN CHĂM SÓC, NUÔI DƯỠNG (Ký, ghi rõ họ tên) |  |",
         "XÁC NHẬN CỦA ỦY BAN NHÂN DÂN CẤP XÃ",
         "Ủy ban nhân dân xã/phường/thị trấn đã tiếp nhận hồ sơ, đối chiếu các giấy tờ kèm theo và xác nhận thông tin cá nhân nêu trên của ông (bà).................................................................... là đúng.",
         "|  | Ngày.... tháng.... năm... CHỦ TỊCH (Ký tên, đóng dấu) |",
@@ -1056,7 +1056,7 @@
         "TỜ KHAI ĐỀ NGHỊ HỖ TRỢ CHI PHÍ MAI TÁNG",
         "(Áp dụng đối với đối tượng quy định tại Điều 5,",
         "khoản 1 Điều 14 Nghị định số.....)",
-        "| I. THỄNG TIN NGƯỜI CHẾT ĐƯỢC MAI TÁNG (Nếu cú) 1. Họ và tờn (Viết chữ in hoa): Ngày/tháng/năm sinh:...../...../...... Giới tớnh:..... Dõn tộc: 2. Hộ khẩu thường trỳ: 3. Ngày.......... tháng.......... năm............. chờ́t 4. Nguyờn nhõn chờ́t 5. Thời gian mai táng 6. Địa điểm mai tỏng II. THỄNG TIN CƠ QUAN, TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN ĐỨNG RA MAI TÁNG CHO NGƯỜI CHẾT 1. Trường hợp cơ quan, tổ chức đứng ra mai tỏng a) Tờn cơ quan, tổ chức: - Địa chỉ: b) Họ và tờn người đại diện cơ quan: - Chức vụ: 2. Trường hợp hộ gia đình, cỏ nhõn đứng ra mai tỏng a) Họ và tờn (Chủ hộ hoặc người đại diện): Ngày/tháng/năm sinh:........../............/....... Giấy CMND số:................... Cấp ngày...................... Nơi cấp b) Hộ khẩu thường trỳ: Nơi ở: c) Quan hệ với người chết: |",
+        "| I. THÔNG TIN NGƯỜI CHẾT ĐƯỢC MAI TÁNG (Nếu có) 1. Họ và tên (Viết chữ in hoa): Ngày/tháng/năm sinh:...../...../...... Giới tính:..... Dân tộc: 2. Hộ khẩu thường trú: 3. Ngày.......... tháng.......... năm............. chờ́t 4. Nguyên nhân chờ́t 5. Thời gian mai táng 6. Địa điểm mai táng II. THÔNG TIN CƠ QUAN, TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN ĐỨNG RA MAI TÁNG CHO NGƯỜI CHẾT 1. Trường hợp cơ quan, tổ chức đứng ra mai táng a) Tên cơ quan, tổ chức: - Địa chỉ: b) Họ và tên người đại diện cơ quan: - Chức vụ: 2. Trường hợp hộ gia đình, cỏ nhân đứng ra mai táng a) Họ và tên (Chủ hộ hoặc người đại diện): Ngày/tháng/năm sinh:........../............/....... Giấy CMND số:................... Cấp ngày...................... Nơi cấp b) Hộ khẩu thường trú: Nơi ở: c) Quan hệ với người chết: |",
         "| Tôi xin cam đoan những lời khai trên là đúng, nếu có điều gì khai không đúng tôi xin chịu trách nhiệm hoàn toàn. |",
         "|  | Ngày....... tháng....... năm... Người khai (Ký, ghi rõ họ tên. Nếu cơ quan, tổ chức thì ký, đóng dấu) |",
         "XÁC NHẬN CỦA ỦY BAN NHÂN DÂN CẤP XÃ",
@@ -1066,14 +1066,14 @@
         "Mẫu số 5a",
         "| UBND XÃ:................... THÔN:......................... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "DANH SÁCH HỘ GIA ĐÌNH",
-        "VÀ Sễ́ NGƯỜI TRONG Hệ̃ GIA ĐÌNH THIẤ́U ĐÓI, NHU YẾU PHẨM",
+        "VÀ SỐ NGƯỜI TRONG Hệ̃ GIA ĐÌNH THIẤ́U ĐÓI, NHU YẾU PHẨM",
         "| Số TT | Tên chủ hộ | Địa chỉ | Số người trong hộ (người) |",
         "|  | Tổng |  |  |",
         "|  | Ngày..... tháng...... năm..... TRƯỞNG THÔN (Ký, ghi rõ họ tên) |",
         "Mẫu số 5b",
         "| UBND XÃ:................... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "DANH SÁCH HỘ GIA ĐÌNH",
-        "VÀ Sễ́ NGƯỜI TRONG Hệ̃ GIA ĐÌNH THIẤ́U ĐÓI, NHU YẾU PHẨM",
+        "VÀ SỐ NGƯỜI TRONG Hệ̃ GIA ĐÌNH THIẤ́U ĐÓI, NHU YẾU PHẨM",
         "| Số TT | Thôn xóm | Số hộ (hộ) | Số người (người) | Ghi chú |",
         "|  | Tổng |  |  |  |",
         "|  | Ngày..... tháng...... năm..... CHỦ TỊCH (Ký, đóng dấu) |",
@@ -1172,7 +1172,7 @@
         "Mẫu số 10a",
         "| TÊN CƠ QUAN Số:.......... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .......... ngày... tháng..... năm 20.. |",
         "SỐ LIỆU",
-        "KẤ́T QUẢ THỰC HIẬ́N TRỢ GIÚP XÃ HỆ̃I THƯỜNG XUYẤN",
+        "KẤ́T QUẢ THỰC HIẬ́N TRỢ GIÚP XÃ HỆ̃I THƯỜNG XUYÊN",
         "______________",
         "| Số TT | Chỉ tiêu | Tổng số (Người) | Trong đó | Kinh phí (triệu đồng) |",
         "|  |  |  | Nam (Người) | Nữ (Người) |  |",
@@ -1199,7 +1199,7 @@
         "| a) | Dưới 16 tuổi |  |  |  |  |",
         "| b) | Từ 16 đến 60 tuổi |  |  |  |  |",
         "| c) | Từ đủ 60 tuổi trở lên |  |  |  |  |",
-        "| II. | NHẬN NUỄI DƯỠNG CHĂM SÓC TẠI CỆ̃NG ĐỒNG |  |  |  |  |",
+        "| II. | NHẬN NUÔI DƯỠNG CHĂM SÓC TẠI CỆ̃NG ĐỒNG |  |  |  |  |",
         "| 1 | Trẻ em dưới 16 tuổi không có nguồn nuôi dưỡng |  |  |  |  |",
         "|  | Trong đó: Dưới 4 tuổi |  |  |  |  |",
         "| 2 | Người khuyết tật đặc biệt nặng |  |  |  |  |",
@@ -1224,7 +1224,7 @@
         "(Ký tên, đóng dấu)",
         "Mẫu số 10b",
         "| TÊN CƠ QUAN Số:..... | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc .......... ngày... tháng..... năm.... |",
-        "Sễ́ LIẬ́U THỰC HIẬ́N TRỢ GIÚP XÃ HỆ̃I ĐỘT XUẤT",
+        "SỐ LIẬ́U THỰC HIẬ́N TRỢ GIÚP XÃ HỆ̃I ĐỘT XUẤT",
         "| Số TT | Chỉ tiêu | Đơn vị tính | Số lượng |",
         "| 1 | Tình hình thiệt hại |  |  |",
         "| 1.1 | Số hộ thiếu đói | Lượt hộ |  |",
@@ -1353,7 +1353,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],

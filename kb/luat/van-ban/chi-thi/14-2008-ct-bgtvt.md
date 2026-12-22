@@ -33,7 +33,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `noi-dung.html`: lưu tại `raw/vbpl/181617/noi-dung.html`, sha256 `98799dd795307aea8c38a4de1035999c4ffd54a5fe5f7a3e02ee1bddcb515901`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.
+> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
@@ -45,7 +45,7 @@ tinh_trang: con_hieu_luc
 
 CHỈ THỊ
 
-VỀ VIỆC TIẾP TỤC TĂNG CƯỜNG CỄNG TÁC BẢO VỆ MỄI TRƯỜNG TRONG NGÀNH GIAO THỄNG VẬN TẢI
+VỀ VIỆC TIẾP TỤC TĂNG CƯỜNG CÔNG TÁC BẢO VỆ MÔI TRƯỜNG TRONG NGÀNH GIAO THÔNG VẬN TẢI
 
 Thực hiện Nghị quyết số 41-NQ/TW ngày 15/11/2004 của Bộ Chính trị về bảo vệ môi trường trong thời kỳ đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước và Chương trình hành động của Chính phủ thực hiện Nghị quyết số 41-NQ/TW của Bộ Chính trị, Bộ Giao thông vận tải đã có Quyết định số 448/QĐ-BGTVT ngày 22/02/2005 ban hành Chương trình hành động của Bộ về bảo vệ môi trường trong thời kỳ đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước và Chỉ thị số 09/2005/CT-BGTVT ngày 03/06/2005 về tăng cường công tác bảo vệ môi trường trong ngành Giao thông vận tải.
 

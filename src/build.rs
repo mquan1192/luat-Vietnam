@@ -334,6 +334,14 @@ fn finish(mut nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<Stri
     }
 }
 
+/// (năm, số) Công báo ở đầu tên file: "2019_1001 + 1002_54-2019-QH14.doc" → (2019, 1001).
+fn so_cong_bao(ten: &str) -> Option<(u32, u32)> {
+    let (nam, sau) = ten.split_once('_')?;
+    let so: String = sau.chars().take_while(char::is_ascii_digit).collect();
+    (nam.len() == 4).then_some(())?;
+    Some((nam.parse().ok()?, so.parse().ok()?))
+}
+
 /// Trích nội dung theo thứ tự ưu tiên: .docx gốc > bản chuyển từ .doc (LibreOffice) > PDF (pdftotext).
 pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)> {
     let local = |f: &FileRef| {
@@ -344,12 +352,18 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
     };
     let ext = |f: &FileRef, e: &str| f.name.to_lowercase().ends_with(e);
     // Văn bản dài được Công báo chia thành nhiều số ("Xem tiếp Công báo số ..."): mỗi số một file.
-    // Ghép mọi phần cùng định dạng theo thứ tự trên trang nguồn; thiếu phần nào thì ghi chú rõ.
+    // Ghép mọi phần cùng định dạng theo số Công báo trong tên file (nguồn có khi xếp theo chữ nên
+    // số 1001 đứng trước 999); tên không ghi số thì giữ thứ tự trên trang nguồn. Thiếu phần thì ghi chú.
     let parts = |e: &[&str]| -> Vec<&FileRef> {
-        m.files
+        let mut v: Vec<&FileRef> = m
+            .files
             .iter()
             .filter(|f| e.iter().any(|x| ext(f, x)))
-            .collect()
+            .collect();
+        if v.iter().all(|f| so_cong_bao(&f.name).is_some()) {
+            v.sort_by_key(|f| so_cong_bao(&f.name));
+        }
+        v
     };
     let missing_note = |all: &[&FileRef], got: usize| -> Option<String> {
         (got < all.len()).then(|| {
@@ -598,7 +612,7 @@ fn prepare(blocks: Vec<docx::Block>) -> Vec<docx::Block> {
         } else {
             crate::tcvn3::convert_mixed(s).replace('\u{ad}', "")
         };
-        let s = nfc(&s.replace('\u{d0}', "Đ").replace('\u{f0}', "đ"));
+        let s = nfc(&crate::tcvn3::sua_d(&s.replace('\u{d0}', "Đ")));
         // Dòng nối lọt vào giữa đoạn hoặc ô bảng (bản PDF): bỏ riêng cụm đó.
         let s = if s.ends_with(')') && (xem.is_match(&s) || tiep.is_match(&s)) {
             s
@@ -1757,6 +1771,15 @@ mod tests {
         )
         .unwrap();
         assert!(st.is_some_and(|s| s.success()));
+    }
+
+    #[test]
+    fn doc_so_cong_bao() {
+        let k = super::so_cong_bao;
+        assert_eq!(k("2019_1001 + 1002_54-2019-QH14.doc"), Some((2019, 1001)));
+        assert!(k("2019_999 + 1000_a.doc") < k("2019_1001 + 1002_a.doc"));
+        assert_eq!(k("94_2016_NĐ-CP(15109).pdf"), None);
+        assert_eq!(k("noi-dung.html"), None);
     }
 
     #[test]

@@ -666,7 +666,7 @@
         "X. Các tài liệu khác:",
         "Ngoài các tài liệu quy định tại điểm a, b, c, d, đ, e, g khoản 3 Điều 8, 9 Nghị quyết này, tổ chức, cá nhân được nộp các tài liệu khác để giải thích, làm rõ, chứng minh các nội dung có trong thành phần hồ sơ.",
         "Mẫu số 05",
-        "| TẤN CƠ QUAN CHỦ QUẢN TẤN CƠ QUAN TIẾP NHẬN ĐĂNG Kí BẢN CỄNG BỐ SẢN PHẨM ____________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ ……, ngày…. tháng…. năm…… |",
+        "| TÊN CƠ QUAN CHỦ QUẢN TÊN CƠ QUAN TIẾP NHẬN ĐĂNG KÝ BẢN CÔNG BỐ SẢN PHẨM ____________ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _____________________________________ ……, ngày…. tháng…. năm…… |",
         "GIẤY TIẾP NHẬN ĐĂNG KÝ BẢN CÔNG BỐ SẢN PHẨM",
         "Số: ………./năm ……/ĐKSP",
         "……… (Tên cơ quan tiếp nhận đăng ký bản công bố sản phẩm)……. xác nhận đã nhận Bản công bố sản phẩm của: …………. (tên của tổ chức, cá nhân chịu trách nhiệm đưa sản phẩm ra thị trường) địa chỉ………………điện thoại…………………….Fax……………………….. Email …………………… cho sản phẩm:………………………. do ……………………….. (tên, địa chỉ nơi sản xuất và nước sản xuất) ……………. sản xuất, phù hợp quy chuẩn kỹ thuật/quy định/tiêu chuẩn... (số hiệu, ký hiệu, tên gọi) ……………………….",
@@ -696,6 +696,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "ngung",

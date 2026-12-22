@@ -250,7 +250,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "MIỄN PHÍ GIÁO TRÈNH MỄN GIÁO DỤC QUỐC PHỀNG VÀ AN NINH"
+      "tieu_de": "MIỄN PHÍ GIÁO TRÌNH MÔN GIÁO DỤC QUỐC PHÒNG VÀ AN NINH"
     },
     {
       "kind": "dieu",
@@ -563,6 +563,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Giáo dục, khoa học, thông tin"

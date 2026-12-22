@@ -414,7 +414,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THANH TRA VIẤN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ, CỄNG CHỨC THANH TRA CHUYẤN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ VÀ CỘNG TÁC VIẤN THANH TRA NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ"
+      "tieu_de": "THANH TRA VIÊN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ, CÔNG CHỨC THANH TRA CHUYÊN NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ VÀ CỘNG TÁC VIÊN THANH TRA NGÀNH KẾ HOẠCH VÀ ĐẦU TƯ"
     },
     {
       "kind": "dieu",
@@ -510,7 +510,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

@@ -111,7 +111,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "PHỀNG NGỪA TỘI PHẠM VÀ VI PHẠM PHÁP LUẬT KHÁC Cể SỬ DỤNG CỄNG NGHỆ CAO"
+      "tieu_de": "PHÒNG NGỪA TỘI PHẠM VÀ VI PHẠM PHÁP LUẬT KHÁC CÓ SỬ DỤNG CÔNG NGHỆ CAO"
     },
     {
       "kind": "dieu",
@@ -198,7 +198,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "PHÁT HIỆN, XỬ Lí TỘI PHẠM VÀ VI PHẠM PHÁP LUẬT KHÁC Cể SỬ DỤNG CỄNG NGHỆ CAO"
+      "tieu_de": "PHÁT HIỆN, XỬ LÝ TỘI PHẠM VÀ VI PHẠM PHÁP LUẬT KHÁC CÓ SỬ DỤNG CÔNG NGHỆ CAO"
     },
     {
       "kind": "dieu",
@@ -250,7 +250,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "HỢP TÁC QUỐC TẾ VỀ PHỀNG, CHỐNG TỘI PHẠM VÀ VI PHẠM PHÁP LUẬT KHÁC Cể SỬ DỤNG CỄNG NGHỆ CAO"
+      "tieu_de": "HỢP TÁC QUỐC TẾ VỀ PHÒNG, CHỐNG TỘI PHẠM VÀ VI PHẠM PHÁP LUẬT KHÁC CÓ SỬ DỤNG CÔNG NGHỆ CAO"
     },
     {
       "kind": "dieu",
@@ -281,7 +281,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TRÁCH NHIỆM CỦA CÁC BỘ, NGÀNH VÀ ĐỊA PHƯƠNG TRONG PHỀNG, CHỐNG TỘI PHẠM VÀ VI PHẠM PHÁP LUẬT KHÁC Cể SỬ DỤNG CỄNG NGHỆ CAO"
+      "tieu_de": "TRÁCH NHIỆM CỦA CÁC BỘ, NGÀNH VÀ ĐỊA PHƯƠNG TRONG PHÒNG, CHỐNG TỘI PHẠM VÀ VI PHẠM PHÁP LUẬT KHÁC CÓ SỬ DỤNG CÔNG NGHỆ CAO"
     },
     {
       "kind": "dieu",
@@ -407,7 +407,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

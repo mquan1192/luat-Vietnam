@@ -96,7 +96,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÈNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC KHAI THÁC VÀ BẢO VỆ CỄNG TRÈNH THỦY LỢI"
+      "tieu_de": "HÀNH VI VI PHẠM HÀNH CHÍNH, HÌNH THỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ TRONG LĨNH VỰC KHAI THÁC VÀ BẢO VỆ CÔNG TRÌNH THỦY LỢI"
     },
     {
       "kind": "dieu",
@@ -638,7 +638,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

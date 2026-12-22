@@ -32,7 +32,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `noi-dung.html`: lưu tại `raw/vbpl/10225/noi-dung.html`, sha256 `009986fca61d476fd30916a52fa17e676cb423a82784acb06ffb76ab31ed6f2b`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.
+> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -47,7 +47,7 @@ tinh_trang: con_hieu_luc
   - Điều 8
   - Điều 9
   - Điều 10
-- **Chương II. BẢO VỆ CỄNG TRÈNH GIAO THỄNG**
+- **Chương II. BẢO VỆ CÔNG TRÌNH GIAO THÔNG**
   - Điều 11
   - Điều 12
   - Điều 13
@@ -66,7 +66,7 @@ tinh_trang: con_hieu_luc
   - Điều 25
   - Điều 26
   - Điều 27
-- **Chương IV. THANH TRA VỀ BẢO VỆ CỄNG TRÈNH GIAO THỄNG**
+- **Chương IV. THANH TRA VỀ BẢO VỆ CÔNG TRÌNH GIAO THÔNG**
   - Điều 28
   - Điều 29
   - Điều 30
@@ -98,7 +98,7 @@ Hà Nội, ngày 02 tháng 12 năm 1994
 
 PHÁP LỆNH
 
-BẢO VỆ CỄNG TRÈNH GIAO THỄNG
+BẢO VỆ CÔNG TRÌNH GIAO THÔNG
 
 Để tăng cường quản lý Nhà nước, nâng cao trách nhiệm của cơ quan Nhà nước, tổ chức kinh tế, tổ chức xã hội, đơn vị vũ trang nhân dân và mọi cá nhân trong việc bảo vệ công trình giao thông, góp phần phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh và đời sống nhân dân;
 
@@ -182,7 +182,7 @@ _Không số · Chương I_
 
 Mọi hành vi xâm phạm đến công trình giao thông phải được xử lý nghiêm minh.
 
-### Chương II. BẢO VỆ CỄNG TRÈNH GIAO THỄNG
+### Chương II. BẢO VỆ CÔNG TRÌNH GIAO THÔNG
 
 ##### Điều 11
 
@@ -344,7 +344,7 @@ _Không số · Chương II_
 
 ### Chương III
 
-QUẢN Lí NHÀ NƯỚC VỀ BẢO VỆ CỄNG TRÈNH GIAO THỄNG
+QUẢN LÝ NHÀ NƯỚC VỀ BẢO VỆ CÔNG TRÌNH GIAO THÔNG
 
 ##### Điều 25
 
@@ -402,7 +402,7 @@ Tổ chức hệ thống các đơn vị quản lý công trình giao thông đ�
 
 2- Uỷ ban nhân dân tỉnh, thành phố trực thuộc trung ương quy định tổ chức các đơn vị quản lý công trình đường đô thị, đường tỉnh, đường huyện, đường xã và đường sông địa phương theo sự hướng dẫn của Bộ Giao thông vận tải.
 
-### Chương IV. THANH TRA VỀ BẢO VỆ CỄNG TRÈNH GIAO THỄNG
+### Chương IV. THANH TRA VỀ BẢO VỆ CÔNG TRÌNH GIAO THÔNG
 
 ##### Điều 28
 

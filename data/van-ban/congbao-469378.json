@@ -275,7 +275,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CHÍNH SÁCH KHEN THƯỞNG, TỄN VINH NGƯỜI DẠY NGHỀ ĐÓNG GỂP TIẤU BIỂU TRONG GIẢNG DẠY, NGHIẤN CỨU, HƯỚNG DẪN THỰC HÀNH VÀ GẮN KẾT ĐÀO TẠO VỚI DOANH NGHIỆP"
+      "tieu_de": "CHÍNH SÁCH KHEN THƯỞNG, TÔN VINH NGƯỜI DẠY NGHỀ ĐÓNG GÓP TIÊU BIỂU TRONG GIẢNG DẠY, NGHIÊN CỨU, HƯỚNG DẪN THỰC HÀNH VÀ GẮN KẾT ĐÀO TẠO VỚI DOANH NGHIỆP"
     },
     {
       "kind": "dieu",
@@ -763,7 +763,7 @@
         "5. Chức năng, nhiệm vụ của phân hiệu:",
         "6. Mối quan hệ của phân hiệu với các đơn vị thuộc cơ sở giáo dục nghề nghiệp:",
         "II. MỤC TIÊU ĐÀO TẠO",
-        "III. DỰ KIẾN NHỂM NGÀNH, NGHỀ, TRÈNH ĐỘ VÀ QUY Mễ (Bỏo cỏo tại từng phõn hiệu)",
+        "III. DỰ KIẾN NHÓM NGÀNH, NGHỀ, TRÌNH ĐỘ VÀ QUY MÔ (Báo cáo tại từng phân hiệu)",
         "1. Dự kiến quy mô tuyển sinh",
         "| TT | Tên nhóm ngành, nghề và trình độ đào tạo (4) | Thời gian đào tạo | Dự kiến quy mô tuyển sinh |",
         "|  |  |  | 20.. | 20.. | 20.. | 20.. | 20.. |",
@@ -1840,6 +1840,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội",
     "Giáo dục, khoa học, thông tin"

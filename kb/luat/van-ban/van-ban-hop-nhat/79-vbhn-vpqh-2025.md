@@ -38,7 +38,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1119 + 1120_79-VBHN-VPQH.doc`: lưu tại `raw/congbao/45895/2025_1119---1120_79-VBHN-VPQH.doc`, sha256 `53d4ecdc5ed5e7a7a1aa869895a8bba47cade40d111fbcc2a7206a2102e4ad89`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -612,7 +612,7 @@ d) Hoạt động hợp tác quốc tế khác về phòng không nhân dân.
 
 ### Chương IV
 
-QUẢN Lí TÀU BAY KHỄNG NGƯỜI LÁI, PHƯƠNG TIỆN BAY KHÁC VÀ BẢO ĐẢM AN TOÀN PHỀNG KHỄNG
+QUẢN LÝ TÀU BAY KHÔNG NGƯỜI LÁI, PHƯƠNG TIỆN BAY KHÁC VÀ BẢO ĐẢM AN TOÀN PHÒNG KHÔNG
 
 #### Mục 1. QUẢN LÝ TÀU BAY KHÔNG NGƯỜI LÁI, PHƯƠNG TIỆN BAY KHÁC
 

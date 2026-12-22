@@ -300,7 +300,7 @@
       "so": "1",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "QUẢN Lí, SỬ DỤNG, THANH TOÁN CHI PHÍ CỦA CƠ QUAN Cể THẨM QUYỀN, CƠ QUAN Kí KẾT HỢP ĐỒNG, ĐƠN VỊ CHUẨN BỊ DỰ ÁN PPP, BẤN MỜI THẦU, HỘI ĐỒNG THẨM ĐỊNH DỰ ÁN PPP, ĐƠN VỊ ĐƯỢC GIAO NHIỆM VỤ THẨM ĐỊNH DỰ ÁN PPP"
+        "QUẢN LÝ, SỬ DỤNG, THANH TOÁN CHI PHÍ CỦA CƠ QUAN CÓ THẨM QUYỀN, CƠ QUAN KÝ KẾT HỢP ĐỒNG, ĐƠN VỊ CHUẨN BỊ DỰ ÁN PPP, BÊN MỜI THẦU, HỘI ĐỒNG THẨM ĐỊNH DỰ ÁN PPP, ĐƠN VỊ ĐƯỢC GIAO NHIỆM VỤ THẨM ĐỊNH DỰ ÁN PPP"
       ]
     },
     {
@@ -963,7 +963,7 @@
         "3. Mục 8 - Các điều khoản được quy định trong hợp đồng: kê chi tiết theo các nội dung quy định tại Hợp đồng.",
         "Mẫu số 02",
         "BẢNG TỔNG HỢP GIÁ TRỊ KHỐI LƯỢNG CÔNG VIỆC HOÀN THÀNH",
-        "ĐỀ NGHỊ THANH TOÁN CỦA HẠNG MỤC Cể SỬ DỤNG VỐN ĐẦU TƯ CỄNG/ TIỂU DỰ ÁN SỬ DỤNG VỐN ĐẦU TƯ CỄNG",
+        "ĐỀ NGHỊ THANH TOÁN CỦA HẠNG MỤC CÓ SỬ DỤNG VỐN ĐẦU TƯ CÔNG/ TIỂU DỰ ÁN SỬ DỤNG VỐN ĐẦU TƯ CÔNG",
         "Tên dự án:",
         "Mã dự án:",
         "Căn cứ hợp đồng dự án PPP giữa cơ quan ký kết hợp đồng dự án PPP và nhà đầu tư/doanh nghiệp dự án PPP số: …………… ngày.... tháng…. năm……",
@@ -990,7 +990,7 @@
         "Mẫu số 03",
         "| CƠ QUAN CÓ THẨM QUYỀN CƠ QUAN ĐƯỢC GIAO QUẢN LÝ VỐN NHÀ NƯỚC TRONG DỰ ÁN PPP __________ Số: …/GĐN-(1) | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ______________________________________ |",
         "|  | …., ngày…… tháng…… năm.... |",
-        "GIẤY ĐỀ NGHỊ TẠM ỨNG, THANH TOÁN, THU HỒI TẠM ỨNG VỐN ĐẦU TƯ CỄNG HỖ TRỢ XÂY DỰNG CỄNG TRÈNH, HỆ THỐNG CƠ SỞ HẠ TẦNG BỐ TRÍ VÀO HẠNG MỤC CỤ THỂ/TIỂU DỰ ÁN SỬ DỤNG VỐN ĐẦU TƯ CỄNG THUỘC DỰ ÁN PPP",
+        "GIẤY ĐỀ NGHỊ TẠM ỨNG, THANH TOÁN, THU HỒI TẠM ỨNG VỐN ĐẦU TƯ CÔNG HỖ TRỢ XÂY DỰNG CÔNG TRÌNH, HỆ THỐNG CƠ SỞ HẠ TẦNG BỐ TRÍ VÀO HẠNG MỤC CỤ THỂ/TIỂU DỰ ÁN SỬ DỤNG VỐN ĐẦU TƯ CÔNG THUỘC DỰ ÁN PPP",
         "| Tạm ứng 󠅒 | Thanh toán 󠅒 | Thu hồi tạm ứng 󠅒 |",
         "Kính gửi: ……. (Cơ quan thanh toán).",
         "Tên dự án, công trình: ….….….…...…. Mã dự án đầu tư: ….….….….….",
@@ -1348,7 +1348,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"

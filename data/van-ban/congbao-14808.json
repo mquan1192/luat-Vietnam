@@ -408,7 +408,7 @@
     {
       "kind": "phu_luc",
       "so": "VIII",
-      "tieu_de": "KHUNG GIÁ ĐẤT SẢN XUẤT, KINH DOANH PHI NỄNG NGHIỆP KHỄNG PHẢI LÀ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI NỄNG THỄN (Ban hành kốm theo Nghị định số 104/2014/NĐ-CP ngày 14 thỏng 11 năm 2014 của Chớnh phủ) Đơn vị tớnh: Nghỡn đồng/m2 Loại xó Vựng kinh tế Xó đồng bằng Xó trung du Giỏ tối Giỏ tối Giỏ tối đa thiểu thiểu Giỏ tối đa Xó miền nỳi Giỏ tối thiểu Giỏ tối đa",
+      "tieu_de": "KHUNG GIÁ ĐẤT SẢN XUẤT, KINH DOANH PHI NÔNG NGHIỆP KHÔNG PHẢI LÀ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI NÔNG THÔN (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Loại xã Vùng kinh tế Xã đồng bằng Xã trung du Giá tối Giá tối Giá tối đa thiểu thiểu Giá tối đa Xã miền núi Giá tối thiểu Giá tối đa",
       "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "30,0",
@@ -474,7 +474,7 @@
     {
       "kind": "phu_luc",
       "so": "XI",
-      "tieu_de": "KHUNG GIÁ ĐẤT SẢN XUẤT, KINH DOANH PHI NỄNG NGHIỆP KHỄNG PHẢI LÀ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI ĐÔ THỊ (Ban hành kốm theo Nghị định số 104/2014/NĐ-CP ngày 14 thỏng 11 năm 2014 của Chớnh phủ) Đơn vị tớnh: Nghỡn đồng/m2 Vựng kinh tế",
+      "tieu_de": "KHUNG GIÁ ĐẤT SẢN XUẤT, KINH DOANH PHI NÔNG NGHIỆP KHÔNG PHẢI LÀ ĐẤT THƯƠNG MẠI, DỊCH VỤ TẠI ĐÔ THỊ (Ban hành kèm theo Nghị định số 104/2014/NĐ-CP ngày 14 tháng 11 năm 2014 của Chính phủ) Đơn vị tính: Nghìn đồng/m2 Vùng kinh tế",
       "noi_dung": [
         "1. Vùng trung du và miền núi phía Bắc",
         "2. Vùng đồng bằng sông Hồng",
@@ -486,7 +486,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

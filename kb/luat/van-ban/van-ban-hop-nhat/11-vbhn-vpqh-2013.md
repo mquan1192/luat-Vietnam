@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2013_463 + 464-11_VBHN-VPQH.pdf`: lưu tại `raw/congbao/7113/2013_463---464-11_VBHN-VPQH.pdf`, sha256 `c0c156902d063cbe0ad08fe0ed92596ade5ea5ee2c6c2f1169c62c46fefa79fb`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -105,7 +105,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 54. Vận chuyển quốc tế kết hợp vận chuyển nội địa, vận chuyển nội địa kết hợp vận chuyển hàng hóa xuất khẩu, nhập khẩu
   - Điều 55. Phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh vì mục đích quốc phòng, an ninh
   - Điều 56. Trách nhiệm phối hợp của người đứng đầu cảng vụ sân bay, cảng biển, ga đường sắt liên vận quốc tế với cơ quan hải quan
-- **Mục 5. TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HỂA NHẬP KHẨU, XUẤT KHẨU Cể YẤU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ**
+- **Mục 5. TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU, XUẤT KHẨU CÓ YÊU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ**
   - Điều 57. Nguyên tắc tạm dừng làm thủ tục hải quan23
   - Điều 58. Điều kiện đề nghị tạm dừng làm thủ tục hải quan
   - Điều 59. Quy định cụ thể việc tạm dừng làm thủ tục hải quan
@@ -113,7 +113,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 60. Chế độ ưu đãi, miễn trừ
   - Điều 61. Miễn khai, miễn kiểm tra hải quan
   - Điều 62. Việc xử lý các trường hợp phát hiện có vi phạm chế độ ưu đãi, miễn trừ
-- **Chương IV. TRÁCH NHIỆM CỦA HẢI QUAN TRONG VIỆC PHỀNG, CHỐNG BUỄN LẬU, VẬN CHUYỂN TRÁI PHẪP HÀNG HỂA QUA BIẤN GIỚI**
+- **Chương IV. TRÁCH NHIỆM CỦA HẢI QUAN TRONG VIỆC PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHÉP HÀNG HÓA QUA BIÊN GIỚI**
   - Điều 63. Nhiệm vụ của Hải quan trong phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
   - Điều 64. Phạm vi trách nhiệm phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
   - Điều 65. Thẩm quyền của cơ quan hải quan trong việc áp dụng các biện pháp phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
@@ -971,7 +971,7 @@ _11/VBHN-VPQH · Chương III > Mục 4_
 
 Người đứng đầu cảng vụ sân bay, cảng biển, ga đường sắt liên vận quốc tế có trách nhiệm thông báo trước với Chi cục trưởng Hải quan cửa khẩu về thời gian đến và đi, địa điểm đỗ, thời gian xếp, dỡ hàng hóa lên, xuống tàu biển, tàu bay, tàu hỏa liên vận quốc tế.
 
-#### Mục 5. TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HỂA NHẬP KHẨU, XUẤT KHẨU Cể YẤU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ
+#### Mục 5. TẠM DỪNG LÀM THỦ TỤC HẢI QUAN ĐỐI VỚI HÀNG HÓA NHẬP KHẨU, XUẤT KHẨU CÓ YÊU CẦU BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ
 
 ##### Điều 57. Nguyên tắc tạm dừng làm thủ tục hải quan23
 
@@ -1023,7 +1023,7 @@ _11/VBHN-VPQH · Chương III > Mục 6_
 
 Khi có căn cứ để khẳng định túi ngoại giao, túi lãnh sự bị lạm dụng vào mục đích trái với điều ước quốc tế về quan hệ ngoại giao, quan hệ lãnh sự mà Cộng hòa xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia hoặc trong hành lý, phương tiện vận tải có đồ vật cấm xuất khẩu, nhập khẩu, đồ vật không thuộc loại được hưởng chế độ ưu đãi, miễn trừ theo quy định của pháp luật thì Tổng cục Hải quan quyết định việc xử lý theo quy định của các điều ước quốc tế đó.
 
-### Chương IV. TRÁCH NHIỆM CỦA HẢI QUAN TRONG VIỆC PHỀNG, CHỐNG BUỄN LẬU, VẬN CHUYỂN TRÁI PHẪP HÀNG HỂA QUA BIẤN GIỚI
+### Chương IV. TRÁCH NHIỆM CỦA HẢI QUAN TRONG VIỆC PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHÉP HÀNG HÓA QUA BIÊN GIỚI
 
 ##### Điều 63. Nhiệm vụ của Hải quan trong phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới
 

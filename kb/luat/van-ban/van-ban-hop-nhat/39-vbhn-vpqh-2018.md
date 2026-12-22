@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2019_295 + 296_39-VBHN-VPQH.doc`: lưu tại `raw/congbao/28589/2019_295---296_39-VBHN-VPQH.doc`, sha256 `a0dab352e5f5c0d9f3ccf313adb07428afc4b8a40b7a49a23affb6b4b975d3a8`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -69,7 +69,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 20. Hình thức phổ biến kiến thức quốc phòng và an ninh
   - Điều 21. Phổ biến kiến thức quốc phòng và an ninh cho người dân ở khu vực biên giới, hải đảo, miền núi, vùng sâu, vùng xa
   - Điều 22. Phổ biến kiến thức quốc phòng và an ninh trong doanh nghiệp, đơn vị sự nghiệp
-- **Chương V. GIÁO VIẤN, GIẢNG VIẤN, BÁO CÁO VIẤN, TUYẤN TRUYỀN VIẤN GIÁO DỤC QUỐC PHỀNG VÀ AN NINH**
+- **Chương V. GIÁO VIÊN, GIẢNG VIÊN, BÁO CÁO VIÊN, TUYÊN TRUYỀN VIÊN GIÁO DỤC QUỐC PHÒNG VÀ AN NINH**
   - Điều 23. Giáo viên, giảng viên
   - Điều 24. Đào tạo, bồi dưỡng, tập huấn, tuyển dụng giáo viên, giảng viên
   - Điều 25. Trách nhiệm và quyền lợi của giáo viên, giảng viên
@@ -368,7 +368,7 @@ _39/VBHN-VPQH · Chương IV_
 
 3. Ủy ban nhân dân cấp tỉnh chỉ đạo cơ quan quân sự, công an, Hội đồng phổ biến, giáo dục pháp luật cùng cấp phối hợp tổ chức phổ biến kiến thức quốc phòng và an ninh cho đối tượng quy định tại khoản 1 Điều này.
 
-### Chương V. GIÁO VIẤN, GIẢNG VIẤN, BÁO CÁO VIẤN, TUYẤN TRUYỀN VIẤN GIÁO DỤC QUỐC PHỀNG VÀ AN NINH
+### Chương V. GIÁO VIÊN, GIẢNG VIÊN, BÁO CÁO VIÊN, TUYÊN TRUYỀN VIÊN GIÁO DỤC QUỐC PHÒNG VÀ AN NINH
 
 ##### Điều 23. Giáo viên, giảng viên
 

@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2020_1061 + 1062_12-VBHN-VPQH.doc`: lưu tại `raw/congbao/32386/2020_1061---1062_12-VBHN-VPQH.doc`, sha256 `4c7b36ee1a9f1418d3060841f64cc2f022b70929a304cc89967b52f9f1609d65`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -71,14 +71,14 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 22. Nghĩa vụ của bên bán nhà, công trình xây dựng
   - Điều 23. Quyền của bên mua nhà, công trình xây dựng
   - Điều 24. Nghĩa vụ của bên mua nhà, công trình xây dựng
-- **Mục 3. CHO THUẤ NHÀ, CỄNG TRÈNH XÂY DỰNG**
+- **Mục 3. CHO THUÊ NHÀ, CÔNG TRÌNH XÂY DỰNG**
   - Điều 25. Nguyên tắc cho thuê nhà, công trình xây dựng
   - Điều 26. Quyền của bên cho thuê nhà, công trình xây dựng
   - Điều 27. Nghĩa vụ của bên cho thuê nhà, công trình xây dựng
   - Điều 28. Quyền của bên thuê nhà, công trình xây dựng
   - Điều 29. Nghĩa vụ của bên thuê nhà, công trình xây dựng
   - Điều 30. Đơn phương chấm dứt thực hiện hợp đồng thuê nhà, công trình xây dựng
-- **Mục 4. CHO THUẤ MUA NHÀ, CỄNG TRÈNH XÂY DỰNG**
+- **Mục 4. CHO THUÊ MUA NHÀ, CÔNG TRÌNH XÂY DỰNG**
   - Điều 31. Nguyên tắc cho thuê mua nhà, công trình xây dựng
   - Điều 32. Quyền của bên cho thuê mua nhà, công trình xây dựng
   - Điều 33. Nghĩa vụ của bên cho thuê mua nhà, công trình xây dựng
@@ -561,7 +561,7 @@ _12/VBHN-VPQH · Chương II > Mục 2_
 
 6. Các nghĩa vụ khác trong hợp đồng.
 
-#### Mục 3. CHO THUẤ NHÀ, CỄNG TRÈNH XÂY DỰNG
+#### Mục 3. CHO THUÊ NHÀ, CÔNG TRÌNH XÂY DỰNG
 
 ##### Điều 25. Nguyên tắc cho thuê nhà, công trình xây dựng
 
@@ -671,7 +671,7 @@ c) Quyền sử dụng nhà, công trình xây dựng bị hạn chế do lợi 
 
 3. Bên đơn phương chấm dứt thực hiện hợp đồng thuê nhà, công trình xây dựng phải báo cho bên kia biết trước 01 tháng nếu không có thỏa thuận khác.
 
-#### Mục 4. CHO THUẤ MUA NHÀ, CỄNG TRÈNH XÂY DỰNG
+#### Mục 4. CHO THUÊ MUA NHÀ, CÔNG TRÌNH XÂY DỰNG
 
 ##### Điều 31. Nguyên tắc cho thuê mua nhà, công trình xây dựng
 

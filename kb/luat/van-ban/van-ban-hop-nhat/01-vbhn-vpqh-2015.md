@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2015_887 + 888-01_VBHN-VPQH.pdf`: lưu tại `raw/congbao/15529/2015_887---888-01_VBHN-VPQH.pdf`, sha256 `003c5bb511381ff00e98f378af70b203af51e5fbdd3f05c7c1c986c3b0dae1e5`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -110,14 +110,14 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 55. Cung cấp thông tin về quy hoạch đô thị
   - Điều 56. Cấp chứng chỉ quy hoạch
   - Điều 57. Cắm mốc giới theo quy hoạch đô thị
-- **Mục 2. QUẢN Lí KHỄNG GIAN, KIẾN TRÚC, CẢNH QUAN ĐÔ THỊ**
+- **Mục 2. QUẢN LÝ KHÔNG GIAN, KIẾN TRÚC, CẢNH QUAN ĐÔ THỊ**
   - Điều 58. Nguyên tắc quản lý không gian, kiến trúc, cảnh quan đô thị
   - Điều 59. Trách nhiệm quản lý không gian, kiến trúc, cảnh quan đô thị
   - Điều 60. Quy chế quản lý quy hoạch, kiến trúc đô thị
 - **Mục 3. QUẢN LÝ VÀ SỬ DỤNG ĐẤT ĐÔ THỊ THEO QUY HOẠCH**
   - Điều 61. Nguyên tắc quản lý và sử dụng đất đô thị
   - Điều 62. Chuẩn bị quỹ đất để phát triển đô thị theo quy hoạch
-- **Mục 4. QUẢN Lí XÂY DỰNG HỆ THỐNG CÁC CỄNG TRÈNH HẠ TẦNG VÀ KHỄNG GIAN NGẦM ĐÔ THỊ THEO QUY HOẠCH**
+- **Mục 4. QUẢN LÝ XÂY DỰNG HỆ THỐNG CÁC CÔNG TRÌNH HẠ TẦNG VÀ KHÔNG GIAN NGẦM ĐÔ THỊ THEO QUY HOẠCH**
   - Điều 63. Quản lý đất dành cho xây dựng hệ thống các công trình hạ tầng kỹ thuật đô thị
   - Điều 64. Quản lý xây dựng hệ thống hạ tầng kỹ thuật đô thị đối với các đô thị cũ, đô thị cải tạo
   - Điều 65. Quản lý xây dựng hệ thống hạ tầng kỹ thuật đô thị trong đô thị mới, khu đô thị mới
@@ -1025,7 +1025,7 @@ b) Tổ chức triển khai cắm mốc giới ngoài thực địa theo hồ s�
 
 7. Bộ Xây dựng quy định cụ thể việc cắm mốc và quản lý mốc giới theo quy hoạch đô thị.
 
-#### Mục 2. QUẢN Lí KHỄNG GIAN, KIẾN TRÚC, CẢNH QUAN ĐÔ THỊ
+#### Mục 2. QUẢN LÝ KHÔNG GIAN, KIẾN TRÚC, CẢNH QUAN ĐÔ THỊ
 
 ##### Điều 58. Nguyên tắc quản lý không gian, kiến trúc, cảnh quan đô thị
 
@@ -1095,7 +1095,7 @@ _01/VBHN-VPQH · Chương V > Mục 3_
 
 7. Sau khi quy hoạch chi tiết được phê duyệt và công bố, nếu Nhà nước chưa thực hiện việc thu hồi thì các tổ chức, cá nhân trong khu vực quy hoạch được phép tiếp tục khai thác sử dụng, cải tạo, sửa chữa và xây dựng tạm theo quy định của pháp luật về xây dựng.
 
-#### Mục 4. QUẢN Lí XÂY DỰNG HỆ THỐNG CÁC CỄNG TRÈNH HẠ TẦNG VÀ KHỄNG GIAN NGẦM ĐÔ THỊ THEO QUY HOẠCH
+#### Mục 4. QUẢN LÝ XÂY DỰNG HỆ THỐNG CÁC CÔNG TRÌNH HẠ TẦNG VÀ KHÔNG GIAN NGẦM ĐÔ THỊ THEO QUY HOẠCH
 
 ##### Điều 63. Quản lý đất dành cho xây dựng hệ thống các công trình hạ tầng kỹ thuật đô thị
 

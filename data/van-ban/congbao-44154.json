@@ -109,7 +109,7 @@
       "so": "I",
       "noi_dung": [
         "(Kèm theo Nghị định số 20/2025/NĐ-CP ngày 10 tháng 02 năm 2025 của Chính phủ)",
-        "THỄNG TIN VỀ QUAN HỆ LIẤN KẾT VÀ GIAO DỊCH LIẤN KẾT",
+        "THÔNG TIN VỀ QUAN HỆ LIÊN KẾT VÀ GIAO DỊCH LIÊN KẾT",
         "(Kèm theo Tờ khai quyết toán thuế thu nhập doanh nghiệp)",
         "Kỳ tính thuế: Từ……………...... đến.....................",
         "[01] Tên người nộp thuế ………………………………………………………………………………………………………...",
@@ -119,7 +119,7 @@
         "[06] Điện thoại: ..................... [07] Fax:...................................... [08] Email:................................................................................",
         "[09] Tên đại lý thuế (nếu có):..........................................................................................................................................................",
         "| [10] Mã số thuế: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
-        "MỤC I. THỄNG TIN VỀ CÁC BẤN LIẤN KẾT",
+        "MỤC I. THÔNG TIN VỀ CÁC BÊN LIÊN KẾT",
         "| STT | Tên bên liên kết | Quốc gia | Mã số thuế | Hình thức quan hệ liên kết |",
         "| (1) | (2) | (3) | (4) | (5) |",
         "|  |  |  |  | A | B | C | D | Đ | E | G | H | I | K | L | M |",
@@ -503,7 +503,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Doanh nghiệp, đầu tư, thương mại"

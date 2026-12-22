@@ -38,7 +38,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1365 + 1366_141-VBHN-VPQH.doc`: lưu tại `raw/congbao/46179/2025_1365---1366_141-VBHN-VPQH.doc`, sha256 `cc8b2f6c9665185e8b90869c1a0c624df66722c42b3a61375d39bce84f7e6a7a`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -733,7 +733,7 @@ a) Trường hợp không tham gia bảo hiểm y tế,nếu bị ốm đau, b�
 
 b) Trường hợp không tham gia bảo hiểm xã hội, nếu bị tai nạn làm suy giảm khả năng lao động theo kết luận của Hội đồng giám định y khoa thì được xét trợ cấp tùy theo mức độ suy giảm khả năng lao động; nếu chết thì được hưởng trợ cấp tiền tuất, tiền mai táng phí;
 
-c) Trường hợp bị thương thỡ được xột hưởng chớnh sỏch như thương binh, nếu hy sinh thỡ được xột cụng nhận là liệt sĩ theo quy định của phỏp luật.
+c) Trường hợp bị thương thì được xét hưởng chính sách như thương binh, nếu hy sinh thì được xét công nhận là liệt sĩ theo quy định của pháp luật.
 
 2. Dân quân khi thực hiện biện pháp triệt sản, dân quân nữ khi thực hiện biện pháp đặt vòng tránh thai, dân quân nam có vợ sinh con được nghỉ thực hiện nhiệm vụ Dân quân tự vệ; thời gian được nghỉ theo quy định của pháp luật về bảo hiểm xã hội.
 

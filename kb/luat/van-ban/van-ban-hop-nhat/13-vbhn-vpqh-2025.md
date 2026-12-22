@@ -41,7 +41,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_523 + 524_13-VBHN-VPQH.doc`: lưu tại `raw/congbao/44436/2025_523---524_13-VBHN-VPQH.doc`, sha256 `6141576473020611d2aa19179cde68f16e3bd78aaf2d539aebdc58e8fbbb8302`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -330,7 +330,7 @@ _13/VBHN-VPQH · Chương I_
 
 ### Chương II
 
-HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÈNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN Cể THẨM QUYỀN TRONG THI HÀNH ÁN HÈNH SỰ
+HỆ THỐNG TỔ CHỨC THI HÀNH ÁN HÌNH SỰ, NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN CÓ THẨM QUYỀN TRONG THI HÀNH ÁN HÌNH SỰ
 
 ##### Điều 11. Hệ thống tổ chức thi hành án hình sự
 
@@ -3232,7 +3232,7 @@ h) Viện trưởng Viện kiểm sát có thẩm quyền giải quyết tố c�
 
 ### Chương XV. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN NHÀ NƯỚC
 
-TRONG QUẢN Lí CỄNG TÁC THI HÀNH ÁN HÈNH SỰ
+TRONG QUẢN LÝ CÔNG TÁC THI HÀNH ÁN HÌNH SỰ
 
 Điều 194. Nhiệm vụ, quyền hạn của Chính phủ trong quản lý nhà nước về thi hành án hình sự
 

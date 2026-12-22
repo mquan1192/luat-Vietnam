@@ -1326,7 +1326,7 @@
       "noi_dung": [
         "(Kèm theo Giấy phép kinh doanh vận tải hàng không số .... cấp ngày ... tháng ... năm...)",
         "____________",
-        "DANH SÁCH THÀNH VIẤN, CỔ ĐÔNG VÀ PHẦN VỐN GỂP",
+        "DANH SÁCH THÀNH VIÊN, CỔ ĐÔNG VÀ PHẦN VỐN GÓP",
         "CỦA .... (TÊN DOANH NGHIỆP) ...",
         "| STT | Tên thành viên/ cổ đông góp vốn | Số vốn góp (đồng) | Tỷ lệ vốn góp (%) |",
         "|  | ...... |  |  |",
@@ -1513,6 +1513,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

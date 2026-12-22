@@ -242,7 +242,7 @@
     },
     {
       "kind": "phu_luc",
-      "tieu_de": "DANH MỤC PHƯƠNG TIỆN, THIẾT BỊ KỸ THUẬT NGHIỆP VỤ ĐƯỢC SỬ DỤNG ĐỂ PHÁT HIỆN VI PHẠM HÀNH CHÍNH VỀ TRẬT TỰ, AN TOÀN GIAO THỄNG VÀ BẢO VỆ MỄI TRƯỜNG (Ban hành kốm theo Nghị định số 165/2013/NĐ-CP ngày 12 thỏng 11 năm 2013 của Chớnh phủ) I. NHỂM CÁC PHƯƠNG TIỆN, THIẾT BỊ KỸ THUẬT NGHIỆP VỤ ĐƯỢC SỬ DỤNG ĐỂ PHÁT HIỆN VI PHẠM HÀNH CHÍNH VỀ TRẬT TỰ, AN TOÀN GIAO THỄNG ĐƯỜNG BỘ, GỒM:",
+      "tieu_de": "DANH MỤC PHƯƠNG TIỆN, THIẾT BỊ KỸ THUẬT NGHIỆP VỤ ĐƯỢC SỬ DỤNG ĐỂ PHÁT HIỆN VI PHẠM HÀNH CHÍNH VỀ TRẬT TỰ, AN TOÀN GIAO THÔNG VÀ BẢO VỆ MÔI TRƯỜNG (Ban hành kèm theo Nghị định số 165/2013/NĐ-CP ngày 12 tháng 11 năm 2013 của Chính phủ) I. NHÓM CÁC PHƯƠNG TIỆN, THIẾT BỊ KỸ THUẬT NGHIỆP VỤ ĐƯỢC SỬ DỤNG ĐỂ PHÁT HIỆN VI PHẠM HÀNH CHÍNH VỀ TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ, GỒM:",
       "noi_dung": [
         "1. Cân kiểm tra tải trọng xe cơ giới.",
         "2. Máy đo tốc độ có ghi hình ảnh.",
@@ -324,7 +324,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông",
     "Hình sự, an ninh, quốc phòng"

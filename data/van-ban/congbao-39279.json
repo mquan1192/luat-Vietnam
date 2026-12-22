@@ -391,7 +391,7 @@
     {
       "kind": "muc",
       "so": "3",
-      "tieu_de": "CHUYỂN QUYỀN SỬ DỤNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN, SỬ DỤNG TÁC PHẨM, CUỘC BIỂU DIỄN, BẢN GHI ÂM, GHI HÈNH, CHƯƠNG TRÈNH PHÁT SỂNG TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ",
+      "tieu_de": "CHUYỂN QUYỀN SỬ DỤNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN, SỬ DỤNG TÁC PHẨM, CUỘC BIỂU DIỄN, BẢN GHI ÂM, GHI HÌNH, CHƯƠNG TRÌNH PHÁT SÓNG TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ",
       "vi_tri": "Chương II"
     },
     {
@@ -1418,7 +1418,7 @@
       "so": "4",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "YẤU CẦU VÀ GIẢI QUYẾT YẤU CẦU XỬ Lí HÀNH VI",
+        "YÊU CẦU VÀ GIẢI QUYẾT YÊU CẦU XỬ LÝ HÀNH VI",
         "XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN"
       ]
     },
@@ -2224,12 +2224,12 @@
         "Mẫu số 01",
         "TỜ KHAI*",
         "ĐỀ NGHỊ CHẤP THUẬN VIỆC SỬ DỤNG TÁC PHẨM, CUỘC BIỂU DIỄN, BẢN GHI ÂM,",
-        "GHI HÈNH, CHƯƠNG TRÈNH PHÁT SỂNG MÀ NHÀ NƯỚC LÀ ĐẠI DIỆN CHỦ SỞ HỮU QUYỀN TÁC GIẢ, CHỦ SỞ HỮU QUYỀN LIẤN QUAN",
+        "GHI HÌNH, CHƯƠNG TRÌNH PHÁT SÓNG MÀ NHÀ NƯỚC LÀ ĐẠI DIỆN CHỦ SỞ HỮU QUYỀN TÁC GIẢ, CHỦ SỞ HỮU QUYỀN LIÊN QUAN",
         "Kính gửi:....................................................",
         "| TỔ CHỨC, CÁ NHÂN NỘP HỒ SƠ Tên đầy đủ: /Tên Tiếng Anh, viết tắt (nếu có): Người đại diện theo pháp luật: Số CCCD/ĐKKD: Ngày cấp: Nơi cấp: Địa chỉ: Điện thoại: Fax: E-mail: |",
         "| TỔ CHỨC, CÁ NHÂN ĐƯỢC ỦY QUYỀN (trường hợp nộp hồ sơ thông qua ủy quyền) Tên đầy đủ: /Tên Tiếng Anh, viết tắt (nếu có): Người đại diện theo pháp luật: Số CCCD/ĐKKD: Ngày cấp: Nơi cấp: Địa chỉ: Điện thoại: Fax: E-mail: |",
         "| NỘI DUNG ĐỀ NGHỊ Đề nghị cơ quan nhà nước có thẩm quyền chấp thuận việc sử dụng tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng mà Nhà nước là đại diện chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan. |",
-        "| TÁC PHẨM/CUỘC BIỂU DIỄN/BẢN GHI ÂM, GHI HÌNH/CHƯƠNG TRÈNH PHÁT SỂNG ĐỀ NGHỊ SỬ DỤNG Tờn tỏc phẩm, cuộc biểu diễn, bản ghi õm, ghi hỡnh, chương trỡnh phỏt súng: Loại hỡnh tỏc phẩm: Thụng tin về tỏc giả/chủ sở hữu quyền tỏc giả/chủ sở hữu quyền liờn quan: Thụng tin/nơi tiếp cận tỏc phẩm, cuộc biểu diễn, bản ghi õm, ghi hỡnh, chương trỡnh phỏt súng: Số GCN đăng ký quyền tỏc giả/GCN đăng ký quyền liờn quan (nếu cú): |",
+        "| TÁC PHẨM/CUỘC BIỂU DIỄN/BẢN GHI ÂM, GHI HÌNH/CHƯƠNG TRÌNH PHÁT SÓNG ĐỀ NGHỊ SỬ DỤNG Tên tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát súng: Loại hình tác phẩm: Thông tin về tác giả/chủ sở hữu quyền tác giả/chủ sở hữu quyền liên quan: Thông tin/nơi tiếp cận tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát súng: Số GCN đăng ký quyền tác giả/GCN đăng ký quyền liên quan (nếu có): |",
         "| CHI PHÍ |",
         "| Loại chi phí | Số tiền |",
         "| Chi phí thực hiện chấp thuận việc sử dụng tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng mà Nhà nước là đại diện chủ sở hữu quyền tác giả, quyền liên quan |  |",
@@ -2240,13 +2240,13 @@
         "Mẫu số 02",
         "TỜ KHAI*",
         "ĐỀ NGHỊ CHẤP THUẬN VIỆC SỬ DỤNG TÁC PHẨM, CUỘC BIỂU DIỄN, BẢN GHI ÂM,",
-        "GHI HÈNH, CHƯƠNG TRÈNH PHÁT SỂNG MÀ NHÀ NƯỚC LÀ ĐẠI DIỆN QUẢN Lí",
+        "GHI HÌNH, CHƯƠNG TRÌNH PHÁT SÓNG MÀ NHÀ NƯỚC LÀ ĐẠI DIỆN QUẢN LÝ",
         "QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
         "Kính gửi: Cục Bản quyền tác giả, Bộ Văn hóa, Thể thao và Du lịch",
         "| TỔ CHỨC, CÁ NHÂN NỘP HỒ SƠ Tên đầy đủ: /Tên Tiếng Anh, viết tắt (nếu có): Người đại diện theo pháp luật: Số CCCD/ĐKKD: Ngày cấp: Nơi cấp: Địa chỉ: Điện thoại: Fax: E-mail: |",
         "| TỔ CHỨC, CÁ NHÂN ĐƯỢC ỦY QUYỀN (trường hợp nộp hồ sơ thông qua ủy quyền) Tên đầy đủ: /Tên Tiếng Anh, viết tắt (nếu có): Người đại diện theo pháp luật: Số CCCD/ĐKKD: Ngày cấp: Nơi cấp: Địa chỉ: Điện thoại: Fax: E-mail: |",
         "| NỘI DUNG ĐỀ NGHỊ Đề nghị Cục Bản quyền tác giả chấp thuận việc sử dụng tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng mà Nhà nước là đại diện quản lý quyền tác giả, quyền liên quan. |",
-        "| TÁC PHẨM/CUỘC BIỂU DIỄN/BẢN GHI ÂM, GHI HÌNH/CHƯƠNG TRÈNH PHÁT SỂNG ĐỀ NGHỊ SỬ DỤNG Tờn tỏc phẩm, cuộc biểu diễn, bản ghi õm, ghi hỡnh, chương trỡnh phỏt súng: Loại hỡnh tỏc phẩm: Thụng tin về tỏc giả/chủ sở hữu quyền tỏc giả/chủ sở hữu quyền liờn quan (nếu cú): Thụng tin/nơi tiếp cận tỏc phẩm, cuộc biểu diễn, bản ghi õm, ghi hỡnh, chương trỡnh phỏt súng: Số GCN đăng ký quyền tỏc giả/GCN đăng ký quyền liờn quan (nếu cú): |",
+        "| TÁC PHẨM/CUỘC BIỂU DIỄN/BẢN GHI ÂM, GHI HÌNH/CHƯƠNG TRÌNH PHÁT SÓNG ĐỀ NGHỊ SỬ DỤNG Tên tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát súng: Loại hình tác phẩm: Thông tin về tác giả/chủ sở hữu quyền tác giả/chủ sở hữu quyền liên quan (nếu có): Thông tin/nơi tiếp cận tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát súng: Số GCN đăng ký quyền tác giả/GCN đăng ký quyền liên quan (nếu có): |",
         "| CHI PHÍ |",
         "| Loại chi phí | Số tiền |",
         "| Chi phí thực hiện chấp thuận việc sử dụng tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng mà Nhà nước là đại diện quản lý quyền tác giả, quyền liên quan |  |",
@@ -2327,7 +2327,7 @@
         "Ngày cấp:......................................................... tại:...............................................",
         "Địa chỉ:..................................................................................................................",
         "Số điện thoại:.................................................... Email (nếu có)...........................",
-        "III. THỄNG TIN GIẤY CHỨNG NHẬN ĐĂNG Kí QUYỀN TÁC GIẢ, GIẤY CHỨNG NHẬN ĐĂNG Kí QUYỀN LIẤN QUAN ĐỀ NGHỊ HỦY BỎ HIỆU LỰC",
+        "III. THÔNG TIN GIẤY CHỨNG NHẬN ĐĂNG KÝ QUYỀN TÁC GIẢ, GIẤY CHỨNG NHẬN ĐĂNG KÝ QUYỀN LIÊN QUAN ĐỀ NGHỊ HỦY BỎ HIỆU LỰC",
         "1. Số Giấy chứng nhận: Ngày cấp:",
         "2. Lý do, nội dung, căn cứ đề nghị hủy bỏ hiệu lực:",
         ".........................................................................................................................................................................................................................................................................................................................................................................................................",
@@ -2346,7 +2346,7 @@
         "| CAM KẾT CỦA TỔ CHỨC NỘP HỒ SƠ Tôi xin cam đoan các thông tin, tài liệu trong hồ sơ là đúng sự thật và hoàn toàn chịu trách nhiệm trước pháp luật. Làm tại:.............. ngày... tháng... năm... Người khai (Ký, ghi rõ họ tên, chức vụ và đóng dấu) |",
         "Mẫu số 08",
         "TỜ KHAI*",
-        "YẤU CẦU GHI NHẬN/XÓA TẤN TỔ CHỨC TƯ VẤN,",
+        "YÊU CẦU GHI NHẬN/XÓA TẤN TỔ CHỨC TƯ VẤN,",
         "DỊCH VỤ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
         "Kính gửi: Cục Bản quyền tác giả, Bộ Văn hóa, Thể thao và Du lịch.",
         "| TỔ CHỨC NỘP HỒ SƠ Tên đầy đủ: /Tên Tiếng Anh, viết tắt (nếu có): Người đại diện theo pháp luật: Số ĐKKD: Ngày cấp: Nơi cấp: Địa chỉ: Điện thoại: Fax: E-mail: |",
@@ -2367,7 +2367,7 @@
         "YÊU CẦU CẤP/CẤP LẠI",
         "THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
         "| Kính gửi: Cục Bản quyền tác giả, Bộ Văn hóa, Thể thao và Du lịch | Ảnh (3 x 4 cm) |",
-        "| THỄNG TIN NGƯỜI YẤU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIẤN QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Họ và tờn: Năm sinh: Nơi sinh: Số CMND/CCCD: Cấp ngày: Địa chỉ: Điện thoại: Email: |",
+        "| THÔNG TIN NGƯỜI YÊU CẦU CẤP/CẤP LẠI THẺ GIÁM ĐỊNH VIÊN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Họ và tên: Năm sinh: Nơi sinh: Số CMND/CCCD: Cấp ngày: Địa chỉ: Điện thoại: Email: |",
         "| NỘI DUNG YÊU CẦU Yêu cầu cấp Thẻ lần đầu Yêu cầu cấp lại Thẻ Số Thẻ đã cấp: Lý do cấp lại: Thẻ bị mất Thẻ bị hư hỏng Thay đổi thông tin trong Thẻ giám định viên |",
         "| CHUYÊN NGÀNH GIÁM ĐỊNH Quyền tác giả Quyền liên quan |",
         "| HÌNH THỨC HOẠT ĐỘNG GIÁM ĐỊNH Hoạt động độc lập Hoạt động trong tổ chức giám định |",
@@ -2423,7 +2423,7 @@
         "YÊU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN",
         "TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
         "| Kính gửi: Cục Bản quyền tác giả, Bộ Văn hóa, Thể thao và Du lịch |",
-        "| THỄNG TIN TỔ CHỨC YẤU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIẤN QUAN Tờn tổ chức: Quyết định thành lập/Giấy đăng ký hoạt động số: cấp ngày tại Địa chỉ: Điện thoại: Fax: Email: |  |",
+        "| THÔNG TIN TỔ CHỨC YÊU CẦU CẤP/CẤP LẠI GIẤY CHỨNG NHẬN TỔ CHỨC GIÁM ĐỊNH QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Tên tổ chức: Quyết định thành lập/Giấy đăng ký hoạt động số: cấp ngày tại Địa chỉ: Điện thoại: Fax: Email: |  |",
         "| NỘI DUNG YÊU CẦU Cấp Giấy chứng nhận lần đầu Cấp lại Giấy chứng nhận Số Giấy chứng nhận đã cấp: Lý do cấp lại: Giấy chứng nhận bị mất Giấy chứng nhận bị hư hỏng Thay đổi thông tin trong Giấy chứng nhận |  |",
         "| DANH SÁCH GIÁM ĐỊNH VIÊN THUỘC TỔ CHỨC STT Họ và tên Số Thẻ giám định viên Chuyên ngành |  |",
         "| CÁC TÀI LIỆU CÓ TRONG HỒ SƠ Tờ khai theo mẫu Bản sao (có chứng thực) Quyết định thành lập/Giấy đăng ký hoạt động Bản sao (có chứng thực) quyết định tuyển dụng, hợp đồng lao động hoặc hợp đồng làm việc Giấy chứng nhận tổ chức giám định đã cấp (nếu yêu cầu cấp lại, trừ trường hợp bị mất) Văn bản xin cấp lại | HỒ SƠ GỒM CÁC TÀI LIỆU (Dành cho cán bộ nhận hồ sơ) Cán bộ nhận hồ sơ (Ký và ghi rõ họ tên) Cán bộ nhận hồ sơ (Ký và ghi rõ họ tên) |  |",
@@ -2450,7 +2450,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

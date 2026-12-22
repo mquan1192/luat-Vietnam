@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2019_291 + 292_34-VBHN-VPQH.doc`: lưu tại `raw/congbao/28582/2019_291---292_34-VBHN-VPQH.doc`, sha256 `680604bb97710a6daf910daf2014b4a94d692bc9b968569606a935f2fc0ebad4`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -51,7 +51,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 5. Nguyên tắc hoạt động trong lĩnh vực đê điều
   - Điều 6. Chính sách của Nhà nước trong lĩnh vực đê điều
   - Điều 7. Các hành vi bị nghiêm cấm
-- **Chương II. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIẤN CỐ HỂA ĐÊ ĐIỀU**
+- **Chương II. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU**
 - **Mục 1**
   - Điều 8. Nguyên tắc và căn cứ để lập quy hoạch phòng, chống lũ của tuyến sông có đê
   - Điều 9. Nội dung quy hoạch phòng, chống lũ của tuyến sông có đê
@@ -67,7 +67,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 17. Thẩm quyền tổ chức lập, phê duyệt, điều chỉnh quy hoạch đê điều
   - Điều 18. (được bãi bỏ)
   - Điều 19. Công bố và thực hiện quy hoạch đê điều
-- **Mục 3. ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIẤN CỐ HỂA ĐÊ ĐIỀU**
+- **Mục 3. ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU**
   - Điều 20. Hoạt động xây dựng, tu bổ, nâng cấp và kiên cố hóa đê điều
   - Điều 21. Quy định đối với đất sử dụng cho xây dựng, tu bổ, nâng cấp và kiên cố hóa đê điều
   - Điều 22. Đầu tư xây dựng, tu bổ, nâng cấp và kiên cố hóa đê điều
@@ -264,11 +264,11 @@ _34/VBHN-VPQH · Chương I_
 
 11. Sử dụng sai mục đích ngân sách đầu tư cho xây dựng, tu bổ, nâng cấp, kiên cố hóa và bảo vệ đê điều.
 
-### Chương II. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIẤN CỐ HỂA ĐÊ ĐIỀU
+### Chương II. QUY HOẠCH, ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU
 
 #### Mục 1
 
-QUY HOẠCH PHỀNG, CHỐNG LŨ CỦA TUYẾN SỄNG Cể ĐÊ
+QUY HOẠCH PHÒNG, CHỐNG LŨ CỦA TUYẾN SÔNG CÓ ĐÊ
 
 ##### Điều 8. Nguyên tắc và căn cứ để lập quy hoạch phòng, chống lũ của tuyến sông có đê
 
@@ -440,7 +440,7 @@ a) Bộ Nông nghiệp và Phát triển nông thôn chủ trì phối hợp v�
 
 b) Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức lập, rà soát nội dung phương án phát triển hệ thống đê điều trong quy hoạch tỉnh theo quy định của pháp luật về quy hoạch; chỉ đạo tổ chức cắm mốc chỉ giới xây dựng và phạm vi bảo vệ đê điều.
 
-#### Mục 3. ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIẤN CỐ HỂA ĐÊ ĐIỀU
+#### Mục 3. ĐẦU TƯ XÂY DỰNG, TU BỔ, NÂNG CẤP VÀ KIÊN CỐ HÓA ĐÊ ĐIỀU
 
 ##### Điều 20. Hoạt động xây dựng, tu bổ, nâng cấp và kiên cố hóa đê điều
 

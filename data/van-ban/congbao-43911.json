@@ -866,7 +866,7 @@
         "Điện thoại:............................................, Fax.........................................................",
         "Tên Dự án ............................................................................................................;",
         "Công trình, dự án...(1)................................... đã được...(2)... chấp thuận, quyết định chủ trương đầu tư chấp thuận, quyết định đầu tư tại văn bản số:... ngày.... tháng.... năm....",
-        "II. NỘI DUNG ĐĂNG Kí KHU VỰC, CỄNG SUẤT, KHỐI LƯỢNG, PHƯƠNG PHÁP, THIẾT BỊ VÀ KẾ HOẠCH KHAI THÁC KHOÁNG SẢN LÀM VẬT LIỆU XÂY DỰNG THỄNG THƯỜNG TRONG DIỆN TÍCH DỰ ÁN ĐẦU TƯ XÂY DỰNG CỄNG TRÈNH",
+        "II. NỘI DUNG ĐĂNG KÝ KHU VỰC, CÔNG SUẤT, KHỐI LƯỢNG, PHƯƠNG PHÁP, THIẾT BỊ VÀ KẾ HOẠCH KHAI THÁC KHOÁNG SẢN LÀM VẬT LIỆU XÂY DỰNG THÔNG THƯỜNG TRONG DIỆN TÍCH DỰ ÁN ĐẦU TƯ XÂY DỰNG CÔNG TRÌNH",
         "1. Tên loại khoáng sản, vị trí khu vực đăng ký khai thác khoáng sản:....",
         "2. Diện tích khu vực khai thác:.......... (ha, km2), được giới hạn bởi các điểm góc......... có tọa độ xác định trên bản đồ kèm theo.",
         "3. Tổng trữ lượng khoáng sản khai thác: ............................................ (tấn, m3,...)",
@@ -891,7 +891,7 @@
         "Điện thoại:................................................, Fax.....................................................",
         "Tên Dự án ............................................................................................................;",
         "Dự án...(1)........................... đã được...(2)... chấp thuận, quyết định chủ trương đầu tư chấp thuận, quyết định đầu tư tại văn bản số:... ngày..... tháng.... năm....",
-        "II. NỘI DUNG ĐĂNG Kí KHỐI LƯỢNG KHOÁNG SẢN THU HỒI TỪ DỰ ÁN NẠO VẪT (HỒ, VÙNG NƯỚC CỄNG TRÈNH THỦY LỢI, THỦY ĐIỆN) VÀ KHƠI THỄNG LUỒNG LẠCH",
+        "II. NỘI DUNG ĐĂNG KÝ KHỐI LƯỢNG KHOÁNG SẢN THU HỒI TỪ DỰ ÁN NẠO VÉT (HỒ, VÙNG NƯỚC CÔNG TRÌNH THỦY LỢI, THỦY ĐIỆN) VÀ KHƠI THÔNG LUỒNG LẠCH",
         "1. Tên loại khoáng sản, vị trí khu vực đăng ký thu hồi khoáng sản:.....................",
         "2. Diện tích khu vực thu hồi khoáng sản:.......... (ha, km2), được giới hạn bởi các điểm góc có tọa độ xác định trên bản đồ kèm theo.",
         "3. Tổng khối lượng khoáng sản được thu hồi................................... (tấn, m3,...).",
@@ -1510,7 +1510,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

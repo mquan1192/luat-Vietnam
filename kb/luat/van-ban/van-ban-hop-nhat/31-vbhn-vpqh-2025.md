@@ -38,7 +38,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_541 + 542_31-VBHN-VPQH.doc`: lưu tại `raw/congbao/44468/2025_541---542_31-VBHN-VPQH.doc`, sha256 `943bd273dd6f37d09133f74bb1d557b5701ceeaffea7b7a08eb99bccf5040c49`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -610,7 +610,7 @@ Sĩ quan tại ngũ được hưởng tiền lương, phụ cấp, nhà ở và 
 
 1. Chế độ tiền lương và phụ cấp do Chính phủ quy định; bảng lương của sĩ quan được tính theo chức vụ, chức danh đảm nhiệm và cấp bậc quân hàm phù hợp với tính chất, nhiệm vụ của quân đội là ngành lao động đặc biệt; phụ cấp thâm niên được tính theo mức lương hiện hưởng và thời gian phục vụ tại ngũ. Sĩ quan được hưởng phụ cấp, trợ cấp như đối với cán bộ, công chức có cùng điều kiện làm việc, cùng ngành nghề làm việc và phụ cấp, trợ cấp có tính chất đặc thù quân sự;
 
-2. Đủ tiờu chuẩn, đến thời hạn xột thăng quõn hàm nhưng đã cú bậc quõn hàm cao nhất của chức vụ đang đảm nhiệm hoặc đã cú bậc quõn hàm Đại tỏ, cấp Tướng 4 năm trở lờn mà chưa được thăng cấp bậc quõn hàm cao hơn thỡ được nõng lương theo chế độ tiền lương của sĩ quan;
+2. Đủ tiêu chuẩn, đến thời hạn xét thăng quân hàm nhưng đã có bậc quân hàm cao nhất của chức vụ đang đảm nhiệm hoặc đã có bậc quân hàm Đại tá, cấp Tướng 4 năm trở lên mà chưa được thăng cấp bậc quân hàm cao hơn thì được nâng lương theo chế độ tiền lương của sĩ quan;
 
 3. Giữ nhiều chức vụ trong cùng một thời điểm thì được hưởng quyền lợi của chức vụ cao nhất và phụ cấp kiêm nhiệm chức danh lãnh đạo theo quy định của pháp luật;
 
@@ -696,7 +696,7 @@ b) Nếu nghỉ hưu trước hạn tuổi cao nhất theo cấp bậc quân hà
 
 c) Sử dụng quân phục, quân hiệu, cấp hiệu, phù hiệu trong những ngày lễ và những cuộc hội họp, những buổi giao lưu truyền thống của quân đội;
 
-d) Được chớnh quyền địa phương nơi sĩ quan cư trỳ hợp phỏp đăng ký thường trỳ, tạo điều kiện để làm ăn sinh sống; trường hợp chưa cú nhà ở thỡ được bảo đảm nhà ở hoặc đất ở theo quy định của Chớnh phủ;
+d) Được chính quyền địa phương nơi sĩ quan cư trú hợp pháp đăng ký thường trú, tạo điều kiện để làm ăn sinh sống; trường hợp chưa có nhà ở thì được bảo đảm nhà ở hoặc đất ở theo quy định của Chính phủ;
 
 đ) Khám bệnh, chữa bệnh theo chế độ bảo hiểm y tế tại các cơ sở quân y và dân y.
 

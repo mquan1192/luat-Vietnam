@@ -160,7 +160,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "TRÁCH NHIỆM PHỐI HỢP CỦA CƠ QUAN HẢI QUAN, CÁC CƠ QUAN HỮU QUAN VÀ ỦY BAN NHÂN DÂN CÁC CẤP TRONG PHỀNG, CHỐNG BUỄN LẬU, VẬN CHUYỂN TRÁI PHẪP HÀNG HỂA QUA BIẤN GIỚI"
+      "tieu_de": "TRÁCH NHIỆM PHỐI HỢP CỦA CƠ QUAN HẢI QUAN, CÁC CƠ QUAN HỮU QUAN VÀ ỦY BAN NHÂN DÂN CÁC CẤP TRONG PHÒNG, CHỐNG BUÔN LẬU, VẬN CHUYỂN TRÁI PHÉP HÀNG HÓA QUA BIÊN GIỚI"
     },
     {
       "kind": "dieu",
@@ -759,7 +759,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"

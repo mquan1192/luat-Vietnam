@@ -278,7 +278,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIẤN QUAN ĐẾN HOẠT ĐỘNG CỦA CỄNG TY THỄNG TIN TÍN DỤNG"
+      "tieu_de": "QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN LIÊN QUAN ĐẾN HOẠT ĐỘNG CỦA CÔNG TY THÔNG TIN TÍN DỤNG"
     },
     {
       "kind": "dieu",
@@ -405,7 +405,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Giáo dục, khoa học, thông tin"

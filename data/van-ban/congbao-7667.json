@@ -315,7 +315,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "THẺ CĂN CƯỚC CỄNG DÂN VÀ QUẢN Lí THẺ CĂN CƯỚC CỄNG DÂN"
+      "tieu_de": "THẺ CĂN CƯỚC CÔNG DÂN VÀ QUẢN LÝ THẺ CĂN CƯỚC CÔNG DÂN"
     },
     {
       "kind": "muc",
@@ -477,7 +477,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "BẢO ĐẢM ĐIỀU KIỆN CHO HOẠT ĐỘNG QUẢN Lí CĂN CƯỚC CỄNG DÂN, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ VÀ CƠ SỞ DỮ LIỆU CĂN CƯỚC CỄNG DÂN"
+      "tieu_de": "BẢO ĐẢM ĐIỀU KIỆN CHO HOẠT ĐỘNG QUẢN LÝ CĂN CƯỚC CÔNG DÂN, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ VÀ CƠ SỞ DỮ LIỆU CĂN CƯỚC CÔNG DÂN"
     },
     {
       "kind": "dieu",
@@ -541,7 +541,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TRÁCH NHIỆM QUẢN Lí CĂN CƯỚC CỄNG DÂN, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ VÀ CƠ SỞ DỮ LIỆU CĂN CƯỚC CỄNG DÂN"
+      "tieu_de": "TRÁCH NHIỆM QUẢN LÝ CĂN CƯỚC CÔNG DÂN, CƠ SỞ DỮ LIỆU QUỐC GIA VỀ DÂN CƯ VÀ CƠ SỞ DỮ LIỆU CĂN CƯỚC CÔNG DÂN"
     },
     {
       "kind": "dieu",
@@ -637,7 +637,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],

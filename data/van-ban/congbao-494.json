@@ -260,7 +260,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUẢN Lí CHẤT LƯỢNG THIẾT KẾ XÂY DỰNG CỄNG TRÈNH"
+      "tieu_de": "QUẢN LÝ CHẤT LƯỢNG THIẾT KẾ XÂY DỰNG CÔNG TRÌNH"
     },
     {
       "kind": "dieu",
@@ -384,7 +384,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "QUẢN Lí CHẤT LƯỢNG THI CỄNG XÂY DỰNG CỄNG TRÈNH"
+      "tieu_de": "QUẢN LÝ CHẤT LƯỢNG THI CÔNG XÂY DỰNG CÔNG TRÌNH"
     },
     {
       "kind": "dieu",
@@ -603,7 +603,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "SỰ CỐ TRONG THI CỄNG XÂY DỰNG VÀ KHAI THÁC, SỬ DỤNG CỄNG TRÈNH XÂY DỰNG"
+      "tieu_de": "SỰ CỐ TRONG THI CÔNG XÂY DỰNG VÀ KHAI THÁC, SỬ DỤNG CÔNG TRÌNH XÂY DỰNG"
     },
     {
       "kind": "dieu",
@@ -680,7 +680,7 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "QUẢN Lí NHÀ NƯỚC VỀ CHẤT LƯỢNG CỄNG TRÈNH XÂY DỰNG"
+      "tieu_de": "QUẢN LÝ NHÀ NƯỚC VỀ CHẤT LƯỢNG CÔNG TRÌNH XÂY DỰNG"
     },
     {
       "kind": "dieu",
@@ -838,7 +838,7 @@
     },
     {
       "kind": "phu_luc",
-      "tieu_de": "PHÂN LOẠI CỄNG TRÈNH XÂY DỰNG (Ban hành kốm theo Nghị định số 15/2013/NĐ-CP ngày 06 thỏng 02 năm 2013 của Chớnh phủ) I. CỄNG TRÈNH DÂN DỤNG",
+      "tieu_de": "PHÂN LOẠI CÔNG TRÌNH XÂY DỰNG (Ban hành kèm theo Nghị định số 15/2013/NĐ-CP ngày 06 tháng 02 năm 2013 của Chính phủ) I. CÔNG TRÌNH DÂN DỤNG",
       "noi_dung": [
         "1. Nhà ở",
         "a) Nhà chung cư;",
@@ -855,7 +855,7 @@
         "h) Nhà đa năng, khách sạn, ký túc xá, nhà khách, nhà nghỉ;",
         "i) Trụ sở cơ quan hành chính nhà nước: Nhà làm việc của Quốc hội, Chính phủ, Chủ tịch nước; nhà làm việc của các Bộ, ngành, Ủy ban các cấp;",
         "k) Trụ sở làm việc của các đơn vị sự nghiệp, doanh nghiệp, các tổ chức chính trị xã hội và tổ chức khác không thuộc Điểm i.",
-        "II. CỄNG TRÈNH CỄNG NGHIỆP",
+        "II. CÔNG TRÌNH CÔNG NGHIỆP",
         "1. Công trình sản xuất vật liệu xây dựng: Nhà máy sản xuất xi măng; nhà máy sản xuất gạch ốp lát (Ceramic, gạch Granit, gạch gốm); nhà máy sản xuất gạch, ngói đất sét nung; nhà máy sản xuất sứ vệ sinh; nhà máy sản xuất kính; nhà máy sản xuất hỗn hợp bê tông và cấu kiện bê tông; mỏ khai thác vật liệu xây dựng.",
         "2. Công trình khai thác than, quặng: Mỏ than hầm lò; mỏ than lộ thiên; nhà máy chọn rửa, tuyển than; mỏ quặng hầm lò; mỏ quặng lộ thiên; nhà máy tuyển quặng, làm giầu quặng; nhà máy sản xuất alumin.",
         "3. Công trình công nghiệp dầu khí: Giàn khoan thăm dò, khai thác trên biển;",
@@ -889,7 +889,7 @@
         "c) Nghĩa trang đô thị;",
         "d) Ga ra ôtô và xe máy (Ga ra ngầm, ga ra nổi);",
         "đ) Tuy nen kỹ thuật (Đường hầm chứa cáp điện, cáp thông tin, ống cấp nước).",
-        "IV. CỄNG TRÈNH GIAO THỄNG",
+        "IV. CÔNG TRÌNH GIAO THÔNG",
         "1. Đường bộ: Đường ôtô cao tốc các loại; đường ôtô, đường trong đô thị;",
         "đường nông thôn.",
         "2. Đường sắt: Đường sắt cao tốc; đường tầu điện ngầm; đường sắt trên cao;",
@@ -898,7 +898,7 @@
         "4. Hầm: Hầm đường ôtô; hầm đường sắt; hầm cho người đi bộ.",
         "5. Công trình đường thủy: Bến, ụ nâng tàu cảng biển; cảng bến thủy cho tàu, nhà máy đóng sửa chữa tàu; âu thuyền cho tàu; đường thủy chạy tàu (trên sông, trên kênh đào, trên thềm lục địa).",
         "6. Sân bay.",
-        "V. CỄNG TRÈNH NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN",
+        "V. CÔNG TRÌNH NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
         "1. Công trình thủy lợi:",
         "a) Hồ chứa nước;",
         "b) Đập ngăn nước (đập đất, đập đất - đá, đập bê tông);",
@@ -909,7 +909,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],

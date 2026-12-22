@@ -461,7 +461,7 @@
         "| 7 | Đũa ăn cơm | đôi | 30 | 70 | 100 | 1 |  |",
         "| 8 | Thìa inox | Cái | 30 | 70 | 100 | 7 |  |",
         "| 9 | Muôi cơm, canh inox | Cái | 16 | 36 | 25 | 5 |  |",
-        "| 10 | Giỏ đũa inox | Cái | 8 | 18 | 25 | 7 |  |",
+        "| 10 | Giá đũa inox | Cái | 8 | 18 | 25 | 7 |  |",
         "| 11 | Bộ đựng gia vị | Bộ | 8 | 18 | 25 | 3 | (3) |",
         "| 12 | Bàn ăn chân inox, mặt inox | Cái | 8 | 18 | 25 | 7 |  |",
         "| 13 | Ghế đôn inox | Cái | 30 | 70 | 100 | 7 |  |",
@@ -507,7 +507,7 @@
     {
       "kind": "phu_luc",
       "so": "III",
-      "tieu_de": "DANH MỤC TRANG BỊ, PHƯƠNG TIỆN BẢO ĐẢM CHO BAN CHỈ ĐẠO, BAN CỄNG TÁC ĐẶC BIỆT, ỦY BAN CHUYẤN TRÁCH, VĂN PHỀNG BAN CHỈ ĐẠO, CƠ QUAN THƯỜNG TRỰC, CƠ QUAN CHUYẤN MỄN CÁC CẤP",
+      "tieu_de": "DANH MỤC TRANG BỊ, PHƯƠNG TIỆN BẢO ĐẢM CHO BAN CHỈ ĐẠO, BAN CÔNG TÁC ĐẶC BIỆT, ỦY BAN CHUYÊN TRÁCH, VĂN PHÒNG BAN CHỈ ĐẠO, CƠ QUAN THƯỜNG TRỰC, CƠ QUAN CHUYÊN MÔN CÁC CẤP",
       "noi_dung": [
         "(Kèm theo Nghị định số 281/2025/NĐ-CP",
         "ngày 29 tháng 10 năm 2025 của Chính phủ)",
@@ -530,7 +530,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
       "loai": "thay_the",

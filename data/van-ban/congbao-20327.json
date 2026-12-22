@@ -199,7 +199,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "ĐIỀU KIỆN CỦA CƠ SỞ ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, CỄNG BỐ ĐỦ ĐIỀU KIỆN ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, ĐÌNH CHỈ VIỆC CUNG CẤP DỊCH VỤ ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, HỦY BỎ HỒ SƠ CỄNG BỐ ĐỦ ĐIỀU KIỆN ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN"
+      "tieu_de": "ĐIỀU KIỆN CỦA CƠ SỞ ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, CÔNG BỐ ĐỦ ĐIỀU KIỆN ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, ĐÌNH CHỈ VIỆC CUNG CẤP DỊCH VỤ ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, HỦY BỎ HỒ SƠ CÔNG BỐ ĐỦ ĐIỀU KIỆN ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN"
     },
     {
       "kind": "muc",
@@ -285,7 +285,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "CỄNG BỐ ĐỦ ĐIỀU KIỆN ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, ĐÌNH CHỈ VIỆC CUNG CẤP DỊCH VỤ ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, HỦY BỎ HỒ SƠ CỄNG BỐ ĐỦ ĐIỀU KIỆN ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN",
+      "tieu_de": "CÔNG BỐ ĐỦ ĐIỀU KIỆN ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, ĐÌNH CHỈ VIỆC CUNG CẤP DỊCH VỤ ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN, HỦY BỎ HỒ SƠ CÔNG BỐ ĐỦ ĐIỀU KIỆN ĐIỀU TRỊ NGHIỆN CHẤT DẠNG THUỐC PHIỆN",
       "vi_tri": "Chương III"
     },
     {
@@ -701,7 +701,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Y tế, dược, thực phẩm"
   ],

@@ -97,7 +97,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "QUẢN Lí, KHAI THÁC CỄNG TRÈNH ĐƯỜNG CAO TỐC"
+      "tieu_de": "QUẢN LÝ, KHAI THÁC CÔNG TRÌNH ĐƯỜNG CAO TỐC"
     },
     {
       "kind": "dieu",
@@ -272,7 +272,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "BẢO TRÈ CỄNG TRÈNH ĐƯỜNG CAO TỐC"
+      "tieu_de": "BẢO TRÌ CÔNG TRÌNH ĐƯỜNG CAO TỐC"
     },
     {
       "kind": "dieu",
@@ -301,7 +301,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TRÁCH NHỆM QUẢN Lí, KHAI THÁC VÀ BẢO TRÈ CỄNG TRÈNH ĐƯỜNG CAO TỐC"
+      "tieu_de": "TRÁCH NHỆM QUẢN LÝ, KHAI THÁC VÀ BẢO TRÌ CÔNG TRÌNH ĐƯỜNG CAO TỐC"
     },
     {
       "kind": "dieu",
@@ -355,7 +355,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

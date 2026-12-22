@@ -244,7 +244,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "ĐĂNG KÝ PHÁP NHÂN PHI THƯƠNG MẠI; ĐÌNH CHỈ, GIẢI THỂ TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC, CƠ SỞ ĐÀO TẠO TỄN GIÁO; CỄNG TRÈNH TÍN NGƯỠNG, CỄNG TRÈNH TỄN GIÁO, CỄNG TRÈNH PHỤ TRỢ"
+      "tieu_de": "ĐĂNG KÝ PHÁP NHÂN PHI THƯƠNG MẠI; ĐÌNH CHỈ, GIẢI THỂ TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC, CƠ SỞ ĐÀO TẠO TÔN GIÁO; CÔNG TRÌNH TÍN NGƯỠNG, CÔNG TRÌNH TÔN GIÁO, CÔNG TRÌNH PHỤ TRỢ"
     },
     {
       "kind": "dieu",
@@ -489,7 +489,7 @@
       "kind": "chuong",
       "so": "V",
       "noi_dung": [
-        "HOẠT ĐỘNG QUYẤN GỂP; TIẾP NHẬN VÀ QUẢN Lí",
+        "HOẠT ĐỘNG QUYÊN GÓP; TIẾP NHẬN VÀ QUẢN LÝ",
         "CÁC KHOẢN TÀI TRỢ CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI;",
         "HÌNH THỨC TỔ CHỨC HOẠT ĐỘNG TÔN GIÁO,",
         "HOẠT ĐỘNG QUYÊN GÓP, TIẾP NHẬN TÀI TRỢ"
@@ -2283,7 +2283,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],

@@ -294,7 +294,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ CỄNG SỬ DỤNG VỐN VAY ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI; CHƯƠNG TRÈNH, DỰ ÁN ĐẦU TƯ SỬ DỤNG VỐN ODA KHÔNG HOÀN LẠI VÀ DỰ ÁN HỖ TRỢ KỸ THUẬT SỬ DỤNG VỐN ODA KHÔNG HOÀN LẠI CHUẨN BỊ DỰ ÁN ĐẦU TƯ"
+      "tieu_de": "LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG SỬ DỤNG VỐN VAY ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI; CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ SỬ DỤNG VỐN ODA KHÔNG HOÀN LẠI VÀ DỰ ÁN HỖ TRỢ KỸ THUẬT SỬ DỤNG VỐN ODA KHÔNG HOÀN LẠI CHUẨN BỊ DỰ ÁN ĐẦU TƯ"
     },
     {
       "kind": "muc",
@@ -1762,7 +1762,7 @@
         "10. Thời gian thực hiện:",
         "11. Cơ quan, đơn vị thực hiện chương trình/dự án:",
         "12. Các thông tin khác (nếu có):",
-        "II. QUÁ TRÈNH TRIỂN KHAI XÂY DỰNG BÁO CÁO NGHIẤN CỨU TIỀN KHẢ THI DỰ ÁN NHỂM A, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÈNH, DỰ ÁN",
+        "II. QUÁ TRÌNH TRIỂN KHAI XÂY DỰNG BÁO CÁO NGHIÊN CỨU TIỀN KHẢ THI DỰ ÁN NHÓM A, BÁO CÁO ĐỀ XUẤT CHỦ TRƯƠNG ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN",
         "- Đánh giá sự phù hợp với điều kiện quyết định chủ trương đầu tư chương trình, dự án nêu tại khoản 2 Điều 64 Luật Đầu tư công.",
         "- Nêu đầy đủ quá trình triển khai xây dựng báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư chương trình, dự án.",
         "- Đánh giá tình hình thực hiện chương trình, dự án giai đoạn trước (nếu chuyển từ giai đoạn trước sang).",
@@ -2228,7 +2228,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Đối ngoại, hội nhập"
   ],

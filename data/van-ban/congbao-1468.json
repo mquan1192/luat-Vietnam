@@ -972,7 +972,7 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí QUỸ ĐẦU TƯ CHỨNG KHOÁN"
+      "tieu_de": "CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN"
     },
     {
       "kind": "dieu",
@@ -2163,7 +2163,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

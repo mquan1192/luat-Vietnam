@@ -482,7 +482,7 @@
         "| 3 | Công nhân viên quốc phòng | 6 |",
         "| 4 | Hạ sĩ quan | 4,5 |",
         "III. TIÊU CHUẨN DIỆN TÍCH MỘT SỐ",
-        "CỄNG TRÈNH CỄNG CỘNG VÀ PHỤ TRỢ KHÁC",
+        "CÔNG TRÌNH CÔNG CỘNG VÀ PHỤ TRỢ KHÁC",
         "| STT | Đối tượng - Danh mục | Tiêu chuẩn m2 sử dụng | Ghi chú |",
         "| A. Đại đội và tương đương |",
         "| 1 | Phòng giao ban đại đội | 18 |  |",
@@ -763,7 +763,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

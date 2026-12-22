@@ -472,7 +472,7 @@
       "kind": "chuong",
       "so": "IV",
       "noi_dung": [
-        "BẢO TỒN VÀ SỬ DỤNG HỢP Lí TÀI NGUYẤN THIẤN NHIẤN"
+        "BẢO TỒN VÀ SỬ DỤNG HỢP LÝ TÀI NGUYÊN THIÊN NHIÊN"
       ]
     },
     {
@@ -1419,14 +1419,14 @@
       "kind": "chuong",
       "so": "IX",
       "noi_dung": [
-        "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG, KHẮC PHỤC ễ NHIỄM",
+        "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG, KHẮC PHỤC Ô NHIỄM",
         "VÀ PHỤC HỒI MÔI TRƯỜNG"
       ]
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "PHỀNG NGỪA, ỨNG PHỂ SỰ CỐ MỄI TRƯỜNG",
+      "tieu_de": "PHÒNG NGỪA, ỨNG PHÓ SỰ CỐ MÔI TRƯỜNG",
       "vi_tri": "Chương IX"
     },
     {
@@ -2269,7 +2269,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

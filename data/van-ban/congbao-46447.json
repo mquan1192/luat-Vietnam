@@ -216,7 +216,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "LỘ TRÈNH ĐẠT CHUẨN, TIẤU CHUẨN CỄNG NHẬN, CƠ SỞ VẬT CHẤT, THIẾT BỊ DẠY HỌC, ĐỒ DÙNG, ĐỒ CHƠI VÀ QUY TRÌNH, THỦ TỤC KIỂM TRA CÔNG NHẬN PHỔ CẬP GIÁO DỤC MẦM NON CHO TRẺ EM TỪ 3 ĐẾN 5 TUỔI"
+      "tieu_de": "LỘ TRÌNH ĐẠT CHUẨN, TIÊU CHUẨN CÔNG NHẬN, CƠ SỞ VẬT CHẤT, THIẾT BỊ DẠY HỌC, ĐỒ DÙNG, ĐỒ CHƠI VÀ QUY TRÌNH, THỦ TỤC KIỂM TRA CÔNG NHẬN PHỔ CẬP GIÁO DỤC MẦM NON CHO TRẺ EM TỪ 3 ĐẾN 5 TUỔI"
     },
     {
       "kind": "dieu",
@@ -443,7 +443,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Lao động, việc làm, an sinh xã hội"

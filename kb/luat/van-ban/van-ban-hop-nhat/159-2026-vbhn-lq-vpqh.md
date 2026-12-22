@@ -35,7 +35,9 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Đăng trên: [Công báo số 539-VBHN ngày 06/10/2026](https://congbao.chinhphu.vn/cong-bao/539-vbhn-47524.htm)
 - Bản gốc `2026_539-VBHN_159/2026/VBHN-LQ-VPQH.docx`: lưu tại `raw/congbao/470656/2026_539-VBHN_159-2026-VBHN-LQ-VPQH.docx`, sha256 `fdd0789c911268660ebd1397b6e9e1b4a99ccfcc57abb0c2a4e9882ab4db3900`
 - Bản gốc `2026_539-VBHN_159/2026/VBHN-LQ-VPQH.pdf`: chưa lưu, tải tại nguồn
-- Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+- Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
+
+> Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -891,7 +893,7 @@ _159/2026/VBHN-LQ-VPQH · Chương II > Mục 2_
 
 #### Mục 3
 
-THU THẬP, XỬ Lí, PHÂN TÍCH, TRAO ĐỔI, CUNG CẤP VÀ CHUYỂN GIAO THỄNG TIN VỀ PHỀNG, CHỐNG RỬA TIỀN
+THU THẬP, XỬ LÝ, PHÂN TÍCH, TRAO ĐỔI, CUNG CẤP VÀ CHUYỂN GIAO THÔNG TIN VỀ PHÒNG, CHỐNG RỬA TIỀN
 
 ##### Điều 41. Thu thập, xử lý và phân tích thông tin về phòng, chống rửa tiền
 

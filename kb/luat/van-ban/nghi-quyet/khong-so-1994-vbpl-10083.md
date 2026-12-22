@@ -32,7 +32,7 @@ tinh_trang: con_hieu_luc
 - Bản gốc `noi-dung.html`: lưu tại `raw/vbpl/10083/noi-dung.html`, sha256 `d1769f7834a80d01d65fb694a6df21a713fe0dbca75a54713ed46b34857aeaea`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.
+> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
@@ -45,7 +45,7 @@ Hà Nội, ngày 23 tháng 6 năm 1994
 
 NGHỊ QUYẾT
 
-VỀ VIỆC PHẤ CHUẨN CỄNG ƯỚC CỦA LIẤN HỢP QUỐC VỀ LUẬT BIỂN NĂM 1982
+VỀ VIỆC PHÊ CHUẨN CÔNG ƯỚC CỦA LIÊN HỢP QUỐC VỀ LUẬT BIỂN NĂM 1982
 
 QUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

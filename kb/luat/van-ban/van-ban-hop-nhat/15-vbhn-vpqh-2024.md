@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2024_1163 + 1164_15-VBHN-VPQH.doc`: lưu tại `raw/congbao/42941/2024_1163---1164_15-VBHN-VPQH.doc`, sha256 `3578c1b7db64061eacc1b3f27f78e0f1e23fa30f716e599ad3155c742ccbbee2`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -946,7 +946,7 @@ g) Đầu tư để bảo toàn và tăng trưởng Quỹ.
 
 _15/VBHN-VPQH · Chương VI > Mục 5_
 
-1. Người lao động thuộc đối tượng thực hiện chế độ tiền lương do Nhà nước quy định thỡ tiền lương thỏng đóng bảo hiểm thất nghiệp là tiền lương làm căn cứ đóng bảo hiểm xó hội bắt buộc thực hiện theo quy định của Luật Bảo hiểm xó hội. Trường hợp mức tiền lương thỏng đóng bảo hiểm thất nghiệp cao hơn hai mươi thỏng lương cơ sở thỡ mức tiền lương thỏng đóng bảo hiểm thất nghiệp bằng hai mươi thỏng lương cơ sở tại thời điểm đóng bảo hiểm thất nghiệp.
+1. Người lao động thuộc đối tượng thực hiện chế độ tiền lương do Nhà nước quy định thì tiền lương tháng đóng bảo hiểm thất nghiệp là tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc thực hiện theo quy định của Luật Bảo hiểm xã hội. Trường hợp mức tiền lương tháng đóng bảo hiểm thất nghiệp cao hơn hai mươi tháng lương cơ sở thì mức tiền lương tháng đóng bảo hiểm thất nghiệp bằng hai mươi tháng lương cơ sở tại thời điểm đóng bảo hiểm thất nghiệp.
 
 2. Người lao động đóng bảo hiểm thất nghiệp theo chế độ tiền lương do người sử dụng lao động quyết định thì tiền lương tháng đóng bảo hiểm thất nghiệp là tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc thực hiện theo quy định của Luật Bảo hiểm xã hội. Trường hợp mức tiền lương tháng đóng bảo hiểm thất nghiệp cao hơn hai mươi tháng lương tối thiểu vùng thì mức tiền lương tháng đóng bảo hiểm thất nghiệp bằng hai mươi tháng lương tối thiểu vùng theo quy định của Bộ luật Lao động tại thời điểm đóng bảo hiểm thất nghiệp.
 

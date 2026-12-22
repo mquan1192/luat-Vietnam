@@ -135,7 +135,7 @@
       "kind": "chuong",
       "so": "II",
       "noi_dung": [
-        "TIẤU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE ễ Tễ",
+        "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE Ô Tễ",
         "PHỤC VỤ CÔNG TÁC CÁC CHỨC DANH"
       ]
     },
@@ -186,7 +186,7 @@
       "kind": "chuong",
       "so": "III",
       "noi_dung": [
-        "TIẤU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE ễ Tễ",
+        "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE Ô Tễ",
         "PHỤC VỤ CÔNG TÁC CHUNG"
       ]
     },
@@ -218,7 +218,7 @@
       "so": "2",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "TIẤU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE ễ Tễ",
+        "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE Ô Tễ",
         "CỦA CƠ QUAN, TỔ CHỨC"
       ]
     },
@@ -405,7 +405,7 @@
       "so": "3",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "TIẤU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE ễ Tễ",
+        "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE Ô Tễ",
         "CỦA ĐƠN VỊ SỰ NGHIỆP"
       ]
     },
@@ -444,7 +444,7 @@
       "so": "4",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "TIẤU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE ễ Tễ PHỤC VỤ",
+        "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE Ô TÔ PHỤC VỤ",
         "CÔNG TÁC CHUNG CỦA BAN QUẢN LÝ DỰ ÁN",
         "VÀ PHỤC VỤ HOẠT ĐỘNG CỦA DỰ ÁN"
       ]
@@ -476,7 +476,7 @@
       "so": "5",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "MỨC GIÁ XE ễ Tễ PHỤC VỤ CỄNG TÁC CHUNG"
+        "MỨC GIÁ XE Ô TÔ PHỤC VỤ CÔNG TÁC CHUNG"
       ]
     },
     {
@@ -503,7 +503,7 @@
       "tieu_de": "PHÂN BỔ (ĐIỀU HÒA) SỐ LƯỢNG,",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "QUYẾT ĐỊNH CHỦNG LOẠI XE ễ Tễ PHỤC VỤ CỄNG TÁC CHUNG"
+        "QUYẾT ĐỊNH CHỦNG LOẠI XE Ô TÔ PHỤC VỤ CÔNG TÁC CHUNG"
       ]
     },
     {
@@ -591,7 +591,7 @@
       "kind": "chuong",
       "so": "IV",
       "noi_dung": [
-        "TIẤU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE ễ Tễ CHUYẤN DÙNG"
+        "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE Ô TÔ CHUYÊN DÙNG"
       ]
     },
     {
@@ -663,7 +663,7 @@
       "kind": "chuong",
       "so": "V",
       "noi_dung": [
-        "TIẤU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE ễ Tễ",
+        "TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG XE Ô Tễ",
         "PHỤC VỤ LỄ TÂN NHÀ NƯỚC"
       ]
     },
@@ -700,7 +700,7 @@
       "kind": "chuong",
       "so": "VI",
       "noi_dung": [
-        "XE ễ Tễ PHỤC VỤ CỄNG TÁC CỦA CÁC HỘI QUẦN CHÚNG",
+        "XE Ô TÔ PHỤC VỤ CÔNG TÁC CỦA CÁC HỘI QUẦN CHÚNG",
         "DO ĐẢNG, NHÀ NƯỚC GIAO NHIỆM VỤ"
       ]
     },
@@ -726,7 +726,7 @@
       "kind": "chuong",
       "so": "VII",
       "noi_dung": [
-        "KHOÁN KINH PHÍ SỬ DỤNG XE ễ Tễ VÀ THUẤ DỊCH VỤ XE ễ Tễ"
+        "KHOÁN KINH PHÍ SỬ DỤNG XE Ô TÔ VÀ THUÊ DỊCH VỤ XE Ô Tễ"
       ]
     },
     {
@@ -832,7 +832,7 @@
       "kind": "chuong",
       "so": "VIII",
       "noi_dung": [
-        "SẮP XẾP LẠI, XỬ Lí XE ễ Tễ"
+        "SẮP XẾP LẠI, XỬ LÝ XE Ô Tễ"
       ]
     },
     {
@@ -931,6 +931,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

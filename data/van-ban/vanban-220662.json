@@ -29,7 +29,7 @@
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "⁄đs: Người ký: CỤC THỄNG TIN VÀ TRUYẨN THỄNG CHÍNH PHỦ đề... PHỀNG CHÍNH PHÙ.",
+        "⁄đs: Người ký: CỤC THÔNG TIN VÀ TRUYẨN THÔNG CHÍNH PHỦ đề... PHÒNG CHÍNH PHÙ.",
         "IS) Thời gian ký: 16.12.2026 09:31:40 +07:00",
         "QUÓC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
         "—— Độc lập - Tự do - Hạnh phúc Luật số: 49/2026/QH16 LUẬT",
@@ -573,6 +573,6 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "tinh_trang": "chua_co_hieu_luc"
 }

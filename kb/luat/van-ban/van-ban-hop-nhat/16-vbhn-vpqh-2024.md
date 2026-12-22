@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2024_1163 + 1164_16-VBHN-VPQH.doc`: lưu tại `raw/congbao/42942/2024_1163---1164_16-VBHN-VPQH.doc`, sha256 `10f98fd3836cbadbee22b89bbf92abe280e92de1e0cf2185bc742194f385c5eb`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -60,7 +60,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Mục 2. CHĂM SÓC SỨC KHỎE NGƯỜI CAO TUỔI**
   - Điều 12. Khám bệnh, chữa bệnh
   - Điều 13. Chăm sóc sức khỏe ban đầu tại nơi cư trú
-- **Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HÓA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CỄNG TRÈNH CỄNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG**
+- **Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HÓA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CÔNG TRÌNH CÔNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG**
   - Điều 14. Hoạt động văn hóa, giáo dục, thể dục, thể thao, giải trí và du lịch
   - Điều 15. Công trình công cộng, giao thông công cộng
   - Điều 16. Giảm giá vé, giá dịch vụ
@@ -311,7 +311,7 @@ d) Phối hợp với cơ sở khám bệnh, chữa bệnh tuyến trên tổ ch
 
 4. Kinh phí để thực hiện các quy định tại điểm a, b và d khoản 1 và khoản 2 Điều này do ngân sách nhà nước bảo đảm.
 
-#### Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HÓA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CỄNG TRÈNH CỄNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG
+#### Mục 3. CHĂM SÓC NGƯỜI CAO TUỔI TRONG HOẠT ĐỘNG VĂN HÓA, GIÁO DỤC, THỂ DỤC, THỂ THAO, GIẢI TRÍ, DU LỊCH, SỬ DỤNG CÔNG TRÌNH CÔNG CỘNG VÀ THAM GIA GIAO THÔNG CÔNG CỘNG
 
 ##### Điều 14. Hoạt động văn hóa, giáo dục, thể dục, thể thao, giải trí và du lịch
 

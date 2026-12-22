@@ -30,7 +30,7 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Tài nguyên, mô
 - Bản gốc `13_VBHN-BNNPTNT(15875).pdf`: lưu tại `raw/congbao/21364/13_VBHN-BNNPTNT-15875-.pdf`, sha256 `c58b9aab2c5c890958f712eef0c09b32a5ccda5af04ae52539d84b523d7d463d`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
@@ -100,7 +100,7 @@ Thay thế Thông tư số 28/2012/TT-BNNPTNT ngày 28/6/2012 của Bộ Nông n
 
 ### Phần cuối
 
-BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN
+BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
@@ -116,7 +116,7 @@ Số: 13/VBHN-BNNPTNT Hà Nội, ngày 21 tháng 10 năm 2016 KT. BỘ TRƯỞNG
 
 2. Trong quá trình thực hiện nếu phát sinh vướng mắc, các tổ chức, cá nhân cần phản ánh về Bộ Nông nghiệp và Phát triển nông thôn để được hướng dẫn, giải quyết./.”
 
-BỘ NỄNG NGHIỆP CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NỄNG THỄN
+BỘ NÔNG NGHIỆP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ PHÁT TRIỂN NÔNG THÔN
 
 Độc lập - Tự do - Hạnh phúc
 

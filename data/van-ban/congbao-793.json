@@ -477,7 +477,7 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "THỦ TỤC CẤP PHẪP HOẠT ĐỘNG KHOÁNG SẢN, PHẤ DUYỆT TRỮ LƯỢNG KHOÁNG SẢN VÀ ĐÓNG CỬA MỎ KHOÁNG SẢN"
+      "tieu_de": "THỦ TỤC CẤP PHÉP HOẠT ĐỘNG KHOÁNG SẢN, PHÊ DUYỆT TRỮ LƯỢNG KHOÁNG SẢN VÀ ĐÓNG CỬA MỎ KHOÁNG SẢN"
     },
     {
       "kind": "muc",
@@ -834,7 +834,7 @@
     },
     {
       "kind": "phu_luc",
-      "tieu_de": "QUY Mễ TÀI NGUYẤN, TRỮ LƯỢNG KHOÁNG SẢN PHÂN TÁN, NHỎ LẺ THEO NHÓM/LOẠI KHOÁNG SẢN (Ban hành kốm theo Nghị định số 15/2012/NĐ-CP ngày 09 thỏng 3 năm 2012 của Chớnh phủ) TT Nhúm khoỏng sản Loại khoỏng sản Đơn vị tớnh Tổng trữ lượng và tài nguyờn dự tớnh Than nõu Ngàn tấn",
+      "tieu_de": "QUY MÔ TÀI NGUYÊN, TRỮ LƯỢNG KHOÁNG SẢN PHÂN TÁN, NHỎ LẺ THEO NHÓM/LOẠI KHOÁNG SẢN (Ban hành kèm theo Nghị định số 15/2012/NĐ-CP ngày 09 tháng 3 năm 2012 của Chính phủ) TT Nhóm khoáng sản Loại khoáng sản Đơn vị tính Tổng trữ lượng và tài nguyên dự tính Than nâu Ngàn tấn",
       "noi_dung": [
         "≤ 500",
         "Than đá, antracit Ngàn tấn",
@@ -926,7 +926,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],

@@ -392,14 +392,14 @@
         "...",
         "Tên bên liên kết",
         "STT",
-        "MỤC I. THỄNG TIN VỀ CÁC BẤN LIẤN KẾT",
+        "MỤC I. THÔNG TIN VỀ CÁC BÊN LIÊN KẾT",
         "[03] Địa chỉ:................................................................................................................",
         "[04] Quận/huyện:................... [05] Tỉnh/thành phố: ..................................................",
         "[06] Điện thoại:..................... [07] Fax:......................... [08] Email: .........................",
         "[09] Tên đại lý thuế (nếu có):.....................................................................................",
         "[10] Mã số thuế:",
         "Mẫu số 01 Hình thức quan hệ liên kết1 (5) A B C D Đ E G H I K",
-        "THỄNG TIN VỀ QUAN HỆ LIẤN KẾT VÀ GIAO DỊCH LIẤN KẾT",
+        "THÔNG TIN VỀ QUAN HỆ LIÊN KẾT VÀ GIAO DỊCH LIÊN KẾT",
         "(Kèm theo Tờ khai quyết toán thuế thu nhập doanh nghiệp số 03/TNDN) Kỳ tính thuế: từ........................ đến.....................",
         "[01] Tên người nộp thuế ............................................................................................",
         "[02] Mã số thuế:",
@@ -608,7 +608,7 @@
         "Tên đại lý thuế (nếu có):............................................................................................................................",
         "Mã số thuế:",
         "Tên người nộp thuế:...................................................................................................................................",
-        "Kấ KHAI THỄNG TIN BÁO CÁO LỢI NHUẬN LIẤN QUỐC GIA",
+        "KÊ KHAI THÔNG TIN BÁO CÁO LỢI NHUẬN LIÊN QUỐC GIA",
         "(Kèm theo Tờ khai quyết toán thuế thu nhập doanh nghiệp số 03/TNDN) Kỳ tính thuế: Từ..................... đến.....................",
         "Mẫu số 04 Ghi chú: Những cột chỉ tiêu nào không có thông tin thì bỏ trống.",
         "NHÂN VIÊN ĐẠI LÝ THUẾ",
@@ -626,7 +626,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài chính, thuế, ngân hàng"

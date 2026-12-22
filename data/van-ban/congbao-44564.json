@@ -981,7 +981,7 @@
       "vi_tri": "Chương V",
       "noi_dung": [
         "1. Chủ sở hữu công trình thủy điện có trách nhiệm lắp đặt và duy trì vận hành ổn định hệ thống thông tin, cảnh báo an toàn vận hành phát điện, vận hành xả lũ cho đập và vùng hạ du đập đáp ứng quy định sau:",
-        "a) Lắp đặt hệ thống còi hụ tại đập tràn và khu vực hạ lưu nhà máy đối với các nhà máy ở cách xa đập tràn từ 500 m trở lên;",
+        "a) Lắp đặt hệ thống còi hô tại đập tràn và khu vực hạ lưu nhà máy đối với các nhà máy ở cách xa đập tràn từ 500 m trở lên;",
         "b Lắp đặt các trạm cảnh báo tại khu vực có dân cư sinh sống phía hạ du công trình thủy điện trong phạm vi tối thiểu 15 km tính từ đập xuống phía hạ du hoặc phối hợp với cơ quan chức năng tại địa phương để cảnh báo qua cơ sở hạ tầng hệ thống thông tin truyền thanh của các địa phương ở vùng hạ du;",
         "c) Hệ thống thông tin, cảnh báo an toàn phải được trang bị nguồn điện dự phòng để bảo đảm vận hành tối thiểu 24 giờ sau khi mất nguồn điện chính.",
         "2. Các trường hợp thực hiện cảnh báo và nội dung cảnh báo",
@@ -1262,7 +1262,7 @@
         "ngày 04 tháng 3 năm 2025 của Chính phủ)",
         "QUY TRÌNH VẬN HÀNH HỒ CHỨA THỦY ĐIỆN",
         "TÊN CƠ QUAN CẤP TRÊN (nếu có)",
-        "TẤN CHỦ SỞ HỮU CỄNG TRÈNH THỦY ĐIỆN",
+        "TÊN CHỦ SỞ HỮU CÔNG TRÌNH THỦY ĐIỆN",
         "QUY TRÌNH VẬN HÀNH",
         "HỒ CHỨA THỦY ĐIỆN",
         "Tên công trình:.......",
@@ -1711,7 +1711,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

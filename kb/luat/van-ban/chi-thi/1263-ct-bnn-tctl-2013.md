@@ -33,13 +33,13 @@ tinh_trang: con_hieu_luc
 - Bản gốc `noi-dung.html`: lưu tại `raw/vbpl/65436/noi-dung.html`, sha256 `5a2e8a0717f2eb87c5701f821ce3beb7f7a3fe78174e1e6ecd744359dc55ee9b`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.
+> Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
 ### Phần mở đầu
 
-| BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |
+| BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |
 |---|---|
 | Số: 1263/CT-BNN-TCTL | Hà Nội, ngày 16 tháng 04 năm 2013 |
 
@@ -49,7 +49,7 @@ Về việc tăng cường công tác quản lý đê điều và chuẩn bị s
 
 Năm 2012, do ảnh hưởng của mưa lũ, trên nhiều tuyến đê đã xuất hiện sự cố, trong đó có những sự cố nguy hiểm gây mất an toàn cho hệ thống đê như các sự cố trên đê tả sông Chu tỉnh Thanh Hóa, hữu Hồng tỉnh Hà Nam, tả Thương tỉnh Bắc Giang... Năm 2013, dự báo thời tiết có thể diễn biến phức tạp. Để chủ động trong công tác hộ đê, phòng, chống lụt, bão và hạn chế đến mức thấp nhất thiệt hại do mưa, lũ, bão gây ra đối với những vùng được đê bảo vệ, Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn đề nghị Chủ tịch Ủy ban nhân dân (UBND) các tỉnh, thành phố trực thuộc Trung ương có đê tập trung chỉ đạo thực hiện một số việc trọng tâm sau đây:
 
-I. HOÀN THÀNH KẾ HOẠCH TU BỔ, DUY TU BẢO DƯỠNG ĐÊ ĐIỀU VÀ CỄNG TRÈNH ĐANG THI CỄNG LIẤN QUAN ĐẾN ĐÊ ĐIỀU
+I. HOÀN THÀNH KẾ HOẠCH TU BỔ, DUY TU BẢO DƯỠNG ĐÊ ĐIỀU VÀ CÔNG TRÌNH ĐANG THI CÔNG LIÊN QUAN ĐẾN ĐÊ ĐIỀU
 
 1. Chỉ đạo tăng cường kiểm tra, đôn đốc, phát hiện và giải quyết kịp thời các khó khăn vướng mắc để đẩy nhanh tiến độ hoàn thành việc tu bổ, nâng cấp đê, duy tu bảo dưỡng chống xuống cấp hệ thống đê điều đảm bảo chất lượng, kịp thời đưa công trình vào chống lũ năm 2013.
 
@@ -81,7 +81,7 @@ III. CHỦ ĐỘNG, CHUẨN BỊ SẴN SÀNG HỘ ĐÊ TRONG LŨ, BÃO
 
 5. Tổ chức lực lượng, thực hiện nghiêm túc việc tuần tra canh gác đê theo cấp báo động; thường xuyên kiểm tra, đôn đốc công tác tuần tra, canh gác ở các tuyến đê để phát hiện và xử lý đảm bảo an toàn cho đê, kè, cống được kịp thời ngay từ giờ đầu; bảo đảm thông tin liên lạc thông suốt và báo cáo kịp thời khi công trình xảy ra sự cố.
 
-IV. CỄNG TÁC QUẢN Lí ĐÊ ĐIỀU
+IV. CÔNG TÁC QUẢN LÝ ĐÊ ĐIỀU
 
 1. Tăng cường kiểm tra, rà soát tình hình vi phạm pháp luật về đê điều trên địa bàn. Có biện pháp kiên quyết xử lý dứt điểm các vi phạm, ngăn chặn vi phạm mới. Các hành vi vi phạm phải được xử lý nghiêm minh theo quy định của pháp luật. Chỉ đạo kiểm tra việc chấp hành quyết định cho phép của chủ đầu tư các công trình được cấp phép theo quy định của Luật Đê điều.
 

@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2013_461 + 462-06_VBHN-VPQH.pdf`: lưu tại `raw/congbao/7097/2013_461---462-06_VBHN-VPQH.pdf`, sha256 `46c5b982087d615d3646f30488828fce376fe37153a8ab5201b47bc210885563`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -81,7 +81,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 36. Con dấu của doanh nghiệp
   - Điều 37. Văn phòng đại diện, chi nhánh và địa điểm kinh doanh của doanh nghiệp
 - **Chương III. CÔNG TY TRÁCH NHIỆM HỮU HẠN**
-- **Mục 1. CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN**
+- **Mục 1. CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN**
   - Điều 38. Công ty trách nhiệm hữu hạn hai thành viên trở lên
   - Điều 39. Thực hiện góp vốn và cấp giấy chứng nhận phần vốn góp
   - Điều 40. Sổ đăng ký thành viên
@@ -892,7 +892,7 @@ _06/VBHN-VPQH · Chương II_
 
 ### Chương III. CÔNG TY TRÁCH NHIỆM HỮU HẠN
 
-#### Mục 1. CỄNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIẤN TRỞ LẤN
+#### Mục 1. CÔNG TY TRÁCH NHIỆM HỮU HẠN HAI THÀNH VIÊN TRỞ LÊN
 
 ##### Điều 38. Công ty trách nhiệm hữu hạn hai thành viên trở lên
 

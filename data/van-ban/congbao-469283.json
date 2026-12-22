@@ -211,7 +211,7 @@
         "Trân trọng gửi ..................................................... 2 để biết và thực hiện.",
         "| Nơi nhận: - Như trên; - Lưu: VT,… | BỘ TRƯỞNG/CHỦ TỊCH UBND… (Ký tên, đóng dấu) |",
         "Mẫu số 13",
-        "| TẤN TỔ CHỨC, CÁ NHÂN ĐƯỢC PHẪP TRAO ĐỔI THỄNG TIN, DỮ LIỆU KHÍ TƯỢNG THỦY VĂN VỚI TỔ CHỨC QUỐC TẾ, TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI ____________ Số: /BC….. | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _________________________________________ ….., ngày……. tháng….. năm…… |",
+        "| TÊN TỔ CHỨC, CÁ NHÂN ĐƯỢC PHÉP TRAO ĐỔI THÔNG TIN, DỮ LIỆU KHÍ TƯỢNG THỦY VĂN VỚI TỔ CHỨC QUỐC TẾ, TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI ____________ Số: /BC….. | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _________________________________________ ….., ngày……. tháng….. năm…… |",
         "BÁO CÁO",
         "Kết quả trao đổi thông tin, dữ liệu khí tượng thủy văn",
         "với tổ chức quốc tế, tổ chức, cá nhân nước ngoài",
@@ -237,6 +237,7 @@
       ]
     }
   ],
+  "ghi_chu": "Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài nguyên, môi trường, nông nghiệp"

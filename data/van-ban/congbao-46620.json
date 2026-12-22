@@ -551,7 +551,7 @@
         "| 339 | 1.014012 | Phân bổ mã mạng di động H2H, số dịch vụ giải đáp thông tin, số dịch vụ tin nhắn ngắn theo phương thức đấu giá | Giấy chứng nhận đăng ký doanh nghiệp | Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp | Bộ Tài chính | Nghị định số 115/2025/NĐ-CP | Điểm b khoản 2 điều 7 |",
         "| 340 | 1.014015 | Chuyển nhượng quyền sử dụng số dịch vụ giải đáp thông tin, số dịch vụ ứng dụng tin nhắn ngắn, mã mạng di động H2H phân bổ qua đấu giá | Giấy chứng nhận đăng ký doanh nghiệp | Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp | Bộ Tài chính | Nghị định số 115/2025/NĐ-CP | Điểm b khoản 2 điều 48 |",
         "| 341 | 2.001207 | Thủ tục đăng ký công bố hợp chuẩn dựa trên kết quả tự đánh giá của tổ chức, cá nhân sản xuất, kinh doanh | Giấy đăng ký doanh nghiệp hoặc Giấy đăng ký kinh doanh | Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp | Bộ Tài chính | Thông tư số 28/2012/TT-BKHCN | Điểm b khoản 2 Điều 9 |",
-        "| IV | LĨNH VỰC QUẢN Lí NHÀ NƯỚC CỦA BỘ NỄNG NGHIỆP VÀ MỄI TRƯỜNG |",
+        "| IV | LĨNH VỰC QUẢN LÝ NHÀ NƯỚC CỦA BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG |",
         "| 342 | 1.001686 | Cấp Giấy chứng nhận đủ điều kiện buôn bán thuốc thú y | Giấy chứng nhận đăng ký doanh nghiệp | Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp | Bộ Tài Chính | Luật Thú y số 79/2015/QH13 | Điểm c khoản 1 Điều 97 |",
         "| 343 | 1.003462 | Cấp giấy phép nhập khẩu thuốc thú y, nguyên liệu làm thuốc thú y | Giấy chứng nhận đăng ký doanh nghiệp | Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp | Bộ Tài Chính | Luật Thú y số 79/2015/QH13 | Điểm c khoản 1 Điều 98 |",
         "| 344 | 1.011325 | Cấp, điều chỉnh, cấp lại Giấy phép nhập khẩu, xuất khẩu thuốc thú y, nguyên liệu làm thuốc thú y có chứa chất ma túy, tiền chất | Giấy chứng nhận đăng ký doanh nghiệp (thay thế 1 phần) | Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp | Bộ Tài Chính | Nghị định số 105/2021/NĐ-CP | Điểm c khoản 2 Điều 20 |",
@@ -1198,7 +1198,7 @@
         "|  | Quyết định số 18/2016/QĐ-TTg quy định các trường hợp cho phép nhập khẩu hàng hóa thuộc Danh Mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu |",
         "|  | Quyết định số 12/2023/QĐ-TTg về cấp Giấy chứng nhận chuyển giao công nghệ khuyến khích chuyển giao |",
         "|  | Quyết định số 09/2024/QĐ-TTg quy định về điều kiện, hồ sơ, thủ tục đề nghị chấp thuận mức cấp tín dụng tối đa vượt giới hạn của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài |",
-        "| IV | DANH SÁCH CÁC THỄNG TƯ, THỄNG TƯ LIẤN TỊCH CẦN SỬA ĐỔI, BỔ SUNG |",
+        "| IV | DANH SÁCH CÁC THÔNG TƯ, THÔNG TƯ LIÊN TỊCH CẦN SỬA ĐỔI, BỔ SUNG |",
         "|  | Thông tư số 11/2022/TT-BCT quy định về việc phân giao hạn ngạch thuế quan nhập khẩu đối với mặt hàng đường theo phương thức đấu giá |",
         "|  | Thông tư số 01/2015/TT-BCT quy định thủ tục đăng ký dấu nghiệp vụ của thương nhân kinh doanh dịch vụ giám định thương mại |",
         "|  | Thông tư số 26/2014/TT-BCT quy định về việc tổ chức bình chọn sản phẩm công nghiệp nông thôn tiêu biểu, được sửa đổi, bổ sung bởi Thông tư số 14/2018/TT-BCT và Thông tư số 38/2025/TT-BCT |",
@@ -1281,7 +1281,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

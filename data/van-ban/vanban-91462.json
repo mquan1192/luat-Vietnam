@@ -1153,7 +1153,7 @@
       "tieu_de": "Điều kiện năng lực của tổ chức tư vấn quản lý dự án",
       "vi_tri": "Chương VI",
       "noi_dung": [
-        "1. Năng lực của tổ chức tư vấn quản lý dự ỏn được phõn thành 2 cấp độ như sau:",
+        "1. Năng lực của tổ chức tư vấn quản lý dự án được phân thành 2 cấp độ như sau:",
         "a) Cấp độ 1:",
         "- Có Giám đốc tư vấn quản lý dự án Cấp độ 1;",
         "- Có ít nhất 10 người trình độ: đại học chuyên ngành công nghệ thông tin, đại học chuyên ngành kinh tế, tài chính phù hợp với yêu cầu của dự án; trong đó có người có đủ điều kiện làm chủ trì khảo sát; chủ trì thiết kế thi công, chỉ huy thi công xây lắp tại hiện trường và có năng lực giám sát thi công cấp độ 1.",
@@ -1393,7 +1393,7 @@
     {
       "kind": "phu_luc",
       "so": "II",
-      "tieu_de": "MẪU TỜ TRÌNH THẨM ĐỊNH, PHẤ DUYỆT DỰ ÁN ỨNG DỤNG CỄNG NGHỆ THỄNG TIN",
+      "tieu_de": "MẪU TỜ TRÌNH THẨM ĐỊNH, PHÊ DUYỆT DỰ ÁN ỨNG DỤNG CÔNG NGHỆ THÔNG TIN",
       "noi_dung": [
         "(Ban hành kèm theo Nghị định số 102/2009/NĐ-CP",
         "ngày 06 tháng 11 năm 2009 của Chính phủ)",
@@ -1531,7 +1531,7 @@
         "ngày 06 tháng 11 năm 2009 của Chính phủ)",
         "______",
         "| Chủ đầu tư/Chủ quản lý, sử dụng ______ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc . . . . . , ngày. . . . tháng. . . . năm. . . . |",
-        "BIẤN BẢN KIỂM TRA HIỆN TRƯỜNG SỰ CỐ HỆ THỐNG CỄNG NGHỆ THỄNG TIN",
+        "BIÊN BẢN KIỂM TRA HIỆN TRƯỜNG SỰ CỐ HỆ THỐNG CÔNG NGHỆ THÔNG TIN",
         "Dự án:. . . .(Tên dự án). . . .",
         "1. Hạng mục xảy ra sự cố:. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
         "2. Địa điểm đầu tư:. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
@@ -1553,7 +1553,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Doanh nghiệp, đầu tư, thương mại"

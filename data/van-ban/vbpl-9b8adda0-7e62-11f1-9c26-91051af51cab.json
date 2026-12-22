@@ -2053,7 +2053,7 @@
         "8. Loại hợp đồng dự án.",
         "9. Các chỉ tiêu chính thuộc phương án tài chính sơ bộ.",
         "10. Thời hạn hợp đồng dự án.",
-        "B. TỔNG HỢP í KIẾN CỦA CƠ QUAN, ĐƠN VỊ Cể LIẤN QUAN",
+        "B. TỔNG HỢP Ý KIẾN CỦA CƠ QUAN, ĐƠN VỊ CÓ LIÊN QUAN",
         "Đơn vị thẩm định dự án tổng hợp ý kiến các cơ quan, đơn vị có liên quan tại Mục này.",
         "C. TỔNG HỢP KẾT QUẢ THẨM ĐỊNH",
         "I. KIỂM TRA SƠ BỘ HỒ SƠ",
@@ -2532,7 +2532,7 @@
         "Thời hạn hợp đồng dự án.",
         "11. Ưu đãi và bảo đảm đầu tư.",
         "12. Tên bên mời thầu, hình thức lựa chọn nhà đầu tư và thời gian tổ chức lựa chọn nhà đầu tư",
-        "B. TỔNG HỢP í KIẾN CỦA CÁC THÀNH VIẤN HỘI ĐỒNG THẨM ĐỊNH/ CƠ QUAN, ĐƠN VỊ Cể LIẤN QUAN",
+        "B. TỔNG HỢP Ý KIẾN CỦA CÁC THÀNH VIÊN HỘI ĐỒNG THẨM ĐỊNH/ CƠ QUAN, ĐƠN VỊ CÓ LIÊN QUAN",
         "Đơn vị thẩm định dự án tổng hợp ý kiến các cơ quan, đơn vị có liên quan tại Mục này.",
         "C. TỔNG HỢP KẾT QUẢ THẨM ĐỊNH",
         "I. KIỂM TRA HỒ SƠ",
@@ -3097,7 +3097,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],

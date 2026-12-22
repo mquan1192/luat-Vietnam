@@ -97,7 +97,7 @@
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "PHỂNG VIẤN KHỄNG THƯỜNG TRÚ",
+      "tieu_de": "PHÓNG VIÊN KHÔNG THƯỜNG TRÚ",
       "vi_tri": "Chương II"
     },
     {
@@ -139,7 +139,7 @@
     {
       "kind": "muc",
       "so": "2",
-      "tieu_de": "VĂN PHỀNG THƯỜNG TRÚ, PHỂNG VIẤN THƯỜNG TRÚ",
+      "tieu_de": "VĂN PHÒNG THƯỜNG TRÚ, PHÓNG VIÊN THƯỜNG TRÚ",
       "vi_tri": "Chương II"
     },
     {
@@ -457,7 +457,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Đối ngoại, hội nhập"

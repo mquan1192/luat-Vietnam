@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `16_VBHN-BTC(15781).pdf`: lưu tại `raw/congbao/21253/16_VBHN-BTC-15781-.pdf`, sha256 `1d847b0ef40fac6b27eae5a2f05fa899c015b5fa2b71e41b23b5e9c37037c6fb`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -688,7 +688,7 @@ Cơ quan, tổ chức đang quản lý tiền lương hoặc thu nhập của đ
 
 4. Cơ quan, tổ chức đang quản lý tiền lương hoặc thu nhập của đối tượng bị cưỡng chế thi hành quyết định hành chính thuế cố tình không thực hiện quyết định cưỡng chế thì bị xử phạt vi phạm hành chính về thuế quy định tại Điều 13 Nghị định này.
 
-MỤC 4. CƯỠNG CHẾ BẰNG BIỆN PHÁP THỄNG BÁO HỂA ĐƠN KHỄNG CỀN GIÁ TRỊ SỬ DỤNG
+MỤC 4. CƯỠNG CHẾ BẰNG BIỆN PHÁP THÔNG BÁO HÓA ĐƠN KHÔNG CÒN GIÁ TRỊ SỬ DỤNG
 
 ##### Điều 34. Đối tượng áp dụng cưỡng chế bằng biện pháp thông báo hóa đơn không còn giá trị sử dụng
 
@@ -722,7 +722,7 @@ _16/VBHN-BTC · Chương 2_
 
 Bộ Tài chính quy định chi tiết trình tự, thủ tục thực hiện biện pháp cưỡng chế quy định tại Điều này.
 
-MỤC 5. CƯỠNG CHẾ BẰNG BIỆN PHÁP Kấ BIẤN TÀI SẢN, BÁN ĐẤU GIÁ TÀI SẢN Kấ BIẤN
+MỤC 5. CƯỠNG CHẾ BẰNG BIỆN PHÁP KÊ BIÊN TÀI SẢN, BÁN ĐẤU GIÁ TÀI SẢN KÊ BIÊN
 
 ##### Điều 37. Đối tượng bị áp dụng biện pháp cưỡng chế kê biên tài sản có giá trị để bán đấu giá
 
@@ -966,7 +966,7 @@ _16/VBHN-BTC · Chương 2_
 
 4. Tổ chức, cá nhân đang có khoản nợ hoặc giữ tiền, tài sản của đối tượng bị cưỡng chế thi hành quyết định hành chính thuế không thực hiện nộp thay số tiền thuế bị cưỡng chế trong thời hạn 15 (mười lăm) ngày, kể từ ngày nhận được yêu cầu của cơ quan thuế thì bị áp dụng các biện pháp cưỡng chế theo quy định tại Khoản 1 Điều 93 của Luật quản lý thuế.
 
-MỤC 7. CƯỠNG CHẾ BẰNG BIỆN PHÁP THU HỒI GIẤY CHỨNG NHẬN ĐĂNG Kí KINH DOANH, GIẤY CHỨNG NHẬN ĐĂNG Kí DOANH NGHIỆP HOẶC GIẤY PHẪP THÀNH LẬP VÀ HOẠT ĐỘNG, GIẤY PHẪP HÀNH NGHỀ
+MỤC 7. CƯỠNG CHẾ BẰNG BIỆN PHÁP THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ KINH DOANH, GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP HOẶC GIẤY PHÉP THÀNH LẬP VÀ HOẠT ĐỘNG, GIẤY PHÉP HÀNH NGHỀ
 
 ##### Điều 52. Đối tượng bị cưỡng chế bằng biện pháp thu hồi giấy chứng nhận đăng ký kinh doanh, giấy chứng nhận đăng ký doanh nghiệp hoặc giấy phép thành lập và hoạt động, giấy phép hành nghề
 

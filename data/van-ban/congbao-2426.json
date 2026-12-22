@@ -735,7 +735,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "ỨNG DỤNG KẾT QUẢ NGHIẤN CỨU KHOA HỌC VÀ PHÁT TRIỂN CỄNG NGHỆ, PHỔ BIẾN KIẾN THỨC KHOA HỌC VÀ CỄNG NGHỆ"
+      "tieu_de": "ỨNG DỤNG KẾT QUẢ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ, PHỔ BIẾN KIẾN THỨC KHOA HỌC VÀ CÔNG NGHỆ"
     },
     {
       "kind": "dieu",
@@ -1303,7 +1303,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],

@@ -194,7 +194,7 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUY TRÈNH XẪT DUYỆT TRẺ EM NHÀ TRẺ, HỌC SINH, HỌC VIẤN HƯỞNG CHÍNH SÁCH VÀ TRÈNH TỰ, THỦ TỤC ĐỀ NGHỊ CẤP KINH PHÍ, HỖ TRỢ GẠO"
+      "tieu_de": "QUY TRÌNH XÉT DUYỆT TRẺ EM NHÀ TRẺ, HỌC SINH, HỌC VIÊN HƯỞNG CHÍNH SÁCH VÀ TRÌNH TỰ, THỦ TỤC ĐỀ NGHỊ CẤP KINH PHÍ, HỖ TRỢ GẠO"
     },
     {
       "kind": "dieu",
@@ -505,7 +505,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Lao động, việc làm, an sinh xã hội"

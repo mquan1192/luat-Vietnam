@@ -37,7 +37,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2014_49 + 50-27_VBHN-VPQH.pdf`: lưu tại `raw/congbao/1468/2014_49---50-27_VBHN-VPQH.pdf`, sha256 `ec8290f0f5165107afe29e95bc95108075d54ef8dfd025247d7e973bb450e9de`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -105,7 +105,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 56. Bảo vệ tài sản của khách hàng
   - Điều 57. Bảo mật
   - Điều 58. Quỹ hỗ trợ thanh toán
-- **Chương VI. CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí QUỸ ĐẦU TƯ CHỨNG KHOÁN**
+- **Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN**
   - Điều 59. Thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán
   - Điều 60. Nghiệp vụ kinh doanh của công ty chứng khoán
   - Điều 61
@@ -1330,7 +1330,7 @@ _27/VBHN-VPQH · Chương V_
 
 3. Mức đóng góp vào quỹ hỗ trợ thanh toán, phương thức hỗ trợ thanh toán, phương thức quản lý và sử dụng quỹ hỗ trợ thanh toán thực hiện theo quy chế của Trung tâm lưu ký chứng khoán.
 
-### Chương VI. CỄNG TY CHỨNG KHOÁN, CỄNG TY QUẢN Lí QUỸ ĐẦU TƯ CHỨNG KHOÁN
+### Chương VI. CÔNG TY CHỨNG KHOÁN, CÔNG TY QUẢN LÝ QUỸ ĐẦU TƯ CHỨNG KHOÁN
 
 ##### Điều 59. Thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán
 

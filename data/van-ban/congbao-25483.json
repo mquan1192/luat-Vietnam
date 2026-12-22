@@ -84,7 +84,7 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "SỬ DỤNG KINH SÁCH, BÀY TỎ NIỀM TIN TÍN NGƯỠNG, TÔN GIÁO; THAY ĐỔI NGƯỜI ĐẠI DIỆN, ĐỊA ĐIỂM SINH HOẠT TỄN GIÁO TẬP TRUNG; THAY ĐỔI TẤN, TRỤ SỞ CỦA TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC"
+      "tieu_de": "SỬ DỤNG KINH SÁCH, BÀY TỎ NIỀM TIN TÍN NGƯỠNG, TÔN GIÁO; THAY ĐỔI NGƯỜI ĐẠI DIỆN, ĐỊA ĐIỂM SINH HOẠT TÔN GIÁO TẬP TRUNG; THAY ĐỔI TẤN, TRỤ SỞ CỦA TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC"
     },
     {
       "kind": "dieu",
@@ -170,9 +170,9 @@
       "so": "III",
       "tieu_de": "CẤP ĐĂNG KÝ PHÁP NHÂN PHI THƯƠNG MẠI; GIẢI THỂ",
       "noi_dung": [
-        "Tễ̉ CHỨC TỄN GIÁO, Tễ̉ CHỨC TỄN GIÁO TRỰC THUỆ̃C,",
-        "CƠ SỞ ĐÀO TẠO TỄN GIÁO; CỄNG TRÈNH TÍN NGƯỠNG,",
-        "CỄNG TRÈNH TỄN GIÁO, CỄNG TRÈNH PHỤ TRỢ"
+        "TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỆ̃C,",
+        "CƠ SỞ ĐÀO TẠO TÔN GIÁO; CÔNG TRÌNH TÍN NGƯỠNG,",
+        "CÔNG TRÌNH TÔN GIÁO, CÔNG TRÌNH PHỤ TRỢ"
       ]
     },
     {
@@ -346,7 +346,7 @@
       "kind": "chuong",
       "so": "V",
       "noi_dung": [
-        "HOẠT ĐỘNG QUYẤN GỂP; TIẾP NHẬN VÀ QUẢN Lí",
+        "HOẠT ĐỘNG QUYÊN GÓP; TIẾP NHẬN VÀ QUẢN LÝ",
         "CÁC KHOẢN TÀI TRỢ CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI"
       ]
     },
@@ -1781,7 +1781,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],

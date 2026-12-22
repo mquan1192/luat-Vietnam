@@ -32,13 +32,13 @@ tinh_trang: con_hieu_luc
 - Bản gốc `2014_457 + 458-16_CT-BTTTT.pdf`: lưu tại `raw/congbao/9203/2014_457---458-16_CT-BTTTT.pdf`, sha256 `35494c85a2e6c2165429f5fef0fcaa89bf35f79eb6e3f97c351fa1cc5eed196a`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+> Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Toàn văn
 
 ### Phần mở đầu
 
-BỘ THỄNG TIN VÀ TRUYỀN THỄNG BỘ THỄNG TIN VÀ TRUYỀN THỄNG
+BỘ THÔNG TIN VÀ TRUYỀN THÔNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 

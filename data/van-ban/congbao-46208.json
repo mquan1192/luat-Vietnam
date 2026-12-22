@@ -459,7 +459,7 @@
         "Giá chào bán, phát hành:......",
         "Tài sản cơ sở của tài sản mã hóa:….",
         "TỔ CHỨC CUNG CẤP DỊCH VỤ TÀI SẢN MÃ HÓA (CUNG CẤP NỀN TẢNG PHÁT HÀNH TÀI SẢN MÃ HÓA): (nêu tên, địa chỉ trụ sở chính, số điện thoại, trang thông tin điện tử)",
-        "TỔ CHỨC CUNG CẤP DỊCH VỤ TÀI SẢN MÃ HỂA (CUNG CẤP DỊCH VỤ TỔ CHỨC THỊ TRƯỜNG GIAO DỊCH, LƯU Kí TÀI SẢN MÃ HỂA): (nờu tờn, địa chỉ trụ sở chớnh, số điện thoại, trang thụng tin điện tử)",
+        "TỔ CHỨC CUNG CẤP DỊCH VỤ TÀI SẢN MÃ HÓA (CUNG CẤP DỊCH VỤ TỔ CHỨC THỊ TRƯỜNG GIAO DỊCH, LƯU KÝ TÀI SẢN MÃ HÓA): (nêu tên, địa chỉ trụ sở chính, số điện thoại, trang thông tin điện tử)",
         "TỔ CHỨC KHÁC (nếu có)",
         "MỤC LỤC",
         "Trang",
@@ -590,7 +590,7 @@
         "Mẫu số 03. Danh sách cổ đông, thành viên góp vốn",
         "| TÊN TỔ CHỨC ĐĂNG KÝ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
         "|  | ...., ngày... tháng... năm... |",
-        "DANH SÁCH CỔ ĐÔNG, THÀNH VIẤN GỂP VỐN",
+        "DANH SÁCH CỔ ĐÔNG, THÀNH VIÊN GÓP VỐN",
         "| TT | Tên cá nhân/ Tổ chức | Cá nhân | Tổ chức | Tỷ lệ góp vốn (% vốn điều lệ) |",
         "|  |  | Ngày tháng năm sinh | Số định danh cá nhân | Số Hộ chiếu | Giấy Chứng nhận đăng ký doanh nghiệp hoặc tài liệu tương đương | Ngành nghề kinh doanh |  |",
         "|  |  |  |  |  | Mã số | Ngày cấp | Nơi cấp |  |  |",
@@ -804,7 +804,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "bi_tac_dong": [
     {
       "loai": "thay_the",

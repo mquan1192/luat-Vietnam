@@ -39,7 +39,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Bản gốc `2025_1097 + 1098_61-VBHN-VPQH.doc`: lưu tại `raw/congbao/45855/2025_1097---1098_61-VBHN-VPQH.doc`, sha256 `2b61bc9ef9990bbf6d7c4ef61fdd0804460393c62fbf2d6b70cd244b35e3ae0f`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
-> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+> Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
 
 ## Mục lục
 
@@ -1059,7 +1059,7 @@ e) Lưu mẫu thực phẩm.
 
 _61/VBHN-VPQH · Chương VIII > Mục 3_
 
-1. Tổ chức, cỏ nhõn phỏt hiện sự cố về an toàn thực phẩm xảy ra trong nước hoặc nước ngoài nhưng cú ảnh hưởng tới Việt Nam phải khai bỏo với cơ sở y tế, Ủy ban nhõn dõn địa phương nơi gần nhất hoặc Bộ Y tế, Bộ Nụng nghiệp và Phỏt triển nụng thụn, Bộ Cụng Thương để cú biện phỏp khắc phục kịp thời.
+1. Tổ chức, cá nhân phát hiện sự cố về an toàn thực phẩm xảy ra trong nước hoặc nước ngoài nhưng có ảnh hưởng tới Việt Nam phải khai báo với cơ sở y tế, Ủy ban nhân dân địa phương nơi gần nhất hoặc Bộ Y tế, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Công Thương để có biện pháp khắc phục kịp thời.
 
 2. Các biện pháp khắc phục sự cố về an toàn thực phẩm bao gồm:
 
@@ -1121,7 +1121,7 @@ d) Thực phẩm bị hư hỏng trong quá trình bảo quản, vận chuyển,
 
 đ) Thực phẩm có chất cấm sử dụng hoặc xuất hiện tác nhân gây ô nhiễm vượt mức giới hạn quy định;
 
-e) Thực phẩm nhập khẩu bị cơ quan cú thẩm quyền nước xuất khẩu, nước khỏc hoặc tổ chức quốc tế thụng bỏo cú chứa tác nhõn gõy ụ nhiễm gõy hại đến sức khỏe, tớnh mạng con người.
+e) Thực phẩm nhập khẩu bị cơ quan có thẩm quyền nước xuất khẩu, nước khác hoặc tổ chức quốc tế thông báo có chứa tác nhân gây ụ nhiễm gây hại đến sức khỏe, tính mạng con người.
 
 2. Thực phẩm không bảo đảm an toàn bị thu hồi theo các hình thức sau đây:
 
