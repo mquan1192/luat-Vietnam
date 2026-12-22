@@ -304,11 +304,12 @@ pub const LINH_VUC: &[(&str, &[&str])] = &[
 
 /// Gán tối đa 2 lĩnh vực theo số từ khóa khớp; không khớp gì thì để trống (web xếp "Chưa phân loại").
 pub fn linh_vuc(trich_yeu: &str) -> Vec<String> {
-    let t = trich_yeu.to_lowercase();
+    // "Đánh giá" không nói về giá cả.
+    let t = trich_yeu.to_lowercase().replace("đánh giá", " ");
     let mut diem: Vec<(usize, usize)> = LINH_VUC
         .iter()
         .enumerate()
-        .map(|(i, (_, kws))| (kws.iter().filter(|k| t.contains(*k)).count(), i))
+        .map(|(i, (_, kws))| (kws.iter().filter(|k| co_tu(&t, k)).count(), i))
         .filter(|(n, _)| *n > 0)
         .collect();
     // Nhiều từ khóa trước; hòa thì theo thứ tự khung.
@@ -317,6 +318,13 @@ pub fn linh_vuc(trich_yeu: &str) -> Vec<String> {
         .take(2)
         .map(|(_, i)| LINH_VUC[*i].0.to_string())
         .collect()
+}
+
+/// `k` có trong `t` như từ trọn vẹn: "giá" không khớp "giáo dục", "giám định".
+fn co_tu(t: &str, k: &str) -> bool {
+    let chu = |c: Option<char>| c.is_some_and(char::is_alphanumeric);
+    t.match_indices(k)
+        .any(|(i, m)| !chu(t[..i].chars().next_back()) && !chu(t[i + m.len()..].chars().next()))
 }
 
 /// Bậc của loại văn bản nhắc sau cùng trong `s` (chữ thường): 0 luật, 1 nghị quyết, 2 nghị định...
@@ -1158,6 +1166,14 @@ mod tests {
                 .to_string(),
         ]);
         assert_eq!(ds.len(), 2);
+    }
+
+    #[test]
+    fn gia_khong_khop_giao_duc() {
+        assert_eq!(linh_vuc("Quy định về giáo dục phổ thông").len(), 1);
+        assert!(!linh_vuc("Quy chế đánh giá học sinh")
+            .iter()
+            .any(|l| l.contains("Tài chính") || l.contains("Thuế")));
     }
 
     #[test]
