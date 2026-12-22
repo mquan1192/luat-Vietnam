@@ -20,6 +20,7 @@ pub mod search;
 pub mod them_dau;
 pub mod tra_bang;
 pub mod tra_loi;
+pub mod trang_thai;
 pub mod tu_dien;
 
 use crate::store::Manifest;
@@ -147,6 +148,8 @@ pub struct App {
     pub dieu_hanh: Vec<DhMuc>,
     /// Khối "AI chọn" (mô hình xếp lại); None = không có mô hình hoặc đã tắt.
     pub ai_chon: Option<ai_chon::AiChon>,
+    /// Phép thử các phần AI, cho `/trang-thai`.
+    pub do_ai: trang_thai::DoAi,
     /// Số lượt tìm chạy cùng lúc, số người đứng chờ.
     pub cua_tim: hang_cho::Cua,
     /// Như `cua_tim`, cho trang văn bản.
@@ -264,9 +267,13 @@ pub struct Config {
 /// Nạp khối "AI chọn". Mô hình lớn (đọc kỹ) lấy ở dịch vụ nếu đã cấu hình, không thì ở
 /// `<mô hình>/doc-ky`; mô hình nhỏ ở `<mô hình>/xep-lai` làm dự phòng, hoặc làm chính khi không có
 /// mô hình lớn. Đây là phần thêm: không có mô hình nào thì trang không có khối này.
-fn nap_ai_chon(cfg: &Config) -> Option<ai_chon::AiChon> {
+/// Kèm theo là cách thử mô hình lớn cho `/trang-thai`.
+fn nap_ai_chon(cfg: &Config) -> (Option<ai_chon::AiChon>, trang_thai::Phan) {
     use crate::nghia::{co_doc_ky, co_xep_lai, XepLai, DOC_KY_TEN, XEP_LAI_TEN};
-    let dir = cfg.mo_hinh_dir.as_ref().filter(|_| cfg.ai_chon_luong > 0)?;
+    let mut thu = trang_thai::Phan::Tat;
+    let Some(dir) = cfg.mo_hinh_dir.as_ref().filter(|_| cfg.ai_chon_luong > 0) else {
+        return (None, thu);
+    };
     let luong = cfg.ai_chon_luong;
     let bao_loi = |ten: &str, e: anyhow::Error| {
         eprintln!("AI chọn: không nạp được mô hình {ten} ({e:#}).");
@@ -278,14 +285,24 @@ fn nap_ai_chon(cfg: &Config) -> Option<ai_chon::AiChon> {
             Ok(x) => {
                 // Trang kết quả không ghi địa chỉ; chỉ nhật ký của máy chủ có.
                 mo_ta.push(format!("đọc kỹ {DOC_KY_TEN} qua {}", x.url()));
+                let x = Arc::new(x);
+                let x2 = x.clone();
+                thu = trang_thai::Phan::Xa(Box::new(move || {
+                    x2.cham("kiểm tra", &["Điều 1. Phạm vi điều chỉnh".to_string()])
+                        .is_ok()
+                }));
                 ky = Some(Box::new(move |q, d| x.cham(q, d)));
             }
-            Err(e) => bao_loi(DOC_KY_TEN, e),
+            Err(e) => {
+                thu = trang_thai::Phan::Xa(Box::new(|| false));
+                bao_loi(DOC_KY_TEN, e);
+            }
         }
     } else if co_doc_ky(dir) {
         match XepLai::mo_doc_ky(dir, luong) {
             Ok(m) => {
                 mo_ta.push(format!("đọc kỹ {DOC_KY_TEN} tại chỗ"));
+                thu = trang_thai::Phan::TaiCho;
                 ky = Some(Box::new(move |q, d| m.cham(q, d)));
             }
             Err(e) => bao_loi(DOC_KY_TEN, e),
@@ -303,16 +320,16 @@ fn nap_ai_chon(cfg: &Config) -> Option<ai_chon::AiChon> {
     }
     if nhanh.is_none() && ky.is_none() {
         eprintln!("AI chọn: tắt (chưa có mô hình ở {}).", dir.display());
-        return None;
+        return (None, thu);
     }
     match ai_chon::AiChon::voi(nhanh, ky) {
         Ok(a) => {
             eprintln!("AI chọn: bật, {} ({luong} luồng).", mo_ta.join(", "));
-            Some(a)
+            (Some(a), thu)
         }
         Err(e) => {
             eprintln!("AI chọn: tắt ({e:#}).");
-            None
+            (None, thu)
         }
     }
 }
@@ -322,11 +339,11 @@ fn nap_ai_chon(cfg: &Config) -> Option<ai_chon::AiChon> {
 /// tại chỗ thì nạp nó ở luồng nền (một lần) và các lượt lỗi sau dùng mô hình tại chỗ. Bình thường
 /// mô hình tại chỗ không nằm trong bộ nhớ.
 fn nhung_co_duong_lui(
-    xa: crate::nghia_xa::NhungXa,
+    xa: Arc<crate::nghia_xa::NhungXa>,
     tai_cho: Option<PathBuf>,
 ) -> search::NhungCauHoi {
     use std::sync::atomic::{AtomicBool, Ordering};
-    use std::sync::{Arc, OnceLock};
+    use std::sync::OnceLock;
     let du_phong: Arc<OnceLock<Option<crate::nghia::MoHinh>>> = Arc::new(OnceLock::new());
     let dang_nap = AtomicBool::new(false);
     Box::new(move |q| {
@@ -444,6 +461,12 @@ impl App {
         );
         // Tìm theo nghĩa là phần thêm: thiếu mô hình, thiếu kho vectơ hay nạp lỗi thì máy chủ
         // vẫn chạy, chỉ tìm theo từ.
+        // Đã cấu hình dịch vụ nhúng mà không nối được (lệch mô hình, thiếu kho vectơ) thì
+        // `/trang-thai` vẫn phải báo lỗi.
+        let mut do_nhung = match (&cfg.nhung_xa, &cfg.mo_hinh_dir) {
+            (Some(_), Some(_)) => trang_thai::Phan::Xa(Box::new(|| false)),
+            _ => trang_thai::Phan::Tat,
+        };
         if let Some(dir) = &cfg.mo_hinh_dir {
             use crate::nghia_xa::{Khop, NhungXa, HAN_CHO_KIEM};
             let kho_dir = cfg.index_dir.join(crate::nghia::THU_MUC);
@@ -476,6 +499,11 @@ impl App {
                         let co_dich_vu = xa.is_some();
                         let nhung: Result<(search::NhungCauHoi, String)> = match xa {
                             Some(xa) => {
+                                let xa = Arc::new(xa);
+                                let x2 = xa.clone();
+                                do_nhung = trang_thai::Phan::Xa(Box::new(move || {
+                                    x2.nhung_cau_hoi("kiểm tra").is_ok()
+                                }));
                                 let mo_ta = format!(
                                     "câu hỏi nhúng qua qai-embed ({}{}), dự phòng: {}",
                                     xa.url(),
@@ -519,7 +547,8 @@ impl App {
                 }
             }
         }
-        let ai_chon = nap_ai_chon(&cfg);
+        let (ai_chon, do_doc_ky) = nap_ai_chon(&cfg);
+        let do_ai = trang_thai::DoAi::moi(do_nhung, do_doc_ky);
         let tra_loi = tra_loi::nap(&cfg.data_root);
         for t in tra_loi.iter().filter(|t| !t.can_soat.is_empty()) {
             eprintln!(
@@ -594,6 +623,7 @@ impl App {
             nhat_ky,
             dieu_hanh,
             ai_chon,
+            do_ai,
             cua_tim: cua_tim(LUOT_TIM),
             cua_van_ban: hang_cho::Cua::moi(LUOT_VAN_BAN, 100, CHO_LUOT),
             tra_loi,
@@ -1862,6 +1892,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/manifest.webmanifest", get(manifest))
         .route("/static/fonts/{name}", get(font))
         .route("/healthz", get(healthz))
+        .route("/trang-thai", get(trang_thai::trang))
         .route("/goi-y", get(goi_y_api))
         .route("/robots.txt", get(robots))
         .route("/sitemap.xml", get(sitemap))
