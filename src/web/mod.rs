@@ -3,6 +3,7 @@
 pub mod ai_chon;
 pub mod co_quan;
 pub mod doi;
+pub mod giao_thong;
 pub mod hang_cho;
 pub mod html;
 pub mod moi;
@@ -145,6 +146,8 @@ pub struct App {
     pub tra_loi: Vec<tra_loi::The>,
     /// Hiện cả bản nháp chưa duyệt (máy thử).
     pub tra_loi_nhap: bool,
+    /// Bảng mức phạt giao thông và các lý do bảng có thể đã cũ; None = kho không có bảng.
+    pub muc_phat: Option<(crate::muc_phat::Bang, Vec<String>)>,
     /// Các lần luật sửa luật, cho trang "Thay đổi gì?" (đọc ở luồng nền sau khi mở).
     pub thay_doi: Arc<doi::KhoLuoi>,
     /// Luật Nhật Bản cho người Việt (`data/nuoc-ngoai/jp`), tách khỏi luật Việt Nam; None = không có dữ liệu.
@@ -476,6 +479,22 @@ impl App {
                 t.can_soat.join("; ")
             );
         }
+        let muc_phat = if cfg.data_root.join(crate::muc_phat::FILE).exists() {
+            match crate::muc_phat::nap(&cfg.data_root) {
+                Ok(x) => {
+                    if !x.1.is_empty() {
+                        eprintln!("Bảng mức phạt giao thông có thể đã cũ: {}.", x.1.join("; "));
+                    }
+                    Some(x)
+                }
+                Err(e) => {
+                    eprintln!("Bảng mức phạt giao thông: không đọc được ({e:#}).");
+                    None
+                }
+            }
+        } else {
+            None
+        };
         let base = cfg.base.trim_end_matches('/').to_string();
         let nhat_ky = if cfg.nhat_ky {
             nhat_ky::NhatKy::mo(&cfg.index_dir)
@@ -513,6 +532,7 @@ impl App {
             cua_van_ban: hang_cho::Cua::moi(LUOT_VAN_BAN, 100, CHO_LUOT),
             tra_loi,
             tra_loi_nhap: cfg.tra_loi_nhap,
+            muc_phat,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -1320,6 +1340,16 @@ async fn sitemap(State(app): St) -> Response {
     for p in ["/", "/danh-muc", "/tong-hop", "/thay-doi", "/huong-dan"] {
         s.push_str(&format!("<url><loc>{u}{p}</loc></url>\n"));
     }
+    if app.muc_phat.is_some() {
+        s.push_str(&format!("<url><loc>{u}{}</loc></url>\n", giao_thong::DUONG));
+        for n in giao_thong::nhom() {
+            s.push_str(&format!(
+                "<url><loc>{u}{}?nhom={}</loc></url>\n",
+                giao_thong::DUONG,
+                n.id
+            ));
+        }
+    }
     if let Some(k) = &app.nhat {
         s.push_str(&format!("<url><loc>{u}/luat-nhat</loc></url>\n"));
         for m in &k.muc {
@@ -1444,6 +1474,28 @@ async fn huong_dan(State(app): St) -> Response {
     Html(html::huong_dan(&app)).into_response()
 }
 
+#[derive(Deserialize, Default)]
+struct MucPhatQ {
+    #[serde(default)]
+    q: String,
+    #[serde(default)]
+    xe: String,
+    #[serde(default)]
+    nhom: String,
+}
+
+async fn muc_phat_trang(State(app): St, Query(p): Query<MucPhatQ>) -> Response {
+    let l = giao_thong::Loc {
+        q: p.q.trim(),
+        xe: &p.xe,
+        nhom: &p.nhom,
+    };
+    match giao_thong::trang(&app, l, html::today_vn()) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
 async fn tra_loi_trang(State(app): St) -> Response {
     Html(html::tra_loi(&app)).into_response()
 }
@@ -1497,6 +1549,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/dieu-hanh", get(dieu_hanh))
         .route("/huong-dan", get(huong_dan))
         .route("/tra-loi", get(tra_loi_trang))
+        .route(giao_thong::DUONG, get(muc_phat_trang))
         .route("/luat-nhat", get(nhat::chinh))
         .route("/luat-nhat/tim", get(nhat::tim))
         .route("/luat-nhat/{khoa}", get(nhat::luat))

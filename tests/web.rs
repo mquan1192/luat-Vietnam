@@ -1907,6 +1907,58 @@ fn so_do_quan_he() {
     assert!(html::so_do(&app, &d, false).starts_with(r#"<details class="sodo""#));
 }
 
+/// Trang mức phạt giao thông đọc bảng trong repo; chữ người gõ được thoát HTML; nghị định đổi thì
+/// cảnh báo và ẩn thẻ ở trang tìm.
+#[test]
+fn muc_phat_giao_thong() {
+    use luat::web::giao_thong::{the_tim, trang, Loc};
+    let root = fixture("muc-phat");
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
+    let app = load_app(&root);
+    assert!(
+        trang(&app, Loc::default(), nay).is_none(),
+        "kho không có bảng"
+    );
+    assert!(!html::home(&app).contains("/giao-thong/muc-phat"));
+
+    fs::create_dir_all(root.join("data/giao-thong")).unwrap();
+    for f in [
+        luat::muc_phat::FILE,
+        "data/van-ban/congbao-43733.json",
+        "data/van-ban/congbao-469913.json",
+    ] {
+        fs::copy(repo.join(f), root.join(f)).unwrap();
+    }
+    let app = load_app(&root);
+    let loc = |q| Loc {
+        q,
+        ..Loc::default()
+    };
+    let p = trang(&app, loc("vượt đèn đỏ xe máy"), nay).unwrap();
+    assert!(p.contains("4.000.000 đến 6.000.000 đồng") && p.contains("Trừ 4 điểm"));
+    assert!(p.contains(r#"/van-ban/congbao-43733#dieu-7-k7-c""#));
+    assert!(!p.contains("Bảng này có thể đã cũ"));
+    let p = trang(&app, loc("<script>x"), nay).unwrap();
+    assert!(!p.contains("<script>x") && p.contains("Không có hành vi nào khớp"));
+    let q = "vuot den do xe may phat bao nhieu";
+    assert!(the_tim(&app, q, false, nay).contains("4.000.000 đến 6.000.000 đồng"));
+    assert!(!the_tim(&app, q, true, nay).contains("<table"));
+
+    // Nghị định gốc đổi chữ: cảnh báo, không hiện thẻ.
+    let f = root.join("data/van-ban/congbao-43733.json");
+    let s = fs::read_to_string(&f)
+        .unwrap()
+        .replace("đèn tín hiệu giao thông", "đèn tín hiệu");
+    fs::write(&f, s).unwrap();
+    let app = load_app(&root);
+    assert!(the_tim(&app, q, false, nay).is_empty());
+    assert!(trang(&app, Loc::default(), nay)
+        .unwrap()
+        .contains("Bảng này có thể đã cũ"));
+    let _ = fs::remove_dir_all(&root);
+}
+
 /// Trang tổng quan: văn bản mới 3 tháng theo nhóm; liên kết "Xem tất cả" ra đúng danh mục đã lọc.
 #[test]
 fn van_ban_moi_ba_thang() {

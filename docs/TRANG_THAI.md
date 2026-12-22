@@ -16,9 +16,8 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | | ✅ |
 | Danh mục điều ước quốc tế | | Có dữ liệu, chưa có toàn văn |
 | Luật Nhật cho người Việt | | Có trang đọc và ô tìm riêng |
+| Tra mức phạt giao thông theo lỗi và loại xe | | ✅ |
 | "Thay đổi gì?": điều cũ đặt cạnh điều mới | | ✅ |
-
-Đang làm, chưa gộp: tra mức phạt giao thông ([PR 30](https://github.com/mquan1192/luat-Vietnam/pull/30)).
 
 ## Số văn bản
 

@@ -1,0 +1,38 @@
+# Nhóm lỗi giao thông hay tra, dùng cho trang /giao-thong/muc-phat và thẻ mức phạt ở ô tìm.
+# id | tên | cách gọi đời thường (;) | cụm phải có trong hành vi (; = hoặc, + = và, * = mọi hành vi) | cụm loại trừ (;) | chỉ trong các điều (,)
+# Cách gọi có dấu * còn nghĩa khác ngoài giao thông: chỉ nhận khi câu có chữ xe, lái, giao thông.
+# Cách gọi có dấu ! tự nó là lỗi: hiện thẻ cả khi câu không có chữ "phạt".
+# "Cách gọi" so khớp không dấu, theo từ. "Cụm phải có" so khớp có dấu, sau khi bỏ phần "trừ ...".
+nong-do-con | Nồng độ cồn | nồng độ cồn; *uống rượu; *uống bia; *rượu bia; *bia rượu; *say rượu; *say xỉn; thổi cồn; đo cồn | nồng độ cồn | | 6,7,8,9
+ma-tuy | Ma túy, chất kích thích | *ma túy; *chất kích thích; *chất cấm | chất ma túy | nồng độ cồn | 6,7,8,9
+toc-do | Chạy quá tốc độ | !quá tốc độ; !vượt tốc độ; !vượt quá tốc độ; *chạy nhanh; bắn tốc độ | chạy quá tốc độ quy định | gây tai nạn | 6,7,8
+den-do | Vượt đèn đỏ, đèn vàng | !vượt đèn đỏ; !vượt đèn vàng; đèn đỏ; đèn vàng; đèn tín hiệu; đèn giao thông | hiệu lệnh của đèn tín hiệu; chỉ dẫn của đèn tín hiệu | | 6,7,8,9,10
+mu-bao-hiem | Không đội mũ bảo hiểm | !không đội mũ; !không đội nón; mũ bảo hiểm; nón bảo hiểm | mũ bảo hiểm | | 7,9
+dien-thoai | Dùng điện thoại khi lái xe | *điện thoại; *nghe điện; *tai nghe | sử dụng điện thoại | | 6,7,8,9
+bang-lai | Không có, không mang bằng lái | !không có bằng lái; !không bằng lái; !quên bằng lái; !không mang bằng lái; bằng lái; giấy phép lái xe; gplx | giấy phép lái xe + điều khiển; không mang theo giấy phép lái xe; không có giấy phép lái xe | đào tạo; sát hạch | 18
+nguoc-chieu | Đi ngược chiều | !đi ngược chiều; !chạy ngược chiều; ngược chiều; đi ngược đường | đi ngược chiều của đường; đi ngược chiều trên đường | | 6,7,8,9
+cao-toc | Vi phạm trên đường cao tốc | cao tốc | đường cao tốc | | 6,7,8,9,10
+dung-do | Dừng xe, đỗ xe sai quy định | !đỗ xe sai; !đậu xe sai; đỗ xe; đậu xe; dừng xe; dừng đỗ; *đỗ sai; *đậu sai | dừng xe; đỗ xe | | 6,7,8,9
+lan-duong | Sai làn, chuyển làn | !sai làn; làn đường; !lấn làn; !lấn tuyến; chuyển làn; !đè vạch | làn đường; phần đường | dừng xe; phần đường dành cho người đi bộ; tốc độ thấp | 6,7,8,9
+via-he | Đi xe trên vỉa hè | *vỉa hè; *leo lề | trên vỉa hè | | 6,7,9
+day-an-toan | Không thắt dây an toàn | !không thắt dây; *dây an toàn; dây đai an toàn; thắt dây an toàn | dây đai an toàn |  | 6,12,20,23
+cho-nguoi | Chở quá số người | !chở ba; !chở 3; !kẹp ba; !kẹp 3; !tống ba; !tống 3; *chở quá người; chở quá số người; *quá số người; *nhồi nhét | chở theo 02 người; chở theo từ 03 người; chở quá số người | | 7,9,20,28
+qua-tai | Chở quá tải, quá khổ | *quá tải; quá trọng tải; *quá khổ; chở quá tải; *chở nặng | trọng tải; khối lượng hàng; khối lượng toàn bộ; tải trọng; chiều cao xếp hàng; vượt quá kích thước; quá khổ | | 21,22,24,34
+bien-so | Biển số xe | biển số; !che biển số; biển số giả | biển số | giấy phép lái xe | 13,14,16,32
+dang-ky-xe | Đăng ký xe, cà vẹt | đăng ký xe; cà vẹt; cavet; giấy tờ xe; *giấy đăng ký | chứng nhận đăng ký xe | | 13,14,16,18
+bao-hiem | Bảo hiểm bắt buộc của chủ xe | bảo hiểm xe; *bảo hiểm trách nhiệm dân sự; *bảo hiểm bắt buộc; *không có bảo hiểm | bảo hiểm bắt buộc | | 18
+dang-kiem | Đăng kiểm, khí thải | đăng kiểm; *kiểm định; *khí thải | tem kiểm định; kiểm định khí thải; khi kiểm định | | 13,14,16,32
+chinh-chu | Không sang tên, xe không chính chủ | !không chính chủ; *chính chủ; *sang tên; *đổi chủ | thay đổi chủ xe | | 32
+chua-du-tuoi | Chưa đủ tuổi lái xe | *chưa đủ tuổi; *học sinh; *dưới 16 tuổi; *dưới 18 tuổi; *15 tuổi; *16 tuổi; *17 tuổi; *14 tuổi | tuổi điều khiển; người từ đủ; không đủ điều kiện | | 18,32
+lang-lach | Lạng lách, đánh võng, đua xe | !lạng lách; !đánh võng; !đua xe; !bốc đầu; *buông tay; !nẹt pô; rú ga | lạng lách; đua xe; bằng một bánh; buông cả hai tay; rú ga | | 6,7,8,9,35
+den-chieu-sang | Không bật đèn, đèn chiếu xa | !không bật đèn; *bật đèn; *đèn xe; đèn pha; *đèn chiếu sáng; đèn chiếu xa | đèn chiếu sáng; đèn chiếu xa | | 6,7,8,13,14
+xi-nhan | Không xi-nhan khi chuyển hướng | !không xi nhan; xi nhan; tín hiệu rẽ; báo rẽ; *chuyển hướng | báo hướng rẽ; chuyển làn đường không đúng; tín hiệu trước khi | | 6,7,8,9
+quay-dau | Quay đầu, rẽ nơi bị cấm | quay đầu xe; *quay đầu; rẽ trái; rẽ phải; *cấm rẽ | quay đầu xe; rẽ trái | | 6,7,8,9
+vuot-xe | Vượt xe sai quy định | vượt xe; !vượt ẩu; *vượt phải; vượt bên phải; *cấm vượt | vượt xe; vượt bên phải; xin vượt | | 6,7,8,9
+duong-cam | Đi vào đường cấm | !đi vào đường cấm; đường cấm; *khu vực cấm; *giờ cấm; cấm tải | khu vực cấm, đường có biển | | 6,7,8,9
+nhuong-duong | Không nhường đường | !không nhường đường; nhường đường; xe ưu tiên; *cứu thương; *cứu hỏa | nhường đường; nhường quyền đi trước | xin vượt | 6,7,8,9
+gay-tai-nan | Gây tai nạn, bỏ chạy | gây tai nạn giao thông; tai nạn giao thông; *gây tai nạn; *bỏ chạy; *bỏ trốn; *va chạm | gây tai nạn; vụ tai nạn; để xảy ra va chạm | | 6,7,8,9
+kiem-tra | Không chấp hành kiểm tra, hiệu lệnh cảnh sát | *không chấp hành; *hiệu lệnh; *cảnh sát; csgt; *chống đối | người điều khiển giao thông; không chấp hành yêu cầu kiểm tra; cản trở | | 6,7,8,9,10,35,36,37
+tre-em | Chở trẻ em | *trẻ em; ghế trẻ em; *em bé; *trẻ nhỏ; *trẻ con | trẻ em | | 6,27
+nguoi-di-bo | Người đi bộ | người đi bộ; đi bộ | * | | 10
+do-xe-che | Độ xe, đổi màu sơn, đổi kết cấu | độ xe; *độ pô; *đổi màu; *màu sơn; *thay đổi kết cấu; *độ đèn | màu sơn; thay đổi khung; cải tạo | | 13,14,16,32

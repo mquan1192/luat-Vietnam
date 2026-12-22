@@ -26,6 +26,8 @@ enum Cmd {
         #[arg(long)]
         ghi: bool,
     },
+    /// Lập bảng mức phạt giao thông (data/giao-thong/muc-phat.json) từ nghị định trong kho.
+    MucPhat,
     /// Soát phần "Thay đổi gì?": tỷ lệ lệnh sửa đổi ghép được với điều cũ, từng văn bản. Có mã
     /// văn bản thì in chữ cũ, chữ mới của văn bản đó.
     ThayDoi {
@@ -675,6 +677,10 @@ fn main() -> Result<()> {
             if soat > 0 {
                 std::process::exit(2);
             }
+        }
+        Cmd::MucPhat => {
+            let n = luat::muc_phat::ghi(&cli.root)?;
+            eprintln!("Đã ghi {n} hành vi vào {}.", luat::muc_phat::FILE);
         }
         Cmd::Loai => {
             for (slug, ten) in congbao::LOAI {
