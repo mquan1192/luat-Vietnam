@@ -36,8 +36,25 @@
     {"hoi": "Bị đòi tiền phạt khi nghỉ việc giữa chừng", "chu_de": "lao-dong", "dieu": ["tieu-chuan-lao-dong#16", "tieu-chuan-lao-dong#17"]},
     {"hoi": "Công ty giữ tiền tiết kiệm của mình", "chu_de": "lao-dong", "dieu": ["tieu-chuan-lao-dong#18"]},
     {"hoi": "Hết hạn hợp đồng, công ty không gia hạn", "chu_de": "lao-dong", "dieu": ["hop-dong-lao-dong#19", "hop-dong-lao-dong#18"]},
-    {"hoi": "Mang thai, sinh con khi đang đi làm", "chu_de": "lao-dong", "dieu": ["tieu-chuan-lao-dong#65", "tieu-chuan-lao-dong#66", "tieu-chuan-lao-dong#67"]},
-    {"hoi": "Bị thương khi làm việc", "chu_de": "lao-dong", "dieu": ["tieu-chuan-lao-dong#75", "tieu-chuan-lao-dong#19"]},
-    {"hoi": "Muốn báo việc vi phạm cho cơ quan thanh tra", "chu_de": "lao-dong", "dieu": ["tieu-chuan-lao-dong#104"]}
+    {"hoi": "Mang thai, sinh con khi đang đi làm", "chu_de": "lao-dong", "dieu": ["tieu-chuan-lao-dong#65", "tieu-chuan-lao-dong#66", "tieu-chuan-lao-dong#67", "binh-dang-viec-lam#9", "binh-dang-viec-lam#17"]},
+    {"hoi": "Bị thương khi làm việc", "chu_de": "lao-dong", "dieu": ["tieu-chuan-lao-dong#75", "tieu-chuan-lao-dong#19", "tai-nan-lao-dong#12-8", "tai-nan-lao-dong#13", "tai-nan-lao-dong#14", "tai-nan-lao-dong#42"]},
+    {"hoi": "Muốn báo việc vi phạm cho cơ quan thanh tra", "chu_de": "lao-dong", "dieu": ["tieu-chuan-lao-dong#104", "luong-toi-thieu#34"]},
+    {"hoi": "Lương thấp hơn mức tối thiểu của vùng", "chu_de": "lao-dong", "dieu": ["luong-toi-thieu#4", "luong-toi-thieu#9", "luong-toi-thieu#40"]},
+    {"hoi": "Bị tai nạn trên đường đi làm", "chu_de": "lao-dong", "dieu": ["tai-nan-lao-dong#7", "tai-nan-lao-dong#22", "tai-nan-lao-dong#22-2"]},
+    {"hoi": "Nghỉ việc rồi, xin trợ cấp thất nghiệp", "chu_de": "lao-dong", "dieu": ["bao-hiem-viec-lam#13", "bao-hiem-viec-lam#15", "bao-hiem-viec-lam#22", "bao-hiem-viec-lam#23", "bao-hiem-viec-lam#33"]},
+    {"hoi": "Xin nghỉ chăm con và trợ cấp khi nghỉ", "chu_de": "lao-dong", "dieu": ["nghi-cham-con#5", "nghi-cham-con#9-2", "nghi-cham-con#10", "bao-hiem-viec-lam#61-7"]},
+    {"hoi": "Con ốm, cần nghỉ hoặc giảm giờ làm", "chu_de": "lao-dong", "dieu": ["nghi-cham-con#16-2", "nghi-cham-con#23"]},
+    {"hoi": "Bị quấy rối tình dục ở chỗ làm", "chu_de": "lao-dong", "dieu": ["binh-dang-viec-lam#11", "binh-dang-viec-lam#23"]},
+    {"hoi": "Gia hạn visa, đơn chưa có kết quả mà visa đã hết hạn", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#21", "quan-ly-xuat-nhap-canh#20"]},
+    {"hoi": "Đổi visa sang loại khác", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#20", "quan-ly-xuat-nhap-canh#b1"]},
+    {"hoi": "Muốn làm thêm ngoài công việc của visa", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#19", "quan-ly-xuat-nhap-canh#73-2"]},
+    {"hoi": "Đổi công ty, nghỉ việc, chuyển trường, ly hôn", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#19-16", "quan-ly-xuat-nhap-canh#22-4"]},
+    {"hoi": "Chuyển nhà", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#19-9", "so-cu-tru#24", "so-cu-tru#22", "so-cu-tru#23", "so-cu-tru#52"]},
+    {"hoi": "Mới sang Nhật, cần khai báo nơi ở", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#19-7", "so-cu-tru#30-46"]},
+    {"hoi": "Mất thẻ cư trú", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#19-12", "quan-ly-xuat-nhap-canh#23"]},
+    {"hoi": "Sinh con tại Nhật, xin visa cho con", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#22-2"]},
+    {"hoi": "Về Việt Nam rồi quay lại Nhật", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#26-2", "quan-ly-xuat-nhap-canh#26"]},
+    {"hoi": "Xin vĩnh trú", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#22"]},
+    {"hoi": "Xin nhập quốc tịch Nhật", "chu_de": "cu-tru", "dieu": ["quoc-tich#5", "quoc-tich#7", "quoc-tich#6", "quoc-tich#8"]}
   ]
 }

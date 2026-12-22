@@ -28,6 +28,19 @@ enum Cmd {
     },
     /// Lập bảng mức phạt giao thông (data/giao-thong/muc-phat.json) từ nghị định trong kho.
     MucPhat,
+    /// Soát phần "Thay đổi gì?": tỷ lệ lệnh sửa đổi ghép được với điều cũ, từng văn bản. Có mã
+    /// văn bản thì in chữ cũ, chữ mới của văn bản đó.
+    ThayDoi {
+        /// Mã hoặc số hiệu văn bản sửa đổi.
+        van_ban: Option<String>,
+        /// Chỉ in các lệnh chưa ghép được.
+        #[arg(long)]
+        loi: bool,
+        /// Gộp mọi lần sửa rồi so với văn bản hợp nhất trong kho, từng điều đã bị sửa. Kèm số hiệu
+        /// văn bản hợp nhất thì in cả hai bản của các điều lệch.
+        #[arg(long)]
+        doi_chieu: bool,
+    },
     /// Thu thập văn bản mới từ Công báo (congbao.chinhphu.vn), rồi dựng lại KB.
     Crawl {
         /// Loại văn bản, cách nhau dấu phẩy (vd. luat,nghi-dinh,van-ban-hop-nhat) hoặc "all".
@@ -636,6 +649,12 @@ fn main() -> Result<()> {
                 std::process::exit(2);
             }
         }
+        Cmd::ThayDoi {
+            doi_chieu: true,
+            van_ban,
+            ..
+        } => doi_chieu_hop_nhat(&cli.root, van_ban.as_deref())?,
+        Cmd::ThayDoi { van_ban, loi, .. } => in_thay_doi(&cli.root, van_ban.as_deref(), loi)?,
         Cmd::TraLoi { ghi } => {
             if ghi {
                 let n = luat::web::tra_loi::ghi_bam(&cli.root)?;
@@ -705,5 +724,131 @@ fn run_build(store: &Store) -> Result<()> {
             g.canh_bao
         );
     }
+    Ok(())
+}
+
+fn in_thay_doi(root: &std::path::Path, van_ban: Option<&str>, chi_loi: bool) -> anyhow::Result<()> {
+    let kho = luat::thay_doi::nap(root)?;
+    let mo = |id: &str| luat::web::search::load_doc(root, id).ok();
+    let ten = |id: &str| {
+        kho.tra
+            .muc(id)
+            .map_or_else(|| id.to_string(), |m| m.so.clone())
+    };
+    let chon = van_ban.map(|v| kho.tra.theo_so(v).unwrap_or(v).to_string());
+    let (mut tong, mut duoc) = (0, 0);
+    for l in kho.lan_sua() {
+        if chon.as_ref().is_some_and(|c| *c != l.id) {
+            continue;
+        }
+        for s in kho.so_sanh(&l.id, mo) {
+            let ok = s.muc.iter().filter(|m| m.loi.is_none()).count();
+            tong += s.muc.len();
+            duoc += ok;
+            println!(
+                "{}\t{}\t{}\t{}\t{ok}/{}\tthiếu: {}",
+                ten(&l.id),
+                l.id,
+                l.ngay.map(|n| n.to_string()).unwrap_or_default(),
+                ten(&s.goc),
+                s.muc.len(),
+                s.thieu_lan.join(", ")
+            );
+            for m in &s.muc {
+                if (chon.is_none() && !chi_loi) || (chi_loi && m.loi.is_none()) {
+                    continue;
+                }
+                println!(
+                    "  [{}] {} | {}",
+                    m.lenh.vi_tri.nhan(),
+                    m.lenh.cau.chars().take(200).collect::<String>(),
+                    m.loi.unwrap_or("")
+                );
+                if chon.is_some() && !chi_loi {
+                    for x in m.cu.iter().flatten() {
+                        println!("    - {x}");
+                    }
+                    for x in m.moi.iter().flatten() {
+                        println!("    + {x}");
+                    }
+                }
+            }
+        }
+    }
+    println!("Ghép được {duoc}/{tong} lệnh.");
+    Ok(())
+}
+
+/// Độ giống của hai đoạn theo số từ chung (hệ số Dice), bỏ dấu câu và số chú thích.
+fn do_giong(a: &str, b: &str) -> f64 {
+    let tu = |s: &str| {
+        let mut m = std::collections::HashMap::<String, i32>::new();
+        for w in luat::sua_doi::gap(s).split(|c: char| !c.is_alphabetic()) {
+            if !w.is_empty() {
+                *m.entry(w.to_string()).or_default() += 1;
+            }
+        }
+        m
+    };
+    let (a, b) = (tu(a), tu(b));
+    let tong: i32 = a.values().chain(b.values()).sum();
+    let chung: i32 = a.iter().map(|(k, n)| *n.min(b.get(k).unwrap_or(&0))).sum();
+    if tong == 0 {
+        1.0
+    } else {
+        f64::from(2 * chung) / f64::from(tong)
+    }
+}
+
+/// So bản tự gộp với văn bản hợp nhất của Văn phòng Quốc hội có trong kho.
+fn doi_chieu_hop_nhat(root: &std::path::Path, chi: Option<&str>) -> anyhow::Result<()> {
+    let kho = luat::thay_doi::nap(root)?;
+    let (mut tong, mut khop) = (0, 0);
+    for (id, ten, ngay) in luat::thay_doi::hop_nhat(root)? {
+        let hn = luat::web::search::load_doc(root, &id)?;
+        if chi.is_some_and(|c| c != id && c != hn.so_ky_hieu) {
+            continue;
+        }
+        let Some(goc) = kho.tra.tim(&ten, ngay, &id).into_iter().next() else {
+            continue;
+        };
+        let goc = luat::web::search::load_doc(root, &goc)?;
+        let ban = kho.gop_den(&goc, ngay);
+        let ban_hn = luat::sua_doi::BanGoc::tu(&hn);
+        let (mut n, mut k, mut lech) = (0, 0, Vec::new());
+        for d in ban
+            .dieu
+            .iter()
+            .filter(|d| !d.da_sua.is_empty() && d.thieu.is_empty() && d.ten != "(được bãi bỏ)")
+        {
+            let Some(h) = ban_hn.dieu.iter().find(|h| h.so == d.so) else {
+                continue;
+            };
+            let t = |d: &luat::sua_doi::Dieu| format!("{} {}", d.ten, d.dong.join(" "));
+            let g = do_giong(&t(d), &t(h));
+            n += 1;
+            if g >= 0.97 {
+                k += 1;
+            } else {
+                lech.push(format!("Điều {} {:.2}", d.so, g));
+                if chi.is_some() {
+                    println!("== Điều {} ({g:.2}), sửa bởi {:?}", d.so, d.da_sua);
+                    println!("  tự gộp: {}\n  hợp nhất: {}", t(d), t(h));
+                }
+            }
+        }
+        if n > 0 {
+            println!(
+                "{}\t{}\t{}\t{k}/{n}\t{}",
+                hn.so_ky_hieu,
+                ngay.map(|n| n.to_string()).unwrap_or_default(),
+                goc.so_ky_hieu,
+                lech.join(", ")
+            );
+        }
+        tong += n;
+        khop += k;
+    }
+    println!("Khớp {khop}/{tong} điều đã bị sửa.");
     Ok(())
 }

@@ -2018,3 +2018,53 @@ fn van_ban_moi_ba_thang() {
     assert!(html::home_at(&app, sau).contains("Kho chưa có văn bản nào ban hành từ 01/03/2027"));
     let _ = fs::remove_dir_all(&root);
 }
+
+/// "Thay đổi gì?": trang so sánh, dấu ở trang luật gốc và ở trang luật sửa đổi.
+#[test]
+fn thay_doi_gi() {
+    let root = fixture("thay-doi");
+    let sua = serde_json::json!({
+        "id": "congbao-2", "so_ky_hieu": "10/2026/QH16", "loai": "Luật", "co_quan": "QUỐC HỘI",
+        "ngay_ban_hanh": "2026-01-18", "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai",
+        "nguon": {"ten": "Công báo", "url": "https://congbao.chinhphu.vn/van-ban/x-2.htm",
+                  "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []},
+        "kb_path": "kb/y.md", "so_dieu": 1,
+        "cau_truc": [{"kind": "dieu", "so": "1", "tieu_de": "Sửa đổi, bổ sung một số điều của Luật Đất đai", "noi_dung": [
+            "1. Sửa đổi, bổ sung Điều 1 như sau:",
+            "“Điều 1. Phạm vi điều chỉnh",
+            "Luật này quy định về quyền sở hữu <đất đai>.”.",
+            "2. Bãi bỏ Điều 77."
+        ]}]
+    });
+    fs::write(root.join("data/van-ban/congbao-2.json"), sua.to_string()).unwrap();
+    let p = root.join("data/catalog.json");
+    let mut cat: serde_json::Value = serde_json::from_slice(&fs::read(&p).unwrap()).unwrap();
+    cat["van_ban"]
+        .as_array_mut()
+        .unwrap()
+        .push(serde_json::json!({
+        "id": "congbao-2", "so_ky_hieu": "10/2026/QH16", "loai": "Luật", "co_quan": "QUỐC HỘI",
+        "ngay_ban_hanh": "2026-01-18", "ngay_hieu_luc": null,
+        "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai", "so_dieu": 1,
+        "kb_path": "kb/y.md", "nguon": ""}));
+    fs::write(&p, cat.to_string()).unwrap();
+    let app = load_app(&root);
+    app.thay_doi.lay();
+
+    let d = luat::web::search::load_doc(&root, "congbao-2").unwrap();
+    let t = luat::web::doi::trang(&app, &d).expect("có trang so sánh");
+    assert!(t.contains(r#"id="l1-dieu-1""#), "{t}");
+    assert!(t.contains("<del>chế độ</del>") && t.contains("<ins>quyền</ins>"));
+    assert!(!t.contains("<đất đai>"), "nội dung phải được thoát HTML");
+    // Lệnh không ghép được vẫn hiện, kèm lý do.
+    assert!(t.contains("Chưa ghép được 1 câu lệnh") && t.contains("Bãi bỏ Điều 77"));
+    assert!(html::van_ban(&app, &d).contains(r#"href="/luat/thay-doi/congbao-2""#));
+
+    let goc = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    assert!(luat::web::doi::trang(&app, &goc).is_none());
+    let h = html::van_ban(&app, &goc);
+    assert!(h.contains(r#"href="/luat/thay-doi/congbao-2#l1-dieu-1""#));
+    assert!(h.contains("Đây là bản ban hành ban đầu"));
+    assert!(luat::web::doi::danh_sach(&app).contains("Luật 10/2026/QH16"));
+    let _ = fs::remove_dir_all(&root);
+}
