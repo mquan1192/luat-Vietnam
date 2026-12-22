@@ -157,7 +157,7 @@ pub fn trang(app: &App, n: &Nhom, q: &str) -> Result<String> {
     }
     let _ = write!(
         s,
-        r#"<form class="gt-f" action="{}{DUONG}/{}" method="get" role="search" aria-label="{}"><input type="search" name="q" value="{}" placeholder="Ví dụ: {}" aria-label="{}"><button>Tra bảng</button></form><p class="tb-luu">{}</p>"#,
+        r#"<form class="gt-f" action="{}{DUONG}/{}" method="get" role="search" aria-label="{}"><input type="search" name="q" value="{}" placeholder="Ví dụ: {}" aria-label="{}"><button>Tìm trong bảng</button></form><p class="tb-luu">{}</p>"#,
         app.base,
         n.khoa,
         n.ten,
@@ -181,7 +181,7 @@ pub fn trang(app: &App, n: &Nhom, q: &str) -> Result<String> {
         for v in n.vi_du {
             let _ = write!(
                 s,
-                r#"<a class="pill" href="{}{DUONG}/{}?q={}">{v}</a>"#,
+                r#"<a class="pill" lang="vi" href="{}{DUONG}/{}?q={}">{v}</a>"#,
                 app.base,
                 n.khoa,
                 qs(v)
@@ -193,7 +193,7 @@ pub fn trang(app: &App, n: &Nhom, q: &str) -> Result<String> {
             for c in &sua {
                 let _ = write!(
                     s,
-                    r#"<li><a href="{}/van-ban/{}">{}</a>{}: {}</li>"#,
+                    r#"<li><a href="{}/van-ban/{}">{}</a>{}: <span data-ten>{}</span></li>"#,
                     app.base,
                     esc(&c.id),
                     esc(&c.so_ky_hieu),
@@ -270,7 +270,7 @@ pub fn trang(app: &App, n: &Nhom, q: &str) -> Result<String> {
                 .collect();
             let _ = write!(
                 s,
-                r#"<p class="tb-luu">Không có dòng khớp trong bảng của các văn bản sửa đổi: {}. Các văn bản này có thể sửa bằng lời ở phần điều khoản.</p>"#,
+                r#"<p class="tb-luu">Không có dòng khớp trong bảng của các văn bản sửa đổi: <span translate="no">{}</span>. Các văn bản này có thể sửa bằng lời ở phần điều khoản.</p>"#,
                 v.join(", ")
             );
         }
@@ -320,7 +320,7 @@ fn hiep_dinh(app: &App, q: &str) -> String {
     for (t, c) in v {
         let _ = write!(
             s,
-            r#"<li><a href="{}/van-ban/{}/bang{}">{}</a> ({})</li>"#,
+            r#"<li><a data-ten href="{}/van-ban/{}/bang{}">{}</a> ({})</li>"#,
             app.base,
             esc(&c.id),
             if q.is_empty() {

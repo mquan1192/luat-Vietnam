@@ -2114,7 +2114,7 @@ fn anh_bang_du_file() {
 
 #[test]
 fn tra_bang_va_luong_toi_thieu() {
-    use luat::web::{luong_vung, tra_bang};
+    use luat::web::{da_ngu, luong_vung, tra_bang};
     let root = fixture("tra-bang");
     let app = load_app(&root);
     let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
@@ -2139,6 +2139,7 @@ fn tra_bang_va_luong_toi_thieu() {
     them("congbao-46568", "con_hieu_luc");
     them("congbao-470908", "chua_co_hieu_luc");
     them("congbao-468796", "con_hieu_luc");
+    them("congbao-44912", "con_hieu_luc");
     app.luong_vung = luong_vung::nap(&root, &app.catalog);
     assert_eq!(app.luong_vung.len(), 2);
 
@@ -2165,6 +2166,27 @@ fn tra_bang_va_luong_toi_thieu() {
     let p = tra_bang::trang(&app, n, "7664-41-7").unwrap();
     assert!(p.contains("7664-41-7</td>") && p.contains("NH3"));
     assert!(tra_bang::the_tim(&app, "7664-41-7").contains("/tra-bang/hoa-chat?q=7664-41-7"));
+    // Bản tiếng Anh, tiếng Nhật: câu giao diện dịch đủ; bảng, địa danh, tên văn bản giữ nguyên.
+    let pc = tra_bang::nhom(&app, "phong-chay").unwrap();
+    for h in [
+        tra_bang::chinh(&app).unwrap(),
+        tra_bang::trang(&app, n, "").unwrap(),
+        tra_bang::trang(&app, n, "7664-41-7").unwrap(),
+        tra_bang::trang(&app, n, "khongco").unwrap(),
+        tra_bang::trang(&app, pc, "karaoke").unwrap(),
+        luong_vung::trang(&app, "", "", nay).unwrap(),
+        luong_vung::trang(&app, "Trần Phú", "", nay).unwrap(),
+        luong_vung::trang(&app, "", "Cao Bằng", nay).unwrap(),
+        luong_vung::trang(&app, "Bảo Lạc", "Cao Bằng", nay).unwrap(),
+        luong_vung::trang(&app, "khongco", "", nay).unwrap(),
+        tra_bang::the_tim(&app, "7664-41-7"),
+        luong_vung::the_tim(&app, "lương tối thiểu Thủ Đức", nay),
+    ] {
+        for nn in [da_ngu::Nn::En, da_ngu::Nn::Ja] {
+            let thieu = da_ngu::dich_soat(nn, "/luat", &h).1;
+            assert!(thieu.is_empty(), "câu chưa dịch: {thieu:?}");
+        }
+    }
     // Kho không có biểu thuế thì không dẫn tới trang trống; số hiệu văn bản không phải mã hàng.
     assert!(tra_bang::the_tim(&app, "8703.23.61").is_empty());
     assert!(tra_bang::the_tim(&app, "31/2024/QH15").is_empty());
