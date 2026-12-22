@@ -264,7 +264,7 @@ impl Nghia {
             }
         }
         let t = std::time::Instant::now();
-        match (self.nhung)(q) {
+        match (self.nhung)(&super::tu_dien::dien_viet_tat(q)) {
             Ok((v, nguon)) => {
                 let ms = t.elapsed().as_millis().min(u32::MAX as u128) as u32;
                 let v = std::sync::Arc::new(v);
