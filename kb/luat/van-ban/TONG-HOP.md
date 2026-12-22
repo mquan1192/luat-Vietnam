@@ -9,7 +9,7 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 - Văn bản ban hành gần nhất trong kho: 16/12/2026
 - Văn bản ban hành sớm nhất trong kho: 01/10/1945
 - Tổng số văn bản: 10.073
-- Tổng số điều đã tách: 212.866
+- Tổng số điều đã tách: 212.880
 - Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 163
 
 ## Trạng thái theo nguồn và loại
