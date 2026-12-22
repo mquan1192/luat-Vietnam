@@ -319,6 +319,21 @@ pub fn linh_vuc(trich_yeu: &str) -> Vec<String> {
         .collect()
 }
 
+/// Bậc của loại văn bản nhắc sau cùng trong `s` (chữ thường): 0 luật, 1 nghị quyết, 2 nghị định...
+fn bac_nhac(s: &str) -> Option<usize> {
+    const BAC: [&[&str]; 4] = [
+        &["luật ", "pháp lệnh "],
+        &["nghị quyết "],
+        &["nghị định "],
+        &["quyết định ", "thông tư ", "chỉ thị "],
+    ];
+    BAC.iter()
+        .enumerate()
+        .flat_map(|(i, ds)| ds.iter().filter_map(move |k| s.rfind(k).map(|p| (p, i))))
+        .max()
+        .map(|x| x.1)
+}
+
 fn re_so() -> &'static regex::Regex {
     static R: OnceLock<regex::Regex> = OnceLock::new();
     R.get_or_init(|| {
@@ -571,6 +586,8 @@ fn re_dan_thuan() -> &'static regex::Regex {
 /// và có phải vì chữ "tại" (cách hiểu đó lan sang số hiệu nối liền sau).
 #[derive(Clone, Copy)]
 struct SoTruoc {
+    /// Bậc của loại văn bản mang số này (xem `bac_nhac`).
+    bac: Option<usize>,
     ve_dau: usize,
     het: usize,
     mot_phan: bool,
@@ -691,6 +708,16 @@ fn doc_hieu_luc(dong: &[String]) -> (Vec<HieuLuc>, Option<NaiveDate>) {
                 .unwrap_or(0);
             let dan = ve_l[dan_dau..].trim();
             let cung_ve = truoc_so.filter(|t| t.ve_dau == ve_dau);
+            // "Nghị quyết số A về việc thi hành Bộ luật Hình sự số B hết hiệu lực": B nằm trong tên
+            // của A. Nhận ra vì B thuộc loại cao hơn A và đứng sau chữ "về" trong tên A.
+            if let Some(t) = cung_ve {
+                let trong = line[t.het..m.start()].to_lowercase();
+                if trong.contains(" về ") && bac_nhac(&trong).zip(t.bac).is_some_and(|(b, a)| b < a)
+                {
+                    continue;
+                }
+            }
+            let bac_so = bac_nhac(&ve_l);
             // Số hiệu đứng sát số trước ("... tại Nghị định số A và Nghị định số B"): cùng cách hiểu.
             let sat = cung_ve.filter(|t| line[t.het..m.start()].chars().count() <= 30);
             let (mut cach, mut tai) = if dan.is_empty() || dan == "số" {
@@ -723,6 +750,7 @@ fn doc_hieu_luc(dong: &[String]) -> (Vec<HieuLuc>, Option<NaiveDate>) {
             };
             let mot_phan = !nen_toan_bo || cach == Dan::MotPhan;
             truoc_so = Some(SoTruoc {
+                bac: bac_so,
                 ve_dau,
                 het: m.end(),
                 mot_phan,
@@ -1116,6 +1144,20 @@ mod tests {
         assert_eq!(nam_sau(" ngày 20/1/1995"), Some(1995));
         assert_eq!(nam_sau(" của Chính phủ ngày 20/1/1995"), None);
         assert!(re_co_nam().is_match("43/2014/NĐ-CP") && !re_co_nam().is_match("30/CP"));
+    }
+
+    /// Số hiệu nằm trong tên của văn bản hết hiệu lực không phải là văn bản hết hiệu lực.
+    #[test]
+    fn so_trong_ten_van_ban_het_hieu_luc() {
+        let (ds, _) = doc_hieu_luc(&["2. Nghị quyết số 109/2015/QH13 ngày 27 tháng 11 năm 2015 của Quốc hội về việc thi hành Bộ luật Hình sự số 100/2015/QH13 và Nghị quyết số 144/2016/QH13 ngày 29 tháng 6 năm 2016 của Quốc hội về việc lùi hiệu lực thi hành của Bộ luật Hình sự số 100/2015/QH13, Bộ luật Tố tụng hình sự số 101/2015/QH13, Luật Thi hành tạm giữ, tạm giam số 94/2015/QH13 hết hiệu lực kể từ ngày Nghị quyết này có hiệu lực thi hành.".to_string()]);
+        let so: Vec<&str> = ds.iter().map(|x| x.1.as_str()).collect();
+        assert_eq!(so, ["109/2015/QH13", "144/2016/QH13"]);
+        // Liệt kê các văn bản cùng loại thì mọi số đều tính.
+        let (ds, _) = doc_hieu_luc(&[
+            "Nghị định số 1/2010/NĐ-CP về phí, Nghị định số 2/2011/NĐ-CP về giá hết hiệu lực."
+                .to_string(),
+        ]);
+        assert_eq!(ds.len(), 2);
     }
 
     #[test]
