@@ -48,20 +48,23 @@ fn khoa_so(s: &str) -> Vec<(usize, String)> {
         .collect()
 }
 
+/// Các bản của một tên luật: (ngày ban hành, mã), cũ trước.
+type CacBan = Vec<(Option<NaiveDate>, String)>;
+
 /// Tra văn bản theo số hiệu hoặc tên luật nhắc trong một câu.
 #[derive(Debug, Default)]
 pub struct TraLuat {
     so: HashMap<String, String>,
     /// Tên luật đã gập dấu → các bản (ngày ban hành, mã), cũ trước. Xếp tên dài trước để "Luật Đầu
     /// tư công" không bị nhận thành "Luật Đầu tư".
-    ten: Vec<(String, Vec<(Option<NaiveDate>, String)>)>,
+    ten: Vec<(String, CacBan)>,
     thong_tin: HashMap<String, Muc>,
 }
 
 impl TraLuat {
     pub fn tu(ds: impl IntoIterator<Item = Muc>) -> Self {
         let mut t = TraLuat::default();
-        let mut ten: HashMap<String, Vec<(Option<NaiveDate>, String)>> = HashMap::new();
+        let mut ten: HashMap<String, CacBan> = HashMap::new();
         let mut ds: Vec<Muc> = ds
             .into_iter()
             .filter(|m| m.la_luat() || m.loai == "Nghị định")
@@ -343,15 +346,14 @@ impl KhoSua {
         let het = ds[i + 1..]
             .iter()
             .position(|(p, _)| {
-                let truoc = &l.can_cu[..*p];
-                let g = gap(truoc);
-                let ve: String = g.rsplit([',', ';']).next().unwrap_or("").to_string();
-                let ve = ve.rsplit(" va ").next().unwrap_or("").trim().to_string();
-                !matches!(
-                    ve.trim_end_matches('.'),
-                    "luat so" | "so" | "" | "nghi đinh so"
-                ) && !ve.contains("theo")
-                    && !ve.contains("boi")
+                // Chữ giữa chữ "Luật" gần nhất và số hiệu là tên luật; chỉ có "số" là một lần sửa.
+                let g = gap(&l.can_cu[..*p]);
+                let ten = ["luat ", "nghi đinh ", "phap lenh "]
+                    .iter()
+                    .filter_map(|k| g.rfind(k).map(|i| i + k.len()))
+                    .max()
+                    .map_or("", |i| g[i..].trim());
+                !matches!(ten.trim_end_matches('.'), "so" | "") && !ten.contains(['/', ',', ';'])
             })
             .map_or(ds.len(), |p| i + 1 + p);
         ds[i + 1..het]
@@ -393,8 +395,18 @@ fn doc_danh_muc(root: &std::path::Path) -> anyhow::Result<Vec<MucDanhMuc>> {
     Ok(c.van_ban)
 }
 
-/// Dựng `KhoSua` từ thư mục dữ liệu (dùng cho lệnh `luat thay-doi`).
+/// Dựng `KhoSua` từ thư mục dữ liệu, gồm luật và nghị định (dùng cho lệnh `luat thay-doi`).
 pub fn nap(root: &std::path::Path) -> anyhow::Result<KhoSua> {
+    nap_loc(root, |_| true)
+}
+
+/// Như `nap` nhưng chỉ luật, bộ luật, pháp lệnh: phần đã đối chiếu với văn bản hợp nhất chính thức,
+/// dùng cho web.
+pub fn nap_luat(root: &std::path::Path) -> anyhow::Result<KhoSua> {
+    nap_loc(root, Muc::la_luat)
+}
+
+fn nap_loc(root: &std::path::Path, loc: impl Fn(&Muc) -> bool) -> anyhow::Result<KhoSua> {
     let ds = doc_danh_muc(root)?
         .into_iter()
         .map(|m| Muc {
@@ -405,6 +417,7 @@ pub fn nap(root: &std::path::Path) -> anyhow::Result<KhoSua> {
             ngay: m.ngay_ban_hanh,
             so_dieu: m.so_dieu,
         })
+        .filter(loc)
         .collect();
     Ok(KhoSua::dung(ds, |id| {
         crate::web::search::load_doc(root, id).ok()
@@ -508,7 +521,7 @@ mod tests {
                 &["1. Sửa đổi, bổ sung khoản 1 Điều 5 như sau:", "“1. Nhà nước ưu tiên du lịch.”."],
             )]),
             vb("s2", "30/2020/QH14", "Luật", "Luật Sửa đổi, bổ sung một số điều của Luật Du lịch", "2020-06-01",
-               "Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật Du lịch số 10/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 20/2018/QH14 và Luật số 25/2019/QH14.",
+               "Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật Du lịch số 10/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 20/2018/QH14 và Luật số 25/2019/QH14; Luật Đầu tư theo phương thức đối tác công tư số 64/2020/QH14.",
                &[(
                 "1",
                 "Sửa đổi, bổ sung một số điều của Luật Du lịch",

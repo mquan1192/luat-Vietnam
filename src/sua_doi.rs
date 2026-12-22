@@ -13,7 +13,10 @@ use std::sync::OnceLock;
 macro_rules! re {
     ($s:expr) => {{
         static R: OnceLock<Regex> = OnceLock::new();
-        R.get_or_init(|| Regex::new($s).expect("biểu thức chính quy viết sẵn"))
+        // OnceLock chỉ dựng một lần, kể cả khi gọi trong vòng lặp.
+        #[allow(clippy::regex_creation_in_loops)]
+        let r = R.get_or_init(|| Regex::new($s).expect("biểu thức chính quy viết sẵn"));
+        r
     }};
 }
 
@@ -1507,8 +1510,7 @@ fn cho_them(dong: &[String], l: &Lenh) -> Option<usize> {
             Nhan::Khoan(x) if v.bac() == 2 => Some(x),
             _ => None,
         })
-        .filter(|x| thu_tu(x) < moi)
-        .last()?;
+        .rfind(|x| thu_tu(x) < moi)?;
     let t = thu_tu(&truoc);
     if l.viec == Viec::Sua && moi.0 > t.0 + 1 {
         return None;
