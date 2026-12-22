@@ -552,6 +552,14 @@ fn tinh_huong(app: &App) -> String {
             esc(q)
         );
     }
+    if !super::tra_bang::cac_trang(app).is_empty() {
+        let _ = write!(
+            s,
+            r#"<a href="{}{}"><b>Tra bảng</b><small>lương tối thiểu, thuế suất, hóa chất</small></a>"#,
+            app.base,
+            super::tra_bang::DUONG
+        );
+    }
     s.push_str("</div></section>");
     s
 }
@@ -2516,6 +2524,7 @@ pub fn results_ex(
     // Phần nạp sau đứng trên cùng (người đọc đi từ trên xuống); kết quả tìm nhanh ở dưới.
     if page == 0 && !f.td && f.sx.is_empty() {
         let cau = r.them_dau.as_deref().unwrap_or(q);
+        s.push_str(&super::luong_vung::the_tim(app, cau, today_vn()));
         let the = soan_san(app, cau);
         s.push_str(&the);
         s.push_str(&super::giao_thong::the_tim(
@@ -2530,6 +2539,7 @@ pub fn results_ex(
             app,
             r.them_dau.as_deref().unwrap_or(q),
         ));
+        s.push_str(&super::tra_bang::the_tim(app, q));
     }
     s.push_str(&ai_chon_khung(app, q, f, xem, page, r));
     if let Some(d) = &r.so_do {
@@ -2821,16 +2831,8 @@ impl Ngu<'_> {
         out
     }
 
-    /// Một dòng nội dung: bảng giữ như cũ; trong điều thì tách khoản, điểm, gạch đầu dòng.
-    fn dong(&mut self, s: &mut String, line: &str, in_table: &mut bool) {
-        if line.starts_with("| ") && line.ends_with(" |") {
-            render_line(s, line, in_table);
-            return;
-        }
-        if *in_table {
-            s.push_str("</table>");
-            *in_table = false;
-        }
+    /// Một dòng nội dung ngoài bảng; trong điều thì tách khoản, điểm, gạch đầu dòng.
+    fn dong(&mut self, s: &mut String, line: &str) {
         if self.art.is_empty() {
             let _ = write!(s, "<p>{}</p>", self.lien_ket(&esc(line)));
             return;
@@ -2903,26 +2905,6 @@ fn neo_van_ban(d: &VanBan) -> std::collections::HashSet<String> {
         out.insert(a);
     }
     out
-}
-
-fn render_line(s: &mut String, line: &str, in_table: &mut bool) {
-    if let Some(inner) = line.strip_prefix("| ").and_then(|l| l.strip_suffix(" |")) {
-        if !*in_table {
-            s.push_str("<table>");
-            *in_table = true;
-        }
-        s.push_str("<tr>");
-        for c in inner.split(" | ") {
-            let _ = write!(s, "<td>{}</td>", esc(c));
-        }
-        s.push_str("</tr>");
-        return;
-    }
-    if *in_table {
-        s.push_str("</table>");
-        *in_table = false;
-    }
-    let _ = write!(s, "<p>{}</p>", esc(line));
 }
 
 /// Thẻ "Đọc nhanh": lối tắt tới các điều người đọc thường tìm trước (phạm vi, đối tượng, giải thích
@@ -3205,7 +3187,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     };
     let mut toc = String::new();
     let mut body = String::new();
-    let mut in_table = false;
+    let mut so_bang = 0;
     let mut in_art = false;
     let mut ngu = Ngu {
         app,
@@ -3226,10 +3208,6 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             Kind::Muc => ("h3", 2),
             Kind::Dieu => ("h4", 3),
         };
-        if in_table {
-            body.push_str("</table>");
-            in_table = false;
-        }
         if in_art {
             body.push_str("</section>");
             in_art = false;
@@ -3319,12 +3297,23 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         };
         ngu.khoan = None;
         ngu.trong_diem = false;
+        let mut bang: Vec<Vec<&str>> = vec![];
         for line in &n.noi_dung {
-            ngu.dong(&mut body, line, &mut in_table);
+            if let Some(o) = super::bang::o_dong(line) {
+                bang.push(o);
+                continue;
+            }
+            if !bang.is_empty() {
+                so_bang += 1;
+                body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
+                bang.clear();
+            }
+            ngu.dong(&mut body, line);
         }
-    }
-    if in_table {
-        body.push_str("</table>");
+        if !bang.is_empty() {
+            so_bang += 1;
+            body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
+        }
     }
     if in_art {
         body.push_str("</section>");
@@ -3462,7 +3451,12 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         },
         ngay_tai.split(' ').next().unwrap_or(""),
     );
-    let nhanh = format!("{}{}", doc_nhanh(d), tim_trong(d));
+    let nhanh = format!(
+        "{}{}{}",
+        doc_nhanh(d),
+        tim_trong(d),
+        super::bang::o_tim(app, d)
+    );
     // Văn bản hết hiệu lực: cảnh báo đầu phần nội dung.
     let het = if d.tinh_trang == "het_hieu_luc" {
         let goi = if d.quan_he.is_empty() && d.bi_tac_dong.is_empty() {
@@ -3567,6 +3561,13 @@ pub fn huong_dan(app: &App) -> String {
             s,
             r#"<section class="hd-s"><h2><b class="num">+</b>Biển báo và vạch kẻ đường</h2><div><p>Trang <a href="{b}{}">Biển báo và vạch kẻ đường</a> hiện hình, mã, ý nghĩa và mục quy định của từng biển. Gõ tên (ví dụ "cấm rẽ trái"), mã (ví dụ "P.123") hoặc chọn nhóm. Ở ô tìm chung, gõ mã biển hoặc thêm chữ "biển báo" cũng ra hình. Hình và lời tách từ bản Công báo của quy chuẩn.</p></div></section>"#,
             super::bien_bao::DUONG
+        );
+    }
+    if !super::tra_bang::cac_trang(app).is_empty() {
+        let _ = write!(
+            s,
+            r#"<section class="hd-s"><h2><b class="num">+</b>Tra bảng</h2><div><p>Trang <a href="{b}{}">Tra bảng</a> gom các bảng hay tra: lương tối thiểu theo xã, phường; thuế xuất khẩu, nhập khẩu theo mã hàng; danh mục hóa chất; phòng cháy, chữa cháy. Mỗi bảng tìm cả trong văn bản gốc và văn bản sửa đổi còn hiệu lực, dòng tìm được kèm hàng tiêu đề và các dòng cấp trên. Văn bản khác có bảng dài cũng có ô "Tra trong bảng" ở đầu trang.</p></div></section>"#,
+            super::tra_bang::DUONG
         );
     }
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
