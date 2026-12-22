@@ -832,7 +832,13 @@ fn doi_chieu_hop_nhat(root: &std::path::Path, chi: Option<&str>) -> anyhow::Resu
             }
         }
         if n > 0 {
-            println!("{}\t{}\t{}\t{k}/{n}\t{}", hn.so_ky_hieu, ngay.map(|n| n.to_string()).unwrap_or_default(), goc.so_ky_hieu, lech.join(", "));
+            println!(
+                "{}\t{}\t{}\t{k}/{n}\t{}",
+                hn.so_ky_hieu,
+                ngay.map(|n| n.to_string()).unwrap_or_default(),
+                goc.so_ky_hieu,
+                lech.join(", ")
+            );
         }
         tong += n;
         khop += k;

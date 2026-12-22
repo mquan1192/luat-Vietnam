@@ -81,19 +81,26 @@ impl TraLuat {
             }
             if m.la_luat() {
                 let g = gap(m.ten.trim().trim_end_matches('.'));
-                let g = if g.starts_with("luat ") || g.starts_with("bo luat ") || g.starts_with("phap lenh ") {
+                let g = if g.starts_with("luat ")
+                    || g.starts_with("bo luat ")
+                    || g.starts_with("phap lenh ")
+                {
                     g
                 } else {
                     format!("{} {g}", gap(&m.loai))
                 };
-                if !g.contains("sua đoi") && !g.contains("bo sung mot so") && g.chars().count() <= 110 {
+                if !g.contains("sua đoi")
+                    && !g.contains("bo sung mot so")
+                    && g.chars().count() <= 110
+                {
                     ten.entry(g).or_default().push((m.ngay, m.id.clone()));
                 }
             }
             t.thong_tin.insert(m.id.clone(), m);
         }
         t.ten = ten.into_iter().collect();
-        t.ten.sort_by(|a, b| b.0.len().cmp(&a.0.len()).then(a.0.cmp(&b.0)));
+        t.ten
+            .sort_by(|a, b| b.0.len().cmp(&a.0.len()).then(a.0.cmp(&b.0)));
         for (_, v) in &mut t.ten {
             v.sort();
         }
@@ -207,7 +214,8 @@ impl KhoSua {
             .filter(|m| m.so_dieu > 0 || m.la_luat())
             .filter(|m| {
                 let g = gap(&m.ten);
-                g.contains("sua đoi") || (m.la_luat() && m.ngay >= NaiveDate::from_ymd_opt(2005, 1, 1))
+                g.contains("sua đoi")
+                    || (m.la_luat() && m.ngay >= NaiveDate::from_ymd_opt(2005, 1, 1))
             })
             .collect();
         ung.sort_by(|a, b| a.ngay.cmp(&b.ngay).then(a.id.cmp(&b.id)));
@@ -215,7 +223,9 @@ impl KhoSua {
         let mut da: HashMap<(Option<NaiveDate>, String), usize> = HashMap::new();
         for m in ung {
             let Some(d) = mo(&m.id) else { continue };
-            let nhom = sua_doi::doc(&d, &|s| tra.tim(s, d.ngay_ban_hanh, &d.id).into_iter().next());
+            let nhom = sua_doi::doc(&d, &|s| {
+                tra.tim(s, d.ngay_ban_hanh, &d.id).into_iter().next()
+            });
             if nhom.is_empty() {
                 continue;
             }
@@ -337,16 +347,16 @@ impl KhoSua {
                 let g = gap(truoc);
                 let ve: String = g.rsplit([',', ';']).next().unwrap_or("").to_string();
                 let ve = ve.rsplit(" va ").next().unwrap_or("").trim().to_string();
-                !matches!(ve.trim_end_matches('.'), "luat so" | "so" | "" | "nghi đinh so")
-                    && !ve.contains("theo")
+                !matches!(
+                    ve.trim_end_matches('.'),
+                    "luat so" | "so" | "" | "nghi đinh so"
+                ) && !ve.contains("theo")
                     && !ve.contains("boi")
             })
             .map_or(ds.len(), |p| i + 1 + p);
         ds[i + 1..het]
             .iter()
-            .filter(|(_, k)| {
-                k.ends_with("/QH") || k.ends_with("/NĐ")
-            })
+            .filter(|(_, k)| k.ends_with("/QH") || k.ends_with("/NĐ"))
             .filter(|(_, k)| {
                 self.tra
                     .so
@@ -410,4 +420,177 @@ pub fn hop_nhat(
         .filter(|m| m.loai == "Văn bản hợp nhất" && m.so_ky_hieu.contains("VPQH") && m.so_dieu > 0)
         .map(|m| (m.id, m.trich_yeu, m.ngay_ban_hanh))
         .collect())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::sua_doi::Viec;
+
+    fn vb(
+        id: &str,
+        so: &str,
+        loai: &str,
+        ten: &str,
+        ngay: &str,
+        can_cu: &str,
+        dieu: &[(&str, &str, &[&str])],
+    ) -> VanBan {
+        let mut ct = vec![
+            serde_json::json!({"kind": "mo_dau", "so": "", "tieu_de": "", "noi_dung": [can_cu]}),
+        ];
+        for (so, ten, dong) in dieu {
+            ct.push(
+                serde_json::json!({"kind": "dieu", "so": so, "tieu_de": ten, "noi_dung": dong}),
+            );
+        }
+        serde_json::from_value(serde_json::json!({
+            "id": id, "so_ky_hieu": so, "loai": loai, "co_quan": "QUỐC HỘI",
+            "ngay_ban_hanh": ngay, "trich_yeu": ten,
+            "nguon": {"ten": "Công báo", "url": "https://example.invalid/", "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []},
+            "kb_path": "kb/x.md", "so_dieu": dieu.len(), "cau_truc": ct
+        }))
+        .expect("văn bản mẫu")
+    }
+
+    fn kho(ds: &[VanBan]) -> KhoSua {
+        let muc = ds
+            .iter()
+            .map(|d| Muc {
+                id: d.id.clone(),
+                so: d.so_ky_hieu.clone(),
+                loai: d.loai.clone(),
+                ten: d.trich_yeu.clone(),
+                ngay: d.ngay_ban_hanh,
+                so_dieu: d.so_dieu,
+            })
+            .collect();
+        KhoSua::dung(muc, |id| ds.iter().find(|d| d.id == id).cloned())
+    }
+
+    fn goc() -> VanBan {
+        vb(
+            "goc",
+            "10/2015/QH13",
+            "Luật",
+            "Luật Du lịch",
+            "2015-06-01",
+            "",
+            &[
+                (
+                    "1",
+                    "Phạm vi điều chỉnh",
+                    &["Luật này quy định về du lịch."],
+                ),
+                (
+                    "5",
+                    "Chính sách",
+                    &[
+                        "1. Nhà nước hỗ trợ du lịch.",
+                        "2. Bộ Du lịch có trách nhiệm:",
+                        "a) Lập quy hoạch;",
+                        "b) Kiểm tra cơ sở lưu trú.",
+                        "3. Khen thưởng.",
+                    ],
+                ),
+            ],
+        )
+    }
+
+    /// Lần sửa sau phải thấy chữ của lần sửa trước, không phải chữ của bản gốc.
+    #[test]
+    fn chu_cu_la_chu_ngay_truoc_lan_sua() {
+        let ds = [
+            goc(),
+            vb("s1", "20/2018/QH14", "Luật", "Luật Sửa đổi, bổ sung một số điều của Luật Du lịch", "2018-06-01", "", &[(
+                "1",
+                "Sửa đổi, bổ sung một số điều của Luật Du lịch",
+                &["1. Sửa đổi, bổ sung khoản 1 Điều 5 như sau:", "“1. Nhà nước ưu tiên du lịch.”."],
+            )]),
+            vb("s2", "30/2020/QH14", "Luật", "Luật Sửa đổi, bổ sung một số điều của Luật Du lịch", "2020-06-01",
+               "Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật Du lịch số 10/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 20/2018/QH14 và Luật số 25/2019/QH14.",
+               &[(
+                "1",
+                "Sửa đổi, bổ sung một số điều của Luật Du lịch",
+                &[
+                    "1. Sửa đổi, bổ sung khoản 1 Điều 5 như sau:",
+                    "“1. Nhà nước ưu tiên du lịch xanh.”.",
+                    "2. Bãi bỏ điểm b khoản 2 Điều 5.",
+                    "3. Thay thế cụm từ “Bộ Du lịch” bằng cụm từ “Bộ Văn hóa” tại khoản 2 Điều 5.",
+                    "4. Bãi bỏ Điều 99.",
+                ],
+            )]),
+        ];
+        let k = kho(&ds);
+        let mo = |id: &str| ds.iter().find(|d| d.id == id).cloned();
+        let s = k.so_sanh("s2", mo);
+        assert_eq!(s.len(), 1);
+        let m = &s[0].muc;
+        assert_eq!(s[0].goc, "goc");
+        assert_eq!(
+            m[0].cu.as_deref(),
+            Some(&["1. Nhà nước ưu tiên du lịch.".to_string()][..])
+        );
+        assert_eq!(
+            m[0].moi.as_deref(),
+            Some(&["1. Nhà nước ưu tiên du lịch xanh.".to_string()][..])
+        );
+        assert_eq!(m[0].da_sua, ["s1"]);
+        assert_eq!(m[1].lenh.viec, Viec::BaiBo);
+        assert_eq!(
+            m[1].cu.as_deref(),
+            Some(&["b) Kiểm tra cơ sở lưu trú.".to_string()][..])
+        );
+        assert!(
+            m[2].moi
+                .iter()
+                .flatten()
+                .any(|l| l.contains("Bộ Văn hóa có trách nhiệm")),
+            "{:?}",
+            m[2]
+        );
+        // Điều không có trong bản gốc: giữ câu lệnh và nói lý do, không lặng lẽ bỏ qua.
+        assert!(m[3].loi.is_some());
+        // Lần sửa được nhắc tới mà kho không có.
+        assert_eq!(s[0].thieu_lan, ["25/2019/QH14"]);
+    }
+
+    /// Luật được nêu tên không có trong kho thì không gán câu lệnh sang luật khác.
+    #[test]
+    fn khong_gan_nham_luat() {
+        let ds = [
+            goc(),
+            vb(
+                "s",
+                "20/2018/QH14",
+                "Luật",
+                "Luật Sửa đổi, bổ sung một số điều của Luật Du lịch, Luật Thể thao",
+                "2018-06-01",
+                "",
+                &[
+                    (
+                        "1",
+                        "Sửa đổi, bổ sung một số điều của Luật Thể thao",
+                        &["1. Bãi bỏ Điều 5."],
+                    ),
+                    (
+                        "2",
+                        "Sửa đổi, bổ sung một số điều của Luật Du lịch",
+                        &["1. Bãi bỏ Điều 1."],
+                    ),
+                ],
+            ),
+        ];
+        let k = kho(&ds);
+        let l = k.theo_id("s").expect("đọc được");
+        assert_eq!(l.nhom.len(), 1);
+        assert_eq!(l.nhom[0].lenh.len(), 1);
+        assert_eq!(l.nhom[0].lenh[0].vi_tri.dieu, "1");
+    }
+
+    #[test]
+    fn so_hieu_ocr() {
+        assert_eq!(khoa_so("Luật số 041/2024/QHI5")[0].1, "41/2024/QH");
+        assert_eq!(khoa_so("Nghị định 168/2024/NĐ-CP")[0].1, "168/2024/NĐ");
+    }
 }

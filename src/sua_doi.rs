@@ -131,7 +131,8 @@ pub struct Nhom {
     pub lenh: Vec<Lenh>,
 }
 
-const LOI_KHONG_HO_TRO: &str = "câu lệnh sửa phần mà máy chưa đọc được (tên chương, phụ lục, đoạn giữa khoản...)";
+const LOI_KHONG_HO_TRO: &str =
+    "câu lệnh sửa phần mà máy chưa đọc được (tên chương, phụ lục, đoạn giữa khoản...)";
 const LOI_THIEU_DIEU: &str = "không đọc được câu lệnh sửa điều nào";
 const LOI_THIEU_CHU: &str = "không thấy nội dung mới đi kèm câu lệnh";
 const LOI_NHIEU_LUAT: &str = "câu lệnh sửa nhiều luật cùng lúc, máy chưa tách được";
@@ -243,7 +244,14 @@ fn sua_so_ocr(g: &str) -> String {
         .replace_all(g, |c: &regex::Captures| {
             let so = c[3].replace(['i', 'l'], "1");
             let n = so.matches('§').count();
-            format!("{}{}{}{}{}", &c[1], &c[2], so.replace('§', "8"), " ".repeat(n), &c[4])
+            format!(
+                "{}{}{}{}{}",
+                &c[1],
+                &c[2],
+                so.replace('§', "8"),
+                " ".repeat(n),
+                &c[4]
+            )
         })
         .into_owned()
 }
@@ -348,7 +356,11 @@ fn cac_cho(g: &str, tus: &[(Tu, usize, usize)]) -> (Vec<Cho>, bool) {
             Tu::Canh(truoc) => canh = Some(*truoc),
             Tu::KhongHoTro => khong_ho_tro = true,
             Tu::Ten | Tu::MoDau => {
-                phan = if *t == Tu::Ten { Phan::Ten } else { Phan::MoDau };
+                phan = if *t == Tu::Ten {
+                    Phan::Ten
+                } else {
+                    Phan::MoDau
+                };
                 phan_het = *het;
                 // Chỗ này chờ đơn vị đứng sau (hoặc phạm vi của dòng cha) cho biết là của điều nào.
                 ds.push(Cho {
@@ -441,11 +453,7 @@ fn dau_dong(l: &str) -> (u8, &str) {
     let r = re!(r"^\s*(?:((?:\d|§){1,3}[a-zđ]?)\s?[.,]\s?|([a-zđ]{1,2}\d?)\s?\)\s?|[-–+]\s)");
     match r.captures(l) {
         Some(c) => (
-            if c.get(1).is_some() {
-                1
-            } else {
-                2
-            },
+            if c.get(1).is_some() { 1 } else { 2 },
             &l[c.get(0).map_or(0, |m| m.end())..],
         ),
         None => (0, l),
@@ -657,7 +665,11 @@ fn doc_cum(
             if let Some(i) = cum.iter().rposition(|x| !x.cu.is_empty()) {
                 // Mọi cụm liền nhau chưa có chỗ cùng nhận các chỗ này.
                 let mut a = i;
-                while a > 0 && cum[a - 1].cho.len() < cum[i].cho.len() + 1 && cum[a - 1].cho == cum[i].cho && !cum[a - 1].cu.is_empty() {
+                while a > 0
+                    && cum[a - 1].cho.len() < cum[i].cho.len() + 1
+                    && cum[a - 1].cho == cum[i].cho
+                    && !cum[a - 1].cu.is_empty()
+                {
                     a -= 1;
                 }
                 for x in &mut cum[a..=i] {
@@ -672,7 +684,10 @@ fn doc_cum(
                 if truoc.contains("lan luot") {
                     hong = true;
                 }
-                for x in cum.iter_mut().filter(|x| x.viec.is_none() && !x.cu.is_empty()) {
+                for x in cum
+                    .iter_mut()
+                    .filter(|x| x.viec.is_none() && !x.cu.is_empty())
+                {
                     x.viec = Some(Viec::ThayCum {
                         cu: x.cu.clone(),
                         moi: q.to_string(),
@@ -682,7 +697,10 @@ fn doc_cum(
             Some(Dong::Them) => {
                 let truoc_no = re!(r"\btruoc\b[^;]*$").is_match(truoc);
                 let canh = re!(r"\b(?:sau|truoc)\b[^;]*$").is_match(truoc);
-                match cum.last_mut().filter(|x| canh && x.viec.is_none() && !x.cu.is_empty()) {
+                match cum
+                    .last_mut()
+                    .filter(|x| canh && x.viec.is_none() && !x.cu.is_empty())
+                {
                     Some(x) => {
                         x.viec = Some(Viec::ThemCum {
                             them: x.cu.clone(),
@@ -859,10 +877,7 @@ fn noi_dong_lenh(dong: &[String]) -> Vec<String> {
     let mut out: Vec<String> = Vec::with_capacity(dong.len());
     for l in dong {
         // Dấu ngoặc kép gõ bằng hai dấu nháy đơn.
-        let l = &l
-            .replace("’’", "”")
-            .replace("‘‘", "“")
-            .replace("''", "\"");
+        let l = &l.replace("’’", "”").replace("‘‘", "“").replace("''", "\"");
         let noi = out.last().is_some_and(|t| {
             !t.trim_end().ends_with(['.', ';', ':', '”', '"'])
                 && dau_dong(t).0 > 0
@@ -883,7 +898,9 @@ fn noi_dong_lenh(dong: &[String]) -> Vec<String> {
 /// Cắt phần "đã được sửa đổi, bổ sung theo Luật số ..." đứng sau tên văn bản gốc.
 fn bo_lich_su(s: &str) -> String {
     let g = gap(s);
-    let n = re!(r"\b[dđ]a\s+[dđ]uoc\s+s[uư]a").find(&g).map(|m| g[..m.start()].chars().count());
+    let n = re!(r"\b[dđ]a\s+[dđ]uoc\s+s[uư]a")
+        .find(&g)
+        .map(|m| g[..m.start()].chars().count());
     match n {
         Some(n) => s.chars().take(n).collect(),
         None => s.to_string(),
@@ -893,11 +910,14 @@ fn bo_lich_su(s: &str) -> String {
 /// Phần tên trước đoạn mô tả nội dung của văn bản gốc: "Nghị định số 168/2024/NĐ-CP | của Chính
 /// phủ quy định chi tiết một số điều của Luật ...". Các luật nhắc ở phần sau không phải bị sửa.
 fn ten_dau(s: &str) -> String {
-    let s = bo_lich_su(s).replace(", Luật ", " của Luật ").replace(" và Luật ", " của Luật ");
+    let s = bo_lich_su(s)
+        .replace(", Luật ", " của Luật ")
+        .replace(" và Luật ", " của Luật ");
     let g = gap(&s);
-    let n = re!(r"\bcua\s+(?:chinh\s+phu|thu\s+tuong|bo\s+truong)|\b(?:quy\s+[dđ]inh|huong\s+dan)\s")
-        .find(&g)
-        .map_or(usize::MAX, |m| g[..m.start()].chars().count());
+    let n =
+        re!(r"\bcua\s+(?:chinh\s+phu|thu\s+tuong|bo\s+truong)|\b(?:quy\s+[dđ]inh|huong\s+dan)\s")
+            .find(&g)
+            .map_or(usize::MAX, |m| g[..m.start()].chars().count());
     s.chars().take(n).collect()
 }
 
@@ -1032,7 +1052,10 @@ fn doc_dieu(
                 pv = moi;
             } else {
                 let mut l = Vec::new();
-                let nd: Vec<String> = dong[i + 1..i + 1 + k].iter().map(|s| s.to_string()).collect();
+                let nd: Vec<String> = dong[i + 1..i + 1 + k]
+                    .iter()
+                    .map(|s| s.to_string())
+                    .collect();
                 doc_cau(con, &nd, &pv, x.so, &mut l);
                 // "Bỏ cụm từ ... tại Điều 101 của Luật Giáo dục, Điều 64 của Luật Giáo dục đại học":
                 // không biết điều nào của luật nào thì thà báo chưa ghép được còn hơn ghép nhầm.
@@ -1048,7 +1071,10 @@ fn doc_dieu(
             let tus = tach_tu(&g);
             if tus.iter().any(|t| matches!(t.0, Tu::DonVi(..))) {
                 let mut l = Vec::new();
-                let nd: Vec<String> = dong[i + 1..i + 1 + k].iter().map(|s| s.to_string()).collect();
+                let nd: Vec<String> = dong[i + 1..i + 1 + k]
+                    .iter()
+                    .map(|s| s.to_string())
+                    .collect();
                 doc_cau(con, &nd, &pv, x.so, &mut l);
                 dua(&luat, l);
             }
@@ -1343,7 +1369,10 @@ impl BanGoc {
                     let co_con = d.dong[a + 1..b]
                         .iter()
                         .any(|l| matches!(nhan_dong(l), Nhan::Diem(_)));
-                    if v.bac() == 2 && co_con && l.moi.len() == 1 && l.moi[0].trim_end().ends_with(':')
+                    if v.bac() == 2
+                        && co_con
+                        && l.moi.len() == 1
+                        && l.moi[0].trim_end().ends_with(':')
                     {
                         b = a + 1;
                     }
@@ -1406,9 +1435,7 @@ fn khoang(dong: &[String], v: &ViTri) -> Option<(usize, usize)> {
     }
     if !v.diem.is_empty() {
         a = (a..b).find(|&i| matches!(&nhan[i], Nhan::Diem(x) if *x == v.diem))?;
-        b = (a + 1..b)
-            .find(|&i| nhan[i] != Nhan::Khong)
-            .unwrap_or(b);
+        b = (a + 1..b).find(|&i| nhan[i] != Nhan::Khong).unwrap_or(b);
     }
     if v.phan == Phan::MoDau {
         let dau = if v.bac() == 1 { a } else { a + 1 };
@@ -1517,13 +1544,16 @@ fn thay_cum(s: &str, cu: &str, moi: &str) -> Option<String> {
         let mut co = false;
         while i < g.len() {
             let het = i + t.len();
-            let bien = |a: Option<&char>, b: &char| a.is_some_and(|c| c.is_alphanumeric()) && b.is_alphanumeric();
+            let bien = |a: Option<&char>, b: &char| {
+                a.is_some_and(|c| c.is_alphanumeric()) && b.is_alphanumeric()
+            };
             if het <= g.len()
                 && g[i..het] == t[..]
                 && !(i > 0 && bien(g.get(i - 1), &t[0]))
                 && !bien(g.get(het), &t[t.len() - 1])
             {
-                let hoa = goc[i].is_uppercase() && cu.chars().next().is_some_and(char::is_lowercase);
+                let hoa =
+                    goc[i].is_uppercase() && cu.chars().next().is_some_and(char::is_lowercase);
                 let mut m = moi.chars();
                 match m.next() {
                     Some(c) if hoa => out.extend(c.to_uppercase().chain(m)),
@@ -1544,4 +1574,91 @@ fn thay_cum(s: &str, cu: &str, moi: &str) -> Option<String> {
             .trim()
             .to_string(),
     )
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn dong(v: &[&str]) -> Vec<String> {
+        v.iter().map(|s| s.to_string()).collect()
+    }
+
+    fn ban() -> BanGoc {
+        BanGoc {
+            dieu: vec![Dieu {
+                so: "5".into(),
+                ten: "Chính sách".into(),
+                dong: dong(&[
+                    "1. Nhà nước hỗ trợ.",
+                    "2. Bộ có trách nhiệm:",
+                    "a) Lập quy hoạch;",
+                    "b) Kiểm tra.",
+                    "3. Khen thưởng.",
+                ]),
+                da_sua: Vec::new(),
+                thieu: Vec::new(),
+            }],
+        }
+    }
+
+    fn lenh(cau: &str, trich: &[&str]) -> Vec<Lenh> {
+        let mut out = Vec::new();
+        doc_cau(cau, &dong(trich), &PhamVi::default(), "1", &mut out);
+        out
+    }
+
+    #[test]
+    fn doc_nhieu_vi_tri() {
+        let l = lenh("Bãi bỏ điểm a khoản 2, khoản 3 Điều 5 và Điều 7", &[]);
+        let v: Vec<_> = l.iter().map(|x| x.vi_tri.nhan()).collect();
+        assert_eq!(v, ["điểm a khoản 2 Điều 5", "khoản 3 Điều 5", "Điều 7"]);
+        assert!(l.iter().all(|x| x.viec == Viec::BaiBo));
+    }
+
+    #[test]
+    fn them_khoan_dung_cho() {
+        let mut b = ban();
+        let r = b.ap(
+            "x",
+            &lenh(
+                "Bổ sung khoản 2a vào sau khoản 2 Điều 5 như sau:",
+                &["“2a. Khoản mới.”."],
+            ),
+        );
+        assert_eq!(r[0].loi, None);
+        assert_eq!(b.dieu[0].dong[4], "2a. Khoản mới.");
+        assert_eq!(b.dieu[0].dong[5], "3. Khen thưởng.");
+        assert_eq!(b.dieu[0].da_sua, ["x"]);
+    }
+
+    /// Sửa câu dẫn của khoản không được làm mất các điểm bên dưới.
+    #[test]
+    fn sua_cau_dan_giu_cac_diem() {
+        let mut b = ban();
+        let r = b.ap(
+            "x",
+            &lenh(
+                "Sửa đổi, bổ sung đoạn mở đầu khoản 2 Điều 5 như sau:",
+                &["“2. Chính phủ có trách nhiệm:”."],
+            ),
+        );
+        assert_eq!(r[0].loi, None);
+        assert_eq!(b.dieu[0].dong[1], "2. Chính phủ có trách nhiệm:");
+        assert_eq!(b.dieu[0].dong[2], "a) Lập quy hoạch;");
+    }
+
+    #[test]
+    fn cum_tu_khong_co_thi_bao() {
+        let mut b = ban();
+        let r = b.ap(
+            "x",
+            &lenh(
+                "Thay thế cụm từ “Tổng cục” bằng cụm từ “Cục” tại khoản 1 Điều 5",
+                &[],
+            ),
+        );
+        assert_eq!(r[0].loi, Some(LOI_KHONG_CO_CUM));
+        assert_eq!(b.dieu[0].dong, ban().dieu[0].dong);
+    }
 }
