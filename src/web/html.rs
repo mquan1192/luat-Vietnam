@@ -2079,7 +2079,7 @@ fn md(app: &App, src: &str) -> String {
                     // Màn hẹp: mỗi ô mang tên cột của nó (CSS dùng data-c).
                     let _ = write!(
                         s,
-                        r#"<td data-c="{}">{c}</td>"#,
+                        r#"<td data-c="{}"><span>{c}</span></td>"#,
                         dau.get(i).map(|x| bo_the(x)).unwrap_or_default()
                     );
                 }

@@ -30,9 +30,12 @@ Căn cứ: [Điều 38](congbao-45562#dieu-38), [Điều 39](congbao-45562#dieu-
 
 **Mức tối đa theo vùng** (lương tối thiểu năm 2026, [Điều 3](congbao-46568#dieu-3) Nghị định 293/2025/NĐ-CP)
 
-| Vùng I | Vùng II | Vùng III | Vùng IV |
-|---|---|---|---|
-| 26.550.000 đồng | 23.650.000 đồng | 20.700.000 đồng | 18.500.000 đồng |
+| Vùng | Mức tối đa mỗi tháng |
+|---|---|
+| Vùng I | 26.550.000 đồng |
+| Vùng II | 23.650.000 đồng |
+| Vùng III | 20.700.000 đồng |
+| Vùng IV | 18.500.000 đồng |
 
 Lương tối thiểu vùng tăng từ 01/01/2027 nên mức tối đa cũng tăng với người có tháng đóng cuối từ thời điểm đó.
 
