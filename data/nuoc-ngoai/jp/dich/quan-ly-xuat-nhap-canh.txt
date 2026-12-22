@@ -1,0 +1,238 @@
+// Luật Quản lý xuất nhập cảnh và công nhận người tị nạn (出入国管理及び難民認定法). Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+// Trong bảng phụ lục: 上欄 = "cột trước" (tên tư cách lưu trú), 下欄 = "cột sau" (hoạt động, thân phận).
+~ 第一章　総則 = Chương I. Quy định chung
+~ 第三章　上陸の手続 = Chương III. Thủ tục nhập cảnh
+~ 第一節　上陸のための審査 = Mục 1. Thẩm tra nhập cảnh
+~ 第四章　在留及び出国 = Chương IV. Lưu trú và xuất cảnh
+~ 第一節　在留 = Mục 1. Lưu trú
+~ 第一款　在留中の活動 = Tiểu mục 1. Hoạt động trong thời gian lưu trú
+~ 第二款　中長期の在留 = Tiểu mục 2. Lưu trú trung và dài hạn
+~ 第二節　在留資格の変更及び取消し等 = Mục 2. Thay đổi, thu hồi tư cách lưu trú và việc liên quan
+~ 第三節　在留の条件 = Mục 3. Điều kiện lưu trú
+~ 第四節　出国 = Mục 4. Xuất cảnh
+~ 第九章　罰則 = Chương IX. Quy định xử phạt
+~ 附　則 = Phụ tắc
+
+@ 2-2 ca5207481bd3
+# Tư cách lưu trú và thời hạn lưu trú
+1: Người nước ngoài lưu trú tại Nhật Bản, trừ khi Luật này và luật khác có quy định đặc biệt, lưu trú bằng tư cách lưu trú gắn với việc cho phép nhập cảnh đối với người đó, tư cách lưu trú mà người đó đã được cấp (với tư cách lưu trú nhân lực chuyên môn cao thì gồm cả phân loại từ điểm con thứ nhất đến điểm con thứ ba của điểm 1 hoặc điểm 2 ở cột sau dòng nhân lực chuyên môn cao tại Bảng 2 của Bảng phụ lục 1; với tư cách lưu trú kỹ năng đặc định thì gồm cả phân loại điểm 1 hoặc điểm 2 ở cột sau dòng kỹ năng đặc định của bảng đó; với tư cách lưu trú thực tập kỹ năng thì gồm cả phân loại điểm con thứ nhất hoặc thứ hai của điểm 1, điểm con thứ nhất hoặc thứ hai của điểm 2, điểm con thứ nhất hoặc thứ hai của điểm 3 ở cột sau dòng thực tập kỹ năng của bảng đó; sau đây cũng vậy), hoặc tư cách lưu trú sau khi thay đổi các tư cách đó.
+2: Tư cách lưu trú là các tư cách nêu ở cột trước của Bảng phụ lục 1 (với tư cách lưu trú nhân lực chuyên môn cao thì gồm cả phân loại từ điểm con thứ nhất đến điểm con thứ ba của điểm 1 hoặc điểm 2 ở cột sau dòng nhân lực chuyên môn cao tại Bảng 2; với tư cách lưu trú kỹ năng đặc định thì gồm cả phân loại điểm 1 hoặc điểm 2 ở cột sau dòng kỹ năng đặc định của bảng đó; với tư cách lưu trú thực tập kỹ năng thì gồm cả phân loại điểm con thứ nhất hoặc thứ hai của điểm 1, điểm con thứ nhất hoặc thứ hai của điểm 2, điểm con thứ nhất hoặc thứ hai của điểm 3 ở cột sau dòng thực tập kỹ năng của bảng đó; sau đây cũng vậy) hoặc cột trước của Bảng phụ lục 2. Người lưu trú bằng tư cách lưu trú ở cột trước của Bảng phụ lục 1 có thể thực hiện tại Nhật Bản các hoạt động nêu ở cột sau của bảng đó tương ứng với tư cách lưu trú của mình; người lưu trú bằng tư cách lưu trú ở cột trước của Bảng phụ lục 2 có thể hoạt động tại Nhật Bản với tư cách người có thân phận hoặc địa vị nêu ở cột sau của bảng đó tương ứng với tư cách lưu trú của mình.
+3: Khoảng thời gian người nước ngoài ở khoản 1 có thể lưu trú (sau đây gọi là "thời hạn lưu trú") do bộ lệnh của Bộ Tư pháp quy định cho từng tư cách lưu trú. Trong trường hợp này, thời hạn lưu trú của các tư cách lưu trú khác ngoài ngoại giao, công vụ, nhân lực chuyên môn cao và vĩnh trú (với tư cách lưu trú nhân lực chuyên môn cao thì chỉ loại nêu tại điểm 2 ở cột sau dòng nhân lực chuyên môn cao tại Bảng 2 của Bảng phụ lục 1) không được vượt quá 5 năm.
+
+@ 7-2 c95bf2d1893e
+# Giấy chứng nhận tư cách lưu trú (COE)
+1: Khi người nước ngoài muốn nhập cảnh Nhật Bản (trừ người muốn thực hiện tại Nhật Bản hoạt động nêu ở cột sau dòng lưu trú ngắn hạn tại Bảng 3 của Bảng phụ lục 1) nộp đơn từ trước, Bộ trưởng Bộ Tư pháp có thể cấp giấy chứng nhận người đó đáp ứng điều kiện nêu tại điểm 2 khoản 1 Điều trước (sau đây gọi là "giấy chứng nhận tư cách lưu trú"), theo bộ lệnh của Bộ Tư pháp.
+2: Nhân viên của cơ quan, tổ chức muốn tiếp nhận người nước ngoài đó hoặc người khác do bộ lệnh của Bộ Tư pháp quy định có thể làm người đại diện nộp đơn ở khoản trước.
+3: Khi người đứng đầu cơ quan hành chính liên quan phụ trách ngành công nghiệp đặc định (là ngành công nghiệp đặc định quy định tại điểm 1 ở cột sau dòng kỹ năng đặc định tại Bảng 2 của Bảng phụ lục 1; sau đây trong khoản này và khoản 1 Điều 20 cũng vậy) thấy đã có đủ nhân lực cần cho ngành đó, căn cứ phương châm vận hành theo ngành của ngành công nghiệp đặc định đó, thì người đó yêu cầu Bộ trưởng Bộ Tư pháp tạm ngừng cấp giấy chứng nhận tư cách lưu trú.
+4: Khi có yêu cầu theo khoản trước, Bộ trưởng Bộ Tư pháp tạm ngừng cấp giấy chứng nhận tư cách lưu trú theo phương châm vận hành theo ngành.
+5: Hai khoản trước được áp dụng tương tự đối với việc cấp lại giấy chứng nhận tư cách lưu trú khi việc cấp đã bị tạm ngừng. Trong trường hợp này, tại khoản 3 cụm từ "đã có đủ" được đọc là "thiếu", và tại hai khoản trước, các cụm từ "yêu cầu", "tạm ngừng cấp" được đọc là "có thể yêu cầu", "có thể tạm ngừng cấp".
+
+@ 19 6a776454153e
+# Phạm vi hoạt động; giấy phép làm thêm
+1: Người lưu trú bằng tư cách lưu trú ở cột trước của Bảng phụ lục 1 không được thực hiện các hoạt động nêu tại từng điểm sau đây tùy theo phân loại, trừ khi thực hiện theo giấy phép ở khoản sau:
+1.1: Người lưu trú bằng tư cách lưu trú ở cột trước của Bảng 1, Bảng 2 và Bảng 5 của Bảng phụ lục 1: hoạt động điều hành việc kinh doanh có thu nhập hoặc hoạt động nhận thù lao (trừ tiền cảm ơn cho buổi nói chuyện không phải là nghề, thù lao không thường xuyên trong đời sống hằng ngày và khoản khác do bộ lệnh của Bộ Tư pháp quy định; sau đây cũng vậy) không thuộc hoạt động nêu ở cột sau của các bảng này tương ứng với tư cách lưu trú đó
+1.2: Người lưu trú bằng tư cách lưu trú ở cột trước của Bảng 3 và Bảng 4 của Bảng phụ lục 1: hoạt động điều hành việc kinh doanh có thu nhập hoặc hoạt động nhận thù lao
+2: Khi người lưu trú bằng tư cách lưu trú ở cột trước của Bảng phụ lục 1 nộp đơn, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định, mong muốn thực hiện hoạt động điều hành việc kinh doanh có thu nhập hoặc hoạt động nhận thù lao không thuộc hoạt động nêu ở cột sau của bảng đó tương ứng với tư cách lưu trú của mình, trong phạm vi không cản trở hoạt động đó, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú có thể cho phép nếu thấy thích hợp. Trong trường hợp này, Cục trưởng có thể đặt điều kiện cần thiết cho giấy phép.
+3: Khi người đang có giấy phép ở khoản trước vi phạm điều kiện đặt ra theo khoản đó, hoặc khi thấy việc tiếp tục cho người đó giữ giấy phép là không thích hợp, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú có thể thu hồi giấy phép đó theo thủ tục do bộ lệnh của Bộ Tư pháp quy định.
+4: Thuyền viên, thành viên tổ bay là người nước ngoài đã được cho phép nhập cảnh theo các điều từ Điều 16 đến Điều 18, dù không còn là thuyền viên, thành viên tổ bay do bị sa thải, vẫn tiếp tục được coi là thuyền viên, thành viên tổ bay trong thời gian ở Nhật Bản.
+
+@ 19-2 2cf81a591ab8
+# Giấy chứng nhận tư cách làm việc
+1: Khi người nước ngoài lưu trú tại Nhật Bản nộp đơn, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú có thể cấp văn bản chứng nhận hoạt động điều hành việc kinh doanh có thu nhập hoặc hoạt động nhận thù lao mà người đó được thực hiện, theo bộ lệnh của Bộ Tư pháp.
+2: Khi thuê người nước ngoài hoặc trong việc tương tự, nếu đã rõ hoạt động điều hành việc kinh doanh có thu nhập hoặc hoạt động nhận thù lao mà người đó được thực hiện, không ai được đối xử bất lợi vì lý do người nước ngoài đó không xuất trình hoặc không nộp văn bản ở khoản trước.
+
+@ 19-3 7c3c6e86129d
+# Người lưu trú trung và dài hạn, thẻ cư trú
+1: Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú cấp thẻ cư trú cho người nước ngoài lưu trú tại Nhật Bản bằng tư cách lưu trú, trừ những người sau đây (người được cấp thẻ sau đây gọi là "người lưu trú trung và dài hạn"):
+1.1: Người được quyết định thời hạn lưu trú từ 3 tháng trở xuống
+1.2: Người được quyết định tư cách lưu trú ngắn hạn
+1.3: Người được quyết định tư cách lưu trú ngoại giao hoặc công vụ
+1.4: Người do bộ lệnh của Bộ Tư pháp quy định là tương tự người nêu tại ba điểm trước
+
+@ 19-7 f8d2ed892b82
+# Khai báo nơi ở sau khi mới nhập cảnh: 14 ngày
+1: Người lưu trú trung và dài hạn quy định tại Điều trước, trong vòng 14 ngày kể từ ngày xác định nơi ở, phải nộp thẻ cư trú cho người đứng đầu thành phố, thị trấn, làng nơi ở (gồm cả quận đặc biệt; với thành phố được chỉ định theo khoản 1 Điều 252-19 Luật Tự trị địa phương thì là quận hoặc quận tổng hợp; sau đây cũng vậy) và thông qua người đó khai báo nơi ở với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định.
+2: Khi nhận thẻ cư trú nộp theo khoản trước, người đứng đầu thành phố, thị trấn, làng ghi nơi ở vào thẻ cư trú đó (gồm cả việc ghi dữ liệu theo khoản 5 Điều 19-4) và trả lại thẻ cho người lưu trú trung và dài hạn đó.
+3: Khi người lưu trú trung và dài hạn quy định tại khoản 1 nộp thẻ cư trú và khai báo theo Điều 30-46 Luật Sổ đăng ký cư trú cơ bản (Luật số 81 năm Chiêu Hòa 42, tức năm 1967) thì việc khai báo đó được coi là khai báo theo khoản 1.
+
+@ 19-9 e75c194681f1
+# Khai báo khi đổi nơi ở: 14 ngày
+1: Khi đổi nơi ở, người lưu trú trung và dài hạn, trong vòng 14 ngày kể từ ngày chuyển đến nơi ở mới (là nơi ở sau khi đổi; sau đây cũng vậy), phải nộp thẻ cư trú cho người đứng đầu thành phố, thị trấn, làng nơi ở mới và thông qua người đó khai báo nơi ở mới với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định.
+2: Khoản 2 Điều 19-7 được áp dụng tương tự khi thẻ cư trú được nộp theo khoản trước.
+3: Khi người lưu trú trung và dài hạn quy định tại khoản 1 nộp thẻ cư trú và khai báo theo Điều 22, Điều 23 hoặc Điều 30-46 Luật Sổ đăng ký cư trú cơ bản thì việc khai báo đó được coi là khai báo theo khoản 1.
+
+@ 19-10 eba152287f4f
+# Khai báo khi nội dung khác trên thẻ thay đổi: 14 ngày
+1: Khi nội dung nêu tại điểm 1 khoản 1 Điều 19-4 có thay đổi, người lưu trú trung và dài hạn phải khai báo thay đổi với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú trong vòng 14 ngày kể từ ngày có thay đổi, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định.
+2: Khi có khai báo ở khoản trước, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú cho thẩm tra viên nhập cảnh cấp thẻ cư trú mới cho người lưu trú trung và dài hạn đó.
+
+@ 19-11 f44614ccd741
+# Gia hạn hiệu lực thẻ cư trú
+1: Người lưu trú trung và dài hạn đã được cấp thẻ cư trú phải nộp đơn xin gia hạn hiệu lực thẻ cư trú với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định, trong khoảng từ 3 tháng trước ngày thẻ hết hiệu lực đến ngày thẻ hết hiệu lực (tại khoản sau gọi là "khoảng thời gian gia hạn"), trừ khi hiệu lực của thẻ được xác định là đến ngày hết thời hạn lưu trú của người đó.
+2: Người được dự đoán là khó nộp đơn theo khoản trước trong khoảng thời gian gia hạn vì lý do bất khả kháng có thể nộp đơn xin gia hạn hiệu lực thẻ cư trú với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú cả trước khoảng thời gian gia hạn, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định.
+3: Khoản 2 Điều trước được áp dụng tương tự khi có đơn theo hai khoản trước.
+
+@ 19-12 c88795d54384
+# Cấp lại thẻ cư trú khi bị mất: 14 ngày
+1: Khi không còn giữ thẻ cư trú do đánh rơi, bị trộm, thẻ bị hủy hoại hoặc lý do khác, người lưu trú trung và dài hạn đã được cấp thẻ cư trú phải nộp đơn xin cấp lại thẻ với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú trong vòng 14 ngày kể từ ngày biết việc đó (nếu biết việc đó trong lúc đang ở ngoài Nhật Bản thì là ngày nhập cảnh lần đầu sau đó), theo thủ tục do bộ lệnh của Bộ Tư pháp quy định.
+2: Khoản 2 Điều 19-10 được áp dụng tương tự khi có đơn theo khoản trước.
+
+@ 19-16 bad76bd09d3f
+# Khai báo khi đổi công ty, trường học, ly hôn: 14 ngày
+1: Người lưu trú trung và dài hạn đang lưu trú tại Nhật Bản bằng tư cách lưu trú nêu tại các điểm sau, khi phát sinh việc quy định tại từng điểm tương ứng với tư cách lưu trú đó, phải khai báo việc đó và những nội dung do bộ lệnh của Bộ Tư pháp quy định với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú trong vòng 14 ngày kể từ ngày phát sinh, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định:
+1.1: Giáo sư, nhân lực chuyên môn cao (chỉ loại nêu tại điểm con thứ ba của điểm 1 hoặc tại điểm 2 (chỉ khi thực hiện hoạt động nêu tại điểm con thứ ba của điểm đó) ở cột sau dòng nhân lực chuyên môn cao tại Bảng 2 của Bảng phụ lục 1), kinh doanh và quản lý, nghiệp vụ pháp lý và kế toán, y tế, giáo dục, luân chuyển nội bộ công ty, thực tập kỹ năng, du học hoặc tu nghiệp: việc cơ quan, tổ chức công hoặc tư tại Nhật Bản, nơi thực hiện hoạt động nêu ở cột sau của Bảng phụ lục 1 tương ứng với tư cách lưu trú đó, đổi tên, đổi địa chỉ hoặc không còn tồn tại; hoặc việc rời khỏi hay chuyển sang nơi khác khỏi cơ quan, tổ chức đó
+1.2: Nhân lực chuyên môn cao (chỉ loại nêu tại điểm con thứ nhất hoặc thứ hai của điểm 1, hoặc tại điểm 2 (chỉ khi thực hiện hoạt động nêu tại điểm con thứ nhất hoặc thứ hai của điểm đó) ở cột sau dòng nhân lực chuyên môn cao tại Bảng 2 của Bảng phụ lục 1), nghiên cứu, kỹ thuật, tri thức nhân văn và nghiệp vụ quốc tế, hộ lý, biểu diễn (chỉ khi thực hiện hoạt động của tư cách lưu trú đó theo hợp đồng với cơ quan, tổ chức công hoặc tư tại Nhật Bản), kỹ năng hoặc kỹ năng đặc định: việc cơ quan, tổ chức công hoặc tư tại Nhật Bản là bên ký hợp đồng (với tư cách lưu trú nhân lực chuyên môn cao (chỉ loại nêu tại điểm con thứ nhất của điểm 1 ở cột sau dòng nhân lực chuyên môn cao của bảng đó) thì là cơ quan, tổ chức công hoặc tư tại Nhật Bản do Bộ trưởng Bộ Tư pháp chỉ định) đổi tên, đổi địa chỉ hoặc không còn tồn tại; hoặc việc chấm dứt hợp đồng với cơ quan, tổ chức đó hay ký hợp đồng mới
+1.3: Lưu trú theo gia đình (chỉ người được thực hiện hoạt động hằng ngày với tư cách vợ hoặc chồng), vợ hoặc chồng và con của người Nhật (chỉ người có thân phận là vợ hoặc chồng của người Nhật), hoặc vợ hoặc chồng và con của người vĩnh trú (chỉ người có thân phận là vợ hoặc chồng của người lưu trú bằng tư cách lưu trú vĩnh trú hoặc người vĩnh trú đặc biệt (sau đây gọi là "người vĩnh trú và tương đương")): việc ly hôn hoặc vợ hay chồng qua đời
+
+@ 20 f034af022a0d
+# Thay đổi tư cách lưu trú (đổi visa)
+1: Người nước ngoài có tư cách lưu trú có thể được thay đổi tư cách lưu trú đang có (gồm cả thời hạn lưu trú kèm theo; sau đây đến khoản 3 và Điều sau cũng vậy) (với người có tư cách lưu trú nhân lực chuyên môn cao (chỉ loại nêu từ điểm con thứ nhất đến điểm con thứ ba của điểm 1 ở cột sau dòng nhân lực chuyên môn cao tại Bảng 2 của Bảng phụ lục 1) thì gồm cả thay đổi cơ quan, tổ chức công hoặc tư tại Nhật Bản do Bộ trưởng Bộ Tư pháp chỉ định; với người có tư cách lưu trú kỹ năng đặc định thì gồm cả thay đổi cơ quan, tổ chức công hoặc tư tại Nhật Bản hoặc ngành công nghiệp đặc định do Bộ trưởng Bộ Tư pháp chỉ định; với người có tư cách lưu trú hoạt động đặc định thì gồm cả thay đổi hoạt động mà Bộ trưởng Bộ Tư pháp chỉ định riêng cho từng người nước ngoài).
+2: Người nước ngoài muốn được thay đổi tư cách lưu trú theo khoản trước phải nộp đơn xin thay đổi tư cách lưu trú với Bộ trưởng Bộ Tư pháp, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định. Tuy nhiên, nếu mong muốn đổi sang tư cách lưu trú vĩnh trú thì phải theo khoản 1 Điều 22.
+3: Khi có đơn ở khoản trước, Bộ trưởng Bộ Tư pháp chỉ có thể cho phép khi các giấy tờ người nước ngoài đó nộp cho thấy có lý do xác đáng để công nhận việc thay đổi tư cách lưu trú là thích hợp. Tuy nhiên, đơn của người lưu trú bằng tư cách lưu trú ngắn hạn không được cho phép nếu không dựa trên hoàn cảnh đặc biệt bất khả kháng.
+4: Khi quyết định cho phép theo khoản trước, Bộ trưởng Bộ Tư pháp cho Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú thông báo việc đó cho người nước ngoài. Trong trường hợp này, việc thông báo được thực hiện bằng cách Cục trưởng cho thẩm tra viên nhập cảnh thực hiện biện pháp quy định tại từng điểm sau tùy theo phân loại:
+4.1: Khi người nước ngoài được cho phép tiếp tục là hoặc mới trở thành người lưu trú trung và dài hạn: cấp thẻ cư trú cho người đó
+4.2: Trong trường hợp không thuộc điểm trước, khi người nước ngoài được cho phép có hộ chiếu: ghi tư cách lưu trú mới và thời hạn lưu trú mới vào hộ chiếu đó
+4.3: Trong trường hợp không thuộc điểm 1, khi người nước ngoài được cho phép không có hộ chiếu: cấp cho người đó giấy xác nhận tư cách lưu trú ghi tư cách lưu trú mới và thời hạn lưu trú mới, hoặc ghi tư cách lưu trú mới và thời hạn lưu trú mới vào giấy xác nhận tư cách lưu trú đã cấp
+5: Việc cho phép của Bộ trưởng Bộ Tư pháp theo khoản 3 có hiệu lực khi biện pháp quy định tại từng điểm của khoản trước được thực hiện.
+6: Khi đã có đơn theo khoản 2 (trừ đơn của người được quyết định thời hạn lưu trú từ 30 ngày trở xuống) mà đến ngày hết thời hạn lưu trú của tư cách lưu trú người nước ngoài đó có vào lúc nộp đơn vẫn chưa có quyết định về đơn, thì sau khi hết thời hạn lưu trú, người đó vẫn có thể tiếp tục lưu trú tại Nhật Bản bằng tư cách lưu trú đó cho đến lúc có quyết định hoặc lúc kết thúc ngày tròn 2 tháng kể từ ngày hết thời hạn lưu trú trước đó, tùy lúc nào đến sớm hơn.
+
+@ 21 816b6f38e334
+# Gia hạn thời hạn lưu trú (gia hạn visa)
+1: Người nước ngoài lưu trú tại Nhật Bản có thể được gia hạn thời hạn lưu trú mà không thay đổi tư cách lưu trú đang có.
+2: Người nước ngoài muốn được gia hạn thời hạn lưu trú theo khoản trước phải nộp đơn xin gia hạn thời hạn lưu trú với Bộ trưởng Bộ Tư pháp, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định.
+3: Khi có đơn theo khoản trước, Bộ trưởng Bộ Tư pháp chỉ có thể cho phép khi các giấy tờ người nước ngoài đó nộp cho thấy có lý do xác đáng để công nhận việc gia hạn thời hạn lưu trú là thích hợp.
+4: Khoản 4 và khoản 5 Điều 20 được áp dụng tương tự khi cho phép theo khoản trước, và khoản 6 Điều đó được áp dụng tương tự khi có đơn theo khoản 2. Trong trường hợp này, tại điểm 2 và điểm 3 khoản 4 Điều đó, cụm từ "tư cách lưu trú mới và thời hạn lưu trú mới" được đọc là "tư cách lưu trú và thời hạn lưu trú mới".
+
+@ 22 71af76ef4eac
+# Xin vĩnh trú
+1: Người nước ngoài muốn thay đổi tư cách lưu trú và mong muốn đổi sang tư cách lưu trú vĩnh trú phải nộp đơn xin phép vĩnh trú với Bộ trưởng Bộ Tư pháp, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định.
+2: Khi có đơn ở khoản trước, Bộ trưởng Bộ Tư pháp chỉ có thể cho phép khi thấy người đó đáp ứng cả hai điểm sau và việc người đó vĩnh trú phù hợp với lợi ích của Nhật Bản. Tuy nhiên, nếu người đó là vợ, chồng hoặc con của người Nhật, của người đã được phép vĩnh trú hoặc của người vĩnh trú đặc biệt thì không cần đáp ứng các điểm sau; nếu người đó là người được Văn phòng Cao ủy Liên hợp quốc về người tị nạn hoặc tổ chức quốc tế khác công nhận là cần được bảo vệ và đáp ứng yêu cầu do bộ lệnh của Bộ Tư pháp quy định thì không cần đáp ứng điểm 2:
+2.1: Có hạnh kiểm tốt.
+2.2: Có tài sản hoặc kỹ năng đủ để tự lập về đời sống.
+3: Khi quyết định cho phép theo khoản trước, Bộ trưởng Bộ Tư pháp cho Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú thông báo việc đó cho người nước ngoài. Trong trường hợp này, việc thông báo được thực hiện bằng cách Cục trưởng cho thẩm tra viên nhập cảnh cấp thẻ cư trú cho người nước ngoài được cho phép.
+4: Việc cho phép của Bộ trưởng Bộ Tư pháp theo khoản 2 có hiệu lực khi thẻ cư trú được cấp theo khoản trước.
+
+@ 22-2 8241344b77ac
+# Xin tư cách lưu trú cho con sinh tại Nhật: 30 ngày
+1: Người đã thôi quốc tịch Nhật Bản, hoặc người nước ngoài sẽ lưu trú tại Nhật Bản mà không qua thủ tục nhập cảnh quy định tại chương trước do được sinh ra hoặc lý do khác, bất kể quy định tại khoản 1 Điều 2-2, có thể tiếp tục lưu trú tại Nhật Bản không cần tư cách lưu trú trong tối đa 60 ngày kể từ ngày thôi quốc tịch Nhật Bản, ngày sinh hoặc ngày phát sinh lý do khác đó.
+2: Người nước ngoài quy định tại khoản trước muốn lưu trú tại Nhật Bản quá khoảng thời gian ở khoản đó phải nộp đơn xin cấp tư cách lưu trú với Bộ trưởng Bộ Tư pháp trong vòng 30 ngày kể từ ngày thôi quốc tịch Nhật Bản, ngày sinh hoặc ngày phát sinh lý do khác đó, theo bộ lệnh của Bộ Tư pháp.
+3: Phần chính của khoản 3, khoản 4 và khoản 5 Điều 20 được áp dụng tương tự đối với thủ tục xin cấp tư cách lưu trú quy định tại khoản trước (trừ đơn xin cấp tư cách lưu trú vĩnh trú). Trong trường hợp này, tại phần chính của khoản 3 Điều đó, cụm từ "thay đổi tư cách lưu trú" được đọc là "cấp tư cách lưu trú".
+4: Điều trước được áp dụng tương tự đối với thủ tục xin cấp tư cách lưu trú vĩnh trú trong các đơn xin cấp tư cách lưu trú quy định tại khoản 2. Trong trường hợp này, tại khoản 1 Điều đó, cụm từ "muốn thay đổi" được đọc là "muốn được cấp", và cụm từ "đổi sang tư cách lưu trú" được đọc là "được cấp tư cách lưu trú".
+
+@ 22-4 421a70f706a0
+# Thu hồi tư cách lưu trú
+1: Đối với người nước ngoài lưu trú tại Nhật Bản bằng tư cách lưu trú ở cột trước của Bảng phụ lục 1 hoặc Bảng phụ lục 2 (trừ người đã được công nhận là người tị nạn quy định tại khoản 1 Điều 61-2 hoặc được công nhận là đối tượng bảo vệ bổ sung quy định tại khoản 2 Điều đó), khi rõ một trong các việc sau đây, Bộ trưởng Bộ Tư pháp có thể thu hồi tư cách lưu trú người đó đang có, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định:
+1.1: Bằng gian dối hoặc cách bất chính khác, đã được đóng dấu cho phép nhập cảnh (gồm cả việc ghi dữ liệu theo khoản 4 Điều 9; tại điểm sau cũng vậy) hoặc được cho phép theo Mục 1 hoặc Mục 2 chương trước như là người không thuộc điểm nào của khoản 1 Điều 5.
+1.2: Ngoài việc nêu tại điểm trước, bằng gian dối hoặc cách bất chính khác, đã được đóng dấu cho phép nhập cảnh hoặc được cho phép (là việc đóng dấu cho phép nhập cảnh hoặc cho phép theo Mục 1 hay Mục 2 chương trước (chỉ loại có kèm quyết định tư cách lưu trú) hoặc việc cho phép theo mục này; nếu có từ hai việc trở lên thì là việc gần nhất; sau đây trong khoản này gọi là "đóng dấu cho phép nhập cảnh và việc tương đương").
+1.3: Ngoài các việc nêu tại hai điểm trước, đã được đóng dấu cho phép nhập cảnh và việc tương đương bằng cách nộp hoặc xuất trình văn bản có nội dung ghi hoặc dữ liệu không đúng sự thật (gồm cả giấy chứng nhận tư cách lưu trú được cấp do nộp hoặc xuất trình văn bản, hình vẽ có nội dung ghi hoặc dữ liệu không đúng sự thật hoặc dữ liệu điện tử, và thị thực được cấp vào hộ chiếu do nộp hoặc xuất trình văn bản, hình vẽ có nội dung ghi hoặc dữ liệu không đúng sự thật hoặc dữ liệu điện tử), hình vẽ hoặc dữ liệu điện tử.
+1.4: Bằng gian dối hoặc cách bất chính khác, đã được cho phép theo khoản 1 Điều 50 hoặc khoản 1 Điều 61-2-5 (trừ khi sau việc cho phép đó đã được cho phép theo các quy định này hoặc được đóng dấu cho phép nhập cảnh và việc tương đương).
+1.5: Người lưu trú bằng tư cách lưu trú ở cột trước của Bảng phụ lục 1 không thực hiện hoạt động nêu ở cột sau của bảng đó tương ứng với tư cách lưu trú, đồng thời đang lưu trú để thực hiện hoặc định thực hiện hoạt động khác (trừ khi có lý do chính đáng).
+1.6: Người lưu trú bằng tư cách lưu trú ở cột trước của Bảng phụ lục 1 đang lưu trú mà không thực hiện hoạt động nêu ở cột sau của bảng đó tương ứng với tư cách lưu trú liên tục từ 3 tháng trở lên (với người lưu trú bằng tư cách lưu trú nhân lực chuyên môn cao (chỉ loại nêu tại điểm 2 ở cột sau dòng nhân lực chuyên môn cao tại Bảng 2 của Bảng phụ lục 1) thì là 6 tháng) (trừ khi có lý do chính đáng cho việc lưu trú mà không thực hiện hoạt động đó).
+1.7: Người lưu trú bằng tư cách lưu trú vợ hoặc chồng và con của người Nhật (chỉ người có thân phận là vợ hoặc chồng của người Nhật (trừ người đồng thời có thân phận là con nuôi đặc biệt của người Nhật (là con nuôi đặc biệt theo Điều 817-2 Bộ luật Dân sự (Luật số 89 năm Minh Trị 29, tức năm 1896); sau đây cũng vậy) hoặc người sinh ra là con của người Nhật)), hoặc bằng tư cách lưu trú vợ hoặc chồng và con của người vĩnh trú (chỉ người có thân phận là vợ hoặc chồng của người vĩnh trú và tương đương (trừ người đồng thời có thân phận là người sinh ra tại Nhật Bản là con của người vĩnh trú và tương đương và tiếp tục lưu trú tại Nhật Bản từ đó)), đang lưu trú mà không thực hiện hoạt động với tư cách người có thân phận vợ hoặc chồng đó liên tục từ 6 tháng trở lên (trừ khi có lý do chính đáng cho việc lưu trú mà không thực hiện hoạt động đó).
+1.8: Người mới trở thành người lưu trú trung và dài hạn do được đóng dấu cho phép nhập cảnh hoặc cho phép theo Mục 1 hay Mục 2 chương trước, hoặc được cho phép theo mục này, khoản 1 Điều 50 hay khoản 1 Điều 61-2-5, không khai báo nơi ở với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú trong vòng 90 ngày kể từ ngày được đóng dấu hoặc cho phép đó (trừ khi có lý do chính đáng cho việc không khai báo).
+1.9: Người lưu trú trung và dài hạn đã rời khỏi nơi ở đã khai báo với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú, không khai báo nơi ở mới với Cục trưởng trong vòng 90 ngày kể từ ngày rời đi (trừ khi có lý do chính đáng cho việc không khai báo).
+1.10: Người lưu trú trung và dài hạn đã khai báo nơi ở giả với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú.
+2: Khi định thu hồi tư cách lưu trú theo khoản trước, Bộ trưởng Bộ Tư pháp phải cho thẩm tra viên nhập cảnh do mình chỉ định nghe ý kiến của người nước ngoài đó.
+3: Khi cho nghe ý kiến ở khoản trước, Bộ trưởng Bộ Tư pháp phải tống đạt trước cho người nước ngoài đó giấy thông báo nghe ý kiến ghi ngày, địa điểm nghe ý kiến và việc là nguyên nhân thu hồi. Tuy nhiên, khi khẩn cấp, có thể cho thẩm tra viên nhập cảnh hoặc cảnh vệ viên nhập cảnh thông báo miệng những nội dung phải ghi trong giấy đó.
+4: Người nước ngoài đó hoặc người đại diện của người đó có thể đến vào ngày ở khoản trước để trình bày ý kiến và nộp chứng cứ.
+5: Khi người nước ngoài đó không có lý do chính đáng mà không đến để được nghe ý kiến ở khoản 2, Bộ trưởng Bộ Tư pháp có thể thu hồi tư cách lưu trú theo khoản 1 mà không nghe ý kiến, bất kể quy định tại khoản 2.
+6: Việc thu hồi tư cách lưu trú được thực hiện bằng cách Bộ trưởng Bộ Tư pháp tống đạt giấy thông báo thu hồi tư cách lưu trú.
+7: Khi thu hồi tư cách lưu trú theo khoản 1 (trừ điểm 1 và điểm 2), Bộ trưởng Bộ Tư pháp chỉ định khoảng thời gian cần thiết để người nước ngoài đó xuất cảnh, trong phạm vi không quá 30 ngày. Tuy nhiên, quy định này không áp dụng khi thu hồi tư cách lưu trú theo khoản đó (chỉ phần liên quan đến điểm 5) mà có lý do xác đáng để nghi ngờ người nước ngoài đó sẽ bỏ trốn.
+8: Khi chỉ định khoảng thời gian theo phần chính của khoản trước, Bộ trưởng Bộ Tư pháp có thể đặt giới hạn về nơi ở, phạm vi đi lại và điều kiện khác thấy cần thiết đối với người nước ngoài đó, theo bộ lệnh của Bộ Tư pháp.
+9: Bộ trưởng Bộ Tư pháp phải ghi vào giấy thông báo thu hồi tư cách lưu trú quy định tại khoản 6 khoảng thời gian đã chỉ định theo phần chính của khoản 7 và điều kiện đã đặt theo khoản trước.
+
+@ 23 0180f3f92cfd
+# Mang theo và xuất trình hộ chiếu, thẻ cư trú
+1: Người nước ngoài lưu trú tại Nhật Bản phải luôn mang theo hộ chiếu (với người nêu tại các điểm sau thì là giấy tờ quy định tại điểm đó; tại khoản 3 và điểm 2 Điều 76 cũng vậy). Tuy nhiên, quy định này không áp dụng khi mang theo thẻ cư trú theo khoản sau:
+1.1: Người được quyết định tư cách lưu trú ngắn hạn và thời hạn lưu trú theo khoản 5 Điều 9: thẻ người đăng ký đặc định
+1.2: Người được cho phép nhập cảnh tạm: giấy phép nhập cảnh tạm
+1.3: Người được cho phép nhập cảnh tham quan bằng tàu: giấy phép nhập cảnh tham quan bằng tàu
+1.4: Người được cho phép nhập cảnh dành cho thuyền viên, thành viên tổ bay: giấy phép nhập cảnh dành cho thuyền viên, thành viên tổ bay và hộ chiếu hoặc sổ thuyền viên, thành viên tổ bay
+1.5: Người được cho phép nhập cảnh khẩn cấp: giấy phép nhập cảnh khẩn cấp
+1.6: Người được cho phép nhập cảnh do gặp nạn: giấy phép nhập cảnh do gặp nạn
+1.7: Người được cho phép nhập cảnh để che chở tạm thời: giấy phép che chở tạm thời
+1.8: Người chịu biện pháp giám sát quy định tại khoản 7 Điều 44-2: giấy thông báo quyết định biện pháp giám sát ở khoản đó
+1.9: Người chịu biện pháp giám sát quy định tại khoản 6 Điều 52-2: giấy thông báo quyết định biện pháp giám sát ở khoản đó
+1.10: Người được thả theo khoản 10 Điều 52: giấy phép thả đặc biệt
+1.11: Người được cho phép tạm tha: giấy phép tạm tha
+1.12: Người được cho phép tạm lưu trú: giấy phép tạm lưu trú
+1.13: Người thuộc đối tượng hạn chế xuất cảnh quy định tại khoản 1 Điều 63-2: giấy chỉ định điều kiện dành cho đối tượng hạn chế xuất cảnh ở khoản đó
+2: Người lưu trú trung và dài hạn phải nhận thẻ cư trú do Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú cấp hoặc do người đứng đầu thành phố, thị trấn, làng trả lại, và phải luôn mang theo thẻ đó.
+3: Khi thẩm tra viên nhập cảnh, cảnh vệ viên nhập cảnh, cảnh sát, cảnh sát biển hoặc nhân viên khác của nhà nước hay địa phương do bộ lệnh của Bộ Tư pháp quy định, trong khi thi hành công vụ, yêu cầu xuất trình hộ chiếu hoặc thẻ cư trú quy định tại hai khoản trước (sau đây trong Điều này gọi là "hộ chiếu và giấy tờ tương đương") (với thẻ cư trú thì gồm cả việc chịu biện pháp cần thiết để kiểm tra nội dung dữ liệu điện tử trên thẻ), người nước ngoài ở hai khoản đó phải chấp hành.
+4: Khi yêu cầu xuất trình hộ chiếu và giấy tờ tương đương, nhân viên quy định tại khoản trước phải mang theo giấy tờ chứng minh thân phận của mình và phải xuất trình khi được yêu cầu.
+5: Bất kể quy định tại phần chính của khoản 1 và khoản 2, người nước ngoài chưa đủ 16 tuổi không cần mang theo hộ chiếu và giấy tờ tương đương.
+
+@ 26 c042b9ee8db0
+# Giấy phép tái nhập cảnh
+1: Khi người nước ngoài lưu trú tại Nhật Bản (trừ người đang được cho phép nhập cảnh tạm và người đang được cho phép nhập cảnh theo các điều từ Điều 14 đến Điều 18) muốn xuất cảnh với ý định nhập cảnh lại Nhật Bản trước khi hết thời hạn lưu trú (với người không có quy định thời hạn lưu trú thì là khoảng thời gian có thể lưu trú tại Nhật Bản), Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú có thể cấp giấy phép tái nhập cảnh theo đơn của người đó, theo thủ tục do bộ lệnh của Bộ Tư pháp quy định. Trong trường hợp này, theo đơn của người đó, nếu thấy thích hợp, Cục trưởng có thể cho giấy phép đó là giấy phép tái nhập cảnh nhiều lần.
+2: Khi cho phép ở khoản trước, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú cho thẩm tra viên nhập cảnh đóng dấu cho phép tái nhập cảnh vào hộ chiếu nếu người nước ngoài được cho phép có hộ chiếu; nếu người đó không có hộ chiếu và không thể có hộ chiếu do không có quốc tịch hoặc lý do khác thì cho cấp giấy phép tái nhập cảnh theo bộ lệnh của Bộ Tư pháp. Trong trường hợp này, việc cho phép có hiệu lực từ ngày ghi trên dấu đó hoặc giấy phép tái nhập cảnh.
+3: Khi cấp giấy phép tái nhập cảnh, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú quy định thời hạn hiệu lực trong phạm vi không quá 5 năm kể từ ngày giấy phép đó có hiệu lực.
+4: Khi người nước ngoài đang có giấy phép tái nhập cảnh nộp đơn với Bộ trưởng Bộ Tư pháp theo khoản 2 Điều 20 hoặc khoản 2 Điều 21, nếu thấy thích hợp, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú có thể kéo dài thời hạn hiệu lực của giấy phép đó đến khi kết thúc khoảng thời gian người đó có thể lưu trú theo khoản 6 Điều 20.
+5: Khi thấy người đã xuất cảnh bằng giấy phép tái nhập cảnh có lý do xác đáng không thể tái nhập cảnh trong thời hạn hiệu lực của giấy phép đó, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú có thể, theo đơn của người đó, cho phép kéo dài thời hạn hiệu lực của giấy phép, trong phạm vi không quá 1 năm và không quá 6 năm kể từ ngày giấy phép có hiệu lực.
+6: Việc cho phép ở khoản trước được thực hiện bằng cách ghi việc đó vào hộ chiếu hoặc giấy phép tái nhập cảnh; công việc này được ủy quyền cho viên chức lãnh sự Nhật Bản và người tương đương.
+7: Khi thấy việc tiếp tục cho người nước ngoài đang có giấy phép tái nhập cảnh giữ giấy phép đó là không thích hợp, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú có thể thu hồi giấy phép trong thời gian người đó ở Nhật Bản.
+8: Giấy phép tái nhập cảnh được cấp theo khoản 2 chỉ được coi là hộ chiếu khi nhập cảnh Nhật Bản theo việc cho phép tái nhập cảnh của giấy phép đó.
+
+@ 26-2 3ac14de8a010
+# Tái nhập cảnh không cần xin phép trước (minashi): 1 năm
+1: Khi người nước ngoài lưu trú tại Nhật Bản bằng tư cách lưu trú (trừ người nêu tại điểm 1 và điểm 2 Điều 19-3) có hộ chiếu còn hiệu lực (trừ giấy thông hành cho người tị nạn quy định tại khoản 1 Điều 61-2-15) (với người lưu trú trung và dài hạn thì chỉ người có thẻ cư trú) xuất cảnh và bày tỏ với thẩm tra viên nhập cảnh ý định nhập cảnh lại, theo bộ lệnh của Bộ Tư pháp, thì bất kể quy định tại khoản 1 Điều trước, người đó được coi là đã có giấy phép tái nhập cảnh ở khoản đó. Tuy nhiên, quy định này không áp dụng đối với người thuộc loại do bộ lệnh của Bộ Tư pháp quy định là cần có giấy phép tái nhập cảnh để quản lý xuất nhập cảnh công bằng.
+2: Bất kể quy định tại khoản 3 Điều trước, thời hạn hiệu lực của giấy phép tái nhập cảnh mà người nước ngoài được coi là đã có theo khoản trước là 1 năm kể từ ngày xuất cảnh (nếu ngày hết thời hạn lưu trú đến trước ngày tròn 1 năm kể từ ngày xuất cảnh thì là khoảng thời gian đến khi hết thời hạn lưu trú).
+3: Khoản 5 Điều trước không áp dụng đối với giấy phép tái nhập cảnh mà người nước ngoài được coi là đã có theo khoản 1.
+
+@ 73-2 e1ba09bb2bea
+# Phạt người cho người nước ngoài làm việc bất hợp pháp
+1: Người thuộc một trong các điểm sau bị phạt tù không quá 3 năm hoặc phạt tiền không quá 3.000.000 yên, hoặc bị phạt cả hai:
+1.1: Người cho người nước ngoài làm việc bất hợp pháp liên quan đến hoạt động kinh doanh
+1.2: Người đặt người nước ngoài dưới sự chi phối của mình để cho làm việc bất hợp pháp
+1.3: Người làm nghề môi giới việc cho người nước ngoài làm việc bất hợp pháp hoặc môi giới liên quan đến hành vi ở điểm trước
+2: Người đã thực hiện hành vi thuộc các điểm của khoản trước không thể tránh bị xử phạt theo khoản đó vì lý do không biết việc thuộc một trong các điểm sau. Tuy nhiên, quy định này không áp dụng khi không có lỗi vô ý:
+2.1: Hoạt động của người nước ngoài đó là hoạt động điều hành việc kinh doanh có thu nhập hoặc hoạt động nhận thù lao không thuộc hoạt động tương ứng với tư cách lưu trú của người đó.
+2.2: Người nước ngoài đó không có giấy phép ở khoản 2 Điều 19 khi thực hiện hoạt động của mình.
+2.3: Người nước ngoài đó là người nêu tại điểm 1, điểm 2, từ điểm 3 đến điểm 3-3, điểm 5, từ điểm 7 đến điểm 7-3, hoặc từ điểm 8-2 đến điểm 8-4 khoản 1 Điều 70.
+
+@ b1 5fa002393e7e
+# Tư cách lưu trú theo hoạt động
+1: Bảng 1
+1.1: Tư cách lưu trú | Hoạt động được thực hiện tại Nhật Bản
+1.2: Ngoại giao | Hoạt động với tư cách thành viên đoàn ngoại giao hoặc cơ quan lãnh sự của chính phủ nước ngoài mà chính phủ Nhật Bản tiếp nhận, người được hưởng đặc quyền và miễn trừ như đoàn ngoại giao theo điều ước hoặc tập quán quốc tế, hoặc thành viên gia đình cùng hộ với những người này
+1.3: Công vụ | Hoạt động với tư cách người làm công vụ của chính phủ nước ngoài hoặc tổ chức quốc tế được chính phủ Nhật Bản thừa nhận, hoặc thành viên gia đình cùng hộ với người đó (trừ hoạt động nêu ở cột sau dòng ngoại giao của bảng này)
+1.4: Giáo sư | Hoạt động nghiên cứu, hướng dẫn nghiên cứu hoặc giảng dạy tại đại học, cơ sở tương đương hoặc trường cao đẳng kỹ thuật của Nhật Bản
+1.5: Nghệ thuật | Hoạt động âm nhạc, mỹ thuật, văn học và nghệ thuật khác có thu nhập (trừ hoạt động nêu ở cột sau dòng biểu diễn tại Bảng 2)
+1.6: Tôn giáo | Hoạt động truyền giáo và hoạt động tôn giáo khác của nhà tu hành được tổ chức tôn giáo nước ngoài cử đến Nhật Bản
+1.7: Báo chí | Hoạt động lấy tin và hoạt động báo chí khác theo hợp đồng với cơ quan báo chí nước ngoài
+2: Bảng 2
+2.1: Tư cách lưu trú | Hoạt động được thực hiện tại Nhật Bản
+2.2: Nhân lực chuyên môn cao | Điểm 1. Hoạt động thuộc một trong các điểm con từ thứ nhất đến thứ ba sau đây do người đáp ứng tiêu chuẩn của bộ lệnh của Bộ Tư pháp về nhân lực có năng lực chuyên môn cao thực hiện, được dự kiến đóng góp cho nghiên cứu khoa học hoặc phát triển kinh tế của Nhật Bản. Điểm con thứ nhất: hoạt động nghiên cứu, hướng dẫn nghiên cứu hoặc giảng dạy theo hợp đồng với cơ quan, tổ chức công hoặc tư tại Nhật Bản do Bộ trưởng Bộ Tư pháp chỉ định, hoặc cùng với hoạt động đó tự kinh doanh việc liên quan đến hoạt động đó hay nghiên cứu, hướng dẫn nghiên cứu hoặc giảng dạy theo hợp đồng với cơ quan, tổ chức công hoặc tư khác tại Nhật Bản. Điểm con thứ hai: hoạt động làm công việc cần kiến thức hoặc kỹ thuật thuộc lĩnh vực khoa học tự nhiên hoặc khoa học nhân văn theo hợp đồng với cơ quan, tổ chức công hoặc tư tại Nhật Bản do Bộ trưởng Bộ Tư pháp chỉ định, hoặc cùng với hoạt động đó tự kinh doanh việc liên quan. Điểm con thứ ba: hoạt động kinh doanh thương mại và việc kinh doanh khác hoặc quản lý việc kinh doanh đó tại cơ quan, tổ chức công hoặc tư tại Nhật Bản do Bộ trưởng Bộ Tư pháp chỉ định, hoặc cùng với hoạt động đó tự kinh doanh việc liên quan. Điểm 2. Các hoạt động sau đây do người đã thực hiện hoạt động nêu tại điểm trước và đáp ứng tiêu chuẩn của bộ lệnh của Bộ Tư pháp về việc lưu trú có lợi cho Nhật Bản thực hiện. Điểm con thứ nhất: hoạt động nghiên cứu, hướng dẫn nghiên cứu hoặc giảng dạy theo hợp đồng với cơ quan, tổ chức công hoặc tư tại Nhật Bản. Điểm con thứ hai: hoạt động làm công việc cần kiến thức hoặc kỹ thuật thuộc lĩnh vực khoa học tự nhiên hoặc khoa học nhân văn theo hợp đồng với cơ quan, tổ chức công hoặc tư tại Nhật Bản. Điểm con thứ ba: hoạt động kinh doanh thương mại và việc kinh doanh khác hoặc quản lý việc kinh doanh đó tại cơ quan, tổ chức công hoặc tư tại Nhật Bản. Điểm con thứ tư: hoạt động thực hiện cùng với một trong các hoạt động từ điểm con thứ nhất đến thứ ba, là hoạt động nêu ở cột sau từ dòng giáo sư đến dòng báo chí tại Bảng 1, hoạt động nêu ở cột sau các dòng nghiệp vụ pháp lý và kế toán, y tế, giáo dục, kỹ thuật, tri thức nhân văn và nghiệp vụ quốc tế, hộ lý, biểu diễn hoặc kỹ năng của bảng này, hoặc hoạt động nêu tại điểm 2 ở cột sau dòng kỹ năng đặc định (trừ hoạt động thuộc một trong các điểm con từ thứ nhất đến thứ ba)
+2.3: Kinh doanh và quản lý | Hoạt động kinh doanh thương mại và việc kinh doanh khác hoặc quản lý việc kinh doanh đó tại Nhật Bản (trừ hoạt động kinh doanh hoặc quản lý việc kinh doanh mà pháp luật quy định phải có tư cách nêu ở cột sau dòng nghiệp vụ pháp lý và kế toán của bảng này mới được làm)
+2.4: Nghiệp vụ pháp lý và kế toán | Hoạt động làm nghiệp vụ pháp lý hoặc kế toán mà pháp luật quy định do luật sư nước ngoài hành nghề tại Nhật, kế toán viên công chứng nước ngoài hoặc người khác có tư cách theo pháp luật thực hiện
+2.5: Y tế | Hoạt động làm nghiệp vụ y tế mà pháp luật quy định do bác sĩ, nha sĩ hoặc người khác có tư cách theo pháp luật thực hiện
+2.6: Nghiên cứu | Hoạt động làm nghiệp vụ nghiên cứu theo hợp đồng với cơ quan, tổ chức công hoặc tư tại Nhật Bản (trừ hoạt động nêu ở cột sau dòng giáo sư tại Bảng 1)
+2.7: Giáo dục | Hoạt động dạy ngôn ngữ và giảng dạy khác tại trường tiểu học, trung học cơ sở, trường giáo dục bắt buộc, trung học phổ thông, trường trung học liên thông, trường hỗ trợ đặc biệt, trường chuyên tu, trường loại khác của Nhật Bản hoặc cơ sở giáo dục tương đương về cơ sở vật chất và tổ chức
+2.8: Kỹ thuật, tri thức nhân văn và nghiệp vụ quốc tế | Hoạt động, theo hợp đồng với cơ quan, tổ chức công hoặc tư tại Nhật Bản, làm công việc cần kỹ thuật hoặc kiến thức thuộc lĩnh vực khoa học tự nhiên như khoa học, công nghệ hoặc lĩnh vực khoa học nhân văn như luật học, kinh tế học, xã hội học, hoặc công việc cần tư duy hay cảm nhận dựa trên nền tảng văn hóa nước ngoài (trừ hoạt động nêu ở cột sau các dòng giáo sư, nghệ thuật và báo chí tại Bảng 1, và hoạt động nêu ở cột sau từ dòng kinh doanh và quản lý đến dòng giáo dục, từ dòng luân chuyển nội bộ công ty đến dòng biểu diễn của bảng này)
+2.9: Luân chuyển nội bộ công ty | Hoạt động nêu ở cột sau dòng kỹ thuật, tri thức nhân văn và nghiệp vụ quốc tế của bảng này, do nhân viên của cơ sở ở nước ngoài thuộc cơ quan, tổ chức công hoặc tư có trụ sở chính, chi nhánh hoặc cơ sở khác tại Nhật Bản, được chuyển có thời hạn đến cơ sở tại Nhật Bản, thực hiện tại cơ sở đó
+2.10: Hộ lý | Hoạt động của người có tư cách chuyên viên phúc lợi chăm sóc (kaigo fukushishi), theo hợp đồng với cơ quan, tổ chức công hoặc tư tại Nhật Bản, làm công việc chăm sóc hoặc hướng dẫn chăm sóc
+2.11: Biểu diễn | Hoạt động biểu diễn kịch, tạp kỹ, âm nhạc, thể thao và loại khác, hoặc hoạt động nghệ thuật giải trí khác (trừ hoạt động nêu ở cột sau dòng kinh doanh và quản lý của bảng này)
+2.12: Kỹ năng | Hoạt động, theo hợp đồng với cơ quan, tổ chức công hoặc tư tại Nhật Bản, làm công việc cần kỹ năng thành thạo thuộc lĩnh vực đặc thù trong công nghiệp
+2.13: Kỹ năng đặc định | Điểm 1. Hoạt động, theo hợp đồng về việc làm với cơ quan, tổ chức công hoặc tư tại Nhật Bản do Bộ trưởng Bộ Tư pháp chỉ định (chỉ hợp đồng phù hợp quy định từ khoản 1 đến khoản 4 Điều 2-5; tại điểm sau cũng vậy), làm công việc cần kỹ năng đòi hỏi mức độ kiến thức hoặc kinh nghiệm đáng kể do bộ lệnh của Bộ Tư pháp quy định, thuộc ngành công nghiệp đặc định (là ngành do bộ lệnh của Bộ Tư pháp quy định là cần bù đắp nhân lực thiếu bằng người nước ngoài vì đang ở tình trạng khó có đủ nhân lực; tại điểm sau cũng vậy) do Bộ trưởng Bộ Tư pháp chỉ định. Điểm 2. Hoạt động, theo hợp đồng về việc làm với cơ quan, tổ chức công hoặc tư tại Nhật Bản do Bộ trưởng Bộ Tư pháp chỉ định, làm công việc cần kỹ năng thành thạo do bộ lệnh của Bộ Tư pháp quy định, thuộc ngành công nghiệp đặc định do Bộ trưởng Bộ Tư pháp chỉ định
+2.14: Thực tập kỹ năng | Điểm 1. Hoạt động thuộc điểm con thứ nhất hoặc thứ hai sau đây. Điểm con thứ nhất: hoạt động theo khóa học và làm công việc liên quan đến kỹ năng, kỹ thuật hoặc kiến thức (sau đây gọi là "kỹ năng và kiến thức") theo kế hoạch thực tập kỹ năng quy định tại khoản 1 Điều 8 Luật Thực tập kỹ năng (chỉ kế hoạch liên quan đến thực tập kỹ năng số 1 do công ty tự tiếp nhận quy định tại điểm 1 khoản 2 Điều 2 Luật Thực tập kỹ năng) đã được công nhận theo khoản 1 Điều 8 Luật Thực tập kỹ năng (nếu đã được công nhận thay đổi theo khoản 1 Điều 11 Luật Thực tập kỹ năng thì là kế hoạch sau thay đổi; sau đây cũng vậy). Điểm con thứ hai: hoạt động theo khóa học và làm công việc liên quan đến kỹ năng và kiến thức theo kế hoạch thực tập kỹ năng quy định tại khoản 1 Điều 8 Luật Thực tập kỹ năng (chỉ kế hoạch liên quan đến thực tập kỹ năng số 1 do đoàn thể quản lý quy định tại điểm 1 khoản 4 Điều 2 Luật Thực tập kỹ năng) đã được công nhận theo khoản đó. Điểm 2. Hoạt động thuộc điểm con thứ nhất hoặc thứ hai sau đây. Điểm con thứ nhất: hoạt động làm công việc cần kỹ năng và kiến thức theo kế hoạch thực tập kỹ năng quy định tại khoản 1 Điều 8 Luật Thực tập kỹ năng (chỉ kế hoạch liên quan đến thực tập kỹ năng số 2 do công ty tự tiếp nhận quy định tại điểm 2 khoản 2 Điều 2 Luật Thực tập kỹ năng) đã được công nhận theo khoản đó. Điểm con thứ hai: hoạt động làm công việc cần kỹ năng và kiến thức theo kế hoạch thực tập kỹ năng quy định tại khoản 1 Điều 8 Luật Thực tập kỹ năng (chỉ kế hoạch liên quan đến thực tập kỹ năng số 2 do đoàn thể quản lý quy định tại điểm 2 khoản 4 Điều 2 Luật Thực tập kỹ năng) đã được công nhận theo khoản đó. Điểm 3. Hoạt động thuộc điểm con thứ nhất hoặc thứ hai sau đây. Điểm con thứ nhất: hoạt động làm công việc cần kỹ năng và kiến thức theo kế hoạch thực tập kỹ năng quy định tại khoản 1 Điều 8 Luật Thực tập kỹ năng (chỉ kế hoạch liên quan đến thực tập kỹ năng số 3 do công ty tự tiếp nhận quy định tại điểm 3 khoản 2 Điều 2 Luật Thực tập kỹ năng) đã được công nhận theo khoản đó. Điểm con thứ hai: hoạt động làm công việc cần kỹ năng và kiến thức theo kế hoạch thực tập kỹ năng quy định tại khoản 1 Điều 8 Luật Thực tập kỹ năng (chỉ kế hoạch liên quan đến thực tập kỹ năng số 3 do đoàn thể quản lý quy định tại điểm 3 khoản 4 Điều 2 Luật Thực tập kỹ năng) đã được công nhận theo khoản đó
+2.15: Ghi chú: khi định ban hành bộ lệnh của Bộ Tư pháp nêu ở cột sau dòng kỹ năng đặc định, Bộ trưởng Bộ Tư pháp phải bàn trước với người đứng đầu các cơ quan hành chính liên quan.
+3: Bảng 3
+3.1: Tư cách lưu trú | Hoạt động được thực hiện tại Nhật Bản
+3.2: Hoạt động văn hóa | Hoạt động khoa học hoặc nghệ thuật không có thu nhập, hoặc hoạt động nghiên cứu chuyên sâu hay học dưới sự hướng dẫn của chuyên gia về văn hóa hoặc kỹ nghệ riêng có của Nhật Bản (trừ hoạt động nêu ở cột sau từ dòng du học đến dòng tu nghiệp tại Bảng 4)
+3.3: Lưu trú ngắn hạn | Hoạt động tham quan, nghỉ dưỡng, thể thao, thăm người thân, khảo sát, dự khóa học hoặc hội họp, liên hệ công việc và hoạt động tương tự khác trong thời gian ngắn tại Nhật Bản
+4: Bảng 4
+4.1: Tư cách lưu trú | Hoạt động được thực hiện tại Nhật Bản
+4.2: Du học | Hoạt động học tập tại đại học, trường cao đẳng kỹ thuật, trường trung học phổ thông (gồm cả bậc sau của trường trung học liên thông) hoặc bộ phận trung học phổ thông của trường hỗ trợ đặc biệt, trường trung học cơ sở (gồm cả bậc sau của trường giáo dục bắt buộc và bậc trước của trường trung học liên thông) hoặc bộ phận trung học cơ sở của trường hỗ trợ đặc biệt, trường tiểu học (gồm cả bậc trước của trường giáo dục bắt buộc) hoặc bộ phận tiểu học của trường hỗ trợ đặc biệt, trường chuyên tu hoặc trường loại khác của Nhật Bản, hoặc cơ sở tương đương về cơ sở vật chất và tổ chức
+4.3: Tu nghiệp | Hoạt động học kỹ năng và kiến thức do cơ quan, tổ chức công hoặc tư tại Nhật Bản tiếp nhận (trừ hoạt động nêu tại điểm 1 ở cột sau dòng thực tập kỹ năng tại Bảng 2 và hoạt động nêu ở cột sau dòng du học của bảng này)
+4.4: Lưu trú theo gia đình | Hoạt động hằng ngày với tư cách vợ, chồng hoặc con được cấp dưỡng của người lưu trú bằng tư cách lưu trú ở cột trước của Bảng 1, Bảng 2 hoặc Bảng 3 (trừ ngoại giao, công vụ, kỹ năng đặc định (chỉ loại nêu tại điểm 1 ở cột sau dòng kỹ năng đặc định tại Bảng 2), thực tập kỹ năng và lưu trú ngắn hạn) hoặc bằng tư cách lưu trú du học của bảng này
+5: Bảng 5
+5.1: Tư cách lưu trú | Hoạt động được thực hiện tại Nhật Bản
+5.2: Hoạt động đặc định | Hoạt động mà Bộ trưởng Bộ Tư pháp chỉ định riêng cho từng người nước ngoài
+
+@ b2 4ef250b6b400
+# Tư cách lưu trú theo thân phận
+1.1: Tư cách lưu trú | Thân phận hoặc địa vị có tại Nhật Bản
+1.2: Vĩnh trú | Người được Bộ trưởng Bộ Tư pháp cho phép vĩnh trú
+1.3: Vợ hoặc chồng và con của người Nhật | Vợ, chồng hoặc con nuôi đặc biệt của người Nhật, hoặc người sinh ra là con của người Nhật
+1.4: Vợ hoặc chồng và con của người vĩnh trú | Vợ hoặc chồng của người vĩnh trú và tương đương, hoặc người sinh ra tại Nhật Bản là con của người vĩnh trú và tương đương và tiếp tục lưu trú tại Nhật Bản từ đó
+1.5: Định trú | Người được Bộ trưởng Bộ Tư pháp cho phép cư trú với thời hạn lưu trú nhất định được chỉ định, có xét đến lý do đặc biệt
