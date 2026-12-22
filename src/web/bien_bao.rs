@@ -495,7 +495,7 @@ fn the_o(app: &App, b: &Bo, o: &O) -> String {
         _ => String::new(),
     };
     format!(
-        r#"<li><a href="{}{DUONG}/{}{neo}"><span class="bb-h">{}</span><b class="num">{}</b><span class="bb-t">{}</span>{}</a></li>"#,
+        r#"<li><a href="{}{DUONG}/{}{neo}"><span class="bb-h">{}</span><b class="num">{}</b><span class="bb-t" data-ten>{}</span>{}</a></li>"#,
         app.base,
         khoa(&m.so),
         o.hinh
@@ -506,7 +506,7 @@ fn the_o(app: &App, b: &Bo, o: &O) -> String {
         if o.ta.is_empty() {
             String::new()
         } else {
-            format!("<small>{}</small>", esc(&o.ta))
+            format!("<small data-ten>{}</small>", esc(&o.ta))
         }
     )
 }
@@ -614,7 +614,7 @@ pub fn the_tim(app: &App, q: &str) -> String {
     );
     let _ = write!(
         s,
-        r#"<h2 id="bb-h">{}</h2><div class="soan-n"><ul class="bb">"#,
+        r#"<h2 id="bb-h" data-ten>{}</h2><div class="soan-n"><ul class="bb">"#,
         if v.len() == 1 {
             esc(&format!("{}: {}", v[0].ma, thuong_dau(&v[0].ten)))
         } else {
@@ -854,7 +854,7 @@ pub fn mot_muc(app: &App, k: &str) -> Option<String> {
         _ => format!("Mục {} Phụ lục {}", m.can, &m.can[..1]),
     };
     let mut s = format!(
-        r#"{}<p class="bb-ve"><a href="{}{DUONG}?nhom={nhom}">{}</a></p><h1>{}</h1>{}"#,
+        r#"{}<p class="bb-ve"><a href="{}{DUONG}?nhom={nhom}">{}</a></p><h1 data-ten>{}</h1>{}"#,
         chuyen(app, DUONG),
         app.base,
         n.1,
@@ -882,7 +882,7 @@ pub fn mot_muc(app: &App, k: &str) -> Option<String> {
                 String::new()
             };
             let cap = if h.ma.is_empty() {
-                format!("<span>{}</span>", esc(&h.chu))
+                format!("<span data-ten>{}</span>", esc(&h.chu))
             } else {
                 format!(
                     r#"<b class="num">{}</b>{}{}"#,
@@ -890,10 +890,10 @@ pub fn mot_muc(app: &App, k: &str) -> Option<String> {
                     if ten.is_empty() || ten == tieu {
                         String::new()
                     } else {
-                        format!("<span>{}</span>", esc(ten))
+                        format!("<span data-ten>{}</span>", esc(ten))
                     },
                     m.ta.get(&h.ma)
-                        .map(|t| format!("<small>{}</small>", esc(t)))
+                        .map(|t| format!("<small data-ten>{}</small>", esc(t)))
                         .unwrap_or_default()
                 )
             };
@@ -907,7 +907,7 @@ pub fn mot_muc(app: &App, k: &str) -> Option<String> {
         }
         s.push_str("</div>");
     }
-    s.push_str(r#"<h2 class="sec">Quy định trong quy chuẩn</h2><div class="bb-noi">"#);
+    s.push_str(r#"<h2 class="sec">Quy định trong quy chuẩn</h2><div class="bb-noi" lang="vi">"#);
     if m.loai == "vach" && !m.so.starts_with("Vạch") {
         // Mục hướng dẫn bố trí: tiêu đề đã nằm ở đầu trang.
     } else if m.loai == "vach" {

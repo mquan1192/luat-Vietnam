@@ -303,7 +303,7 @@ fn dong(s: &mut String, app: &App, c: &CatItem, today: NaiveDate, them: bool) {
     }
     let _ = write!(
         s,
-        r#"</span><span class="nmn">{}</span></a></li>"#,
+        r#"</span><span class="nmn" data-ten>{}</span></a></li>"#,
         esc(&ten_gon(c))
     );
 }

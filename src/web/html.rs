@@ -78,7 +78,7 @@ pub(crate) const ICON_VB: &str = ic!(
     "",
     r#"<path d="M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6"/>"#
 );
-const ICON_DIA_CAU: &str = ic!(
+pub(crate) const ICON_DIA_CAU: &str = ic!(
     "",
     r#"<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>"#
 );
@@ -102,6 +102,8 @@ const ICON_GH: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><path fill=
 const REPO: &str = "https://github.com/mquan1192/luat-Vietnam";
 /// Tên thương hiệu hiển thị (tên cũ: Tra cứu luật / Luật Việt Nam). Repo, đường dẫn, biến môi trường giữ tên cũ.
 pub const SITE: &str = "QLaw";
+/// Phần sau tên trang trong thẻ title.
+pub(crate) const DUOI_TIEU_DE: &str = " | QLaw";
 const ICON_LEN: &str = ic!("", r#"<path d="M12 19V5M6 11l6-6 6 6"/>"#);
 const ICON_LOC: &str = ic!("", r#"<path d="M4 6h16M7 12h10M10 18h4"/>"#);
 
@@ -122,6 +124,7 @@ pub fn asset_v() -> &'static str {
             .bytes()
             .chain(super::APP_JS.bytes())
             .chain(super::LOGO_SVG.bytes())
+            .chain(super::da_ngu::moi_file())
         {
             h = (h ^ b as u64).wrapping_mul(0x100000001b3);
         }
@@ -186,7 +189,7 @@ fn seo_head(app: &App, p: &Page) -> String {
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE}">
 <meta property="og:locale" content="vi_VN">
-<meta property="og:title" content="{t} | {SITE}">
+<meta property="og:title" content="{t}{DUOI_TIEU_DE}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{img}">"#,
         t = esc(p.title),
@@ -227,7 +230,7 @@ pub fn layout(app: &App, p: Page) -> String {
         r#"<!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title} | {SITE}</title>
+<title>{title}{DUOI_TIEU_DE}</title>
 <meta name="application-name" content="{SITE}">
 <meta name="apple-mobile-web-app-title" content="{SITE}">
 {seo}
@@ -239,6 +242,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <link rel="manifest" href="{b}/manifest.webmanifest">
 <meta name="theme-color" content="{mau}">
 <link rel="stylesheet" href="{b}/static/style.css?v={v}">
+{cho_dau}
 <script src="{b}/static/app.js?v={v}" defer></script>
 </head><body>
 <div class="bar" aria-hidden="true"></div>
@@ -248,6 +252,7 @@ pub fn layout(app: &App, p: Page) -> String {
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
+{cho_nut}
 <button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Theo giờ</span></button>
 </div></header>
 <main>{hero}<div class="wrap page">{body}</div></main>
@@ -267,6 +272,8 @@ pub fn layout(app: &App, p: Page) -> String {
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
 </body></html>"#,
         mau = "#7C0B13",
+        cho_dau = super::da_ngu::CHO_DAU,
+        cho_nut = super::da_ngu::CHO_NUT,
         title = esc(p.title),
         seo = seo_head(app, &p),
         v = asset_v(),
@@ -392,7 +399,7 @@ fn item_link(app: &App, it: &CatItem) -> String {
         it.trich_yeu.trim().trim_end_matches('.')
     };
     format!(
-        r#"<li class="hit{het}"><div class="dieu">{loai}<b class="num y">{nam}</b></div><div><h3><a href="{b}/van-ban/{id}">{ty}</a>{tt}</h3><p class="vb num">{cq}, ban hành {date}, {n} điều</p>{src}</div></li>"#,
+        r#"<li class="hit{het}"><div class="dieu">{loai}<b class="num y">{nam}</b></div><div><h3><a href="{b}/van-ban/{id}" data-ten>{ty}</a>{tt}</h3><p class="vb num">{cq}, ban hành {date}, {n} điều</p>{src}</div></li>"#,
         b = app.base,
         id = esc(&it.id),
         loai = esc(&it.loai),
@@ -538,7 +545,7 @@ fn tinh_huong(app: &App) -> String {
         }
         let _ = write!(
             s,
-            r#"<a href="{}/tim?q={}"><b>{}</b><small>{}</small></a>"#,
+            r#"<a href="{}/tim?q={}"><b>{}</b><small lang="vi">{}</small></a>"#,
             app.base,
             qs(q),
             esc(nhan),
@@ -674,7 +681,7 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
             for it in g.iter().take(4) {
                 let _ = write!(
                     s,
-                    r#"<li><a href="{b}/van-ban/{id}"><b class="num">{so}</b>{ten}</a></li>"#,
+                    r#"<li><a href="{b}/van-ban/{id}"><b class="num">{so}</b><span data-ten>{ten}</span></a></li>"#,
                     id = esc(&it.id),
                     so = esc(&it.so_ky_hieu),
                     ten = esc(&ten_gon(it)),
@@ -1124,7 +1131,7 @@ fn table_row(app: &App, it: &CatItem) -> String {
         it.trich_yeu.trim().trim_end_matches('.')
     };
     format!(
-        r#"<tr{het}><td class="num"><b>{so}</b></td><td><a href="{b}/van-ban/{id}">{ty}</a>{tt}</td><td>{loai}</td><td class="num">{bh}</td><td class="num">{n}</td><td>{ng}</td></tr>"#,
+        r#"<tr{het}><td class="num"><b>{so}</b></td><td><a href="{b}/van-ban/{id}" data-ten>{ty}</a>{tt}</td><td>{loai}</td><td class="num">{bh}</td><td class="num">{n}</td><td>{ng}</td></tr>"#,
         so = esc(&it.so_ky_hieu),
         b = app.base,
         id = esc(&it.id),
@@ -1857,11 +1864,11 @@ fn hit_li(app: &App, h: &super::search::Hit, q: &str, in_group: bool) -> String 
     let vb_line = if in_group {
         String::new()
     } else {
-        format!(r#"<p class="vb num">{}</p>"#, esc(&h.title))
+        format!(r#"<p class="vb num" data-ten>{}</p>"#, esc(&h.title))
     };
     let btn = so_btn("", &so, &t, &h.title, &href, &plain(&h.snippet_html), q);
     format!(
-        r#"<li class="hit{het}"><div class="dieu">{left}</div><div><h3><a href="{link}">{t}</a>{tt}</h3>{vb_line}<p class="snip">{snip}</p>{src}<div class="hact">{btn}</div></div></li>"#,
+        r#"<li class="hit{het}"><div class="dieu">{left}</div><div><h3><a href="{link}" data-ten>{t}</a>{tt}</h3>{vb_line}<p class="snip" lang="vi">{snip}</p>{src}<div class="hact">{btn}</div></div></li>"#,
         link = esc(&link),
         t = esc(&t),
         snip = h.snippet_html,
@@ -1916,7 +1923,7 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
         };
         let _ = write!(
             s,
-            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong class="num">{name}</strong>{tt}{ai}<em class="ty" title="{ty}">{ty}</em><small class="num">{dem}</small></span></summary><ol class="gli">"#,
+            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong class="num" data-ten>{name}</strong>{tt}{ai}<em class="ty" title="{ty}" data-ten>{ty}</em><small class="num">{dem}</small></span></summary><ol class="gli">"#,
             open = if n < 3 { " open" } else { "" },
             k = if d.nghia {
                 "≈".to_string()
@@ -2015,7 +2022,7 @@ fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Resul
     }
     let mut cau: Vec<String> = Vec::new();
     if let Some(t) = &r.them_dau {
-        cau.push(format!("Đã thêm dấu: <b>{}</b>.", esc(t)));
+        cau.push(format!("Đã thêm dấu: <b translate=\"no\">{}</b>.", esc(t)));
     }
     if !r.mo_rong.is_empty() {
         let ds: Vec<String> = r
@@ -2023,7 +2030,7 @@ fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Resul
             .iter()
             .map(|x| {
                 format!(
-                    "<b>{}</b> → {}",
+                    "<span translate=\"no\"><b>{}</b> → {}</span>",
                     esc(&x.go),
                     x.them.iter().map(|t| esc(t)).collect::<Vec<_>>().join(", ")
                 )
@@ -2038,7 +2045,7 @@ fn mo_rong_line(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Resul
         let ds: Vec<String> = r
             .da_bo
             .iter()
-            .map(|x| format!("<b>{}</b>", esc(x)))
+            .map(|x| format!("<b translate=\"no\">{}</b>", esc(x)))
             .collect();
         cau.push(format!(
             "Không bắt buộc từ hỏi: {} (văn bản pháp luật không viết các từ này).",
@@ -2208,7 +2215,7 @@ fn bo_the(s: &str) -> String {
 /// Một thẻ soạn sẵn. `mo` = mở sẵn phần gập (trang liệt kê mọi thẻ).
 fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
     let mut s = format!(
-        r#"<section class="soan" id="{}"><p class="soan-k"><b>Trả lời nhanh</b>{}</p><h2>{}</h2><div class="soan-n">{}</div>"#,
+        r#"<section class="soan" id="{}"><p class="soan-k"><b>Trả lời nhanh</b>{}</p><h2 data-ten>{}</h2><div class="soan-n" lang="vi">{}</div>"#,
         esc(&t.id),
         if t.duyet {
             ""
@@ -2221,7 +2228,7 @@ fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
     if !t.them.is_empty() {
         let _ = write!(
             s,
-            r#"<details{}><summary>Xem ví dụ và trường hợp khác</summary><div class="soan-n">{}</div></details>"#,
+            r#"<details{}><summary>Xem ví dụ và trường hợp khác</summary><div class="soan-n" lang="vi">{}</div></details>"#,
             if mo { " open" } else { "" },
             md(app, &t.them)
         );
@@ -2256,7 +2263,7 @@ pub fn tra_loi(app: &App) -> String {
         for t in &ds {
             let _ = write!(
                 s,
-                r##"<li><a href="#{}">{}</a></li>"##,
+                r##"<li><a href="#{}" data-ten>{}</a></li>"##,
                 esc(&t.id),
                 esc(&t.tieu_de)
             );
@@ -2389,7 +2396,7 @@ pub fn ai_chon_khoi(app: &App, q: &str, kq: &super::ai_chon::KetQua) -> String {
             .unwrap_or_default();
         let _ = write!(
             s,
-            r#"<li><h3><a href="{link}">{}</a></h3><p class="aichon-vb num">{}{}</p><p class="snip">{}</p></li>"#,
+            r#"<li><h3><a href="{link}" data-ten>{}</a></h3><p class="aichon-vb num"><span data-ten>{}</span>{}</p><p class="snip" lang="vi">{}</p></li>"#,
             esc(&h.heading),
             esc(&vb),
             cat.map(|c| tt_badge(&c.tinh_trang)).unwrap_or_default(),
@@ -2428,7 +2435,7 @@ fn dieu_dau_card(app: &App, q: &str, r: &super::search::Results) -> String {
         let _ = write!(ten, ": {ty}");
     }
     let mut s = format!(
-        r#"<section class="ddau" aria-label="Điều khớp nhất"><p class="ddau-k">{}</p><h2><a href="{link}">{}</a></h2><p class="ddau-vb num">{}{}</p><blockquote>"#,
+        r#"<section class="ddau" aria-label="Điều khớp nhất"><p class="ddau-k">{}</p><h2><a href="{link}" data-ten>{}</a></h2><p class="ddau-vb num"><span data-ten>{}</span>{}</p><blockquote lang="vi">"#,
         if d.nghia {
             "Điều gần nghĩa câu hỏi nhất"
         } else {
@@ -2489,7 +2496,7 @@ pub fn results_ex(
     let mut s = String::new();
     let _ = write!(
         s,
-        "<h1>Kết quả cho “{}”</h1>{}",
+        "<h1>Kết quả cho <span translate=\"no\">“{}”</span></h1>{}",
         esc(q),
         if r.total == 0 {
             String::new()
@@ -2588,7 +2595,7 @@ pub fn results_ex(
         let cum = q.trim();
         if cum.split_whitespace().count() > 1 && !cum.contains('"') && r.mo_rong.is_empty() {
             cach.push(format!(
-                r#"<a href="{}">tìm đúng cụm “{}”</a>"#,
+                r#"<a href="{}">tìm đúng cụm <span translate="no">“{}”</span></a>"#,
                 tim_url(app, &format!("\"{cum}\""), f, xem, 0),
                 esc(cum)
             ));
@@ -3087,7 +3094,7 @@ pub fn so_do(app: &App, d: &VanBan, trang_tim: bool) -> String {
                 .map(|&i| &app.catalog[i]);
         match cat {
             Some(c) => format!(
-                r#"<li><a href="{}/van-ban/{}"{}><b class="num">{}</b><span>{}</span>{}</a></li>"#,
+                r#"<li><a href="{}/van-ban/{}"{}><b class="num">{}</b><span data-ten>{}</span>{}</a></li>"#,
                 app.base,
                 esc(&c.id),
                 if c.tinh_trang == "het_hieu_luc" {
@@ -3167,7 +3174,7 @@ pub fn so_do(app: &App, d: &VanBan, trang_tim: bool) -> String {
         let _ = write!(s, r#"<div class="sodo-c truoc">{truoc}</div>"#);
     }
     let giua = format!(
-        r#"<b class="num">{}</b><span>{}</span>"#,
+        r#"<b class="num">{}</b><span data-ten>{}</span>"#,
         esc(&ten),
         esc(d.trich_yeu.trim().trim_end_matches('.'))
     );
@@ -3312,7 +3319,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             if let Some(x) = dau.dieu.get(&a) {
                 let _ = write!(
                     body,
-                    r#"<p class="dasua">Đã được sửa, xem thay đổi: {x}</p>"#
+                    r#"<p class="dasua" data-dich>Đã được sửa, xem thay đổi: {x}</p>"#
                 );
             }
             let _ = write!(
@@ -3391,7 +3398,13 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         ("Người ký", or_none(&d.nguoi_ky)),
         ("Số điều", fmt_num(d.so_dieu)),
     ] {
-        let _ = write!(facts, "<div><dt>{k}</dt><dd>{}</dd></div>", esc(&v));
+        // Tên người ký giữ nguyên chữ Việt.
+        let nn = if k == "Người ký" && !d.nguoi_ky.is_empty() {
+            r#" lang="vi""#
+        } else {
+            ""
+        };
+        let _ = write!(facts, "<div><dt>{k}</dt><dd{nn}>{}</dd></div>", esc(&v));
     }
     facts.push_str("</dl>");
 
@@ -3448,7 +3461,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             };
             let _ = write!(
                 src,
-                r#"<dd><a href="{}" rel="noopener">{}</a>{sha}</dd>"#,
+                r#"<dd><a href="{}" rel="noopener" translate="no">{}</a>{sha}</dd>"#,
                 esc(&href),
                 esc(&f.name)
             );
@@ -3535,7 +3548,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     let (toc_html, cls) = if d.so_dieu > 0 {
         (
             format!(
-                r#"<details class="toc" open><summary>{ICON_VB}Mục lục</summary><nav aria-label="Mục lục">{toc}</nav></details>"#
+                r#"<details class="toc" open><summary>{ICON_VB}Mục lục</summary><nav aria-label="Mục lục" lang="vi">{toc}</nav></details>"#
             ),
             "doc",
         )
@@ -3543,7 +3556,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
+        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub" data-ten>{ty}</p>{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body" lang="vi">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
         cite = esc(&cite),
         loai = esc(&d.loai),
         cq = esc(&or_none(&d.co_quan)),
@@ -3773,7 +3786,7 @@ pub fn dieu_hanh(app: &App, q: &str, nam: &str, loai: &str, page: usize) -> Stri
             let m = &d.m;
             let _ = write!(
                 s,
-                r#"<tr><td class="num">{}</td><td><b>{}</b></td><td>{}</td><td><a href="{}" rel="noopener nofollow">Trang nguồn</a>{}</td></tr>"#,
+                r#"<tr><td class="num">{}</td><td><b>{}</b></td><td lang="vi">{}</td><td><a href="{}" rel="noopener nofollow">Trang nguồn</a>{}</td></tr>"#,
                 ngay_dh(&m.ngay),
                 esc(&m.so),
                 esc(&m.trich_yeu),
