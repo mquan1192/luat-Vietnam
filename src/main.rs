@@ -142,6 +142,21 @@ enum Cmd {
         #[arg(long, default_value_t = 1000)]
         delay_ms: u64,
     },
+    /// Lấy nguyên văn luật Nhật Bản từ API e-Gov vào data/nuoc-ngoai/jp/, theo danh-muc.json.
+    /// Không lẫn vào kho luật Việt Nam, không dựng KB.
+    Nhat {
+        /// Chỉ lấy các luật này (khóa trong danh-muc.json, cách nhau dấu phẩy).
+        #[arg(long, value_delimiter = ',')]
+        luat: Vec<String>,
+        /// Không tải; soát bản dịch với nguyên văn đang có. Sai cấu trúc thì mã thoát 2.
+        #[arg(long)]
+        soat: bool,
+        /// Không tải; ghi dấu nguyên văn vào các điều vừa dịch (điều chưa có dấu).
+        #[arg(long)]
+        ghi_dau: bool,
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+    },
     /// Nhận dạng chữ (OCR) cho PDF scan, trang scan lẫn trong PDF và ảnh scan chưa có lớp chữ, rồi dựng lại KB.
     Ocr {
         /// Độ phân giải ảnh trang (300 cho bản scan thường).
@@ -494,6 +509,42 @@ fn main() -> Result<()> {
                 if !st.errors.is_empty() {
                     std::process::exit(2);
                 }
+            }
+        }
+        Cmd::Nhat {
+            luat,
+            soat,
+            ghi_dau,
+            delay_ms,
+        } => {
+            if ghi_dau {
+                println!("Đã ghi dấu cho {} điều.", luat::nhat::ghi_dau(&cli.root)?);
+            }
+            if soat {
+                let k = luat::nhat::soat(&cli.root)?;
+                for (ten, ds) in [
+                    ("lỗi", &k.loi),
+                    ("cần dịch lại", &k.cu),
+                    ("cần đọc lại", &k.ngo),
+                ] {
+                    for x in ds {
+                        println!("  {ten}: {x}");
+                    }
+                }
+                println!(
+                    "Luật Nhật: đã dịch {}/{} điều, {} lỗi, {} điều cần dịch lại, {} dòng cần đọc lại số.",
+                    k.dieu_da_dich, k.tong_dieu, k.loi.len(), k.cu.len(), k.ngo.len()
+                );
+                if !k.loi.is_empty() {
+                    std::process::exit(2);
+                }
+            }
+            if !soat && !ghi_dau {
+                if delay_ms < 1000 {
+                    bail!("--delay-ms phải từ 1000 trở lên (tôn trọng máy chủ nguồn)");
+                }
+                let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+                luat::nhat::thu(&cli.root, &mut f, &luat)?;
             }
         }
         Cmd::Ocr {

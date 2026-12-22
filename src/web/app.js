@@ -82,16 +82,26 @@
   /* Khối "AI chọn": trang đã có kết quả nhanh, khối này gọi máy chủ chấm lại rồi điền vào khung giữ chỗ */
   $$('.aichon[data-ai]').forEach(box => {
     const xong = html => { box.innerHTML = html; box.removeAttribute('aria-busy'); };
-    const ngat = new AbortController();
-    const hen = setTimeout(() => ngat.abort(), 8000);
-    fetch(box.dataset.ai, { signal: ngat.signal })
-      .then(r => r.status === 200 ? r.text() : Promise.reject(r.status))
-      .then(t => { xong(t); box.classList.add('aichon-co'); })
-      .catch(() => {
-        box.classList.add('aichon-loi');
-        xong('<p class="aichon-k"><b>AI chọn</b><span>AI chưa trả lời kịp. Các kết quả bên dưới vẫn đủ.</span></p>');
-      })
-      .finally(() => clearTimeout(hen));
+    const cho = $('.aichon-cho', box), het = Date.now() + 300000;
+    const bao = t => { if (cho && t && cho.textContent !== t) cho.textContent = t; };
+    /* 202 = còn chờ (thân là câu trạng thái), hỏi lại sau Retry-After giây để giữ chỗ. Máy đông, đang khởi động lại
+       hoặc rớt mạng thì tự thử lại, tối đa 5 phút. */
+    const hoi = async () => {
+      let ma = 0, chu = '', lai = 0;
+      try {
+        const r = await fetch(box.dataset.ai, { signal: AbortSignal.timeout(15000) });
+        ma = r.status; lai = +r.headers.get('Retry-After') || 0; chu = await r.text();
+      } catch (e) { ma = 0; }
+      if (ma === 200) { xong(chu); box.classList.add('aichon-co'); return; }
+      if (Date.now() < het && [0, 202, 429, 502, 503, 504].includes(ma)) {
+        bao(ma === 202 ? chu : ma ? 'Máy chủ đang đông, trang sẽ tự thử lại…' : 'Mất kết nối, trang đang tự nối lại…');
+        setTimeout(hoi, ma === 202 ? Math.max(400, lai * 1000) : 3000 + Math.random() * 2000);
+        return;
+      }
+      box.classList.add('aichon-loi');
+      xong('<p class="aichon-k"><b>AI chọn</b><span>AI chưa trả lời được câu này. Các kết quả bên dưới vẫn đủ.</span></p>');
+    };
+    hoi();
     box.addEventListener('click', e => {
       const nut = e.target.closest('.aichon-sai');
       if (!nut || nut.disabled) return;
@@ -523,6 +533,20 @@
     e.preventDefault(); tim.scrollIntoView({ block: 'center' }); tim.focus({ preventScroll: true });
   });
 
+  /* Văn bản mới: nút nhóm chỉ để lại thẻ của nhóm đang chọn (kèm thêm văn bản), "Tất cả" hiện lại mọi nhóm */
+  const nmf = ov.querySelector('.nmf'), nmg = ov.querySelector('.nmg');
+  if (nmf && nmg) {
+    nmf.hidden = false;
+    nmf.addEventListener('click', e => {
+      const b = e.target.closest('button[data-n]');
+      if (!b) return;
+      for (const x of $$('button', nmf)) x.setAttribute('aria-pressed', x === b);
+      for (const c of $$('.nmc', nmg)) c.hidden = !!b.dataset.n && c.dataset.n !== b.dataset.n;
+      nmg.classList.toggle('chon', !!b.dataset.n);
+      b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: calm ? 'auto' : 'smooth' });
+    });
+  }
+
   /* Dòng thời gian: rê hoặc đưa tiêu điểm vào cột nào thì đọc số của năm đó */
   const ny = document.getElementById('nam-y'), nn = document.getElementById('nam-n'), nam = ov.querySelector('.nam');
   if (ny && nn && nam) {
@@ -586,6 +610,63 @@
       const go = () => { panes.dataset.v = b.dataset.v; for (const x of $$('.view button', bar)) x.setAttribute('aria-pressed', x === b); };
       if (document.startViewTransition && !calm) document.startViewTransition(go); else go();
     });
+  }
+})();
+
+/* ---------- Mới từ lần xem trước ----------
+   Trình duyệt giữ mã các văn bản đã thấy ở khối "Văn bản mới 3 tháng": `cu` là danh sách của lần xem trước, `nay` của
+   lần này, `luc` là lúc mở trang gần nhất, `truoc` là ngày của lần xem trước. Mở lại trong 30 phút vẫn tính là một lần
+   xem, nên tải lại trang không làm mất dấu. Không gửi gì lên máy chủ. */
+(() => {
+  const KEY = 'luat-da-xem', NGHI = 30 * 60e3;
+  const doc = () => {
+    try {
+      const v = JSON.parse(localStorage.getItem(KEY));
+      return v && Array.isArray(v.cu) && Array.isArray(v.nay) && v.luc > 0 ? v : null;
+    } catch { return null; }
+  };
+  const ghi = v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch { /* chặn lưu trữ: bỏ qua */ } };
+  const dau = chu => Object.assign(document.createElement('i'), { className: 'nml nml-moi', textContent: chu });
+
+  const khoi = document.getElementById('vb-moi');
+  if (khoi) {
+    const the = [...khoi.querySelectorAll('.nmc[data-ids]')];
+    if (!the.length) return;
+    const nay = [...new Set(the.flatMap(c => c.dataset.ids.split(' ')))], luc = Date.now();
+    let v = doc();
+    if (!v) { ghi({ cu: nay, nay, luc, truoc: 0 }); return; }
+    v = luc - v.luc > NGHI ? { cu: v.nay, nay, luc, truoc: v.luc } : { ...v, nay, luc };
+    ghi(v);
+    if (!v.truoc) return;
+    const cu = new Set(v.cu), moi = new Set(nay.filter(x => !cu.has(x)));
+    const o = khoi.querySelector('.nmm'), p = o.querySelector('p'), nut = o.querySelector('button');
+    const ngay = new Date(v.truoc).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric' });
+    o.hidden = false;
+    nut.hidden = !moi.size;
+    p.textContent = moi.size
+      ? `${moi.size.toLocaleString('vi-VN')} văn bản mới có thêm từ lần xem trước (${ngay}).`
+      : `Chưa có văn bản nào thêm từ lần xem trước (${ngay}).`;
+    for (const c of the) {
+      const n = c.dataset.ids.split(' ').filter(x => moi.has(x)).length;
+      if (n) c.querySelector('h3 b').before(dau(`${n} mới thêm`));
+      for (const li of c.querySelectorAll('li[data-id]')) if (moi.has(li.dataset.id)) li.querySelector('.nmt').append(dau('Mới thêm'));
+    }
+    nut.addEventListener('click', () => {
+      ghi({ cu: nay, nay, luc: Date.now(), truoc: Date.now() });
+      khoi.querySelectorAll('.nml-moi').forEach(x => x.remove());
+      p.textContent = 'Đã đánh dấu xem hết.';
+      p.tabIndex = -1; p.focus(); nut.hidden = true;
+    });
+    return;
+  }
+
+  /* Danh mục lọc "3 tháng gần đây": cùng dấu đó, so với cùng danh sách */
+  if (new URLSearchParams(location.search).get('gan') !== '3t') return;
+  const v = doc();
+  if (!v || !v.truoc) return;
+  const cu = new Set(v.cu);
+  for (const a of document.querySelectorAll('.res h3>a[href*="/van-ban/"],.tbl td>a[href*="/van-ban/"]')) {
+    if (!cu.has(decodeURIComponent(a.pathname.split('/').pop()))) a.after(dau('Mới thêm'));
   }
 })();
 

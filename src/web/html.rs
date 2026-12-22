@@ -454,12 +454,12 @@ const THANG: [(&str, &str, Option<&str>); 9] = [
 ];
 
 /// Ngày hôm nay theo giờ Việt Nam, để tính số ngày còn lại tới mốc hiệu lực.
-fn today_vn() -> chrono::NaiveDate {
+pub(super) fn today_vn() -> chrono::NaiveDate {
     (chrono::Utc::now() + chrono::TimeDelta::hours(7)).date_naive()
 }
 
 /// Tên văn bản để hiện trong danh sách ngắn: viết hoa chữ đầu, bỏ dấu chấm cuối.
-fn ten_gon(it: &CatItem) -> String {
+pub(super) fn ten_gon(it: &CatItem) -> String {
     let t = if it.trich_yeu.is_empty() {
         it.so_ky_hieu.trim()
     } else {
@@ -644,6 +644,9 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
     }
     s.push_str("</section>");
 
+    // 1b. Văn bản mới 3 tháng gần đây, theo tám nhóm.
+    s.push_str(&super::moi::khoi(app, today, ICON_VB));
+
     // 2. Sáu lối vào.
     let bo: Vec<&CatItem> = app
         .catalog
@@ -682,7 +685,7 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
             "Mới ban hành",
             "Văn bản vừa được công bố, mới nhất xếp trước",
             T_MOI,
-            format!("{b}/danh-muc"),
+            "#vb-moi".to_string(),
             format!("{} văn bản năm {nam_moi}", fmt_num(n_moi)),
         ),
         (
@@ -983,6 +986,10 @@ pub struct ListParams<'a> {
     pub lv: &'a str,
     /// Tình trạng hiệu lực: het_hieu_luc | chua_co_hieu_luc | con_hieu_luc.
     pub tt: &'a str,
+    /// Nhóm ở trang tổng quan: khóa trong `moi::NHOM`, hoặc "-" = chưa xếp nhóm.
+    pub nhom: &'a str,
+    /// Chỉ văn bản ban hành từ ngày này (khung 3 tháng gần đây).
+    pub tu: Option<chrono::NaiveDate>,
     /// Lọc nhanh theo tên hoặc số hiệu (không phân biệt hoa thường, dấu).
     pub q: &'a str,
     /// Thứ tự: "" = mới ban hành trước, "cu" = cũ trước, "ten" = theo tên.
@@ -1016,6 +1023,8 @@ impl ListParams<'_> {
             ("nam", self.nam),
             ("lv", self.lv),
             ("tt", self.tt),
+            ("nhom", self.nhom),
+            ("gan", if self.tu.is_some() { "3t" } else { "" }),
             ("sx", self.sx),
             ("kieu", self.kieu),
         ] {
@@ -1108,6 +1117,8 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         .catalog
         .iter()
         .filter(|c| p.nam.is_empty() || c.nam() == p.nam)
+        .filter(|c| p.nhom.is_empty() || super::moi::thuoc_nhom(c, p.nhom))
+        .filter(|c| p.tu.is_none_or(|t| c.ngay_ban_hanh.is_some_and(|d| d >= t)))
         .filter(|c| hit_q(c))
         .collect();
     let mut items: Vec<&CatItem> = base
@@ -1128,6 +1139,8 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         && p.nam.is_empty()
         && p.lv.is_empty()
         && p.tt.is_empty()
+        && p.nhom.is_empty()
+        && p.tu.is_none()
         && needle.is_empty());
 
     let mut s = String::new();
@@ -1329,12 +1342,20 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             ("nam", format!("Năm {}", p.nam)),
             ("lv", lv_ten(p.lv).to_string()),
             ("tt", crate::quan_he::nhan_tinh_trang(p.tt).to_string()),
+            (
+                "gan",
+                p.tu.map(|t| format!("3 tháng gần đây (từ {})", vn_date(&t)))
+                    .unwrap_or_default(),
+            ),
+            ("nhom", super::moi::ten_nhom(p.nhom).to_string()),
         ] {
             let on = match k {
                 "q" => !needle.is_empty(),
                 "loai" => !p.loai.is_empty(),
                 "lv" => !p.lv.is_empty(),
                 "tt" => !p.tt.is_empty(),
+                "gan" => p.tu.is_some(),
+                "nhom" => !p.nhom.is_empty(),
                 _ => !p.nam.is_empty(),
             };
             if on {
@@ -1352,7 +1373,15 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             dm_url(
                 app,
                 &pairs,
-                &[("q", ""), ("loai", ""), ("nam", ""), ("lv", ""), ("tt", "")],
+                &[
+                    ("q", ""),
+                    ("loai", ""),
+                    ("nam", ""),
+                    ("lv", ""),
+                    ("tt", ""),
+                    ("nhom", ""),
+                    ("gan", ""),
+                ],
             )
         );
     }
@@ -1433,6 +1462,8 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
                 && p.nam.is_empty()
                 && p.lv.is_empty()
                 && p.tt.is_empty()
+                && p.nhom.is_empty()
+                && p.tu.is_none()
                 && p.q.trim().is_empty()
                 && p.sx.is_empty()
                 && p.kieu.is_empty()
@@ -2215,8 +2246,18 @@ fn ai_chon_khung(
     }
     let url = tim_url(app, q, f, xem, 0).replacen("/tim?", "/tim/ai?", 1);
     format!(
-        r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho">AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất…</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#
+        r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho" role="status">{}</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#,
+        ai_chon_dang_cho(0)
     )
+}
+
+/// Câu trạng thái trong khung chờ; `truoc` = số câu hỏi phải xong trước câu này.
+pub fn ai_chon_dang_cho(truoc: usize) -> String {
+    if truoc == 0 {
+        "AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất…".into()
+    } else {
+        format!("Đang chờ tới lượt, trước bạn còn {truoc} câu hỏi. Kết quả bên dưới đã đủ để đọc trước.")
+    }
 }
 
 /// Nội dung khối "AI chọn" (mảnh HTML trả cho `/tim/ai`).
@@ -3428,7 +3469,7 @@ pub fn huong_dan(app: &App) -> String {
         s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Hỏi bằng lời thường</h2><div><p>Câu hỏi từ hai từ trở lên còn được so theo nghĩa với từng điều của các văn bản trong kho. Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") vẫn ra điều luật viết bằng chữ khác. Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa. Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều. Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem từng điều hoặc sắp theo ngày thì chỉ còn kết quả khớp từ. Đầu trang kết quả có một dòng nhãn: "AI" khi câu hỏi được so nghĩa (ghi tên mô hình, mô hình chạy ở dịch vụ AI dùng chung hay trên máy chủ này, hiểu câu hỏi mất bao lâu), "AI dự phòng" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ theo từ" khi không so nghĩa được, "Theo từ" khi kiểu tìm đó không dùng AI. Văn bản hoặc điều do AI đưa lên có nhãn "AI" cạnh tên.</p></div></section>"#);
     }
     if app.ai_chon.is_some() {
-        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
+        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. Khi nhiều người cùng hỏi, khối này ghi còn bao nhiêu câu phía trước và tự điền khi tới lượt; tải lại trang vẫn giữ chỗ. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
     }
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     sec(
@@ -3464,7 +3505,7 @@ pub fn huong_dan(app: &App) -> String {
         6,
         "Danh mục và Tổng hợp",
         &format!(
-            "<a href=\"{b}/danh-muc\">Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại, năm, lĩnh vực và tình trạng hiệu lực (hai mục sau do máy tự phân loại, nên đối chiếu văn bản gốc), tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng. Trang chủ có mục \"Theo lĩnh vực\" để vào thẳng từng nhóm. <a href=\"{b}/tong-hop\">Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào. Công điện, thông báo, quyết định cá biệt của Chính phủ, Thủ tướng Chính phủ và Văn phòng Chính phủ nằm ở trang riêng <a href=\"{b}/dieu-hanh\">Văn bản chỉ đạo điều hành</a>: kho chỉ giữ số hiệu, ngày và trích yếu, nội dung đọc tại nguồn."
+            "<a href=\"{b}/danh-muc\">Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại, năm, lĩnh vực và tình trạng hiệu lực (hai mục sau do máy tự phân loại, nên đối chiếu văn bản gốc), tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng. Trang chủ có mục \"Theo lĩnh vực\" để vào thẳng từng nhóm, và mục \"Văn bản mới 3 tháng gần đây\". Từ lần ghé thứ hai, mục này đánh dấu văn bản mới có thêm từ lần xem trước; danh sách đã xem chỉ lưu trong trình duyệt này. <a href=\"{b}/tong-hop\">Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào. Công điện, thông báo, quyết định cá biệt của Chính phủ, Thủ tướng Chính phủ và Văn phòng Chính phủ nằm ở trang riêng <a href=\"{b}/dieu-hanh\">Văn bản chỉ đạo điều hành</a>: kho chỉ giữ số hiệu, ngày và trích yếu, nội dung đọc tại nguồn."
         ),
         "",
     );
@@ -3711,6 +3752,25 @@ pub fn not_found(app: &App) -> String {
 }
 
 /// Trang lỗi máy chủ: không lộ chi tiết nội bộ (chi tiết ghi ra log).
+/// Trang báo quá nhiều người dùng cùng lúc.
+pub fn dang_dong(app: &App) -> String {
+    let body = format!(
+        r#"<h1>Đang có nhiều người tìm cùng lúc</h1><p class="empty">{ICON_CAN}<span>Hãy tải lại trang này sau vài giây. Câu tìm nằm trong địa chỉ trang nên không bị mất.</span></p>"#
+    );
+    layout(
+        app,
+        Page {
+            title: "Đang đông",
+            q: "",
+            cur: "",
+            hero: None,
+            body,
+            desc: "Máy chủ đang có nhiều lượt tìm cùng lúc.".into(),
+            canon: None,
+        },
+    )
+}
+
 pub fn server_error(app: &App) -> String {
     let b = &app.base;
     let body = format!(
