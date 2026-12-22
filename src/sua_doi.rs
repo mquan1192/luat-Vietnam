@@ -876,9 +876,42 @@ struct DieuSua<'a> {
 
 /// Bản scan ngắt câu lệnh giữa chừng ("tại khoản 7 Điều 6, khoản 2" / "Điều 7."): nối lại. Chỉ nối
 /// câu lệnh, không đụng tới nội dung trích.
+/// Dòng lệnh của bản scan xấu: bỏ rác trước số thứ tự ("| 2. Sửa đổi..."), "Điều .9" thành "Điều 9",
+/// và tách nội dung mới nằm chung dòng ("... như sau: - "Điều 19. ..."). Dòng khác giữ nguyên.
+fn sach_ocr(l: &str) -> Vec<String> {
+    let g = gap(l);
+    let Some(m) =
+        re!(r"^[^\p{L}\d§\x22“”]{0,6}(?:_\s*)?(\d{1,3}[.,]\s+(?:sua|bo\s+sung|bai|thay)\b)")
+            .captures(&g)
+            .and_then(|c| c.get(1))
+    else {
+        // `_ "Điều 9. Phân loại tội phạm`: rác đứng trước ngoặc mở của một điều.
+        let r = re!(r"^[\s_.~|-]+([\x22“]\s*Điều \d)");
+        return vec![r.replace(l, "$1").into_owned()];
+    };
+    // `gap` giữ nguyên số ký tự, không giữ số byte.
+    let k = g[..m.start()].chars().count();
+    let l: String = l.chars().skip(k).collect();
+    let l = re!(r"(?i)(điều) \.\s?(\d)")
+        .replace(&l, "$1 $2")
+        .into_owned();
+    let tach = re!(r"^(.{0,200}?như sau:)[\s.,_-]*((?:[\x22“]\s*){1,2}\S.*)$")
+        .captures(&l)
+        .map(|c| {
+            let mut moi = c[2].trim_start_matches(['"', '“', ' ']);
+            // Dấu ở cuối tên điều là rác của bản scan, không phải ngoặc đóng.
+            if dieu_dong(moi).is_some() {
+                moi = moi.trim_end_matches(['"', '”', '\'', '’', '.', ' ']);
+            }
+            vec![c[1].to_string(), format!("“{moi}")]
+        });
+    tach.unwrap_or_else(|| vec![l])
+}
+
 fn noi_dong_lenh(dong: &[String]) -> Vec<String> {
     let mut out: Vec<String> = Vec::with_capacity(dong.len());
-    for l in dong {
+    let dong: Vec<String> = dong.iter().flat_map(|l| sach_ocr(l)).collect();
+    for l in &dong {
         // Dấu ngoặc kép gõ bằng hai dấu nháy đơn.
         let l = &l.replace("’’", "”").replace("‘‘", "“").replace("''", "\"");
         let noi = out.last().is_some_and(|t| {
@@ -1340,6 +1373,10 @@ impl BanGoc {
                 let moi: Vec<String> = std::iter::once(format!("Điều {}. {ten}", v.dieu))
                     .chain(dong.iter().cloned())
                     .collect();
+                // Chỉ đọc được tên điều: nội dung mới bị sót, thà báo chưa ghép còn hơn xóa cả điều.
+                if dong.is_empty() && i.is_some_and(|i| !self.dieu[i].dong.is_empty()) {
+                    return Err(LOI_TACH);
+                }
                 if let Some(i) = i {
                     let d = &mut self.dieu[i];
                     let mut cu = vec![format!("Điều {}. {}", d.so, d.ten)];
@@ -1675,6 +1712,36 @@ mod tests {
         doc_dieu(&x, Some("goc"), true, &|_| None, &mut nhom);
         assert_eq!(nhom[0].lenh[0].vi_tri.nhan(), "điểm b khoản 2 Điều 5");
         assert_eq!(nhom[0].lenh[0].moi, ["b) Thanh tra."]);
+    }
+
+    #[test]
+    fn dong_lenh_ban_scan() {
+        assert_eq!(
+            sach_ocr(
+                "| 5. Sửa đổi, bổ sung Điều .19 như sau: - \"Điều 19. Không tố giác tội phạm ' \"."
+            ),
+            [
+                "5. Sửa đổi, bổ sung Điều 19 như sau:",
+                "“Điều 19. Không tố giác tội phạm"
+            ]
+        );
+        let thuong = "2. Người nào sửa chữa nhà ở thì phải xin phép.";
+        assert_eq!(sach_ocr(thuong), [thuong]);
+    }
+
+    /// Nội dung mới bị sót, chỉ còn tên điều: không được coi là xóa hết nội dung cũ.
+    #[test]
+    fn khong_xoa_dieu_khi_thieu_noi_dung() {
+        let mut b = ban();
+        let r = b.ap(
+            "x",
+            &lenh(
+                "Sửa đổi, bổ sung Điều 5 như sau:",
+                &["“Điều 5. Chính sách”."],
+            ),
+        );
+        assert_eq!(r[0].loi, Some(LOI_TACH));
+        assert_eq!(b.dieu[0].dong.len(), 5);
     }
 
     #[test]

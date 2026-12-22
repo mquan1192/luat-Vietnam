@@ -38,7 +38,7 @@ pub fn qs(s: &str) -> String {
 pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var h=new Date().getHours();d.dataset.pref=m;d.dataset.mode=m==='auto'?(h>=6&&h<18?'light':'dark'):m;try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}})()"#;
 
 const ICON_MODE: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg>"#;
-pub(super) const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
+pub(crate) const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
 const ICON_COPY: &str = r#"<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path pathLength="1" d="M4.5 4.5v-3h8v8h-3M1.5 4.5h8v8h-8z"/></svg>"#;
 /// Biểu tượng nét mảnh 24 x 24, dùng màu chữ hiện tại.
 macro_rules! ic {
@@ -57,7 +57,7 @@ const ICON_CAN: &str = ic!(
     "can",
     r#"<path d="M12 5v15M8 20h8"/><circle cx="12" cy="4" r="1"/><g class="beam"><path d="M5 7h14"/><g class="pan l"><path d="M5 7 2.5 13h5zM2.5 13a2.5 2.5 0 0 0 5 0"/></g><g class="pan r"><path d="M19 7l-2.5 6h5zM16.5 13a2.5 2.5 0 0 0 5 0"/></g></g>"#
 );
-const ICON_BUA: &str = ic!(
+pub(crate) const ICON_BUA: &str = ic!(
     "bua",
     r#"<g class="head"><path d="m13.5 3.5 7 7M9.5 7.5l7 7M15.2 5.2l-4 4 3.6 3.6 4-4zM11.5 10.5l-8 8 2 2 8-8"/></g><path d="M13 21h8"/>"#
 );
@@ -70,9 +70,13 @@ const ICON_COT: &str = ic!(
     r#"<path d="M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/>"#
 );
 const ICON_SO: &str = ic!("", r#"<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>"#);
-pub(super) const ICON_VB: &str = ic!(
+pub(crate) const ICON_VB: &str = ic!(
     "",
     r#"<path d="M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6"/>"#
+);
+const ICON_DIA_CAU: &str = ic!(
+    "",
+    r#"<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>"#
 );
 const ICON_LICH: &str = ic!(
     "",
@@ -203,6 +207,12 @@ pub fn layout(app: &App, p: Page) -> String {
     // Trang chủ đã có ô tìm lớn nên thanh đầu trang không lặp lại ô tìm.
     let search = if p.hero.is_some() {
         r#"<span class="gap"></span>"#.to_string()
+    } else if p.cur == "luat-nhat" {
+        // Trong phần luật Nhật, ô tìm đầu trang tìm luật Nhật để không lẫn với luật Việt Nam.
+        format!(
+            r#"<form class="hq" action="{b}/luat-nhat/tim" method="get" role="search" aria-label="Tìm trong luật Nhật"><input type="search" name="q" value="{qv}" placeholder="Tìm trong luật Nhật" aria-label="Từ khóa tiếng Việt hoặc tiếng Nhật" autocomplete="off"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
+            qv = esc(p.q)
+        )
     } else {
         format!(
             r#"<form class="hq" action="{b}/tim" method="get" role="search" aria-label="Tìm trong kho văn bản"><input type="search" name="q" value="{qv}" placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" list="gy" autocomplete="off"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
@@ -230,7 +240,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="{b}/">{DAU_TRANG}{SITE}</a>
-<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a></nav>
+<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a>{quoc_te}</nav>
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
@@ -259,6 +269,15 @@ pub fn layout(app: &App, p: Page) -> String {
         c0 = cur("tim"),
         c1 = cur("danh-muc"),
         c2 = cur("tong-hop"),
+        // Mục "Quốc tế" tạm dẫn thẳng tới luật Nhật cho tới khi có trang điều ước quốc tế.
+        quoc_te = if app.nhat.is_some() {
+            format!(
+                r#"<a href="{b}/luat-nhat"{}>{ICON_DIA_CAU}Luật Nhật</a>"#,
+                cur("luat-nhat")
+            )
+        } else {
+            String::new()
+        },
         hero = p.hero.as_deref().unwrap_or(""),
         body = p.body,
     )
@@ -1708,7 +1727,15 @@ fn plain(snip_html: &str) -> String {
 }
 
 /// Nút "Thêm vào sổ": ẩn cho tới khi JavaScript chạy; mọi dữ liệu nằm trong thuộc tính data-*.
-fn so_btn(cls: &str, dieu: &str, title: &str, vb: &str, url: &str, snip: &str, q: &str) -> String {
+pub(crate) fn so_btn(
+    cls: &str,
+    dieu: &str,
+    title: &str,
+    vb: &str,
+    url: &str,
+    snip: &str,
+    q: &str,
+) -> String {
     let mut s = format!(
         r#"<button class="so-add {cls}" type="button" hidden aria-pressed="false" data-dieu="{}" data-title="{}" data-vb="{}" data-url="{}" data-snip="{}""#,
         esc(dieu),
@@ -2246,8 +2273,18 @@ fn ai_chon_khung(
     }
     let url = tim_url(app, q, f, xem, 0).replacen("/tim?", "/tim/ai?", 1);
     format!(
-        r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho">AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất…</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#
+        r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho" role="status">{}</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#,
+        ai_chon_dang_cho(0)
     )
+}
+
+/// Câu trạng thái trong khung chờ; `truoc` = số câu hỏi phải xong trước câu này.
+pub fn ai_chon_dang_cho(truoc: usize) -> String {
+    if truoc == 0 {
+        "AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất…".into()
+    } else {
+        format!("Đang chờ tới lượt, trước bạn còn {truoc} câu hỏi. Kết quả bên dưới đã đủ để đọc trước.")
+    }
 }
 
 /// Nội dung khối "AI chọn" (mảnh HTML trả cho `/tim/ai`).
@@ -3467,7 +3504,7 @@ pub fn huong_dan(app: &App) -> String {
         s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Hỏi bằng lời thường</h2><div><p>Câu hỏi từ hai từ trở lên còn được so theo nghĩa với từng điều của các văn bản trong kho. Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") vẫn ra điều luật viết bằng chữ khác. Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa. Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều. Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem từng điều hoặc sắp theo ngày thì chỉ còn kết quả khớp từ. Đầu trang kết quả có một dòng nhãn: "AI" khi câu hỏi được so nghĩa (ghi tên mô hình, mô hình chạy ở dịch vụ AI dùng chung hay trên máy chủ này, hiểu câu hỏi mất bao lâu), "AI dự phòng" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ theo từ" khi không so nghĩa được, "Theo từ" khi kiểu tìm đó không dùng AI. Văn bản hoặc điều do AI đưa lên có nhãn "AI" cạnh tên.</p></div></section>"#);
     }
     if app.ai_chon.is_some() {
-        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
+        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. Khi nhiều người cùng hỏi, khối này ghi còn bao nhiêu câu phía trước và tự điền khi tới lượt; tải lại trang vẫn giữ chỗ. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
     }
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     let _ = write!(
@@ -3759,6 +3796,25 @@ pub fn not_found(app: &App) -> String {
 }
 
 /// Trang lỗi máy chủ: không lộ chi tiết nội bộ (chi tiết ghi ra log).
+/// Trang báo quá nhiều người dùng cùng lúc.
+pub fn dang_dong(app: &App) -> String {
+    let body = format!(
+        r#"<h1>Đang có nhiều người tìm cùng lúc</h1><p class="empty">{ICON_CAN}<span>Hãy tải lại trang này sau vài giây. Câu tìm nằm trong địa chỉ trang nên không bị mất.</span></p>"#
+    );
+    layout(
+        app,
+        Page {
+            title: "Đang đông",
+            q: "",
+            cur: "",
+            hero: None,
+            body,
+            desc: "Máy chủ đang có nhiều lượt tìm cùng lúc.".into(),
+            canon: None,
+        },
+    )
+}
+
 pub fn server_error(app: &App) -> String {
     let b = &app.base;
     let body = format!(

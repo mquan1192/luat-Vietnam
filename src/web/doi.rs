@@ -785,7 +785,7 @@ pub fn dau(app: &App, d: &VanBan) -> Dau {
             .collect();
         let _ = write!(
             out.dau_trang,
-            r#"<p class="warn sua" role="note">{ICON_WARN}<span><b>Đây là bản ban hành ban đầu, đã có {} luật sửa.</b> Điều nào đã sửa có ghi chú ngay dưới tên điều. Xem thay đổi: {}.</span></p>"#,
+            r#"<p class="warn sua" role="note">{ICON_WARN}<span><b>Đây là bản ban hành ban đầu, đã có {} luật sửa.</b> Điều nào máy nhận ra đã sửa thì có ghi chú ngay dưới tên điều; có thể còn sót. Xem thay đổi: {}.</span></p>"#,
             lan.len(),
             ds.join(", ")
         );
