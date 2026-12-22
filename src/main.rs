@@ -838,7 +838,7 @@ fn run_build(store: &Store) -> Result<()> {
 
 fn in_thay_the(root: &std::path::Path, van_ban: Option<&str>) -> anyhow::Result<()> {
     use luat::thay_the::{doi_chieu_ten, ghep, Doi};
-    let kho = luat::thay_doi::nap_luat(root)?;
+    let kho = luat::thay_doi::nap(root)?;
     let chon = van_ban.map(|v| kho.tra.theo_so(v).unwrap_or(v).to_string());
     let ten = |id: &str| {
         kho.tra
@@ -887,7 +887,7 @@ fn in_thay_the(root: &std::path::Path, van_ban: Option<&str>) -> anyhow::Result<
         }
     }
     println!(
-        "{} cặp luật. Ghép bằng nội dung, so với điều trùng tên: đúng {dung}, lệch {sai} / {tong}.",
+        "{} cặp. Ghép bằng nội dung, so với điều trùng tên: đúng {dung}, lệch {sai} / {tong}.",
         kho.cap_thay().len()
     );
     Ok(())
@@ -902,22 +902,24 @@ fn in_thay_doi(root: &std::path::Path, van_ban: Option<&str>, chi_loi: bool) -> 
             .map_or_else(|| id.to_string(), |m| m.so.clone())
     };
     let chon = van_ban.map(|v| kho.tra.theo_so(v).unwrap_or(v).to_string());
-    let (mut tong, mut duoc) = (0, 0);
+    let (mut tong, mut duoc, mut phu_luc) = (0, 0, 0);
     for l in kho.lan_sua() {
         if chon.as_ref().is_some_and(|c| *c != l.id) {
             continue;
         }
         for s in kho.so_sanh(&l.id, mo) {
             let ok = s.muc.iter().filter(|m| m.loi.is_none()).count();
-            tong += s.muc.len();
+            let pl = s.muc.iter().filter(|m| m.la_phu_luc()).count();
+            tong += s.muc.len() - pl;
             duoc += ok;
+            phu_luc += pl;
             println!(
                 "{}\t{}\t{}\t{}\t{ok}/{}\tthiếu: {}",
                 ten(&l.id),
                 l.id,
                 l.ngay.map(|n| n.to_string()).unwrap_or_default(),
                 ten(&s.goc),
-                s.muc.len(),
+                s.muc.len() - pl,
                 s.thieu_lan.join(", ")
             );
             for m in &s.muc {
@@ -941,7 +943,7 @@ fn in_thay_doi(root: &std::path::Path, van_ban: Option<&str>, chi_loi: bool) -> 
             }
         }
     }
-    println!("Ghép được {duoc}/{tong} lệnh.");
+    println!("Ghép được {duoc}/{tong} lệnh, thêm {phu_luc} lệnh sửa phụ lục, biểu mẫu.");
     Ok(())
 }
 
@@ -966,7 +968,37 @@ fn do_giong(a: &str, b: &str) -> f64 {
     }
 }
 
-/// So bản tự gộp với văn bản hợp nhất của Văn phòng Quốc hội có trong kho.
+/// Bỏ chú thích cuối trang của văn bản hợp nhất bị nguồn trộn vào giữa điều: "Khoản này được sửa đổi
+/// theo quy định tại khoản 1 Điều 1 Nghị định số ...", kể cả khi nó dính vào cuối dòng nội dung hoặc
+/// tràn xuống dòng sau ("... số 45/2016/" rồi "NĐ-CP ngày ...").
+fn bo_chu_thich(dong: &mut Vec<String>) {
+    let mau = regex::Regex::new(concat!(
+        r"(?:^|[\s.])(?:dieu|khoan|diem|cum tu|doan|noi dung)\s[^.;]{0,120}?",
+        r"duoc (?:sua doi|bo sung|bai bo|thay the)[^.;]{0,60}?theo quy dinh tai (?:khoan|dieu|diem) ",
+        r".*(?:nghi dinh|luat)"
+    ))
+    .expect("biểu thức cố định");
+    let mut tran = false;
+    dong.retain_mut(|l| {
+        let g = luat::sua_doi::gap(l)
+            .replace('đ', "d")
+            .replace('ư', "u")
+            .replace('ơ', "o");
+        if tran && g.trim_start().starts_with("nd-cp") {
+            return false;
+        }
+        let Some(m) = mau.find(&g) else {
+            tran = false;
+            return true;
+        };
+        tran = true;
+        let n = g[..m.start()].chars().count();
+        *l = l.chars().take(n).collect();
+        l.chars().any(char::is_alphabetic)
+    });
+}
+
+/// So bản tự gộp với các văn bản hợp nhất chính thức có trong kho.
 fn doi_chieu_hop_nhat(root: &std::path::Path, chi: Option<&str>) -> anyhow::Result<()> {
     let kho = luat::thay_doi::nap(root)?;
     let (mut tong, mut khop) = (0, 0);
@@ -975,12 +1007,24 @@ fn doi_chieu_hop_nhat(root: &std::path::Path, chi: Option<&str>) -> anyhow::Resu
         if chi.is_some_and(|c| c != id && c != hn.so_ky_hieu) {
             continue;
         }
-        let Some(goc) = kho.tra.tim(&ten, ngay, &id).into_iter().next() else {
+        let goc = if hn.so_ky_hieu.contains("VPQH") {
+            kho.tra.tim(&ten, ngay, &id).into_iter().next()
+        } else {
+            // Tên nghị định dài và hay trùng: dùng số hiệu văn bản gốc ghi trong bản hợp nhất.
+            hn.quan_he
+                .iter()
+                .find(|q| q.loai == "hop_nhat")
+                .and_then(|q| q.id.clone())
+        };
+        let Some(goc) = goc else {
             continue;
         };
         let goc = luat::web::search::load_doc(root, &goc)?;
         let ban = kho.gop_den(&goc, ngay);
-        let ban_hn = luat::sua_doi::BanGoc::tu(&hn);
+        let mut ban_hn = luat::sua_doi::BanGoc::tu(&hn);
+        for d in &mut ban_hn.dieu {
+            bo_chu_thich(&mut d.dong);
+        }
         let (mut n, mut k, mut lech) = (0, 0, Vec::new());
         for d in ban
             .dieu

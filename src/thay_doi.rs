@@ -28,6 +28,15 @@ impl Muc {
     fn la_luat(&self) -> bool {
         matches!(self.loai.as_str(), "Luật" | "Bộ luật" | "Pháp lệnh")
     }
+
+    pub fn la_nghi_dinh(&self) -> bool {
+        self.loai == "Nghị định"
+    }
+
+    /// Hai văn bản cùng cấp: luật với luật, nghị định với nghị định.
+    fn cung_loai(&self, k: &Muc) -> bool {
+        self.la_luat() == k.la_luat() && self.la_nghi_dinh() == k.la_nghi_dinh()
+    }
 }
 
 /// Khóa số hiệu của luật và nghị định: "41/2024/QH", chịu được lỗi OCR ở đuôi ("QHI5", "QHi15").
@@ -218,6 +227,9 @@ pub struct SoSanh {
     pub muc: Vec<ThayDoi>,
     /// Lần sửa trước được văn bản sửa đổi nhắc tới mà kho không có hoặc không đọc được (số hiệu).
     pub thieu_lan: Vec<String>,
+    /// Lần sửa trước mà chính nó về sau lại bị sửa: (văn bản sửa trước, văn bản sửa tiếp nó). Máy chưa
+    /// tính lần sửa tiếp đó vào chữ cũ.
+    pub sua_tiep: Vec<(String, String)>,
 }
 
 /// Văn bản ít điều hơn thì so cả luật không có ích.
@@ -230,7 +242,7 @@ fn ban_hong(b: &BanGoc) -> bool {
 
 impl KhoSua {
     /// Đọc mọi văn bản có thể sửa luật khác. `mo` nạp toàn văn theo mã.
-    pub fn dung(ds: Vec<Muc>, mo: impl Fn(&str) -> Option<VanBan>) -> Self {
+    pub fn dung(ds: Vec<Muc>, mo: impl Fn(&str) -> Option<VanBan> + Sync) -> Self {
         let tra = TraLuat::tu(ds);
         let mut ung: Vec<&Muc> = tra
             .thong_tin
@@ -248,7 +260,11 @@ impl KhoSua {
         for m in ung {
             let Some(d) = mo(&m.id) else { continue };
             let nhom = sua_doi::doc(&d, &|s| {
-                tra.tim(s, d.ngay_ban_hanh, &d.id).into_iter().next()
+                // Nghị định không sửa được luật: luật nhắc trong câu chỉ là luật mà nghị định gốc
+                // hướng dẫn. Chiều ngược lại cũng vậy.
+                tra.tim(s, d.ngay_ban_hanh, &d.id)
+                    .into_iter()
+                    .find(|id| tra.muc(id).is_some_and(|x| x.cung_loai(m)))
             });
             if nhom.is_empty() {
                 continue;
@@ -334,7 +350,18 @@ impl KhoSua {
                         ban.ap(&t.id, &x.lenh);
                     }
                 }
+                let sua_tiep = da_ap[2..]
+                    .iter()
+                    .flat_map(|t| {
+                        self.sua_van_ban(t)
+                            .filter(|c| c.id != l.id && c.ngay <= l.ngay)
+                            // Sửa cả văn bản gốc nữa thì phần đó đã được áp.
+                            .filter(|c| !da_ap.contains(&c.id.as_str()))
+                            .map(|c| (t.to_string(), c.id.clone()))
+                    })
+                    .collect();
                 Some(SoSanh {
+                    sua_tiep,
                     goc: n.dich.clone(),
                     muc: ban.ap(&l.id, &n.lenh),
                     thieu_lan: self.thieu_lan(l, &n.dich, &da_ap),
@@ -368,51 +395,86 @@ impl KhoSua {
         self.cap_thay.iter().any(|c| c.moi == moi && c.cu == cu)
     }
 
-    /// Tìm các cặp luật mới thay luật cũ. Bỏ cặp mà một bên thiếu nhiều điều hoặc hai luật gần như
-    /// không chung điều nào (quan hệ thay thế trong kho cũng do máy nhận, có thể nhầm).
-    fn tim_cap_thay(&mut self, mo: &impl Fn(&str) -> Option<VanBan>) {
+    /// Tìm các cặp văn bản mới thay văn bản cũ cùng cấp. Bỏ cặp mà một bên thiếu nhiều điều hoặc hai
+    /// văn bản gần như không chung điều nào (quan hệ thay thế trong kho cũng do máy nhận, có thể nhầm).
+    fn tim_cap_thay(&mut self, mo: &(impl Fn(&str) -> Option<VanBan> + Sync)) {
         let mut ung: Vec<&Muc> = self
             .tra
             .thong_tin
             .values()
-            .filter(|m| m.la_luat() && m.so_dieu >= DIEU_TOI_THIEU)
+            .filter(|m| (m.la_luat() || m.la_nghi_dinh()) && m.so_dieu >= DIEU_TOI_THIEU)
             .collect();
         ung.sort_by(|a, b| b.ngay.cmp(&a.ngay).then(a.id.cmp(&b.id)));
+        // Hơn một nghìn cặp, mỗi cặp phải ghép từng điều: chia cho vài luồng, giữ nguyên thứ tự.
+        let luong = std::thread::available_parallelism()
+            .map_or(1, usize::from)
+            .min(4);
+        let kho = &*self;
+        let ke = std::sync::atomic::AtomicUsize::new(0);
+        let mut out: Vec<(usize, Vec<CapThay>)> = std::thread::scope(|s| {
+            let viec: Vec<_> = (0..luong)
+                .map(|_| {
+                    s.spawn(|| {
+                        let mut v = Vec::new();
+                        loop {
+                            let i = ke.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+                            let Some(m) = ung.get(i) else { return v };
+                            v.push((i, kho.cap_cua(m, mo)));
+                        }
+                    })
+                })
+                .collect();
+            viec.into_iter()
+                .flat_map(|h| h.join().expect("luồng ghép văn bản bị dừng"))
+                .collect()
+        });
+        out.sort_by_key(|x| x.0);
+        self.cap_thay = out.into_iter().flat_map(|x| x.1).collect();
+    }
+
+    /// Các văn bản cũ mà `m` thay, so được từng điều.
+    fn cap_cua(&self, m: &Muc, mo: &impl Fn(&str) -> Option<VanBan>) -> Vec<CapThay> {
         let mut out = Vec::new();
-        for m in ung {
-            let Some(d) = mo(&m.id) else { continue };
-            let mut da: Vec<&str> = Vec::new();
-            for q in d.quan_he.iter().filter(|q| q.loai == "thay_the") {
-                // Kho có thể giữ hai bản của một số hiệu: dùng bản mà `TraLuat` đã chọn.
-                let Some(cu) = self
-                    .tra
-                    .theo_so(&q.so_ky_hieu)
-                    .or(q.id.as_deref())
-                    .and_then(|i| self.tra.muc(i))
-                    .filter(|c| c.la_luat() && c.id != m.id && !da.contains(&c.id.as_str()))
-                    .filter(|c| c.so_dieu >= DIEU_TOI_THIEU && !gap(&c.ten).contains("sua đoi"))
-                else {
-                    continue;
-                };
-                da.push(&cu.id);
-                let Some(goc) = mo(&cu.id) else { continue };
-                let (a, b) = self.hai_ban(&d, &goc);
-                if ban_hong(&a) || ban_hong(&b) {
-                    continue;
-                }
-                let g = thay_the::ghep(&a.dieu, &b.dieu);
-                let (n, tong) = (g.so_cap(), b.dieu.len());
-                if n * 5 >= tong.min(a.dieu.len()) {
-                    out.push(CapThay {
-                        moi: m.id.clone(),
-                        cu: cu.id.clone(),
-                        ghep: n,
-                        tong,
-                    });
-                }
+        let Some(d) = mo(&m.id) else { return out };
+        let mut da: Vec<&str> = Vec::new();
+        for q in d.quan_he.iter().filter(|q| q.loai == "thay_the") {
+            // Kho có thể giữ hai bản của một số hiệu: dùng bản mà `TraLuat` đã chọn.
+            let Some(cu) = self
+                .tra
+                .theo_so(&q.so_ky_hieu)
+                .or(q.id.as_deref())
+                .and_then(|i| self.tra.muc(i))
+                .filter(|c| c.cung_loai(m) && c.id != m.id && !da.contains(&c.id.as_str()))
+                // 02/1997/QHIX (hợp tác xã) và 02/1997/QH10 (tổ chức tín dụng) trùng khóa số hiệu.
+                .filter(|c| c.so.contains("QHI") == q.so_ky_hieu.contains("QHI"))
+                .filter(|c| c.so_dieu >= DIEU_TOI_THIEU && !gap(&c.ten).contains("sua đoi"))
+            else {
+                continue;
+            };
+            da.push(&cu.id);
+            let Some(goc) = mo(&cu.id) else { continue };
+            let (a, b) = self.hai_ban(&d, &goc);
+            if ban_hong(&a) || ban_hong(&b) {
+                continue;
+            }
+            let (n, tong) = (thay_the::ghep(&a.dieu, &b.dieu).so_cap(), b.dieu.len());
+            // Nghị định lớn hay gom nhiều nghị định nhỏ: khi chỉ một phần nhỏ có điều cũ tương ứng thì
+            // trang so sánh gần như toàn "chưa thấy", không giúp người đọc.
+            let du = if m.la_nghi_dinh() {
+                n * 4 >= tong
+            } else {
+                n * 5 >= tong.min(a.dieu.len())
+            };
+            if du {
+                out.push(CapThay {
+                    moi: m.id.clone(),
+                    cu: cu.id.clone(),
+                    ghep: n,
+                    tong,
+                });
             }
         }
-        self.cap_thay = out;
+        out
     }
 
     /// Các lần sửa trước mà văn bản sửa đổi có nhắc nhưng chưa được áp.
@@ -478,18 +540,8 @@ fn doc_danh_muc(root: &std::path::Path) -> anyhow::Result<Vec<MucDanhMuc>> {
     Ok(c.van_ban)
 }
 
-/// Dựng `KhoSua` từ thư mục dữ liệu, gồm luật và nghị định (dùng cho lệnh `luat thay-doi`).
+/// Dựng `KhoSua` từ thư mục dữ liệu, gồm luật và nghị định.
 pub fn nap(root: &std::path::Path) -> anyhow::Result<KhoSua> {
-    nap_loc(root, |_| true)
-}
-
-/// Như `nap` nhưng chỉ luật, bộ luật, pháp lệnh: phần đã đối chiếu với văn bản hợp nhất chính thức,
-/// dùng cho web.
-pub fn nap_luat(root: &std::path::Path) -> anyhow::Result<KhoSua> {
-    nap_loc(root, Muc::la_luat)
-}
-
-fn nap_loc(root: &std::path::Path, loc: impl Fn(&Muc) -> bool) -> anyhow::Result<KhoSua> {
     let ds = doc_danh_muc(root)?
         .into_iter()
         .map(|m| Muc {
@@ -500,20 +552,21 @@ fn nap_loc(root: &std::path::Path, loc: impl Fn(&Muc) -> bool) -> anyhow::Result
             ngay: m.ngay_ban_hanh,
             so_dieu: m.so_dieu,
         })
-        .filter(loc)
+        .filter(|m| m.la_luat() || m.la_nghi_dinh())
         .collect();
     Ok(KhoSua::dung(ds, |id| {
         crate::web::search::load_doc(root, id).ok()
     }))
 }
 
-/// Văn bản hợp nhất của Văn phòng Quốc hội: (mã, trích yếu, ngày).
+/// Văn bản hợp nhất chính thức có trong kho: (mã, trích yếu, ngày). Của Văn phòng Quốc hội (luật) và
+/// của các bộ (nghị định, thông tư).
 pub fn hop_nhat(
     root: &std::path::Path,
 ) -> anyhow::Result<Vec<(String, String, Option<NaiveDate>)>> {
     Ok(doc_danh_muc(root)?
         .into_iter()
-        .filter(|m| m.loai == "Văn bản hợp nhất" && m.so_ky_hieu.contains("VPQH") && m.so_dieu > 0)
+        .filter(|m| m.loai == "Văn bản hợp nhất" && m.so_dieu > 0)
         .map(|m| (m.id, m.trich_yeu, m.ngay_ban_hanh))
         .collect())
 }
@@ -682,6 +735,202 @@ mod tests {
         assert_eq!(l.nhom.len(), 1);
         assert_eq!(l.nhom[0].lenh.len(), 1);
         assert_eq!(l.nhom[0].lenh[0].vi_tri.dieu, "1");
+    }
+
+    const TEN_ND: &str = "Quy định về du lịch";
+
+    fn nghi_dinh_goc() -> VanBan {
+        vb(
+            "goc",
+            "10/2015/NĐ-CP",
+            "Nghị định",
+            TEN_ND,
+            "2015-06-01",
+            "",
+            &[
+                ("1", "Phạm vi", &["Nghị định này quy định về du lịch."]),
+                (
+                    "3",
+                    "Hồ sơ",
+                    &[
+                        "1. Đơn đề nghị nộp tại phường.",
+                        "2. Tài liệu kèm theo:",
+                        "a) Bản sao giấy phép;",
+                        "b) Bản vẽ mặt bằng.",
+                        "3. Trả kết quả trong 10 ngày.",
+                    ],
+                ),
+                ("5", "Kiểm tra", &["1. Kiểm tra tại phường."]),
+            ],
+        )
+    }
+
+    fn nghi_dinh_sua(
+        id: &str,
+        so: &str,
+        ngay: &str,
+        ten: &str,
+        dieu: &[(&str, &str, &[&str])],
+    ) -> VanBan {
+        vb(id, so, "Nghị định", ten, ngay, "", dieu)
+    }
+
+    fn so_voi(ds: &[VanBan], id: &str) -> Vec<SoSanh> {
+        kho(ds).so_sanh(id, |i| ds.iter().find(|d| d.id == i).cloned())
+    }
+
+    const SUA_10: &str = "Sửa đổi, bổ sung một số điều của Nghị định số 10/2015/NĐ-CP";
+
+    /// Điều, khoản kể trong "(được sửa đổi tại ...)" không phải chỗ bị sửa lần này, kể cả ở dòng cha.
+    #[test]
+    fn dong_cha_bo_phan_ke_lich_su() {
+        let ds = [
+            nghi_dinh_goc(),
+            nghi_dinh_sua("s", "20/2020/NĐ-CP", "2020-01-01", SUA_10, &[(
+                "1",
+                SUA_10,
+                &[
+                    "1. Sửa đổi, bổ sung một số khoản của Điều 3 (được sửa đổi, bổ sung tại khoản 7 Điều 9 Nghị định số 12/2018/NĐ-CP) như sau:",
+                    "a) Sửa đổi khoản 1 như sau:",
+                    "“1. Đơn đề nghị nộp qua mạng.”;",
+                    "b) Bãi bỏ khoản 3.",
+                ],
+            )]),
+        ];
+        let s = so_voi(&ds, "s");
+        let v: Vec<_> = s[0]
+            .muc
+            .iter()
+            .map(|m| (m.lenh.vi_tri.nhan(), m.loi))
+            .collect();
+        assert_eq!(
+            v,
+            [
+                ("khoản 1 Điều 3".to_string(), None),
+                ("khoản 3 Điều 3".to_string(), None)
+            ]
+        );
+        assert_eq!(
+            s[0].muc[0].moi.as_deref(),
+            Some(&["1. Đơn đề nghị nộp qua mạng.".to_string()][..])
+        );
+    }
+
+    /// Một câu bãi bỏ ở hai nghị định: mỗi chỗ về đúng nghị định đứng ngay sau nó.
+    #[test]
+    fn mot_cau_hai_nghi_dinh() {
+        let mut khac = nghi_dinh_goc();
+        khac.id = "khac".into();
+        khac.so_ky_hieu = "11/2015/NĐ-CP".into();
+        khac.trich_yeu = "Quy định về lưu trú".into();
+        let ten = "Sửa đổi, bổ sung một số điều của các Nghị định về du lịch";
+        let ds = [
+            nghi_dinh_goc(),
+            khac,
+            nghi_dinh_sua("s", "20/2020/NĐ-CP", "2020-01-01", ten, &[(
+                "1",
+                "Bãi bỏ một số quy định",
+                &["1. Bãi bỏ khoản 3 Điều 3 của Nghị định số 10/2015/NĐ-CP và khoản 1 Điều 5 của Nghị định số 11/2015/NĐ-CP."],
+            )]),
+        ];
+        let mut v: Vec<_> = so_voi(&ds, "s")
+            .into_iter()
+            .map(|x| {
+                (
+                    x.goc,
+                    x.muc[0].lenh.vi_tri.nhan(),
+                    x.muc.len(),
+                    x.muc[0].loi,
+                )
+            })
+            .collect();
+        v.sort();
+        assert_eq!(
+            v,
+            [
+                ("goc".to_string(), "khoản 3 Điều 3".to_string(), 1, None),
+                ("khac".to_string(), "khoản 1 Điều 5".to_string(), 1, None)
+            ]
+        );
+    }
+
+    /// Nghị định không sửa được luật: luật nhắc trong câu chỉ là luật được hướng dẫn.
+    #[test]
+    fn nghi_dinh_khong_sua_luat() {
+        let ten =
+            "Sửa đổi, bổ sung một số điều của Nghị định số 99/2016/NĐ-CP hướng dẫn Luật Du lịch";
+        let ds = [
+            goc(),
+            nghi_dinh_sua(
+                "s",
+                "20/2020/NĐ-CP",
+                "2020-01-01",
+                ten,
+                &[("1", ten, &["1. Bãi bỏ khoản 3 Điều 5."])],
+            ),
+        ];
+        assert!(so_voi(&ds, "s").is_empty());
+    }
+
+    /// Lần sửa trước về sau lại bị sửa mà không đụng văn bản gốc: phải nói ra, vì chữ cũ có thể sai.
+    #[test]
+    fn bao_lan_sua_truoc_bi_sua_tiep() {
+        let sua = |id: &str, so: &str, ngay: &str, cua: &str, lenh: &[&str]| {
+            let ten = format!("Sửa đổi, bổ sung một số điều của Nghị định số {cua}");
+            nghi_dinh_sua(id, so, ngay, &ten, &[("1", &ten, lenh)])
+        };
+        let ds = [
+            nghi_dinh_goc(),
+            sua(
+                "s1",
+                "12/2016/NĐ-CP",
+                "2016-01-01",
+                "10/2015/NĐ-CP",
+                &["1. Bãi bỏ khoản 3 Điều 3."],
+            ),
+            sua(
+                "s2",
+                "14/2018/NĐ-CP",
+                "2018-01-01",
+                "12/2016/NĐ-CP",
+                &["1. Bãi bỏ khoản 1 Điều 1."],
+            ),
+            sua(
+                "s3",
+                "20/2020/NĐ-CP",
+                "2020-01-01",
+                "10/2015/NĐ-CP",
+                &["1. Bãi bỏ khoản 1 Điều 5."],
+            ),
+        ];
+        let s = so_voi(&ds, "s3");
+        assert_eq!(s[0].sua_tiep, [("s1".to_string(), "s2".to_string())]);
+        assert!(so_voi(&ds, "s1")[0].sua_tiep.is_empty(), "s2 ra sau s1");
+    }
+
+    /// Đổi cụm từ ở cả nghị định: mỗi điều có cụm đó là một chỗ sửa. Phụ lục đếm riêng.
+    #[test]
+    fn doi_cum_tu_ca_nghi_dinh_va_phu_luc() {
+        let ds = [
+            nghi_dinh_goc(),
+            nghi_dinh_sua("s", "20/2020/NĐ-CP", "2020-01-01", SUA_10, &[(
+                "1",
+                SUA_10,
+                &[
+                    "1. Thay thế cụm từ “phường” bằng cụm từ “xã” tại Nghị định số 10/2015/NĐ-CP.",
+                    "2. Thay thế Phụ lục I ban hành kèm theo Nghị định số 10/2015/NĐ-CP.",
+                ],
+            )]),
+        ];
+        let s = so_voi(&ds, "s");
+        let v: Vec<_> = s[0]
+            .muc
+            .iter()
+            .filter(|m| m.loi.is_none())
+            .map(|m| m.lenh.vi_tri.dieu.as_str())
+            .collect();
+        assert_eq!(v, ["3", "5"]);
+        assert_eq!(s[0].muc.iter().filter(|m| m.la_phu_luc()).count(), 1);
     }
 
     #[test]
