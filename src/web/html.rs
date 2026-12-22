@@ -2970,10 +2970,10 @@ pub fn so_do(app: &App, d: &VanBan, trang_tim: bool) -> String {
                 },
                 esc(&loai_so(c)),
                 esc(&ten_gon(c)),
-                if c.tinh_trang == "het_hieu_luc" {
-                    "<i>Hết hiệu lực</i>"
-                } else {
-                    ""
+                match c.tinh_trang.as_str() {
+                    "het_hieu_luc" => "<i>Hết hiệu lực</i>",
+                    "chua_co_hieu_luc" => "<i>Chưa có hiệu lực</i>",
+                    _ => "",
                 },
             ),
             None => format!(
