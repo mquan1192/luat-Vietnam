@@ -1851,7 +1851,7 @@ fn van_ban_moi_ba_thang() {
     assert!(khoi.contains(r#"<i class="nml nml-tt">Thay thế</i>"#));
     assert!(khoi.contains("thuế &lt;b&gt;"));
     // Văn bản chưa xếp nhóm vẫn hiện, nhưng không có nút lọc riêng; nhóm trống thì không hiện.
-    assert!(khoi.contains(r#"<article class="nmc" data-n="-">"#));
+    assert!(khoi.contains(r#"<article class="nmc" data-n="-" data-ids="m-2">"#));
     assert!(!khoi.contains(r#"aria-pressed="false" data-n="-""#));
     assert!(!khoi.contains(r#"data-n="nha-dat""#));
     assert!(khoi.contains(r#"href="/luat/danh-muc?gan=3t&amp;nhom=tai-chinh""#));

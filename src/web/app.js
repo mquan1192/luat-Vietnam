@@ -603,6 +603,63 @@
   }
 })();
 
+/* ---------- Mới từ lần xem trước ----------
+   Trình duyệt giữ mã các văn bản đã thấy ở khối "Văn bản mới 3 tháng": `cu` là danh sách của lần xem trước, `nay` của
+   lần này, `luc` là lúc mở trang gần nhất, `truoc` là ngày của lần xem trước. Mở lại trong 30 phút vẫn tính là một lần
+   xem, nên tải lại trang không làm mất dấu. Không gửi gì lên máy chủ. */
+(() => {
+  const KEY = 'luat-da-xem', NGHI = 30 * 60e3;
+  const doc = () => {
+    try {
+      const v = JSON.parse(localStorage.getItem(KEY));
+      return v && Array.isArray(v.cu) && Array.isArray(v.nay) && v.luc > 0 ? v : null;
+    } catch { return null; }
+  };
+  const ghi = v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch { /* chặn lưu trữ: bỏ qua */ } };
+  const dau = chu => Object.assign(document.createElement('i'), { className: 'nml nml-moi', textContent: chu });
+
+  const khoi = document.getElementById('vb-moi');
+  if (khoi) {
+    const the = [...khoi.querySelectorAll('.nmc[data-ids]')];
+    if (!the.length) return;
+    const nay = [...new Set(the.flatMap(c => c.dataset.ids.split(' ')))], luc = Date.now();
+    let v = doc();
+    if (!v) { ghi({ cu: nay, nay, luc, truoc: 0 }); return; }
+    v = luc - v.luc > NGHI ? { cu: v.nay, nay, luc, truoc: v.luc } : { ...v, nay, luc };
+    ghi(v);
+    if (!v.truoc) return;
+    const cu = new Set(v.cu), moi = new Set(nay.filter(x => !cu.has(x)));
+    const o = khoi.querySelector('.nmm'), p = o.querySelector('p'), nut = o.querySelector('button');
+    const ngay = new Date(v.truoc).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric' });
+    o.hidden = false;
+    nut.hidden = !moi.size;
+    p.textContent = moi.size
+      ? `${moi.size.toLocaleString('vi-VN')} văn bản mới có thêm từ lần xem trước (${ngay}).`
+      : `Chưa có văn bản nào thêm từ lần xem trước (${ngay}).`;
+    for (const c of the) {
+      const n = c.dataset.ids.split(' ').filter(x => moi.has(x)).length;
+      if (n) c.querySelector('h3 b').before(dau(`${n} mới thêm`));
+      for (const li of c.querySelectorAll('li[data-id]')) if (moi.has(li.dataset.id)) li.querySelector('.nmt').append(dau('Mới thêm'));
+    }
+    nut.addEventListener('click', () => {
+      ghi({ cu: nay, nay, luc: Date.now(), truoc: Date.now() });
+      khoi.querySelectorAll('.nml-moi').forEach(x => x.remove());
+      p.textContent = 'Đã đánh dấu xem hết.';
+      p.tabIndex = -1; p.focus(); nut.hidden = true;
+    });
+    return;
+  }
+
+  /* Danh mục lọc "3 tháng gần đây": cùng dấu đó, so với cùng danh sách */
+  if (new URLSearchParams(location.search).get('gan') !== '3t') return;
+  const v = doc();
+  if (!v || !v.truoc) return;
+  const cu = new Set(v.cu);
+  for (const a of document.querySelectorAll('.res h3>a[href*="/van-ban/"],.tbl td>a[href*="/van-ban/"]')) {
+    if (!cu.has(decodeURIComponent(a.pathname.split('/').pop()))) a.after(dau('Mới thêm'));
+  }
+})();
+
 /* ---------- Kính lỏng (liquid glass) cho lớp nổi ----------
    Lấy từ Q Kit 3.1.0, skill q-design:liquid-glass, đường A (liquid-glass.js, mã gốc của bộ skill, không gói ngoài).
    Chỉ Chromium bẻ cong viền; trình duyệt khác giữ kính mờ trong style.css. */

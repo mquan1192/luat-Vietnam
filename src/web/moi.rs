@@ -339,6 +339,10 @@ pub fn khoi(app: &App, today: NaiveDate, icon: &str) -> String {
         })
         .filter(|(_, _, v): &(_, _, Vec<_>)| !v.is_empty())
         .collect();
+    // Dòng "Mới từ lần xem trước": app.js điền, so với danh sách lưu trên trình duyệt.
+    s.push_str(
+        r#"<div class="nmm" hidden><p role="status"></p><button type="button" class="pill">Đánh dấu đã xem</button></div>"#,
+    );
     // Nút lọc chỉ chạy khi có JavaScript; không có thì mọi nhóm đã hiện sẵn bên dưới.
     let _ = write!(
         s,
@@ -357,7 +361,13 @@ pub fn khoi(app: &App, today: NaiveDate, icon: &str) -> String {
         let n = fmt_num(v.len());
         let _ = write!(
             s,
-            r#"<article class="nmc" data-n="{k}"><h3>{t}<b class="num">{n}</b></h3><ul>"#
+            r#"<article class="nmc" data-n="{k}" data-ids="{}"><h3>{t}<b class="num">{n}</b></h3><ul>"#,
+            // Mọi mã trong nhóm, để trình duyệt biết văn bản nào xuất hiện sau lần xem trước.
+            esc(&v
+                .iter()
+                .map(|c| c.id.as_str())
+                .collect::<Vec<_>>()
+                .join(" "))
         );
         for (i, c) in v.iter().take(HIEN_CHON).enumerate() {
             dong(&mut s, app, c, today, i >= HIEN);

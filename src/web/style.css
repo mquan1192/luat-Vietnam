@@ -1118,3 +1118,11 @@ footer .gh:hover{color:var(--pri)}
  .nmf{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 6px;scrollbar-width:none}
  .nmf .chip{flex:none;min-height:44px}
 }
+/* Mới từ lần xem trước (app.js) */
+.nmm{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:14px}
+.nmm[hidden],.nmm .pill[hidden]{display:none}
+.nmm p{margin:0;font-size:15px}
+.nmm .pill{min-height:44px;cursor:pointer}
+.nml-moi{border-color:var(--pri);background:var(--pri);color:var(--onpri)}
+.nmc h3 .nml-moi{flex:none;margin-left:auto;align-self:center}
+h3 .nml-moi,.tbl .nml-moi{display:inline-block;margin-left:8px;font-style:normal;vertical-align:3px}
